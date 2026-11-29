@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # Current trends — education
@@ -3348,3 +3348,49 @@ North American districts are, on this pass's own NA leg, spending billions witho
 🟢 **The rule, and it is the most transferable thing in this pass:** *searching the name of the thing you want is not a way to find it.* A keyword search ranks satellites by text match; the project itself can rank nowhere. **Resolve the address with `git ls-remote --symref <url> HEAD`, which answers liveness, default branch and rename in one call, needs no API and no repo attachment.** 🔵 Sixth, seventh and eighth observations of Gap 546 — and the first with the rename mechanism identified.
 
 🔴 **And the fourth defect of the same family, from the news leg rather than the code leg:** a **package name on a registry is not an address either.** "PaperGuard" was recommended as *the* open paper-mill screener with `41` detectors; the name returns **five unrelated repositories** (including a **Minecraft server proxy**) and **none** matches those claims. Published as **ATTRIBUTED-UNVERIFIED, no repository located** (`agents/top.md` `965-F2`).
+
+## T91 — The permissive substrate for education's money layer is published by tax, health and payment agencies; the education sector's own money code is copyleft without exception (`p966`)
+
+🔵 **Statement.** Where an institution's money is concerned, the open artefacts a studio can build on are published by **the tax and health parts of the state, by payment foundations and by the ASF** — never by an education ministry, an education agency or an edtech company. Education-sector money code exists and is substantial, and every instance measured is GPL, LGPL, AGPL or an unusable licence claim.
+
+**Evidence, byte-read `2026-11-29` (full shelf in `repos/foundations.md`):**
+
+| Publisher type | Artefacts | Grant |
+|---|---|---|
+| Tax authority (US IRS) | `direct-file` `4,792★`, `fact-graph` `431★`, `tax-withholding-estimator` `90★`, `form-builder`, `form-builder-template`, `taxpert`, `eitc-assistant` | 🟢 US-Gov public domain + CC0 1.0 |
+| Health-payments agency (CMS DSAC) | `DSACMS/iv-cbv-payroll` | 🟢 CC0-1.0 `7,048 B` |
+| Public-benefits contractor | `navapbc/oscer`, `navapbc/strata` | 🟢 Apache-2.0 |
+| Payments foundation | `mojaloop/central-ledger` | 🟢 Apache-2.0 |
+| ASF | `apache/fineract` + origination + scorecard | 🟢 Apache-2.0 |
+| Billing vendor | `killbill/killbill` `5,873★` | 🟢 Apache-2.0 |
+| **Education / edtech** | `openeducat_erp` `916★`, `frappe/education` `719★`, `frappe/erpnext` `41,720★`, `openedx-wordpress-ecommerce` | 🔴 **LGPL-3.0 / a 19-byte claim / GPL-3.0 / GPL-2.0** |
+| **Govtech G2P** | `OpenG2P` ×2, `OpenSPP` ×2 | 🔴 **LGPL-3.0** |
+
+🔵 **Count: 17 permissive rows, 12 of them from tax, health, payments or the ASF, and 0 from education.**
+
+🟢 **Relation to `T84`.** `T84` said *"the permissive education supply is in the state, not in the platforms."* `T91` sharpens it and partly inverts it: it is in the state, **but not in the education part of the state.** The education ministries that run the aid — Federal Student Aid, MEC/FNDE, the PM-Vidyalaxmi portal, the EU — publish no aid-administration code at all.
+
+🔴 **Falsifiable, and `966-G5` is the test.** One education ministry anywhere publishing permissive aid-administration code breaks this. Mexico, China, Africa and the Middle East are unprobed in this plane.
+
+🔵 **What it means for an engagement.** Stop looking for an open bursar in edtech; there isn't one. Assemble it from govtech and fintech — `P504`, `P505`, `P506` — and keep the education-sector copyleft behind a network boundary.
+
+---
+
+## T92 — A grant can be stated in 19 bytes, in a hyperlink, as a public-domain dedication, or under a suffix-distinguished filename; a detector keyed on canonical text at a canonical name sees none of them. And two detectors agreeing proves nothing when they share a failure mode (`p966`)
+
+🔵 **Statement.** The licence-detection problem this base has tracked since `p922` is not mainly a *parser* problem. It is that **the set of ways a real project states a real grant is larger than the set any detector enumerates** — and the failure is silent in both directions.
+
+**The four shapes, all found in one plane in one hour:**
+
+| Shape | Instance | Served | API | Truth |
+|---|---|---|---|---|
+| **Claim without text** | `frappe/education` `719★` | `license.txt` = `License: GNU GPL V3`, **`19 B`** `1fcecf395312` | `NOASSERTION` | ⚫ **no grant text exists** — API honest, repo defective |
+| **Grant by hyperlink** | `mojaloop/central-ledger` | `LICENSE.md` `756 B` `c655d345b00f`, prose + apache.org links | `NOASSERTION` | 🟢 Apache-2.0 |
+| **Public-domain dedication** | `IRS-Public`, **7 of 10 repos** incl. one at `4,792★` | `1,308–1,369 B`, five identical at `832ba2061e56` | **8 of 10 `NOASSERTION`** | 🟢 US-Gov PD + CC0 1.0 |
+| **Suffix-distinguished filename** | `apache/fineract` `2,680★` | **`LICENSE_SOURCE`** `12,315 B` `7e3b13f42d05`; no `LICENSE` at root of `develop` | `Apache-2.0` | 🟢 Apache-2.0 — **this base's ladder said no grant** |
+
+🔴 **The corollary, and it is the expensive half.** On `openfisca/openfisca-france` `320★` the search API's `license` field said **`NONE`** *and* this base's filename ladder said **no licence file**. The repository is **AGPL-3.0**, at `LICENSE.AGPL.txt`, `34,520 B` `76a97c878c9c`. **Both channels were looking for a canonical name, so their agreement carried no independent information.** 🟢 **Rule: corroboration requires instruments with different failure modes.** API-`NONE` plus ladder-miss is a single measurement wearing two coats, and every "ungranted" verdict in this corpus resting on that pair is now suspect (`966-G1`).
+
+🟢 **The instrument fix, which supersedes `P499` step 2.** `P499` already warns about out-of-root paths and case and even lists the British `LICENCE` — but it prescribes **14 literal names**, and **both of this pass's misses are `LICENSE`-prefixed names outside that list** (`LICENSE_SOURCE`, `LICENSE.AGPL.txt`). A list of names cannot be completed; a prefix can. **Glob `LICEN[CS]E*` and `COPYING*` case-insensitively on the `ls-remote`-resolved default branch, and confirm with `search/code repo:<slug> filename:LICENSE`**, which located both misses in one call each. 🔵 This reopens `p942`'s 29 "no grant on 16 paths" slugs as a re-checkable population (`966-G1`).
+
+🔴 **And `T73` bit again, in this base's own code.** The family detector published `openedx/openedx-wordpress-ecommerce` as **LGPL**; it is **GPL-2.0** (`18,091 B`, *"Version 2, June 1991"*). Cause: **canonical GPL-2.0 names the Lesser GPL twice in its closing recommendation.** `T73` describes this exact failure and is three passes old. 🟢 Writing a defect down does not fix it; **test the title block, never the body.**

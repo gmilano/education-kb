@@ -1,8 +1,66 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
+
+## `2026-11-29` (p966) — **A 2,680★ Apache project serves no file named `LICENSE`; a 320★ national rules engine was called ungranted by two instruments at once and is AGPL-3.0; and a federal agency publishes seven public-domain repositories that the search API labels `NOASSERTION`. The repo tier of the bursar's office is 32 addresses, 0 dead, and 31% of them default to a branch that is neither `main` nor `master`.**
+
+🔵 **Plane: student finance** — tuition billing, aid eligibility, disbursement, loan repayment. Full shelf in `repos/foundations.md`; agent tier in `agents/top.md`; laws in `intel/trends.md` `T91`/`T92`.
+
+### The channel that produced the shelf, and the channels that produced nothing
+
+🟢 **All 32 verified addresses came from register-specific and org-scoped heads**, not from prose: `org:IRS-Public`, `org:apache fineract`, `org:OpenG2P`, `org:OpenSPP`, `org:mojaloop`, `user:navapbc`, `user:frappe`, `user:openfisca`, `user:openeducat`, `org:Finology-tech`, `killbill OR lago OR "subscription billing" stars:>500`. **`P210`'s 50th consecutive confirmation**: the five mandated English-prose legs returned zero education repositories this base did not hold.
+
+🔴 **And the prose legs did worse than nothing — they returned noise that looks like signal.** `financial aid in:name,description,readme stars:>10` → **1,096 results whose top ten are `sindresorhus/awesome` (544,692★), `public-apis/public-apis`, `ossu/computer-science`, `avelino/awesome-go`** — README-scope matching turns a vertical query into a popularity ranking of the whole of GitHub. 🔵 **Scope the query to `in:name` or to an org, or do not run it.**
+
+### `966-F3` 🔴 Four shapes of grant statement that no name-and-text detector can see
+
+| Shape | Repository | What is actually served | API verdict | Byte-read verdict |
+|---|---|---|---|---|
+| A 19-byte **claim** | `frappe/education` `719★` | `license.txt` = `License: GNU GPL V3`, **`19 B`** `1fcecf395312` | `NOASSERTION` | ⚫ **no grant text exists in the repo** — the API is honest here |
+| A **hyperlink** | `mojaloop/central-ledger` `60★` | `LICENSE.md` `756 B` `c655d345b00f`: prose + three apache.org links, **no canonical text** | `NOASSERTION` | 🟢 **Apache-2.0, real and permissive** |
+| A **public-domain dedication** | `IRS-Public` — **7 of 10 repos** | *"As a work of the United States Government, this project is in the public domain … we waive copyright … through the CC0 1.0 Universal public domain dedication"* | **8 of 10 = `NOASSERTION`** | 🟢 **US-Gov PD + CC0 1.0** |
+| A **suffix-distinguished filename** | `apache/fineract` `2,680★` | `LICENSE_SOURCE` `12,315 B` `7e3b13f42d05`; nothing named `LICENSE`/`LICENSE.md`/`LICENSE.txt`/`COPYING`/`NOTICE` at root of `develop` | `Apache-2.0` | 🟢 Apache-2.0 — **but this base's ladder said NO GRANT** |
+
+🔵 **The IRS case, quantified because the scale is the point:** `direct-file` **`4,792★/1,384f`**, `fact-graph` `431★`, `tax-withholding-estimator` `90★`, plus `form-builder`, `form-builder-template`, `taxpert`, `eitc-assistant` — **five of them ship the identical dedication to the byte (`1,369 B` `832ba2061e56`)**, `fact-graph` differs in wording at `1,308 B`, and **`direct-file` is `1,368 B`: one byte less, a stripped trailing newline.** That is `p940`/`p941`'s `−1 B` signature occurring as **real upstream variation inside one publisher**, which is precisely the false positive `p941` warned the signature would produce. 🟢 The warning is now evidenced from both sides.
+
+### `966-F4` 🔴 The ladder was the defect, and two instruments agreeing hid it
+
+🔴 **`NO-LICENCE-FILE-ON-DEFAULT-BRANCH` was published by this pass's own probe for two granted repositories**, because the probe enumerated only 8–11 literal filenames — **weaker than the 16-path ladder `P499` already publishes.** 🔴 **And `P499`'s own 14 names would have missed both:**
+
+| Repository | Ladder said | API said | The grant, actually |
+|---|---|---|---|
+| `apache/fineract` `2,680★` | 🔴 no licence file | `Apache-2.0` | 🟢 `LICENSE_SOURCE` — Apache-2.0 `12,315 B` `7e3b13f42d05` |
+| `openfisca/openfisca-france` `320★` | 🔴 no licence file | 🔴 **`NONE`** | 🟢 **`LICENSE.AGPL.txt`** — AGPL-3.0 `34,520 B` `76a97c878c9c` |
+
+🟢 **Fix, superseding `P499` step 2: glob `LICEN[CS]E*` and `COPYING*` case-insensitively; never enumerate literal names — the set of names is unbounded, the prefix is not.** `search/code repo:<slug> filename:LICENSE` is the cheap confirming channel and is what located both. 🔵 **Consequence for the corpus: `p942`'s "29 slugs with no grant on any of 16 paths" becomes a population to re-check, not a result (`966-G1`).**
+
+🔴 **The deeper correction: on `openfisca-france` the API's `license` field is *also* `NONE`.** Two channels agreed a `320★` repository was ungranted; it is AGPL-3.0. **They share a failure mode — both look for a canonical *name* — so their agreement carried no information.** Any verdict of "ungranted" in this corpus that rests on API-`NONE` plus a ladder miss is now suspect (`966-G1`). 🟢 By contrast `aza-ali/onedoor-advocate`'s nil stands: it was confirmed by a *different* instrument, `search/code filename:` → `0` and `filename:COPYING` → `0`.
+
+### `966-F6` 🔵 31% of this plane's repositories do not default to `main` or `master` — three times `p942`'s rate, and 5 of 5 in one estate
+
+| Default branch | Repositories |
+|---|---|
+| `develop` | `apache/fineract`, `apache/fineract-credit-scorecard`, `frappe/erpnext`, `frappe/education`, `OpenG2P/openg2p-registry` |
+| **`19.0`** | `openeducat/openeducat_erp`, `OpenSPP/OpenSPP2` |
+| **`17.0`** | `OpenSPP/openspp-modules` |
+| **`17.0-develop`** | `OpenG2P/openg2p-program` |
+| **`16.x`** | `laravel/cashier-stripe` |
+
+🔵 **Prior art credited: `p941` named 8 such repositories and `p942` measured 12 among 125 slugs (~10%).** 🔴 **Here it is 10 of 32 overall and 5 of 5 among the Odoo-based G2P and education-ERP rows** — so `965-F4`'s individual oddities (`edu-sharing`'s `maven/fixes/10.0`, `DSpace/xoai`'s `3.x`) are, in this estate, **the house style**. A `{main,master}` probe reports the open government-to-person delivery stack as ungranted in full.
+
+### `966-F5` 🔵 The first cross-pass, cross-plane licence-hash reproduction in this base — and `T89` reinforced in three families
+
+🟢 `frappe/erpnext`'s GPL-3.0: `35,149 B` `3972dc9744f6` — **the same bytes `p965` published for `pkp/ojs`**, a journal platform, measured yesterday by a different probe. 🟢 **Canonical licence texts reproduce across passes; it was the fixtures that never did.**
+
+🔴 Length still is not identity: **AGPL-3.0 at `34,519` / `34,520` / `34,523` ×2 with different hashes**; **LGPL-3.0 at `7,427` / `7,652` / `8,241`**; **Apache-2.0 at `10,173` / `10,174` / `11,311` / `11,357` / `12,315` / `15,984`** in this pass alone. Within the pairs, `OpenSPP`'s two repos and `OpenG2P`'s two repos each ship **identical** grant bytes — length matches identity *within a publisher* and nowhere else, exactly as `T89` states.
+
+### 🔴 Absence and attribution
+
+- ⚫ **`rubelw/osss`** — recommended by an industry source as an open K-12 SIS with accounting modules. `search/repositories user:rubelw osss` → **0**; `git ls-remote` → **credential prompt**. **ATTRIBUTED-UNVERIFIED, no public repository located.** Second consecutive pass in which a recommended open artefact has no address (`965-F2`).
+- 🟡 **`mcp server student OR university OR campus stars:>5` → 15,737**, every one of the top ten an MCP *directory* or generic server. The `campus`/`student` substring matches infrastructure; no education-specific MCP server exists in this channel.
+- 🔵 **`org:PESCStandards` → HTTP 422** *"the listed users and repositories cannot be searched"*. PESC — the US student-records interchange standards body, and `PESC` scores **0** word-boundary hits in this corpus — **has no locatable GitHub organisation under that name.** Recorded as unmeasured, not as absent.
 
 ## `2026-11-28` (p965) — **A rename serves the identical HEAD and the identical licence hash while the search API answers 422; a live repo answers with silence; and a keyword search for a project returns five of its satellites. Three shapes of false absence, one pass.**
 

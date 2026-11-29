@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # Market intelligence — education
@@ -1024,6 +1024,17 @@ from discovery.
 🟢 **The NA open supply in this plane is strong and is institutional, not commercial** (full evidence `repos/foundations.md` `p965`): [`IQSS/dataverse`](https://github.com/IQSS/dataverse) (Harvard, **Apache-2.0**, `1,081★`), [`samvera/hyrax`](https://github.com/samvera/hyrax) + [`hyku`](https://github.com/samvera/hyku) (**Apache-2.0**, Stanford-held notice), [`ourresearch/oadoi`](https://github.com/ourresearch/oadoi) and [`openalex-guts`](https://github.com/ourresearch/openalex-guts) (**MIT**, Unpaywall/OpenAlex), [`CDLUC3/dmptool`](https://github.com/CDLUC3/dmptool) (**MIT**, University of California), [`gallantlab/literature-review-toolkit`](https://github.com/gallantlab/literature-review-toolkit) (**MIT**, UC Berkeley lab). 🔴 **And the NA dormancy is also institutional:** [`allenai/papermage`](https://github.com/allenai/papermage) is `820★` and **~25 months** without a commit.
 
 🔵 **K-12 context measured on the same legs, for completeness of the regional picture.** More than **130 AI-in-education bills** across **31 states** were under consideration as of March 2026 and at least **28 states** had published official school AI guidance; Illinois requires its state board to publish district guidance by **2026-07-01**; executive orders from 2025 into early 2026 produced a national framework and a K-12 AI instruction task force. 🔴 Adoption outruns governance: **>4 in 5 teens** report having used AI tools and **>2/3** use them regularly, while one report finds **half of American students' schools have no AI policy at all**, and the Stanford AI Index 2026 reports **only 6% of teachers** say their school's AI policy is clear. 🔵 One North Carolina pilot measured the gap between provisioning and use precisely: **98.5% of eligible students registered** for a generative-AI tool and **28% actually used it** — a number to quote whenever a client proposes licence seats as a success metric.
+
+
+#### `p966` — The bursar's office: aid is now an IRS data pipe, and the reusable code is in the public domain one sector away
+
+🔵 **What changed in the instrument.** The 2026-27 FAFSA requires **IRS Direct Data Exchange consent from every contributor**, and **DDX-transferred data is treated as verified** — manual tax returns are required only where DDX is not used (financial-aid-association 2026-27 verification material; DDX replaced the older Data Retrieval Tool). ⚫ Reported One Big Beautiful Bill Act Pell changes — students whose scholarships cover direct costs losing Pell eligibility — are **blog-level only and ATTRIBUTED-UNVERIFIED**: no Federal Student Aid page or Dear Colleague letter was located in this leg.
+
+🟢 **The opportunity, and it is unusually concrete because the code is already public domain.** The US federal government has published, under **US-Government public domain + CC0 1.0**, a declarative statutory-rules engine (`IRS-Public/fact-graph` `431★`), its presentation layer and cookiecutter (`form-builder`, `form-builder-template`), a means-tested credit screener on the same stack (`eitc-assistant`), and **consent-based payroll income verification** (`DSACMS/iv-cbv-payroll`, CC0-1.0). 🔵 **Verification-and-eligibility work for a US institution or state aid agency can start from federal code with no licence negotiation at all** — see `P505`.
+
+🔴 **The gap that is the actual engagement.** Federal Student Aid publishes **no** aid-administration code, and `scholarship management system stars:>10` returns **0**. The institutions buy Ellucian, Workday or Blackbaud and build the rest in-house. The permissive substrate for the part they build in-house exists and comes from the IRS and CMS.
+
+🟡 **Against `T86`.** This is **not** a fourth North American retreat: an existing instrument was tightened, not withdrawn. `T86` neither extends nor breaks on this plane's evidence, and that is recorded rather than scored.
 
 ### EMEA
 
@@ -2419,6 +2430,19 @@ self-hostable campus bridge.
 
 🔵 **Governance context on the same legs.** The Council of Europe **launched a new expert committee on AI and EdTech governance at Bett UK 2026** (January, London) and its policy-options paper proposes a **legally binding instrument specific to AI in education**, grounded in human rights and child protection, building on the AI Act, GDPR and UN frameworks — which keeps `T76` and `T81` live and still **disputed as to deadline**. Eurydice published a 2026 report on digital education in European schools. Reported adoption: **67% of teachers** now use AI tools (Futuresource), with higher education projected to lead AI-PC adoption from **4.3 M units in 2026 to 15 M by 2030**. National divergence persists — Lithuania above the European average; **Spain with widespread classroom use and no specific national regulation**. BCG's April 2026 report argues the binding constraint is **institutional alignment across ministries, providers, employers and funders**, not technology — which is `T76` restated by a consultancy and is the single most useful sentence to quote in a ministry conversation.
 
+
+#### `p966` — The bursar's office: Annex III point 3 *is* this plane, and the high-risk clock moved while the deployer's duties did not
+
+🔴 **The regulatory fact that matters most, because it names admissions and aid directly.** EU AI Act **Annex III point 3** covers *determining access or admission to education institutions*, evaluating learning outcomes, assessing the level of education a person may access, and monitoring prohibited behaviour during tests. **Aid allocation and admissions scoring sit inside it.**
+
+🟡 **The clock moved — and `T76`/`T78`'s "deadline in dispute" now has a direction.** Multiple secondary sources agree the **Digital Omnibus moved the Annex III high-risk obligations from `2026-08-02` to `2027-12-02`**, one naming **Regulation (EU) 2026/1744**. ⚫ **The instrument number is ATTRIBUTED-UNVERIFIED — no Official Journal text was read (`966-G3`).** 🔴 And the conflict is live, not settled: pages verified as recently as April 2026 still state the August 2026 date *"remains firm with no extensions announced"*.
+
+🟢 **What did NOT move, which is what a client has to act on now:** **Article 50 transparency duties from `2026-08-02`**; **Article 26 deployer duties** — human oversight, monitoring, logging, informing affected people; and **Article 27's Fundamental Rights Impact Assessment, required before a high-risk system goes into use.** 🔵 **The postponement is a reprieve for the provider's conformity paperwork, not for the institution's deployment duties.** An admissions or aid-scoring engagement in EMEA still needs the FRIA and the oversight design in 2026.
+
+🟢 **The opportunity.** A European institution deploying anything that scores applicants or allocates aid needs the Article 26/27 apparatus built, not bought: oversight points, logging, affected-person notification, and the FRIA as a living document. `P505`'s rule — **the graph decides and the model only explains, citing the derivation** — is close to the cheapest defensible architecture under these articles, because it makes the determination auditable without auditing a model.
+
+🔴 **Gap, named rather than left silent: no money-layer instrument was located for Africa or the Middle East.** This is a coverage gap in the leg, not a finding of low activity. The region's one verified artefact in this plane is a UK single-purpose calculator (`edbonneville/overseas-slc-thresholds`, MIT, `11★`, ~15 months idle).
+
 ### APAC
 
 #### 🔵 `p940` (2026-11-23) — APAC: a measured nil on supply, and share figures that remain vendor-tier
@@ -3766,6 +3790,19 @@ engagement that must satisfy a regulator and a curriculum at once.
 
 🔵 **Regional context on the same legs.** The **Ipsos Education Monitor 2026** finds *lower* support for banning AI in Asian schools than for restricting children's social media. Times Higher Education reports uneven university uptake — **44%** with 5G access, **30%** virtual-tutor adoption. Market research (Ken Research, Arizton — commercial estimates) puts APAC above **45%** of global EdTech share with China the largest revenue pool and India the growth market. Convenings: Cambridge English gathered **200+** senior leaders including ministries in Singapore (May 2026); the World Bank ran its Global EdTech Policy Academy in Seoul (**2026-08-31** to **2026-09-04**). 🔵 The **UAE's 25 generative-AI prohibitions** (February 2026) remain the operational instrument this base already holds — **written hyphenated in four places in this file**, so grep the number and the noun, not the phrase as a search engine renders it.
 
+
+#### `p966` — The bursar's office: India is disbursing student aid over central-bank digital currency, and three jurisdictions now name education in AI statute
+
+🟢 **The finding, from the government's own press material.** India's **PM-Vidyalaxmi** disburses through a **Digital Rupee wallet**: **35,777 active wallets** carrying subsidies worth **₹57.66 crore** as of `2026-07-22`; **645,514** education-loan applications on the portal in FY 2025-26, of which **110,667** were PM-Vidyalaxmi; a **3% interest subvention** on loans up to ₹10 lakh for family income up to ₹8 lakh; repayment up to **15 years excluding the moratorium** (course + 1 year).
+
+🔵 **The mechanism is the engineering requirement, not the headline.** The subvention **lands in the CBDC wallet and the student must redeem it to the loan account**, and the member bank's disbursement sits **outside the portal's remit**. So the reconciliation surface is three-sided — portal entitlement, wallet balance, bank loan account — and *nobody's* open code models it. ⚫ **Institution scope is disputed across official-looking sources: 860 QHEIs vs 1,441. Recorded as unresolved.**
+
+🔴 **Education is now named in AI statute in three APAC jurisdictions**, which is where the compliance work comes from: **Vietnam's Law on Artificial Intelligence, in force `2026-03-01`, names education a high-risk sector** with compliance due September 2027; **Korea's AI Basic Act, in force `2026-01-22`**, with enforcement decrees still being finalised and a guidance-first grace period through 2026; **Taiwan's AI Basic Act passed December 2025**; and **Australia's TEQSA requires every higher-education provider to file an institutional generative-AI action plan.** 🟢 This extends `T83`/`T78`: APAC remains the region where education-AI duty is **operational rather than prospective**, and Vietnam's September 2027 date now runs *ahead* of the EU's postponed December 2027.
+
+🟢 **The opportunity.** A loan-and-subvention stack in this region has a complete permissive path: **`apache/fineract`** (Apache-2.0) for the portfolio, **`fineract-loan-origination`** for application-to-sanction, **`mojaloop/central-ledger`** for settlement — `P506`. The wallet-redemption reconciliation is the specific gap, and it is unbuilt in the open.
+
+🔴 **Gap: China was not probed in this plane** — no CSTR, no Chinese-language aid or scholarship instrument, no interoperability check. A GitHub-and-English census cannot measure it (`966-G5`).
+
 ### LATAM
 
 #### 🔵 `p940` (2026-11-23) — LATAM: a measured nil, and the governance-vacuum mechanism re-confirmed from a fresh source
@@ -4941,6 +4978,19 @@ the nine-year-old academic system of a Brazilian **state** university.
 
 🔵 **Adoption and governance context on the same legs.** An **AI in Higher Education LATAM Survey 2026** reports **92% of students using AI regularly and 67% at least weekly**; UNESCO IESALC finds adoption *"neither uniform nor evenly distributed"*, with marked public/private gaps, and a survey of **200 institutions across 19 countries** finds the **gap between adoption and institutional governance particularly pronounced in LAC**, with respondents reporting a *lack of formal policies for the use of AI in universities*. The IDB counts **193 AI initiatives** regionally and describes hybrid, context-sensitive systems; OEI/ProFuturo find K-12 system-level adoption *"very limited"* with few exceptions. **EdTech Hub and Fundación Ceibal launched a partnership on AI governance in education in September 2026.** ECLAC/CEPAL publishes the Latin American AI Index (ILIA) with a regulation subdimension. 🟢 **This is `T59`/`P59` in regional form: the binding constraint is governance capacity, and the deliverable is the institutional governance layer — which in this plane has an unusually concrete anchor, because the institution already owns its publishing stack.**
 
+
+#### `p966` — The bursar's office: the most consolidated money layer of the four regions, and the adoption is real while the governance is not
+
+🟢 **The structural fact.** Brazil runs **FIES** (Law 10.260/2001) and **ProUni** through a **single federal portal** — the Portal Único de Acesso ao Ensino Superior, `acessounico.mec.gov.br` — with entry keyed to the **ENEM** score: **50% of FIES places reserved, and up to 100% financing, for CadÚnico-registered families at or below half a minimum wage per capita**, and a holder of a 50% partial ProUni scholarship may finance the remainder through FIES **for the same course and shift** (MEC, July 2026). 🔵 **One portal, one identity, one means test, two instruments — a cleaner integration surface than North America's institution-by-institution estate or EMEA's twenty-seven.**
+
+🟢 **Adoption, used for placement rather than as a market size.** **UNESCO IESALC: 87% of institutions use AI in at least one area and 74% in teaching and learning — while only 26% have a formal AI strategy**, and adoption is bottom-up, driven by individual academics and students. The Digital Education Council's 2026 LATAM survey (**30,000+ responses across 29 institutions**, with Tecnológico de Monterrey's Institute for the Future of Education) reports **92% of students and 79% of faculty** actively engaging with AI. A 2026 Universidad de los Andes study counted **716 AI-related regulatory instruments and proposals across 23 countries and territories** (reported via Global Americans — secondary).
+
+🔵 **The gap between those two numbers *is* the engagement.** 87% using and 26% governed is not a technology problem; it is an institutional-controls problem, and it is the same shape as EMEA's Article 26/27 work without a statute forcing the date.
+
+🟢 **The opportunity.** A means-tested aid or scholarship programme here is a **programme-cycle** problem, not a billing problem: `OpenG2P` or `OpenSPP` (LGPL-3.0, Odoo) for registry and cycles, with `apache/fineract` (Apache-2.0) where the instrument is a loan — `P506`. 🔵 And note the posture honestly: unlike `T87`'s scholarly plane, **LATAM is not the supply side here.** No LATAM-published artefact was found in this plane; the region supplies the *demand shape* and the consolidated rails, not the code.
+
+🔴 **Gap: Mexico's aid programmes (Beca Benito Juárez) were not probed**, and no open artefact was located from MEC, FNDE or any other LATAM aid administrator.
+
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -5180,6 +5230,17 @@ been exhausted**, and neither this pass's instrument nor `p928`'s detects the co
 🔴 **The pattern across the four regions, stated once.** The duty is **operational in APAC** (Japan FY2025 funds, repository deposit, written opt-out), **funded-but-unverified in EMEA** (EOSC €50 M, "AI-readiness" as a programme goal, no new 2026 university mandate located), **retreating in North America** (Nelson memo in repeal, NSF told to pause), and **structurally solved in LATAM** (89.15% of SciELO journals diamond, on standing institutional funding). 🟢 **A single global pitch does not survive this map; four regional pitches do, and they are different sales, not different slides.**
 
 🔵 **Opportunity, sized by what is missing rather than by a market figure.** The global AI-in-education market estimates this base already carries disagree by orders of magnitude and are not re-quoted here. What *is* measurable: **every layer of the scholarly system of record is open and permissive or near-permissive, and the deposit/compliance/reporting layer above it has zero open agents.** That is a buildable, ownable integration in the one industry tier where the client already controls the substrate.
+
+
+#### `p966` — The money layer, globally: 17 permissive artefacts, 0 of them from education
+
+🔵 **The one-line market map for student finance.** Every verified permissive artefact in this plane was published by a tax authority, a health-payments agency, a payments foundation, the ASF or a billing vendor. **Education's own money code — `openeducat_erp` `916★` (LGPL-3.0), `frappe/education` `719★` (a 19-byte licence claim), `frappe/erpnext` `41,720★` (GPL-3.0), `openedx-wordpress-ecommerce` (GPL-2.0) — is copyleft without exception measured.** That is `T91`, and it is falsifiable by a single counter-example.
+
+🔴 **The agent tier, globally, is one MIT repository at `0★` whose engine is a closed hosted service** (`Finology-tech/finology-mcp`, US federal loan plans only). `student enrollment chatbot OR "student services" AI agent stars:>10` → **0**; `scholarship management system stars:>10` → **0**.
+
+🟡 **The commercial read.** The buyers in this plane are Ellucian, Workday, Blackbaud, TouchNet and the national portals, and none of them is displaced by open source. **The opening is not a platform play; it is integration and compliance work on top of rails that already exist** — payment plans (`P504`), eligibility determination that an auditor will accept (`P505`), and disbursement reconciliation on a G2P or CBDC rail (`P506`).
+
+⚫ **No market-size figure for education student-finance software is published in this pass.** The AI-in-education aggregates located this hour ($7.57 B 2025 → $112 B 2034; $9.58 B at >30% CAGR; Technavio USD 3.37 B growth at 45% CAGR 2025-2030; *AI in Education to USD 136.79 B by 2035*) are **vendor and press-release research, they disagree with each other by more than an order of magnitude, and none of them is attributable to this plane.** Per this base's standing rule, that means **this plane has no quantified market size — a gap, not an opportunity.**
 
 ## Declared gaps
 

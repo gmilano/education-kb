@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # Foundational repos — education
@@ -1612,3 +1612,53 @@ graded under `922-R1` — declared as `923-G5`.
 - 🟡 **Preprint servers** (OSF/`CenterForOpenScience`, arXiv's own stack, SciELO Preprints) were not probed. Coverage gap.
 - 🟡 **Reference/citation managers** (Zotero, JabRef) were not probed. Coverage gap.
 - 🔴 **`scieloorg/Web` and `DSpace/xoai` are ungranted and both are live.** Neither is inferred from a sibling repo's licence.
+
+## The money layer under a student record — added `p966`, and the permissive half of it is not education software
+
+Every address below was resolved with `git ls-remote --symref … HEAD` on `2026-11-29` and every grant was read as **served bytes on the resolved default branch**. 32 repositories resolved, 0 dead. Byte counts are the file as served; hashes are the first 12 hex of sha256.
+
+### 🟢 Permissive, and this is what a studio can actually build on
+
+| Repo | ★/forks | Grant, byte-read | Bytes / sha256₁₂ | Default branch | pushed | What it is in this plane |
+|---|---|---|---|---|---|---|
+| `apache/fineract` | `2,680★/3,031f` | 🟢 Apache-2.0, at **`LICENSE_SOURCE`** | `12,315 B` `7e3b13f42d05` | **`develop`** | `2026-11-29` | Core banking. The loan book for an education-loan scheme — the PM-Vidyalaxmi shape. ⚠️ Grant is **not** at `LICENSE`; see `966-F4`. |
+| `killbill/killbill` | `5,873★` | 🟢 Apache-2.0 | `11,357 B` `58d1e17ffe51` | `master` | `2026-11-27` | Subscription billing and payments. **Tuition instalment plans, invoicing, dunning** without writing a billing engine. |
+| `apache/fineract-loan-origination` | `17★/16f` | 🟢 Apache-2.0 | `11,311 B` `a0ec22688918` | `main` | `2026-11-29` | Loan application and origination workflow on top of Fineract. |
+| `apache/fineract-credit-scorecard` | `23★/29f` | 🟢 Apache-2.0 | `15,984 B` `01a5a9c166b5` | **`develop`** | `2024-07-17` | Credit scoring module. 🟡 **~28 months idle — shelved as dormant, not as current.** |
+| `mojaloop/central-ledger` | `60★/95f` | 🟢 Apache-2.0, **stated by hyperlink** | `756 B` `c655d345b00f` | `main` | `2026-11-28` | Scheme-level ledger and settlement for interoperable instant payments. The disbursement rail. ⚠️ See `966-F3` shape 2. |
+| `IRS-Public/direct-file` | `4,792★/1,384f` | 🟢 **US-Gov public domain + CC0 1.0** | `1,368 B` `8a2c197266fc` | `main` | `2026-06-11` | A filed federal tax return as working software. The income side of an aid determination. |
+| `IRS-Public/fact-graph` | `431★/52f` | 🟢 **US-Gov public domain + CC0 1.0** | `1,308 B` `f59b3f81d754` | `main` | `2026-09-01` | **A declarative fact-graph engine for statutory rules.** The single most reusable artefact in this plane. |
+| `IRS-Public/form-builder` | `3★/2f` | 🟢 PD + CC0 1.0 | `1,369 B` `832ba2061e56` | `main` | `2026-11-17` | Declarative presentation layer over Fact Graph. |
+| `IRS-Public/form-builder-template` | `1★/2f` | 🟢 PD + CC0 1.0 | `1,369 B` `832ba2061e56` | `main` | `2026-11-17` | Cookiecutter to start a Fact Graph + Form Builder app. |
+| `IRS-Public/taxpert` | `1★/2f` | 🟢 PD + CC0 1.0 | `1,369 B` `832ba2061e56` | `main` | `2026-10-27` | Tooling to inspect Fact Graph applications. |
+| `IRS-Public/eitc-assistant` | `3★/1f` | 🟢 PD + CC0 1.0 | `1,369 B` `832ba2061e56` | `main` | `2026-11-04` | A means-tested credit screener built on the graph — the closest existing analogue to an aid screener. |
+| `IRS-Public/tax-withholding-estimator` | `90★/14f` | 🟢 PD + CC0 1.0 | `1,369 B` `832ba2061e56` | `main` | `2026-10-22` | Same stack, consumer-facing. |
+| `DSACMS/iv-cbv-payroll` | `28★` | 🟢 **CC0-1.0**, full text | `7,048 B` `a2010f343487` | `main` | `2026-11-19` | **Consent-based income verification from payroll data** instead of document upload. Directly the FAFSA/aid verification problem, built by CMS's DSAC. |
+| `navapbc/oscer` | `26★` | 🟢 Apache-2.0 | `10,174 B` `0d542e0c8804` | `main` | `2026-11-24` | A state-grade eligibility/engagement-requirement system. The closest thing to a reference implementation of "prove a continuing entitlement". |
+| `navapbc/strata` | `58★` | 🟢 Apache-2.0 | `10,173 B` `a6cba85bc92e` | `main` | `2026-01-28` | Self-service delivery tooling used on public-benefit programmes. |
+| `laravel/cashier-stripe` | `2,551★` | 🟢 MIT | `1,075 B` `7b4f9149597f` | **`16.x`** | `2026-11-17` | Card capture and subscription glue. Default branch is **version-named**. |
+| `recurly/recurly-js` | `644★` | 🟢 MIT | `1,080 B` `6d95e29646b9` | `master` | `2026-11-24` | Browser-side payment tokenisation. |
+
+🟢 **Twelve of the seventeen permissive rows are published by a tax authority, a health-payments agency or a payments foundation. None is published by an education ministry, an education agency or an edtech company.** That is the measurement behind `T91`.
+
+### 🔴 The education-sector money code, named with its grant — all of it copyleft, and one of it barely a grant at all
+
+| Repo | ★/forks | Grant, byte-read | Bytes / sha256₁₂ | Default branch | Consequence for a studio |
+|---|---|---|---|---|---|
+| `frappe/erpnext` | `41,720★` | 🔴 GPL-3.0, at `license.txt` | `35,149 B` `3972dc9744f6` | **`develop`** | 🔵 **Byte-identical to `p965`'s `pkp/ojs`** — see `966-F5`. Deploy it; do not link to it. |
+| `openeducat/openeducat_erp` | `916★` | 🔴 **LGPL-3.0** | `8,241 B` `528f84036800` | **`19.0`** | API said `NOASSERTION`; the bytes say Lesser GPL v3. Odoo-module additions stay separate works. |
+| `frappe/education` | `719★` | ⚫ **a 19-byte claim**: `License: GNU GPL V3` | `19 B` `1fcecf395312` | **`develop`** | 🔴 **There is no licence text in the repository.** See `966-F3` shape 1. |
+| `getlago/lago` | `10,934★` | 🔴 AGPL-3.0 | `34,523 B` `0d96a4ff68ad` | `main` | Metering and usage billing. AGPL over a network service is the worst case for a hosted student portal. |
+| `openfisca/openfisca-core` | `252★` | 🔴 AGPL-3.0 | `34,523 B` `8486a10c4393` | `main` | Rules-as-code engine. Run as a **separate service**, never linked. |
+| `openfisca/openfisca-france` | `320★` | 🔴 AGPL-3.0, at **`LICENSE.AGPL.txt`** | `34,520 B` `76a97c878c9c` | `master` | 🔴 **Both the API *and* this base's ladder first reported NO GRANT. Both were wrong** — `966-F4`. |
+| `OpenG2P/openg2p-registry` | `9★/42f` | 🔴 LGPL-3.0 | `7,652 B` `e3a994d82e64` | **`develop`** | Beneficiary registry for government-to-person delivery. |
+| `OpenG2P/openg2p-program` | `6★/29f` | 🔴 LGPL-3.0 | `7,652 B` `e3a994d82e64` | **`17.0-develop`** | Programme cycles and entitlements. Identical grant bytes to the registry. |
+| `OpenSPP/openspp-modules` | `37★/24f` | 🔴 LGPL-3.0 | `7,427 B` `ed4d84ce3547` | **`17.0`** | Social-protection platform on Odoo — the scholarship-as-social-programme shape. |
+| `OpenSPP/OpenSPP2` | `7★/12f` | 🔴 LGPL-3.0 | `7,427 B` `ed4d84ce3547` | **`19.0`** | The Odoo 19 line. Identical grant bytes to `openspp-modules`. |
+| `openedx/openedx-wordpress-ecommerce` | `25★` | 🔴 **GPL-2.0** (`Version 2, June 1991`) | `18,091 B` `f9c375a1be4a` | `main` | Sell Open edX courses via WooCommerce. 🔴 **This base's own family detector first published it as LGPL — `966-F4`.** |
+
+### 🔴 Dormancy, said plainly rather than shelved quietly
+
+`apache/fineract-credit-scorecard` `pushed 2024-07-17` (~28 months) and `edbonneville/overseas-slc-thresholds` `pushed 2025-08-13` (~15 months) are the two idle rows above.
+
+⚠️ **Instrument limitation declared, because it changes what the dates above can prove:** `p965`'s Defect-2 check — default-branch **HEAD commit date** against `pushed_at`, which caught `scieloorg/opac`'s 14.7-month divergence — **could not be run this pass.** The `repos/{owner}/{repo}` and `repos/…/commits` endpoints return *"GitHub access to this repository is not enabled for this session"* for every repository outside this session's authorised set, which is every repository on this shelf. **So every date in this section is `pushed_at` from `search/repositories` only, and `pushed_at` is an upper bound on freshness, not a measurement of it.** A successor with repo-scoped access should re-run the divergence check over these 32 rows before trusting any of them as current.

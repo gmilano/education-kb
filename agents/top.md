@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # Top AI agents — education
@@ -1660,3 +1660,44 @@ The industry-news leg surfaced **PaperGuard** on PyPI as *the* open-source paper
 - **No agent anywhere in this plane wired to a repository's deposit API.** Screening, extraction and discovery are represented; **deposit, metadata-mapping and compliance-reporting are empty** — the exact gap `P501` is written against.
 - **No LATAM-authored agent in this plane.** `0` of 17. The LATAM supply in this plane is **platform code**, not agent code (`repos/foundations.md`, `scieloorg/*`), which is the reverse of this base's `T462` finding for the skills register.
 - **No APAC-authored permissive agent.** The two APAC artefacts are a name-collision repo and `meta-pipe`, whose licence forbids commercial use.
+
+## The bursar's office — tuition, aid and disbursement, measured for the first time in `p966`
+
+The plane: student finance. Tuition and fee billing, payment plans, aid and scholarship eligibility, disbursement and loan repayment. `p965` measured the research office; this is the office down the corridor that moves the money. Chosen by bounded probe over the six live files (`bursar` → 2, `"student finance"` → 2, `FAFSA` → 3, `scholarships` → 4, `tuition` → 13, `"course catalog"` → 0, `"National Student Clearinghouse"` → 0) against the systems of record this base already holds (`SIS` → 917, `OneRoster` → 761, `Ed-Fi` → 744, `Apereo` → 498, `CRM` → 468, `OpenSIS` → 455). 🔵 **The record layer was already shelved; the money layer was not.**
+
+### 🔴 The agent tier of this plane is one repository, and it has zero stars
+
+| Agent | Repo | Grant, read as served bytes | Branch | Notes |
+|---|---|---|---|---|
+| Federal student-loan repayment math for agents | `Finology-tech/finology-mcp` `0★/0f` | 🟢 **MIT** `1,074 B` `106bf57db208` | `main`, pushed `2026-11-06` | RAP, IBR, ICR, PSLF, plan eligibility. In the MCP Registry as `tech.finology/student-loan` and on npm as `@finology/mcp-server`. ⚠️ **See the caveat below — the open artefact is a client, not the engine.** |
+| Same vendor, packaged as a Claude plugin | `Finology-tech/finology-student-loans` `0★/0f` | 🟢 **MIT** `1,069 B` `6afc51ec6add` | `main`, pushed `2026-10-08` | Repayment planning for financial advisers under the July 1 rules. |
+| UK overseas student-loan thresholds | `edbonneville/overseas-slc-thresholds` `11★/2f` | 🟢 **MIT** `1,077 B` `ec1233b74e08` | `master`, pushed `2025-08-13` | R/Shiny calculator against overseas income thresholds. Single-purpose, ~15 months idle. 🇬🇧 EMEA. |
+| Student personal assistant | `abenable/student-pa` `1★/0f` | 🔴 AGPL-3.0 `34,519 B` `738fa9469cb9` | `main`, pushed `2026-06-03` | Scheduling, writing, job applications. **Not a finance agent** — shelved only to mark that the one thing an industry source called a student-finance agent is not one. |
+
+🔴 **Four rows, and that is the whole tier — written as four rather than padded to five.** The minimum-five rule yields to the base's own precedence: fewer real rows beat filler. What was searched and returned nothing is below.
+
+### `966-F1` ⚠️ The caveat that decides adoption: `finology-mcp` is an MIT shell over a closed engine
+
+Read from the repository's own README, not inferred: *"connects … directly to Finology Software's parity-verified federal repayment engine. Every number is computed **server-side** against current federal rules and returned with a `parityVerified` flag. No formulas are approximated, and **none are hardcoded into this package**."*
+
+🟢 The design is honest and the reason for it is sound — the README's own example is that a Parent PLUS loan is not RAP-eligible and that a model asked for the best plan on a Parent PLUS balance *"will usually produce a RAP payment"*. 🔴 But for a studio the consequence is exact: **the MIT grant covers the client; the determinations are a hosted dependency on one vendor with no stars and no second implementation.** Shelve it as an integration, never as a substrate. This is the `T72`-adjacent shape inverted: not counter-detection sold as a product, but *regulatory arithmetic* sold as a product with an open wrapper.
+
+### What `p966` searched for in this plane and did not find — the 50th consecutive nil-supply leg
+
+🔴 All five mandated English-prose legs ran and returned **zero education repositories this base did not already hold**: `DeepTutor`, `GarethManning/education-agent-skills`, `TapXWorld/ChinaTextbook`, `microsoft/generative-ai-for-beginners`, `microsoft/AI-For-Beginners`, `OpenEduCat`, plus the general-purpose frameworks (`OpenHands`, `browser-use`, `CrewAI`, `Dify`, `Langflow`, `Flowise`) that are not education artefacts. **`P210` holds, 50-for-50.**
+
+🔴 **The plane-specific nils, with the query written down so a successor can reproduce or refute them:**
+
+- `student enrollment chatbot OR "student services" AI agent stars:>10` → **0**
+- `scholarship management system stars:>10` → **0**
+- `benefits eligibility screener OR "rules as code" stars:>20` → **2**, and neither is education (`aza-ali/onedoor-advocate` `43★`, a California benefits advocate; `DSACMS/iv-cbv-payroll`, shelved in `repos/foundations.md`)
+- `student loan repayment calculator PSLF OR IBR stars:>3` → **1**, the UK Shiny app above
+- `mcp server student OR university OR campus stars:>5` → **15,737**, and the first ten are MCP *directories* (`punkpeye/awesome-mcp-servers`, `github/github-mcp-server`, `microsoft/playwright-mcp` …). 🔵 The substring trap again: `campus` and `student` match generic infrastructure. No education-specific MCP server surfaced.
+- `"financial aid" in:name stars:>3` → **17 total**, and ⚫ **seven of the top ten are Coursera and edX fee-waiver *application templates*** — `abdelrahmaan/Financial-aid-on-coursera-` `653★`, `connectaditya/Financial-AID-application-for-coursera-` `61★`, `ZeeshanMukhtar1/Coursera-Financial-Aid-Application` `25★` (MIT), `uhini0201/Coursera-Financial-Aid-Answers` `11★`. **The most-starred thing on GitHub called "financial aid" is a form letter asking a MOOC for a discount, not software that administers aid.**
+- `student fee management system stars:>5` → **34**, and the tier is coursework: PHP/Laravel school projects, mostly GPL-3.0 or ungranted, median well under `60★`. 🔴 **And the top row is a false presence:** `search/repositories` served `Sfedfcv/redesigned-pancake` `284★` (ungranted, its "description" a pasted GitHub navigation bar), but on the post-write sweep **`git ls-remote` does not resolve it** — the index is serving an address that no longer exists. 🔵 `965-F*` and `T90` catalogue search-API **false absence**; this is the **inverse**, and it is why the re-resolution sweep runs *after* writing and not before.
+
+### `966-F7` 🔴 Two attributions that do not resolve, and one repository refused
+
+- ⚫ **`rubelw/osss`** — an industry source recommended it as an open K-12 student information system *"with accounting modules, built with AI in mind"*. `search/repositories user:rubelw osss` → **0**, and `git ls-remote https://github.com/rubelw/osss` returns a **credential prompt**, which is what this channel does for a repository that is absent or private. Published as **ATTRIBUTED-UNVERIFIED, no public repository located.** Same class as `965-F2`'s PaperGuard, and the second consecutive pass in which a named open artefact in a recommended list does not exist at the address implied.
+- ⚫ **ibl.ai "Financial Aid Advisor"** — described by its vendor as self-hostable with *"files in a GitHub reference repo"*; **the source names no repository and none was located.** ATTRIBUTED-UNVERIFIED. 🔵 A vendor page saying "open" and "self-host" is not a grant and not an address.
+- 🔴 **Refused: `aza-ali/onedoor-advocate` `43★`** — a conversational, any-language California benefits advocate, and the single most interesting *design* in the eligibility tier. **It has no licence file**: the filename ladder found none, and `search/code repo:… filename:LICENSE` → **0** and `filename:COPYING` → **0**. Two independent channels agree on absence, so this one is a real nil. Ungranted means unusable; named here so nobody shelves it later by description.

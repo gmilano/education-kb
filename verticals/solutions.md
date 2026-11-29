@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # Vertical solutions — education
@@ -981,3 +981,25 @@ authority now follows the pointer, but a human reading the repository in a brows
 🔴 **What is NOT in this tier, and must not be sold as if it were.** There is **no open-source research-integrity system of record** — the instruments that publishers and funders actually use (Wiley's Paper Mill Detection Service, the STM Integrity Hub, Clear Skies' Papermill Alarm) are closed, and the most-cited academic screener, the **Problematic Paper Screener**, has no repository this pass could locate. There is also **no open CRIS/RIMS** measured here (VIVO, Pure, Symplectic, Converis unprobed — declared in `repos/foundations.md`), and **Crossref's own tooling has left GitHub for GitLab**, so any GitHub-only census of this tier understates it.
 
 🟡 **Deployment note for a studio, stated as a rule rather than a preference.** In this tier the licence sorts the *engagement shape*, not the technology: **BSD/MIT/Apache platforms** (DSpace, Dataverse, InvenioRDM, Hyku, SciELO, GROBID) permit a *product*; **GPL** (OJS) permits a *plugin*; **AGPL** (Janeway) permits an *operation*. Quote the three differently.
+
+## 🆕 The money layer as a deployable system — what a client already runs, added `p966`
+
+All grants byte-read on the `ls-remote`-resolved default branch, `2026-11-29`. ⚠️ **Read the default branch column before you clone anything here: five of these nine deploy from a version-named branch, and `git clone` without `-b` gives you whatever the project calls default, which in this estate is frequently not the newest line.**
+
+| System | Repo | Grant, byte-read | Default branch | What it covers in the bursar's office | Verdict for a studio |
+|---|---|---|---|---|---|
+| **Education ERP on Odoo** | `openeducat/openeducat_erp` `916★` | 🔴 **LGPL-3.0** `8,241 B` `528f84036800` | **`19.0`** | Admissions, fees, invoicing, scholarships as Odoo modules | 🟡 **Deployable.** LGPL-3.0 + Odoo's module boundary means your modules stay separate works. API reported `NOASSERTION`; the bytes are Lesser GPL v3. |
+| **School management** | `frappe/education` `719★` | ⚫ **a 19-byte claim**, `License: GNU GPL V3`, `1fcecf395312` | **`develop`** | Student records, fee schedules, payment entries | 🔴 **Do not adopt on this grant.** There is no licence text in the repository. Ask upstream for a real `LICENSE` before any client work touches it. |
+| **The ERP underneath it** | `frappe/erpnext` `41,720★` | 🔴 GPL-3.0 `35,149 B` `3972dc9744f6` (`license.txt`) | **`develop`** | Accounting, receivables, the general ledger behind student fees | 🟡 Deploy as a system; never link. Byte-identical grant to `p965`'s `pkp/ojs`. |
+| **Core banking / loan book** | `apache/fineract` `2,680★/3,031f` | 🟢 **Apache-2.0** `12,315 B` `7e3b13f42d05` at **`LICENSE_SOURCE`** | **`develop`** | Education-loan portfolios, interest subvention, repayment schedules | 🟢 **The strongest permissive system in this plane.** The PM-Vidyalaxmi shape in open code. |
+| **Subscription billing** | `killbill/killbill` `5,873★` | 🟢 Apache-2.0 `11,357 B` `58d1e17ffe51` | `master` | Tuition instalment plans, invoices, dunning, payment retries | 🟢 **Adopt.** Mature, permissive, and it removes the one component institutions always build badly. |
+| **G2P benefit delivery** | `OpenG2P/openg2p-registry` `9★/42f` + `openg2p-program` `6★/29f` | 🔴 LGPL-3.0 `7,652 B` `e3a994d82e64` (identical in both) | **`develop`** / **`17.0-develop`** | Beneficiary registry, programme cycles, entitlement runs for scholarships | 🟡 Deployable; the reference shape for **scholarship-as-social-programme**. Low stars, high forks — integrator-driven, not community-driven. |
+| **Social protection platform** | `OpenSPP/openspp-modules` `37★/24f` + `OpenSPP2` `7★/12f` | 🔴 LGPL-3.0 `7,427 B` `ed4d84ce3547` (identical in both) | **`17.0`** / **`19.0`** | Registrant management, eligibility cycles, grant disbursement | 🟡 Same posture as OpenG2P. `OpenSPP2` is the Odoo 19 line and is live (`pushed 2026-11-24`). |
+| **Payment scheme ledger** | `mojaloop/central-ledger` `60★/95f` | 🟢 Apache-2.0, **stated by hyperlink** `756 B` `c655d345b00f` | `main` | Scheme-level settlement when aid is disbursed across many banks or wallets | 🟢 Permissive. ⚠️ The grant is a prose reference with no canonical text — see `T92`. |
+| **Eligibility as declarative rules** | `IRS-Public/fact-graph` `431★` + `form-builder` + `form-builder-template` | 🟢 **US-Gov public domain + CC0 1.0** `1,308 B` / `1,369 B` | `main` | Statutory eligibility expressed as a fact graph, with a generated UI | 🟢 **Public domain, and the most reusable artefact in two passes.** ⚠️ Built for tax law; whether it expresses means-testing is **untested** (`966-G4`). |
+
+### 🔴 What is NOT here, stated so nobody reads the table as the market
+
+- **No open system administers student aid.** Not one of Federal Student Aid, Brazil's MEC/FNDE, India's PM-Vidyalaxmi portal or any EU body publishes code for it. Every permissive row above was published by a **tax authority, a health-payments agency, a payments foundation or the ASF** (`T91`).
+- **`scholarship management system stars:>10` → 0.** The category does not exist as open software.
+- **`PESC`**, the US student-records interchange standards body, scores **0** word-boundary hits in this corpus and `org:PESCStandards` returns **HTTP 422**. Its organisation was not located; recorded as **unmeasured**.

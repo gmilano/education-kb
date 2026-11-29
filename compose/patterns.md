@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # Compose patterns — education
@@ -4677,3 +4677,80 @@ echo "$slug NO-GRANT-MATCHED branch=$br"; exit 1
 5. 🔴 **The output is a queue with citations, never a verdict.** Every item carries the signal, the source and the date; the system assigns **no score to a person**, and the word "fraud" never appears in a generated artefact. 🔵 A false accusation of research misconduct is career-ending and defamation-shaped, which is why this pattern caps its own ambition at *triage* and says so to the client in writing.
 
 🟡 **The honest sell.** This pattern reduces the reading load on an integrity officer and makes their shortlist reproducible. It does **not** detect paper mills, and a studio that says it does is selling the thing that gets sued — the research-integrity analogue of the overlay finding the technology pass recorded for accessibility.
+
+## P504 — The open bursar: tuition instalments on a permissive billing engine, with the copyleft SIS left alone — added `p966`
+
+🔵 **The problem this solves.** Institutions build payment plans inside the student system, badly, because the student system is where the enrolment is. The plane's measurement says they do not have to: the billing engine is Apache-2.0 and mature, and the only reason it is not used is that nobody looked outside edtech.
+
+### Pieces, with the grant each one actually carries (all byte-read `2026-11-29`)
+
+| Piece | Repo | Grant | Role |
+|---|---|---|---|
+| Billing engine | `killbill/killbill` `5,873★` | 🟢 Apache-2.0 `11,357 B` `58d1e17ffe51` | Instalment plans, invoices, proration, dunning, retries |
+| Card capture | `recurly/recurly-js` `644★` **or** `laravel/cashier-stripe` `2,551★` (branch **`16.x`**) | 🟢 MIT `1,080 B` / `1,075 B` | Tokenisation in the browser; no PAN touches your stack |
+| Scheme settlement *(only if multi-bank)* | `mojaloop/central-ledger` `60★` | 🟢 Apache-2.0 `756 B` | Inter-institution settlement |
+| System of record | whatever the client runs — `openSIS`, `frappe/education`, `openeducat` | 🔴 GPL / LGPL / a 19-byte claim | Enrolment, which decides *who owes* |
+
+### Wiring
+
+1. **The SIS stays the record and stays a separate process.** It emits enrolment events over HTTP/webhook. Nothing in your code links to it, which is what keeps GPL-3.0 and LGPL-3.0 off your deliverable.
+2. **Kill Bill owns every amount.** Enrolment event → catalogue plan → Kill Bill computes the schedule, the invoice and the arrears. No amount is ever computed in the agent layer or in the LMS.
+3. **The agent layer explains and drafts, and is forbidden to calculate.** It answers *"why is my balance this?"* by reading the Kill Bill invoice and quoting the plan, and drafts the dunning or hardship letter. 🔴 **Hard rule from `966-F2`: a model asked for a payment amount will confidently produce one.** The number comes from the engine or the response says it cannot.
+4. **Reconciliation is a report, not a belief.** Kill Bill's ledger against the PSP settlement file, daily, with the break list going to a human.
+
+### Licence posture of the result
+
+🟢 **Apache-2.0 + MIT end to end for everything you write and ship.** The copyleft components are *deployed systems behind a network boundary*, never linked libraries. This is the same posture `P500` established for the admissions plane, now proven on the money layer.
+
+---
+
+## P505 — Aid eligibility as rules-as-code, with the determination kept out of the model — added `p966`
+
+🔵 **Why this pattern exists.** `966-F1` found no open aid-eligibility software anywhere in education, and `IRS-Public/fact-graph` sitting in the public domain one sector away. An eligibility determination is a statutory computation; it is the single worst thing to delegate to a language model and the single best thing to express declaratively.
+
+### Pieces
+
+| Piece | Repo | Grant | Role |
+|---|---|---|---|
+| Rules engine | `IRS-Public/fact-graph` `431★` | 🟢 **US-Gov PD + CC0 1.0** `1,308 B` `f59b3f81d754` | Statutory rules as a declarative fact graph; facts, derivations, completeness |
+| Generated UI | `IRS-Public/form-builder` + `form-builder-template` | 🟢 PD + CC0 `1,369 B` `832ba2061e56` | Declarative presentation over the graph; start from the cookiecutter |
+| Income verification | `DSACMS/iv-cbv-payroll` `28★` | 🟢 **CC0-1.0** `7,048 B` `a2010f343487` | **Consent-based payroll verification instead of document upload** |
+| Entitlement administration | `navapbc/oscer` `26★` | 🟢 Apache-2.0 `10,174 B` `0d542e0c8804` | Continuing-eligibility checks, evidence, case state |
+| National benefit rules *(alternative engine)* | `openfisca/openfisca-core` `252★` | 🔴 **AGPL-3.0** `34,523 B` `8486a10c4393` | Where a country's benefit system is already modelled — **run as a separate service, never link** |
+
+### Wiring
+
+1. **Model the rule, do not prompt it.** One aid rule — a means test, a dependency determination, a satisfactory-progress gate — goes into the fact graph as derivations. The graph also tells you *which facts are still missing*, which is the whole user experience.
+2. **Verify income at the source.** `iv-cbv-payroll`'s consent-based payroll exchange replaces the document-upload queue. 🔵 This is exactly what the 2026-27 FAFSA did with IRS Direct Data Exchange — **DDX-transferred data is treated as verified** — so the pattern matches the direction the regulator has already taken.
+3. **The agent drafts the explanation and the missing-document letter. The graph decides.** Every statement the agent makes cites the derivation that produced it.
+4. **Keep the FRIA in the loop if any part of this touches admission.** EU AI Act Annex III point 3 covers *determining access or admission*; Article 27 requires a Fundamental Rights Impact Assessment **before** use, and `966-F8` found that **Article 27 did not move** when the high-risk date was postponed.
+
+🔴 **Untested, and say so to the client:** Fact Graph was built for tax arithmetic. Whether it expresses means-testing cleanly is **an open question in this base** (`966-G4`), not a claim. Model one real rule before you promise the platform.
+
+---
+
+## P506 — Scholarship and loan disbursement over a G2P rail — the APAC and LATAM shape — added `p966`
+
+🔵 **Why this is a pattern and not an integration.** `966-F8` measured two national systems that already work this way: India disburses PM-Vidyalaxmi subvention into **Digital Rupee wallets** (35,777 active, ₹57.66 crore, `2026-07-22`) and Brazil runs FIES and ProUni through **one federal portal** with CadÚnico means-testing. An engagement in either region is not asked to invent disbursement — it is asked to sit on top of a rail that exists.
+
+### Pieces
+
+| Piece | Repo | Grant | Role |
+|---|---|---|---|
+| Beneficiary registry | `OpenG2P/openg2p-registry` `9★/42f` | 🔴 LGPL-3.0 `7,652 B` `e3a994d82e64` | Who the beneficiary is, deduplicated |
+| Programme cycles | `OpenG2P/openg2p-program` `6★/29f` (branch **`17.0-develop`**) | 🔴 LGPL-3.0 `7,652 B` | Cycles, entitlements, disbursement runs |
+| Social-protection platform *(alternative)* | `OpenSPP/openspp-modules` `37★` / `OpenSPP2` `7★` (**`17.0`** / **`19.0`**) | 🔴 LGPL-3.0 `7,427 B` `ed4d84ce3547` | Registrant management and grant cycles on Odoo 17/19 |
+| Loan book *(when the instrument is a loan)* | `apache/fineract` `2,680★` | 🟢 **Apache-2.0** `12,315 B` `7e3b13f42d05` | Portfolio, interest subvention, repayment schedule |
+| Origination | `apache/fineract-loan-origination` `17★` | 🟢 Apache-2.0 `11,311 B` `a0ec22688918` | Application-to-sanction workflow |
+| Settlement | `mojaloop/central-ledger` `60★` | 🟢 Apache-2.0 `756 B` | Multi-bank / wallet settlement |
+| Repayment math *(agent tier)* | `Finology-tech/finology-mcp` `0★` | 🟢 MIT `1,074 B` `106bf57db208` | 🔴 **US federal plans only, and the engine is a closed hosted service** — integration, never substrate |
+
+### Wiring
+
+1. **Registry first, programme second, money third.** Entitlement is decided in the programme layer; the loan book or the wallet only executes it.
+2. **Grant versus loan decides the stack.** A scholarship is a programme cycle (OpenG2P/OpenSPP). A subsidised loan is a portfolio (Fineract) with a subvention posting — the PM-Vidyalaxmi shape, where **the subvention lands in a wallet the student must redeem to the loan account**, so model the wallet as a distinct account and reconcile the redemption.
+3. **Clone with `-b`.** 🔴 Five of the seven repos here default to `develop`, `17.0`, `17.0-develop` or `19.0` (`966-F6`). Pin the Odoo major you are deploying against, or you will integrate two incompatible lines.
+
+### Licence posture of the result
+
+🟡 **This one is not permissive end to end and must not be sold as if it were.** The G2P layer is **LGPL-3.0 Odoo modules**: deployable, and your additions are separate modules, but it is a copyleft base. 🟢 **Fineract, Mojaloop and the origination workflow are Apache-2.0** — so where the instrument is a loan, the permissive path is complete and the copyleft layer is optional.
