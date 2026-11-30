@@ -4,6 +4,42 @@ region: Global
 updated: 2026-11-30
 ---
 
+## `2026-11-30` (p979) — **`school meal agent` returns 5 repositories on earth. Two are on-plane, MIT, byte-clean, recent — and both are catalogue templates with catalogue ids in their README headlines, published two days apart by unrelated accounts under the same agent title. The operational school-meal agent does not exist, and the thing that looks like it is a publication event, not a project.**
+
+⏱️ **Measurement window `2026-11-30T18:41Z` – `2026-11-30T18:51Z`.** All ★, `pushed_at`, commit counts and licence byte-reads taken inside it. 🟡 `pushed_at` dates below are read inside the window; the window itself is 2026-11-30, which is also the frontmatter date and the commit date.
+
+🔵 **Plane: the school meal as an operation** — entitlement, menu, nutrient compliance, procurement, kitchen dispatch, allergen evidence, waste. Chosen by a bounded word-boundary probe of the eight live files **before any web search**, and the contrast is this base's usual shape: `assessment` **936** / `attendance` **121** / `admissions` **174** against `school meal` **1**, `canteen` **4**, `nutrition` **7**, `school bus` **4**, `truancy` **2**, `exam logistics` **0**, `special needs` **0**. 229,533 lines on teaching children; one incidental line on feeding them.
+
+### `979-A3` 🔴 The agent-tier nil, with the queries that produced it
+| Query | Total | What came back |
+|---|---|---|
+| `school meal agent` | **5** | 2 on-plane, both catalogue templates (below); 1 personal meal planner; 1 UK parent-portal CLI; 1 anecdote repo |
+| `cafeteria forecasting demand` | **20** | Student coursework and IBM SkillsBuild exercises; top 5 all 0–2 ★, all ungranted |
+| `nutrition surveillance` | **27** | 5 of the top 5 ungranted; nothing programme-scale |
+| `food safety haccp` | **69** | One real MIT RAG (`979-F5`); the rest are CV pages and hackathon stubs |
+| `org:dhis2 nutrition` | **0** | A true zero inside a 3-token budget — DHIS2 publishes no nutrition module under that term |
+| `school feeding ghana kenya` | **0** | 🔴 **A FALSE zero** — four content tokens. At three (`school feeding africa`) it returns 1; `kenya school meals` returns 4. See T103 and 975-F3 |
+
+### `979-A4` 🔴 The two agents that exist (expands `979-A1`) are the same agent, twice
+| Repo | Catalogue id in README | Licence · bytes · `sha256` | ★ | Pushed | History |
+|---|---|---|---|---|---|
+| [sbdnakashima/agentic-star-school-meal-allergen-check-agent](https://github.com/sbdnakashima/agentic-star-school-meal-allergen-check-agent) | **EDU-C2-053** | MIT · 1,074 B · `134983626184` | 0 | 2026-09-25 | **1 commit / 1 author** |
+| [genkidesu7/agentic-star-school-meal-allergen-evidence-deficiency-router-agent](https://github.com/genkidesu7/agentic-star-school-meal-allergen-evidence-deficiency-router-agent) | **EDU-C2-072** | MIT · 1,071 B · `e74683d915ae` | 0 | 2026-09-23 | **1 commit / 1 author** |
+
+Same title — *"School Meal Allergen Evidence-Deficiency Router"* — same skeleton (`config/agent.yaml`, `src/graph/`, `src/nodes/`, `docs/02_design.md`, `docs/03_test_spec.md`), 35 and 50 files, different owners, two days apart. One says so outright: *"an agent template built with the **AGENTIC STAR** development platform and the **AgentCore Framework**… intended to be taken as a starting point."* A third repo on this plane has the same fingerprint: `codesphere-u/schoolmeal-opt` (MIT, 1,116 B `787081917c24`) was **created and pushed 7 seconds apart**.
+
+🔴 **My own instrument nearly buried this.** A `--depth 1` blobless clone reports 1 commit for *every* repository — including `DFE-Digital/eligibility-checking-engine`, which actually has **2,422 commits and 30 authors**. Re-measured without `--depth`, the discriminator is clean. Full table and the gate: `intel/trends.md` **T105**.
+
+### `979-A5` 🟢 What the real agent shelf is, and what it does not do
+Seven byte-verified MIT tools, all in `agents/top.md` `p979`: `mcp-opennutrition` (216 ★), `nutrition-mcp` (108 ★), `mealie-mcp-server` (169 ★), `ciqual-mcp` (ANSES CIQUAL behind MCP — the only state nutrient table with an agent interface), `arbor-guardian` (reads UK meal-account spend and meal choices; 11 commits / 2 authors), `haccp-compliance-rag` (28 commits; 🟡 its corpus includes Codex CXC 1-1969, which is FAO/WHO content, not the author's to redistribute), `my-school-menus` (scrapes a US K-12 menu vendor back into iCalendar).
+
+🔴 **Three nutrient lookups, a recipe bridge, a portal reader, a law-RAG and a scraper.** Nothing costs a menu, checks a nutrient band, forecasts covers, schedules a kitchen or clears an allergen. **Twelfth consecutive plane** with the substrate written and the agent absent (`p965` T85, `p966` 966-F1, `p975` T93).
+
+### `979-A6` 🔵 The duty the templates were aiming at is real and dated
+England's statutory school-allergy guidance (**Benedict's Law**) takes effect **1 September 2026** — whole-school allergy policy, trained catering staff, supplier labels cross-checked against the school's **allergen matrix** — on top of **Natasha's Law** (PPDS labelling, October 2021), which already reaches school kitchens. It is the only *dated* school-food duty located in any region this pass. The build that meets it, and refuses to clear a dish, is `compose/patterns.md` **P517**.
+
+---
+
 ## `2026-11-30` (p978) — **`school choice assistant LLM preference` returns zero repositories. The agent layer on school assignment does not exist — and the advisory agents that do exist are giving strategic ranking advice whose correctness flips depending on a mechanism they never read. Under deferred acceptance, "rank your true preferences" is right. Under the Boston mechanism, it loses the seat.**
 
 ⏱️ **Measurement window `2026-11-30T11:38Z` – `2026-11-30T12:12Z`.** All ★, `pushed_at` and licence byte-reads taken inside it.

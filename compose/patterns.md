@@ -4975,3 +4975,182 @@ The published oversubscription criteria and coordinated scheme per LA (and the p
 
 ### What it is worth
 A local authority or multi-academy trust can answer "which schools is this child actually eligible for, and on what published ground" without a single closed system — and the answer is auditable against a statutory document. 🟡 Annex III applies to admission determination; this pattern deliberately stays on **eligibility reporting against published criteria**, which is the narrowest defensible scope on the plane.
+
+---
+
+## P515 — The school-meal entitlement spine: run your own eligibility engine, because the state's is readable and ungranted — added `p979`
+
+### Why
+England's Eligibility Checking Service engine (`DFE-Digital/eligibility-checking-engine`, 2,422 commits, 30 authors, pushed 2026-11-26) has **no licence grant anywhere in its tree** (`979-R6`, T104, T107). You can read it, you cannot ship it. Meanwhile the USA runs entitlement through **direct certification** data matching (Medicaid in 44 states for SY2026-27) and **CEP** grouping, and LATAM runs it through procurement contracts rather than child-level entitlement at all.
+
+### The build
+| Role | Use | Licence (byte-read `p979`) | Why this one |
+|---|---|---|---|
+| Rules reference | https://github.com/DFE-Digital/check-your-eligibility-prototype | 🟢 **MIT** · 1,105 B `6dc768320ae8` | The *only* licensed artefact in the DfE eligibility estate — the shape of the questions, legitimately reusable |
+| US application form reference | https://github.com/presidential-innovation-fellows/school-meals | 🟢 **MIT** · 4,778 B `c6d0c6c99ddb` | The federal free/reduced application, modelled once. Unmaintained — read it, don't deploy it |
+| CEP grouping optimiser | https://github.com/opensandiego/mealscount-backend | 🟢 **MIT** · 1,099 B `055bc6af65c1` | Already solves "which schools to group for maximum reimbursement". 🟡 Verify the copyright line with your client's counsel: it names Google, not the authors |
+| Identity without identity | https://github.com/wfp/common-identifier-application | 🔴 **AGPL-3.0** · 34,523 B `0d96a4ff68ad` | Pseudonymous identifiers from beneficiary tables. Run it as a **separate service**; AGPL reaches network use |
+
+### Wiring
+1. Model entitlement as **rules + evidence**, never as a score: inputs (benefit status, household, enrolment), rule citation, decision, and the evidence that supported it. This base already holds the shape at `compose/patterns.md` P510's sibling and in `DFE-Digital/accessing-childcare-entitlement-checker`.
+2. Keep the **match** and the **decision** apart. Direct certification is a data match against another agency's register; it answers "is this child in the SNAP/Medicaid extract", not "is this child entitled". Log them as two events so an auditor can see which one failed.
+3. Pseudonymise before the match where the law lets you — the WFP tool exists because a feeding programme needs child-level entitlement without holding child identity.
+4. 🔴 **Never auto-remove entitlement.** A positive match grants; a negative match **flags for human review**. The November 2026 USDA proposed rule is estimated to move 3.2 M households off SNAP, which will cascade into direct-certification extracts as *disappearances* that look identical to data errors.
+5. Publish the rule version with every decision, because the rules move: England's expansion lands September 2026 and the ECS application window ran 1 June – 1 October 2026.
+
+### What it is worth
+An authority gets a defensible entitlement record with a citation per decision, and — unlike reading the DfE engine — one it owns. 🟢 In England specifically it also closes the measured gap: roughly **11% of eligible households never apply**, because eligibility is not the same as enrolment.
+
+---
+
+## P516 — The compliant least-cost menu as a solved LP, with the **relaxation log** as the deliverable — added `p979`
+
+### Why
+A school menu is the Stigler diet problem with real constraints: hit a nutrient band (FAO/WFP ask 30–40% of RDA for a school meal; the USA, India, Brazil and the EU each publish their own), stay inside a per-cover budget, use what is in stock and what local smallholders can supply, and respect what children will actually eat. The solvers for this are mature, permissive and were pushed the day of this pass. Nobody has assembled them.
+
+### The build
+| Role | Repo | Licence (byte-read `p979`) |
+|---|---|---|
+| Solver (MIT) | https://github.com/ERGO-Code/HiGHS | 🟢 **MIT** · 1,062 B `795e6090936b` |
+| Solver in the browser | https://github.com/lovasoa/highs-js | 🟢 **MIT** · 1,090 B `9f8d8dcf2778` |
+| Scheduling / routing | https://github.com/google/or-tools | 🟢 **Apache-2.0** · 12,419 B `5dc80eb1dfbf` (composite file — T106) |
+| Nutrients, NA | https://github.com/mkayeterry/usda-fdc-data | 🟢 **MIT** · 1,070 B `c372400ee089` |
+| Nutrients, EMEA | https://github.com/plemio/ciqual-mcp | 🟢 **MIT** · 1,069 B `55400b6aff88` |
+| Nutrients, APAC | https://github.com/ifct2017/ifct2017.github.io | 🔴 **AGPL-3.0** · 34,523 B `8486a10c4393` |
+| Nutrients, global/branded | https://github.com/deadletterq/mcp-opennutrition | 🟢 **MIT** · 1,056 B `1126322e2cc8` |
+| Menu as code | https://github.com/cooklang/cooklang-rs | 🟢 **MIT** · 1,081 B `f642ae2627c7` |
+| Cost + nutrition model | https://github.com/dylanleigh/PriceAndNutritionTrackingSystem | 🟢 **Apache-2.0** · 11,357 B `c71d239df917` |
+| Reference implementation to read | https://github.com/codesphere-u/schoolmeal-opt | 🟢 **MIT** · 1,116 B `787081917c24` — 🟡 one commit, one author, never run by a second person (T105) |
+
+### Wiring
+1. Recipes in **Cooklang**, so a menu is text in version control with machine-readable quantities. Scale by covers at parse time, not in a spreadsheet.
+2. Ingredients resolve to a **nutrient table chosen by region** — FDC for NA, CIQUAL for France/EMEA, IFCT 2017 for India, OpenNutrition for branded items. 🔴 Keep the AGPL table behind a process boundary if the deliverable is closed.
+3. Costs come from the client's actual procurement data, not a national average. PANTS' model already pairs cost with nutrition — reuse its schema instead of designing one.
+4. Formulate as an LP over dishes-per-cycle with nutrient bands as two-sided constraints, budget as a cost ceiling, menu variety and cultural/religious rules as combinatorial constraints, and smallholder tonnage as a supply floor where law requires it (Brazil's family-farming minimum; Africa's HGSF).
+5. 🟢 **Ship the relaxation log, and make it the headline.** When the problem is infeasible, report *which constraint had to give and by how much* — "iron is short 18% unless the budget rises €0.06 per cover, or unless beans replace maize twice a cycle". No commercial school-nutrition product in any region exposes this, and it is the only output that lets a nutritionist and a finance director argue from the same document.
+6. 🔴 **The model proposes a menu; a named human approves it.** Keep the LLM out of the optimisation entirely — it writes the constraint file and explains the relaxation, it does not pick the dishes.
+
+### What it is worth
+The arithmetic that today happens in one spreadsheet per municipality becomes reproducible, auditable and re-runnable when a price moves. 🔵 And the relaxation log converts "we cannot afford compliance" from an argument into a measured quantity.
+
+---
+
+## P517 — The allergen-matrix agent that never clears a dish — added `p979`
+
+### Why
+England's statutory school-allergy guidance takes effect **1 September 2026**: whole-school allergy policy, trained catering staff, supplier labels cross-checked against the school's **allergen matrix** (T108). Two template repositories aim at exactly this and neither has run against a real supplier declaration (`979-A1`). Allergen management is also the one school-food task where a wrong automated answer kills a child, so the product is the **evidence gap report**, not the clearance.
+
+### The build
+| Role | Use | Licence (byte-read `p979`) |
+|---|---|---|
+| Branded-product allergen corpus | https://github.com/openfoodfacts/openfoodfacts-server (API) | 🔴 **AGPL-3.0** · 34,523 B `0d96a4ff68ad` — 🔴 **data is ODbL**: share-alike on a derived database |
+| Menu structure | https://github.com/cooklang/cooklang-rs | 🟢 **MIT** · 1,081 B `f642ae2627c7` |
+| Food-safety law RAG | https://github.com/migueljulve/haccp-compliance-rag | 🟢 **MIT** · 1,068 B `f63bbdae25bd` — 🟡 its checked-in corpus includes **Codex CXC 1-1969** (FAO/WHO): the code is MIT, the corpus is not yours to redistribute |
+| Template to read, not to fork | `979-A1`'s two `agentic-star` repos | **MIT** · 1,074 B `134983626184` / 1,071 B `e74683d915ae` |
+
+### Wiring
+1. Ingest the school's **allergen matrix** (dish × 14 regulated allergens) and the suppliers' declarations as separate, dated documents. Never merge them into one table.
+2. For each dish-ingredient, classify the evidence state: **declaration present and current**, **present but stale**, **ambiguous on cross-contact**, **missing**, **product substituted since last declaration**.
+3. 🔴 **Emit only deficiencies and actions** — request a document from supplier X, re-check product Y whose packaging changed, escalate dish Z to the catering manager. The agent must never output "safe for nut allergy".
+4. Route every finding to a **named role** with a queue and an SLA, and keep the queue durable: the statutory artefact is the policy plus the record that it was followed.
+5. Re-run on three triggers: menu change, supplier declaration update, and product substitution — the last being the one the guidance explicitly warns about, because a supplier can change a formulation without changing the dish name.
+6. Cite the clause. Every deficiency names the policy requirement it fails, which is what turns the output into evidence for an inspection.
+
+### What it is worth
+A school satisfies a dated statutory duty with an auditable record, and the liability stays where the law puts it — with the credentialed human. 🟡 Scope note for the EU: an allergen-evidence tool is food-safety compliance, not an Annex III education use, so it does not inherit the high-risk classification that `p978`'s admissions work does.
+
+---
+
+## P518 — Central-kitchen dispatch inside a consume-by window: the Indonesian constraint, built from AGPL behind an API — added `p979`
+
+### Why
+Indonesia's **Makan Bergizi Gratis** reached roughly **58 million recipients** by November 2026 on a central-kitchen (SPPG) model, and after **560 recorded food-poisoning incidents affecting about 50,000 people** by early September 2026 the government imposed a **4-hour** limit between cooking and consumption. That is a dispatch-and-cold-chain scheduling problem with a hard safety deadline — the single largest school-feeding operations problem on earth, and there is no open code for it (`979-V4`).
+
+### The build
+| Role | Use | Licence (byte-read `p979`) |
+|---|---|---|
+| Commodity / stock / cold-chain spine | https://github.com/OpenLMIS/openlmis-ref-distro | 🔴 **AGPL-3.0** · 34,520 B `76a97c878c9c` |
+| Batch + expiry at kitchen level | https://github.com/grocy/grocy | 🟢 **MIT** · 1,096 B `8ed5277fef47` |
+| Routing / scheduling | https://github.com/google/or-tools | 🟢 **Apache-2.0** · 12,419 B `5dc80eb1dfbf` |
+| Demand forecast (covers to prepare) | https://github.com/misskanyi/BiteTracker-ML | 🟢 **MIT** · 1,069 B `b9afab8a15bb` — 50 commits / 3 authors |
+| Dispatch precedent to read | https://github.com/code-for-india/routely-akshaya-patra | 🔴 **ungranted** — read only, do not vendor (`979-R6`) |
+
+### Wiring
+1. OpenLMIS runs as a **separate service** holding facilities, stock and cold-chain equipment; your deliverable talks to it over HTTP. 🔴 In-process linkage pulls an AGPL obligation into the client's product.
+2. Grocy carries the per-kitchen batch and **expiry** state under MIT — this is the layer your own code may legitimately extend.
+3. Model the 4-hour rule as a **hard constraint in the route objective**, not a report after the fact: cook time + load + travel + queue ≤ 240 minutes per school, with ambient temperature as a tightening factor.
+4. Forecast covers **per school per day** before dispatch (BiteTracker's random forest is the only open precedent) so the kitchen cooks what will be eaten — over-production is what sits in the window too long.
+5. 🟢 **Make the infeasible set the output.** The schools that *cannot* be served inside the window from a given kitchen are the finding: they need a nearer kitchen, a different menu, or chilled transport. A programme at this scale needs that list more than it needs an optimal route.
+6. Record consumption against dispatch per school, because the incident reports and the entitlement reports are the same data read two ways.
+
+### What it is worth
+A safety constraint becomes a schedulable quantity and a siting decision, rather than a rule enforced by circular. 🔵 The same pattern transfers to India's PM POSHAN and Akshaya Patra kitchens, where `979-R6` shows the problem was modelled in 2014 and then abandoned ungranted.
+
+---
+
+## P519 — Procurement compliance as code: Brazil's family-farming minimum and Colombia's open-contracting trail — added `p979`
+
+### Why
+LATAM regulates school feeding at the **procurement** layer, and in Brazil's case with an arithmetic rule that a machine can check: CD/FNDE Resolutions **4/2026** and **6/2026** govern PNAE management, with a minimum share of federal PNAE funds reserved for **family-farming** purchases, and FNDE launched a public **food-acquisition transparency panel** in November 2026 on top of SIGPC Ágil. Colombia's **PAE** (budget reported around COP 7.24 billones for 2026) is contracted through **SECOP II**, whose records publish on `datos.gov.co`. The compliance question — did this municipality buy what the rule requires, from whom, at what price — is public data and open arithmetic, and there is no code for it.
+
+### The build
+| Role | Use | Licence / status |
+|---|---|---|
+| Social-control precedent | https://github.com/fga-eps-mds/2017.2-MerendaMais | 🔴 **GPL-3.0** · 35,141 B `589ed823e9a8` — the CAE council inspection app, dead since 2018. **The only code for that layer anywhere** |
+| Delivery-side reference | https://github.com/ifpeopensource/merenda-server + https://github.com/ifpeopensource/merenda-josueapp | 🟢 **MIT** · both 1,073 B `5b3966d1ac57` (byte-identical, same org) |
+| Dining-hall attendance | https://github.com/pilquito/ComedorEscolar | 🟢 **MIT** · 1,095 B `4551a93fd0e6` |
+| Supplier/farm records | https://github.com/farmOS/farmOS | 🔴 **GPL-2.0** · 18,092 B `8177f9751321` |
+| Alive and unusable | https://github.com/Slengm4n/SUME, https://github.com/victoryacon-lab/PAE | 🔴 **ungranted** (T104: SUME's only grants are `vendor/`) |
+
+### Wiring
+1. Ingest the contracting records — SECOP II extracts for Colombia, the FNDE acquisition panel and SIGPC Ágil for Brazil — as **dated snapshots**, never as a live query, so a finding can be reproduced later against the same data.
+2. Compute the rule, not a score: for each municipality and period, the **share of PNAE federal funds spent with family-farming suppliers**, against the regulation in force for that period. Cite the resolution number in the output. 🟡 Sources disagree on the current minimum (the long-standing statutory floor is 30%; 2026 reporting describes a higher figure) — **resolve it against the resolution text before shipping a threshold**, and make the threshold a configuration value with a citation, not a constant.
+3. Hold supplier identity separately from supplier *category*. The rule is about the category (family farming), the audit is about the identity, and the privacy exposure lives in the second.
+4. Surface anomalies to the **CAE** (Brazil's statutory school-feeding council) in the vocabulary the council already uses — MerendaMais shows that shape, and its abandonment in 2018 is the gap.
+5. 🔴 **Report, never score a vendor.** Publish the arithmetic and its inputs; the finding is "this period's family-farming share was X% against a required Y%", not a supplier risk rating.
+
+### What it is worth
+A municipality, a council or a comptroller can answer a procurement-compliance question from public data with a reproducible number. 🟢 This is also the one recipe on this plane where LATAM has both the data and the legal mandate ahead of every other region — see `intel/market.md` `p979` LATAM.
+
+---
+
+## P520 — The grant inventory for a food-operations stack, with root-only classification and five asserted acceptance addresses — added `p979`
+
+### Why
+This plane broke two of this base's own licence-detection rules in one pass. `p975`'s T95 rule reports jQuery's MIT as the DfE's grant (T104). Length-based identification fails outright on AGPL-3.0, where two files of **identical length** carry different digests (T106). And `--depth 1` makes every repository look like a single commit (T105). An inventory that cannot be checked is worth nothing, so this one asserts its own answers.
+
+### The procedure
+```bash
+# 1. Alive, and what is HEAD really called?
+git ls-remote --symref "https://github.com/$S" HEAD   # follows renames; 422 from repo:/user: does not (p975 T98)
+
+# 2. Locate grants WITHOUT guessing filenames: blob entries only, images excluded
+git clone --filter=blob:none --no-checkout -q "https://github.com/$S" "$D"   # NO --depth: it zeroes commit history (T105)
+git -C "$D" ls-tree -r --full-tree HEAD \
+  | awk '$2=="blob"{...print path}' \
+  | grep -iE '(licen[cs]e|copying|notice)' | grep -viE '\.(svg|png|jpg|jpeg|gif)$'
+
+# 3. CLASSIFY FROM ROOT ONLY (T104). Nested hits are vendored deps: report, never attribute.
+#    No root grant  ->  UNGRANTED, even when the tree holds three MIT files.
+
+# 4. Stream the bytes. NEVER b=$(curl ...): command substitution strips trailing
+#    newlines and changes BOTH length and digest (p975 T94).
+curl -sL "https://raw.githubusercontent.com/$S/$HEADREF/$p" -o f
+wc -c < f ; sha256sum f
+
+# 5. Blocklist the sentinel: 14 B / d5558cd419c8 is sha256("404: Not Found") (p975)
+# 6. Real-vs-published: commits, distinct authors, created_at vs pushed_at (T105)
+git -C "$D" rev-list --count HEAD ; git -C "$D" log --format='%ae' | sort -u | wc -l
+```
+
+### Five asserted acceptance addresses — if your run disagrees, your instrument is wrong, not this table
+| Address | Expected |
+|---|---|
+| `OpenLMIS/openlmis-ref-distro` `master/LICENSE` | **34,520 B** · `76a97c878c9c` (AGPL-3.0) — also `p966`/`p975`'s `openfisca-france` value |
+| `openfoodfacts/openfoodfacts-server` `main/LICENSE` | **34,523 B** · `0d96a4ff68ad` (AGPL-3.0) |
+| `ifct2017/ifct2017.github.io` `main/LICENSE` | **34,523 B** · `8486a10c4393` — same length, different digest (T106) |
+| `google/or-tools` `main/LICENSE` | **12,419 B** · `5dc80eb1dfbf` — composite, not the canonical 11,357 |
+| `DFE-Digital/check-free-school-meals-eligibility-parent` | **no root grant**; exactly 3 nested, all under `wwwroot/lib/jquery*` |
+
+### What it is worth
+🟢 A later pass can tell in four commands whether this inventory was actually run. If a run reports the DfE FSM service as MIT, it is reading vendored jQuery and every licence verdict it produced is suspect; if it reports `or-tools` at 11,357 B, it is reading a canonical template rather than the file.

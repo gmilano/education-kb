@@ -1071,3 +1071,34 @@ The **Inter-American Development Bank** publishes *Centralized Student Assignmen
 🟢 **Supported:** cycle simulation under alternative mechanisms and tie-breaks (authority-side); congestion and seat-scarcity reporting; admission-probability estimation **about supply**; post-hoc explanation of a completed assignment; machine-reading England's published oversubscription criteria into a checkable rule set.
 
 🔴 **Refused:** a family-facing agent that recommends a **ranking**. It is EU AI Act **Annex III point 3** high-risk in the EU (*determining access or admission*), and it carries the `978-A2` inversion — correct advice under DA is a lost seat under immediate acceptance, and the mechanism is not inferable from the form the family is filling in.
+
+---
+
+## `p979` — Platforms a school-feeding client may already run, and the three that can carry AI on top
+
+⏱️ **Measurement window `2026-11-30T18:41Z` – `2026-11-30T18:51Z`.** Licences byte-read at root in that window; see `repos/foundations.md` `p979` for lengths and digests.
+
+### `979-V1` 🟢 Tier 1 — Deployable today, permissive, and customisable into a closed deliverable
+| Platform | Repo | Licence (byte-read) | What it runs | How AI goes on top |
+|---|---|---|---|---|
+| **Grocy** | https://github.com/grocy/grocy | 🟢 **MIT** (`master/LICENSE.md`, 1,096 B `8ed5277fef47`) | Stock by batch with **expiry dates**, barcode intake, consumption logging, products/locations/quantity-units, recipes, REST API | The closest thing to a school-kitchen inventory system under a permissive licence. An agent consumes the API to forecast stockouts, flag batches against the Indonesian **4-hour** dispatch rule, and cost a menu from on-hand stock. 9,725 ★, pushed 2026-11-29 |
+| **Cooklang** (`cookcli` + `cooklang-rs`) | https://github.com/cooklang/cookcli | 🟢 **MIT** (`main/LICENSE`, 1,078 B `af27681b98fd`) | Recipe-as-code: plain-text recipes with machine-readable ingredients, quantities and scaling; CLI plus embedded web server | Makes the **menu** a diffable artefact a model can reason over and a solver can consume. A scaled 1,200-cover recipe becomes a procurement list without a human retyping it |
+| **PANTS** | https://github.com/dylanleigh/PriceAndNutritionTrackingSystem | 🟢 **Apache-2.0** (`master/LICENSE`, 11,357 B `c71d239df917`) | Django app tracking ingredients, recipes and meals by **both cost and nutrition**, with targets and per-100 g / per-serving views | The only permissive platform whose data model already holds the school-meal constraint pair (money, nutrients). Use it as the costing model rather than inventing one |
+
+### `979-V2` 🟡 Tier 2 — Run it, integrate over its API, do **not** embed it
+| Platform | Repo | Licence (byte-read) | What it runs | The licence constraint |
+|---|---|---|---|---|
+| **Mealie** | https://github.com/mealie-recipes/mealie | 🔴 **AGPL-3.0** (`mealie-next/LICENSE`, 34,523 B `0d96a4ff68ad`) | Self-hosted recipe manager and **meal planner** with a REST API, 14,057 ★, pushed 2026-11-30 | AGPL reaches network use. Deploy it as the client's menu system and talk to it over HTTP — `rldiao/mealie-mcp-server` (MIT) is the ready-made agent bridge (`979-F6`). Linking it into a proprietary deliverable forecloses that deliverable |
+| **OpenLMIS** | https://github.com/OpenLMIS/openlmis-ref-distro | 🔴 **AGPL-3.0** (`master/LICENSE`, 34,520 B `76a97c878c9c`) | Requisitions, stock management, cold-chain equipment, last-mile distribution across facilities — a national commodity pipeline, in production in health ministries | Structurally the right shape for school-feeding distribution (central kitchen → school → consumption record). Same AGPL rule: a **separate service behind an API**, never in-process |
+| **Open Food Facts** | https://github.com/openfoodfacts/openfoodfacts-server | 🔴 **AGPL-3.0** server (34,523 B `0d96a4ff68ad`), 🟢 **Apache-2.0** app (11,357 B `c71d239df917`) | Global packaged-food database: ingredients, allergens, Nutri-Score, barcodes | 🔴 **Two licences in one project and a third on the data**: the product database is **ODbL**, which share-alikes a derived database. For allergen checking of *branded* supplier products this is the only open corpus — treat the data licence as the binding one |
+| **farmOS** | https://github.com/farmOS/farmOS | 🔴 **GPL-2.0** (`4.x/LICENSE.txt`, 18,092 B `8177f9751321`) | Farm records: plantings, harvests, logs, assets, areas — 1,393 ★, pushed 2026-11-27 | The **smallholder supply side** that Brazil's PNAE (family-farming minimum) and Africa's Home-Grown School Feeding both require. GPL-2.0 specifically — not 3 — so check compatibility before combining with GPL-3.0-only code |
+
+### `979-V3` 🔵 Tier 3 — The ERP route, and where it sits relative to this base's existing shelf
+This base already holds **Odoo (LGPL-3.0)** and **OpenEduCat (LGPL-3.0)** as the SIS/ERP tier with a closed-derivative route (README fact 1, refined `p937`). For school feeding that matters more than usual: Odoo's **Inventory**, **Purchase** and **Point of Sale** modules are a working canteen back office — stock by lot with expiry, supplier purchase orders, till-side service — and **under LGPL a proprietary module that links the platform is permitted**. 🟢 **So the canteen-operations build has a closed-derivative path (Odoo + a proprietary feeding module) that the LMS tier does not.** The trade-off is that nothing in Odoo knows what a *nutrient standard* or an *entitlement* is; those come from Layer 2 and Layer 1 of `repos/foundations.md` `p979`.
+
+### `979-V4` 🔴 What is **not** here, stated so nobody looks for it twice
+- **No school-feeding programme platform exists under any licence.** No open equivalent of PrimeroEdge, Titan, LINQ, Nutrikids or Health-e Pro — the US K-12 vendors — nor of Brazil's municipal PNAE systems. `979-F7` exists *because* that is true: the only way to get menu data out of Health-e Pro is to scrape it.
+- **No open implementation of a national programme's compliance rules.** PNAE's family-farming minimum, CEP's reimbursement arithmetic (partially, in `mealscount`), PM POSHAN's reporting formats, MBG's safety window: all policy, no code.
+- **No open allergen-matrix system**, which is the one thing a dated statute now requires (England, 1 September 2026).
+- **No open cold-chain or dispatch-window monitor**, which is the binding constraint in the largest school-feeding programme ever attempted (Indonesia's MBG, ~58 M recipients, with a mandated 4-hour consumption window after 560 recorded poisoning incidents).
+- **Probed and not found: DHIS2 and ODK for nutrition.** `org:dhis2 nutrition` returned **0** repositories. Both platforms are real and widely used for health data collection, but no nutrition- or school-feeding-specific module was located in this window, so neither is listed above. That is an **informed gap**, not a verdict on the platforms.

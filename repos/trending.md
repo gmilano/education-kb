@@ -4,6 +4,58 @@ region: Global
 updated: 2026-11-30
 ---
 
+## `2026-11-30` (p979) — **The top result for `cafeteria`, `school feeding` and `food waste school` is the Bee Movie screenplay — pasted into a repository *description* field at 113,241 bytes, which GitHub does not cap and does index. And the licence rule this base published one pass ago reports jQuery's MIT as the grant on England's live free-school-meals service.**
+
+⏱️ **Measurement window `2026-11-30T18:41Z` – `2026-11-30T18:51Z`.** Every ★, `pushed_at`, commit count, byte length and digest below was taken inside it. No figure was carried over from a previous pass. 🟡 Several `pushed_at` values read 2026-11-30, the same date as this heading and the frontmatter — that is the repositories being live, not a copied date.
+
+🔵 **Plane: the school meal as an operation.** Probe-selected before any web search (`school meal` 1 / `canteen` 4 / `nutrition` 7 against `assessment` 936).
+
+### `979-R1` 🔴 The keyword sponge: one description, 113 KB, and an entire plane's vocabulary
+`danderfer/Comp_Sci_Sem_2`, 230 ★, holds the **entire Bee Movie screenplay in its `description` field** — `.description|length` = **113,241**, topics `[]`. Measured contents: `cafeteria` ×1, `school` ×3, `food` ×3, `waste` ×2, `lunch` ×1, `feed` ×1. It is the **top row** for `cafeteria stars:>20`, `school feeding` and `food waste school`, and 4–5 of the top 6 rows for those queries are the same meme corpus.
+
+| Established | How |
+|---|---|
+| Descriptions are not capped at 350 B | API-returned length **113,241** |
+| The index **stems** | Description contains `feed` ×1 and `feeding` ×0, yet matched the query `school feeding` |
+| README is **not** searched by default | `pollen jock` → **7**, `pollen jock in:description` → **7**, `pollen jock in:readme` → **167**. 🟢 This **confirms** `p975`'s 975-F3 mechanism rather than overturning it |
+| n=2, unrelated publisher | `SwedbankAB/Swedbank` (19 ★, description 20,576 B of employee-benefits text) ranks **first** for `free school meals` |
+
+🔵 **Gate:** drop results with `(.description|length) > 2000` before ranking. Full write-up: `intel/trends.md` **T103**.
+
+### `979-R2` 🔴 The licence-detection rule needs a path constraint, and the verdict it changes is England's
+`p975`'s T95 rule (blobless clone → `ls-tree` → match `licen[cs]e|copying|notice`) run unmodified on `DFE-Digital/check-free-school-meals-eligibility-parent` returns three MIT grants — 1,116 B `cfc21f5e8bd6`, 1,095 B `f398878cab33`, 1,097 B `911d138518f2` — all at `CheckYourEligibility.FrontEnd/wwwroot/lib/jquery*/LICENSE`. **They are jQuery's.** The repository has no grant of its own.
+
+| Repo | Root grant | Nested | Correct verdict |
+|---|---|---|---|
+| `DFE-Digital/check-free-school-meals-eligibility-parent` | none | 3 × vendored jQuery | 🔴 **ungranted** |
+| `DFE-Digital/check-childcare-eligibility-admin` | none | 3 × vendored jQuery | 🔴 **ungranted** |
+| `Slengm4n/SUME` (*Sistema Único de Merenda Escolar*, Brazil, pushed 2026-11-25) | none | `vendor/composer`, `vendor/phpmailer` | 🔴 **ungranted** |
+| `ERGO-Code/HiGHS` | `master/LICENSE.txt` 1,062 B `795e6090936b` | `THIRD_PARTY_NOTICES.md` 2,522 B `a93082ab82d5` | 🟢 **MIT**, and read the notices before shipping |
+
+🟢 **Refined rule: classify from root-level blobs only; report nested matches separately as vendored dependencies.** `intel/trends.md` **T104**.
+
+### `979-R3` 🔴 AGPL-3.0, identical byte length, different digest — cause isolated to a line wrap
+| Repo | Grant | Bytes | `sha256` |
+|---|---|---|---|
+| `openfoodfacts/openfoodfacts-server` | `main/LICENSE` | **34,523** | `0d96a4ff68ad` |
+| `ifct2017/ifct2017.github.io` | `main/LICENSE` | **34,523** | `8486a10c4393` |
+
+Four diff lines, all in the "how to apply" appendix; the length is identical because the word **"by"** moved across a newline (`…as published by\nthe Free Software Foundation` vs `…as published\nby the Free Software Foundation`). 🔵 **A length allowlist cannot identify a licence and neither can a digest allowlist.** Publishing both is what made the disagreement visible — the second independent argument for byte-level recording after `p975`'s T94. Details: **T106**.
+
+🟢 **The reproductions still hold where bytes are untouched.** AGPL-3.0 **34,523 B `0d96a4ff68ad`** appeared byte-identical across **three unrelated publishers** this pass (Open Food Facts; the World Food Programme, as `COPYING`; Mealie). AGPL-3.0 **34,520 B `76a97c878c9c`** on `OpenLMIS/openlmis-ref-distro` reproduces `p966`'s and `p975`'s `openfisca-france` value exactly — a **third cross-pass, cross-plane confirmation**.
+
+### `979-R4` 🟡 Two more grant files that a name-based classifier gets right and a careful reader must still open
+- `google/or-tools` `main/LICENSE` = **12,419 B `5dc80eb1dfbf`**: Apache-2.0 text with an **MIT warranty block appended** (canonical Apache body is 11,357 B).
+- `opensandiego/mealscount-backend` = MIT **1,099 B `055bc6af65c1`** whose copyright line reads *"Copyright (c) 2010-2018 Google, Inc"* — on a San Diego civic-tech CEP optimiser. Valid grant, wrong holder.
+- 🔵 **MIT appeared at 21 distinct lengths in this one pass** (1,056 → 1,116, plus 4,778), with **four lengths carrying two different digests**: 1,068 (`f63bbdae25bd` / `6b0d809b2401`), 1,069 (`55400b6aff88` / `b9afab8a15bb`), 1,077 (`c3640779bb15` / `44fd2d9c7890`), and Apache-2.0 11,357 (`c71d239df917` here vs `p975`'s `58d1e17ffe51`).
+
+### `979-R5` 🟢 What the plane actually yielded: 28 verified repositories across five layers
+Solvers (`HiGHS` MIT 1,960 ★; `or-tools` Apache-2.0 14,477 ★; `highs-js` MIT), kitchen operations (`grocy` **MIT 9,725 ★** — the most under-used permissive asset on this plane; `cooklang` MIT; `PANTS` Apache-2.0, the only system pairing **cost with nutrition**), nutrient tables by region (FDC/CIQUAL/IFCT/OpenNutrition), copyleft spines to run behind an API (`OpenLMIS`, `mealie`, `Open Food Facts`, `farmOS` **GPL-2.0, not 3**), and a LATAM/Africa record spine that finally has permissive code: `ifpeopensource/merenda-{server,josueapp}` (MIT, **byte-identical grants**, 1,073 B `5b3966d1ac57`), `pilquito/ComedorEscolar` (MIT), and `misskanyi/BiteTracker-ML` (MIT, Kenya, **50 commits / 3 authors** — the only demand-forecast code on this plane in any licence). Full tables with bytes and digests: `repos/foundations.md` `p979`.
+
+🔴 **And five live, on-plane, ungranted** — mapped in `repos/foundations.md` `979-R1` so no later pass re-finds them as discoveries: `DFE-Digital/eligibility-checking-engine` (**2,422 commits / 30 authors**), `thenithinbalaji/PM-Poshan`, `code-for-india/routely-akshaya-patra`, `MODA-NYC/Project_SchoolLunch`, `victoryacon-lab/PAE`.
+
+---
+
 ## `2026-11-30` (p978) — **Nine permissive MIT implementations of deferred acceptance exist and not one of them assigns a real child. Every production system that does — NYC, Chile, Amsterdam, COMIPEMS, JoSAA — is closed, contractor-built or non-commercial. The one organisation-backed DA package is CC BY-NC-SA, the one JOSS-published school-assignment package is GPL-3.0, and its own PyPI metadata spells that grant "GLP v3".**
 
 ⏱️ **Measurement window `2026-11-30T11:38Z` – `2026-11-30T12:12Z`.** Every ★ count, `pushed_at` and licence byte-read below was taken inside it. No figure on this page was carried over from a previous pass.

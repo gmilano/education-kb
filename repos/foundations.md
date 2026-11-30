@@ -1792,3 +1792,77 @@ The `repos/{owner}/{repo}` endpoint still returns *"GitHub access to this reposi
 | [18rberry/Operationalizing-Equity-Tiebreaker-in-SF](https://github.com/18rberry/Operationalizing-Equity-Tiebreaker-in-SF) | **none** (10 paths) | `NOASSERTION` | 1 | 2021-08-28 | No grant. SFUSD equity **tie-breaker** design — the layer Chile's 2026 reform actually changed |
 
 🔵 **The buy-vs-build verdict for this plane, stated plainly.** The permissive shelf gives you *algorithms*. It gives you no input contract, no priority engine, no audit trail, no appeals path and no operational tooling — and the four artefacts that have any of those are CC-NC, GPL, GPL and GPL. **An assignment engagement is therefore a build on top of `daffidwilde/matching` + `Tekdirfan/Matching-Algorithms`, not an adoption of anything**, and the IDB's *Centralized Student Assignment Systems: Implementation Guide* (`978-V2`) is the requirements document to build against.
+
+---
+
+## `p979` — The school-meal substrate: five layers, and the state's production system is the one you cannot use
+
+⏱️ **Measurement window `2026-11-30T18:41Z` – `2026-11-30T18:51Z`.** Grant files located by **blobless clone + `git ls-tree -r` restricted to `blob` entries**, filtered to `(licen[cs]e|copying|notice)`, images excluded — then **restricted to repository root** (see T104: without that restriction a vendored jQuery licence is read as the project's own). Bytes streamed with `curl -o`, never `$( )`.
+
+### Layer 1 — Entitlement and eligibility: the policy engine
+🔴 **The headline, and it reverses `p942`/`p975`'s "the permissive supply is in the state" for this plane.** The UK Department for Education publishes **four** eligibility services. The **prototype** is MIT. The **three live services** — including the engine behind England's September 2026 free-school-meals expansion — carry **no grant at all**.
+
+| Repo | Grant (root) | Licence · bytes · `sha256` | ★ | Pushed | History | Note |
+|---|---|---|---|---|---|---|
+| [DFE-Digital/check-your-eligibility-prototype](https://github.com/DFE-Digital/check-your-eligibility-prototype) | `main/LICENCE.txt` | 🟢 **MIT** · 1,105 B · `6dc768320ae8` | 3 | 2026-11-30 | — | *"Copyright (C) 2014 Crown…"* — the **throwaway** is the only licensed one |
+| [DFE-Digital/eligibility-checking-engine](https://github.com/DFE-Digital/eligibility-checking-engine) | **none anywhere in tree** | 🔴 **ungranted** | 5 | 2026-11-30 | **2,422 commits / 30 authors**, 2024-02-06 → 2026-11-26 | The Eligibility Checking Service engine. Readable, auditable, **not deliverable** |
+| [DFE-Digital/check-free-school-meals-eligibility-parent](https://github.com/DFE-Digital/check-free-school-meals-eligibility-parent) | **none at root** (3 vendored) | 🔴 **ungranted** | 3 | 2026-11-27 | — | The only licence files are `wwwroot/lib/jquery*/LICENSE` — jQuery's MIT, not the Crown's |
+| [DFE-Digital/check-childcare-eligibility-admin](https://github.com/DFE-Digital/check-childcare-eligibility-admin) | **none at root** (3 vendored) | 🔴 **ungranted** | 2 | 2026-11-30 | — | Same three vendored jQuery grants; the childcare-entitlement admin side |
+| [opensandiego/mealscount-backend](https://github.com/opensandiego/mealscount-backend) | `main/LICENSE` | 🟢 **MIT** · 1,099 B · `055bc6af65c1` | 14 | 2025-09-26 | — | Optimises **CEP** (Community Eligibility Provision) school grouping for maximum reimbursement. 🟡 Its MIT copyright line reads *"Copyright (c) 2010-2018 Google, Inc"* — a copied grant whose holder is not the author |
+| [presidential-innovation-fellows/school-meals](https://github.com/presidential-innovation-fellows/school-meals) | `master/LICENSE.md` | 🟢 **MIT** · 4,778 B · `c6d0c6c99ddb` | 5 | 2016-12-05 | — | The US federal free/reduced-price application prototype. Unmaintained, but the **only** openly licensed implementation of the US application form |
+| [lcgodoy/CACFP-participation](https://github.com/lcgodoy/CACFP-participation) | `main/LICENSE.md` | 🟢 **MIT** · 1,079 B · `38944cb27c4b` | 0 | 2023-06-27 | — | Statistical model of **CACFP** (Child and Adult Care Food Program) participation — the academic layer on US child-nutrition uptake |
+
+### Layer 2 — Nutrient reference tables: what "compliant" is measured against
+🟡 **The data licences and the code licences diverge here, exactly as this base's fact 1 warns for content assets.**
+
+| Repo | Grant (root) | Licence · bytes · `sha256` | ★ | Pushed | Note |
+|---|---|---|---|---|---|
+| [openfoodfacts/openfoodfacts-server](https://github.com/openfoodfacts/openfoodfacts-server) | `main/LICENSE` | 🔴 **AGPL-3.0** · 34,523 B · `0d96a4ff68ad` | 1,220 | 2026-11-30 | The server. Integrate over its API; do not embed. The **product data is ODbL**, which share-alikes derived databases |
+| [openfoodfacts/smooth-app](https://github.com/openfoodfacts/smooth-app) | `develop/LICENSE` | 🟢 **Apache-2.0** · 11,357 B · `c71d239df917` | 1,467 | 2026-11-30 | The Flutter client is permissive while the server is AGPL — same org, opposite verdicts |
+| [plemio/ciqual-mcp](https://github.com/plemio/ciqual-mcp) | `master/LICENSE` | 🟢 **MIT** · 1,069 B · `55400b6aff88` | 9 | 2026-08-07 | ANSES **CIQUAL** (France) behind MCP — the EMEA nutrient oracle |
+| [ifct2017/ifct2017.github.io](https://github.com/ifct2017/ifct2017.github.io) | `main/LICENSE` | 🔴 **AGPL-3.0** · 34,523 B · `8486a10c4393` | 12 | 2025-05-25 | **Indian Food Composition Tables 2017** — the APAC nutrient reference. Same byte length as the row above, **different digest** (T106) |
+| [mkayeterry/usda-fdc-data](https://github.com/mkayeterry/usda-fdc-data) | `main/LICENSE` | 🟢 **MIT** · 1,070 B · `c372400ee089` | 13 | 2024-12-07 | Cleans and normalises **USDA FoodData Central** — the NA nutrient reference, whose underlying data is US-government public domain |
+
+### Layer 3 — Kitchen, menu and stock: the operational substrate that already exists
+| Repo | Grant (root) | Licence · bytes · `sha256` | ★ | Pushed | Why it is on this plane |
+|---|---|---|---|---|---|
+| [grocy/grocy](https://github.com/grocy/grocy) | `master/LICENSE.md` | 🟢 **MIT** · 1,096 B · `8ed5277fef47` | 9,725 | 2026-11-29 | "ERP beyond your fridge": stock, batches, **expiry**, barcodes, consumption. The highest-starred **permissive** food-operations system in existence and the most under-used asset on this plane |
+| [cooklang/cooklang-rs](https://github.com/cooklang/cooklang-rs) | `main/LICENSE` | 🟢 **MIT** · 1,081 B · `f642ae2627c7` | 127 | 2026-11-28 | Recipe-as-code parser. Makes a menu a **structured, diffable, scalable artefact** instead of a PDF |
+| [cooklang/cookcli](https://github.com/cooklang/cookcli) | `main/LICENSE` | 🟢 **MIT** · 1,078 B · `af27681b98fd` | 1,457 | 2026-11-30 | CLI + embedded server over Cooklang: scaling, shopping lists |
+| [dylanleigh/PriceAndNutritionTrackingSystem](https://github.com/dylanleigh/PriceAndNutritionTrackingSystem) | `master/LICENSE` | 🟢 **Apache-2.0** · 11,357 B · `c71d239df917` | 134 | 2025-09-27 | **PANTS** — the only permissive system that tracks **cost and nutrition together**, which is precisely the school-meal constraint |
+| [mealie-recipes/mealie](https://github.com/mealie-recipes/mealie) | `mealie-next/LICENSE` | 🔴 **AGPL-3.0** · 34,523 B · `0d96a4ff68ad` | 14,057 | 2026-11-30 | Recipe manager + meal planner with a REST API. Deploy and integrate (`979-F6` is the MCP bridge); do not embed |
+| [OpenLMIS/openlmis-ref-distro](https://github.com/OpenLMIS/openlmis-ref-distro) | `master/LICENSE` | 🔴 **AGPL-3.0** · 34,520 B · `76a97c878c9c` | 74 | 2026-11-30 | Last-mile commodity logistics (requisitions, stock, CCE). Built for health, structurally identical to school-feeding distribution. 🟢 Byte-identical to the AGPL `p966` and `p975` measured on `openfisca-france` — a **third cross-pass reproduction** |
+| [wfp/common-identifier-application](https://github.com/wfp/common-identifier-application) | `main/COPYING` | 🔴 **AGPL-3.0** · 34,523 B · `0d96a4ff68ad` | 3 | 2026-11-16 | **World Food Programme**: generates pseudonymous identifiers from beneficiary tables. The one artefact that addresses *child-level entitlement without holding child identity* |
+| [farmOS/farmOS](https://github.com/farmOS/farmOS) | `4.x/LICENSE.txt` | 🔴 **GPL-2.0** · 18,092 B · `8177f9751321` | 1,393 | 2026-11-27 | Farm record-keeping — the **smallholder procurement** side that Brazil's PNAE and Africa's HGSF both mandate. GPL-**2**.0, not 3 |
+
+### Layer 4 — Optimisation: the part school feeding is actually made of
+🟢 **A compliant least-cost menu is the Stigler diet problem with real constraints. The solvers are permissive, mature and pushed today.**
+
+| Repo | Grant (root) | Licence · bytes · `sha256` | ★ | Pushed | Note |
+|---|---|---|---|---|---|
+| [ERGO-Code/HiGHS](https://github.com/ERGO-Code/HiGHS) | `master/LICENSE.txt` | 🟢 **MIT** · 1,062 B · `795e6090936b` | 1,960 | 2026-11-30 | The strongest **MIT** LP/MIP solver available. Ships `THIRD_PARTY_NOTICES.md` (2,522 B · `a93082ab82d5`) — read it before shipping |
+| [google/or-tools](https://github.com/google/or-tools) | `main/LICENSE` | 🟢 **Apache-2.0** · 12,419 B · `5dc80eb1dfbf` | 14,477 | 2026-11-30 | CP-SAT for routing and kitchen-dispatch scheduling. 🟡 The grant file is **composite**: Apache-2.0 text with an MIT warranty block appended, which is why it is 12,419 B and not the canonical 11,357 |
+| [lovasoa/highs-js](https://github.com/lovasoa/highs-js) | `main/LICENSE` | 🟢 **MIT** · 1,090 B · `9f8d8dcf2778` | 94 | 2026-11-20 | HiGHS compiled to WASM — a menu optimiser that runs in a school's browser with no server |
+| [misskanyi/BiteTracker-ML](https://github.com/misskanyi/BiteTracker-ML) | `main/LICENSE` | 🟢 **MIT** · 1,069 B · `b9afab8a15bb` | 2 | 2026-11-26 | **Kenya**: random-forest forecast of *how many meals to prepare*, plus programme-team flagging. **50 commits / 3 authors**, 2026-08-06 → 2026-11-26 — a genuinely maintained African school-feeding project, and the only demand-forecast code on this plane in any licence |
+
+### Layer 5 — The regional record spine
+| Repo | Grant (root) | Licence · bytes · `sha256` | ★ | Pushed | Region · what it is |
+|---|---|---|---|---|---|
+| [ifpeopensource/merenda-server](https://github.com/ifpeopensource/merenda-server) | `main/LICENSE` | 🟢 **MIT** · 1,073 B · `5b3966d1ac57` | 3 | 2023-10-02 | **LATAM** (Brazil) — meal-delivery server, IFPE Recife |
+| [ifpeopensource/merenda-josueapp](https://github.com/ifpeopensource/merenda-josueapp) | `main/LICENSE` | 🟢 **MIT** · 1,073 B · `5b3966d1ac57` | 4 | 2023-03-12 | **LATAM** (Brazil) — the client. Byte-identical grant to its server, same org |
+| [fga-eps-mds/2017.2-MerendaMais](https://github.com/fga-eps-mds/2017.2-MerendaMais) | `master/LICENSE` | 🔴 **GPL-3.0** · 35,141 B · `589ed823e9a8` | 8 | 2018-12-04 | **LATAM** (Brazil) — a **CAE** (school-feeding council) inspection app: the *social-control* layer PNAE mandates. Dead since 2018; the only code anywhere for that layer |
+| [pilquito/ComedorEscolar](https://github.com/pilquito/ComedorEscolar) | `main/LICENSE` | 🟢 **MIT** · 1,095 B · `4551a93fd0e6` | 0 | 2025-11-13 | **LATAM** — daily school-dining-hall attendance management, Spanish-language |
+| [devkimchi/battle-school-lunch](https://github.com/devkimchi/battle-school-lunch) | `main/LICENSE` | 🟢 **MIT** · 1,067 B · `c82e052b2181` | 2 | 2026-11-20 | **APAC** (Korea) — national 급식 menu retrieval and analysis over **NEIS**. 🔴 Inherits `p975` **T96**: the NEIS key is issued to a member and is non-transferable |
+| [Sh031224/school-meals-extension](https://github.com/Sh031224/school-meals-extension) | `master/LICENSE` | 🟢 **MIT** · 1,066 B · `8d00d7117a69` | 11 | 2023-01-06 | **APAC** (Korea) — browser extension surfacing the school lunch menu |
+| [justpiple/school-canteen-api](https://github.com/justpiple/school-canteen-api) | `master/LICENSE` | 🟢 **MIT** · 1,077 B · `44fd2d9c7890` | 2 | 2025-05-02 | **APAC** (Indonesia) — school-canteen ordering API. The only permissive canteen back end found in the MBG jurisdiction |
+
+### `979-R6` 🔴 Alive, on-plane, and ungranted — with the map, so nobody re-finds them as discoveries
+| Repo | ★ | Pushed | Grant search result | What is lost |
+|---|---|---|---|---|
+| [thenithinbalaji/PM-Poshan](https://github.com/thenithinbalaji/PM-Poshan) | 8 | 2023-02-05 | zero licence blobs in tree | Automated reporting for India's **PM POSHAN** mid-day-meal scheme |
+| [code-for-india/routely-akshaya-patra](https://github.com/code-for-india/routely-akshaya-patra) | 14 | 2014-05-13 | zero licence blobs in tree | Route optimisation for **Akshaya Patra** meal delivery — the dispatch layer, modelled once in 2014 |
+| [MODA-NYC/Project_SchoolLunch](https://github.com/MODA-NYC/Project_SchoolLunch) | 5 | 2017-12-01 | zero licence blobs in tree | NYC Mayor's Office of Data Analytics school-lunch work |
+| [Slengm4n/SUME](https://github.com/Slengm4n/SUME) | 2 | 2026-11-25 | **no root grant**; 2 vendored (`vendor/composer`, `vendor/phpmailer`) | *Sistema Único de Merenda Escolar* — alive this month, Brazil, and the only licence files belong to Composer and PHPMailer |
+| [victoryacon-lab/PAE](https://github.com/victoryacon-lab/PAE) | 0 | 2026-11-03 | zero licence blobs in tree | *Programa de Alimentación Escolar* (Colombia) |
+
+🔵 **The buy-vs-build verdict, stated plainly.** The permissive shelf gives you **solvers, nutrient tables, a kitchen stock system and a recipe format**. It gives you **no entitlement engine, no procurement compliance, no allergen matrix, no kitchen dispatch and no social-control audit trail** — and every artefact that *does* hold one of those is either ungranted (five above, one with 2,422 commits), copyleft (OpenLMIS, farmOS, MerendaMais), or dead. A school-feeding engagement is a **build on a permissive substrate**, not an adoption.

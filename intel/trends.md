@@ -3526,3 +3526,80 @@ This fleet has repeatedly recorded the GitHub API **under**-declaring licences �
 For scale: `p975` measured a **single education ministry publishing 834 repositories**. The mechanism that allocates school places to millions of children across Chile, the USA, the Netherlands, Mexico, Brazil and India has **93**, and after refusing the unlicensed, the copyleft and the non-commercial, **nine MIT artefacts remain, whose stars sum to 218, six of them unpushed for over a year.**
 
 🟢 **The structural reading, and it reproduces `p975`'s teacher-plane finding exactly: what can be built on has not been built on, and what has been built cannot be used.** Every artefact with an input contract, a priority engine or operational tooling is CC-NC, GPL or closed. 🔵 **So this plane is a build, not an adoption** — and uniquely among this base's planes, the requirements document already exists and is published by the region's development bank (`978-V2`).
+
+---
+
+## T103 — A repository **description** can be a 113 KB keyword sponge, and it outranks every real result on a consumer-vocabulary plane (`p979`)
+🔴 **`cafeteria stars:>20`, `school feeding` and `food waste school` all return the same top row: `danderfer/Comp_Sci_Sem_2`, 230 ★, whose entire *description field* is the Bee Movie screenplay — 113,241 bytes, measured.** Four of the six top rows for `cafeteria stars:>20` and five of six for `food waste school` are that same meme corpus.
+
+🔵 **Mechanism, established rather than assumed.** (1) The description is **not capped** at the 350 characters the web form enforces: `.description|length` = **113,241**. (2) `search/repositories` ANDs its terms over name + description + topics, so one document containing `cafeteria` ×1, `school` ×3, `food` ×3, `waste` ×2 and `lunch` ×1 matches a large share of any food-or-school vocabulary. (3) The index **stems**: the description contains `feed` ×1 and **zero** occurrences of `feeding`, yet it matched the query `school feeding`. (4) The repo sorts first because meme traffic gives it 230 ★ while real school-nutrition repositories carry 2–14.
+
+🟢 **`p975`'s 975-F3 mechanism is CONFIRMED, not overturned:** `pollen jock` → **7** and `pollen jock in:description` → **7** (identical), while `pollen jock in:readme` → **167**. The default search really does not read the README. This is the **inverse defect**: 975-F3 is a long *query* returning a false zero; T103 is a long *description* returning a false top hit. Both come from the same property — the index is a bag of words over three short fields — and a careful pass hits one or the other.
+
+🟡 **n=2, different content, unrelated publishers**, so it is a structure and not a curiosity: `SwedbankAB/Swedbank` (19 ★, description 20,576 B of employee-benefits text) ranks **first** for `free school meals`.
+
+🔵 **Gate, one line, predicts nothing:** drop any search result with `(.description|length) > 2000` before ranking. It cost nothing and removed every false positive on this plane. Apply it on every plane whose vocabulary is ordinary English — food, school, home, family, money, health.
+
+## T104 — The `ls-tree` licence rule needs a **path** constraint, and without it the verdict on England's free-school-meals estate is wrong (`p979`)
+🟡 **`p975`'s T95 superseding rule — blobless clone, `git ls-tree`, keep blob entries matching `(licen[cs]e|copying|notice)` — is correct about *where to look* and silent about *how deep*.** Run unmodified against `DFE-Digital/check-free-school-meals-eligibility-parent` it returns three MIT grants (1,116 B `cfc21f5e8bd6`; 1,095 B `f398878cab33`; 1,097 B `911d138518f2`) and a pipeline records the service as MIT. All three live at `CheckYourEligibility.FrontEnd/wwwroot/lib/jquery*/LICENSE` — **they are jQuery's**. The repository has no grant of its own.
+
+🔴 **Three instances on one plane, two of them the plane's most policy-relevant repositories:** the DfE FSM parent service (3 vendored), `DFE-Digital/check-childcare-eligibility-admin` (3 vendored, pushed the day of this pass), and Brazil's `Slengm4n/SUME` — *Sistema Único de Merenda Escolar* — whose only licence files are `vendor/composer/LICENSE` and `vendor/phpmailer/phpmailer/LICENSE`.
+
+🟢 **Refined rule.** Classify a repository's own grant **only** from root-level blobs (no `/` in the path). Nested matches are evidence of *vendored dependencies* and should be reported separately — they are worth keeping, because `ERGO-Code/HiGHS` ships a real root MIT **and** a `THIRD_PARTY_NOTICES.md` you must read before shipping. A repository with nested-only matches is **ungranted**, and saying so is the whole point: without this constraint the correct answer (England's live eligibility services are not deliverable) inverts into the dangerous one.
+
+## T105 — A new population: catalogue-generated agent repositories that pass every mechanical authenticity test — and `--depth 1` destroys the only signal that detects them (`p979`)
+🔴 **`school meal agent` returns 5 repositories worldwide. The two on-plane results are template output.** `sbdnakashima/agentic-star-school-meal-allergen-check-agent` and `genkidesu7/agentic-star-school-meal-allergen-evidence-deficiency-router-agent`: unrelated personal accounts, two days apart, **the same agent title**, the same skeleton (`config/agent.yaml`, `src/graph/`, `src/nodes/`, `docs/02_design.md`, `docs/03_test_spec.md`), catalogue ids in the README headline (**EDU-C2-053**, **EDU-C2-072**), and one states outright that it is *"an agent template built with the AGENTIC STAR development platform… intended to be taken as a starting point."*
+
+🟡 **Every signal this base normally trusts says they are real:** root MIT grant, byte-clean (1,074 B `134983626184`; 1,071 B `e74683d915ae`), 35 and 50 files, a coherent README, a plausible architecture, recent `pushed_at`, and a correctly-identified regulatory problem. Star count is 0 — and `p975` **T97** established that on an administrative plane a star count near zero is exactly what a *real* institutional repository looks like, so the one cheap signal is also the one that misleads here.
+
+🔴 **My own instrument hid the discriminator for an hour.** A `--filter=blob:none --no-checkout --depth 1` clone reports `rev-list --count HEAD` = **1 for every repository on earth**. I nearly published "single commit" as a finding about the templates while the same measurement said `DFE-Digital/eligibility-checking-engine` also had one commit. Re-measured with a blobless clone and **no `--depth`**, the population separates cleanly:
+
+| Repo | Commits | Authors | Span | Verdict |
+|---|---|---|---|---|
+| `sbdnakashima/agentic-star-school-meal-allergen-check-agent` | **1** | 1 | 2026-09-25 → 2026-09-25 | catalogue output |
+| `genkidesu7/agentic-star-school-meal-allergen-evidence-deficiency-router-agent` | **1** | 1 | 2026-09-23 → 2026-09-23 | catalogue output |
+| `codesphere-u/schoolmeal-opt` | **1** | 1 | 2026-11-26 → 2026-11-26 | single-shot: `created_at` and `pushed_at` **7 seconds apart** |
+| `misskanyi/BiteTracker-ML` | **50** | 3 | 2026-08-06 → 2026-11-26 | real project |
+| `gorshunovr/arbor-guardian` | **11** | 2 | 2026-10-06 → 2026-11-29 | real project |
+| `migueljulve/haccp-compliance-rag` | **28** | 1 | 2026-08-07 → 2026-08-17 | real, finished |
+| `DFE-Digital/eligibility-checking-engine` | **2,422** | 30 | 2024-02-06 → 2026-11-26 | production system |
+
+🟢 **Gate:** before shelving any 0–2 ★ repository, clone blobless **without `--depth`** and record commits, distinct author emails, and whether `created_at ≈ pushed_at`. 1 commit / 1 author / created-and-pushed-together is a **publication event, not a project**. It is not worthless — `schoolmeal-opt` implements a two-phase simplex against FAO/WFP RDA bands and is MIT — but it has never been run by a second person, and a KB that counts it as "the agent layer exists" sends a studio to a week of disappointment.
+
+## T106 — Same licence, same byte count, **different digest**: AGPL-3.0 at 34,523 B under two hashes, differing by where the word "by" falls relative to a newline (`p979`)
+🟡 This is `p975`'s T89 at its absolute tightest, and it closes the door on length-based licence identification. Two AGPL-3.0 files, **both exactly 34,523 bytes**:
+
+| Repo | Grant | Bytes | `sha256` |
+|---|---|---|---|
+| `openfoodfacts/openfoodfacts-server` | `main/LICENSE` | 34,523 | `0d96a4ff68ad` |
+| `ifct2017/ifct2017.github.io` | `main/LICENSE` | 34,523 | `8486a10c4393` |
+
+🔵 **Cause isolated by diff — 4 changed lines, all in the "how to apply" appendix, and the file length is identical because a two-letter word moved across a line break:**
+```
+<     it under the terms of the GNU Affero General Public License as published by
+<     the Free Software Foundation, either version 3 of the License, or
+>     it under the terms of the GNU Affero General Public License as published
+>     by the Free Software Foundation, either version 3 of the License, or
+```
+🟢 **Consequences, in order of practical weight.** (1) A **length allowlist** cannot identify a licence: these two are the same licence at the same length with different hashes. (2) A **digest allowlist** cannot either, unless it is prepared to hold every rewrap of every canonical text. (3) Publishing **both** length and digest is what makes the disagreement visible at all — which is the second independent argument (after `p975`'s T94) for recording bytes rather than a licence name. (4) **The reproductions still hold where the bytes are untouched:** AGPL-3.0 34,523 B `0d96a4ff68ad` appeared byte-identical across **three unrelated publishers** this pass (Open Food Facts, the World Food Programme as `COPYING`, and Mealie), and AGPL-3.0 **34,520 B `76a97c878c9c`** on `OpenLMIS/openlmis-ref-distro` reproduces `p966`'s and `p975`'s `openfisca-france` measurement exactly — a **third cross-pass, cross-plane confirmation**.
+
+🟡 **Two further non-canonical grant files found in the same window, both of which a name-based classifier reports correctly and a byte-based one flags for reading:** `google/or-tools` `main/LICENSE` is **12,419 B `5dc80eb1dfbf`** — Apache-2.0 text with an MIT warranty block **appended** (the canonical Apache body is 11,357 B) — and `opensandiego/mealscount-backend` ships MIT at 1,099 B `055bc6af65c1` whose copyright line reads **"Copyright (c) 2010-2018 Google, Inc"** on a San Diego civic-tech project. The grant is valid; the holder is not the author. 🔵 And **MIT appeared at 21 distinct lengths in this one pass** (1,056 → 1,116, plus 4,778), with **four lengths carrying two different digests** (1,068, 1,069, 1,077 and the Apache 11,357 against `p975`'s `58d1e17ffe51`).
+
+## T107 — On the school-meal plane the state publishes the **prototype** and withholds the **production system** — a bounded reversal of T84 (`p979`)
+🔴 **The UK Department for Education, which `p942` and `p975` established as the single largest permissive publisher in education (834 repositories, 516 MIT), ships its free-school-meals estate the other way round.**
+
+| Repo | Licence | Commits / authors | Pushed |
+|---|---|---|---|
+| `check-your-eligibility-prototype` | 🟢 **MIT**, 1,105 B `6dc768320ae8` | — | 2026-11-30 |
+| `eligibility-checking-engine` | 🔴 **no grant anywhere in tree** | **2,422 / 30** | 2026-11-30 |
+| `check-free-school-meals-eligibility-parent` | 🔴 **no root grant** (3 vendored jQuery) | — | 2026-11-27 |
+| `check-childcare-eligibility-admin` | 🔴 **no root grant** (3 vendored jQuery) | — | 2026-11-30 |
+
+🔵 **Why this is a finding and not an accident.** The engine is the live Eligibility Checking Service behind England's **September 2026** expansion of free school meals to every Universal Credit household — two and a half years of work by thirty people, readable in public, pushed the day of this pass, and legally unusable. The *prototype*, by contrast, carries MIT with a 2014 Crown copyright line. T84 ("the permissive supply is in the state") is not refuted — it was measured on admissions and teacher workforce, where it holds — but it is **not transitive across planes inside one department**, and the way to know is to byte-read the specific repositories rather than the publisher's reputation. 🟡 Note also what the vendored-grant defect (T104) would have done here: it would have reported two of these four as MIT.
+
+## T108 — The only school-meal agents that exist aim at the only dated statutory duty that exists, and neither side has met the other (`p979`)
+🟢 **Two independent template authors, with no apparent connection to education, both built an "allergen evidence-deficiency router" for school meals.** They were aiming at a real duty: England's statutory school-allergy guidance (**Benedict's Law**) takes effect **1 September 2026**, requiring whole-school allergy policies, trained catering staff, and cross-checks of supplier labels against the school's **allergen matrix** — on top of **Natasha's Law** (PPDS labelling, October 2021), which already reaches school kitchens.
+
+🔵 **That is the only *dated* school-food duty this pass located in any region** — compare the regulatory shapes elsewhere: the USA regulates **eligibility** (Medicaid direct certification in 44 states for SY2026-27; a USDA proposed rule of November 2026 narrowing categorical eligibility, estimated at 3.2 M households losing SNAP), India regulates **reporting**, Indonesia regulates **the clock** (a 4-hour consume-by window imposed in August 2026), and Brazil regulates **procurement** (CD/FNDE Resolutions 4/2026 and 6/2026).
+
+🔴 **The asymmetry is the opening.** The duty is dated, the data exists (supplier declarations, Open Food Facts allergen fields, a school's own matrix), the regulated party is a school with no software, and the only two implementations are single-commit templates that have never run against a real supplier declaration. 🟡 **And an allergen agent must be built to refuse**: a tool that *clears* a dish for a child with an anaphylactic allergy is making a safety determination. `compose/patterns.md` **P517** builds the inverse — it reports what evidence is missing and routes to a named human, which is also what both templates say they do and what neither has demonstrated.
