@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-23
+updated: 2026-11-30
 ---
 
 # Globant AI Studios — Education KB
@@ -179,7 +179,77 @@ append-only and retain their full history below the newest dated section.
 One substantive error was reported corrected — and `p896` found the correction itself was the
 error. See *Pass p896* below.
 
-### Pass p937 (2026-11-21, latest)
+### Pass p978 (2026-11-30, latest)
+
+**Plane: the assignment *mechanism*** — the function that turns ranked preferences + priorities
++ a tie-break into school seats. Chosen by word-boundary probe of the eight live files *before*
+any web search, and the contrast is the sharpest this base has recorded: `admissions` **174**
+hits and `admission` **57**, against `Gale-Shapley` **0**, `strategy-proof` **0**, `Boston
+mechanism` **0**, `oversubscription` **0**, `sibling priority` **0**, `centralized assignment`
+**0**, `seat allocation` **0**, `tie-break` **0**, `national offer day` **0**, `josaa` **0**.
+The base held admissions as a *regulated category* (Annex III), an *ERP module* (`op.admission`)
+and an *advisory chatbot* — never as the mechanism.
+
+- 🔴 **The headline is a licence gradient by layer, and it is a purchase constraint.**
+  **Algorithms** are permissive without exception — nine MIT grants, every one byte-read from
+  the file. **Anything with an input contract or operating tooling** is copyleft or worse:
+  `py-school-match` **GPL-3.0** (the only peer-reviewed purpose-built package, JOSS
+  `10.21105/joss.01111`), `matchingMarkets` **GPL ≥ 2**, `school-choice-python` **GPL**, and
+  `TetherEducation/SchoolChoice_da` **CC BY-NC-SA — NonCommercial**, the only package built by an
+  organisation that actually runs assignment. **Production systems** (Chile SAE, NYC MySchools,
+  Amsterdam, COMIPEMS, JoSAA, SISU) are closed without exception. **Agents: zero.**
+  **So this plane is a build, not an adoption** — and the nine MIT grants' stars sum to **218**,
+  six unpushed for over a year.
+- 🔴 **New failure mode, and it is the plane's reason to exist (`T99`).** "Rank your true
+  preferences" is optimal under **deferred acceptance** and **loses the seat** under the
+  **Boston / immediate-acceptance** mechanism, where a school ranked second fills with
+  first-choice applicants first (NBER **w11965**; Boston abandoned IA in 2005 for this reason).
+  **The agent executes correctly and destroys the outcome.** Two refinements make the obvious fix
+  fail: the mechanism **is not inferable from the form** (Amsterdam ran adaptive Boston → DA-MTB
+  → DA-STB → RSD/DA-STD in one decade behind an unchanged UI, sources disagreeing *today*), and
+  **"it is DA" does not imply strategy-proof** (Amsterdam's placement guarantee breaks the
+  property while leaving the name). 🟢 **Strategy-proofness is a property of the whole system —
+  mechanism + tie-break + priorities + fallback — never of the algorithm's name.**
+- 🔴 **First recorded case of the licence field hiding a *prohibition* (`T100`).** This fleet has
+  repeatedly caught the GitHub API *under*-declaring licences, where trusting the field cost an
+  opportunity. `SchoolChoice_da` reports `NOASSERTION` over a **NonCommercial** file — so the
+  documented "check it later" heuristic **ships NC code into a paid engagement**. The field is
+  not evidence in either direction. Two corollaries: an **R package's grant lives in
+  `DESCRIPTION`** (false nil on every CRAN-shaped repo), and a **standard MIT body can carry no
+  title line** (`DeferredAcceptance.jl`, 1,052 B opening on `Copyright (c)`).
+- 🔴 **Fourth shape of search-API false absence (`T101`): `search/repositories` excludes forks.**
+  `szhangbi/school-choice-python` is LIVE to `git ls-remote`, serves an 18,047 B GPL `LICENSE`,
+  and returns an **empty set** for its own `repo:` qualifier — and it was the repo holding an
+  **Immediate-Acceptance solver**. Companion defect: on a plane this thin the star filter is
+  noise (top `stable matching library` hit is an FTC **robotics** repo at 328★).
+- 🟢 **LATAM leads this plane outright, for a structural reason (`978-M4`).** Chile's **SAE** is
+  the world reference — national student-proposing DA, algorithm documented, anonymised cycle
+  data published yearly — and its **2026 reform changed the *tie-break*, not the mechanism**:
+  the random *tómbola* replaced by a deterministic RUT+RBD order under **Mineduc Decree 70
+  (23 May 2025)**, priorities retained. That mechanism/tie-break distinction dissolves an
+  apparent source conflict and is the most useful single idea on the plane. Mexico's **COMIPEMS**
+  (score serial dictatorship) has a **published mechanism error**; Brazil's **SISU** is DA over
+  two choices. And the **IDB publishes the implementation guide** — the funder of the region's
+  ministries wrote the requirements document for the systems they are buying.
+- 🟢 **New: 4 trends (`T99`–`T102`), 3 recipes (`P512` mechanism-gated ranking agent that
+  refuses to rank when the mechanism is undeclared, `P513` authority-side cycle simulation,
+  `P514` machine-reading England's statutory oversubscription criteria), and the first
+  `verticals/solutions.md` entry for national assignment systems (`978-V1`–`978-V3`).**
+  🔴 **No agent rows added — `agents/top.md` records a measured nil**, because
+  `school choice assistant LLM preference` returns **0** repositories and the only two on-plane
+  artefacts (`BKAi-Multi-Agent-Admissions-Counseling-System`, `llm-matching`) have **no licence
+  file at 10 probed paths**. Fewer real rows beat padding.
+- 🟡 **Six gaps declared rather than left silent** (`978-G1`–`978-G6`), including one honest
+  retrieval failure: the **NY State Comptroller audit** of the NYC match could not be read
+  because `www.osc.ny.gov` is outside this session's allowed network domains — **no finding from
+  it is asserted anywhere in this pass** — and the `Trace` preference-synthesis framework is
+  **deliberately absent from every table** because no repository URL or licence was verified.
+
+Append-only discipline preserved: both trending logs gained one dated section at the top with
+history untouched below. Every licence verdict byte-read from the file in `main` *and* `master`;
+every ★ and `pushed_at` measured inside `2026-11-30T11:38Z`–`12:12Z`.
+
+### Pass p937 (2026-11-21)
 
 🔴 **The headline is a retraction.** `p930` closed by instructing the next pass to clear a **61-row
 licence backlog** — *"10.4% of the shelf is `NOASSERTION` or ungranted, which is the fraction a

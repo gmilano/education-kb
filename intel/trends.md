@@ -3491,3 +3491,38 @@ North American districts are, on this pass's own NA leg, spending billions witho
 3. **To resolve a rename, use the free-text search channel, not the `repo:` qualifier.** `q='openemis in:name'` returned the real org row `OpenEMIS/core`; `q='horilla'` returned `horilla/horilla-hr`. 🔴 **The same API answers correctly through one qualifier and 422s through another, in the same minute** — which is why `T90`'s *"searching a project's own name is not a way to find it"* needs its complement: **for a rename, the project's own name is the *only* way to find it.**
 
 ⚠️ **And the instrument that did work.** `git ls-tree` on a blobless clone gave an authoritative root listing for **every** address this pass measured, needed no API permission, and is immune to all of the above. Per `T95`, it should be the default.
+
+## T99 — The same advice is correct and harmful depending on a mechanism the agent never reads, and the mechanism is not inferable from the form (`p978`)
+
+Admissions-advisory agents emit **strategic ranking guidance**. Its correctness **inverts with the mechanism**: under **deferred acceptance** truthful ranking is optimal because DA is strategy-proof; under the **Boston / immediate-acceptance** mechanism, ranking an oversubscribed school second forfeits a seat that ranking it first would have won (NBER **w11965**; Boston abandoned IA in 2005, its superintendent arguing a strategy-proof rule *"levels the playing field by diminishing the harm"*).
+
+Two refinements make detection genuinely hard, and both were measured this pass:
+
+- 🔴 **The mechanism is invisible at the UI.** Amsterdam ran adaptive Boston pre-2015, DA-MTB in 2015, DA-STB in 2016, and its own research group says RSD from 2017 while the school boards' 2024 report says DA-STD. Five labels, one decade, one unchanged ranked-list form, **sources disagreeing in the present tense**.
+- 🔴 **"It is DA" is not sufficient.** Amsterdam is DA and is **not** strategy-proof, because the placement guarantee (manual placement when all 12 listed schools are full) restores a strategic payoff.
+
+🟢 **The durable statement: strategy-proofness is a property of the whole assignment system — mechanism + tie-break + priorities + fallback — never of the algorithm's name.** Any agent that branches on the string `"deferred acceptance"` is already wrong somewhere. This is the education analogue of the travel base's correct-execution-destroys-the-outcome class: the agent follows its instruction perfectly and the family loses the place.
+
+## T100 — The licence field's failure is symmetric, and this is the first case where it hid a prohibition rather than a grant (`p978`)
+
+This fleet has repeatedly recorded the GitHub API **under**-declaring licences — `NOASSERTION` over a real permissive file, where the cost of trusting the field was a missed opportunity (`p975`, `p966`, travel pass 11, which measured 5/5 under-declarations and zero over-declarations).
+
+`978-R3` is the inverse. `TetherEducation/SchoolChoice_da` reports `NOASSERTION`, and the file is **CC BY-NC-SA 4.0** — *NonCommercial*. The documented heuristic ("`NOASSERTION` usually means a real file is there, check it later") **ships NonCommercial code into a paid engagement** if the check is deferred.
+
+🟢 **The rule that survives both directions is the only rule worth holding: the API licence field is not evidence either way. Read the file.** And two corollaries measured in the same window: an **R package's grant lives in `DESCRIPTION`**, so a `LICENSE`-path probe returns a false nil on every CRAN-shaped repository (`thiloklein/matchingMarkets`); and a **standard MIT body can carry no title line at all** (`maxkapur/DeferredAcceptance.jl` — 1,052 B opening on `Copyright (c)`), so a detector keyed on the words "MIT License" misses a clean MIT grant.
+
+## T101 — `search/repositories` excludes forks, so a nil means "no non-fork repository" — a new shape of false absence (`p978`)
+
+`szhangbi/school-choice-python` answers `git ls-remote` as **LIVE**, serves an 18,047-byte GPL `LICENSE` over `raw`, and returns an **empty result set** from `search/repositories` for its own exact `repo:` qualifier. The cause is fork status: the search index omits forks by default.
+
+🔵 This is a **fourth** shape of search-API false absence, distinct from the rename / permission / deletion cases in `T90` and `T98`. It matters most on thin planes where derivative work is the normal mode of contribution — here it is the difference between a shelf of 12 and a shelf of 13, and the hidden repository was the one holding an **Immediate-Acceptance solver**, the exact artefact `T99` says you need to test against.
+
+🟡 **Companion defect: on a thin plane the star filter is pure noise.** The top `stable matching library` result is an FTC robotics codebase at **328★**; `top trading cycles` surfaces mining-tool spam at 13★ above every genuine implementation. **Rank this plane by licence file, never by stars.**
+
+## T102 — Education's highest-stakes allocation decision runs on 93 public repositories, and the deliverable remainder is nine (`p978`)
+
+`deferred acceptance` returns **93** repositories worldwide, any licence, any language, any author. `school choice matching algorithm` returns **4**. `unified enrollment school district` returns **3**. `sistema admision escolar chile` and `RTE admission lottery` return **0**.
+
+For scale: `p975` measured a **single education ministry publishing 834 repositories**. The mechanism that allocates school places to millions of children across Chile, the USA, the Netherlands, Mexico, Brazil and India has **93**, and after refusing the unlicensed, the copyleft and the non-commercial, **nine MIT artefacts remain, whose stars sum to 218, six of them unpushed for over a year.**
+
+🟢 **The structural reading, and it reproduces `p975`'s teacher-plane finding exactly: what can be built on has not been built on, and what has been built cannot be used.** Every artefact with an input contract, a priority engine or operational tooling is CC-NC, GPL or closed. 🔵 **So this plane is a build, not an adoption** — and uniquely among this base's planes, the requirements document already exists and is published by the region's development bank (`978-V2`).

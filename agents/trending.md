@@ -4,6 +4,51 @@ region: Global
 updated: 2026-11-30
 ---
 
+## `2026-11-30` (p978) — **`school choice assistant LLM preference` returns zero repositories. The agent layer on school assignment does not exist — and the advisory agents that do exist are giving strategic ranking advice whose correctness flips depending on a mechanism they never read. Under deferred acceptance, "rank your true preferences" is right. Under the Boston mechanism, it loses the seat.**
+
+⏱️ **Measurement window `2026-11-30T11:38Z` – `2026-11-30T12:12Z`.** All ★, `pushed_at` and licence byte-reads taken inside it.
+
+🔵 **Plane: the assignment *mechanism*** — ranked preferences + priorities + tie-break → seats. Chosen by word-boundary probe of the eight live files before any web search: `admissions` **174** against `Gale-Shapley` **0**, `strategy-proof` **0**, `Boston mechanism` **0**, `oversubscription` **0**, `sibling priority` **0**, `centralized assignment` **0**, `seat allocation` **0**, `tie-break` **0**.
+
+### `978-A1` 🔴 The agent-tier nil, with the queries that produced it
+| Query | Total | What came back |
+|---|---|---|
+| `school choice assistant LLM preference` | **0** | 🔴 A true zero |
+| `sistema admision escolar chile` | **0** | 🔴 A true zero, against a national system serving every school in Chile |
+| `RTE admission lottery` | **0** | 🔴 A true zero, against a statutory 25 % quota across India |
+| `school admission agent LLM` | **1** | `skillseba9-art/AI-Voice-Agent-School`, 0★, no licence |
+| `admissions chatbot school parent` | **8** | Top result 0★; none licensed; all are enquiry front-ends |
+| `admissions agent MCP` | **36** | 🟡 **Pollution, not supply** — the top rows are `caspianmoon/memoripy` (693★, Apache-2.0, a memory library) and `tiezbro/paseo-agy-acp` (76★). Only **one** row is on-plane |
+
+🔵 **The one on-plane multi-agent system**: [`BennedictQuanTon/BKAi-Multi-Agent-Admissions-Counseling-System`](https://github.com/BennedictQuanTon/BKAi-Multi-Agent-Admissions-Counseling-System), **5★**, pushed `2026-10-20`, **no licence file at 10 probed paths** → refused. It is *counselling*, not assignment: it advises an applicant, and nothing in it knows what mechanism the advice will be executed against.
+
+🔴 **And the closest artefact to a real mechanism-aware agent is unlicensed too.** [`KlausKUEKOU/llm-matching`](https://github.com/KlausKUEKOU/llm-matching) — *"preference elicitation from letters + deferred acceptance vs direct LLM assignment, scored on stability"* — **0★, pushed `2026-11-09`, no licence.** Someone built the right experiment three weeks before this window and did not license it.
+
+### `978-A2` 🔴🔴 The failure mode this plane exists to record: the agent is correct and the family loses the seat
+This is the mechanism-design fact, and it is settled literature rather than inference — Abdulkadiroğlu, Pathak, Roth & Sönmez on Boston (NBER **w11965**), Featherstone & Niederle (*GEB* 2016), Afacan & Dur.
+
+- Under **deferred acceptance (DA)**, the mechanism is **strategy-proof**: ranking schools in true preference order is optimal, and no family can do better by misreporting. Advice to "list them in the order you actually want them" is correct and safe.
+- Under the **Boston / immediate-acceptance (IA)** mechanism, it is **not**. A seat is committed to first-choice applicants before second choices are read, so **a family that ranks an oversubscribed school second loses a place it would have won by ranking it first.** Listing a popular school first and a safe school second is, as the literature puts it, *quite rational* — and truthful ranking is a mistake.
+
+🔴 **So the same sentence of advice — "rank your true preferences" — is correct guidance in NYC and a lost school place in an immediate-acceptance district.** Boston itself abandoned IA in **2005**, with Superintendent Payzant's stated reason being that a strategy-proof algorithm *"levels the playing field by diminishing the harm"* done to families who do not game it. **The agent executes its instruction perfectly and destroys the outcome** — the same shape as the travel base's eleventh-pass finding, where a booking agent that books correctly makes the VAT unreclaimable forever.
+
+🔵 **Two refinements that make this harder than "detect the mechanism", and both are load-bearing:**
+
+1. 🔴 **The mechanism is not inferable from the application form.** Amsterdam ran the **adaptive Boston mechanism** before 2015, **DA-MTB** (multiple tie-break) in 2015, **DA-STB** (single tie-break) in 2016, and the city's own research group states **RSD since 2017**, while the school boards' association report for 2024 calls it **DA-STD**. Four or five labels in a decade, for one city, with the sources disagreeing *now*. A family-facing agent sees the same ranked-list form throughout. **It cannot infer the rule; it has to be told.**
+2. 🔴 **"It is DA" does not mean truthful ranking is safe.** Amsterdam's system is DA **and is still not strategy-proof**, because the *placement guarantee* — manual placement when every listed school is full — reintroduces a strategic payoff to list composition. Doctoral research reported in 2026 finds it *"creates incentives for families to game the system rather than list their genuine choices."* 🟢 **Strategy-proofness is a property of the whole assignment system — mechanism plus tie-break plus priorities plus the fallback — never of the algorithm's name.** An agent that branches on the string `"deferred acceptance"` is wrong in Amsterdam.
+
+### `978-A3` 🟡 The agent this base already holds, re-read against the plane
+`alchaincyf/zhangxuefeng-skill` (**10,732★**) is the highest-starred admissions artefact in this entire knowledge base, and `p927` already filed it as *"admissions-advisory reasoning with no data under it."*
+
+🔵 **That verdict was written about a repository. It should be read as a statement about the category.** Every admissions-advisory agent on the shelf — this one, `BKAi`, the eight chatbots — produces **strategic ranking guidance** as output. Not one of them carries the mechanism, the tie-break rule, the priority order or the fallback policy of the authority the family is actually applying to. The highest-starred artefact on the plane is therefore the one best positioned to give 10,732 stars' worth of confidently-worded advice that is correct in one jurisdiction and harmful in the next. 🟢 **This is not a reason to refuse the category. It is the specification for `P512`:** the mechanism is a required, declared input, and the agent refuses to rank when it is absent.
+
+### `978-A4` 🔵 Where the agent layer genuinely belongs on this plane, and it is not the family
+Measured against the production systems in `verticals/solutions.md` (`978-V1`), the family-facing ranking agent is the **worst** available entry point: it is Annex III high-risk in the EU, it carries the `978-A2` liability, and the authority — not the family — is the buyer. Three places the same mechanism knowledge pays without advising a child:
+
+- 🟢 **Authority-side simulation.** Replay a completed cycle under DA vs IA vs TTC vs a different tie-break and report who gains and loses. This is what `Tekdirfan/Matching-Algorithms` (MIT) uniquely supports, because it holds the Boston mechanism and DA in one tree.
+- 🟢 **Congestion and risk reporting.** The Chilean contractor's own published scope — *risk API estimating a family's admission chances, congestion reports on where demand outstrips seats* — is advisory **about supply**, not about how to rank. It carries none of the `978-A2` liability.
+- 🟢 **Explanation after the fact.** NYC's lottery was made legible by a crowdsourced study that reconstructed how random tie-breakers determined admission. Explaining a completed assignment is a decision-support task with no strategic surface at all.
+
 ## `2026-11-30` (p975) — **The teacher as an employee: eleven layers of the teacher's working life have open implementations and not one has an agent. The most-starred "teacher evaluation" repositories are scripts to auto-submit the appraisal questionnaire, the most-starred skills library forbids commercial use in the middle of a BSD-shaped sentence, and a six-word GitHub query returns a true zero against a plane holding a 9,134★ repository.**
 
 ⏱️ **Measurement window `2026-11-29T23:38Z` – `2026-11-30T00:05Z`. This pass crossed midnight UTC**, so every `pushed_at` and byte-read below was taken on `2026-11-29` while the entry and the frontmatter are dated `2026-11-30`. 🔵 Stated because a reader comparing this entry's date against its own evidence would otherwise find a one-day discrepancy and distrust both.

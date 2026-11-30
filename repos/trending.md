@@ -4,6 +4,72 @@ region: Global
 updated: 2026-11-30
 ---
 
+## `2026-11-30` (p978) — **Nine permissive MIT implementations of deferred acceptance exist and not one of them assigns a real child. Every production system that does — NYC, Chile, Amsterdam, COMIPEMS, JoSAA — is closed, contractor-built or non-commercial. The one organisation-backed DA package is CC BY-NC-SA, the one JOSS-published school-assignment package is GPL-3.0, and its own PyPI metadata spells that grant "GLP v3".**
+
+⏱️ **Measurement window `2026-11-30T11:38Z` – `2026-11-30T12:12Z`.** Every ★ count, `pushed_at` and licence byte-read below was taken inside it. No figure on this page was carried over from a previous pass.
+
+🔵 **Plane: the assignment *mechanism*** — the function that turns ranked preferences plus priorities plus a tie-break into seats. Chosen by a bounded word-boundary probe of the eight live files **before any web search**, and the contrast is the sharpest kind this base looks for, because the *word* is everywhere and the *mechanism* is nowhere: `admissions` **174** hits and `admission` **57**, against `Gale-Shapley` **0**, `strategy-proof` **0**, `Boston mechanism` **0**, `immediate acceptance` **1**, `top trading cycles` **0**, `oversubscription` **0**, `sibling priority` **0**, `centralized assignment` **0**, `centralised assignment` **0**, `seat allocation` **0**, `national offer day` **0**, `tie-break` **0**, `waitlist` **0**, `appeal panel` **0**, `josaa` **0**, `school admission` (singular) **0**, `deferred acceptance` **1**.
+
+🔴 **What the 174 hits actually hold, checked rather than assumed** — the base holds admissions in exactly three forms, and none is the mechanism: (1) a **regulated category**, EU AI Act Annex III point 3, *"determining access or admission to education institutions"*; (2) an **ERP module name**, `op.admission` in the OpenEduCat/Odoo estate and a Webkul CRM layer; (3) an **advisory chatbot**, including `alchaincyf/zhangxuefeng-skill` at `10,732★`, which this base's own `p927` entry already describes as *"admissions-advisory reasoning with no data under it"*. 🟢 That phrase was written as a criticism of the repository. This pass makes it a criticism of the **plane**: there is no mechanism data under *any* agent in this category, because the mechanism layer was never measured.
+
+### `978-R1` 🟢 The permissive shelf — nine MIT grants, every one read from the file
+Licence verdicts below are **byte-reads of the file in both `main` and `master`**, never the API's `license` field. ★/`pushed` from `search/repositories` inside the window.
+
+| Repo | Licence (file-read) | ★ | Pushed | What it actually implements |
+|---|---|---|---|---|
+| [daffidwilde/matching](https://github.com/daffidwilde/matching) | 🟢 **MIT** (1,078 B `main/LICENSE`) | 169 | 2025-10-03 | Four matching games incl. stable-marriage and hospital-resident. **JOSS `10.21105/joss.02169`.** 45 forks — the most-adopted artefact on the plane |
+| [garrrychan/matching](https://github.com/garrrychan/matching) | 🟢 **MIT** (1,067 B `master/LICENSE`) | 25 | 2020-06-11 | DA implementation; stale 6 years |
+| [kyosek/deferred_acceptance_school_choice](https://github.com/kyosek/deferred_acceptance_school_choice) | 🟢 **MIT** (1,071 B `master/LICENSE`) | 12 | 2022-08-04 | Student-proposing DA **with random tie-break lotteries** — the only permissive repo that models the lottery explicitly |
+| [Iciclez/matching-theory](https://github.com/Iciclez/matching-theory) | 🟢 **MIT** (1,064 B `main/LICENSE`) | 5 | 2024-09-23 | DA + TTC |
+| [maxkapur/DeferredAcceptance.jl](https://github.com/maxkapur/DeferredAcceptance.jl) | 🟢 **MIT by body, no title line** (1,052 B `main/LICENSE.txt`) | 4 | 2021-06-28 | Julia. Discrete **and nonatomic** DA, TTC, **several tie-breaking methods**, GLPK/Cbc. The most theoretically complete artefact here |
+| [MohammadYasinKarbasian/Top-Trading-Cycle](https://github.com/MohammadYasinKarbasian/Top-Trading-Cycle) | 🟢 **MIT** (1,081 B `main/LICENSE`) | 2 | 2023-09-20 | TTC only |
+| [Tekdirfan/Matching-Algorithms](https://github.com/Tekdirfan/Matching-Algorithms) | 🟢 **MIT** (1,069 B `main/LICENSE`) | 1 | 2024-10-01 | 🔵 **DA + the Boston mechanism + TTC + LP approaches in one tree.** The only permissive repo that implements the *non*-strategy-proof mechanism beside the strategy-proof one — which makes it the comparison harness `P512` needs |
+| [sirodoht/deferred-acceptance-algorithm](https://github.com/sirodoht/deferred-acceptance-algorithm) | 🟢 **MIT** (1,060 B `main/LICENSE`) | 0 | 2023-11-02 | Teaching implementation + notebook; not school-specific |
+| [dimitriosdalagiorgos/Daily-DA](https://github.com/dimitriosdalagiorgos/Daily-DA) | 🟢 **MIT** (1,186 B `main/LICENSE`) | 0 | **2026-11-20** | Freshest artefact on the plane — pushed 10 days before this window. Bare DA |
+
+🟡 **Read the shape, not the rows.** Nine permissive grants, and the **sum of their stars is 218** — less than the fork count of a single mid-tier LMS plugin elsewhere in this base. Six of the nine have not been pushed in over a year. Two have zero stars. **This is a teaching shelf, not a production shelf**, and the `p975` finding about the teacher plane reproduces here exactly: *the layer Globant can legally build on is the layer nobody has built on yet.*
+
+### `978-R2` 🔴 The copyleft and non-commercial tier — and it is where all the real engineering is
+| Repo | Licence (file-read) | API field | ★ | Pushed | Verdict |
+|---|---|---|---|---|---|
+| [igarizio/py-school-match](https://github.com/igarizio/py-school-match) | 🔴 **GPL-3.0** (35,149 B `master/LICENSE`) | `GPL-3.0` | 6 | 2019-02-04 | **JOSS `10.21105/joss.01111`.** DA variants + TTC, purpose-built to assign students to schools. The *only* peer-reviewed, purpose-built package on the plane — and copyleft |
+| [szhangbi/school-choice-python](https://github.com/szhangbi/school-choice-python) | 🔴 **GPL** (18,047 B `master/LICENSE`) | — *(invisible, see `978-R4`)* | — | — | `DASolver` for schools with many seats **+ an Immediate-Acceptance (Boston) solver** |
+| [thiloklein/matchingMarkets](https://github.com/thiloklein/matchingMarkets) | 🔴 **GPL (≥ 2)** — declared in **`DESCRIPTION`**, there is no `LICENSE` file | `NOASSERTION` | 41 | 2019-12-15 | R, *"Analysis of Stable Matchings"*, v1.0-2. The most-starred artefact on the plane after `daffidwilde/matching`, and 9 forks |
+| [TetherEducation/SchoolChoice_da](https://github.com/TetherEducation/SchoolChoice_da) | 🔴🔴 **CC BY-NC-SA 4.0** (14,989 B `main/LICENSE.md`, `sha256₁₂ 11136ec5f341`) | `NOASSERTION` | 4 | 2023-01-30 | **REFUSED.** See `978-R3` — this is the most important single row in the pass |
+
+### `978-R3` 🔴🔴 The row that decides the plane: a NonCommercial licence on the only production DA package
+`TetherEducation/SchoolChoice_da` is not a student exercise. Its `README` states it is a *"Python package developed by [TetherEducation](https://www.tether.education/) with the main implementation of the Galey-Shapley algorithm (deferred acceptance)"*, it ships `run_algorithm.py` and an `Inputs_description.md` input contract, and it installs by `pip install git+…`. It is the **only artefact on this plane built by an organisation that actually does school assignment**, and the only one shaped like something you could run a real cycle on.
+
+Its `LICENSE.md` is **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International**. Three separate problems, and they compound:
+
+1. 🔴 **NonCommercial.** A Globant client engagement is a commercial use. This repository cannot be used in one, at all, under any architecture. Not vendored, not forked, not called over a wire.
+2. 🔴 **ShareAlike.** Even where a non-commercial use were in scope — an internal demo, a university pilot — derivatives inherit the share-alike obligation.
+3. 🟡 **It is a Creative Commons licence on software.** Creative Commons itself advises against using its licences for software: they do not address patent grants, source-code availability or the copyright/licence distinction that software needs. So even the *permission* this grant gives is less certain than it looks.
+
+🔵 **And the API inverted its usual failure in a way that is dangerous rather than merely annoying.** Across `p975`, `p966` and the travel base's eleventh pass, this fleet has recorded the GitHub API **under**-declaring licences — `NOASSERTION` sitting on top of a real permissive file, so the cost of trusting the field was a *missed opportunity*. Here `NOASSERTION` sits on top of a **prohibition**. A reader who applies the documented heuristic — *"NOASSERTION usually means the file is there, check it later"* — and defers the check **ships NonCommercial code into a paid engagement.** 🟢 **The rule that survives both cases is the same one, and it is the only rule that survives: the field is not evidence in either direction. Read the file.**
+
+### `978-R4` 🟡 Two measurement defects found in the window, one of which hides a whole repository
+1. 🔴 **`search/repositories` silently omits forks, so a fork cannot be star-measured.** `szhangbi/school-choice-python` answers `git ls-remote` as **LIVE**, serves an 18,047-byte GPL `LICENSE` over `raw`, and returns **an empty result set** from `search/repositories` for its own exact `repo:` qualifier. It is a fork, and the search index excludes forks by default. 🔵 **A nil from `search/repositories` therefore means "no non-fork repository", not "no repository"** — and on a plane this small, where derivative work is the normal mode, that is the difference between a shelf of 13 and a shelf of 12. This is a **new shape** of the search-API false absence that `T90` and `T98` describe: not rename, not permission, not deletion — *fork status*.
+2. 🟡 **Keyword pollution makes star-ranking meaningless at the top of this plane.** The highest-starred result for `stable matching library` is `chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020` at **328★** — an FTC robotics codebase. Ranking this plane by stars surfaces robotics, crypto whitepapers (`Mdshobu/Liberty-House-Club-Whitepaper`, 36★, Apache-2.0) and mining-tool spam (`dcstechnoweb/…`, 13★ on `top trading cycles`) above every genuine implementation. **On a plane this thin, the star filter is noise and the licence file is signal.**
+
+### `978-R5` 🔴 Refused this pass — five repositories with no grant at all
+Each was probed at **10 paths** (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `LICENCE`, `COPYING` × `main`, `master`) and returned no file. All are live; none is deliverable.
+
+| Repo | ★ | Pushed | Why it hurts to refuse it |
+|---|---|---|---|
+| [KlausKUEKOU/llm-matching](https://github.com/KlausKUEKOU/llm-matching) | 0 | 2026-11-09 | 🔵 **The closest thing on GitHub to this plane's agent layer** — *"preference elicitation from letters + deferred acceptance vs direct LLM assignment, scored on stability."* It is exactly the experiment `P512` describes, written three weeks before this window, and it has no licence |
+| [lwcarani/matching-algorithms](https://github.com/lwcarani/matching-algorithms) | 6 | 2025-02-28 | Gale-Shapley + TTC in Python, actively maintained |
+| [BennedictQuanTon/BKAi-Multi-Agent-Admissions-Counseling-System](https://github.com/BennedictQuanTon/BKAi-Multi-Agent-Admissions-Counseling-System) | 5 | 2026-10-20 | The **only multi-agent admissions system** found in any query this pass |
+| [pickoffwhite/San-Francisco-Kindergarten-Lottery](https://github.com/pickoffwhite/San-Francisco-Kindergarten-Lottery) | 11 | 2018-01-10 | A real district's lottery, modelled |
+| [18rberry/Operationalizing-Equity-Tiebreaker-in-SF](https://github.com/18rberry/Operationalizing-Equity-Tiebreaker-in-SF) | 1 | 2021-08-28 | Equity tie-breaker design for SFUSD — the **tie-break** layer, which `978-M4` shows is where Chile's 2026 reform actually landed |
+
+### `978-R6` 🔵 What the query totals say, and they say the plane is nearly empty
+Run inside the window, `search/repositories`, totals before any filtering:
+
+`school choice matching algorithm` **4** · `student assignment algorithm school` **13** · `unified enrollment school district` **3** · `gale shapley school` **14** · `deferred acceptance` **93** · `top trading cycles` **41** · `stable matching library` **15** · `admision escolar` **9** · `seat allocation counselling engineering` **4** · `school admissions local authority` **1** · `org:DFE-Digital admission` **0** · `sistema admision escolar chile` **0** · `RTE admission lottery` **0**
+
+🔴 **`deferred acceptance` returns 93 repositories worldwide.** For comparison, this base's `p975` entry measured a single education ministry publishing **834** repositories. The mechanism that allocates school places for millions of children across at least five countries has **93 public repositories of any licence, in any language, by any author** — and after refusing the unlicensed, the copyleft and the non-commercial, **nine** are deliverable.
+
 ## `2026-11-30` (p975) — **An education ministry publishes 834 repositories, 516 of them MIT, covering the whole teacher employment lifecycle — and three different grant filenames inside that one organisation. A root entry named `Licenses` is a directory, and measuring it produced a 14-byte "licence" whose hash is the signature of an HTTP 404.**
 
 ⏱️ **Measurement window `2026-11-29T23:38Z` – `2026-11-30T00:05Z`; this pass crossed midnight UTC.** Every `pushed_at` and byte-read below was taken on `2026-11-29`.

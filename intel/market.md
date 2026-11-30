@@ -1049,6 +1049,13 @@ from discovery.
 
 ⚠️ **`T86` check — North America had retreated in three consecutive industries as of `p965`.** This pass does **not** extend that: the NA retreat `T86` measures is in *adoption posture*, and what is measured here is a **legislative advance** (134 bills, 31 states, one dated statute). 🔵 Those are not the same axis and this pass does not claim either way on `T86`.
 
+#### `978-M1` `p978` — The assignment mechanism: the largest district in the USA runs DA and publishes none of it, and the tie-break is the audited surface
+🔵 **Mechanism tier.** NYC middle/high school admissions run **student-proposing deferred acceptance** (Gale–Shapley) through **MySchools**, with a single ranked list submitted October–November. The system appears in NYC OTI's statutory **algorithmic-tools report** as the tool running centralized admissions matching. 🔴 **No code is published.** **Boston** is the plane's reference event: it abandoned the **immediate-acceptance** mechanism in **2005** for DA, with Superintendent Payzant's stated reason that a strategy-proof rule *"levels the playing field by diminishing the harm"* to families who do not game it (NBER **w11965**).
+
+🟢 **What is open here is the critique layer, not the systems.** A crowdsourced study reconstructed how NYC's **random tie-breakers** determined admission, adding transparency the authority itself did not provide; SFUSD's **equity tie-breaker** work and a San Francisco kindergarten-lottery model are both public — and 🔴 **both are unlicensed** (`978-R5`), so neither is deliverable.
+
+🔵 **The opening, and it is narrow by design.** Districts here have the mechanism and lack the **explanation and simulation** layer. `P513` (authority-side cycle simulation) and post-hoc assignment explanation sell against a live accountability demand — the NY State Comptroller audited the high-school match for 2018-19 through 2024-25 — without touching the family-facing ranking advice that `T99` makes indefensible. 🟡 The federal/state posture reinforces this: regulation is state-level and procurement-led (*"schools spend billions on AI but struggle to figure out what's worth buying"*), and student-data enforcement is active after the Illuminate Education and PowerSchool breaches. **Sell the audit trail, not the recommendation.**
+
 ### EMEA
 
 #### 🟢 `p942` (2026-11-23) — EMEA/UK: the permissive supply is in the state, not in the platforms — and it is MIT
@@ -2471,6 +2478,13 @@ self-hostable campus bridge.
 
 🟢 **The opportunity.** 🔵 **An EMEA ministry, teaching regulator or awarding-body engagement in this plane starts with the risk already retired**: a nationally deployed reference implementation of every component exists, under MIT, and may be copied, modified and relicensed. **What is missing is the agent — `user:DFE-Digital assistant` → 0, `user:DFE-Digital chat` → 0, and the department's five "ai" repositories are 0–1★ prototypes.** 🔴 **The MIT attribution obligation is per repository and not per estate** (three distinct copyright notices, two title forms, and `1,091 B` appearing under two different digests), so budget the notice work explicitly; see `P507`.
 
+#### `978-M2` `p978` — The assignment mechanism: England's rule is a statute you can read, Amsterdam's is a moving target its own sources disagree about
+🟢 **England is the most machine-readable mechanism in the set, and it is not an algorithm.** There is no central matching engine: allocation is a **legal ranking** under the **School Admissions Code 2021** — each school's **published oversubscription criteria**, coordinated per local authority and pan-London on an **equal-preference** basis, with appeals under the code in force since **1 October 2022**. Dates are hard: **national offer day 2 March 2026** for secondary (1 March fell on a Sunday), **16 April 2026** for primary, LA-specific appeal deadlines. 🔵 **Because the rule is a public document rather than a closed system, England is the one region where the mechanism layer can be delivered without reverse-engineering anything** — this is `P514`, built on the DfE's MIT-under-Crown-Copyright **GIAS**/entitlement estate that `p942` shelved.
+
+🔴 **Amsterdam is the counter-example, and it is the evidentiary basis of `T99`.** Mechanism by year: adaptive **Boston** pre-2015 → **DA-MTB** 2015 → **DA-STB** 2016 → the city's own research group says **RSD since 2017**, while the school boards' association report for 2024 calls it **DA-STD**. Students rank **12** schools and receive a random number. 🔴 **And it is not strategy-proof even where it is DA**, because the *placement guarantee* reintroduces a strategic payoff — doctoral research reported in 2026 finds the system *"creates incentives for families to game the system rather than list their genuine choices."*
+
+🟡 **Compliance posture — this plane is the high-risk one.** EU AI Act **Annex III point 3** names *determining access or admission to education institutions* explicitly, so an assignment or ranking system is high-risk by subject matter, not by edge case, with the obligations this base dates to **2027-12-02**. Council of Europe work via its new expert committee (BETT UK 2026) and the Commission's AI Literacy Framework with the OECD are the governance context. 🟢 **The sellable shape is therefore eligibility reporting against published criteria (`P514`) and authority-side simulation (`P513`) — not a family-facing ranker**, which is Annex III high-risk *and* carries the `978-A2` inversion.
+
 ### APAC
 
 #### 🔵 `p940` (2026-11-23) — APAC: a measured nil on supply, and share figures that remain vendor-tier
@@ -3844,6 +3858,15 @@ engagement that must satisfy a regulator and a curriculum at once.
 
 🟢 **The opportunity, and it is the largest in this plane by headcount.** **China** is a certification-and-training market defined by a published syllabus. **India** is a platform market: DIKSHA is MIT, deployed to millions of teachers, and has **no agent layer** — `P509`'s CPD-evidence-to-portable-credential recipe maps directly onto it, and the licence permits a studio to build and relicense. **Singapore** is the reference-architecture buyer. 🔴 **The constraint to price: where AI competence is a licensing condition, an agent that touches assessment of a teacher is assessing a professional credential, which is `P511`'s highest-risk cell. Propose, never decide.**
 
+#### `978-M3` `p978` — The assignment mechanism: India publishes the rules and withholds the code, and two statutory systems are routinely conflated
+🔵 **JoSAA** — the Joint Seat Allocation Authority — allocates seats across IITs, NITs, IIITs and other centrally funded institutions using **deferred acceptance with quotas**, multi-round, with **freeze / float / slide** elections between rounds against an institute-supplied **seat matrix**. 🟢 **Business rules are published annually** (the 2026 rules are public) and an arXiv technical report documents the algorithm as DA-with-quotas. 🔴 **No code is released**, and `search/repositories` for `seat allocation counselling engineering` returns **4** repositories, the best of them a student portal.
+
+🔴 **A correction worth holding, because the conflation is common and consequential**: the **RTE Act 25 % quota** — reserved seats at private unaided schools for BPL/EWS/SC/ST/OBC-NCL/DA applicants — is allocated by **lottery** and administered locally. It is **not** JoSAA, shares no machinery with it, and `RTE admission lottery` returns **0** repositories. Two statutory allocation systems in one country, one DA and one lottery, and the open-source supply for both is nil.
+
+🟡 **Regional posture.** This base's standing finding holds on this plane: **India is a delivery-capacity market, not a conformity market** — adoption is high, education-specific AI statute is absent, and the binding constraint is capacity. The ASEAN Foundation's 2026 work finds **fewer than half of educators confident in institutional AI policies**, and APAC-built tooling whose outputs reach the EU is in **Annex III** scope regardless of local law, which is the standing safe-harbour trap for an APAC build.
+
+🔵 **The opening.** JoSAA's published business rules make it the one APAC system where a **rules-conformance and simulation** layer (`P513`) can be built against a documented specification, and the freeze/float/slide election is a genuine decision-support surface — advising on *that* election is bounded and mechanism-aware, unlike advising on a ranking. 🔴 Declared nil: nothing found on school assignment mechanisms in Japan, Singapore, Australia or Korea this pass (see declared gaps).
+
 ### LATAM
 
 #### 🔵 `p940` (2026-11-23) — LATAM: a measured nil, and the governance-vacuum mechanism re-confirmed from a fresh source
@@ -5049,6 +5072,17 @@ the nine-year-old academic system of a Brazilian **state** university.
 
 ⚠️ **`T87` check.** `p965` found LATAM is the **supply side** of the scholarly plane, reversing this base's localisation finding. **This plane does not reproduce that.** In teacher workforce LATAM supplies **no code and leading adoption** — so `T87` remains a scholarly-plane finding and is not generalised here.
 
+#### `978-M4` `p978` — The assignment mechanism: LATAM leads this plane outright, and for a structural reason rather than an accident
+🟢 **Chile is the world reference for centralized school assignment.** The **Sistema de Admisión Escolar (SAE)** runs **student-proposing deferred acceptance**, grade by grade from higher to lower, nationally across subsidised schools. 🟢 **It is the most transparent system in `978-V1`**: the algorithm is documented and the Ministry publishes **complete anonymised cycle data** each year. Assignment code was maintained **2022–24 by the contractor ConsiliumBots** (Java/.NET), whose published scope — *a risk API estimating a family's admission chances, congestion reports on where demand outstrips seats, personalised feedback during application* — is the clearest existing statement of what the commercial layer on this plane actually is.
+
+🔵 **And the 2026 reform proves which layer moves politically. It is the tie-break, not the mechanism.** For the 2026 cycle the random lottery (*tómbola*) was replaced by a **deterministic tie-break derived from the student's RUT/IPE and the school's RBD** — fixed, repeatable, reproducible, following a commitment made in the 2025 Budget Law debate. Instrument: **Mineduc Decree 70, 23 May 2025**, taken up by the **Contraloría General de la República**; designed by academics at the **Universidad de Chile** and the **PUC**. Statutory priorities were retained: siblings, priority students, children of staff, former students. 🟢 **An apparent source conflict dissolves once mechanism and tie-break are separated** — DA remained the mechanism throughout; only the tie-break changed. 🔵 **That distinction is the single most useful thing on this plane**, and `P513` is built on it.
+
+🔵 **Mexico — COMIPEMS** allocates metropolitan Mexico City upper-secondary places by **serial dictatorship on a standardised exam score**: students processed in score order, each to the highest-ranked listed school with a seat. 🔴 A 2025 paper documents a **mechanism error** and a **tie-break that is not algorithm-based** — a published defect in a live national-scale allocation, and exactly the discrepancy `P513` step 2 is designed to surface.
+
+🔵 **Brazil — SISU** assigns national university places by **DA** over a maximum of **two** programme choices; a centralized school-assignment **pilot ran in Pernambuco** in 2020–21 (alongside Ecuador and Peru) using a sibling-priority lottery on a single family-facing platform.
+
+🟢 **The structural cause of the regional lead, and why it is a pursuit rather than a curiosity: the Inter-American Development Bank publishes *Centralized Student Assignment Systems: Implementation Guide*.** The institution that **funds** LATAM education ministries has written the requirements document for the systems they are buying. Since `978-R6` establishes that no deliverable platform exists — this plane is a **build, not an adoption** — a funder-authored specification plus a published national reference implementation (Chile) plus a documented defect in a neighbouring system (Mexico) is the strongest opening position this base has recorded for LATAM on any plane. 🔴 Still open: nothing found on assignment mechanisms in Argentina, Colombia or Peru beyond the IDB pilot mention.
+
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -5325,7 +5359,32 @@ been exhausted**, and neither this pass's instrument nor `p928`'s detects the co
 
 🔵 **And the argument that needs no regulatory date at all**, which is what makes this plane sell in jurisdictions with no instrument to cite: **teacher shortage is already the binding constraint and administrative time returned to a teacher is the only education-AI benefit measurable inside the current payroll year.** That is why it prices identically in Manchester, Monterrey, Bengaluru and São Paulo.
 
+#### `978-M5` `p978` — The assignment mechanism, globally: 93 repositories hold the world's highest-stakes allocation decision, and nine are deliverable
+🔴 **The supply measurement.** `deferred acceptance` returns **93** public repositories worldwide — any licence, any language, any author. `school choice matching algorithm` **4**. `unified enrollment school district` **3**. `gale shapley school` **14**. `school choice assistant LLM preference` **0**. For scale, `p975` measured **one education ministry publishing 834 repositories**. After refusing the unlicensed, the copyleft and the non-commercial, **nine MIT artefacts remain, their stars summing to 218, six unpushed for over a year, two at zero.**
+
+🔴 **The licence gradient by layer, and it is a purchase constraint rather than an observation** — the same structure `p975` found on the teacher plane, reproduced exactly:
+- **Algorithms** → permissive without exception (nine MIT grants, `978-R1`).
+- **Anything with an input contract, priority engine or operating tooling** → copyleft or worse: `igarizio/py-school-match` **GPL-3.0** (the only peer-reviewed purpose-built package), `thiloklein/matchingMarkets` **GPL ≥ 2**, `szhangbi/school-choice-python` **GPL**, and `TetherEducation/SchoolChoice_da` **CC BY-NC-SA — NonCommercial**, the only package built by an organisation that actually runs assignment.
+- **Production systems** → closed without exception (`978-V1`: Chile, NYC, Amsterdam, COMIPEMS, JoSAA, SISU).
+- **Agents** → **zero**.
+
+🟢 **So the verdict is unambiguous and unusually clean: an assignment engagement is a build on `daffidwilde/matching` + `Tekdirfan/Matching-Algorithms`, against the IDB implementation guide as the requirements baseline.** There is nothing to adopt and nothing to fork.
+
+🔵 **The demand context.** Global AI-in-education adoption figures continue to disagree by source — 86 % of education organisations using generative AI, institution-wide implementation at 66 %, 67 % of teachers using AI tools, student use reported at 94 % — and this base's standing position holds: **the disagreement is the finding**, and procurement capability is the constraint. On this plane that cuts favourably, because the buyer is a ministry or a district with a statutory duty, not a teacher with a budget.
+
+🔵 **The one genuinely cross-regional opening**: every system in `978-V1` must **explain a completed assignment** to families and to an auditor, and not one publishes tooling to do it. Explanation has no strategic surface, so it carries none of the `T99` liability and little of the Annex III exposure that attaches to determining admission.
+
 ## Declared gaps
+
+### Declared in `p978`
+🔵 Stated as gaps rather than left silent, because on this base an unmeasured region reads exactly like a covered one.
+
+- 🔴 **`978-G1` — the NY State Comptroller audit of the NYC high-school match (`sga-2025-22n7`) was not read.** `www.osc.ny.gov` is outside this session's allowed network domains, so the fetch failed at DNS. The audit's existence and scope (high-school admissions 2018-19 through 2024-25, covering management of the student-school matching algorithm) are recorded from search metadata only. **No finding from it is asserted anywhere in this pass.** Needs a session with that domain allowed.
+- 🔴 **`978-G2` — APAC beyond India is unmeasured on this plane.** Nothing found on school-assignment mechanisms in Japan, Singapore, Australia, Korea, Malaysia or Indonesia. Searched: `sistema admision escolar chile` (0), `RTE admission lottery` (0), `student assignment algorithm school` (13, no APAC rows), `seat allocation counselling engineering` (4, all India). The nil is a **search-reach** result, not an established absence — these are centralised systems and almost certainly exist; they were not found in English-language queries.
+- 🔴 **`978-G3` — EMEA beyond England and the Netherlands is unmeasured.** A targeted query for Hungary and Amsterdam returned Amsterdam material and **nothing for Hungary**; Belgium (Flanders), Denmark and France were not reached. Hungary and Flanders are known to run centralised assignment and should be the next legs.
+- 🔴 **`978-G4` — LATAM beyond Chile, Mexico and Brazil.** Argentina, Colombia and Peru have no assignment-mechanism evidence here beyond the IDB's mention of Ecuador/Peru pilots. Given `978-M4`'s finding that LATAM leads this plane, these are the highest-value remaining legs in the base.
+- 🟡 **`978-G5` — the `Trace` preference-synthesis framework was not verified.** A 2025/26 paper describes it as an open-source framework synthesising individual-level preference profiles from aggregate data, applied to **both NYC and Chilean** assignment — which would make it directly load-bearing for `P513`. **No repository URL was located and no licence was read, so it is deliberately absent from every table in this pass.** Resolve before citing it.
+- 🟡 **`978-G6` — the Chilean SAE reform's current status is unresolved.** A reform presented under the Kast government would allow schools to select students again, which would change the mechanism layer materially. Status not confirmed; recorded, not asserted.
 
 ### Declared in `p937`
 

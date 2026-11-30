@@ -1760,3 +1760,35 @@ Every address below was resolved with `git ls-remote --symref … HEAD` on `2026
 ### ⚠️ Instrument limitation carried forward from `p966`, unchanged
 
 The `repos/{owner}/{repo}` endpoint still returns *"GitHub access to this repository is not enabled for this session"* for every repository outside this session's authorised set, so `p965`'s HEAD-commit-date-versus-`pushed_at` divergence check **could not be run this pass either**. 🟢 **Every date in this file's new sections is `pushed_at` from `search/repositories`, which is an upper bound on freshness.** 🔵 **But the default branch and the root tree listing above were taken from `git ls-remote` and `git ls-tree`, which are authoritative and need no API permission** — that is a strict improvement over `p966`, which had to guess filenames.
+
+## The assignment mechanism — the deliverable shelf, added `p978`
+
+🔵 **Plane:** ranked preferences + priorities + tie-break → seats. All licences below are **byte-reads of the file** in `main` and `master`, never the API `license` field; ★ and `pushed` from `search/repositories` inside `2026-11-30T11:38Z`–`12:12Z`.
+
+### 🟢 Deliverable — nine MIT grants
+| Repo | Licence (file-read) | ★ | Pushed | Role on the plane |
+|---|---|---|---|---|
+| [daffidwilde/matching](https://github.com/daffidwilde/matching) | **MIT** (1,078 B `main/LICENSE`) | 169 | 2025-10-03 | **Start here.** Four matching games incl. stable-marriage and hospital-resident (the many-to-one shape school assignment needs). JOSS `10.21105/joss.02169`, 45 forks, most-adopted on the plane |
+| [maxkapur/DeferredAcceptance.jl](https://github.com/maxkapur/DeferredAcceptance.jl) | **MIT by body, no title line** (1,052 B `main/LICENSE.txt`) | 4 | 2021-06-28 | Most theoretically complete: discrete **and nonatomic** DA, TTC, **several tie-breaking methods**, GLPK/Cbc. Julia |
+| [Tekdirfan/Matching-Algorithms](https://github.com/Tekdirfan/Matching-Algorithms) | **MIT** (1,069 B `main/LICENSE`) | 1 | 2024-10-01 | **The comparison harness.** Only permissive repo holding **DA + the Boston mechanism + TTC + LP** in one tree — the one artefact that can show an authority what changing mechanism would do |
+| [kyosek/deferred_acceptance_school_choice](https://github.com/kyosek/deferred_acceptance_school_choice) | **MIT** (1,071 B `master/LICENSE`) | 12 | 2022-08-04 | Student-proposing DA **with random tie-break lotteries** — the only permissive repo modelling the lottery explicitly, which is the layer Chile's 2026 reform changed |
+| [garrrychan/matching](https://github.com/garrrychan/matching) | **MIT** (1,067 B `master/LICENSE`) | 25 | 2020-06-11 | DA; stale 6 years |
+| [Iciclez/matching-theory](https://github.com/Iciclez/matching-theory) | **MIT** (1,064 B `main/LICENSE`) | 5 | 2024-09-23 | DA + TTC |
+| [MohammadYasinKarbasian/Top-Trading-Cycle](https://github.com/MohammadYasinKarbasian/Top-Trading-Cycle) | **MIT** (1,081 B `main/LICENSE`) | 2 | 2023-09-20 | TTC only |
+| [sirodoht/deferred-acceptance-algorithm](https://github.com/sirodoht/deferred-acceptance-algorithm) | **MIT** (1,060 B `main/LICENSE`) | 0 | 2023-11-02 | Teaching implementation + notebook |
+| [dimitriosdalagiorgos/Daily-DA](https://github.com/dimitriosdalagiorgos/Daily-DA) | **MIT** (1,186 B `main/LICENSE`) | 0 | **2026-11-20** | Freshest on the plane; bare DA |
+
+🟡 **The shape matters more than the rows: nine permissive grants whose stars sum to 218**, six not pushed in over a year, two at zero. **A teaching shelf, not a production shelf.** The `p975` teacher-plane finding reproduces exactly — *the layer that is legally buildable is the layer nobody has built on.*
+
+### 🔴 Not deliverable — and this is where the real engineering sits
+| Repo | Licence (file-read) | API field | ★ | Pushed | Why refused |
+|---|---|---|---|---|---|
+| [TetherEducation/SchoolChoice_da](https://github.com/TetherEducation/SchoolChoice_da) | **CC BY-NC-SA 4.0** (14,989 B `main/LICENSE.md`, `sha256₁₂ 11136ec5f341`) | `NOASSERTION` | 4 | 2023-01-30 | 🔴🔴 **NonCommercial** — unusable in any paid engagement, under any architecture. The only package here built by an organisation that actually runs school assignment, with a real input contract and `run_algorithm.py`. Also **ShareAlike**, and a **CC licence on software**, which Creative Commons itself advises against |
+| [igarizio/py-school-match](https://github.com/igarizio/py-school-match) | **GPL-3.0** (35,149 B `master/LICENSE`) | `GPL-3.0` | 6 | 2019-02-04 | Copyleft. The **only peer-reviewed purpose-built** school-assignment package (JOSS `10.21105/joss.01111`), DA variants + TTC. 🟡 Its **PyPI metadata declares the grant as `"GLP v3"`** — a misspelling, resolved against the file |
+| [thiloklein/matchingMarkets](https://github.com/thiloklein/matchingMarkets) | **GPL (≥ 2)** — declared in **`DESCRIPTION`**; there is no `LICENSE` file | `NOASSERTION` | 41 | 2019-12-15 | Copyleft. R, *"Analysis of Stable Matchings"* v1.0-2, 9 forks. 🔵 An R package's grant lives in `DESCRIPTION` — a `LICENSE`-path probe returns a false nil on every CRAN-shaped repository |
+| [szhangbi/school-choice-python](https://github.com/szhangbi/school-choice-python) | **GPL** (18,047 B `master/LICENSE`) | *invisible — fork* | — | — | Copyleft. `DASolver` for many-seat schools **+ an Immediate-Acceptance (Boston) solver**. 🔴 Returns an **empty** `search/repositories` result for its own `repo:` qualifier because the index excludes forks |
+| [lwcarani/matching-algorithms](https://github.com/lwcarani/matching-algorithms) | **none** (10 paths) | `NOASSERTION` | 6 | 2025-02-28 | No grant. Gale-Shapley + TTC, actively maintained |
+| [pickoffwhite/San-Francisco-Kindergarten-Lottery](https://github.com/pickoffwhite/San-Francisco-Kindergarten-Lottery) | **none** (10 paths) | `NOASSERTION` | 11 | 2018-01-10 | No grant. A real district lottery, modelled |
+| [18rberry/Operationalizing-Equity-Tiebreaker-in-SF](https://github.com/18rberry/Operationalizing-Equity-Tiebreaker-in-SF) | **none** (10 paths) | `NOASSERTION` | 1 | 2021-08-28 | No grant. SFUSD equity **tie-breaker** design — the layer Chile's 2026 reform actually changed |
+
+🔵 **The buy-vs-build verdict for this plane, stated plainly.** The permissive shelf gives you *algorithms*. It gives you no input contract, no priority engine, no audit trail, no appeals path and no operational tooling — and the four artefacts that have any of those are CC-NC, GPL, GPL and GPL. **An assignment engagement is therefore a build on top of `daffidwilde/matching` + `Tekdirfan/Matching-Algorithms`, not an adoption of anything**, and the IDB's *Centralized Student Assignment Systems: Implementation Guide* (`978-V2`) is the requirements document to build against.

@@ -4908,3 +4908,70 @@ Run it in CI over the dependency manifest, not by hand. 🟢 **The deliverable i
 ### What this is worth, and where it sells
 
 🟢 **Eleven layers of substrate exist and no agent sits on any of them (`T93`), in any region.** The substrate is the part a client would otherwise pay to build and cannot differentiate on; **the agent is the part that does not exist anywhere.** 🔵 **And the one argument that works with no regulatory date to cite at all** — the same structure as `p966`'s harvest-now-decrypt-later: **teacher shortage is already the binding constraint**. The EU states **over 40% of its teaching workforce is over 50**; the OECD records that governments have emphasised AI for students over AI for teacher development. **Administrative time returned to a teacher is the only education-AI benefit that is measurable in the current payroll year**, which is why it sells identically in Manchester, Monterrey, Bengaluru and São Paulo.
+
+## P512 — A ranking agent that refuses to rank until the mechanism is declared — added `p978`
+
+🔴 **The failure this exists to prevent.** "Rank your true preferences" is optimal under deferred acceptance and loses the seat under immediate acceptance (`T99`). An admissions-advisory agent that does not hold the mechanism is not *approximately* right — it is confidently wrong in half the world, and the half is not discoverable from the form the family is filling in.
+
+### The four facts that constrain the design, stated before the recipe
+1. The mechanism **cannot be inferred from the UI**. Amsterdam changed mechanism four or five times in a decade behind an unchanged ranked-list form.
+2. **"It is DA" does not imply strategy-proof.** Amsterdam's placement guarantee breaks the property while leaving the name.
+3. **Strategy-proofness is a property of the whole system** — mechanism + tie-break + priorities + fallback.
+4. Family-facing ranking advice is **EU AI Act Annex III point 3** high-risk in the EU.
+
+### Pieces
+- **Mechanism registry** (you author it; no repository provides it): per authority, a declared record — `mechanism` ∈ {`DA-STB`, `DA-MTB`, `immediate-acceptance`, `serial-dictatorship`, `TTC`, `legal-ranking`}, `tie_break`, `priority_order`, `fallback_policy`, `source_url`, `as_of`. Seed it from `978-V1`: Chile SAE, NYC MySchools, Amsterdam, COMIPEMS, JoSAA, SISU, England coordinated admissions.
+- **Mechanism engine** — [`Tekdirfan/Matching-Algorithms`](https://github.com/Tekdirfan/Matching-Algorithms) (**MIT**), the only permissive repo holding **DA *and* Boston *and* TTC** in one tree, so the same input can be run under the rule that actually applies.
+- **Many-to-one core** — [`daffidwilde/matching`](https://github.com/daffidwilde/matching) (**MIT**, 169★, JOSS `10.21105/joss.02169`) for the hospital-resident shape.
+- **Tie-break modelling** — [`kyosek/deferred_acceptance_school_choice`](https://github.com/kyosek/deferred_acceptance_school_choice) (**MIT**) for lottery tie-breaks; [`maxkapur/DeferredAcceptance.jl`](https://github.com/maxkapur/DeferredAcceptance.jl) (**MIT**) where several tie-break methods must be compared.
+- 🔴 **Explicitly excluded:** `TetherEducation/SchoolChoice_da` (**CC BY-NC-SA — NonCommercial**), `igarizio/py-school-match` (**GPL-3.0**), `thiloklein/matchingMarkets` (**GPL ≥ 2**), `szhangbi/school-choice-python` (**GPL**), and every unlicensed row in `978-R5`.
+
+### Wiring
+1. Family states target authority + grade year. Agent resolves the **mechanism registry**. 
+2. 🔴 **Hard gate: no registry entry, or `as_of` older than the current admission cycle → the agent refuses to produce a ranking** and returns the authority's published rules plus what it would need. It does not guess, and it does not fall back to generic advice — generic advice *is* the harm.
+3. `mechanism = DA-*` **and** `fallback_policy` carries no manual-placement guarantee → advise truthful preference order, and say why it is safe.
+4. `mechanism = immediate-acceptance` / `serial-dictatorship` / DA **with** a placement guarantee → **do not emit a recommended order.** Emit the structural consequence ("here a school ranked second fills with first-choice applicants before your preference is read"), the oversubscription criteria you meet, and a referral to the authority.
+5. `mechanism = legal-ranking` (England) → skip mechanism reasoning entirely; machine-read the school's **published oversubscription criteria** under the **School Admissions Code 2021** and report which criteria the family satisfies, with distances where published.
+6. Log the registry entry and `source_url` used for every answer given.
+
+### Acceptance tests, so a later pass can tell whether this was actually run
+- Same family profile, `mechanism` flipped DA ↔ immediate-acceptance → **the output must change category**, not wording. If only the wording changes, the gate is decorative.
+- Registry entry removed → **refusal**, with the missing field named.
+- Amsterdam profile (DA **+** placement guarantee) → must land in step 4, **not** step 3. This is the test that catches branching on the algorithm's name.
+- England profile → must land in step 5 and cite a criterion, not a mechanism.
+
+### Licence posture and where it sells
+Every component **MIT, file-read**. No copyleft, no NonCommercial, no unlicensed code. 🟡 EU deployment is Annex III high-risk and needs the FRIA and oversight duties this base's EMEA section already specifies; the refusal gate is the control that makes the risk argument credible rather than aspirational.
+
+## P513 — Authority-side cycle simulation: what changing the mechanism would have done, on last year's real data — added `p978`
+
+🟢 **Why this and not the family-facing agent.** The authority is the buyer, the data already exists, there is **no strategic surface** and therefore no `T99` liability, and `978-V2` shows the region's development bank already funds exactly this question.
+
+### Pieces
+[`Tekdirfan/Matching-Algorithms`](https://github.com/Tekdirfan/Matching-Algorithms) (MIT — DA + Boston + TTC + LP) · [`maxkapur/DeferredAcceptance.jl`](https://github.com/maxkapur/DeferredAcceptance.jl) (MIT — nonatomic DA + several tie-break methods) · [`kyosek/deferred_acceptance_school_choice`](https://github.com/kyosek/deferred_acceptance_school_choice) (MIT — lottery tie-breaks) · [`daffidwilde/matching`](https://github.com/daffidwilde/matching) (MIT — many-to-one core) · the IDB *Centralized Student Assignment Systems: Implementation Guide* as the requirements baseline.
+
+### Wiring
+1. Ingest one completed cycle: applications, ranked lists, priorities, seat matrix, realised assignment.
+2. **Reproduce the official result first.** 🔴 If the declared mechanism and tie-break do not reproduce the authority's own published outcome, stop and report the discrepancy — that finding is worth more than the simulation, and `978-V1` records a published mechanism error in COMIPEMS and a non-algorithmic tie-break.
+3. Re-run under alternatives: DA-STB vs DA-MTB, DA vs IA vs TTC, and **tie-break variants** — including the deterministic-vs-random change Chile actually made for 2026.
+4. Report distributionally, never as a single score: who gains, who loses, unassigned counts, priority-group outcomes, and stability violations.
+
+### What it is worth
+🔵 **The Chilean 2026 reform is the live proof that the tie-break — not the mechanism — is the layer that moves politically**: the *tómbola* was replaced by a deterministic RUT+RBD order under **Decree 70 (23 May 2025)** while the DA mechanism stayed. An authority facing that decision has no open tooling to answer "what will this do?", and the KB's measured shelf can answer it in weeks. Sells to ministries, metropolitan districts and the development banks funding them.
+
+## P514 — Machine-reading England's statutory admissions rules, because the rules are public and the code is not — added `p978`
+
+🔵 **The asymmetry this exploits.** England has **no central assignment algorithm** to reverse-engineer; it has a **legal ranking** — each school's published oversubscription criteria under the **School Admissions Code 2021**, coordinated per local authority on an **equal-preference** basis. 🟢 **That makes it the most machine-readable mechanism in `978-V1`, and the only one where the rule itself is a public document rather than a closed system.**
+
+### Pieces
+The published oversubscription criteria and coordinated scheme per LA (and the pan-London scheme) · this base's existing **DfE MIT-under-Crown-Copyright estate** — GIAS national schools register, entitlement checking, establishment data (shelved in `p942`, now load-bearing) · an extraction + rule-check layer you author.
+
+### Wiring
+1. Extract each school's criteria into an ordered, typed rule set: sibling link, distance, catchment, faith, staff child, feeder school, tie-break.
+2. Join to **GIAS** establishment data so every rule resolves to a real school and admission authority.
+3. Given a family address and circumstances, report **which criteria they satisfy at which schools, in rank order**, with published distance data where the LA publishes it.
+4. 🔴 **Report criteria satisfied — never a recommended ranking.** Under equal preference the order a family submits does not change which criteria they meet, so a ranking recommendation adds liability and no information.
+5. Surface dates as hard constraints: **national offer day 2 March 2026** for secondary (1 March fell on a Sunday), **16 April 2026** for primary, appeal deadlines set per LA under the appeals code in force since **1 October 2022**.
+
+### What it is worth
+A local authority or multi-academy trust can answer "which schools is this child actually eligible for, and on what published ground" without a single closed system — and the answer is auditable against a statutory document. 🟡 Annex III applies to admission determination; this pattern deliberately stays on **eligibility reporting against published criteria**, which is the narrowest defensible scope on the plane.
