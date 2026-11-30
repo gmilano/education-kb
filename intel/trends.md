@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # Current trends — education
@@ -3394,3 +3394,100 @@ North American districts are, on this pass's own NA leg, spending billions witho
 🟢 **The instrument fix, which supersedes `P499` step 2.** `P499` already warns about out-of-root paths and case and even lists the British `LICENCE` — but it prescribes **14 literal names**, and **both of this pass's misses are `LICENSE`-prefixed names outside that list** (`LICENSE_SOURCE`, `LICENSE.AGPL.txt`). A list of names cannot be completed; a prefix can. **Glob `LICEN[CS]E*` and `COPYING*` case-insensitively on the `ls-remote`-resolved default branch, and confirm with `search/code repo:<slug> filename:LICENSE`**, which located both misses in one call each. 🔵 This reopens `p942`'s 29 "no grant on 16 paths" slugs as a re-checkable population (`966-G1`).
 
 🔴 **And `T73` bit again, in this base's own code.** The family detector published `openedx/openedx-wordpress-ecommerce` as **LGPL**; it is **GPL-2.0** (`18,091 B`, *"Version 2, June 1991"*). Cause: **canonical GPL-2.0 names the Lesser GPL twice in its closing recommendation.** `T73` describes this exact failure and is three passes old. 🟢 Writing a defect down does not fix it; **test the title block, never the body.**
+
+## T93 — The teacher is open as a **record** and absent as an **agent**: eleven layers of the employment lifecycle have implementations and none has an agent on it (`p975`)
+
+🔵 **Claim.** For the teacher-as-employee plane — statutory record, licensure, induction, CPD, appraisal, deployment, cover, vacancies, pay — an open implementation exists at **every** layer, and **no** layer has an open agent on top of it.
+
+**Evidence.** Eleven layers measured, eleven implementations byte-read, zero agents. Agent-tier queries, all run `2026-11-29`: `teacher payroll` **71 results / 0 above 2★**; `teacher registry` **51 / one 4★ coursework row**; `teacher licensure` **13 / nothing usable**; `substitute teacher` **223 / no cover system**; `teacher recruitment stars:>5` **3 / one row, a design history**; and from the publisher that owns most of the substrate, `user:DFE-Digital assistant` **0** and `user:DFE-Digital chat` **0**.
+
+🟢 **Why it is a trend and not a datum.** This is the **third consecutive plane** in which this base has measured the identical shape: `T85` (`p965`, the scholarly plane) — *"the sector opened its systems of record and did not open its agents"*; `966-F1` (the bursar's office) — nine money layers open, one `0★` agent wrapping a closed engine; and now the employment layer at eleven for eleven. 🔴 **Three planes, three passes, same answer. The constraint in education AI is not the substrate — it is that nobody has built the agent.**
+
+🟢 **The commercial reading, and it is the whole point of this base.** For a studio this is the best possible market structure: the expensive, politically hard part — the system of record, its data model and its statutory logic — is already written, in production, and in six of the eleven layers it is **MIT**. 🔵 **What a client is buying is the agent, which is the part that does not exist anywhere, in any region, at any star count.**
+
+⚠️ **Bound.** Measured in one industry across three planes. The claim is about education; it is **not** asserted for other industries, and `T84`'s *"supply is in the state"* is the EMEA-weighted half of it.
+
+## T94 — This base's long-running "−1 B signature" is `$( )`: shell command substitution strips trailing newlines, and `p966`/`p942`'s published figures were right all along (`p975`)
+
+🔵 **Claim.** The ±1-byte discrepancies that `p940`, `p941`, `p942` and `p966` chased across licence fixtures are caused by reading HTTP bodies through shell **command substitution**, which strips *all* trailing newlines — changing the byte count by one and the digest completely.
+
+**Evidence, two independent reproductions against previously published values.**
+
+| URL | `curl -o f; wc -c < f; sha256sum f` | `b=$(curl …); printf '%s' "$b"` | Published previously |
+|---|---|---|---|
+| `apache/fineract` `develop/LICENSE_SOURCE` | **12,315 · `7e3b13f42d05`** | 12,314 · `ebcf7d0c2c06` | `p966`: **12,315 · `7e3b13f42d05`** ✅ |
+| `openfisca/openfisca-france` `master/LICENSE.AGPL.txt` | **34,520 · `76a97c878c9c`** | 34,519 · `d8de517917a5` | `p966`: **34,520 · `76a97c878c9c`** ✅ |
+
+🟢 **`p942` had already found the symptom** — *"218 of its published fixtures reproduce only when stripped, at the same rate as the shelf"* — and correctly concluded the defective shell was never localised. **This pass localises it to the construct and reproduces it against two values published by a different pass.**
+
+🟢 **Consequences, in order of importance.**
+1. **`p966`'s and `p942`'s numbers are confirmed correct.** My own figures were wrong by −1 B for the first two hours of this pass, and all shelf rows were re-measured before anything was written.
+2. 🔴 **A ±1 B difference between two passes measuring the same file is an instrument artefact whenever either passed the bytes through a capture** — so `p966`'s reading of `direct-file` at `1,368` vs `1,369 B` as *"genuine upstream variation"* is only sound because **both** sides were measured by one instrument. `p941`'s warning that the signature cannot by itself prove the defect is now exactly right, and the reason is named.
+3. 🟢 **The gate: `curl -s URL -o f; wc -c < f; sha256sum f`. Never `b=$(curl …)`, never `$(cat LICENSE)`.** Any fixture whose provenance is a capture is suspect and must be re-measured (`975-G1`).
+
+🔵 **Why this was findable only by cross-pass comparison.** A stripped measurement is internally consistent — length and hash agree with each other and reproduce on every rerun. **Nothing inside one pass can detect it.** It is visible only against another pass's number, which is the strongest argument this base has yet produced for publishing bytes and digests at all.
+
+## T95 — A licence filename cannot be globbed either: `MIT-LICENSE` defeats the prefix fix one pass after it was prescribed. List the tree (`p975`)
+
+🔵 **Claim.** No filename *pattern* is sufficient to find a grant. The only reliable procedure is to enumerate the default-branch root tree and filter it.
+
+**Evidence.** `966-F4` superseded `P499`'s 14-name ladder with: *"glob `LICEN[CS]E*` and `COPYING*` case-insensitively … a list of names is unbounded, a prefix is not."* Both halves fail within one pass:
+
+| Address | Grant actually at | Why the prescribed instrument missed it |
+|---|---|---|
+| `DFE-Digital/dfe-analytics` `12★` | **`MIT-LICENSE`** `1,052 B` `3f9964f228bc` | The SPDX id is a **prefix**; `LICEN[CS]E*` anchors at the start |
+| `european-commission-empl/European-Learning-Model` `54★` | **`license`** `13,865 B` `6e5399ad2f45` | All-lowercase, no extension; and **`search/code filename:LICENSE` returned `total_count: 0`** for it, so `966-F4`'s own confirmation channel failed too |
+
+🟢 **Superseding rule, and it stops the regress because it predicts nothing:** `git clone --depth 1 --filter=blob:none --no-checkout`, then `git ls-tree HEAD`, keep **`blob`** entries matching `(licen[cs]e|copying|notice)` case-insensitively, exclude `\.(svg|png|jpg|gif)$`, and stream each hit per `T94`. **One network operation, a complete answer, no name guessing.** It resolved every address that had defeated the ladder, including both of `p966`'s unresolved misses (`apache/fineract` → **five** grant files; `openfisca/openfisca-france` → `LICENSE.AGPL.txt`).
+
+🔴 **Two sub-traps the filters above exist for, both hit live this pass.**
+1. **A directory matches the name filter.** `Ed-Fi-Alliance-OSS/Ed-Fi-ODS` has root entry `Licenses` = `040000 tree`; `raw` returned the body **`404: Not Found`** and the harness recorded **14 B `d5558cd419c8`** as a grant. 🟢 **Blocklist `(14 B, d5558cd419c8)` permanently — independently reproduced as the digest of the literal string `404: Not Found`, hence the signature of every `raw` 404 body.**
+2. **A badge image matches the name filter.** The EU repository above ships `licence-EUPL 1.2-brightgreen.svg` beside its real grant. A filename detector reports the **picture of a licence** as the licence.
+
+🔵 **And the refinement to `p942`, which deserves stating because it narrows a known finding rather than repeating it.** `p942` established *"the British spelling `LICENCE` is a jurisdictional cluster, not a typo."* **Inside the single UK publisher `DFE-Digital`, eleven repositories use three different names: `LICENSE` (4), `LICENCE` (6), `MIT-LICENSE` (1).** 🟢 **So it is not predictable from the jurisdiction either. It is per-repository, within one department — which is the strongest possible case for not predicting it at all.**
+
+## T96 — A grant's scope limitation can be written in a language your pipeline does not read (`p975`)
+
+🔵 **Claim.** A permissive `LICENSE` can be fully negated for the part that matters by a `NOTICE` in another language, which an English-keyed licence pipeline cannot see.
+
+**Evidence.** `chrisryugj/schoolinfo-mcp` `51★` serves canonical **MIT**, `LICENSE` `1,067 B` `af5f2aced9ce` — clean by every mechanical test. Its `NOTICE` (`1,962 B` `064dd1b88e28`) states, **in Korean only**, that *"the MIT licence of this repository applies to the code written by the author. It does not apply to the data below"*, then scopes out: 학교알리미 school-disclosure data under **공공누리 제1유형** (KOGL Type 1, attribution); the **NEIS** academic calendar under portal terms where *"the authentication key may be used only by the member to whom it was issued"*; and `src/admission.json`, recommended-subject data restructured from 47 universities' publications, where *"the MIT licence of this repository does not apply to that data."*
+
+🔴 **Operational consequence, which is total for a studio:** the server cannot be delivered to a client. **The API key is non-transferable by its own terms and the data payload is third-party.** The code is MIT and the code is not the product.
+
+🟢 **Why this is a new shape and not just `T75`.** `T75` is a narrowed-permissive grant — the restriction is in the licence text, in the same language, and a careful *reader* catches it. Here the `LICENSE` is unrestricted and genuinely MIT; the restriction lives in a **different file, in a different language**, and no amount of care applied to the licence file will find it. 🔵 **Gate: when a grant is clean, check for a sibling `NOTICE`/`README` in the repository's own language before concluding the artefact is shippable.** The `ls-tree` rule in `T95` already surfaces `NOTICE` files — this is the reason to actually read them.
+
+⚠️ **Scope.** One measured instance, in Korean. Filed as a trend because the mechanism is structural — public-sector data portals attach non-transferable key terms in the national language almost everywhere — and because the APAC and LATAM legs of this base are precisely where it will recur.
+
+## T97 — In education, the most-starred repository matching an administrative term is a tool for **evading** that process, not running it (`p975`)
+
+🔵 **Claim.** Star-ranked keyword search over an administrative term in this industry surfaces the evasion tier before the administration tier.
+
+**Evidence, two planes, two passes.**
+- `p975`, `teacher evaluation stars:>5`: the top rows are `fondoger/buaa-teacher-evaluation` `31★`, `Lentinel/DUT_TeacherEvaluation_Auto_Submit_Tool` `29★`, `IrisUntainted/BUAA-Teacher-Evaluation` `23★` — **scripts to auto-submit the mandatory teaching-appraisal questionnaire** at Chinese universities. The appraisal instrument has an open-source ecosystem and all of it is on the students' side.
+- `p966`, `"financial aid" in:name stars:>3`: the most-starred artefact on GitHub called "financial aid" is `abdelrahmaan/Financial-aid-on-coursera-` `653★` — **a form letter asking a MOOC for a discount.**
+
+🟢 **Mechanism, and it explains why this will keep happening.** Administrative systems are built by institutions, which do not publish and do not accumulate stars. **The people who star education repositories are students and individual teachers**, and their interest in an administrative process is to get through it. A star count measures that population's attention, so on administrative terms it measures the wrong side of the counter.
+
+🟢 **Operational consequence.** For an administrative plane: **do not sort by stars.** Search by publisher (`user:<ministry>`, `user:<agency>`, `user:<standards body>`) and by licence, and treat a high star count on an administrative keyword as a signal to read the repository before believing its category. 🔵 `975-F1`'s eleven-layer shelf was built almost entirely from **publisher** queries; the keyword queries produced the nils in `975-F2`.
+
+## T98 — One HTTP status, three different states: the `repo:`/`user:` qualifier cannot tell rename from absence from permission — and `raw` follows some renames and not others (`p975`)
+
+🔵 **Claim.** A rename makes a live repository look dead on two of the four channels this base uses, and the combination `ls-remote alive + raw 404` is an **indeterminate** verdict that reads exactly like *ungranted*.
+
+**Evidence.**
+
+| Address | `git ls-remote --symref` | `raw …/LICENSE` | `search` `repo:` | Truth |
+|---|---|---|---|---|
+| `OpenEMIS/openemis-core` | 🟢 `HEAD → master` | 🔴 **404** | 🔴 **422** | **Renamed.** Live at `OpenEMIS/core`, **GPL-2.0 `15,518 B` `b6f03c6715ee`** |
+| `horilla-opensource/horilla` | 🟢 `HEAD → 2.0` | 🟢 **200** | 🔴 **422** | **Renamed.** Live at `horilla/horilla-hr`, LGPL-2.1 `26,526 B` |
+| `user:USDepartmentofEducation` | — | — | 🔴 **422** | Handle does not exist |
+| `concentricsky/badgr-server` | 🔴 **credential prompt** | — | 🔴 **422** | Absent or private |
+
+🔴 **The near-miss, stated because it is what the finding cost.** For `OpenEMIS/openemis-core` this pass had `ls-remote` saying *alive*, the `repo:` qualifier saying *422*, and **all 15 ladder names returning 404** — and was one step from publishing *"the UNESCO-backed ministry EMIS, deployed across dozens of education systems, publishes no grant and is unusable."* It is GPL-2.0.
+
+🟢 **Three rules.**
+1. **A 422 from `repo:`/`user:` means "not found at this handle" — never "does not exist".** It is returned identically for a renamed-but-live repository, an absent handle, and a permission failure. 🔵 This is the fourth and fifth shape in `T90`'s false-absence family, alongside the long-query zero in `975-F3`/`975-A2`.
+2. **`ls-remote` alive + `raw` 404 across a whole ladder ⇒ indeterminate.** Resolve the current slug before writing any verdict. 🔵 `ls-remote` followed both renames here; `raw` followed one and not the other, so with n=2 the mechanism is not established — and the rule does not need it.
+3. **To resolve a rename, use the free-text search channel, not the `repo:` qualifier.** `q='openemis in:name'` returned the real org row `OpenEMIS/core`; `q='horilla'` returned `horilla/horilla-hr`. 🔴 **The same API answers correctly through one qualifier and 422s through another, in the same minute** — which is why `T90`'s *"searching a project's own name is not a way to find it"* needs its complement: **for a rename, the project's own name is the *only* way to find it.**
+
+⚠️ **And the instrument that did work.** `git ls-tree` on a blobless clone gave an authoritative root listing for **every** address this pass measured, needed no API permission, and is immune to all of the above. Per `T95`, it should be the default.

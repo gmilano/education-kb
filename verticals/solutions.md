@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # Vertical solutions — education
@@ -1003,3 +1003,45 @@ All grants byte-read on the `ls-remote`-resolved default branch, `2026-11-29`. �
 - **No open system administers student aid.** Not one of Federal Student Aid, Brazil's MEC/FNDE, India's PM-Vidyalaxmi portal or any EU body publishes code for it. Every permissive row above was published by a **tax authority, a health-payments agency, a payments foundation or the ASF** (`T91`).
 - **`scholarship management system stars:>10` → 0.** The category does not exist as open software.
 - **`PESC`**, the US student-records interchange standards body, scores **0** word-boundary hits in this corpus and `org:PESCStandards` returns **HTTP 422**. Its organisation was not located; recorded as **unmeasured**.
+
+## The teacher-workforce platform tier — real systems you can customise with AI on top. Added `p975`
+
+🔵 **The question this tier answers:** when a ministry, an awarding body or a large school group asks for an AI layer over *teacher* administration, what existing system does it sit on? 🔴 **The answer splits cleanly by licence, and the split is the opposite of what the plane's star counts suggest.**
+
+### 🔴 The staff system of record is uniformly copyleft — integrate, never embed
+
+| Platform | Licence (byte-read) | Scale | What it already does | How AI lands on it |
+|---|---|---|---|---|
+| **Frappe HR** — https://github.com/frappe/hrms | 🔴 **GPL-3.0** `34,916 B` `f333043685c8` | `9,134★`, pushed `2026-11-29` | Employee lifecycle, leave, attendance, appraisal, **payroll**, expense claims. The Odoo-equivalent for HR, on the Frappe framework | 🟢 **Outside the GPL boundary, over its REST API.** Frappe's own app model would pull a studio's code into GPL-3.0 if built as an in-process app — so build a separate service, not a Frappe app |
+| **Horilla HR** — https://github.com/horilla/horilla-hr | 🔴 **LGPL-2.1** `26,526 B` `20c17d8b8c48` | `1,531★`, pushed `2026-11-28`, default branch **`2.0`** | Recruitment, onboarding, **appraisal and performance**, attendance, payroll, offboarding. Django | 🟡 **LGPL-2.1 is the friendliest copyleft here** — linking is permitted, so a separate AI service plus unmodified Horilla is clean. Modify Horilla itself and the changes are LGPL |
+| **OrangeHRM** — https://github.com/orangehrm/orangehrm | 🔴 **GPL-3.0** `35,823 B` `230184f60bae` | `1,164★`, pushed `2026-11-20` | The longest-standing open HRIS: PIM, leave, time, recruitment, performance | 🟢 Integration only, over its API |
+| **iHRIS** — https://github.com/iHRIS/iHRIS | 🔴 **LGPL-3.0** `7,652 B` `e3a994d82e64` | `41★`, pushed `2026-11-16` | 🟢 **The reference *public-sector workforce registry*.** Built for health ministries — cadres, posts, qualifications, licensure, deployment to facilities | 🟢 **The closest existing analogue to a national teacher registry outside the UK**, and the right starting point for a ministry that wants one and is not in England. 🔵 Byte-identical LGPL-3.0 to `OpenG2P/openg2p-program` |
+
+### 🟢 The education record spine — this is where the permissive platforms are
+
+| Platform | Licence (byte-read) | Scale | Why it matters for the teacher plane |
+|---|---|---|---|
+| **Ed-Fi ODS** — https://github.com/Ed-Fi-Alliance-OSS/Ed-Fi-ODS | 🟢 **Apache-2.0** `10,172 B` `59899c6091b5` | `28★`, pushed `2026-11-27`; org has **32 repos**, all Apache-2.0 | 🟢 **The data standard has a first-class `Staff` domain** — `StaffEducationOrganizationAssignmentAssociation`, credentials, assignments. **North America's teacher-as-employee model is specified and permissive**; what is missing is any ministry service implementing it |
+| **OpenEMIS Core** — https://github.com/OpenEMIS/core | 🔴 **GPL-2.0** `15,518 B` `b6f03c6715ee` | `24★`, pushed `2026-11-26` | The UNESCO-backed ministry EMIS deployed across dozens of education systems, holding institution, student **and teacher** records. 🔴 **GPL-2.0 — integration target, never substrate.** 🔵 Renamed from `openemis-core`; the old slug is live on git and 404s on `raw` |
+| **DHIS2** — https://github.com/dhis2/dhis2-core | 🟢 **BSD-3-Clause** `1,517 B` `4fc00af93f1b` | `362★`, pushed `2026-11-28`, University of Oslo | 🟢 **The most permissive national-scale platform in this file.** Used for education indicators in several ministries; its tracker model fits teacher deployment and CPD attendance reporting directly |
+| **Sunbird / DIKSHA** — https://github.com/Sunbird-Ed/SunbirdEd-portal | 🟢 **MIT** `1,072 B` `7dde06716f25` | `41★` at this slug, pushed `2026-02-21`; `Sunbird-Ed` **58 repos** + `project-sunbird` **77 repos** | 🟢 **APAC's answer, and it is permissive.** The stack behind **India's national teacher-training platform**. ⚠️ This slug is ~9 months idle; the org estate is live |
+| **Moodle** — https://github.com/moodle/moodle | 🔴 GPL-3.0 (grant in `COPYING.txt`, per earlier passes) | `7,664★` | 🟡 **Where teacher CPD is actually delivered today.** Plugin surface is the AI landing zone, and plugins are GPL |
+
+### 🟢 Teacher deployment, CPD evidence and credentials — the permissive layer worth building on
+
+| Platform | Licence (byte-read) | Scale | Role |
+|---|---|---|---|
+| **Timefold Solver** — https://github.com/TimefoldAI/timefold-solver | 🟢 **Apache-2.0** `11,358 B` `cfc7749b96f6` | `1,886★`, pushed `2026-11-28` | 🟢 **Ships first-party *employee-rostering* and *school-timetabling* quickstarts.** The OptaPlanner successor, and the engine for teacher deployment, daily cover and timetable repair |
+| **UniTime** — https://github.com/UniTime/unitime | 🟢 **Apache-2.0** `11,357 B` `58d1e17ffe51` | `365★`, pushed `2026-11-24` | 🟢 **Production university timetabling including *instructor assignment*** — an Apereo Foundation project that is Apache-2.0. `NOTICE` `22,526 B` `20e02f144d65` |
+| **SQL LRS** — https://github.com/yetanalytics/lrsql | 🟢 **Apache-2.0** `11,357 B` `c71d239df917` | `144★`, pushed `2026-11-14` | 🟢 **The CPD evidence ledger.** xAPI Learning Record Store: every teacher training interaction as an auditable statement — which is exactly what an inspectorate or an awarding body asks for |
+| **DCC Learner Credential Wallet** — https://github.com/digitalcredentials/learner-credential-wallet | 🟢 **MIT** `1,092 B` `1032f65dd2f6` | `91★`, pushed `2026-10-15` | 🟢 W3C Verifiable Credentials wallet from **MIT's Digital Credentials Consortium**. A teacher's licensure and CPD record, portable between employers and jurisdictions |
+| **Open Badges validator** — https://github.com/1EdTech/openbadges-validator-core | 🟢 **Apache-2.0** `13,185 B` `ba1f153bdba3` | `61★`, pushed `2025-11-04` | Badge validation from the standards body. ⚠️ **~13 months idle** — usable as a spec oracle, not as a maintained dependency. 🔴 And the reference Open Badges *server* (`badgr-server`) has **no public address** this pass could find |
+| **European Learning Model** — https://github.com/european-commission-empl/European-Learning-Model | 🟡 **EUPL-1.2** `13,865 B` `6e5399ad2f45` | `54★`, pushed `2024-02-14` | The EU credential schema behind Europass. ⚠️ ~21 months idle. 🔴 Grant at all-lowercase **`license`**, next to a **badge image** a filename detector will mistake for the grant |
+
+### 🔴 What is NOT in this tier, stated so nobody reads the table as the market
+
+- **No open system manages a teacher workforce end to end.** The UK DfE estate is the closest thing that exists, and it is **nine separate 7–37★ services**, not a platform. Every row above is either a generic HRIS that knows nothing about teachers, or an education platform that knows nothing about employment.
+- **`teacher payroll` → 71 results, 0 above 2★.** **`teacher registry` → 51, one row at 4★ (coursework, 2021).** **`teacher licensure` → 13, nothing at usable scale.** The categories do not exist as open software.
+- 🔴 **`workforce-data-initiative/skills-ml` `178★` must not be used.** It is the most-starred skills-taxonomy library in the plane and it is **not open source**: University of Chicago terms granting use *"for educational and not-for-profit research purposes"* which *"**excludes any service or part of selling a service**"*. `LICENSE.md` `1,976 B` `2cc582006b14`, read in full. **Disqualifying for a services business.**
+- 🟡 **`nestauk/skills-taxonomy-v2`** `43★` **MIT** `1,096 B` `2a9487954c37` is genuinely permissive — and **pushed `2022-10-12`, four years idle.** Usable as method, not as a dependency. **`tabiya-tech/taxonomy-model-application`** `20★` **MIT** `1,062 B` `ba0f37a9ceeb`, pushed `2026-11-28`, is the live permissive option for an ESCO-derived taxonomy.
+- 🔴 **No equivalent estate was located in LATAM.** Six ministry handles returned HTTP 422; five Spanish/Portuguese queries returned coursework. Per `975-G3`, that is the absence of a GitHub *handle*, not proof there is no code — national GitLab and self-hosted forges were not probed.

@@ -1,8 +1,85 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
+
+## `2026-11-30` (p975) — **The teacher as an employee: eleven layers of the teacher's working life have open implementations and not one has an agent. The most-starred "teacher evaluation" repositories are scripts to auto-submit the appraisal questionnaire, the most-starred skills library forbids commercial use in the middle of a BSD-shaped sentence, and a six-word GitHub query returns a true zero against a plane holding a 9,134★ repository.**
+
+⏱️ **Measurement window `2026-11-29T23:38Z` – `2026-11-30T00:05Z`. This pass crossed midnight UTC**, so every `pushed_at` and byte-read below was taken on `2026-11-29` while the entry and the frontmatter are dated `2026-11-30`. 🔵 Stated because a reader comparing this entry's date against its own evidence would otherwise find a one-day discrepancy and distrust both.
+
+🟢 **The rotation pointer was CORRECT this run — the first time in five.** `rotation.json` read `next: 8` / `last_industry: technology` / `2026-11-29`. The one-call freshness probe (`gh api -X GET search/repositories -f q='user:gmilano kb in:name' -f per_page=100 --paginate`) agrees: technology pushed `22:57` (index 7), and **education at `12:01` was the stalest of the twelve at ~11.6 h against a 12 h cycle.** Both signals point to education (index 8). 🔵 **The probe was run anyway and must keep being run** — `p966`, `p965` and three before them each found the pointer four slots behind, and the cost of the check is one call. 🟢 Pointer advanced to **9 (automotive)** in the same turn as the KB push.
+
+🔵 **Plane: the teacher as an *employee*, not as a user of AI.** Teacher registration, licensure, induction, CPD, appraisal, deployment and cover, vacancies, pay and retention. Chosen by a bounded word-boundary probe of the eight live files **before any web search**, and the contrast is the sharpest this base has recorded: **`teacher` 1,183 hits; `teacher workforce` 0, `teacher registry` 0, `teacher deployment` 0, `teacher pay` 0, `teacher salary` 0, `teacher shortage` 0, `workforce planning` 0, `appraisal` 0, `pension` 0, `collective bargaining` 0, `salary scale` 0, `iHRIS` 0, `Frappe HR` 0.** 🔴 **Not a clean nil, and the exception is the interesting part:** `p942` had already shelved `DFE-Digital/claim-additional-payments-for-teaching` — but as *"an eligibility-and-evidence workflow"*. The base held the employment layer as one row and had never held it as a subject.
+
+⚠️ **The substring trap, rejected three more candidate planes before it chose this one.** `SEND` → 53 word-boundary hits, all the English verb *send*; `union` → 325, all *European Union*; `IEP` → 229 and `QTI` → 701, both real and already covered. A raw `grep -c` is still not a coverage measurement.
+
+### `975-A1` 🔴 The headline: eleven layers, eleven implementations, zero agents
+
+Full shelves in `agents/top.md` `975-F1` and `repos/foundations.md`; the law is `intel/trends.md` `T93`.
+
+| Layer | Open artefact | Grant, read as served bytes | Published by | Agent? |
+|---|---|---|---|---|
+| Statutory teaching record | `DFE-Digital/teaching-record-system` `8★` | 🟢 MIT `1,091 B` `d2fd3c4e1918` | **an education ministry** | 🔴 none |
+| Licensure (QTS) | `DFE-Digital/apply-for-qualified-teacher-status` `7★` | 🟢 MIT `1,099 B` `494f4e762401` | **an education ministry** | 🔴 none |
+| Induction | `DFE-Digital/early-careers-framework` `9★` | 🟢 MIT `1,091 B` `af7b3fcaafcb` | **an education ministry** | 🔴 none |
+| CPD entitlement | `DFE-Digital/npq-registration` `8★` | 🟢 MIT `1,091 B` `af7b3fcaafcb` | **an education ministry** | 🔴 none |
+| Vacancies | `DFE-Digital/teaching-vacancies` `27★` | 🟢 MIT `1,092 B` `c561ea849ed6` | **an education ministry** | 🔴 none |
+| HR / payroll record | `frappe/hrms` `9,134★` | 🔴 GPL-3.0 `34,916 B` | an HR vendor | 🔴 none |
+| Deployment / cover | `TimefoldAI/timefold-solver` `1,886★` | 🟢 Apache-2.0 `11,358 B` | **a solver vendor** | 🔴 none |
+| CPD evidence | `yetanalytics/lrsql` `144★` | 🟢 Apache-2.0 `11,357 B` | an xAPI vendor | 🔴 none |
+| Portable credential | `digitalcredentials/learner-credential-wallet` `91★` | 🟢 MIT `1,092 B` | **MIT's DCC** | 🔴 none |
+
+🟢 **This confirms `T84` in a third plane rather than reversing anything.** `p942` found the permissive education supply is *in the state*; `p966` found that for the money layer *zero* came from an education ministry. Both hold: for the **employment** layer the permissive supply is **overwhelmingly** an education ministry — and it is **one** ministry, the UK's DfE, with **834 repositories, 516 of them MIT.** 🔴 **And the ministry that published all of it has published no agent: `user:DFE-Digital assistant` → 0, `user:DFE-Digital chat` → 0, and its five "ai" repositories are 0–1★ prototypes.**
+
+### `975-A2` 🔴 A six-word query returns a true zero against a plane containing a 9,134★ repository
+
+`HRIS human resources information system stars:>50` → **`total_count: 0`**. `HRIS stars:>100` → **7 rows**, including `frappe/hrms` `9,134★` and `horilla/horilla-hr` `1,531★`. `employee rostering shift scheduling solver stars:>100` → **0**, while both solvers are shelved this pass.
+
+🟢 **Cause, and the rule: `search/repositories` ANDs its terms over name + description + topics — it does not read the README.** Every extra token drives a populated plane to zero. **Keep queries to ≤3 content tokens; never record a long-query zero as an absence.** 🔵 Filed as a fourth shape for `T90`, and the most dangerous one, because an over-specified query is what a *careful* pass writes.
+
+### `975-A3` 🔴 The most-starred repository matching an administrative term is a tool for evading that process
+
+`teacher evaluation stars:>5` → the top rows are `fondoger/buaa-teacher-evaluation` `31★`, `Lentinel/DUT_TeacherEvaluation_Auto_Submit_Tool` `29★`, `IrisUntainted/BUAA-Teacher-Evaluation` `23★`: **scripts that auto-complete the mandatory teaching-appraisal questionnaire at Chinese universities.** The appraisal instrument has an open-source ecosystem and all of it is on the students' side.
+
+🔵 **Second measured instance of one structure.** `p966`: the most-starred repository named "financial aid" is a `653★` **form letter asking a MOOC for a discount**. 🟢 **Consequence: in this industry, star-ranked keyword search surfaces the evasion tier before the administration tier. Stars are an actively misleading sort order for an administrative plane.** Filed as `T97`.
+
+### `975-A4` 🔴 Two grants a permissive pipeline reads wrongly — and the second one is a language problem
+
+1. 🔴 **`workforce-data-initiative/skills-ml` `178★` is not open source.** `LICENSE.md` `1,976 B` `2cc582006b14`, read in full: University of Chicago, permission *"for educational and not-for-profit research purposes"*, and *"educational and not-for-profit research purposes **excludes any service or part of selling a service** that uses the Program"*. 🔴 **Disqualifying for a services business.** 🟢 The API said `NOASSERTION` and **was right** — the exact inverse of `966-F4`. ⚠️ The trap is human: the surrounding sentence, *"Permission to use, copy, modify, and distribute this software … is hereby granted"*, is BSD-shaped, and the exclusion sits three clauses later in the same block. `T75` with the restriction moved **inside** the grant sentence.
+2. 🔴 **`chrisryugj/schoolinfo-mcp` `51★` carries a clean MIT `LICENSE` (`1,067 B` `af5f2aced9ce`) and a `NOTICE` (`1,962 B` `064dd1b88e28`) that voids it for the payload — in Korean only.** It scopes out 학교알리미 disclosure data (공공누리 Type 1), the **NEIS** calendar whose *"authentication key may be used only by the member to whom it was issued"*, and `src/admission.json` restructured from 47 universities' publications. 🔴 **It cannot be shipped to a client: the key is non-transferable and the data is third-party.** 🟢 **An English-keyed licence pipeline sees MIT, 1,067 B, clean, and ships it.** Filed as `T96` — the first *language-scoped* grant defect this base has recorded.
+
+### `975-A5` 🔵 Regional placement: all four legs returned, and the duty falls on the teacher in three of them
+
+Full detail and sources in `intel/market.md` under the four `###` subsections of `## Opportunities by region`.
+
+| Region | The teacher-workforce finding | Code estate located |
+|---|---|---|
+| **North America** | **134 AI-in-education bills across 31 states** in the 2026 session. Oklahoma and Maryland **bar AI from high-stakes decisions about students** and require human oversight. **North Carolina Session Law 2026-41 dates the teacher obligation: state model policy by `2026-12-31`, local policies by `2027-06-30`, teacher training by `2028-06-30`** | 🟡 `Ed-Fi-Alliance-OSS` Apache-2.0, **32 repos**, with a first-class `Staff` domain. 🔴 **No federal estate: `user:USDepartmentofEducation` and `user:usedgov` both 422** |
+| **EMEA** | The **EU Education and Skills Package of `2026-11-05`** makes teacher shortage the frame: Member States to act on *"attractive careers and working conditions"*, initial education, CPD, and **teachers' agency in the use of AI**. The Commission states **over 40% of the teaching workforce is over 50** | 🟢 **The richest in the world: `DFE-Digital` 834 repos / 516 MIT**, covering the whole teacher lifecycle. Plus `European-Learning-Model` EUPL-1.2 |
+| **APAC** | 🔴 **The sharpest duty measured anywhere: five Chinese ministries' "AI+Education" action plan writes AI into the *teacher qualification examination and certification*, with tiered training to reach every teacher.** Digital Education Council 2026: **APAC faculty report the highest intent to use AI in teaching, 92%**, and **43% believe what they teach may be outdated by the time students graduate** | 🟢 `Sunbird-Ed` **58** + `project-sunbird` **77** repos, MIT-dominant — the DIKSHA teacher-training stack. `GovTechSG` **85** repos, MIT |
+| **LATAM** | **Adoption leads the OECD and governance trails it.** TALIS 2024 teacher AI use: **Brazil 56%, Chile 55%, Colombia 53%, Costa Rica 52% against an OECD average of 36%**; Uruguay reports **75%** of public-school teachers. In Brazil **53% of school administrators use AI and only 22% report school guidelines**. UNESCO opened a regional **Observatory on AI in Education** at ECLAC Santiago in April 2026, adapting its AI competency framework **for teachers** | 🔴 **Measured nil. Six ministry handles → 422 each; five Spanish/Portuguese queries returned coursework only.** Queries recorded in `intel/market.md` |
+
+### `975-A6` 🔴 I corrected my own instrument four times in one pass, and two of the corrections overturn advice this base published one pass ago
+
+Each was caught by a byte-read or a cross-pass comparison, and each would have put wrong data on these shelves.
+
+1. 🔴 **`$( )` command substitution strips trailing newlines, corrupting both length *and* hash — and this is the mechanism behind the "−1 B signature" `p940`, `p941` and `p966` chased.** My first harness measured `apache/fineract` `LICENSE_SOURCE` at **12,314 B `ebcf7d0c2c06`**; `p966` published **12,315 B `7e3b13f42d05`**. Streaming to a file instead reproduces `p966` **exactly**, and reproduces `openfisca-france` at **34,520 B `76a97c878c9c`** exactly too. 🟢 **`p942` already found this ("218 of its published fixtures reproduce only when stripped"); this pass isolates it to the precise shell construct and gives a two-repository reproduction.** 🟢 **`p966`'s and `p942`'s published figures are hereby confirmed correct. Mine were wrong for two hours.** **Fix: `curl -o f; wc -c < f; sha256sum f` — never `b=$(curl …)`.** Filed as `T94`.
+2. 🔴 **`966-F4`'s fix is insufficient one pass after being prescribed.** It said *"glob `LICEN[CS]E*` and `COPYING*`, never enumerate literal names."* **`DFE-Digital/dfe-analytics` files its grant at `MIT-LICENSE`** — the SPDX id is a **prefix**, so a `LICEN[CS]E*` prefix glob cannot match it. `european-commission-empl/European-Learning-Model` files its at all-lowercase **`license`** with no extension, which `search/code filename:LICENSE` **also missed (`total_count: 0`)**. 🟢 **Superseding fix: stop predicting the name. `git ls-tree` the default-branch root and filter `(licen[cs]e|copying|notice)` case-insensitively.** It resolved every case that defeated the ladder, including both of `p966`'s own unresolved misses. Filed as `T95`.
+3. 🔴 **My `ls-tree` filter measured a *directory* as a 14-byte grant.** `Ed-Fi-Alliance-OSS/Ed-Fi-ODS` has a root entry `Licenses` which is `040000 tree`; `raw` answered with the body **`404: Not Found`** and the harness recorded **14 B `d5558cd419c8`** as a licence. 🟢 **Two fixes, both cheap: filter `ls-tree` to `blob` only, and blocklist the sentinel `(14 B, d5558cd419c8)`, which is the reproducible signature of *any* `raw.githubusercontent.com` 404 body.** 🔵 This is `966-F3`'s 19-byte claim with the bytes supplied by an error page instead of a human.
+4. 🔴 **A rename nearly cost this pass a false verdict on UNESCO's EMIS.** `OpenEMIS/openemis-core`: `ls-remote` resolved `HEAD → master` (alive), the `repo:` qualifier returned **422**, and **every** name on the filename ladder returned **404** — which reads as *"alive and ungranted"*. It is **GPL-2.0, 15,518 B `b6f03c6715ee`**, at the real slug `OpenEMIS/core`. 🔴 **The mechanism is a divergence between channels: `ls-remote` follows the rename, and `raw.githubusercontent.com` followed it for `horilla-opensource/horilla` (200) but *not* for `OpenEMIS/openemis-core` (404).** With n=2 the rule is not established, but the consequence is exact: **`ls-remote` alive + `raw` 404 across a whole ladder is an *indeterminate* verdict, never an ungranted one.** Filed as `T98`.
+
+### `975-A7` 🟢 What was reproduced, because the corrections above are only trustworthy if something checked out
+
+Seven cross-pass byte-level reproductions, all **exact**: `p942`'s three DfE hashes (`1018ba112e86`, `7d38b1b17881`, `af7b3fcaafcb`), `p966`'s `fineract` and `openfisca-france`, `p966`'s Apache-2.0 `11,357 B` `58d1e17ffe51` **reappearing byte-identical in `UniTime/unitime`** (a billing company and the Apereo Foundation shipping the same bytes), and `p966`'s LGPL-3.0 `7,652 B` reproduced in `OpenG2P/openg2p-program` and found **byte-identical to `iHRIS/iHRIS`** (`e3a994d82e64`). 🟢 **Canonical licence texts do reproduce across passes, planes and publishers. It is the *measuring* that has been the problem, and it is now fixed.**
+
+### `975-A8` 🔵 Gaps this pass declares, with the remedy and its cost
+
+- **`975-G1`** 🔴 **`p942`'s five DfE rows and `p966`'s whole shelf should be re-measured with the streaming harness.** This pass confirmed five figures by hand; the rest are unverified. **Remedy:** run `lic4`-style `ls-tree` + stream over the existing tables. **Cost:** ~1 blobless clone + 1–5 `curl` per row; one pass for the two trending logs' canonical tables.
+- **`975-G2`** 🔴 **`p942`'s "29 slugs with no grant on any of 16 paths" is still a population, not a result** (`966-G1`), and this pass gives two more reasons: `MIT-LICENSE`-shaped names and rename-induced `raw` 404s. **Remedy:** re-run with `ls-tree`. **Cost:** 29 blobless clones.
+- **`975-G3`** 🟡 **No teacher-workforce estate was located outside the UK, India and Singapore, and absence of a *handle* is not absence of code.** Six LATAM ministry handles 422'd; I did not try national GitLab or self-hosted forges, which is where LATAM ministries plausibly publish. **Remedy:** probe `gitlab.com` groups and national forge domains. **Cost:** outside the GitHub channel entirely; budget a full pass.
+- **`975-G4`** 🟡 **The EU AI Act high-risk date for education is cited here as `2027-12-02` from a secondary guide, and `T76`/`p937` record that this deadline is *in dispute*.** **Remedy:** read the Act's Article 113 and Annex III text directly. **Cost:** two primary-source fetches. 🔴 **Do not put the date in a client deliverable until that is done.**
+- **`975-G5`** 🟡 **`Ed-Fi-Alliance-OSS/Ed-Fi-Data-Standard` has a *version tag* as its default branch (`v6.2.0`)** — a shape no prior pass recorded. **Remedy:** check whether other Ed-Fi repos do the same before any probe assumes `main`. **Cost:** one `ls-remote` per row.
 
 ## `2026-11-29` (p966) — **The bursar's office: the agent tier is one MIT repository with zero stars wrapped around a closed engine, and the permissive money code for education is all published by tax, health and payment agencies. Four different shapes of grant statement defeated licence detection in one plane in one hour, and two of them defeated *this base's own* instrument.**
 

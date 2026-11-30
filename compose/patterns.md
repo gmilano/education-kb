@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # Compose patterns — education
@@ -4754,3 +4754,157 @@ echo "$slug NO-GRANT-MATCHED branch=$br"; exit 1
 ### Licence posture of the result
 
 🟡 **This one is not permissive end to end and must not be sold as if it were.** The G2P layer is **LGPL-3.0 Odoo modules**: deployable, and your additions are separate modules, but it is a copyleft base. 🟢 **Fineract, Mojaloop and the origination workflow are Apache-2.0** — so where the instrument is a loan, the permissive path is complete and the copyleft layer is optional.
+
+## P507 — The teacher-record spine: statutory register, licensure and CPD on an MIT ministry estate, with the HRIS left copyleft behind an API — added `p975`
+
+🔵 **The engagement this is for.** A ministry, a teaching-regulator, an awarding body or a large multi-academy/charter group needs a teacher register that answers: who is qualified to teach what, where are they deployed, what induction and CPD have they completed, and is any of it expiring. 🔴 **Nobody needs this built from scratch, and almost everybody is quoted as if it must be.**
+
+### Pieces, with the grant each one carries (all byte-read `2026-11-29`, streamed per `T94`)
+
+| Role | Artefact | Grant · branch · path · bytes · `sha256₁₂` |
+|---|---|---|
+| Statutory teaching record | `DFE-Digital/teaching-record-system` `8★` | 🟢 **MIT** · `main` · `LICENSE` · 1,091 · `d2fd3c4e1918` |
+| Licensure assessment (incl. overseas) | `DFE-Digital/apply-for-qualified-teacher-status` `7★` | 🟢 **MIT** · `main` · `LICENSE` · 1,099 · `494f4e762401` |
+| Trainee pipeline into the record | `DFE-Digital/register-trainee-teachers` `12★` | 🟢 **MIT** · `main` · **`LICENCE`** · 1,091 · `af7b3fcaafcb` |
+| Statutory induction | `DFE-Digital/early-careers-framework` `9★` | 🟢 **MIT** · `main` · **`LICENCE`** · 1,091 · `af7b3fcaafcb` |
+| Funded CPD entitlement | `DFE-Digital/npq-registration` `8★` | 🟢 **MIT** · `main` · **`LICENCE`** · 1,091 · `af7b3fcaafcb` |
+| CPD evidence ledger | `yetanalytics/lrsql` `144★` | 🟢 **Apache-2.0** · `main` · `LICENSE` · 11,357 · `c71d239df917` |
+| Establishment identity | `DFE-Digital/get-information-about-schools` `9★` | 🟢 **MIT** · `main` · `LICENCE` · 1,116 · `e18299fd1942` *(shelved `p942`)* |
+| Staff HR / payroll — **integration only** | `frappe/hrms` `9,134★` **or** `horilla/horilla-hr` `1,531★` | 🔴 **GPL-3.0** 34,916 · `f333043685c8` / 🔴 **LGPL-2.1** 26,526 · `20c17d8b8c48` |
+
+### Wiring
+
+1. **Resolve the establishment first, always.** GIAS supplies the canonical school identifier. 🔵 `p942` already named this as the piece an education agent cannot do without; it is doubly true here, because a teacher's record is meaningless without the deployment it attaches to.
+2. **Adopt `teaching-record-system` as the spine, not as a reference.** It is MIT: copy it, relicense it, rename the jurisdiction-specific fields. Its value is that the hard modelling — a person with multiple routes to qualification, induction periods that can be extended or failed, sanctions and restrictions — is already done by a body that had to make it legally correct.
+3. **Keep the HRIS on the far side of an API boundary.** 🔴 **Frappe HR is GPL-3.0 and its app model runs in-process — building a studio deliverable as a Frappe app pulls the deliverable into GPL-3.0.** Build a separate service and talk to it over REST. Horilla's **LGPL-2.1** is the friendliest copyleft in the tier: link freely, modify and you publish.
+4. **Write CPD as xAPI statements into SQL LRS**, not as rows in the HRIS. The inspectorate question is *"show me the evidence"*, and an LRS is an evidence store by construction. Apache-2.0, so the statement pipeline is yours.
+5. **The agent sits on top and only reads.** See `P511` — employment decisions are high-risk under three of the four regional instruments measured this pass.
+
+### Licence posture of the result
+
+🟢 **Everything in the spine is MIT or Apache-2.0 and may be relicensed.** 🔴 **The two copyleft components are reached only over the network, never linked.** 🔴 **One real obligation, and it is per-repository, not per-estate:** MIT requires the copyright notice be reproduced, and these repositories carry **at least three different notices** (`Copyright (c) 2021 Department for Education - Digital`, `Copyright (c) 2022 Crown Copyright (Department for Education)`, `Copyright (c) 2018 Department for Education - Digital`) and two titles. 🔵 `p942` found this first; `p975` adds that **1,091 B appears under two different digests** in this one estate, so an attribution step keyed on licence length or hash will silently merge notices that must stay separate. **Carry each file's notice verbatim, per repository of origin.**
+
+## P508 — Teacher deployment and daily cover as a solver problem, with the model kept out of the assignment — added `p975`
+
+🔵 **The problem.** Timetabling, teaching-load balance, and the one that actually costs money: **daily cover** when staff are absent. This is the single most repeated administrative task in a school and it is a constraint-satisfaction problem, not a language problem.
+
+### Pieces
+
+| Role | Artefact | Grant · bytes · `sha256₁₂` |
+|---|---|---|
+| Rostering / timetabling engine | `TimefoldAI/timefold-solver` `1,886★` | 🟢 **Apache-2.0** · `main/LICENSE.txt` · 11,358 · `cfc7749b96f6` |
+| Production academic timetabling **with instructor assignment** | `UniTime/unitime` `365★` | 🟢 **Apache-2.0** · `master/LICENSE` · 11,357 · `58d1e17ffe51` |
+| Staff availability / absence source | `frappe/hrms` or `horilla/horilla-hr` | 🔴 GPL-3.0 / LGPL-2.1 — **read over API** |
+| Qualification constraints | `teaching-record-system` (`P507`) | 🟢 MIT |
+
+### Wiring
+
+1. **Timefold ships first-party *employee-rostering* and *school-timetabling* quickstarts.** Start from the quickstart, not from the solver API.
+2. **Encode the constraints that come from the record, not from preference:** subject qualification, QTS status, induction-period limits on teaching load, statutory contact-time caps. 🟢 This is why `P507` is a prerequisite and not an optional neighbour — **an assignment the teacher is not qualified to make is a compliance failure, not a bad suggestion.**
+3. 🔴 **The LLM does not make the assignment.** It (a) turns the request into constraints — *"Y is out Thursday, don't give Z a sixth period"* — and (b) explains the solver's output in prose. **The assignment is the solver's, and it is auditable, reproducible and defensible to a union.** A model asked to allocate staff directly will produce a plausible roster that violates a qualification rule in a way nobody can trace.
+4. **UniTime for higher education, Timefold for schools.** UniTime already models instructor assignment at university scale and is in production; Timefold is the general engine and the better fit for daily cover.
+
+### What the client gets
+
+A cover rota produced in seconds with a **stated reason per assignment** and a record of which constraint was relaxed when no feasible solution existed. 🔵 **The relaxation log is the deliverable nobody else offers** — it is the answer to *"why did I get this class again"*, which is the question that actually generates grievances.
+
+## P509 — CPD evidence as portable credentials: xAPI in, verifiable credential out — added `p975`
+
+🔵 **The problem.** A teacher's professional development is stranded in whichever LMS their employer bought. Move school, change country, and the evidence does not travel — while three of the four regions measured this pass are simultaneously mandating AI-related teacher training that will have to be evidenced.
+
+### Pieces
+
+| Role | Artefact | Grant · bytes · `sha256₁₂` |
+|---|---|---|
+| CPD delivery | `moodle/moodle` `7,664★` | 🔴 GPL-3.0 — plugins are GPL; keep the AI layer out of process |
+| Evidence ledger | `yetanalytics/lrsql` `144★` | 🟢 **Apache-2.0** · 11,357 · `c71d239df917` |
+| Badge/credential validation | `1EdTech/openbadges-validator-core` `61★` | 🟢 **Apache-2.0** · 13,185 · `ba1f153bdba3` — ⚠️ ~13 months idle: **spec oracle, not dependency** |
+| Holder's wallet | `digitalcredentials/learner-credential-wallet` `91★` | 🟢 **MIT** · 1,092 · `1032f65dd2f6` |
+| EU credential schema | `european-commission-empl/European-Learning-Model` `54★` | 🟡 **EUPL-1.2** · `master/license` · 13,865 · `6e5399ad2f45` — ⚠️ ~21 months idle |
+| Competency vocabulary | `tabiya-tech/taxonomy-model-application` `20★` | 🟢 **MIT** · 1,062 · `ba0f37a9ceeb` |
+
+### Wiring
+
+1. **Every CPD interaction becomes an xAPI statement in SQL LRS.** Attendance, completion, observation, reflection — one statement each, with the teacher as actor.
+2. **At a defined threshold, mint a W3C Verifiable Credential** and deliver it to the DCC wallet. The LRS holds the evidence; the credential holds the claim. 🟢 **Both layers are permissive, so the minting policy is yours and relicensable.**
+3. **For EMEA, shape the credential to the European Learning Model** so it is Europass-compatible. 🔴 **Read the EUPL-1.2 text before copying any of that repository's code** — EUPL is copyleft with a reciprocity clause; using the **schema** is not using the code, and that distinction is the whole licence question here.
+4. **Use the 1EdTech validator as a conformance test in CI, not as a runtime dependency.** It is 13 months idle; pin it and treat it as a fixture.
+5. 🔴 **Do not reach for `workforce-data-initiative/skills-ml` for the competency layer.** `178★`, and **not open source**: University of Chicago terms that exclude *"any service or part of selling a service."* Use Tabiya (MIT, live) instead; `nestauk/skills-taxonomy-v2` is MIT but four years idle, so take its method and not its code.
+
+### Licence posture
+
+🟢 **MIT + Apache-2.0 end to end**, with Moodle reached over LTI/web services and never patched in place. 🔵 **The portable credential is the commercial wedge:** it is worth more to the teacher than to the employer, which makes it the rare education deliverable with a user who actively wants it.
+
+## P510 — The grant inventory that survived being wrong twice: list the tree, stream the bytes — added `p975`
+
+🔴 **This supersedes `P499` step 2 and `966-F4`'s glob.** Both were prescribed by earlier passes of this base; both were defeated inside one hour of this one. The recipe below is what is left after removing every step that *predicts* anything.
+
+### The four traps, stated before the recipe
+
+1. **`$( )` strips trailing newlines** → length off by one, digest wrong, silently, and internally consistent so no single pass can detect it (`T94`).
+2. **No filename pattern is sufficient.** `MIT-LICENSE` defeats a `LICEN[CS]E*` prefix glob; lowercase `license` defeats `search/code filename:LICENSE` (`T95`).
+3. **A directory and a badge image both match the name filter.** `Licenses/` → `raw` returns `404: Not Found`, measured as a **14-byte grant** (`T95`).
+4. **A rename leaves the repo live on `ls-remote` and 404 on `raw`**, which reads as *ungranted* (`T98`).
+
+### The recipe
+
+```bash
+# 1. Authoritative root listing. No API permission needed, immune to renames.
+git clone --depth 1 --filter=blob:none --no-checkout "https://github.com/$slug" "$d" -q || { echo "$slug|UNREACHABLE"; exit 0; }
+br=$(git -C "$d" symbolic-ref --short HEAD)          # the real default branch, whatever it is
+
+# 2. BLOBS ONLY. A tree entry is not a file. Exclude badge images.
+names=$(git -C "$d" ls-tree HEAD | awk '$2=="blob"{ $1="";$2="";$3="";sub(/^ +/,""); print }' \
+        | grep -Ei '(licen[cs]e|copying|notice)' | grep -viE '\.(svg|png|jpg|gif)$')
+
+# 3. STREAM to a file. Never capture into a variable.
+for f in $names; do
+  curl -s "https://raw.githubusercontent.com/$slug/$br/$f" -o blob.tmp
+  n=$(wc -c < blob.tmp); h=$(sha256sum blob.tmp | cut -c1-12)
+  [ "$n" = 14 ] && [ "${h}" = "d5558cd419c8" ] && { echo "$f|SENTINEL-404-BODY"; continue; }   # trap 3
+  printf '%s|%s|%s|%s|%s\n' "$slug" "$br" "$f" "$n" "$h"
+done
+```
+
+### Acceptance tests, so a later pass can tell whether this was actually run
+
+🟢 **State, before the first row, which of these five addresses the inventory resolved**, because each one defeated a previously published instrument:
+
+| Address | Expected | Defeats |
+|---|---|---|
+| `DFE-Digital/dfe-analytics` | `MIT-LICENSE` · 1,052 · `3f9964f228bc` | `966-F4`'s prefix glob |
+| `european-commission-empl/European-Learning-Model` | `license` · 13,865 · `6e5399ad2f45` | prefix glob **and** `search/code filename:` |
+| `apache/fineract` | `LICENSE_SOURCE` · **12,315** · `7e3b13f42d05` | `P499`'s 14-name ladder; and the byte count detects `T94` |
+| `openfisca/openfisca-france` | `LICENSE.AGPL.txt` · **34,520** · `76a97c878c9c` | same, both halves |
+| `Ed-Fi-Alliance-OSS/Ed-Fi-ODS` | `LICENSE.txt` · 10,172 · `59899c6091b5`, and `Licenses` **skipped as a tree** | the directory trap |
+
+🔴 **If an inventory reports `fineract` at 12,314 or `openfisca-france` at 34,519, it is reading through a capture and every number it produced is wrong.** That is a one-line test for the defect that took this base four passes to name.
+
+### Where to run it, and what it is worth
+
+Run it in CI over the dependency manifest, not by hand. 🟢 **The deliverable is the command plus its output, per `P498`** — a digest nobody can reproduce is not evidence. 🔵 **What a client is buying is a licence inventory that states its own blind spots**: which addresses were renamed, which grants are non-English (`T96`), and which rows are `NOASSERTION` because the grant is real but unparseable rather than absent.
+
+## P511 — A teacher-workforce agent that proposes and never decides, because employment decisions are regulated in three of four regions — added `p975`
+
+🔵 **Why this constraint is not optional.** Every instrument measured in `intel/market.md` this pass points the same way: **Oklahoma and Maryland bar AI from high-stakes decisions and require human oversight; North Carolina dates the teacher-training duty to `2028-06-30`; the EU's `2026-11-05` package requires AI in schools be used "under teachers' control"; and five Chinese ministries have written AI into the teacher qualification examination itself.** 🔴 **An agent that decides anything about a teacher's employment, qualification or pay is a liability in every one of those jurisdictions.**
+
+### The shape
+
+| Layer | What it may do | What it may **never** do |
+|---|---|---|
+| Record (`P507`) | Read; surface expiring induction, missing CPD, qualification mismatches | 🔴 Write to the statutory record |
+| Deployment (`P508`) | Draft a cover rota **via the solver**; explain the relaxation log | 🔴 Assign staff directly from the model |
+| CPD (`P509`) | Recommend provision; draft the evidence narrative | 🔴 Mint a credential without a human signer |
+| Appraisal | Summarise evidence the human has already gathered | 🔴 Score, rank, or produce an appraisal judgement |
+| Pay / retention | Compute eligibility against published rules and **show the rule** | 🔴 Determine an entitlement the teacher cannot appeal |
+
+### Wiring
+
+1. **The determination lives in rules, not in weights.** 🔵 This is `p966`'s lesson from the aid plane, transplanted intact: a statutory determination belongs in rules-as-code, and the model's job is to explain it. `apply-for-qualified-teacher-status` and `claim-additional-payments-for-teaching` are both MIT and both *are* the rules — read them rather than re-deriving them.
+2. **Every output carries its provenance**: which record field, which rule, which solver constraint. An output a teacher cannot trace is an output a union will escalate.
+3. **The human signer is a named role, not a checkbox.** For licensure and appraisal the regional instruments require oversight to be real; log who signed and what they saw.
+4. 🔴 **Gate the agent on interoperability with the record's own API, not on model evaluation.** `p966` found the 12 measured patches failed on exactly this external requirement: the agent must be rejectable by the system of record, and the system of record is the MIT code in `P507` — so that gate is buildable and testable from day one.
+
+### What this is worth, and where it sells
+
+🟢 **Eleven layers of substrate exist and no agent sits on any of them (`T93`), in any region.** The substrate is the part a client would otherwise pay to build and cannot differentiate on; **the agent is the part that does not exist anywhere.** 🔵 **And the one argument that works with no regulatory date to cite at all** — the same structure as `p966`'s harvest-now-decrypt-later: **teacher shortage is already the binding constraint**. The EU states **over 40% of its teaching workforce is over 50**; the OECD records that governments have emphasised AI for students over AI for teacher development. **Administrative time returned to a teacher is the only education-AI benefit that is measurable in the current payroll year**, which is why it sells identically in Manchester, Monterrey, Bengaluru and São Paulo.

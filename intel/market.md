@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # Market intelligence — education
@@ -1035,6 +1035,19 @@ from discovery.
 🔴 **The gap that is the actual engagement.** Federal Student Aid publishes **no** aid-administration code, and `scholarship management system stars:>10` returns **0**. The institutions buy Ellucian, Workday or Blackbaud and build the rest in-house. The permissive substrate for the part they build in-house exists and comes from the IRS and CMS.
 
 🟡 **Against `T86`.** This is **not** a fourth North American retreat: an existing instrument was tightened, not withdrawn. `T86` neither extends nor breaks on this plane's evidence, and that is recorded rather than scored.
+
+
+#### `p975` — The teacher-workforce plane: the duty is dated and devolved to 31 states, and there is no federal code estate
+
+🔵 **Regulation, and it is the most *dated* of the four regions.** The 2026 legislative session produced **134 AI-in-education bills across 31 states**, concentrated on data privacy, classroom-use limits and curriculum. 🔴 **Two states bar the use that matters for this plane:** **Oklahoma** and **Maryland** require human oversight and **prohibit AI from making high-stakes decisions about students**. **New York (A 9190)** would restrict classroom AI to ninth grade and above. 🟢 **North Carolina Session Law 2026-41 is the one with dates a studio can plan against: a state model policy by `2026-12-31`, local district policies by `2027-06-30`, and teacher training by `2028-06-30`.** Federally, **Executive Order 14277** (April 2025) created a White House Task Force on AI Education, and the **K-12 AI Literacy and Readiness Act of 2026** advanced out of the House Education and Workforce Committee — ⚠️ **status beyond committee not established this pass.**
+
+🟡 **Adoption, with the disagreement stated rather than averaged.** Reported US teacher AI adoption ranges from *"32% weekly use in early 2026, up from 10% in 2024"* to *"60% in the 2024-25 school year, with 32% weekly"* — 🔵 **the two are reconcilable as any-use versus weekly-use, and the 32% weekly figure appears in both.** Teachers using AI weekly report saving **~5.9 hours a week**. 🔴 **Policy trails use: most US public schools still have no formal AI policy, and one index puts 79% of measured classroom AI use as unaccompanied by written policy.** ⚠️ Several of these figures reach this base through secondary aggregators tracing back to Stanford HAI, Gallup or RAND; **treat them as directional and cite the originals in any deliverable.**
+
+🔴 **The code finding: there is no US federal education open-source estate.** `user:USDepartmentofEducation` → **HTTP 422**. `user:usedgov` → **HTTP 422**. Per `T98` a 422 means *not found at this handle*, not *does not exist* — but no handle was located by either spelling. 🟢 **What North America does have is the data standard, and it is permissive and it models the teacher:** `Ed-Fi-Alliance-OSS` publishes **32 repositories, Apache-2.0 throughout** (`Ed-Fi-ODS` `28★`, `LICENSE.txt` 10,172 B `59899c6091b5`; `Ed-Fi-Data-Standard` `47★`, 10,173 B `a6cba85bc92e`), and the standard carries a first-class **`Staff` domain** including `StaffEducationOrganizationAssignmentAssociation` and staff credentials.
+
+🟢 **The opportunity, stated as the gap it is.** **The teacher-as-employee record is *specified* in North America and *implemented* nowhere.** The UK has nine MIT services and no standard; the US has a permissive standard and no services. 🔵 **The highest-value NA engagement in this plane is therefore the one that implements `P507`'s spine against the Ed-Fi `Staff` domain** — which is a build the ministry estate in EMEA can be read as a reference design for, under MIT, legally. 🔴 **And the hard constraint to price in from the first conversation: in Oklahoma and Maryland the agent may not decide, so sell `P511`'s propose-never-decide shape or do not bid.**
+
+⚠️ **`T86` check — North America had retreated in three consecutive industries as of `p965`.** This pass does **not** extend that: the NA retreat `T86` measures is in *adoption posture*, and what is measured here is a **legislative advance** (134 bills, 31 states, one dated statute). 🔵 Those are not the same axis and this pass does not claim either way on `T86`.
 
 ### EMEA
 
@@ -2443,6 +2456,21 @@ self-hostable campus bridge.
 
 🔴 **Gap, named rather than left silent: no money-layer instrument was located for Africa or the Middle East.** This is a coverage gap in the leg, not a finding of low activity. The region's one verified artefact in this plane is a UK single-purpose calculator (`edbonneville/overseas-slc-thresholds`, MIT, `11★`, ~15 months idle).
 
+
+#### `p975` — The teacher-workforce plane: the EU has made teacher shortage the frame, and one ministry has published the whole lifecycle under MIT
+
+🟢 **The instrument, and it is three weeks old.** The European Commission presented an **Education and Skills Package on `2026-11-05`** (Council documents **ST-15447-2026** and **ST-15439-2026**, Brussels, 5 November 2026). 🔵 **It does not lead with AI — it leads with the workforce.** Member States are asked to address teacher shortages through *"attractive careers and working conditions"*, stronger initial teacher education and professional development, and **teachers' agency in the use of AI**; the AI provisions are tied to the Apply AI Strategy, with AI used in schools *"only where educationally justified and under teachers' control."* 🔴 **The Commission's own number is the one that sells this plane: over 40% of the EU teaching workforce is over 50.** A Council document states persistent shortages of qualified teachers and trainers across many Member States.
+
+🔵 **Teacher readiness is the measured bottleneck, not teacher willingness.** A Council document reports that among teachers who had not used AI for teaching, **74.3% cited a lack of skills or confidence**. The **OECD Digital Education Outlook 2026** records national pilots aimed specifically at teachers — **Slovakia** piloting AI assistants for lesson planning and assessment, **Finland** testing GenAI primarily for teacher support and feedback — and finds that **governments have generally placed less emphasis on AI-supported professional development for teachers than on AI applications for students.** 🟢 **That asymmetry is the commercial opening: the budget line everyone funded is the student one, and the constraint everyone measures is the teacher one.**
+
+🟡 **National instruments worth naming.** **Estonia's AI Leap** pairs tool access with teacher training, professional learning communities and subject resources — the only measured programme that treats training as co-equal with access. **Greece's May 2026 framework** sets requirements for teacher oversight, data protection, assessment and **AI coordinators** in participating secondary schools. ⚠️ **OpenAI published an EMEA report arguing that tool provision is insufficient without teacher training, clear rules and impact measurement — it is vendor-produced and its 600-teacher ThinkYoung base is commissioned, not independent. Do not cite it as evidence; cite it as a position.**
+
+🔴 **The AI Act date is still disputed and is still not safe to quote.** Secondary guides place high-risk obligations for educational AI from **`2027-12-02`**. 🔵 `T76` (`p937`) and `T81` (`p940`) already record that this deadline is **in dispute**, and this pass adds no primary reading. **`975-G4` is open: read Article 113 and Annex III directly before the date enters any client document.**
+
+🟢 **The code estate here is the richest in the world, and it is one ministry.** `user:DFE-Digital` → **834 repositories; 516 MIT.** The teacher-employment lifecycle is published essentially end to end: statutory record (`teaching-record-system`), licensure (`apply-for-qualified-teacher-status`), trainee register, statutory induction (`early-careers-framework`), funded CPD (`npq-registration`), vacancies, recruitment, retention pay. All byte-read MIT; full table in `repos/foundations.md`. 🔵 **`T84` (`p942`) predicted this** — *"the permissive education supply is in the state, not in the platforms"* — and `p942` shelved the admissions and entitlement half. **This pass measures the employment half.** Plus `european-commission-empl/European-Learning-Model` (EUPL-1.2, 13,865 B `6e5399ad2f45`), the schema behind Europass credentials, ⚠️ ~21 months idle.
+
+🟢 **The opportunity.** 🔵 **An EMEA ministry, teaching regulator or awarding-body engagement in this plane starts with the risk already retired**: a nationally deployed reference implementation of every component exists, under MIT, and may be copied, modified and relicensed. **What is missing is the agent — `user:DFE-Digital assistant` → 0, `user:DFE-Digital chat` → 0, and the department's five "ai" repositories are 0–1★ prototypes.** 🔴 **The MIT attribution obligation is per repository and not per estate** (three distinct copyright notices, two title forms, and `1,091 B` appearing under two different digests), so budget the notice work explicitly; see `P507`.
+
 ### APAC
 
 #### 🔵 `p940` (2026-11-23) — APAC: a measured nil on supply, and share figures that remain vendor-tier
@@ -3803,6 +3831,19 @@ engagement that must satisfy a regulator and a curriculum at once.
 
 🔴 **Gap: China was not probed in this plane** — no CSTR, no Chinese-language aid or scholarship instrument, no interoperability check. A GitHub-and-English census cannot measure it (`966-G5`).
 
+
+#### `p975` — The teacher-workforce plane: the only jurisdiction on earth that has written AI into the teacher's own licence
+
+🔴 **The sharpest instrument measured in any region, in any pass of this plane.** **Five Chinese ministries issued an "AI + Education" action plan that requires AI to be written into the teacher qualification examination and certification**, with tiered training intended to reach every teacher. China's Ministry of Education advisory committee had already issued an AI general-education guideline and a generative-AI use guideline for **all primary and secondary schools in May 2025**.
+
+🟢 **Why this matters more than any adoption statistic.** Everywhere else, AI competence is something a teacher may acquire; **in China it becomes a condition of the licence to teach.** 🔵 This is the `T83` shape — *"APAC is where education-AI duty is enumerated in hours and grades, and that makes it the region where scope is cheapest to fix"* — extended one step further: **the duty is now enumerated in the credential itself.** For a studio, scope stops being a negotiation: **the examination syllabus and the certification tiers define the training product, and the buyer is the system that must certify millions of teachers against them.**
+
+🟢 **Adoption: APAC faculty are the most willing measured anywhere, and the most anxious.** The Digital Education Council's **AI in Higher Education Global Survey 2026** reports **intent to use AI in teaching at 92% in APAC**, against 89% EMEA and 94% Latin America; **57% of APAC faculty report being excited about AI**; and 🔴 **43% believe what they teach may be outdated by the time their students graduate** — the highest pressure-to-adapt figure in the survey. ⚠️ **One survey, self-reported intent, and this base could not reconcile a secondary summary's "29% concern" figure against the original; treated as unverified and excluded.** A regional economic review finds **teacher capability is the binding constraint in most systems that have moved past pilots** — the same conclusion the EU and OECD reach by different routes.
+
+🟢 **The code estate is real, permissive and at national scale.** **India:** `user:Sunbird-Ed` **58 repositories** and `user:project-sunbird` **77 repositories**, MIT-dominant — the stack behind **DIKSHA, India's national teacher-training platform**; `Sunbird-Ed/SunbirdEd-portal` `41★`, **MIT** `1,072 B` `7dde06716f25`, ⚠️ ~9 months idle at that slug while the org estate is live. `Samagra-Development` **92 repositories**, mixed licensing (`WarpSQL` Apache-2.0; `ai-tools` and `Text2SQL` carry no API licence). **Singapore:** `GovTechSG` **85 repositories**, MIT-dominant. 🔵 **APAC is the only region besides the UK with a *permissive, nationally deployed* education platform — and unlike the UK's nine discrete services, Sunbird is an actual platform.**
+
+🟢 **The opportunity, and it is the largest in this plane by headcount.** **China** is a certification-and-training market defined by a published syllabus. **India** is a platform market: DIKSHA is MIT, deployed to millions of teachers, and has **no agent layer** — `P509`'s CPD-evidence-to-portable-credential recipe maps directly onto it, and the licence permits a studio to build and relicense. **Singapore** is the reference-architecture buyer. 🔴 **The constraint to price: where AI competence is a licensing condition, an agent that touches assessment of a teacher is assessing a professional credential, which is `P511`'s highest-risk cell. Propose, never decide.**
+
 ### LATAM
 
 #### 🔵 `p940` (2026-11-23) — LATAM: a measured nil, and the governance-vacuum mechanism re-confirmed from a fresh source
@@ -4991,6 +5032,23 @@ the nine-year-old academic system of a Brazilian **state** university.
 
 🔴 **Gap: Mexico's aid programmes (Beca Benito Juárez) were not probed**, and no open artefact was located from MEC, FNDE or any other LATAM aid administrator.
 
+
+#### `p975` — The teacher-workforce plane: the region leads the OECD on teacher adoption and has no teacher-workforce code at all
+
+🟢 **LATAM teachers are ahead of the OECD, and this is the finding that should reframe how the region is pitched.** OECD **TALIS 2024**: teachers who had used AI in the previous year — **Brazil 56%, Chile 55%, Colombia 53%, Costa Rica 52%, against an OECD average of 36%.** Uruguay reports **75% of public-school teachers** as users. 🔵 **Four LATAM systems sit 16-20 points above the OECD mean. The region is not a laggard in this plane; on the only teacher-level adoption measure available it is the leader.**
+
+🔴 **And governance trails adoption by a wide, measured margin.** In **Brazil, 53% of school administrators use AI and only 22% report that their school has guidelines on its use.** A 2026 document analysis of **52 regulatory and institutional texts** across the region found *"significant regulatory fragmentation"* and institutions *"adopting international frameworks without the capacity to implement them."* **Paraguay** has no national policy on how technology enters classrooms, with access depending on isolated initiatives and individual schools' own resources. **UNESCO IESALC** reports **87% of universities using AI, 26% with a formal strategy, 9% evaluating results.** The **IDB** reviewed **193 AI initiatives** in the region and found few with rigorous evaluations or robust safeguards.
+
+🟢 **The institutional vehicle now exists, and it is pointed at teachers.** **UNESCO launched a regional Observatory on AI in Education for Latin America and the Caribbean in April 2026 at ECLAC in Santiago**, which plans a regional survey of education AI policies and is **adapting UNESCO's AI competency frameworks for teachers and students.** In **October 2026**, a UNESCO-linked roundtable of **50 education-faculty representatives** addressed preparing future teachers, explicitly distinguishing *"the instrumental use of AI tools"* from *"the development of AI literacy."* The **Digital Education Council with Tecnológico de Monterrey** ran a 2026 LATAM higher-education survey reporting **92% of students and 79% of faculty engaging with AI** — ⚠️ one survey, one institutional partner.
+
+🔴 **The code finding is a nil, and it is an informed one. Every query is recorded so the next pass does not re-buy them.** Six ministry/agency handles, `search/repositories user:<handle>` → **HTTP 422** each: `MinEducacionCO`, `SEP-mx`, `mineduc-cl`, `educar-ar`, `inep-gov-br`, `Plan-Ceibal`. `CeibalUy` **exists with 3 empty repositories**. Five Spanish/Portuguese free-text queries, all returning coursework, LaTeX templates or personal projects: `docentes stars:>5` (**24** results, top rows CV templates and course handouts), `professores stars:>5` (**501**, all personal/teaching-material repos), `nomina docente` (**23**, five personal repos at 0-1★), `censo escolar stars:>3` (**3**, best row `raffOps/censo_escolar` MIT `4★` pushed 2023 — a hobby analysis of Brazil's school census), `gestion escolar stars:>5` (**8**, top row `carmonabernaldiego/sistema-escolar` AGPL-3.0 `158★`, a coursework SIS).
+
+🔵 **The honest bound on that nil, per `975-G3`:** this measures the **absence of a GitHub handle**, not the absence of code. **National GitLab instances and self-hosted ministry forges were not probed, and that is where LATAM public-sector code plausibly lives.** 🔴 **Recording it as "no code exists" would be exactly the error `T98` warns about** — a 422 is *not found at this handle*.
+
+🟢 **The opportunity, and it is the inverse of EMEA's.** **EMEA has the code and needs the agent; LATAM has the teachers and needs everything.** 🔵 **The region's own numbers are the sales argument**: a 53% administrator adoption rate against 22% guideline coverage is a governance engagement that the client's own data justifies, and UNESCO's Santiago Observatory supplies a framework to implement rather than invent. 🟢 **And the artefacts this plane needs are all permissive and all transplantable** — `teaching-record-system`, `npq-registration`, Timefold, SQL LRS, the DCC wallet are MIT or Apache-2.0, so a Mexican, Chilean, Colombian or Brazilian teacher registry can be built **from an English-language ministry's production code, legally, with the jurisdiction-specific rules replaced**. 🔴 **The cost nobody prices: localisation is not translation here. The grant terms, the data-protection basis and the statutory rules all change, and `T96` is the warning that a non-English scope limitation on a reused artefact is invisible to an English-keyed pipeline.**
+
+⚠️ **`T87` check.** `p965` found LATAM is the **supply side** of the scholarly plane, reversing this base's localisation finding. **This plane does not reproduce that.** In teacher workforce LATAM supplies **no code and leading adoption** — so `T87` remains a scholarly-plane finding and is not generalised here.
+
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -5241,6 +5299,31 @@ been exhausted**, and neither this pass's instrument nor `p928`'s detects the co
 🟡 **The commercial read.** The buyers in this plane are Ellucian, Workday, Blackbaud, TouchNet and the national portals, and none of them is displaced by open source. **The opening is not a platform play; it is integration and compliance work on top of rails that already exist** — payment plans (`P504`), eligibility determination that an auditor will accept (`P505`), and disbursement reconciliation on a G2P or CBDC rail (`P506`).
 
 ⚫ **No market-size figure for education student-finance software is published in this pass.** The AI-in-education aggregates located this hour ($7.57 B 2025 → $112 B 2034; $9.58 B at >30% CAGR; Technavio USD 3.37 B growth at 45% CAGR 2025-2030; *AI in Education to USD 136.79 B by 2035*) are **vendor and press-release research, they disagree with each other by more than an order of magnitude, and none of them is attributable to this plane.** Per this base's standing rule, that means **this plane has no quantified market size — a gap, not an opportunity.**
+
+
+#### `p975` — The teacher-workforce plane, globally: eleven open layers, zero agents, and the permissive supply is one ministry
+
+🔴 **The cross-regional reading, and it is the clearest result this base has produced on an industry-wide question.** For the teacher-as-employee plane — statutory record, licensure, induction, CPD, appraisal, deployment, cover, vacancies, pay — **an open implementation exists at every one of eleven layers and an open agent exists at none.** Full shelf in `agents/top.md` `975-F1`; the law is `T93`.
+
+🟢 **The one number every region's sources agree on, by four independent routes.** **Teacher capability, not technology, is the binding constraint.**
+- **EMEA:** among EU teachers who had not used AI for teaching, **74.3% cited lack of skills or confidence**; the Commission states **over 40% of the teaching workforce is over 50**.
+- **APAC:** a regional economic review finds teacher capability binding *"in most systems that have moved past pilots"*; **43% of APAC faculty** believe what they teach may be outdated by graduation.
+- **North America:** the reported bottleneck is confidence and skill rather than access, against a proposed target of **80 hours of AI pedagogy training per educator**.
+- **LATAM:** UNESCO's October 2026 faculty roundtable explicitly separates *"instrumental use of AI tools"* from *"the development of AI literacy"*; **IESALC: 87% of universities using AI, 26% with a strategy, 9% evaluating.**
+- 🔵 **And the OECD's own framing closes it: governments have placed less emphasis on AI-supported professional development for teachers than on AI applications for students.** Four regions, four methodologies, one answer — **the money went to the student layer and the constraint is in the teacher layer.**
+
+🔴 **The supply asymmetry, stated plainly because it determines where an engagement starts.**
+
+| Region | Teacher-workforce code | Teacher-level demand signal |
+|---|---|---|
+| **EMEA** | 🟢 **834 repos / 516 MIT from one ministry**, whole lifecycle | 🔴 Shortage is the EU's own policy frame; >40% over 50 |
+| **APAC** | 🟢 Sunbird **58 + 77 repos MIT** (DIKSHA), GovTechSG **85** | 🔴 AI written into the **teacher qualification exam** (China); 92% intent |
+| **North America** | 🟡 **Specification only** — Ed-Fi Apache-2.0 with a `Staff` domain; **no federal estate (two handles → 422)** | 🟡 32% weekly use; **134 bills / 31 states**; NC duty dated `2028-06-30` |
+| **LATAM** | 🔴 **Nil located** — 6 handles → 422, 5 ES/PT queries → coursework | 🟢 **Highest teacher adoption measured anywhere**: BR 56 / CL 55 / CO 53 / CR 52 vs OECD 36; UY 75 |
+
+🟢 **What to say when a client asks how much of this they would have to build.** **The system of record, its data model and its statutory logic are already written, in production, and in six of the eleven layers they are MIT** — copyable, modifiable, relicensable. 🔵 **The agent is the part that exists nowhere, in any region, at any star count**, and `user:DFE-Digital assistant` → **0** is the proof that even the publisher of the substrate has not built it. 🔴 **The deliverable is therefore `P511`'s shape — propose, never decide — because three of the four regions regulate the decision and only one of them has dated the duty.**
+
+🔵 **And the argument that needs no regulatory date at all**, which is what makes this plane sell in jurisdictions with no instrument to cite: **teacher shortage is already the binding constraint and administrative time returned to a teacher is the only education-AI benefit measurable inside the current payroll year.** That is why it prices identically in Manchester, Monterrey, Bengaluru and São Paulo.
 
 ## Declared gaps
 

@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # Top AI agents — education
@@ -1701,3 +1701,74 @@ Read from the repository's own README, not inferred: *"connects … directly to 
 - ⚫ **`rubelw/osss`** — an industry source recommended it as an open K-12 student information system *"with accounting modules, built with AI in mind"*. `search/repositories user:rubelw osss` → **0**, and `git ls-remote https://github.com/rubelw/osss` returns a **credential prompt**, which is what this channel does for a repository that is absent or private. Published as **ATTRIBUTED-UNVERIFIED, no public repository located.** Same class as `965-F2`'s PaperGuard, and the second consecutive pass in which a named open artefact in a recommended list does not exist at the address implied.
 - ⚫ **ibl.ai "Financial Aid Advisor"** — described by its vendor as self-hostable with *"files in a GitHub reference repo"*; **the source names no repository and none was located.** ATTRIBUTED-UNVERIFIED. 🔵 A vendor page saying "open" and "self-host" is not a grant and not an address.
 - 🔴 **Refused: `aza-ali/onedoor-advocate` `43★`** — a conversational, any-language California benefits advocate, and the single most interesting *design* in the eligibility tier. **It has no licence file**: the filename ladder found none, and `search/code repo:… filename:LICENSE` → **0** and `filename:COPYING` → **0**. Two independent channels agree on absence, so this one is a real nil. Ungranted means unusable; named here so nobody shelves it later by description.
+
+## The teacher-workforce agent tier — education's **employment** side, measured for the first time in `p975`
+
+🔵 **Why this plane, and what the base already held.** A bounded word-boundary probe over the eight live files *before* any web search: `teacher` **1,183** hits, but `teacher workforce` **0**, `teacher registry` **0**, `teacher deployment` **0**, `teacher pay` **0**, `teacher salary` **0**, `teacher shortage` **0**, `workforce planning` **0**, `appraisal` **0**, `pension` **0**, `collective bargaining` **0**, `salary scale` **0**, `iHRIS` **0**, `Frappe HR` **0**; `HRIS` **3**, `CPD` **3**, `teacher certification` **3**, `OrangeHRM` **4**. 🟢 **The contrast that defines the plane: this base holds 1,183 mentions of the teacher as a *user* of AI and had almost none of the teacher as an *employee*.** 🔴 **Not zero, and the exception matters:** `p942` had already shelved `DFE-Digital/claim-additional-payments-for-teaching` — but as *"an eligibility-and-evidence workflow"*, filed for its shape, not as workforce code. The employment layer was present as one row and absent as a subject.
+
+⚠️ **Substring discipline applied, per `p964`/`965-F*`/`p966`.** Raw `grep -c` was rejected as a coverage measure again: `SEND` → 53 word-boundary hits that are the English verb *send*; `union` → 325 that are *European Union*; `IEP` → 229 and `QTI` → 701, both already-covered standards rather than the special-education and assessment planes they look like. Every count above is `grep -riow`.
+
+### `975-F1` 🔴 The headline: there is no teacher-workforce agent, in any region, at any scale
+
+| Layer of the teacher's employment life | Open artefact that exists | Grant, read as served bytes | Published by | Open agent on top? |
+|---|---|---|---|---|
+| Statutory teaching record / register | `DFE-Digital/teaching-record-system` `8★` | 🟢 **MIT** `1,091 B` `d2fd3c4e1918` | **an education ministry** | 🔴 none |
+| Licensure (QTS) | `DFE-Digital/apply-for-qualified-teacher-status` `7★` | 🟢 **MIT** `1,099 B` `494f4e762401` | **an education ministry** | 🔴 none |
+| Initial training & trainee registry | `DFE-Digital/register-trainee-teachers` `12★` | 🟢 **MIT** `1,091 B` `af7b3fcaafcb` | **an education ministry** | 🔴 none |
+| Induction (early career) | `DFE-Digital/early-careers-framework` `9★` | 🟢 **MIT** `1,091 B` `af7b3fcaafcb` | **an education ministry** | 🔴 none |
+| CPD / professional qualification | `DFE-Digital/npq-registration` `8★` | 🟢 **MIT** `1,091 B` `af7b3fcaafcb` | **an education ministry** | 🔴 none |
+| Vacancies / recruitment | `DFE-Digital/teaching-vacancies` `27★` | 🟢 **MIT** `1,092 B` `c561ea849ed6` | **an education ministry** | 🔴 none |
+| Retention pay | `DFE-Digital/claim-additional-payments-for-teaching` `15★` | 🟢 **MIT** `1,099 B` `7d38b1b17881` | **an education ministry** | 🔴 none *(shelved `p942`)* |
+| Staff HR / payroll system of record | `frappe/hrms` `9,134★`, `horilla/horilla-hr` `1,531★`, `orangehrm` `1,164★`, `iHRIS` `41★` | 🔴 **GPL-3.0 / LGPL-2.1 / GPL-3.0 / LGPL-3.0** | HR vendors + a health-workforce NGO | 🔴 none |
+| Deployment / timetable / cover | `TimefoldAI/timefold-solver` `1,886★`, `UniTime/unitime` `365★` | 🟢 **Apache-2.0** `11,358 B` / `11,357 B` | **a solver vendor + Apereo** | 🔴 none |
+| CPD evidence ledger | `yetanalytics/lrsql` `144★` | 🟢 Apache-2.0 `11,357 B` `c71d239df917` | an xAPI vendor | 🔴 none |
+| Portable teacher credential | `digitalcredentials/learner-credential-wallet` `91★`, `1EdTech/openbadges-validator-core` `61★` | 🟢 **MIT** `1,092 B` / **Apache-2.0** `13,185 B` | **MIT's DCC + a standards body** | 🔴 none |
+
+🔴 **Eleven layers, every one with an adoptable or at least readable implementation, and not one agent on any of them.** This is `T84`'s shape and `965-F*`'s shape in a third plane: the sector opens its systems of record and does not open — or build — the agents.
+
+### `975-F2` ⚫ The agent nils, with the queries written down so nobody re-buys them
+
+All run against `search/repositories` on `2026-11-29`. ⚠️ **Query length is itself an instrument defect — see `975-F3`** — so every query here is ≤3 tokens plus qualifiers.
+
+| Query | `total_count` | What the rows actually were |
+|---|---|---|
+| `teacher payroll` | **71** | 🔴 **0 rows above 2★.** Entirely personal and coursework repositories |
+| `teacher registry` | **51** | One row above 2★: `Simone-Alghisi/school-registry-web-app` `4★`, coursework, last pushed 2021 |
+| `teacher licensure` | **13** | No row at any usable scale |
+| `teacher recruitment stars:>5` | **3** | Only `DFE-Digital/bat-design-history` `13★` is real — and it is a *design history*, not a service |
+| `teacher evaluation stars:>5` | **22** | 🔴 See `975-F4`: the top rows are tools to **auto-submit** teaching-evaluation questionnaires |
+| `substitute teacher` | **223** | No staffing or cover-assignment system located |
+| `user:DFE-Digital assistant` | **0** | The ministry with 516 MIT repositories publishes no assistant |
+| `user:DFE-Digital chat` | **0** | — |
+
+### `975-F3` 🔴 A long query returns a true zero: `search/repositories` matches **name, description and topics**, not README
+
+`HRIS human resources information system stars:>50` → **`total_count: 0`**. `HRIS stars:>100` → **7 rows**, including `frappe/hrms` at **9,134★** and `horilla/horilla-hr` at **1,531★**. `employee rostering shift scheduling solver stars:>100` → **0**; the solvers exist and are shelved above.
+
+🟢 **The rule, for every future pass: `search/repositories` ANDs its terms over name + description + topics only. Six words will return zero against a populated plane. Keep queries to ≤3 content tokens and vary them, and never record a long-query zero as an absence.** 🔵 This is a fourth shape for `T90`'s false-absence family, and it is the cheapest one to trip — it looks exactly like a careful, specific search.
+
+### `975-F4` ⚫ The most-starred repository matching an administrative term is a tool for **evading** that process
+
+`teacher evaluation stars:>5` top rows: `fondoger/buaa-teacher-evaluation` `31★`, `Lentinel/DUT_TeacherEvaluation_Auto_Submit_Tool` `29★`, `IrisUntainted/BUAA-Teacher-Evaluation` `23★` — **scripts that auto-complete the mandatory teaching-evaluation questionnaire at Chinese universities.** The institution's appraisal instrument has an open-source ecosystem, and all of it is on the students' side of the process.
+
+🔵 **This is the second measured instance of one pattern.** `p966` found the most-starred repository named "financial aid" was `abdelrahmaan/Financial-aid-on-coursera-` `653★`, **a form letter asking a MOOC for a discount.** Two planes, two passes, same structure. Filed as `T97`. 🟢 **Operational consequence: in this industry a keyword search ranked by stars finds the *evasion* tier before the *administration* tier, so stars are an actively misleading sort order for an administrative plane.**
+
+### `975-F5` 🟡 Real agent rows found this pass — none of them touch the workforce
+
+Shelved because they are byte-verified and current, with the plane mismatch stated so nobody counts them as workforce coverage.
+
+| Agent / bridge | Grant, read as served bytes | Branch · file | What it is |
+|---|---|---|---|
+| https://github.com/HKUDS/DeepTutor `64,278★` | 🟢 **Apache-2.0** `11,408 B` `cd2f54e1e506` | `main` · `LICENSE` | Lifelong personalised tutoring, HKU Data Science lab. Surfaced on GitHub Trending `2026-10-30`; pushed `2026-11-29`. 🔵 Ships `THIRD_PARTY_NOTICES.md` `5,165 B` `d59dc01b43d1` — a notice file that is *not* a grant, and the only one on this shelf that distinguishes the two |
+| https://github.com/GarethManning/education-agent-skills `1,051★` | 🔴 **CC-BY-SA-4.0** `1,230 B` `f952182df4eb` — API says `NOASSERTION` | `main` · `LICENSE` | 165 skills for teachers and school leaders. **See `975-F6`: this is a *content* licence with a ShareAlike obligation, on the repository shape a studio is most likely to fork** |
+| https://github.com/boyuchengz/canvas-mcp `90★` | 🟢 **MIT** `1,072 B` `4450dee7f762` | `main` · `LICENSE` | Canvas LMS MCP server |
+| https://github.com/RohanMuppa/brightspace-mcp-server `70★` | 🟢 **MIT** `1,068 B` `047079fbd491` | `main` · `LICENSE` | D2L Brightspace MCP server; pushed `2026-11-29` |
+| https://github.com/chrisryugj/schoolinfo-mcp `51★` | 🟡 **MIT** `1,067 B` `af5f2aced9ce` **for the code only** | `main` · `LICENSE` | Korean school-disclosure MCP server. 🔴 **Do not ship — see `975-F6`** |
+| https://github.com/1alexandrer/moodle-mcp `18★` | 🟢 **MIT** `1,074 B` `ecc232c0b2aa` | `master` · `LICENSE` | Moodle MCP server |
+
+🔵 **All six are class `T30` per-institution LMS bridges or student-facing tutors.** They are composable *into* a workforce product (a CPD assistant needs the LMS bridge) but none of them is workforce software.
+
+### `975-F6` 🔴 Two grants that a permissive pipeline will read wrongly, and one of them is not open source at all
+
+1. 🔴 **`workforce-data-initiative/skills-ml` `178★` is NOT OPEN SOURCE, and it is the most-starred skills-taxonomy library in the plane.** `LICENSE.md`, `1,976 B` `2cc582006b14`, byte-read in full. It opens *"BY DOWNLOADING skills-ml PROGRAM YOU AGREE TO THE FOLLOWING TERMS OF USE"* and grants permission *"for **educational and not-for-profit research purposes**"*, then states: *"For the avoidance of doubt, educational and not-for-profit research purposes **excludes any service or part of selling a service** that uses the Program."* Commercial licence via the University of Chicago's Polsky Center. 🔴 **This is disqualifying for Globant specifically, because Globant sells services.** 🟢 The API said `NOASSERTION` and **the API was right** — the inverse of `966-F4`'s false negative. ⚠️ **The trap is human, not mechanical:** the sentence *"Permission to use, copy, modify, and distribute this software … is hereby granted"* is BSD-shaped, and the exclusion is three clauses later in the same block. `T75` with the restriction moved into the grant sentence itself.
+2. 🔴 **`chrisryugj/schoolinfo-mcp`'s scope limitation is written only in Korean.** `LICENSE` is clean MIT. The `NOTICE` (`1,962 B` `064dd1b88e28`) states — in Korean — that *"the MIT licence of this repository applies to code written by the author. It does not apply to the data below"*, and then scopes out: 학교알리미 school-disclosure data (**공공누리 제1유형**, KOGL Type 1, attribution required); the **NEIS** academic calendar under portal terms where *"the authentication key may be used only by the member to whom it was issued"*; and `src/admission.json`, recommended-subject data restructured from 47 universities' publications, where *"the MIT licence of this repository does not apply to that data."* 🔴 **Operational consequence: the MCP server cannot be shipped to a client as-is — the API key is non-transferable and the data payload is third-party.** 🟢 **And the finding that generalises: a licence pipeline keyed on English text reads `LICENSE` = MIT, `1,067 B`, clean, and ships it.** Filed as `T96`.

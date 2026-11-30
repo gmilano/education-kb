@@ -1,8 +1,87 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
+
+## `2026-11-30` (p975) — **An education ministry publishes 834 repositories, 516 of them MIT, covering the whole teacher employment lifecycle — and three different grant filenames inside that one organisation. A root entry named `Licenses` is a directory, and measuring it produced a 14-byte "licence" whose hash is the signature of an HTTP 404.**
+
+⏱️ **Measurement window `2026-11-29T23:38Z` – `2026-11-30T00:05Z`; this pass crossed midnight UTC.** Every `pushed_at` and byte-read below was taken on `2026-11-29`.
+
+🔵 **Plane: the teacher as an employee** — registration, licensure, induction, CPD, appraisal, deployment, vacancies, pay. Chosen by word-boundary probe before any web search: `teacher` **1,183** hits against `teacher workforce` **0**, `teacher registry` **0**, `teacher deployment` **0**, `teacher pay` **0**, `workforce planning` **0**, `iHRIS` **0**.
+
+### `975-R1` 🟢 The estate: 834 repositories from one education ministry, and the licence histogram
+
+`user:DFE-Digital` → **834 repositories.** Licence histogram over the full paginated result: **516 MIT**, 306 no-API-licence, 9 `NOASSERTION`, 1 GPL-3.0, 1 Apache-2.0, 1 0BSD.
+
+🔴 **`p942` had already shelved five of these** and established `T84` (*"the permissive education supply is in the state"*). **This pass is a confirmation in a new layer, not a discovery of a new publisher.** What `p942` reached was admissions, entitlement and establishment data. The **teacher-employment lifecycle** — the statutory record, licensure, induction, CPD, vacancies — appeared in no live file.
+
+| Repo | Grant (byte-read, streamed) | Branch · path | Bytes · `sha256₁₂` | Role |
+|---|---|---|---|---|
+| `DFE-Digital/teaching-record-system` `8★` | 🟢 MIT | `main` · `LICENSE` | 1,091 · `d2fd3c4e1918` | **England's statutory teaching record.** Pushed `2026-11-29` — the day of the pass |
+| `DFE-Digital/apply-for-qualified-teacher-status` `7★` | 🟢 MIT | `main` · `LICENSE` | 1,099 · `494f4e762401` | **Licensure (QTS)**, incl. overseas applicants |
+| `DFE-Digital/register-trainee-teachers` `12★` | 🟢 MIT | `main` · **`LICENCE`** | 1,091 · `af7b3fcaafcb` | Trainee register |
+| `DFE-Digital/early-careers-framework` `9★` | 🟢 MIT | `main` · **`LICENCE`** | 1,091 · `af7b3fcaafcb` | Statutory induction. ⚠️ idle ~6 months |
+| `DFE-Digital/npq-registration` `8★` | 🟢 MIT | `main` · **`LICENCE`** | 1,091 · `af7b3fcaafcb` | **Funded national CPD entitlement** |
+| `DFE-Digital/teaching-vacancies` `27★` | 🟢 MIT | `main` · `LICENSE` | 1,092 · `c561ea849ed6` | National vacancies service |
+| `DFE-Digital/get-into-teaching-app` `25★` | 🟢 MIT | **`master`** · **`LICENCE`** | 1,091 · `af7b3fcaafcb` | Recruitment funnel |
+| `DFE-Digital/publish-teacher-training` `12★` | 🟢 MIT | `main` · `LICENSE` | 1,091 · `af7b3fcaafcb` | Course publication |
+| `DFE-Digital/dfe-analytics` `12★` | 🟢 MIT — *"Copyright 2022 **Duncan Brown**"* | `main` · **`MIT-LICENSE`** | 1,052 · `3f9964f228bc` | Event-analytics gem. 🔴 Holder is **an individual, not the Crown** |
+
+### `975-R2` 🔴 Three grant filenames inside one organisation — `p942`'s finding refined, not repeated
+
+`p942` established that **`LICENCE` is a jurisdictional cluster, not a typo.** This pass measures something narrower: **inside the single UK publisher `DFE-Digital`, eleven repositories use three names** — `LICENSE` (4), `LICENCE` (6), **`MIT-LICENSE`** (1). 🟢 **The spelling is not predictable from the jurisdiction either; it is per-repository within one department.**
+
+🔴 **And `MIT-LICENSE` breaks `966-F4`'s fix, one pass after it was prescribed.** That fix said *"glob `LICEN[CS]E*` and `COPYING*`, never enumerate literal names"* — but the SPDX id here is a **prefix**, so a prefix glob cannot match. `european-commission-empl/European-Learning-Model` compounds it: its grant is all-lowercase **`license`** with no extension, and `search/code repo:… filename:LICENSE` returned **`total_count: 0`** for it. 🟢 **Superseding rule: stop predicting the filename. `git ls-tree` the default-branch root, filter `(licen[cs]e|copying|notice)` case-insensitively, and restrict to `blob`.** It resolved every address that defeated the ladder, including both of `p966`'s own unresolved misses (`apache/fineract` → five grant files; `openfisca/openfisca-france` → `LICENSE.AGPL.txt`). Filed as `T95`.
+
+### `975-R3` 🔴 A directory measured as a 14-byte licence, and the hash every future pass should blocklist
+
+`Ed-Fi-Alliance-OSS/Ed-Fi-ODS` has a root entry `Licenses` — `040000 **tree**`, a directory. My filter matched it by name, `raw.githubusercontent.com` answered with the body **`404: Not Found`**, and the harness recorded **14 B `d5558cd419c8`** as a grant.
+
+🟢 **Two fixes, both one line.** Restrict `ls-tree` output to `blob`. And blocklist the sentinel **`(14 B, d5558cd419c8)`** — independently reproduced here as `sha256₁₂` of the literal string `404: Not Found`, so it is the signature of **any** `raw` 404 body, for every repository, forever. 🔵 This is `966-F3`'s 19-byte claim with the bytes supplied by an error page instead of a human — and unlike that one, it is detectable by a constant.
+
+### `975-R4` 🔴 The `−1 B signature` is solved: it is `$( )`, and `p966`/`p942` were right all along
+
+My first harness read grants through `b=$(curl …)`. It reported `apache/fineract` `LICENSE_SOURCE` at **12,314 B `ebcf7d0c2c06`**; `p966` published **12,315 B `7e3b13f42d05`**. Streaming the same URL to a file:
+
+| Method | `fineract/LICENSE_SOURCE` | `openfisca-france/LICENSE.AGPL.txt` |
+|---|---|---|
+| `curl -o f; wc -c < f` | **12,315 · `7e3b13f42d05`** | **34,520 · `76a97c878c9c`** |
+| `b=$(curl …); printf '%s' "$b"` | 12,314 · `ebcf7d0c2c06` | 34,519 · `d8de517917a5` |
+| `p966` published | 12,315 · `7e3b13f42d05` ✅ | 34,520 · `76a97c878c9c` ✅ |
+
+🟢 **Command substitution strips *all* trailing newlines, changing the length by one and the hash completely — silently, and only for files that end in a newline, which is nearly all of them.** 🟢 **`p942` already found the symptom** (*"218 of its published fixtures reproduce only when stripped"*); this pass isolates the construct and reproduces it against two independently published values. 🔴 **Every figure measured through a shell capture anywhere in this base is suspect by exactly −1 B and a wrong hash** — see `975-G1`. Filed as `T94`.
+
+### `975-R5` 🔴 A rename nearly made this pass declare UNESCO's EMIS ungranted
+
+`OpenEMIS/openemis-core`: `git ls-remote --symref` → `HEAD → master`, **alive**. `search/repositories repo:…` → **HTTP 422**. All 15 names on the filename ladder → **404**. That combination reads as *"alive and publishing no grant"* — and the pass was one step from shelving the ministry EMIS deployed across dozens of education systems as unusable.
+
+🟢 **It is GPL-2.0, `15,518 B` `b6f03c6715ee`, at the real slug `OpenEMIS/core`.**
+
+🔴 **The mechanism is a divergence between channels, and it is not uniform:**
+
+| Address | `ls-remote` | `raw` `/LICENSE` | `repo:` qualifier |
+|---|---|---|---|
+| `OpenEMIS/openemis-core` (old) | 🟢 `HEAD → master` | 🔴 **404** | 🔴 422 |
+| `OpenEMIS/core` (real) | 🟢 `HEAD → master` | 🟢 **200** | 🟢 24★ GPL-2.0 |
+| `horilla-opensource/horilla` (old) | 🟢 `HEAD → 2.0` | 🟢 **200** | 🔴 422 |
+| `horilla/horilla-hr` (real) | 🟢 `HEAD → 2.0` | 🟢 200 | 🟢 1,531★ LGPL-2.1 |
+
+🔵 **`ls-remote` followed both renames; `raw` followed one and 404'd the other. With n=2 the mechanism is not established — and the consequence does not need it:** **`ls-remote` alive + `raw` 404 across an entire ladder is an *indeterminate* verdict, never an *ungranted* one.** 🔴 **And the `repo:`/`user:` qualifier returned the identical 422 — *"resources do not exist or you do not have permission"* — for a renamed-but-live repository, for a genuinely absent handle, and for a permission failure. One message, three states.** Filed as `T98`.
+
+### `975-R6` 🟡 Non-`main` default branches, and one shape this base has not recorded
+
+Of the 30 addresses measured this pass, the default branch was **not** `main` in these: `frappe/hrms` → `develop`, `horilla/horilla-hr` → **`2.0`**, `iHRIS/iHRIS` / `OpenEMIS/core` / `orangehrm` *(`main`)* / `dhis2/dhis2-core` / `Sunbird-Ed/SunbirdEd-portal` / `UniTime/unitime` / `1alexandrer/moodle-mcp` → `master`, `1EdTech/openbadges-validator-core` → `develop`, `nestauk/skills-taxonomy-v2` → `dev`, `DFE-Digital/get-into-teaching-app` and `claim-additional-payments-for-teaching` → `master`, and 🔴 **`Ed-Fi-Alliance-OSS/Ed-Fi-Data-Standard` → `v6.2.0`, a *version tag* as the default branch** — a shape no prior pass has recorded, and one that makes a `main`-assuming probe report a `47★` live standard as dead.
+
+### `975-R7` 🟢 Seven cross-pass reproductions, all exact
+
+`p942`: `apply-for-teacher-training` 1,094 `1018ba112e86` ✅ · `claim-additional-payments-for-teaching` 1,099 `7d38b1b17881` ✅ · `teacher-training-entitlement` 1,091 `af7b3fcaafcb` ✅. `p966`: `fineract` ✅ · `openfisca-france` ✅ · Apache-2.0 **11,357 `58d1e17ffe51`** reappearing **byte-identical in `UniTime/unitime`** (a billing company and the Apereo Foundation, same bytes) · LGPL-3.0 **7,652** reproduced in `OpenG2P/openg2p-program` and **byte-identical to `iHRIS/iHRIS`** (`e3a994d82e64`).
+
+🟢 **Canonical licence texts reproduce across passes, planes and publishers. The measuring was the defect, and it is fixed.**
+
+### `975-R8` ⚫ Addresses that are not there, written down with the channel that said so
+
+`concentricsky/badgr-server` and `1EdTech/badgr-server` → `ls-remote` **credential prompt** (absent or private): **the reference Open Badges server has no public address this pass could find.** `OpenEMIS/openemis-classroom` → credential prompt. `user:USDepartmentofEducation`, `user:usedgov` → **422: no US federal education code estate located.** `user:MinEducacionCO`, `user:SEP-mx`, `user:mineduc-cl`, `user:educar-ar`, `user:inep-gov-br`, `user:Plan-Ceibal` → **422 each**; `CeibalUy` exists with **3 empty repositories**. 🔴 **No LATAM education-ministry code estate was located — and per `975-G3` that is an absence of a *GitHub handle*, not proven absence of code.**
 
 ## `2026-11-29` (p966) — **A 2,680★ Apache project serves no file named `LICENSE`; a 320★ national rules engine was called ungranted by two instruments at once and is AGPL-3.0; and a federal agency publishes seven public-domain repositories that the search API labels `NOASSERTION`. The repo tier of the bursar's office is 32 addresses, 0 dead, and 31% of them default to a branch that is neither `main` nor `master`.**
 

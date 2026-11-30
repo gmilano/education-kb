@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # Foundational repos — education
@@ -1662,3 +1662,101 @@ Every address below was resolved with `git ls-remote --symref … HEAD` on `2026
 `apache/fineract-credit-scorecard` `pushed 2024-07-17` (~28 months) and `edbonneville/overseas-slc-thresholds` `pushed 2025-08-13` (~15 months) are the two idle rows above.
 
 ⚠️ **Instrument limitation declared, because it changes what the dates above can prove:** `p965`'s Defect-2 check — default-branch **HEAD commit date** against `pushed_at`, which caught `scieloorg/opac`'s 14.7-month divergence — **could not be run this pass.** The `repos/{owner}/{repo}` and `repos/…/commits` endpoints return *"GitHub access to this repository is not enabled for this session"* for every repository outside this session's authorised set, which is every repository on this shelf. **So every date in this section is `pushed_at` from `search/repositories` only, and `pushed_at` is an upper bound on freshness, not a measurement of it.** A successor with repo-scoped access should re-run the divergence check over these 32 rows before trusting any of them as current.
+
+## The teacher-employment lifecycle — the same publisher `p942` found, a layer it did not reach. Added `p975`
+
+🔵 **Credit where it is due, because this is a confirmation and not a discovery.** `T84` (`p942`) established that *"the permissive education supply is in the state, not in the platforms"*, and `repos/foundations.md` already shelves five `DFE-Digital` repositories plus Oak National Academy. **What `p942` shelved was the admissions, entitlement and establishment-data layer.** This pass measures the same publisher's **teacher-employment** layer — registration, licensure, induction, CPD, vacancies and the statutory teaching record — which no live file mentioned.
+
+🟢 **The estate is far larger than the seven rows this base held.** `user:DFE-Digital` → **834 repositories**, licence histogram **516 MIT**, 306 no-API-licence, 9 `NOASSERTION`, 1 GPL-3.0, 1 Apache-2.0, 1 0BSD. 🔴 **Read the same caveat `p942` wrote, because it still applies:** these are **7–37★** service repositories, not platforms and not communities. Their value is that they are *production, nationally deployed* public-sector systems under **MIT**, so a studio may copy, modify and relicense them. Placed **EMEA (United Kingdom)**.
+
+⚠️ **Every byte below was measured by streaming to a file, never through shell command substitution** — see `T94`, which isolates the mechanism behind this base's long-running "−1 B signature" and vindicates `p966`'s and `p942`'s published figures.
+
+| Repo | Licence (byte-read) | Branch · path | Bytes · `sha256₁₂` | Role in the teacher's employment life |
+|---|---|---|---|---|
+| https://github.com/DFE-Digital/teaching-record-system | 🟢 **MIT** — *"Copyright (c) 2021 Department for Education - Digital"* | `main` · `LICENSE` | 1,091 · `d2fd3c4e1918` | **The statutory teaching record for England** — the national register behind QTS, induction and prior-service checks. `8★`, pushed **`2026-11-29`**, the day of this pass. 🟢 The single most reusable artefact in the plane: a working government teacher registry under MIT |
+| https://github.com/DFE-Digital/apply-for-qualified-teacher-status | 🟢 **MIT** — *"Copyright (c) 2022 Crown Copyright (Department for Education)"* | `main` · `LICENSE` | 1,099 · `494f4e762401` | **Licensure.** Assessment of overseas and domestic applicants for Qualified Teacher Status. `7★`, pushed `2026-11-27` |
+| https://github.com/DFE-Digital/register-trainee-teachers | 🟢 **MIT** — *"Copyright (c) 2018 Department for Education - Digital"* | `main` · `LICENCE` | 1,091 · `af7b3fcaafcb` | The trainee-teacher register — the pipeline feeding the record above. `12★`, pushed `2026-11-27` |
+| https://github.com/DFE-Digital/early-careers-framework | 🟢 **MIT** (same notice) | `main` · `LICENCE` | 1,091 · `af7b3fcaafcb` | **Statutory induction** for early-career teachers: mentors, providers, programme tracking. `9★`, pushed `2026-05-15` — ⚠️ the one idle row here, ~6 months |
+| https://github.com/DFE-Digital/npq-registration | 🟢 **MIT** (same notice) | `main` · `LICENCE` | 1,091 · `af7b3fcaafcb` | **CPD at national scale** — National Professional Qualification registration and funding eligibility. `8★`, pushed `2026-11-27`. 🟢 The only open implementation of a *funded teacher-CPD entitlement* this base has located |
+| https://github.com/DFE-Digital/teaching-vacancies | 🟢 **MIT** — *"Copyright (c) 2018 Department for Education - Digital"* | `main` · `LICENSE` | 1,092 · `c561ea849ed6` | England's **national teaching-vacancies service** — the labour-market side. `27★`, pushed `2026-11-28` |
+| https://github.com/DFE-Digital/get-into-teaching-app | 🟢 **MIT** (same notice) | `master` · `LICENCE` | 1,091 · `af7b3fcaafcb` | Recruitment funnel and candidate nurture. `25★`, pushed `2026-11-27`. 🔵 Note the `master` default branch |
+| https://github.com/DFE-Digital/publish-teacher-training | 🟢 **MIT** (same notice) | `main` · `LICENSE` | 1,091 · `af7b3fcaafcb` | Provider-side publication of training courses. `12★`, pushed `2026-11-27` |
+| https://github.com/DFE-Digital/dfe-analytics | 🟢 **MIT** — *"Copyright 2022 **Duncan Brown**"* | `main` · **`MIT-LICENSE`** | 1,052 · `3f9964f228bc` | The Rails event-analytics gem the services above emit through. `12★`, pushed `2026-11-26`. 🔴 **Two anomalies in one row — see `T95`:** the grant is at **`MIT-LICENSE`**, which the `LICEN[CS]E*` prefix glob `p966` prescribed **cannot match**; and the copyright holder is **an individual, not the Crown**, unlike every other row in this department |
+
+### 🟢 Three cross-pass byte-level reproductions, which is what makes the two corrections below trustworthy
+
+| Artefact | This pass | Previously published | Verdict |
+|---|---|---|---|
+| `DFE-Digital/apply-for-teacher-training` `LICENCE` | 1,094 · `1018ba112e86` | `p942`: 1,094 · `1018ba112e86` | 🟢 **Exact** |
+| `DFE-Digital/claim-additional-payments-for-teaching` `LICENCE` | 1,099 · `7d38b1b17881` | `p942`: 1,099 · `7d38b1b17881` | 🟢 **Exact** |
+| `DFE-Digital/teacher-training-entitlement` `LICENCE` | 1,091 · `af7b3fcaafcb` | `p942`: 1,091 · `af7b3fcaafcb` | 🟢 **Exact** |
+| `apache/fineract` `LICENSE_SOURCE` | 12,315 · `7e3b13f42d05` | `p966`: 12,315 · `7e3b13f42d05` | 🟢 **Exact** |
+| `openfisca/openfisca-france` `LICENSE.AGPL.txt` | 34,520 · `76a97c878c9c` | `p966`: 34,520 · `76a97c878c9c` | 🟢 **Exact** |
+| `UniTime/unitime` `LICENSE` | 11,357 · `58d1e17ffe51` | `p966`: `killbill` Apache-2.0, 11,357 · `58d1e17ffe51` | 🟢 **Byte-identical across publishers and passes** |
+| `OpenG2P/openg2p-program` `LICENSE` | 7,652 · `e3a994d82e64` | `p966`: 7,652 (hash not published) | 🟢 Length reproduced; **and byte-identical to `iHRIS/iHRIS`** — see below |
+
+🔵 **`p942`'s and `p966`'s numbers are correct.** This matters because for two hours of this pass my own harness disagreed with both by exactly −1 B on every file; the cause was mine, is now isolated, and is written up as `T94`.
+
+### 🔴 Three grant-filename spellings inside one organisation — which refines `p942`'s finding rather than repeating it
+
+`p942` established that **`LICENCE` is a jurisdictional cluster, not a typo.** This pass measures something narrower and more awkward: **within the single UK publisher `DFE-Digital`, eleven repositories use three different names** — `LICENSE` (×4: teaching-record-system, apply-for-qualified-teacher-status, teaching-vacancies, publish-teacher-training), `LICENCE` (×6), and **`MIT-LICENSE`** (×1). 🟢 **So the spelling is not predictable from the jurisdiction either.** It is per-repository, inside one department, and the only safe procedure is to stop predicting it (`T95`).
+
+### 🟢 `T89` at its tightest: one publisher, one licence, length collisions with different bytes
+
+- **MIT at `1,091 B` with two different hashes:** `af7b3fcaafcb` (six repositories — `register-trainee-teachers`, `npq-registration`, `early-careers-framework`, `get-into-teaching-app`, `publish-teacher-training`, and `p942`'s `teacher-training-entitlement` — byte-identical) **versus** `d2fd3c4e1918` (`teaching-record-system`).
+- **MIT at `1,099 B` with two different hashes:** `494f4e762401` and `7d38b1b17881`.
+- The only textual difference is the copyright line. 🔴 **A length-or-hash allowlist keyed on "the DfE MIT licence" would therefore reject four of this department's own repositories.** `T89` needs no amendment; this is the cleanest demonstration of it the base has.
+
+## The staff system of record — uniformly copyleft, measured `p975`
+
+🔴 **Every HR system of record in this plane is copyleft, without exception.** This is the mirror image of the deployment and credential layers below it, and it is the same split `T91` found in the money plane — with a different cast.
+
+| Repo | Licence (byte-read) | Branch · path | Bytes · `sha256₁₂` | Role · state |
+|---|---|---|---|---|
+| https://github.com/frappe/hrms | 🔴 **GPL-3.0** | `develop` · `license.txt` | 34,916 · `f333043685c8` | Frappe HR — HR, leave, attendance, **payroll**. `9,134★`, pushed `2026-11-29`. 🟢 **Note the contrast with its own sibling:** `p966` found `frappe/education` serving a **19-byte claim** (`license.txt`, *"License: GNU GPL V3"*). The same publisher serves the full canonical text here. **Grant quality varies per repository even within one vendor** |
+| https://github.com/horilla/horilla-hr | 🔴 **LGPL-2.1** | `2.0` · `LICENSE` | 26,526 · `20c17d8b8c48` | Horilla HR — recruitment, onboarding, appraisal, payroll. `1,531★`, pushed `2026-11-28`. 🔴 **Renamed: `horilla-opensource/horilla` → `horilla/horilla-hr`** — see `T98`. Default branch is **`2.0`**, neither `main` nor `master` |
+| https://github.com/orangehrm/orangehrm | 🔴 **GPL-3.0** | `main` · `LICENSE` | 35,823 · `230184f60bae` | OrangeHRM — the longest-standing open HRIS. `1,164★`, pushed `2026-11-20` |
+| https://github.com/iHRIS/iHRIS | 🔴 **LGPL-3.0** | `master` · `LICENSE` | 7,652 · `e3a994d82e64` | iHRIS — the reference **public-sector workforce registry**, built for health ministries and the closest existing analogue to a national teacher registry outside the UK. `41★`, pushed `2026-11-16`. 🟢 **Byte-identical LGPL-3.0 to `OpenG2P/openg2p-program`** — a health-workforce NGO and a govtech payments publisher shipping the same bytes |
+
+🔵 **GPL-3.0 now observed at four lengths across this base:** 34,916 (`frappe/hrms`), 35,140 (`LearningLocker`), 35,149 (`p966`: `frappe/erpnext` = `pkp/ojs`), 35,823 (`orangehrm`) — four lengths, four hashes.
+
+## Teacher deployment, CPD evidence and portable credentials — where the permissive code actually is. Added `p975`
+
+🟢 **The commercially usable layer of the teacher-workforce plane is not the HR system — it is the solver, the evidence ledger and the credential.** All five rows are Apache-2.0 or MIT.
+
+| Repo | Licence (byte-read) | Branch · path | Bytes · `sha256₁₂` | Role |
+|---|---|---|---|---|
+| https://github.com/TimefoldAI/timefold-solver | 🟢 **Apache-2.0** | `main` · `LICENSE.txt` | 11,358 · `cfc7749b96f6` | Constraint solver with first-party **employee-rostering and school-timetabling** quickstarts. `1,886★`, pushed `2026-11-28`. The OptaPlanner successor; **the engine for teacher deployment, cover and timetable repair** |
+| https://github.com/UniTime/unitime | 🟢 **Apache-2.0** | `master` · `LICENSE` | 11,357 · `58d1e17ffe51` | UniTime — university course timetabling **including instructor assignment**, in production at real universities. `365★`, pushed `2026-11-24`. Ships `NOTICE` 22,526 · `20e02f144d65`, *"Copyright 2015, The Apereo Foundation"* — 🟢 **an Apereo project that is Apache-2.0, unlike the Apereo-adjacent copyleft this base holds elsewhere** |
+| https://github.com/yetanalytics/lrsql | 🟢 **Apache-2.0** | `main` · `LICENSE` | 11,357 · `c71d239df917` | SQL LRS — an **xAPI Learning Record Store**. `144★`, pushed `2026-11-14`. The CPD evidence ledger: every teacher training interaction as a statement you can audit. 🔵 `11,357 B` **with a different hash from UniTime's** — `T89` again |
+| https://github.com/digitalcredentials/learner-credential-wallet | 🟢 **MIT** — *"Copyright (c) 2021-2026 Digital Credentials Consortium"* | `main` · `LICENSE` | 1,092 · `1032f65dd2f6` | DCC wallet for W3C Verifiable Credentials. `91★`, pushed `2026-10-15`. **A teacher's licensure and CPD record, portable between employers and jurisdictions** |
+| https://github.com/1EdTech/openbadges-validator-core | 🟢 **Apache-2.0** | `develop` · `LICENSE` | 13,185 · `ba1f153bdba3` | Open Badges validation from the standards body. `61★`, pushed `2025-11-04` — ⚠️ **~13 months idle**, stated rather than shelved quietly. 🔵 Apache-2.0 at a length this base has not seen: **13,185 B** |
+
+🔵 **Apache-2.0 is now observed at ten distinct lengths** across `p966` and `p975`: 10,172 · 10,173 · 10,174 · 11,311 · 11,357 (×2 hashes) · 11,358 · 11,408 · 12,315 · 13,185 · 15,984 — including a three-way ±1 B cluster at 10,172/10,173/10,174.
+
+## The education record spine, by region — permissive outside the UK too. Added `p975`
+
+| Repo | Licence (byte-read) | Branch · path | Bytes · `sha256₁₂` | Region · role |
+|---|---|---|---|---|
+| https://github.com/Ed-Fi-Alliance-OSS/Ed-Fi-ODS | 🟢 **Apache-2.0** | `main` · `LICENSE.txt` | 10,172 · `59899c6091b5` | **North America.** The Ed-Fi operational data store. `28★`, pushed `2026-11-27`. 🟢 **Its data standard has a first-class `Staff` domain** — `StaffEducationOrganizationAssignmentAssociation` — so the teacher-as-employee record is modelled here even though no ministry service implements it |
+| https://github.com/Ed-Fi-Alliance-OSS/Ed-Fi-Data-Standard | 🟢 **Apache-2.0** | `v6.2.0` · `LICENSE` | 10,173 · `a6cba85bc92e` | **North America.** `47★`, pushed `2026-11-25`. 🔴 **Default branch is `v6.2.0`** — a version tag as the default branch, a shape this base has not recorded before; a `main`-assuming probe reports it dead |
+| https://github.com/OpenEMIS/core | 🔴 **GPL-2.0** | `master` · `LICENSE` | 15,518 · `b6f03c6715ee` | **Global (UNESCO-backed).** OpenEMIS Core — the ministry EMIS deployed across dozens of education systems, holding institution, student **and teacher** records. `24★`, pushed `2026-11-26`. 🔴 **Renamed from `OpenEMIS/openemis-core`, and that rename nearly cost this pass a false verdict — see `T98`.** Copyleft, so it is an integration target, never a substrate |
+| https://github.com/dhis2/dhis2-core | 🟢 **BSD-3-Clause** — *"Copyright (c) 2004-2025, University of Oslo"* | `master` · `LICENSE` | 1,517 · `4fc00af93f1b` | **Global.** `362★`, pushed `2026-11-28`. The most permissive national-scale aggregate-reporting platform in existence, used for education indicators in several ministries |
+| https://github.com/Sunbird-Ed/SunbirdEd-portal | 🟢 **MIT** — *"Copyright (c) 2018 Project Sunbird"* | `master` · `LICENSE` | 1,072 · `7dde06716f25` | **APAC (India).** `41★`, pushed `2026-02-21` — ⚠️ ~9 months idle at this slug. The portal behind DIKSHA, **India's national teacher-training platform**. 🟢 The org estate is live and permissive: `user:Sunbird-Ed` **58 repos**, `user:project-sunbird` **77 repos**, MIT-dominant |
+| https://github.com/european-commission-empl/European-Learning-Model | 🟡 **EUPL-1.2** | `master` · **`license`** | 13,865 · `6e5399ad2f45` | **EMEA.** The EU's learning/credential data model — the schema behind Europass digital credentials. `54★`, pushed `2024-02-14` — ⚠️ **~21 months idle.** 🔴 **Two instrument traps in one repository, see `T95`:** the grant is at all-lowercase **`license`** with no extension, and a **badge image** named `licence-EUPL 1.2-brightgreen.svg` sits beside it, which any filename-matching detector will happily report as the grant |
+
+### 🔴 Dead and unreachable addresses, documented so nobody shelves them later by description
+
+| Address | Channel result | Verdict |
+|---|---|---|
+| `concentricsky/badgr-server` | `git ls-remote` → **credential prompt** | ⚫ Badgr's historical home. Absent or private at this slug. The reference Open Badges *server* has no public address this pass could find |
+| `1EdTech/badgr-server` | `git ls-remote` → **credential prompt** | ⚫ The obvious successor slug is also not public |
+| `OpenEMIS/openemis-classroom` | `git ls-remote` → **credential prompt** | ⚫ Not public |
+| `user:USDepartmentofEducation`, `user:usedgov` | `search/repositories` → **HTTP 422** | ⚫ **No US federal education code estate was located** — see `intel/market.md`, North America |
+| `user:MinEducacionCO`, `user:SEP-mx`, `user:mineduc-cl`, `user:educar-ar`, `user:inep-gov-br` | `search/repositories` → **HTTP 422** each | ⚫ **No LATAM education-ministry estate was located.** The queries are recorded in `intel/market.md`, LATAM, so the next pass does not re-buy them |
+
+⚠️ **`T98` applies to every 422 above: the `user:`/`repo:` qualifier returns one message for three different states** — renamed, absent, and not-permitted. A 422 is therefore **"not found at this handle"**, never "does not exist".
+
+### ⚠️ Instrument limitation carried forward from `p966`, unchanged
+
+The `repos/{owner}/{repo}` endpoint still returns *"GitHub access to this repository is not enabled for this session"* for every repository outside this session's authorised set, so `p965`'s HEAD-commit-date-versus-`pushed_at` divergence check **could not be run this pass either**. 🟢 **Every date in this file's new sections is `pushed_at` from `search/repositories`, which is an upper bound on freshness.** 🔵 **But the default branch and the root tree listing above were taken from `git ls-remote` and `git ls-tree`, which are authoritative and need no API permission** — that is a strict improvement over `p966`, which had to guess filenames.
