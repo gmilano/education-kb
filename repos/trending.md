@@ -1,8 +1,47 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
+
+## `2026-12-01` (p983) — **The school-bus-specific repository tier holds 13 stars in total, half of it ungranted, while the permissive routing substrate beneath it holds over 55,000 and three of its members shipped during the window. The open-source answer to a £2.32bn-a-year statutory duty is six repositories, and the most finished one has no licence.**
+
+⏱️ **Measurement window `2026-12-01T06:05Z` – `2026-12-01T06:49Z`.** Licences **read by bytes** from `raw.githubusercontent.com`, never taken from the API label — this window has three repos where label and text disagree (`983-T4`). All 28 addresses verified live with `git ls-remote`: **28/28 resolved, 0 dead.**
+
+### `983-R1` 🔴 The school-bus tier, in full — six repositories, 13 stars
+| Repo | Licence (byte-read) | ★ | Pushed |
+|---|---|---|---|
+| [`NeelBansal22/SBRP`](https://github.com/NeelBansal22/SBRP) | 🟢 MIT · 1,070 B · `7b05a0e88b48` | 6 | 2023-09-10 |
+| [`shubhika03/School-Bus-Route-Optimization`](https://github.com/shubhika03/School-Bus-Route-Optimization) | 🔴 **NO GRANT** | 5 | 2023-01-06 |
+| [`sebastian-quintero/school-bus-router`](https://github.com/sebastian-quintero/school-bus-router) | 🟢 MIT · 1,075 B · `1920f735b902` | 2 | 2021-02-03 |
+| [`jcirni/school-bus-router`](https://github.com/jcirni/school-bus-router) | 🟢 MIT · 1,075 B · `8fb07e0d8f81` | 0 | 2026-10-22 |
+| [`NikhilParashar23/RouteCraft`](https://github.com/NikhilParashar23/RouteCraft) | 🔴 **NO GRANT** | 0 | 2026-11-01 |
+| [`VinayakTG/SchoolBUS`](https://github.com/VinayakTG/SchoolBUS) | 🔴 **NO GRANT** | 0 | 2025-01-22 |
+
+🔴 **`RouteCraft` is the cruellest row:** the most complete artefact on the plane — OSM + OSRM + OR-Tools + scikit-learn behind a Next.js front end — and **no licence**, so the one thing that looks production-shaped cannot be used. 🟡 A same-size/different-hash pair sits in this table: `jcirni` and `sebastian-quintero` are **both 1,075 B** with different hashes, differing only in holder and year. Byte length is not an identity for a grant.
+
+### `983-R2` 🟢 The substrate beneath it — permissive, large, and shipping during the window
+| Repo | Licence (byte-read) | Bytes · `sha256` | ★ | Pushed |
+|---|---|---|---|---|
+| [`google/or-tools`](https://github.com/google/or-tools) | 🟢 Apache-2.0 | 12,419 · `5dc80eb1dfbf` | 14,477 | 2026-11-30 |
+| [`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-backend) | 🟢 BSD-2-Clause | 1,297 · `df207517bc08` | 8,258 | 2026-11-29 |
+| [`traccar/traccar`](https://github.com/traccar/traccar) | 🟢 Apache-2.0 | 11,358 · `cfc7749b96f6` | 8,220 | **2026-12-01** |
+| [`graphhopper/graphhopper`](https://github.com/graphhopper/graphhopper) | 🟢 Apache-2.0 | 11,359 · `600cc67cc4cb` | 6,840 | 2026-11-30 |
+| [`valhalla/valhalla`](https://github.com/valhalla/valhalla) | 🟢 **MIT** (in `COPYING`) | 1,135 · `8bdb14aebb00` | 6,504 | 2026-11-30 |
+| [`gboeing/osmnx`](https://github.com/gboeing/osmnx) | 🟢 MIT | 1,109 · `91d4120f9d95` | 5,914 | 2026-11-18 |
+| [`komoot/photon`](https://github.com/komoot/photon) | 🟢 Apache-2.0 | 11,357 · `c71d239df917` | 3,228 | 2026-11-23 |
+| [`VROOM-Project/vroom`](https://github.com/VROOM-Project/vroom) | 🟢 BSD-2-Clause | 1,296 · `60cc4d664a30` | 1,929 | 2026-11-27 |
+| [`TimefoldAI/timefold-solver`](https://github.com/TimefoldAI/timefold-solver) | 🟢 Apache-2.0 | 11,358 · `cfc7749b96f6` | 1,888 | 2026-11-30 |
+| [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | 🟢 Apache-2.0 | 11,327 · `4ca8bf86d222` | 435 | **2026-12-01** |
+
+🔴 **Copyleft edge of the same layer — permissive exits exist for every one:** [`osm-search/Nominatim`](https://github.com/osm-search/Nominatim) GPL-3.0 (34,674 B `fb981668c18a`, 4,583★) → use **photon**; [`opentripplanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) **LGPL** (2,195 B, 2,789★) → **gtfs-validator** + own solver; [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) GPL-3.0 (35,150 B `6ba8958ca511`, 1,999★, pushed **2026-12-01**) and [`pgRouting/pgrouting`](https://github.com/pgRouting/pgrouting) GPL-2.0 (18,092 B `8177f9751321`, 1,448★) → **osrm-backend** BSD-2 or **valhalla** MIT. **No layer of this substrate forces a copyleft choice.**
+
+### `983-R3` 🟡 Apache-2.0: five labels, five byte counts, three hashes
+`photon` **11,357 B** `c71d239df917` is the canonical control this base has used since `p761`. `traccar` and `timefold-solver` are **byte-identical to each other** at **11,358 B** `cfc7749b96f6`. `graphhopper` **11,359 B**. `gtfs-validator` **11,327 B**. `betagouv/tous-a-bord-data` **11,324 B**. `or-tools` **12,419 B** (bundles additional terms). Equal label, unequal bytes — so a byte count alone identifies a grant no better than the label does. Only hash **plus** title line **plus** holder line does.
+
+### `983-R4` 🔵 What the two tiers together say
+Over **55,000 stars** of permissive, actively-shipped routing, geocoding, solving and telemetry sit one layer below a plane that costs England **£2.32bn a year** — and the layer that would connect them is **six repositories holding 13 stars, three of which are ungranted**. The substrate solved the problem that had no owner; nobody has built the part that has a statute. Same conclusion as the cruise plane, reached on a completely different stack: **the volunteer routes, the obligated party does not code.**
+
 
 ## `2026-11-30` (p979) — **The top result for `cafeteria`, `school feeding` and `food waste school` is the Bee Movie screenplay — pasted into a repository *description* field at 113,241 bytes, which GitHub does not cap and does index. And the licence rule this base published one pass ago reports jQuery's MIT as the grant on England's live free-school-meals service.**
 

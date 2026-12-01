@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # Vertical solutions — education
@@ -1102,3 +1102,23 @@ This base already holds **Odoo (LGPL-3.0)** and **OpenEduCat (LGPL-3.0)** as the
 - **No open allergen-matrix system**, which is the one thing a dated statute now requires (England, 1 September 2026).
 - **No open cold-chain or dispatch-window monitor**, which is the binding constraint in the largest school-feeding programme ever attempted (Indonesia's MBG, ~58 M recipients, with a mandated 4-hour consumption window after 560 recorded poisoning incidents).
 - **Probed and not found: DHIS2 and ODK for nutrition.** `org:dhis2 nutrition` returned **0** repositories. Both platforms are real and widely used for health data collection, but no nutrition- or school-feeding-specific module was located in this window, so neither is listed above. That is an **informed gap**, not a verdict on the platforms.
+
+## `p983` — The home-to-school journey: the vertical exists, has the module, and is LGPL-3 with a 404 in its own licence
+
+⏱️ Window `2026-12-01T06:05Z` – `06:49Z`. Licence read by bytes.
+
+Unlike the cruise plane in the travel base — where the recommendation had to be *"there is no vertical"* — **this plane has a real one.**
+
+| Platform | Licence (byte-read) | ★ | Forks | Pushed | Transport scope |
+|---|---|---|---|---|---|
+| [`openeducat/openeducat_erp`](https://github.com/openeducat/openeducat_erp) | 🔴 **LGPL-3** · 8,241 B · `sha256 528f84036800` (API label: `NOASSERTION`) | 918 | 798 | 2026-11-25 | Bus routes, stop assignment, vehicle tracking, driver assignment, transport-fee billing — in the free community edition |
+
+**What the bytes say, in its own words:** *"OpenEduCat is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3 (LGPLv3), as included below."* It opens by directing the reader to a `COPYRIGHT` file for copyright information — **and that file returns 404.** So the holder of the 918-star education ERP is, as published, unnamed by the document that claims to name it. The grant itself is intact and readable; the attribution it promises is missing.
+
+🟢 **Verdict — usable, with the boundary drawn at the module, not inside it.** LGPL-3 is weak copyleft: it reaches the *module* you link into it, not your whole stack. OpenEduCat is built on the Odoo framework, so the practical boundary is the one the framework already gives you — keep Globant work in **separate Odoo modules and behind the HTTP/RPC boundary**, and do not vendor OpenEduCat source into a proprietary deliverable. A second option on the same terms exists: the Odoo 19 app `sds_school_management` (LGPL-3) carries its own transport module with routes, pickup points, monthly fares and per-student route subscriptions, but it is distributed through `apps.odoo.com` rather than a verifiable git address, so **it is named here and deliberately not tabled** — this shelf only tables addresses that `git ls-remote` resolved.
+
+🔴 **The gap the vertical does not close, and it is the billable half.** OpenEduCat's transport module manages *routes, vehicles, drivers and fees* — the **operation**. It does not model **entitlement**: who is statutorily *owed* a journey, on what distance or safety ground, from which qualifying school, with what appeal trail. In England that determination is national law (`983-M-EMEA`); in Brazil it is a per-capita census count that sets the money (`983-M-LATAM`). Every verified open artefact that touches entitlement is ungranted (`983-A2`). So the stack is:
+
+> **OpenEduCat LGPL-3 (behind a module boundary) for the operation + `or-tools`/`vroom`/`valhalla`/`osrm` permissive for the journey + `traccar` Apache-2.0 for the vehicle + ENTITLEMENT WRITTEN FROM SCRATCH.**
+
+This is the third consecutive plane across this fleet where the permissive substrate is strong, the vertical is at best weak-copyleft, and the layer carrying the legal obligation has to be built — and the first where the vertical actually exists and still does not cover it.

@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # Top AI agents — education
@@ -1830,3 +1830,44 @@ Every row: root grant streamed with `curl -o` (never command substitution — `p
 
 ### `979-A2` 🔵 The only agents on this plane are allergen agents, and the only dated statutory duty on this plane is an allergen duty
 England's new statutory school-allergy guidance (widely called **Benedict's Law**) takes effect **1 September 2026**, requiring whole-school allergy policies, trained catering staff and cross-checking supplier labels against the school's **allergen matrix** — on top of **Natasha's Law** (PPDS labelling, in force since October 2021), which already reaches school kitchens and canteens. The template authors aimed at the right target. Nobody has shipped it. `compose/patterns.md` **P517** is the build, and it refuses to clear a dish.
+
+## `p983` — The home-to-school journey: the statutory layer exists in code, every piece of it is ungranted, and the only permissive eligibility artefact was published by a government that was not talking about schools
+
+⏱️ **Measurement window `2026-12-01T06:05Z` – `2026-12-01T06:49Z`.** All ★, forks, `pushed_at`, `created_at` and licence byte-reads taken inside it. Frontmatter and commit date are the same day.
+
+🔵 **Plane: the home-to-school journey as a statutory operation** — entitlement and eligibility, walking-distance measurement, route and vehicle assignment, shared-vehicle planning, driver supply, safety evidence. Chosen by a word-boundary census of the eight live files **before any web search**, against a corpus of 186,525 lines: `home-to-school` **0**, `home to school` **0**, `pupil transport` **0**, `transport eligib` **0**, `walking distance` **0**, `stop-arm` **0**, `Clean School Bus` **0**, `carpool` **0**, `crossing guard` **0**, `isochrone` **0**, `bell time` **0**, `Caminho da Escola` **0**, `bus route` **1**, `telematics` **1**, `GTFS` **2**, `school transport` **4**, `school bus` **5**.
+
+🟡 **What was NOT virgin, and is declared so rather than resold as new:** the *solver and geocoding substrate* is already in this base — `Timefold` **71**, `OR-Tools` **41**, `OSRM` **15**, `Valhalla` **13**, `OptaPlanner` **12**, `VROOM` **9**, `GraphHopper` **7**, `geocod` **13**. Those arrived through the timetabling planes. This pass does not re-discover them; it measures what sits *between* them and a statutory duty.
+
+🟡 **Two anchors looked non-zero and were not.** `508B` returned **4** and every one is hex inside a published `sha256` fixture, not the statute — the same substring trap as `IMO`/`port` in the travel base. `PNATE` returned **2** and both are one incidental line inside a Brazilian FNDE data repo listing transfer types; the programme has never been a plane here.
+
+### `983-A1` 🔴 The agent tier, with the queries that produced it
+| Query | Total | What actually came back |
+|---|---|---|
+| `school transport agent` | **3** | A Dutch `SKILL.md` bundle, a 2019 university shuttle, an MCP server for neighbourhood data. **Nothing operational.** |
+| `school bus agent` | **12** | 🔴 Top result **by stars (230★)** is [`danderfer/Comp_Sci_Sem_2`](https://github.com/danderfer/Comp_Sci_Sem_2) — **the Bee Movie script**, 33.9 MB, created 2022-06-07. See `983-A4`. |
+| `home to school transport` | **12** | Three genuinely on-plane (`983-A2`), all ungranted |
+| `transport eligibility` | **18** | One permissive artefact and it is a national government's, for public-transport social fares, not schools (`983-A3`) |
+| `pupil transport` | **4** | Nothing deliverable |
+| `school bus electrification` | **4** | Nothing deliverable |
+
+For contrast, inside the same window: `school bus tracking` **676** and `transporte escolar` **436**. The plane is not unpopulated — it is populated almost entirely by coursework CRUD trackers, and empty exactly where a statutory duty attaches.
+
+### `983-A2` 🔴 The three repositories that do the statutory work — and the licence result is unanimous
+| Repo | What it does | Licence (root, 2 branches × 4 names) | ★ | Created | Pushed |
+|---|---|---|---|---|---|
+| [`gingermuaz/home-to-school`](https://github.com/gingermuaz/home-to-school) | **"Route planner for SEND home-to-school transport: works out which pupils can share a vehicle"** — the exact lever ADEPT published in April 2026 | 🔴 **NO GRANT** — no `LICENSE`/`LICENSE.md`/`LICENSE.txt`/`COPYING` on `main` or `master` | 0 | **2026-11-28** | **2026-11-29** |
+| [`Scipio94/LEA-Transportation-Milage-Project`](https://github.com/Scipio94/LEA-Transportation-Milage-Project) | Walking distance from a pupil's home address — the s508B measurement itself, via the Google Maps API | 🔴 **NO GRANT** | 1 | — | 2026-04-08 |
+| [`Khyu21/municipal-transport-eligibility-system`](https://github.com/Khyu21/municipal-transport-eligibility-system) | Determines citizen eligibility for municipal transport assistance | 🔴 **NO GRANT** | 1 | — | 2026-06-07 |
+
+🔴 **Three for three.** The code that touches the entitlement decision is the code with no licence on it. `gingermuaz/home-to-school` is the sharpest single artefact of this pass: **415 KB, created three days before the window, zero stars, and no grant** — somebody built the shared-vehicle planner that England's county-council best practice asks for, last week, and did not license it. It is not adoptable and it is not noise; it is demand with no grant attached.
+
+### `983-A3` 🟢 The one permissive eligibility artefact in the window — and it is not about schools
+| Repo | Licence (byte-read) | ★ | Pushed | What it is |
+|---|---|---|---|---|
+| [`betagouv/tous-a-bord-data`](https://github.com/betagouv/tous-a-bord-data) | 🟢 **Apache-2.0** · 11,324 B · `sha256 50e6751797c5` | 2 | 2025-06-27 | **French government** (`betagouv`) dataset of *eligibility criteria for social public-transport fares* |
+
+This **refines, and does not break,** the pattern healthcare `c16` opened and travel `c18` qualified — *whoever publishes the norm licenses it properly*. Here a state **does** publish eligibility criteria, permissively, as data. It is simply a transport ministry publishing transport fares. **No education authority in the window publishes its home-to-school eligibility rules as licensed data** — and in England those rules are statutory, national, and identical across 150+ authorities. The pattern holds; the gap is that the obligated publisher is the one who has not published.
+
+### `983-A4` 🟡 The collision, measured so the next pass does not pay for it again
+`school bus agent` → **12**, and the top result by stars is the **Bee Movie script** (230★, 43 forks). Others in the same leg: a COVID-19 agent-based bus simulation, a 2020 bus-delay form, a business-profile app matched on "business". The single on-plane item in that leg, [`shanshanhli-oss/Holly-bus-agent`](https://github.com/shanshanhli-oss/Holly-bus-agent) ("automated bus reminder for school run"), is **0★ and ungranted**. In GitHub search, `agent` on this plane retrieves agent-*based simulation* and the word *business*, not LLM agents.

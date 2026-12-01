@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # Foundational repos — education
@@ -1866,3 +1866,58 @@ The `repos/{owner}/{repo}` endpoint still returns *"GitHub access to this reposi
 | [victoryacon-lab/PAE](https://github.com/victoryacon-lab/PAE) | 0 | 2026-11-03 | zero licence blobs in tree | *Programa de Alimentación Escolar* (Colombia) |
 
 🔵 **The buy-vs-build verdict, stated plainly.** The permissive shelf gives you **solvers, nutrient tables, a kitchen stock system and a recipe format**. It gives you **no entitlement engine, no procurement compliance, no allergen matrix, no kitchen dispatch and no social-control audit trail** — and every artefact that *does* hold one of those is either ungranted (five above, one with 2,422 commits), copyleft (OpenLMIS, farmOS, MerendaMais), or dead. A school-feeding engagement is a **build on a permissive substrate**, not an adoption.
+
+## `p983` — The home-to-school substrate: three layers, and the licences run opposite to where the statutory money is
+
+⏱️ Window `2026-12-01T06:05Z` – `06:49Z`. **Every licence below was read by bytes from `raw.githubusercontent.com`, not taken from the API label** — this pass has three cases where the label and the text disagree (`983-F3`).
+
+### `983-F1` 🟢 Layer 1 — routing, geocoding and fleet telemetry: alive, large, and mostly permissive
+| Repo | Licence (byte-read) | Bytes · `sha256` | ★ | Forks | Pushed |
+|---|---|---|---|---|---|
+| [`google/or-tools`](https://github.com/google/or-tools) | 🟢 **Apache-2.0** | 12,419 B · `5dc80eb1dfbf` | 14,477 | 2,572 | 2026-11-30 |
+| [`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-backend) | 🟢 **BSD-2-Clause** | 1,297 B · `df207517bc08` (`LICENSE.TXT`) | 8,258 | 3,991 | 2026-11-29 |
+| [`traccar/traccar`](https://github.com/traccar/traccar) | 🟢 **Apache-2.0** | 11,358 B · `cfc7749b96f6` | 8,220 | 3,511 | **2026-12-01** |
+| [`graphhopper/graphhopper`](https://github.com/graphhopper/graphhopper) | 🟢 **Apache-2.0** | 11,359 B · `600cc67cc4cb` | 6,840 | 1,986 | 2026-11-30 |
+| [`valhalla/valhalla`](https://github.com/valhalla/valhalla) | 🟢 **MIT** — *in `COPYING`, not in `LICENSE.md`* | 1,135 B · `8bdb14aebb00` | 6,504 | 1,046 | 2026-11-30 |
+| [`gboeing/osmnx`](https://github.com/gboeing/osmnx) | 🟢 **MIT** | 1,109 B · `91d4120f9d95` | 5,914 | 899 | 2026-11-18 |
+| [`komoot/photon`](https://github.com/komoot/photon) | 🟢 **Apache-2.0** | 11,357 B · `c71d239df917` | 3,228 | 384 | 2026-11-23 |
+| [`VROOM-Project/vroom`](https://github.com/VROOM-Project/vroom) | 🟢 **BSD-2-Clause** | 1,296 B · `60cc4d664a30` | 1,929 | 458 | 2026-11-27 |
+| [`TimefoldAI/timefold-solver`](https://github.com/TimefoldAI/timefold-solver) | 🟢 **Apache-2.0** | 11,358 B · `cfc7749b96f6` | 1,888 | 247 | 2026-11-30 |
+| [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | 🟢 **Apache-2.0** | 11,327 B · `4ca8bf86d222` | 435 | 135 | **2026-12-01** |
+
+🔴 **And the copyleft edge of the same layer — do not embed these:**
+| Repo | Licence (byte-read) | Bytes · `sha256` | ★ | Pushed |
+|---|---|---|---|---|
+| [`osm-search/Nominatim`](https://github.com/osm-search/Nominatim) | 🔴 **GPL-3.0** | 34,674 B · `fb981668c18a` (`COPYING`) | 4,583 | 2026-11-29 |
+| [`opentripplanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) | 🔴 **LGPL** | 2,195 B · `c06d1c949652` | 2,789 | 2026-11-30 |
+| [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) | 🔴 **GPL-3.0** | 35,150 B · `6ba8958ca511` | 1,999 | **2026-12-01** |
+| [`pgRouting/pgrouting`](https://github.com/pgRouting/pgrouting) | 🔴 **GPL-2.0** | 18,092 B · `8177f9751321` | 1,448 | 2026-11-30 |
+
+**Permissive exit for every copyleft item above:** geocoding `Nominatim` GPL-3 → **`komoot/photon` Apache-2.0**; routing `openrouteservice` GPL-3 / `pgrouting` GPL-2 → **`osrm-backend` BSD-2** or **`valhalla` MIT**; transit graph `OpenTripPlanner` LGPL → **`gtfs-validator` Apache-2.0** for the feed, with the journey solved in `vroom`/`or-tools`. No layer of this substrate forces a copyleft choice.
+
+### `983-F2` 🔴 Layer 2 — the school-bus-specific tier: six repositories, **13 stars between them**
+| Repo | Licence (byte-read) | ★ | Pushed |
+|---|---|---|---|
+| [`NeelBansal22/SBRP`](https://github.com/NeelBansal22/SBRP) | 🟢 MIT · 1,070 B · `7b05a0e88b48` | 6 | 2023-09-10 |
+| [`shubhika03/School-Bus-Route-Optimization`](https://github.com/shubhika03/School-Bus-Route-Optimization) | 🔴 **NO GRANT** | 5 | 2023-01-06 |
+| [`sebastian-quintero/school-bus-router`](https://github.com/sebastian-quintero/school-bus-router) | 🟢 MIT · 1,075 B · `1920f735b902` | 2 | 2021-02-03 |
+| [`jcirni/school-bus-router`](https://github.com/jcirni/school-bus-router) | 🟢 MIT · 1,075 B · `8fb07e0d8f81` | 0 | 2026-10-22 |
+| [`NikhilParashar23/RouteCraft`](https://github.com/NikhilParashar23/RouteCraft) | 🔴 **NO GRANT** | 0 | 2026-11-01 |
+| [`VinayakTG/SchoolBUS`](https://github.com/VinayakTG/SchoolBUS) | 🔴 **NO GRANT** | 0 | 2025-01-22 |
+
+🔴 **13 stars across the entire school-bus tier, against 1,929 for `vroom` alone and 14,477 for `or-tools`.** Half of the tier is ungranted. `RouteCraft` is the most complete of the six — it wires OSM + OSRM + OR-Tools + scikit-learn behind a Next.js front end — and **it has no licence**, so the most finished artefact on the plane is the one that cannot be used.
+
+🟡 **A same-size, different-hash pair inside the MIT family:** `jcirni/school-bus-router` and `sebastian-quintero/school-bus-router` are **both 1,075 B** and hash differently (`8fb07e0d8f81` vs `1920f735b902`) — the bytes differ only in the holder line and year (`2026` vs `Copyright (c) 2021 Sebastian Quintero`). Byte length is not an identity for a grant; only the hash plus the holder line is.
+
+### `983-F3` 🔴 `NOASSERTION` carried three different answers in one window — the label is not data
+| Repo | API label | What the bytes say | Where the text actually is |
+|---|---|---|---|
+| `valhalla/valhalla` | `NOASSERTION` | 🟢 **MIT**, 1,135 B | `LICENSE.md` is **44 bytes** and is a pointer: `For license information see [here](COPYING)` |
+| `opentripplanner/OpenTripPlanner` | `NOASSERTION` | 🔴 **LGPL**, 2,195 B | `LICENSE`, root |
+| `openeducat/openeducat_erp` | `NOASSERTION` | 🔴 **LGPL-3**, 8,241 B | `LICENSE`, root — **but it delegates to a `COPYRIGHT` file that 404s** |
+
+🔴 **A new form of the licence gate, and it is the *delegating root file*.** Previous forms failed because the text was absent, abbreviated, metadata-only, outside the root, bundled three-to-a-file, body-damaged, or an unfilled template with no named holder. These two fail differently: the root file **is** present, **is** correctly named, and contains a **cross-reference instead of a grant**. The distinction that matters is whether the target resolves — `valhalla`'s does (`COPYING`, MIT, clean), `openeducat`'s does not (`COPYRIGHT`, **404**). A root-only check scores both the same, and scores both wrong.
+
+🟡 **Two instrument defects found in this pass's own probe, recorded so they are not rediscovered.** (1) `raw.githubusercontent.com` is **case-sensitive**: `osrm-backend` reads as "no licence at root" against `LICENSE.txt` and resolves instantly against `LICENSE.TXT`. The five-name probe must carry case variants. (2) `grep -o -i 'mit'` on a licence body returns hits from **`permit`** and **`transmit`** — `openeducat`'s LGPL text scored 3 "MIT" that way. Licence family must be matched on a title line, never on a bare substring.
+
+🟡 **Apache-2.0 cross-check, five labels and three hashes:** `photon` **11,357 B** (`c71d239df917`) is the canonical control this base has used since `p761`; `traccar` and `timefold-solver` are **byte-identical to each other** at 11,358 B (`cfc7749b96f6`); `graphhopper` 11,359 B; `gtfs-validator` 11,327 B; `betagouv/tous-a-bord-data` 11,324 B; `or-tools` 12,419 B (bundles additional terms). Equal label, unequal bytes — so the byte count alone never identifies the family either.

@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # Compose patterns — education
@@ -5154,3 +5154,84 @@ git -C "$D" rev-list --count HEAD ; git -C "$D" log --format='%ae' | sort -u | w
 
 ### What it is worth
 🟢 A later pass can tell in four commands whether this inventory was actually run. If a run reports the DfE FSM service as MIT, it is reading vendored jQuery and every licence verdict it produced is suspect; if it reports `or-tools` at 11,357 B, it is reading a canonical template rather than the file.
+
+## P521 — The entitlement ledger: deciding who is *owed* a journey, with the statutory test as code and the officer as the decision-maker — added `p983`
+
+### Why
+England's duty is national, identical across 150+ authorities, and costs **£2.32bn a year for ~520,000 children** with **£415m of overspend** in the audited year (`983-M-EMEA`). Every open artefact that touches the determination is **ungranted** (`983-A2`). There is nothing to fork; there is a statute to implement.
+
+### The build
+1. **Street-network distance, not radius.** `gboeing/osmnx` (MIT, 1,109 B, `91d4120f9d95`) to pull the pedestrian graph; `valhalla` (**MIT**, in `COPYING`, 1,135 B) or `osrm-backend` (BSD-2, `LICENSE.TXT`) to route it. The statutory test is *the shortest route a child, accompanied as necessary, may walk in reasonable safety* — so it is a **pedestrian routing query carrying a safety predicate**, and a straight-line distance is the wrong answer by construction.
+2. **The safety predicate as reviewable data**, not a model opinion: footway presence, lighting, crossing type, severance by classified road — each a tagged OSM attribute with a named source and a timestamp.
+3. **Nearest qualifying school** resolved against the authority's own school list, with the qualifying test (not merely "nearest") recorded per candidate.
+4. **The four limbs evaluated separately** — distance, unsafe route, SEN/disability/mobility, extended low-income rights — each emitting its own pass/fail **with the evidence that produced it**, because an appeal attacks one limb, not the aggregate.
+5. **`komoot/photon`** (Apache-2.0, 11,357 B — the canonical control text) for address geocoding. 🔴 **Not `Nominatim`** (GPL-3, 34,674 B) in a deliverable.
+
+### Wiring
+`pupil address + school roll → photon (geocode) → osmnx (graph) → valhalla/osrm (walk route + safety attributes) → four-limb evaluator → evidence pack → officer`
+
+### What it is worth
+The product is **not the decision**. It is the **evidence pack and recommendation**, assembled in seconds against a test that currently takes an officer manual map work per child, with every input re-derivable on appeal. The officer determines; the agent assembles. A wrong determination here is an unlawful decision about a named child, which is why this split is the design and not a hedge.
+
+## P522 — The consolidation engine: removing solo taxi runs, which is the one lever the buyer's own national body has already published — added `p983`
+
+### Why
+**ADEPT, April 2026**, names the lever for English authorities: widen operator competition and undertake **whole-school replanning to reduce single-occupancy taxi journeys**. The CCN projects **£3.4bn by 2030/31**; the average SEND transport cost is ~**£8,900 per child per year**. A solo taxi run is the most expensive unit on the plane, and the buyer has already written down that consolidating it is best practice — so the business case does not have to be argued, only executed. In NA the same arithmetic is reached from the other end: driver headcount is **−15% against 2019**, so consolidation is how a fixed roster covers fixed obligations (T106).
+
+### The build
+1. **`VROOM-Project/vroom`** (BSD-2, 1,296 B, `60cc4d664a30`) over **`osrm-backend`** (BSD-2) for the capacitated, time-windowed vehicle routing — this is a VRP with hard individual constraints, not a TSP.
+2. **`TimefoldAI/timefold-solver`** (Apache-2.0, 11,358 B, `cfc7749b96f6` — **byte-identical to `traccar`'s**) where the problem is genuinely a *joint* assignment of pupils, vehicles, escorts and bell times rather than pure routing. This base already knows Timefold from the timetabling planes; here it solves the same shape on a different object.
+3. **`google/or-tools`** (Apache-2.0, 12,419 B) as the CP-SAT fallback for the hard variants.
+4. **Compatibility as hard constraints, not costs:** EHCP-specified vehicle type, escort requirement, wheelchair securement, maximum journey time, and **pupil-pair incompatibility** — a consolidation that breaches one of these is not a cheaper plan, it is a non-plan.
+5. **Procurement-aware output.** The Procurement Act 2023 ended new DPSs; councils are standing up Open Frameworks (Plymouth: 8 years, interim Jan 2026 – Aug 2027). The engine must emit **call-off-shaped routes** for the arrangement the authority actually operates.
+
+### Wiring
+`entitlement ledger (P521) → constraint set (EHCP + escort + time) → vroom/or-tools/timefold → shared-run plan → framework call-off + saving per removed solo run`
+
+### What it is worth
+Priced on **solo runs removed**, against a published per-child cost. 🔴 Note the honest limit: `gingermuaz/home-to-school` (created 2026-11-28) already implements exactly this idea and **has no licence**, so it is evidence the need is live and **not** a starting point.
+
+## P523 — The PNATE reconciler: a per-capita rate times a census count, across 5,079 municipalities — added `p983`
+
+### Why
+Brazil pays the operating subsidy by formula, and both sides of the multiplication are published: **R$ 391.5m** first 2026 instalment to 15 states and **5,079 municipalities**; **Resolution CD/FNDE nº 14 of 2026-08-12** applying a **14.35% linear readjustment**; the base being **rural pupils using school transport from the prior year's census** (2026 uses 2025). This is the LATAM analogue of the Mexican passenger duty the travel base found: **not a format to implement, a calculation to reconcile**, with published effective dates.
+
+### The build
+1. **Rate table with validity intervals** — per-capita values before and after 2026-08-12, so any transfer is recomputed against the rate in force **on its own date**, not today's.
+2. **Census-year binding** — the headcount must be stamped with the census year it came from; a 2026 transfer computed on anything but the 2025 census is an exception by construction.
+3. **Basis filter** — rural *and* transport-using; this is where over-inclusion happens.
+4. **Spend-eligibility check** against the enumerated list (maintenance, fuel and lubricants, insurance, licensing, contracted services) **plus the Caminho da Escola interlock**: entities holding programme vehicles are directed to prioritise PNATE funds on maintaining them, and the two programmes run through different systems (SIGARP for acquisition).
+5. **Exception report, not a dashboard** — each flagged municipality with the rate used, the rate owed, the census year, and the delta.
+
+### Wiring
+`school census (prior year) → rural + transport-using filter → per-capita rate @ transfer date → expected transfer → diff vs actual → exception pack per municipality`
+
+### What it is worth
+The only work on this plane billable by **exception avoided**: stale-rate and wrong-census errors are recoverable, evidenced, and repeat annually across thousands of entities.
+
+## P524 — The AIS-140 evidence keeper: a device mandate whose deadline has already passed — added `p983`
+
+### Why
+Maharashtra's amendment (gazetted **2026-07-16**) requires VLTD-with-panic-button *not inferior to AIS-140*, CCTV with **≥30-day retention**, fire detection, seat belts and digital attendance, with RTA-set fares bounded to **±10%** — and a **three-month compliance window that closed around mid-October 2026**. The sale is therefore **remediation, not readiness** (`983-M-APAC`).
+
+### The build
+1. **`traccar/traccar`** (Apache-2.0, 11,358 B, `cfc7749b96f6`, 8,220★, pushed **2026-12-01**) as the permissive telemetry ingestion point — it already speaks the device protocol families these units use.
+2. **Retention as a provable property**: 30 days of footage with an immutable index — what existed, for which vehicle, over which window — because the obligation is on *retention*, and an operator must be able to show the gap-free interval, not just possess files.
+3. **Fare-bound check** against the RTA-published rate, flagging anything outside ±10%.
+4. **Attendance-to-vehicle reconciliation**: digital attendance that ties a pupil to a *journey*, which is what makes the record evidence rather than a log.
+5. 🔴 **Verify the Gazette before client use.** Every requirement above is news-grade in this window (`983-M-APAC`); the notification text was not read.
+
+### Wiring
+`VLTD/AIS-140 + CCTV → traccar ingestion → gap-free retention index (30d) → fare-bound check vs RTA rate → attendance↔journey reconciliation → operator evidence pack`
+
+### What it is worth
+A lapsed deadline converts a compliance project into an exposure: the operator is already non-compliant, and the deliverable is the evidence that closes it.
+
+## Pattern 19 — "The determination is the product boundary" — added `p983`
+
+Across four regions this plane automates one of exactly two things, and the licence and liability consequences differ completely:
+
+- **A measurement** — distance, journey, occupancy, retention interval. Instrument-derived, re-derivable, safely automated end to end. The permissive substrate covers all of it (`983-F1`).
+- **A determination** — who is *owed* a journey, how much is *owed* to a municipality, whether an operator *complies*. Each names a person or an entity and carries a right of challenge.
+
+**The rule this base takes forward:** the agent may compute, assemble and recommend the determination; the accountable human issues it. The travel base reached the same split from the declaration side (*the agent that does not declare*). This plane sharpens **why**: here the automatable thing is not a filing but a **decision about an individual child**, and the artefact that survives an appeal is the evidence pack — which is also, usefully, the thing that is cheapest to build and the thing nobody has licensed (`983-A2`, declared gap 1).

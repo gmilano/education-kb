@@ -1,8 +1,54 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
+
+## `2026-12-01` (p983) — **Somebody published the SEND shared-vehicle planner that England's county councils asked for in April, three days before this window, at 415 KB — and put no licence on it. All three repositories that touch the statutory entitlement are ungranted; the only permissive eligibility artefact in the window belongs to the French government and is about bus fares, not schools.**
+
+⏱️ **Measurement window `2026-12-01T06:05Z` – `2026-12-01T06:49Z`.** All ★, forks, `created_at`, `pushed_at` and licence byte-reads taken inside it. Frontmatter date and commit date are the same day.
+
+🔵 **Plane: the home-to-school journey as a statutory operation** — entitlement, walking-distance measurement, route and vehicle assignment, shared-vehicle planning, driver supply, safety evidence. Chosen by word-boundary census of the eight live files **before any web search**, over 186,525 lines: `home-to-school` **0**, `pupil transport` **0**, `transport eligib` **0**, `walking distance` **0**, `stop-arm` **0**, `Clean School Bus` **0**, `isochrone` **0**, `bell time` **0**, `Caminho da Escola` **0**, `bus route` **1**, `telematics` **1**, `GTFS` **2**, `school bus` **5**. 🟡 Declared up front: the *solver substrate* was **not** virgin (`Timefold` 71, `OR-Tools` 41, `OSRM` 15, `Valhalla` 13, `VROOM` 9) — it arrived via timetabling, and this pass measures what sits between it and a legal duty, not the solvers themselves.
+
+### `983-T1` 🔴 The agent tier, and the collision that would otherwise cost the next pass an hour
+| Query | Total | Head of the result set |
+|---|---|---|
+| `school transport agent` | **3** | A Dutch `SKILL.md` bundle; a 2019 university shuttle; an MCP neighbourhood-data server |
+| `school bus agent` | **12** | 🔴 **Top by stars (230★): [`danderfer/Comp_Sci_Sem_2`](https://github.com/danderfer/Comp_Sci_Sem_2) — the Bee Movie script**, 33.9 MB |
+| `home to school transport` | **12** | Three on-plane, all ungranted (`983-T2`) |
+| `transport eligibility` | **18** | One permissive artefact, a government's, not about schools (`983-T3`) |
+| `pupil transport` | **4** | Nothing deliverable |
+| `school bus electrification` | **4** | Nothing deliverable |
+
+On this plane GitHub's `agent` token retrieves **agent-*based simulation*** and the word **business** — a COVID-19 bus ABM and a business-profile app both rank above anything operational. Contrast inside the same window: `school bus tracking` **676**, `transporte escolar` **436**. The plane is densely populated with coursework trackers and empty where a duty attaches.
+
+### `983-T2` 🔴 Three for three: the code that touches the entitlement has no grant
+| Repo | What it does | Licence (2 branches × 4 names) | ★ | Created | Pushed |
+|---|---|---|---|---|---|
+| [`gingermuaz/home-to-school`](https://github.com/gingermuaz/home-to-school) | **SEND home-to-school route planner: which pupils can share a vehicle** | 🔴 **NO GRANT** | 0 | **2026-11-28** | **2026-11-29** |
+| [`Scipio94/LEA-Transportation-Milage-Project`](https://github.com/Scipio94/LEA-Transportation-Milage-Project) | Walking distance from pupil home address — the s508B measurement | 🔴 **NO GRANT** | 1 | — | 2026-04-08 |
+| [`Khyu21/municipal-transport-eligibility-system`](https://github.com/Khyu21/municipal-transport-eligibility-system) | Municipal transport-assistance eligibility | 🔴 **NO GRANT** | 1 | — | 2026-06-07 |
+
+🔴 **The headline is the timing.** `gingermuaz/home-to-school` — **415 KB, created 2026-11-28, pushed 2026-11-29, zero stars, no licence** — implements precisely the lever **ADEPT published as best practice in April 2026** (*whole-school replanning to reduce single-occupancy taxi journeys*) for a cost base the NAO measured at **£2.32bn / ~520,000 children / £415m over budget**. It is unusable and it is not noise: it is **demand with no grant attached**, published last week.
+
+### `983-T3` 🟢 One permissive eligibility artefact, and it refines the fleet's standing pattern
+[`betagouv/tous-a-bord-data`](https://github.com/betagouv/tous-a-bord-data) — 🟢 **Apache-2.0**, **11,324 B**, `sha256 50e6751797c5`, 2★, pushed 2025-06-27: the **French government's** dataset of *eligibility criteria for social public-transport fares*.
+
+healthcare `c16` found *whoever publishes the norm licenses it properly*; travel `c18` qualified it with *the pattern only applies when the norm-setter publishes at all, and the maritime regulator publishes nothing*. This pass adds the third case: **the state does publish eligibility criteria, permissively, as data — it is simply the transport ministry, about fares.** No education authority publishes its home-to-school eligibility rules as licensed data, although in England that rule is **national statute, identical across 150+ authorities**. The pattern holds; the obligated publisher is the one who has not published.
+
+### `983-T4` 🔴 `NOASSERTION` returned three different answers in one window, and a new failure form
+| Repo | API label | Bytes say | Where the text is |
+|---|---|---|---|
+| `valhalla/valhalla` (6,504★) | `NOASSERTION` | 🟢 **MIT**, 1,135 B `8bdb14aebb00` | `LICENSE.md` is **44 bytes**: `For license information see [here](COPYING)` |
+| `opentripplanner/OpenTripPlanner` (2,789★) | `NOASSERTION` | 🔴 **LGPL**, 2,195 B | `LICENSE`, root |
+| `openeducat/openeducat_erp` (918★) | `NOASSERTION` | 🔴 **LGPL-3**, 8,241 B | `LICENSE`, root — **delegates to a `COPYRIGHT` file that 404s** |
+
+🔴 **New form: the delegating root file.** Earlier forms failed because the grant was absent, abbreviated, metadata-only, outside the root, three-to-a-file, body-damaged, or an unfilled template naming nobody. These fail because the root file **is present and correctly named and contains a cross-reference instead of a grant**. What separates them is whether the target resolves: `valhalla`'s does, `openeducat`'s **404s**. A root-only check scores both identically and scores both wrong. 🟡 Most extreme instance of the *abbreviated* class seen so far, also in this window: [`milessi/ha-munapp-school-transport`](https://github.com/milessi/ha-munapp-school-transport), whose `LICENSE` is **5 bytes** — the word `MIT` and a newline, no holder, no permission clause, no warranty disclaimer.
+
+### `983-T5` 🟡 Two defects in this pass's own instrument, recorded so they are not paid for twice
+1. **`raw.githubusercontent.com` is case-sensitive.** `Project-OSRM/osrm-backend` reads as *"no licence at root"* against `LICENSE.txt` and resolves immediately against **`LICENSE.TXT`** (BSD-2, 1,297 B, `df207517bc08`). The probe's name list must carry case variants — otherwise the flagship of the layer is discarded, the same way a root-only check discarded OpenCPN in the travel base.
+2. **`grep -i 'mit'` is not a licence test.** It matches **`permit`** and **`transmit`**; `openeducat`'s LGPL body scored three false "MIT" hits that way. Match on a title line, never a bare substring — the same substring discipline that caught `508B` (4 hits, all hex inside published `sha256` fixtures, zero statute) in this pass's own census.
+
 
 ## `2026-11-30` (p979) — **`school meal agent` returns 5 repositories on earth. Two are on-plane, MIT, byte-clean, recent — and both are catalogue templates with catalogue ids in their README headlines, published two days apart by unrelated accounts under the same agent title. The operational school-meal agent does not exist, and the thing that looks like it is a publication event, not a project.**
 

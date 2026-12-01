@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # Current trends — education
@@ -3603,3 +3603,31 @@ For scale: `p975` measured a **single education ministry publishing 834 reposito
 🔵 **That is the only *dated* school-food duty this pass located in any region** — compare the regulatory shapes elsewhere: the USA regulates **eligibility** (Medicaid direct certification in 44 states for SY2026-27; a USDA proposed rule of November 2026 narrowing categorical eligibility, estimated at 3.2 M households losing SNAP), India regulates **reporting**, Indonesia regulates **the clock** (a 4-hour consume-by window imposed in August 2026), and Brazil regulates **procurement** (CD/FNDE Resolutions 4/2026 and 6/2026).
 
 🔴 **The asymmetry is the opening.** The duty is dated, the data exists (supplier declarations, Open Food Facts allergen fields, a school's own matrix), the regulated party is a school with no software, and the only two implementations are single-commit templates that have never run against a real supplier declaration. 🟡 **And an allergen agent must be built to refuse**: a tool that *clears* a dish for a child with an anaphylactic allergy is making a safety determination. `compose/patterns.md` **P517** builds the inverse — it reports what evidence is missing and routes to a named human, which is also what both templates say they do and what neither has demonstrated.
+
+## `p983` — The home-to-school journey: four regions, four different instruments, one shared void
+
+⏱️ Window `2026-12-01T06:05Z` – `06:49Z`. Measured on the plane chosen in `983-A1`.
+
+### T104 🔵 The trend is that the cost curve and the code curve point opposite ways
+England's spend on home-to-school transport rose **70% between 2015-16 and 2023-24**, to **£2.32bn** for about **520,000** children, **£415m over budget** in that year alone (NAO, HC 1377, Oct 2025). The County Councils Network projects **£3.4bn by 2030/31**. Over the same decade the open-source answer to that curve grew to **six repositories holding 13 stars between them**, half of them ungranted (`983-F2`). This is the widest cost-to-code gap this base has measured on any plane: a **nine-figure annual public cost per country** against a star count that fits in two digits.
+
+### T105 🔴 The agent layer is not late here — it is absent, and the reason is that the output is a determination
+On the cruise plane the travel base named the shape as *the agent that does not declare*. This plane is the same shape with a sharper edge: the artefact a home-to-school agent would produce is **an eligibility determination against a statutory test, with a right of appeal attached**. A wrong determination is not a defect, it is an unlawful decision about a named child. That is why the useful product is the **evidence pack and the recommendation**, and why the authority's officer stays the decision-maker. `983-A1` measured the agent tier at **3** for `school transport agent`; the most-starred `school bus agent` result is the **Bee Movie script**.
+
+### T106 🟡 Driver supply is now the binding constraint in North America, and it is a labour fact, not a software one
+EPI's latest reading has K-12 school-bus-driver employment **down 5.0% year on year and 15.0% below 2019**; a separate count puts drivers at **223,252 (Aug 2019) → 202,076 (Aug 2025)**. HopSkipDrive's 2026 survey reports **71% of district administrators** experienced at least one operational consequence of driver shortage in the past year; its earlier survey put **46%** on longer ride times and **30%** on cancelled or consolidated routes. No routing optimiser creates a driver. What optimisation can do is reduce the number of *runs* a fixed roster must cover — which is why the England lever (single-occupancy taxi consolidation, `983-M-EMEA`) and the NA constraint are the same arithmetic reached from opposite ends.
+
+### T107 🟡 The federal funding channel in NA is open money with a closed door
+The EPA Clean School Bus Program was authorised at **$5bn for FY2022-26**, and the EPA Inspector General reports roughly **$2.37bn still unspent at the start of FY2026**. The **2024 rebate round was cancelled on 2026-02-19**, with over **$900m of applications** already in; an RFI on whether to fund propane/CNG/LNG/hydrogen alongside electric closed **2026-04-06**; and as of the most recent source located in this window (**2026-08-09**) **no replacement Notice of Funding Opportunity had been published**. 🔴 **Not citable from this window:** whether a NOFO has appeared since August 2026, and any per-bus cap for the next round — the **$375,000** electric and **$65,000** propane/CNG figures are from *earlier* rounds and one source states the new round will set its own. Treat per-bus amounts as unknown.
+
+### T108 🔵 Where the data actually comes from is the design constraint
+On this plane almost every input is instrument-derived rather than declared: the distance is a **routed path on a street graph**, not a straight line (England's test is the shortest route *walkable in reasonable safety*, so it is a network query with a safety predicate, not a radius); the journey is **GPS/telematics**; the vehicle occupancy is a **roster**. `traccar` (Apache-2.0, 8,220★, pushed inside the window) and `osmnx`/`valhalla`/`osrm` make all three readable without a copyleft obligation. 🟡 The one place where prose still rules is the **SEND/EHCP need** that justifies a bespoke vehicle — and that is exactly where the human determination belongs.
+
+### T109 🟡 A regional asymmetry worth stating plainly
+Four regions, four different instruments, and only one of them is a data format:
+- **EMEA** — a **national statutory test** with appeal rights, and a procurement regime that changed under the Procurement Act 2023.
+- **LATAM (Brazil)** — a **per-capita formula** keyed to the prior year's school census, with a published readjustment percentage.
+- **APAC (India/Maharashtra)** — a **device mandate** (VLTD/AIS-140, CCTV retention) with a compliance window that has already closed.
+- **NA** — **no data-format mandate at all**: a public safety-behaviour statistic, a labour shortage, and a paused funding channel.
+
+This reproduces, for the fourth time in this fleet, the finding that **North America exposes numbers the market reads rather than imposing a format to implement** — which is why NA work on this plane is servicing and funding-readiness, not compliance.

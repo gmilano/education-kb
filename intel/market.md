@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # Market intelligence — education
@@ -1065,6 +1065,18 @@ from discovery.
 🟡 **The code is thin and it is not institutional.** The only openly licensed implementations of US school-meal machinery found in this window are `opensandiego/mealscount-backend` (🟢 MIT, 1,099 B `055bc6af65c1`, CEP grouping optimisation — with a copyright line naming Google rather than its authors), the archived federal application prototype `presidential-innovation-fellows/school-meals` (🟢 MIT, 4,778 B `c6d0c6c99ddb`, last pushed 2016), and the academic `lcgodoy/CACFP-participation` (🟢 MIT). NYC's own work, `MODA-NYC/Project_SchoolLunch`, is **ungranted**. The production systems are vendor products — PrimeroEdge, Titan, LINQ, Nutrikids, Health-e Pro — and `979-F7` exists precisely because the only way to get menu data back out of one of them is to scrape it.
 
 🔵 **The opportunity.** Direct-certification **match quality** and CEP **grouping arithmetic** are both reproducible, auditable computations with federal dollars attached, currently done inside closed vendor products or in spreadsheets at state agencies. `compose/patterns.md` **P515** and **P518** are the builds. The differentiator a studio can offer that no incumbent does: a **decision record with a rule citation per child**, which is exactly what a state agency needs when a categorical-eligibility change starts removing children from extracts.
+
+
+#### `983-M-NA` The home-to-school journey — added `p983`
+
+🔵 **No data-format mandate exists here.** NA's instruments on this plane are a labour shortage, a public safety statistic and a paused federal cheque — so the opportunity is **servicing and funding-readiness**, not compliance implementation.
+
+- **Driver supply is the binding constraint.** EPI: school-bus-driver employment **−5.0% y/y, −15.0% vs 2019**; a separate count gives **223,252 (Aug 2019) → 202,076 (Aug 2025)**. HopSkipDrive 2026: **71%** of district administrators hit at least one operational consequence; earlier survey **46%** longer ride times, **30%** cancelled/consolidated routes. Named districts cut or opened routes outright (Allendale MI eliminated service in some areas; Prince George's County MD opened the 2025-26 year with open routes; South Carolina's largest district sent **7,000+** delay notifications in 10 weeks).
+- **Illegal passing is the public number.** All **50 states** plus DC, Guam, PR and USVI prohibit passing a stopped school bus (NHTSA). **~30–31 states** have stop-arm camera laws — 🟡 *sources disagree on the exact count; do not cite a single figure.* NASDPTS's **April 2026** one-day survey counted **56,024** illegal passings across 39 states + DC, projected to ~**38.4 million** per school year. 🔴 **That 38.4M is a projection from a single-day tally, not a count of citations** — never present it as enforcement data. GHSA + BusPatrol published a 50-state action plan in **March 2026**.
+- **The federal cheque is open but the door is shut.** Clean School Bus Program: **$5bn FY2022-26**, ~**$2.37bn unspent** at the start of FY2026 (EPA OIG); **2024 rebate round cancelled 2026-02-19** with **$900m+** of applications pending; fuel-scope RFI closed **2026-04-06**; **no replacement NOFO** as of the latest source in this window (2026-08-09).
+
+🟢 **Where Globant sells:** (1) the **route-consolidation study** that lets a fixed driver roster cover the same obligations — permissive substrate only (`or-tools`, `vroom`, `osrm`, `valhalla`), no copyleft exposure; (2) **funding-application readiness** — fleet inventory, route and utilisation evidence assembled *before* a NOFO drops, because the last round died with $900m of applications already filed; (3) **stop-arm evidence pipelines** against a statistic the district's own public reporting already carries. 🔴 Do **not** scope per-bus grant amounts: the next round's caps are unpublished (T107).
+
 
 ### EMEA
 
@@ -2507,6 +2519,29 @@ self-hostable campus bridge.
 
 🔵 **The opportunity, in order.** (1) The **allergen matrix** build — a dated statutory duty, a regulated party with no software, and only template code in existence (T108, **P517**). (2) **Enrolment, not eligibility**: closing the 11% with a council-side identification and opt-out flow. (3) An **owned eligibility engine** (**P515**), because the state's is readable and not deliverable. 🔴 **Informed gap:** no EU-level school-food instrument (the School Fruit, Vegetables and Milk scheme) surfaced in this window's searches, and no Africa-leg institutional code was located beyond `misskanyi/BiteTracker-ML` (Kenya, MIT, 50 commits / 3 authors) — see Global for what the short-query re-probe found and what it did not.
 
+
+#### `983-M-EMEA` The home-to-school journey — added `p983`
+
+🟢 **The strongest buyer of this plane in any region, and the only one where the obligation is a national statutory test.** England alone: the duty sits in **section 508B of and Schedule 35B to the Education Act 1996**, and it is not discretionary.
+
+**The test, as it actually reads** (statutory guidance *Travel to school for children of compulsory school age*): an **eligible child** attending their **nearest qualifying school** beyond the statutory walking distance — **2 miles under age 8, 3 miles age 8+** — measured along *"the shortest route along which a child, accompanied as necessary, may walk in reasonable safety."* Three further limbs widen it: **unsafe route** (qualifies even inside the distance), **SEN/disability/mobility** (qualifies even inside the distance where the child cannot reasonably be expected to walk), and **extended rights for low-income families** (lower distance thresholds).
+
+**The money, from the audit rather than the press:**
+- NAO (**HC 1377, October 2025**): **£2.32bn** spent in 2023-24 on ~**520,000** children and young people; **£415m over budget** in that year; spending **+70% from 2015-16 to 2023-24**. The NAO found authorities struggling to reconcile the legal duty with a balanced budget, and recommended SEND reform account for transport and DfE improve its data. 🟡 It did **not** assess value for money.
+- LGA: ~**£2bn** on SEND transport in 2025/26, about **200% above 2015/16**; average ~**£8,900 per child per year**.
+- **County Councils Network: £3.4bn by 2030/31**, with 100,000+ more young people with SEND transported, absent reform.
+- **PAC report 2026-03-06** pressed government to say how it will tackle the spend; FE Week (2026-04-12) reported post-16 (to age 25) transport cost pressure **+106% in real terms over eight years**. 🟡 Whether that is a separate NAO product or a restatement was not resolvable in this window.
+- MHCLG announced a **new home-to-school transport funding formula from April 2026**; the November 2025 Budget moved SEND costs to central departmental budgets **from 2028-29** — which councils say does not touch today's transport spend.
+
+**Procurement changed, and that is a live engagement trigger.** The **Procurement Act 2023 no longer permits new Dynamic Purchasing Systems**; councils are migrating to successor arrangements (Plymouth's January 2026 cabinet briefing recommends an internally managed **Open Framework for eight years**, with an interim running **Jan 2026 – Aug 2027**), while others still call off existing DPSs (Barnsley Summer Refresh 2026; Tameside SEND route awards, Feb 2026). **ADEPT's April 2026 best-practice note** names the lever explicitly: widen competition and undertake **whole-school replanning to reduce single-occupancy taxi journeys**.
+
+**Policy context:** the Schools White Paper *Every child achieving and thriving* (**2026-02-23**, £4bn for SEND support) and the *SEND reform: putting children and young people first* consultation (closed **2026-05-18**) — 🟡 **no government response located in this window**, and the White Paper's own transport measures were not found; the LGA's briefing says councils will need additional funding for SEND home-to-school transport. Later July 2026 consultations covered education otherwise than at school and a local SEND inclusion formula.
+
+🟢 **Where Globant sells:** the **entitlement ledger** (recipe `P521`) and the **shared-vehicle consolidation engine** (`P522`) — because the single most expensive unit on this plane is a solo taxi run, and the council's own national body has published that consolidating them is best practice. 🔴 The open artefact that does exactly this (`gingermuaz/home-to-school`, created 2026-11-28) **has no licence**, so it cannot be the starting point — only the proof that the need is live.
+
+⚠️ **Source-grade warning for this block.** `eur-lex.europa.eu` does not resolve from this session (`ENOTFOUND`, outside the permitted domain set) — the same network defect recorded in healthcare `c16` and travel `c18`. English statutory text and figures above come from **NAO, Parliament, LGA, CCN, ADEPT and council papers**, which are primary or near-primary for this subject; nothing here depends on EU law. `github.com` and `raw.githubusercontent.com` **do** resolve, so all licence and repository facts in `983-F*` are first-hand.
+
+
 ### APAC
 
 #### 🔵 `p940` (2026-11-23) — APAC: a measured nil on supply, and share figures that remain vendor-tier
@@ -3901,6 +3936,30 @@ engagement that must satisfy a regulator and a curriculum at once.
 
 🔵 **The opportunity.** **P518** is written for this region: central-kitchen dispatch with the 4-hour window as a hard constraint and the *infeasible school list* as the deliverable. A programme at 58 million covers needs siting and scheduling decisions far more than it needs a menu recommender, and the safety constraint is now statutory. Second: PM POSHAN-shaped **reporting with provenance**, where the only existing implementation is ungranted and the official pipeline is a central portal.
 
+
+#### `983-M-APAC` The home-to-school journey — added `p983`
+
+🟡 **One jurisdiction in this region produced a hard, dated instrument in this window, and it is a device mandate whose deadline has already passed.**
+
+**India — Maharashtra.** The **Maharashtra Motor Vehicles (School Bus Regulation) (First Amendment) Rules, 2026** were gazetted **2026-07-16**, amending the 2011 rules. Requirements reported consistently across sources:
+- **VLTD with panic button**, to a specification *"not inferior to AIS-140"*, on every school transport vehicle
+- **CCTV** as part of a digital safety-monitoring system, with a **minimum 30-day footage retention** where the bus is owned by the operator or school
+- **Fire detection and alarm system**; **seat belts for all passengers**; **digital attendance**
+- **Fares set by the Regional Transport Authority**, with monthly/quarterly fares bounded to **±10%** of the RTA rate — *the first time Maharashtra has regulated school bus fares*
+- **Permit age raised 15 → 20 years** outside the Mumbai Metropolitan Region
+- **Compliance window: three months from publication**, i.e. closing around **mid-October 2026** — **already lapsed as of this pass (2026-12-01)**, with no extension located
+
+🔴 **Citation grade:** all Maharashtra detail above is from **news and compliance-vendor coverage, not the Gazette text**. It is written here because the items are concordant across independent outlets, but **the gazette notification was not read in this window** and any client-facing use must verify against the Maharashtra Government Gazette / state transport department. A separate claim that a **national ADAS mandate** applies to school buses (new models April 2026, existing October 2026) rests on **a single vendor blog** and is 🔴 **not citable**.
+
+🔴 **Measured gaps, stated rather than left silent:**
+- **Japan** — no authoritative 2026 national school-transport rule located. The only specific claims (voluntary ISA on school buses, 30 km/h residential limits from 2026) come from a **speed-limiter comparison site** and are not citable.
+- **Australia** — no primary government source located for school bus vehicle standards or the school-zone limits cited by that same secondary site (including a claimed South Australian 40 km/h time-based limit from November 2025).
+- **China** — nothing located on school transport rules in this window.
+- So APAC on this plane is **one state of one country**, verified only to news grade. That is the honest coverage, and it is thin.
+
+🟢 **Where Globant sells, given what is actually verified:** Maharashtra's mandate is a **device-and-evidence problem**, not an optimisation problem — AIS-140 telemetry ingestion, 30-day retention with a defensible chain of custody, fare bounds checked against the RTA rate, and an attendance record that reconciles to the vehicle. `traccar` (Apache-2.0, 8,220★, pushed 2026-12-01) is the permissive ingestion point; the retention and fare-bound checks are the deliverable. 🟡 Note that a lapsed compliance window changes the sale from *readiness* to *remediation* — operators are now non-compliant rather than preparing.
+
+
 ### LATAM
 
 #### 🔵 `p940` (2026-11-23) — LATAM: a measured nil, and the governance-vacuum mechanism re-confirmed from a fresh source
@@ -5129,6 +5188,28 @@ the nine-year-old academic system of a Brazilian **state** university.
 
 🔵 **The opportunity, and it is the strongest regional fit on this plane.** **P519**: procurement-compliance arithmetic over SECOP II and the FNDE panel, reproducible from dated snapshots, reporting a cited share rather than a vendor score. Second: **revive the CAE layer** — MerendaMais proves the shape and its 2018 abandonment proves nobody owns it; a council-facing inspection tool has a statutory user with a statutory duty and no software. 🟢 Both builds start from data that is already open and law that is already written, which is the inverse of the LATAM position on every other plane this base has measured.
 
+
+#### `983-M-LATAM` The home-to-school journey — added `p983`
+
+🟢 **The most formula-driven version of this plane anywhere, and therefore the most reconcilable: in Brazil the money is a per-capita rate times a census count, and both sides are published.**
+
+**Brazil — PNATE (Programa Nacional de Apoio ao Transporte do Escolar), the operating subsidy:**
+- First 2026 instalment: **R$ 391.5 million**, to **15 states** and **5,079 municipalities** (FNDE).
+- **Resolution CD/FNDE nº 14 of 2026-08-12** applies a **linear readjustment of 14.35%** to the per-capita values in force.
+- The calculation base is **rural students who use school transport, taken from the previous year's school census** — **2026 transfers use the 2025 census**.
+- Permitted spend is enumerated: vehicle maintenance, fuel and lubricants, insurance, licensing fees, and contracted transport services.
+
+**Brazil — Caminho da Escola, the capital programme:** standardised vehicle acquisition, created 2007 and governed by **Decree nº 6,768/2009**, funded from MEC budget lines, **BNDES** credit, or the entity's own resources, purchased by electronic reverse auction or by adhesion to FNDE's price registration via **SIGARP**. 🔵 **The interlock that creates the billable error:** entities that already hold Caminho da Escola vehicles are directed to **prioritise PNATE funds on maintaining those vehicles** — so the capital programme determines what the operating subsidy may lawfully be spent on, and the two are administered through different systems.
+
+🟢 **Why this is the region's most billable work, and the mechanism is the same one the travel base found in Mexico:** this is **not a format to implement, it is a calculation to reconcile** — a per-capita rate with a published effective date and a published readjustment percentage, multiplied by a **census headcount from the prior year**, across **5,079 municipalities**. The two recurring, expensive errors are (1) the **stale rate** — a transfer computed on pre-readjustment per-capita values after 2026-08-12, and (2) the **stale or wrong count** — rural-transport-using enrolment drawn from the wrong census year, or including pupils who do not meet the rural-transport basis. Both are **excepted, evidenced and recoverable**, which is what makes the work sellable by exception avoided rather than by licence seat.
+
+**Chile.** Paid school transport runs on **Decreto 38 de 1992** (service regulation) plus the school-van registry **RENASTRE** (**Ley 19.831**; Decreto 38 de 2003) — Ministry of Transport instruments, distinct from education. The **student fare subsidy** is a separate line under **Ley 20.378**, with the 2026 application process opening **2026-02-23**.
+
+**Colombia.** Municipal rather than national. **Bogotá's Programa de Movilidad Escolar** is budgeted at roughly **COP 28,000 million for 2026**, paying **COP 2,800 per trip ≈ 79% of the fare**, with eligibility set by the programme's Manual Operativo and the subsidy **conditioned on school attendance**. 🔵 That attendance condition is the integration point: the subsidy cannot be settled without a verified attendance record, which is a system this base has already mapped.
+
+🔴 **Mexico — measured gap.** **No national school-transport norm in force was located.** The nearest instrument is a **September 2025 initiative** to reform the Ley General de Educación and the Ley de Coordinación Fiscal to create a national student public-transport subsidy; the initiative's own text argues existing discount schemes **lack homogeneity and coverage**. Its legislative status could not be established in this window — treat as a proposal, not law.
+
+
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -5433,6 +5514,21 @@ been exhausted**, and neither this pass's instrument nor `p928`'s detects the co
 🔵 **The cross-regional opportunity.** The constraint is identical everywhere — hit a nutrient band, inside a budget, from local supply, safely, with an auditable record — and the *solvers for it are MIT and pushed daily* (`ERGO-Code/HiGHS`, 1,960 ★; `google/or-tools`, 14,477 ★). What differs by region is only which rulebook supplies the numbers. That makes **P516** (least-cost compliant menu with a published relaxation log) the one build on this plane that ports across all four regions by swapping a nutrient table and a constraint file — and the relaxation log is an output no commercial product in any region exposes.
 
 🟡 **Informed gap, stated so it is not read as coverage.** No 2026 global market size for school-food software was located; the only figure found was a school-lunch-ordering CAGR from a low-reliability marketing report, which is not worth carrying. Vendor AI activity is real but unmeasured in any independent source: Aramark reports using student-feedback analysis plus an internal "Culinary Co-Pilot" tool for 2025–26 menus, and trade press describes AI forecasting in K-12 kitchens (Wichita, Kansas). 🔴 **No peer-reviewed evidence of nutritional or cost outcomes from AI in school food service was found**, and consumer-press reports of AI meal plans over-weighting protein for adolescents are secondary and unverified.
+
+
+### Declared in `p983`
+
+🔴 **Open, named, and left open rather than filled with prose.** Each of these was searched in the `2026-12-01T06:05Z`–`06:49Z` window and not resolved to a citable source.
+
+1. **The licensed entitlement rule.** No education authority in any region publishes its home-to-school eligibility rules as licensed, machine-readable data. The only permissive eligibility artefact found is `betagouv/tous-a-bord-data` (Apache-2.0) and it covers **public-transport social fares, not schools** (`983-A3`). In England the rule is national and identical across 150+ authorities, which makes this the best-defined unbuilt public good on the plane.
+2. **Is a transport-eligibility agent high-risk under the EU AI Act?** Annex III **point 3** (education) covers admission/assignment, evaluation of learning outcomes, assessment of appropriate level, and proctoring — **transport entitlement is not obviously among them**. It reads more naturally as Annex III **point 5** (essential public services and benefits). 🔴 **This is a reading, explicitly not asserted as fact**, and `eur-lex.europa.eu` does not resolve from this session. It must be settled before any client-facing classification. (The Digital Omnibus timing itself — Annex III to **2 December 2027** — is already recorded in this base and is *not* a finding of this pass.)
+3. **England's White Paper transport measures.** The White Paper (2026-02-23) and the SEND consultation (closed 2026-05-18) were located; **the White Paper's own home-to-school transport proposals, and any government response to the consultation, were not.**
+4. **Whether a Clean School Bus NOFO has issued since 2026-08-09**, and the next round's per-bus caps. Unknown; the prior round's figures must not be reused (T107).
+5. **APAC beyond one Indian state.** Japan, Australia and China produced **no authoritative school-transport instrument** in this window; Maharashtra's 2026 amendment is verified only to news grade, not against the Gazette (`983-M-APAC`).
+6. **Mexico's national school-transport subsidy** — a September 2025 initiative whose legislative status is unresolved (`983-M-LATAM`).
+7. **The bridge from vehicle telemetry to the education record.** `traccar` reads the vehicle and OpenEduCat holds the pupil, and **no open artefact was found joining a GPS/AIS-140 journey record to a statutory entitlement record**. Best-defined product gap on the plane, and the direct analogue of the ship-data-to-hospitality-PMS gap the travel base left open.
+8. **Brazil's second 2026 PNATE instalment and any 2026 Caminho da Escola budget** — not surfaced; only the first instalment (R$ 391.5m) and the 14.35% readjustment are verified.
+
 
 ### Declared in `p978`
 🔵 Stated as gaps rather than left silent, because on this base an unmeasured region reads exactly like a covered one.
