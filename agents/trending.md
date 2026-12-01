@@ -4,6 +4,39 @@ region: Global
 updated: 2026-12-01
 ---
 
+## `2026-12-01` (p987) — **`absenteeism agent LLM` returns one repository on earth and `school attendance register compliance` returns zero, while `attendance agent` returns 739 — and the best-maintained agents on that term are MIT tools built to *fake* the attendance record. The compliance side of a duty enforced with fines, prosecutions and cash-transfer cuts in five jurisdictions has no agent layer at all.**
+
+**The plane:** school attendance as a **legal duty** — registers, non-attendance thresholds, children missing education, and attendance-conditioned cash transfers. Virgin by anchor census **before** searching, over the 294,519-line live corpus: `chronic absen` **0**, `children missing education` **0**, `elective home education` **0**, `penalty notice` **0**, `Children Not in School` **0**, `attendance code` **0**, `daily attendance` **0**, `Busca Ativa` **0**, `Sistema Presença` **0**, `Bolsa Família` **0**, `不登校` **0**, `school refusal` **0**, `evasão escolar` **0**. 🟡 **Declared non-virgin rather than re-sold:** the register/SIS substrate was already here — `Ed-Fi` **972**, `OpenSIS` **535**, `Fedena` **390**, `Gibbon` **271**, `attendance` **180**.
+
+### `987-A1` 🔴 The collision is **adversarial inverse appropriation**, and `\b` cannot filter it
+
+`attendance agent` → **739**. The token retrieves three populations, none of which is the duty:
+
+1. **Workforce time-and-attendance** — `patrickschiller/openclockwork` (Apache-2.0, 18★, pushed 2026-11-23), *"time tracking and attendance for teams"*. Real, well-kept, and about employees.
+2. **Biometric hardware** — `ccl-123/RK3588-NPU` (21★), a face-recognition attendance rig with a Qt interface.
+3. 🔴 **Agents that defeat the record** — `code-with-idrees/Google-Meet-AI-Attendence-Agent` (**MIT**, 10★), *"Autonomous AI agent that joins Google Meet classes, marks attendance"*; `MutantCoder123/Ghost-System` (**MIT**, 3★), *"Automate your attendance. This agent uses an LLM to scroll, click…"*
+
+**Why this is a new class.** `travel` c18's `IMO` and `education` `p983`'s `508B` were **substring accidents**, killed by `\b`. `automotive` c19's was **metaphor appropriation** — fleet/tachograph vocabulary borrowed by AI-agent observability. This one is neither: the words mean exactly what they say, the repositories are on-topic, and they are **pointed the opposite way to the obligation**. The most capable agents addressable by this plane's own search term exist to **falsify the evidence the duty requires**. It is filterable only by reading each description, so **it cannot be automated out of a census** — and a studio that harvests "attendance agents" for a compliance engagement will harvest evasion tooling.
+
+Measured against it: `absenteeism agent LLM` → **1** (`Harish-189/Sentinel--Health-watch`, a disease-surveillance fusion that uses school absenteeism as a signal — on-topic for epidemiology, not for the duty). `school attendance register compliance` → **0**. `school attendance MCP server` → **6**, of which **two are MIT and neither is a school**: `zooza-dev/zooza-mcp-server` (6★, pushed 2026-11-30) and `sanjibani/kicksite-mcp` (a martial-arts school platform). **The compliance-side agent layer on this plane is nil.**
+
+### `987-A2` 🟢 Seven new agent rows, ten new licence digests, all byte-read
+
+Tabled in `agents/top.md` `987-A1`: two MCP servers and five MIT early-warning classifiers. **All ten digests are new to this corpus** (0 prior `grep -F` sightings each). MIT across the seven EWS/MCP rows: **six distinct byte counts, seven distinct digests**, including a **same-size/different-hash pair at 1,072 B** (`52f0addc2946` vs `0ee3f32bf4dd`) differing only in holder and year — fourth sighting of that pair-class in this fleet.
+
+🔴 **The plane's most-starred early-warning repository is still not deliverable, and this pass reproduces the base's fixture instead of re-claiming it.** `dssg/student-early-warning` (70★): `master/LICENSE`, **2,069 B · `11f9627267d7`**, University of Chicago terms permitting *"academic research or other not-for-profit scholarly purposes"* at a non-profit or government institution and expressly **excluding** *"any service or part of selling a service that uses the Program."* 🟡 **It has no change date.** `automotive` c19's BSL-1.1 find was non-commercial until 2036 and then becomes MIT; this one **never converts**. Strongest field-of-use restriction recorded in this fleet.
+
+🔵 **`GarethManning/education-agent-skills` (1,056★, 147 forks, pushed 2026-11-29) is CC BY-SA 4.0, not a software grant** — byte-read at **1,230 B · `f952182df4eb`**, *"Creative Commons Attribution-ShareAlike 4.0 International"*, commercial use permitted, **derivatives must be shared alike**. The API labels it `NOASSERTION`. Already in this base; re-measured here because the ShareAlike term governs any studio that extends the skills.
+
+### `987-A3` 🔵 `NOASSERTION` produced two more distinct answers in a single window
+
+**CC BY-SA 4.0** (`education-agent-skills`) and **University-of-Chicago non-commercial** (`dssg`). Across this fleet the same label has now returned MIT, LGPL, AGPL, BSL-1.1, *"All rights reserved"*, a vendor-proprietary grant, CC BY-SA 4.0 and a university field-of-use carve-out. 🟡 **The label is not merely uninformative — it is not even consistently misleading, so it does not work as a prior.** Only the byte-read is data.
+
+### `987-A4` 🟡 Two instrument defects, one of them this pass's own
+
+1. 🔴 **A licence probe must never read its payload through a shell capture.** This pass's first instrument reported `dssg` at **2,068 B / `df2f17a33b4b`** — exactly one byte below the base's published `2,069 B / 11f9627267d7` — because `$(curl …)` **strips trailing newlines**. That is the identical class `p941`/`p942` swept 3,745 fixtures to close. **The base was right; the new instrument was wrong.** Every digest in this pass was re-measured from a file on disk with `wc -c` and `sha256sum`.
+2. 🟡 **A naive anchor census lies in five places on this plane.** `FIES` → **649**, but `\bFIES\b` → **9**: the 640 are `manifies`/`classifies`/`verifies`/`identifies`/`certifies`. `NAAC` → 24, `\bNAAC\b` → **0**. `CME` → 36 → **1**. `EHE` → 125 → **1**. 🔵 **And the fifth is new in kind:** scanning for this base's own pass ids with `\bp[0-9]{3,4}\b` returns **`p9274`** — which is **IEEE P9274.2.1**, the xAPI standard, not a pass. First trap in this fleet where the false positive is a **standards number shaped exactly like the base's own identifiers**, so it survives `\b` and only a context read kills it.
+
 ## `2026-12-01` (p983) — **Somebody published the SEND shared-vehicle planner that England's county councils asked for in April, three days before this window, at 415 KB — and put no licence on it. All three repositories that touch the statutory entitlement are ungranted; the only permissive eligibility artefact in the window belongs to the French government and is about bus fares, not schools.**
 
 ⏱️ **Measurement window `2026-12-01T06:05Z` – `2026-12-01T06:49Z`.** All ★, forks, `created_at`, `pushed_at` and licence byte-reads taken inside it. Frontmatter date and commit date are the same day.

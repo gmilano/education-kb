@@ -4,6 +4,45 @@ region: Global
 updated: 2026-12-01
 ---
 
+## `2026-12-01` (p987) — **Brazil's out-of-school-children platform is mandatory under the Selo UNICEF, is AGPL-3.0, and was last pushed on 9 March 2018. Meanwhile four Ed-Fi repositories shipped on the day of this pass. The only tier where the attendance *duty* exists as licensed, implementable schema is the one nobody calls a product.**
+
+### `987-R1` 🔴 A live obligation whose open source stopped eight years and nine months ago
+
+**Busca Ativa Escolar** — methodology by **UNICEF + Undime** (with Congemas, Conasems), code by **Instituto TIM**, published as free software. Adhesion is a **mandatory Systemic Result of the Selo UNICEF**.
+
+| Repo | Licence (byte-read) | Bytes · `sha256₁₂` | ★ · forks | Last push |
+|---|---|---|---|---|
+| https://github.com/institutotim/busca-ativa-escolar-web | **AGPL-3.0** | 34,520 · `76a97c878c9c` | 1★ · 4f | **2018-03-09** |
+| https://github.com/institutotim/busca-ativa-escolar-mobile | **AGPL-3.0** | 31,731 · `207326f9daf5` | 1★ | **2018-03-09** |
+
+🔵 **This inverts the `pase 19` shape.** There, the statutory duty (home-to-school transport entitlement) had **three implementations and all three were ungranted**. Here the duty has an implementation that is **licensed, complete and abandoned**, while the hosted platform went on being mandatory. 🟡 **Operational consequence:** assume the running platform and the published source have diverged, and never quote the repository as the integration surface without testing it against the live API.
+
+🟢 **Licence drift inside one programme — and the grant does not move.** `-web` is **byte-identical to this base's canonical AGPL-3.0 control** (`76a97c878c9c`, **24 prior sightings**). `-mobile` is **`207326f9daf5`, 0 prior sightings in the whole corpus**, because it **ends at `END OF TERMS AND CONDITIONS` and drops the *"How to Apply These Terms to Your New Programs"* appendix**, reflowed to **203 lines against `-web`'s 661** — and **not** a CRLF artefact (**0** carriage returns in both). The appendix is instructional boilerplate, not a grant term, so **both are AGPL-3.0**; only reproducibility differs. 🔵 **First same-programme, same-organisation drift in this fleet** — earlier passes found byte-identical pairs across continents (`esm-parser`/`cronotacografoAPI`) and same-label/different-byte pairs across unrelated projects.
+
+### `987-R2` 🟢 Ed-Fi and CEDS, reproduced — and Ed-Fi publishes Apache-2.0 at three lengths inside one organisation
+
+Already on this base (`Ed-Fi-Data-Standard` 28 prior mentions, `Ed-Fi-ODS` 42, `CEDS-Elements` 2), so **claimed as a reproduction, not a discovery**. Re-measured because this is the **only** tier on the plane where attendance **elements** are a licensed schema, and because the measurement produced something new:
+
+- `Ed-Fi-Data-Standard` **10,173 B** · `a6cba85bc92e` · 47★ · pushed **2026-12-01**
+- `Ed-Fi-ODS` **10,172 B** · `59899c6091b5` · 28★ · pushed **2026-12-01**
+- `edfi-oneroster` **10,173 B** · `a6cba85bc92e` · 6★ · pushed 2026-11-27
+- `Data-Management-Service` **11,357 B** · `c71d239df917` · 12★ · pushed **2026-12-01**
+- `CEDS-Elements` **11,357 B** · `c71d239df917` · 46★ · 2026-11-02
+- `CEDS-Data-Warehouse` **11,357 B** · `c71d239df917` · 35★ · 2026-11-16
+- `CEDS-Data-Warehouse-Parquet` **11,357 B** · `c71d239df917` · 12★ · 2026-07-13
+
+🟢 **Four of seven are byte-identical to `c71d239df917`, the canonical Apache-2.0 control since `p761`** — the control chain now reaches the US education data-standard tier. 🔴 **Ed-Fi itself carries three lengths:** `10,173` (Data Standard, OneRoster bridge), **`10,172`** (ODS — one trailing newline less), and the **full canonical `11,357`** in the Data Management Service, its successor API platform: **1,184 bytes of restored Apache text**. 🔵 Provenance, not risk — the newest component adopted the canonical text while the legacy ODS kept a trimmed variant. All are Apache-2.0 and all are usable. 🟢 **Four pushes on the day of this pass: this standard is not dormant.**
+
+### `987-R3` 🟡 The ungranted dashboard tier, probed with `sort=updated` because `sort=stars` buries it
+
+`chronic absenteeism` → **92** repositories; the most-starred holds **1★**. A `sort=updated` probe (the instrument note `automotive` c19 left) shows the newest layer is state and district analyses, **0★ and overwhelmingly ungranted**: `jbetley/absenteeism` (a 50-state attendance and chronic-absenteeism dashboard, **no licence file** across 2 branches × 7 names), `pgansterpg-cloud/southwest-schools-absenteeism` (AZ/NM/NV/UT), `pronteev/la-absenteeism-r` (80 LA County districts), `idaminimishra/dc-chronic-absenteeism` (229 DC schools), `NabeServer/va-school-attendance-dashboard`. **The demand is measurable and the licensed supply is absent.** Also located and **not tabled for want of a grant:** `avantifellows/India-education-data` (machine-readable UDISE+ extracts, pushed 2026-11-24, **no licence file**).
+
+### `987-R4` 🟡 Declared zeros and a reproduction
+
+- `school attendance register compliance` → **0**. No open implementation of the register-to-duty step exists in any jurisdiction.
+- 🟢 **Not re-sold:** `OS4ED/openSIS-Classic`'s grant sits at `master/docs/License.txt` — recorded by `p941`, reproduced here exactly at **GPL-2.0, 17,286 B · `224ac3d403e3`** (BOM-prefixed). The GitHub API still reports `NONE`, a **false negative**; the base was already right.
+- **28/28 URLs introduced this pass resolved by `git ls-remote`; 0 dead.**
+
 ## `2026-12-01` (p983) — **The school-bus-specific repository tier holds 13 stars in total, half of it ungranted, while the permissive routing substrate beneath it holds over 55,000 and three of its members shipped during the window. The open-source answer to a £2.32bn-a-year statutory duty is six repositories, and the most finished one has no licence.**
 
 ⏱️ **Measurement window `2026-12-01T06:05Z` – `2026-12-01T06:49Z`.** Licences **read by bytes** from `raw.githubusercontent.com`, never taken from the API label — this window has three repos where label and text disagree (`983-T4`). All 28 addresses verified live with `git ls-remote`: **28/28 resolved, 0 dead.**

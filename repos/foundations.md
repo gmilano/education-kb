@@ -1921,3 +1921,45 @@ The `repos/{owner}/{repo}` endpoint still returns *"GitHub access to this reposi
 🟡 **Two instrument defects found in this pass's own probe, recorded so they are not rediscovered.** (1) `raw.githubusercontent.com` is **case-sensitive**: `osrm-backend` reads as "no licence at root" against `LICENSE.txt` and resolves instantly against `LICENSE.TXT`. The five-name probe must carry case variants. (2) `grep -o -i 'mit'` on a licence body returns hits from **`permit`** and **`transmit`** — `openeducat`'s LGPL text scored 3 "MIT" that way. Licence family must be matched on a title line, never on a bare substring.
 
 🟡 **Apache-2.0 cross-check, five labels and three hashes:** `photon` **11,357 B** (`c71d239df917`) is the canonical control this base has used since `p761`; `traccar` and `timefold-solver` are **byte-identical to each other** at 11,358 B (`cfc7749b96f6`); `graphhopper` 11,359 B; `gtfs-validator` 11,327 B; `betagouv/tous-a-bord-data` 11,324 B; `or-tools` 12,419 B (bundles additional terms). Equal label, unequal bytes — so the byte count alone never identifies the family either.
+
+## The attendance duty: registers, denominators and the one mandated platform — added `p987` (pase 20)
+
+🔵 **`p987` (2026-12-01) — the plane is *school attendance as a legal duty*, and the honest finding is that this shelf already held the substrate.** An anchor census run **before** searching, over the 294,519-line live corpus, found the register/SIS layer is **not** virgin: `Ed-Fi` **972**, `OpenSIS` **535**, `Fedena` **390**, `Gibbon` **271**, `attendance` **180**. What was virgin is the **duty**: `chronic absen` 0, `children missing education` 0, `elective home education` 0, `penalty notice` 0, `Children Not in School` 0, `attendance code` 0, `daily attendance` 0, `Busca Ativa` 0, `Sistema Presença` 0, `Bolsa Família` 0, `不登校` 0, `school refusal` 0, `evasão escolar` 0. **Two new repositories enter this shelf. The other five rows are reproductions, labelled as such.**
+
+### `987-F1` 🟢 New to this shelf: Brazil's mandated out-of-school-children platform — open source, and frozen since 2018
+
+**Busca Ativa Escolar** is the methodology of **UNICEF + Undime** (with Congemas and Conasems); the code was written by **Instituto TIM** and published as free software. Adherence is a **mandatory Systemic Result of the Selo UNICEF**, so this is a live obligation for participating municipalities.
+
+| Repo | Licence (byte-read) | Branch · path | Bytes · `sha256₁₂` | Role |
+|---|---|---|---|---|
+| https://github.com/institutotim/busca-ativa-escolar-web | **AGPL-3.0** | `master` · `LICENSE` | 34,520 · `76a97c878c9c` | Web panel for identifying, recording and following up children out of school or at risk of dropping out. **1★, 4 forks, last pushed `2018-03-09`** |
+| https://github.com/institutotim/busca-ativa-escolar-mobile | **AGPL-3.0** | `master` · `LICENSE` | 31,731 · `207326f9daf5` | The field app — the half that collects the case in the street. **1★, last pushed `2018-03-09`** |
+
+🔴 **The duty is live and its published code is eight years and nine months stale.** This is the inverse of the `pase 19` shape, where the obligation had *no* implementation: here the obligation has an implementation, licensed and complete, that nobody has pushed to since March 2018 while the hosted platform went on being mandatory. **A studio must assume the live platform and the published source have diverged**, and must not quote the repository as the integration surface without checking it against the running API.
+
+🔵 **A licence-reproducibility finding inside one programme, and the grant does *not* move.** `-web`'s AGPL-3.0 is **byte-identical to this base's existing AGPL-3.0 control** (34,520 · `76a97c878c9c`, **24 prior sightings** in this corpus). `-mobile`'s is **31,731 · `207326f9daf5`, 0 prior sightings anywhere in the corpus** — because it **ends at `END OF TERMS AND CONDITIONS` and omits the *"How to Apply These Terms to Your New Programs"* appendix entirely**, with paragraphs reflowed to **203 lines against `-web`'s 661** (not a CRLF artefact: **0** carriage returns in both). 🟢 **The omitted appendix is instructional boilerplate, not a grant term, so both components are AGPL-3.0 and the verdict is unchanged** — what differs is reproducibility. First **same-programme, same-organisation** licence drift this fleet has recorded; prior passes found byte-identical pairs *across continents* and same-label/different-byte pairs *across unrelated projects*.
+
+### `987-F2` 🔵 Reproduced, not discovered: the two US education data standards — and Ed-Fi publishes its own grant at two lengths
+
+Both were already on this shelf (`Ed-Fi-Data-Standard` 28 prior mentions, `Ed-Fi-ODS` 42, `CEDS-Elements` 2). They are re-measured here because **this is the only tier on the plane where the attendance *elements* exist as a licensed, implementable schema**, and because the measurement produced something new.
+
+| Repo | Licence (byte-read) | Branch · path | Bytes · `sha256₁₂` | ★ · last push |
+|---|---|---|---|---|
+| https://github.com/Ed-Fi-Alliance-OSS/Ed-Fi-Data-Standard | **Apache-2.0** | `main` · `LICENSE` | 10,173 · `a6cba85bc92e` | 47★ · `2026-12-01` |
+| https://github.com/Ed-Fi-Alliance-OSS/Ed-Fi-ODS | **Apache-2.0** | `main` · `LICENSE.txt` | **10,172** · `59899c6091b5` | 28★ · `2026-12-01` |
+| https://github.com/Ed-Fi-Alliance-OSS/edfi-oneroster | **Apache-2.0** | `main` · `LICENSE` | 10,173 · `a6cba85bc92e` | 6★ · `2026-11-27` |
+| https://github.com/Ed-Fi-Alliance-OSS/Data-Management-Service | **Apache-2.0** | `main` · `LICENSE` | **11,357** · `c71d239df917` | 12★ · `2026-12-01` |
+| https://github.com/CEDStandards/CEDS-Elements | **Apache-2.0** | `master` · `LICENSE` | 11,357 · `c71d239df917` | 46★ · `2026-11-02` |
+| https://github.com/CEDStandards/CEDS-Data-Warehouse | **Apache-2.0** | `master` · `LICENSE` | 11,357 · `c71d239df917` | 35★ · `2026-11-16` |
+| https://github.com/CEDStandards/CEDS-Data-Warehouse-Parquet | **Apache-2.0** | `main` · `LICENSE` | 11,357 · `c71d239df917` | 12★ · `2026-07-13` |
+
+🟢 **Four of the seven are byte-identical to `c71d239df917`, this base's canonical Apache-2.0 control since `p761`** — so the control chain now reaches the US education data-standard tier. 🔴 **But Ed-Fi publishes Apache-2.0 at three different lengths across its own organisation**: `10,173` in the Data Standard and the OneRoster bridge, **`10,172` — one byte less — in the ODS**, and the **full canonical `11,357`** in the Data Management Service, its successor API platform. The 10,172/10,173 pair differs by a single trailing newline; the jump to 11,357 is **1,184 bytes of restored Apache text**. 🔵 **Read it as provenance, not as risk:** the newest component adopted the canonical text while the legacy ODS kept a trimmed variant. All four are Apache-2.0 and all four are usable.
+
+🟢 **Liveness is the reason this tier matters:** four Ed-Fi repositories were pushed **on 2026-12-01, the day of this pass**. This is not a dormant standard.
+
+### `987-F3` 🟡 Gaps declared rather than padded
+
+- `school attendance register compliance` → **0 repositories**. There is no open implementation of the *register-to-duty* step in any jurisdiction.
+- `chronic absenteeism` → **92 repositories**, and a `sort=updated` probe (run because `sort=stars` buries live work — `automotive` c19's instrument note) shows the newest tier is **state dashboards and course analyses, 0★, overwhelmingly ungranted**: `jbetley/absenteeism` (50-state attendance dashboard, **no licence file** across 2 branches × 7 names), `pgansterpg-cloud/southwest-schools-absenteeism`, `pronteev/la-absenteeism-r`, `idaminimishra/dc-chronic-absenteeism`. **Demand is visible, licensed supply is not.**
+- `avantifellows/India-education-data` (machine-readable UDISE+ extracts, pushed `2026-11-24`) — **no licence file**, so it is not tabled.
+- **Not re-sold as a find:** `OS4ED/openSIS-Classic`'s grant genuinely sits at `master/docs/License.txt`; this base recorded that in `p941` and this pass reproduces it exactly — **GPL-2.0, 17,286 B · `224ac3d403e3`**, BOM-prefixed. The GitHub API still labels the repository `NONE`, which is a **false negative**, and the KB was already right.

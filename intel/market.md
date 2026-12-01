@@ -134,6 +134,20 @@ data access* rather than education agents.
 
 ### North America
 
+#### 🔴 `p987` (2026-12-01) — North America: the federal government does not impose a format, it publishes a **broken denominator** — and then stopped checking
+
+🟡 **Source grade for this whole pass, stated before the claims:** every primary regulatory and statistical source was **unreachable** from this environment — `gao.gov`, `legislation.gov.uk`, `assets.publishing.service.gov.uk`, `explore-education-statistics.service.gov.uk`, `acara.edu.au` and `mext.go.jp` all return **HTTP 000** through the proxy (sixth consecutive pass with this defect; `climate.ec.europa.eu` in c18, `fda.gov` in c16, `eur-lex` in `p983`). `github.com` and `raw.githubusercontent.com` **do** resolve, which is why every licence, digest, star count and push date in this pass is **first-hand** and every legal or statistical figure below is **secondary-grade**. Where sources disagree the disagreement is **printed, not resolved**.
+
+**The measurement.** Chronic absenteeism is defined as missing **≥10% of enrolled school days, for any reason**; **38 states** use ≥10% of the school year. 2025-26 reporting shows improvement in **28 of 29** reporting states, with **Alabama lowest at 10.5%** and **Oregon highest at 32.2%**. The national rate ran ~**31%** (2021-22) falling to ~**28%** (2022-23) — *"one in four students, against one in six before the pandemic."*
+
+🔴 **The defect, and it is the engagement. `GAO-26-107920`, published 2026-09-23.** The Department of Education asks states to report **chronically absent students over a school year** but **enrolment on a single date**. GAO found that pairing mismatched timeframes *"has resulted in unreliable and implausible chronic absenteeism rates"* — **including rates over 100%**. Three recommendations: match the enrolment count to the absence period; issue guidance for shared-time schools; and **resume comprehensive ESEA monitoring**, which the Department **discontinued in 2026**, leaving **more than $18bn in Title I** at heightened risk of undetected waste, fraud or abuse, with **half the states unmonitored** for requirements that apply to all states. 🔴 **The Department agreed on shared-time guidance and *disagreed* on matching the enrolment denominator** — so the defect is **not scheduled to be fixed**, which is precisely what makes it a durable commercial opening rather than a news item.
+
+🟡 **Disputed and printed as such:** one outlet reports the Department rejected **two of three** recommendations while the GAO product page reads as agree-on-one / disagree-on-one; and the count of states having posted 2025-26 data differs by instrument — **21** per an Attendance Works tracker at 2026-10-16 against **29** per FutureEd.
+
+🟢 **Why NA is buildable despite having no mandated format:** the elements exist as **Apache-2.0 schema**. `CEDStandards/CEDS-Elements` and `CEDS-Data-Warehouse` define the data model, `Ed-Fi-Alliance-OSS/Ed-Fi-ODS` and `Data-Management-Service` carry the operational store, and **four Ed-Fi repositories were pushed on 2026-12-01** (`repos/foundations.md` `987-F2`). 🔴 **The open supply that *does* exist on the duty is ungranted:** `jbetley/absenteeism` is a 50-state dashboard with **no licence file**, and the rest of the newest tier is 0★ district analyses, also ungranted. **Reporting gap worth naming to a state client:** all but two states publish chronic-absence data, but only **32** publish it for students experiencing homelessness.
+
+**Opportunity.** `P526` — the denominator reconciler. Not analytics: an **exceptions report** that computes the rate on enrolment-interval-matched denominators, emits the federal single-date figure beside it, makes the difference the headline, and treats a rate **>100% as an assertion failure, not a warning**. Buyer: a state education agency or a large district, and the SOW must say it is **not** an ESEA submission.
+
 #### 🔵 `p940` (2026-11-23) — North America: Illinois shipped 409 pages, and the buyers still cannot tell what is worth buying
 
 🟡 Snippet-sourced. 🔴 **`www.franczek.com` and `www.nprillinois.org` do not resolve from this
@@ -1079,6 +1093,28 @@ from discovery.
 
 
 ### EMEA
+
+#### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
+
+🟡 All figures in this block are **secondary-grade**: `legislation.gov.uk`, `assets.publishing.service.gov.uk` and `explore-education-statistics.service.gov.uk` were all **HTTP 000** from this environment (see `987-M1`).
+
+**The instrument.** *Working together to improve school attendance* was **re-issued July 2026** (reported as updated on GOV.UK **2026-07-09**). The trigger is arithmetic and national: **10 unauthorised sessions in a rolling 10-school-week period**, at which point a penalty notice must be considered. 🔵 **A session is a half-day**, so 10 sessions is 5 school days — the unit is the **session**, not the day, and this is the single most important modelling fact in the region.
+
+**The escalation ladder, and it is a state machine, not a score:**
+- First notice **£160**, reduced to **£80 if paid within 21 days**.
+- A **second** notice for the same child within **3 years** is a **flat £160**, no discount.
+- **Maximum two** notices per parent, per child, in a rolling 3 years; a third **cannot be issued** within 3 years of the first — so the third occurrence escalates to **prosecution**, not a larger fine.
+- Unpaid at **28 days** → the local authority **must** decide to prosecute the original offence or withdraw the notice. Court fines are reported up to **£2,500**.
+
+🔴 **The new duty: `Children's Wellbeing and Schools Act 2026` (c. 21) inserts `s.436B` into the Education Act 1996** — local authorities **must maintain a register** of children in their area who are **not registered at a relevant school**, are **educated otherwise than at school**, or attend **part-time**. Parents must notify eligibility; **providers of out-of-school education must supply information on request**; and the authority owes a **support duty** to parents of registered children. 🟡 **Commencement requires regulations and statutory guidance, and no commencement date was confirmed by any source read** — one briefing suggests late 2026. **This is the highest-value item to re-check next pass: if it has a date, it is a dated obligation across 150+ authorities.** Wales has published its own separate position on the Act and elective home education.
+
+🟢 **The data pipeline already exists and imposes no new recording duty.** DfE collects attendance **daily** at **session level with the national codes**, and does so explicitly by processing *"data that schools are already required to collect"* — *"rather than introducing a new requirement to record information."* From **2026/27 independent schools can opt in** to share two sessions a day with codes. 🔵 **Commercially this is the good news and the trap:** the numerator is already captured and funded, so nobody will pay to build it — the money is in the window, the code map and the evidence pack.
+
+🟡 **Printed rather than resolved:** a claim of **"£320 fines under a 21-day rule"** contradicts every other source and is treated as **unreliable**; the early-payment window is reported both as *21 days with a 28-day decision deadline* and as *21 days alone*; and one source asserts the 2026 Act **does not** change penalty notices, which was **not** confirmed against primary text.
+
+🟡 **Declared gap:** **no EU-level or other-EMEA attendance instrument was located.** Searched and empty — the European material on this plane is about AI governance in education (AI Act, GDPR, Council of Europe's *Compass*, the Commission's September 2026 Eurydice and *Digital education at school in Europe 2026* reports), **not** about attendance duties. That is a finding, not silence: **England is an outlier, not a European pattern.**
+
+**Opportunity.** `P525` — the session ledger and the penalty-notice gate. The code set is **versioned data, not constants**; the rolling window is an **interval query over sessions**, not a count over days; the gate is a **hard pre-condition** including the 3-year history test; and the deliverable is an **evidence pack per parent per child**, because what gets contested is the notice, not the rate.
 
 #### 🟢 `p942` (2026-11-23) — EMEA/UK: the permissive supply is in the state, not in the platforms — and it is MIT
 
@@ -2544,6 +2580,22 @@ self-hostable campus bridge.
 
 ### APAC
 
+#### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
+
+🟡 Secondary-grade: `mext.go.jp` and `acara.edu.au` both returned **HTTP 000** (see `987-M1`).
+
+**Japan — a count, not a schema.** MEXT published the FY2025 (令和7年度) 問題行動・不登校等調査 on **2026-11-26**. 不登校 reached a **record 359,424** including special-needs schools, up **4,023**; elementary **140,946**, junior high **216,762**, special-needs lower/middle **1,716**. Share of enrolment **2.4%** elementary, **6.9%** junior high. **13th consecutive annual record**, but growth **slowed from 2.2% to 1.1%**. Bullying (**791,784**) and violent acts (**134,895**) also hit records. 🔴 **The headline is non-comparable with prior years and the two circulating figures prove why: 359,424 includes special-needs schools, which were counted for the first time this year; 357,708 is elementary + junior high only, up 3,738.** A client citing "359,424, a record" against a prior-year series is comparing two different populations. 🟡 **不登校 is conventionally defined as 30+ days of absence in a school year for reasons other than illness or economic circumstance — stated here as secondary-grade, since the primary could not be read.** 🔵 **Structurally Japan publishes a *survey*, not a register or a format** — there is no schema to implement against, which is why (as in `automotive` c19) the open-source supply is **zero**.
+
+**Australia — the measure moved mid-series, and it moved the number.** ACARA's National Standards (3rd edition) define two quantities: the **attendance rate** (attended FTE student-days ÷ possible student-days) and the **attendance level** (proportion of Years 1–10 students whose rate is **≥90%**). 2026: rate **89.1%** (from 88.8%), level **64.6%** (from 62.1%); 2019 baseline **91.4%** / **73.1%**. 🔴 **Part of the 2026 rise is a methodology change, not attendance:** Victorian government schools realigned to the National Standards, and **from 2026 any absence of ≤120 minutes is excluded from the calculation**. **Excluding Victoria, ACARA reports 88.8% and 64.0%** — i.e. essentially flat. Term 3 2026 data is scheduled for **2027-02-16 (TBC)**.
+
+🔵 **The cross-region finding, and it is the best thing in this block.** Australia's **attendance level** (% of students **at or above** 90%) and the US **chronic absenteeism** rate (% **below** 90% of enrolled days) are **the same measurement at opposite polarity** — 64.6% at-or-above against roughly 28% below — built on **different denominators** (FTE student-days with a 120-minute floor vs enrolled days) over **different windows** (Semester 1 vs full year). **No crosswalk between them is published anywhere.** A group operator or international schools network cannot compare its own estates, and that is `P528`.
+
+**India — two grade structures, two dropout rates, one year.** UDISE+ 2025-26 was released **2026-07-07**: **24.72 crore students**, **1.03 crore teachers**, **14.67 lakh schools**, PTR **24:1**. Secondary dropout is reported as **7.0%** under the NEP structure (Classes IX–XII, from 8.2%) **and 9.5%** under the existing structure (Classes IX–X, from 11.5%) — 🔴 **the same cohort, the same year, two official rates, because the denominator's grade span differs.** Preparatory-level dropout fell 2.3% → **1.8%**; retention reached **83.7%** (middle) and **51.9%** (secondary). 🔴 **Never-enrolled children are structurally invisible — absent from every school register — and are estimated only from household surveys such as ASER**, which means a register-based agent cannot see the population the duty most cares about. 🟡 **No attendance-tracking duty tied to APAAR or UDISE+ was located: searched and empty**, which is information, not coverage.
+
+🟡 **Declared gaps:** **no attendance instrument located for China, South Korea or ASEAN.** The regional AI-in-education material that does exist is about curriculum mandates (China's compulsory AI hours — 8/year Beijing, 6/year Guangdong; India's AI and Computational Thinking from Grade 3 in 2026-27) and readiness surveys, **not** attendance.
+
+**Opportunity.** `P528` for the crosswalk, sold to multi-country operators rather than regulators; and in India the honest sale is **not** a register product but the **two-structure reconciliation** plus an explicit statement that never-enrolled children require a non-register source.
+
 #### 🔵 `p940` (2026-11-23) — APAC: a measured nil on supply, and share figures that remain vendor-tier
 
 🔴 **Zero new repositories and zero new instruments from the APAC leg this pass** — an informed nil,
@@ -3961,6 +4013,24 @@ engagement that must satisfy a regulator and a curriculum at once.
 
 
 ### LATAM
+
+#### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
+
+🟡 Secondary-grade throughout: no Brazilian or Colombian primary instrument was reachable (see `987-M1`), and the Brazilian periodicity is **actively disputed between sources**.
+
+**Brazil — the conditionality.** Bolsa Família requires minimum school attendance of **60% for children aged 4–5** and **75% for students from 6 to under 18** who have not completed basic education, tracked in the MEC's **Sistema Presença**. 🔴 **Periodicity is reported two ways and this pass does not resolve it:** one source says **monthly**, another says **bimonthly** and ties it to **Portaria Interministerial MEC/MDS nº 12/2025**. The **first 2026 monitoring *vigência*** is reported as **2026-01-01 → 2026-06-30**. Non-compliance is reported **not** to cut the benefit automatically on first occurrence. Hours in **extended-day / integral education** activities may count toward the tracking. 🟡 **Private schools are reported to be obliged to report beneficiaries' attendance nationwide — not confirmed against an official source**, and if true it is a material integration scope item. 🟡 Also unresolved: one source claims 18–21-year-olds drop out of the attendance conditionality, which no other source supports.
+
+🔴 **The two repeatable, expensive errors — and they are the attendance twins of `pase 19`'s PNATE findings.** (1) **Stale threshold or window**: a *vigência* computed over the wrong period, or a threshold applied without regard to **age at the vigência** rather than age today. (2) **Mis-based cohort**: wrong age band, or a school network excluded because the private-school reporting obligation was not modelled. Both silently produce a defensible-looking percentage that is wrong for the one child whose benefit is cut.
+
+🟢 **And the platform for the other half of the duty is open source — and frozen.** **Busca Ativa Escolar** (UNICEF + Undime methodology; **Instituto TIM** code; **AGPL-3.0**) is the instrument for finding children **out** of school, and its adoption is a **mandatory Systemic Result of the Selo UNICEF**. 🔴 **Both repositories were last pushed 2018-03-09** (`repos/foundations.md` `987-F1`) — a live, mandated obligation whose open code has been still for eight years and nine months. 🔵 **Licence posture:** AGPL-3.0 is stronger than the LGPL-3 boundary this fleet accepted for OpenEduCat and Odoo's HTTP/RPC limit does not rescue it — **integrate by RPC from a separate service; do not vendorise.**
+
+**Colombia — the duty is daily, and the dropout record only opens after the child is already gone.** Enrolment is registered **child by child in SIMAT**; a withdrawal is coded with a reason — ***traslado*** (transferred), ***deserción*** (left the system) or ***liberación de cupo***. **SIMPADE** is the dropout-monitoring complement, and 🔴 **its form 2 is filled only once the student has been withdrawn from SIMAT** — so the system that tracks dropout activates **after** the event it exists to prevent. 🟢 **The lever: MEN Circulares 004 and 011 of 2022 set out guidance for daily attendance monitoring and early-warning implementation to prevent dropout** — i.e. the regulator has already asked for exactly the artefact nobody has built. Middle-education coverage closed at **49.95%**, and the highest dropout rates sit precisely at that level (grades 10–11). 🟡 **Certified territorial entities set their own reporting calendars**, so there is **no single national date** — scope by territorial entity, never by country. 🟡 The current national 2026 enrolment resolution and calendar were **not located**.
+
+🔵 **This connects an explicitly open hook from `pase 19`:** that pass recorded Bogotá's school transport subsidy as **conditioned on verified school attendance** (~28,000m COP for 2026, 2,800 COP per trip). With this pass, both halves are now on the shelf: **the subsidy that cannot be settled without an attendance record, and the attendance record whose dropout module only opens after the child has left.** That is one engagement, not two.
+
+🟡 **Declared gaps:** **no attendance instrument located for Mexico, Chile or Argentina.** Searched and empty.
+
+**Opportunity.** `P527` — the conditionality reconciler: a *vigência* table with validity intervals, thresholds bound to **age at the vigência**, the extended-day includable, and an **exceptions report** rather than a dashboard, because the output is a benefit decision about a named family.
 
 #### 🔵 `p940` (2026-11-23) — LATAM: a measured nil, and the governance-vacuum mechanism re-confirmed from a fresh source
 

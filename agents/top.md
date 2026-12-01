@@ -1871,3 +1871,39 @@ This **refines, and does not break,** the pattern healthcare `c16` opened and tr
 
 ### `983-A4` 🟡 The collision, measured so the next pass does not pay for it again
 `school bus agent` → **12**, and the top result by stars is the **Bee Movie script** (230★, 43 forks). Others in the same leg: a COVID-19 agent-based bus simulation, a 2020 bus-delay form, a business-profile app matched on "business". The single on-plane item in that leg, [`shanshanhli-oss/Holly-bus-agent`](https://github.com/shanshanhli-oss/Holly-bus-agent) ("automated bus reminder for school run"), is **0★ and ungranted**. In GitHub search, `agent` on this plane retrieves agent-*based simulation* and the word *business*, not LLM agents.
+
+## The attendance-duty agent layer — added `p987` (pase 20)
+
+🔴 **`p987` (2026-12-01) — the plane of school attendance as a *legal duty*, and the compliance-side agent layer is nil while the *evasion*-side agent layer is MIT, maintained and works.** `absenteeism agent LLM` → **1** repository on earth. `school attendance register compliance` → **0**. But `attendance agent` → **739**, and the token retrieves three populations that are not the duty: workforce time-clocks, biometric hardware, and — the finding — **agents built to defeat the attendance record**. See `agents/trending.md` `987-A1` and `compose/patterns.md` `P525`–`P528`.
+
+🟡 **This is not a substring trap and `\b` does not filter it.** `automotive` c19 named *metaphor appropriation* (vehicle-recorder vocabulary borrowed by AI-agent observability); this is its adversarial inverse — the best-maintained agents on this plane's own search term exist to **falsify** the record the duty requires. It is filterable only by reading the description, which means it cannot be automated out of a repository census.
+
+### `987-A1` 🟢 Seven new agent-layer rows, all byte-read, all URLs resolved by `git ls-remote`
+
+All ten licence digests in this leg are **new to this corpus** (`grep -F` over the 294,519-line live corpus → 0 prior sightings each). Bytes are the **served** bytes: measured from a file on disk, never from a shell capture — see `987-A3`.
+
+| Agent | Repo | Licence (byte-read) | Bytes · `sha256₁₂` | ★ | Last push | What it does | Origin |
+|---|---|---|---|---|---|---|---|
+| **Zooza MCP** | https://github.com/zooza-dev/zooza-mcp-server | **MIT** — *"Copyright (c) 2026 Zooza"* | 1,062 · `9d5c3f52801d` | 6 | 2026-11-30 | MCP server over a class-management platform: natural-language scheduling **and attendance**. The only MCP server located that exposes attendance as a tool surface rather than a report | EMEA — Slovakia |
+| **Kicksite MCP** | https://github.com/sanjibani/kicksite-mcp | **MIT** | 1,075 · `a50e55547653` | 1 | 2026-09-15 | MCP server over a school-management API (attendance, enrolment, billing). Same author also published `procare-mcp` for a childcare platform | Global |
+| **community-early-warning** | https://github.com/dyl-amnkwh/community-early-warning | **MIT** | 1,072 · `52f0addc2946` | 0 | 2026-11-23 | Tests whether **community context** improves school-level early-warning prediction, across 229 DC schools. The only repo in the leg that treats the *denominator's* context as a variable rather than a feature | NA — Washington DC |
+| **Student-Dropout-Prediction** | https://github.com/shirish1357/Student-Dropout-Prediction | **MIT** | 1,064 · `ca6ee3036783` | 1 | 2026-01-20 | Early-warning classifier presented as a student-success service | APAC — India |
+| **staged dropout predictor** | https://github.com/divyan-k/Student-dropout-prediction | **MIT** | 1,072 · `0ee3f32bf4dd` | 0 | 2026-11-23 | **Staged** prediction — at admission, after semester 1, after semester 2 — served as a Flask app with a REST API, and it explains its output. The most product-shaped of the EWS tier | Global |
+| **explainable dropout risk** | https://github.com/carlcabalsi/Student-Dropout-Risk-Early-Warning-System | **MIT** | 1,068 · `dc1861d56ac5` | 0 | 2026-10-10 | Academic + mental-health + lifestyle indicators, explainable ML. Its own results name **attendance percentage among the strongest predictors** | Global |
+| **Student-early-warning-system** | https://github.com/ABHIGYA-RAI/Student-early-warning-system | **MIT** | 1,065 · `d14701a4d25c` | 0 | 2026-12-01 | General dropout-prevention early-warning system; pushed during this window | APAC — India |
+
+🔵 **MIT across these seven: seven repositories, six distinct byte counts, seven distinct digests** — and a **same-size/different-hash pair** at 1,072 B (`52f0addc2946` vs `0ee3f32bf4dd`), differing only in holder and year. This is the fourth sighting of that pair-class in this fleet. **Neither the SPDX label nor the byte count identifies a grant.**
+
+### `987-A2` 🔴 Named and deliberately **NOT** tabled above — the agents that falsify the record
+
+These are real, MIT, and maintained. They are listed so that a census does not rediscover them as compliance tooling, and they are **not** building blocks for any engagement on this plane.
+
+- https://github.com/code-with-idrees/Google-Meet-AI-Attendence-Agent — **MIT**, 1,063 B · `545f85f88c0c`, **10★**, pushed 2026-03-13. *"Autonomous AI agent that joins Google Meet classes, marks attendance."*
+- https://github.com/MutantCoder123/Ghost-System — **MIT**, 1,077 B · `168566aa2a4b`, 3★, pushed 2026-01-21. *"Automate your attendance. This agent uses an LLM to scroll, click…"*
+- https://github.com/patrickschiller/openclockwork — **Apache-2.0**, 11,312 B · `982d22aec197`, 18★, pushed 2026-11-23. Genuine and well-kept, but it is **workforce** time-and-attendance, not a pupil register. The top `attendance agent` result by stars that is neither a fake nor a face-recognition rig.
+
+🔴 **`dssg/student-early-warning` remains the plane's most-starred early-warning repository (70★) and remains NOT deliverable.** This base already adjudicated it; this pass **reproduces** the fixture rather than claiming it: `master/LICENSE`, **2,069 B · `11f9627267d7`**, a University of Chicago grant limited to *"academic research or other not-for-profit scholarly purposes"* which *"excludes any service or part of selling a service that uses the Program."* 🟡 **No change date exists** — unlike `automotive` c19's BSL-1.1 find (non-commercial until 2036, then MIT), this grant **never converts**. It is the strongest field-of-use restriction this fleet has recorded.
+
+### `987-A3` 🟡 An instrument defect this pass committed and caught before publishing
+
+The first probe reported `dssg/student-early-warning` at **2,068 B / `df2f17a33b4b`** — one byte short of this base's published **2,069 B / `11f9627267d7`**. The cause was `$(curl …)` command substitution, which **strips trailing newlines**; this is exactly the class `p941`/`p942` swept 3,745 published fixtures to close. 🟢 **The base's fixture was right and the new instrument was wrong.** Every digest in this pass was re-measured from a file on disk with `wc -c` and `sha256sum`, and the ten new digests above are post-correction. 🔵 The lesson is narrow and worth keeping: **a licence probe must never read its payload through a shell capture.**

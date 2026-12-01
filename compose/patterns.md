@@ -5235,3 +5235,88 @@ Across four regions this plane automates one of exactly two things, and the lice
 - **A determination** — who is *owed* a journey, how much is *owed* to a municipality, whether an operator *complies*. Each names a person or an entity and carries a right of challenge.
 
 **The rule this base takes forward:** the agent may compute, assemble and recommend the determination; the accountable human issues it. The travel base reached the same split from the declaration side (*the agent that does not declare*). This plane sharpens **why**: here the automatable thing is not a filing but a **decision about an individual child**, and the artefact that survives an appeal is the evidence pack — which is also, usefully, the thing that is cheapest to build and the thing nobody has licensed (`983-A2`, declared gap 1).
+
+## P525 — The session ledger and the penalty-notice gate (EMEA / England)
+
+Added `p987` (pase 20). **Buyer:** a local authority attendance service, or a multi-academy trust operating across several authorities. **Why it exists:** England is the only jurisdiction this fleet has located that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and what gets contested is never the rate, it is **the notice**.
+
+**Wiring.**
+- **Store:** `Ed-Fi-Alliance-OSS/Ed-Fi-ODS` (**Apache-2.0**, 10,172 B · `59899c6091b5`) or `Data-Management-Service` (**Apache-2.0**, 11,357 B · `c71d239df917`) for the operational record; `CEDStandards/CEDS-Elements` (**Apache-2.0**, 11,357 B · `c71d239df917`) for element definitions.
+- **Grain:** model the register at **session** level — half-days, AM/PM — not days. 🔴 Every threshold in the English instrument is counted in sessions; a day-grained schema cannot express the trigger and cannot be retrofitted.
+- **Code set as versioned data, not constants.** The July-2026 national code list (`/`, `\`, `K`, `V`, `P`, `W`, `T`, `R`, `I`, …) must carry validity intervals, because the guidance was re-issued in **July 2026** and a notice is judged against the codes **in force on the dates in question**.
+- **Window:** implement *10 unauthorised sessions in a rolling 10-school-week period* as an **interval query over sessions against a school-calendar table**. School weeks are not calendar weeks; term dates differ per authority and per trust.
+- **The gate is a hard pre-condition, not a score.** Three conjunct tests: (a) ≥10 unauthorised sessions in the window; (b) fewer than two notices to this parent for this child in the rolling 3 years; (c) no notice within 3 years of the **first** notice's issue date. 🔴 **If (b) or (c) fails the output is not a bigger fine — it is a prosecution referral**, and a system that emits a penalty recommendation there is recommending an unlawful act.
+- **Output:** an **evidence pack per parent, per child** — the sessions, their codes, the code version in force, the calendar used, the window boundaries, the notice history. Not a dashboard.
+- **Submission:** drive the DfE daily session-level return off the **same session rows** the register already holds. 🟢 There is no new recording duty — DfE processes what schools already collect — so a second source of truth is pure liability.
+
+🔴 **Exclusions that must be written into the SOW.** Do **not** use `dssg/student-early-warning` in any part of a deliverable: its grant (2,069 B · `11f9627267d7`) permits only *"academic research or other not-for-profit scholarly purposes"* and expressly excludes *"any service or part of selling a service that uses the Program"*, **with no change date**. Do not harvest from `attendance agent` searches (`intel/trends.md` `T110`).
+
+🟡 **Dated risk to track, not to assume.** `s.436B` of the Education Act 1996, inserted by the **Children's Wellbeing and Schools Act 2026 (c. 21)**, creates the local-authority **register of children not in school** with a parental notification duty, an information duty on out-of-school providers and a support duty. **Commencement needs regulations and no date was confirmed.** Scope the register as a **priced option**, not as base scope.
+
+**Estimate.** 10–14 weeks for the ledger, calendar, versioned code set and gate; the register option is a further 6–8 weeks once commenced.
+
+## P526 — The denominator reconciler (North America)
+
+Added `p987` (pase 20). **Buyer:** a state education agency or a large district. **Why it exists:** `GAO-26-107920` (2026-09-23) found the Department of Education pairs a **year-long chronic-absence count** with **single-date enrolment**, producing *"unreliable and implausible"* rates **including over 100%** — and the Department **disagreed** with the recommendation to match the enrolment period. 🔴 **The defect is not scheduled to be fixed, which is what makes it a durable engagement rather than a news item.**
+
+**Wiring.**
+- `CEDStandards/CEDS-Elements` + `CEDStandards/CEDS-Data-Warehouse` (both **Apache-2.0**, 11,357 B · `c71d239df917`) for element semantics; `Ed-Fi-ODS` as the source of enrolment and attendance events.
+- **Compute the rate twice.** (a) On **enrolment-interval-matched** denominators: days enrolled measured over the *same* window as the absence count, summed across enrolment spells. (b) The federal **single-date** figure, exactly as currently reported. **Publish the difference as the headline** — that delta is the product.
+- **Enrolment as intervals, never as a flag.** Mid-year joiners, leavers and re-enrollers are the entire defect. A student enrolled 40 days with 8 absences is at 20%; the same student against a single-date denominator is noise.
+- **A rate >100% is an assertion failure, not a data-quality warning.** Fail the pipeline, name the record, refuse to emit the row.
+- **Shared-time and multi-school enrolment explicitly** — GAO's other recommendation, and the one the Department **accepted**, so guidance is likelier to arrive here than anywhere else in the finding.
+- **Deliver an exceptions report**, not a dashboard: the districts and schools whose two rates diverge most, ranked, with the enrolment spells that explain the gap.
+
+🟡 **SOW language, non-negotiable:** this is **not** an ESEA submission and does not replace the state's federal reporting. It is a reconciliation that tells the client what its own number would be if the denominator matched.
+
+**Estimate.** 6–9 weeks on an existing Ed-Fi estate; 12–16 weeks without one.
+
+## P527 — The conditionality reconciler for Bolsa Família (LATAM / Brazil)
+
+Added `p987` (pase 20). **Buyer:** a state or municipal education secretariat. **Why it exists:** this is `pase 19`'s PNATE pattern with attendance as the input — **not a format to implement, a calculation to reconcile** — and the output is a decision about a named family's income.
+
+**Wiring.**
+- **A *vigência* table with validity intervals** as the spine. 🔴 The periodicity is **disputed in the sources** (monthly in one, bimonthly in another tied to **Portaria Interministerial MEC/MDS nº 12/2025**), so the period must be **data with effective dates**, never a constant. The first 2026 *vigência* is reported as **2026-01-01 → 2026-06-30**.
+- **Thresholds bound to age *at the vigência*, not age today:** **60%** for ages 4–5, **75%** for 6 to under 18 not having completed basic education. A child crossing a birthday inside a window is the most common silent error.
+- **Extended-day / integral-education hours as an explicit includable**, flagged per record, because they are reported to count toward the tracking and they change the percentage.
+- **Cohort basis as a hard filter**, including the **private-school reporting obligation** (reported as nationwide; 🟡 unconfirmed officially — model it as a configurable scope, and say so).
+- **Reconcile against Sistema Presença; do not reimplement it.** The deliverable compares what the secretariat's own attendance records imply against what was reported, and reports **only the disagreements**.
+- **Busca Ativa Escolar** (`institutotim/busca-ativa-escolar-web`, **AGPL-3.0** 34,520 B · `76a97c878c9c`; `-mobile`, **AGPL-3.0** 31,731 B · `207326f9daf5`) for the out-of-school half. 🔴 **Both were last pushed 2018-03-09 while adhesion remains a mandatory Systemic Result of the Selo UNICEF** — so **integrate by RPC from a separate service, never vendorise**, and budget explicitly for drift between the frozen source and the live platform.
+
+**The two expensive errors this exists to catch:** a *vigência* computed over the wrong window or with a stale threshold; and a mis-based cohort (wrong age band at the window, or a network omitted). **Exceptions report, not a dashboard.**
+
+**Estimate.** 8–12 weeks, plus a discovery spike to settle the periodicity against the portaria before any arithmetic is written.
+
+## P528 — The cross-border attendance crosswalk (Global / multi-country estates)
+
+Added `p987` (pase 20). **Buyer:** an international schools group, a multi-country operator, or a development bank comparing systems — **explicitly not a regulator**. **Why it exists:** it is the one artefact on this plane that nobody has built, and `intel/trends.md` `T109` is its specification.
+
+**What it does.** Makes five measures mutually derivable with their scope breaks stamped as first-class data:
+
+| From | Unit | To normalise |
+|---|---|---|
+| England | unauthorised **sessions** / rolling 10 school weeks | sessions → days requires the school calendar, not a ÷2 |
+| United States | absences / **days enrolled** | enrolment spells, not a single date |
+| Australia | attended **FTE student-days**; **≤120-min absences excluded from 2026** | the floor changes the numerator, and the *level* is a **student count**, not a day ratio |
+| Brazil | % of letive activities per ***vigência*** | window length is disputed; thresholds are age-banded |
+| Japan | **days absent** / school year (30+, secondary-grade) | a survey count, not a register extract |
+
+🔵 **Declare polarity per metric.** Australia's *attendance level* (students **≥90%**) is the **complement** of US chronic absenteeism (**<90%** of enrolled days): 64.6% at-or-above against roughly 28% below. They are the same measurement inverted, over different denominators and windows, and **no published crosswalk exists**.
+
+🔴 **Every series break is a row, not a footnote:** Victoria's 2026 realignment plus the 120-minute exclusion (ex-Victoria 88.8%/64.0% against 89.1%/64.6% reported); Japan's first-time inclusion of special-needs schools (the whole gap between 359,424 and 357,708); India's two grade structures (7.0% NEP IX–XII against 9.5% existing IX–X, same cohort, same year). A comparison that silently spans one of these is wrong by construction.
+
+**Built on** `CEDStandards/CEDS-Elements` (**Apache-2.0**) for element definitions and `Ed-Fi-Alliance-OSS/Data-Management-Service` (**Apache-2.0**) for the API surface. 🟡 **Never-enrolled children are out of scope by construction** — they are absent from every register and are estimated only from household surveys such as ASER. Say so in the first paragraph of the deliverable rather than the appendix.
+
+**Estimate.** 5–7 weeks for the crosswalk and break register; it is a data product, not a platform.
+
+## Pattern 20 — The denominator is the product
+
+Added `p987` (pase 20). `Pattern 19` drew the line between what an agent may do and what a human must issue: *the agent computes, assembles and recommends the determination; the accountable human issues it.* **Pattern 20 says where, inside that permitted half, the value actually sits.**
+
+On this plane the numerator — *this child was absent on these occasions* — is **already captured in every jurisdiction**, by a register the school is already required to keep, and England states explicitly that its national daily collection adds **no new recording duty**. Every SIS and LMS in `verticals/solutions.md` ships it for free. **So the measurement is not the product; the measurement is a commodity.**
+
+What differs between jurisdictions, what breaks, and what generates the error somebody pays to fix is **the denominator and the window** — and **five of five jurisdictions examined got theirs wrong or changed it mid-series**: the US publishes rates over 100% from a single-date enrolment count and has declined to fix it; Australia moved its own floor and realigned a state inside the series; Japan changed the counted population; India publishes two rates for one cohort; Brazil's own sources disagree on the period.
+
+🟢 **The rule.** When a duty is measured, build **the denominator ledger** — enrolment intervals, the statutory window, the code map with validity dates, and every scope break, each stamped and re-derivable — because that is the artefact that survives an appeal, an audit or a transfer payment, and it is the one nobody has licensed. 🔵 **It also refines where to look:** `c16` held that whoever publishes the rule licenses it well; `c18` added that it only applies when the standardiser publishes; `automotive` c19 sharpened it to *what must be published for open supply to exist is the file format, not the rule.* **Pattern 20 adds the case where the regulator publishes neither a format nor a rule but a *number* — and then the opening is not implementation at all, it is reconciliation.**
+
+🔴 **And one addition specific to duties enforced against the subject of the record** (`T110`): where a parent can be fined or a benefit suspended, builders arrive to **falsify** the record before they arrive to compute it. On such a plane **evidence integrity is part of the product** — provenance, immutability, who marked what and when — in a way it was not for assignment, meals or transport, where the subject had no motive to corrupt the input.
