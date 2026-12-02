@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Market intelligence — education
@@ -1092,6 +1092,18 @@ from discovery.
 🟢 **Where Globant sells:** (1) the **route-consolidation study** that lets a fixed driver roster cover the same obligations — permissive substrate only (`or-tools`, `vroom`, `osrm`, `valhalla`), no copyleft exposure; (2) **funding-application readiness** — fleet inventory, route and utilisation evidence assembled *before* a NOFO drops, because the last round died with $900m of applications already filed; (3) **stop-arm evidence pipelines** against a statistic the district's own public reporting already carries. 🔴 Do **not** scope per-bus grant amounts: the next round's caps are unpublished (T107).
 
 
+
+#### 🆕 Pase 21 (`p988`) — Language access: a 1974 duty with a 2026 compliance vacuum
+
+🔵 **The duty.** Title VI of the Civil Rights Act with *Lau v. Nichols* (1974), and the EEOA at `§1703(f)`: districts must take affirmative steps so limited-English-proficient students participate meaningfully. The **January 2015** joint DOJ/ED *Dear Colleague Letter* on EL students and LEP parents sets out **ten** compliance areas, one being that LEP parents receive information **"in a language they understand."** **OSEP** guidance (republished by Montana OPI) addresses **IEP translation** specifically. ESSA **Title III** is the funding channel.
+
+🔴 **The measured supply.** `limited english proficiency` → **17** repositories; `home language survey` → **10**; `iep translation` → **1**. That one is [`The-Burnes-Center/a-iep`](https://github.com/The-Burnes-Center/a-iep) (3★, pushed `2026-11-23`) and it is **CC BY-NC 4.0** (`22,335 B` `3339a5459e05`) — GitHub labels it `NOASSERTION`. The only permissive US artefact on the plane is [`datadesk/los-angeles-census-languages-data`](https://github.com/datadesk/los-angeles-census-languages-data) (MIT, `1,103 B` `3c59038a7105`), an **LA Times** census extract — demography, not a school instrument. [`javrobs/nyc_lep_speakers`](https://github.com/javrobs/nyc_lep_speakers) (1★) has **no grant** across three channels.
+
+🟢 **Opportunity — the translation-governance record.** No system measured anywhere records *that a specific notice reached a specific family in a language they understand, translated by a named process, certified by a named person, on a date*. Districts hold the language field and no evidence of service. Build it per `P529`: Argos (MIT) + ISO 24495-1 gate + Mojito (Apache-2.0) audit trail, with human certification as a required field. Sells into any district facing an OCR complaint, and the evidence pack **is** the product.
+
+🟡 **Second opportunity — the intake instrument.** The **home-language survey** triggers the entire statutory chain (classification → annual ELP assessment → placement → reclassification) and has **no open implementation**. A permissive, multi-language, accessibility-compliant intake form with an auditable classification trail is small, unglamorous and absent.
+
+🔴 **Pricing caveat this base could not resolve.** A 2025 advocacy FAQ places the 2015 letter alongside a **March 2025 executive order designating English the official language**. `www2.ed.gov` and `ncela.ed.gov` return HTTP `000` through this session's proxy — **the current federal posture must be re-read from `ed.gov` before a US engagement is priced.** Everything legal in this block is **secondary**; the repository facts are primary.
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -2578,6 +2590,18 @@ self-hostable campus bridge.
 ⚠️ **Source-grade warning for this block.** `eur-lex.europa.eu` does not resolve from this session (`ENOTFOUND`, outside the permitted domain set) — the same network defect recorded in healthcare `c16` and travel `c18`. English statutory text and figures above come from **NAO, Parliament, LGA, CCN, ADEPT and council papers**, which are primary or near-primary for this subject; nothing here depends on EU law. `github.com` and `raw.githubusercontent.com` **do** resolve, so all licence and repository facts in `983-F*` are first-hand.
 
 
+
+#### 🆕 Pase 21 (`p988`) — Language access: zero repositories under the statutory name, and the one bright line is a cantonal government
+
+🔴 **The measured supply, and it is the thinnest of any region on this plane.** **`EAL pupils` → `0` repositories.** `DaZ Schule` → **`0`**. `Sprachförderung` → **2** in native orthography *and* in ASCII transliteration, of which the higher-starred is **SEO spam for a sleep-learning supplement** (*"Lexosleep Erfahrungen 2026: Sprachförderung im Schlaf"*) and the other is an empty Pages repository. `Deutsch als Zweitsprache` → **3**, all **0★**; [`tonyvellaGH/sprich-mit-mir`](https://github.com/tonyvellaGH/sprich-mit-mir) is a **32 KB** repository that is a README with no grant.
+
+🔵 **Scale of the duty.** England: **22.5%** of five-year-olds recorded as EAL in 2025 (EPI, 2026), within ~**8.9 M** pupils (DfE *Schools, pupils and their characteristics*, January 2026, −112,200 year on year). The duty exists in the data layer as a **`first language` field** in the published school-census technical specification — `p987`'s pattern again: *the obligation exists as licensed schema and nobody calls it a product.* 🟡 The national EAL **count** for 2026 could not be retrieved from the DfE release this pass; only the EPI age-five figure is cited, and it is cited as such.
+
+🟢 **The bright line, and it is procurement-grade.** [`machinelearningZH/simply-simplify-language`](https://github.com/machinelearningZH/simply-simplify-language) — **51★**, pushed `2026-11-18`, **MIT** (`1,159 B` `53a4fb0911d6`), copyright **"Canton of Zurich / Department of Justice and Home Affairs."** A European public authority publishing a *Leichte Sprache* simplifier permissively. `p985` found the identical shape in German justice (DigitalService, `it-at-m`): **where a European public body publishes at all, it publishes permissively.** Also available: [`aihpi/pilotproject-leichte-sprache`](https://github.com/aihpi/pilotproject-leichte-sprache) (14★, GPL-3.0 `35,149 B` `3972dc9744f6`) and [`eieye/BLN_ABC`](https://github.com/eieye/BLN_ABC) (GPL-3.0, same hash) — oracles for differential testing, **never linked into a deliverable**.
+
+🟢 **Opportunity — the offline notice translator.** GDPR makes third-party MT API calls the sticking point for pupil records, and the offline substrate is strong and permissive: Bergamot (MPL-2.0) + translateLocally (MIT) + Zurich's MIT simplifier. See `P530`. The pitch is *"the text never leaves the building, and the simplification layer is a public authority's own MIT code."*
+
+🟡 **Honest scoping.** There is **no** England- or Germany-specific open artefact to start from. Jurisdiction-specific notice templates and the *Leichte Sprache* rule set for schools are **greenfield, to be priced** — not harvested.
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -4012,6 +4036,20 @@ engagement that must satisfy a regulator and a curriculum at once.
 🟢 **Where Globant sells, given what is actually verified:** Maharashtra's mandate is a **device-and-evidence problem**, not an optimisation problem — AIS-140 telemetry ingestion, 30-day retention with a defensible chain of custody, fare bounds checked against the RTA rate, and an attendance record that reconciles to the vehicle. `traccar` (Apache-2.0, 8,220★, pushed 2026-12-01) is the permissive ingestion point; the retention and fare-bound checks are the deliverable. 🟡 Note that a lapsed compliance window changes the sale from *readiness* to *remediation* — operators are now non-compliant rather than preparing.
 
 
+
+#### 🆕 Pase 21 (`p988`) — Language access: 84,759 pupils, an all-time high, and a 10-repository answer
+
+🔵 **The duty, quantified and dated.** MEXT's biennial survey of pupils requiring Japanese-language instruction (令和7年度, as of **1 May 2025**, published **`2026-05-25`**): **84,759** in public schools — an **all-time high**, up **15,636 (+22.6%)** on the previous round's 69,123. Of those, **73,313** are foreign nationals and **11,446** are Japanese nationals. Including national and private schools, newly surveyed this round: **88,045** (62 national, 3,224 private). Progression to upper secondary rose and the high-school dropout rate fell.
+
+🔴 **The measured supply.** `日本語指導` — the statutory category itself — returns **10** repositories. The only on-plane item is [`daraskme/hiraku`](https://github.com/daraskme/hiraku), **1★**, pushed `2026-10-19`: public-domain Japanese textbook material re-edited to the current 学習指導要領. `やさしい日本語` (Easy Japanese, the official plain register for notices to foreign residents) returns **47**, and its on-plane artefact is [`MosasoM/Aizen`](https://github.com/MosasoM/Aizen) — **4★, no grant across three channels, last pushed `2020-01-27`**. A plain-Japanese *easiness scorer* is precisely the instrument this duty needs, and it has been unmaintained for nearly six years.
+
+🟢 **`hiraku` is the licence lesson of the region.** It carries **two** grants: `LICENSE-CODE` = **MIT** (`1,087 B` `402e49f9e855`) for the site code and `LICENSE-CONTENT` = **CC BY 4.0** (`1,886 B` `86e4ba21f740`) for the textbook text. The GitHub API reports a single `MIT`. 🔴 **In education that collapse is maximally dangerous, because the content is the deliverable and the content is the half that is not MIT.**
+
+🟢 **Opportunity — the plain-Japanese notice layer for municipal boards of education.** The duty sits with municipalities, the pupil population is growing 22.6% per survey round, the official register (やさしい日本語) is a *documented* standard, and the only open scorer is abandoned. A maintained, permissively licensed easiness scorer plus a notice-rewriting pipeline (per `P529`/`P530`, substituting `hiraku`'s MIT code and a licensed term base) is a well-defined, winnable build.
+
+🟡 **Also usable, and fresh:** [`bilibili/Index-Translate`](https://github.com/bilibili/Index-Translate) — 2,243★, **Apache-2.0** (`11,358 B` `c95bae1d1ce0`), a multilingual multimodal translation model family **pushed on the day of this pass**. APAC-published and permissive at the code layer. 🔴 Its **weight** grant was not read: `huggingface.co` is unreachable from this session.
+
+🟡 **Declared gap:** nothing on-plane found for China, Korea, India or Australia (`EAL/D`). The CJK search trap is recorded in `988-A2`: `日本語指導` sorted by stars surfaces a **26,803★** personal book list whose description is a wall of ideographic space.
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -5280,6 +5318,28 @@ the nine-year-old academic system of a Brazilian **state** university.
 🔴 **Mexico — measured gap.** **No national school-transport norm in force was located.** The nearest instrument is a **September 2025 initiative** to reform the Ley General de Educación and the Ley de Coordinación Fiscal to create a national student public-transport subsidy; the initiative's own text argues existing discount schemes **lack homogeneity and coverage**. Its legislative status could not be established in this window — treat as a proposal, not law.
 
 
+
+#### 🆕 Pase 21 (`p988`) — Language access: 48 languages, 1.2 M students, and not one permissively licensed corpus
+
+🔵 **The duty, quantified.** Peru's **educación intercultural bilingüe** reaches **more than 1.2 million students in 26,422 schools teaching 48 indigenous languages** (IDB, July 2026). Mexico, Bolivia, Paraguay and Guatemala carry comparable constitutional obligations. The IDB's December 2025 EIB quality framework finds access expanded but classroom implementation lagging, with **limited teacher training in indigenous languages** and a **lack of relevant materials**; its Ecuador study reports scarce initial EIB teacher training, worst in the Amazon region. **TALIS 2024** (IDB CIMA note #38, August 2026): **73%** of LATAM teachers say they need more professional development to teach in multilingual and multicultural classrooms — while reporting *higher* confidence than OECD peers. A 2026 Mexico analysis notes that removing the dedicated indigenous-language subject has itself constrained implementation.
+
+🔴 **The measured supply — and the licence result is the finding.** `educacion intercultural bilingue` → **2** repositories, both **0★**. `quechua translation` → **17**. `nahuatl corpus` → **8**, all 0★. `guarani nlp` → **4**. Every on-plane asset, with grants read as bytes:
+
+| Asset | Pair | Grant | Shippable? |
+|---|---|---|---|
+| [`baladon-lucas-pardinas/SyntaxGrammar-es-gn`](https://github.com/baladon-lucas-pardinas/SyntaxGrammar-es-gn) | es↔Guaraní | GPL-3.0 at **`obsidian/LICENSE`**, out of root | 🔴 copyleft |
+| [`baladon-lucas-pardinas/NMT-Translation-gn-es`](https://github.com/baladon-lucas-pardinas/NMT-Translation-gn-es) | gn→es | GPL-3.0 `3972dc9744f6` | 🔴 copyleft |
+| [`johneortega/IWSLT2026_Quechua_data`](https://github.com/johneortega/IWSLT2026_Quechua_data) | qu↔es speech | **none** — README promises *"the license below"* twice; none follows | 🔴 no |
+| [`Llamacha/quechua_spanish_speech_translation_corpus`](https://github.com/Llamacha/quechua_spanish_speech_translation_corpus) | qu↔es speech | **none**, triple-proven | 🔴 no |
+| [`EricL1109/Nahuatl-Tlaxcalteca-Parallel-Corpus`](https://github.com/EricL1109/Nahuatl-Tlaxcalteca-Parallel-Corpus) | es↔Nahuatl | **CC BY-NC 4.0** `804 B` `4d273690555f` | 🔴 non-commercial |
+
+🔴 **Two copyleft, two ungranted, one non-commercial — none permissive.** The region with the largest constitutional multilingual-education obligation has a **research corpus tier and no product tier**, and its flagship artefact (the IWSLT 2026 shared-task data) carries no grant despite explicitly inviting use.
+
+🟢 **Opportunity, correctly sequenced — and this is the whole value of the finding.** The binding constraint is **rights and data, not inference**. Phase 1 is a **licensed corpus**: negotiated in writing with the ministry or university that holds it, plus a per-pair feasibility matrix across the 48 languages. Phase 2 is fine-tuning from `Opus-MT` (MIT). Anyone who prices phase 2 first delivers a Quechua demo and nothing in the other 47 pairs. See `P532`.
+
+🟢 **Second opportunity, far cheaper and larger in reach — plain Spanish.** Many families are Spanish-literate but not literate in *administrative* Spanish. [`NILGroup/TFM2526-SimplificacionLenguajeClaro`](https://github.com/NILGroup/TFM2526-SimplificacionLenguajeClaro) (MIT, `1,075 B` `08dd4f93ce23`) plus the ISO 24495-1 skill (MIT) serves a large share of the cohort at a fraction of the cost, and needs no indigenous-language corpus at all. Host on [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) where ministries already run it.
+
+🟡 **Declared gap:** **nothing found for Brazil, Colombia or Chile** on this plane, despite the Venezuelan and Haitian arrival cohorts — no open Portuguese-as-additional-language or Spanish-for-newcomers school artefact. In this plane LATAM is **Peru, Paraguay and Mexico**, and it is research output. Stated so the next pass does not re-pay for the search.
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -5571,6 +5631,22 @@ been exhausted**, and neither this pass's instrument nor `p928`'s detects the co
 
 🔵 **The one genuinely cross-regional opening**: every system in `978-V1` must **explain a completed assignment** to families and to an auditor, and not one publishes tooling to do it. Explanation has no strategic surface, so it carries none of the `T99` liability and little of the Annex III exposure that attaches to determining admission.
 
+
+#### 🆕 Pase 21 (`p988`) — The language-access substrate is global, permissive and sitting one layer below where everyone looks
+
+🔵 **Source grade for this pass.** **Primary** (read directly, resolves from this session): every repository fact below — stars, forks, default branch, push date, and **30 grant states read as bytes with `sha256`** over `github.com` and `raw.githubusercontent.com`. **38 addresses resolved with `git ls-remote`, 0 dead.** **Secondary** (not read, summarised elsewhere): every legal date, every statistic, every market figure. **Not read at all:** all model-weight licences — `huggingface.co` is outside this session's allowed domains (`CONNECT tunnel failed, response 403`; `ENOTFOUND` on the fetch channel) — and all US primary regulatory text (`www2.ed.gov`, `ncela.ed.gov` → HTTP `000`). **Eighth consecutive pass with no primary regulatory source readable.**
+
+🟢 **The arbitrage, and it is the single most valuable line on this plane.** [`LibreTranslate`](https://github.com/LibreTranslate/LibreTranslate) is **17,898★ and AGPL-3.0** (`34,523 B` `8486a10c4393`). It is a server wrapped around [`argos-translate`](https://github.com/argosopentech/argos-translate), which is **6,708★ and MIT** (`1,085 B` `f90866ab74c1`). **Same engine; only one of the two can be hosted for a client.** The star count points at the wrong answer, and any studio that reaches for the obvious name has taken AGPL into a hosted deliverable.
+
+🔵 **The permissive substrate, in full:** `argos-translate` MIT 6,708★ · `RTranslator` Apache-2.0 10,750★ · `whisper_streaming` MIT 3,681★ · `Index-Translate` Apache-2.0 2,243★ (pushed the day of this pass) · `poedit` MIT 2,065★ · `translateLocally` MIT 649★ · `Opus-MT` MIT 882★ · `mojito` Apache-2.0 387★ · `bergamot-translator` MPL-2.0 576★ · `iso-24495-skill` MIT 166★ · `simply-simplify-language` MIT 51★. Machine translation is one of the **best-provisioned permissive domains in open source**, which is why the empty duty tier cannot be blamed on licences.
+
+🔴 **The duty tier, in full:** two repositories. [`a-iep`](https://github.com/The-Burnes-Center/a-iep) (3★, CC BY-NC 4.0) and [`school-notice-decoder`](https://github.com/taku629/school-notice-decoder) (0★, no grant). **Both unusable commercially, for opposite reasons.**
+
+🟢 **The global opportunity, stated once.** Across six platforms measured (`moodle`, `canvas-lms`, `chamilo-lms`, `openeducat_erp`, `frappe/education`, `oppia`) and England's school-census specification, **every one stores a language attribute and none models the delivery-and-comprehension event.** The product is a **translation-governance record** — engine, model version, glossary revision, certifier, timestamp, delivery confirmation — and it is absent in every region. It is also the artefact that converts an unprovable obligation into an evidence pack, which is what a client under investigation actually buys.
+
+🔴 **The boundary that applies in every region.** The duty is **competent** translation and **qualified** interpretation, not text in the right language. A machine-translated statutory notice is compliant-looking and potentially a breach, and the school cannot detect the difference because nobody in the building reads the output language. **The agent drafts, segments, pre-translates, enforces the glossary and routes; a qualified human certifies and signs.** `p985` reached the same line for court filing; here it is harder, because the error is undetectable from inside the institution.
+
+🟡 **Instrument warnings carried forward for whoever curates this plane next:** the duty has **no findable name** — ten distinct search collisions are tabulated in `988-A2`, and `\b` filters none of them. Licence detection needs **three channels** (glob, package metadata, README with every hit attributed): a fixed uppercase root ladder produced a **37.5% false-absence rate** on this pass's sample, and `grep -i licen[cs]e` on a README returns a **dependency's** grant as if it were the project's.
 ## Declared gaps
 
 

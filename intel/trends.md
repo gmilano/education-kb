@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Current trends — education
@@ -3660,3 +3660,50 @@ Added `p987` (pase 20). This base has repeatedly recorded planes where the agent
 🔵 **This is a distinct retrieval class and it matters methodologically.** `travel` c18's `IMO` and this base's `508B` were **substring accidents**, killed by `\b`. `automotive` c19's was **metaphor appropriation** — vehicle-recorder vocabulary borrowed by AI-agent observability. This is neither: the words are literal, the repositories are genuinely about school attendance, and they are **adversarial to the obligation**. 🔴 **It cannot be filtered mechanically** — only by reading each description — so a census that harvests "attendance agents" for a compliance engagement harvests evasion tooling instead.
 
 🟡 **The second-order reading, which is the commercially useful one.** Where a duty is enforced against the *subject* of the record (a parent fined, a benefit suspended, a student marked absent), the incentive to **falsify** the record attracts builders before the incentive to **compute** it correctly does. That makes **evidence integrity** — provenance, immutability, who marked what and when — part of the product on this plane in a way it was not on the assignment, meals or transport planes, where the subject had no motive to corrupt the input.
+
+## T111 — The language-access duty has no findable name, and that is a market fact, not a search problem
+
+Ten GitHub queries, each the correct term of art for this duty, each returning a different unrelated namespace: `english learner` → vocabulary trainers (`qwerty-learner`, 24,058★), `ELL students` → IIT-Delhi Electrical Engineering course codes, `ELPAC` → an Emacs package manager, `WIDA` → domain-adaptation research and a given name, `language access` → "access large language models", `translated notice` and `title iii` → terms-of-service boilerplate, `school interpreter` → 42 School shell interpreters, `reading level` → bit-level deserialisation, `easy read` → "easy-to-read" programming guides. An eleventh in CJK: `日本語指導` surfaces a 26,803★ book list.
+
+🔵 **Why this is a trend and not trivia.** Discoverability is a proxy for supply. A duty whose vocabulary is fully occupied by other industries does not accumulate an open-source commons, because practitioners who go looking cannot find each other. Compare `p978`: `deferred acceptance` is an unambiguous term and returned 93 real repositories. Here the terms are ambiguous and the real count is in single digits. **The naming collision is upstream of the empty shelf.**
+
+## T112 — The substrate is permissive and abundant; the duty layer is one non-commercial app and one unlicensed prototype
+
+Machine translation is one of the best-provisioned open domains in existence: `argos-translate` MIT 6,708★, `RTranslator` Apache-2.0 10,750★, `Opus-MT` MIT, `bergamot-translator` MPL-2.0, `Index-Translate` Apache-2.0 2,243★ pushed the day of this pass, `whisper_streaming` MIT 3,681★. Every one of those grants was read as bytes this pass.
+
+The layer that discharges the *duty* is two repositories: [`The-Burnes-Center/a-iep`](https://github.com/The-Burnes-Center/a-iep) (3★, **CC BY-NC 4.0**) and [`taku629/school-notice-decoder`](https://github.com/taku629/school-notice-decoder) (0★, **no grant**). 🔴 **Both are unusable in a commercial deliverable, for opposite reasons.**
+
+🔵 This refines `p983`, `p987` and `p985` rather than repeating them. Those passes found the *substrate* large and the *duty tier* small-and-ungranted. Here the substrate is not merely large, it is **permissively licensed at scale** — so the usual explanation ("the good code is copyleft") does not apply. The duty tier is empty because **nobody is building it**, not because the licences block it.
+
+## T113 — The duty is comprehension, not translation, and that is why no agent can close it
+
+The US duty rests on Title VI and *Lau v. Nichols* (1974) with the EEOA at `§1703(f)`; the January 2015 joint DOJ/ED *Dear Colleague Letter* requires that LEP parents receive information **"in a language they understand"** — and OSEP guidance addresses IEP translation specifically. The operative words are *understand* and, in the compliance literature, **competent** translation and **qualified** interpretation.
+
+🔴 **A machine-translated statutory notice is simultaneously compliant-looking and potentially a breach, and the school cannot tell** — because nobody in the building reads the output language. This is a failure mode with no analogue on the attendance (`p987`), transport (`p983`) or meals (`p979`) planes, where the output is a number or a determination that a monolingual administrator can sanity-check.
+
+🟢 **Consequence for product shape:** the deliverable is not a translator. It is a **translation-governance record** — engine, model version, glossary revision, human reviewer, timestamp, delivery confirmation — with the human certification as a required field. `T114` is the measurement of how absent that is.
+
+## T114 — The field exists in every system; the event exists in none
+
+Every platform measured (`moodle`, `canvas-lms`, `chamilo-lms`, `openeducat_erp`, `frappe/education`, `oppia`) stores a *language* attribute on the learner, and England's school census publishes a `first language` field in its technical specification. **Not one models the delivery-and-comprehension event**: that a specific notice went to a specific family in a specific language, translated by a named process, certified by a named person, on a date.
+
+🔵 This is `p987`'s denominator result in a new key. There, the register existed and the *duty computation* did not. Here, the language field exists and the *evidence of service* does not. 🟡 **The pattern across four consecutive planes is now stable enough to state as a rule: incumbent education systems record the attribute and never the obligation.** The attribute is a column; the obligation is a workflow with a signature, and the open platforms stop at the column every time.
+
+## T115 — Regional inversion: the duty is largest where the open source is smallest
+
+| Region | Scale of duty (secondary sources) | Open-source answer, measured this pass |
+|---|---|---|
+| **APAC** (Japan) | **84,759** public-school pupils needing Japanese-language instruction as of 1 May 2025 — an all-time high, **+15,636 (+22.6%)** on the previous biennial survey; 88,045 including national and private schools (MEXT, published `2026-05-25`) | `日本語指導` → **10** repositories. Best on-plane: `daraskme/hiraku`, **1★**. The plain-Japanese scorer `MosasoM/Aizen` is **4★, ungranted, last pushed 2020-01-27**. |
+| **LATAM** (Peru) | EIB reaches **1.2 M students / 26,422 schools / 48 indigenous languages** (IDB, July 2026); **73%** of LATAM teachers report needing more training for multilingual classrooms (TALIS 2024 via IDB CIMA #38) | `quechua translation` → **17**. The flagship artefact, the IWSLT 2026 shared-task corpus, has **no grant at all**. |
+| **EMEA** (England / Germany) | **22.5%** of five-year-olds recorded EAL in 2025 (EPI, 2026) within ~8.9 M pupils (DfE, Jan 2026) | **`EAL pupils` → `0` repositories.** `DaZ Schule` → `0`. `Sprachförderung` → **2**, the top one **SEO spam for a sleep supplement**. |
+| **NA** (US) | Duty anchored in a 1974 Supreme Court decision and 2015 federal guidance across ten compliance areas | `limited english proficiency` → **17**; the only on-plane artefacts are a borough-level data visualisation (ungranted) and a US Census extract. |
+
+🟢 **The one counter-current is governmental and European:** the **Canton of Zurich's** statistical office publishes its plain-language simplifier under **MIT** (`1,159 B`, `53a4fb0911d6`). `p985` found the identical shape in German justice. 🔴 **No education-ministry artefact of that shape was found in LATAM or APAC on this plane** — the regional supply there is university research output, and most of it carries no grant.
+
+## T116 — "Almost open-source" is becoming a licence category, and scanners cannot see it
+
+[`niedev/RTranslator`](https://github.com/niedev/RTranslator) (10,750★) opens its README by calling itself *"an (**almost**) open-source … translation app"*, with **"almost" hyperlinked** to the section where it explains that its external libraries and models are *"less permissive"* than its Apache-2.0 code. `sioaeko/NLLB_translator` has the same shape under MIT across four swappable engines.
+
+🔵 The pattern: **code grant permissive, weight grant separate and weaker, deliverable governed by the weaker one.** A licence scanner reads `LICENSE.txt`, reports Apache-2.0, and is correct about a file while wrong about the product. 🟡 `daraskme/hiraku` is the honest version of the same split — `LICENSE-CODE` (MIT) and `LICENSE-CONTENT` (CC BY 4.0) as two files — and even there the GitHub API collapses it to one SPDX id, reporting the permissive half of a partitioned grant.
+
+🔴 **Declared, not asserted:** this pass could **not** read any model-weight licence. `huggingface.co` is outside this session's allowed network domains — `CONNECT tunnel failed, response 403` on the shell channel, `ENOTFOUND` on the fetch channel. The code/model split above is recorded as **the maintainers' own statements, read from their repositories**. Verifying weight grants is the first task of the next pass on this plane, and it needs a network allowance this session did not have.

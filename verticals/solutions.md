@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Vertical solutions — education
@@ -1137,3 +1137,59 @@ This is the third consecutive plane across this fleet where the permissive subst
 🔴 **The commercially important consequence.** A client asking for "attendance analytics" is asking for something all four already ship. The billable artefact is one layer up and nobody ships it: **the denominator ledger** — enrolment intervals, the statutory window, the code map and every scope break, each stamped and re-derivable. `Ed-Fi` and `CEDS` (both **Apache-2.0**, `repos/foundations.md` `987-F2`) are the only place those elements exist as a licensed schema, and **neither is a vertical** — they are standards with reference implementations, which is why they belong on the foundations shelf and not in this table.
 
 🟡 **One mandated vertical is genuinely open and genuinely abandoned, and it is deliberately not tabled here.** Brazil's **Busca Ativa Escolar** (`institutotim/busca-ativa-escolar-web`/`-mobile`, **AGPL-3.0**) is the out-of-school-children platform whose adoption is a **mandatory Systemic Result of the Selo UNICEF** — but both repositories were **last pushed 2018-03-09**, so it is not a platform a studio can present as a living ecosystem. It is on the foundations shelf (`987-F1`) as what it is: licensed source for a live obligation, frozen. 🔵 **Licence posture if you integrate it:** AGPL-3.0 is stronger than the LGPL-3 boundary this fleet accepted for OpenEduCat, and Odoo's HTTP/RPC limit does not rescue it — **integrate by RPC from a separate service and do not vendorise source into a proprietary deliverable.**
+
+## The language-access seam: every platform stores the language field, none discharges the duty — added `p988` (pase 21)
+
+🔵 **The seam.** Every school platform below records a *language* attribute on the learner, and England's **school census** carries a `first language` field in its published technical specification. Not one of them translates a notice, tracks whether a family received it in a language they understand, schedules an interpreter, or produces the evidence that any of that happened. **The field exists everywhere; the duty exists nowhere.** That is the integration point.
+
+### `988-V1` 🟢 Tier 1 — permissive, embeddable, ships inside a closed deliverable
+
+| Platform | What it is | ★ | Branch | Grant (bytes, `sha256`) |
+|---|---|---|---|---|
+| [`oppia/oppia`](https://github.com/oppia/oppia) | Interactive lesson platform, built for low-bandwidth and multilingual learners; has a first-class translation/voiceover workflow | 7,015 | `develop` | 🟢 **Apache-2.0** — `11,358 B` `cfc7749b96f6` |
+| [`box/mojito`](https://github.com/box/mojito) | Continuous-localisation automation over XLIFF | 387 | `master` | 🟢 **Apache-2.0** — `9,574 B` `c666b2511719` |
+| [`argosopentech/argos-translate`](https://github.com/argosopentech/argos-translate) | Offline MT engine | 6,708 | `master` | 🟢 **MIT** — `1,085 B` `f90866ab74c1` |
+| [`machinelearningZH/simply-simplify-language`](https://github.com/machinelearningZH/simply-simplify-language) | Plain-language simplifier, published by the **Canton of Zurich** | 51 | `main` | 🟢 **MIT** — `1,159 B` `53a4fb0911d6` |
+
+🔵 **`oppia/oppia` is the under-used one on this plane.** It is the only Apache-2.0 *learning* platform measured whose data model already treats a lesson as something translated and voiced into other languages, rather than as English content with a locale switch bolted on. Pushed `2026-12-01`.
+
+### `988-V2` 🟡 Tier 2 — run it, integrate over its API, do **not** embed it
+
+| Platform | What it is | ★ | Branch | Grant (bytes, `sha256`) |
+|---|---|---|---|---|
+| [`moodle/moodle`](https://github.com/moodle/moodle) | The LMS a very large share of public education already runs; multilingual content filter + full language packs | 7,672 | `main` | 🔴 **GPL-3.0** — `COPYING.txt` `35,147 B` `8ceb4b9ee5ad` |
+| [`instructure/canvas-lms`](https://github.com/instructure/canvas-lms) | The other incumbent LMS | 6,934 | `master` | 🔴 **AGPL-3.0** — `34,520 B` `57c8ff33c9c0` |
+| [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) | LMS with strong Spanish/French-speaking public-sector deployment — relevant to LATAM and francophone EMEA | 1,032 | `master` | 🔴 **GPL-3.0** — `35,147 B` `8ceb4b9ee5ad` |
+| [`WeblateOrg/weblate`](https://github.com/WeblateOrg/weblate) | Translation workflow with VCS history — the audit trail, for free | 6,195 | `main` | 🔴 **GPL-3.0** — `35,149 B` `91426ca32752` |
+| [`LibreTranslate/LibreTranslate`](https://github.com/LibreTranslate/LibreTranslate) | Self-hosted MT API | 17,898 | `main` | 🔴 **AGPL-3.0** — `34,523 B` `8486a10c4393` |
+
+🔴 **Note what the byte reads show about GPL-3.0 on this tier.** Moodle and Chamilo carry the **identical** grant file — `35,147 B`, `8ceb4b9ee5ad` — while Weblate carries GPL-3.0 at `35,149 B` `91426ca32752` and MetaTerm at `35,149 B` `3972dc9744f6`. **Three distinct byte-forms of one licence across five repositories in a single pass.** AGPL-3.0 likewise runs to three forms: `34,520` (Canvas), and `34,523` at two different hashes (LibreTranslate, TranslateBooksWithLLMs). See `988-R2` in `repos/trending.md`.
+
+### `988-V3` 🔴 The ERP route, and two broken references inside one licence file
+
+[`openeducat/openeducat_erp`](https://github.com/openeducat/openeducat_erp) — **918★**, pushed `2026-11-25`, default branch **`19.0`** (a version number: neither `main` nor `master`). Its `LICENSE` is `8,241 B` `528f84036800` and states it is **LGPLv3**. Two references inside that file do not resolve:
+
+1. Its **first line** reads *"For copyright information, please see the COPYRIGHT file."* — `COPYRIGHT` on branch `19.0` returns **HTTP 404 with a 14-byte body**. This confirms `p983`'s finding on this exact vertical by bytes, and the 14-byte body is the same HTTP-404 signature `p975` recorded.
+2. It states the LGPL *"is a set of additional permissions on top of the GPL, the text of the GPL is included at the bottom as well."* **It is not.** At `8,241 B` the file cannot contain a GPL-3.0 text, which measures `35,147`–`35,149 B` on this very page. The promised inclusion is absent.
+
+🔵 Taken with `988-A5`, that is **two** dangling in-document references in one pass — one in a LATAM research corpus, one in the leading open education ERP. The failure form is not a curiosity; it is how licence text actually decays.
+
+### `988-V4` 🔴 A 19-byte grant on a live school-ERP module
+
+[`frappe/education`](https://github.com/frappe/education) — **723★**, pushed `2026-11-30`, default branch **`develop`**. The GitHub API reports `NOASSERTION`. A root ladder of seven conventional uppercase filenames reports **nothing**. The grant is real, and it is this, in full:
+
+```
+license.txt   19 bytes   sha256 1fcecf395312
+License: GNU GPL V3
+```
+
+Nineteen bytes, **lowercase filename**, no licence text, and **no `-only` / `-or-later` disambiguation** — which is the one distinction that decides whether a derivative may later move to GPL-4. Three instruments disagreed about this repository: the API said `NOASSERTION`, a case-sensitive uppercase ladder said *absent*, and a clone-plus-glob said *GPL v3, unspecified variant*. Only the third is right.
+
+🟢 **Operational rule for this shelf:** raw-URL probing is **case-sensitive**, so `license.txt` is invisible to a ladder built from `LICENSE*`. Resolve verticals by `git clone --depth 1` plus `find -iname '*licen*'`, never by URL guessing.
+
+### `988-V5` 🔴 What is **not** here, stated so nobody looks twice
+
+- **No platform, in any tier, records whether a notice was delivered in a language the family understands.** The language attribute is stored; the *delivery-and-comprehension* event is not modelled anywhere measured.
+- **No open interpreter-scheduling module** in Moodle, Canvas, Chamilo, OpenEduCat or Frappe Education; `school interpreter` as a search term returns compiler coursework (`988-A2`).
+- **No open home-language-survey form** in any of them — the intake instrument that classifies a learner and triggers the whole statutory chain.
+- **No translation-memory or glossary store bound to statutory vocabulary.** XLIFF tooling exists (`box/mojito`, `vslavik/poedit`); nothing binds it to an education term base.

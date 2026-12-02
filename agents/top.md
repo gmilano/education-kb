@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Top AI agents — education
@@ -1907,3 +1907,40 @@ These are real, MIT, and maintained. They are listed so that a census does not r
 ### `987-A3` 🟡 An instrument defect this pass committed and caught before publishing
 
 The first probe reported `dssg/student-early-warning` at **2,068 B / `df2f17a33b4b`** — one byte short of this base's published **2,069 B / `11f9627267d7`**. The cause was `$(curl …)` command substitution, which **strips trailing newlines**; this is exactly the class `p941`/`p942` swept 3,745 published fixtures to close. 🟢 **The base's fixture was right and the new instrument was wrong.** Every digest in this pass was re-measured from a file on disk with `wc -c` and `sha256sum`, and the ten new digests above are post-correction. 🔵 The lesson is narrow and worth keeping: **a licence probe must never read its payload through a shell capture.**
+
+## The language-access duty: the agent that speaks to the family — added `p988` (pase 21)
+
+🔵 **Plane:** the school's duty toward the multilingual learner **and** toward the parent who does not read the school's language. Two halves, both statutory: *identify and assess* (home-language survey → annual proficiency assessment → programme placement → reclassification) and *communicate* (translated notices, interpreters at IEP and disciplinary meetings, enrolment). Measured `2026-12-02`. Virgin by word-boundary census over 187,280 lines before searching — `English learner` 0, `EAL` 0, `ELL` 0, `Title III` 0, `bilingual education` 0, `home language survey` 0, `translated notice` 0, `LibreTranslate` 0, `XLIFF` 0.
+
+### `988-T1` 🟢 Ten agent rows for the shelf — all URLs resolved by `git ls-remote`, all grants read as bytes
+
+| Agent | ★ | Pushed | Grant (bytes, `sha256`) | Use in a deliverable |
+|---|---|---|---|---|
+| [`machinelearningZH/simply-simplify-language`](https://github.com/machinelearningZH/simply-simplify-language) | 51 | `2026-11-18` | 🟢 MIT `1,159 B` `53a4fb0911d6` | **Yes, including closed.** Government-published (Canton of Zurich). The plain-language half of the duty. |
+| [`danyuchn/iso-24495-skill`](https://github.com/danyuchn/iso-24495-skill) | 166 | `2026-08-13` | 🟢 MIT `1,075 B` `d3c674e85920` | **Yes.** ISO 24495-1 as an agent skill — makes "readable" an auditable standard, not an opinion. |
+| [`andrewyng/translation-agent`](https://github.com/andrewyng/translation-agent) | 5,816 | `2024-08-04` | 🟢 MIT `1,066 B` `7d5351e06f58` | **Yes, as a pattern.** Reflection loop. Unpushed 2 y 4 m — copy the three prompts, do not take the dependency. |
+| [`chaosen315/AIwork4translator`](https://github.com/chaosen315/AIwork4translator) | 21 | `2026-11-01` | 🟢 MIT `1,067 B` `a43420ac9302` | **Yes.** Glossary-constrained translation: the control that keeps one statutory term one word across every notice. |
+| [`krillinai/OpenCreator`](https://github.com/krillinai/OpenCreator) | 14,634 | `2026-11-30` | 🟢 Apache-2.0 `11,358 B` `cfc7749b96f6` | **Yes.** Video/audio translation + dubbing, 120+ languages — the *recorded* notice and the parent meeting replay. |
+| [`sioaeko/NLLB_translator`](https://github.com/sioaeko/NLLB_translator) | 19 | `2026-10-15` | 🟡 MIT `1,064 B` `1073b1472aa4` | **Code yes, engines separately.** Multi-engine router; the MIT covers the wrapper only. |
+| [`xunbu/docutranslate`](https://github.com/xunbu/docutranslate) | 1,391 | `2026-11-25` | 🟡 MPL-2.0 `16,725 B` `86cf9656479f` | **Yes with care.** File-level copyleft: modified files stay open, the rest of the product does not. Handles `pdf/docx/epub/srt`. |
+| [`hydropix/TranslateBooksWithLLMs`](https://github.com/hydropix/TranslateBooksWithLLMs) | 2,643 | `2026-11-27` | 🟡 AGPL-3.0 `34,523 B` `0d96a4ff68ad` | **Internal tool only.** AGPL reaches across the network: fatal for a hosted client deliverable. |
+| [`The-Burnes-Center/a-iep`](https://github.com/The-Burnes-Center/a-iep) | 3 | `2026-11-23` | 🔴 **CC BY-NC 4.0** `22,335 B` `3339a5459e05` | **No — non-commercial.** The only IEP-explainer agent on earth. Read it as a **design reference**; the grant forbids the engagement. |
+| [`taku629/school-notice-decoder`](https://github.com/taku629/school-notice-decoder) | 0 | `2026-11-09` | 🔴 **none** (triple-proven) | **No — ungranted.** The only purpose-built school-notice agent found. OCR → masking → on-device EN→ES. Study it, do not fork it. |
+
+### `988-T2` 🔴 The two agents that sit exactly on the duty are the two Globant cannot ship
+
+Of ten rows, the **eight** that are usable are *general-purpose* translation and simplification tooling. The **two** that were built for this duty specifically — explaining an IEP to a parent (`a-iep`) and decoding a school notice (`school-notice-decoder`) — are **CC BY-NC** and **ungranted**. That is the plane's whole shape in one sentence: the substrate is permissive and abundant; the duty-specific layer is one non-commercial research application and one unlicensed 0★ prototype.
+
+🔵 `a-iep` is worth reading closely anyway: its README documents an **OpenAI + Mistral** pipeline (§ *"Analyze (75%): an OpenAI model writes the summary and pulls out the sections and abbreviations"*) and asserts *"Our AI providers do not train on this data."* For special-education records that is a **processor** question before it is a translation question — and it is the clause a Globant SOW must answer, whoever builds the agent.
+
+### `988-T3` 🔴 The duty requires *competent* translation, which is why the agent is not the deliverable
+
+Under Title VI and *Lau v. Nichols* (1974), with the EEOA at `§1703(f)`, US schools must take affirmative steps so that limited-English-proficient students can participate meaningfully; the **January 2015** joint DOJ/ED *Dear Colleague Letter* on EL students and LEP parents sets out ten compliance areas, one of which is giving LEP parents information **"in a language they understand."** Montana's OPI republishes an **OSEP** note specifically on *IEP translation*, so the document in `a-iep` is the document the federal guidance names.
+
+🔴 **The boundary this implies is sharper than on any plane in this base.** The duty is not discharged by *producing text in the right language* — it is discharged by **competent** translation and **qualified** interpretation. A machine-translated special-education notice is simultaneously *compliant-looking* and *potentially a breach*, and the breach is invisible to the school precisely because nobody in the building reads the output language. So:
+
+- 🟢 **The agent drafts, segments, pre-translates, enforces the glossary, flags the untranslatable, and routes.**
+- 🔴 **A qualified human certifies.** The signature on a notice of IEP meeting, a disciplinary notice or a reclassification decision is an act with a deadline and a legal consequence, exactly as `p985` concluded for court filing. The agent's deliverable is a **certified-ready draft plus an audit trail of what the machine did**, never the sent notice.
+- 🟡 **The audit trail is the product.** Which engine, which model version, which glossary revision, which human reviewed it, when. That artefact does not exist in any repository measured on this plane, in any region.
+
+🔵 **Source grade.** The repository facts above (stars, forks, pushes, licence bytes, `sha256`) are **primary** — `github.com` and `raw.githubusercontent.com` resolve. Every legal date and every statistic is **secondary**: `www2.ed.gov` and `ncela.ed.gov` return HTTP `000` through this session's proxy, and `huggingface.co` is unreachable on both channels, so **no model-weight licence was read this pass**. One live caveat carried from the secondary sources and *not* resolved: a 2025 advocacy FAQ places the 2015 letter alongside a **March 2025 executive order designating English the official language**, so the current federal posture on this duty should be re-read from `ed.gov` before any US engagement relies on it — this base could not reach it.

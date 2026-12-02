@@ -1,8 +1,91 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
+
+## `2026-12-02` (p988) — **Four licence families, four different byte-length-neutral drifts, all four producing the canonical SIZE with a different SHA. GPL-3.0 does it by changing `http` to `https` on line 4 (+1 byte) and `/philosophy/` to `/licenses/` on line 674 (−1 byte) — two different FSF revisions that cancel to exactly 35,149 bytes. Meanwhile the translation substrate has 17,898 stars at AGPL-3.0 sitting directly on top of 6,708 stars at MIT.**
+
+**The plane:** the **substrate** under language access — machine translation engines, localisation pipelines, terminology stores, plain-language simplifiers, and the regional/minority-language corpora that the global engines do not cover. Window `2026-11-18` → `2026-12-02`. **38 addresses resolved with `git ls-remote`, 0 dead.**
+
+### `988-R1` 🟢 The substrate shelf — fifteen rows, every grant read as bytes, with the one arbitrage that decides the engagement
+
+| Repo | ★ | Pushed | Grant, **read as bytes** | Role |
+|---|---|---|---|---|
+| [`LibreTranslate/LibreTranslate`](https://github.com/LibreTranslate/LibreTranslate) | 17,898 | `2026-12-01` | 🔴 **AGPL-3.0** — `34,523 B` `8486a10c4393` | The self-hosted MT **API**. The obvious choice, and the one that infects a hosted deliverable. |
+| [`argosopentech/argos-translate`](https://github.com/argosopentech/argos-translate) | 6,708 | `2026-11-28` | 🟢 **MIT** — `1,085 B` `f90866ab74c1` | **The engine LibreTranslate wraps.** Default branch `master`. Taking this instead of the server above is the single highest-value licence decision on this plane. |
+| [`niedev/RTranslator`](https://github.com/niedev/RTranslator) | 10,750 | `2026-12-01` | 🟡 **Apache-2.0** — `LICENSE.txt` `10,174 B` `0d542e0c8804` | On-device real-time speech translation, Android. Default branch **`v3.00`**. Self-described "**almost** open-source" — see `988-A6`. |
+| [`WeblateOrg/weblate`](https://github.com/WeblateOrg/weblate) | 6,195 | `2026-12-02` | 🔴 **GPL-3.0** — `35,149 B` `91426ca32752` | Continuous-localisation platform with VCS integration. Run it; do not embed it. |
+| [`ufal/whisper_streaming`](https://github.com/ufal/whisper_streaming) | 3,681 | `2025-11-12` | 🟢 **MIT** — `1,062 B` `4ab642ac3c53` | Streaming ASR + translation. The **interpreter** substrate: the live half of the duty (IEP meetings, disciplinary hearings). |
+| [`bilibili/Index-Translate`](https://github.com/bilibili/Index-Translate) | 2,243 | `2026-12-02` | 🟢 **Apache-2.0** — `11,358 B` `c95bae1d1ce0` | A multilingual, multimodal translation **model family**. Pushed on the day of this pass; APAC-published, permissive. |
+| [`vslavik/poedit`](https://github.com/vslavik/poedit) | 2,065 | `2026-11-09` | 🟢 **MIT body, in a file named `COPYING`, with no title** — `1,062 B` `a08ce5653244` | The PO/XLIFF translation editor. See `988-R3`: two instruments fail on this file. |
+| [`Helsinki-NLP/Opus-MT`](https://github.com/Helsinki-NLP/Opus-MT) | 882 | `2026-02-23` | 🟢 **MIT body, no title** — `1,063 B` `eab19fee2aed` | Open NMT models + web services. The engine behind the one school-notice agent found. |
+| [`XapaJIaMnu/translateLocally`](https://github.com/XapaJIaMnu/translateLocally) | 649 | `2025-03-30` | 🟢 **MIT** — **`LICENCE.md`** `1,100 B` `3dae6c78668a` | Fast local desktop translation on Marian + Bergamot. British spelling, University of Edinburgh — `p942`'s jurisdictional cluster, confirmed again. |
+| [`browsermt/bergamot-translator`](https://github.com/browsermt/bergamot-translator) | 576 | `2024-05-12` | 🟡 **MPL-2.0** — `16,725 B` `1f256ecad192` | The C++ library behind Firefox Translations. Consumer-grade CPU inference; **fully offline**, which is the privacy answer for student data. |
+| [`box/mojito`](https://github.com/box/mojito) | 387 | `2026-12-01` | 🟢 **Apache-2.0** — `9,574 B` `c666b2511719` | Continuous-localisation automation. The permissive alternative to Weblate. |
+| [`diegoberaldin/MetaTerm`](https://github.com/diegoberaldin/MetaTerm) | 19 | `2023-06-11` | 🔴 **GPL-3.0** — `LICENSE.md` `35,149 B` `3972dc9744f6` | Terminology management. Stale, and the *concept* (a controlled glossary) matters more than this code. |
+| [`Supervertaler/Supervertaler-for-Trados`](https://github.com/Supervertaler/Supervertaler-for-Trados) | 11 | `2026-12-01` | 🔴 **"Source Available License"** — `3,398 B` `4b8dc50c0281`, **not OSI** | AI translation inside Trados. Named here so nobody tables it as open: API says `NOASSERTION`, and that is correct. |
+| [`tjbck/open-translate`](https://github.com/tjbck/open-translate) | 5 | `2024-06-03` | 🟢 **MIT** — `1,078 B` `8fa054ad134d` | Hosts MADLAD-400 locally. A 6 KB repository; useful as a recipe, not a dependency. |
+| [`datadesk/los-angeles-census-languages-data`](https://github.com/datadesk/los-angeles-census-languages-data) | 0 | `2020-12-23` | 🟢 **MIT** — `1,103 B` `3c59038a7105` | Tract-level *language spoken at home* for LA County, by the **LA Times** data desk. The only permissive artefact `home language survey` surfaced — and it is **demography, not a school instrument**. |
+
+🔵 **The arbitrage, stated once:** `LibreTranslate` (AGPL-3.0, 17,898★) is a server **around** `argos-translate` (MIT, 6,708★). For any hosted Globant deliverable the correct dependency is the lower, MIT one plus your own API surface. The star count points at the wrong answer.
+
+### `988-R2` 🔴 The four-family result: same licence, same byte count, different SHA — measured, with the cause isolated in each case
+
+`p985` concluded that *"neither the label nor the size identifies a grant."* This pass sharpens that from an observation to a **mechanism**, in four families at once. Each pair below is **byte-for-byte the same length** and **cryptographically different**, and the cause is a length-neutral drift in the canonical text:
+
+| Family | Both files | SHA-256 (first 12) | Lines | Cause, isolated by diff |
+|---|---|---|---|---|
+| **Apache-2.0** | `11,358 B` | `cfc7749b96f6` vs `c95bae1d1ce0` | 202 / 202 | One file opens with a **blank line**, the other ends with one. The newline moved from top to bottom. Net **0**. |
+| **GPL-3.0** | `35,149 B` | `91426ca32752` vs `3972dc9744f6` | 674 / 674 | Line 4: `<http://fsf.org/>` → `<https://fsf.org/>` = **+1 B**. Line 674: `http://www.gnu.org/**philosophy**/why-not-lgpl.html` → `https://www.gnu.org/**licenses**/why-not-lgpl.html` = **−1 B** (`philosophy`→`licenses` is −2, the `s` is +1). Net **0**. |
+| **AGPL-3.0** | `34,523 B` | `8486a10c4393` vs `0d96a4ff68ad` | 661 / 661 | The "how to apply" appendix is **reflowed**: `published` / `by the` becomes `published by` / `the`. Same words, the line break moved one word. Net **0**. |
+| **MPL-2.0** | `16,725 B` | `86cf9656479f` vs `1f256ecad192` | 372 / **373** | `https://mozilla.org/MPL/2.0/` → `http://...` = **−1 B**, offset by **one extra trailing newline** = **+1 B**. Net **0**. |
+
+🔴 **The GPL-3.0 row is the strongest statement available.** Two *materially different* FSF revisions of the same licence — one of which rewrites a **URL path** — arrive at the identical 35,149 bytes. A curator who de-duplicates grants by `(label, size)` will silently **merge** them.
+
+🟢 **And the converse holds, so hashing is not the fix either.** `3972dc9744f6` appears **five times in this pass alone** — `diegoberaldin/MetaTerm` (IT), `aihpi/pilotproject-leichte-sprache` (DE), `eieye/BLN_ABC` (DE), `baladon-lucas-pardinas/NMT-Translation-gn-es` (UY/PY), `baladon-lucas-pardinas/SyntaxGrammar-es-gn` (UY/PY) — and `p985` already recorded it on `digidigital/openXJV` (DE), `openjustice-in/ecourts` (IN), `mbolaric/esm-parser` (IT) and `lfeabreu/cronotacografoAPI` (BR). **Nine repositories, three industries, seven countries, one hash.** Meanwhile `CC BY-NC 4.0` appears here at `22,335 B` (`a-iep`) **and** `804 B` (`Nahuatl-Tlaxcalteca-Parallel-Corpus`) — one grant, **27× apart**.
+
+🔵 **Durable rule:** **sha256 identifies the file; it does not identify the grant.** Size does not identify either. The label does not identify either. Only reading does — and a table must therefore publish size **and** hash **and** the name, as every row above does.
+
+### `988-R3` 🔴 An MIT grant that `grep -i mit` cannot find, in a file named for the GPL
+
+Two of the fifteen rows carry an **MIT licence body with its title line removed**:
+
+- `vslavik/poedit` → **`COPYING`**, `1,062 B`, opens *"Copyright (c) 1999-2026 Vaclav Slavik / Permission is hereby granted, free of charge…"*
+- `Helsinki-NLP/Opus-MT` → `LICENSE`, `1,063 B`, opens *"Copyright (c) 2004-2020 Joerg Tiedemann / Permission is hereby granted…"*
+
+Both defeat **two** detectors at once. `grep -i mit` returns **nothing** — the string "MIT" never appears. And a **filename heuristic** reads `COPYING` as a GPL signal, because that is the GNU convention. The grant is unambiguous MIT to a reader and invisible to both instruments. `p985` recorded the *template without a holder*; this is the inverse — **the holder without the template's title** — and it is the commonest shape in this plane's older, academic repositories.
+
+### `988-R4` 🔴 The regional tier: the duty is largest where the open source is smallest, and almost none of it is granted
+
+| Repo | Region | ★ | Pushed | Grant, **read as bytes** |
+|---|---|---|---|---|
+| [`daraskme/hiraku`](https://github.com/daraskme/hiraku) | **APAC** (Japan) | 1 | `2026-10-19` | 🟢 **MIT** `LICENSE-CODE` `1,087 B` `402e49f9e855` **+** 🟡 **CC BY 4.0** `LICENSE-CONTENT` `1,886 B` `86e4ba21f740` |
+| [`MosasoM/Aizen`](https://github.com/MosasoM/Aizen) | **APAC** (Japan) | 4 | `2020-01-27` | 🔴 **none** — triple-proven. Plain-Japanese *easiness scoring* — the duty's instrument, ungranted and 6 years stale. |
+| [`machinelearningZH/simply-simplify-language`](https://github.com/machinelearningZH/simply-simplify-language) | **EMEA** (CH) | 51 | `2026-11-18` | 🟢 **MIT** `1,159 B` `53a4fb0911d6` — **Canton of Zurich** |
+| [`aihpi/pilotproject-leichte-sprache`](https://github.com/aihpi/pilotproject-leichte-sprache) | **EMEA** (DE) | 14 | `2026-08-10` | 🔴 **GPL-3.0** `35,149 B` `3972dc9744f6` — AI Service Centre Berlin-Brandenburg |
+| [`eieye/BLN_ABC`](https://github.com/eieye/BLN_ABC) | **EMEA** (DE) | 0 | `2025-03-28` | 🔴 **GPL-3.0** `35,149 B` `3972dc9744f6` — Berlin basic-literacy primer |
+| [`tonyvellaGH/sprich-mit-mir`](https://github.com/tonyvellaGH/sprich-mit-mir) | **EMEA** (DE) | 0 | `2026-11-08` | 🔴 **none** — triple-proven. A **32 KB** repository: a *Deutsch als Zweitsprache* app that is a README. |
+| [`baladon-lucas-pardinas/SyntaxGrammar-es-gn`](https://github.com/baladon-lucas-pardinas/SyntaxGrammar-es-gn) | **LATAM** (PY/UY) | 5 | `2026-08-05` | 🔴 **GPL-3.0** at **`obsidian/LICENSE`** `35,149 B` `3972dc9744f6` — out of root |
+| [`baladon-lucas-pardinas/NMT-Translation-gn-es`](https://github.com/baladon-lucas-pardinas/NMT-Translation-gn-es) | **LATAM** (PY/UY) | 3 | `2024-07-06` | 🔴 **GPL-3.0** `35,149 B` `3972dc9744f6` |
+| [`johneortega/IWSLT2026_Quechua_data`](https://github.com/johneortega/IWSLT2026_Quechua_data) | **LATAM** (PE) | 3 | `2026-04-02` | 🔴 **none** — and the README promises *"the license below"* twice. See `988-A5`. |
+| [`Llamacha/quechua_spanish_speech_translation_corpus`](https://github.com/Llamacha/quechua_spanish_speech_translation_corpus) | **LATAM** (PE) | 2 | `2024-01-25` | 🔴 **none** — triple-proven |
+| [`EricL1109/Nahuatl-Tlaxcalteca-Parallel-Corpus`](https://github.com/EricL1109/Nahuatl-Tlaxcalteca-Parallel-Corpus) | **LATAM** (MX) | 0 | `2026-05-09` | 🔴 **CC BY-NC 4.0** `804 B` `4d273690555f` |
+| [`NILGroup/TFM2526-SimplificacionLenguajeClaro`](https://github.com/NILGroup/TFM2526-SimplificacionLenguajeClaro) | **EMEA** (ES) | 2 | `2026-06-19` | 🟢 **MIT** `1,075 B` `08dd4f93ce23` — UCM, biomedical text simplification |
+| [`javrobs/nyc_lep_speakers`](https://github.com/javrobs/nyc_lep_speakers) | **NA** (US) | 1 | `2023-05-10` | 🔴 **none** — triple-proven. A visualisation of NYC LEP speakers by borough. |
+
+🔴 **The inversion, in numbers.** `Sprachförderung` — Germany's statutory language-support duty, searched in **native orthography** after the ASCII form also returned 2 — returns **two** repositories, and the higher-starred one is **SEO spam for a sleep-learning supplement** (*"Lexosleep Erfahrungen 2026: Sprachförderung im Schlaf im echten Test"*). `DaZ Schule` returns **0**. **`EAL pupils` returns `0`** — England's statutory category for 22.5% of five-year-olds has zero repositories under its own name. Peru's intercultural bilingual education reaches **1.2 million students in 26,422 schools across 48 indigenous languages** (IDB, July 2026) and `quechua translation` returns **17** repositories whose best artefact is a shared-task dataset with **no grant at all**.
+
+🟢 **The one bright line is governmental and it is EMEA:** the **Canton of Zurich's** statistical office ships a plain-language simplifier under **MIT** with the copyright line naming the Department of Justice and Home Affairs. `p985` found the same shape in German justice (DigitalService, `it-at-m`): **where a European public body publishes at all, it publishes permissively.** No LATAM or APAC education ministry artefact of this shape was found on this plane.
+
+### `988-R5` 🟡 Gaps declared rather than padded
+
+- 🔴 **Model-weight grants: not read.** `huggingface.co` is outside this session's allowed domains — `CONNECT tunnel failed, response 403` on the shell channel and `ENOTFOUND` on the fetch channel. NLLB-200, MADLAD-400, SeamlessM4T and Opus-MT **weight** licences are therefore **unverified here**, and no claim in this pass depends on them except as a maintainer's own quoted statement.
+- 🔴 **Primary regulatory text: not read, eighth consecutive pass.** `www2.ed.gov` and `ncela.ed.gov` both return HTTP `000` through the proxy. The US duty below is sourced from **secondary** summaries and is graded as such.
+- 🟡 **No open implementation of an English-language-proficiency assessment** (ELPAC, WIDA ACCESS) exists or is findable. The instruments are consortium-licensed products; `ELPAC` and `WIDA` return only the collisions in `988-A2`.
+- 🟡 **No open home-language-survey instrument.** `home language survey` returns **10** repositories; the only permissive one is a **US Census** extract (`datadesk`, above). The intake form that starts the entire statutory chain has no open implementation.
+- 🟡 **Nothing found for** Brazil (Portuguese-as-additional-language for Venezuelan and Haitian arrivals), Colombia or Chile on this plane — the LATAM corpus tier is **Peru, Paraguay and Mexico only**, and is research output rather than product.
+
 
 ## `2026-12-01` (p987) — **Brazil's out-of-school-children platform is mandatory under the Selo UNICEF, is AGPL-3.0, and was last pushed on 9 March 2018. Meanwhile four Ed-Fi repositories shipped on the day of this pass. The only tier where the attendance *duty* exists as licensed, implementable schema is the one nobody calls a product.**
 

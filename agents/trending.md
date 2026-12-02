@@ -1,8 +1,84 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
+
+## `2026-12-02` (p988) — **The language-access duty is unfindable on GitHub by every one of its own names. `english learner` returns vocabulary trainers, `ELPAC` returns an Emacs package manager, `WIDA` returns a domain-adaptation paper and a person called Widad, and `translated notice` returns terms-of-service boilerplate. The one agent on earth that explains an IEP to a parent who does not read English is CC BY-NC — and GitHub labels it `NOASSERTION`.**
+
+**The plane:** **language access** — the multilingual learner and the parent who does not read the school's language. Two statutory halves: *identify and assess* the learner (home-language survey, annual proficiency assessment, programme placement, reclassification) and *communicate with the family* in a language they understand (translated notices, interpreters at IEP and disciplinary meetings, enrolment). Measured `2026-12-02T06:37Z`–`07:0xZ`. Chosen by word-boundary census over the 187,280-line target corpus **before** any search: `English learner` 0, `English language learner` 0, `EAL` 0, `ELL` 0, `bilingual education` 0, `language proficiency` 0, `Title III` 0, `home language survey` 0, `translated notice` 0, `interpretation services` 0, `migrant education` 0, `refugee student` 0, `LibreTranslate` 0, `Argos Translate` 0, `Bergamot` 0, `MADLAD` 0, `XLIFF` 0, `Weblate` 0, `translation memory` 0. Partially present and **declared rather than resold**: `WIDA` 1, `ELPAC` 1, `newcomer` 6 (all three only in append-only history, none in the six non-trending files), `NLLB` 2, `OPUS-MT` 1, `Marian` 1, `machine translation` 3. Already saturated and therefore **not** re-sold: `OneRoster` 458, `QTI` 423, `Ed-Fi` 343, `xAPI` 778, `LTI` 1112, `proctoring` 389, `Open Badges` 146, `FERPA` 127, `CC-BY-NC` 160, `non-commercial` 218.
+
+### `988-A1` 🔴 The agent tier, with the queries that produced it — eleven rows, every licence read by bytes
+
+| Agent | ★ | Pushed | Grant, **read as bytes** | What it actually does |
+|---|---|---|---|---|
+| [`The-Burnes-Center/a-iep`](https://github.com/The-Burnes-Center/a-iep) | 3 | `2026-11-23` | 🔴 **CC BY-NC 4.0** — `22,335 B` `3339a5459e05` | Explains a child's **IEP** to the parent. The **only** repository on earth returned by `iep translation`. Non-commercial: **cannot enter a Globant deliverable.** |
+| [`machinelearningZH/simply-simplify-language`](https://github.com/machinelearningZH/simply-simplify-language) | 51 | `2026-11-18` | 🟢 **MIT** — `1,159 B` `53a4fb0911d6` | Simplifies German institutional communication into *Einfache*/*Leichte Sprache*. Copyright line reads **"Canton of Zurich / Department of Justice and Home Affairs"** — a government publisher, permissive. |
+| [`danyuchn/iso-24495-skill`](https://github.com/danyuchn/iso-24495-skill) | 166 | `2026-08-13` | 🟢 **MIT** — `1,075 B` `d3c674e85920` | **ISO 24495-1** plain-language rules as an agent skill. The *comprehensibility* half of the duty, as a standard rather than a vibe. |
+| [`andrewyng/translation-agent`](https://github.com/andrewyng/translation-agent) | 5,816 | `2024-08-04` | 🟢 **MIT** — `1,066 B` `7d5351e06f58` | The reflection loop (translate → critique → revise). The canonical agentic-translation pattern; **unpushed for 2 years 4 months**. |
+| [`krillinai/OpenCreator`](https://github.com/krillinai/OpenCreator) | 14,634 | `2026-11-30` | 🟢 **Apache-2.0** — `11,358 B` `cfc7749b96f6` | Video translation + dubbing, 120+ languages. Relevant to the *recorded* parent notice, not the written one. |
+| [`hydropix/TranslateBooksWithLLMs`](https://github.com/hydropix/TranslateBooksWithLLMs) | 2,643 | `2026-11-27` | 🟡 **AGPL-3.0** — `34,523 B` `0d96a4ff68ad` | Long-document translation with local or hosted models. AGPL: fine as an internal tool, fatal in a hosted deliverable. |
+| [`xunbu/docutranslate`](https://github.com/xunbu/docutranslate) | 1,391 | `2026-11-25` | 🟡 **MPL-2.0** — `16,725 B` `86cf9656479f` | `pdf/word/excel/json/epub/srt` document translation. MPL is **file-level** copyleft — usable, but the modified files stay open. |
+| [`sioaeko/NLLB_translator`](https://github.com/sioaeko/NLLB_translator) | 19 | `2026-10-15` | 🟡 **MIT** — `1,064 B` `1073b1472aa4` | Multi-engine server: NLLB-200, Hy-MT2, TranslateGemma 4B, Qwen3.5 2B. **The MIT covers the wrapper; each engine carries its own grant.** |
+| [`chaosen315/AIwork4translator`](https://github.com/chaosen315/AIwork4translator) | 21 | `2026-11-01` | 🟢 **MIT** — `1,067 B` `a43420ac9302` | Glossary/terminology-constrained translation. The piece that stops "IEP" becoming three different words in three notices. |
+| [`taku629/school-notice-decoder`](https://github.com/taku629/school-notice-decoder) | 0 | `2026-11-09` | 🔴 **none** — proven across **three** channels | **The only purpose-built school-notice agent found.** Browser OCR → local masking → on-device EN→ES with OPUS-MT via Transformers.js. The most on-plane artefact in the window is the ungranted one. |
+| [`gdavis1361/teacher-connect-mvp`](https://github.com/gdavis1361/teacher-connect-mvp) | 0 | `2025-08-18` | 🟡 **MIT in `package.json` only** — no grant *file* anywhere | Teacher–parent messaging with automatic translation. Default branch is **`feature/mvp-teacher-parent-messaging`** — slash-bearing, and neither `main` nor `master`. |
+
+### `988-A2` 🔴 Ten collision mechanisms in one plane — the duty has no findable name
+
+A statutory duty is normally findable by its term of art. This one is not, and the reason is different for each name. Measured, with `total_count` as returned:
+
+| Query | `total_count` | What it actually returns | Mechanism |
+|---|---|---|---|
+| `english learner` | 2,463 | `RealKai42/qwerty-learner` **24,058★** GPL-3.0 — an English **vocabulary/typing trainer** | The statutory term of art **is** the consumer-product term. Not a collision of spelling — a collision of meaning. |
+| `ELL students` | 112 | `lcs2-iitd/ELL884-2402`, `ELL409-2401` — IIT-Delhi **Electrical Engineering course codes**; and `hopper-Ellen-Silva` | Acronym == a department prefix, plus the given name **Ellen**. |
+| `ELPAC` | 100 | `progfolio/elpaca` **965★** — an **Emacs package manager** | Fuzzy match on a near-anagram. California's English Language Proficiency Assessment is invisible behind it. |
+| `WIDA` | 918 | `liguge/WIDAN` (physics-informed **domain adaptation**), `widaug`, `Nds-WiDaX`, and `Mansour-widad-` | Substring of unrelated coinages **plus** a given name (**Widad**). |
+| `language access` | 6,114 | `simonw/llm` **12,880★** — "**access** large **language** models" | The two words of the civil-rights term are the two words of the LLM-tooling term. |
+| `translated notice` | 105 | `Awsome-Cash`, `NestieGuilas/Marketing-Platform-` — **terms-of-service text pasted into repositories** | The legal-industry trap (`p985`, legal pase 21) **reproduced in education**: ToS boilerplate contains "translation", "notice" and "terms". |
+| `title iii` | 89 | NiceHash **terms of use**, an IPTV playlist, `Awsome-Cash` | Same trap. The ESSA funding title is unreachable by its own number. |
+| `school interpreter` | 255 | `Univers42/polish`, `jdecorte-be/minishell` — **42 School** shell/language **interpreters** | "Interpreter" is a compilers word. The human interpreter loses to the software one. |
+| `reading level` | 2,493 | `sharksforarms/deku` ("**reading** and writing: bit-**level**"), `reading-source-code-of-leveldb` | Both words are systems-programming words. |
+| `easy read` | 10,264 | `php-the-right-way` **9,241★**, `js-the-right-way` **8,664★** — "an **easy**-to-**read** quick reference" | The accessibility register ("Easy Read") is drowned by developer-documentation praise. |
+
+🔵 **Eleventh, and specific to CJK:** `日本語指導` (the MEXT statutory category, *Japanese-language instruction*) returns **10** repositories, and the top result **by stars** is `Dujltqzv/Some-Many-Books` at **26,803★** — a personal book list whose description is a wall of ideographic space. A CJK query sorted by stars surfaces mega-repositories whose *descriptions* merely contain the characters.
+
+🟢 **Defence, carried forward:** search the **mechanism** (`deferred acceptance` worked in `p978`; `leichte Sprache`, `lenguaje claro`, `やさしい日本語` worked here), never the **programme name** (`ELPAC`, `WIDA`, `Title III`, `EAL`). And `\b` does not help against any of the ten above: every one is a whole-word match.
+
+### `988-A3` 🔴 `NOASSERTION` was informative **twice** and the API was wrong **three** times — in one window
+
+- 🔴 [`The-Burnes-Center/a-iep`](https://github.com/The-Burnes-Center/a-iep) — API `NOASSERTION`; bytes say **CC BY-NC 4.0** (`22,335 B` `3339a5459e05`), and the README repeats it in a badge and a `## License` section ("*share and adapt this work for non-commercial*"). A **content licence applied to software**: the grant on a serverless application is 22 KB of Creative Commons legal code.
+- 🔴 [`EricL1109/Nahuatl-Tlaxcalteca-Parallel-Corpus`](https://github.com/EricL1109/Nahuatl-Tlaxcalteca-Parallel-Corpus) — API `NOASSERTION`; bytes say **CC BY-NC 4.0** at **`804 B`** `4d273690555f`. Same grant as `a-iep`, **27× smaller**: a one-paragraph notice versus the full legal code.
+- 🟡 [`Supervertaler/Supervertaler-for-Trados`](https://github.com/Supervertaler/Supervertaler-for-Trados) — API `NOASSERTION`; bytes say **"Supervertaler for Trados — Source Available License"** (`3,398 B` `4b8dc50c0281`). Correctly flagged: source-available is **not** OSI-open. Pushed `2026-12-01`.
+- 🔴 **API said `MIT`, and that is half the truth:** [`daraskme/hiraku`](https://github.com/daraskme/hiraku) carries **two** grants — `LICENSE-CODE` = **MIT** (`1,087 B` `402e49f9e855`) for the site code, and `LICENSE-CONTENT` = **CC BY 4.0** (`1,886 B` `86e4ba21f740`) for the textbook material. GitHub reports one SPDX id. A studio that reuses the *content* believing it is MIT has the wrong grant on the only part the client wanted.
+- 🔴 **API said `null` twice where a grant exists:** `gdavis1361/teacher-connect-mvp` declares `"license": "MIT"` in `package.json`; `baladon-lucas-pardinas/SyntaxGrammar-es-gn` carries **GPL-3.0** at **`obsidian/LICENSE`** — out of root, inside an Obsidian vault.
+
+### `988-A4` 🟡 An instrument defect this pass committed, caught, and is publishing against itself
+
+The first licence pass used a **fixed ladder of ten root filenames** (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`, `COPYING.txt`, `LICENCE`, `LICENCE.md`, `LICENSE-MIT`, `LICENSE-APACHE`, `LICENSE.rst`) on the default branch, testing **HTTP code *and* size** as `p985` requires. It returned `-NONE-` for **eight** repositories. A re-test by `git clone` + `find -iname '*licen*'` + package metadata + README showed **three of those eight were false absences** — a **37.5% false-absence rate** on this sample:
+
+1. `gdavis1361/teacher-connect-mvp` → grant lives in `package.json` only.
+2. `baladon-lucas-pardinas/SyntaxGrammar-es-gn` → grant lives at `obsidian/LICENSE`.
+3. `daraskme/hiraku` → grants live at `LICENSE-CODE` and `LICENSE-CONTENT`; the ladder's `LICENSE-MIT`/`LICENSE-APACHE` entries did not match, because this is a **split by asset class**, not the Rust dual-choice convention `p985` added.
+
+🔴 **And the obvious repair is itself a trap.** Grepping the README for `licen[cs]e` recovers a **true string hit that is about something else**: `taku629/school-notice-decoder`'s only licence words are *"DM Sans and Manrope from Google Fonts (SIL Open Font License)"* — a **dependency's** grant, not the project's. That is `p979`'s defect (jQuery's MIT reported as the grant on England's free-school-meals service) reproduced exactly one plane later. The project is genuinely ungranted; the README proves nothing either way.
+
+🟢 **Rule, replacing the fixed ladder:** a licence verdict needs **three channels** — (a) glob `*licen*`/`*copying*` to depth 2, not a name list; (b) package metadata (`package.json`, `pyproject.toml`, `setup.py`); (c) the README, **with every hit checked for whose grant it names**. An absence is only reportable when all three are empty. By that standard these four are **true, triple-proven absences**: `MosasoM/Aizen`, `tonyvellaGH/sprich-mit-mir`, `Llamacha/quechua_spanish_speech_translation_corpus`, `javrobs/nyc_lep_speakers`.
+
+### `988-A5` 🔴 A new failure form: the grant that points at itself and arrives nowhere
+
+[`johneortega/IWSLT2026_Quechua_data`](https://github.com/johneortega/IWSLT2026_Quechua_data) — the **IWSLT 2026** Quechua–Spanish speech-translation shared-task data, `3★`, pushed `2026-04-02`, ~1 GB. Its README says, **twice** (lines 14 and 45): *"Participants are not required to use this data but are free to use with the license below."* **There is no licence below.** No grant file (glob-proven), no package metadata, no further statement — and the audio itself sits behind Google Drive links rather than in the repository.
+
+This is distinct from `p985`'s **delegation-to-a-404**, which pointed at a dead URL. Here the pointer is *internal* and the target is *absent*: the document promises its own licence section and then ends. Call it **the dangling in-document reference**. It is the twelfth distinct licence failure form in this fleet's register, and it sits on the single most relevant LATAM corpus on this plane — an explicit invitation to use data that carries no grant to use it.
+
+### `988-A6` 🔵 "Almost open-source" is a licence statement, and it is in the first sentence
+
+[`niedev/RTranslator`](https://github.com/niedev/RTranslator) — **10,750★**, pushed `2026-12-01`, `LICENSE.txt` = **Apache-2.0** (`10,174 B` `0d542e0c8804`), default branch **`v3.00`**. Line 3 of its README describes the project as *"an (**almost**) open-source, free, and offline real-time translation app"*, with the word **"almost" hyperlinked** to its own `#libraries-and-models` section. Line 137 states it plainly: *"RTranslator code is completely open-source, but some of the external libraries it uses have **less permissive licenses**."*
+
+🟢 **This is the code/model split, self-declared by the maintainer, and no licence scanner will ever see it.** `LICENSE.txt` is Apache-2.0 and that is true — of the code. The shipped deliverable is code **plus** downloaded model weights (1.2 GB on first launch), and the project itself says the second half is not equally granted. `sioaeko/NLLB_translator` has the same shape with MIT over NLLB-200 / Hy-MT2 / TranslateGemma / Qwen3.5.
+
+🔴 **Declared gap, not glossed:** this pass **could not read the model-weight grants**. `huggingface.co` is outside this session's allowed network domains — `curl` gets `CONNECT tunnel failed, response 403` and the fetch channel gets `ENOTFOUND`, on **both** channels. So the statement "RTranslator's models are less permissive than its code" is published here as **the maintainer's own claim, read from the repository**, and **not** as a licence this base verified. The code grants in `988-A1` were read as bytes; the model grants were not read at all.
+
 
 ## `2026-12-01` (p987) — **`absenteeism agent LLM` returns one repository on earth and `school attendance register compliance` returns zero, while `attendance agent` returns 739 — and the best-maintained agents on that term are MIT tools built to *fake* the attendance record. The compliance side of a duty enforced with fines, prosecutions and cash-transfer cuts in five jurisdictions has no agent layer at all.**
 

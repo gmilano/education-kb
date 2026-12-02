@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Compose patterns — education
@@ -5320,3 +5320,71 @@ What differs between jurisdictions, what breaks, and what generates the error so
 🟢 **The rule.** When a duty is measured, build **the denominator ledger** — enrolment intervals, the statutory window, the code map with validity dates, and every scope break, each stamped and re-derivable — because that is the artefact that survives an appeal, an audit or a transfer payment, and it is the one nobody has licensed. 🔵 **It also refines where to look:** `c16` held that whoever publishes the rule licenses it well; `c18` added that it only applies when the standardiser publishes; `automotive` c19 sharpened it to *what must be published for open supply to exist is the file format, not the rule.* **Pattern 20 adds the case where the regulator publishes neither a format nor a rule but a *number* — and then the opening is not implementation at all, it is reconciliation.**
 
 🔴 **And one addition specific to duties enforced against the subject of the record** (`T110`): where a parent can be fined or a benefit suspended, builders arrive to **falsify** the record before they arrive to compute it. On such a plane **evidence integrity is part of the product** — provenance, immutability, who marked what and when — in a way it was not for assignment, meals or transport, where the subject had no motive to corrupt the input.
+
+## P529 — The certified-ready notice pipeline (North America)
+
+🔵 **The duty.** Title VI + *Lau v. Nichols* (1974) + EEOA `§1703(f)`; the January 2015 joint DOJ/ED *Dear Colleague Letter* requires that LEP parents get school information **"in a language they understand"**, and OSEP guidance covers IEP translation specifically. The output is a **statutory notice**, not a translation.
+
+**Wiring.**
+1. **Segment and classify** the source notice with [`xunbu/docutranslate`](https://github.com/xunbu/docutranslate) (MPL-2.0, `16,725 B` `86cf9656479f`) — it already handles `pdf/docx/epub/srt`. Keep your modifications in separate files: MPL copyleft is **file-level**, so an untouched-core integration leaves your product closed.
+2. **Pin the statutory vocabulary** in a term base driven by [`chaosen315/AIwork4translator`](https://github.com/chaosen315/AIwork4translator) (MIT, `1,067 B` `a43420ac9302`). "IEP", "manifestation determination", "reclassification", "due process" must each render as **one** phrase in every notice, every time. This is the single control that most reduces legal exposure, and it is cheap.
+3. **Translate** with [`argosopentech/argos-translate`](https://github.com/argosopentech/argos-translate) (**MIT**, `1,085 B` `f90866ab74c1`, branch `master`) — **not** [`LibreTranslate`](https://github.com/LibreTranslate/LibreTranslate), which is the AGPL-3.0 server wrapped *around* Argos. Same engine, 17,898★ versus 6,708★, and only one of the two can be hosted for a client.
+4. **Draft-review** with the reflection loop from [`andrewyng/translation-agent`](https://github.com/andrewyng/translation-agent) (MIT, `1,066 B` `7d5351e06f58`). **Copy the three prompts; do not take the dependency** — unpushed since `2024-08-04`.
+5. **Readability gate** with [`danyuchn/iso-24495-skill`](https://github.com/danyuchn/iso-24495-skill) (MIT, `1,075 B` `d3c674e85920`) so "plain language" is **ISO 24495-1**, an auditable standard, rather than a reviewer's opinion.
+6. **Govern it** in [`box/mojito`](https://github.com/box/mojito) (**Apache-2.0**, `9,574 B` `c666b2511719`) over XLIFF: engine, model version, glossary revision, reviewer, timestamp, delivery confirmation.
+
+🔴 **The boundary, and it is the deliverable's whole value.** The agent **drafts**; a **qualified human certifies**, and that certification is a required field with no default. A notice of IEP meeting or a disciplinary notice is an act with a deadline and a consequence — `p985` reached the identical conclusion for court filing, and the reason is the same: **an agent that sends on its own authority is not making a technical error, it is performing a reserved act.**
+
+🟡 **SOW clause.** *"The system produces certified-ready drafts and a translation-governance record. It does not issue statutory notices. Delivery occurs only after certification by a qualified translator or interpreter identified in the record."*
+
+🔵 **Read, do not fork:** [`The-Burnes-Center/a-iep`](https://github.com/The-Burnes-Center/a-iep) is the only IEP-explainer agent on earth and is **CC BY-NC 4.0** (`22,335 B` `3339a5459e05`). Use it as a design reference; its grant forbids the engagement. Its README also documents an OpenAI + Mistral pipeline — for special-education records the **processor** question precedes the translation question.
+
+🔴 **Unresolved, carried to the client:** a 2025 advocacy FAQ places the 2015 letter alongside a **March 2025 executive order designating English the official language**. `www2.ed.gov` and `ncela.ed.gov` return HTTP `000` from this session, so **re-read the current federal posture from `ed.gov` before pricing a US engagement.**
+
+## P530 — The offline notice translator for data that cannot leave the building (EMEA)
+
+🔵 **Why offline is the requirement, not a preference.** The payload is a child's special-educational-needs, attendance or disciplinary record. Under GDPR that is personal data about a minor, frequently special-category; sending it to a third-party MT API is the part a European client's DPO will refuse. The engagement is won on **"the text never leaves the device."**
+
+**Wiring.**
+1. **Engine:** [`browsermt/bergamot-translator`](https://github.com/browsermt/bergamot-translator) (MPL-2.0, `16,725 B` `1f256ecad192`) — the Firefox Translations core, built for consumer CPUs, **fully offline**. Desktop shell: [`XapaJIaMnu/translateLocally`](https://github.com/XapaJIaMnu/translateLocally) (MIT, **`LICENCE.md`** `1,100 B` `3dae6c78668a`).
+2. **Plain-language layer:** [`machinelearningZH/simply-simplify-language`](https://github.com/machinelearningZH/simply-simplify-language) (**MIT**, `1,159 B` `53a4fb0911d6`). Copyright: **Canton of Zurich / Department of Justice and Home Affairs** — a government-published, permissively licensed *Leichte Sprache* simplifier. Being able to tell a German or Swiss client that the simplification layer is a **public authority's own code under MIT** is worth more in procurement than any accuracy claim.
+3. **Reference oracle, out of process:** [`aihpi/pilotproject-leichte-sprache`](https://github.com/aihpi/pilotproject-leichte-sprache) (GPL-3.0, `35,149 B` `3972dc9744f6`, AI Service Centre Berlin-Brandenburg). 🔴 **Run it only as a separate binary for differential testing.** GPL-3.0 must not be linked into the deliverable — the same discipline `p985` applied to `openXJV`.
+4. **Audit trail:** [`box/mojito`](https://github.com/box/mojito) (Apache-2.0), as in `P529`.
+
+🟡 **Scope honestly.** `EAL pupils` returns **zero** repositories; `DaZ Schule` returns **zero**; `Sprachförderung` returns **two**, the higher-starred being SEO spam for a sleep supplement. There is **no** England- or Germany-specific open artefact to start from. The win here is the offline substrate plus Zurich's MIT simplifier, and the jurisdiction-specific notice templates are **greenfield work to be priced**, not harvested.
+
+## P531 — The immutable interpreter record for the meeting that must be minuted (Global)
+
+🔵 **The gap this fills.** The written half of the duty gets all the attention; the **spoken** half is where the exposure is. An IEP meeting, a manifestation determination, a disciplinary hearing or an enrolment interview conducted through an interpreter produces decisions that bind — and typically leaves **no record of what was actually said in the family's language**.
+
+**Wiring.**
+1. **Capture:** [`ufal/whisper_streaming`](https://github.com/ufal/whisper_streaming) (MIT, `1,062 B` `4ab642ac3c53`) for streaming ASR plus translation, run locally.
+2. **On-device option** where the room has no network: [`niedev/RTranslator`](https://github.com/niedev/RTranslator) (Apache-2.0, `LICENSE.txt` `10,174 B` `0d542e0c8804`, default branch **`v3.00`**). 🔴 **Read its README before you ship it:** it calls itself *"(almost) open-source"* and states its models and external libraries are *"less permissive"* than its code. **This pass could not read those weight licences — `huggingface.co` is unreachable from this environment. Budget a licence review of the weights as a line item.**
+3. **Dual-channel minute:** store the source-language transcript **and** the target-language transcript, each hashed, with the interpreter named. Do not store only the English version — that is the artefact that cannot later be checked.
+4. **Immutability, and the reason it is not optional:** take your own dated, content-addressed snapshots of every model and glossary version used. `p985` reached this via `precedent-kr`, which warns in its own README that it will force-push and change every hash. Here the driver is different and stronger: **a translation dispute is adjudicated years later**, and "the model we used in 2026" must be reproducible to defend the minute. Hash the model file, not the model name.
+
+🟡 **Boundary.** The system records and transcribes. It does **not** certify meaning. A qualified interpreter remains in the room and in the record; the transcript is evidence of the interpretation, never a substitute for it.
+
+## P532 — The indigenous-language notice bridge, costed honestly (LATAM)
+
+🔵 **The duty and its scale.** Peru's intercultural bilingual education reaches **1.2 M students across 26,422 schools in 48 indigenous languages** (IDB, July 2026); **73%** of LATAM teachers report needing more training to teach multilingual classrooms (TALIS 2024, IDB CIMA #38). Mexico, Bolivia, Paraguay and Guatemala carry comparable constitutional obligations. 🔴 **The global engines do not serve these languages**, and this is the pattern that must be priced rather than wished away.
+
+**What actually exists, measured:**
+
+| Asset | Language pair | Grant, **read as bytes** | Usable? |
+|---|---|---|---|
+| [`baladon-lucas-pardinas/SyntaxGrammar-es-gn`](https://github.com/baladon-lucas-pardinas/SyntaxGrammar-es-gn) | es↔**Guaraní**, rule-based | 🔴 GPL-3.0 at **`obsidian/LICENSE`** `35,149 B` `3972dc9744f6` | Copyleft, **out-of-root grant** — and both the GitHub API and a root ladder called it ungranted |
+| [`baladon-lucas-pardinas/NMT-Translation-gn-es`](https://github.com/baladon-lucas-pardinas/NMT-Translation-gn-es) | gn→es, neural | 🔴 GPL-3.0 `35,149 B` `3972dc9744f6` | Copyleft |
+| [`johneortega/IWSLT2026_Quechua_data`](https://github.com/johneortega/IWSLT2026_Quechua_data) | **Quechua**↔es speech | 🔴 **none** — README says *"free to use with the license below"* **twice; no licence follows** | 🔴 **No.** Do not ship it. |
+| [`Llamacha/quechua_spanish_speech_translation_corpus`](https://github.com/Llamacha/quechua_spanish_speech_translation_corpus) | Quechua↔es speech | 🔴 **none** (triple-proven) | 🔴 No |
+| [`EricL1109/Nahuatl-Tlaxcalteca-Parallel-Corpus`](https://github.com/EricL1109/Nahuatl-Tlaxcalteca-Parallel-Corpus) | es↔**Nahuatl** | 🔴 **CC BY-NC 4.0** `804 B` `4d273690555f` | 🔴 Non-commercial |
+
+**Wiring, given that reality.**
+1. **Fine-tune, do not expect coverage.** Start from [`Helsinki-NLP/Opus-MT`](https://github.com/Helsinki-NLP/Opus-MT) (MIT, `1,063 B` `eab19fee2aed` — an MIT body with **no title line**, which `grep -i mit` will not find) and adapt per language pair.
+2. **Licence-clear the corpus *before* training.** Of the five assets above, **two are copyleft, two have no grant, one is non-commercial — none is permissive.** A training run on the IWSLT or Llamacha corpora produces a model whose provenance cannot be defended. 🟢 **The correct first deliverable is therefore a licensed corpus**: negotiated with the ministry or university that holds it, in writing, as a priced work package.
+3. **Simplification in Spanish** as the fallback channel: [`NILGroup/TFM2526-SimplificacionLenguajeClaro`](https://github.com/NILGroup/TFM2526-SimplificacionLenguajeClaro) (MIT, `1,075 B` `08dd4f93ce23`). Many families are Spanish-literate but not literate in *administrative* Spanish — plain-Spanish notices serve a large share of the cohort at a fraction of the cost.
+4. **Host it** on [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) (GPL-3.0, `35,147 B` `8ceb4b9ee5ad`) where the client already runs it — integrate over its API, do not embed.
+
+🔴 **The scoping error this pattern exists to prevent.** Selling "indigenous-language notice translation" as a model-integration project. It is **48 language pairs × a corpus that mostly has no licence × no evaluation set**, and the binding constraint is **rights and data, not inference**. Phase 1 is corpus licensing and a per-pair feasibility matrix. Anyone who prices phase 2 first will deliver a demo in Quechua and nothing in the other 47.
+
+🟡 **Declared gap:** nothing was found for **Brazil, Colombia or Chile** on this plane, despite the Venezuelan and Haitian arrival cohorts. In this plane LATAM is **Peru, Paraguay and Mexico**, and it is research output rather than product — stated so the next pass does not re-pay for the search.
