@@ -1,8 +1,25 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-02
+updated: 2026-12-03
 ---
+
+## `2026-12-03` (p1006) — **`SEVIS` en GitHub, ordenado por estrellas, devuelve un sintetizador microtonal de 35★; `CRICOS` devuelve el paquete de gráficos de bioinformática Circos. Trece repos tocan el régimen de patrocinio de estudiantes internacionales, UNO sirve a la institución que carga con el deber, y ese uno declara por escrito en su README que NO está bajo licencia abierta. Cuatro de los trece murieron dentro de las 48 horas de haber nacido.**
+
+**Plano:** el derecho a matricular a un extranjero — SEVIS/SEVP (EE.UU.), licencia de patrocinador y Basic Compliance Assessment (RU), ESOS/CRICOS/PRISMS (Australia), designación DLI y PAL/TAL (Canadá). **Virgen por censo ancla case-sensitive sobre 187.786 líneas antes de buscar:** los 17 términos del deber en 0, y los tres no-ceros verificados como ruido (`CAS` = Apereo SSO, `Tier 4` = las etiquetas de esta KB, `licensure` = licenciatura docente).
+
+**El movimiento real de la semana, medido:**
+
+| Repo | ★ | Licencia | Señal de esta ventana |
+| --- | --- | --- | --- |
+| `dhifiatef/StudyLink` | 0★ | **MIT** 1.066 B `edd236a6741d` | **Creado 2026-11-28, empujado 2026-11-29** — cuatro días antes de este pase |
+| `caijimiao345/study-abroad-planner` | 7★ | **CC BY-NC-SA 4.0** 20.850 B | Push 2026-11-20; el más estrellado del plano y **no es usable comercialmente** |
+| `openeducat/openeducat_erp` | 918★ | **LGPL-3.0** 8.241 B `528f84036800` | Push 2026-11-25; publicita «SEVIS reporting» y **tiene 0 ocurrencias de `SEVIS`** |
+| `saarthvadalia26/International-Student-Compliance-Management-System` | 1★ | **negada por escrito** | Push 2026-09-15, rama por defecto `v0.3.0`, 841 ficheros |
+| `OS4ED/openSIS-Classic` | 353★ | **GPL-2.0** 17.286 B `224ac3d403e3` | Push 2026-10-26; concesión **fuera de la raíz**, en `docs/` |
+
+**Lo que hay que llevarse de esta ventana:** la obligación es de la institución y está sancionada con **la pérdida del derecho a matricular**, no con una multa — y aun así el 92% del código abierto del plano (12 de 13) sirve al estudiante, a la consultora o al analista de política. Detalle en `1006-A1`, `1006-F1` y `1006-L13`.
+
 
 ## `2026-12-02` (p988) — **The language-access duty is unfindable on GitHub by every one of its own names. `english learner` returns vocabulary trainers, `ELPAC` returns an Emacs package manager, `WIDA` returns a domain-adaptation paper and a person called Widad, and `translated notice` returns terms-of-service boilerplate. The one agent on earth that explains an IEP to a parent who does not read English is CC BY-NC — and GitHub labels it `NOASSERTION`.**
 

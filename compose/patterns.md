@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # Compose patterns — education
@@ -5388,3 +5388,47 @@ What differs between jurisdictions, what breaks, and what generates the error so
 🔴 **The scoping error this pattern exists to prevent.** Selling "indigenous-language notice translation" as a model-integration project. It is **48 language pairs × a corpus that mostly has no licence × no evaluation set**, and the binding constraint is **rights and data, not inference**. Phase 1 is corpus licensing and a per-pair feasibility matrix. Anyone who prices phase 2 first will deliver a demo in Quechua and nothing in the other 47.
 
 🟡 **Declared gap:** nothing was found for **Brazil, Colombia or Chile** on this plane, despite the Venezuelan and Haitian arrival cohorts. In this plane LATAM is **Peru, Paraguay and Mexico**, and it is research output rather than product — stated so the next pass does not re-pay for the search.
+
+---
+
+## Pase 22 (`p1006`, 2026-12-03) — Recetas del plano de patrocinio de estudiantes internacionales
+
+Serie `P` continuada desde el **máximo real 532** (95 ids, **cero duplicados** antes y después). Una receta por régimen, porque **el artefacto no es portable entre jurisdicciones** (`T119`) — y una transversal que es la única pieza que se revende.
+
+### P533 — El expediente de eventos SEVIS: convertir un `Char(64)` en un flujo firmado (North America)
+
+**Comprador:** la oficina de estudiantes internacionales y el PDSO, que firma personalmente. **Dolor:** cada cambio reportable —matrícula, baja de carga completa, transferencia, finalización, cambio de DSO— tiene **21 días** y la institución no tiene dónde registrar el evento, sólo dónde guardar el atributo.
+
+**Cómo se arma, con lo medido:**
+
+1. **Fuente de verdad del alumno:** la plataforma existente del cliente, **operada, no extendida**. Si es OpenEduCat (`openeducat/openeducat_erp`, **LGPL-3.0**, 918★) se lee por API de Odoo; **no se forkea el árbol**, porque un módulo Odoo deriva en vez de enlazar y el entregable tiene que poder ser propietario (`1006-V3`).
+2. **El registro de eventos es código propio del estudio.** Es la única parte que el cliente paga y es deliberadamente pequeña: tabla de eventos con `tipo`, `fecha_del_hecho`, `fecha_límite` (hecho + 21 días), `actor_responsable`, `estado`, `evidencia_hash`, `firma`. Es la pieza que **no existe en ningún repositorio de ninguna región**.
+3. **Denominador e inventario de obligados:** patrón de `NetBox`/inventario ya usado por `P68` en technology — aquí el denominador son los `I-20` activos por programa y por campus.
+4. **Lo que NO se promete:** emisión automática hacia SEVIS. **No hay herramienta abierta que emita un evento SEVIS** y el canal real de las instituciones grandes es por lotes vía producto comercial (Sunapsis, Ellucian ISSM). Se entrega **el expediente listo y conciliado**, y la carga queda como trabajo a medida — que es exactamente donde está el margen y donde estaba el margen del envío masivo europeo en `P68`.
+5. **Riesgo a poner en el SOW:** la regla propuesta de **tasa de OPT** (Federal Register, 2026-10-08) haría que el DSO **confirme el pago de la tasa antes** de registrar su recomendación en SEVIS — es decir, **mete una verificación de dinero dentro del flujo de presentación**. Está **propuesta, no finalizada**: se diseña el campo, no se vende el cumplimiento.
+
+### P534 — La calculadora de la Basic Compliance Assessment: el hueco más automatizable del plano (EMEA)
+
+**Por qué este primero:** la BCA es **aritmética pura sobre tres cocientes con umbrales publicados**, y **no existe ninguna implementación abierta**. Es el único punto del plano donde el deber se reduce a una condición comprobable, igual que el «*new product placement fee* sobre un producto de 8 años 9 meses» que retail 23 identificó como lo más adjudicable por software.
+
+**Los tres cocientes** (umbrales del White Paper, vigentes para evaluaciones solicitadas desde **2026-06-01**): tasa de rechazo de visado **< 5%**, matrícula **≥ 95%**, finalización **≥ 90%** — con **85%** de finalización aplicable entre 2026-06-01 y 2027-05-31 y una **exención en la primera evaluación**. ⚠️ **Estos números provienen de resúmenes de estudios jurídicos y de UKCISA, y `www.ukcisa.org.uk` no resuelve desde esta sesión**: se verifican contra el *Student Sponsor Guidance* Doc 3 de GOV.UK **antes de firmar**.
+
+**Qué se construye:** un simulador que corre los tres cocientes **de forma continua sobre el ciclo de admisiones en curso**, no una vez al año. El valor no es calcular el resultado —el cliente lo sabrá igual— sino **saber en noviembre que el cociente de matrícula va a fallar en mayo, cuando todavía se puede actuar sobre la cohorte**. El entregable incluye el **RAG rating público** proyectado y la **asignación de CAS** resultante: recorte de **al menos el 10%** del uso del año anterior **sin techo superior**, y en ámbar **ningún CAS por encima de lo ya usado** hasta volver a verde.
+
+**Sustrato reutilizable:** ninguno específico del plano. Se construye sobre el stack analítico del cliente; los dos repos MIT de analítica del tier (`ronachel`, `Sathiyapriyakumar`) sirven como **referencia de esquema, no como dependencia** — son trabajos prácticos de 0★ (`1006-A3`).
+
+### P535 — El conmutador por régimen de registro: Australia y Canadá (APAC + North America)
+
+**La forma del problema no es un reporte, es una máquina de estados sobre la registración del proveedor.**
+
+**Australia:** el activo es el **registro CRICOS**, y es el único lado del plano con sustrato abierto real: `ruby-journal/cricos_scrape.rb` (**MIT**, 1.070 B `3badaeaa2890`, 5★) y `samcday/cricos_scrape` (sin licencia) **raspan el registro**, y `pdparker/cricos-dashboard-2025-2026` ya **sigue los cambios del registro 2025-2026**. Con eso se construye un **vigilante de la cartera de cursos del cliente y de sus competidores**: altas, bajas, suspensiones. Tiene uso inmediato y fechado — el Departamento de Educación **suspendió las solicitudes nuevas ante ASQA entre 2026-05-19 y 2027-05-19** y **canceló la registración CRICOS del BSB80120 con efecto 2026-10-05**. ⚠️ **Advertencias de mantenimiento, medidas:** `cricos_scrape.rb` no tiene push desde **2021-09-13** y `samcday/cricos_scrape` desde **2016-02-18**; se adoptan como **referencia de parsing**, no como dependencia viva. ⚠️ **Y no se vende un tope por proveedor como si fuera ley:** el Bill de 2025 **retiró** la potestad de fijar límites de matrícula, y el mecanismo vigente reportado es un **pool asignado por ATEC** bajo la ATEC Act 2026 (s 46C(1)); la condición de obligatoriedad **quedó sin resolver en este pase**.
+
+**Canadá:** el deber nuevo es **verificación de la carta de aceptación** y **reporte obligatorio de cumplimiento del estudiante**, con **consecuencias anunciadas por IRCC** para los DLI que no cumplan. El tope 2026 es de **309.670 espacios de solicitud**, distribuidos **por las provincias** a sus DLI. Desde **2026-01-01** los másters y doctorados en DLI **públicos** no necesitan PAL/TAL — **la exención no alcanza a los privados**, y esa asimetría es la regla de negocio que el conmutador tiene que codificar. `shahzeb-227-khan/TrueSeat` (0★, **sin licencia**) es el único repo que intenta verificar cartas de admisión: **se copia la idea, no el código**.
+
+### P536 — El mapeo de umbrales como el único activo revendible, y el lado emisor (LATAM + transversal)
+
+**La pieza que se revende no es el motor: es el mapeo.** Cuatro regímenes, cuatro destinatarios, cuatro formatos, cero portabilidad (`T119`). Lo que se construye una vez y se cobra en los cuatro mercados es un **registro de obligaciones por institución y por jurisdicción**: qué evento, ante quién, con qué plazo, con qué umbral, con qué sanción. Es el equivalente exacto del *mapeo de umbrales* de `P69` en technology (20 MW / 100 MW / US$500M / US$1.000M) aplicado a 21 días / 5% / 95% / 90% / 309.670 / 2026-05-19.
+
+**Y el lado LATAM de este plano es el emisor, no el receptor.** Medido: **cero repositorios de origen LATAM** y **ninguna obligación institucional de reporte migratorio fechada en 2026** encontrada para Brasil, México, Chile, Argentina o Colombia (`1006-R4`). La oportunidad regional no es cumplir un régimen de patrocinio: es **producir, del lado emisor, los artefactos que los patrocinadores de NA/EMEA/APAC están obligados a verificar** — cartas de aceptación verificables, expedientes financieros, convalidación de credenciales. Es exactamente donde están apareciendo los agentes de consultora (`ADMITCREW`, `TrueSeat`, `study-abroad-planner`) y **ninguno de ellos tiene licencia usable**: `study-abroad-planner` es **CC BY-NC-SA 4.0** (no comercial) y los otros dos no tienen licencia alguna. **Greenfield con licencia limpia, y el comprador es la consultora o el ministerio emisor, no la universidad receptora.**
+
+**El error de alcance que P536 evita:** vender «cumplimiento de estudiantes internacionales» como un producto único. Son cuatro productos con un mapeo compartido; quien prometa uno entregará cuatro integraciones y cobrará una.

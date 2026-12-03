@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # Top AI agents — education
@@ -1944,3 +1944,60 @@ Under Title VI and *Lau v. Nichols* (1974), with the EEOA at `§1703(f)`, US sch
 - 🟡 **The audit trail is the product.** Which engine, which model version, which glossary revision, which human reviewed it, when. That artefact does not exist in any repository measured on this plane, in any region.
 
 🔵 **Source grade.** The repository facts above (stars, forks, pushes, licence bytes, `sha256`) are **primary** — `github.com` and `raw.githubusercontent.com` resolve. Every legal date and every statistic is **secondary**: `www2.ed.gov` and `ncela.ed.gov` return HTTP `000` through this session's proxy, and `huggingface.co` is unreachable on both channels, so **no model-weight licence was read this pass**. One live caveat carried from the secondary sources and *not* resolved: a 2025 advocacy FAQ places the 2015 letter alongside a **March 2025 executive order designating English the official language**, so the current federal posture on this duty should be re-read from `ed.gov` before any US engagement relies on it — this base could not reach it.
+
+---
+
+## `2026-12-03` (p1006) — El plano del **derecho a matricular a un extranjero**: el deber es de la institución y todo el código es del estudiante
+
+**Censo ancla CASE-SENSITIVE corrido ANTES de cualquier búsqueda**, sobre 187.786 líneas de esta KB: `SEVIS` 0 · `SEVP` 0 · `I-20` 0 · `DS-2019` 0 · `CRICOS` 0 · `ESOS` 0 · `PRISMS` 0 · `sponsor licence` 0 · `DLI` 0 · `study permit` 0 · `student visa` 0 · `provincial attestation` 0 · `Confirmation of Acceptance` 0 · `Basic Compliance Assessment` 0 · `ENIC-NARIC` 0 · `Lisbon Recognition` 0 · `credential evaluation` 0.
+
+**Ruido medido y descartado antes de llamar virgen al plano** (la lección de `988-A2` y de retail 23): `CAS` daba 28 y **es Apereo CAS**, el SSO de Moodle/JVM/PHP; `Tier 4` daba 11 y **son las etiquetas de tier de esta propia KB**; `licensure` daba 17 y **es licenciatura docente**, el plano de empleo docente ya tomado. Ninguno pertenece a este plano.
+
+### El tier de agentes, medido
+
+Doce repos vivos (`git ls-remote` al momento de publicar, 0 muertos). Estrellas/forks/fechas por `search/repositories` con el calificador `repo:`; licencias **leídas por bytes** con `sha256`.
+
+| Repo | ★/forks | Licencia (bytes · sha256) | Creado | Último push | A quién sirve | Qué hace |
+| --- | --- | --- | --- | --- | --- | --- |
+| `caijimiao345/study-abroad-planner` | 7★/0f | **CC BY-NC-SA 4.0** · 20.850 B · `e66c269d4819` | 2026-10-02 | 2026-11-20 | Estudiante | Skill de agente que busca programas de grado en todo el mundo y verifica requisitos |
+| `log4j/sevis-tracker` | 5★/2f | **ninguna** (3 canales) | 2018-04-17 | 2019-04-12 | Estudiante | Sitio para que el estudiante siga su propio estado SEVIS |
+| `Miao-Zinan/claude-campus-compass` | 2★/0f | **ninguna** (3 canales) | 2026-10-24 | 2026-10-25 | Estudiante | Guía basada en Claude para que el estudiante entienda las reglas migratorias de EE.UU. |
+| `saarthvadalia26/International-Student-Compliance-Management-System` | 1★/0f | **NEGADA POR ESCRITO** (ver `1006-L13`) | 2026-07-09 | 2026-09-15 | **Institución** | Documentos migratorios, metadatos de cumplimiento, versiones, vencimientos, recordatorios, gobernanza |
+| `SAM-AI-Agent-Infra-Hackathon/SAM` | 1★/0f | **ninguna** (3 canales) | 2025-08-13 | 2025-08-15 | Estudiante | Navegación de CPT, OPT, patrocinio laboral y cumplimiento de visa |
+| `HAMZA-YET/ai-doc-simplifier-actions` | 1★/0f | **ninguna** (3 canales) | 2026-03-25 | 2026-05-30 | Estudiante | Simplifica documentos oficiales (visa) para estudiantes internacionales en **Corea** |
+| `shahzeb-227-khan/TrueSeat` | 0★/0f | **ninguna** (3 canales) | 2026-10-16 | 2026-10-23 | Estudiante | Verifica cartas de admisión y de beca — el artefacto exacto que Canadá obliga a validar |
+| `eakarsu/ai-international-student-compliance-operations` | 0★/0f | **ninguna** (3 canales) | 2026-10-02 | 2026-10-23 | Institución (declarado) | Operaciones de cumplimiento; sin descripción publicada |
+| `nithyaraghu/visa-tracker` | 0★/0f | **ninguna** (3 canales) | 2026-05-19 | 2026-05-28 | Estudiante | Multi-agente LangGraph que vigila **el reloj de desempleo de OPT** y alerta por correo |
+| `ummamajamal/ADMITCREW-Agentic-Teams-for-Admissions.` | 0★/0f | **ninguna** (3 canales) | 2026-10-08 | 2026-10-08 | **Consultora** | Equipos agénticos de admisiones para consultoras de estudio en el exterior |
+| `Capstone25-26/USW-International-Student-Advisor` | 0★/0f | **ninguna** (3 canales) | 2026-09-02 | 2026-09-03 | Estudiante | Agente para aspirantes y familias; capstone universitario |
+| `ronachel/international-student-compliance-analytics` | 0★/0f | **MIT** · 1.071 B · `4bb4c16a3e4e` | 2026-05-06 | 2026-05-27 | Analista | Analítica de elegibilidad y validación de cumplimiento, extremo a extremo |
+| `Sathiyapriyakumar/International-Student-Enrollment-Compliance-Analytics` | 0★/0f | **MIT** · 1.071 B · `6e64929a8168` | 2026-07-04 | 2026-07-04 | Analista | Analítica de matrícula y cumplimiento de estudiantes internacionales |
+
+### `1006-A1` — Lo que la tabla dice y ninguna lista ordenada por estrellas diría
+
+**De trece repos, UNO sirve a la institución que carga con el deber, y es el único expresamente cerrado.** Los otros doce sirven al estudiante, a la consultora o al analista. El deber legal —reportar en SEVIS en 21 días, aprobar la Basic Compliance Assessment, reportar en PRISMS, verificar la carta de aceptación— recae **sin excepción sobre la institución**, y la institución es exactamente el actor sin código.
+
+**Vidas medibles en días, no en meses** (la resolución que `p1005` abrió con EcoTrace a cuatro minutos): `claude-campus-compass` creado 2026-10-24 y empujado 2026-10-25 = **un día**; `SAM` 2025-08-13 → 2025-08-15 = **dos días**; `USW-International-Student-Advisor` 2026-09-02 → 2026-09-03 = **un día**; `ADMITCREW` creado y empujado **el mismo día**. Cuatro de trece murieron dentro de las 48 horas de nacer. **Ordenar por `created_at`, no por estrellas** — por estrellas este plano parece vacío; por fecha de creación está hirviendo y abortando.
+
+**Diez de trece sin licencia alguna, verificado por tres canales** (glob sobre el clon, metadatos de paquete, README con cada hit atribuido). Las dos únicas MIT son **proyectos de portafolio de analítica**, no productos. Y la más estrellada del plano es **CC BY-NC-SA 4.0**: *NonCommercial* y *ShareAlike*. **Globant no puede usarla en trabajo de cliente**, y es la primera de la fila en cualquier búsqueda.
+
+### `1006-A2` — El deber no se puede encontrar por su propio nombre, y esta vez las colisiones son de otra clase
+
+`p988` registró once mecanismos de colisión en el plano del acceso lingüístico. Este plano añade una clase distinta: **el acrónimo que además es una palabra extranjera o una herramienta científica**. Medido, ordenando por estrellas:
+
+| Término del deber | Primer resultado real en GitHub | ★ | Qué es en realidad |
+| --- | --- | --- | --- |
+| `SEVIS` | `SeanArchibald/sevish-vst` | 35★ | **Instrumento VST microtonal** (Pure Data + Camomile) |
+| `SEVIS` (2.º tipo) | `jwedbrandy-ops/Wedoo-Store-` | 1★ | Tienda en **criollo haitiano**: «Bon pwodwi, bon pri, bon **sèvis**» |
+| `CRICOS` | `node/circos` · GPL-3.0 | 10★ | **Circos**, el paquete de visualización bioinformática; su descripción empieza literalmente «Mirror of cricos» |
+| `CRICOS` (3.er tipo) | `gusxdcxdxdxd/CRICO.github.io` | 0★ | `CRICO`, sin la S — aseguradora de mala praxis médica |
+| `study permit` | `ITDProject/ERCOTTestSystem` · BSD-3-Clause | 29★ | Red eléctrica de Texas: «**permits** the dynamic **study** of…» |
+| `visa document tracking student` | `ManojKumarPatnaik/Major-project-list` · MIT | 266★ | Lista genérica de proyectos de programación |
+
+**Ninguna de estas seis se filtra con `\b`**: todas son coincidencia de palabra completa o de subcadena legítima. La defensa que funcionó es la de `p988`: **buscar el mecanismo, no el nombre del programa** (`international student compliance`, `immigration case management university`, `OPT CPT advising` devolvieron el tier real).
+
+### `1006-A3` — El cluster de trabajos prácticos, un artefacto que no se había registrado
+
+Seis de los repos del plano son **analítica de cumplimiento como tarea académica**, y dos son literalmente el mismo trabajo: `Chibuzor-Rosemary/SLU-International-Student-Compliance-Analytics` (creado 2026-06-07) y `Blessingkalu848/SLU-International-Student-Compliance-Analytics-` (creado 2026-06-09, con guion final) — **misma consigna, dos dueños, dos días de diferencia, 0★ ambos**. Añádanse `ronachel`, `Sathiyapriyakumar`, `eakarsu` y `cereena/Abroad-process-tracker`.
+
+**Regla para el tier de agentes de cualquier industria:** cuando un plano aparece poblado sólo por repos de 0★ con nombres largos y descripciones que dicen «end-to-end … project», **no es un tier inmaduro: es un plan de estudios**. Mide `created_at` en ventanas de días y busca el nombre repetido con sufijos — si dos dueños distintos publican el mismo título en una semana, lo que se midió fue una materia, no un mercado.

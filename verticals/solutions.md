@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # Vertical solutions — education
@@ -1193,3 +1193,47 @@ Nineteen bytes, **lowercase filename**, no licence text, and **no `-only` / `-or
 - **No open interpreter-scheduling module** in Moodle, Canvas, Chamilo, OpenEduCat or Frappe Education; `school interpreter` as a search term returns compiler coursework (`988-A2`).
 - **No open home-language-survey form** in any of them — the intake instrument that classifies a learner and triggers the whole statutory chain.
 - **No translation-memory or glossary store bound to statutory vocabulary.** XLIFF tooling exists (`box/mojito`, `vslavik/poedit`); nothing binds it to an education term base.
+
+---
+
+## `2026-12-03` (p1006) — La capa de plataforma: **el estado migratorio del alumno es un `Char(64)`**
+
+Dos plataformas abiertas reales, medidas por clonación y `grep` sobre el árbol completo, no por su página de producto.
+
+| Plataforma | Repo | ★/forks | Licencia (bytes · sha256) | Rama | Último push | Ficheros | Modelo migratorio |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **OpenEduCat** (ERP educativo sobre Odoo) | `openeducat/openeducat_erp` | 918★/798f | **LGPL-3.0** · `LICENSE` 8.241 B · `528f84036800` | **`19.0`** | 2026-11-25 | 1.348 | `visa_info = fields.Char('Visa Info', size=64)` |
+| **openSIS Classic** (SIS) | `OS4ED/openSIS-Classic` | 353★/292f | **GPL-2.0** · `docs/License.txt` 17.286 B · `224ac3d403e3` | `master` | 2026-10-26 | 5.656 | ninguno |
+
+### `1006-V1` — ★★★ LA REFUTACIÓN MEDIDA DE UNA AFIRMACIÓN DE PRODUCTO
+
+La página de OpenEduCat para gestión de escuelas internacionales **publicita «immigration document tracking» con alertas de vencimiento, pista de auditoría y «SEVIS reporting»**. Cloné la rama por defecto (`19.0`) y conté sobre **1.348 ficheros versionados**:
+
+| Término buscado | Ficheros que lo contienen | Veredicto |
+| --- | --- | --- |
+| `SEVIS` (cualquier caja) | **0** | La capacidad publicitada **no existe en el código** |
+| `CRICOS` | **0** | Ausente |
+| `immigration` | **0** | Ausente |
+| `I-20` | **0** | Ausente |
+| `visa` | 26 | **Un solo campo real**, repetido en vistas |
+| `passport` | 18 | Un desplegable de **finalidad de certificado** |
+
+Toda la capacidad migratoria de OpenEduCat es **una cadena de texto libre de 64 caracteres**: `visa_info = fields.Char('Visa Info', size=64)` en `openeducat_core/models/student.py:88` y, idéntica, en `openeducat_core/models/faculty.py:55`, expuesta en `openeducat_core/views/student_view.xml:162`. Y los 18 hits de `passport` son `openeducat_core/wizard/bonafide_certificate_wizard.py`, donde `'passport': 'Passport Application'` es **la finalidad por la que el alumno pide una constancia a secretaría** — es decir, **el flujo va en la dirección contraria al deber**: la institución escribe una carta *para* el alumno, no un reporte *sobre* el alumno al Estado.
+
+Es el patrón `gozer` de retail 23 (el comprador publica el transporte y declina la adjudicación) trasladado al marketing: **la ficha de producto nombra el régimen regulatorio y el árbol no lo contiene**. Para un estudio esto no es trivia: **si el discovery se hace leyendo páginas de producto, OpenEduCat entra al backlog como «ya resuelto»** y el cliente descubre en UAT que su obligación de 21 días vive en un campo de 64 caracteres.
+
+### `1006-V2` — El atributo y la obligación, **quinto plano consecutivo**
+
+`T114` de `p988` quedó enunciada así: *sobre seis plataformas medidas, todas guardan el atributo de idioma y ninguna modela el evento de entrega-y-comprensión; el atributo es una columna, la obligación es un flujo con una firma.* **Este plano la reproduce con una precisión que no se puede pedir:**
+
+- **La columna existe y está dimensionada**: `Char(64)`.
+- **La obligación que debería soportar** es un **historial de eventos fechados** —inicio de programa, matrícula, baja de carga completa con fecha y motivo, transferencia, finalización, cambio de PDSO/DSO— **cada uno con un vencimiento de 21 días y un actor responsable nombrado**.
+- Un `Char(64)` **no puede contener un historial**. No es que el modelo esté incompleto: **es de la categoría equivocada**.
+
+`openSIS` no tiene ni la columna. Cinco planos seguidos en esta KB (notificación, asistencia, admisiones, acceso lingüístico, patrocinio) terminan en la misma frase: **los sistemas educativos incumbentes registran el atributo y nunca el deber.** Ya se puede afirmar como propiedad de la industria y no como hallazgo: **la brecha entre un SIS abierto y una obligación estatutaria nunca es un campo que falta; es un flujo con firma, vencimiento y responsable que el SIS no sabe representar.**
+
+### `1006-V3` — Lo que esto implica para la concesión
+
+**Ninguna de las dos plataformas es permisiva.** OpenEduCat es **LGPL-3.0** —no MIT, pese a lo que sugiere su posicionamiento «open source»— y su `LICENSE` de 8.241 B **confirma por bytes el defecto que `p988` registró**: afirma que el texto de la GPL «is included at the bottom as well» y **no puede estarlo**, porque la GPL-3.0 mide 35.147-35.149 B y el fichero completo son 8.241 B; su primera línea delega además en un `COPYRIGHT` que devuelve 404. openSIS es **GPL-2.0**.
+
+Consecuencia de ingeniería, no de opinión: **el módulo de patrocinio no se forkea dentro de OpenEduCat si el entregable tiene que ser propietario.** LGPL permite enlazar desde código propietario, pero un módulo Odoo **no enlaza: deriva**. El patrón que sí cierra es el de `P533`: **el expediente de cumplimiento como servicio propio del estudio, con la plataforma operada para el cliente y leída por API**, nunca extendida en el árbol.

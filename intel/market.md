@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # Market intelligence — education
@@ -1104,6 +1104,24 @@ from discovery.
 🟡 **Second opportunity — the intake instrument.** The **home-language survey** triggers the entire statutory chain (classification → annual ELP assessment → placement → reclassification) and has **no open implementation**. A permissive, multi-language, accessibility-compliant intake form with an auditable classification trail is small, unglamorous and absent.
 
 🔴 **Pricing caveat this base could not resolve.** A 2025 advocacy FAQ places the 2015 letter alongside a **March 2025 executive order designating English the official language**. `www2.ed.gov` and `ncela.ed.gov` return HTTP `000` through this session's proxy — **the current federal posture must be re-read from `ed.gov` before a US engagement is priced.** Everything legal in this block is **secondary**; the repository facts are primary.
+#### 🆕 `p1006` (2026-12-03) — North America: el deber es de la institución, el plazo son **21 días** y el castigo es **la retirada de la certificación**
+
+**EE.UU. — SEVIS/SEVP.** La escuela certificada debe actualizar SEVIS **dentro de 21 días** ante cualquier cambio de sus funcionarios principales o designados (PDSO/DSO), aportando nombre, cargo y correo del nuevo funcionario, y **los cambios de PDSO/DSO los hace el PDSO** en ese mismo plazo. El mismo plazo de 21 días rige los cambios a nivel de alumno: matrícula, asistencia, transferencia y finalización del programa. Y **antes** de que un alumno baje de carga completa, el DSO debe registrar en SEVIS **la fecha, el motivo de la autorización y la fecha de inicio del próximo período** (8 CFR parte 214).
+
+| Hecho | Fecha | Estado | Consecuencia declarada |
+| --- | --- | --- | --- |
+| Verificación anual de usuarios PDSO/DSO y RO/ARO | cierre del **lunes 2026-03-02** | **vencida** | SEVP puede tomar acciones adicionales **hasta la retirada (*withdrawal*)** de la certificación |
+| Regla propuesta de tasas de OPT (Federal Register) | **2026-10-08** | **propuesta, no finalizada** | El DSO debería **confirmar el pago de la tasa** antes de registrar su recomendación en SEVIS |
+| Guidance de SEVP sobre CPT | reportada **2026-08-24** | **fuente secundaria** | El CPT debe ser parte integral y exigida del plan de estudios; el DSO verifica el vínculo académico |
+| Notice del Federal Register sobre cambios en SEVIS | **2026-07** | publicada | Nuevo recordkeeping para el *end of status* de alumnos F-1; los deberes de la escuela **se mantienen** |
+
+⚠️ **No leí el broadcast message de SEVP en forma primaria: `www.ice.gov` no resuelve desde esta sesión** (`getaddrinfo ENOTFOUND`). Todo lo anterior es **secundario**.
+
+**Canadá — designación DLI.** El tope 2026 ofrece **309.670 espacios de solicitud** de study permit, y **cada provincia o territorio distribuye su cupo a sus propias DLI**. Desde **2026-01-01** los alumnos de maestría y doctorado en DLI **públicas** no presentan PAL/TAL — **la exención no cubre a las privadas**. IRCC anuncia **consecuencias para las DLI que no cumplan el reporte obligatorio de cumplimiento del estudiante y la verificación de la carta de aceptación**, y exige que el alumno **asista a la DLI nombrada en su permiso** (cambiarse requiere un permiso nuevo).
+
+**La mitad económica, que es la que abre la conversación.** Proyección para el otoño 2026 en EE.UU.: **hasta US$3.400 millones** de contribución económica directa perdida y **hasta 40.000 puestos**, sobre una caída estimada del **9,5%** de la matrícula internacional (análisis preliminar de NAFSA). Para contexto —y **no es comparable**, porque una cifra es gasto directo proyectado y la otra es contribución total— se reporta que los estudiantes internacionales aportarían **US$38.300 millones** y sostendrían **294.000 empleos** en 2026-27. Caídas medidas en la admisión enero-marzo 2026 (Studyportals/NAFSA, 254 universidades, 36 países): EE.UU. **másters -24%**, **grados -20%**; Canadá **grados -24%**, **másters -19%**. El **84%** de los encuestados de EE.UU. y Canadá nombra la política gubernamental restrictiva como la mayor barrera.
+
+
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -2602,6 +2620,26 @@ self-hostable campus bridge.
 🟢 **Opportunity — the offline notice translator.** GDPR makes third-party MT API calls the sticking point for pupil records, and the offline substrate is strong and permissive: Bergamot (MPL-2.0) + translateLocally (MIT) + Zurich's MIT simplifier. See `P530`. The pitch is *"the text never leaves the building, and the simplification layer is a public authority's own MIT code."*
 
 🟡 **Honest scoping.** There is **no** England- or Germany-specific open artefact to start from. Jurisdiction-specific notice templates and the *Leichte Sprache* rule set for schools are **greenfield, to be priced** — not harvested.
+#### 🆕 `p1006` (2026-12-03) — EMEA: el único régimen donde el deber es **un cociente con umbral publicado**, y por eso el único directamente automatizable
+
+**Reino Unido — licencia de patrocinador y Basic Compliance Assessment.** La BCA endurecida está **vigente para evaluaciones solicitadas desde 2026-06-01**, con un **RAG rating público** nuevo.
+
+| Métrica / consecuencia | Umbral o regla | Vigencia |
+| --- | --- | --- |
+| Tasa de rechazo de visado | **< 5%** | desde 2026-06-01 |
+| Tasa de matrícula (*enrolment*) | **≥ 95%** | desde 2026-06-01 |
+| Tasa de finalización (*completion*) | **≥ 90%** (White Paper); **85%** aplicable 2026-06-01 → 2027-05-31, con **exención en la primera evaluación** | transitoria |
+| Asignación de CAS | recorte de **al menos el 10%** del uso del año anterior, **sin techo superior** | desde 2026-06-01 |
+| Rating **ámbar** | ningún CAS por encima de lo ya usado, hasta volver a verde | — |
+| Primer rating **rojo** | plan de acción de **12 meses mínimo** + *Final Warning* vigente por **cinco evaluaciones** | — |
+
+⚠️ **Conflicto de fuentes registrado y resuelto por preferencia, no por lectura primaria:** una firma (Doyle Clayton) da **1 de junio de 2027** para las nuevas métricas, contra el resto que da **2026-06-01**; el texto del guidance citado dice «assessments applied for on or after 1 June 2026», así que **se prefiere 2026 y se marca la discrepancia**. ⚠️ **`www.ukcisa.org.uk` no resuelve desde esta sesión**, de modo que los umbrales son **secundarios** y deben verificarse contra el *Student Sponsor Guidance* Doc 3 de GOV.UK antes de cotizar (los documentos existen como Doc 1 v2 2026, Doc 2 v04 2026 y Doc 3). **Ejecución reportada:** el Bloomsbury Institute habría perdido su licencia el **2026-08-06** tras no superar su BCA — **fuente secundaria**.
+
+**Matrícula:** másters internacionales **-15%** en el RU en la admisión enero-marzo 2026; el **71%** de los encuestados británicos nombra la política restrictiva como mayor barrera.
+
+**Hueco declarado, no ausencia:** **no encontré un régimen de patrocinio institucional equivalente a nivel de la UE** —la competencia sigue siendo nacional— y **no busqué** los regímenes de Alemania, Países Bajos, Irlanda ni España para este plano. **Oferta abierta de origen EMEA en el plano: cero repositorios.**
+
+
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -4050,6 +4088,26 @@ engagement that must satisfy a regulator and a curriculum at once.
 🟡 **Also usable, and fresh:** [`bilibili/Index-Translate`](https://github.com/bilibili/Index-Translate) — 2,243★, **Apache-2.0** (`11,358 B` `c95bae1d1ce0`), a multilingual multimodal translation model family **pushed on the day of this pass**. APAC-published and permissive at the code layer. 🔴 Its **weight** grant was not read: `huggingface.co` is unreachable from this session.
 
 🟡 **Declared gap:** nothing on-plane found for China, Korea, India or Australia (`EAL/D`). The CJK search trap is recorded in `988-A2`: `日本語指導` sorted by stars surfaces a **26,803★** personal book list whose description is a wall of ideographic space.
+#### 🆕 `p1006` (2026-12-03) — APAC: el régimen se juega sobre **la registración del curso**, y el registro es público (por eso es el único lado con sustrato abierto)
+
+**Australia — ESOS / CRICOS / PRISMS.** Lo que está **confirmado en fuentes oficiales del Departamento de Educación**:
+
+| Acción oficial | Fecha / ventana | Efecto |
+| --- | --- | --- |
+| Suspensión de **solicitudes nuevas** de registración CRICOS y de cursos ante ASQA | **2026-05-19 → 2027-05-19** | no se admiten altas nuevas durante doce meses |
+| Suspensión y cancelación de la registración CRICOS del **BSB80120** (Graduate Diploma of Management (Learning)) | efecto **2026-10-05** | el curso sale del registro |
+
+⚠️ **Lo que NO está resuelto y no debe venderse como ley:** el *Education Legislation Amendment (Integrity and Other Measures) Bill 2025* **retiró** la potestad de fijar límites de matrícula que traía el Bill anterior de ESOS; el mecanismo que se reporta vigente es un **pool de asignación de comienzos internacionales que fija el Ministro y distribuye ATEC a los proveedores ESOS** bajo la ATEC Act 2026 (nueva s 46C(1), según análisis de julio 2026). Varios sitios comerciales afirman que los topes por proveedor ya obligan a todo proveedor CRICOS **sin citar fuente primaria**. **La condición de obligatoriedad quedó sin resolver en este pase.** El *national planning level* 2026 reportado en **295.000** comienzos es un **acuerdo de planificación, no un tope por proveedor**. La **Ministerial Direction 115** habría reemplazado a la MD 111 para solicitudes subclass 500 *offshore* presentadas desde **2025-11-14** — **fuente secundaria (sitio de marketing)**.
+
+**La regla de atribución que importa para el diseño:** bajo el **National Code, Standard 4.2**, el **proveedor —no el agente— sigue siendo responsable en todo momento** del cumplimiento del ESOS Act y del National Code. Es decir: la institución no puede externalizar el deber al reclutador, lo que convierte la trazabilidad del canal de agentes en parte del expediente.
+
+**Matrícula:** másters internacionales **-16%** en Australia, y **el 100% de los encuestados australianos** nombra la política gubernamental restrictiva como la mayor barrera — **el único país de la muestra con unanimidad**.
+
+**Oferta:** es la **única región con sustrato abierto real**, y es del lado del registro público: `ruby-journal/cricos_scrape.rb` (**MIT**, 5★), `samcday/cricos_scrape`, `devinterlacebali/WebScraping-CourseCricos` y `pdparker/cricos-dashboard-2025-2026`. **Cero del lado del expediente PRISMS.** El único artefacto de origen APAC en el tier de agentes es coreano: `HAMZA-YET/ai-doc-simplifier-actions`, que **simplifica documentos oficiales de visa para estudiantes internacionales en Corea** — y **no tiene licencia**.
+
+**Huecos declarados (de mi cobertura, no del derecho):** **no busqué** régimen ni tooling para **Japón, Corea, China, India ni Nueva Zelanda** en este plano.
+
+
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -5340,6 +5398,23 @@ the nine-year-old academic system of a Brazilian **state** university.
 🟢 **Second opportunity, far cheaper and larger in reach — plain Spanish.** Many families are Spanish-literate but not literate in *administrative* Spanish. [`NILGroup/TFM2526-SimplificacionLenguajeClaro`](https://github.com/NILGroup/TFM2526-SimplificacionLenguajeClaro) (MIT, `1,075 B` `08dd4f93ce23`) plus the ISO 24495-1 skill (MIT) serves a large share of the cohort at a fraction of the cost, and needs no indigenous-language corpus at all. Host on [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) where ministries already run it.
 
 🟡 **Declared gap:** **nothing found for Brazil, Colombia or Chile** on this plane, despite the Venezuelan and Haitian arrival cohorts — no open Portuguese-as-additional-language or Spanish-for-newcomers school artefact. In this plane LATAM is **Peru, Paraguay and Mexico**, and it is research output. Stated so the next pass does not re-pay for the search.
+#### 🆕 `p1006` (2026-12-03) — LATAM: por primera vez en este plano la región **no está adelantada a su narrativa: está del otro lado del mostrador**, y eso cambia el comprador
+
+**El hallazgo es estructural y conviene decirlo sin adornos.** Siete pases de la flota vinieron encontrando que LATAM estaba por delante de su reputación (REDATA en Brasil con WUE ≤ 0,05 L/kWh, COFECE contra Walmart, la EIB peruana). **En este plano no.** El régimen de patrocinio es una obligación de los **países de destino**, y LATAM es mayoritariamente **país de origen**: el artefacto es **el expediente del propio estudiante**, no una presentación institucional ante el Estado. Medido:
+
+| Medición | Resultado |
+| --- | --- |
+| Repositorios de origen LATAM en el plano | **0** de 13 |
+| Obligación institucional de reporte migratorio fechada en 2026 hallada para Brasil, México, Chile, Argentina o Colombia | **ninguna** |
+| Estudiantes entrantes de la región concentrados en Argentina, México y Brasil | **> 60%** del total regional (QS) |
+
+⚠️ **Esto es un hueco de cobertura declarado, no una afirmación de que el deber no existe.** No leí en forma primaria a la Polícia Federal (BR), al INM/SRE (MX) ni al Servicio Nacional de Migraciones (CL), y un pase futuro debe hacerlo antes de concluir que ninguna institución latinoamericana tiene deberes de reporte sobre sus alumnos extranjeros.
+
+**Lo que sí se midió, con su grado de fuente:** Brasil proyectado a **~34.000 estudiantes internacionales hacia 2030**, creciendo ~4% anual — **fuente comercial, no verificada**. Co-tutelas de tesis: **Chile 65%, Brasil 61%, Colombia 42%, Argentina 39%, México 19%** — encuesta regional de la Cátedra UNESCO citada en un artículo de **2024**, por lo tanto **desactualizada para 2026** y publicada aquí con esa marca. Chile exige **visa de estudiante por encima de 90 días** (MINREL), y el **Convenio Andrés Bello** acelera la convalidación de estudios básicos y medios entre firmantes.
+
+**La consecuencia comercial, que es la parte útil:** la oportunidad LATAM de este plano **no es cumplir un régimen de patrocinio, es servir al lado emisor** — producir los artefactos que los patrocinadores de NA, EMEA y APAC están **obligados a verificar**: cartas de aceptación verificables (lo que Canadá ahora exige validar), expedientes financieros y convalidación de credenciales. Es exactamente donde están apareciendo los agentes de consultora, y **ninguno tiene licencia usable**: `ummamajamal/ADMITCREW-Agentic-Teams-for-Admissions.` y `shahzeb-227-khan/TrueSeat` **sin licencia alguna**, y `caijimiao345/study-abroad-planner` (7★, el más estrellado del plano) en **CC BY-NC-SA 4.0**, cuyo *NonCommercial* lo **excluye del trabajo de cliente**. **Greenfield con licencia limpia y comprador identificado: la consultora emisora y el ministerio, no la universidad receptora.** Se detalla en `P536`.
+
+
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -5647,6 +5722,24 @@ been exhausted**, and neither this pass's instrument nor `p928`'s detects the co
 🔴 **The boundary that applies in every region.** The duty is **competent** translation and **qualified** interpretation, not text in the right language. A machine-translated statutory notice is compliant-looking and potentially a breach, and the school cannot detect the difference because nobody in the building reads the output language. **The agent drafts, segments, pre-translates, enforces the glossary and routes; a qualified human certifies and signs.** `p985` reached the same line for court filing; here it is harder, because the error is undetectable from inside the institution.
 
 🟡 **Instrument warnings carried forward for whoever curates this plane next:** the duty has **no findable name** — ten distinct search collisions are tabulated in `988-A2`, and `\b` filters none of them. Licence detection needs **three channels** (glob, package metadata, README with every hit attributed): a fixed uppercase root ladder produced a **37.5% false-absence rate** on this pass's sample, and `grep -i licen[cs]e` on a README returns a **dependency's** grant as if it were the project's.
+#### 🆕 `p1006` (2026-12-03) — Global: las cifras del sector, con el scope nombrado, y **el número que ordena este plano es un cociente**
+
+**Tamaño de mercado de IA en educación: tres firmas, tres scopes, y no se reconcilian.** Se publica como rango con el scope dicho, que es propiedad estándar de esta flota desde `p984`:
+
+| Fuente | Cifra | Scope declarado |
+| --- | --- | --- |
+| Grand View Research | **~US$11.400 M** en 2026 (desde ~US$8.300 M en 2025) | IA en educación, global |
+| Citado por Faculty Focus | **US$7.570 M** en 2025 → **> US$112.000 M** en 2034 | base distinta, horizonte a 2034 |
+| Precedence / Technavio | **CAGR ~45%** 2025-2030 | tasa, no nivel |
+| Ken Research | **US$3.280 M** (2025) → **US$15.250 M** (2031) | **sólo EE.UU.** |
+
+Participaciones regionales reportadas: **North America 37,5%** de los ingresos globales de IA en educación (2025) y **APAC > 45%** del mercado global de EdTech — **dos scopes distintos (IA en educación vs EdTech), no se restan ni se comparan**. Adopción: **86%** de las organizaciones educativas usando IA generativa (Microsoft, 2025) y **67% de los docentes** usando herramientas de IA (Futuresource) — ⚠️ **esta última es de scope GLOBAL y no debe leerse como cifra de EMEA**.
+
+⚠️ **Dos agregadores de los que salen varias de las estadísticas más citadas (Gitnux y ZipDo) declaran que sus proyecciones fueron generadas por un modelo de IA.** No son citables; se usan sólo para rastrear la fuente original.
+
+**Y el número que ordena este plano no es ninguno de los anteriores: es una tijera.** La obligación de cumplimiento **subió** (BCA endurecida vigente 2026-06-01, tope canadiense, suspensión de registraciones CRICOS, regla de tasa de OPT propuesta) **en la misma ventana** en que la matrícula internacional **cayó** un **-24% agregado** en los «Big Four». El indicador vendible es por tanto el **costo de cumplimiento por estudiante internacional matriculado**, que crece por numerador y por denominador a la vez — y **se calcula con los datos del propio cliente, nunca citando el porcentaje de una encuesta como si fuera el suyo** (`T120`).
+
+
 ## Declared gaps
 
 
@@ -6171,3 +6264,13 @@ market does not gate this one.**
 totals only. Whether the $3.6 BN lands in North America, EMEA, APAC or LATAM is **unmeasured**, and
 that is a live question for a studio deciding where to staff against it.
 
+
+### Declared in `p1006`
+
+- **Ningún texto regulatorio primario leído en este pase — décimo pase consecutivo de la flota.** Dos dominios fallaron con `getaddrinfo ENOTFOUND` y, como indica el propio mensaje de error, **tras el segundo dejé de probar**: **`www.ukcisa.org.uk`** (nota primaria sobre la BCA endurecida) y **`www.ice.gov`** (broadcast message `bcm2511-01` de SEVP). Se suman al registro acumulado de la flota: `eur-lex.europa.eu`, `www2.ed.gov`, `ncela.ed.gov`, `huggingface.co`, `arxiv.org`, `build-up.ec.europa.eu`, `ww2.arb.ca.gov`. **Todo dato legal de este pase es secundario; todo dato de repositorio es primario.**
+- **Los umbrales de la BCA del Reino Unido (5% / 95% / 90% / 85%) son el núcleo de `P534` y provienen de resúmenes de estudios jurídicos y de UKCISA, no del guidance de GOV.UK.** Verificar contra *Student Sponsor Guidance* Doc 3 antes de cotizar.
+- **Conflicto de fuentes no resuelto por lectura primaria:** vigencia de las nuevas métricas de la BCA, **2026-06-01** (mayoría, y el texto citado del guidance) contra **2027-06-01** (una firma). Se publicó la primera, marcada.
+- **Australia: no se resolvió si los topes de matrícula por proveedor obligan hoy.** El Bill de 2025 retiró la potestad; el mecanismo reportado es el pool de ATEC bajo la ATEC Act 2026 (s 46C(1)). Verificar contra el Departamento de Educación y Home Affairs.
+- **LATAM: no se leyeron en forma primaria Polícia Federal (BR), INM/SRE (MX) ni Servicio Nacional de Migraciones (CL).** La afirmación de este pase es «no encontré una obligación institucional fechada en 2026», **no** «no existe».
+- **No se buscó** régimen ni tooling de patrocinio para **Japón, Corea, China, India ni Nueva Zelanda** (APAC), ni para **Alemania, Países Bajos, Irlanda ni España** (EMEA).
+- **Sunapsis, Ellucian ISSM y Terra Dotta** se identificaron como los incumbentes comerciales del plano a partir de páginas de TI universitarias (UNC, Illinois Tech). **No se verificó su genealogía de producto ni su posición de mercado**, y la afirmación de `T118` sobre la compra de indemnización es una **inferencia estructural**, no un dato de mercado medido.

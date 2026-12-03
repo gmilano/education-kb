@@ -1,8 +1,24 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-02
+updated: 2026-12-03
 ---
+
+## `2026-12-03` (p1006) — **Cuatro raspadores del registro CRICOS que Australia publica, dos de ellos MIT; cero clientes del expediente SEVIS que EE.UU. exige. Tercera industria consecutiva —después de los fondos comerciales en retail y de las especies protegidas en travel— en la que el código abierto se posa exactamente donde el Estado PUBLICA y desaparece donde el Estado EXIGE.**
+
+**Partición medida del plano** (13 repos vivos, `ls-remote` al publicar, 0 muertos):
+
+| Lado del mostrador | Repos | Licencias permisivas | Comentario |
+| --- | --- | --- | --- |
+| **Registro publicado** (CRICOS, datos SEVIS agregados) | 5 | 2 MIT | `cricos_scrape.rb` (5★, MIT, sin push desde 2021), `samcday/cricos_scrape` (sin push desde 2016), `sam02324/CRICOS` (MIT), `pdparker/cricos-dashboard-2025-2026`, `OPT-observatory` (11★, **sin licencia**) |
+| **Estudiante / consultora** | 7 | 1 CC BY-NC-SA, 2 MIT de portafolio | Todos ≤7★; cuatro con vida medible de 1-2 días |
+| **Institución obligada** | **1** | **0** | `ISCMS`, y su README **niega expresamente** la licencia abierta |
+| **Expediente obligatorio** (evento SEVIS, BCA, PRISMS) | **0** | **0** | No existe |
+
+**Hallazgo de instrumento de este pase, cometido por mí y corregido antes de publicar:** mi primer `grep -ril OPT` sobre el árbol de OpenEduCat devolvió **442 ficheros**. El recuento exacto de la palabra completa en mayúsculas (`grep -cwo "OPT"`) es **0**: los 442 eran `opt`, `option`, `optional`. **Un término de arte de tres letras inflado de 0 a 442 por una sola `-i`.** Misma clase que el `multi-tenant` de retail 23, el `PLU` dentro de `plugin` de retail 10 y el `IDEA`→`idea` de `p988`. **Para acrónimos: `-w` y case-sensitive, siempre, y contá ocurrencias antes de creerle a un recuento de ficheros.**
+
+**Registro de rama por defecto** (la flota lleva la cuenta desde `p988`): dos formas nuevas en este pase — **`v0.3.0`** (`saarthvadalia26/International-Student-Compliance-Management-System`, una etiqueta de versión semántica como rama por defecto) y **`development`** (`mohibbulla-munshi/Study-Abroad-and-Education-Consultant-CRM`). Se suman a `v3.00`, `feature/mvp-…`, `19.0` (Odoo, confirmada otra vez aquí en OpenEduCat) y `develop`.
+
 
 ## `2026-12-02` (p988) — **Four licence families, four different byte-length-neutral drifts, all four producing the canonical SIZE with a different SHA. GPL-3.0 does it by changing `http` to `https` on line 4 (+1 byte) and `/philosophy/` to `/licenses/` on line 674 (−1 byte) — two different FSF revisions that cancel to exactly 35,149 bytes. Meanwhile the translation substrate has 17,898 stars at AGPL-3.0 sitting directly on top of 6,708 stars at MIT.**
 

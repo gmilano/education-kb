@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # Foundational repos — education
@@ -2026,3 +2026,55 @@ Peru's intercultural bilingual education reaches **1.2 M students / 26,422 schoo
 - **No open interpreter-scheduling or translation-vendor-management system** for schools; `school interpreter` returns compiler coursework (`988-A2`).
 - **Nothing for Brazil, Colombia or Chile** on this plane, despite the Venezuelan and Haitian arrival cohorts: the LATAM tier is **Peru, Paraguay and Mexico only**, and it is research output, not product.
 - **Model-weight grants unread** — `huggingface.co` unreachable on both channels this session.
+
+---
+
+## `2026-12-03` (p1006) — El sustrato del plano de patrocinio: **el registro público está raspado, la presentación obligatoria no está escrita**
+
+Diez repos fundacionales medidos, **todos vivos** por `git ls-remote` al momento de publicar. La partición es nítida y es el hallazgo: **todo lo que existe consume un registro que el Estado publica; nada produce el expediente que la institución debe presentar.**
+
+| Repo | ★/forks | Licencia (bytes · sha256) | Último push | Rama por defecto | Qué lado del régimen toca |
+| --- | --- | --- | --- | --- | --- |
+| `Institute-for-Progress/OPT-observatory` | 11★/5f | **ninguna** (3 canales, 15 ficheros) | 2026-03-13 | `main` | **Datos agregados de SEVIS** para análisis de política; `data/` está en `.gitignore` |
+| `deepmancer/canada-visa` | 8★/18f | **Apache-2.0** · 11.357 B · `c71d239df917` | 2024-12-24 | `main` | Plantillas LaTeX de los documentos del **study permit** canadiense — lado estudiante |
+| `log4j/sevis-tracker` | 5★/2f | **ninguna** (3 canales) | 2019-04-12 | `master` | Seguimiento del estado SEVIS — lado estudiante |
+| `ruby-journal/cricos_scrape.rb` | 5★/5f | **MIT** · 1.070 B · `3badaeaa2890` | 2021-09-13 | `main` | **Raspador del registro CRICOS** publicado por Australia |
+| `mohibbulla-munshi/Study-Abroad-and-Education-Consultant-CRM` | 5★/3f | **ninguna** (3 canales) | 2024-10-22 | **`development`** | CRM de consultora (Laravel) — lado intermediario |
+| `samcday/cricos_scrape` | 3★/4f | **ninguna** (3 canales) | 2016-02-18 | `master` | Raspador CRICOS con Scrapy — **diez años sin push** |
+| `sam02324/CRICOS` | 1★/0f | **MIT** · 1.106 B · `fb3ca4a837f5` | 2026-08-03 | `main` | Trabajo sobre datos CRICOS; sin descripción publicada |
+| `devinterlacebali/WebScraping-CourseCricos` | 1★/0f | **ninguna** (3 canales) | 2026-08-04 | `main` | Extrae cursos de sitios universitarios australianos |
+| `pdparker/cricos-dashboard-2025-2026` | 0★/0f | **ninguna** (3 canales, 3 ficheros) | 2026-07-27 | `main` | **Tablero de cambios en el registro CRICOS 2025-2026** |
+| `dhifiatef/StudyLink` | 0★/0f | **MIT** · 1.066 B · `edd236a6741d` | 2026-11-29 | `main` | CRM Django de admisiones; **creado 2026-11-28, empujado 2026-11-29** |
+
+### `1006-F1` — ★★★ TERCERA INDUSTRIA, UN SOLO MECANISMO: EL CÓDIGO SE POSA DONDE EL DATO ESTÁ PUBLICADO, NO DONDE VENCE LA PRESENTACIÓN
+
+Esto ya no es una observación de un plano. Es una propiedad de la flota, alcanzada por tres caminos independientes:
+
+- **retail 23** (plano de fondos comerciales): el comprador publicó el **formato de cable** (X12) y omitió el mensaje que se lleva el dinero (el 812).
+- **travel 29** (plano de especies protegidas): los doce repos consumen uno de cuatro **registros publicados**; ninguno sirve al transportista que mueve el especimen.
+- **education 22, este pase**: el **registro CRICOS está publicado y tiene cuatro raspadores** (dos MIT), los **datos agregados de SEVIS** tienen un pipeline de investigación de 11★ — y la presentación en SEVIS a 21 días, la Basic Compliance Assessment y el reporte en PRISMS **no tienen nada**.
+
+Tres cuerpos de derecho, tres industrias, un mecanismo. **Lo que el Estado publica genera código; lo que el Estado exige que le entregues, no.** La causa es la de `p984`: un registro publicado es un conjunto de datos estable sobre el que cualquiera puede iterar sin cliente; una presentación obligatoria es un flujo privado, con credenciales, dentro de una institución que no publica. **Corolario operativo para cualquier industria: si la pregunta es «¿hay algo abierto?», primero decidí de qué lado del mostrador estás.** Del lado del registro vas a encontrar abundancia inútil; del lado del expediente vas a encontrar vacío y es ahí donde está el margen.
+
+### `1006-F2` — Falsa ausencia confirmada, y el porcentaje se sostiene
+
+`p988` midió un **37,5% de falsas ausencias** con una escalera fija de nombres en raíz y ordenó re-testear con tres canales. Lo apliqué a los cuatro repos que mi escalera de **nueve nombres** declaró sin licencia, y **uno de los cuatro era falso (25%)**:
+
+`OS4ED/openSIS-Classic` **sí tiene concesión**, y está **fuera de la raíz**: `docs/License.txt`, **17.286 B**, `sha256 224ac3d403e3`, y es **GPL-2.0 («Version 2, June 1991»)**, no GPL-3.0. GitHub reporta `null`. Y hay dos trampas encadenadas:
+
+1. **Su README nombra la licencia sin versión**: «licensed under the GNU General Public License». Sólo el fichero dice *Version 2*. Quien lea el README y asuma GPL-3.0 se equivoca de familia.
+2. **El glob devuelve 22 ficheros de licencia y 20 son de dependencias** — `ckeditor` (y sus plugins `pbckcode`, `scayt`, `wsc`), `PhpSpreadsheet` y su `vendor/` completo, `htmlpurifier`. Es el defecto de `p979`/`p988` (la licencia de jQuery reportada como la del servicio) **a escala 10:1**.
+
+**Regla endurecida:** el canal 1 no es «glob» sino «glob **menos** `vendor/`, `node_modules/`, `assets/*/plugins/` y cualquier ruta de dependencia», y la concesión del proyecto es la que está en la raíz **o en `docs/`**, nunca la más profunda. Las otras tres ausencias son **verdaderas**: `Institute-for-Progress/OPT-observatory` (15 ficheros, nada en ningún canal), `pdparker/cricos-dashboard-2025-2026` (3 ficheros) y —con una vuelta de tuerca— `saarthvadalia26/International-Student-Compliance-Management-System`, que no omite la licencia sino que **la niega** (`1006-L13`).
+
+### `1006-F3` — Calibración de `sha256`, **quinta industria**
+
+`deepmancer/canada-visa` trae Apache-2.0 de **11.357 B / `c71d239df917`**, y ese par es **byte-idéntico** al ya registrado por `technology 21` en `scaphandre` y `grid-intensity-go`, por `technology 20` en `trustify` y `csaf-walker`, y por `legal 21`. **Cinco industrias, un hash.** Sigue vigente lo que la flota viene fijando desde `p988`: **ni la etiqueta ni el tamaño identifican una concesión, sólo el hash** — y aquí el converso también se cumple dentro de un mismo pase: **MIT apareció cinco veces con cinco tamaños y cinco hashes** (1.066 / 1.070 / 1.071 / 1.071 / 1.106 B), y **los dos de 1.071 B tienen hash distinto** (`4bb4c16a3e4e` vs `6e64929a8168`), porque sólo difieren en la línea de titular y año. Mismo tamaño, concesión equivalente, ficheros distintos: **quien deduplique por (etiqueta, tamaño) los fusiona.**
+
+### `1006-F4` — Huecos buscados y vacíos (no asumidos)
+
+- **Ninguna herramienta abierta emite un evento de SEVIS.** Ni un cliente, ni un esquema, ni un validador. Lo que existe de SEVIS en abierto son **datos ya agregados y publicados** para investigación de política.
+- **Ninguna herramienta abierta calcula la Basic Compliance Assessment** del Reino Unido, que es aritmética pura sobre tres cocientes (rechazo, matrícula, finalización) con umbrales publicados. **Es el hueco más automatizable del plano** y se detalla en `P534`.
+- **Ninguna herramienta abierta toca PRISMS** ni el National Code australiano.
+- **Cero repositorios de origen LATAM** en las trece direcciones medidas, y la causa es estructural, no de madurez: ver `1006-R4`.
+- **No se buscó** tooling para Japón, Corea, China, India ni Nueva Zelanda en este plano — **hueco de mi cobertura, declarado, no ausencia en el derecho de esos países**.

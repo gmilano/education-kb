@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # Current trends — education
@@ -3707,3 +3707,49 @@ Every platform measured (`moodle`, `canvas-lms`, `chamilo-lms`, `openeducat_erp`
 🔵 The pattern: **code grant permissive, weight grant separate and weaker, deliverable governed by the weaker one.** A licence scanner reads `LICENSE.txt`, reports Apache-2.0, and is correct about a file while wrong about the product. 🟡 `daraskme/hiraku` is the honest version of the same split — `LICENSE-CODE` (MIT) and `LICENSE-CONTENT` (CC BY 4.0) as two files — and even there the GitHub API collapses it to one SPDX id, reporting the permissive half of a partitioned grant.
 
 🔴 **Declared, not asserted:** this pass could **not** read any model-weight licence. `huggingface.co` is outside this session's allowed network domains — `CONNECT tunnel failed, response 403` on the shell channel, `ENOTFOUND` on the fetch channel. The code/model split above is recorded as **the maintainers' own statements, read from their repositories**. Verifying weight grants is the first task of the next pass on this plane, and it needs a network allowance this session did not have.
+
+---
+
+## Pase 22 (`p1006`, 2026-12-03) — El plano del patrocinio de estudiantes internacionales
+
+Continuación anclada de la serie `T`: el máximo real medido con `grep -E '^#{2,4} ' | grep -oE '\bT[0-9]+\b'` era **T116** sobre 116 ids. Hay **doce ids duplicados preexistentes** (T10, T15, T26, T73, T77, T84, T104-T109) que **no se renumeran** — se respeta la historia append-only.
+
+### T117 — El código se posa donde el dato está publicado, no donde vence la presentación (tercera industria)
+
+Ya no es un hallazgo de plano, es propiedad de la flota. **retail 23**: el comprador publicó el formato X12 y omitió el 812 que se lleva el dinero. **travel 29**: los doce repos consumen registros publicados y ninguno sirve al transportista. **education 22**: cuatro raspadores del registro CRICOS (dos MIT) y un pipeline de 11★ sobre datos SEVIS agregados, contra **cero** clientes del evento SEVIS, **cero** calculadoras de la Basic Compliance Assessment y **cero** herramientas de PRISMS. La causa: un registro publicado es un dataset estable sobre el que se itera **sin cliente**; una presentación obligatoria es un flujo privado con credenciales dentro de una institución que no publica. **Falsificador:** aparezca un cliente abierto de un expediente regulatorio obligatorio (no de su registro público) con más de 50★ en cualquiera de las tres industrias.
+
+### T118 — ★★★ SEXTA PUERTA DEL CATÁLOGO DE LA FLOTA: **LA LICENCIA EXISTENCIAL**
+
+El catálogo venía con cinco: acreditación (DSA art.40), incorporación/nacionalidad (CAC), certificación/lista de dispositivos aprobados (DPP/AMWA), **el incumbente a éxito** (retail 23) y **el artefacto no portable** (technology 21). Este plano añade la sexta y es la más dura de todas: **la sanción no es una multa, es la pérdida del derecho a operar la línea de ingresos.**
+
+Medido en los cuatro regímenes: en EE.UU. el incumplimiento de la verificación anual de PDSO/DSO expone a la escuela a acciones **hasta la retirada de la certificación SEVP**; en el RU un *red rating* trae plan de acción de **12 meses mínimo** y un *Final Warning* vigente por **cinco evaluaciones**, y el recorte de CAS **no tiene techo**; en Australia el Departamento de Educación **suspendió y canceló** la registración CRICOS de un curso con efecto 2026-10-05 y **suspendió las solicitudes nuevas de registración ante ASQA** entre 2026-05-19 y 2027-05-19; en Canadá IRCC anuncia **consecuencias** para los DLI que no cumplan el reporte obligatorio de estudiantes.
+
+**La consecuencia comercial es contraintuitiva y hay que decirla en la propuesta:** cuando la pena es existencial, **el comprador no compra software, compra a quién culpar.** Por eso los incumbentes del plano son productos comerciales indemnizados (Sunapsis, Ellucian ISSM) y por eso el open source no compite contra un conjunto de funciones sino **contra una transferencia de responsabilidad**. Se vende con el expediente de auditoría y la trazabilidad como entregable, no con el motor.
+
+### T119 — Y es la primera vez que la flota ve **dos puertas apiladas sobre un mismo plano**
+
+A la licencia existencial (T118) se le suma, intacto, **el artefacto no portable** de technology 21: el expediente de SEVIS **no es** la BCA, **no es** el reporte PRISMS, **no es** la verificación de carta de aceptación canadiense. Cuatro destinatarios, cuatro formatos, cero portabilidad. **El producto no se puede vender dos veces y, además, el comprador quiere un indemnizador.** Es la combinación que más castiga el modelo de producto y la que más favorece el de estudio: honorarios por jurisdicción, con el mapeo de umbrales como activo reutilizable y el motor de evidencia como código propio.
+
+### T120 — La tijera que crea el mercado: **la obligación subió mientras la matrícula bajaba**
+
+Las dos mitades están medidas y hay que presentarlas juntas, porque separadas no venden nada. **La matrícula cae:** encuesta Studyportals/NAFSA sobre **254 universidades en 36 países**, admisión enero-marzo 2026 — nuevos másters internacionales **-24%** en EE.UU. y **-19%** en Canadá, nuevos grados **-20%** en EE.UU. y **-24%** en Canadá, másters **-16%** en Australia y **-15%** en el RU; agregado reportado de **-24%** en los «Big Four». **La causa que los propios encuestados nombran:** política gubernamental restrictiva, señalada por el **84%** en EE.UU. y Canadá, el **71%** en el RU y el **100%** en Australia. **Y la obligación sube en la misma ventana:** BCA endurecida vigente 2026-06-01, techo de solicitudes en Canadá, suspensión de registraciones CRICOS, regla de tasa de OPT propuesta en EE.UU.
+
+**El número que ordena el plano es por tanto un cociente, no una cifra:** el **costo de cumplimiento por estudiante internacional matriculado** sube por los dos lados a la vez. Ese cociente es el caso de negocio y **se calcula con los datos del propio cliente** — nunca se cita un porcentaje de encuesta como si fuera el del cliente (propiedad estándar de esta flota desde `p984`).
+
+### T121 — ★★★ DECIMOTERCERA FORMA DE DEFECTO DE LICENCIA: **LA NEGACIÓN EXPRESA**
+
+El registro de la flota tenía doce formas. La decimotercera no es una ausencia ni un puntero roto: **es un repositorio público que habla y rechaza.** `saarthvadalia26/International-Student-Compliance-Management-System` (`ISCMS`, 841 ficheros, Next.js 16.2.10/React 19.2.4, rama por defecto `v0.3.0`) no tiene fichero de licencia, GitHub reporta `null`, y su README dice en una sección titulada **«License Clarification»**, literal:
+
+> «ISCMS is **not** licensed under open-source licenses (such as MIT, Apache 2.0, or GPL). Public or restricted availability of this repository for evaluation, demonstration, or technical review does not grant rights to copy, redistribute, mirror, or commercially exploit any portion of the software without an executed written agreement.»
+
+Y lo repite **idéntico en dos READMEs versionados** (`README-v0.1.0.md` y `README-v0.2.0.md`, marcados «HISTORICAL SNAPSHOT»), o sea que la negación es **deliberada y sostenida entre versiones**.
+
+**Regla nueva para todas las industrias:** un repositorio público sin fichero de licencia **no es necesariamente un olvido que se arregla escribiéndole al autor**. Hay que **leer el README buscando una negación expresa** antes de clasificarlo como «sin licencia, consultar». La diferencia es material: «sin licencia» significa *todos los derechos reservados por omisión y quizá negociable*; esto significa **derechos reservados por decisión escrita, y la vía es un contrato**. Añádase al orden de barrido de licencias de la flota: `LICENSE*` / `COPYING*` / `NOTICE` (retail 23) / **prosa del README** (technology 21) / **negación expresa en el README** (este pase).
+
+**Y el dato que lo vuelve doloroso:** `ISCMS` es, de trece repos, **el único que construye exactamente lo que el plano necesita** — documentos migratorios, metadatos de cumplimiento, versionado, monitoreo de vencimientos, workflows de recordatorio y gobernanza administrativa, para oficinas de estudiantes internacionales. **La única pieza correcta del plano está cerrada por escrito.**
+
+### T122 — Grado de fuente, y el décimo pase consecutivo sin texto regulatorio primario
+
+**Primario en este pase:** todo lo de repositorios — existencia (`git ls-remote`), estrellas/forks/fechas/rama por defecto (`search/repositories` con calificador `repo:`), árboles completos clonados y *grepeados*, y **licencias leídas por bytes con `sha256`**. `github.com` y `raw.githubusercontent.com` resuelven.
+
+**Secundario, sin excepción:** toda fecha y todo umbral legal. **Dos dominios fallaron con `getaddrinfo ENOTFOUND` y tras el segundo dejé de probar**, como indica el propio mensaje de error: **`www.ukcisa.org.uk`** (la nota primaria sobre la BCA endurecida) y **`www.ice.gov`** (el broadcast message `bcm2511-01` de SEVP sobre la verificación anual). Se suman al registro de la flota: `eur-lex.europa.eu`, `www2.ed.gov`, `ncela.ed.gov`, `huggingface.co`, `arxiv.org`, `build-up.ec.europa.eu`, `ww2.arb.ca.gov`. **Décimo pase consecutivo de la flota sin leer un texto regulatorio en forma primaria** — y en este plano importa más que de costumbre, porque los umbrales de la BCA (5% / 95% / 90% vs 85%) son el núcleo de `P534` y **provienen de resúmenes de estudios jurídicos, no del guidance de GOV.UK**. Para habilitarlos hace falta un permiso de red que esta sesión no tuvo.
