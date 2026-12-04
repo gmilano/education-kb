@@ -2115,3 +2115,39 @@ publicarse.** **=> La igualdad decide, la ausencia de `\n` final explica el úni
 no se usa para contar líneas, y el vocabulario de restricción de `P1054` sigue decidiendo la
 usabilidad.**
 Instrumento en `compose/code/p1061-mit-body-constant/`.
+
+## El edificio escolar: el tier de agentes está en CERO y se dice con las consultas — añadido `p1062`
+
+🔴 **★★★ No hay agente del edificio escolar. Las SEIS consultas del plano devuelven cero
+repositorios en toda la Tierra**, medidas el `2026-12-04`:
+
+| consulta | resultados |
+|---|---|
+| `school condition survey agent` | **0** |
+| `estate safety compliance LLM` | **0** |
+| `school building safety agent LLM` | **0** |
+| `facility management agent LLM education` | **0** |
+| `facility inspection agent LLM` | **0** |
+| `building inspection AI agent compliance` | **0** |
+
+**No se rellenó la tabla.** En todo el plano hay **tres** artefactos a los que pueda llamarse
+agente o asistente, y se escriben los tres diciendo que son tres:
+
+| repo | licencia (leída por bytes) | ★ | último push | qué es realmente |
+|---|---|---|---|---|
+| [`ArchSightLabs/archsight-aios`](https://github.com/ArchSightLabs/archsight-aios) | **Apache-2.0** · `10 240` B · `f3f5e56e8438` | 37★ / 8f | `2026-09-16` | **El único multi-agente real del plano**: *skills*, *workflow* y herramientas multi-agente para BIM, IFC, RAG, GraphRAG, trabajo de evidencia de proyecto y revisión de código normativo. 🔴 **Es de construcción, no de educación, y lleva sin push ~2,5 meses.** Se adopta como catálogo de *skills*, no como producto |
+| [`liul85995-spec/smart-park-multimodal-emergency-drill`](https://github.com/liul85995-spec/smart-park-multimodal-emergency-drill) | **MIT** · `1 071` B · `899cd1b68ec0` | 0★ | `2026-10-20` | Promete *«multimodal large models, digital twin, real-time 3D»* para simulacros de colegio y fábrica. 🔴 **Son 6 ficheros en 1 commit: el README describe un sistema que el árbol no contiene** |
+| [`raj-tyagi/fire-drill-assistant`](https://github.com/raj-tyagi/fire-drill-assistant) | **MIT** · `1 066` B · `7b6384304d2e` | 2★ / 2f | `2025-02-04` | Ruta de evacuación en edificio de varias plantas por **Dijkstra**. Honesto y sin modelo: es un algoritmo, no un agente |
+
+🔵 **Dónde está de verdad el agente de este plano: una planta más abajo, y es nativo de MCP.**
+`LTplus-AG/ifc-lite` (**MPL-2.0**, 505★) sirve **más de 100 herramientas MCP** sobre el modelo del
+edificio con `--read-only`, y `permitzip/mutinybim` (**Apache-2.0**, 156★) sirve **168**, con un
+ciclo de escritura de compuerta humana (`bim_check_output` → `bim_run_script` en máquina sellada →
+`bim_apply_output` *«after the person approves»*). **Ambos empujaron el día de este pase.** Ficha
+completa en `repos/foundations.md` `1062-F1`; recetas en `compose/patterns.md` **P542**–**P546**.
+
+🔴 **Y la medida que impide confundir existencia con adopción: toda la capa del lado de educación
+es de UN SOLO COMMIT** — `FixSchool` 2 ficheros/1 commit, `OKCPS-BTAM` 2/1,
+`smart-park-…-drill` 6/1, `Economia-Social-Infraestrutura-Escolar` 9/1, `fca-reconcile` 27/1.
+**Cinco de cinco.** Es la clase *«publication event, not a project»* que `p979` abrió con dos
+repos; aquí se mide como propiedad de un **tier entero** (`1062-A5`).

@@ -2147,3 +2147,83 @@ en la Tierra en dos meses**; `incident reporting school open source` **2 resulta
 del plano** (una política de privacidad y un análisis de barrios de Austin). **No se buscó en
 profundidad:** canal en francés, alemán, italiano ni hindi; y **no se midió** si Moodle o Canvas
 tienen *plugin* de expediente disciplinario — declarado como hueco de cobertura, no como ausencia.
+
+## El sustrato del edificio escolar — condición, sismo y mantenimiento — añadido `p1062`
+
+🔴 **Leer esto primero: en este plano NO HAY sustrato de educación.** Las seis consultas de agente
+del plano dan cero (ver `agents/top.md`), `Condition Data Collection school` da **0** y
+`seismic retrofit school open source` da **0**. 🟢 **Lo que sí existe, y es mucho, está una planta
+más abajo: en AEC (arquitectura, ingeniería y construcción). Es permisivo, está vivo, y es la
+primera vez en este KB que el sustrato central de un plano NO obliga a abrir el derivado.**
+Todas las concesiones leídas por bytes el `2026-12-04`, rama resuelta con
+`git ls-remote --symref`, código de estado HTTP comprobado en cada descarga.
+
+### `1062-F1` — Capa 1: el modelo del edificio (IFC/BIM), y es nativa de agentes
+
+| repo | licencia (leída por bytes) | ★ / forks | último push | qué aporta al expediente del inmueble |
+|---|---|---|---|---|
+| [`LTplus-AG/ifc-lite`](https://github.com/LTplus-AG/ifc-lite) | **MPL-2.0** · `16 726` B · `3f3d9e0024b1` | **505★** / 135 | `2026-12-04` | Lee, consulta, valida y exporta modelos IFC. **Servidor MCP con más de 100 herramientas** (`model_info`, `model_audit`, `model_diff`), `--read-only`, `--allow <path>`, transporte stdio y HTTP con *bearer token*. **`model_diff by_content:true` compara dos revisiones del mismo edificio sin que un re-export las lea como «todo borrado y re-añadido»: es exactamente la operación que una encuesta de condición anual necesita.** Núcleo Rust/WASM, visor WebGPU. Verificado en el árbol: 23 389 ficheros, `.claude/skills/use-ifclite/` incluida |
+| [`permitzip/mutinybim`](https://github.com/permitzip/mutinybim) | **Apache-2.0** · `11 030` B · `9d301b95eacc` | **156★** / 40 | `2026-12-04` | Motor de modelo de edificio con **168 herramientas MCP** y un ciclo de escritura con compuerta humana explícita: `bim_check_output` → `bim_run_script` (máquina sellada, sin red, 1 GB, 30 s) → **`bim_apply_output`, que sólo aterriza lo ya previsualizado, como UN paso de undo, «after the person approves»**. Creado el `2026-11-09`: **156★ en 25 días**. Verificado en el árbol: `AGENTS.md`, `docs/CONNECT-AN-AGENT.md`, `docs/reference/mcp-tools.md` |
+| [`fragever/FragmentsUnreal`](https://github.com/fragever/FragmentsUnreal) | **Apache-2.0** · `11 134` B · `e3ee7290b3b6` | **65★** / 14 | `2026-12-02` | Carga modelos IFC en Unreal Engine conservando los datos BIM, con LOD e *instancing*. La vía al gemelo visual para simulacro y recorrido de evacuación |
+| [`BIM2SIM/bim2sim`](https://github.com/BIM2SIM/bim2sim) | **LGPL-3.0** · `7 632` B · `f97bc4bb9b7a` | **103★** / 27 | `2026-12-03` | Genera modelos de simulación por dominio a partir de IFC. 🔵 **Su rama por defecto es `development`, no `main`** — una rama fijada a mano da `404` |
+
+🔵 **El reparto de licencias, que aquí es la noticia:** `ifc-lite` es **MPL-2.0**, copyleft **por
+fichero** y no por obra, así que un módulo propio que lo consume **no se contamina**;
+`mutinybim` y `FragmentsUnreal` son **Apache-2.0** limpio; y `bim2sim` es **LGPL-3.0**, que por la
+regla ya escrita en este KB (`p937`) **admite el módulo propietario que enlaza**. **=> Los cuatro
+admiten derivado cerrado.**
+
+### `1062-F2` — Capa 2: vulnerabilidad sísmica, y el clúster nepalí
+
+| repo | licencia (leída por bytes) | ★ | último push | qué aporta |
+|---|---|---|---|---|
+| [`vfceball/RC-FIAP`](https://github.com/vfceball/RC-FIAP) | **MIT** · `1 065` B · `7a912fc73be2` | 16★ / 8f | `2023-08-24` | Plataforma Python sobre **OpenSeesPy** para evaluar vulnerabilidad sísmica de pórticos de hormigón. 🔴 **Dormido 1,2 años** — se adopta como biblioteca de cálculo, no como producto |
+| [`nirajkyadav/Vulnerability-Assessment-of-an-existing-Pre-Code-Building-in-Nepal`](https://github.com/nirajkyadav/Vulnerability-Assessment-of-an-existing-Pre-Code-Building-in-Nepal) | **MIT** · `1 074` B · `8c3c2dab60d8` | 5★ | `2026-05-26` | Evaluación sísmica no lineal y marco de refuerzo de un edificio **pre-norma**, escrito explícitamente *«to achieve compliance with the updated NBC 105:2025»*. **El único artefacto del plano escrito contra una norma nombrada y fechada** |
+| [`kamalshrestha499/seismic-vulnerability-assessment-nepal`](https://github.com/kamalshrestha499/seismic-vulnerability-assessment-nepal) | **MIT** · `1 073` B · `fe48a2525c81` | 1★ | `2026-05-14` | Evaluación más **curva de fragilidad** del mismo parque nepalí |
+
+🔴 **La inversión, medida:** **Japón tiene el 99,6% de sus 114 410 instalaciones escolares
+reforzadas** (encuesta de seguimiento del MEXT a `2021-04-01`, vía nippon.com; `Is>0,6` es el suelo
+legal y el MEXT recomienda **`Is>0,7`** para colegios) **y `学校 耐震` devuelve CERO repositorios en
+la Tierra.** Nepal, que acaba de imponer la norma, produce dos. **El código no aparece donde el
+deber está cumplido; aparece donde el deber es nuevo y aún no hay herramienta de pago.**
+
+### `1062-F3` — Capa 3: la plataforma de mantenimiento (CMMS), hallada por faceta y no por prosa
+
+🟢 **`topic:cmms` devuelve 160 repositorios; la frase `open source CMMS maintenance management`
+devuelve 7, y sus primeros resultados están muertos** (`CalemEAM` push `2016`,
+`Open_Source_CMMS` push `2012`, `openairport` push `2015`). **Factor 23×. Regla: cuando la
+categoría tiene etiqueta canónica, preguntar por `topic:` antes que por prosa.**
+
+| repo | licencia (leída por bytes) | ★ | último push | nota |
+|---|---|---|---|---|
+| [`Grashjs/cmms`](https://github.com/Grashjs/cmms) | **AGPL-3.0** · `34 522` B · `4df3c306ddda` | **883★** | `2026-11-30` | Atlas CMMS: web + móvil autoalojado, órdenes de trabajo, activos, preventivo. **El más completo del tier y el único con AGPL: no entra en un derivado cerrado** |
+| [`liberusoftware/project-maintenance-laravel-filament`](https://github.com/liberusoftware/project-maintenance-laravel-filament) | **MIT** · `1 072` B · `646ce5c70c0e` | 75★ | `2026-12-04` | Laravel 13 / PHP 8.5 + Filament. 🔴 **La concesión está en `LICENSE.md`: pedir `LICENSE` devuelve `14` B de cuerpo `404: Not Found`** |
+| [`SuperCMMS/Open-Source-CMMS`](https://github.com/SuperCMMS/Open-Source-CMMS) | **MIT** · `1 066` B · `d8ab557c05da` | 46★ | `2026-05-31` | CMMS permisivo genérico |
+| [`DougTrier/trier-os`](https://github.com/DougTrier/trier-os) | **MIT** · `1 067` B · `4b3d1aa45cfe` | 19★ | `2026-09-18` | **Offline-first**, *scan-to-execute*, órdenes de trabajo de planta. La variante que sirve a un colegio sin red fiable |
+
+### `1062-F4` — Capa 4: lo que existe del lado de EDUCACIÓN, y por qué no es adoptable
+
+🔴 **★★★ Los cinco repositorios del lado de educación son de UN SOLO COMMIT, medido en el árbol
+clonado y no por metadatos.** Se publican como **evidencia de que la demanda tiene nombre**, no
+como punto de partida:
+
+| repo | licencia | ★ | ficheros / commits | nota |
+|---|---|---|---|---|
+| [`OmarEhab007/cafm-backend`](https://github.com/OmarEhab007/cafm-backend) | **MIT** · `1 065` B · `4826e4c2a864` | 1★ / 2f | no medido | *«Enterprise-grade School Maintenance Management System»*, Spring Boot 3.3 / Java 23, multi-tenant. **El único CAFM escrito explícitamente para colegios.** Push `2025-08-31` |
+| [`lkomenski/fca-reconcile`](https://github.com/lkomenski/fca-reconcile) | **MIT** · `1 071` B · `cbceaefc32d5` | 0★ | **27 / 1** | Reconcilia datos de técnico y de socio de una *facility condition assessment* y marca lo que una persona debe revisar. **El único de los 5 resultados mundiales de `facility condition assessment` con concesión** |
+| [`anturojas603-star/FixSchool`](https://github.com/anturojas603-star/FixSchool) | **MIT** · `1 074` B · `8abf29fb7ea9` | 0★ | **2 / 1** | *«Aplicación móvil para reportar problemas de infraestructura escolar»* (LATAM, castellano) |
+| [`viniciuspassosufmg/Economia-Social-Infraestrutura-Escolar`](https://github.com/viniciuspassosufmg/Economia-Social-Infraestrutura-Escolar) | **MIT** · `1 121` B · `47fcbd957643` | 1★ | **9 / 1** | Indicador de infraestructura escolar construido sobre el **Censo Escolar** (UFMG, Brasil) |
+| [`Kmdelaney/OKCPS-BTAM`](https://github.com/Kmdelaney/OKCPS-BTAM) | 🔴 **SIN CONCESIÓN** (6 nombres sondeados) | 0★ | **2 / 1** | Rastreador de casos de amenazas del distrito de **Oklahoma City Public Schools** contra el protocolo **BTAM**. **El único artefacto del lado de la institución en North America — y no se puede usar** |
+| [`droidanyau121/Building_Survey`](https://github.com/droidanyau121/Building_Survey) | 🔴 **SIN CONCESIÓN** (6 nombres sondeados) | 0★ | no medido | PWA móvil de encuesta de condición de edificio |
+
+### `1062-F5` — Huecos buscados y vacíos (no asumidos)
+
+Se buscó y **no se encontró nada**, con la consulta dicha: `Condition Data Collection school`
+**0** — el programa que ha visitado los **~22 000** edificios escolares de Inglaterra no tiene una
+línea de código abierto; `seismic retrofit school open source` **0**;
+`drill log compliance school` **0**; `Clery timely warning` **0**;
+`facility management agent LLM education` **0**; `学校 耐震` **0**.
+**No buscado en profundidad:** canal coreano, indonesio y filipino de infraestructura escolar; y
+`topic:facility-management` como faceta hermana de `topic:cmms`. **No medido:** si Moodle, Canvas
+u Open edX tienen *plugin* de activos o de órdenes de trabajo — **segundo pase consecutivo que lo
+declara sin medirlo**, hueco de cobertura y no ausencia probada.

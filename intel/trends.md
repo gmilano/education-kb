@@ -3848,3 +3848,93 @@ pequeño de privadas»* — **tres recortes distintos del mismo umbral. Verifica
 antes de cotizar un alcance.** Se suma al registro de la flota de dominios que esta red no alcanza:
 `eur-lex.europa.eu`, `www2.ed.gov`, `ncela.ed.gov`, `www.ukcisa.org.uk`, `www.ice.gov`,
 `huggingface.co`, `arxiv.org`.
+
+## Pase 24 (`p1062`, 2026-12-04) — El plano del edificio escolar: condición, sismo y plan de emergencia
+
+### T128 — ★★★ EL TERCER ESTADO DEL EJE PUBLICA/EXIGE: **«EXIGE POR PRIMERA VEZ»**, y es el único que recluta
+
+Este KB lleva cuatro industrias midiendo que el código abierto **se posa donde el Estado PUBLICA y
+desaparece donde el Estado EXIGE** (`retail` fondos comerciales, `travel` especies protegidas,
+`p1006` patrocinio de estudiantes, `p1061` expediente de acoso). **Este plano le encuentra un
+tercer estado y lo separa de los otros dos:**
+
+| estado del deber | ejemplo medido en este pase | qué produce |
+|---|---|---|
+| **Cumplido** | Japón: **99,6%** de 114 410 instalaciones reforzadas (MEXT, 2021) | 🔴 **CERO.** `学校 耐震` devuelve 0 repositorios en la Tierra |
+| **Publicado** | Censo Escolar de Brasil (INEP); CDC2 de Inglaterra, ~22 000 edificios | 🟡 Análisis académico efímero y **sin concesión**; `Condition Data Collection school` devuelve **0** |
+| **Recién impuesto** | Nepal **NBC 105:2025**; Perú **E.030 2026** + emergencia **DS 013-2026-MINEDU** | 🟢 **Código permisivo escrito contra la norma nombrada**, en el mismo año |
+
+🔵 **La causa es económica, no cultural.** Un deber cumplido se discharge con obra pública y
+contrato, no con software. Un deber publicado produce datos que cualquiera raspa y nadie mantiene.
+**Un deber recién impuesto deja un intervalo —entre la norma y el producto de pago— en el que el
+ingeniero necesita la herramienta y no puede comprarla.** Ese intervalo es la ventana de un
+estudio, y **se cierra sola**.
+
+### T129 — El deber está en educación y el código está en construcción, y no se han encontrado nunca
+
+Las **seis** consultas de agente del plano dan **0 repositorios en toda la Tierra**. Una planta más
+abajo, en AEC, hay **882★ entre seis repositorios permisivos**, dos de ellos con push el día del
+pase, sirviendo **más de 268 herramientas MCP entre los dos mayores**. 🔵 **No es que el agente del
+edificio escolar sea difícil: es que quien escribe el software del edificio no sabe que el colegio
+tiene un deber distinto del de una oficina, y quien conoce el deber no mira en `topic:ifc`.**
+**El trabajo de estudio es el mapeo, y el mapeo es lo revendible** — no el motor, que ya está
+escrito y es permisivo.
+
+### T130 — ★★★ Es el plano de educación con el MEJOR reparto de licencias que este KB ha medido, y invierte la primera regla del README
+
+La regla fundacional de este KB es *«las plataformas son copyleft; el instrumental es permisivo»*:
+Moodle GPL-3.0, Open edX y Canvas AGPL-3.0, y por tanto **ningún derivado cerrado**. 🟢 **En el
+inmueble se invierte:** `ifc-lite` **MPL-2.0** (copyleft **por fichero**: un módulo propio que lo
+consume no se contamina), `mutinybim`, `FragmentsUnreal` y `archsight-aios` **Apache-2.0** limpio,
+`bim2sim` **LGPL-3.0** (que por `p937` admite el módulo propietario que enlaza). **Cinco de seis
+admiten derivado cerrado.** 🔴 El único AGPL del plano es la plataforma CMMS con tracción
+(`Grashjs/cmms`, 883★) — **el mismo patrón que el tier LMS, un piso más abajo: lo que el cliente
+ya corre es copyleft; lo que se construye encima no tiene por qué serlo.**
+
+### T131 — ★★★ DECIMOCUARTA FORMA DE DEFECTO DE LICENCIA: **EL APÉNDICE RELLENADO**
+
+Tres concesiones Apache-2.0 en un solo plano, **ninguna** reproduce el canónico (`11 357` B,
+`c71d239df917`): `archsight-aios` **`10 240` B**, `mutinybim` **`11 030` B**, `FragmentsUnreal`
+**`11 134` B**. **Causa única leída en las tres: el hueco `Copyright [yyyy] [name of copyright
+owner]` del apéndice está RELLENADO con un titular y un año reales** — que es **exactamente lo que
+las instrucciones de Apache mandan hacer**. 🔵 **El defecto no está en el fichero: está en el
+instrumento que supone que una concesión conforme es byte-idéntica a la plantilla.**
+🟢 **Remedio publicado y probado: truncar en `END OF TERMS AND CONDITIONS` y colapsar TODO el
+espacio en blanco → `9 129` B, `sha256₁₂ 59d8f0ba87ad`, idéntico en las cinco** (canónica, las tres
+del plano y el `LICENSE.txt` de `11 585` B de Apache Superset). Cinco ficheros, cinco tamaños,
+**un solo dígito**.
+
+### T132 — Una normalización que conserva saltos de línea no sobrevive a un re-flujo, y el recuento de bytes es MÁS robusto que el digest
+
+🔴 **Registrado porque casi se publica la regla mal.** La primera versión de **T131** recortaba el
+espacio *por línea* y conservaba los saltos: daba `9 130` B en las cinco —**el recuento coincidía**—
+pero el digest de `archsight-aios` no, y su recuento de líneas era `134` contra `150`. La causa es
+que ese repositorio **re-fluyó el texto**: mismos caracteres (`7 717` no-blancos en ambos), saltos
+en otro sitio. 🔵 **De donde sale una regla que invierte la intuición del instrumento: bajo
+re-flujo, el RECUENTO DE BYTES normalizado sobrevive y el HASH no.** Es el reverso exacto de
+**T106** (*misma licencia, mismo recuento, distinto digest*): allí el hash discriminaba de más,
+aquí discrimina de menos. **Un instrumento de licencias necesita las dos medidas y debe decir cuál
+manda en cada caso.**
+
+### T133 — Sexta trampa de homónimo consecutiva, y la primera en que el término de la CRISIS y el término de la COSA son vocabularios distintos
+
+**`RAAC`** —el acrónimo del hormigón aireado que obligó a cerrar más de cien colegios en
+Inglaterra— devuelve **380 repositorios**, y el primero por estrellas es `nuria95/O-RAAC` (**37★**,
+MIT), *Offline Risk-Averse Actor-Critic*, aprendizaje por refuerzo. Le siguen un script de
+etiquetas para **cajoneras Raaco**, un **toolkit de clasificación de proteínas** y una
+configuración de webpack. **El nombre real del material, `reinforced autoclaved aerated concrete`,
+devuelve 2.** 🔵 **La novedad frente a las cinco trampas anteriores: aquí no hay un homónimo ajeno
+que colisione, hay DOS vocabularios del mismo hecho** —el de la prensa y el del material— **y el
+que todo el mundo teclea devuelve 190× más ruido.** Regla: **en un plano con crisis mediática, la
+consulta se hace por el nombre técnico del objeto, nunca por el acrónimo del episodio.**
+
+### T134 — Grado de fuente, y el DUODÉCIMO pase consecutivo de la flota sin texto regulatorio primario
+
+Todos los hechos legales de este pase —HB1071 de Virginia, la guía DfE del `2026-02-25`, el
+MEXT japonés, el **DS 013-2026-MINEDU** y la **E.030 2026**— son **evidencia de fragmento de
+búsqueda con la fuente nombrada**, no texto leído por bytes. Se comprobó en **dos canales
+independientes**: `curl` devuelve **`HTTP 000`** y `WebFetch` devuelve **`getaddrinfo ENOTFOUND`**
+para `gov.uk`, `lis.virginia.gov`, `gob.pe` y `busquedas.elperuano.pe`. 🔵 **Los hechos de GitHub
+sí están byte-verificados, y la frontera entre ambas clases se marca en cada ficha.** La racha es
+ya de doce pases: **no es una incidencia, es una propiedad del entorno**, y cualquier afirmación
+de este KB sobre texto normativo debe leerse con ese grado.

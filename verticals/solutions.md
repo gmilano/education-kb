@@ -1280,3 +1280,36 @@ confidencialidad**. Es el gate de `retail 23`, el **incumbente a éxito**, en su
 `Maxient` con 1 400+ instituciones y ahora `Advocate` respaldado por Constellation.
 🔵 **Se dislodga por el borde, no por el centro: el régimen NUEVO (Código australiano para
 proveedores no universitarios desde 2027, E6 del OfS) es donde no hay sistema instalado todavía.**
+
+## El estado del inmueble escolar: CMMS y modelo de edificio — añadido `p1062`
+
+Un colegio o un campus no gestiona su edificio con el LMS ni con el SIS: lo gestiona con un
+**CMMS** (gestión de mantenimiento y órdenes de trabajo) y, cada vez más, con un **modelo IFC**.
+Ambas categorías tienen plataforma abierta real y personalizable con IA encima — que es
+exactamente el criterio de este fichero (Odoo para ERP, OpenMRS para salud, Moodle para LMS).
+🟢 **Y a diferencia del tier LMS, aquí el permisivo tiene mantenimiento.**
+
+🔵 **Cómo se encontraron, porque la lección es reutilizable:** `topic:cmms` devuelve **160**
+repositorios; la frase `open source CMMS maintenance management` devuelve **7**, y sus primeros
+resultados llevan muertos entre 10 y 14 años. **Factor 23×. Cuando la categoría tiene etiqueta
+canónica, la faceta `topic:` mide la categoría y la prosa mide la prosa.**
+
+| plataforma | licencia (leída por bytes `2026-12-04`) | ★ | último push | qué es, y qué permite encima |
+|---|---|---|---|---|
+| [`Grashjs/cmms`](https://github.com/Grashjs/cmms) (Atlas CMMS) | **AGPL-3.0** · `34 522` B · `4df3c306ddda` | **883★** | `2026-11-30` | El CMMS abierto más completo: web + móvil autoalojado, activos, órdenes de trabajo, mantenimiento preventivo, piezas, proveedores. **La pieza «cliente ya lo corre» de este plano.** 🔴 **AGPL-3.0: integrar por API, no forkear** — un derivado cerrado no es posible, igual que en el tier Open edX/Canvas |
+| [`liberusoftware/project-maintenance-laravel-filament`](https://github.com/liberusoftware/project-maintenance-laravel-filament) | **MIT** · `1 072` B · `646ce5c70c0e` | 75★ | **`2026-12-04`** | CMMS en Laravel 13 / PHP 8.5 con panel Filament. **La ruta a producto cerrado y marcado.** 🔴 **La concesión está en `LICENSE.md`, no en `LICENSE`** |
+| [`SuperCMMS/Open-Source-CMMS`](https://github.com/SuperCMMS/Open-Source-CMMS) | **MIT** · `1 066` B · `d8ab557c05da` | 46★ | `2026-05-31` | CMMS permisivo genérico, base mínima |
+| [`DougTrier/trier-os`](https://github.com/DougTrier/trier-os) | **MIT** · `1 067` B · `4b3d1aa45cfe` | 19★ | `2026-09-18` | **Offline-first**, *scan-to-execute*, órdenes de trabajo de planta. **La variante para el colegio sin red fiable** — y por tanto la que sirve al parque rural de LATAM, India y África |
+| [`LTplus-AG/ifc-lite`](https://github.com/LTplus-AG/ifc-lite) | **MPL-2.0** · `16 726` B · `3f3d9e0024b1` | **505★** | `2026-12-04` | El modelo del edificio como plataforma: lectura, consulta, validación y exportación de IFC, visor WebGPU, **servidor MCP con más de 100 herramientas**. 🟢 **MPL-2.0 es copyleft por fichero: un módulo propio que lo consume no se contamina** |
+| [`OmarEhab007/cafm-backend`](https://github.com/OmarEhab007/cafm-backend) | **MIT** · `1 065` B · `4826e4c2a864` | 1★ | `2025-08-31` | **El único CAFM escrito explícitamente para colegios** (Spring Boot 3.3, Java 23, multi-tenant). Se cita por ser el único de su clase, **no** como plataforma madura |
+
+🔴 **El hueco de esta tabla, dicho: ninguna de las seis es un producto de educación.** Cinco son
+genéricas de instalaciones y una es de AEC. **No existe el «Moodle del inmueble escolar».** Lo que
+existe es una plataforma genérica sólida más un deber sectorial muy detallado (ver
+`intel/market.md`), y el trabajo de estudio es el **mapeo** entre los dos — que es precisamente lo
+revendible. Recetas en `compose/patterns.md` **P542**–**P546**.
+
+🔵 **Y el aviso de integración que vale para todo este tier:** `Grashjs/cmms` es **AGPL-3.0** y las
+tres MIT son proyectos de uno o pocos mantenedores. **Para un cliente que exige derivado cerrado,
+la combinación defendible es `trier-os` o la de Laravel como base propia + `ifc-lite` (MPL-2.0)
+como motor de modelo, dejando Atlas CMMS detrás de una API cuando el cliente ya lo corre.**

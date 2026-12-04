@@ -5555,3 +5555,137 @@ barrido. **Se copia la forma, no el dominio.**
 escribió la misma regla en su propio repositorio** (`T126`). Dos derivaciones independientes de
 «citation, not decision» es lo más cerca que esta base ha estado de un límite de producto
 *comprobado*.
+
+## Pase 24 (`p1062`, 2026-12-04) — Recetas del plano del edificio escolar
+
+Todas se montan sobre repositorios **leídos por bytes** en `repos/foundations.md` `1062-F1`–`F4` y
+`verticals/solutions.md`. 🔵 **Regla transversal del plano, heredada de `P983` y re-derivada en
+`p1061`: estas recetas CITAN, no DICTAMINAN.** Un juicio estructural es acto de ingeniero
+colegiado y una determinación sobre un menor es acto del equipo nombrado; **lo que se entrega es
+una cola con cita normativa, nunca un veredicto.**
+
+### P542 — El expediente de condición versionado y comparable (EMEA / Inglaterra)
+
+**Por qué.** El DfE publicó el `2026-02-25` la **plantilla** de informe de encuesta de condición, y
+el Education Committee pide cadencia de **3–5 años** en los tipos constructivos de mayor riesgo
+sobre un parque de **~22 000** edificios. 🔴 **Y el informe CDC del DfE NO sustituye la encuesta
+propia del cuerpo responsable**: cada *trust* necesita su expediente. `Condition Data Collection
+school` devuelve **0** repositorios.
+
+**El montaje.**
+1. **Modelo y diff** — `LTplus-AG/ifc-lite` (**MPL-2.0**). Cargar la revisión *n* y *n−1* del
+   edificio y llamar **`model_diff` con `by_content: true`**; sin ese flag dos revisiones
+   re-exportadas desde cero se leen como «todo borrado y re-añadido». Arrancar el servidor en
+   `--read-only` y acotar el disco con `--allow <path>`.
+2. **Descubrimiento antes de nada** — `model_list` / `model_info` → `schema_describe`, el orden que
+   la propia *skill* `use-ifclite` prescribe.
+3. **Órdenes de trabajo** — `DougTrier/trier-os` (**MIT**, offline-first) o
+   `liberusoftware/project-maintenance-laravel-filament` (**MIT**) como base propia; `Grashjs/cmms`
+   (**AGPL-3.0**) **detrás de una API** si el cliente ya lo corre.
+4. **Capa de cita** — cada hallazgo del diff se emite con el apartado de la plantilla DfE al que
+   responde y la fecha de la encuesta anterior. **Sin puntuación agregada de «estado del centro»:
+   eso es el dictamen del *surveyor*.**
+
+**Lo que vale.** Es el único plano de este KB donde **el regulador publicó el formato del
+entregable**. El activo revendible es el **mapeo plantilla-DfE → campos IFC**, reutilizable en los
+22 000 edificios y en los cuatro cuerpos responsables.
+
+### P543 — El registro de composición y formación del equipo de amenazas (North America)
+
+**Por qué.** Virginia **HB1071** (aprobada `2026-04-02`) obliga a un equipo por colegio con
+miembros de cuatro funciones y **reciclaje cada tres años**; Florida obliga a usar **el instrumento
+del estado**; Texas lo exige por campus (§37.115); Michigan antes de **octubre de 2026**.
+🔴 **El único artefacto público del plano en la región, `Kmdelaney/OKCPS-BTAM`, NO tiene
+concesión** — no se puede partir de él.
+
+**El montaje.** Construcción propia sobre CMMS permisivo reutilizado como registro de obligaciones:
+`liberusoftware/project-maintenance-laravel-filament` (**MIT**) da activos→personas, roles y
+auditoría; se modela **el equipo como activo** y **la formación como mantenimiento preventivo con
+vencimiento a 3 años**, que es literalmente la semántica de un CMMS. Salida: acreditación por
+centro de composición, formación inicial y reciclaje, con alerta de vencimiento.
+
+🔴 **Frontera dura.** El sistema lleva **el registro del deber**, no el caso: ninguna
+puntuación de riesgo sobre un alumno, ningún triaje automático. **El output del equipo es una
+determinación sobre un menor** y el producto es la trazabilidad de que el equipo existía, estaba
+formado y se reunió.
+
+**Lo que vale.** Es el deber **sub-nacional** más repetido del plano: el mismo registro se revende
+estado a estado cambiando sólo la tabla de plazos y el instrumento prescrito.
+
+### P544 — El gimnasio como refugio: el producto que ningún repositorio toca (APAC)
+
+**Por qué.** Japón tiene el **99,6%** de 114 410 instalaciones reforzadas y prioriza los **techos
+suspendidos de gimnasio** desde 2011 **porque el gimnasio escolar es refugio de evacuación
+designado**. 🔴 **`学校 耐震` devuelve 0 repositorios en la Tierra**: no hay nada que adoptar, y
+tampoco hay nada que desplazar.
+
+**El montaje.** `fragever/FragmentsUnreal` (**Apache-2.0**) carga el IFC en Unreal conservando los
+datos BIM → recorrido y ocupación del gimnasio como albergue; `raj-tyagi/fire-drill-assistant`
+(**MIT**) aporta el cálculo de ruta por Dijkstra como biblioteca, no como producto;
+`DougTrier/trier-os` (**MIT**, offline-first) lleva el inventario del albergue y el registro de
+simulacros **sin red**, que es el único modo en que un refugio sirve. `ifc-lite` (**MPL-2.0**)
+calcula aforo por superficie desde el modelo.
+
+**Lo que vale.** APAC no compra expediente de condición: lo tiene resuelto por obra pública. Compra
+**el centro como infraestructura de emergencia**, y esa capa está vacía en los cuatro mercados.
+
+### P545 — La cola de intervención con cita normativa por local (LATAM / Perú, y reusable en Chile)
+
+**Por qué.** **DS 013-2026-MINEDU** declara **en emergencia nacional** la infraestructura educativa
+pública y da al Minedu **30 días hábiles** para dictar normas de mejora. **Cuatro de cada diez**
+edificaciones son anteriores a 1998 y no cumplen la norma sismorresistente; **Cenepred** sitúa
+**más de 11 700** infraestructuras de educación y salud en riesgo **«muy alto»**; y la
+**E.030 2026** clasifica el colegio como **edificación esencial que debe seguir operativa tras un
+sismo severo**. 🟢 **Una emergencia con plazo es un comprador con fecha.**
+
+**El montaje.**
+1. **Cruce** — padrón de locales educativos × clasificación de riesgo de Cenepred × año de
+   construcción (el corte de 1998 es el discriminante ya publicado).
+2. **Cálculo, donde haya modelo** — `vfceball/RC-FIAP` (**MIT**, OpenSeesPy) para pórticos de
+   hormigón; el clúster nepalí (`nirajkyadav/…Pre-Code-Building-in-Nepal`, **MIT**) es el
+   precedente de un marco escrito **contra una norma nombrada**, y es el patrón a copiar para la
+   E.030.
+3. **Cola y orden de trabajo** — `trier-os` o la base Laravel, offline-first por el parque rural.
+4. **Cita obligatoria** — cada local sale con el artículo de la E.030 y la clase de riesgo de
+   Cenepred que lo colocan en la cola. **Nunca con un dictamen de capacidad estructural.**
+
+**Lo que vale.** El entregable es el **inventario priorizado**, que es lo que un ministerio en
+emergencia debe producir en 30 días hábiles y no tiene cómo. Reusable en Chile (~3 200
+establecimientos anteriores a 1980, **cifra de fuente comercial: verificar con Mineduc/MOP**).
+
+### P546 — El indicador de infraestructura sobre el dato nacional publicado (LATAM / Brasil)
+
+**Por qué.** El **Censo Escolar** del INEP publica los campos de infraestructura como dato abierto:
+**el único sitio del mundo donde este plano tiene datos nacionales reutilizables.** Ya existe
+`viniciuspassosufmg/Economia-Social-Infraestrutura-Escolar` (**MIT**, UFMG) y un racimo de análisis
+académicos **sin concesión** (`isabella-thalia/…Censo-Escolar-2024`, `kaykyaraujo14/EducaData…`
+sobre el Censo 2025, `johnatarib24/projeto_censo`).
+
+**El montaje.** Partir del repositorio **MIT** de la UFMG como especificación del indicador —**no
+como código de producción: son 9 ficheros en 1 commit**— reimplementarlo contra el Censo vigente y
+publicar el resultado como serie por municipio, enganchada a `trier-os` para convertir el centro
+peor clasificado en orden de trabajo. 🔵 **Licencia: el dato del INEP es abierto, pero los
+análisis derivados del clúster académico no están licenciados — no se copia su código, se
+reimplementa su método.**
+
+**Lo que vale.** Es el patrón LATAM que este KB ya tiene escrito (`P23`, `p904`/`p927`): **traer la
+herramienta, adoptar la columna vertebral nacional publicada.** Aquí la columna vertebral es el
+Censo Escolar y la herramienta es el CMMS permisivo.
+
+### Pattern 21 — «El motor está escrito y es permisivo; lo que falta es el mapeo» — añadido `p1062`
+
+🔵 **Patrón de nivel superior, extraído de P542–P546 y aplicable fuera de este plano.** Cuando un
+plano de educación devuelve **cero** en todas sus consultas de agente, el reflejo de este KB ha
+sido registrar una ausencia. **Este pase muestra que la pregunta estaba mal planteada dos veces:**
+
+1. **Por sector** — el software del objeto existía **en otro sector** (AEC), permisivo y vivo.
+   Antes de declarar un tier vacío: **preguntar quién más tiene el mismo objeto físico.**
+2. **Por vocabulario** — la plataforma existía bajo **etiqueta canónica** y no bajo prosa:
+   `topic:cmms` **160** contra `open source CMMS maintenance management` **7**, factor **23×**.
+   **Si la categoría tiene `topic:`, la prosa mide la prosa.**
+
+🟢 **Y la consecuencia comercial es la que ordena la oferta: cuando el motor ya está escrito y
+admite derivado cerrado (cinco de seis aquí), el entregable del estudio no es el motor sino el
+MAPEO entre ese motor y el deber sectorial —plantilla DfE → campos IFC, E.030 → cola de
+intervención, HB1071 → preventivo a 3 años—** y el mapeo es lo único que el cliente no puede
+descargar.

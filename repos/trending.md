@@ -4,6 +4,86 @@ region: Global
 updated: 2026-12-04
 ---
 
+## `2026-12-04` (p1062) — **El sustrato del edificio escolar NO está en educación: está en AEC, es permisivo (MPL-2.0 y Apache-2.0), suma 882★ entre seis repositorios y DOS de ellos empujaron el día de este pase. Mientras tanto `topic:cmms` devuelve 160 repositorios donde la frase `open source CMMS maintenance management` devuelve 7 — la faceta encuentra 23× más que la prosa, y es donde vive la plataforma que un colegio realmente necesita.**
+
+**Plano:** el sustrato del inmueble escolar — modelo del edificio, evaluación de condición,
+vulnerabilidad sísmica y gestión de mantenimiento y órdenes de trabajo.
+
+🟢 **★★★ Seis fundacionales de AEC, permisivos y vivos, leídos por bytes** (`1062-F1`). **Ninguno
+es de educación y los seis son el único camino real:**
+[`LTplus-AG/ifc-lite`](https://github.com/LTplus-AG/ifc-lite) (**MPL-2.0**, `16 726` B
+`3f3d9e0024b1`, **505★/135f**, creado `2026-01-10`, push `2026-12-04`),
+[`permitzip/mutinybim`](https://github.com/permitzip/mutinybim) (**Apache-2.0**, `11 030` B
+`9d301b95eacc`, **156★/40f**, creado `2026-11-09`, push `2026-12-04`),
+[`BIM2SIM/bim2sim`](https://github.com/BIM2SIM/bim2sim) (**LGPL-3.0**, `7 632` B `f97bc4bb9b7a`,
+**103★/27f**, push `2026-12-03`, **rama `development`**),
+[`fragever/FragmentsUnreal`](https://github.com/fragever/FragmentsUnreal) (**Apache-2.0**,
+`11 134` B `e3ee7290b3b6`, **65★/14f**, push `2026-12-02`),
+[`ArchSightLabs/archsight-aios`](https://github.com/ArchSightLabs/archsight-aios)
+(**Apache-2.0**, `10 240` B `f3f5e56e8438`, **37★/8f**, push `2026-09-16`) y
+[`vfceball/RC-FIAP`](https://github.com/vfceball/RC-FIAP) (**MIT**, `1 065` B `7a912fc73be2`,
+**16★/8f**, push `2023-08-24`, **dormido 1,2 años**).
+
+🔵 **El reparto de licencias es el que decide la venta, y por una vez cae a favor.** `ifc-lite` es
+**MPL-2.0** —copyleft *por fichero*, no por obra—: un módulo propio que lo consume **no se
+contamina**, a diferencia de AGPL. `mutinybim`, `FragmentsUnreal` y `archsight-aios` son
+**Apache-2.0** limpio. **Sólo `bim2sim` es LGPL-3.0**, y por la regla ya escrita en este KB
+(`p937`) **LGPL admite el módulo propietario que enlaza**. 🟢 **=> Los cinco con tracción admiten
+derivado cerrado. Es la primera vez en este KB que el sustrato central de un plano NO obliga a
+abrir.**
+
+🟢 **★★★ La faceta contra la prosa, y es un factor 23×** (`1062-F2`). `open source CMMS maintenance
+management` devuelve **7** repositorios y sus primeros resultados están muertos (`CalemEAM`
+`NOASSERTION` push `2016`, `Open_Source_CMMS` push `2012`, `openairport` push `2015`).
+**`topic:cmms` devuelve 160** y sirve la plataforma real:
+[`Grashjs/cmms`](https://github.com/Grashjs/cmms) (**AGPL-3.0**, `34 522` B `4df3c306ddda`,
+**883★**, push `2026-11-30`), *«#1 self hosted CMMS web & mobile»*, y **tres permisivas con
+mantenimiento**: [`liberusoftware/project-maintenance-laravel-filament`](https://github.com/liberusoftware/project-maintenance-laravel-filament)
+(**MIT en `LICENSE.md`**, `1 072` B `646ce5c70c0e`, **75★**, push **`2026-12-04`**, Laravel 13 /
+PHP 8.5), [`SuperCMMS/Open-Source-CMMS`](https://github.com/SuperCMMS/Open-Source-CMMS) (**MIT**,
+`1 066` B `d8ab557c05da`, **46★**, push `2026-05-31`) y
+[`DougTrier/trier-os`](https://github.com/DougTrier/trier-os) (**MIT**, `1 067` B `4b3d1aa45cfe`,
+**19★**, push `2026-09-18`), *offline-first*, órdenes de trabajo de planta. 🔴 **La lección de
+instrumento: una consulta de prosa sobre una categoría que TIENE etiqueta canónica mide la
+etiqueta, no la categoría. Preguntar primero por `topic:`.**
+
+🔴 **La inversión que define el plano, y es la más limpia que este KB ha medido** (`1062-F3`).
+**Japón tiene el 99,6% de sus 114 410 instalaciones escolares reforzadas** (encuesta de
+seguimiento del MEXT a `2021-04-01`, vía nippon.com) **y `学校 耐震` devuelve CERO repositorios en
+la Tierra.** **Nepal acaba de estrenar su norma NBC 105:2025 y produce DOS repos MIT en 2026**
+(`nirajkyadav/Vulnerability-Assessment-of-an-existing-Pre-Code-Building-in-Nepal`, **MIT** `1 074` B
+`8c3c2dab60d8`, 5★, push `2026-05-26`, *«to achieve compliance with the updated NBC 105:2025»*; y
+`kamalshrestha499/seismic-vulnerability-assessment-nepal`, **MIT** `1 073` B `fe48a2525c81`).
+**=> El código abierto no aparece donde el deber está CUMPLIDO; aparece donde el deber está
+RECIÉN IMPUESTO y nadie tiene todavía herramienta de pago.** Es un refinamiento del eje
+publica/exige de `retail`, `travel`, `p1006` y `p1061`: **el tercer estado es «exige por primera
+vez», y ése sí recluta.**
+
+🔴 **Calibración negativa deliberada y huecos dichos, no asumidos** (`1062-F4`):
+`Condition Data Collection school` **0** — el programa que ha visitado los ~22 000 edificios
+escolares de Inglaterra no tiene una línea de código abierto; `seismic retrofit school open source`
+**0**; `drill log compliance school` **0**; `Clery timely warning` **0**;
+`facility condition assessment` **5 en toda la Tierra**, y el único con concesión es
+`lkomenski/fca-reconcile` (**MIT** `1 071` B `cbceaefc32d5`, **0★, 27 ficheros, 1 commit**);
+`building condition survey` **14**, y su primer resultado por estrellas es un repo de
+**«Communication Skills»** de 5★. **No buscado en profundidad:** el canal coreano, el indonesio y
+el filipino de infraestructura escolar; `topic:facility-management` como faceta hermana de
+`topic:cmms`. **No medido:** si Moodle, Canvas u Open edX tienen *plugin* de activos o de órdenes
+de trabajo — sigue siendo hueco de cobertura, no ausencia probada, y es el **segundo pase
+consecutivo** que lo declara sin medirlo.
+
+🟢 **Calibración positiva de `sha256`, SEXTA industria:** el Apache-2.0 canónico `c71d239df917` a
+`11 357` B —registrado 13 veces por `enterprise p1004` y re-derivado por `education p1061`— se
+volvió a derivar aquí de forma independiente desde `apache/.github`, y **sirvió de patrón contra el
+que se midieron las tres Apache no canónicas de este plano**. Ver `agents/trending.md` `p1062`
+para la constante de cuerpo `9 129` B / `59d8f0ba87ad`.
+
+🔵 **Riesgo de aprovisionamiento registrado: la concesión no está donde el medidor la busca.**
+`liberusoftware/project-maintenance-laravel-filament` la publica en **`LICENSE.md`**; pedir
+`LICENSE` devuelve **`14` B de cuerpo `404: Not Found`**. **Un medidor que no comprueba el código
+de estado publica «sin licencia» sobre un repo MIT de 75★ que empujó hoy.** Clase re-derivada de
+`p975`; detalle en `agents/trending.md` `p1062`.
+
 ## `2026-12-04` (p1061) — **Seis repos permisivos en todo el plano y los dos con tracción son copyleft: `34 604` B de AGPL más `6 568` B de términos que prohíben la marca blanca. El lado que el Estado PUBLICA tiene raspadores; el lado que el Estado EXIGE tiene facturas. Tercera industria consecutiva.**
 
 **Plano:** el sustrato del expediente de acoso y violencia de género en educación — canal de

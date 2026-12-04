@@ -1181,6 +1181,43 @@ reconstrucción del procedimiento de audiencia. 🔴 **Lo que no se vende aquí:
 determinación.** La norma de 2020 exige audiencia en vivo y contrainterrogatorio — es trabajo de
 persona, y el producto se detiene en la cita (`P541`).
 
+
+#### 🆕 Pase 24 (`p1062`, 2026-12-04) — El edificio escolar: el deber es SUB-NACIONAL, está en equipos de personas, y el único artefacto público del plano no tiene licencia
+
+**El deber.** En North America el edificio escolar y su plan de emergencia se regulan **por
+estado**, y la obligación recae sobre un **equipo nombrado**, no sobre un sistema:
+
+- **Virginia** — **HB1071 (sesión 2026)**, aprobada el **`2026-04-02`**, obliga a cada
+  superintendente de división a constituir un **equipo de evaluación de amenazas por cada colegio**,
+  con miembros de orientación, docencia, dirección y policía, más el agente escolar donde exista.
+  **Formación inicial para los nuevos y reciclaje obligatorio cada tres años.**
+- **Florida** — equipo de gestión de amenazas en cada centro, de junta de distrito y de
+  *charter*, **obligado a usar el instrumento de evaluación del propio estado** (sistema rehecho
+  en enero de 2024).
+- **Texas** — el consejo de cada distrito constituye un *threat assessment and safe and
+  supportive school team* por campus (Education Code §37.115).
+- **Michigan** — protocolos exigidos en todo colegio público **antes de octubre de 2026**.
+- Base: ~**85%** de los colegios declaraban equipo en 2024 y **45 estados** han adoptado alguna
+  política de amenazas.
+
+🔴 **La oportunidad, y su límite.** El deber recae sobre **la trazabilidad del caso y de la
+formación**, no sobre la decisión: un equipo que debe acreditar composición, formación inicial y
+reciclaje trienal necesita **un registro auditable**, y eso es construible. 🔴 **Pero el output del
+equipo es una DETERMINACIÓN sobre una persona menor de edad**, de modo que aquí rige sin
+excepciones la regla que este KB ya tiene escrita como `P983` y re-derivada en `p1061`:
+**«citation, not decision» — una cola con citas, nunca un veredicto.**
+
+🔴 **Y el dato que mide el hueco: el único artefacto público del lado de la institución en toda la
+región es [`Kmdelaney/OKCPS-BTAM`](https://github.com/Kmdelaney/OKCPS-BTAM)** —el rastreador de
+casos de amenazas del distrito de **Oklahoma City Public Schools** contra el protocolo BTAM—
+**y NO tiene concesión** (6 nombres de fichero sondeados), con **2 ficheros y 1 commit**. Un
+distrito escribió la cosa, la publicó y no la licenció. `Clery timely warning` devuelve **0**
+repositorios.
+
+🔵 **Evidencia:** fragmentos de búsqueda con fuente nombrada (texto de HB1071 en `lis.virginia.gov`,
+Everytown Research, cobertura de práctica profesional). 🔴 **`lis.virginia.gov` no resuelve en esta
+sesión**, de modo que el texto de la ley **no está leído por bytes**; los hechos de GitHub sí.
+
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -2734,6 +2771,46 @@ dedicado a E6 (`Culture Shift`), no un suite genérico.** ⚠️ **Hueco declara
 material de transposición ni régimen equivalente para Alemania, Francia, Italia ni Países Bajos, y
 no se buscó en esos idiomas.
 
+
+#### 🆕 Pase 24 (`p1062`, 2026-12-04) — El edificio escolar: el régimen más detallado del mundo, con fechas, y CERO código abierto
+
+**El deber (Inglaterra), que es el más instrumentado de los cuatro mercados de este plano:**
+
+- **CDC2 (*Condition Data Collection 2*)** — el DfE ha visitado **todos los ~22 000 edificios
+  escolares** de la red estatal entre **2021 y 2026**, con las comprobaciones de **RAAC**
+  incorporadas al programa desde 2021.
+- 🔴 **★★★ Y la trampa que crea el mercado: un informe CDC NO ES una encuesta de condición.** Lo
+  dice la propia red de *trusts*: el CDC alimenta la asignación de fondos del DfE, **no sustituye
+  la encuesta que el cuerpo responsable debe encargar por su cuenta.** **=> Cada *trust* necesita
+  su propio expediente de condición, y esa es la demanda.**
+- **Guía y plantilla estandarizadas del DfE, publicadas el `2026-02-25`** — encargo de encuestas
+  de condición con plantilla de informe: inspección interna, comprobación externa, reparaciones
+  anteriores y obra remedial recomendada, con evaluación estructural opcional. **Es la primera vez
+  que el regulador publica el FORMATO, no sólo el deber.**
+- **Frecuencia:** la guía la hace depender de la edad, el estado y el tipo constructivo del
+  edificio. El informe **«Foundations of Learning»** del Education Committee (**febrero de 2026**)
+  recomienda encuestas estructuradas y evaluación de riesgo de los **tipos constructivos de mayor
+  riesgo cada 3–5 años**; respuesta del Gobierno el **`2026-04-09`**.
+- **RAAC:** **53** colegios con todo el RAAC retirado y **71** en reconstrucción bajo el School
+  Rebuilding Programme; objetivo declarado de retirarlo de **todos** los centros para **2029**.
+
+🟢 **La oportunidad es la más nítida de este plano y está escrita por el comprador.** Cuando el
+regulador publica una **plantilla** de informe y una **cadencia** de 3–5 años sobre un parque de
+22 000 edificios, el entregable es el **expediente de condición versionado y comparable entre
+revisiones**. 🟢 **Y la pieza técnica existe ya, permisiva: `model_diff by_content:true` de
+`ifc-lite` (MPL-2.0) compara dos revisiones del mismo edificio sin que un re-export las lea como
+«todo borrado y re-añadido».** Receta en `compose/patterns.md` **P542**.
+
+🔴 **El hueco, medido: `Condition Data Collection school` devuelve 0 repositorios.** El régimen más
+detallado del mundo sobre el inmueble escolar **no ha producido una línea de código abierto**, y
+EMEA aporta **cero** repositorios a este plano. La capa que lo cubre es consultoría de *surveying*
+facturada por edificio.
+
+🔵 **Evidencia:** fragmentos de búsqueda con fuente nombrada (GOV.UK, publications.parliament.uk,
+committees.parliament.uk, The Trust Network, Construction News). 🔴 **`gov.uk` no resuelve en esta
+sesión** (`curl` da `HTTP 000`, `WebFetch` da `getaddrinfo ENOTFOUND`): **ni la guía del
+`2026-02-25` ni el informe del comité están leídos por bytes.**
+
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -4235,6 +4312,41 @@ privadas»*. **Tres recortes distintos del mismo umbral: hay que leer `F2025L012
 cumplir el Código.** Las universidades Table A/B entraron hace once meses y ya compraron. El reloj
 de penalizaciones de esa cohorte cae a mediados de 2027, lo que fija el calendario de entrega.
 
+
+#### 🆕 Pase 24 (`p1062`, 2026-12-04) — El edificio escolar: la región que resolvió el problema no produce software, y la que acaba de legislarlo sí
+
+🔴 **★★★ La inversión más limpia que este KB ha medido, y reordena la regla de la flota.**
+
+- **Japón** — la encuesta de seguimiento del **MEXT** (a `2021-04-01`) da **99,6%** de las
+  **114 410** instalaciones escolares (aulas, gimnasios y resto) reforzadas contra intensidad
+  sísmica 6+. El suelo legal de la Ley de Promoción del Refuerzo Sísmico es **`Is > 0,6`** y el
+  **MEXT recomienda `Is > 0,7` para colegios** por su carácter crítico; los **techos suspendidos de
+  gimnasio** son prioridad declarada desde el terremoto de 2011 — y los gimnasios escolares son
+  **refugio de evacuación designado**, que es la razón de fondo. 🔴 **Y `学校 耐震` —«colegio» +
+  «antisísmico» en japonés— devuelve CERO repositorios en toda la Tierra.**
+- **Nepal** — estrena la norma **NBC 105:2025** y produce **dos repositorios MIT en 2026**, uno de
+  ellos escrito literalmente *«to achieve compliance with the updated NBC 105:2025»*
+  (`repos/foundations.md` `1062-F2`).
+
+🟢 **La regla que sale de ahí, y es un refinamiento del eje publica/exige de `retail`, `travel`,
+`p1006` y `p1061`:** el código abierto **no** aparece donde el Estado publica datos ni donde el
+Estado exige sin más. **Aparece donde el deber es RECIÉN IMPUESTO y todavía no existe herramienta
+de pago.** Deber cumplido (Japón) → cero código, porque se discharge con obra pública y contrato.
+Deber nuevo (Nepal) → código, porque el ingeniero necesita la herramienta antes que el mercado la
+venda. **Tercer estado del eje, y es el único de los tres que recluta a un estudio.**
+
+**La oportunidad.** APAC no compra el expediente de condición: lo tiene resuelto por obra pública
+en los mercados ricos y no lo financia en los pobres. 🟢 **Lo que sí es vendible es la capa de
+cálculo**: `RC-FIAP` (MIT, OpenSeesPy) y el clúster nepalí son bibliotecas, no productos, y un
+estudio puede envolverlas en el flujo de un ministerio. **Y el gimnasio-como-refugio es un
+producto propio** que ningún repositorio de este plano toca: ocupación, inventario y plan de
+apertura del centro como albergue.
+
+🔵 **Evidencia:** fragmentos de búsqueda con fuente nombrada (nippon.com sobre la encuesta MEXT,
+caso de estudio del Banco Mundial *Making Schools Resilient at Scale*). 🔴 **Cifra MEXT de 2021:
+no se localizó la publicación de 2026, y no se infiere una más reciente.** 🔴 Ningún host primario
+resuelve en esta sesión.
+
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -5575,6 +5687,53 @@ institucional fechado de expediente de acoso para **Brasil, México, Chile, Colo
 forma primaria**; y **ninguna administración educativa latinoamericana publica código ni esquema de
 este plano** — igual que ninguna de las otras tres regiones, que es justamente el punto de `T124`.
 
+
+#### 🆕 Pase 24 (`p1062`, 2026-12-04) — El edificio escolar: LATAM es el único mercado donde el deber se declaró EN EMERGENCIA este año, y la cifra es de cuatro de cada diez
+
+🔴 **★★★ Perú, y es el hecho más fuerte de este plano en cualquier región.**
+
+- **Decreto Supremo N.° 013-2026-MINEDU** declara **en situación de emergencia la infraestructura
+  educativa pública a nivel nacional**, *«ante las brechas existentes y las deficiencias detectadas
+  en la planificación, mantenimiento y gestión de los locales educativos»*, y da al **Minedu 30
+  días hábiles** para dictar las normas de mejora.
+- **Cuatro de cada diez** edificaciones educativas son **anteriores a 1998** y no cumplen la norma
+  de diseño sismorresistente (Plan Nacional de Infraestructura Educativa).
+- **Cenepred** sitúa **más de 11 700** infraestructuras de educación y salud en riesgo **«muy
+  alto»** por sismo u otros peligros asociados.
+- La **Norma Técnica E.030 Diseño Sismorresistente 2026** (MVCS) ya está publicada y **clasifica
+  los edificios escolares como esenciales: deben seguir operativos tras un sismo severo.**
+- Hay además una resolución ministerial de mantenimiento de locales educativos frente a **lluvias
+  intensas del Fenómeno El Niño 2026-2027**.
+
+🟢 **Chile** — fuente comercial, no oficial, y se etiqueta como tal: ~**3 200** establecimientos
+anteriores a 1980 requerirían renovación, con sistemas antisísmicos exigidos en los proyectos de
+mejoramiento. **Verificar con Mineduc/MOP antes de usar.**
+
+🟢 **Brasil** — el **Censo Escolar** del INEP publica los campos de infraestructura como dato
+abierto, y es **el único sitio del mundo donde este plano tiene datos nacionales reutilizables**.
+De ahí salen `viniciuspassosufmg/Economia-Social-Infraestrutura-Escolar` (**MIT**, UFMG) y un
+racimo de análisis académicos (`isabella-thalia/…Censo-Escolar-2024`,
+`kaykyaraujo14/EducaData…` sobre el Censo 2025, `johnatarib24/projeto_censo`), **todos sin
+concesión salvo el primero.**
+
+🟢 **La oportunidad, y por una vez el calendario la fuerza.** Una emergencia declarada con un
+plazo de 30 días hábiles es **un comprador con fecha**. El entregable es el **inventario
+priorizado**: cruzar el padrón de locales con la clasificación de riesgo de Cenepred y con la
+E.030 para producir una **cola de intervención con cita normativa por local** — no un dictamen
+estructural, que es acto de ingeniero colegiado. Receta en `compose/patterns.md` **P545**.
+
+🔵 **Y el patrón regional se confirma una vez más, con el matiz ya corregido en `p904`/`p927`:**
+LATAM es el canal **vivo** de este plano —`FixSchool` (**MIT**), `IncidiApp`,
+`antopirovani/…misiones-`, `josevallecillo95/DIGECEBI`,
+`dayronlalay8/qgis-plugin-localizacion-escolar`, `EdisonC-Dev/escola-inteligente-django`— y
+**sólo dos de los seis tienen concesión**. **El activo LATAM vuelve a ser el artefacto nacional
+publicado (el Censo Escolar), no el producto.**
+
+🔵 **Evidencia:** fragmentos de búsqueda con fuente nombrada (Diario Correo y Gestión sobre el
+DS 013-2026-MINEDU y el PNIE, `busquedas.elperuano.pe` para la RM, CDN de `gob.pe` para la E.030).
+🔴 **`gob.pe` y `busquedas.elperuano.pe` no resuelven en esta sesión: el decreto y la norma NO
+están leídos por bytes.**
+
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -5899,6 +6058,44 @@ Participaciones regionales reportadas: **North America 37,5%** de los ingresos g
 
 **Y el número que ordena este plano no es ninguno de los anteriores: es una tijera.** La obligación de cumplimiento **subió** (BCA endurecida vigente 2026-06-01, tope canadiense, suspensión de registraciones CRICOS, regla de tasa de OPT propuesta) **en la misma ventana** en que la matrícula internacional **cayó** un **-24% agregado** en los «Big Four». El indicador vendible es por tanto el **costo de cumplimiento por estudiante internacional matriculado**, que crece por numerador y por denominador a la vez — y **se calcula con los datos del propio cliente, nunca citando el porcentaje de una encuesta como si fuera el suyo** (`T120`).
 
+
+
+#### 🆕 Pase 24 (`p1062`, 2026-12-04) — El edificio escolar, globalmente: el deber está en educación y el código está en construcción, y no se han encontrado nunca
+
+🔴 **★★★ El hallazgo que ordena el plano en las cuatro regiones a la vez.** Las **seis** consultas
+de agente del plano devuelven **cero repositorios en toda la Tierra**
+(`school condition survey agent`, `estate safety compliance LLM`,
+`school building safety agent LLM`, `facility management agent LLM education`,
+`facility inspection agent LLM`, `building inspection AI agent compliance`). 🟢 **Y una planta más
+abajo, en AEC, el sustrato es permisivo, está vivo y es nativo de agentes:** `ifc-lite`
+(**MPL-2.0**, 505★, **>100 herramientas MCP**) y `mutinybim` (**Apache-2.0**, 156★, **168
+herramientas MCP**), **ambos con push el día de este pase**, más `FragmentsUnreal`, `bim2sim`,
+`archsight-aios` y `RC-FIAP`. **882★ entre seis, y ninguno es de educación.**
+
+🟢 **Por qué esto es una oportunidad y no una queja: es la primera vez en este KB que el sustrato
+central de un plano NO obliga a abrir el derivado.** MPL-2.0 es copyleft **por fichero**;
+Apache-2.0 es limpio; y LGPL-3.0 admite el módulo propietario que enlaza (`p937`). **=> Cinco de
+seis admiten derivado cerrado**, contra el tier LMS (Moodle GPL, Open edX y Canvas AGPL) donde
+nada lo admite. **El inmueble es el plano de educación con el mejor reparto de licencias que este
+KB ha medido.**
+
+🔴 **El número que ordena la venta: la capa del lado de educación es de UN SOLO COMMIT, cinco de
+cinco** (`FixSchool` 2 ficheros/1 commit, `OKCPS-BTAM` 2/1, `smart-park-…-drill` 6/1,
+`Economia-Social-Infraestrutura-Escolar` 9/1, `fca-reconcile` 27/1). **No hay incumbente abierto
+que desplazar y no hay base que adoptar: hay un hueco con nombre.** La capa que lo cubre hoy es
+consultoría de *surveying* y CMMS propietario.
+
+🔵 **El eje publica/exige gana un tercer estado, y es el único que recluta.** Deber **cumplido**
+(Japón, 99,6%) → cero código. Deber **publicado** (Censo Escolar de Brasil, CDC2 de Inglaterra) →
+análisis académico efímero y sin licencia. Deber **recién impuesto** (NBC 105:2025 de Nepal, E.030
+2026 y emergencia declarada de Perú) → código permisivo escrito contra la norma nombrada.
+**Es la cuarta industria consecutiva que mide este eje y la primera que le encuentra el tercer
+estado.** Ver `intel/trends.md` **T128**–**T133**.
+
+🔵 **Una sola categoría abierta sirve de puente y hay que decirla: `topic:cmms` (160 repos).** Es
+donde vive la plataforma que un colegio realmente necesita, y la frase equivalente en prosa
+devuelve 7. **La categoría genérica de instalaciones está sana; la específica de educación no
+existe.** El trabajo de estudio es el mapeo entre una y el deber sectorial — que es lo revendible.
 
 ## Declared gaps
 

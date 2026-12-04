@@ -4,6 +4,121 @@ region: Global
 updated: 2026-12-04
 ---
 
+## `2026-12-04` (p1062) — **`RAAC` —el hormigón que cerró más de cien colegios en Inglaterra— devuelve 380 repositorios y el primero por estrellas es un algoritmo de aprendizaje por refuerzo; el nombre real del material devuelve 2. La capa de agentes del edificio escolar está en CERO, y las SEIS consultas del plano lo confirman. Pero el sustrato sí existe, es permisivo, y acaba de servir 268 herramientas MCP — una planta más abajo, en construcción, donde nadie de educación ha ido a buscarlo.**
+
+**Plano:** el edificio escolar como objeto de deber — **condición del inmueble**, **seguridad
+estructural/sísmica** y **el plan de emergencia y su registro**. Censo anclado antes de buscar:
+`school facilities` **0**, `estate management` **0**, `seismic` **0**, `emergency management` **0**,
+`threat assessment` **0**, `kindergarten ratio` **0** en fichas vivas. Frontera declarada contra
+`p983` (transporte casa-escuela), `p750` (salvaguarda), `p1061` (expediente de acoso) y la
+`energy-kb` (consumo del edificio, no su condición).
+
+🔴 **★★★ El hallazgo que ordena el plano: el deber está en educación y el código está en
+construcción, y no se han encontrado nunca.** Las seis consultas de agente del plano dan **CERO
+repositorios en la Tierra**: `school condition survey agent` **0**, `estate safety compliance LLM`
+**0**, `school building safety agent LLM` **0**, `facility management agent LLM education` **0**,
+`facility inspection agent LLM` **0**, `building inspection AI agent compliance` **0**. 🟢 **Y una
+planta más abajo, en AEC, el sustrato es permisivo, está vivo y es nativo de agentes:**
+[`LTplus-AG/ifc-lite`](https://github.com/LTplus-AG/ifc-lite) (**MPL-2.0** `16 726` B
+`3f3d9e0024b1`, **505★**, 135 forks, push **el día de este pase**) sirve **más de 100 herramientas
+MCP** con `--read-only` y `model_diff by_content`, y
+[`permitzip/mutinybim`](https://github.com/permitzip/mutinybim) (**Apache-2.0** `11 030` B
+`9d301b95eacc`, **156★**, push **el día de este pase**) sirve **168 herramientas MCP** cuyo propio
+README dice *«so people and AI agents can edit the same model»*. **Ambas verificadas en el árbol
+clonado, no por su README** (`ifc-lite` 23 389 ficheros con `.claude/skills/use-ifclite/` y
+`apps/viewer/src/components/mcp/`; `mutinybim` 4 255 ficheros con `AGENTS.md`,
+`docs/CONNECT-AN-AGENT.md` y `docs/reference/mcp-tools.md`). **`mutinybim` fue creado el
+`2026-11-09`: 156★ en 25 días** (`1062-A1`).
+
+🔴 **SEXTA TRAMPA DE HOMÓNIMO CONSECUTIVA DE LA FLOTA, y es la más caustica medida hasta ahora**
+(`1062-A2`). **`RAAC`** —el acrónimo del hormigón aireado que obligó a cerrar colegios en
+Inglaterra— devuelve **380 repositorios**, y el primero por estrellas es
+`nuria95/O-RAAC` (**37★**, MIT): *Offline Risk-Averse Actor-Critic*, aprendizaje por refuerzo.
+Le siguen un script de etiquetas para **cajoneras Raaco**, un **toolkit de clasificación de
+proteínas** (RAAC-PSSM) y una configuración de webpack. **El nombre real del material,
+`reinforced autoclaved aerated concrete`, devuelve 2.** **El término de la crisis y el término de
+la cosa son dos vocabularios distintos, y el que usa la prensa devuelve 190× más ruido.**
+
+🟢 **★★★ Instrumento nuevo y reutilizable: la CONSTANTE DEL CUERPO DE APACHE-2.0, `9 129` B /
+`59d8f0ba87ad`.** Este plano trajo **tres** concesiones Apache-2.0 y **ninguna** reproduce el
+canónico (`11 357` B `c71d239df917`): `archsight-aios` **`10 240` B**, `mutinybim` **`11 030` B**,
+`FragmentsUnreal` **`11 134` B`**. **Causa única leída en las tres: el apéndice tiene el hueco
+`Copyright [yyyy] [name of copyright owner]` RELLENADO** — `2026 ArchSightLabs`,
+`2026 PermitZIP and MutinyBIM contributors`, `2026 Jairo Andres Basto Picott and Arkoun Merchant` —
+que es **exactamente lo que las instrucciones de Apache mandan hacer**. 🔵 **Regla: truncar en
+`END OF TERMS AND CONDITIONS` y colapsar todo el espacio en blanco. Las cinco concesiones
+—canónica, las tres del plano y el `LICENSE.txt` de `11 585` B de Apache Superset— dan el MISMO
+cuerpo: `9 129` B, `59d8f0ba87ad`.** Cinco ficheros, cinco tamaños distintos, un solo dígito.
+
+🔴 **Y el fallo de instrumento de este pase, dicho porque casi publiqué la regla mal.** La primera
+normalización recortaba el espacio *por línea* y conservaba los saltos: daba `9 130` B en las
+cinco, **pero el dígito de `archsight-aios` NO coincidía y su recuento de líneas era `134` contra
+`150`**. La causa es que ese repo **re-fluyó el texto**: mismos caracteres, saltos en otro sitio
+(`7 717` caracteres no-blancos en ambos, idénticos). **Una normalización que conserva saltos de
+línea no sobrevive a un re-flujo; sólo el colapso total del espacio lo hace.** La versión
+publicada es la segunda (`1062-A3`).
+
+🟢 **Se replica la constante MIT de `p1061`, y se replica también su advertencia sobre el
+contador.** Borrando sólo la línea de copyright, **7 de 7 concesiones MIT de este plano dan
+`1 037` B exactos** —`FixSchool`, `fca-reconcile`, `smart-park-…-drill`, `Open-Source-CMMS`,
+`trier-os`, `RC-FIAP` y el repo de Nepal— con ficheros completos que van de `1 065` a `1 074` B.
+🔵 **Y `wc -l` devuelve `20` donde `p1061` dijo `21` con `splitlines()`: es la misma trampa que
+`p1061` registró, reproducida sin buscarla.** La constante es real; el contador no es el mismo.
+
+🔴 **DECIMOCUARTA FORMA DE DEFECTO: el fichero de `14` B que es un `404` con cuerpo.**
+`liberusoftware/project-maintenance-laravel-filament` publica su concesión en **`LICENSE.md`**, no
+en `LICENSE`. Un `curl` sin comprobar el código de estado trajo **`14` B,
+`sha256₁₂ d5558cd419c8`, contenido literal `404: Not Found`** — **la misma firma de 14 bytes que
+`p975` registró**, re-derivada aquí por accidente. 🟢 **Lo decisivo: mi PRIMER medidor no cayó
+porque comprueba `%{http_code}` y sólo acepta `200`; el SEGUNDO cayó porque no lo comprueba.**
+El defecto no está en el servidor: está en el fetch que no lee el estado (`1062-A4`).
+
+**El tier de agentes del plano, con las filas reales que sí existen y dichas como son.** **No se
+rellenó la tabla.** Sólo hay **tres** artefactos que puedan llamarse agente o asistente en todo el
+plano, y **los tres son de una sola entrega**:
+[`liul85995-spec/smart-park-multimodal-emergency-drill`](https://github.com/liul85995-spec/smart-park-multimodal-emergency-drill)
+(**MIT** `1 071` B `899cd1b68ec0`, 0★) promete *«multimodal large models, digital twin, real-time 3D»*
+para simulacros de colegio y fábrica y son **6 ficheros en 1 commit**;
+[`raj-tyagi/fire-drill-assistant`](https://github.com/raj-tyagi/fire-drill-assistant) (**MIT**
+`1 066` B `7b6384304d2e`, 2★) es Dijkstra sobre plantas, sin modelo;
+[`ArchSightLabs/archsight-aios`](https://github.com/ArchSightLabs/archsight-aios) (**Apache-2.0**,
+37★) es el único multi-agente real —BIM, IFC, RAG, GraphRAG, revisión de código normativo— **y es
+de construcción, no de educación, y lleva sin push desde `2026-09-16`**.
+
+🔴 **★★★ La medida que impide vender esto como adopción: TODA la capa del lado de educación es de
+UN SOLO COMMIT.** Medido en el árbol, no por metadatos: `FixSchool` **2 ficheros / 1 commit**;
+`OKCPS-BTAM` **2 / 1**; `smart-park-…-drill` **6 / 1**; `Economia-Social-Infraestrutura-Escolar`
+**9 / 1**; `fca-reconcile` **27 / 1**. **Cinco de cinco.** Es la clase *«publication event, not a
+project»* que `p979` abrió con dos repos; aquí se mide como **propiedad de un tier entero**
+(`1062-A5`). **Ninguno de los cinco es adoptable; se publican como evidencia de que la demanda
+tiene nombre, no como punto de partida.**
+
+**Suministro por región.** **North America** aporta el único artefacto del lado de la institución
+—`Kmdelaney/OKCPS-BTAM`, el rastreador de amenazas del distrito de Oklahoma City contra el
+protocolo BTAM— **y NO tiene concesión** (6 nombres de fichero sondeados). **EMEA** aporta **cero
+repositorios del plano**: `Condition Data Collection school` **0**, y el régimen más detallado del
+mundo (ver `intel/market.md`) no ha producido una línea de código abierto. **APAC** aporta el
+clúster **nepalí**, dos repos MIT de `2026` contra la norma **NBC 105:2025**
+(`nirajkyadav/…Pre-Code-Building-in-Nepal` **5★**, `kamalshrestha499/…` 1★), y **`学校 耐震`
+—«colegio» + «antisísmico» en japonés— devuelve CERO repositorios en la Tierra** pese a que Japón
+tiene el **99,6%** de su parque escolar reforzado. **LATAM** vuelve a ser el canal vivo y vuelve a
+estar sin licenciar salvo dos: `anturojas603-star/FixSchool` (**MIT**, Perú/Chile por el habla) y
+`viniciuspassosufmg/Economia-Social-Infraestrutura-Escolar` (**MIT**, UFMG, indicador sobre el
+Censo Escolar), contra `antopirovani/…misiones-`, `josevallecillo95/DIGECEBI`,
+`dayronlalay8/qgis-plugin-localizacion-escolar` y `EdisonC-Dev/escola-inteligente-django`, **los
+cuatro sin concesión**.
+
+**QA del pase:** **20 de 20 URLs resueltas con `git ls-remote --symref` al publicar, 0 muertas**;
+las 18 concesiones leídas por bytes con el código de estado comprobado; **controles positivos
+obligatorios ejecutados y uno de ellos cazó la trampa que `p1061` mandó vigilar** —
+`axios/axios` tiene su rama por defecto en **`v1.x`**, no en `main`, y `apache/superset` en
+`master`, de modo que una rama fijada a mano habría dado dos `404` falsos; `BIM2SIM/bim2sim`
+resolvió a **`development`** por la misma vía. **Hueco de canal declarado: `gov.uk`,
+`lis.virginia.gov`, `gob.pe` y `busquedas.elperuano.pe` no resuelven en esta sesión** (`curl`
+devuelve `HTTP 000`; `WebFetch` devuelve `getaddrinfo ENOTFOUND`), **duodécimo pase consecutivo de
+la flota sin texto regulatorio primario**: todo lo legal de este pase es evidencia de fragmento de
+búsqueda con la fuente nombrada, no texto leído.
+
 ## `2026-12-04` (p1061) — **`title ix` ordenado por estrellas devuelve una lista de canales IPTV de 78★; `校园霸凌` devuelve una lista de libros de 26 885★ y un tutorial de x86 de 5 475★. Cuatro de seis consultas de agente del plano devuelven CERO repositorios en la Tierra. Y el mejor activo —MIT, una estrella, 19 jurisdicciones leídas íntegras— re-derivó por su cuenta la regla «citation, not decision» que esta base ya tenía escrita.**
 
 **Plano:** el deber institucional de prevenir y responder al acoso y a la violencia de género en
