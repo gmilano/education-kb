@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # Foundational repos — education
@@ -2078,3 +2078,72 @@ Tres cuerpos de derecho, tres industrias, un mecanismo. **Lo que el Estado publi
 - **Ninguna herramienta abierta toca PRISMS** ni el National Code australiano.
 - **Cero repositorios de origen LATAM** en las trece direcciones medidas, y la causa es estructural, no de madurez: ver `1006-R4`.
 - **No se buscó** tooling para Japón, Corea, China, India ni Nueva Zelanda en este plano — **hueco de mi cobertura, declarado, no ausencia en el derecho de esos países**.
+
+## El sustrato del expediente de acoso y violencia de género — añadido `p1061`
+
+**Pase 23, 2026-12-04.** Todas las filas **leídas por bytes este pase**: rama resuelta con
+`git ls-remote --symref`, concesión descargada de `raw.githubusercontent.com` y `sha256`
+calculado sobre el fichero. 🔴 **Lee primero el aviso de `1061-F1`: hay un fallo de instrumento
+registrado en este pase que fabricaba "SIN CONCESIÓN" para repos que sí la tienen.**
+
+**Seis filas porque hay seis repositorios fundacionales reales**; el lado institucional del plano
+tiene **exactamente uno** permisivo y se dice así.
+
+| Repo | Licence (byte-read) | Branch · path | Bytes · `sha256₁₂` | Role |
+|---|---|---|---|---|
+| https://github.com/globaleaks/globaleaks-whistleblowing-software | **AGPL-3.0 + Términos Adicionales §7(b)+§7(c)** — `34 604` B de AGPL **+ `6 568` B de términos añadidos** | `stable` · `LICENSE` | 41 172 · `0492c2f65ef0` | El sustrato de denuncia anónima de referencia: 1 531 ★, 355 forks, push `2026-12-02`. 🔴 **No permite *white-label*: retirar la atribución exige consentimiento ESCRITO de Whistleblowing Solutions I.S. SRL, y un fork con 6 meses de retraso debe mostrar en cada pantalla que «might include security vulnerabilities».** Se adopta como **arquitectura de referencia del canal**, no como base del entregable |
+| https://github.com/freedomofpress/securedrop | **AGPL-3.0**, publicada como `NOASSERTION` — `108` B de aviso de copyright **antes** de la cabecera AGPL, que cae en la línea 4 | `develop` · `LICENSE` | 34 629 · `f89cc87755a0` | 3 900 ★, 728 forks, push `2026-12-03`. El modelo de amenaza de entrega anónima más auditado que existe. 🔴 **Defecto de metadatos nº 14 de esta base: la etiqueta no sirve ni para aceptar ni para descartar; hay que leer el fichero** |
+| https://github.com/albertogalvez-dev/Convive | **MIT** — `Copyright (c) 2026 Alberto Gálvez Aguado` | `main` · `LICENSE` | 1 079 · `3eb1c77ef1bf` | 🟢 **El único repositorio permisivo del LADO DE LA INSTITUCIÓN en todo el plano.** 1 080 ficheros, PHP + Angular, infraestructura de producción. Modela **19 jurisdicciones** con `territory · authority · version · URI · dates` y **20 tests de aislamiento territorial**. Creado `2026-07-13`, push `2026-11-30` |
+| https://github.com/CaiMingshen/AI-School-Bullying-Prevention-Zhitong-Guardian-Shield---Based-on-ML.NET | **BSD-2-Clause** — `Copyright (c) 2025, 蔡明燊（CL 工作室）` | `main` · `LICENSE` | 1 316 · `e473bf8c15cd` | El único activo permisivo de origen **APAC** del plano. Detección con ML.NET. 1 ★, 1 fork, sin push desde `2025-08-19`: **referencia, no dependencia** |
+| https://github.com/delpino10/Questionario-Acoso-Escolar | **Apache-2.0** canónico | `main` · `LICENSE` | 11 357 · `c71d239df917` | Instrumento de cribado de acoso escolar. 🟢 **Calibración positiva: `c71d239df917` es el Apache-2.0 canónico re-derivado de forma independiente aquí, en una QUINTA industria** |
+| https://github.com/viniciosconte045/PI.Convivencia-Escolar-e-Comunica-o | **CC0-1.0** — dedicación al dominio público | `main` · `LICENSE` | 7 048 · `a2010f343487` | Proyecto integrador brasileño en C#, creado `2026-11-12`. 🔵 **El único CC0 del plano: sin obligación de atribución ni de copyleft, pero también sin comunidad ni mantenimiento — se cosecha el contenido, no el código** |
+
+### `1061-F1` — ★ FALLO DE MI PROPIO INSTRUMENTO QUE HABRÍA PUBLICADO NUEVE HALLAZGOS FALSOS
+
+**Se dice porque cambia el método de la flota, no porque sea anecdótico.** La primera pasada de
+lectura de concesiones resolvía la rama por defecto con `gh api repos/{owner}/{repo} --jq .default_branch`.
+🔴 **En esta sesión ese endpoint está RESTRINGIDO al ámbito de repositorios concedido, y para
+cualquier repo ajeno devuelve un JSON de error — no un fallo.** Ese blob se interpolaba en la URL
+de `raw.githubusercontent.com`, toda URL quedaba malformada y **las 10 sondas de nombre de fichero
+devolvían 404 para los 9 repositorios**. El veredicto impreso fue
+**«NO GRANT: 10 filename probes, 10 x 404» para los nueve, GlobaLeaks y SecureDrop incluidos.**
+
+🟢 **Lo que lo cazó no fue el instrumento, fue el conocimiento previo del plano:** GlobaLeaks
+*tiene* AGPL, eso es verificable de memoria, así que un «sin concesión» sobre GlobaLeaks sólo
+podía ser un defecto del medidor. **Si el plano hubiera sido uno donde no tuviera expectativa
+previa, los nueve falsos negativos se habrían publicado como hallazgos, y "no existe concesión
+permisiva" es exactamente la clase de frase que esta base vende.**
+
+🔴 **REGLA PARA LA FLOTA, OBLIGATORIA: resolver la rama por defecto con
+`git ls-remote --symref <url> HEAD`, NUNCA con `gh api repos/{owner}/{repo}`, que está fuera de
+ámbito para repos no adjuntos.** Y **todo barrido de ausencia necesita un CONTROL POSITIVO
+conocido en la misma corrida**: si el control positivo también sale «ausente», el barrido está
+roto y no hay hallazgo. Con la rama corregida, 6 de 9 tenían concesión.
+
+### `1061-F2` — El lado del deber está vacío y el lado publicado está poblado: TERCERA industria consecutiva
+
+`education 22` (`p1006`) formuló que *el código abierto se posa donde el Estado PUBLICA y
+desaparece donde el Estado EXIGE*, tras `retail` (fondos comerciales) y `travel` (especies
+protegidas). 🟢 **Este plano lo CONFIRMA y añade el caso más limpio de los cuatro**, porque aquí
+el mismo cuerpo legal tiene ambos lados:
+
+- **Lado publicado (EE.UU.):** el *Annual Security Report* Clery y la lista de investigaciones
+  abiertas de la OCR son difusión obligatoria del Estado → **existen raspadores**:
+  `adamrossnelson/CleryData` (**MIT**), `beechnut/title_nine` («*Scrapes Title IX investigation
+  data, updates an API, and pushes out notifications*»), `joshua-eaton/Title-IX-investigations`.
+- **Lado del deber (EE.UU.):** tramitar el expediente con audiencia en vivo y contrainterrogatorio
+  que exige la norma de 2020 → **cero repositorios**. Lo cubren `Maxient` y `Symplicity Advocate`,
+  ambos propietarios.
+
+🔴 **Y los tres raspadores del lado publicado están SIN CONCESIÓN salvo `CleryData`, y ninguno
+tiene push desde 2021.** El lado que el Estado alimenta con datos produce código efímero de
+periodista y de investigador; el lado que el Estado obliga a ejecutar produce licencias de pago.
+
+### `1061-F3` — Huecos buscados y vacíos (no asumidos)
+
+Se buscó y **no se encontró nada**, con la consulta dicha: `protocolo acoso universidad`
+**0 repositorios**; `sexual harassment university created:>2026-10-01` **0 repositorios creados
+en la Tierra en dos meses**; `incident reporting school open source` **2 resultados y ninguno es
+del plano** (una política de privacidad y un análisis de barrios de Austin). **No se buscó en
+profundidad:** canal en francés, alemán, italiano ni hindi; y **no se midió** si Moodle o Canvas
+tienen *plugin* de expediente disciplinario — declarado como hueco de cobertura, no como ausencia.

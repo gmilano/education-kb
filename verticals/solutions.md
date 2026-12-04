@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # Vertical solutions — education
@@ -1237,3 +1237,46 @@ Es el patrón `gozer` de retail 23 (el comprador publica el transporte y declina
 **Ninguna de las dos plataformas es permisiva.** OpenEduCat es **LGPL-3.0** —no MIT, pese a lo que sugiere su posicionamiento «open source»— y su `LICENSE` de 8.241 B **confirma por bytes el defecto que `p988` registró**: afirma que el texto de la GPL «is included at the bottom as well» y **no puede estarlo**, porque la GPL-3.0 mide 35.147-35.149 B y el fichero completo son 8.241 B; su primera línea delega además en un `COPYRIGHT` que devuelve 404. openSIS es **GPL-2.0**.
 
 Consecuencia de ingeniería, no de opinión: **el módulo de patrocinio no se forkea dentro de OpenEduCat si el entregable tiene que ser propietario.** LGPL permite enlazar desde código propietario, pero un módulo Odoo **no enlaza: deriva**. El patrón que sí cierra es el de `P533`: **el expediente de cumplimiento como servicio propio del estudio, con la plataforma operada para el cliente y leída por API**, nunca extendida en el árbol.
+
+## El expediente de acoso y violencia de género — plataformas reales — añadido `p1061`
+
+**Pase 23, 2026-12-04.** La capa de plataforma de este plano es **la más desequilibrada que esta
+ficha ha registrado**: los incumbentes son propietarios y están consolidándose, y el único
+sistema abierto del lado de la institución tiene una estrella.
+
+| Platform | Repo | Licence | Where it is strong | AI layering seam |
+|---|---|---|---|---|
+| **GlobaLeaks** | https://github.com/globaleaks/globaleaks-whistleblowing-software | **AGPL-3.0 + §7(b)/(c)** | El canal de recepción anónima: Tor, buzones por destinatario, custodia cifrada. Implantado en administraciones y universidades de EMEA | Receptor de la denuncia; el triaje se acopla **por fuera**, leyendo su API. 🔴 **No se puede marcar blanco ni retirar «Powered by GlobaLeaks» sin consentimiento escrito, y un fork con 6 meses de retraso debe autodeclararse posiblemente insegura en cada pantalla** |
+| **SecureDrop** | https://github.com/freedomofpress/securedrop | **AGPL-3.0** (etiquetada `NOASSERTION`) | Entrega anónima con el modelo de amenaza más duro del sector; estación de trabajo sobre Qubes | Sólo recepción. Útil como **referencia del modelo de amenaza** cuando el denunciante teme a la propia institución — el caso que distingue este plano del de salvaguarda |
+| **Convive** | https://github.com/albertogalvez-dev/Convive | **MIT** | Comunicación sin cuenta + expediente interno con **protocolo territorial citado** (19 jurisdicciones españolas, fuente · autoridad · versión · URI) | 🟢 **La única costura permisiva del plano.** El catálogo de tareas por territorio es el punto de inyección natural de un asistente que *redacta* y *nunca determina* — su propia regla «citation, not decision» ya lo exige |
+| **Maxient** | 🔴 propietario, sin repositorio | propietaria | **El incumbente de facto en EE.UU.**; se le atribuyen **1 400+ instituciones de educación superior**. Expediente de conducta, bienestar y Title IX | Sin costura abierta. Se integra por exportación; es el sistema **a cuyo lado** se construye, no el que se sustituye |
+| **Symplicity Advocate** | 🔴 propietario, sin repositorio | propietaria | Conducta y Title IX; el proveedor declara **350+ clientes**, mientras una página anterior suya decía **270+** 🔴 (**autoinforme inconsistente del propio proveedor**) | 🔴 **Hecho de estructura de mercado, feb-2026: Advocate pasó a VOLARIS, grupo operativo de CONSTELLATION SOFTWARE** — el nº 2 del plano está dentro de un adquirente serial, con lo que eso implica para precio y hoja de ruta |
+| **Case IQ** | 🔴 propietario, sin repositorio | propietaria | Comercializa expediente **Title IX** junto a conducta y adaptaciones curriculares | Sin costura abierta |
+| **Culture Shift** / **Elker** | 🔴 propietarios, sin repositorio | propietarias | Nicho **regulatorio** y es lo que los hace relevantes: Culture Shift se posiciona explícitamente sobre la **condición E6 del OfS** (Reino Unido) y Elker sobre el **Código GBV** australiano | Sin costura abierta. 🔵 **Su existencia es la prueba de mercado del plano: hay proveedor dedicado POR RÉGIMEN, lo que confirma que el régimen —no la pedagogía— es lo que se compra** |
+| **Moodle · Canvas · Open edX** | https://github.com/moodle/moodle · https://github.com/instructure/canvas-lms | GPL-3.0 / AGPL-3.0 | El LMS es donde ya está la identidad del estudiante y el grupo-clase | 🔴 **Hueco declarado, NO medido en este pase:** no se comprobó si existe *plugin* de expediente disciplinario para ninguno de los tres. El LMS **no** es el sistema de expediente y no se debe vender como tal |
+
+### `1061-V1` — Ninguna plataforma abierta del plano produce el ARTEFACTO que el regulador pide
+
+**Medido, y es la asimetría que define la capa.** Los cuatro regímenes de este plano exigen cosas
+distintas y **ninguna de ellas es "un buzón"**: el OfS pide una **«single comprehensive source of
+information»** publicada; el Código australiano fija **7 estándares exigibles** con penalizaciones
+civiles; la norma estadounidense de 2020 exige **audiencia en vivo con contrainterrogatorio**; la
+Ley Micaela exige **constancia de formación obligatoria por persona**.
+
+🟢 `GlobaLeaks` y `SecureDrop` resuelven **la recepción**, que es la parte que ya estaba resuelta.
+🔴 **Ninguno de los dos produce el expediente, ni la publicación, ni el registro de formación, ni
+la estadística anual** — y ésos son los artefactos sancionables. `Convive` es el único que modela
+el expediente, y lo hace para **un** régimen (España, por comunidad autónoma). **=> El hueco de la
+capa de plataforma no es el canal: es TODO LO QUE PASA DESPUÉS DEL CANAL.**
+
+### `1061-V2` — El gate de este plano es el QUINTO del catálogo, y es el INCUMBENTE A ÉXITO
+
+Aplicando el catálogo de la flota (acreditación · incorporación/nacionalidad ·
+certificación/lista aprobada · incumbente a éxito · artefacto de esquema de un tercero): **aquí no
+hay barrera legal ni certificación — cualquiera puede escribir un sistema de expediente.** La
+barrera es que **el comprador ya tiene uno, es el sistema de registro de un dato jurídicamente
+sensible, y migrarlo implica mover expedientes abiertos con obligaciones de retención y
+confidencialidad**. Es el gate de `retail 23`, el **incumbente a éxito**, en su forma más dura:
+`Maxient` con 1 400+ instituciones y ahora `Advocate` respaldado por Constellation.
+🔵 **Se dislodga por el borde, no por el centro: el régimen NUEVO (Código australiano para
+proveedores no universitarios desde 2027, E6 del OfS) es donde no hay sistema instalado todavía.**

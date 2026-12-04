@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # Market intelligence — education
@@ -93,6 +93,36 @@ document — legal text, ministry circular, analyst PDF or press release — can
 environment at all**, so *every* figure in this file is snippet-sourced **by construction** and
 cannot be upgraded here by any number of further passes. Figures added by `p930` are marked
 🟡 **`SNIPPET-ONLY`** where the source host was unreachable for verification.
+
+
+### El expediente de acoso y violencia de género — el plano NO tiene cifra propia, y se dice en vez de rellenarla — añadido `p1061`
+
+🔴 **No existe dimensionamiento público del software de expediente de acoso/Title IX en educación.**
+Se buscó explícitamente y lo que hay es la categoría **genérica** de *case management software*,
+con dos firmas y dos cifras para el mismo año: **9,3 MM USD (Research and Markets, 2026, CAGR 12,7 %
+a 2032)** y **10,1 MM USD (Grand View Research, 2026)** — diferencial ~**1,09×**, el más estrecho
+que esta ficha ha registrado, y **aun así ninguna de las dos aísla educación ni cumplimiento**.
+🔴 **Los proveedores que esas categorías nombran no son actores de este plano: no presentar ninguna
+de las dos cifras como «el mercado del expediente de acoso».**
+
+🔵 **Dos avisos de unidades, porque esta base ya tiene la regla de «rango con el alcance nombrado»:**
+un informe de *accreditation management software* da **989,72 millones USD** para 2026 **y rotula esa
+misma cifra en miles de millones en su propia tabla** — unidades no fiables, no citable; y el
+*catálogo y plan de estudios* de educación superior (**3,98 MM USD**, 2026) es **otra categoría**, no
+un sustituto.
+
+🟢 **Lo que sí se puede medir y es lo que se le ofrece al cliente:** el universo se cuenta de abajo
+arriba — **instituciones en ámbito × jurisdicciones con régimen propio × expedientes abiertos**. Y
+hay dos anclas de penetración reales del lado propietario: **Maxient, 1 400+ instituciones de
+educación superior**, y **Symplicity Advocate, «350+ clientes» según el proveedor — mientras una
+página anterior suya dice «270+»** 🔴 (**autoinforme inconsistente del propio proveedor: usar como
+orden de magnitud, nunca como dato**).
+
+🔵 **Hecho de estructura de mercado con consecuencia directa, feb-2026: Symplicity Advocate pasó a
+VOLARIS, grupo operativo de CONSTELLATION SOFTWARE**, conservando marca y sede. El nº 2 del plano
+está dentro de un adquirente serial — lo que históricamente significa subida de precio de
+renovación y hoja de ruta conservadora, y por tanto **una ventana de desplazamiento en renovación**
+que no existía antes.
 
 ## Key players
 
@@ -1121,6 +1151,35 @@ from discovery.
 
 **La mitad económica, que es la que abre la conversación.** Proyección para el otoño 2026 en EE.UU.: **hasta US$3.400 millones** de contribución económica directa perdida y **hasta 40.000 puestos**, sobre una caída estimada del **9,5%** de la matrícula internacional (análisis preliminar de NAFSA). Para contexto —y **no es comparable**, porque una cifra es gasto directo proyectado y la otra es contribución total— se reporta que los estudiantes internacionales aportarían **US$38.300 millones** y sostendrían **294.000 empleos** en 2026-27. Caídas medidas en la admisión enero-marzo 2026 (Studyportals/NAFSA, 254 universidades, 36 países): EE.UU. **másters -24%**, **grados -20%**; Canadá **grados -24%**, **másters -19%**. El **84%** de los encuestados de EE.UU. y Canadá nombra la política gubernamental restrictiva como la mayor barrera.
 
+
+
+#### El expediente de acoso y violencia de género — North America — añadido `p1061`
+
+**El régimen se REESCRIBIÓ hacia atrás, y eso convierte el trabajo en remediación, no en
+implantación.** La norma Title IX de 2024 fue **anulada a nivel nacional el 2025-01-09**
+(*Tennessee v. Cardona*), y el Departamento de Educación publicó el **2026-09-29** la
+*Recodification of Title IX Rules* en el Federal Register, que **deroga las enmiendas de 2024 y
+restaura el texto previo**. 🔴 **Lo que eso significa operativamente: la norma vigente es la de
+2020, con definición de acoso más estrecha, ámbito jurisdiccional más estrecho y —la parte que
+decide la arquitectura— AUDIENCIA EN VIVO CON CONTRAINTERROGATORIO en el nivel postsecundario.**
+Se reporta además que la recodificación **no reinstaura el periodo de adaptación** que la norma de
+2020 traía, y que el texto restaurado **omite** la frase de § 106.45(b)(6)(i) anulada en 2021.
+⚠️ **Toda política redactada contra el texto de 2024 necesita revisión línea a línea**, y esa
+revisión es el trabajo facturable inmediato. ⚠️ **No leído en forma primaria:** ni el Federal
+Register del 2026-09-29 ni la sentencia; fuentes = despachos de abogados (`T127`).
+
+**Suministro abierto: sólo del lado que el Estado publica, y muerto.** `adamrossnelson/CleryData`
+(**MIT**, Stata, sin push desde `2021-01-11`), `beechnut/title_nine` (sin concesión, 2016) y
+`joshua-eaton/Title-IX-investigations` (sin concesión, 2017) **raspan la difusión obligatoria del
+Estado**; del lado del deber hay **cero repositorios** (`1061-F2`). Los incumbentes son
+propietarios: **Maxient** (se le atribuyen **1 400+ instituciones de educación superior**),
+**Symplicity Advocate** (**ahora en Volaris / Constellation Software desde feb-2026**) y **Case IQ**.
+
+**Oportunidad, y es de calendario:** la remediación retrospectiva de políticas contra el texto
+restaurado de 2020, con el **eje de los 50 estados** sobre una norma federal única (`T125`), más la
+reconstrucción del procedimiento de audiencia. 🔴 **Lo que no se vende aquí: automatizar la
+determinación.** La norma de 2020 exige audiencia en vivo y contrainterrogatorio — es trabajo de
+persona, y el producto se detiene en la cita (`P541`).
 
 ### EMEA
 
@@ -2640,6 +2699,41 @@ self-hostable campus bridge.
 **Hueco declarado, no ausencia:** **no encontré un régimen de patrocinio institucional equivalente a nivel de la UE** —la competencia sigue siendo nacional— y **no busqué** los regímenes de Alemania, Países Bajos, Irlanda ni España para este plano. **Oferta abierta de origen EMEA en el plano: cero repositorios.**
 
 
+
+#### El expediente de acoso y violencia de género — EMEA — añadido `p1061`
+
+**La región que escribió el único código permisivo del plano, y lo escribió una persona, no un
+regulador.** La **condición E6** del Office for Students (Reino Unido) está **plenamente en vigor
+desde el 2025-08-01** y es el régimen más preciso de los cuatro en cuanto a artefacto: exige una
+**«single comprehensive source of information»** sobre cómo el proveedor trata estos casos
+(E6.2), que quede claro **cómo denunciar**, alcance explícito a interacciones
+**personal→estudiante y estudiante→estudiante**, un equilibrio con la libertad de expresión lawful
+(E6.8) y **prohibición de cláusulas contractuales que impidan denunciar** (E6.10) — con los NDA
+sobre estas materias ya vetados desde sep-2024. Monitorización **basada en riesgo**, con sanciones
+o multas posibles. ⚠️ **No leído en forma primaria:** el texto de E6 en `officeforstudents.org.uk`;
+fuentes = despachos, consultoras y Advance HE (`T127`). Se reporta preparación **desigual** en el
+sector (HEPI).
+
+🟢 **El activo técnico del plano entero es de aquí y es español:**
+[`albertogalvez-dev/Convive`](https://github.com/albertogalvez-dev/Convive) (**MIT**, `1 079` B
+`3eb1c77ef1bf`, push `2026-11-30`), **el único repositorio permisivo del lado de la institución en
+todo el plano**, con **19 jurisdicciones** modeladas —17 comunidades autónomas más Ceuta y
+Melilla—, cada una contra **su protocolo publicado leído íntegro (27 a 88 páginas)**, y **20 tests
+de aislamiento territorial**. 🔴 **Y la asimetría de escala que hay que decirle al cliente: lo
+mantiene UNA PERSONA y tiene UNA ESTRELLA.** Se adopta su **modelo de datos** (es MIT, se puede), no
+su capacidad de soporte.
+
+**El canal maduro también es de EMEA y también es el problema:** `globaleaks` (Hermes Center +
+Whistleblowing Solutions I.S. SRL, Italia) con **`6 568` B de Términos Adicionales §7(b)/(c)** que
+**impiden la marca blanca sin consentimiento escrito** (`P538`).
+
+**Oportunidad:** paquete E6 para proveedores del Reino Unido —la publicación exigida, el canal y la
+trazabilidad de la prohibición de NDA— construido sobre el modelo territorial de `Convive`.
+🔵 **Y la prueba de mercado de que el régimen es lo que se compra: existe proveedor propietario
+dedicado a E6 (`Culture Shift`), no un suite genérico.** ⚠️ **Hueco declarado:** no se localizó
+material de transposición ni régimen equivalente para Alemania, Francia, Italia ni Países Bajos, y
+no se buscó en esos idiomas.
+
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -4108,6 +4202,39 @@ engagement that must satisfy a regulator and a curriculum at once.
 **Huecos declarados (de mi cobertura, no del derecho):** **no busqué** régimen ni tooling para **Japón, Corea, China, India ni Nueva Zelanda** en este plano.
 
 
+
+#### El expediente de acoso y violencia de género — APAC — añadido `p1061`
+
+**La región con el régimen más duro y con una fecha a cuatro semanas de este pase.** El *National
+Higher Education Code to Prevent and Respond to Gender-based Violence* de Australia es
+**instrumento legislativo `F2025L01251`, registrado el 2025-10-17** bajo la *Universities Accord
+(…) Act 2025*, y fija **7 estándares exigibles** aplicables a **todo el estudiantado y todo el
+personal** del proveedor. **Entrada en vigor escalonada: 2026-01-01 para universidades (Table A y
+Table B de la *Higher Education Support Act 2003*) y 🟢 2027-01-01 para el RESTO de proveedores
+registrados en TEQSA.** Las **penalizaciones civiles, requerimientos de cumplimiento e
+interdictos** comienzan **6 meses después** de la fecha de inicio aplicable, y el incumplimiento
+persistente puede **comprometer el acceso al Commonwealth Grant Scheme y a HELP**. Existe además
+un **National Student Ombudsman** operativo desde feb-2025.
+
+⚠️ **Discrepancia registrada y NO resuelta, y afecta directamente al alcance de un contrato
+(`T127`):** sobre quién entra en la cohorte de 2026, el Departamento de Educación y Study Assist
+dicen **universidades (Table A/B)**; `source.com.au` dice *«universities and non-self-accrediting
+higher education institutions»*; Elker dice *«universidades públicas y un grupo pequeño de
+privadas»*. **Tres recortes distintos del mismo umbral: hay que leer `F2025L01251` en
+`legislation.gov.au` antes de cotizar.** No se leyó en forma primaria en este pase.
+
+**Suministro:** un único activo permisivo,
+[`CaiMingshen/AI-School-Bullying-Prevention-Zhitong-Guardian-Shield---Based-on-ML.NET`](https://github.com/CaiMingshen/AI-School-Bullying-Prevention-Zhitong-Guardian-Shield---Based-on-ML.NET)
+(**BSD-2-Clause**, `1 316` B `e473bf8c15cd`, titular `蔡明燊（CL 工作室）`, sin push desde
+`2025-08-19`) y `ziming8431/Anonymous-Sexual-Harassment-Reporting-Platform` (**MIT**, 0★).
+🔴 **Cero repositorios australianos del plano**, y el término chino es inutilizable como consulta
+(`1061-A3`: `校园霸凌` devuelve una lista de libros de **26 885★**).
+
+🟢 **Oportunidad, y es la mejor del plano porque es el único borde sin incumbente instalado
+(`P539`): los proveedores TEQSA NO universitarios, que entran el 2027-01-01 y nunca tuvieron que
+cumplir el Código.** Las universidades Table A/B entraron hace once meses y ya compraron. El reloj
+de penalizaciones de esa cohorte cae a mediados de 2027, lo que fija el calendario de entrega.
+
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -5414,6 +5541,39 @@ the nine-year-old academic system of a Brazilian **state** university.
 
 **La consecuencia comercial, que es la parte útil:** la oportunidad LATAM de este plano **no es cumplir un régimen de patrocinio, es servir al lado emisor** — producir los artefactos que los patrocinadores de NA, EMEA y APAC están **obligados a verificar**: cartas de aceptación verificables (lo que Canadá ahora exige validar), expedientes financieros y convalidación de credenciales. Es exactamente donde están apareciendo los agentes de consultora, y **ninguno tiene licencia usable**: `ummamajamal/ADMITCREW-Agentic-Teams-for-Admissions.` y `shahzeb-227-khan/TrueSeat` **sin licencia alguna**, y `caijimiao345/study-abroad-planner` (7★, el más estrellado del plano) en **CC BY-NC-SA 4.0**, cuyo *NonCommercial* lo **excluye del trabajo de cliente**. **Greenfield con licencia limpia y comprador identificado: la consultora emisora y el ministerio, no la universidad receptora.** Se detalla en `P536`.
 
+
+
+#### El expediente de acoso y violencia de género — LATAM — añadido `p1061`
+
+**LATAM rompe el patrón de esta base HACIA ARRIBA en suministro, y hacia un artefacto distinto en
+obligación.** 🟢 **El canal hispanohablante es el más vivo del plano entero**, medido:
+`CvmiloM/Capstone` (Chile, «plataforma web multiestablecimiento para el seguimiento y la
+trazabilidad» de convivencia escolar, **push `2026-12-03`, el día anterior a este pase**),
+`blackbosstom/Bitacorapp` y `square0108/IS2-2026-1`. 🔴 **Y ninguno de los tres tiene licencia:
+`10` sondas de nombre × `404` sobre rama resuelta. Se copia la idea, no el código.** Lo permisivo
+de origen latinoamericano es menor pero real: `delpino10/Questionario-Acoso-Escolar`
+(**Apache-2.0** canónico `c71d239df917`) y `viniciosconte045/PI.Convivencia-Escolar-e-Comunica-o`
+(**CC0-1.0**, Brasil, creado `2026-11-12`).
+
+**La obligación regional es de otra naturaleza, y es la más fácil de los cuatro regímenes:** la
+**Ley 27.499 «Ley Micaela»** (Argentina) exige **capacitación obligatoria en género** a quien se
+desempeña en el ámbito público, y las universidades la están ejecutando **ahora** — cohortes 2026
+verificadas en **UNLP, UNC, UNCUYO, UNPSJB** (30 h acreditadas, inicio `2026-06-27`) y **UNSa**
+(jornadas de actualización para autoridades). La **UNC** la extendió **al claustro estudiantil** por
+**Ordenanza HCS 3/2024** (sobre la Resolución HCS 208/2019, vigente desde 2019) y la encadena con un
+curso de **violencia digital** por la **Ley 27.736 «Ley Olimpia»**.
+
+🔵 **Por qué esto importa más de lo que parece: el artefacto es una CONSTANCIA, no un expediente —
+nominal, contable y NO confidencial.** Por eso **no choca con la obligación de no difundir que
+`T124` identifica como la causa de que el resto del plano no tenga capa abierta**. Es la cabeza de
+puente: se construye sobre el LMS que la universidad ya tiene, entrega en semanas y deja instalado
+el eje territorial de `P537` (`P540`).
+
+⚠️ **Huecos declarados de LATAM en este plano, buscados y no encontrados:** no se localizó régimen
+institucional fechado de expediente de acoso para **Brasil, México, Chile, Colombia ni Uruguay**;
+`protocolo acoso universidad` devuelve **0 repositorios**; el texto de la Ley 27.499 **no se leyó en
+forma primaria**; y **ninguna administración educativa latinoamericana publica código ni esquema de
+este plano** — igual que ninguna de las otras tres regiones, que es justamente el punto de `T124`.
 
 ### Global
 

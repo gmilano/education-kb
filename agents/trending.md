@@ -1,8 +1,101 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-03
+updated: 2026-12-04
 ---
+
+## `2026-12-04` (p1061) — **`title ix` ordenado por estrellas devuelve una lista de canales IPTV de 78★; `校园霸凌` devuelve una lista de libros de 26 885★ y un tutorial de x86 de 5 475★. Cuatro de seis consultas de agente del plano devuelven CERO repositorios en la Tierra. Y el mejor activo —MIT, una estrella, 19 jurisdicciones leídas íntegras— re-derivó por su cuenta la regla «citation, not decision» que esta base ya tenía escrita.**
+
+**Plano:** el deber institucional de prevenir y responder al acoso y a la violencia de género en
+educación, y de **tramitar el expediente** — Title IX + Clery (EE.UU.), condición **E6** del OfS
+(Reino Unido), **Código nacional GBV** `F2025L01251` (Australia) y **Ley Micaela** 27.499
+(Argentina). Censo anclado antes de buscar: `Title IX` **0**, `harassment` **0**, `Clery` **0**,
+`gender-based violence` **0**, `Ley Micaela` **0** en fichas vivas. Frontera declarada contra
+`p750` (salvaguarda/bienestar), la integridad académica (`T10`, saturada) y `p771` (registro
+clínico de enfermería escolar).
+
+🔴 **El fallo de instrumento del pase, dicho primero porque habría publicado nueve hallazgos
+falsos.** La primera lectura de concesiones resolvía la rama con `gh api repos/{owner}/{repo}`,
+que **está fuera de ámbito en esta sesión y devuelve un JSON de error en vez de fallar**. El blob
+se interpolaba en la URL y **las 10 sondas × 9 repos daban 404**: el medidor imprimió
+«NO GRANT» para los nueve, **GlobaLeaks y SecureDrop incluidos**. Lo cazó el conocimiento previo
+del plano, no el instrumento. **Regla: rama por `git ls-remote --symref`, y control positivo
+conocido en toda corrida de ausencia.** Con la rama corregida, **6 de 9 tenían concesión**
+(`1061-F1`).
+
+🔴 **★★★ El hallazgo que mata el entregable y es invisible detrás de la etiqueta.** `GlobaLeaks`
+figura como `AGPL-3.0`; su `LICENSE` son **`41 172` B = `34 604` de AGPL + `6 568` de Términos
+Adicionales §7(b)/(c)**, leídos íntegros. Exigen conservar el logotipo **«Powered by GlobaLeaks»**
+enlazado a su web, con fuentes proporcionadas a la interfaz, y **consentimiento POR ESCRITO de
+Whistleblowing Solutions I.S. SRL** para retirar la atribución; y obligan a que toda versión
+modificada muestre **en cada pantalla** el *Modified Material Notice*, con la variante de **6 meses
+de retraso** que declara literalmente que el software *«has not been updated for more than 6 months
+and might include security vulnerabilities»*. **=> Un canal de denuncia *white-label* para una
+universidad no es posible sin permiso escrito, y un fork rezagado medio año queda obligado a
+decirle a cada víctima que denuncia que el sistema puede ser insegura.**
+
+🔴 **Defecto de metadatos de licencia nº 14 de esta base, y lo lleva el repo MÁS ESTRELLADO del
+sustrato.** `freedomofpress/securedrop` (**3 900★**, 728 forks, push `2026-12-03`) publica
+`NOASSERTION`. Su `LICENSE` (`34 629` B, `sha256₁₂ f89cc87755a0`) es AGPL-3.0 **precedida por 108
+bytes de aviso de copyright**; la cabecera AGPL cae en la **línea 4**, y por eso el clasificador se
+rinde. **La concesión es real y es copyleft de red: el campo no sirve ni para aceptar ni para
+descartar.**
+
+🟢 **★★★ El mejor activo técnico del plano tiene UNA estrella, es MIT y nadie lo ha visto.**
+[`albertogalvez-dev/Convive`](https://github.com/albertogalvez-dev/Convive) (MIT `1 079` B
+`3eb1c77ef1bf`, push `2026-11-30`, 1 080 ficheros, **verificado en el árbol clonado y no por su
+README**) es **el único repositorio permisivo del lado de la institución en todo el plano**. Modela
+**19 jurisdicciones** — 17 comunidades autónomas más Ceuta y Melilla — **cada una contra su
+protocolo publicado «read in full, 27 to 88 pages»**, con `WorkflowSourceVersion` llevando
+`territory · authority · version · URI · dates`, una máquina de **12 fases** en
+`CaseProtocolStage.php`, i18n en **es/ca/ca-valencia/gl/eu/ar** y **20 tests de aislamiento
+territorial en ambas direcciones**.
+
+🟢 **Y la convergencia que es el hallazgo conceptual del pase:** la regla escrita en su propio
+repositorio es *«Citation, not decision — a template states what the source says. It decides no
+obligation and computes no deadline… where a source sets none, none is invented»* — **la misma
+regla que esta base ya tenía como `P983` y como «a queue with citations, never a verdict»**. Un
+proyecto externo de una estrella la re-derivó sin contacto alguno con esta base (`T126`).
+
+🔴 **El tier de agentes del plano está en CERO, con las consultas dichas:** `title ix agent LLM`
+**0**, `harassment triage LLM` **0**, `case management AI agent compliance LLM` **0**,
+`protocol compliance agent LLM education` **0**. El único hit de `safeguarding AI agent school` es
+un **modelo de la subnotificación** en centros SEND (simulación del fenómeno, no agente de
+trámite), sin licencia. **No se rellenó la tabla: se escribieron las nueve filas reales y se dijo
+que son nueve** (`1061-A2`).
+
+🔵 **Quinta trampa de homónimo consecutiva de la flota, ahora en cinco idiomas a la vez**
+(`1061-A3`): `title ix` → IPTV (78★) y *spam* de ofertas (37★); `clery` → **un apellido**
+(`O'Clery et al.`); `校园霸凌` → una lista de libros de **26 885★** y x86 de **5 475★**;
+`acoso escolar` → un videojuego; `sexual misconduct reporting` → **2 resultados y ninguno del
+plano**. **El hit más estrellado del término clave no tiene relación con el plano en tres de cinco
+consultas, dos de ellas por factor 300×.**
+
+🟢 **★ Se cierra una debilidad que `P1054` había escrito contra sí mismo.** Su banda de tamaño MIT
+(`1 062`–`1 093` B) sobre-activa con titulares de nombre largo, según su propio README. **Medido
+sobre 5 concesiones MIT: borrando la línea de copyright el cuerpo restante es `1 037` B y `21`
+líneas, exacto.** La resta elimina la sobre-activación *porque los bytes del titular se van en la
+resta*; y hay **contraejemplo de sub-activación: `safih16/agrinho_site` son `1 061` B, un byte bajo
+el suelo de la banda, y es MIT genuino**. El único desvío (`ziming8431`, `1 036` B) tiene causa
+exacta: **el fichero no termina en salto de línea, y ese `\n` ausente es todo el déficit** — los
+términos están intactos. 🔴 **Trampa de instrumento registrada: `wc -l` cuenta SALTOS, no líneas, y
+devuelve `20` donde `splitlines()` devuelve `21`; la primera redacción de esta ficha dijo «20
+líneas» y LA SUITE DE TESTS LA REFUTÓ ANTES DE PUBLICARSE** (`1061-A4`, instrumento en
+`compose/code/p1061-mit-body-constant/`).
+
+**Suministro por región, y LATAM rompe el patrón hacia arriba:** el canal **hispanohablante** es el
+más vivo del plano (`CvmiloM/Capstone`, Chile, *multiestablecimiento*, **push el día anterior a
+este pase**; `blackbosstom/Bitacorapp`; `square0108/IS2-2026-1`) **pero sin una sola licencia entre
+los tres**; `delpino10/Questionario-Acoso-Escolar` es **Apache-2.0 canónico** y
+`viniciosconte045/PI.Convivencia-Escolar-e-Comunica-o` es **CC0-1.0** (Brasil). APAC aporta el
+único permisivo no hispano, `CaiMingshen/…ML.NET` (**BSD-2-Clause**). **EMEA aporta los dos
+maduros, y los dos son copyleft.** North America aporta **sólo raspadores del lado publicado**, el
+más nuevo sin push desde 2021.
+
+**QA del pase:** **17 de 17 URLs re-resueltas con `ls-remote` al publicar, 0 muertas**; todas las
+concesiones leídas por bytes; `22★ / 24 forks` en `UniversityClinicGBVTracker` registrado como
+firma de trabajo de clase, no de adopción; **`gender-based violence university` devuelve 4
+repositorios en toda la Tierra y los cuatro carecen de licencia**.
 
 ## `2026-12-03` (p1006) — **`SEVIS` en GitHub, ordenado por estrellas, devuelve un sintetizador microtonal de 35★; `CRICOS` devuelve el paquete de gráficos de bioinformática Circos. Trece repos tocan el régimen de patrocinio de estudiantes internacionales, UNO sirve a la institución que carga con el deber, y ese uno declara por escrito en su README que NO está bajo licencia abierta. Cuatro de los trece murieron dentro de las 48 horas de haber nacido.**
 

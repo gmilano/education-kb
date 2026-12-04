@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # Top AI agents — education
@@ -2001,3 +2001,117 @@ Doce repos vivos (`git ls-remote` al momento de publicar, 0 muertos). Estrellas/
 Seis de los repos del plano son **analítica de cumplimiento como tarea académica**, y dos son literalmente el mismo trabajo: `Chibuzor-Rosemary/SLU-International-Student-Compliance-Analytics` (creado 2026-06-07) y `Blessingkalu848/SLU-International-Student-Compliance-Analytics-` (creado 2026-06-09, con guion final) — **misma consigna, dos dueños, dos días de diferencia, 0★ ambos**. Añádanse `ronachel`, `Sathiyapriyakumar`, `eakarsu` y `cereena/Abroad-process-tracker`.
 
 **Regla para el tier de agentes de cualquier industria:** cuando un plano aparece poblado sólo por repos de 0★ con nombres largos y descripciones que dicen «end-to-end … project», **no es un tier inmaduro: es un plan de estudios**. Mide `created_at` en ventanas de días y busca el nombre repetido con sufijos — si dos dueños distintos publican el mismo título en una semana, lo que se midió fue una materia, no un mercado.
+
+## El plano del expediente — acoso, violencia de género y convivencia — añadido `p1061`
+
+**Pase 23, 2026-12-04.** El deber institucional de **prevenir y responder** al acoso y a la
+violencia de género, y de **tramitar un expediente** por ello. Censo anclado **antes** de
+buscar (fichas vivas, excluido `archive/`): `Title IX` **0**, `harassment` **0**, `Clery` **0**,
+`gender-based violence` **0**, `Ley Micaela` **0**, `grievance` **1** (y es un *cuadrante de
+sustituciones* docente), `misconduct` **5** (y **los cinco son acoso ACADÉMICO** — plagio).
+
+🔵 **Frontera declarada contra tres planos ya cubiertos de esta misma base**, porque el
+vocabulario se solapa y la confusión sería invisible: **(a)** `p750`/`T760` cubrió el *tier* de
+**salvaguarda y bienestar** (clasificadores de seguridad, autolesión, moderación) — allí el
+artefacto es un modelo que puntúa texto; **(b)** la **integridad académica** está saturada
+(`T10`) — allí el sujeto es el plagio; **(c)** `p771` cubrió el **registro clínico de enfermería
+escolar** — allí el artefacto es la dosis y el medicamento. **Este plano es la máquina
+administrativa del expediente**: quién informa, ante quién, en qué fase, con qué plazo citado y
+con qué constancia de formación. Cero solape de artefacto, comprobado.
+
+Ordenado por estrellas. **Nueve filas porque hay nueve activos reales verificados**, no cinco ni
+quince; el *tier* de agentes LLM propiamente dicho de este plano está en **cero** y se dice en
+`1061-A2` con las consultas y sus conteos.
+
+| Agent | Repo | Licence | ★ | Last push | What it does | Origin |
+|---|---|---|---|---|---|---|
+| **SecureDrop** | https://github.com/freedomofpress/securedrop | **AGPL-3.0** (publicada como `NOASSERTION`) | 3 900 | 2026-12-03 | Canal de entrega anónima endurecido, el más implantado del mundo. 🔴 **DEFECTO DE METADATOS Nº 14 DE ESTA BASE, Y ES EL REPO MÁS ESTRELLADO DEL SUSTRATO DEL PLANO:** su `LICENSE` (`34 629` B, `sha256₁₂ f89cc87755a0`) es texto AGPL-3.0 **precedido por 108 B de aviso de copyright** (`"Copyright (C) 2013- Aaron Swartz, James Dolan, Freedom of the Press Foundation, and SecureDrop contributors"`); la cabecera AGPL cae en la **línea 4**. Por esos 108 bytes el clasificador de GitHub devuelve `NOASSERTION`. **La concesión es real y es copyleft de red; el campo de licencia es inservible en ambos sentidos.** | Global — Freedom of the Press Foundation |
+| **GlobaLeaks** | https://github.com/globaleaks/globaleaks-whistleblowing-software | **AGPL-3.0 + Términos Adicionales §7(b) y §7(c)** | 1 531 | 2026-12-02 | El único sustrato de denuncia anónima **maduro y mantenido** del plano (355 forks; push el día anterior a este pase). 🔴 **★★★ EL HALLAZGO QUE MATA EL ENTREGABLE, Y ES INVISIBLE DETRÁS DE LA ETIQUETA `AGPL-3.0`:** su `LICENSE` son `41 172` B — **`34 604` B de AGPL y `6 568` B de Términos Adicionales leídos en su totalidad**. §7(b) exige conservar el logotipo **"Powered by GlobaLeaks"**, que al pulsarlo debe dirigir a `globaleaks.org`, con fuentes e iconos **proporcionados a la interfaz**; y «*Any party that wishes to remove the author attribution from the user interfaces is required to obtain **written consent from Whistleblowing Solutions I.S. SRL***». §7(c) exige que **toda versión modificada muestre en CADA PANTALLA** el *Modified Material Notice*; y si el fork lleva **más de 6 meses** sin actualizarse respecto a la versión oficial, ese aviso debe decir literalmente que el software «*has not been updated for more than 6 months and **might include security vulnerabilities***». **=> Un canal de denuncia *white-label* para una universidad NO ES POSIBLE sin consentimiento por escrito, y una rama que se retrase medio año queda obligada a decirle a cada denunciante que puede ser insegura.** | EMEA — Hermes Center + Whistleblowing Solutions I.S. SRL (IT) |
+| **UniversityClinicGBVTracker** | https://github.com/zanele-kunene-01/UniversityClinicGBVTracker | 🔴 **SIN CONCESIÓN** | 22 | 2025-05-17 | Seguimiento de casos de violencia de género reportados en la clínica universitaria. **Es el repo de violencia de género universitaria más estrellado que existe** (`gender-based violence university` devuelve **4 resultados en total** y los cuatro carecen de licencia). 🔴 `10` sondas de nombre de fichero, `10` × `404` — **medido con la rama resuelta por `ls-remote`, no por la API**. 🔵 **22★ y 24 FORKS: más forks que estrellas, la firma de un trabajo de clase, no de adopción.** | EMEA/África — Sudáfrica |
+| **Convive** | https://github.com/albertogalvez-dev/Convive | **MIT** (`1 079` B, `sha256₁₂ 3eb1c77ef1bf`) | 1 | 2026-11-30 | 🟢 **★★★ EL MEJOR ACTIVO TÉCNICO DEL PLANO Y EL ÚNICO PERMISIVO DEL LADO DE LA INSTITUCIÓN.** Comunicación de un estudiante **sin crear cuenta** + gestión interna del expediente por el personal. **Verificado en el árbol clonado (1 080 ficheros), no por su README:** `docs/architecture/diagrams/territorial-protocol-model.md` modela **19 jurisdicciones** — las 17 comunidades autónomas más Ceuta y Melilla — **cada una contra su protocolo publicado, «read in full, 27 to 88 pages»**; `WorkflowSourceVersion` lleva **`territory · authority · version · URI · dates`**; `CaseProtocolStage.php` es una máquina de **12 fases** (`identification`, `urgent_protection`, `inspection_communication`, …); i18n en **es, ca, ca-valencia, gl, eu y ar**. Infraestructura de producción real (Caddy, compose, systemd, backup con ejercicio de recuperación, observabilidad). 🔵 **Y re-deriva por su cuenta la regla de esta base:** «*Citation, not decision — a template states what the source says. It decides no obligation and computes no deadline… where a source sets none, none is invented*», con **20 tests de aislamiento territorial** en ambas direcciones. | EMEA — España (Alberto Gálvez Aguado) |
+| **AI 校园防霸凌（智瞳卫盾）** | https://github.com/CaiMingshen/AI-School-Bullying-Prevention-Zhitong-Guardian-Shield---Based-on-ML.NET | **BSD-2-Clause** (`1 316` B, `sha256₁₂ e473bf8c15cd`) | 1 | 2025-08-19 | Prevención de acoso escolar con ML.NET. **El único activo permisivo de origen APAC del plano** y uno de los dos únicos repos reales que el término chino devuelve. Titular: `蔡明燊（CL 工作室）`. | APAC — China |
+| **Capstone (multiestablecimiento)** | https://github.com/CvmiloM/Capstone | 🔴 **SIN CONCESIÓN** | 2 | 2026-12-03 | «Plataforma web multiestablecimiento para el seguimiento y la trazabilidad» de convivencia escolar. 🟢 **Push el día anterior a este pase — es el repo MÁS VIVO del canal hispanohablante del plano** y modela explícitamente el caso **multi-establecimiento**, que es la forma real de una red de colegios. 🔴 `10` × `404`: se copia la idea, no el código. | LATAM — Chile |
+| **Questionario-Acoso-Escolar** | https://github.com/delpino10/Questionario-Acoso-Escolar | **Apache-2.0** (`11 357` B, `sha256₁₂ c71d239df917`) | 1 | 2025-01-14 | Cuestionario de cribado de acoso escolar en HTML/CSS/JS. Alcance mínimo y sin mantenimiento desde su creación, pero **permisivo y reutilizable como instrumento de cribado**. 🟢 **CALIBRACIÓN POSITIVA DEL INSTRUMENTO:** su `sha256₁₂` es el Apache-2.0 canónico `c71d239df917` que `enterprise p1004` registró 13 veces; **re-derivado aquí de forma independiente en una industria distinta**. | LATAM — hispanohablante |
+| **Anonymous-Sexual-Harassment-Reporting-Platform** | https://github.com/ziming8431/Anonymous-Sexual-Harassment-Reporting-Platform | **MIT** (`1 078` B, `sha256₁₂ ef284a5a1755`) | 0 | 2025-08-08 | Plataforma de denuncia anónima de acoso sexual. Titular declarado **«SafeSpace Contributors»**, que no coincide con el nombre del repo ni con la cuenta. 🔵 **El único MIT de los cinco medidos cuyo cuerpo NO es byte-canónico: le falta el salto de línea final, y ese único byte ausente es todo el déficit** (ver `1061-A4`). | APAC — no declarado |
+| **CleryData** | https://github.com/adamrossnelson/CleryData | **MIT** (`1 073` B, `sha256₁₂ 9195da499b2b`) | 1 | 2021-01-11 | Recolecta y ensambla los datos Clery (seguridad de campus EE.UU.) en Stata. 🔵 **Está del lado PUBLICADO, no del lado del DEBER** — consume el *Annual Security Report* agregado que el Estado difunde, no ayuda a producirlo. Sin push desde 2021: **referencia de parsing, no dependencia viva.** | North America — EE.UU. |
+
+### `1061-A1` — Lo que la tabla dice y ninguna lista ordenada por estrellas diría
+
+**La columna de licencia y la columna de estrellas apuntan en sentidos opuestos, y el cruce es el
+producto.** Los dos activos con tracción real del plano (`3 900★` y `1 531★`) son **copyleft de
+red**, y el segundo además lleva **6 568 B de términos adicionales que prohíben el *white-label***.
+Los dos activos permisivos y correctos del plano (`Convive`, MIT; `智瞳卫盾`, BSD-2) tienen
+**1 estrella cada uno**. 🔴 **Un estudio que ordene por estrellas y lea la etiqueta elegirá
+exactamente los dos que no puede entregar.**
+
+### `1061-A2` — El *tier* de agentes LLM de este plano está en CERO, medido y con las consultas dichas
+
+No se rellena la tabla con *frameworks* genéricos apuntados al problema. **Cuatro de seis
+consultas devuelven CERO repositorios en la Tierra:** `title ix agent LLM` **0**,
+`harassment triage LLM` **0**, `case management AI agent compliance LLM` **0**,
+`protocol compliance agent LLM education` **0**. `safeguarding AI agent school` devuelve **1**, y
+es [`patsynwogu/GRID-Observatory-`](https://github.com/patsynwogu/GRID-Observatory-) (1★, **sin
+concesión**, `10` × `404`) — un **modelo basado en agentes de la SUBNOTIFICACIÓN** de salvaguarda
+en centros SEND, es decir una *simulación del fenómeno*, no un agente que tramite nada.
+`disclosure triage agent` devuelve **7**, y los utilizables son **de otros dominios**: conflictos
+de interés de subcontratistas, triaje de vulnerabilidades y divulgación financiera BIST/KAP
+([`tvcuong1802/agentic-star-…-triage-agent`](https://github.com/tvcuong1802/agentic-star-subcontractor-conflict-disclosure-triage-agent),
+**MIT** `1 068` B — composable como *patrón* de triaje, ajeno al plano como *dominio*).
+🔵 **Formulación: en este plano no falta modelo, falta expediente. El agente no existe porque la
+salida no es un texto, es una DETERMINACIÓN con plazo citado — y esa es, exactamente, la razón que
+`P983` de esta misma base ya había dado para otro plano.**
+
+### `1061-A3` — Quinta trampa de homónimo consecutiva de la flota, y ahora en CINCO IDIOMAS
+
+El término central del plano **no se puede encontrar por su propio nombre en ningún idioma**:
+
+| consulta | total | el hit MÁS estrellado | qué es en realidad |
+|---|---|---|---|
+| `title ix` | 60 | `sugeth/xxx` **78★** | **Una lista de canales IPTV** (`group-title="LOKAL"`); el segundo, `mdxedia/Awsome-Cash` **37★**, es *spam* de ofertas |
+| `clery` | 66 | `adamrossnelson/CleryData` 1★ *(real)* | «Clery» es **un apellido**: `O'Clery et al.` (redes de producción global), `cleryberry`, `Ravak-clery` |
+| `校园霸凌` | 19 | `Dujltqzv/Some-Many-Books` **26 885★** | **Una lista personal de libros**; el segundo, `cirosantilli/x86-bare-metal-examples` **5 475★**, es programación de sistemas x86 |
+| `acoso escolar` | 53 | `delpino10/Questionario…` 1★ *(real)* | El resto: un **videojuego**, páginas de clase y repos de un solo commit |
+| `sexual misconduct reporting` | **2** | — | **Ninguno de los dos es del plano** (una verificación de datos periodística y un repo de certificados) |
+
+🔴 **El hit más estrellado del término clave del plano no tiene nada que ver con el plano en
+tres de las cinco consultas, y en dos de ellas por un factor de 300×.** Serie de la flota:
+`retail 23` (`tenan` → multi-tenant), `enterprise 35` (`egress` → red), `enterprise 36` (`GloBE`
+→ el icono), `education 22` (`SEVIS` → sintetizador microtonal; `CRICOS` → Circos), y ahora
+`education 23` en cinco idiomas a la vez. **Ya no es una anécdota: es una propiedad del método.
+La sonda de control no ambigua de este plano fue `gender-based violence university` (4 resultados,
+todos del plano) y el muestreo de aciertos, nunca el conteo.**
+
+### `1061-A4` — ★ El instrumento `P1054` tenía una debilidad escrita por él mismo, y este pase la cierra
+
+`compose/code/p1054-mit-plus-clause` fija una **banda de tamaño** para MIT canónico —
+**`1 062`–`1 093` B sobre 15 concesiones verificadas** — y su propio README declara el defecto:
+«*a licensor with a long institutional name adds bytes innocently, so size alone over-fires*».
+**Medido en este pase sobre 5 concesiones MIT independientes, la banda se sustituye por una
+IGUALDAD EXACTA:** borrando la línea de copyright, el cuerpo MIT restante es **`1 037` B y
+`21` líneas**, constante.
+
+| repo | `LICENSE` | línea de copyright | cuerpo sin esa línea | líneas |
+|---|---|---|---|---|
+| `safih16/agrinho_site` | `1 061` B | `Copyright (c) 2022 sahh` (23 B) | **`1 037`** | 21 |
+| `tvcuong1802/agentic-star-…` | `1 068` B | `…2026 tvcuong1802` (30 B) | **`1 037`** | 21 |
+| `adamrossnelson/CleryData` | `1 073` B | `…2018 Adam Ross Nelson` (35 B) | **`1 037`** | 21 |
+| `albertogalvez-dev/Convive` | `1 079` B | `…2026 Alberto Gálvez Aguado` (41 B, con `á` a 2 B) | **`1 037`** | 21 |
+| `ziming8431/Anonymous-…-Platform` | `1 078` B | `…2024 SafeSpace Contributors` (41 B) | 🔴 **`1 036`** | 21, 🔴 **sin `\n` final** |
+
+**Las dos consecuencias, y la segunda es la que importa:** 🟢 **(a)** la resta elimina la
+sobre-activación por nombre largo *porque los bytes del titular se van en la resta*, que es
+precisamente el fallo que `P1054` no podía arreglar con una banda; 🔴 **(b) la banda de `P1054`
+SUB-ACTIVA, y hay contraejemplo medido: `agrinho_site` son `1 061` B, UN BYTE POR DEBAJO del suelo
+`1 062`, y es MIT genuino** — la banda lo habría dejado fuera. El único desvío de la igualdad
+(`ziming8431`, `1 036` B) **se explica por una causa exacta: el fichero NO TERMINA EN SALTO DE
+LÍNEA, y ese único `\n` ausente es el déficit completo** — los términos están intactos y restituir
+el salto devuelve exactamente `1 037` B (hay un test que lo comprueba).
+
+🔴 **Y la trampa que esto costó, registrada porque es de instrumento y reutilizable: `wc -l` CUENTA
+SALTOS DE LÍNEA, NO LÍNEAS.** Sobre este fichero devuelve `20` e invita a la historia equivocada
+(«una línea en blanco perdida»); `splitlines()` devuelve `21`, igual que los otros cuatro. **La
+primera redacción de esta misma ficha dijo «20 líneas» y la suite de tests la refutó antes de
+publicarse.** **=> La igualdad decide, la ausencia de `\n` final explica el único desvío, `wc -l`
+no se usa para contar líneas, y el vocabulario de restricción de `P1054` sigue decidiendo la
+usabilidad.**
+Instrumento en `compose/code/p1061-mit-body-constant/`.

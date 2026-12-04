@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # Compose patterns — education
@@ -5432,3 +5432,126 @@ Serie `P` continuada desde el **máximo real 532** (95 ids, **cero duplicados** 
 **Y el lado LATAM de este plano es el emisor, no el receptor.** Medido: **cero repositorios de origen LATAM** y **ninguna obligación institucional de reporte migratorio fechada en 2026** encontrada para Brasil, México, Chile, Argentina o Colombia (`1006-R4`). La oportunidad regional no es cumplir un régimen de patrocinio: es **producir, del lado emisor, los artefactos que los patrocinadores de NA/EMEA/APAC están obligados a verificar** — cartas de aceptación verificables, expedientes financieros, convalidación de credenciales. Es exactamente donde están apareciendo los agentes de consultora (`ADMITCREW`, `TrueSeat`, `study-abroad-planner`) y **ninguno de ellos tiene licencia usable**: `study-abroad-planner` es **CC BY-NC-SA 4.0** (no comercial) y los otros dos no tienen licencia alguna. **Greenfield con licencia limpia, y el comprador es la consultora o el ministerio emisor, no la universidad receptora.**
 
 **El error de alcance que P536 evita:** vender «cumplimiento de estudiantes internacionales» como un producto único. Son cuatro productos con un mapeo compartido; quien prometa uno entregará cuatro integraciones y cobrará una.
+
+## Pase 23 (`p1061`, 2026-12-04) — Recetas del plano del expediente de acoso y violencia de género
+
+**Las cuatro recetas nombran repos y licencias verificadas por bytes en este pase.** Antes de
+cualquiera de ellas corre `G1` (*Licence pre-flight gate*), y para este plano `G1` tiene un paso
+extra que `1061-F1` justifica: **resolver la rama con `git ls-remote --symref`, nunca con
+`gh api repos/{owner}/{repo}`, y meter un control positivo conocido en la corrida.**
+
+### P537 — El registro de obligaciones por territorio, que es lo único revendible en los cuatro mercados
+
+**Lo que se construye una vez y se cobra cuatro veces no es el expediente: es el MAPEO.** `T123`
+mide que los cuatro regímenes piden artefactos incompatibles, así que el activo es un **registro
+de obligaciones por institución y por jurisdicción**: qué evento lo dispara, ante quién, en qué
+plazo **citado con las unidades de la fuente**, con qué constancia y con qué sanción.
+
+**Cómo se arma, concretamente:**
+1. **Se copia el modelo de datos de [`albertogalvez-dev/Convive`](https://github.com/albertogalvez-dev/Convive)
+   (MIT, `1 079` B, `sha256₁₂ 3eb1c77ef1bf`)** — y se puede copiar *de verdad*, porque es MIT y es
+   el único permisivo del lado institucional. Las dos entidades que importan ya existen ahí:
+   `WorkflowSourceVersion` (`territory · authority · version · URI · dates`) y `WorkflowTaskTemplate`
+   (`stage · kind · title · title_key`), con `CaseProtocolStage` como máquina de 12 fases.
+2. **Se extiende el eje territorial de 19 a N**: las 19 jurisdicciones españolas ya cargadas, más
+   los 50 estados sobre la norma federal de 2020 en NA, más el corte Table A/B vs TEQSA en
+   Australia, más la Ley Micaela por universidad en Argentina.
+3. **Se conserva la invariante de aislamiento con sus 20 tests en ambas direcciones** — el
+   catálogo de un territorio es 100 % de ese territorio, y el de otro **nunca** aparece. Es la
+   prueba que un cliente multi-país pedirá y la que nadie suele escribir.
+4. **Se conserva literalmente la regla «citation, not decision»**: la plantilla cita, no decide, y
+   **donde la fuente no fija plazo, no se inventa ninguno**.
+
+🔴 **El error de alcance que `P537` evita:** vender «cumplimiento de violencia de género» como un
+producto. Son cuatro productos con un mapeo compartido; quien prometa uno entregará cuatro
+integraciones y cobrará una. 🔵 **Y el factor 19 de `T125`: en España, «un país = una integración»
+se equivoca por diecinueve.**
+
+### P538 — El canal de denuncia que NO se puede marcar blanco, y las dos salidas honestas
+
+**El problema, medido en bytes:** el sustrato maduro del canal es
+[`globaleaks`](https://github.com/globaleaks/globaleaks-whistleblowing-software) (1 531 ★, push
+`2026-12-02`), y sus `6 568` B de **Términos Adicionales §7(b)/(c)** exigen conservar «Powered by
+GlobaLeaks» con enlace a `globaleaks.org`, hacen falta **consentimiento escrito de Whistleblowing
+Solutions I.S. SRL** para retirar la atribución, y obligan a mostrar el *Modified Material Notice*
+**en cada pantalla** de una versión modificada — con la variante de **6 meses** que declara al
+usuario que el software *«might include security vulnerabilities»*.
+
+**Las dos salidas, y hay que elegir una delante del cliente:**
+- 🟢 **(a) Desplegar GlobaLeaks SIN MODIFICAR y cobrar la integración, no el producto.** Sin fork,
+  sin marca blanca: se conserva la atribución, se cumple §7(b) y §7(c) no aplica porque no hay
+  material modificado. El entregable es despliegue endurecido + la capa de expediente *por fuera*,
+  leyendo su API. **Es la ruta recomendada.**
+- 🟡 **(b) Pedir el consentimiento escrito.** Está previsto en la propia licencia y el titular es
+  identificable. Es una gestión de semanas, no un imposible — pero **es una dependencia comercial
+  de un tercero, y se declara en la propuesta.**
+- 🔴 **Lo que NO se hace:** forkear, quitar la marca y confiar en que nadie mire. Y si se forkea
+  legítimamente, **el calendario de actualización pasa a ser una cláusula de licencia**: medio año
+  de retraso obliga al producto a autodenunciarse como posiblemente insegura ante la víctima que
+  está denunciando. **Ese es el riesgo reputacional peor del plano.**
+
+### P539 — El borde donde no hay incumbente: los proveedores no universitarios australianos antes del 2027-01-01
+
+**`1061-V2` fija el gate del plano como «incumbente a éxito»** — `Maxient` con 1 400+ instituciones
+y `Symplicity Advocate` ahora dentro de **Volaris / Constellation Software** (feb-2026). Contra un
+sistema de registro de expedientes confidenciales abiertos, el centro no se disloca.
+
+🟢 **El borde sí, y tiene fecha: los proveedores registrados en TEQSA que NO son universidades
+entran en el Código el `2027-01-01`** — a **cuatro semanas** de este pase — y **no tienen sistema
+instalado**, porque el Código no les aplicaba. Las universidades Table A/B ya entraron el
+`2026-01-01` y ya compraron.
+
+**La receta:** paquete de conformidad con los **7 estándares** del Código para proveedor no
+universitario, con el reloj de penalizaciones civiles **a los 6 meses del inicio** como el hecho
+que ordena el calendario (es decir, mediados de 2027). Sustrato: `Convive` (MIT) para el
+expediente, `GlobaLeaks` sin modificar para el canal, y el registro de `P537` cargado con el
+instrumento `F2025L01251`. ⚠️ **Antes de cotizar hay que leer `F2025L01251` en
+`legislation.gov.au`: `T127` registra TRES recortes distintos del umbral de la cohorte de 2026 en
+tres fuentes secundarias, y el alcance del contrato depende de cuál sea el correcto.**
+
+### P540 — El registro de formación obligatoria, que es el artefacto LATAM y el más fácil de los cuatro
+
+**En LATAM el artefacto no es un expediente, es una CONSTANCIA.** La Ley 27.499 (Ley Micaela) exige
+capacitación obligatoria en género para quien se desempeña en el ámbito público, y las
+universidades argentinas lo están ejecutando **ahora**, con cohortes 2026 verificadas en UNLP, UNC,
+UNCUYO, UNPSJB (30 h acreditadas) y UNSa; la UNC la extendió **al claustro estudiantil** por
+Ordenanza HCS 3/2024 y la encadena con un curso de **violencia digital** por la Ley 27.736 (Ley
+Olimpia).
+
+**Por qué es el más fácil y por qué se empieza por aquí:** el artefacto es **nominal, contable y no
+confidencial** — persona, curso, horas, fecha, certificado — así que **no choca con la obligación
+de no difundir de `T124`**, que es la que vacía el resto del plano. Se construye sobre el SIS o el
+LMS que la universidad ya tiene (Moodle emite el certificado y lleva las horas), y el entregable es
+el **padrón de cumplimiento**: quién debe, quién hizo, quién venció, por unidad académica.
+🔵 **Es la cabeza de puente del plano en LATAM: entrega valor en semanas, no toca datos sensibles y
+deja instalado el eje territorial de `P537` para cuando llegue el expediente.**
+🔴 **Lo que no se promete:** que ese padrón sea «cumplimiento de la Ley Micaela». La ley obliga a
+capacitar; el padrón **evidencia** la capacitación. La distinción es la regla de `T126`.
+
+### P541 — El triaje que cita y no decide, montado con los agentes de OTRO dominio
+
+**No hay agente de este plano (`1061-A2`: cuatro consultas en cero).** Lo que sí existe es el
+**patrón** de triaje de divulgaciones, en dominios ajenos y con licencia limpia:
+[`tvcuong1802/agentic-star-subcontractor-conflict-disclosure-triage-agent`](https://github.com/tvcuong1802/agentic-star-subcontractor-conflict-disclosure-triage-agent)
+(**MIT**, `1 068` B) para conflictos de interés, y los triadores de vulnerabilidades del mismo
+barrido. **Se copia la forma, no el dominio.**
+
+**Cómo se cablea, y dónde se detiene:**
+1. **Entrada:** la comunicación llega por `GlobaLeaks` sin modificar (`P538a`) o por la ruta sin
+   cuenta de `Convive`.
+2. **Clasificación:** el agente propone **fase de protocolo** sobre el enum real de `Convive`
+   (`identification`, `immediate_actions`, `urgent_protection`, `family_communication`,
+   `professional_coordination`, `inspection_communication`, …) y **adjunta la plantilla
+   territorial** que la fuente de ese territorio prescribe, con su `authority` y su `version`.
+3. **Salida:** 🔴 **una cola con citas, nunca un veredicto.** Cada ítem lleva la fuente, la versión
+   y la fecha; **el sistema no puntúa a ninguna persona, no determina si hubo acoso y no calcula un
+   plazo que la fuente no fije.** Donde la fuente no da plazo, el campo va vacío y dice por qué.
+4. **Lo que queda fuera por diseño:** la determinación, la sanción y —en NA— cualquier cosa que
+   toque la audiencia en vivo y el contrainterrogatorio que exige la norma de 2020. **Eso es
+   trabajo de persona con nombre y responsabilidad, y venderlo automatizado es el modo de fallo
+   más caro del plano.**
+
+🟢 **La garantía de que esto no es una preferencia editorial: `Convive`, sin contacto con esta base,
+escribió la misma regla en su propio repositorio** (`T126`). Dos derivaciones independientes de
+«citation, not decision» es lo más cerca que esta base ha estado de un límite de producto
+*comprobado*.

@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # Current trends — education
@@ -3753,3 +3753,98 @@ Y lo repite **idéntico en dos READMEs versionados** (`README-v0.1.0.md` y `READ
 **Primario en este pase:** todo lo de repositorios — existencia (`git ls-remote`), estrellas/forks/fechas/rama por defecto (`search/repositories` con calificador `repo:`), árboles completos clonados y *grepeados*, y **licencias leídas por bytes con `sha256`**. `github.com` y `raw.githubusercontent.com` resuelven.
 
 **Secundario, sin excepción:** toda fecha y todo umbral legal. **Dos dominios fallaron con `getaddrinfo ENOTFOUND` y tras el segundo dejé de probar**, como indica el propio mensaje de error: **`www.ukcisa.org.uk`** (la nota primaria sobre la BCA endurecida) y **`www.ice.gov`** (el broadcast message `bcm2511-01` de SEVP sobre la verificación anual). Se suman al registro de la flota: `eur-lex.europa.eu`, `www2.ed.gov`, `ncela.ed.gov`, `huggingface.co`, `arxiv.org`, `build-up.ec.europa.eu`, `ww2.arb.ca.gov`. **Décimo pase consecutivo de la flota sin leer un texto regulatorio en forma primaria** — y en este plano importa más que de costumbre, porque los umbrales de la BCA (5% / 95% / 90% vs 85%) son el núcleo de `P534` y **provienen de resúmenes de estudios jurídicos, no del guidance de GOV.UK**. Para habilitarlos hace falta un permiso de red que esta sesión no tuvo.
+
+### T123 — El régimen del expediente de acoso es el único plano de esta base cuyos CUATRO regímenes regionales se endurecieron a la vez, y los cuatro piden artefactos INCOMPATIBLES
+
+**Fechado y contrastado.** Cuatro jurisdicciones, cuatro artefactos, cero portabilidad:
+
+| región | instrumento | fecha medida | artefacto exigido |
+|---|---|---|---|
+| **North America** | *Recodification of Title IX Rules*, Federal Register | **publicada 2026-09-29**; la norma de 2024 fue **anulada a nivel nacional el 2025-01-09** (*Tennessee v. Cardona*) | Expediente con **audiencia en vivo y contrainterrogatorio** (norma de 2020, de nuevo en vigor) |
+| **EMEA** | **Condición E6** del Office for Students (Reino Unido) | **plenamente en vigor 2025-08-01** | Una **«single comprehensive source of information»** publicada, más prohibición de cláusulas que impidan denunciar (E6.10) |
+| **APAC** | *National Higher Education Code to Prevent and Respond to Gender-based Violence* (Australia), `F2025L01251`, registrado **2025-10-17** | **2026-01-01** universidades (Table A/B); **2027-01-01** proveedores no universitarios de TEQSA | **7 estándares exigibles**, con penalizaciones civiles, requerimientos e interdictos **a los 6 meses** del inicio |
+| **LATAM** | **Ley 27.499 «Ley Micaela»** (Argentina) + Ley 27.736 «Ley Olimpia» (violencia digital) | cohortes **2026** activas y verificadas en UNLP, UNC, UNCUYO, UNPSJB, UNSa | **Constancia de formación obligatoria por persona**, con horas acreditadas (30 h en UNPSJB) |
+
+🔴 **Lo que ningún informe de mercado dice y aquí se mide: los cuatro artefactos no comparten ni
+sujeto ni salida.** EE.UU. pide un **procedimiento cuasi-judicial**; el Reino Unido pide una
+**publicación**; Australia pide **conformidad con estándares**; Argentina pide un **registro de
+capacitación**. 🔵 **Un producto llamado «cumplimiento de violencia de género en educación» son
+cuatro productos con un mapeo compartido** — exactamente la forma que `P536` registró para el
+patrocinio de estudiantes internacionales y `P69` de `technology` para los umbrales de
+infraestructura. **Tercera reproducción del patrón: lo revendible es el MAPEO, no el motor.**
+
+### T124 — ★★★ La corrección de la regla de la flota: aquí el deber NO recluta a nadie, porque el artefacto es CONFIDENCIAL POR DISEÑO
+
+`enterprise p1004` formuló que **«el artefacto obligatorio recluta a la parte que debe PROCESARLO,
+no a la que debe presentarlo»**, con HMRC publicando diez repos Apache-2.0 para ingerir la GIR.
+🔴 **Este plano es el falsador de esa regla, y la refina en vez de tumbarla.**
+
+**Medido:** los cuatro regímenes tienen un receptor institucional claro — la OCR del Departamento
+de Educación de EE.UU., el OfS, el regulador australiano de GBV con su *National Student
+Ombudsman*, y las secretarías de género de las universidades argentinas. **Ninguno de los cuatro
+publica una línea de código.** `gender-based violence university` devuelve **4 repositorios en
+toda la Tierra**, los cuatro sin licencia y ninguno de un regulador.
+
+🔵 **La diferencia causal, y es la pieza nueva: la GIR es un artefacto que se INTERCAMBIA entre
+administraciones en formato legible por máquina; un expediente de acoso es un artefacto que la ley
+obliga a NO difundir.** No hay ingesta masiva que automatizar porque no hay flujo masivo: hay
+casos individuales bajo confidencialidad, retención reglada y, en EE.UU., *privilege*.
+**=> FORMULACIÓN CORREGIDA PARA LA FLOTA: el artefacto obligatorio recluta a quien debe procesarlo
+SÓLO CUANDO SE TRANSMITE EN VOLUMEN. Si la obligación es de no difundir, el deber no recluta a
+nadie y la capa abierta no aparece — por mucho que el deber sea universal, fechado y sancionable.**
+**Falsador registrado:** un regulador educativo (OfS, TEQSA, OCR) que publique esquema o código
+de expediente bajo licencia permisiva. Si aparece, esta corrección cae.
+
+### T125 — El binario de la obligación es SUB-NACIONAL, y el campo `region` de vocabulario cerrado no puede expresarlo
+
+**El mejor activo del plano lo demuestra por construcción.** `Convive` no modela «España»: modela
+**19 jurisdicciones** — 17 comunidades autónomas más Ceuta y Melilla — **cada una con su protocolo
+publicado leído íntegro, de 27 a 88 páginas**, y hace cumplir que *«one territory's protocol can
+never reach another territory's school»* con **20 tests de aislamiento** escritos en ambas
+direcciones. En North America la misma propiedad aparece como **50 estados** sobre una norma
+federal; en Australia, como el corte **Table A/B vs resto de TEQSA**.
+
+🔵 **Consecuencia operativa para esta base, dicha sin romper nada:** el campo `region` de
+vocabulario cerrado (cinco valores) es correcto para **filtrar** y es el que esta ficha usa, pero
+**no es la unidad de obligación de este plano**. La unidad es el territorio con autoridad propia.
+Por eso en `intel/market.md` el país va en la prosa y la región en el campo — y por eso una
+estimación de esfuerzo que cuente «un país = una integración» **se equivoca por un factor de 19
+en España**. 🔴 **Es un hueco de MODELO, no de dato: no se arregla añadiendo valores al campo.**
+
+### T126 — La capa de agentes está vacía porque la salida es una DETERMINACIÓN, y es la segunda vez que esta base mide la misma causa
+
+**Cuatro de seis consultas devuelven cero repositorios en la Tierra** (`1061-A2`). 🔵 Pero la
+ausencia no es desinterés: el plano tiene **proveedor propietario dedicado por régimen** (Culture
+Shift para E6, Elker para el Código australiano), es decir **demanda solvente y diferenciada**.
+Lo que no existe es el **agente**.
+
+🟢 **Y el mejor activo del plano explica por qué, con sus propias palabras y en su propio
+repositorio:** la regla de `Convive` es *«Citation, not decision — a template states what the
+source says. It decides no obligation and computes no deadline. Where a source sets a deadline,
+the deadline is quoted with the source's own units; where a source sets none, none is invented.»*
+🔴 **Eso es, literalmente, la regla que esta base ya había escrito como `P983` («the determination
+is the product boundary») y como la fila de `compose/patterns.md` que exige «a queue with
+citations, never a verdict».** Un proyecto externo de una estrella, sin contacto con esta base, la
+re-derivó de forma independiente. **=> La convergencia es la evidencia más fuerte que esta base ha
+obtenido de que el límite de producto es real y no una preferencia editorial: donde la salida es
+una determinación sancionable, el producto se detiene en la cita.**
+
+### T127 — Grado de fuente, y el UNDÉCIMO pase consecutivo de la flota sin texto regulatorio primario
+
+**Primario en este pase:** todo lo de repositorios — existencia (`git ls-remote`, **17 de 17
+vivos, 0 muertos**), ramas por `--symref`, estrellas/forks/fechas (`search/repositories` con
+calificador `repo:`), el árbol de `Convive` **clonado y leído**, y **todas las concesiones leídas
+por bytes con `sha256`**, incluidos los `6 568` B de términos adicionales de GlobaLeaks leídos
+íntegros. `github.com` y `raw.githubusercontent.com` resuelven.
+
+**Secundario, sin excepción: toda fecha y todo umbral legal.** 🔴 **No se leyó en forma primaria
+ni el Federal Register del 2026-09-29, ni el texto de la condición E6 en `officeforstudents.org.uk`,
+ni `F2025L01251` en `legislation.gov.au`, ni la Ley 27.499.** Las fechas de `T123` provienen de
+despachos de abogados, guías de proveedor y páginas departamentales. ⚠️ **Discrepancia registrada y
+no resuelta:** sobre quién entra en la cohorte australiana de 2026, el Departamento de Educación y
+Study Assist dicen **universidades (Table A/B)**, mientras `source.com.au` dice *«universities and
+non-self-accrediting higher education institutions»* y Elker dice *«public universities y un grupo
+pequeño de privadas»* — **tres recortes distintos del mismo umbral. Verificar en `F2025L01251`
+antes de cotizar un alcance.** Se suma al registro de la flota de dominios que esta red no alcanza:
+`eur-lex.europa.eu`, `www2.ed.gov`, `ncela.ed.gov`, `www.ukcisa.org.uk`, `www.ice.gov`,
+`huggingface.co`, `arxiv.org`.

@@ -1,8 +1,58 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-03
+updated: 2026-12-04
 ---
+
+## `2026-12-04` (p1061) — **Seis repos permisivos en todo el plano y los dos con tracción son copyleft: `34 604` B de AGPL más `6 568` B de términos que prohíben la marca blanca. El lado que el Estado PUBLICA tiene raspadores; el lado que el Estado EXIGE tiene facturas. Tercera industria consecutiva.**
+
+**Plano:** el sustrato del expediente de acoso y violencia de género en educación — canal de
+recepción, expediente territorial y registro de formación obligatoria.
+
+🟢 **Seis fundacionales reales, leídos por bytes** (`1061-F*`): `globaleaks` (**AGPL + §7(b)/(c)**,
+`41 172` B `0492c2f65ef0`), `securedrop` (**AGPL publicada como `NOASSERTION`**, `34 629` B
+`f89cc87755a0`), `albertogalvez-dev/Convive` (**MIT**, `1 079` B `3eb1c77ef1bf`),
+`CaiMingshen/…ML.NET` (**BSD-2-Clause**, `1 316` B `e473bf8c15cd`),
+`delpino10/Questionario-Acoso-Escolar` (**Apache-2.0** canónico, `11 357` B `c71d239df917`) y
+`viniciosconte045/PI.Convivencia-Escolar-e-Comunica-o` (**CC0-1.0**, `7 048` B `a2010f343487`).
+
+🔴 **Y el reparto que decide la venta: de los seis, UNO está del lado de la institución.** Dos son
+canales de denuncia copyleft, uno es un detector APAC sin mantenimiento, uno es un cuestionario
+HTML y uno es un proyecto integrador. **`Convive` es, él solo, toda la capa permisiva del
+expediente.**
+
+🔵 **Tercera industria consecutiva del mismo mecanismo, y aquí el caso más limpio porque el mismo
+cuerpo legal tiene los dos lados** (`1061-F2`). EE.UU. **publica** el *Annual Security Report*
+Clery y la lista de investigaciones abiertas de la OCR → existen `adamrossnelson/CleryData` (MIT),
+`beechnut/title_nine` («*Scrapes Title IX investigation data, updates an API, and pushes out
+notifications*») y `joshua-eaton/Title-IX-investigations`. EE.UU. **exige** tramitar el expediente
+con audiencia en vivo y contrainterrogatorio → **cero repositorios**, y lo cubren `Maxient`
+(1 400+ instituciones) y `Symplicity Advocate`. **Los tres raspadores están sin licencia salvo
+uno, y ninguno tiene push desde 2021: el lado publicado produce código efímero, el lado del deber
+produce licencias de pago.** Sigue a `retail` (fondos comerciales) y `travel` (especies
+protegidas).
+
+🔴 **Calibración negativa deliberada y huecos dichos, no asumidos** (`1061-F3`):
+`protocolo acoso universidad` **0 repositorios**; `sexual harassment university created:>2026-10-01`
+**0 creados en la Tierra en dos meses**; `incident reporting school open source` **2 resultados y
+ninguno del plano**. **No buscado en profundidad:** canal francés, alemán, italiano e hindi. **No
+medido:** si Moodle, Canvas u Open edX tienen *plugin* de expediente disciplinario — hueco de
+cobertura, no ausencia probada.
+
+🟢 **Calibración positiva de `sha256`, quinta industria:** el Apache-2.0 canónico
+`c71d239df917` —registrado 13 veces por `enterprise p1004`— se re-derivó aquí de forma
+independiente sobre `delpino10/Questionario-Acoso-Escolar`.
+
+🔵 **Colisión de nombre registrada como riesgo de aprovisionamiento:** el `2026-11-30` existen
+**dos repositorios llamados `Convive`** sobre convivencia escolar —
+[`albertogalvez-dev/Convive`](https://github.com/albertogalvez-dev/Convive) (**MIT**, 1 080
+ficheros, infraestructura de producción) y `garsau0/Convive` (**sin concesión**, `10` × `404`,
+creado y empujado el mismo día). **Buscar «Convive» devuelve los dos y sólo uno es utilizable:
+resolver por `owner/repo`, nunca por nombre.**
+
+**QA:** **17 de 17 URLs vivas** por `git ls-remote` al publicar, 0 muertas; ramas por `--symref`
+tras el fallo de instrumento de `1061-F1`; 6 concesiones leídas por bytes con `sha256`; 4 ausencias
+probadas con `10` sondas de nombre × `404` **sobre rama resuelta**.
 
 ## `2026-12-03` (p1006) — **Cuatro raspadores del registro CRICOS que Australia publica, dos de ellos MIT; cero clientes del expediente SEVIS que EE.UU. exige. Tercera industria consecutiva —después de los fondos comerciales en retail y de las especies protegidas en travel— en la que el código abierto se posa exactamente donde el Estado PUBLICA y desaparece donde el Estado EXIGE.**
 
