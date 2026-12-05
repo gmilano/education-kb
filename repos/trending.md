@@ -1,8 +1,74 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
+
+## `2026-12-05` (p1063) — **El motor del plano es BSD-3-Clause y PERMISIVO (DHIS2, push HOY) y la configuración que lo convierte en registro de inmunización la publica LA MISMA FUNDACIÓN SIN LICENCIA. Los tres artefactos centrales del plano —motor, validador y pipeline de datos— son: LGPL sin fichero, sin licencia, y sin licencia. En este plano el riesgo no es la licencia del software: es la del DATO y de las REGLAS.**
+
+**Plano:** el sustrato del expediente de vacunación escolar — registro, motor de evaluación,
+normalización del dato estatal y puente con la plataforma educativa.
+
+**Censo de suministro, `total_count` pareado con `stars:>=10`:**
+
+| consulta | repos | ≥10★ |
+|---|---|---|
+| `immunization registry` | 26 | **0** |
+| `immunization information system` | 25 | **0** |
+| `school immunization` | 21 | **1** (y es `WSJ/measles-data`, un dataset de prensa de 2020) |
+| `vaccination record school` | 16 | **0** |
+| `immunization forecasting` | 15 | **0** |
+| `immunization compliance` | 9 | **0** |
+| `registro de vacunacion` | 76 | **0** |
+| `carteira de vacinacao` | 88 | **0** |
+| `vaccination certificate` | 186 | **6 — y los seis son un espejismo COVID 2021-22** |
+| `FHIR Immunization` | 46 | **0** |
+| `HL7 v2 VXU` | 4 | **0** |
+
+🔴 **Seis de ocho consultas del plano a CERO por encima de diez estrellas. Techo real del tier de
+registro: 2★.** El español y el portugués suman **164 repositorios y ninguno con diez estrellas**.
+
+★★★ **EL REPARTO DE LICENCIAS, y es el hallazgo vendible:**
+
+| capa | artefacto | concesión |
+|---|---|---|
+| **Motor clínico** | [`cdsframework/ice`](https://github.com/cdsframework/ice) 21★, © **NYC DOHMH**, push `2026-11-20` | **LGPL-3.0 declarada en el README, SIN FICHERO** — 404 en 14 nombres, 836 ficheros sin texto de licencia, solo `LICENSE-header.txt` `1 542` B sha `981cefd6da57` con `${year}` sin expandir |
+| **Mapeo al deber escolar** | [`ChikaraHealthRecords/immunization-validator`](https://github.com/ChikaraHealthRecords/immunization-validator) 0★, push `2026-11-05` | **NINGUNA** |
+| **Normalización del dato estatal** | [`PopHIVE/school_immunizations`](https://github.com/PopHIVE/school_immunizations) 0★, push `2026-12-04` | **NINGUNA** |
+| **Plataforma sanitaria** | [`dhis2/dhis2-core`](https://github.com/dhis2/dhis2-core) 362★/411f, push `2026-12-05` | 🟢 **BSD-3-Clause** · `1 517` B · `4fc00af93f1b` |
+| **…su paquete de inmunización** | [`dhis2-metadata/IMM_EIR`](https://github.com/dhis2-metadata/IMM_EIR) 0★ | 🔴 **NINGUNA** (y su README son **35 bytes**) |
+| **Publicación de perfiles** | [`HL7/fhir-ig-publisher`](https://github.com/HL7/fhir-ig-publisher) 109★/86f, push `2026-12-04` | 🟢 **Apache-2.0** · `11 357` B · `c71d239df917` = **exactamente canónico** |
+| **EHR** | [`openmrs/openmrs-core`](https://github.com/openmrs/openmrs-core) 2.011★ · [`openemr/openemr`](https://github.com/openemr/openemr) 5.662★ | **MPL-2.0** `18 199` B `cdac49b80fab` · **GPL-3.0** `35 147` B `8ceb4b9ee5ad` |
+
+🔵 **Dos vacíos de la flota se CIERRAN con bytes nuevos y uno se AMPLÍA.** (a) **GPL-3.0 tiene dos
+tamaños confirmados y ambos con dos puntos ya:** `35 147` B sha `8ceb4b9ee5ad` (openemr, y `travel 40`)
+y `35 149` B sha `3972dc9744f6` (`yosis2003/immunisationdata`, y `retail 26`). **Dos bytes de
+diferencia, misma etiqueta SPDX.** (b) **Apache-2.0 canónico `11 357` B / `c71d239df917`: SÉPTIMO
+punto en cuatro industrias. ASENTADO.** (c) 🔴 **TRES ficheros MIT distintos de exactamente `1 071`
+B con tres `sha` distintos**: `85dc97f48380` (`gregulator/immreg2`, nuevo), más `d068cf075617` y
+`b7131b20351d` de `technology 24`. **El recuento de bytes acota el conjunto candidato y NUNCA
+identifica la licencia. Compárense los `sha`.**
+
+★ **Nombre nuevo para la lista de sondeo de licencias, el decimocuarto: `license` y `licence` SIN
+EXTENSIÓN, todo en minúscula.** `codeforsanjose/ImmunizationSJ` (6★, archivado) sirve su MIT
+—`1 084` B sha `386a74a560f1`— en `master/license`, y la lista de doce nombres de este pase, igual
+que la de `technology 24`, lo daba por **«sin licencia»**. 🔴 **Un 404 contra una lista incompleta se
+lee exactamente igual que un repositorio sin concesión.**
+
+**Verificación:** **17 slugs** resueltos con `git ls-remote` al momento de publicar — **17 vivos, 0
+muertos** — más **dos controles negativos** (`cdsframework/zzz-not-real`, `dhis2/zzz-not-real`) que
+devolvieron **DEAD** correctamente. **13 ficheros de licencia leídos por bytes** con la forma
+corregida (`curl -o fichero`, nunca en variable de shell), **con control positivo**:
+`apache/.github` → `11 357` B / `c71d239df917`, canónico. **Un repositorio CLONADO** (836 ficheros).
+
+**Contexto general de educación, para que la tabla del plano no se lea como el estado del sector:**
+[`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) **65.672★/7.896f, Apache-2.0, push
+`2026-12-04`** (tutoría personalizada permanente; ya cubierto en esta base),
+[`microsoft/ai-agents-for-beginners`](https://github.com/microsoft/ai-agents-for-beginners)
+**81.799★, MIT, push `2026-12-05`**, y
+[`TapXWorld/ChinaTextbook`](https://github.com/TapXWorld/ChinaTextbook) **85.532★/19.460f y SIN
+LICENCIA** — 🔴 **el repositorio educativo más estrellado del censo de este pase no tiene concesión
+alguna, que es el término `T16` de esta base en su forma más extrema.**
 
 ## `2026-12-04` (p1062) — **El sustrato del edificio escolar NO está en educación: está en AEC, es permisivo (MPL-2.0 y Apache-2.0), suma 882★ entre seis repositorios y DOS de ellos empujaron el día de este pase. Mientras tanto `topic:cmms` devuelve 160 repositorios donde la frase `open source CMMS maintenance management` devuelve 7 — la faceta encuentra 23× más que la prosa, y es donde vive la plataforma que un colegio realmente necesita.**
 

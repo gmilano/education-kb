@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # Top AI agents — education
@@ -2151,3 +2151,51 @@ es de UN SOLO COMMIT** — `FixSchool` 2 ficheros/1 commit, `OKCPS-BTAM` 2/1,
 `smart-park-…-drill` 6/1, `Economia-Social-Infraestrutura-Escolar` 9/1, `fca-reconcile` 27/1.
 **Cinco de cinco.** Es la clase *«publication event, not a project»* que `p979` abrió con dos
 repos; aquí se mide como propiedad de un **tier entero** (`1062-A5`).
+
+## El expediente de vacunación escolar: el tier de agentes está en CERO, y las SEIS consultas lo dicen — añadido `p1063`
+
+🔵 **Plano del pase 25:** el expediente de vacunación como condición de matrícula. Censo del tier de
+agentes ejecutado con el mismo instrumento que `p1062`, pareando `total_count` con `stars:>=10`:
+
+| consulta | repos | ≥10★ |
+|---|---|---|
+| `immunization agent LLM` | **1** | **0** |
+| `immunization compliance agent` | **1** | **0** |
+| `school health record agent LLM` | **0** | **0** |
+| `vaccine record AI agent` | **0** | **0** |
+| `school nurse AI agent` | **0** | **0** |
+| `vaccination record OCR extraction` | **0** | **0** |
+
+🔴 **Dos repositorios en el mundo entero sobre seis consultas, ninguno por encima de cero estrellas,
+y NINGUNO DE LOS DOS ES DEL PLANO.** Se abrieron y se leen así, para que nadie los tabule como
+cobertura:
+
+| repo | ★ | licencia | último push | qué es realmente |
+|---|---|---|---|---|
+| [`singularity4/MultiScientist`](https://github.com/singularity4/MultiScientist) | 0★ | `NOASSERTION` | `2026-08-07` | Equipo multiagente LLM para **estrategias de inmunización críticas en tiempo** — es **epidemiología y asignación de dosis en campaña**, no el expediente de un niño. 🔴 Fuera de plano |
+| [`AdrianaSusso/Nurse-Nova`](https://github.com/AdrianaSusso/Nurse-Nova) | 0★ | **sin licencia** | `2025-06-05` | *«Healthcare Compliance Agent»* para asegurar cumplimiento estatal y actualización de salud de **residentes** — es **geriátrico / residencias**, no escolar. 🔴 Fuera de plano |
+
+🔵 **Es un cero más fuerte que el de `p1062`**, que obtuvo seis consultas a 0 resultados: aquí hay
+dos artefactos, se abrieron, y la lectura de su contenido los excluye. **Un cero con dos candidatos
+descartados por lectura vale más que un cero sin candidatos, porque demuestra que la consulta
+funcionaba.**
+
+🔴 **Y la razón por la que el tier está vacío no es falta de demanda: es que la tarea NO ES
+AGÉNTICA.** Validar un expediente contra el requisito de un estado es una evaluación determinista
+contra una tabla de reglas — exactamente lo que `cdsframework/ice` hace con Drools desde antes de los
+LLM (ver `repos/foundations.md`). 🟢 **Donde un modelo sí aporta, y es el único sitio, es en los dos
+extremos del flujo:** (a) **extraer** dosis y fechas de una **cartilla de papel fotografiada**,
+manuscrita y en cualquier idioma — y `vaccination record OCR extraction` devuelve **0 repositorios**;
+(b) **explicar a la familia** qué falta y cómo regularizarlo, que en Italia es el cuello de botella
+medido (solo **35,2%** de los padres conoce el requisito, `intel/market.md` → EMEA) y que se compone
+con el plano de acceso lingüístico de `pase 21`. 🔵 **Nómbrese así en una propuesta: el agente no
+decide el cumplimiento, lee el papel y redacta el aviso. Lo que decide es una regla con licencia.**
+
+⚠️ **Instrumento, y es la lección más transferible de este pase sobre el censo de un plano:
+NINGUNA de las ocho consultas de sustrato ni de las seis de agentes encontró
+[`cdsframework/ice`](https://github.com/cdsframework/ice), el motor de 21★ que es la pieza central
+del plano.** Apareció solo al consultar el **acrónimo de producto** del proveedor
+(`ICE immunization calculation engine`). 🔴 **Un censo por el sustantivo del plano puede declarar
+desierto un plano que tiene un artefacto real, si ese artefacto se conoce por una marca.** Y `ICE`
+es a su vez una trampa de homónimo severa (la agencia migratoria de EE. UU., y la palabra *hielo*),
+de modo que es **incensable como término**: hay que buscar la frase completa.

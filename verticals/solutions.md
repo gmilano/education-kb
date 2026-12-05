@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # Vertical solutions — education
@@ -1313,3 +1313,42 @@ revendible. Recetas en `compose/patterns.md` **P542**–**P546**.
 tres MIT son proyectos de uno o pocos mantenedores. **Para un cliente que exige derivado cerrado,
 la combinación defendible es `trier-os` o la de Laravel como base propia + `ifc-lite` (MPL-2.0)
 como motor de modelo, dejando Atlas CMMS detrás de una API cuando el cliente ya lo corre.**
+
+## El expediente de vacunación en la plataforma: cada sistema guarda el campo, ninguno computa el deber — añadido `p1063`
+
+🔵 **La pregunta de este pase a la capa de plataforma:** ¿qué plataforma escolar o sanitaria real
+puede, hoy, decidir si un niño puede matricularse según el requisito vacunal de su jurisdicción?
+
+| plataforma | licencia (bytes leídos hoy) | ★/forks | último push | qué hace y qué NO hace en este plano |
+|---|---|---|---|---|
+| [`dhis2/dhis2-core`](https://github.com/dhis2/dhis2-core) | **BSD-3-Clause** · `1 517` B · `4fc00af93f1b` | 362★/411f | `2026-12-05` | 🟢 **La mejor base del plano y la única permisiva.** Es el registro de inmunización de facto en buena parte de África y Asia, con paquetes de metadatos EIR listos. 🔴 Pero es **sanitario**: no tiene matrícula, ni curso, ni la noción de «requisito de admisión». Y el paquete `IMM_EIR` que lo especializa **no tiene licencia** |
+| [`openmrs/openmrs-core`](https://github.com/openmrs/openmrs-core) | **MPL-2.0** · `18 199` B · `cdac49b80fab` | 2.011★/4.511f | `2026-12-04` | Historia clínica con inmunizaciones. 🔴 Igual que DHIS2: el niño es paciente, no alumno. Copyleft por fichero |
+| [`openemr/openemr`](https://github.com/openemr/openemr) | **GPL-3.0** · `35 147` B · `8ceb4b9ee5ad` | 5.662★/3.165f | `2026-12-05` | EHR completo con seguimiento de inmunización e informes. 🔴 **GPL-3.0**: útil como sistema desplegado, inviable para incrustar en producto cerrado |
+| [`moodle/moodle`](https://github.com/moodle/moodle) | **GPL-3.0** | 7.685★/7.725f | `2026-12-04` | 🔴 **LMS: no tiene expediente de salud en absoluto.** Se nombra para cerrar la pregunta, no como candidato |
+| [`frappe/education`](https://github.com/frappe/education) | `NOASSERTION` (fichero de 19 B, cuestión abierta ya registrada en este fichero) | 722★/511f | `2026-12-04` | SIS con admisión y matrícula. 🔴 Ninguna evidencia de campo de inmunización; la concesión sigue sin resolver desde `p942` |
+
+★★★ **LA COSTURA, y es la misma de `pase 20` y `pase 21` en un dato más sensible: LOS DOS LADOS
+EXISTEN Y SON MADUROS, Y NO SE HABLAN.** El lado sanitario (DHIS2, OpenMRS, OpenEMR) tiene el
+expediente vacunal y el motor de evaluación clínica; el lado educativo (Moodle, frappe/education,
+OpenEduCat, openSIS) tiene la matrícula, el curso y el expediente del alumno. 🔴 **El único artefacto
+de integración registro↔plataforma que existe en el mundo es
+[`openhie/openhim-mediator-timr-dhis2-tz`](https://github.com/openhie/openhim-mediator-timr-dhis2-tz)
+— 2★, SIN LICENCIA, inactivo desde `2023-07-27`, y conecta dos sistemas SANITARIOS entre sí
+(TImR→DHIS2), no uno sanitario con uno educativo.** 🔵 **El puente escuela↔registro de inmunización
+no existe en ninguna licencia, en ninguna región. Ese es el producto.**
+
+🟢 **El incumbente comercial, nombrado para que no se descubra en la reunión:** **Magnus Health** se
+describe como plataforma de salud escolar en la nube centrada en seguimiento, verificación y gestión
+del expediente vacunal para K-12, campamentos de verano y organizaciones juveniles. Es
+**propietario**. 🔵 **Que el único producto vertical identificado del plano sea cerrado, y que el
+motor de reglas sea LGPL de un departamento de salud municipal, define la posición: no se compite con
+Magnus en producto, se entrega el puente y el mapeo normativo que Magnus no publica.**
+⚠️ Magnus se identificó a partir de un *listicle* de directorio de software, no de su propia
+documentación; no se verificó su alcance ni su precio.
+
+🔴 **Y la ausencia estructural que un escáner de licencias no ve:** ninguna de las cinco plataformas
+de la tabla publica un **modelo de requisito vacunal por jurisdicción** — ni esquema, ni fichero, ni
+tabla. El único del mundo es el de `ChikaraHealthRecords/immunization-validator`, que tiene cero
+estrellas y ninguna licencia. ⚠️ **Esto se establece por censo de vocabulario sobre el plano y por
+lectura del README de los candidatos, NO abriendo los cinco esquemas de base de datos; se etiqueta
+como inferencia fuerte, no como medición.**

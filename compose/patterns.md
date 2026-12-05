@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # Compose patterns — education
@@ -5689,3 +5689,191 @@ admite derivado cerrado (cinco de seis aquí), el entregable del estudio no es e
 MAPEO entre ese motor y el deber sectorial —plantilla DfE → campos IFC, E.030 → cola de
 intervención, HB1071 → preventivo a 3 años—** y el mapeo es lo único que el cliente no puede
 descargar.
+
+## Pase 25 (`p1063`, 2026-12-05) — Recetas del plano del expediente de vacunación escolar
+
+🔵 **Postura de licencia común a las cinco recetas, y hay que decidirla antes de escribir una línea.**
+El motor de reglas del plano (`cdsframework/ice`) es **LGPL-3.0 declarada en el README y sin fichero
+de licencia en el repositorio** (ver `T138`). Las tres recetas que lo usan lo consumen **como
+servicio en su propio proceso/contenedor, vía REST**, nunca enlazado en el binario del cliente: así
+la obligación de la LGPL se satisface sin contaminar el producto, y el cliente recibe el `sha` de la
+cabecera medida en lugar de un «sin licencia» de escáner. **Las dos piezas que ya hacen el trabajo de
+dominio (`immunization-validator`, `school_immunizations`) NO TIENEN LICENCIA ALGUNA y por tanto NO
+SE ADOPTAN: se leen como especificación y se reimplementan.** Eso no es un obstáculo, es la razón por
+la que hay IP que vender.
+
+### P547 — El validador de requisito de matrícula, montado sobre el motor del regulador (North America)
+
+**Qué entrega.** Un servicio que, dado el expediente de inmunización de un alumno y su estado y
+curso, responde **matriculable / matriculable condicionalmente / no conforme**, con la lista de
+requisitos no cumplidos y la **cita de la norma** por la que falta cada uno.
+
+**Cómo se cablea.**
+1. **`cdsframework/ice`** (21★, LGPL-3.0, release 2.61 del `2026-11-20`) desplegado como servicio
+   Spring Boot o en Tomcat, tal como su README describe. Aporta la evaluación **clínica**: 22
+   ficheros de reglas sobre 19 enfermedades, 2.102 códigos **CVX**, 61 series, y la capa FHIR
+   (`OperationDefinition/immds-forecast.json`). **Es el 80% del cálculo y ya está escrito.**
+2. **La capa de mapeo, que es la IP y no existe con licencia:** una tabla por jurisdicción
+   `(estado, curso, antígeno) → dosis exigidas, edad de corte, exenciones admitidas`. Se **especifica**
+   leyendo `ChikaraHealthRecords/immunization-validator` (requisitos estatales configurables por edad
+   y curso escolar, respuesta detallada con requisitos no cumplidos) y se **reimplementa**, porque no
+   tiene concesión. 🔴 **Esta tabla es el entregable: el motor no contiene `school`, `exemption`,
+   `kindergarten`, `daycare`, `enrollment` ni `grade` — seis ceros medidos sobre 836 ficheros.**
+3. **El perfil FHIR** del expediente escolar publicado con **`HL7/fhir-ig-publisher`** (Apache-2.0,
+   `11 357` B `c71d239df917`), para que el distrito y su proveedor de EHR acuerden un contrato de
+   datos en lugar de un CSV.
+4. **Persistencia y despliegue:** **`dhis2/dhis2-core`** (BSD-3-Clause, `1 517` B `4fc00af93f1b`) si
+   el cliente quiere el registro completo, o solo Postgres si el expediente vive ya en el SIS.
+
+**Postura de licencia del resultado:** producto cerrado alrededor de un ICE **aislado por proceso**;
+la tabla de mapeo y el perfil FHIR son del cliente o del estudio según contrato. **Nada de GPL
+incrustado.**
+
+**Prueba de viabilidad pendiente y barata (`1063-G8`, NO EJECUTADA en este pase):** levantar ICE,
+enviar un `Bundle` con un expediente sintético de respuesta conocida y comprobar que la evaluación
+clínica y la tabla de requisito estatal coinciden. **Hasta que eso corra, esta receta es un diseño,
+no un resultado.**
+
+**Estimación realista:** mapeo de 3 estados piloto + servicio + perfil FHIR: **8-12 semanas** de un
+equipo de 3. Cada estado adicional: **3-5 días** si publica el requisito en texto claro.
+
+### P548 — El normalizador multiestado como RETENCIÓN, no como proyecto (North America)
+
+**Qué entrega.** Una serie limpia, por condado y escuela, de cobertura y exenciones en los ~50
+estados, con procedencia por fila y calendario de publicación por jurisdicción.
+
+**Por qué es una retención y no un proyecto, con el número en la mano.** El registro
+`data/DATA_SOURCES.md` de **`PopHIVE/school_immunizations`** (25.593 B, leído `2026-12-05`) clasifica
+las vías: **6 estados** con endpoint abierto (CO, CT, IN, NY, WA, WI), **~27** con fichero estático,
+**8** con dashboard **sin exportación** y **9 solo por solicitud de registros**. 🔴 **Y el dato se
+degrada por sí solo:** Connecticut reescribe sus datasets escolares **en sitio** cada año y Oregón
+sobrescribe `SchK-12.xlsx` en **URL fija** cada otoño, de modo que **sin snapshots la serie
+desaparece**; Montana **terminó la recolección por ley** tras 2018-19; `dchealth.dc.gov` responde
+**403** a todo cliente no residencial y `mass.gov` rechaza IPs de datacenter.
+
+**Cómo se cablea.** Pipeline de ingesta por estado con `sources.json` (URL, patrón de descubrimiento,
+calendario) — **el esquema se lee de PopHIVE y se reimplementa, porque no tiene licencia**. Esquema
+de salida ancho, con la categoría **en el nombre de columna** (`rate_mmr`, `rate_medical_exempt`,
+`N_full_exempt`) y la granularidad **que el estado publica**, nunca agregada en la ingesta.
+🔴 **Regla que PopHIVE aprendió por un defecto propio y que hay que heredar: agregar temprano es cómo
+Wisconsin llegó a reportar un 95% de exención religiosa condal, promediando porcentajes de escuela
+sin ponderar por matrícula.** Guardar siempre el **denominador por fila**.
+
+**Control de calidad:** contraste contra el fichero condal del *Washington Post* (en WI la brecha
+mediana fue de **1 punto**, máxima **9**, y la causa fue una **restatement** del propio DHS en 2025).
+
+**Modelo de negocio:** cuota mensual por mantenimiento del calendario de 50 jurisdicciones +
+solicitudes de registros gestionadas. **No se cotiza por volumen de código.**
+
+**Estimación:** 12 estados de endpoint y fichero estático: **6-8 semanas**. Los 9 de solicitud de
+registros: proceso legal continuo, **no estimable en semanas** y hay que decirlo así en la propuesta.
+
+### P549 — El rastreador del plazo de regularización, que es el producto LATAM entero (LATAM / Brasil, reusable en Argentina y México)
+
+**Qué entrega.** Captura del documento en la matrícula **sin poder negar la matrícula**, y
+seguimiento del **plazo de cura** por responsable hasta su cierre.
+
+**Por qué este y no el de EE. UU.** Porque la exclusión está prohibida: Goiás (**Lei 22.243**,
+modificando la 19.519/2016) establece que la no presentación **«não impossibilitará a matrícula nem a
+frequência escolar»**; São Paulo (**Lei 17.252/2020**) exige la cartilla sin poder impedir la
+matrícula; Argentina (**Ley 27.491**) es **no excluyente**. 🟢 **Y el artefacto temporal enumerable
+está en Manaus: la Lei Municipal 528/2022 exige declaración actualizada y concede 60 DÍAS para
+regularizar.** Ese plazo es toda la máquina de estados del producto.
+
+**Cómo se cablea.**
+1. **Captura:** formulario de matrícula con adjunto de **cartilla fotografiada** + extracción OCR de
+   dosis y fechas. 🔴 **`vaccination record OCR extraction` devuelve 0 repositorios**: es el único
+   punto de la receta donde un modelo multimodal aporta de verdad, y es construcción desde cero.
+2. **Evaluación:** **`cdsframework/ice`** aislado por proceso, con la tabla de mapeo de `P547`
+   reparametrizada al **calendario nacional** (PNI en Brasil, Calendario Nacional en Argentina,
+   cartilla SEP/IMSS en México).
+3. **Máquina de estados del plazo:** `capturado → incompleto → notificado → en cura (D+60) → cerrado`
+   y **nunca** `excluido`. 🔵 **Es la diferencia de modelo de datos con EE. UU., y es la razón por la
+   que el producto norteamericano no se puede vender aquí** (ver `T136`).
+4. **Notificación a la familia** reutilizando el plano de acceso lingüístico de `pase 21`,
+   obligatorio en contextos indígenas y de migración.
+
+**Disparador de demanda de corto plazo, y es el único que LATAM tiene en este plano:** el **brote de
+sarampión** por el que, según reportes del `2026-02-13`, varios estados mexicanos empezaron a pedir
+la cartilla para reinscribirse. **Un brote convierte un requisito latente en operativo en semanas.**
+
+**Estimación:** **6-9 semanas** para un municipio, incluida la extracción OCR. Más barato que `P547`
+porque **no hay flujo de exclusión que defender documentalmente**.
+
+### P550 — El verificador determinista donde la norma SÍ nombra el documento (APAC / Australia)
+
+**Qué entrega.** Verificación de matrícula en servicios de primera infancia **sin interpretar papel**.
+
+**Por qué es la jurisdicción más fácil del plano.** Porque la norma nombra el emisor, el documento y
+el canal: salvo cobertura por el **período de apoyo de 16 semanas**, *la única evidencia aceptable de
+inmunización para la matrícula es una **immunisation history statement** del **AIR*** (Australian
+Immunisation Register). 🟢 **No hay cartilla manuscrita que leer: hay una declaración de un registro
+nacional que verificar.** ==> **Cierra en positivo el término de `technology 22` («sin esquema no hay
+código») y su contraejemplo de `technology 24` (Nueva York dice qué calcular y no en qué fichero
+entregarlo).**
+
+**Cómo se cablea.** Ingesta de la *Immunisation History Statement* → validación de autenticidad y
+vigencia → regla de «al día para la edad» → decisión de matrícula, con la **distinción explícita
+entre *No Jab No Play* (estatal, matrícula) y *No Jab No Pay* (federal, Child Care Subsidy y Family
+Tax Benefit A)**, que son dos obligaciones distintas y las fuentes las confunden sistemáticamente.
+
+⚠️ **Dos cosas que no se pueden prometer sin verificar primero** (`1063-G3`): **el conjunto exacto de
+estados con *No Jab No Play*** — una fuente dice cinco (NSW, VIC, QLD, WA, SA) y otra cuatro — y el
+**mecanismo de integración con el AIR**, que **no se investigó** y que determina si esto es una
+integración de API o una carga de PDF. **Lo estable: en ACT, Tasmania y NT se pide la declaración
+igualmente.**
+
+**Estimación:** **4-6 semanas** si el AIR ofrece integración programática; **no estimable** hasta
+resolverlo.
+
+### P551 — El aviso que la familia entiende, que es el cuello de botella medido de EMEA (EMEA / Italia y Francia)
+
+**Qué entrega.** La notificación de «qué falta y cómo regularizarlo», conforme y comprensible.
+
+**Por qué es la primera funcionalidad en EMEA y no la última.** Porque el incumplimiento italiano
+está medido como un problema de **conocimiento**: una encuesta de **2026** encuentra que **solo el
+35,2%** de los padres italianos sabe que la vacunación es requisito para guardería y preescolar.
+🔴 **Dos tercios de los obligados no conocen la obligación. Ningún motor de reglas resuelve eso.**
+
+**Cómo se cablea.**
+1. **El flujo obligatorio italiano, que es un deber de la escuela y no de la familia:** el director
+   está legalmente obligado a **reportar a las familias no conformes a la ASL**, y el régimen cambia
+   por edad (**0-6** condición de admisión; **6-16** asistencia continúa + recuperación de la ASL +
+   multa de **€100-500**). El producto genera **el reporte a la ASL** y **el aviso a la familia** del
+   mismo estado de expediente.
+2. **La restricción francesa, que ya es una especificación de minimización:** la escuela **solo puede
+   reclamar la atestación de las vacunas obligatorias** —fotocopia de la página de vacunación o
+   certificado médico—, **no el carnet completo**, y la justificación es **anual** si la admisión
+   excede el año. 🟢 **Modélese el artefacto mínimo francés como el esquema por defecto de EMEA: un
+   producto que almacene el carnet íntegro es no conforme POR EXCESO.**
+3. **Generación del aviso** componiendo el plano de acceso lingüístico de `pase 21`, con el registro
+   inmutable de lo dicho en reunión (`P531`) cuando haya intérprete.
+4. **Base jurídica:** el expediente vacunal es **dato de salud de categoría especial (RGPD art. 9)**
+   en manos de un centro educativo. La minimización no es una buena práctica aquí, es el requisito.
+
+⚠️ **No usar la lista de vacunas francesa para la cohorte nacida en 2023+ sin resolver el conflicto
+12 contra 13** (`1063-G2`).
+
+**Estimación:** **5-7 semanas** por país, de los cuales la mitad es plantilla normativa y
+traducción, no código.
+
+### Pattern 22 — «El regulador mantiene el motor; lo que no mantiene es su licencia» — añadido `p1063`
+
+🔵 **Forma del plano, para reconocerla antes de cotizar.** Cuando el obligado a hacer cumplir una
+norma **también publica el software que la calcula** —aquí el NYC DOHMH con `cdsframework/ice`— el
+suministro técnico deja de ser el riesgo y aparecen tres riesgos nuevos, en este orden:
+
+1. **La concesión está mal envuelta.** 404 en catorce nombres, 836 ficheros sin texto de licencia,
+   9,3% de fuentes con cabecera, un aviso que declara entregada una copia que no entrega. **Hay que
+   llegar al cliente con los bytes y el `sha`, porque su escáner dirá «sin licencia».**
+2. **El motor resuelve el problema del regulador, no el del obligado.** Seis ceros medidos: el motor
+   clínico no conoce la escuela. **El mapeo del calendario clínico al requisito administrativo es
+   trabajo de dominio y es el entregable.**
+3. **El dato de entrada lo publica otro nivel de gobierno, y peor.** Seis de ~cincuenta estados con
+   endpoint abierto, nueve solo por solicitud de registros, dos sobrescribiendo su serie. **La
+   ingesta es una retención, no un script** (`T140`).
+
+🟢 **Cómo se cotiza:** motor **adoptado** (coste cercano a cero, riesgo legal gestionado con un
+informe de licencia de una página), mapeo normativo **por jurisdicción** (precio por unidad, repetible),
+ingesta **por suscripción**. **Las tres líneas se facturan distinto y conviene separarlas en la
+propuesta desde la primera página.**

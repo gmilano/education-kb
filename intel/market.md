@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # Market intelligence — education
@@ -124,6 +124,35 @@ está dentro de un adquirente serial — lo que históricamente significa subida
 renovación y hoja de ruta conservadora, y por tanto **una ventana de desplazamiento en renovación**
 que no existía antes.
 
+
+#### 🆕 Pase 25 (`p1063`, 2026-12-05) — El expediente de vacunación escolar: **el plano RECHAZA una cifra de cabecera, y el rechazo es el dato**
+
+🔴 **No existe cifra de mercado para el software de cumplimiento vacunal escolar.** Se buscó
+explícitamente y lo que hay son categorías adyacentes que **no miden lo mismo**, con una dispersión
+que es la peor que esta base ha registrado en un plano fresco:
+
+| Categoría citada | Cifra | Qué mide realmente |
+|---|---|---|
+| *School management software* | ~USD **12,5 bn** (2026) → 35,8 bn (2033), CAGR 15,8% | La plataforma escolar COMPLETA. **Nombra** el seguimiento vacunal entre las necesidades de cumplimiento de K-12, no lo dimensiona |
+| *Vaccine management software* | ~USD **311 M** (2026) · ~1,1 bn (2025) · ~1,2 bn (2024) | La cadena de frío, el inventario y la campaña clínica. La escuela es un segmento de aplicación **menor** (un informe sitúa farmacias y clínicas retail en 25%) |
+| *Vaccine tracking software* | ~USD **506 M** (2024) → 1,64 bn (2035), CAGR 12,5% | Trazabilidad de dosis |
+| *Pediatric EHR software* | ~USD **43,3 bn** (2025), CAGR 7,3% | La historia clínica pediátrica entera. **Otro plano** |
+
+🔴 **Las tres cifras de *vaccine management software* difieren ~4x entre sí para años base contiguos
+(311 M en 2026 contra 1,2 bn en 2024).** Eso no es crecimiento: es desacuerdo sobre qué se cuenta.
+🔵 **REGLA, y es la misma que `p1062` y la flota fijaron para el turismo médico y para «IA en RRHH»:
+ninguna cifra de este plano se cita sin decir QUÉ MIDE.** La única defendible para una propuesta es
+la de *school management software*, y hay que decir en la misma frase que el cumplimiento vacunal es
+**una línea dentro de ella**, no la línea.
+
+🟢 **La unidad contable que SÍ es sólida, y es administrativa en lugar de monetaria:** los **~155.000
+niños de kindergarten exentos de al menos una vacuna** y los **~280.000 sin documentación** de la
+serie MMR completa en EE. UU. en el curso 2025-26 (CDC, publicado 2026-08-17). Son expedientes, no
+dólares, y son el denominador real de cualquier producto de este plano.
+
+🔴 **Séptimo plano consecutivo de la flota que rechaza una cifra de cumplimiento.** No hay gasto
+publicado en cumplimiento vacunal escolar en ninguna región. Lo medible es el mercado regulado, no
+el coste de regularlo — dos números distintos, citados por separado.
 ## Key players
 
 **Proprietary / commercial.** Microsoft launched **Microsoft Elevate for Educators**
@@ -1218,6 +1247,77 @@ repositorios.
 Everytown Research, cobertura de práctica profesional). 🔴 **`lis.virginia.gov` no resuelve en esta
 sesión**, de modo que el texto de la ley **no está leído por bytes**; los hechos de GitHub sí.
 
+
+#### 🆕 Pase 25 (`p1063`, 2026-12-05) — El expediente de vacunación como condición de matrícula: **el país no puede leer sus propios registros**
+
+🔵 **El deber.** Los 50 estados condicionan la matrícula escolar a un expediente de vacunación, cada
+uno con su propia lista de antígenos, sus dosis y sus tipos de exención (médica, religiosa,
+filosófica/personal). El obligado es **la escuela o el distrito**, que debe tener el expediente,
+evaluarlo contra el requisito del estado, y reportar el agregado a la autoridad sanitaria estatal,
+que lo eleva al **CDC (SchoolVaxView)**. ★ **Es el mejor asiento de obligado del plano: no es un
+parlamento que debe legislar, es una máquina que debe ingerir un documento por niño y publicar un
+agregado.**
+
+🔴 **El tercero ya midió el incumplimiento, y lo publicó el propio regulador.** CDC, curso
+**2025-26**, publicado **2026-08-17**: exenciones de una o más vacunas en **4,2%** (desde 3,6% el
+curso anterior), **récord histórico**, ≈**155.000** niños de kindergarten exentos; cobertura a la
+baja en **todas** las vacunas que el CDC sigue, con **MMR 92,4%** y **DTaP 92,0%** como mínimos;
+**24 estados** por encima del 5% de exenciones; Idaho el más alto con **17,5%**, y California,
+Nueva York y Virginia Occidental los más bajos con **0,1%** — un rango de **175x** dentro del mismo
+país. Cobertura MMR estatal de **98,9% (WV) a 75,2% (ID)**.
+
+★★★ **Y EL DATO QUE DEFINE EL PLANO, que está en la misma publicación y que casi nadie cita:
+≈280.000 niños de kindergarten carecían de DOCUMENTACIÓN de la serie MMR completa, con una
+cobertura del 92,4%.** 🔵 **La brecha que la ley castiga es una brecha de ARCHIVO, no de
+vacunación.** 280.000 contra 155.000 exentos: **hay casi el doble de niños sin papel que de niños
+con exención declarada.** El producto de este plano no inmuniza a nadie: completa, valida y prueba
+un expediente.
+
+★★★ **LA CENSAL ADMINISTRATIVA DEL PASE — CÓMO PUBLICAN LOS ~50 ESTADOS, leída de primera mano.**
+No viene de una nota de prensa: viene del registro `data/DATA_SOURCES.md` (**25.593 B**, leído
+`2026-12-05`) del repositorio [`PopHIVE/school_immunizations`](https://github.com/PopHIVE/school_immunizations),
+que clasifica cada estado por **cómo se puede obtener el dato**:
+
+| Vía de publicación | Estados | Lectura |
+|---|---|---|
+| **Endpoint de datos abiertos** (Socrata / ArcGIS / CKAN) | **6** — CO, CT, IN, NY, WA, WI | Lo único automatizable sin fricción |
+| **Ficheros estáticos en página de agencia** (xlsx/PDF) | **~16 nombrados** (CA, HI, MA, MD, ME, MI, MN, OK, OR, PA, TN, TX, WA, WI, AK…) **+ 11 agrupados** (IA, KY, KS, MS, NH, NJ, NM, UT, VA, IL, LA) | Scraping con calendario de publicación |
+| **Dashboard sin endpoint de fichero** | **8** — AZ, FL, MO, NC, ND, NJ, OH, SC | **No exportable.** MO (Tableau, dic-2024) «no export found»; NC (dashboard JS) «no export found»; ND (Power BI) «no export found»; OH (Tableau Server con acceso invitado y **sin endpoint de datos**); SC (**Tableau Public con acceso a datos deshabilitado**) |
+| **Solo por solicitud de registros** | **9** — AL, AR, DC, GA, ID, MT, NE, NV, RI | El dato público de un deber público existe porque **alguien lo pidió** |
+
+🔴 **Seis de ~cincuenta.** Esa es la cifra. 🔴 **Y cuatro hechos del registro que ninguna propuesta
+debería omitir:**
+
+1. ★ **Montana terminó la recolección después de 2018-19 POR LEY.** Un estado legisló la medición
+   fuera de existencia; los datos de 2024-25 a nivel escuela se liberaron **a la prensa, a
+   petición**. Es el caso límite del plano: no hay incumplimiento porque no hay medida.
+2. ★ **`dchealth.dc.gov` responde HTTP 403 a todo cliente fuera de una conexión residencial**, por
+   lo que la página pública «MMR Rates by School» **no se puede leer desde CI**; `data/DC/` es un
+   stub. 🔵 **Esto es la brecha de canal de esta base MEDIDA POR UN TERCERO INDEPENDIENTE contra un
+   dominio gubernamental** — ver `intel/trends.md` `T140`.
+3. ★ **Dos estados sobrescriben su propia historia:** Connecticut mantiene un id por dataset escolar
+   y lo **reescribe en sitio** cada año, de modo que solo el curso corriente es recuperable; Oregón
+   publica `SchK-12.xlsx` en una **URL fija sobrescrita cada otoño** y no conserva el año anterior.
+   Sin un tercero que tome snapshots, la serie no existe.
+4. ★ **Defectos de dato admitidos:** Texas tenía **once condados con valores desalineados** en los
+   CSV de exención construidos a mano; Nueva York deja caer **152 filas** con etiquetas de condado
+   inutilizables; Wisconsin llegó a reportar una tasa condal de exención religiosa del **95%**
+   promediando porcentajes de escuela **sin ponderar por matrícula**, de modo que una escuela
+   pequeña fijó la cifra del condado. 🔴 **Y el fichero de referencia para el contraste cruzado es
+   el del *Washington Post*** (brecha mediana de 1 punto en WI, máxima de 9): **un periódico es el
+   dataset de control de una estadística sanitaria oficial.**
+
+🟢 **La oportunidad, en el orden en que se vende.** (a) **El normalizador multiestado**: el registro
+de PopHIVE existe y **no tiene licencia alguna** (ver `repos/foundations.md`), así que el activo no
+es el código sino el **mantenimiento del calendario de publicación de 50 jurisdicciones** — una
+retención, no un proyecto. (b) **El validador de requisito estatal**: existe un único artefacto en
+el mundo construido para eso y tampoco tiene licencia (`ChikaraHealthRecords/immunization-validator`).
+(c) **El motor ya está escrito, es gubernamental y es LGPL-3.0** — [`cdsframework/ice`](https://github.com/cdsframework/ice),
+copyright del **Departamento de Salud e Higiene Mental de la Ciudad de Nueva York**: lo que falta es
+el **mapeo del calendario clínico ACIP al requisito de matrícula del estado**, y ese mapeo es trabajo
+de dominio, no de ingeniería. ⚠️ **No se leyó ningún texto estatutario estatal en forma primaria:
+todas las cifras del CDC de este bloque proceden de cobertura de prensa del comunicado del
+2026-08-17, con fuente nombrada, no de `cdc.gov` leído por bytes.**
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -2811,6 +2911,70 @@ committees.parliament.uk, The Trust Network, Construction News). 🔴 **`gov.uk`
 sesión** (`curl` da `HTTP 000`, `WebFetch` da `getaddrinfo ENOTFOUND`): **ni la guía del
 `2026-02-25` ni el informe del comité están leídos por bytes.**
 
+
+#### 🆕 Pase 25 (`p1063`, 2026-12-05) — Vacunación y matrícula: **dos arquitecturas de mandato, y la exclusión no produce cumplimiento**
+
+🔵 **EMEA no tiene un régimen, tiene dos, y la diferencia decide el producto.** No existe deber de la
+UE: la obligación vacunal es competencia nacional, y los dos países con mandato escolar explícito la
+construyeron de forma distinta.
+
+**Italia — *legge Lorenzin* (DL 73/2017, convertido en L. 119/2017).** 10 vacunas obligatorias y 4
+recomendadas para menores de 0 a 16 años, con **dos regímenes por edad**:
+
+- **0–6 años: la vacunación es CONDICIÓN DE ADMISIÓN** a guardería (*nido*) y preescolar. Es el
+  mandato duro.
+- **6–16 años: el niño sigue asistiendo.** El incumplimiento abre un procedimiento de recuperación
+  de la **ASL** (autoridad sanitaria local) y multas de **€100–500**. ★ **Y el obligado documental
+  es la escuela: el director está legalmente obligado a REPORTAR a las familias no conformes a la
+  ASL.** Eso es un flujo de datos escuela → sanidad, obligatorio y nominativo, y es exactamente la
+  forma que recluta código.
+
+🔴 **La brecha medida, y es de conocimiento, no de voluntad:** una encuesta de **2026** a padres
+italianos encuentra que **solo el 35,2%** afirma correctamente que la vacunación es requisito para
+matricularse en guardería y preescolar. **Dos tercios de los obligados no saben cuál es el
+requisito.** 🔵 **Consecuencia de producto: en Italia la primera funcionalidad no es el motor de
+reglas, es la NOTIFICACIÓN COMPRENSIBLE a la familia** — y esta base ya midió ese plano en `pase 21`
+(acceso lingüístico), de modo que las dos recetas se componen.
+
+★ **Y el caso que invierte el supuesto central del plano.** *Il Foglio*, **2026-08-28**: un caso de
+difteria en Palermo. La propia Lorenzin declaró que **la niña llevaba ya ocho meses fuera de la
+escuela** y que *«mi ley no la protegió»*, argumentando que el sistema escolar no puede considerar
+su trabajo terminado por el solo hecho de excluir a un niño. ==> 🔴 **LA EXCLUSIÓN NO ES
+CUMPLIMIENTO: es la pérdida del único registro que estaba contando.** El niño excluido sale del
+denominador y la estadística mejora. **Cualquier producto que trate la exclusión como el estado
+final del flujo codifica ese defecto.**
+
+**Francia — 11 vacunas obligatorias como condición de admisión en colectividad.** Para los nacidos
+desde el **2018-01-01**, exigibles desde el **2018-06-01**, condicionan la entrada en *crèche*,
+guardería, escuela y colonia, salvo contraindicación médica reconocida. La lista cubre difteria,
+tétanos, poliomielitis, tos ferina, *Haemophilus influenzae* b, hepatitis B, meningococos B y ACWY,
+neumococo, sarampión, parotiditis y rubéola. Nacidos antes de 2018: solo la primovacunación DTP.
+
+★ **El dato procedimental francés es el más valioso de EMEA para un diseño de datos, y es una
+restricción de minimización:** la escuela **solo puede reclamar la ATESTACIÓN de las vacunaciones
+obligatorias** — fotocopia de la página de vacunación o certificado médico — **y no el carnet
+completo**; y la justificación es **anual** cuando la admisión excede el año. 🟢 **Es decir: la
+norma francesa ya especifica el artefacto mínimo y su periodicidad.** Un producto que almacene el
+carnet íntegro es no conforme por exceso, lo que lo distingue del diseño estadounidense.
+
+🔴 ⚠️ **CONTRADICCIONES NO RESUELTAS, no propagadas como hecho:** para la cohorte nacida en **2023 y
+después**, una fuente indica **13** vacunas obligatorias y otra **12**; no se pudo dirimir y hay que
+consultar el calendario oficial del ministerio. Tampoco se verificó contra texto primario el
+procedimiento de doble presentación (ayuntamiento y dirección del centro) que afirma una fuente
+militante.
+
+🔵 **El eje de dato que EMEA añade y que no existe en EE. UU.: el expediente vacunal es dato de salud
+de categoría especial (RGPD art. 9) en manos de un centro educativo.** La base ya tiene el plano del
+expediente escolar sensible en `pase 23`; este es el mismo problema con un dato más protegido y un
+obligado menos preparado. **Es el argumento de arquitectura más fuerte para EMEA: minimización por
+diseño, con el modelo francés como especificación ya escrita.**
+
+🔴 **Suministro EMEA: CERO.** Ni un repositorio italiano, francés, alemán o español de cumplimiento
+vacunal escolar apareció en ninguna consulta. El único artefacto europeo con estrellas del espacio
+vacunal es [`philipptrenz/covidpass.eu`](https://github.com/philipptrenz/covidpass.eu) (134★,
+**AGPL-3.0**, `34.522` B sha `20b067f86de3`) y es un lector de certificados COVID **inactivo desde
+2023-04-10**: ni es del plano ni es usable comercialmente. ⚠️ **No se buscó en alemán, italiano ni
+francés con términos nativos; declarado como hueco, no como cobertura.**
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -4347,6 +4511,65 @@ caso de estudio del Banco Mundial *Making Schools Resilient at Scale*). 🔴 **C
 no se localizó la publicación de 2026, y no se infiere una más reciente.** 🔴 Ningún host primario
 resuelve en esta sesión.
 
+
+#### 🆕 Pase 25 (`p1063`, 2026-12-05) — Vacunación y matrícula: **la única región que MANDATA EL FORMATO del documento, y la única que no manda nada**
+
+🔵 **APAC es el contraste más limpio del pase: dos países y dos extremos del mismo eje.**
+
+**Australia — el formato está mandatado, y eso es lo que recluta código.** Dos políticas distintas
+que se confunden sistemáticamente y que una propuesta no debe conflactar:
+
+- ***No Jab No Play*** — **estatal**, condiciona la **matrícula** en servicios de educación y
+  cuidado de la primera infancia: el niño debe estar al día con las inmunizaciones apropiadas a su
+  edad para **inscribirse**.
+- ***No Jab No Pay*** — **federal**, condiciona el **dinero**: elegibilidad para el *Child Care
+  Subsidy* y el *Family Tax Benefit* Parte A.
+
+★★★ **EL DATO DEL PASE PARA APAC, y es una especificación de entrega:** salvo que el niño esté
+cubierto por el **período de apoyo de 16 semanas**, *«la única evidencia aceptable de inmunización
+para la matrícula es una **immunisation history statement** del **AIR** (Australian Immunisation
+Register)»*. 🟢 **Un registro nacional emite un documento, y la norma declara que ESE documento es
+el único admisible.** ==> 🔵 **Esto cierra en positivo el término que la flota viene midiendo desde
+`technology 22` («sin esquema no hay código») y que `technology 24` midió en negativo (Nueva York
+dice QUÉ calcular y no EN QUÉ FICHERO entregarlo): aquí la norma nombra el emisor, el documento y
+el canal. Es el caso de control del plano, y es la jurisdicción donde un producto de verificación
+es construible de forma determinista** — no hay que interpretar un carnet de papel, hay que
+verificar una declaración de un registro.
+
+⚠️ **Contradicción de fuentes no resuelta: el conjunto de estados con *No Jab No Play*.** Una
+fuente nombra **cinco** (NSW, VIC, QLD, WA, SA) y otra **cuatro** (WA, VIC, NSW, SA). Lo que sí
+coincide: en **ACT, Tasmania y NT** los servicios **igualmente piden** la *Immunisation History
+Statement* en la matrícula, de modo que el artefacto es nacional aunque el mandato no lo sea.
+La guía victoriana es la fuente más autorizada de las consultadas y tenía ~155 días de antigüedad;
+**no se verificó el estado vigente a 2026-12-05 contra ningún departamento estatal.**
+
+**India — el documento existe, es digital, tiene QR, y NO ES OBLIGATORIO.** El registro nacional
+**U-WIN** (`uwinselfregistration.mohfw.gov.in`) emite un **e-certificado con código QR**
+descargable con el móvil registrado y OTP, y su propio FAQ **lista la admisión escolar entre las
+razones para tenerlo**. 🔴 **Pero no se encontró ninguna norma nacional de 2026 que haga obligatorio
+el certificado U-WIN para la admisión escolar.** El requisito lo fija cada escuela o estado, y las
+fuentes coinciden en que suele aceptarse indistintamente una cartilla sellada o un certificado de
+cualquier médico registrado.
+
+★ **Y el defecto de cobertura que define el producto indio: las dosis administradas en clínica
+privada NO están en U-WIN.** El padre debe conservar los recibos y cartillas sellados. 🔵 **Es
+decir: el registro nacional es autoritativo e incompleto a la vez.** Un verificador que confíe solo
+en U-WIN declarará incompletos a los niños de atención privada — **el error exactamente inverso al
+estadounidense, donde el problema es que no hay registro que consultar.** ⚠️ Una fuente de blog
+afirma que el marco del *Right to Education* impide negar la admisión a primaria por falta de
+documentos; **no se verificó contra el texto de la RTE Act y no se propaga como hecho.**
+
+🔴 **Huecos APAC declarados, no cubiertos por silencio: China, Japón, Corea, Indonesia, Filipinas,
+Vietnam, Tailandia, Malasia, Singapur y Nueva Zelanda no se midieron en este pase.** No se ejecutó
+ninguna consulta en chino, japonés, coreano ni bahasa — **cuarto pase consecutivo de la flota que
+deja abierto el mismo hueco idiomático.** China es la nominación más valiosa: tiene registro
+administrativo obligatorio de vacunación infantil y la forma «acto administrativo enumerable» es la
+que produjo los mejores datos de `travel 40` y `pase 22`.
+
+🔴 **Suministro APAC: CERO repositorios del plano.** Lo más cercano es
+[`openhie/openhim-mediator-timr-dhis2-tz`](https://github.com/openhie/openhim-mediator-timr-dhis2-tz)
+(2★, **sin licencia**, último push `2023-07-27`), un mediador entre el registro de inmunización de
+**Tanzania** (TImR) y DHIS2 — EMEA/África, no APAC, y sin concesión.
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -5734,6 +5957,66 @@ DS 013-2026-MINEDU y el PNIE, `busquedas.elperuano.pe` para la RM, CDN de `gob.p
 🔴 **`gob.pe` y `busquedas.elperuano.pe` no resuelven en esta sesión: el decreto y la norma NO
 están leídos por bytes.**
 
+#### 🆕 Pase 25 (`p1063`, 2026-12-05) — Vacunación y matrícula: **la región manda el DOCUMENTO y prohíbe la EXCLUSIÓN, y eso cambia el modelo de datos**
+
+★★★ **EL HALLAZGO REGIONAL DEL PASE, y es una inversión arquitectónica, no un matiz de
+localización.** En Norteamérica y en Italia el mandato tiene dientes: sin expediente no hay
+matrícula (o no hay guardería). **En LATAM la norma exige presentar el documento y, en el mismo
+texto, prohíbe que su ausencia impida la matrícula.** No es una laguna: está escrito.
+
+**Brasil — el caso más explícito, y no hay ley federal.**
+
+- **Goiás, Lei 22.243** (que modifica la Lei 19.519/2016): deja claro que la no presentación del
+  certificado de vacunación, o la falta de alguna de las vacunas recomendadas, **«não impossibilitará
+  a matrícula nem a frequência escolar»**.
+- **São Paulo, Lei 17.252/2020**: exige la cartilla en la matrícula, **pero su falta no impide
+  matricular**.
+- **Manaus, Lei Municipal 528/2022**: exige declaración de vacunación actualizada y concede a los
+  responsables **hasta 60 días para regularizar**. ★ **Ese plazo de 60 días es el único artefacto
+  temporal enumerable de LATAM en este plano, y es el núcleo del producto regional** (ver `P549`).
+- **Acre, Lei 3.398**: exige la cartilla o documento similar en educación infantil y primer ciclo de
+  fundamental.
+- 🔴 **Federal: NO HAY.** El **PL 5.099/2019** modificaría la **LDB (Lei 9.394/1996)** para exigir la
+  *Caderneta de Saúde da Criança* en la matrícula; fue analizado por la Comisión de Educación del
+  Senado y **no se pudo establecer su estado actual**. Tampoco existe previsión legal de plazo
+  general de presentación. Municipal pendiente: **São Luís, PL 0448/2026**, aún no es ley.
+
+**México — el requisito está activo y lo empuja un brote, no una reforma.** La **SEP** exige la
+*cartilla de vacunación* en inscripción y reinscripción, y el **IMSS** habilitó un sistema en línea
+para reimprimirla con **CURP y número de seguridad social**. ★ **El motor es epidemiológico: en
+`2026-02-13` se reporta que determinados estados piden la cartilla para reinscribirse ante el
+brote de sarampión.** 🔵 **Un brote convierte un requisito administrativo latente en uno operativo
+en semanas, y es el único disparador de demanda de corto plazo que este plano tiene en LATAM.**
+⚠️ **Las fuentes divergen y no se dirime:** sobre el ciclo (unas 2025-2026, otra 2026-2027) y sobre
+el alcance (unas kínder/primaria/secundaria, otra de preescolar a universidad).
+
+**Argentina — obligatoriedad con techo explícito.** La vacunación obligatoria se apoya en la **Ley
+27.491**, y el Ministerio de Salud recuerda que el carnet actualizado es requisito clave para la
+inscripción. En **San Juan** se exige el **CIS (Control Integral de Salud)**, que incluye el
+calendario de vacunación, para la inscripción escolar. 🔴 **Pero otra fuente precisa que el
+requisito NO es excluyente para el acceso a la educación** — la misma arquitectura brasileña.
+
+🔴 **Chile: NADA ENCONTRADO.** Una consulta regional explícita a México, Chile y Argentina devolvió
+material de México y Argentina y **cero resultados sobre Chile**. 🔵 **Se declara como hueco medido
+y no como ausencia de deber**: Chile tiene un programa nacional de inmunizaciones robusto y un
+registro electrónico (RNI), y lo que no se estableció es si condiciona la matrícula. **Es la primera
+nominación LATAM para el pase siguiente.** Tampoco se midieron Colombia, Perú, Uruguay, Paraguay,
+Ecuador, Bolivia, Venezuela, Centroamérica ni el Caribe.
+
+🟢 **LA CONSECUENCIA DE PRODUCTO, y es vendible como tal.** 🔴 **Un producto construido para EE. UU.
+no se puede vender en Brasil, y la diferencia NO es idioma ni calendario: es que el modelo de datos
+estadounidense tiene un estado de EXCLUSIÓN y el brasileño no puede tenerlo.** En EE. UU. la parte
+difícil del flujo es la exclusión condicional y su defensa documental; en LATAM la exclusión está
+prohibida, así que el flujo entero es **captura, normalización y seguimiento del plazo de cura**
+(60 días en Manaus) con **notificación a la familia** como única palanca. 🟢 **Es más simple, es
+construible sobre el mismo sustrato, y la pieza que LATAM necesita —el seguimiento de un plazo de
+regularización por responsable— no existe en ningún repositorio del mundo** (`registro de
+vacunacion` **76** repos / **0** por encima de 10★; `carteira de vacinacao` **88** / **0**).
+
+★ **Y el eco con el hallazgo italiano, que convierte dos puntos en un argumento:** Lorenzin dijo que
+excluir a la niña no la protegió. **LATAM escribió esa conclusión en la ley antes de tener el
+problema.** Es la quinta vez que esta base encuentra a LATAM por delante de su propia narrativa
+(`pases 15`, `20`, `23` y el `p1006`).
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -6096,6 +6379,7 @@ estado.** Ver `intel/trends.md` **T128**–**T133**.
 donde vive la plataforma que un colegio realmente necesita, y la frase equivalente en prosa
 devuelve 7. **La categoría genérica de instalaciones está sana; la específica de educación no
 existe.** El trabajo de estudio es el mapeo entre una y el deber sectorial — que es lo revendible.
+
 
 ## Declared gaps
 
@@ -6631,3 +6915,49 @@ that is a live question for a studio deciding where to staff against it.
 - **LATAM: no se leyeron en forma primaria Polícia Federal (BR), INM/SRE (MX) ni Servicio Nacional de Migraciones (CL).** La afirmación de este pase es «no encontré una obligación institucional fechada en 2026», **no** «no existe».
 - **No se buscó** régimen ni tooling de patrocinio para **Japón, Corea, China, India ni Nueva Zelanda** (APAC), ni para **Alemania, Países Bajos, Irlanda ni España** (EMEA).
 - **Sunapsis, Ellucian ISSM y Terra Dotta** se identificaron como los incumbentes comerciales del plano a partir de páginas de TI universitarias (UNC, Illinois Tech). **No se verificó su genealogía de producto ni su posición de mercado**, y la afirmación de `T118` sobre la compra de indemnización es una **inferencia estructural**, no un dato de mercado medido.
+
+
+### Declared in `p1063`
+
+🔵 Declarados como huecos y no dejados en silencio, porque en esta base una región no medida se lee
+exactamente igual que una cubierta.
+
+- 🔴 **`1063-G1` — ningún texto regulatorio primario leído. Decimotercer pase consecutivo de la
+  flota.** Toda fecha, artículo y cifra de este pase es un **resultado de búsqueda con fuente
+  nombrada**, no un byte leído. En concreto NO se abrieron: `cdc.gov/schoolvaxview` (el comunicado
+  del 2026-08-17 y sus tablas estatales), `normattiva.it` (DL 73/2017 y L. 119/2017),
+  `legifrance.gouv.fr` / `service-public.fr` (el calendario vacunal y la lista de 11/12/13),
+  `health.vic.gov.au` (la regla del documento AIR), `planalto.gov.br` (LDB 9.394/1996 y el estado
+  del PL 5.099/2019) ni `argentina.gob.ar` (Ley 27.491). 🟢 **Primera mano SÍ fue:** todos los
+  metadatos de repositorio vía `search/repositories`; cada `total_count` y cada par `stars:>=10`;
+  los bytes y sha256 de **13 ficheros de licencia** con `curl -o fichero`; el **clon completo de
+  `cdsframework/ice` (836 ficheros)** con su cabecera de licencia, su recuento de cabeceras
+  sembradas, su base de reglas y su terminología; y el registro `DATA_SOURCES.md` de PopHIVE
+  (25.593 B).
+- 🔴 **`1063-G2` — la lista de vacunas obligatorias de Francia para nacidos en 2023+ está en
+  conflicto: 12 contra 13.** No citar ninguna de las dos hasta leer el calendario oficial.
+- 🔴 **`1063-G3` — el conjunto de estados australianos con *No Jab No Play* está en conflicto: cinco
+  (NSW, VIC, QLD, WA, SA) contra cuatro (sin QLD).** El hecho estable es que el documento del AIR se
+  pide en las tres jurisdicciones restantes de todos modos.
+- 🔴 **`1063-G4` — Chile no devolvió nada** sobre condicionamiento de matrícula a vacunación, pese a
+  consulta regional explícita. Primera nominación LATAM del pase siguiente. Sin medir: Colombia,
+  Perú, Uruguay, Paraguay, Ecuador, Bolivia, Venezuela, Centroamérica, Caribe.
+- 🔴 **`1063-G5` — APAC sin medir más allá de Australia e India**, y **sin una sola consulta en
+  chino, japonés, coreano o bahasa** (cuarto pase consecutivo de la flota con este hueco). China es
+  la nominación más valiosa por tener un registro administrativo enumerable.
+- 🔴 **`1063-G6` — África entera sin medir en este plano**, salvo el hallazgo colateral del mediador
+  TImR→DHIS2 de Tanzania. DHIS2 es la plataforma sanitaria dominante del continente y publica
+  paquetes de metadatos de registro de inmunización **sin licencia**; el cruce con la matrícula
+  escolar no se buscó.
+- 🟡 **`1063-G7` — el estado del `PL 5.099/2019` brasileño y del `PL 0448/2026` de São Luís** no se
+  resolvió; la fuente del primero es antigua.
+- 🟡 **`1063-G8` — no se ejecutó NADA.** No se levantó `cdsframework/ice`, no se envió un `Bundle`
+  FHIR de prueba, y **no se comprobó que el validador de Chikara y el motor ICE coincidan** sobre un
+  mismo expediente sintético con respuesta conocida. Es el hueco más barato y más concreto que este
+  pase deja, y es la prueba de viabilidad de `P547`.
+- 🟡 **`1063-G9` — no se preguntó a `cdsframework` por qué el repositorio no incluye copia de la
+  LGPL-3.0** que su propia nota dice que el receptor «debería haber recibido», ni a `PopHIVE` ni a
+  `ChikaraHealthRecords` si la ausencia de licencia es deliberada. Tres correos de una línea
+  desbloquearían los tres artefactos centrales del plano.
+- 🟡 **`1063-G10` — el ítem CKP (Bélgica) / FICP (Francia) de `retail 26` sigue sin buscar**, y no es
+  de este plano. Se arrastra intacto por tercer pase consecutivo en lugar de hacerse a medias.

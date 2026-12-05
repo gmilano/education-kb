@@ -1,12 +1,12 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # Current trends — education
 
-**One hundred and ten trends, re-counted mechanically in `p987`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **110**; `T109`–`T110` added in `p987`, command run after writing them and before writing this number). 🔴 **This line read *"Ninety"* and was EIGHTEEN short on arrival — `T91`–`T108` were added across the passes after `p965` and not one of them re-ran the command. That is the longest drift this banner has ever recorded, beating the previous worst of eight, and the eighth recurrence of the defect this sentence exists to stop.** 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Ninety trends, re-counted mechanically in `p965`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **90**; `T85`–`T90` added in `p965`, command run after writing them and before writing this number — 🟢 **two passes running that the rule has held, and the second consecutive pass this banner has been correct on arrival rather than corrected on the next pass**). 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Eighty-four trends, re-counted mechanically in `p942`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **84**; `T84` added in `p942`, command run after writing it and before writing this number). 🔴 **This line read *"Seventy-seven"* and was SIX short on arrival: `T78`–`T83` were added across `p939`–`p941` and not one of those passes re-ran the command — the seventh recurrence of the drift this sentence exists to stop, and the second-longest it has recorded.** 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Seventy-seven trends, re-counted mechanically in `p938`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **77**; `T77` added in `p938`, command run after writing it and before writing this number — 🟢 **two passes running that the rule has held, and the second time this banner has been correct on arrival rather than corrected on the next pass**). 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Seventy-six trends, re-counted mechanically in `p937`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **76**; `T75`–`T76` added in `p937`, command run after writing them and before writing this number). 🔴 **This line read *"Sixty-seven"* and was SEVEN short on arrival: `T68`–`T74` were added across `p928`–`p930` and not one of those passes re-ran the command — the longest drift this banner has recorded, and the sixth recurrence. 🔵 `p930` in particular added `T73`–`T74` in the same pass that published a licence census computed over prose cells; both errors have the same cause, which is a number written by hand where a command was available.** 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Sixty-seven trends, re-counted mechanically in `p927`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **67**; `T63`–`T67` added in `p927`, command run after writing them and before writing this number — 🟢 **three passes running that the rule has held**). 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Sixty-two trends, re-counted mechanically in `p926`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **62**; `T61`–`T62` added in `p926`, command run after writing them and before writing this number — 🟢 **two passes running that the rule has held, and the first time this banner has been correct on arrival rather than corrected on the next pass**). 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Sixty trends, re-counted mechanically in `p925`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **60**; `T59`–`T60` added in `p925`, command run after writing them and before writing this number). *)* 🔴 **This line read *"Fifty-six"* and was four short — `T57`–`T58` were added in `p922` and neither that pass nor the two after it re-ran the command, which is the fifth recurrence of the drift this sentence exists to stop.** 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Fifty-six trends, re-counted mechanically in `p921`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **56**; `T55`–`T56` added in `p921`, command run after writing them and before writing this number — 🟢 three passes running that the rule has held. *(prior banner:* **Fifty-four trends, re-counted mechanically in `p920`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **54**; `T53`–`T54` added in `p920`, and the command was run after writing them and before writing this number. 🟢 Two passes running that the rule has held.*)* *(prior banner:* **Fifty-two trends, re-counted mechanically in `p919`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **52**; `T51`–`T52` added in `p919`, and the command was run after writing them and before writing this number. `T50` was added in `p918` without this banner being re-run, which is the drift this sentence exists to catch — caught one pass later this time.)*) (*prior banner:* **Forty-nine trends, re-counted mechanically in `p917`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **49**; `T48`–`T49` added in `p917`, and the command was run before the word was written, not after). (*prior banner:* **Forty-seven trends, re-counted mechanically in `p916`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **47**; `T44`–`T47` added in `p916`. 🔵 The rule this line has now carried through four passes finally held: `p916` ran the command rather than editing the word.).) (*prior banner:* **Forty-three trends, re-counted mechanically in `p915`** (🔴 **this line read *"Thirty-nine"* and was four short — `T40`–`T42` were added in `p914` and `T43` in `p915`, and `p914` incremented nothing. That is the *third* consecutive recurrence of the drift this very sentence was written to stop, which makes the rule worth restating as a procedure rather than a warning: 🔵 the count is `grep -cE '^## T[0-9]+' intel/trends.md`, it is **43**, and a pass that adds a trend re-runs that command instead of editing the word.*)* (🔴 this line read *"Thirty-one"* and was **eight short**: `T32`–`T38` were added in `p908`–`p912` and `T39` in `p913`. `compose/patterns.md` carries the rule — *a pass that adds one should re-count, not increment* — and this file drifted the same way and further. 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** `T37` is **materially corrected in `p913`** and `T38` has a second chapter added in `p913`.) (**T30 and T31 added in `p907`** — the LMS-to-agent bridge being built per-institution on the *user's own credentials*, which needs no institutional consent; and the agent-skill marketplaces having no education tier at all, which makes `T26`'s distribution channel measurably empty. Both are the first trends in this file derived from **global code search**, an instrument this base had recorded as unusable; **T29 added in `p906`** — vernacular open education supply measured across eight languages and found to be a single-country phenomenon, with *no licence at all* the default state in the other seven; **T26 added in `p903`** — the unit of publication shifting from the
+**Ciento cuarenta y una tendencias, recontadas mecánicamente en `p1063`** (`grep -hoE '^#{2,4} T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **141**; `T135`–`T141` añadidas en `p1063`, comando ejecutado después de escribirlas y antes de escribir este número). 🔴 **ESTA LÍNEA DECÍA *«One hundred and ten»* Y EL DEFECTO NO ERA LA DERIVA HABITUAL: ERA EL INSTRUMENTO.** El comando que este banner manda usar, `grep -cE '^## T[0-9]+'`, cuenta **116** — pero **31 tendencias viven a nivel `### `** (pases 22 a 25 las publican dentro de la sección del pase) y **el comando no las ve**. ★★★ **Y ESE INSTRUMENTO CIEGO CAUSÓ UNA COLISIÓN DE NUMERACIÓN REAL, no solo un recuento corto: `T104`, `T105`, `T106`, `T107`, `T108` y `T109` DESIGNAN CADA UNA DOS TENDENCIAS DISTINTAS** (las de nivel `##` son del plano de alimentación escolar y asistencia; las de nivel `###`, del plano del viaje casa-escuela). Un pase escribió seis tendencias a nivel `###`, el contador del pase siguiente no pudo verlas, y reasignó sus seis números. 🔵 **147 encabezados `T` para 141 números distintos: la diferencia son exactamente esas seis colisiones.** 🔵 **EL COMANDO CORRECTO, y es el que este banner manda desde ahora, cuenta NÚMEROS DISTINTOS EN TODOS LOS NIVELES: `grep -hoE '^#{2,4} T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l`. El siguiente libre es `T142`.** 🔴 **Las seis colisiones NO se renumeran en este pase: renumerar rompería toda referencia cruzada publicada. Se declaran, y quien las resuelva debe hacerlo con un pase dedicado.** 🔵 No editar este número a mano. *(banner anterior:* **One hundred and ten trends, re-counted mechanically in `p987`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **110**; `T109`–`T110` added in `p987`, command run after writing them and before writing this number). 🔴 **This line read *"Ninety"* and was EIGHTEEN short on arrival — `T91`–`T108` were added across the passes after `p965` and not one of them re-ran the command. That is the longest drift this banner has ever recorded, beating the previous worst of eight, and the eighth recurrence of the defect this sentence exists to stop.** 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Ninety trends, re-counted mechanically in `p965`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **90**; `T85`–`T90` added in `p965`, command run after writing them and before writing this number — 🟢 **two passes running that the rule has held, and the second consecutive pass this banner has been correct on arrival rather than corrected on the next pass**). 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Eighty-four trends, re-counted mechanically in `p942`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **84**; `T84` added in `p942`, command run after writing it and before writing this number). 🔴 **This line read *"Seventy-seven"* and was SIX short on arrival: `T78`–`T83` were added across `p939`–`p941` and not one of those passes re-ran the command — the seventh recurrence of the drift this sentence exists to stop, and the second-longest it has recorded.** 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Seventy-seven trends, re-counted mechanically in `p938`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **77**; `T77` added in `p938`, command run after writing it and before writing this number — 🟢 **two passes running that the rule has held, and the second time this banner has been correct on arrival rather than corrected on the next pass**). 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Seventy-six trends, re-counted mechanically in `p937`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **76**; `T75`–`T76` added in `p937`, command run after writing them and before writing this number). 🔴 **This line read *"Sixty-seven"* and was SEVEN short on arrival: `T68`–`T74` were added across `p928`–`p930` and not one of those passes re-ran the command — the longest drift this banner has recorded, and the sixth recurrence. 🔵 `p930` in particular added `T73`–`T74` in the same pass that published a licence census computed over prose cells; both errors have the same cause, which is a number written by hand where a command was available.** 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Sixty-seven trends, re-counted mechanically in `p927`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **67**; `T63`–`T67` added in `p927`, command run after writing them and before writing this number — 🟢 **three passes running that the rule has held**). 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Sixty-two trends, re-counted mechanically in `p926`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **62**; `T61`–`T62` added in `p926`, command run after writing them and before writing this number — 🟢 **two passes running that the rule has held, and the first time this banner has been correct on arrival rather than corrected on the next pass**). 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Sixty trends, re-counted mechanically in `p925`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **60**; `T59`–`T60` added in `p925`, command run after writing them and before writing this number). *)* 🔴 **This line read *"Fifty-six"* and was four short — `T57`–`T58` were added in `p922` and neither that pass nor the two after it re-ran the command, which is the fifth recurrence of the drift this sentence exists to stop.** 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Fifty-six trends, re-counted mechanically in `p921`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **56**; `T55`–`T56` added in `p921`, command run after writing them and before writing this number — 🟢 three passes running that the rule has held. *(prior banner:* **Fifty-four trends, re-counted mechanically in `p920`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **54**; `T53`–`T54` added in `p920`, and the command was run after writing them and before writing this number. 🟢 Two passes running that the rule has held.*)* *(prior banner:* **Fifty-two trends, re-counted mechanically in `p919`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **52**; `T51`–`T52` added in `p919`, and the command was run after writing them and before writing this number. `T50` was added in `p918` without this banner being re-run, which is the drift this sentence exists to catch — caught one pass later this time.)*) (*prior banner:* **Forty-nine trends, re-counted mechanically in `p917`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **49**; `T48`–`T49` added in `p917`, and the command was run before the word was written, not after). (*prior banner:* **Forty-seven trends, re-counted mechanically in `p916`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **47**; `T44`–`T47` added in `p916`. 🔵 The rule this line has now carried through four passes finally held: `p916` ran the command rather than editing the word.).) (*prior banner:* **Forty-three trends, re-counted mechanically in `p915`** (🔴 **this line read *"Thirty-nine"* and was four short — `T40`–`T42` were added in `p914` and `T43` in `p915`, and `p914` incremented nothing. That is the *third* consecutive recurrence of the drift this very sentence was written to stop, which makes the rule worth restating as a procedure rather than a warning: 🔵 the count is `grep -cE '^## T[0-9]+' intel/trends.md`, it is **43**, and a pass that adds a trend re-runs that command instead of editing the word.*)* (🔴 this line read *"Thirty-one"* and was **eight short**: `T32`–`T38` were added in `p908`–`p912` and `T39` in `p913`. `compose/patterns.md` carries the rule — *a pass that adds one should re-count, not increment* — and this file drifted the same way and further. 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** `T37` is **materially corrected in `p913`** and `T38` has a second chapter added in `p913`.) (**T30 and T31 added in `p907`** — the LMS-to-agent bridge being built per-institution on the *user's own credentials*, which needs no institutional consent; and the agent-skill marketplaces having no education tier at all, which makes `T26`'s distribution channel measurably empty. Both are the first trends in this file derived from **global code search**, an instrument this base had recorded as unusable; **T29 added in `p906`** — vernacular open education supply measured across eight languages and found to be a single-country phenomenon, with *no licence at all* the default state in the other seven; **T26 added in `p903`** — the unit of publication shifting from the*)*
 application to the agent-addressable curriculum corpus, the first trend in this file derived from a
 non-English repository channel; **T25 added in `p902`** — the licence trap moving from code to the data
 and content assets, where no index can see it; **T24 added in `p901`** — path-dependent licences, the first trend in this file derived from repositories the SPDX channel refused to resolve at all; **T23 added in `p900`** — the first trend in this file derived from a
@@ -3938,3 +3938,144 @@ para `gov.uk`, `lis.virginia.gov`, `gob.pe` y `busquedas.elperuano.pe`. 🔵 **L
 sí están byte-verificados, y la frontera entre ambas clases se marca en cada ficha.** La racha es
 ya de doce pases: **no es una incidencia, es una propiedad del entorno**, y cualquier afirmación
 de este KB sobre texto normativo debe leerse con ese grado.
+
+## Pase 25 (`p1063`, 2026-12-05) — El plano del expediente de vacunación como condición de matrícula
+
+### T135 — ★★★ EL DEBER ES DE ARCHIVO, NO DE SALUD, Y EL REGULADOR PUBLICÓ LA PRUEBA SIN NOMBRARLA
+
+El CDC publicó el `2026-08-17` los datos del curso **2025-26**: cobertura **MMR 92,4%**, exenciones
+en **4,2%** (récord, desde 3,6%) con ≈**155.000** niños de kindergarten exentos — y ≈**280.000 sin
+documentación** de la serie MMR completa.
+
+🔵 **Las dos cifras no miden lo mismo y esa es toda la tesis: 155.000 familias ejercieron una
+objeción y 280.000 expedientes simplemente no están.** La brecha de papel es **1,8x** la brecha de
+voluntad. Un producto que se posicione contra la hesitación vacunal apunta al grupo más pequeño, más
+politizado y menos resoluble. **El grupo grande es administrativo: dosis puestas que nadie registró,
+cartillas de papel no transcritas, traslados entre distritos que perdieron el expediente, atención
+privada que no llegó al registro público.**
+
+**Consecuencia de pricing:** el valor no se defiende por «mejorar la cobertura» —que la escuela no
+controla— sino por **reducir el número de expedientes incompletos**, que sí es un KPI del distrito y
+tiene un denominador publicado por el CDC cada agosto. **Señal a vigilar:** si en el curso 2026-27 la
+brecha documental crece mientras las exenciones se estancan, la tesis se confirma y el plano se
+vuelve puramente de datos.
+
+### T136 — ★★★ LA EXCLUSIÓN NO ES CUMPLIMIENTO, Y DOS JURISDICCIONES LLEGARON A ESA CONCLUSIÓN POR CAMINOS OPUESTOS
+
+Italia excluye: entre 0 y 6 años la vacunación es condición de admisión. Tras un caso de difteria en
+Palermo (`2026-08-28`), la propia autora de la ley declaró que la niña **llevaba ocho meses fuera de
+la escuela** y que *«mi ley no la protegió»*, sosteniendo que el sistema no puede dar su trabajo por
+terminado al excluir a un niño.
+
+🔴 **El mecanismo del defecto es estadístico y es invisible desde dentro del producto: el niño
+excluido sale del denominador.** La cobertura del centro **mejora** al expulsarlo. Cualquier sistema
+que trate «excluido» como estado terminal del flujo codifica ese incentivo.
+
+🟢 **Y LATAM escribió la conclusión en la ley antes de tener el caso.** Goiás (Lei 22.243) dice que la
+no presentación del certificado **«não impossibilitará a matrícula nem a frequência escolar»**; São
+Paulo (17.252/2020) exige la cartilla y no permite negar la matrícula; Argentina lo declara **no
+excluyente**. **Es la quinta vez que esta base encuentra a LATAM por delante de su propia narrativa**
+(`pases 15`, `20`, `23`, `p1006`).
+
+**Consecuencia de arquitectura, y es la que impide reutilizar el producto entre regiones:** el modelo
+de datos estadounidense **necesita** un estado de exclusión condicional con su defensa documental; el
+brasileño **no puede tenerlo**. La diferencia no es idioma ni calendario: es la presencia o ausencia
+del estado de exclusión. **Dos productos, un sustrato.**
+
+### T137 — ★★★ EL MOTOR DEL PLANO LO MANTIENE UN DEPARTAMENTO DE SALUD MUNICIPAL, Y ES EL CUARTO ESTADO DEL EJE «QUIÉN PUBLICA»
+
+`cdsframework/ice` —21★, 22 ficheros de reglas por enfermedad, 2.102 códigos CVX, release 2.61 del
+`2026-11-20`— es copyright del **New York City Department of Health and Mental Hygiene, Bureau of
+Immunization**, con HLN Consulting como contribuidor y proveedor de soporte comercial.
+
+🔵 **Esta base ha medido tres estados del eje: el regulador que PUBLICA UN ESQUEMA (`technology 23`),
+el que EXIGE SIN PUBLICAR (`p1062`) y el que no hace ninguna de las dos. Este es el cuarto y el más
+favorable: EL REGULADOR MANTIENE EL MOTOR.** No publica un esquema que otros deban implementar:
+publica, versiona y libera el software que calcula la regla —con variantes estacionales de COVID-19
+en `Dec2020`, `Sep2023` y `Aug2025`, lo que prueba mantenimiento activo contra recomendaciones
+cambiantes.
+
+🔴 **Y sin embargo la pieza llega con el peor envoltorio legal del plano** (`T138`). **Lección
+transferible:** cuando el obligado mantiene el motor, el riesgo se desplaza de la **capacidad** al
+**gobierno de la concesión**. Hay que auditar la licencia *antes* de celebrar el hallazgo.
+
+### T138 — ★★★ DECIMOQUINTA FORMA DE DEFECTO DE LICENCIA: **LA CONCESIÓN QUE NO ESTÁ EN EL REPOSITORIO**
+
+`cdsframework/ice` devuelve **404 en catorce nombres estándar**. En el clon de **836 ficheros no
+existe texto de licencia alguno**. La concesión vive en dos sitios y ninguno es un fichero de
+licencia: **`LICENSE-header.txt`** (`1 542` B · sha `981cefd6da57`), que es **la cabecera a estampar
+en el código** y conserva `${year}` **sin expandir**; y la sección `## License` del `README.md`.
+
+★ **Y el aviso se autorrefuta.** Dice: *«You should have received a copy of the GNU Lesser General
+Public License along with this program»*. **No se ha recibido.** El proyecto no distribuye la copia
+que su propia concesión declara entregada — que es, además, la condición que la propia LGPL impone.
+
+★ **Dos defectos subordinados, medidos:** **51 de 547** ficheros `.java` llevan la cabecera (**9,3%**;
+496 sin aviso alguno), y el año estampado en el fuente muestreado es **2019** contra **2026** en el
+README: la plantilla se resolvió en un build antiguo y no se volvió a sellar.
+
+🔵 **Distinción respecto de los modos previos:** no es el apéndice rellenado (`T131`), ni la licencia
+compuesta, ni `NOASSERTION` por prosa que rompe el clasificador. **Es la ausencia del artefacto con
+presencia de la obligación.** Y es **la sexta vez que `NOASSERTION` aparece y la sexta que significa
+otra cosa: es un agujero, no una señal.** **Regla operativa:** un `404` en la lista de nombres
+**obliga a clonar**, nunca a concluir.
+
+### T139 — ★★★ EL MOTOR NO SABE QUE EXISTE LA ESCUELA, Y SE MIDE EN SEIS PALABRAS
+
+Sobre los 836 ficheros de `cdsframework/ice`: `school` **0**, `exemption` **0**, `kindergarten`
+**0**, `daycare` **0**, `enrollment` **0**, `grade` **0**.
+
+🔵 **El motor evalúa el calendario clínico ACIP. El deber escolar es un SUBCONJUNTO por jurisdicción
+con otro recuento de dosis, otras edades de corte y —sobre todo— un régimen de EXENCIONES que no
+tiene equivalente clínico.** La exención religiosa o filosófica no es un concepto médico: es
+administrativo, y por eso no aparece en un motor médico.
+
+**El mapeo es la IP, y existe un solo artefacto en el mundo que lo intenta:**
+`ChikaraHealthRecords/immunization-validator`, con requisitos estatales configurables por edad y
+**curso escolar**, sobre modelos FHIR — **0★, un mes de vida, sin licencia**.
+
+🔵 **Tercera confirmación consecutiva del término de `technology 24` en tres industrias distintas:
+lo caro está hecho y concedido; lo que falta es el mapeo del artefacto normativo a la métrica, y es
+trabajo de dominio.** `p1062` lo encontró en el edificio escolar, `technology 24` en la auditoría de
+sesgo, este pase en el expediente vacunal. **Deja de ser una observación y pasa a ser la forma
+esperada de un plano de cumplimiento: búsquese el mapeo primero.**
+
+### T140 — ★★★ UN TERCERO INDEPENDIENTE MIDIÓ LA BRECHA DE CANAL DE ESTA BASE, CONTRA UN DOMINIO DE GOBIERNO
+
+Durante **trece pases consecutivos** esta base ha declarado que no puede leer texto regulatorio
+primario porque los dominios oficiales no resuelven o rechazan la conexión, y lo ha registrado
+siempre como una limitación **propia** del entorno.
+
+★★★ **El registro `DATA_SOURCES.md` de `PopHIVE/school_immunizations` documenta la misma clase de
+defecto desde una infraestructura completamente distinta:** `dchealth.dc.gov` responde **HTTP 403 a
+todo cliente probado fuera de una conexión residencial**, de modo que la página pública «MMR Rates by
+School» **no se puede leer desde CI**; y `mass.gov` **rechaza IPs de datacenter por WAF**, por lo que
+su pipeline marca `ci_reachable = false` y procesa ficheros ya comprometidos.
+
+🔵 **Esto reclasifica el hallazgo: no es un defecto del entorno de esta base, es una PROPIEDAD DE LA
+PUBLICACIÓN GUBERNAMENTAL.** Los datos públicos de un deber público están, en varias
+jurisdicciones, **inaccesibles a cualquier cliente automatizado**, residencial o no.
+
+🟢 **Y tiene valor comercial directo, no solo metodológico:** si el estado solo entrega su dato a una
+conexión residencial o a una solicitud de registros, **la ingesta fiable es un servicio con coste
+recurrente y no un script**. Eso convierte el normalizador multiestado en **retención** y no en
+proyecto. **Dejar de disculparse por la brecha de canal y empezar a cobrarla.**
+
+### T141 — UN CENSO POR EL SUSTANTIVO DEL PLANO NO ENCUENTRA LO QUE SE CONOCE POR SU MARCA
+
+Catorce consultas —ocho de sustrato, seis de agentes— no encontraron `cdsframework/ice`, la pieza
+central del plano, con 21★. Apareció al consultar el **acrónimo de producto** del proveedor:
+`ICE immunization calculation engine`.
+
+🔴 **El fallo es estructural, no de suerte:** el repositorio se describe como *«Immunization
+Calculation Engine (ICE) Service»* y **no contiene las palabras `registry`, `school`, `compliance` ni
+`forecasting`** con las que se censa el plano. Un desierto medido con sustantivos **puede ocultar un
+oasis con nombre propio**.
+
+🔵 **Y el remedio es asimétrico y barato:** antes de declarar un plano desierto, hay que buscar
+**cómo llaman los proveedores al producto**, no cómo llama la ley al deber. Aquí los cuatro acrónimos
+del plano son además **incensables**: `ICE` (agencia migratoria / *hielo*), `IIS` (substring de
+`aabbiisshhaa`, `openaire/iis`, `Kaiiser-ai`, `lumiis2` — **23 falsos positivos**), `MMR` (substring
+de `immrx113`) y `jab` (**16 aciertos**, todos `JabRef` o el apellido `Jaber`). **Séptima entrega
+consecutiva de trampas de homónimo, y la primera en que los cuatro acrónimos de un plano fallan a la
+vez.**

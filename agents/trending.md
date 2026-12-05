@@ -1,8 +1,75 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
+
+## `2026-12-05` (p1063) — **El CDC publicó que ≈280.000 niños no tienen PAPEL de la serie MMR y ≈155.000 tienen exención: hay casi el doble de expedientes incompletos que de objeciones declaradas. El tier de agentes del plano está en CERO sobre SEIS consultas, y el motor que resolvería el 80% existe, tiene 21★, lo firma el Departamento de Salud de la Ciudad de Nueva York, y su licencia NO ESTÁ EN EL REPOSITORIO.**
+
+**Plano:** el expediente de vacunación como **condición de matrícula** — tenerlo, evaluarlo contra el
+requisito de la jurisdicción, y publicar el agregado. Censo de anclas **antes** de buscar, sobre
+**189.677 líneas**: `immuniz` **0**, `vaccin` **0**, `vacun` **0**, `vacina` **0**, `measles` **0**,
+`sarampión` **0**, `SchoolVaxView` **0**, `outbreak` **0**, `public health` **0**, `health record`
+**0**. **Virgen.**
+
+**Tier de agentes — SEIS consultas:** `immunization agent LLM` **1/0** · `immunization compliance
+agent` **1/0** · `school health record agent LLM` **0/0** · `vaccine record AI agent` **0/0** ·
+`school nurse AI agent` **0/0** · `vaccination record OCR extraction` **0/0**. Los **dos**
+repositorios que existen se abrieron y **ninguno es del plano**: `singularity4/MultiScientist`
+(epidemiología de campaña) y `AdrianaSusso/Nurse-Nova` (residencias geriátricas). Tabla razonada en
+`agents/top.md`.
+
+🔴 **Y la razón del vacío es que la tarea no es agéntica.** Evaluar un expediente contra un requisito
+estatal es determinista y Drools ya lo hace. El modelo solo aporta en los extremos: **leer la
+cartilla de papel fotografiada** (`vaccination record OCR extraction` → **0 repos**) y **redactar el
+aviso comprensible a la familia** — que en Italia es el cuello de botella **medido**: solo el
+**35,2%** de los padres sabe que la vacunación es requisito de guardería y preescolar (encuesta 2026).
+
+★★★ **El hallazgo de licencia del pase, y es la DECIMOQUINTA forma de defecto que esta base registra
+— *la concesión que no está en el repositorio*.** `cdsframework/ice` (21★, pushed `2026-11-20`,
+release 2.61) es el **Immunization Calculation Engine**, copyright del **NYC Department of Health and
+Mental Hygiene, Bureau of Immunization**, LGPL-3.0. **404 en catorce nombres de fichero de licencia**;
+en el clon completo de **836 ficheros no hay texto de licencia alguno**. Solo
+**`LICENSE-header.txt`** (`1 542` B · sha `981cefd6da57`), que **no es una licencia sino la cabecera a
+estampar**, con `${year}` **sin expandir**, y la sección `## License` del README. ★ **La nota se
+autorrefuta: dice «You should have received a copy of the GNU Lesser General Public License» y no se
+ha recibido.** Y **solo 51 de 547 ficheros `.java` (9,3%)** llevan la cabecera; el año estampado en
+el fuente muestreado es **2019** contra **2026** en el README.
+
+★★★ **La medición que decide el plano:** sobre los 836 ficheros del motor, `school` **0**,
+`exemption` **0**, `kindergarten` **0**, `daycare` **0**, `enrollment` **0**, `grade` **0**. **El
+motor calcula el calendario CLÍNICO (ACIP, 22 ficheros de reglas / 19 enfermedades, 2.102 códigos
+CVX, 61 series) y no contiene un solo token del deber ESCOLAR.** Lo que falta es el **mapeo** — y
+existe **un único artefacto en el mundo** que lo hace, `ChikaraHealthRecords/immunization-validator`
+(«requisitos estatales configurables», por edad y **curso escolar**, FHIR, Spring Boot, por lotes):
+**0★, un mes de vida, SIN LICENCIA.**
+
+★ **La censal administrativa, leída de primera mano** del registro `data/DATA_SOURCES.md` (**25.593
+B**) de `PopHIVE/school_immunizations` (0★, sin licencia, pushed **ayer**): de ~50 estados de EE. UU.,
+**6** publican en endpoint de datos abiertos (CO, CT, IN, NY, WA, WI), ~27 en fichero estático, **8**
+en dashboard **sin exportación** (OH es Tableau Server con acceso invitado y sin endpoint; SC es
+Tableau Public **con acceso a datos deshabilitado**), y **9 solo por solicitud de registros**.
+**Montana terminó la recolección POR LEY tras 2018-19.** `dchealth.dc.gov` devuelve **403** a todo
+cliente no residencial. Connecticut y Oregón **sobrescriben su serie** cada año. **Y el fichero de
+contraste de referencia es el del *Washington Post*.**
+
+**Espejismo descartado:** `vaccination certificate` **186 repos / 6 sobre 10★** y los **seis** son
+lectores del Certificado Digital COVID de la UE de 2021-22, inactivos 3-5 años y mayoritariamente
+**AGPL-3.0**. **Ni uno del plano.** El repositorio más estrellado del plano escolar es periodismo:
+`WSJ/measles-data`, **15★, sin licencia, último push 2020-02-11**.
+
+**Trampas de homónimo (séptima entrega consecutiva):** `jab` → **16 aciertos y ninguno vacunal**
+(`JabRef`, y el apellido `Batool-Jaber`); `IIS` (*Immunization Information System*) → **23 aciertos,
+todos substring** (`aabbiisshhaa`, `openaire/iis`, `Kaiiser-ai`, `lumiis2`); `MMR` → **1 acierto y es
+`immrx113`, un usuario de GitHub**; `ICE` → la agencia migratoria y la palabra *hielo*. 🔴 **Los
+cuatro acrónimos del plano son incensables.**
+
+**Instrumento nuevo (y es el más transferible):** ninguna de las **catorce** consultas de sustrato y
+agentes encontró el motor de 21★. Apareció solo con el **acrónimo de producto** del proveedor.
+**Un censo por el sustantivo del plano declara desierto un plano que tiene un artefacto real, si ese
+artefacto se conoce por una marca.** Y **añádase `license` y `licence` SIN EXTENSIÓN a la lista de
+sondeo**: `codeforsanjose/ImmunizationSJ` sirve su MIT en `master/license` y los doce nombres
+previos lo daban por «sin licencia».
 
 ## `2026-12-04` (p1062) — **`RAAC` —el hormigón que cerró más de cien colegios en Inglaterra— devuelve 380 repositorios y el primero por estrellas es un algoritmo de aprendizaje por refuerzo; el nombre real del material devuelve 2. La capa de agentes del edificio escolar está en CERO, y las SEIS consultas del plano lo confirman. Pero el sustrato sí existe, es permisivo, y acaba de servir 268 herramientas MCP — una planta más abajo, en construcción, donde nadie de educación ha ido a buscarlo.**
 

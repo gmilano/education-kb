@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # Foundational repos — education
@@ -2227,3 +2227,132 @@ línea de código abierto; `seismic retrofit school open source` **0**;
 `topic:facility-management` como faceta hermana de `topic:cmms`. **No medido:** si Moodle, Canvas
 u Open edX tienen *plugin* de activos o de órdenes de trabajo — **segundo pase consecutivo que lo
 declara sin medirlo**, hueco de cobertura y no ausencia probada.
+
+## El sustrato del expediente de vacunación escolar — el motor es de una ciudad y la licencia no está en el repositorio — añadido `p1063`
+
+🔵 **Plano del pase 25:** el expediente de vacunación como **condición de matrícula** — tenerlo,
+evaluarlo contra el requisito de la jurisdicción, y publicar el agregado. Censo de anclas ejecutado
+**antes** de buscar, sobre las **189.677 líneas** de los 8 ficheros: `immuniz` **0**, `immunis` 0,
+`inmuniz` 0, `vaccin` 0, `vacun` 0, `vacina` 0, `measles` 0, `sarampión` 0, `MMR` **1** (y es un
+substring de `immrx113`, un usuario de GitHub), `SchoolVaxView` 0, `health record` 0, `outbreak` 0,
+`public health` 0, `exemption` 10 (ninguno vacunal). **Plano virgen.**
+
+### El motor, y es gubernamental
+
+★★★ **[`cdsframework/ice`](https://github.com/cdsframework/ice) — 21★/4f, pushed `2026-11-20`
+(release 2.61), Java.** El **Immunization Calculation Engine**. Copyright del **New York City
+Department of Health and Mental Hygiene, Bureau of Immunization**, con contribuciones de **HLN
+Consulting, LLC**. **LGPL-3.0**. Medido sobre un **clon completo de 836 ficheros**, no sobre
+metadatos:
+
+| Qué se midió | Valor |
+|---|---|
+| Reglas de evaluación por enfermedad (`*Evaluation^*.dslr`) | **22 ficheros / 19 enfermedades o series** — COVID19, DTP, H1N1, HPV, HepA, HepB, Hib, Influenza, JapaneseEncephalitis, MCV, MMR, MeningB, Mpox, Pneumococcal, Polio, RSV, Rotavirus, Varicella, Zoster |
+| Versionado estacional | COVID19 tiene **tres** conjuntos: `Dec2020Season`, `Sep2023Season`, `Aug2025Season` |
+| Reglas de dosis duplicada el mismo día | **11**, una por familia de vacuna |
+| Base de reglas total | **72 ficheros · 2,1 MB**, namespace `org.nyc.cir^ICE^1.0.0` (Drools) |
+| Terminología FHIR incluida | `cvx.json` **219.133 B / 2.102 códigos**; `series.json` **61 series**; `disease.json` 15.924 B |
+| Capa FHIR | `PlanDefinition/common-ice-forecast.json`, `OperationDefinition/immds-forecast.json`, 3+ `StructureDefinition` |
+
+★★★ **Y LA MEDICIÓN QUE DECIDE EL PLANO:** sobre los 836 ficheros, `school` **0**, `exemption`
+**0**, `kindergarten` **0**, `daycare` **0**, `enrollment` **0**, `grade` **0**. 🔴 **El motor
+calcula el calendario CLÍNICO (ACIP) y no contiene un solo token del deber ESCOLAR.** No es una
+inferencia: es un `grep -ril` sobre el árbol completo. **Lo que falta no es capacidad, es el mapeo
+del calendario clínico al requisito de matrícula de la jurisdicción** — y ese mapeo es trabajo de
+dominio. 🔵 **Es el mismo reparto que `p1062` encontró en el edificio escolar y que `technology 24`
+encontró en la auditoría de sesgo: el motor caro está escrito y permisivo; el pegamento, que es lo
+que el cliente no puede comprar, es donde está la IP.**
+
+🔴 **DECIMOQUINTA FORMA DE DEFECTO DE LICENCIA DE ESTA BASE — *LA CONCESIÓN QUE NO ESTÁ EN EL
+REPOSITORIO*.** `cdsframework/ice` devuelve **404 en catorce nombres estándar** de fichero de
+licencia. En el árbol completo de 836 ficheros **no hay texto de licencia alguno**. Lo que hay es:
+
+- **`LICENSE-header.txt`** — **1.542 B · sha `981cefd6da57`** — que **no es una licencia, es la
+  cabecera a estampar en los ficheros fuente**, con la variable `${year}` **sin expandir**.
+- La sección `## License` del **`README.md`** (5.745 B · sha `89bf3112cd4d`), que sí declara
+  LGPL-3.0 y fecha el copyright en **2026**.
+
+★ **Y la nota se autorrefuta: el texto dice «You should have received a copy of the GNU Lesser
+General Public License along with this program» — y NO se ha recibido.** El repositorio no
+distribuye la copia que su propia concesión afirma entregada. 🔵 **Eso explica el badge
+`NOASSERTION`: sin fichero no hay clasificador. Sexta vez que esta flota registra `NOASSERTION` y la
+conclusión no se mueve: ES UN AGUJERO, NO UNA SEÑAL.**
+
+★ **Dos defectos más, medidos:** solo **51 de 547 ficheros `.java` (9,3%)** llevan la cabecera de
+licencia — **496 no llevan aviso alguno**; y el año estampado en el fuente muestreado es **2019**
+mientras el README dice **2026**, es decir la plantilla se resolvió en un build antiguo y no se
+volvió a sellar (0 ocurrencias de `${year}` literal quedan en el árbol). 🔵 **Consecuencia práctica
+para una propuesta: LGPL-3.0 es una concesión de *copyleft débil* perfectamente utilizable enlazando
+el motor como servicio, pero el cliente la verá como «sin licencia» en cualquier escáner. Hay que
+llegar con el byte leído y el `sha` en la mano.**
+
+### La capa que SÍ es del deber escolar: dos repositorios, cero estrellas, cero licencias
+
+★★★ **[`ChikaraHealthRecords/immunization-validator`](https://github.com/ChikaraHealthRecords/immunization-validator)
+— 0★/2f, creado `2025-11-02`, pushed `2026-11-05`, Java, SIN LICENCIA (404 en 14 nombres).** Leído
+de su propio README (6.057 B · sha `1f4719da7091`), no de su descripción: servicio **REST Spring
+Boot** que valida expedientes de inmunización **«contra requisitos estatales configurables»**, con
+**requisitos específicos por estado y por edad/curso escolar**, validación individual y **por lotes**,
+dos modos de respuesta (simple y detallada con la lista de requisitos no cumplidos), **modelos de
+datos FHIR**, contenedorizado, y diseñado sin autenticación y sin almacenar PII con identificadores
+enmascarados en los logs. 🔴 **Es exactamente la pieza que ICE no tiene, la única del mundo construida
+para este deber, tiene un mes de vida, cero estrellas y ninguna concesión.** 🔵 **Es la lección de
+`technology 24` repetida: cuanto más específicamente se construyó una pieza PARA el deber, menos
+utilizable es su licencia — aquí el extremo, que es no tener ninguna.**
+
+★★★ **[`PopHIVE/school_immunizations`](https://github.com/PopHIVE/school_immunizations) — 0★/1f,
+creado `2025-10-06`, pushed `2026-12-04` (ayer), SIN LICENCIA.** Pipeline que normaliza datos de
+vacunación escolar **a nivel condado y escuela obtenidos de los estados**. Su registro
+`data/DATA_SOURCES.md` (**25.593 B**) es **la censal administrativa del pase** y está tabulada en
+`intel/market.md` → North America: **6 estados con endpoint abierto, ~27 con fichero estático, 8 con
+dashboard sin exportación, 9 solo por solicitud de registros.** Su esquema de facto —
+`dtap · polio · mmr · hep_b · varicella` y `personal_exempt · medical_exempt · religious_exempt ·
+full_exempt`, con la categoría **en el nombre de la columna** y una fila por geografía/año/curso —
+es el vocabulario más cercano a un estándar que este plano tiene. 🔴 **Y se publica sin licencia.**
+
+### El sustrato ajeno, que es el que sí tiene concesión (licencias leídas por bytes hoy)
+
+| repo | licencia (leída por bytes) | ★/forks | último push | para qué sirve en este plano |
+|---|---|---|---|---|
+| [`dhis2/dhis2-core`](https://github.com/dhis2/dhis2-core) | **BSD-3-Clause** · `1 517` B · `4fc00af93f1b` (© 2004-2025 University of Oslo) | 362★/411f | `2026-12-05` | **La única plataforma sanitaria PERMISIVA y viva del plano.** Es el registro de inmunización de facto de buena parte de África y Asia. 🟢 Permisiva de verdad: se puede modificar y relicenciar |
+| [`HL7/fhir-ig-publisher`](https://github.com/HL7/fhir-ig-publisher) | **Apache-2.0** · `11 357` B · `c71d239df917` | 109★/86f | `2026-12-04` | Publicar el perfil FHIR del expediente escolar como guía de implementación. 🟢 **`11 357` B / `c71d239df917` = EXACTAMENTE canónico: séptimo punto de la flota en cuatro industrias. ASENTADO, dejar de re-derivarlo** |
+| [`openmrs/openmrs-core`](https://github.com/openmrs/openmrs-core) | **MPL-2.0** · `18 199` B · `cdac49b80fab` | 2.011★/4.511f | `2026-12-04` | Historia clínica con módulo de inmunización. 🔵 El badge decía `NOASSERTION` y el fichero es MPL-2.0 limpia — copyleft de fichero, compatible con producto cerrado alrededor |
+| [`openemr/openemr`](https://github.com/openemr/openemr) | **GPL-3.0** · `35 147` B · `8ceb4b9ee5ad` | 5.662★/3.165f | `2026-12-05` | EHR con seguimiento de inmunización. 🔴 GPL-3.0: no se incrusta en producto cerrado |
+| [`dhis2-metadata/IMM_EIR`](https://github.com/dhis2-metadata/IMM_EIR) | **SIN LICENCIA** (404 en 14 nombres) | 0★/2f | `2025-01-24` | El paquete de metadatos *Electronic Immunization Registry* de DHIS2. 🔴 **Su README son 35 bytes: `# Electronic Immunization Registry` y nada más** |
+| [`openhie/openhim-mediator-timr-dhis2-tz`](https://github.com/openhie/openhim-mediator-timr-dhis2-tz) | **SIN LICENCIA** | 2★/2f | `2023-07-27` | Mediador registro de inmunización de Tanzania (TImR) → DHIS2. Único artefacto de integración registro↔plataforma que existe; inactivo |
+
+★★★ **EL HALLAZGO DE LICENCIA MÁS VENDIBLE DEL PASE, y es un patrón, no un caso:** el **motor**
+DHIS2 es **BSD-3-Clause** y la **configuración de inmunización** que lo convierte en un registro de
+inmunización la publica **la misma fundación SIN LICENCIA**. 🔵 **Es el término de `technology 23`
+(«quien publica el esquema decide la licencia del plano») en una forma nueva y peor: aquí el código
+está concedido y el CONTENIDO DE DOMINIO no.** Y se repite en los tres artefactos centrales del
+plano (ICE sin fichero, Chikara sin licencia, PopHIVE sin licencia). **En este plano la licencia del
+software no es el riesgo: el riesgo es la licencia del dato y de las reglas.**
+
+### Lo que NO es del plano aunque el censo lo devuelva
+
+🔴 **`vaccination certificate` devuelve 186 repositorios y 6 por encima de 10★, y los SEIS son un
+espejismo.** Todos son lectores del **Certificado Digital COVID de la UE**, de 2021-2022, inactivos
+desde hace 3-5 años, y mayoritariamente **AGPL-3.0**:
+[`philipptrenz/covidpass.eu`](https://github.com/philipptrenz/covidpass.eu) 134★ AGPL-3.0 `34 522` B
+sha `20b067f86de3` (último push `2023-04-10`),
+[`merlinschumacher/Open-Covid-Certificate-Validator`](https://github.com/merlinschumacher/Open-Covid-Certificate-Validator)
+47★ AGPL-3.0, [`covidpass-org/covidpass-api`](https://github.com/covidpass-org/covidpass-api) 12★
+**MIT** `1 070` B sha `92be058af35f`. **Ni uno es de matrícula escolar.** 🔵 **Esta es la lección de
+instrumento nº 8 de la flota en vivo: `total_count` + `stars:>=10` detecta el desierto pero NO el
+espejismo. Hubo que abrir la lista ordenada por estrellas.**
+
+🟡 **Y el repositorio más estrellado del plano escolar es periodismo:**
+[`WSJ/measles-data`](https://github.com/WSJ/measles-data) — **15★/8f, SIN LICENCIA, último push
+`2020-02-11`**, tasas de inmunización de escuelas de EE. UU. publicadas por el *Wall Street Journal*.
+**Es el único repositorio por encima de 10★ que la consulta `school immunization` devuelve** (21
+repos / 1 sobre 10★), y es un dataset de prensa abandonado hace casi siete años. Otros medidos y
+tabulados por honestidad: [`gregulator/immreg2`](https://github.com/gregulator/immreg2) 0★ **MIT**
+`1 071` B sha `85dc97f48380` (prototipo, 2020);
+[`codeforsanjose/ImmunizationSJ`](https://github.com/codeforsanjose/ImmunizationSJ) 6★ **MIT**
+`1 084` B sha `386a74a560f1` (**archivado**, 2015);
+[`yosis2003/immunisationdata`](https://github.com/yosis2003/immunisationdata) 0★ **GPL-3.0**
+`35 149` B sha `3972dc9744f6` (datos de escuelas de California, 2024);
+[`ahzs645/immunization-forecast`](https://github.com/ahzs645/immunization-forecast) 0★ **SIN
+LICENCIA**, un **port a TypeScript del motor ICE** — 🔴 **si ICE es LGPL-3.0, un port sin concesión
+es una obra derivada a la que le han quitado la licencia; no se adopta.**
