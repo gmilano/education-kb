@@ -4,6 +4,121 @@ region: Global
 updated: 2026-12-05
 ---
 
+## `2026-12-05` (p1064) — **Japón obliga a verificar antecedentes sexuales en los colegios el 25 de diciembre —a VEINTE DÍAS de este pase— y existe UN (1) repositorio en el mundo nombrado por ese régimen: una lista de comprobación SIN LICENCIA, 0★, sin tocar desde marzo. El tier de agentes del plano está en CERO sobre SEIS consultas, y la sexta «no-cero» era un homónimo: `background check agent` encuentra *background agents*.**
+
+🔵 **Plano del pase: el expediente de idoneidad de quien trabaja con menores** — la consulta de
+antecedentes penales como *condición de empleo* en un centro educativo: quién debe ser verificado,
+contra qué registro, cada cuánto, y quién decide después.
+
+⚠️ **Frontera declarada, porque este árbol ya tiene dos planos vecinos y no son éste.** El `pase 23`
+(`p1061`) tomó el **incidente entre estudiantes** (acoso y violencia de género) y la pasada
+`p772-I` tomó el **expediente de protección infantil**. Éste toma la **idoneidad del ADULTO para
+estar en la sala**: el certificado, su vigencia, su cadencia de renovación y el deber de consultar
+una lista de inhabilitados. `KCSIE` aparecía ya en esta base **2** veces y ninguna es este plano
+(una es un gestor de casos sin licencia, otra es IA generativa entrando en la guía estatutaria).
+
+### `1064-A1` 🔴 El tier de agentes es CERO, y las seis consultas lo dicen — la sexta hay que leerla para saberlo
+
+| Consulta (`search/repositories`) | `total_count` | Lectura |
+|---|---|---|
+| `safeguarding agent LLM school` | **0** | Desierto |
+| `vetting agent AI school staff` | **0** | Desierto |
+| `DBS agent automation school` | **0** | Desierto |
+| `criminal record check agent LLM` | **0** | Desierto |
+| `child safety compliance agent school` | **0** | Desierto |
+| `background check agent LLM` | **12** | 🔴 **HOMÓNIMO ÍNTEGRO.** Las dos primeras por estrellas son [`Raven-Scout/Scout`](https://github.com/Raven-Scout/Scout) (**MIT**, 20★) y [`qwwiwi/agent-jobs`](https://github.com/qwwiwi/agent-jobs) (**MIT**, 10★), y **ninguna es verificación de antecedentes: son agentes que corren EN SEGUNDO PLANO** (*«background agent for your work tools»*). `background` como adverbio, no como sustantivo del plano. |
+
+🔵 **Por eso la cifra honesta es CERO sobre SEIS y no «uno sobre seis»** — y es la novena entrega
+consecutiva de trampas de homónimo de este árbol. Sin leer la descripción, este pase habría
+publicado un tier de agentes inexistente con 30★.
+
+### `1064-A2` 🀄 La consulta en japonés es LA MEDICIÓN PRIMARIA, y devuelve UNO
+
+La **こども性暴力防止法** (Ley de prevención de la violencia sexual contra la infancia, el llamado
+**日本版DBS** o «DBS a la japonesa») entra en vigor el **2026-12-25**. Medido hoy, **2026-12-05**:
+
+| Consulta | `total_count` | Resultado |
+|---|---|---|
+| `日本版DBS` | **1** | [`office-ribbon/dbs-checklist`](https://github.com/office-ribbon/dbs-checklist) — *日本版DBS認定申請チェックリスト*, **SIN FICHERO DE LICENCIA**, 0★, `created=2026-03-03`, `push=2026-03-03` |
+| `こども性暴力防止法` (el nombre real de la ley) | **0** | Nada |
+| `性犯罪歴` (antecedente por delito sexual) | **1** | 🔴 **Ruido CJK:** [`Dujltqzv/Some-Many-Books`](https://github.com/Dujltqzv/Some-Many-Books), **26.943★**, una lista personal de libros en chino |
+
+🔴 **Veinte días para la vigencia y el único artefacto del mundo nombrado por el régimen es una
+lista de comprobación administrativa sin concesión de uso.** Ninguna de las cuatro consultas
+globales en inglés ni ninguna de las cuatro regionales lo encontró: **sólo la consulta en japonés
+lo vio**. Esto cierra el hueco `1063-G5` por su lado japonés y confirma la regla de la flota: *cuando
+la jurisdicción con el reloj más corto no es anglófona, la consulta en su idioma no es rigor, es LA
+medición.*
+
+### `1064-A3` 🟢 El único artefacto de grado producción del plano lo publica UN REGULADOR, y es MIT
+
+[`DFE-Digital/check-childrens-barred-list`](https://github.com/DFE-Digital/check-childrens-barred-list)
+— el Departamento de Educación de Inglaterra publica **el servicio mismo** con el que empleadores y
+agencias consultan la *Children's Barred List*.
+
+| Dato | Medición |
+|---|---|
+| Licencia | **MIT**, `main/LICENSE`, **1.091 B**, `sha256₁₂ 5a22fb5576a5`, *«Copyright (c) 2023 Department for Education»* |
+| Tracción | **2★**, 1 fork, `created=2023-06-06`, `push=2026-12-04` (ayer), `archived=false`, **24 refs** |
+| Tamaño | **348 ficheros**; Ruby **3.4.9** / Rails, Postgres, Redis, Sidekiq, Docker, Terraform |
+| Lo que lo hace serio | `app/lib/pii.rb` + `pii/re_encryptor.rb` + `pii/verifier.rb`; modelo `search_log`; modelo `failed_childrens_barred_list_entry`; **ADR 4 «Encrypt database fields»** (2023-08-17) |
+
+🔵 **Tercera instancia del eje «el regulador mantiene el motor»** (`Pattern 21`, `p1061`;
+`Pattern 22`, `p1063`) — y la primera en que el motor del regulador **sí** trae su licencia en el
+repositorio.
+
+### `1064-A4` 🔴 Lo que el resto del plano publica son RASPADORES de un portal público
+
+| Artefacto | Licencia (bytes leídos) | ★ | Estado | Qué es |
+|---|---|---|---|---|
+| [`ryanBlewin/working-with-children-checker`](https://github.com/ryanBlewin/working-with-children-checker) | 🔴 **SIN FICHERO DE LICENCIA** (4 nombres probados) | **3** | `push=2020-08-13` | Módulo Node con **Selenium WebDriver** que automatiza la validación de WWCC en Australia |
+| [`TechedJack/WWCCStatusChecker`](https://github.com/TechedJack/WWCCStatusChecker) | 🔴 **LICENCIA PROPIA** — `LICENSE.md` **2.072 B**, abre *«# WWCC Status Checker License — Copyright (c) 2023 Jack Moore»* | 0 | `push=2023-04-01`, *«First stable release coming soon!»* | Consulta de estado de tarjeta WWCC |
+| [`mjec/wwc-tasmania`](https://github.com/mjec/wwc-tasmania) | 🟢 **MIT**, `master/LICENSE`, **1.084 B**, `sha256₁₂ d245fe51e30e` | 0 | 🔴 **ARCHIVADO**, `push=2017-07-22`, rama `master` | Automatiza la verificación WWCC de Tasmania |
+
+🔴 **El eje que ordena el plano: el obligado no tiene API, así que RASPA.** Los tres artefactos
+privados del plano son automatizaciones de un formulario web público; el único que no raspa es el
+del regulador, porque el regulador *es* el formulario. Y el de más estrellas de los tres **no tiene
+licencia**, así que el que más gente usó es el que nadie puede usar legalmente.
+
+### `1064-A5` 🔵 La forma INVERSA del defecto del repositorio vacío — la descripción dice «vacío» y hay 91 ficheros
+
+[`SFDO-Community-Sprints/au-credential-check`](https://github.com/SFDO-Community-Sprints/au-credential-check)
+se describe como *«An **initial empty** Salesforce nonprofit community project for managing volunteer
+credential checks (like working with children checks, drivers license, police checks)»*.
+
+🟢 **Clonado y contado: 91 ficheros**, con objetos personalizados **`Credential__c`,
+`Credential_Type__c` y `Credential_Request__c`** — es decir, **un modelo de datos real del plano**,
+el único que separa el *tipo* de credencial de la *solicitud* de credencial. **BSD-3-Clause**,
+`LICENSE` **1.549 B**, `sha256₁₂ 9bee6dfb5f0c`, *«Copyright (c) 2025, Salesforce.org Open Source
+Community»*, `created=2026-02-23`, `push=2026-03-09`, 0★.
+
+🔵 **Y es la imagen espejo del defecto nº 15 de la flota** (`technology p25`: la descripción promete
+una implementación y el repositorio **no tiene ni una ref**). Aquí la descripción **se declara vacía
+y el repositorio está lleno**. => **La descripción no es un dato ni en un sentido ni en el otro. En
+ambos casos el remedio es el mismo y cuesta segundos: `ls-remote` para la existencia, `clone` o
+`ls-tree` para el contenido.**
+
+### `1064-A6` 🔴 El remedio de `T141` se aplicó, con SEIS consultas, y devolvió nada — y es un nil informado
+
+`T141` (`p1063`) dejó escrito que un plano no se declara desierto sin buscar **cómo llama el
+proveedor al producto**, no cómo llama la ley al deber. Aplicado aquí:
+
+| Consulta de nombre-de-producto | `total_count` |
+|---|---|
+| `single central record school` | **1** (y es un homónimo: sistema biométrico de asistencia) |
+| `SCR safeguarding school MIS` | **0** |
+| `school HR compliance onboarding` | **0** |
+| `volunteer credential expiry tracking` | **0** |
+| `compliance expiry reminder staff certification` | **0** |
+| `clearance tracking childcare` | **0** |
+
+🟢 **Resultado honesto: el remedio de `T141` no rescató este plano, y eso REFUERZA la conclusión en
+vez de debilitarla.** `T141` funcionó en `p1063` porque el plano tenía un producto con nombre propio
+(`ICE`). Aquí se buscó el nombre del producto **y el producto no existe**: el *Single Central Record*
+—el registro que la ley inglesa obliga a cada colegio a mantener— **no tiene ni una implementación
+abierta en la Tierra**. ⚠️ **Límite del remedio, declarado: `T141` distingue un desierto de un oasis
+con nombre propio; no convierte un desierto en oasis.**
+
 ## `2026-12-05` (p1063) — **El CDC publicó que ≈280.000 niños no tienen PAPEL de la serie MMR y ≈155.000 tienen exención: hay casi el doble de expedientes incompletos que de objeciones declaradas. El tier de agentes del plano está en CERO sobre SEIS consultas, y el motor que resolvería el 80% existe, tiene 21★, lo firma el Departamento de Salud de la Ciudad de Nueva York, y su licencia NO ESTÁ EN EL REPOSITORIO.**
 
 **Plano:** el expediente de vacunación como **condición de matrícula** — tenerlo, evaluarlo contra el

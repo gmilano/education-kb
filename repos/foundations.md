@@ -2356,3 +2356,96 @@ tabulados por honestidad: [`gregulator/immreg2`](https://github.com/gregulator/i
 [`ahzs645/immunization-forecast`](https://github.com/ahzs645/immunization-forecast) 0★ **SIN
 LICENCIA**, un **port a TypeScript del motor ICE** — 🔴 **si ICE es LGPL-3.0, un port sin concesión
 es una obra derivada a la que le han quitado la licencia; no se adopta.**
+
+## El sustrato del expediente de idoneidad: el regulador publica el servicio, el privado publica raspadores — añadido `p1064`
+
+🔵 **Ocho consultas de sustrato, cada `total_count` exacto y fechado `2026-12-05`.** El plano tiene
+**siete** artefactos reales en total y suman **5★**. No se rellena a cinco filas con repositorios
+que no son del plano: se publican los **seis** que existen y se dice qué falta.
+
+### `1064-F1` — Las ocho consultas de sustrato, con su cuenta y su homónimo
+
+| Consulta | `total_count` | Qué devuelve de verdad |
+|---|---|---|
+| `working with children check` | **26** | 🟢 La única consulta productiva: 3 artefactos on-plano |
+| `barred list` | **5** | 🟢 1 on-plano (el del DfE) · 🔴 2 son el **apellido Barredo** |
+| `DBS check` | **94** | 🔴 **CERO on-plano.** Los primeros son `dbstatus`, `DBConsistencyCheck`: **`DBS` como prefijo de *database***. Confirma el homónimo que esta base ya tenía (`DBS` → *vector DBs*) |
+| `single central record` | **21** | 🔴 **CERO on-plano.** Todo es KYC centralizado |
+| `WWCC` | **129** | 🔴 El primero por estrellas es [`yewolf1/WWCC`](https://github.com/yewolf1/WWCC) = *«Wind Waker Chaotic Controller»*, un mod de Zelda (3★ MIT). 1 solo on-plano |
+| `criminal record check` | **57** | 🔴 Sin fila nueva: reconocimiento facial, gestores de expediente policial |
+| `pre-employment vetting` | **1** | 🔴 Y es **una entrada de blog** de una consultora de RRHH |
+| `garda vetting` · `registro inhabilidades` · `こども性暴力防止法` | **0 / 0 / 0** | Desiertos limpios |
+
+🔴 **Y el decoy que esta base ya conocía reapareció en otro plano:** `police check employment` → **9**
+resultados, y entre los primeros por estrellas están [`MarkipTheMudkip/in-class-project-2`](https://github.com/MarkipTheMudkip/in-class-project-2)
+(**98★**) y [`S4ltster/Beemovie`](https://github.com/S4ltster/Beemovie) (**53★**): **el guión de *Bee
+Movie***. 🔵 **Es exactamente el mismo artefacto que `p983` encontró encabezando `school bus agent`
+con 230★.** => **Segundo plano distinto, dos pases distintos, el MISMO decoy. Un guión de película
+subido como broma es ya un contaminante estructural de las consultas cortas en inglés de este árbol,
+no una anécdota.**
+
+### `1064-F2` — Capa 1: el servicio del regulador, que es el sustrato real
+
+| Repo | Fichero de licencia | Concesión, leída en bytes | ★ | Rama | Notas |
+|---|---|---|---|---|---|
+| [`DFE-Digital/check-childrens-barred-list`](https://github.com/DFE-Digital/check-childrens-barred-list) | `main/LICENSE` | 🟢 **MIT** · **1.091 B** · `sha256₁₂ 5a22fb5576a5` | **2** | `main` | **348 ficheros.** Ruby 3.4.9 / Rails, Postgres, Redis, **Sidekiq → eventos a BigQuery** (ADR 3), Docker, **Terraform**, 4 ADRs, `docs/` con `architecture`, `authentication`, `data-flows`, `disaster-recovery`, `encryption`, `hosting`. Autenticación vía **DfE Sign-in** (`lib/dfe_sign_in_api`, `get_user_access_to_service`) |
+| [`DFE-Digital/check-childrens-barred-list-prototype`](https://github.com/DFE-Digital/check-childrens-barred-list-prototype) | — | ⚠️ API dice **MIT**, **no hay fichero en la rama por defecto** | 1 | `main` | 🔴 **ARCHIVADO** `2024-07-18`. El prototipo que precedió al servicio: útil como historia de diseño, no como dependencia |
+
+🟢 **Es el sustrato porque trae lo que el plano necesita y nadie más tiene: cifrado de campos con
+rotación de clave (`pii/re_encryptor`, `pii/verifier`), un `search_log` que registra cada consulta, y
+un `failed_childrens_barred_list_entry` que modela la ingesta fallida como entidad de primera
+clase.**
+
+### `1064-F3` — Capa 2: el modelo de datos, que viene de un sitio inesperado
+
+| Repo | Fichero | Concesión | ★ | Notas |
+|---|---|---|---|---|
+| [`SFDO-Community-Sprints/au-credential-check`](https://github.com/SFDO-Community-Sprints/au-credential-check) | `main/LICENSE` | 🟢 **BSD-3-Clause** · **1.549 B** · `sha256₁₂ 9bee6dfb5f0c` | 0 | **91 ficheros.** `Credential__c` / `Credential_Type__c` / `Credential_Request__c` + layouts. 🔵 **Separa el TIPO de credencial de la SOLICITUD — la única pieza del plano que modela que una persona tiene N credenciales con N vencimientos distintos** |
+
+🔵 **Y es el modelo que los cuatro regímenes del pase exigen**, porque los cuatro tienen cadencias
+distintas (Victoria obliga a registrar y reportar; Ponta Grossa plantea renovar cada seis meses;
+Japón da hasta 2029 para la plantilla existente; Chile distingue inhabilidad perpetua de temporal).
+⚠️ **Advertencia de madurez: 0★, un solo mes de actividad (`2026-02-23` → `2026-03-09`), y su propia
+descripción se declara *«initial empty»* cuando no lo está.** Es un punto de partida de modelado, no
+un producto.
+
+### `1064-F4` — Capa 3: los raspadores, que son lo que el privado produce cuando no hay API
+
+| Repo | Concesión | ★ | Estado | Lectura |
+|---|---|---|---|---|
+| [`ryanBlewin/working-with-children-checker`](https://github.com/ryanBlewin/working-with-children-checker) | 🔴 **SIN FICHERO** · 2 refs | **3** | `2020-08-13` | Node + **Selenium WebDriver** contra el formulario público australiano |
+| [`TechedJack/WWCCStatusChecker`](https://github.com/TechedJack/WWCCStatusChecker) | 🔴 **PROPIA**, 2.072 B | 0 | `2023-04-01` | Consulta de estado de tarjeta WWCC |
+| [`mjec/wwc-tasmania`](https://github.com/mjec/wwc-tasmania) | 🟢 **MIT**, 1.084 B | 0 | 🔴 **ARCHIVADO** 2017, rama `master` | Verificación WWCC de Tasmania |
+| [`office-ribbon/dbs-checklist`](https://github.com/office-ribbon/dbs-checklist) | 🔴 **SIN FICHERO** · 1 ref | 0 | `2026-03-03` | 🀄 Lista de comprobación del **認定申請** japonés. **Único artefacto del régimen que entra en vigor en 20 días** |
+
+🔴 **El eje del sustrato, y es la frase que vende el plano: el obligado no tiene API, así que raspa un
+formulario.** Tres de los cuatro artefactos privados son automatizaciones de una pantalla web; el
+cuarto es una lista de comprobación en Markdown. **Ninguno trata la identidad consultada como dato
+sensible, porque un raspador no puede: envía el nombre y el documento de una persona a un portal de
+terceros sin registro, sin cifrado y sin trazabilidad.** El del regulador sí (`1064-F2`).
+
+### `1064-F5` — Capa 4: LATAM, donde hay código permisivo pero del certificado equivocado
+
+| Repo | Concesión | ★ | País | Lectura |
+|---|---|---|---|---|
+| [`martinalmeida/antecedentes-defuncion-registraduria-colombia`](https://github.com/martinalmeida/antecedentes-defuncion-registraduria-colombia) | 🟢 **Apache-2.0** · **11.357 B** · `sha256₁₂ c71d239df917` | 2 | 🇨🇴 | API ante la **Procuraduría** + verificación de persona viva |
+| [`commonwealth-of-puerto-rico/CAP`](https://github.com/commonwealth-of-puerto-rico/CAP) | 🔴 **SIN FICHERO** | 2 | 🇵🇷 | *Certificado de Antecedentes Penales*. 🔴 **ARCHIVADO** 2015 — y **lo publica un gobierno sin concesión** |
+| [`nikrichard/restapi-antecedentes`](https://github.com/nikrichard/restapi-antecedentes) | 🔴 **SIN FICHERO** | 2 | — | REST API de antecedentes penales y policiales |
+
+🔴 **La asimetría que define la oportunidad LATAM: existe código para el certificado GENÉRICO y CERO
+para el registro ESPECÍFICO de menores.** `registro inhabilidades` → **0**. El registro chileno de la
+Ley 20.594, el único de la región que es específico de menores y públicamente consultable, **no tiene
+un solo cliente abierto en el mundo**.
+
+### `1064-F6` — Huecos buscados y vacíos (no asumidos)
+
+- 🔴 **El *Single Central Record* inglés no tiene ninguna implementación abierta.** Es el registro que
+  la ley obliga a cada colegio de Inglaterra a mantener. Seis consultas de nombre-de-producto
+  (`1064-A6`) → 0 útiles. **Es el hueco más grande y más nombrable del plano.**
+- 🔴 **Ninguna pieza del plano es un SIS/LMS.** Ni Moodle, ni OpenEduCat, ni Odoo, ni ningún núcleo de
+  los ya fichados en esta base tiene módulo de idoneidad del personal. La verificación vive en RRHH,
+  y RRHH no habla con el SIS.
+- 🔴 **Cero artefactos de Canadá, India, Corea y África** en este plano. `vulnerable sector check`
+  (el nombre canadiense) → **4 resultados, todos de ciberseguridad y salud**: homónimo de *«sector»*.
+- 🟡 **No se midió si `frappe/hrms` u otro RRHH abierto ya tiene campo de certificado y vencimiento.**
+  Es la comprobación más barata que queda y decidiría entre construir y extender.

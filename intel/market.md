@@ -153,6 +153,47 @@ dólares, y son el denominador real de cualquier producto de este plano.
 🔴 **Séptimo plano consecutivo de la flota que rechaza una cifra de cumplimiento.** No hay gasto
 publicado en cumplimiento vacunal escolar en ninguna región. Lo medible es el mercado regulado, no
 el coste de regularlo — dos números distintos, citados por separado.
+
+### El expediente de idoneidad del personal — hay cifra de la INDUSTRIA pero ninguna del DEBER, y la dispersión es de 4,1x en el mismo año — añadido `p1064`
+
+🔵 **Seis estimaciones de cinco casas, todas base 2026, y conviene decir de qué es cada una antes de
+decir cuánto.**
+
+| Casa | Qué mide (scope declarado) | 2026 | Proyección |
+|---|---|---|---|
+| **IBISWorld** | *Background Check Services*, **sólo EE. UU.** | **USD 3,2 B** | 3,5 B en 2031 · CAGR **1,7 %** |
+| (agregado de varios informes) | *Background check market*, global | **USD 3,42 B** | CAGR **3,2 %** a 2035 |
+| **Market Reports World / otros** | *Background screening market*, global | **USD 3,57 B** | 5,17 B en 2035 |
+| **Business Research Insights** | *Background screening*, global | — | CAGR **9 %** 2026–2035 |
+| **Mordor Intelligence** | *Background screening*, global (scope más amplio) | **USD 7,99 B** | CAGR **11,69 %** 2026–2031 |
+| **Coherent Market Insights** | *Online background check*, **sólo en línea** | **USD 13,00 B** | CAGR **13,4 %** a 2033 |
+
+🔴 **Dispersión de 3,2 a 13,0 mil millones en el MISMO año base: 4,1x.** Y las casas **declaran la
+causa**: cada una define un scope distinto (servicios de EE. UU. · mercado global · *screening* con
+software incluido · sólo en línea). **Nunca citar una de estas cifras sin nombrar de quién es y qué
+mide.** Nótese que la de EE. UU. crece al **1,7 %** mientras las globales con software dentro crecen
+al **9–13,4 %**: *la diferencia no es geográfica, es que una cuenta horas de verificación y la otra
+cuenta licencias de plataforma.*
+
+🔴 **Y las dos negativas que importan más que las cifras:**
+
+1. **Ninguna de las seis es específica de EDUCACIÓN.** No se localizó ninguna estimación del gasto en
+   verificación de idoneidad en centros educativos, ni global ni regional. **El sector que tiene el
+   deber más denso no tiene cifra propia.** Lo usable es por tanto el **coste por persona verificada ×
+   plantilla × cadencia de la jurisdicción**, que se calcula con los datos del propio cliente — nunca
+   citando el porcentaje de una encuesta como si fuera el suyo (`T120`).
+2. 🔴 **REFUSADO, OCTAVO PASE CONSECUTIVO DE LA FLOTA REFUSANDO UNA CIFRA DE CUMPLIMIENTO: no existe
+   cifra del COSTE DE CUMPLIR.** Ni del `日本版DBS`, ni de KCSIE 2026, ni de las reformas de WWCC, ni de
+   la Ley 20.594. Lo que el mercado mide es **la industria que VENDE la verificación**, no lo que
+   cuesta al obligado cumplirla. **Misma asimetría que la flota lleva ocho pases encontrando: se
+   cuantifica al proveedor, no al obligado.**
+
+🔵 **El número que de verdad ordena este plano no es monetario, y es de oferta: 7 artefactos abiertos
+en todo el mundo, techo de 3★, total ≈5★, y UNO solo de grado producción — publicado por un
+regulador.** Contra eso, en Inglaterra el mismo registro sostiene **al menos tres proveedores
+comerciales dedicados** (`schoolscr.co.uk`, `onlinescr.co.uk`, `skoolspot.com`) más módulos de RRHH
+sectorial. **Un nicho que paga tres proveedores y no tiene una sola implementación abierta es la
+definición de hueco construible.**
 ## Key players
 
 **Proprietary / commercial.** Microsoft launched **Microsoft Elevate for Educators**
@@ -1318,6 +1359,45 @@ el **mapeo del calendario clínico ACIP al requisito de matrícula del estado**,
 de dominio, no de ingeniería. ⚠️ **No se leyó ningún texto estatutario estatal en forma primaria:
 todas las cifras del CDC de este bloque proceden de cobertura de prensa del comunicado del
 2026-08-17, con fuente nombrada, no de `cdc.gov` leído por bytes.**
+
+#### 🆕 Pase 26 (`p1064`, 2026-12-05) — North America · El expediente de idoneidad: **el deber es ESTATAL, no federal, y la brecha interestatal es el defecto conocido y no resuelto**
+
+🔵 **La forma del deber.** No hay mandato federal de huella dactilar para todo el personal escolar. La
+pieza federal es la **sección 8546 de la Every Student Succeeds Act**, que empuja a estados y
+distritos receptores de fondos federales a tener reglas contra contratar educadores con cierto
+historial de conducta — **pero el procedimiento de cribado lo fija la ley ESTATAL**.
+
+**Lo dated y verificable de este pase:**
+- **South Dakota, febrero de 2026:** ley firmada que revisa la investigación de antecedentes exigida a
+  cierto personal escolar, con huellas vía la **Division of Criminal Investigation** estatal y el
+  **FBI**, y **alcanza también a estudiantes en prácticas docentes**.
+- **Florida:** *Level 2 screening* para todo el personal docente —incluidos sustitutos y empleados de
+  contratistas con contacto directo— **más un registro de abuso educativo cuya inclusión NO requiere
+  condena penal**. 🔵 **Ése es el dato de modelo de datos: un registro administrativo y un registro
+  penal son dos fuentes con dos umbrales de prueba distintos, y el expediente debe poder decir CUÁL
+  de los dos marcó.**
+- **California:** verificación con huellas obligatoria para solicitantes, en centros **públicos y
+  privados**.
+- **Registros de agresores sexuales:** unos estados exigen sólo el registro estatal; otros, el
+  nacional vía **NSOPW**.
+
+🔴 **El defecto de la región, conocido y sin resolver: los antecedentes NO se comparten
+automáticamente entre estados, así que una verificación de un solo estado no ve a quien se mudó.** Es
+el mismo fallo de arquitectura que `p1063` midió en vacunación (*«el país no puede leer sus propios
+registros»*) y que `p1006` midió en el patrocinio internacional. **Tercer plano consecutivo de este
+árbol donde el defecto de NA es la falta de un índice federado, no la falta de norma.**
+
+🟢 **Supply:** **cero** artefactos abiertos de origen norteamericano en este plano. `background check
+school` → 16 resultados, nada entregable; `sex offender registry` → 29, lo mejor es un mapeo
+periodístico de Georgia de 2012 (3★, sin licencia) y un trabajo académico. **La región con 50
+regímenes distintos no ha publicado una sola herramienta para navegarlos.**
+
+⚠️ **La fuente dominante aquí es prensa comercial de proveedores de verificación.** Ninguna ley estatal
+se leyó en su texto; la de South Dakota es la única con documento legislativo localizado
+(`mylrc.sdlegislature.gov`), **no abierto**. ⚠️ Una fuente afirma que la EEOC retiró su guía de 2012
+sobre uso de antecedentes, **sin fecha confirmable: no citar**. 🔴 **Canadá sin medir — y es la tercera
+pasada consecutiva de la flota que lo declara.** `vulnerable sector check`, el nombre canadiense, →
+**4 resultados y los cuatro son homónimos de *«sector»***.
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -2975,6 +3055,49 @@ vacunal es [`philipptrenz/covidpass.eu`](https://github.com/philipptrenz/covidpa
 **AGPL-3.0**, `34.522` B sha `20b067f86de3`) y es un lector de certificados COVID **inactivo desde
 2023-04-10**: ni es del plano ni es usable comercialmente. ⚠️ **No se buscó en alemán, italiano ni
 francés con términos nativos; declarado como hueco, no como cobertura.**
+
+#### 🆕 Pase 26 (`p1064`, 2026-12-05) — EMEA · El expediente de idoneidad: **el DENOMINADOR creció este septiembre, y existe la única implementación abierta de grado producción del mundo**
+
+🔵 **Inglaterra tiene, a la vez, el régimen más maduro del plano y su único artefacto serio** — y los
+dos hechos están conectados: el regulador publica el servicio.
+
+**Lo dated:** **KCSIE 2026**, aplicable desde el **2026-09-01**. Según los analistas del sector, la
+**Crime and Policing Act 2026** **eliminó la exención por supervisión** de la *regulated activity*:
+=> **los voluntarios que enseñan o supervisan a menores pasan a necesitar verificación ampliada CON
+información de lista de inhabilitados, incluso con personal presente.** En centros bajo el marco
+**EYFS** el voluntario **no puede empezar** hasta que el certificado haya llegado; existe la
+comprobación de **lista de inhabilitados aislada** como puente. 🔴 **Y la guía advierte contra exigir
+DBS EN BLOQUE** sólo porque alguien esté en el recinto.
+
+🔵 **La oportunidad de esta región es una MIGRACIÓN DE DATOS disfrazada de cambio normativo.** El
+conjunto de sujetos verificables creció hacia **la población peor registrada que tiene un colegio: los
+voluntarios.** Un centro sabe quiénes son sus empleados; casi ninguno tiene padrón fiable de
+voluntarios con rol, fecha y régimen de supervisión. => **Primer entregable: censar y CLASIFICAR POR
+ROL — y como KCSIE prohíbe barrer, el censo tiene que discriminar, no cubrir.** Es `Pattern 20` (*el
+denominador es el producto*) aplicado a personas.
+
+🟢 **El activo, y es el mejor del plano entero:**
+[`DFE-Digital/check-childrens-barred-list`](https://github.com/DFE-Digital/check-childrens-barred-list)
+— **MIT** (`main/LICENSE`, **1.091 B**, `sha256₁₂ 5a22fb5576a5`), 2★, `push=2026-12-04`, **348
+ficheros**, Ruby 3.4.9/Rails + Postgres + Redis + Sidekiq + Terraform, 4 ADRs, **PII cifrada con
+rotación de clave y verificador**, modelo **`search_log`**, modelo **`failed_childrens_barred_list_entry`**,
+autenticación vía **DfE Sign-in**. 🔵 **Tercera instancia del eje «el regulador mantiene el motor»
+(`Pattern 21`, `Pattern 22`) y la primera en que el motor del regulador trae su licencia dentro del
+repositorio.**
+
+🔴 **El hueco de esta región, y es nombrable y vendible: NO EXISTE NINGUNA IMPLEMENTACIÓN ABIERTA DEL
+*SINGLE CENTRAL RECORD*** — el registro que la ley obliga a cada colegio inglés a mantener. Y no es
+por falta de demanda: el nicho sostiene **al menos tres proveedores comerciales dedicados**
+(`schoolscr.co.uk`, que declara auditoría automática cada 24 h, panel para grupos de colegios y pedido
+de verificaciones desde la plataforma; `onlinescr.co.uk`; `skoolspot.com`) más RRHH sectorial (**The
+Access Group**, **Zelt**). ⚠️ **Todas esas capacidades son declaraciones de marketing, varias de hace
+1–2 años, NO verificadas.** 🔴 **No se pudo confirmar** si Bromcom, CPOMS/Raptor o Every tienen módulo
+SCR propio.
+
+🔴 **Irlanda sin medir:** `garda vetting` → **0 repositorios**, y no se buscó la norma. **Resto de
+EMEA —UE continental, Nórdicos, Golfo, África— sin medir en este plano**; el deber europeo continental
+no se localizó y **no se afirma que no exista**. ⚠️ Todo lo de KCSIE proviene de despachos y
+formadores (Farrer & Co, EPM, HR Connect), **no del texto del DfE**.
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -4570,6 +4693,63 @@ que produjo los mejores datos de `travel 40` y `pase 22`.
 [`openhie/openhim-mediator-timr-dhis2-tz`](https://github.com/openhie/openhim-mediator-timr-dhis2-tz)
 (2★, **sin licencia**, último push `2023-07-27`), un mediador entre el registro de inmunización de
 **Tanzania** (TImR) y DHIS2 — EMEA/África, no APAC, y sin concesión.
+
+#### 🆕 Pase 26 (`p1064`, 2026-12-05) — APAC · El expediente de idoneidad: **el reloj más corto del mundo (20 días), el único supply del régimen SIN LICENCIA, y Corea corriendo al revés**
+
+🀄 **JAPÓN — el deber entra en vigor el `2026-12-25`, veinte días después de este pase.** La
+**こども性暴力防止法** (日本版DBS) obliga a los *学校設置者等* (titulares de centros) a **confirmar
+antecedentes por delito sexual** del personal en contacto con menores; academias (*juku*) y clubes
+deportivos entran si obtienen la **認定** estatal. **Plazos: contratados DESPUÉS de la vigencia, antes
+de empezar a trabajar; plantilla YA EXISTENTE, hasta el `2029-12-24`.** Fuera de alcance: no
+imputación, absolución y detención sin acusación **no son 前科** y por tanto no se consultan. 🟢 **Y no
+es exclusión automática: el titular decide ponderando** (ver `T143`).
+
+🔴 **Supply, medido en japonés porque en inglés es invisible: `日本版DBS` → UN (1) repositorio en el
+mundo** — [`office-ribbon/dbs-checklist`](https://github.com/office-ribbon/dbs-checklist), lista de
+comprobación del 認定申請, **SIN FICHERO DE LICENCIA**, 0★, sin tocar desde `2026-03-03`.
+`こども性暴力防止法` → **0**. **El régimen con el reloj más corto del plano tiene un artefacto y nadie
+puede usarlo legalmente.**
+
+⚠️ **Y el dato que hay que PREGUNTAR, no citar: una fuente de prensa informa de que la puesta en
+marcha del sistema de consulta se retrasaría de forma significativa y que se estudia tramitación EN
+PAPEL en el interregno.** **FUENTE ÚNICA, sin verificar contra こども家庭庁; una fuente secundaria
+nombra el sistema «こまもろうシステム» y tampoco está confirmado.** 🔵 **Si se confirma, el deber entra
+en vigor sin el riel que lo descarga — y un cliente japonés con plantilla preexistente tiene tres años
+de plazo pero ninguna vía digital el día uno.**
+
+🟢 **AUSTRALIA — el régimen más operativamente exigente, y el que rompe los modelos de datos
+ingenuos.** Vigente y medido: **reconocimiento mutuo nacional de las decisiones NEGATIVAS de WWCC** (a
+quien se inhabilita en una jurisdicción se le reconoce inhabilitado en todas); requisitos de personal
+de educación infantil desde **febrero de 2026** (*Early Childhood Legislation Amendment (Child Safety)
+Act 2025*); **Victoria desde el `2026-10-19`**: los empleadores, colegios incluidos, deben **registrar
+y reportar periódicamente** la información de WWCC al **Social Services Regulator** mediante **WWC
+Connect**, con formación obligatoria en seguridad infantil para solicitudes nuevas y renovaciones.
+
+🔴 **El detalle que decide la arquitectura: los docentes registrados en el VIT están EXENTOS de tener
+WWCC, pero el colegio debe NOTIFICAR al regulador si los emplea en trabajo con menores EN UN ROL NO
+DOCENTE.** Auxiliares y personal de apoyo sí necesitan verificación. => **La exención es atributo del
+PAR (persona, rol), no de la persona: un booleano `requiere_wwcc` en la ficha de empleado es
+incorrecto por construcción, y el reconocimiento mutuo de negativas significa que un evento externo
+puede INVALIDAR un registro ya válido** (`T148`). **Supply australiano: 3 artefactos, 3★ en total, dos
+sin concesión usable y uno archivado desde 2017.**
+
+🔴 **COREA INVIERTE EL PLANO — cuarta confirmación de flota.** La energía legislativa medida corre
+hacia **proteger al docente de la denuncia**, no hacia cribar al docente: la oficina de educación de
+**Gyeonggi** pidió en **noviembre de 2026** legislación de seguimiento para reducir la carga de
+denuncias e investigaciones por maltrato infantil (*«las cicatrices permanecen incluso después de la
+absolución»*), y en **octubre de 2026** se informó de una enmienda prevista a la **Ley de Castigo del
+Maltrato Infantil** para que los casos **no pasen a fiscalía** cuando la policía no halle fundamento o
+el superintendente determine **«actividad educativa legítima»**. ⚠️ **No consta aprobada.** Para visado
+**E-2** se exige verificación **de nivel nacional** con **apostilla** (⚠️ fuente comercial). =>
+**Vender a Corea una puerta de verificación es sordo: ese mercado compra el CICLO DE VIDA DE LA
+ALEGACIÓN.** ⚠️ **Frontera: eso es el plano `p1061` desde el lado del acusado, no éste.**
+
+🔴 **INDIA — nada nacional localizado.** Una fuente comercial afirma que **ninguna ley única obliga** a
+verificar a todo el profesorado (⚠️ sin verificar). El único dato concreto es una **circular policial
+de Bengaluru de 2014** que hizo obligatoria la verificación de antecedentes y domicilio del personal
+docente y no docente, con **sólo 209 de unos 2.500 colegios de la ciudad cumpliendo** — ⚠️ **cifra
+antigua y de prensa, y no consta su vigencia.** 🔴 **China, Singapur, Indonesia y Taiwán sin medir en
+este plano; no se ejecutaron consultas en chino, coreano ni bahasa** (`1064-G5`).
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -6017,6 +6197,65 @@ vacunacion` **76** repos / **0** por encima de 10★; `carteira de vacinacao` **
 excluir a la niña no la protegió. **LATAM escribió esa conclusión en la ley antes de tener el
 problema.** Es la quinta vez que esta base encuentra a LATAM por delante de su propia narrativa
 (`pases 15`, `20`, `23` y el `p1006`).
+
+#### 🆕 Pase 26 (`p1064`, 2026-12-05) — LATAM · El expediente de idoneidad: **el deber se escribe MUNICIPIO A MUNICIPIO con relojes distintos, y el único registro específico de la región falla por diseño**
+
+🔴 **BRASIL — el registro de normas que `technology p25` celebró no tener, aquí existe y es MUNICIPAL.**
+Base federal: **Lei 14.811/2024** exige antecedentes a colaboradores en programas de atención a niños,
+con énfasis en delitos contra la dignidad sexual y los del **ECA**; una política nacional de prevención
+exige que colegios **públicos y privados** soliciten la certidão al profesorado y al personal.
+⚠️ **Esta última proviene de prensa con fecha antigua: NO se leyó el Planalto** (`1064-G2`).
+
+**Y encima se municipaliza, en 2026, con CADENCIAS DISTINTAS:**
+
+| Municipio | Norma | Cadencia del deber |
+|---|---|---|
+| **Piracicaba (SP)** | Ley Municipal **10.598/2026** | Mantener certidões **ACTUALIZADAS** — obligación **continua**. 🔵 Debate explícito sobre **LGPD**, y crítica de que la ausencia de antecedentes no garantiza por sí sola que la persona no sea un riesgo |
+| **Ponta Grossa (PR)** | **PL 328/2026**, aprobado en **primera** discusión | Antes de la admisión **y renovación CADA SEIS MESES**. ⚠️ **No es ley aún** |
+| **Vera Cruz (RS)** | Ley Municipal **6.355/2026**, **sancionada** | Antes de la contratación. 🟢 Declara que el antecedente **no impide automáticamente** el ejercicio profesional |
+| **Louveira (SP)** · **Pirassununga (SP)** | **PL 4/2026** y otro en tramitación | ⚠️ Sin confirmar aprobación |
+
+🔴 **Brasil tiene más de 5.500 municipios. Un grupo educativo con centros en tres municipios tiene
+TRES relojes de renovación distintos para el mismo documento.** `technology p25` escribió como alivio
+que el Art. 50 del AI Act es un **reglamento** y por tanto no hay registro de transposición de 27
+estados que construir; **aquí ese registro existe y su granularidad es un orden de magnitud peor.**
+=> **El entregable brasileño NO es «verificar antecedentes»: es un REGISTRO DE NORMAS CON CADENCIA POR
+MUNICIPIO, y es el producto que la región no tiene.** ⚠️ **Y la doctrina señala el agujero: la
+normativa no especifica qué efecto tiene una certidão POSITIVA ni la ausencia de certidão.** La
+certidão sólo refleja condenas con **trânsito em julgado**.
+
+🔴 **CHILE — el único registro de la región específico de menores, y falla por construcción.** La **Ley
+20.594** (2012) creó el *Registro de inhabilidades para trabajar con menores*: inhabilidad **perpetua**
+si la víctima tenía menos de 14 años, **temporal hasta 10 años** entre 14 y 18; consultable **por
+cualquiera** en `registrocivil.cl`; consulta **obligatoria** para quien contrata personal que trabaja
+con niños; **13.492 inscritos** (Ministerio de Justicia, citado en 2023); desde 2022 la inhabilidad
+perpetua es obligatoria para delitos contra menores.
+
+🔴 **Pero [CIPER (2023)](https://www.ciperchile.cl/2023/10/03/al-menos-cuatro-condenados-por-delitos-sexuales-contra-menores-no-fueron-incorporados-al-registro-de-inhabilitados-para-trabajar-con-ninos/)
+halló al menos CUATRO condenados por delitos sexuales contra menores AUSENTES del registro**, y el
+Registro Civil atribuyó parte de ello a que **el tribunal no aplicó la inhabilidad**. => **El registro
+deriva de un ACTO JUDICIAL, no de la condena: «habilitado» es evidencia de ausencia de INSCRIPCIÓN,
+jamás de ausencia de CONDENA** (`T144`). ⚠️ **Fuentes de 2023 o anteriores; `bcn.cl` y
+`registrocivil.cl` no se leyeron de primera mano.**
+
+🔴 **ARGENTINA — el registro que existe NO es el que hace falta.** La **Ley 26.879** creó el *Registro
+Nacional de Datos Genéticos* vinculado a delitos contra la integridad sexual: **es una base GENÉTICA,
+de uso judicial, no un registro consultable por empleadores.** **No es equivalente al chileno** y no
+descarga ningún deber de contratación.
+
+🔴 **Supply regional, medido en dos idiomas y no asumido:** `registro inhabilidades` → **0
+repositorios**. `antecedentes penales` → **22**, y lo que devuelve es el **certificado penal GENÉRICO,
+no el registro específico de menores**: [`martinalmeida/antecedentes-defuncion-registraduria-colombia`](https://github.com/martinalmeida/antecedentes-defuncion-registraduria-colombia)
+(🟢 **Apache-2.0**, 11.357 B, 2★, Colombia), [`commonwealth-of-puerto-rico/CAP`](https://github.com/commonwealth-of-puerto-rico/CAP)
+(🔴 **sin licencia**, **archivado** 2015, **y lo publica un gobierno**),
+[`nikrichard/restapi-antecedentes`](https://github.com/nikrichard/restapi-antecedentes) (🔴 sin
+licencia). **Ninguno es de educación.**
+
+🔵 **La asimetría que define la oportunidad: la región tiene código permisivo para el certificado
+GENÉRICO y CERO código para el registro ESPECÍFICO que la ley obliga a consultar** — y el chileno es
+público, gratuito y consultable por RUT, es decir, **el único de los cuatro regímenes del pase que un
+tercero puede integrar sin convenio.** 🔴 **México, Perú, Uruguay, Paraguay, Ecuador, Bolivia,
+Centroamérica y el Caribe sin medir en este plano** (`1064-G4`).
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -6381,6 +6620,50 @@ devuelve 7. **La categoría genérica de instalaciones está sana; la específic
 existe.** El trabajo de estudio es el mapeo entre una y el deber sectorial — que es lo revendible.
 
 
+
+#### 🆕 Pase 26 (`p1064`, 2026-12-05) — Global: El expediente de idoneidad — **el mismo objeto con cuatro relojes, y una convergencia que tres legisladores escribieron por separado**
+
+🔵 **Lo que es global en este plano es el OBJETO; lo que es local es el RELOJ.** Las cuatro
+jurisdicciones medidas piden la misma entidad —persona · credencial · tipo · fecha · vigencia—
+con cadencias irreconciliables:
+
+| Jurisdicción | Reloj del deber |
+|---|---|
+| 🇬🇧 Inglaterra | Verificación **antes de empezar**; EYFS no admite inicio sin certificado recibido |
+| 🇦🇺 Victoria | **Registrar y reportar periódicamente** al regulador desde el `2026-10-19` |
+| 🇯🇵 Japón | Nuevos, antes de empezar; **plantilla preexistente hasta el `2029-12-24`** |
+| 🇧🇷 Ponta Grossa (PR) | Renovación **cada seis meses** (⚠️ aún PL) |
+| 🇧🇷 Piracicaba (SP) | **Continua** — mantener actualizado |
+| 🇨🇱 Chile | **Perpetua** (víctima <14) o **temporal hasta 10 años** (14–18) |
+
+=> 🟢 **Lo que se construye UNA vez es el modelo credencial–tipo–vencimiento con cadencia
+PARAMETRIZADA POR JURISDICCIÓN; lo que se configura por cliente es el reloj.** Un SCR cableado al
+calendario inglés no sirve en Victoria y es ilegal de asumir en Brasil. **La única pieza abierta que
+ya separa *tipo* de *solicitud* de credencial es [`SFDO-Community-Sprints/au-credential-check`](https://github.com/SFDO-Community-Sprints/au-credential-check)
+(BSD-3-Clause, 1.549 B, 0★)** — inmaduro, pero es el modelo correcto.
+
+🟢 **LA CONVERGENCIA, y es el hallazgo global del pase: tres legisladores de tres familias jurídicas
+escribieron la misma regla sin coordinarse.** Japón (*el titular decide ponderando*), Brasil/Vera Cruz
+(*«não implicará, automaticamente, impedimento»*) e Inglaterra (*KCSIE advierte contra el DBS en
+bloque*) coinciden: **el registro informa, la persona decide.** Es *«citation, not decision»*, la
+regla que esta base ya tenía y que `p1061` re-derivó — **ahora confirmada por tres legisladores a la
+vez.** => **Un agente que devuelva `APTO`/`NO APTO` es inconstruible en los tres mercados
+simultáneamente. El entregable es un expediente de decisión con trazabilidad, y el `search_log` del
+servicio del DfE es su única implementación abierta.**
+
+🔴 **La oferta global, contada: SIETE artefactos, techo 3★, total ≈5★, UNO de grado producción.** Tres
+son raspadores de un formulario público, dos están archivados, tres no tienen concesión de uso y uno
+tiene licencia escrita a mano por su autor. **El único serio lo publica un regulador
+([`DFE-Digital/check-childrens-barred-list`](https://github.com/DFE-Digital/check-childrens-barred-list),
+MIT, 348 ficheros) y resuelve el lado del REGULADOR, no el del colegio.**
+
+🧪 **Y una prueba de frontera que conviene dejar escrita porque acota una regla de flota nueva.**
+`technology p25` promovió: *donde el deber descansa en un artefacto EMBEBIDO EN EL CONTENIDO, la capa
+que lo quita supera en 1–2 órdenes a la que lo pone* (45,6:1). Medido aquí: elusión
+(`police clearance certificate forgery`) = **0**; cumplimiento ≈ **5★**. 🟢 **Ratio ≈ 0: la regla no se
+cumple, y no debía.** => **Refinamiento: LA ELUSIÓN ESCALA CON LA CUSTODIA. Sólo puede quitar la marca
+quien tiene el artefacto; quien debe PEDIRLO al Estado no tiene superficie sobre la que actuar**
+(`T146`, con falsador pre-registrado).
 ## Declared gaps
 
 
@@ -6961,3 +7244,58 @@ exactamente igual que una cubierta.
   desbloquearían los tres artefactos centrales del plano.
 - 🟡 **`1063-G10` — el ítem CKP (Bélgica) / FICP (Francia) de `retail 26` sigue sin buscar**, y no es
   de este plano. Se arrastra intacto por tercer pase consecutivo en lugar de hacerse a medias.
+
+### Declared in `p1064`
+
+🔵 Declarados como huecos y no dejados en silencio, porque en esta base una región no medida se lee
+exactamente igual que una cubierta.
+
+- 🔴 **`1064-G1` — ningún texto regulatorio primario leído. Decimocuarto pase consecutivo de la
+  flota.** Toda fecha, artículo y cifra de este pase es un **resultado de búsqueda con fuente
+  nombrada**, no un byte leído. En concreto NO se abrieron: el texto del DfE de **KCSIE 2026** ni la
+  **Crime and Policing Act 2026** (todo KCSIE viene de despachos y formadores: Farrer & Co, EPM, HR
+  Connect); `kodomoseiboryoku` / **こども家庭庁** para el 日本版DBS; `bcn.cl` ni `registrocivil.cl` para la
+  **Ley 20.594**; `planalto.gov.br` para la **Lei 14.811/2024**; los diarios oficiales de Piracicaba,
+  Ponta Grossa y Vera Cruz; `vic.gov.au` para **WWC Connect**; ni el texto de la **ESSA §8546**.
+  🟢 **Primera mano SÍ fue:** todo metadato de repositorio vía `search/repositories` (cada
+  `total_count` es exacto); **12 probes `ls-remote`** con control negativo deliberado; los **bytes y
+  sha256 de 7 ficheros de licencia** vía `raw.githubusercontent.com`; y **dos clones completos** —
+  `DFE-Digital/check-childrens-barred-list` (**348 ficheros**, con sus 4 ADRs, su capa `app/lib/pii/`
+  y sus modelos) y `SFDO-Community-Sprints/au-credential-check` (**91 ficheros**).
+- 🔴 **`1064-G2` — el estado y el alcance exactos de la obligación FEDERAL brasileña no están
+  resueltos.** La fuente que atribuye a una política nacional la exigencia de certidão a colegios
+  públicos y privados es **periodística y antigua**. La **Lei 14.811/2024** se cita por fuente
+  secundaria (un documento de la Cámara de Pirassununga). **No citar alcance federal brasileño sin
+  leer el Planalto.**
+- 🔴 **`1064-G3` — el retraso del sistema japonés de consulta es FUENTE ÚNICA de prensa y no está
+  verificado**, y el nombre «こまもろうシステム» proviene de una sola fuente secundaria. **Es la pregunta
+  más valiosa del pase y no una afirmación:** si el deber entra en vigor el `2026-12-25` sin sistema,
+  hay tramitación en papel y un cliente con plantilla preexistente necesita un plan de tres años.
+- 🔴 **`1064-G4` — LATAM medido sólo en Brasil, Chile y Argentina.** Sin medir: **México** (segunda
+  economía de la región), Perú, Uruguay, Paraguay, Ecuador, Bolivia, Venezuela, Centroamérica y el
+  Caribe. **Colombia** sólo apareció por su certificado genérico, no por un deber educativo.
+- 🔴 **`1064-G5` — APAC medido sólo en Japón, Australia, Corea e India (parcial).** **Sin una sola
+  consulta en chino, coreano ni bahasa** — quinto pase consecutivo de la flota con este hueco, aunque
+  **el lado JAPONÉS de `1063-G5` queda cerrado y fue decisivo** (`T142`). China es la nominación más
+  valiosa que queda por tener registro administrativo enumerable.
+- 🔴 **`1064-G6` — Canadá sin medir: TERCERA pasada consecutiva de la flota que lo declara** (ya era
+  deuda en `technology p24` y `p25`). Lo único medido es que `vulnerable sector check`, su nombre
+  propio, devuelve **4 resultados y los cuatro son homónimos de *«sector»***.
+- 🔴 **`1064-G7` — EMEA continental, Nórdicos, Golfo y África enteros sin medir en este plano.**
+  `garda vetting` (Irlanda) → **0 repositorios**, pero **la norma irlandesa no se buscó**. No se
+  afirma que el deber europeo continental no exista: **no se midió.**
+- 🟡 **`1064-G8` — no se comprobó si algún RRHH abierto ya resuelve la mitad del problema.** No se
+  midió si `frappe/hrms`, Odoo HR u OpenEduCat tienen campo de certificado con vencimiento y alerta.
+  **Es el hueco más barato que deja este pase y decidiría entre CONSTRUIR y EXTENDER** — exactamente
+  la decisión que `G1` de `compose/patterns.md` obliga a tomar antes de cualquier receta.
+- 🟡 **`1064-G9` — no se ejecutó NADA.** No se levantó `check-childrens-barred-list` (su README pide
+  Postgres, Redis y Ruby 3.4.9, todo disponible), no se desplegó el paquete de
+  `au-credential-check`, y **no se comprobó que el modelo `Credential_Request__c` pueda representar
+  las seis cadencias de `1064` sin cambios de esquema.** Es la prueba de viabilidad de `P552` y
+  `P553`.
+- 🟡 **`1064-G10` — no se preguntó a `office-ribbon` si la ausencia de licencia es deliberada**, y es
+  el único artefacto del régimen japonés. **Un correo de una línea desbloquea el único activo de la
+  jurisdicción con el reloj más corto del plano.** Tampoco se preguntó a `ryanBlewin`.
+- 🟡 **`1064-G11` — sigue sin leerse el informe de la Linux Foundation / FINOS 2026 sobre IA y código
+  abierto en servicios financieros** (aparecido el `2026-08-31`). **Noveno pase consecutivo de la
+  flota heredándolo. Alguien debería simplemente leerlo.**

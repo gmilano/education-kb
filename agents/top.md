@@ -2199,3 +2199,99 @@ del plano.** Apareció solo al consultar el **acrónimo de producto** del provee
 desierto un plano que tiene un artefacto real, si ese artefacto se conoce por una marca.** Y `ICE`
 es a su vez una trampa de homónimo severa (la agencia migratoria de EE. UU., y la palabra *hielo*),
 de modo que es **incensable como término**: hay que buscar la frase completa.
+
+## El expediente de idoneidad de quien trabaja con menores: el tier de agentes está en CERO, y las SEIS consultas lo dicen — añadido `p1064`
+
+🔵 **Plano:** la consulta de antecedentes penales como **condición de empleo** en un centro
+educativo. Quién debe ser verificado, contra qué registro, con qué vigencia, cada cuánto se renueva,
+y **quién decide después** de leer el resultado.
+
+⚠️ **Frontera, porque hay dos planos vecinos ya cubiertos en este árbol y éste no es ninguno:** el
+`pase 23` (`p1061`) tomó el **incidente entre estudiantes**; la pasada `p772-I` tomó el **expediente
+de protección infantil**. Éste toma la **idoneidad del adulto**.
+
+### `1064-A` — El tier de agentes, medido y vacío
+
+**No se publica ninguna fila de agente en este pase para este plano, porque no hay ninguna que sea
+real.** Seis consultas, cinco en cero absoluto y una que es un homónimo íntegro:
+
+| Consulta (`search/repositories`, `2026-12-05`) | `total_count` | Veredicto |
+|---|---|---|
+| `safeguarding agent LLM school` | **0** | Desierto |
+| `vetting agent AI school staff` | **0** | Desierto |
+| `DBS agent automation school` | **0** | Desierto |
+| `criminal record check agent LLM` | **0** | Desierto |
+| `child safety compliance agent school` | **0** | Desierto |
+| `background check agent LLM` | **12** | 🔴 **Homónimo: `background` es ADVERBIO.** Las dos primeras por estrellas son agentes que corren *en segundo plano* ([`Raven-Scout/Scout`](https://github.com/Raven-Scout/Scout), **MIT**, 20★; [`qwwiwi/agent-jobs`](https://github.com/qwwiwi/agent-jobs), **MIT**, 10★). Cero relación con antecedentes penales. |
+
+🟢 **Se dice así, y no «un agente encontrado», porque la diferencia entre CERO y UNO es la diferencia
+entre vender construcción y vender integración.** Un tier de agentes de 30★ compuesto de homónimos
+es peor que un tier vacío: el vacío es una oportunidad, el homónimo es un error de propuesta.
+
+### `1064-B` — Lo que sí existe no es un agente: es un servicio, y lo publica el regulador
+
+| Pieza | Repo | Licencia (bytes leídos) | ★ | Último push | Qué es | Región |
+|---|---|---|---|---|---|---|
+| **check-childrens-barred-list** | [`DFE-Digital/check-childrens-barred-list`](https://github.com/DFE-Digital/check-childrens-barred-list) | 🟢 **MIT** (`main/LICENSE`, **1.091 B**, `sha256₁₂ 5a22fb5576a5`) | **2** | `2026-12-04` | **El servicio del Departamento de Educación de Inglaterra** con el que empleadores y agencias consultan la *Children's Barred List*. 348 ficheros, Ruby 3.4.9/Rails, Postgres, Redis, Sidekiq, Terraform | EMEA — Inglaterra |
+| **au-credential-check** | [`SFDO-Community-Sprints/au-credential-check`](https://github.com/SFDO-Community-Sprints/au-credential-check) | 🟢 **BSD-3-Clause** (`main/LICENSE`, **1.549 B**, `sha256₁₂ 9bee6dfb5f0c`) | 0 | `2026-03-09` | **El único MODELO DE DATOS del plano**: objetos `Credential__c`, `Credential_Type__c`, `Credential_Request__c` sobre Salesforce. 91 ficheros — 🔵 **su descripción dice *«initial empty»* y es falsa** | APAC — Australia |
+| **wwc-tasmania** | [`mjec/wwc-tasmania`](https://github.com/mjec/wwc-tasmania) | 🟢 **MIT** (`master/LICENSE`, **1.084 B**, `sha256₁₂ d245fe51e30e`) | 0 | 🔴 `2017-07-22` · **ARCHIVADO** · rama `master` | Automatiza la verificación WWCC de Tasmania. Histórico, no reutilizable | APAC — Australia |
+| **working-with-children-checker** | [`ryanBlewin/working-with-children-checker`](https://github.com/ryanBlewin/working-with-children-checker) | 🔴 **SIN FICHERO DE LICENCIA** (4 nombres probados; `ls-remote` = 2 refs, **no vacío**) | **3** | `2020-08-13` | Módulo Node + Selenium que raspa la validación de WWCC. **El más usado del tier privado y el que nadie puede usar legalmente** | APAC — Australia |
+| **WWCCStatusChecker** | [`TechedJack/WWCCStatusChecker`](https://github.com/TechedJack/WWCCStatusChecker) | 🔴 **LICENCIA PROPIA** — `LICENSE.md` **2.072 B**, `sha256₁₂ eb1db448d1b6`, abre *«# WWCC Status Checker License»* | 0 | `2023-04-01` | Consulta de estado de tarjeta WWCC. *«First stable release coming soon!»* desde 2023 | APAC — Australia |
+| **dbs-checklist** | [`office-ribbon/dbs-checklist`](https://github.com/office-ribbon/dbs-checklist) | 🔴 **SIN FICHERO DE LICENCIA** (`ls-remote` = 1 ref, **no vacío**) | 0 | `2026-03-03` | *日本版DBS認定申請チェックリスト* — 🔴 **el ÚNICO artefacto del mundo nombrado por el régimen japonés que entra en vigor el `2026-12-25`** | APAC — Japón |
+
+🔵 **Seis filas, todas verificadas con `ls-remote` antes de escribirse, más un control negativo
+deliberado que dio muerto.** Suman **5★**. Dos están archivadas, dos no tienen concesión de uso y
+una tiene una licencia que su autor escribió a mano. **Un solo repositorio del plano —el del
+regulador— es a la vez permisivo, vivo y de grado producción.**
+
+### `1064-C` — Por qué el servicio del regulador es el plano entero, y es un argumento de arquitectura
+
+Clonado y leído (348 ficheros), `check-childrens-barred-list` resuelve las tres cosas que ningún
+raspador resuelve:
+
+1. 🟢 **Trata la CONSULTA como dato sensible.** `app/lib/pii.rb`, `app/lib/pii/re_encryptor.rb` y
+   `app/lib/pii/verifier.rb` — cifrado de campos con **ruta de rotación de clave y verificador**. Su
+   **ADR 4, «Encrypt database fields» (2023-08-17)**, lo razona: *«the database is encrypted at rest
+   but unauthorised access to a running database instance could still result in exposure of PII»*.
+2. 🟢 **Registra quién preguntó por quién.** El modelo `search_log`. En este plano **la consulta
+   misma es un hecho sensible**: saber que un empleador consultó a una persona es información sobre
+   ambos.
+3. 🟢 **Modela el FALLO de ingesta como entidad.** `failed_childrens_barred_list_entry` junto a
+   `childrens_barred_list_entry`, con servicios `create` / `confirm` /
+   `delete_unconfirmed_..._entries`. 🔵 **Una entrada *no confirmada* no es una entrada: el diseño
+   admite que la carga del registro puede fallar parcialmente y no deja que eso se lea como
+   «limpio».** Es exactamente el defecto que `1064-D` mide en Chile.
+
+⚠️ **Detalle observado, menor pero real:** el fichero `adr/00004-encrypt-database-fields.md` lleva
+por título *«# 8. Encrypt database fields»* — el número del fichero y el del encabezado no coinciden.
+No cambia nada técnico; se anota porque **esta base cita ADRs por número** y el número es ambiguo.
+
+### `1064-D` — El dato que ningún agente de este plano puede ignorar: «habilitado» no significa «sin condena»
+
+🔴 En Chile, la **Ley 20.594** creó el *Registro de inhabilidades para trabajar con menores*,
+consultable por cualquiera en `registrocivil.cl` y de consulta **obligatoria** para quien contrata
+personal que trabaja con niños. Datos del Ministerio de Justicia citados en 2023: **13.492 personas
+inscritas**. Pero un reportaje de **CIPER (2023)** detectó **al menos cuatro condenados por delitos
+sexuales contra menores que NO figuraban en el registro**, y el Registro Civil atribuyó parte de los
+casos a que **el tribunal no aplicó la inhabilidad**.
+
+🔴 **La consecuencia es de diseño, no de calidad de datos: el registro es un derivado de un ACTO
+JUDICIAL, no de la condena.** Si el juez no impone la pena accesoria, la condena existe y la
+inscripción no. => **Un «habilitado» es evidencia de que no hay inscripción, NUNCA de que no hay
+condena, y cualquier agente que lo presente como «sin antecedentes» está afirmando algo que la
+fuente no dice.** ⚠️ Fuentes de 2023 o anteriores; **no se leyó `bcn.cl` ni `registrocivil.cl` de
+primera mano** (ver `1064-G1`).
+
+### `1064-E` — Y la regla de producto, que tres legisladores escribieron por separado
+
+🟢 **Japón** (`こども性暴力防止法`): el antecedente **no prohíbe automáticamente** el empleo; el
+empleador juzga en conjunto. 🟢 **Brasil** (Vera Cruz/RS, Ley Municipal 6.355/2026): *«a existência de
+antecedentes criminais não implicará, automaticamente, impedimento ao exercício profissional»*.
+🟢 **Inglaterra** (KCSIE 2026): la guía advierte contra exigir DBS **en bloque** sólo porque alguien
+esté en el recinto.
+
+🔵 **Tres jurisdicciones, tres familias jurídicas, la misma regla: el registro informa, la persona
+decide.** Es la regla *«citation, not decision»* que esta base ya tenía escrita y que `p1061`
+re-derivó por su cuenta — **ahora confirmada por tres legisladores a la vez**. => **El entregable es
+un expediente de decisión con trazabilidad, jamás una puerta automática. Un agente que devuelva
+`APTO`/`NO APTO` es inconstruible en los tres mercados a la vez.**

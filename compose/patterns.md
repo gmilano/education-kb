@@ -5877,3 +5877,159 @@ suministro técnico deja de ser el riesgo y aparecen tres riesgos nuevos, en est
 informe de licencia de una página), mapeo normativo **por jurisdicción** (precio por unidad, repetible),
 ingesta **por suscripción**. **Las tres líneas se facturan distinto y conviene separarlas en la
 propuesta desde la primera página.**
+
+## Pase 26 (`p1064`, 2026-12-05) — Recetas del plano del expediente de idoneidad de quien trabaja con menores
+
+⚠️ **Antes de cualquiera de estas cinco, corre `G1` (la compuerta de pre-vuelo de licencias).** Este
+plano lo exige más que ninguno: de sus siete artefactos, **tres no tienen fichero de licencia, uno
+tiene una licencia escrita a mano por su autor y dos están archivados.** Sólo **tres** son
+reutilizables: `DFE-Digital/check-childrens-barred-list` (MIT, 1.091 B), `SFDO-Community-Sprints/au-credential-check`
+(BSD-3-Clause, 1.549 B) y `mjec/wwc-tasmania` (MIT, 1.084 B, **archivado** — lectura, no dependencia).
+
+### P552 — El expediente de idoneidad como modelo credencial–tipo–vencimiento, parametrizado por jurisdicción (Global, se despliega por región)
+
+🔵 **El problema que resuelve:** las seis cadencias de `1064` piden el mismo objeto con relojes
+distintos, y todo cliente multi-jurisdicción las cablea mal la primera vez.
+
+**Cómo se monta, con piezas nombradas:**
+1. **Esquema:** parte de [`SFDO-Community-Sprints/au-credential-check`](https://github.com/SFDO-Community-Sprints/au-credential-check)
+   (**BSD-3-Clause**) y sus tres objetos — `Credential_Type__c` (qué verificación), `Credential__c`
+   (la credencial concreta de una persona), `Credential_Request__c` (la solicitud en curso). **Es la
+   única pieza abierta del plano que separa tipo de solicitud.** Si se rechaza arrastrar Salesforce,
+   **se replica el modelo de tres tablas, no se inventa otro.**
+2. **Añade lo que ninguna pieza del plano tiene: `jurisdiction_rule`** — `(jurisdicción, tipo,
+   disparador, periodo_renovación, obligación_de_reporte)`. Se siembra con las seis filas medidas:
+   Inglaterra *antes de empezar*; Victoria *registrar y reportar desde 2026-10-19*; Japón *nuevos
+   antes de empezar / preexistentes hasta 2029-12-24*; Ponta Grossa *6 meses*; Piracicaba *continua*;
+   Chile *perpetua o hasta 10 años*.
+3. 🔴 **La clave de la tabla de deber NO es la persona: es el par `(persona, rol)`.** Lo impone
+   Victoria — el docente VIT está exento dando clase y es notificable en rol no docente (`T148`).
+   **Un booleano `requiere_verificación` en la ficha de empleado es incorrecto por construcción.**
+4. **Eventos externos que invalidan:** el reconocimiento mutuo australiano de decisiones **negativas**
+   obliga a que una inhabilitación ajena pueda **revocar** una credencial ya válida. Modelar como
+   evento, no como recálculo.
+
+🟢 **Prueba de aceptación, y es la que decide si el esquema sirve:** cargar las seis cadencias **sin
+cambiar el esquema**. Si alguna obliga a una columna nueva, el modelo está mal. ⚠️ Sin ejecutar
+(`1064-G9`).
+
+### P553 — El censo de voluntarios por rol, que es el entregable que KCSIE 2026 acaba de crear (EMEA / Inglaterra)
+
+🔵 **Por qué existe esta receta y es urgente:** la **Crime and Policing Act 2026** eliminó la exención
+por supervisión, así que desde el `2026-09-01` **los voluntarios que enseñan o supervisan necesitan
+verificación ampliada con lista de inhabilitados** — y **KCSIE advierte contra exigirla en bloque**.
+=> **El trabajo no es verificar: es CENSAR y CLASIFICAR, discriminando por rol.**
+
+**Cómo se monta:**
+1. **Extrae la población** del SIS/MIS del cliente (Arbor, Bromcom, SIMS) y de donde realmente viven
+   los voluntarios: hojas de cálculo de secretaría, listas de salidas, registros de visitas.
+2. **Clasifica por `(rol, contacto con menores, supervisión, marco EYFS)`** → decide por rol qué
+   verificación corresponde: ampliada con lista, ampliada sin lista, o ninguna. 🔴 **La clasificación
+   es el producto y es auditable: KCSIE castiga tanto el defecto como el exceso.**
+3. **Conecta la consulta** contra [`DFE-Digital/check-childrens-barred-list`](https://github.com/DFE-Digital/check-childrens-barred-list)
+   (**MIT**) — **leyendo su contrato, no copiando su código**: es el lado del regulador. Reutiliza en
+   cambio su **`search_log`** y su **`app/lib/pii/`** (cifrado de campo con rotación y verificador).
+4. **Puente operativo:** la comprobación de **lista de inhabilitados aislada** permite incorporar al
+   voluntario antes de que llegue el certificado ampliado. Modelar como **estado intermedio**, no
+   como aprobado.
+
+🟢 **Entregable:** el padrón clasificado con su justificación por rol. 🔵 **Y es exactamente
+`Pattern 20` aplicado a personas: el denominador es el producto.**
+
+### P554 — El registro de normas por MUNICIPIO, que es el producto brasileño entero (LATAM / Brasil)
+
+🔵 **El problema, medido:** la obligación se escribe municipio a municipio con cadencias distintas
+(Piracicaba continua · Ponta Grossa 6 meses · Vera Cruz pre-contratación), sobre **más de 5.500
+municipios**. Un grupo con centros en tres municipios tiene **tres relojes para el mismo documento**.
+
+**Cómo se monta:**
+1. **Un registro `(municipio, norma, estado, fecha, cadencia, fuente, fecha_de_lectura)`** sembrado
+   con las cinco normas medidas y su estado real — 🔴 **`PL 328/2026` de Ponta Grossa está aprobado
+   sólo en PRIMERA discusión: `estado = proyecto`, no `vigente`.** El campo `estado` es la mitad del
+   valor del registro.
+2. **Vigilancia de diarios oficiales municipales** para los municipios donde el cliente tiene centros
+   — no para los 5.500. La cobertura se define por la huella del cliente.
+3. **Encima, `P552`:** cada fila del registro de normas instancia una fila de `jurisdiction_rule`. **El
+   registro de normas es la FUENTE del reloj; el expediente es su CONSUMIDOR.**
+4. 🔴 **Y la advertencia que va escrita en el entregable, no en una nota al pie:** la doctrina señala
+   que la normativa **no especifica qué efecto tiene una certidão POSITIVA ni la ausencia de
+   certidão**, y la certidão sólo refleja condenas con **trânsito em julgado**. **Vera Cruz declara
+   expresamente que no hay impedimento automático.** => **El producto registra y avisa; no excluye.**
+
+⚠️ **LGPD es parte del diseño, no un anexo:** Piracicaba generó debate explícito por tratarse de datos
+penales de la plantilla. **Minimización y plazo de retención se deciden antes de la primera carga.**
+
+### P555 — El verificador que distingue «no inscrito» de «sin condena», montado sobre el único registro público de LATAM (LATAM / Chile)
+
+🔵 **Por qué es receta y no advertencia:** el registro chileno de la **Ley 20.594** es **público,
+gratuito y consultable por RUT** — el único de los cuatro regímenes del pase que un tercero integra
+**sin convenio**. Y **falla por diseño**: deriva de que el juez imponga la pena accesoria, no de la
+condena (`T144`, CIPER 2023).
+
+**Cómo se monta:**
+1. **Cliente de consulta** contra `registrocivil.cl` por RUT. 🔴 **No existe ninguno abierto:
+   `registro inhabilidades` → 0 repositorios.** Se construye, y es pequeño.
+2. 🔴 **La salida NUNCA es booleana.** Tres valores: `inscrito` · `no_inscrito` · `no_concluyente`, con
+   la leyenda obligatoria: **«no inscrito» significa ausencia de inscripción, no ausencia de
+   condena.** Copia el patrón de `failed_childrens_barred_list_entry` y
+   `delete_unconfirmed_..._entries` del servicio del DfE: **una entrada no confirmada no cuenta como
+   entrada.**
+3. **Distingue perpetua de temporal:** <14 años → perpetua; 14–18 → **hasta 10 años**, lo que implica
+   **fecha de expiración y por tanto re-consulta**. Alimenta `jurisdiction_rule` de `P552`.
+4. **Registra cada consulta** (`search_log`): quién preguntó por quién y cuándo. En este plano **la
+   consulta misma es dato sensible sobre dos personas**.
+
+🟢 **El argumento comercial en una frase:** *«su verificación actual le dice que la persona no está
+inscrita; nosotros le decimos qué significa eso y qué no, por escrito, con la fuente y la fecha»* —
+porque un informe que afirme «sin antecedentes» afirma algo que la fuente no dice, sobre una persona
+identificada, para un empleador.
+
+### P556 — El plan de los tres años japoneses, que es una receta de secuenciación y vence el 2029-12-24 (APAC / Japón)
+
+🔵 **La forma del problema es rara y es la oportunidad:** la **こども性暴力防止法** entra en vigor el
+**`2026-12-25`** —veinte días después de este pase— con **dos poblaciones y dos relojes**: nuevos
+contratados **antes de empezar**, plantilla **preexistente hasta el `2029-12-24`**. Y ⚠️ **una fuente
+única de prensa informa de que el sistema de consulta se retrasaría y se estudia tramitación EN
+PAPEL.**
+
+**Cómo se monta:**
+1. 🔴 **Primera pregunta al cliente, no primera entrega:** ¿existe el sistema el día uno? Si la vía es
+   papel, **el entregable inmediato es la cola de tramitación y su trazabilidad**, no una integración.
+   **No se promete integración contra un sistema cuya fecha es fuente única** (`1064-G3`).
+2. **Segmenta la plantilla en dos colas** con dos SLA distintos: *nuevos* (bloqueante, antes de
+   empezar) y *preexistentes* (36 meses, planificable). **Aplana la segunda cola en el tiempo** — es
+   el único reloj del plano que permite planificar en vez de reaccionar.
+3. **Modela el alcance con precisión, porque excluye:** no imputación, absolución y detención sin
+   acusación **no son 前科** y quedan fuera. **Y academias y clubes deportivos entran sólo si obtienen
+   la 認定** → `jurisdiction_rule` necesita un predicado de **aplicabilidad**, no sólo de cadencia.
+4. 🟢 **El resultado no excluye automáticamente: el titular pondera.** Entregable = **expediente de
+   decisión con trazabilidad** (`Pattern 23`).
+5. **Activo disponible:** [`office-ribbon/dbs-checklist`](https://github.com/office-ribbon/dbs-checklist)
+   es la única lista de comprobación del 認定申請 que existe — 🔴 **y NO TIENE LICENCIA, así que se
+   usa como referencia de lectura y no se incorpora.** `1064-G10`: un correo de una línea a su autor
+   desbloquearía el único activo de la jurisdicción con el reloj más corto del plano.
+
+### Pattern 23 — «El registro informa, la persona decide» — tres legisladores lo escribieron por separado — añadido `p1064`
+
+🔵 **El patrón:** en todo plano donde un **registro del Estado** condiciona una **decisión sobre una
+persona identificada**, el entregable correcto es un **expediente de decisión con trazabilidad**, y
+**nunca** una puerta automática.
+
+🟢 **La evidencia es legislativa y es triple e independiente:** Japón (`こども性暴力防止法`: el titular
+juzga en conjunto), Brasil/Vera Cruz (Ley Municipal 6.355/2026: *«não implicará, automaticamente,
+impedimento»*) e Inglaterra (KCSIE 2026: advierte contra el DBS **en bloque**). **Tres familias
+jurídicas, ninguna coordinación, la misma regla.**
+
+**Qué obliga en la implementación:**
+- La salida es **`inscrito` / `no_inscrito` / `no_concluyente`** con fuente y fecha — nunca
+  `APTO`/`NO APTO`.
+- **Se registra quién consultó, a quién, cuándo y qué concluyó** (`search_log`).
+- **Se distingue la ausencia de dato de la ausencia de hecho** — porque en Chile no son lo mismo
+  (`T144`) y en Florida un registro administrativo sin condena penal tampoco lo es.
+- **La decisión lleva firma humana y motivo**, porque es la única forma que los tres textos admiten.
+
+🔵 **Y es la cuarta aparición de la misma regla en este árbol por cuatro vías distintas:** la base ya
+la tenía escrita, `p1061` la re-derivó desde un activo MIT de una estrella, `p1063` la halló en el
+motor de un regulador, y `p1064` la encuentra **en el texto de tres leyes**. **Cuando una regla llega
+por cuatro caminos independientes, deja de ser una heurística de esta base y pasa a ser una
+restricción del dominio.**

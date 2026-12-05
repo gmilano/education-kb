@@ -4079,3 +4079,279 @@ del plano son además **incensables**: `ICE` (agencia migratoria / *hielo*), `II
 de `immrx113`) y `jab` (**16 aciertos**, todos `JabRef` o el apellido `Jaber`). **Séptima entrega
 consecutiva de trampas de homónimo, y la primera en que los cuatro acrónimos de un plano fallan a la
 vez.**
+
+## Pase 26 (`p1064`, 2026-12-05) — El plano del expediente de idoneidad de quien trabaja con menores
+
+🔵 **Censo de anclas ANTES de buscar, y los no-ceros leídos uno a uno** (regla de la flota: una cuenta
+de ancla no es una medición hasta que alguien lee la línea). `WWCC` KB:0 · `background check` KB:0 ·
+`antecedentes penales` KB:0 · `sex offender` KB:0 · `child abuse` KB:0 · `mandated reporter` KB:0 ·
+`teacher misconduct` KB:0 · `registro de agresores` KB:0 · `日本版DBS` KB:0 · `corporal punishment`
+KB:0 · `expulsion` KB:0. **Y los cuatro no-ceros, atribuidos y todos homónimos:** `DBS` KB:1 → *«vector
+DBs»*; `vetting` KB:5 → verificación de **proveedores de IA**, no de personas; `fingerprint` KB:61 →
+`sha256` de licencias y *tortured-phrase fingerprints*; `restraint` KB:6 → *«Socratic restraint»*;
+`discipline` KB:114 → *«design discipline»*, *«citation discipline»* y el módulo de conducta de un SIS.
+`KCSIE` KB:2 → ninguno es este plano.
+
+### T142 — ★★★ LA CONSULTA EN JAPONÉS FUE LA MEDICIÓN PRIMARIA, NO EL RIGOR: DEVOLVIÓ 1 DONDE OCHO CONSULTAS EN INGLÉS DEVOLVIERON 0
+
+La **こども性暴力防止法** (日本版DBS) entra en vigor el **2026-12-25**, veinte días después de este
+pase. Obliga a los *学校設置者等* (titulares de centros) a **confirmar antecedentes por delito sexual**
+del personal en contacto con menores; academias y clubes deportivos quedan dentro si obtienen la
+**認定** del Estado. Plazos: para contratados **después** de la vigencia, antes de empezar a trabajar;
+para la plantilla **ya existente**, hasta el **2029-12-24**.
+
+🔴 **Supply medido el mismo día:** `日本版DBS` → **1** repositorio
+([`office-ribbon/dbs-checklist`](https://github.com/office-ribbon/dbs-checklist), **sin licencia**,
+0★). `こども性暴力防止法` → **0**. `性犯罪歴` → **1**, y es una lista de libros en chino de
+**26.943★** (ruido CJK, con la forma del control negativo de `travel §267`).
+
+🟢 **Ninguna de las cuatro consultas globales en inglés ni ninguna de las cuatro regionales encontró
+ese repositorio.** => **Cierra el lado japonés del hueco `1063-G5` y confirma la regla por segunda vez
+consecutiva en la flota: cuando la jurisdicción con el reloj más corto no es anglófona, su idioma no
+es un extra de diligencia, es EL instrumento.** Sin él, este pase habría publicado «el plano japonés
+no tiene supply», que es falso: tiene uno, y su problema no es que no exista sino que **no tiene
+concesión de uso**.
+
+⚠️ **Y el dato que hay que preguntar en una reunión, no citar:** una fuente de prensa
+([livedoor](https://news.livedoor.com/article/detail/32945871/)) informa de que la puesta en marcha
+del **sistema de consulta** se retrasaría de forma significativa y que se estudia **tramitación en
+PAPEL** en el interregno. **FUENTE ÚNICA, no verificada contra こども家庭庁.** Si se confirma, el deber
+entra en vigor **sin el riel que lo descarga** — y eso es una conversación de arquitectura, no de
+cumplimiento.
+
+### T143 — ★★★ TRES LEGISLADORES DE TRES FAMILIAS JURÍDICAS ESCRIBIERON LA MISMA REGLA: EL REGISTRO INFORMA, LA PERSONA DECIDE
+
+| Jurisdicción | Texto / guía | Lo que dice |
+|---|---|---|
+| 🇯🇵 Japón | `こども性暴力防止法` (vigor `2026-12-25`) | El antecedente **no excluye automáticamente**; el titular del centro juzga en conjunto |
+| 🇧🇷 Brasil — Vera Cruz/RS | Ley Municipal **6.355/2026**, sancionada | *«a existência de antecedentes criminais não implicará, automaticamente, impedimento ao exercício profissional»* |
+| 🇬🇧 Inglaterra | **KCSIE 2026** (desde `2026-09-01`) | Advierte **contra exigir DBS en bloque** sólo porque alguien esté en el recinto |
+
+🟢 **Es la regla *«citation, not decision»* que esta base ya tenía escrita y que `p1061` re-derivó por
+su cuenta — ahora confirmada por TRES legisladores independientes.** => **Consecuencia de producto,
+y es dura: un agente que devuelva `APTO`/`NO APTO` es inconstruible en los tres mercados a la vez.
+El entregable es un EXPEDIENTE DE DECISIÓN con trazabilidad —qué se consultó, cuándo, quién lo leyó,
+qué concluyó y por qué— y el `search_log` del servicio del DfE es la única implementación abierta de
+esa idea.**
+
+### T144 — ★★★ «HABILITADO» NO ES «SIN CONDENA»: EL REGISTRO CHILENO ES UN DERIVADO DE UN ACTO JUDICIAL, Y FALLA POR DISEÑO
+
+La **Ley 20.594** (Chile, 2012) creó el *Registro de inhabilidades para trabajar con menores*:
+inhabilidad **perpetua** si la víctima tenía menos de 14 años, **temporal hasta 10 años** si tenía
+entre 14 y 18; consultable **por cualquiera** en `registrocivil.cl`; consulta **obligatoria** para
+quien contrata personal que trabaja con niños. **13.492 personas inscritas** (Ministerio de Justicia,
+citado en 2023).
+
+🔴 **Pero [CIPER (2023)](https://www.ciperchile.cl/2023/10/03/al-menos-cuatro-condenados-por-delitos-sexuales-contra-menores-no-fueron-incorporados-al-registro-de-inhabilitados-para-trabajar-con-ninos/)
+detectó al menos CUATRO condenados por delitos sexuales contra menores que NO figuraban en el
+registro**, y el Registro Civil atribuyó parte de los casos a que **el tribunal no aplicó la
+inhabilidad**.
+
+🔴 **El fallo es estructural: el registro no deriva de la CONDENA, deriva de que un juez imponga la
+pena accesoria.** Si no la impone, la condena existe y la inscripción no. => **Un «habilitado» es
+evidencia de ausencia de INSCRIPCIÓN, nunca de ausencia de CONDENA. Cualquier producto que lo
+presente como «sin antecedentes» afirma algo que la fuente no dice, y lo hace por escrito, para un
+empleador, sobre una persona identificada.** 🔵 **Y el remedio existe y está implementado en otro
+sitio del mismo plano:** el servicio del DfE modela
+`failed_childrens_barred_list_entry` y `delete_unconfirmed_childrens_barred_list_entries` — **una
+entrada no confirmada no cuenta como entrada**. Esa es la diferencia entre un registro que sabe lo
+que no sabe y uno que no. ⚠️ Fuentes de 2023 o anteriores; **`bcn.cl` y `registrocivil.cl` no se
+leyeron de primera mano** (`1064-G1`).
+
+### T145 — ★★ EL OBLIGADO NO TIENE API, ASÍ QUE RASPA — Y EL RASPADO ES INCOMPATIBLE CON EL DATO QUE MANEJA
+
+De los siete artefactos del plano, **tres son raspadores de un formulario público**
+([`ryanBlewin/working-with-children-checker`](https://github.com/ryanBlewin/working-with-children-checker),
+Selenium, 3★, **sin licencia**; [`TechedJack/WWCCStatusChecker`](https://github.com/TechedJack/WWCCStatusChecker),
+licencia propia de 2.072 B; [`mjec/wwc-tasmania`](https://github.com/mjec/wwc-tasmania), MIT,
+**archivado** desde 2017) y uno es una lista de comprobación en Markdown.
+
+🔴 **Un raspador envía el nombre y el documento de identidad de una persona real a un portal de
+terceros sin cifrado de campo, sin registro de quién consultó y sin trazabilidad.** El único
+artefacto del plano que hace lo contrario es el del regulador: `app/lib/pii/re_encryptor.rb`,
+`app/lib/pii/verifier.rb`, modelo `search_log`, y su **ADR 4** razonando que *«la base está cifrada en
+reposo pero un acceso no autorizado a una instancia en ejecución aún podría exponer PII»*.
+
+🔵 **Por eso el tier privado tiene 3★ de techo y el del regulador es el único de grado producción: no
+es cuestión de esfuerzo, es que el raspado NO PUEDE cumplir el requisito de datos del plano.**
+=> **Primera pregunta de cualquier engagement aquí: ¿el regulador de esta jurisdicción expone API, o
+el cliente lleva años raspando una pantalla con datos personales de su plantilla?**
+
+### T146 — ★★ LA ELUSIÓN ESCALA CON LA CUSTODIA — PRUEBA DE FRONTERA DE LA REGLA MÁS NUEVA DE LA FLOTA, Y LA REGLA ACIERTA AL NO APLICAR
+
+`technology p25` promovió a regla: *en todo plano cuyo deber descanse en un artefacto EMBEBIDO EN EL
+CONTENIDO, la capa que lo QUITA estará 1–2 órdenes por encima de la que lo PONE* (45,6:1 allí; 17x en
+`p23`). **Este es el primer plano donde la flota la prueba esperando NINGÚN efecto.**
+
+| Capa | Medición (`2026-12-05`) |
+|---|---|
+| Cumplir | 7 artefactos, techo **3★**, total **≈5★** |
+| Eludir (`police clearance certificate forgery`) | 🟢 **0 repositorios** |
+| Falso vecino (`fake certificate generator`) | 16, techo **78★** MIT — **certificados COVID y genéricos, no antecedentes penales** |
+
+🟢 **Ratio ≈ 0. La regla no se cumple, y no debía.** El mecanismo es económico y limpio: **sólo puede
+quitar la marca quien CUSTODIA el artefacto.** El obligado que debe *pedir* el certificado al Estado
+no tiene superficie sobre la que actuar — no se borra una marca de un registro ajeno. El fraude se
+desplaza a **falsificar** el certificado, que es otro delito, otra capa, y **también cero en abierto**.
+
+=> ⚠️ **REFINAMIENTO CON DOMINIO EXPLÍCITO, que es lo que a la regla le faltaba:** *mídase la capa de
+elusión cuando el obligado CUSTODIA el artefacto; no se espere capa de elusión cuando lo custodia el
+Estado y el obligado sólo lo consulta.* **FALSADOR PRE-REGISTRADO:** un repositorio permisivo por
+encima de 1.000★ dedicado a falsificar o blanquear certificados de antecedentes mata el refinamiento,
+y la causa probable sería un régimen que permita al **candidato aportar** el certificado en vez de que
+el empleador lo consulte en la fuente.
+
+### T147 — ★★ EL DENOMINADOR DEL DEBER CAMBIÓ EN INGLATERRA ESTE SEPTIEMBRE, Y ES UNA MIGRACIÓN DE DATOS, NO UNA NOTA DE POLÍTICA
+
+**KCSIE 2026**, aplicable desde el **2026-09-01**: según los analistas del sector, la **Crime and
+Policing Act 2026** **eliminó la exención por supervisión** de la *regulated activity*. =>
+**Voluntarios que enseñan o supervisan a menores pasan a necesitar verificación ampliada CON
+información de lista de inhabilitados, incluso habiendo personal presente.** En centros sujetos al
+marco EYFS, el voluntario **no puede empezar** hasta que el certificado haya llegado. Existe la
+comprobación de **lista de inhabilitados aislada** como puente cuando se quiere incorporar antes de
+que llegue el certificado ampliado.
+
+🔵 **Esto es `Pattern 20` («el denominador es el producto») aplicado a personas en vez de a días de
+asistencia: el conjunto de sujetos verificables CRECIÓ, y creció hacia la población peor registrada
+que tiene un colegio — los voluntarios.** Un colegio sabe quiénes son sus empleados; casi ninguno
+tiene un padrón fiable de voluntarios con rol, fecha y supervisión. => **El primer entregable no es
+verificar: es CENSAR y clasificar por rol. Y el aviso de KCSIE contra el DBS en bloque significa que
+el censo tiene que distinguir, no barrer.**
+
+### T148 — ★★ EN AUSTRALIA LA EXENCIÓN ES CONDICIONAL AL ROL, ASÍ QUE LA MISMA PERSONA ENTRA Y SALE DEL DEBER SEGÚN LO QUE HAGA ESE TRIMESTRE
+
+Reformas vigentes medidas este pase: 🟢 **reconocimiento mutuo nacional de las decisiones NEGATIVAS**
+de WWCC — a quien se le rechaza o inhabilita en una jurisdicción **se le reconoce inhabilitado en
+todas**. 🟢 Requisitos de personal de educación infantil desde **febrero de 2026** (*Early Childhood
+Legislation Amendment (Child Safety) Act 2025*). 🟢 **Victoria, desde el `2026-10-19`**: los
+empleadores, colegios incluidos, deben **registrar y reportar periódicamente** la información de WWCC
+al **Social Services Regulator**, usando el servicio **WWC Connect**; formación obligatoria en
+seguridad infantil para nuevas solicitudes y renovaciones.
+
+🔴 **Y el detalle que rompe cualquier modelo de datos ingenuo: los docentes registrados en el VIT
+están EXENTOS de tener WWCC — pero el colegio debe NOTIFICAR al regulador si emplea a un docente
+registrado en trabajo con menores EN UN ROL NO DOCENTE.** El personal de apoyo y los auxiliares sí
+necesitan verificación.
+
+🔵 **La exención no es un atributo de la PERSONA: es un atributo del PAR (persona, rol).** La misma
+maestra, registrada en el VIT, está exenta dando clase y es notificable coordinando el campamento de
+verano. => **Un campo booleano `requiere_wwcc` en la ficha de empleado es incorrecto por
+construcción. El deber cuelga de la asignación, y la asignación cambia cada trimestre.** Y como el
+reconocimiento mutuo es de las decisiones **negativas**, una inhabilitación en otro estado es un
+evento externo que debe poder **invalidar** un registro ya válido.
+
+### T149 — ★★★ BRASIL ESTÁ ESCRIBIENDO EL DEBER MUNICIPIO A MUNICIPIO, CON RELOJES DISTINTOS — EL REGISTRO DE NORMAS QUE `technology p25` CELEBRÓ NO TENER, AQUÍ EXISTE Y ES PEOR
+
+Base federal: **Lei 14.811/2024** exige antecedentes a colaboradores en programas de atención a
+niños, con énfasis en delitos contra la dignidad sexual y los del ECA; una política nacional de
+prevención exige que colegios **públicos y privados** soliciten la certidão a docentes y personal.
+⚠️ **La fuente de esta última es periodística y antigua: no se leyó el Planalto** (`1064-G2`).
+
+**Y encima se está municipalizando, en 2026, con CADENCIAS DISTINTAS:**
+
+| Municipio | Norma | Cadencia del deber |
+|---|---|---|
+| **Piracicaba (SP)** | Ley Municipal **10.598/2026** | Mantener las certidões **ACTUALIZADAS** (obligación continua). Debate explícito sobre **LGPD** |
+| **Ponta Grossa (PR)** | **PL 328/2026**, aprobado en primera discusión — ⚠️ **no es ley aún** | Antes de la admisión **y renovación CADA SEIS MESES** |
+| **Vera Cruz (RS)** | Ley Municipal **6.355/2026**, sancionada | Antes de la contratación. **Y declara que el antecedente no impide automáticamente** |
+| **Louveira (SP)** · **Pirassununga (SP)** | **PL 4/2026** y otro en tramitación | Sin confirmar |
+
+🔴 **`technology p25` escribió como alivio que el Art. 50 del AI Act es un REGLAMENTO y por tanto no
+hay registro de transposición de 27 estados que construir. Aquí ese registro existe —y es MUNICIPAL,
+que es un orden de magnitud peor: Brasil tiene más de 5.500 municipios.** Un grupo educativo con
+centros en tres municipios tiene **tres relojes de renovación distintos para el mismo documento**.
+=> **El entregable brasileño no es «verificar antecedentes»: es un REGISTRO DE NORMAS CON CADENCIA
+POR MUNICIPIO, y es exactamente el producto que la región no tiene.** ⚠️ **Y la propia doctrina
+señala el agujero: la normativa no especifica qué efecto tiene una certidão POSITIVA, ni la ausencia
+de certidão.** La certidão, además, sólo refleja condenas con **trânsito em julgado**.
+
+### T150 — ★★★ COREA INVIERTE EL PLANO: AQUÍ EL EXPEDIENTE ES UN RIESGO PARA EL DOCENTE, NO UNA GARANTÍA PARA EL ALUMNO — CUARTA CONFIRMACIÓN DE FLOTA
+
+Mientras Japón, Inglaterra, Australia y Brasil endurecen la **verificación del adulto**, la energía
+legislativa coreana medida este pase corre **en dirección contraria**: proteger al docente de la
+**denuncia** por maltrato infantil.
+
+- Noviembre de 2026: la oficina de educación de **Gyeonggi** pide legislación de seguimiento para
+  reducir la carga de denuncias e investigaciones sobre el profesorado, tras la revisión de 2023 de
+  cinco leyes de protección docente. El titular lo resume: **«las cicatrices permanecen incluso
+  después de la absolución»**.
+- Octubre de 2026: se informa de una enmienda prevista a la **Ley de Castigo del Maltrato Infantil**
+  para que los casos **no pasen a la fiscalía** cuando la policía no encuentre fundamento, y cuando el
+  superintendente haya determinado que la conducta fue **«actividad educativa legítima»**.
+  ⚠️ **No consta que haya sido aprobada.**
+- Visado E-2 (docentes de inglés): se exige verificación de antecedentes **de nivel nacional**, con
+  **apostilla** y no simple notarización. ⚠️ Fuente comercial.
+
+🔴 **Cuarta confirmación consecutiva del patrón de flota «Corea invierte el requisito»** (1ª: híbridos
+PQC/Australia, `p15`; 2ª: RMSV china vs CRA, `p17`; 3ª: etiquetado por edad y excepción artística,
+`technology p25`). => **Un producto de *puerta de verificación* construido para Inglaterra o Japón es
+sordo en Corea: lo que ese mercado compra es el CICLO DE VIDA DE LA ALEGACIÓN —registro, cierre
+temprano, defensa del docente—, que es el plano `p1061` visto desde el lado del acusado.**
+⚠️ **Frontera declarada: eso es un plano vecino, no éste. Se nombra para no venderle a Corea el
+producto equivocado, no se mide aquí.**
+
+### T151 — LA DESCRIPCIÓN DE UN REPOSITORIO NO ES UN DATO EN NINGUNA DE LAS DOS DIRECCIONES
+
+[`SFDO-Community-Sprints/au-credential-check`](https://github.com/SFDO-Community-Sprints/au-credential-check)
+se describe como *«An **initial empty** Salesforce nonprofit community project»*. Clonado y contado:
+🟢 **91 ficheros**, con `Credential__c`, `Credential_Type__c` y `Credential_Request__c` — **el único
+modelo de datos real del plano**.
+
+🔵 **Es la imagen espejo exacta del defecto nº 15 de la flota.** `technology p25` estuvo a punto de
+publicar como hallazgo principal de una región un repositorio **cuya descripción prometía una
+implementación y que no tenía ni una sola ref**. Aquí la descripción **se declara vacía y el
+repositorio está lleno**. => **Un pase que creyera la descripción habría fallado en `p25` por exceso
+y aquí por defecto. La descripción es prosa del autor, no metadato. `ls-remote` resuelve la
+existencia y `clone`/`ls-tree` el contenido, y entre los dos cuestan segundos.**
+
+### T152 — EL REMEDIO DE `T141` SE APLICÓ CON SEIS CONSULTAS Y NO RESCATÓ EL PLANO — Y ESO ACOTA EL REMEDIO
+
+`T141` (`p1063`) estableció que no se declara desierto un plano sin buscar **cómo llama el proveedor
+al producto**, no cómo llama la ley al deber — y allí rescató `cdsframework/ice` (21★), la pieza
+central, invisible a catorce consultas por el sustantivo.
+
+Aplicado aquí: `single central record school` → **1** (homónimo biométrico) · `SCR safeguarding school
+MIS` → **0** · `school HR compliance onboarding` → **0** · `volunteer credential expiry tracking` →
+**0** · `compliance expiry reminder staff certification` → **0** · `clearance tracking childcare` →
+**0**.
+
+🟢 **El remedio se ejecutó y devolvió nada, y eso REFUERZA la conclusión del pase en vez de
+debilitarla:** en Inglaterra el SCR **sí tiene nombre de producto y sí tiene un sector de proveedores
+que lo vende** (`schoolscr.co.uk`, `onlinescr.co.uk`, `skoolspot.com`, The Access Group, Zelt) — y
+aun buscándolo por ese nombre, **en abierto no existe**. ⚠️ **Límite de `T141`, declarado: distingue un
+desierto de un oasis con nombre propio; no convierte un desierto en oasis. Un nil tras aplicar el
+remedio es un nil MÁS fuerte, no más débil.**
+
+### T153 — `NOASSERTION` NO TIENE VALOR PREDICTIVO EN NINGUNA DIRECCIÓN: DOS PASES CONSECUTIVOS, DOS SIGNIFICADOS OPUESTOS
+
+`technology p25`: `contentauth/c2pa-rs` (463★) reportado **`NOASSERTION`** era por bytes **MIT *O*
+Apache-2.0** — el mejor desenlace posible reportado como ausencia, y un filtro
+`NOASSERTION → descartar` habría tirado la pieza central del plano.
+
+Este pase: [`TechedJack/WWCCStatusChecker`](https://github.com/TechedJack/WWCCStatusChecker) reportado
+**`NOASSERTION`** tiene un `LICENSE.md` de **2.072 B** (`sha256₁₂ eb1db448d1b6`) que abre
+*«# WWCC Status Checker License — Copyright (c) 2023 Jack Moore»*: 🔴 **una licencia redactada a mano
+por su autor, que no pertenece a ninguna familia y no cae en ninguna banda de bytes.** Aquí
+`NOASSERTION` **era literalmente correcto**.
+
+🔵 => **La conclusión no es «NOASSERTION es falso negativo» ni «es fiable»: es que NO INFORMA. Confirma
+por otra vía que el campo `license` de la API es una ETIQUETA y no un dato derivado de los ficheros.
+El único procedimiento válido sigue siendo leer los bytes, y el coste es un `curl`.**
+🟢 **Y la banda MIT aguanta un undécimo sector consecutivo:** 1.084 B y 1.091 B, ambos dentro de
+1.048–1.183. 🔴 **La de Apache sigue retirada:** 11.357 B aquí contra `cfc7749b96f6` a 11.358 B en
+`technology p25` — **un byte de diferencia y sha distinto**, sobre una anchura real de 2.223 B.
+
+### T154 — EL GUIÓN DE *BEE MOVIE* CONTAMINA SU SEGUNDO PLANO DE ESTE ÁRBOL, Y YA ES UN CONTAMINANTE ESTRUCTURAL
+
+`police check employment` → **9** resultados, y entre los primeros por estrellas
+[`MarkipTheMudkip/in-class-project-2`](https://github.com/MarkipTheMudkip/in-class-project-2) (**98★**)
+y [`S4ltster/Beemovie`](https://github.com/S4ltster/Beemovie) (**53★**): el guión de *Bee Movie*.
+
+🔵 **`p983` ya lo había registrado encabezando `school bus agent` con 230★.** Dos planos distintos,
+dos pases distintos, **el mismo artefacto**. Junto al resto de la cosecha de este pase —`DBS`→*database*
+(94 resultados, cero on-plano), `WWCC`→*Wind Waker Chaotic Controller* (129), `single central
+record`→KYC (21), `barred list`→apellido *Barredo*, `vulnerable sector check`→ciberseguridad,
+`background check agent`→*background agent*— son **novena entrega consecutiva de trampas de homónimo**.
+=> **Una consulta de dos palabras comunes en inglés no mide un plano: mide el ruido de GitHub. El
+orden por estrellas EMPEORA el problema, porque los decoys virales tienen más estrellas que cualquier
+pieza de cumplimiento del mundo.**

@@ -4,6 +4,107 @@ region: Global
 updated: 2026-12-05
 ---
 
+## `2026-12-05` (p1064) — **La banda MIT aguanta un undécimo sector consecutivo (1.084 y 1.091 B), pero el hallazgo de licencias es otro: `NOASSERTION` acertó. El `LICENSE.md` de 2.072 B del segundo artefacto del plano NO es permisivo — es una licencia escrita a mano por su autor. Dos pases seguidos de la flota con `NOASSERTION` y significados OPUESTOS.**
+
+### `1064-R1` 🟢 La banda MIT aguanta; la de Apache sigue muerta como detector
+
+| Repo | Fichero | Licencia | Bytes | `sha256₁₂` |
+|---|---|---|---|---|
+| [`DFE-Digital/check-childrens-barred-list`](https://github.com/DFE-Digital/check-childrens-barred-list) | `main/LICENSE` | 🟢 **MIT** | **1.091** | `5a22fb5576a5` |
+| [`mjec/wwc-tasmania`](https://github.com/mjec/wwc-tasmania) | `master/LICENSE` | 🟢 **MIT** | **1.084** | `d245fe51e30e` |
+| [`SFDO-Community-Sprints/au-credential-check`](https://github.com/SFDO-Community-Sprints/au-credential-check) | `main/LICENSE` | 🟢 **BSD-3-Clause** | **1.549** | `9bee6dfb5f0c` |
+| [`martinalmeida/antecedentes-defuncion-registraduria-colombia`](https://github.com/martinalmeida/antecedentes-defuncion-registraduria-colombia) | `master/LICENSE` | 🟢 **Apache-2.0** | **11.357** | `c71d239df917` |
+
+🟢 **MIT: 1.084 y 1.091 B, ambos dentro de 1.048–1.183 — undécimo sector consecutivo en que la banda
+MIT discrimina.** 🔴 **Apache-2.0: 11.357 B.** `technology p25` midió **diez** longitudes Apache
+entre 9.723 y 11.946 B y retiró la banda Apache como detector; esta lectura cae dentro de ese rango
+y **no lo estrecha**. ⚠️ Nótese que `technology p25` registró `cfc7749b96f6` a **11.358 B** y aquí
+hay `c71d239df917` a **11.357 B**: *un byte de diferencia, sha distinto*. **Confirma la retirada: con
+una anchura real de 2.223 B, un byte no significa nada.**
+
+### `1064-R2` 🔴 `NOASSERTION` ACERTÓ, y es el contrapunto exacto del pase anterior de la flota
+
+[`TechedJack/WWCCStatusChecker`](https://github.com/TechedJack/WWCCStatusChecker) → la API dice
+**`NOASSERTION`**. Leídos los bytes: **`LICENSE.md`, 2.072 B, `sha256₁₂ eb1db448d1b6`**, y su
+primera línea es:
+
+```
+# WWCC Status Checker License
+
+Copyright (c) 2023 Jack Moore
+```
+
+🔴 **No es MIT truncado ni Apache mal nombrado: es una licencia redactada por el autor.** No está en
+ninguna banda porque no pertenece a ninguna familia. **`NOASSERTION` era, aquí, la respuesta
+CORRECTA.**
+
+🔵 **Y eso es lo que hay que llevarse, porque invierte el hallazgo del pase inmediatamente anterior
+de la flota.** `technology p25` encontró `contentauth/c2pa-rs` reportado `NOASSERTION` cuando por
+bytes era **MIT *O* Apache-2.0** — el mejor desenlace posible reportado como ausencia, y concluyó
+que un filtro `NOASSERTION → descartar` tira la pieza central de un plano. **Aquí `NOASSERTION`
+señala exactamente lo que dice: que nadie puede afirmar la licencia sin leerla.** => **Dos pases
+consecutivos, dos significados opuestos del MISMO valor. La conclusión no es «NOASSERTION es bueno»
+ni «es malo»: es que `NOASSERTION` NO TIENE VALOR PREDICTIVO EN NINGUNA DIRECCIÓN, y el único
+procedimiento válido es leer los bytes. Confirma que el campo `license` de la API es una ETIQUETA,
+no un dato derivado.**
+
+### `1064-R3` 🔴 Tres de los siete artefactos del plano no traen concesión, y uno es el único de Japón
+
+| Repo | Veredicto de bytes | Por qué importa |
+|---|---|---|
+| [`office-ribbon/dbs-checklist`](https://github.com/office-ribbon/dbs-checklist) | 🔴 **SIN FICHERO DE LICENCIA** (`LICENSE`, `LICENCE`, `LICENSE.md`, `LICENSE.txt` → ninguno 200) · `ls-remote` = **1 ref, NO está vacío** | **Es el único artefacto del mundo nombrado por el régimen japonés que entra en vigor en 20 días** |
+| [`ryanBlewin/working-with-children-checker`](https://github.com/ryanBlewin/working-with-children-checker) | 🔴 **SIN FICHERO DE LICENCIA** · 1 ref | Es el **más estrellado** (3★) del tier privado australiano |
+| [`DFE-Digital/check-childrens-barred-list-prototype`](https://github.com/DFE-Digital/check-childrens-barred-list-prototype) | ⚠️ API dice **MIT**; **no hay fichero de licencia en la rama por defecto** · **ARCHIVADO** | Licencia declarada sólo en metadatos de plataforma — la **14ª forma** de `technology p25`, repetida |
+
+🟢 **Y la regla heredada se aplicó antes de escribir cada fila:** «sin fichero de licencia en la rama
+por defecto» **obliga** a un `ls-remote` para distinguir *repositorio sin concesión* de *repositorio
+sin código*. Los tres tienen refs; los tres son repositorios reales sin permiso de uso. **Ninguno es
+el defecto nº 15.**
+
+### `1064-R4` 🔴 El sustrato LATAM existe, es permisivo, y NO es del plano
+
+`antecedentes penales` → **22** repositorios. Es la única consulta en español/portugués del pase que
+devuelve algo, y lo que devuelve es **el certificado penal genérico, no el registro de inhabilidad
+para trabajar con menores**:
+
+| Repo | Licencia | ★ | País | Qué es |
+|---|---|---|---|---|
+| [`martinalmeida/antecedentes-defuncion-registraduria-colombia`](https://github.com/martinalmeida/antecedentes-defuncion-registraduria-colombia) | 🟢 **Apache-2.0** (11.357 B) | 2 | 🇨🇴 Colombia | API de consulta ante la **Procuraduría** + verificación de persona viva |
+| [`commonwealth-of-puerto-rico/CAP`](https://github.com/commonwealth-of-puerto-rico/CAP) | 🔴 **SIN LICENCIA** | 2 | 🇵🇷 Puerto Rico | *Certificado de Antecedentes Penales* — 🔴 **ARCHIVADO** desde 2015, y **lo publica un gobierno** |
+| [`nikrichard/restapi-antecedentes`](https://github.com/nikrichard/restapi-antecedentes) | 🔴 **SIN LICENCIA** | 2 | — | REST API de verificación de antecedentes penales y policiales |
+
+🔴 **`registro inhabilidades` → 0 repositorios.** El registro chileno de la Ley 20.594 —el único de
+la región que es *específico de menores*, público y consultable— **no tiene ni un cliente abierto**.
+🔵 **La asimetría vendible: la región tiene código para el certificado GENÉRICO y cero código para
+el registro ESPECÍFICO, que es justo el que la ley obliga a consultar.**
+
+### `1064-R5` 🧪 Prueba de FRONTERA de la regla de elusión de `technology p25` — y la regla acierta al no aplicar
+
+`technology p25` promovió a regla de flota: *en todo plano cuyo deber descanse en un artefacto
+EMBEBIDO EN EL CONTENIDO, la capa que lo QUITA estará 1–2 órdenes de magnitud por encima de la que
+lo PONE* (45,6:1 medido allí). **Este plano es el primer caso en que la flota la prueba donde la
+regla predice NINGÚN efecto, y es la prueba que valía la pena hacer:**
+
+| Capa | Medición |
+|---|---|
+| Cumplir (poner / consultar) | 7 artefactos, techo **3★**, total **≈5★** |
+| Eludir (`police clearance certificate forgery`) | 🟢 **0 repositorios** |
+| Falso vecino (`fake certificate generator`) | 16, techo 78★ MIT — y **es de certificados COVID y genéricos, no de antecedentes penales** |
+
+🟢 **La regla NO se cumple aquí, y no debía cumplirse. El mecanismo lo explica y conviene escribirlo
+como refinamiento: LA ELUSIÓN ESCALA CON LA CUSTODIA.** Quien **tiene** el artefacto (la marca
+dentro de su propia imagen) puede quitarlo, y le beneficia hacerlo ya y en solitario. Quien debe
+**pedir** el artefacto al Estado no tiene superficie sobre la que actuar: no se puede borrar una
+marca de un registro que no se posee. El fraude se desplaza entonces a **falsificar el certificado**
+— otro delito, otra capa, y **también en cero abierto**.
+
+=> ⚠️ **ENUNCIADO CON DOMINIO, que es lo que faltaba:** *mídase la capa de elusión cuando el obligado
+CUSTODIA el artefacto; no se espere capa de elusión cuando el artefacto lo custodia el Estado y el
+obligado sólo lo consulta.* **FALSADOR PRE-REGISTRADO:** un repositorio permisivo por encima de
+1.000★ dedicado a falsificar o blanquear certificados de antecedentes mataría el refinamiento — y la
+causa probable sería que algún país permitiese al propio candidato **aportar** el certificado en vez
+de que el empleador lo consulte en la fuente.
+
 ## `2026-12-05` (p1063) — **El motor del plano es BSD-3-Clause y PERMISIVO (DHIS2, push HOY) y la configuración que lo convierte en registro de inmunización la publica LA MISMA FUNDACIÓN SIN LICENCIA. Los tres artefactos centrales del plano —motor, validador y pipeline de datos— son: LGPL sin fichero, sin licencia, y sin licencia. En este plano el riesgo no es la licencia del software: es la del DATO y de las REGLAS.**
 
 **Plano:** el sustrato del expediente de vacunación escolar — registro, motor de evaluación,

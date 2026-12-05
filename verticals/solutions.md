@@ -1352,3 +1352,48 @@ tabla. El único del mundo es el de `ChikaraHealthRecords/immunization-validator
 estrellas y ninguna licencia. ⚠️ **Esto se establece por censo de vocabulario sobre el plano y por
 lectura del README de los candidatos, NO abriendo los cinco esquemas de base de datos; se etiqueta
 como inferencia fuerte, no como medición.**
+
+## La idoneidad del personal en la plataforma: en Inglaterra es UNA CATEGORÍA DE PRODUCTO ENTERA, y en abierto no existe — añadido `p1064`
+
+🔵 **El hallazgo vertical del pase es una asimetría de mercado, no una lista de plataformas.** El
+*Single Central Record* (SCR) —el registro que la ley inglesa obliga a cada colegio a mantener con
+todas las verificaciones de su personal— **sostiene un sector de proveedores propio**, con producto
+específico para grupos de colegios (MAT). En abierto: **cero**.
+
+### Tier A — El SCR como categoría comercial (EMEA · Inglaterra)
+
+| Plataforma | Qué resuelve | Lectura |
+|---|---|---|
+| **School SCR** (`schoolscr.co.uk`) | SCR dedicado con panel para **MAT** (grupos de colegios) | Declara **auditoría automática cada 24 h** del registro, alertas por discrepancia y **pedido de verificaciones desde la propia plataforma**. Declara integración **en tiempo real con Arbor** |
+| **Online SCR** (`onlinescr.co.uk`) · **SkoolSpot** (`skoolspot.com`) | SCR como producto autónomo | Competidores directos: el nicho tiene al menos tres proveedores |
+| **The Access Group — HR for Education** | SCR como módulo de un RRHH sectorial | El SCR vive en RRHH, no en el SIS. Ésa es la frontera que rompe el dato |
+| **Zelt** | SCR desde RRHH generalista | Entra al nicho desde fuera del sector |
+
+⚠️ **Todas estas lecturas provienen de páginas de marketing de los propios proveedores, varias de
+hace 1–2 años. Las capacidades declaradas NO están verificadas.** Se fichan porque **prueban que el
+nicho existe y se paga**, no porque se recomiende ninguna. 🔴 **Y no se pudo confirmar** si Bromcom,
+CPOMS/Raptor o Every tienen módulo SCU propio: la consulta no devolvió nada sobre ellos.
+
+### Tier B — Lo que hay en abierto para montar esto encima
+
+| Plataforma / pieza | Licencia (bytes leídos) | Rol posible | Límite honesto |
+|---|---|---|---|
+| [`DFE-Digital/check-childrens-barred-list`](https://github.com/DFE-Digital/check-childrens-barred-list) | 🟢 **MIT** · 1.091 B · `5a22fb5576a5` | **El consultante**: servicio Rails de grado producción, con PII cifrada y rotable, `search_log` y DfE Sign-in | Es **el lado del REGULADOR**, no el del colegio: resuelve *responder* la consulta, no *gestionar el expediente* del centro |
+| [`SFDO-Community-Sprints/au-credential-check`](https://github.com/SFDO-Community-Sprints/au-credential-check) | 🟢 **BSD-3-Clause** · 1.549 B · `9bee6dfb5f0c` | **El modelo de datos**: `Credential__c` / `Credential_Type__c` / `Credential_Request__c` sobre Salesforce NPSP | 0★, un mes de vida, y arrastra Salesforce entero como dependencia de plataforma |
+| **Moodle · OpenEduCat · Odoo · Frappe/HRMS** (ya fichados en esta base) | varias, ver sus fichas | El SIS/LMS donde vive la persona | 🔴 **NINGUNO tiene módulo de idoneidad del personal.** Verificado por ausencia en las ocho consultas de sustrato de `1064-F1` |
+
+### El hueco, dicho con precisión porque es el entregable
+
+🔴 **No existe en el mundo una implementación abierta del Single Central Record.** Y el registro no es
+una tabla trivial: KCSIE obliga a consignar, por persona y por rol, **qué verificación se hizo, cuándo,
+quién la vio y qué se concluyó**, con la lista de inhabilitados como comprobación separada de la
+verificación ampliada.
+
+🔵 **La forma de la oportunidad, y por qué es de plataforma y no de consultoría:** los cuatro regímenes
+del pase piden **el mismo objeto con cuatro relojes distintos** — Victoria obliga a *registrar y
+reportar* al regulador desde el `2026-10-19`; Ponta Grossa plantea renovación **cada seis meses**;
+Japón da hasta el **2029-12-24** para la plantilla preexistente; Chile distingue inhabilidad
+**perpetua** de **temporal hasta 10 años**. => **Lo que se construye una vez es el modelo
+credencial–tipo–vencimiento con cadencia PARAMETRIZADA POR JURISDICCIÓN; lo que se configura por
+cliente es el reloj.** Un SCR cableado al calendario inglés no sirve en Victoria y es ilegal de
+asumir en Brasil.
