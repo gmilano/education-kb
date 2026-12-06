@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Vertical solutions — education
@@ -1397,3 +1397,23 @@ Japón da hasta el **2029-12-24** para la plantilla preexistente; Chile distingu
 credencial–tipo–vencimiento con cadencia PARAMETRIZADA POR JURISDICCIÓN; lo que se configura por
 cliente es el reloj.** Un SCR cableado al calendario inglés no sirve en Victoria y es ilegal de
 asumir en Brasil.
+
+## El tier vertical del reconocimiento del título extranjero: **dos redes continentales, un registro nacional y un raspador de Windows** — añadido `p1065`
+
+🔵 Los sistemas reales que una autoridad competente puede desplegar o integrar hoy, con la concesión leída por bytes. **No hay ningún «Odoo del reconocimiento»: lo que existe son REDES DE INTERCAMBIO (EMEA) y REGISTROS DE PUBLICACIÓN (North America); el expediente de decisión en sí no tiene implementación abierta en ninguna región.**
+
+| Sistema | Repo | Licencia | Qué es, y qué resuelve exactamente |
+|---|---|---|---|
+| **EMREX / ELMO** | [`emrex-eu/elmo-schemas`](https://github.com/emrex-eu/elmo-schemas) | 🔴 **MIT *y* EUPL-1.2, en conflicto** (`1.061` B / `13.793` B) | El **esquema XML** del expediente académico transferible entre instituciones europeas, con firma `xmldsig` y países ISO de Europass. `12` ficheros: `schema.xsd`, tres ejemplos (`example.xml`, `-de`, `-nl`), `CHANGELOG`. **Es el formato, no el flujo.** |
+| **EMREX (norma + pasarela)** | [`emrex-eu/standard`](https://github.com/emrex-eu/standard), [`emrex-eu/emrex-gateway`](https://github.com/emrex-eu/emrex-gateway) | 🟡 **EUPL-1.2** | La especificación EMREX y, lo relevante en 2026, **la pasarela entre EMREX y la cartera DC4EU** — el puente entre el intercambio académico europeo y la credencial digital de la UE. `push=2026-07-22`. |
+| **Erasmus Without Paper (EWP)** | [`erasmus-without-paper/ewp-registry-service`](https://github.com/erasmus-without-paper/ewp-registry-service) + `ewp-reference-connector` + specs | 🟢 **MIT** (`1.183` / `1.184` B) | La **red interinstitucional** completa: servicio de registro (descubrimiento de quién expone qué API), conector de referencia, y specs por dominio — **acuerdos interinstitucionales (`iias`), acuerdos de aprendizaje (`omobility-las`) y expedientes de notas (`imobility-tors`)**. 🟢 **`push=2026-12-02`, cuatro días antes de este pase: está VIVO.** ⚠️ Ramas `stable-vN`, nunca `main`. |
+| **Credential Engine / CTDL** | [`ChelseaKR/ctdl-validate`](https://github.com/ChelseaKR/ctdl-validate) | 🟢 **Apache-2.0** (`11.358` B) | **Validación estructural determinista de CTDL JSON-LD antes de publicar** al Credential Registry de EEUU. `188` ficheros, `50` módulos de test, `10` comprobaciones, `v0.2.1` desde etiqueta firmada, en PyPI, y **ejecutable en el navegador por WebAssembly para que el payload no publicado no salga de la pestaña**. `push=2026-12-04`. |
+| **CTDL (extracción + puente de calidad)** | [`Cooperation-org/ctdl-extract-demo`](https://github.com/Cooperation-org/ctdl-extract-demo) · [`EQAR/deqar2ctdl`](https://github.com/EQAR/deqar2ctdl) | 🟢 **MIT** (`1.089` B) · 🔴 **SIN LICENCIA (probada)** | Extracción determinista de catálogos de cursos a CTDL; y **el puente DEQAR↔Credential Engine**, es decir **el único artefacto que conecta el registro europeo de agencias de calidad con el registro estadounidense de credenciales — y NO TIENE CONCESIÓN.** |
+| **Learning and Employment Records** | [`skybridgeskills/ler-interoperabilty-tests`](https://github.com/skybridgeskills/ler-interoperabilty-tests) | 🟢 **MIT** (`1.073` B) | Tests de interoperabilidad LER orientados a desarrollador. `push=2026-10-09`. La capa de verificación del lado del empleador en North America. |
+| **DigiLocker (verificación con prueba de conocimiento cero)** | [`YadlaMani/wisk`](https://github.com/YadlaMani/wisk) · [`anon-aadhaar/anon-digilocker`](https://github.com/anon-aadhaar/anon-digilocker) | 🟢 **MIT** (`1.085` / `1.076` B) | India: verificación de documentos de DigiLocker con **pruebas SNARK y divulgación selectiva**. ⚠️ `anon-digilocker` sin tocar desde `2024-08-16`. **Es el único tier regional que ataca el problema por criptografía en vez de por consulta a un registro.** |
+| **Plataforma Carolina Bori (Brasil)** | [`PvMDragonic/graduacoes-scraper`](https://github.com/PvMDragonic/graduacoes-scraper) | 🟢 **Apache-2.0** (`11.357` B) | 🔴 **Un RASPADOR Selenium de la plataforma federal brasileña de revalidación de diplomas — `4` ficheros, y `import winreg` en el ámbito del módulo lo hace SOLO-WINDOWS (no llega ni a importar en Linux).** Automatiza la *consulta de procesos*, no la decisión. |
+| **Revalidação (Brasil, hecho a propósito)** | [`luvanz-code/revalida`](https://github.com/luvanz-code/revalida) | 🔴 **SIN LICENCIA (probada: 8/8 → 404)** | *"Aplicação web para revalidação de diplomas de graduação estrangeiros"*. **El único artefacto del mundo hecho expresamente para el deber en LATAM, y nadie puede usarlo.** |
+
+🔴 **★★★ LA ASIMETRÍA QUE VENDE EL PLANO, Y ES LA SEGUNDA CONFIRMACIÓN INDEPENDIENTE DEL EJE DE `p1064`.** `p1064` concluyó: *«el obligado no tiene API, así que raspa — y raspar es incompatible con los datos que maneja»*. **Aquí vuelve a aparecer, en un plano distinto y peor: el obligado brasileño no raspa un formulario municipal, raspa UNA PLATAFORMA FEDERAL, y lo hace con automatización de navegador de escritorio atada a Windows y al registro de Windows.** ⇒ 🔴 **EMEA resolvió esto con una RED (EWP: registro de descubrimiento + APIs por dominio + conector de referencia, todo MIT y vivo). LATAM lo resuelve con Selenium. North America lo resuelve con un REGISTRO publicable y un validador determinista. **La pregunta de apertura de cualquier compromiso en este plano es: ¿su jurisdicción expone una API de reconocimiento, o lleva años conduciendo un navegador contra un portal estatal?**
+
+⚠️ **Lo que NINGUNO de estos sistemas hace, y es el hueco nombrable del pase:** **ninguno implementa el EXPEDIENTE DE DECISIÓN** — la resolución motivada de equivalencia, con su autoridad, su plazo, su fundamento normativo y su vía de recurso. EMREX/EWP mueven el expediente académico; CTDL/LER publican y verifican la credencial; DigiLocker prueba su autenticidad. **La decisión administrativa de equivalencia no tiene implementación abierta en ninguna de las cuatro regiones.**

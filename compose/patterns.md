@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Compose patterns — education
@@ -6033,3 +6033,53 @@ la tenía escrita, `p1061` la re-derivó desde un activo MIT de una estrella, `p
 motor de un regulador, y `p1064` la encuentra **en el texto de tres leyes**. **Cuando una regla llega
 por cuatro caminos independientes, deja de ser una heurística de esta base y pasa a ser una
 restricción del dominio.**
+
+## Pase 27 (`p1065`, 2026-12-06) — Recetas del plano del reconocimiento del título extranjero
+
+### P557 — Validar antes de publicar, con resolución de vecindario y política de un salto
+
+**Problema:** un publicador valida su documento a solas y ve cientos de referencias irresolubles; concluye que su payload está roto y para la publicación.
+**Cableado concreto:**
+1. `pip install ctdl-validate` ([`ChelseaKR/ctdl-validate`](https://github.com/ChelseaKR/ctdl-validate), **Apache-2.0**, `11.358` B) — o la página WebAssembly si el payload aún no es público y no debe salir de la máquina.
+2. Primera pasada **en solitario**: es lo que verá el cliente. Esperar un volumen alto de `REF_OUTSIDE_PAYLOAD`.
+3. Segunda pasada con **`--resolve`**, un salto, restringida a `credentialengineregistry.org/resources/`.
+4. **Clasificar los hallazgos en dos cubos por su comportamiento ante la resolución**: los que BAJAN (`REF_OUTSIDE_PAYLOAD`: `3.326` → `155`, medido) son **defectos de empaquetado**, propiedad del publicador; los que NO SE MUEVEN (`CONCEPT_RANGE_CONFLICT` `335`, `DOMAIN_VIOLATION` `137`) son **defectos de esquema**, propiedad del estándar.
+⚠️ **Y los que SUBEN: `VERSION_RANGE_CONFLICT` pasa de `19` a `61`. No se puede prometer al cliente que resolver sólo mejora el informe.**
+🟢 **Por qué esta receta es defendible ante un recurso:** la herramienta no hace llamadas a modelo, es byte-a-byte reproducible y **cada hallazgo cita la regla publicada de la que sale** (p. ej. `CTID_BARE_UUID` cita *About the CTID*, sección *CTID Structure*, y exige la gramática `ce-` + UUID v4, `39` caracteres, hexadecimal minúscula).
+
+### P558 — Mover el expediente académico por la red europea en vez de pedir papel
+
+**Cableado concreto:** [`erasmus-without-paper/ewp-registry-service`](https://github.com/erasmus-without-paper/ewp-registry-service) (**MIT**, `1.183` B, `push=2026-12-02`) para el descubrimiento de qué institución expone qué API; [`ewp-reference-connector`](https://github.com/erasmus-without-paper/ewp-reference-connector) (**MIT**, `1.184` B) como punto de partida del nodo local; y las specs por dominio según el caso de uso — `ewp-specs-api-iias` (acuerdos interinstitucionales), `ewp-specs-api-omobility-las` (acuerdos de aprendizaje), **`ewp-specs-api-imobility-tors` (expedientes de notas: es la que importa para reconocimiento)**. Para el formato del expediente, el esquema **ELMO** de [`emrex-eu/elmo-schemas`](https://github.com/emrex-eu/elmo-schemas), con `xmldsig` y países ISO de Europass.
+⚠️ **Dos trampas operativas, las dos medidas en este pase: (1) ningún repo de spec de EWP tiene `main` ni `master` — cada uno apunta a una rama `stable-vN` con N DISTINTO por repo, y `elmo-schemas` apunta a `v2.1.2`. Clonar o sondear por `main` da `404` en toda la organización. (2) La licencia de `elmo-schemas` está EN CONFLICTO (ver `P560`): no se puede asumir MIT.**
+
+### P559 — Pasarela a la cartera DC4EU cuando el cliente ya está en EMREX
+
+**Cableado concreto:** [`emrex-eu/emrex-gateway`](https://github.com/emrex-eu/emrex-gateway) (**EUPL-1.2**, `13.793` B, `push=2026-07-22`) es *"Gateway between Emrex and DC4EU wallet"* — el puente entre el intercambio académico europeo existente y la credencial digital de la UE.
+🟡 **Consecuencia de licencia que hay que decir al cliente ANTES de empezar: es EUPL-1.2, RECÍPROCA. Un derivado distribuido hereda la obligación. Si el cliente necesita un derivado propietario, esta pieza se INTEGRA SIN MODIFICAR y se cobra la integración — el patrón que `p1061` ya estableció para GlobaLeaks (`P538a`).**
+
+### P560 — Puerta de licencia del plano: **enumerar** los ficheros de licencia, no leer *el* fichero de licencia
+
+**Problema:** `emrex-eu/elmo-schemas` reporta `MIT` por API y lleva **dos** ficheros de licencia válidos y contradictorios: `LICENSE` = MIT (`1.061` B, `c0d72c9b75d3`) y `LICENSE.txt` = **EUPL-1.2** (`13.793` B, `49f835998322`).
+**Procedimiento, en este orden:**
+1. `git ls-remote --heads <url>` — **obtener las ramas que EXISTEN** antes de cualquier sondeo. (Un `404` sobre una rama supuesta mide la rama, no la licencia: me pasó con `imobility-tors` sobre `stable-v7`.)
+2. Sobre la rama real, **enumerar TODAS** las variantes (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `LICENCE`, `COPYING`, `NOTICE`, …) y **no parar en la primera que exista**.
+3. Leer cada una **por bytes** con `sha256`, y **declarar el normalizador**. (Controles positivos obligatorios en el mismo bucle: `rust-lang/rust` `LICENSE-MIT` = `1.068` B, `apache/.github` = `11.357` B.)
+4. Si hay dos concesiones, **registrar el conflicto y NO promediar**. Para uso comercial, asumir la **más restrictiva** hasta que el autor aclare, o pedir aclaración.
+🔴 **Regla general que sale de aquí: la API de GitHub publica UNA licencia. Si el repo lleva dos, publica la que su clasificador reconoce primero — y en este caso es la permisiva, es decir la anomalía dentro de una organización que por lo demás es EUPL nueve de nueve.**
+
+### P561 — Inventario regional antes de prometer producto en LATAM o APAC
+
+**Problema:** el sustrato del plano es **continental y europeo**. Reutilizar EWP/EMREX fuera de EMEA no es una integración, es una reimplementación.
+**Cableado concreto y honesto por región:**
+- **EMEA:** red completa y MIT, lista para integrar (`P558`). Es el único sitio donde el plano se compone en vez de construirse.
+- **North America:** registro publicable + validador determinista (`P557`). No hay red interinstitucional; hay **publicación a un registro** y verificación por el empleador ([`skybridgeskills/ler-interoperabilty-tests`](https://github.com/skybridgeskills/ler-interoperabilty-tests), **MIT**, `1.073` B).
+- **APAC (India):** el ataque es **criptográfico**, no de consulta a registro — [`YadlaMani/wisk`](https://github.com/YadlaMani/wisk) (**MIT**, `1.085` B, `push=2026-10-11`) y [`anon-aadhaar/anon-digilocker`](https://github.com/anon-aadhaar/anon-digilocker) (**MIT**, `1.076` B, ⚠️ sin tocar desde `2024-08-16`) prueban documentos de DigiLocker con SNARK y divulgación selectiva.
+- **LATAM:** 🔴 **inventario, no integración.** Lo único que existe es un **raspador Selenium solo-Windows** de la plataforma federal brasileña (Apache-2.0, `4` ficheros) y una app **sin licencia** ([`luvanz-code/revalida`](https://github.com/luvanz-code/revalida), ausencia probada 8/8 → 404). **El primer entregable LATAM es el registro normativo por jurisdicción y el expediente de decisión, no software de intercambio.**
+⚠️ **Y el puente entre regiones existe y no se puede usar: [`EQAR/deqar2ctdl`](https://github.com/EQAR/deqar2ctdl), el único artefacto que conecta el registro europeo de agencias de calidad (DEQAR) con el Credential Engine estadounidense, NO TIENE CONCESIÓN (ausencia probada, única rama `main`, 12/12 → 404).**
+
+### Pattern 24 — «El registro mueve el expediente; la autoridad motiva la resolución» — añadido `p1065`
+
+🔵 **El patrón, y es la forma de este plano:** en el reconocimiento del título extranjero hay **tres capas y sólo dos tienen software abierto**. (1) El **transporte del expediente** está resuelto y es MIT en EMEA (EWP+ELMO) y publicable en North America (CTDL). (2) La **verificación de autenticidad** está resuelta por criptografía en APAC (DigiLocker+SNARK) y por validación determinista en North America. (3) 🔴 **La DECISIÓN DE EQUIVALENCIA — la resolución motivada, con su autoridad competente, su plazo, su fundamento normativo y su vía de recurso — NO TIENE IMPLEMENTACIÓN ABIERTA EN NINGUNA DE LAS CUATRO REGIONES.**
+⇒ **Consecuencia de diseño, y es por qué el tier de agentes en `0` es correcto y no una oportunidad:** un agente que devuelva `EQUIVALE` / `NO EQUIVALE` es **inconstruible como producto**, porque la salida es un acto administrativo recurrible. El entregable es un **expediente de decisión con trazabilidad**: qué norma se aplicó, qué documentos se tuvieron delante, qué autoridad firmó, en qué plazo, y con qué vía de recurso.
+🔵 **Es la QUINTA llegada independiente de la restricción de dominio de este árbol («el registro informa, la persona decide»), y la primera que llega desde el lado técnico: `ctdl-validate` declara *«No model calls, ever»* no por falta de medios, sino porque un hallazgo que no se reproduce byte a byte no sostiene una resolución.** ⇒ **Cuando una regla llega por cinco caminos independientes — tres leyes, dos motores de regulador y ahora un artefacto que se niega a inferir — deja de ser heurística de esta KB y es una restricción del dominio.**
+🟢 **Herencia explícita:** aplica `Pattern 21` (`p1061`) y `Pattern 22` (`p1063`) sobre el motor del regulador, y extiende `Pattern 23` (`p1064`, «el registro informa, la persona decide») del expediente de idoneidad **al expediente de equivalencia**.

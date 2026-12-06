@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Current trends — education
@@ -4355,3 +4355,53 @@ record`→KYC (21), `barred list`→apellido *Barredo*, `vulnerable sector check
 => **Una consulta de dos palabras comunes en inglés no mide un plano: mide el ruido de GitHub. El
 orden por estrellas EMPEORA el problema, porque los decoys virales tienen más estrellas que cualquier
 pieza de cumplimiento del mundo.**
+
+## Pase 27 (`p1065`, 2026-12-06) — el plano del reconocimiento del título extranjero: la decisión de equivalencia como acto administrativo
+
+### T155 — ★★★ El mejor artefacto del plano **se niega a usar un modelo**, y la negativa es la especificación, no una limitación
+
+`ChelseaKR/ctdl-validate` (Apache-2.0, `11.358` B, `push=2026-12-04`, `188` ficheros, `50` módulos de test) declara en su propia portada: *«No network calls at validation time. No model calls, ever. Same input, same output, byte for byte. Every finding cites the published rule it came from.»* 🟢 **Es determinista por diseño, cita la regla publicada en cada hallazgo, corre en el navegador por WebAssembly para que un payload no publicado no salga de la pestaña, y se distribuye desde una etiqueta firmada con los artefactos adjuntos al Release y en PyPI.** ⇒ 🔴 **En un plano donde la salida es un ACTO ADMINISTRATIVO con efectos jurídicos, el valor está en la validación determinista y trazable, NO en la inferencia. Un `ERROR` que no se puede reproducir byte a byte no sirve para motivar una resolución ni para defenderla en un recurso.** 🔵 **QUINTA llegada independiente de la restricción de dominio de este árbol («el registro informa, la persona decide»): las cuatro anteriores vinieron de la ley y de motores de reguladores; ésta viene del lado opuesto — de un artefacto técnico que decide NO automatizar el juicio.**
+
+### T156 — ★★★ El espejo de `T141`: un cero en el vocabulario del DEBER es compatible con cobertura total, porque la base registra el plano bajo el nombre del INSTRUMENTO
+
+`T141` (`p1063`) estableció: no declares un plano desierto sin buscar **cómo llama el proveedor al producto**. Este pase establece el espejo, y lo paga con tres planos candidatos quemados. Las anclas de `p1064` para el canal de denuncias daban `mandated reporter` **0**, `child abuse` **0**, `duty of care` **0**, **y eran correctas** — pero `GlobaLeaks` daba **29** y `SecureDrop` **11**, en ficheros vivos, porque `p1061` ya había consumido el tier entero. Y la exclusión disciplinaria daba `expulsion` **1** mientras `exclusion` daba **91**, con `p775` dueño del plano. ⇒ 🔴 **ANTES DE DECLARAR UN PLANO VIRGEN: censa (1) el vocabulario del deber, (2) **el nombre propio de los instrumentos conocidos** (`GlobaLeaks`, `EMREX`, `CTDL`…), y (3) **los sinónimos del deber en el registro de la propia base** (`exclusion` vs `expulsion`). Un cero en (1) no prueba nada por sí solo.**
+
+### T157 — ★★★ Un fichero de licencia leído no basta: **dos concesiones válidas y contradictorias pueden convivir, y la API publica la permisiva**
+
+`emrex-eu/elmo-schemas` lleva `LICENSE` = **MIT** (`1.061` B, `c0d72c9b75d3`) **y** `LICENSE.txt` = **EUPL-1.2** (`13.793` B, `49f835998322`). La API de GitHub reporta `MIT` y omite el segundo. Los otros **nueve** repos de la organización son EUPL-1.2 uniformemente, de modo que **el MIT es la anomalía y es exactamente la que la API expone.** ⇒ 🔴 **MIT permite derivado propietario; EUPL-1.2 es recíproca. Para un integrador no son intercambiables, y el conflicto queda REGISTRADO SIN PROMEDIAR.** ⇒ **Esto NO es `NOASSERTION`: las dos pasadas anteriores de la flota probaron que esa etiqueta no informa en ninguna dirección. Aquí la etiqueta es positiva, concreta y verificable en el fichero que nombra — y sigue siendo incompleta. **La operación correcta no es «leer el fichero de licencia», es «ENUMERAR los ficheros de licencia».**
+
+### T158 — ★★★ El `archive/` de esta KB **contamina todo censo ingenuo entre 4x y 65x**, y nunca se había documentado
+
+Medido en este pase: `grep -r --include='*.md' .` desde la raíz da `expulsion` **18** y `suspension` **65**; restringido a los **8 ficheros rastreados** da **`1`** y **`1`**. La causa son los **`151` ficheros `.md`** del árbol `archive/` (instantáneas pre-reset). 🟢 **Control que lo cierra: con el alcance correcto, mis cifras reproducen las de `p1064` EXACTAMENTE en seis anclas independientes (`mental health` 7/7, `counselor` 1/1, `counsellor` 2/2, `suicide` 2/2, `early warning` 16/16, `accreditation` 12/12).** ⇒ 🔴 **EL ALCANCE CANÓNICO DEL CENSO SON LOS 8 FICHEROS RASTREADOS. La nota heredada decía «no toques `archive/`»; faltaba decir «y no lo cuentes».**
+
+### T159 — ★★★ `transcript` ya no significa *expediente académico*: la industria de la IA capturó el sustantivo central del plano
+
+`transcript evaluation AI agent` → **`49`** repos, **`0` en-plano**, y los seis primeros por estrellas son todos transcripciones de **conversación** de agentes (`Mnemosyne-OS` 31★, `vaanieval` 23★, `sleight-bench` 21★, `trusted-monitor` 2★). ⇒ 🔴 **Especie de ruido NUEVA y distinta de todo lo registrado por esta flota: no es un acrónimo homónimo (`DBS`→bases de datos, `WWCC`→mod de Zelda, `ABC`→fintech), ni una subcadena (`SEN` en *present*), ni un decoy viral (el guion de Bee Movie). Es un **desplazamiento semántico del término técnico** provocado por el auge de los agentes: los 49 resultados son reales, vivos, en inglés y técnicamente correctos.** ⇒ **Un censo por conteo no lo detecta NUNCA. Sólo la atribución. Y la mitigación es consultar por el instrumento, no por el objeto.**
+
+### T160 — ★★ EMEA resolvió el intercambio con una RED y es MIT; LATAM lo resuelve con **Selenium sobre una plataforma federal**
+
+EWP expone registro de descubrimiento, conector de referencia y specs por dominio (`iias`, `omobility-las`, `imobility-tors`), **todo MIT, `push=2026-12-02`**; EMREX/ELMO aporta el esquema y **una pasarela hacia la cartera DC4EU** (`push=2026-07-22`). En LATAM, el único artefacto que toca la plataforma federal brasileña Carolina Bori es `PvMDragonic/graduacoes-scraper`, **`4` ficheros, Apache-2.0, Selenium + SeleniumBase y `import winreg` en el ámbito del módulo ⇒ SOLO-WINDOWS**. ⇒ 🔴 **SEGUNDA confirmación independiente del eje de `p1064` («el obligado no tiene API, así que raspa»), en un plano distinto y un grado peor: no se raspa un portal municipal, se raspa el FEDERAL, con automatización de escritorio.**
+
+### T161 — ★★★ El validador apuntado al registro oficial encontró que **los errores eran del propio estándar**, y da el único denominador duro del plano
+
+`ctdl-validate` corrió tres veces contra el Credential Registry publicado. La corrida de **120** documentos concluyó, en palabras del propio repo, que *«every ERROR it raised traced to CTDL's own schema encoding»* — **el 100% de los errores eran defectos de la codificación del esquema, no de los documentos publicados**, y eso cambió la herramienta. La corrida a escala: **`1.200` documentos extraídos uniformemente al azar de los `395.847` del `ce-registry`**, semilla `20260821` (la fecha), `0` páginas fallidas, `0` exclusiones, protocolo **comprometido antes del sorteo**, verificación a mano de cada `ERROR` contra los bytes cacheados, y **`108` defectos del propio validador detectados y corregidos antes de publicar**. ⇒ 🔴 **TERCERA confirmación de la regla de `technology p28`: «el defecto de una norma aparece en el código que la obedece antes que en la norma». Leer la implementación es leer la norma auditada — y aquí el implementador lo hizo explícito y publicó la evidencia recomputable.**
+
+### T162 — ★★★ El `95,3%` de los hallazgos «no verificables» de un publicador son un **artefacto de validar el documento a solas**, y ésa es la venta técnica del plano
+
+De la corrida de `1.200`: validando cada documento **solo**, `REF_OUTSIDE_PAYLOAD` = **`3.326`**; validando con `--resolve` (un salto, sólo a `credentialengineregistry.org/resources/`), baja a **`155`**, con **`3.171`** reclasificados como `REF_RESOLVED_SUPPLIED`. **`1.659` vecinos traídos, `1` fallido, `0` sin resolver.** ⇒ 🟢 **Un publicador que valida en solitario ve `3.326` referencias irresolubles y concluye que su payload está roto; el `95,3%` se disuelve al suministrarle los vecinos.** ⚠️ **Y el movimiento inverso también existe y es la parte que nadie espera: `VERSION_RANGE_CONFLICT` sube de `19` a `61` (`3,2x`) al resolver — hay conflictos que SÓLO son visibles con el vecindario delante.** ⇒ **El entregable no es «un validador», es **un validador con resolución de vecindario y una política explícita de un salto**.**
+
+### T163 — ★★ Las cifras de calidad del registro publicado: `92,2%` de los documentos llevan al menos un hallazgo, pero sólo `2,3%` llevan un `ERROR`
+
+De los `1.200`: **`94` documentos (`7,8%`) sin ningún hallazgo**; **`28` (`2,3%`) con al menos un `ERROR`**, idéntico en las dos pasadas. Severidades en la pasada en solitario: `UNVERIFIABLE` `3.326`, `INFO` `385`, `ERROR` `159`, `WARNING` `42`. Códigos: `REF_OUTSIDE_PAYLOAD` `3.326`, `CONCEPT_RANGE_CONFLICT` `335`, `DOMAIN_VIOLATION` `137`, `CTID_NOT_UUIDV4` `42`, `INVERSE_ONE_DIRECTION` `31`, `REF_UNRESOLVED_BNODE` `22`, `VERSION_RANGE_CONFLICT` `19`. ⇒ 🔵 **La lectura comercial: el registro estadounidense no está roto — está INCOMPLETAMENTE REFERENCIADO. `CONCEPT_RANGE_CONFLICT` y `DOMAIN_VIOLATION` no se mueven al resolver, así que son de esquema; los `3.326` sí se mueven, así que son de empaquetado. Son dos problemas distintos con dos dueños distintos.**
+
+### T164 — ★★ El reloj regulatorio del plano es de ratificaciones, y **se mueve en las cuatro regiones a la vez**
+
+Convención Global de la UNESCO sobre el reconocimiento de cualificaciones de educación superior: vigésima ratificación el `2022-12-05`, **en vigor desde el `2023-03-05`**. ⚠️ **Número de Estados Parte EN CONFLICTO ENTRE FUENTES y NO promediado: `43` (nov. 2026), `42` (página de UNESCO, jul. 2026) y `41` (nota del gobierno irlandés, más antigua).** Ratificaciones recientes con fecha: **Irlanda `2026-07-23`, efectiva `2026-10-23`**; **Eslovenia `2026-05-26`, efectiva `2026-08-26`**; **Zambia `2026-02-12`**; **Uzbekistán `2025-12-03`**. Convenios regionales, todos entre feb. y mar. de 2026: **Kazajistán** al Convenio de Tokio (APAC), **Colombia** al Convenio de Buenos Aires (LATAM), **Líbano** y **Egipto** al revisado de los Estados Árabes (EMEA). ⇒ 🟢 **Es el primer plano de este árbol cuyo reloj avanza simultáneamente en las cuatro regiones del brief, con instrumento nombrado y fecha de efecto. Un compromiso puede anclarse a una fecha de entrada en vigor concreta por país.**
+
+### T165 — ★★ Sin dimensionamiento propio: **`15ª` confirmación consecutiva de la flota**, y la dispersión vuelve a ser de `5x` en el mismo año
+
+Seis estimaciones de *credential evaluation* de cinco casas, con **dispersión de ~`5,1x` en año base solapado**: Market Research Intellect **USD `484` M (2025)** y **`509` M (2026)** → `997` M en 2035 con CAGR `7,5%`; WiseGuy **USD `2.467,8` M (2025)** → `4.200` M en 2035; Global Info Research **USD `442` M (2023)** → `731` M en 2031, CAGR `6,2%`; y la categoría vecina *credential evaluation platforms* en **USD `1,45` B (2024)**, CAGR `11,6%`. 🔴 **NINGUNA es específica de la autoridad educativa, y NINGUNA mide el coste de CUMPLIR: no hay cifra del coste de operar una oficina de convalidación bajo la Convención Global, el Convenio de Lisboa o el de Tokio.** ⇒ 🔵 **El número que de verdad ordena el plano es de primera mano y es de suministro: `0` agentes sobre seis consultas, `13` artefactos abiertos en el mundo, techo de `15★`, y `2` de ellos sin concesión — frente a `395.847` documentos en un único registro nacional.**
+
+### T166 — ★ El decoy CJK de este árbol es **un solo repo de 27 mil estrellas**, y ya tiene deriva medida
+
+`学歴認証` → `3` y `学位認証` → `4`, y el primero por estrellas en **ambas** es `Dujltqzv/Some-Many-Books` con **`26.967★`**: **la misma lista de libros china que `p1064` registró con `26.943★`** consultando `性犯罪歴`. **Mismo repo, mismo decoy, tercer pase consecutivo de education, deriva `+24★`.** ⇒ **No es anécdota: es un contaminante estructural de cualquier consulta de dos kanji más `認証`/`歴` en este árbol. Nómbralo y descártalo de entrada.** ⚠️ `학력조회` → `0`; coreano, chino y árabe **no** se corrieron para el tier de agentes de este plano (hueco `1065-G4`).

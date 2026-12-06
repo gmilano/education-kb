@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Market intelligence — education
@@ -194,6 +194,21 @@ regulador.** Contra eso, en Inglaterra el mismo registro sostiene **al menos tre
 comerciales dedicados** (`schoolscr.co.uk`, `onlinescr.co.uk`, `skoolspot.com`) más módulos de RRHH
 sectorial. **Un nicho que paga tres proveedores y no tiene una sola implementación abierta es la
 definición de hueco construible.**
+
+### El reconocimiento del título extranjero — seis estimaciones, dispersión de `5,1x` en año base solapado, y ninguna específica de la autoridad educativa — añadido `p1065`
+
+🔴 **`15ª` confirmación consecutiva de la flota: el plano no tiene dimensionamiento propio.** Lo que las casas miden es la **industria que VENDE evaluación de credenciales**, no el deber de la autoridad que **DECIDE** la equivalencia.
+
+| Casa | Alcance declarado | Cifra | Proyección | CAGR |
+|---|---|---|---|---|
+| Market Research Intellect | *credential evaluation services* | **USD `484` M (2025)** · **`509` M (2026)** | `997` M (2035) | `7,5%` (2027-2035) |
+| WiseGuy Reports | *credential evaluation services* | **USD `2.467,8` M (2025)** | `4.200` M (2035) | — |
+| Global Info Research | *credential evaluation services* | **USD `442` M (2023)** | `731` M (2031) | `6,2%` |
+| Dataintelo | *credential evaluation **platforms*** (categoría vecina) | **USD `1,45` B (2024)** | — | `11,6%` |
+
+🔴 **Dispersión de ~`5,1x` entre `509` M y `2.467,8` M para años base prácticamente solapados.** Como en los ocho pases anteriores de la flota, **la causa la declaran las propias casas: definen alcances distintos** — servicios de evaluación (horas de analista) frente a plataformas (licencias de software). La categoría que crece al `11,6%` es la de software; la de servicios crece al `6,2%`–`7,5%`.
+🔴 **REHUSADO, y es la novena vez consecutiva que esta flota rehúsa una cifra de cumplimiento: NO EXISTE cifra del coste de OPERAR una oficina de convalidación bajo la Convención Global de la UNESCO, el Convenio de Lisboa, el de Tokio o el de Buenos Aires.** El mercado cuantifica al proveedor; al obligado, no.
+🔵 **La cifra de primera mano que sí ordena el plano, y es de suministro contra demanda:** **`0`** agentes sobre seis consultas · **`13`** artefactos abiertos en todo el mundo · techo de **`15★`** · **`2` de los 13 sin concesión** y **`1` con dos concesiones contradictorias** — frente a **`395.847`** documentos en un **único** registro nacional (`ce-registry`, leído de primera mano en la evidencia de `ctdl-validate`). **Un deber que mueve cientos de miles de registros con trece artefactos abiertos y ningún agente es la definición de hueco construible.**
 ## Key players
 
 **Proprietary / commercial.** Microsoft launched **Microsoft Elevate for Educators**
@@ -1398,6 +1413,15 @@ se leyó en su texto; la de South Dakota es la única con documento legislativo 
 sobre uso de antecedentes, **sin fecha confirmable: no citar**. 🔴 **Canadá sin medir — y es la tercera
 pasada consecutiva de la flota que lo declara.** `vulnerable sector check`, el nombre canadiense, →
 **4 resultados y los cuatro son homónimos de *«sector»***.
+
+#### 🆕 Pase 27 (`p1065`, 2026-12-06) — North America · el registro publicable y el validador determinista: **`395.847` documentos y el `95,3%` de los hallazgos «no verificables» son un artefacto de validar a solas**
+
+🔵 **Forma regional:** North America **no tiene red interinstitucional**; tiene un **registro al que se publica** (Credential Registry de Credential Engine, vocabulario **CTDL**) y verificación del lado del empleador (**LER**). ⚠️ **Y una inversión estructural frente a EMEA y LATAM que decide el modelo de datos: en EEUU la «autoridad competente» del reconocimiento es en gran medida PRIVADA (evaluadores comerciales), mientras en EMEA y LATAM es el ESTADO. Un campo `autoridad` que asuma «ministerio» es incorrecto por construcción en esta región.**
+🟢 **Oportunidad 1 — la puerta de publicación.** [`ChelseaKR/ctdl-validate`](https://github.com/ChelseaKR/ctdl-validate) (**Apache-2.0**, `11.358` B `cfc7749b96f6`, `188` ficheros, `50` módulos de test, `v0.2.1` desde etiqueta firmada, en PyPI, `push=2026-12-04`) valida CTDL JSON-LD **antes** de publicar, sin llamadas de red ni de modelo, y **corre en el navegador por WebAssembly para que un payload no publicado no salga de la pestaña**. Sus medidas de primera mano sobre el registro vivo: **`1.200` documentos sorteados uniformemente de `395.847`**, semilla `20260821`, `0` fallos, `0` exclusiones, protocolo comprometido antes del sorteo. **`94` documentos (`7,8%`) sin ningún hallazgo; `28` (`2,3%`) con al menos un `ERROR`.**
+🟢 **Oportunidad 2 — y es la venta técnica concreta: `REF_OUTSIDE_PAYLOAD` cae de `3.326` a `155` al suministrar los vecinos (`3.171` reclasificados), es decir el `95,3%` de los hallazgos «no verificables» se disuelven.** ⚠️ **Pero `VERSION_RANGE_CONFLICT` SUBE de `19` a `61`: resolver el vecindario no sólo mejora el informe.** ⇒ **El entregable es un validador CON resolución de vecindario y política explícita de un salto, no un validador.**
+🔴 **Hallazgo de norma, y es el más fuerte del pase:** la corrida previa de `120` documentos concluyó que **«every ERROR it raised traced to CTDL's own schema encoding»** — el 100% de los errores eran del **esquema del estándar**, no de los documentos. **Tercera confirmación de la regla de `technology p28`: el defecto de la norma aparece primero en el código que la obedece.**
+🟡 **Oportunidad 3:** [`Cooperation-org/ctdl-extract-demo`](https://github.com/Cooperation-org/ctdl-extract-demo) (**MIT**, `1.089` B) para extraer catálogos a CTDL y [`skybridgeskills/ler-interoperabilty-tests`](https://github.com/skybridgeskills/ler-interoperabilty-tests) (**MIT**, `1.073` B, `push=2026-10-09`) para la interoperabilidad LER.
+⚠️ **No medido:** Canadá — **sexto pase consecutivo de este árbol sin medir Canadá** (deuda heredada de `p1064`); ni los evaluadores comerciales (NACES/WES) tienen artefacto abierto alguno, y `NACES credential` → **`0`** repos. Declarado como hueco, no como ausencia.
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -3098,6 +3122,16 @@ SCR propio.
 EMEA —UE continental, Nórdicos, Golfo, África— sin medir en este plano**; el deber europeo continental
 no se localizó y **no se afirma que no exista**. ⚠️ Todo lo de KCSIE proviene de despachos y
 formadores (Farrer & Co, EPM, HR Connect), **no del texto del DfE**.
+
+#### 🆕 Pase 27 (`p1065`, 2026-12-06) — EMEA · la única región donde el plano se COMPONE en vez de construirse: una red interinstitucional completa, MIT y viva — **con un conflicto de licencia en el esquema**
+
+🔵 **Forma regional:** EMEA es la única de las cuatro con **red** (descubrimiento + APIs por dominio + conector de referencia) y con **esquema** del expediente académico. Es la región donde Globant integra en vez de implementar.
+🟢 **Oportunidad 1 — Erasmus Without Paper, íntegramente MIT y vivo.** [`ewp-registry-service`](https://github.com/erasmus-without-paper/ewp-registry-service) (**MIT**, `1.183` B `18dde5f2a077`, **`push=2026-12-02`, cuatro días antes de este pase**), [`ewp-reference-connector`](https://github.com/erasmus-without-paper/ewp-reference-connector) (**MIT**, `1.184` B `8d2e54e303db`), y las specs por dominio: `ewp-specs-api-iias` (acuerdos interinstitucionales, `push=2026-03-18`), `ewp-specs-api-omobility-las` (acuerdos de aprendizaje), **`ewp-specs-api-imobility-tors` (expedientes de notas — la relevante para reconocimiento, `push=2026-09-07`)**.
+⚠️ **Trampa operativa que cuesta un día si se desconoce: NINGÚN repo de spec de EWP tiene `main` ni `master`. Cada uno apunta a una rama `stable-vN` y **N DIFIERE POR REPO** (`iias`→`stable-v7`, `imobility-tors`→`stable-v3`, `management`→`stable-v1`). Clonar o sondear por `main` devuelve `404` en toda la organización.**
+🔴 **Oportunidad 2 y su riesgo de licencia, que es el hallazgo del pase.** El esquema **ELMO** ([`emrex-eu/elmo-schemas`](https://github.com/emrex-eu/elmo-schemas), 15★, `push=2026-10-15`, rama por defecto **`v2.1.2`**) lleva **DOS ficheros de licencia válidos y contradictorios**: `LICENSE` = **MIT** (`1.061` B `c0d72c9b75d3`) y `LICENSE.txt` = **EUPL-1.2** (`13.793` B `49f835998322`). **La API de GitHub publica sólo el MIT.** Los otros **nueve** repos de `emrex-eu` son EUPL-1.2 uniformemente ⇒ **el MIT es la anomalía y es la que la API expone. NO CITAR «MIT» DE ESTE REPO; conflicto registrado, no promediado.**
+🟡 **Oportunidad 3 — el puente a la cartera europea.** [`emrex-eu/emrex-gateway`](https://github.com/emrex-eu/emrex-gateway) (**EUPL-1.2**, `push=2026-07-22`) es la pasarela **EMREX↔cartera DC4EU**: el enganche entre el intercambio académico existente y la credencial digital de la UE. **Recíproca: integrar sin modificar y cobrar la integración.**
+🔴 **Y el hueco de mayor valor comercial de la región: el puente entre el registro europeo de agencias de calidad y el estadounidense EXISTE Y NO SE PUEDE USAR.** [`EQAR/deqar2ctdl`](https://github.com/EQAR/deqar2ctdl) (*"QA Actions Pilot (DEQAR x Credential Engine)"*) **no tiene concesión** — ausencia probada: única rama `main`, **12/12 variantes → 404**. **Es el único artefacto del mundo que une los dos registros continentales, y está legalmente cerrado.**
+🔵 **Reloj regulatorio con fecha:** Irlanda ratificó la Convención Global el `2026-07-23`, **efectiva el `2026-10-23`**; Eslovenia el `2026-05-26`, efectiva el `2026-08-26`; **Líbano y Egipto** entraron al convenio revisado de los Estados Árabes entre feb. y mar. de 2026.
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -4750,6 +4784,15 @@ de Bengaluru de 2014** que hizo obligatoria la verificación de antecedentes y d
 docente y no docente, con **sólo 209 de unos 2.500 colegios de la ciudad cumpliendo** — ⚠️ **cifra
 antigua y de prensa, y no consta su vigencia.** 🔴 **China, Singapur, Indonesia y Taiwán sin medir en
 este plano; no se ejecutaron consultas en chino, coreano ni bahasa** (`1064-G5`).
+
+#### 🆕 Pase 27 (`p1065`, 2026-12-06) — APAC · la única región que ataca el reconocimiento **por criptografía** en vez de por consulta a un registro
+
+🔵 **Forma regional:** APAC no aporta red ni registro publicable; aporta **prueba de autenticidad del documento** mediante divulgación selectiva. Es una respuesta a un problema distinto — no «¿equivale este título?» sino «¿es auténtico este documento y cuánto tengo que revelar para probarlo?».
+🟢 **Oportunidad 1 — India, DigiLocker con pruebas de conocimiento cero.** [`YadlaMani/wisk`](https://github.com/YadlaMani/wisk) (**MIT**, `1.085` B `9b41af17c5c0`, 6★, **`push=2026-10-11`**) se describe como *"Trustless background verification with DigiLocker + SNARK proofs"*; [`anon-aadhaar/anon-digilocker`](https://github.com/anon-aadhaar/anon-digilocker) (**MIT**, `1.076` B `edc6e4526199`, 7★) genera **prueba ZK de documentos de DigiLocker con divulgación selectiva**. ⚠️ **Este segundo no se toca desde `2024-08-16`: es sustrato de referencia, no base de producción.**
+🔵 **Por qué importa comercialmente:** en un expediente de reconocimiento el documento fuente contiene mucho más de lo que la decisión necesita (nombre, dirección, fecha de nacimiento, notas de todas las materias). **La divulgación selectiva es la única de las cuatro respuestas regionales que reduce el dato en vez de moverlo**, y es directamente reutilizable en los otros tres modelos regionales.
+🔴 **El decoy de la región, medido: `DigiLocker` → `691` repos, y los primeros por estrellas son microfinanzas P2P (`Satya0810/Loanzo`, 18★) y blockchain genérico (`jai-singhal/digiLocker`, 16★).** Y `academic bank of credits` (el instrumento indio de banco de créditos) → `12` repos cuyos dos primeros son **una política de privacidad** (`yqmark/agreement`, 29★) y **una fintech nigeriana** (`payMeQuiz/payMe-Project`, 14★): **`ABC` otra vez.** ⇒ **Sin atribución, esta región se publica como si tuviera suministro. No lo tiene: tiene dos repos MIT reales y 689 de ruido.**
+🔵 **Reloj regulatorio:** **Kazajistán** se adhirió al **Convenio de Tokio** (el instrumento regional de Asia-Pacífico) entre feb. y mar. de 2026.
+⚠️ **No medido y declarado como hueco, no como ausencia (`1065-G4`):** no se corrieron consultas en **coreano** (`학력조회` → `0` fue la única y es insuficiente), **chino** ni **árabe** para el tier de agentes; y el sistema chino de verificación académica (CHSI / 学信网) devolvió **`1`** repo en `CHSI xuexin` que no se atribuyó. **La autoridad de equivalencia india (AIU) no tiene artefacto abierto.**
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -6256,6 +6299,17 @@ GENÉRICO y CERO código para el registro ESPECÍFICO que la ley obliga a consul
 público, gratuito y consultable por RUT, es decir, **el único de los cuatro regímenes del pase que un
 tercero puede integrar sin convenio.** 🔴 **México, Perú, Uruguay, Paraguay, Ecuador, Bolivia,
 Centroamérica y el Caribe sin medir en este plano** (`1064-G4`).
+
+#### 🆕 Pase 27 (`p1065`, 2026-12-06) — LATAM · **inventario, no integración**: un raspador solo-Windows de la plataforma federal y una app sin licencia
+
+🔵 **Forma regional, y hay que decirla sin adorno:** el sustrato de este plano es **continental y europeo**. En LATAM no hay red, ni registro publicable, ni capa criptográfica. **Reutilizar EWP/EMREX aquí no es integrar, es reimplementar.**
+🔴 **Lo único que existe, verificado de primera mano, son DOS artefactos:**
+- [`PvMDragonic/graduacoes-scraper`](https://github.com/PvMDragonic/graduacoes-scraper) (**Apache-2.0**, `11.357` B `c71d239df917`, `push=2026-11-25`, **`4` ficheros**): *"Automatizando pesquisa de processos de graduação da Plataforma Carolina Bori"* — **un raspador Selenium/SeleniumBase de la plataforma FEDERAL brasileña de revalidación de diplomas.** ⚠️ **Hace `import winreg` en el ámbito del módulo y resuelve el navegador por el registro de Windows: es SOLO-WINDOWS y no llega ni a importar en Linux.** Automatiza la *consulta de procesos*, no la decisión.
+- [`luvanz-code/revalida`](https://github.com/luvanz-code/revalida) (**SIN LICENCIA**, ausencia **probada**: única rama `main`, **8/8 variantes → 404**): *"Aplicação web para revalidação de diplomas de graduação estrangeiros"*. 🔴 **Es el único artefacto del mundo hecho EXPRESAMENTE para el deber en esta región, y nadie puede usarlo legalmente.**
+🔴 **★★ SEGUNDA CONFIRMACIÓN INDEPENDIENTE DEL EJE DE `p1064`, Y UN GRADO PEOR.** `p1064` concluyó, en el plano del expediente de idoneidad: *«el obligado no tiene API, así que raspa — y raspar es incompatible con los datos que maneja»*. **Aquí el obligado no raspa un portal municipal: raspa el FEDERAL, con automatización de navegador de escritorio atada a Windows.** ⇒ **La pregunta de apertura de cualquier compromiso LATAM en este plano: ¿lleva años su cliente conduciendo un navegador contra un portal estatal con datos personales de solicitantes dentro?**
+🟢 **La oportunidad, y es de ingeniería de registro, no de IA:** el primer entregable es el **registro normativo por jurisdicción** (quién es autoridad competente, qué plazo tiene, qué documentos exige, qué vía de recurso abre) y el **expediente de decisión con trazabilidad** — exactamente la capa que **ninguna** de las cuatro regiones tiene implementada en abierto (ver `Pattern 24`).
+🔵 **Reloj regulatorio con fecha:** **Colombia** se adhirió al **Convenio de Buenos Aires** (el instrumento regional latinoamericano de reconocimiento) entre feb. y mar. de 2026.
+⚠️ **Consultas que devolvieron CERO y se declaran como huecos informados, no como ausencias:** `reconocimiento de títulos extranjeros` **0**, `homologacion titulos` **2** (no atribuidos), `convalidacion titulos` **2** (no atribuidos), `agente convalidacion titulos` **0**. **México, Chile y Argentina no se midieron individualmente.**
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -6664,6 +6718,13 @@ que lo quita supera en 1–2 órdenes a la que lo pone* (45,6:1). Medido aquí: 
 cumple, y no debía.** => **Refinamiento: LA ELUSIÓN ESCALA CON LA CUSTODIA. Sólo puede quitar la marca
 quien tiene el artefacto; quien debe PEDIRLO al Estado no tiene superficie sobre la que actuar**
 (`T146`, con falsador pre-registrado).
+
+#### 🆕 Pase 27 (`p1065`, 2026-12-06) — Global · el primer plano de este árbol cuyo **reloj avanza en las cuatro regiones a la vez**, y la capa que falta en todas
+
+🔵 **El instrumento global, con fechas de primera fuente secundaria:** la **Convención Global de la UNESCO sobre el reconocimiento de las cualificaciones relativas a la educación superior** recibió su vigésima ratificación el **`2022-12-05`** y está **en vigor desde el `2023-03-05`**. ⚠️ **Número de Estados Parte EN CONFLICTO ENTRE FUENTES Y NO PROMEDIADO: `43` (nov. 2026), `42` (página de UNESCO, jul. 2026), `41` (nota del gobierno irlandés, anterior). NO CITAR UN NÚMERO EXACTO DESDE ESTA KB.**
+🟢 **Ratificaciones y adhesiones con fecha, y cubren las cuatro regiones del brief en un solo trimestre:** Irlanda `2026-07-23` (efectiva `2026-10-23`) y Eslovenia `2026-05-26` (efectiva `2026-08-26`) — **EMEA**; **Kazajistán** al Convenio de Tokio — **APAC**; **Colombia** al Convenio de Buenos Aires — **LATAM**; **Líbano** y **Egipto** al revisado de los Estados Árabes — **EMEA**; **Zambia** `2026-02-12` y **Uzbekistán** `2025-12-03`. ⇒ 🟢 **Un compromiso en este plano puede anclarse a una fecha de entrada en vigor concreta por país, lo que es raro en esta base: la mayoría de los planos tienen un reloj regional o ninguno.**
+🔴 **★★★ LA CAPA QUE FALTA, Y FALTA EN LAS CUATRO REGIONES A LA VEZ: EL EXPEDIENTE DE DECISIÓN.** Las tres capas del plano, medidas: (1) **transporte del expediente** → resuelto y MIT en EMEA (EWP+ELMO), publicable en North America (CTDL); (2) **verificación de autenticidad** → resuelta por criptografía en APAC (DigiLocker+SNARK) y por validación determinista en North America (`ctdl-validate`); (3) **la decisión de equivalencia** — resolución motivada, autoridad competente, plazo, fundamento normativo, vía de recurso → **CERO implementaciones abiertas en el mundo.** ⇒ **Es el hueco nombrable del pase y es global, no regional.**
+🔵 **Y por eso el tier de agentes en `0` es correcto y no una oportunidad:** un agente que devuelva `EQUIVALE`/`NO EQUIVALE` es inconstruible como producto, porque la salida es un **acto administrativo recurrible**. Lo vendible es el expediente trazable (`Pattern 24`). 🟢 **Lo confirma el mejor artefacto del plano desde el lado técnico: `ctdl-validate` declara *«No model calls, ever»* y hace que cada hallazgo cite la regla publicada de la que sale — quinta llegada independiente de la restricción de dominio «el registro informa, la persona decide».**
 ## Declared gaps
 
 
@@ -7299,3 +7360,19 @@ exactamente igual que una cubierta.
 - 🟡 **`1064-G11` — sigue sin leerse el informe de la Linux Foundation / FINOS 2026 sobre IA y código
   abierto en servicios financieros** (aparecido el `2026-08-31`). **Noveno pase consecutivo de la
   flota heredándolo. Alguien debería simplemente leerlo.**
+
+### Declared in `p1065`
+
+🔵 Huecos **declarados** del pase 27 (plano del reconocimiento del título extranjero). Un hueco informado es información; el silencio parece cobertura.
+
+| Id | Hueco | Qué se intentó, exactamente | Estado |
+|---|---|---|---|
+| `1065-G1` | **Texto primario de los convenios** (Convención Global UNESCO, Lisboa, Tokio, Buenos Aires) | No se recuperó ningún texto oficial. Todas las fechas y el número de Estados Parte proceden de **resultados de búsqueda con fuente nombrada**, no del depositario. | 🔴 **ABIERTO.** `21º` pase consecutivo de la flota sin texto regulatorio primario. |
+| `1065-G2` | **Número de Estados Parte de la Convención Global** | Tres cifras en conflicto: `43` (nov. 2026), `42` (UNESCO, jul. 2026), `41` (gobierno irlandés, anterior). **NO promediado.** | 🔴 **CONFLICTO REGISTRADO. No citar un número exacto desde esta KB.** |
+| `1065-G3` | **Licencia real de `emrex-eu/elmo-schemas`** | Dos ficheros válidos y contradictorios leídos por bytes: `LICENSE` MIT `1.061` B, `LICENSE.txt` EUPL-1.2 `13.793` B. La API publica sólo MIT. | 🔴 **CONFLICTO SIN RESOLVER.** Para uso comercial asumir la más restrictiva o preguntar al autor. |
+| `1065-G4` | **Tier de agentes en coreano, chino y árabe** | Se corrieron japonés (`学歴認証`, `学位認証`) y portugués (`revalidação de diploma`). `학력조회` → `0`, una sola consulta, insuficiente. Chino y árabe: **no corridos**. | 🟡 **ABIERTO.** El `1` de `CHSI xuexin` quedó **sin atribuir**. |
+| `1065-G5` | **Canadá** | No medido. **Sexto pase consecutivo de este árbol sin medir Canadá** (deuda heredada de `p1064`). | 🔴 **ABIERTO Y REINCIDENTE.** |
+| `1065-G6` | **México, Chile y Argentina** | No se midieron individualmente. `homologacion titulos` → `2` y `convalidacion titulos` → `2`, **ninguno atribuido**. | 🟡 **ABIERTO.** |
+| `1065-G7` | **Evaluadores comerciales de North America (NACES / WES)** | `NACES credential` → **`0`** repos. ⚠️ **Y `WES` en esta KB es un homónimo probado: el único acierto era `wesm/pydata-book` (Wes McKinney).** | 🟢 **CERRADO COMO NIL** para el tier abierto; el tier comercial es cerrado por naturaleza. |
+| `1065-G8` | **¿Pasan los tests de `ctdl-validate`?** | No se ejecutaron. Se contaron **`50` módulos de test** y se leyó la evidencia JSON de las tres corridas. **La ejecución de código de terceros no se intentó.** | 🟡 **ABIERTO.** «Hay `50` módulos de test» está **verificado**; «pasan» **no**, y así se etiqueta. |
+| `1065-G9` | **Informe FINOS / Linux Foundation 2026** | Heredado por **décima vez** (desde `2026-08-31`), a través de healthcare, media, retail, travel, technology y education. **No leído otra vez.** | 🔴 **ABIERTO. `technology p28` pidió leerlo o retirarlo formalmente; sigue sin hacerse ninguna de las dos.** |

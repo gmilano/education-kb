@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Foundational repos — education
@@ -2449,3 +2449,33 @@ un solo cliente abierto en el mundo**.
   (el nombre canadiense) → **4 resultados, todos de ciberseguridad y salud**: homónimo de *«sector»*.
 - 🟡 **No se midió si `frappe/hrms` u otro RRHH abierto ya tiene campo de certificado y vencimiento.**
   Es la comprobación más barata que queda y decidiría entre construir y extender.
+
+## El sustrato del reconocimiento del título extranjero: **trece filas reales, leídas por bytes, y un conflicto de licencia que la API esconde** — añadido `p1065`
+
+🔵 **Normalizador declarado antes de cualquier cifra, y esta vez SIN offset:** bytes **crudos, con el salto de línea final incluido**, vía `raw.githubusercontent.com`. **Dos controles positivos corridos en el mismo bucle: `rust-lang/rust` `LICENSE-MIT` = `1.068` B y `apache/.github` `LICENSE` = `11.357` B — AMBOS reproducen exactamente la constante de la flota.** ⇒ 🟢 **Mis cifras son directamente comparables con esta KB; no hace falta la conversión `+1` que `technology p28` tuvo que declarar.**
+
+| Repo | Licencia leída por bytes | `sha256₁₂` | ★ | `push` | Rama por defecto | Región |
+|---|---|---|---|---|---|---|
+| [`emrex-eu/elmo-schemas`](https://github.com/emrex-eu/elmo-schemas) | 🔴 **CONFLICTO: `LICENSE` = MIT `1.061` B *Y* `LICENSE.txt` = EUPL-1.2 `13.793` B** | `c0d72c9b75d3` / `49f835998322` | 15 | `2026-10-15` | ⚠️ **`v2.1.2`** | EMEA |
+| [`emrex-eu/standard`](https://github.com/emrex-eu/standard) | 🟡 **EUPL-1.2** — `13.793` B | `49f835998322` | 4 | `2026-05-29` | `master` | EMEA |
+| [`emrex-eu/emrex-gateway`](https://github.com/emrex-eu/emrex-gateway) | 🟡 **EUPL-1.2** — `13.793` B | `49f835998322` | 1 | `2026-07-22` | `main` | EMEA |
+| [`erasmus-without-paper/ewp-registry-service`](https://github.com/erasmus-without-paper/ewp-registry-service) | 🟢 **MIT** — `1.183` B | `18dde5f2a077` | 4 | 🟢 **`2026-12-02`** | `master` | EMEA |
+| [`erasmus-without-paper/ewp-reference-connector`](https://github.com/erasmus-without-paper/ewp-reference-connector) | 🟢 **MIT** — `1.184` B | `8d2e54e303db` | 7 | `2022-11-16` | `master` | EMEA |
+| [`erasmus-without-paper/ewp-specs-api-imobility-tors`](https://github.com/erasmus-without-paper/ewp-specs-api-imobility-tors) | 🟢 **MIT** — `1.184` B | `8d2e54e303db` | 1 | `2026-09-07` | ⚠️ **`stable-v3`** | EMEA |
+| [`erasmus-without-paper/ewp-specs-api-iias`](https://github.com/erasmus-without-paper/ewp-specs-api-iias) | 🟢 **MIT** (API; rama `stable-v7`) | — | 7 | `2026-03-18` | ⚠️ **`stable-v7`** | EMEA |
+| [`ChelseaKR/ctdl-validate`](https://github.com/ChelseaKR/ctdl-validate) | 🟢 **Apache-2.0** — `11.358` B | `cfc7749b96f6` | 1 | 🟢 **`2026-12-04`** | `main` | North America |
+| [`Cooperation-org/ctdl-extract-demo`](https://github.com/Cooperation-org/ctdl-extract-demo) | 🟢 **MIT** — `1.089` B | `6c81c0117d62` | 0 | `2026-07-30` | `main` | North America |
+| [`skybridgeskills/ler-interoperabilty-tests`](https://github.com/skybridgeskills/ler-interoperabilty-tests) | 🟢 **MIT** — `1.073` B | `463fe7bbd44e` | 3 | `2026-10-09` | `main` | North America |
+| [`YadlaMani/wisk`](https://github.com/YadlaMani/wisk) | 🟢 **MIT** — `1.085` B | `9b41af17c5c0` | 6 | `2026-10-11` | `main` | APAC |
+| [`anon-aadhaar/anon-digilocker`](https://github.com/anon-aadhaar/anon-digilocker) | 🟢 **MIT** — `1.076` B | `edc6e4526199` | 7 | ⚠️ `2024-08-16` | `main` | APAC |
+| [`PvMDragonic/graduacoes-scraper`](https://github.com/PvMDragonic/graduacoes-scraper) | 🟢 **Apache-2.0** — `11.357` B | `c71d239df917` | 0 | `2026-11-25` | `main` | LATAM |
+
+🔴 **Dos ausencias de licencia PROBADAS, no inferidas** (ramas obtenidas con `ls-remote`, luego sondeo de variantes de nombre sobre la rama que realmente existe):
+- [`EQAR/deqar2ctdl`](https://github.com/EQAR/deqar2ctdl) — *"QA Actions Pilot (DEQAR x Credential Engine)"*. Única rama: `main`. **12/12 variantes de nombre → 404.** **SIN CONCESIÓN.**
+- [`luvanz-code/revalida`](https://github.com/luvanz-code/revalida) — *"Aplicação web para revalidação de diplomas de graduação estrangeiros"*. Única rama: `main`. **8/8 variantes → 404.** **SIN CONCESIÓN.**
+
+🔴 **★★★ EL HALLAZGO DE LICENCIA DEL PASE, Y ES UNA FORMA NUEVA PARA ESTA FLOTA: DOS FICHEROS DE LICENCIA VÁLIDOS CON CONCESIONES DISTINTAS EN EL MISMO REPO, Y LA API PUBLICA EL PERMISIVO.** `emrex-eu/elmo-schemas` lleva **`LICENSE` = MIT** (`1.061` B, `c0d72c9b75d3`, *"MIT License"*) **y `LICENSE.txt` = EUPL-1.2** (`13.793` B, `49f835998322`, *"EUROPEAN UNION PUBLIC LICENCE v. 1.2 — EUPL © the European Union 2007, 2016"*). La API de GitHub reporta **`MIT` y nada más**. ⚠️ **Y el contexto agrava el problema: el resto de la organización `emrex-eu` es EUPL-1.2 de forma uniforme (`standard`, `glossary`, `elmo-pesc`, `emrex-gateway`, `SMP`, `implementation-guide`, `emp-mockup`, `presentations`, `demos` — nueve de nueve). El MIT es LA ANOMALÍA, y es precisamente la anomalía que la API expone.** ⇒ 🔴 **MIT permite derivado propietario; EUPL-1.2 es recíproca. Para un integrador las dos concesiones NO son intercambiables. **NO SE PUEDE CITAR LA LICENCIA DE ESTE REPO COMO «MIT» A PARTIR DE ESTA KB NI DE LA API.** Queda registrado como conflicto sin resolver, NO promediado, y la Receta `P560` dice qué hacer en su lugar.** ⇒ **Distinto de `NOASSERTION` (que `education p26` y `technology p25` probaron que NO informa en ninguna dirección): aquí la etiqueta es POSITIVA, CONCRETA Y VERIFICABLE EN EL FICHERO QUE NOMBRA — y sigue siendo incompleta.**
+
+⚠️ **★★ TRAMPA DE RAMA QUE COSTÓ UN SONDEO FALLIDO Y SE PUBLICA PARA QUE NADIE LA REPITA: la organización `erasmus-without-paper` NO TIENE `main` NI `master` en sus repos de especificación.** Cada repo de spec apunta por defecto a una rama `stable-vN` **y N DIFIERE POR REPO** (`ewp-specs-api-iias` → `stable-v7`; `ewp-specs-api-imobility-tors` → `stable-v3`, cuyas únicas ramas son `stable-v1`, `stable-v2`, `stable-v3`; `ewp-specs-api-omobilities` → `stable-v3`; `ewp-specs-management` → `stable-v1`). **Mi primer sondeo de `imobility-tors` usó `stable-v7` y devolvió `404` en las seis variantes; leído como «sin licencia» habría sido FALSO — sobre `stable-v3` el `LICENSE` existe y son `1.184` B de MIT.** ⚠️ **Y `emrex-eu/elmo-schemas` apunta por defecto a `v2.1.2`, un nombre de VERSIÓN.** ⇒ 🔴 **REGLA: en este plano, `ls-remote --heads` ANTES de cualquier `raw.githubusercontent.com`. Un `404` sobre una rama supuesta no es una ausencia de licencia; es una ausencia de rama.**
+
+🟢 **Banda MIT, duodécima industria consecutiva: siete lecturas en `1.061`–`1.184` B.** `education p26` tenía la banda en `1.048`–`1.183`; **el `1.184` de los dos repos de EWP eleva el techo registrado en UN byte**, y la banda queda en `1.048`–`1.184` = **`136` B de ancho ⇒ SIGUE SIENDO RUIDO**. 🔴 **Y el Apache cierra una pregunta que `education p26` dejó abierta: ese pase midió `11.357` B / `c71d239df917` y lo contrastó contra el `11.358` B / `cfc7749b96f6` de `technology p25`, a un byte, y no pudo descartar que fuera artefacto de normalizador entre pases. **Este pase mide LAS DOS EN EL MISMO BUCLE Y CON EL MISMO NORMALIZADOR: `PvMDragonic/graduacoes-scraper` = `11.357` B `c71d239df917` y `ChelseaKR/ctdl-validate` = `11.358` B `cfc7749b96f6`.** ⇒ **LA DIVISIÓN DE UN BYTE EN APACHE-2.0 ES UNA POBLACIÓN REAL DE DOS VARIANTES, NO UN ARTEFACTO DE MEDICIÓN. PREGUNTA CERRADA.** 🟡 **Primera lectura de EUPL-1.2 de este árbol: `13.793` B / `49f835998322`, idéntica en tres ficheros de dos repos distintos.**

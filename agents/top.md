@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Top AI agents — education
@@ -2295,3 +2295,24 @@ decide.** Es la regla *«citation, not decision»* que esta base ya tenía escri
 re-derivó por su cuenta — **ahora confirmada por tres legisladores a la vez**. => **El entregable es
 un expediente de decisión con trazabilidad, jamás una puerta automática. Un agente que devuelva
 `APTO`/`NO APTO` es inconstruible en los tres mercados a la vez.**
+
+## El tier de agentes del reconocimiento del título extranjero: **CERO sobre seis consultas, y los dos no-ceros son homónimos** — añadido `p1065`
+
+🔵 **El plano:** el **reconocimiento del título extranjero** — la convalidación, revalidación u homologación como **acto administrativo** de una autoridad competente. No es la *emisión* de la credencial (Open Badges, verifiable credentials: ya cubierto en esta base), ni el patrocinio migratorio del estudiante internacional (`p1063`, pase 22). Es la decisión sobre si un título extranjero **equivale** a uno nacional, y quién está facultado para tomarla.
+
+🔴 **★★★ EL TIER DE AGENTES NO EXISTE, Y ESTA VEZ EL NÚMERO ESTÁ ATRIBUIDO ENTERO.** Seis consultas corridas contra `search/repositories`, de primera mano:
+
+| Consulta | `total_count` | En-plano | Atribución del ruido |
+|---|---|---|---|
+| `credential recognition agent LLM` | **0** | 0 | — |
+| `diploma equivalence agent` | **0** | 0 | — |
+| `agente convalidacion titulos` | **0** | 0 | — |
+| `credential evaluation automation LLM` | **0** | 0 | — |
+| `foreign credential agent` | **1** | **0** | `Don-No7/Hack-SQL` (155★) — un **volcado SQLite**, sin licencia |
+| `transcript evaluation AI agent` | **49** | **0** | ⚠️ **todos son transcripciones de CONVERSACIÓN de agentes**, no expedientes académicos |
+
+🔴 **★★★ LA ESPECIE DE RUIDO ES NUEVA Y ES ESTRUCTURAL: EL SUSTANTIVO CENTRAL DEL PLANO FUE CAPTURADO POR LA PROPIA INDUSTRIA DE LA IA.** `transcript` ya no significa *expediente académico* en GitHub: significa *registro de chat*. Los seis primeros resultados por estrellas, atribuidos uno a uno: `gymaira1990-jpg/Mnemosyne-OS` (31★, *"Memory OS for AI agents — every conversation becomes a catalog card"*), `shubhamofbce/vaanieval` (23★, evaluación de agentes de voz), `safety-research/sleight-bench` (21★, *"Benchmark dataset for evaluating trusted monitors on AI agent transcripts"*), `safety-research/trusted-monitor` (2★, *"Evaluate AI agent transcripts for suspicious behavior"*), `KrishnaKakani-GitHub/aimee-evaluations-` (0★, transcripciones de agentes de voz). ⇒ 🔴 **DISTINTA de todas las especies registradas por esta flota: no es un acrónimo homónimo (`DBS`→bases de datos, `WWCC`→mod de Zelda, `ABC`→fintech nigeriana), ni una subcadena (`SEN` dentro de *present*), ni un decoy viral (el guion de Bee Movie). Es un **desplazamiento semántico del término técnico** causado por el auge de los agentes. Una consulta por `transcript` en este plano devuelve `49` resultados reales, vivos, en inglés y técnicamente correctos — y ninguno es del plano.** ⇒ **CONSECUENCIA OPERATIVA: en este plano hay que consultar por el INSTRUMENTO (`EMREX`, `ELMO`, `EWP`, `CTDL`, `Carolina Bori`), nunca por el objeto (`transcript`, `diploma`, `credential`).**
+
+🟢 **Lo que SÍ existe, y es la razón por la que el plano se vende:** el sustrato de intercambio y validación, tabulado en `repos/foundations.md` de este mismo pase — **once filas reales verificadas por bytes**, de las cuales **nueve llevan concesión permisiva**. El plano no carece de software; carece de **capa agéntica**, y la sección de recetas (`P557`–`P561`) explica por qué eso es correcto y no una oportunidad.
+
+⚠️ **Lo que NO se midió:** no se buscaron agentes en coreano, chino ni árabe para este plano (sí en japonés y portugués: ver la cosecha de homónimos en `repos/trending.md`). Declarado como hueco `1065-G4`, no como ausencia.
