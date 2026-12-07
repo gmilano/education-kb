@@ -2561,3 +2561,37 @@ un solo cliente abierto en el mundo**.
 
 🔵 **`grant188` (`head -188 LICENSE | sha256sum`) entra como instrumento de la flota a partir de este pase.** `e0db33bdbd47` identifica la concesión Apache-2.0 canónica **con independencia del tamaño del fichero**, porque el apéndice de Apache está hecho para rellenarse. **Tres de las cuatro Apache de esta tabla tienen tamaños distintos (`11.343`, `11.350`, `11.352`) y la MISMA concesión.** Ver `repos/trending.md` de este pase para la aritmética cerrada al byte.
 
+
+## El sustrato del seguro obligatorio: **el deber es DOCUMENTAL (un certificado con una vigencia y un importe), así que el sustrato es el de PARSEO + el sistema de registro del centro — `9` filas reales, y DOS de las cinco plataformas del sector tienen la concesión ROTA**
+
+🔵 **Pase 31 (`p1069`, 2026-12-07).** El plano no tiene plataforma propia (ver `verticals/solutions.md`). **Aplicada la regla de `p1067`:** cuando el plano no tiene software propio, se mide el sustrato de la estantería adyacente **y el sistema de registro al que el deber tendría que colgarse**. Todo medido hoy, de primera mano: ESTADO HTTP + BYTES CRUDOS + `sha256` + `grant188`, y existencia por `git ls-remote` (**9 de 9 VIVAS**).
+
+| Sustrato | Repo | Licencia (medida hoy) | Papel en el plano |
+|---|---|---|---|
+| **Moodle** | https://github.com/moodle/moodle | 🟢 **GPL-3.0** `COPYING.txt` · **35.147 B** · `sha256:8ceb4b9ee5ad` (idéntico en `main`, `master` y `MOODLE_405_STABLE`) | El LMS más desplegado del mundo. ⚠️ **Copyleft fuerte: sustrato, no base de producto cerrado.** 🔴 **Invisible a 16 sondas por el NOMBRE del fichero — ver `1069-R1`.** |
+| **Gibbon** | https://github.com/GibbonEdu/core | ⚠️ **GPL-3.0** `main/LICENSE` · **35.121 B** · `sha256:93178a43d6d3` | Plataforma de gestión escolar. **El sistema de registro natural para una póliza con vigencia.** |
+| **OpenEduCat** | https://github.com/openeducat/openeducat_erp | 🔴 **LGPL-3.0 con DOS REFERENCIAS ROTAS** `master/LICENSE` · **8.241 B** / 178 líneas · `sha256:528f84036800` | ERP de universidad/colegio sobre Odoo. **Ver el aviso de abajo: la concesión está INCOMPLETA tal como se distribuye.** |
+| **openIMIS** | https://github.com/openimis/openimis-dist_dkr | 🔴 **AGPL-3.0 POR REFERENCIA + CLÁUSULA DE FORO** `main/LICENSE.md` · **1.852 B** · `sha256:aaff36f690e0` | **El análogo funcional más cercano que existe: gestión de esquemas de SEGURO.** Pero es de SALUD, no de educación. Ver abajo. |
+| **Frappe Education** | https://github.com/frappe/education | 🔴 **«GPL-3.0» EN 19 BYTES** `master/license.txt` · **19 B** · `sha256:1fcecf395312` (idéntico en `develop`) | Módulo educativo sobre Frappe. **El fichero existe, se llama bien, y no contiene concesión.** |
+| **coi-lint** | https://github.com/AagamS06/coi-lint | 🟢 **MIT** · 1.067 B · `sha256:9a6a637367af` | 🟢 **La única pieza PERMISIVA que hace el verbo del plano: validar un certificado contra un requisito.** |
+| **ohs-document-parser** | https://github.com/stuartclark-ml/ohs-document-parser | 🟢 **MIT** · 1.088 B · `sha256:b760a3449a54` | 🟢 Extracción permisiva de documentos regulatorios. **El tier de ingesta.** |
+| **OpenMAIC** | https://github.com/THU-MAIC/OpenMAIC | 🟢 **MIT** `main/LICENSE` · **1.065 B** · `sha256:ba2525637432` | 45.911★, push **hoy**. Aula multiagente. **El artefacto educativo grande y limpio del pase.** |
+| **DeepTutor** | https://github.com/HKUDS/DeepTutor | 🔴 **Apache-2.0 CON EL CUERPO MUTADO** · 11.408 B · `sha256:cd2f54e1e506` · `grant188:c12eff27e96e` | 66.034★. **El repositorio educativo más estrellado que ha medido este árbol, y NO es Apache-2.0 canónico. Detalle y `diff` en `repos/trending.md`.** |
+
+### 🔴 `openeducat/openeducat_erp`: una licencia que MIENTE SOBRE SU PROPIO CONTENIDO, y es el ejemplar más limpio del pase
+
+**Medido, no inferido.** El fichero dice en su encabezado:
+> *«OpenEduCat is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3 (LGPLv3), as included below. **Since the LGPL is a set of additional permissions on top of the GPL, the text of the GPL is included at the bottom as well.**»*
+
+**Y a 8.241 B / 178 líneas eso es IMPOSIBLE, así que lo conté:** `grep -c "GNU GENERAL PUBLIC LICENSE"` → **`0`**. `grep -c "TERMS AND CONDITIONS"` → **`0`**. **El fichero termina en el párrafo del *proxy* de la LGPL: no hay GPL al final.** Y la segunda referencia también está rota: el encabezado remite a *«please see the COPYRIGHT file»* y **ese fichero devuelve `404`.**
+⇒ 🔴 **La LGPL-3.0 es, por su propia construcción, un conjunto de permisos ADICIONALES sobre la GPL-3.0, a la que incorpora por referencia. ⇒ TAL COMO SE DISTRIBUYE, NO SE PUEDEN DETERMINAR LOS DERECHOS LEYENDO ESTE FICHERO: falta la licencia base sobre la que se construye la concesión.** **DOS referencias internas rotas en el mismo fichero, en una plataforma que se anuncia como ERP para universidades y colegios. PREGUNTA DE ABOGADO, ABIERTA.**
+
+### 🔴 `openIMIS`: CONFIRMADA DE PRIMERA MANO la «cláusula de Berna» que la flota traía de oídas — y es un RIDER DE FORO sobre un copyleft de red
+
+**Leído ÍNTEGRO (1.852 B — corto, así que se lee entero, por la ley de `travel 44`).** El fichero (a) concede **AGPL v3 SÓLO POR REFERENCIA** (*«see the GNU AGPL v3 License for more details www.gnu.org»*) **sin incluir el texto**; (b) reitera descargo de garantía y limitación de responsabilidad; (c) abre con ***«The program users must agree to the following terms»*** —y la AGPL **no exige aceptación del usuario**, así que esa formulación la empuja hacia un EULA—; y (d) cierra con:
+> *«In case of dispute arising out or in relation to the use of the program, it is subject to the public law of **Switzerland**. The place of jurisdiction is **Berne**.»*
+
+⇒ ★★ **CUARTA INDUSTRIA DE LA FLOTA CON UN RIDER SOBRE UNA CONCESIÓN COPYLEFT, y la especie es ELECCIÓN DE LEY Y FORO.** Misma forma que el rider de marca de Cyberismo sobre AGPL-3.0 (`technology p29`) y que el rider sobre MIT de `p1068` (`T188`): **una condición añadida a un texto cuyo §7 limita precisamente las condiciones añadidas.**
+⇒ 🔴 **Y EN ESTE PLANO LA IRONÍA ES MEDIBLE Y VALE DINERO: la única plataforma abierta del mundo que gestiona esquemas de SEGURO asigna su propio riesgo legal POR CONTRATO, eligiendo foro en Berna.** Para un encargo LATAM o APAC, **litigar en Suiza no es una cláusula de estilo: es el coste del remedio.** **Se marca como bloqueo comercial declarado, no como detalle.**
+
+⚠️ **CONTADO Y DICHO SIN REDONDEAR: de las CINCO plataformas del sector que medí, DOS tienen la concesión defectuosa (`OpenEduCat`, `Frappe Education`), UNA lleva rider de foro (`openIMIS`) y DOS son copyleft limpio (`Moodle`, `Gibbon`). CERO son permisivas.** El sector no ofrece base permisiva de plataforma; **lo permisivo del plano son las dos piezas de PARSEO de 1 KB.**

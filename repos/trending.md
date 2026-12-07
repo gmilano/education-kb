@@ -4,6 +4,42 @@ region: Global
 updated: 2026-12-07
 ---
 
+## `2026-12-07` (p1069) — **🔴 EL HALLAZGO DEL PASE Y ES DE CADENA DE SUMINISTRO: un repositorio de `66.034★` embarca una Apache-2.0 CON EL CUERPO EDITADO EN TRES SITIOS —uno dentro de la cláusula de REDISTRIBUCIÓN— y la MUTACIÓN YA SE PROPAGÓ a un segundo dueño byte a byte. GitHub sigue diciendo `Apache-2.0` en los dos.**
+
+🔵 **Pase 31 (`p1069`, 2026-12-07).** Barrido de lo que se movió esta semana en educación, **más** el sustrato del plano del seguro obligatorio (ver `agents/top.md`). **Todo lo de abajo es de PRIMERA MANO: `total_count` de `search/repositories`, existencia por `git ls-remote`, y cada concesión por ESTADO HTTP + BYTES CRUDOS + `sha256` + `grant188`.**
+
+### 🔴 `HKUDS/DeepTutor` — la Apache-2.0 MUTADA, y la enmienda `1068-R1` es lo único que lo cazó
+
+**`66.034★`, push `2026-12-06`, `main/LICENSE` = `11.408 B` · `sha256:cd2f54e1e506` · `grant188:c12eff27e96e`.** El canónico de la flota es **`11.357 B` · `sha256:c71d239df917` · `grant188:e0db33bdbd47`** (control positivo reproducido hoy contra `apache/.github`: **EXACTO**).
+
+⚠️ **`+51 B` es exactamente el desvío que un curador descuidado descarta como «el apéndice, que Apache MANDA rellenar».** `grant188` dijo que no. **Y `1068-R1` ordena que un fallo de `grant188` significa «LÉELO», no «está modificada» — así que lo leí, y el `diff` contra el canónico da CINCO diferencias, TRES de ellas DENTRO DEL CUERPO OPERATIVO:**
+
+| # | Dónde | Canónico | `DeepTutor` | Lectura |
+|---|---|---|---|---|
+| 1 | §1 *Definiciones* («Contribution») | `submitted to Licensor` | `submitted to **the** Licensor` | 🟢 Gramatical. Inerte. |
+| 2 | §1 *Definiciones* («Contributor») | `received by Licensor` | `received by **the** Licensor` | 🟢 Gramatical. Inerte. |
+| 3 | 🔴 **§4 *Redistribution*, manejo del fichero `NOTICE`** | `excluding **those** notices that do not` | `excluding **any** notices that do not` | 🔴 **SUSTANTIVA. `those` → `any` AMPLÍA lo que un redistribuidor puede eliminar del `NOTICE`. Es un cambio en una OBLIGACIÓN DE REDISTRIBUCIÓN.** |
+| 4 | Apéndice («How to apply») | *«We also recommend that a file or class name and description of purpose be included…»* | *«Please also get an **"Alarm or alarm"** copyright header … (**Alarm** is the umbrella trademark for a collection of Open Source projects)»* | 🔴 **TEXTO DESTROZADO. Nombra una marca paraguas, «Alarm», que NO TIENE NADA QUE VER con el proyecto. Tiene la forma de un buscar-y-reemplazar mal hecho.** |
+| 5 | Apéndice, línea de copyright | `Copyright [yyyy] [name of copyright owner]` | `Copyright 2025 Data Intelligence Lab, The University of Hong Kong` | 🟢 Relleno legítimo y esperado. ⚠️ Dice **2025** con push de **2026-12-06**. |
+
+⇒ 🔴 **Y AHORA LO QUE CONVIERTE ESTO EN UN HALLAZGO DE CADENA DE SUMINISTRO Y NO EN UNA ANÉCDOTA: LA MUTACIÓN SE PROPAGÓ, Y LO MEDÍ.** **`3yangyang9/DeepTutor-AILearning` (`352★`, OTRO DUEÑO, plataforma multiinquilino en chino para academias presenciales) mide `11.408 B` · `grant188:c12eff27e96e` — IDÉNTICO — y el marcador `Alarm` aparece DOS VECES.** Control: los otros repos de `HKUDS` **no** la llevan (`LightRAG` MIT `1.070 B`, `AutoAgent` MIT `1.095 B`), **así que no es una plantilla de la organización: es el linaje de `DeepTutor`.**
+⇒ ★★★ **LEY: UN TEXTO DE LICENCIA DEFECTUOSO ES UN ARTEFACTO DE CADENA DE SUMINISTRO. Se bifurca con el código, el defecto viaja con la copia, y el clasificador sigue diciendo `Apache-2.0` en cada eslabón.** **Primera vez que esta KB demuestra la MISMA concesión no canónica en DOS dueños independientes.**
+⇒ 🟢 **ACCIONABLE Y CARO DE IGNORAR: éste es el repositorio de educación MÁS ESTRELLADO que ha medido este árbol, y es el primero al que un estudio echaría mano. NO se puede tratar como Apache-2.0 estándar sin revisión legal, y la revisión hay que repetirla en cada fork.**
+
+### 🟢 Lo demás que se movió esta semana, verificado
+
+| Repo | ★ | Licencia (medida hoy) | Push | Qué es |
+|---|---|---|---|---|
+| https://github.com/THU-MAIC/OpenMAIC | 45.911 | 🟢 **MIT** `main/LICENSE` · **1.065 B** · `sha256:ba2525637432` | **2026-12-07 (hoy)** | *Open Multi-Agent Interactive Classroom*: aula multiagente inmersiva. **El artefacto educativo grande y PERMISIVO del pase, y el único limpio de los dos gigantes.** |
+| https://github.com/HKUDS/DeepTutor | 66.034 | 🔴 **Apache-2.0 MUTADA** · 11.408 B · `cd2f54e1e506` | 2026-12-06 | Tutoría personalizada «lifelong». **Ver la tabla de arriba antes de adoptarlo.** |
+| https://github.com/3yangyang9/DeepTutor-AILearning | 352 | 🔴 **Apache-2.0 MUTADA (idéntica)** · 11.408 B · `grant188:c12eff27e96e` | 2026-10-09 | Plataforma multiinquilino para academias presenciales (chino). **La prueba de la propagación.** |
+| https://github.com/THU-MAIC/dsh-openmaic | 149 | 🟢 **MIT** · 1.078 B · `grant188:1c78bffe1e04` | 2026-08-13 | `OpenMAIC` para *DeepSeek Harness*: aulas, diapositivas, widgets interactivos. |
+
+### 🔴 ENMIENDA DE PROTOCOLO `1069-R1`, Y CASI PUBLIQUÉ UN ABSURDO: **UNA AUSENCIA DE 16 SONDAS NO ES UNA AUSENCIA**
+
+**`moodle/moodle` —el LMS más desplegado del mundo— dio «SIN FICHERO DE LICENCIA» en 8 nombres × 2 ramas = 16 sondas.** Es falso, y es falso por el nombre: **la concesión está en `COPYING.txt` — `35.147 B` · `sha256:8ceb4b9ee5ad`, GPL-3.0, y REPRODUCE IDÉNTICA en las TRES ramas que sondeé (`main`, `master`, `MOODLE_405_STABLE`).**
+⇒ ⛔ **`COPYING.txt` y `license.txt` ENTRAN EN LA LISTA DE NOMBRES DEL PROTOCOLO DE LA FLOTA.** `1067-R1` añadió nombres, `1068-R2` movió el eje a la ubicación; **esto añade el caso más vergonzoso: el proyecto más grande del sector, invisible a 16 sondas.** **LEY: el número de sondas NO es la medida de una ausencia. La medida es si se leyó el MANIFIESTO y el `README`.**
+
 ## `2026-12-07` (p1068) — **La identidad byte a byte de Apache-2.0 era el instrumento EQUIVOCADO: el fichero lleva un APÉNDICE que Apache MANDA editar, así que hay que hashear la CONCESIÓN (líneas 1–188), no el fichero. Tres repos independientes lo confirman en un solo pase.**
 
 🔵 **Controles positivos de este pase, EXACTOS, así que mis bytes son directamente comparables con los de la flota:** `apache/.github` `LICENSE` = **`11.357 B` / `c71d239df917`** y `rust-lang/rust` `LICENSE-MIT` = **`1.068 B` / `b71bd43a069c`**. **Los dos reproducen la constante canónica al byte y al hash.**

@@ -6239,3 +6239,61 @@ restricción del dominio.**
 - 🟢 **Consecuencia comercial, y es la frase que va en la propuesta:** *«donde no hay garantía de entrada, el expediente de cierre es el ÚNICO activo que protege al estudiante — y por eso en EMEA y LATAM el trabajo de archivo no es administrativo, es la garantía misma.»*
 - ⚠️ **Y el error que este patrón evita:** vender el simulador de garantía (`P570`) en EMEA o LATAM. **No hay nada que simular porque no hay instrumento. Allí el entregable es el del pase 29, no el de éste.**
 
+
+## Pase 31 (`p1069`, 2026-12-07) — Recetas del plano del seguro obligatorio del proveedor educativo
+
+### P574 — El registro del requisito de cobertura: el entregable es una TABLA POR JURISDICCIÓN, no un producto de seguros *(nueva, pase 31 — la receta base del plano)*
+
+**El problema que resuelve.** El proveedor educativo sabe que tiene una póliza; **no sabe si la póliza satisface a SU jurisdicción.** Y nadie lo sabe, porque el requisito está en cuatro cuerpos de derecho distintos (`T192`) y ninguna plataforma del sector lo modela (`verticals/solutions.md`).
+
+**Cómo se arma, con las piezas medidas en este pase:**
+1. **Ingesta del certificado** — `AagamS06/coi-lint` (🟢 **MIT**, `1.067 B`, `sha256:9a6a637367af`): es lo único permisivo del mundo abierto que valida un COI **contra un requisito declarado**. Se adopta tal cual.
+2. **Extracción del documento** — `stuartclark-ml/ohs-document-parser` (🟢 **MIT**, `1.088 B`): pipeline permisivo de documentos regulatorios para los PDF de póliza.
+3. **El registro del requisito (ESTO ES LA IP DEL ESTUDIO, ~6 campos)** — `jurisdicción · norma citada · tipo de cobertura · importe mínimo · vigencia · prueba documental exigida`. Se siembra con lo medido aquí: Florida `1002.88` → `100.000 / 300.000 USD` + *coalition* como asegurado adicional; Argentina art. 1767 CCyC → importe **delegado** al regulador de seguros; Guanajuato → vigente desde **2026-02-05**, **importe aún sin fijar**; UK → *employers' liability* `5 M £` por EMPLEAR.
+4. **Acople al sistema de registro** — `GibbonEdu/core` (⚠️ **GPL-3.0**, `35.121 B`) **por API/plugin, NUNCA por fork** (ver el guardarraíl `P577`).
+5. **Salida**: semáforo por centro (`conforme` / `insuficiente` / `vencida en N días`) con la norma citada al lado de cada veredicto.
+
+⚠️ **Lo que esta receta NO hace, y hay que decirlo al vender: no dictamina.** El importe de Florida es de segunda mano (`T200`), el de Guanajuato **no existe todavía** y el de Argentina **lo fija otro organismo**. **Se vende el CÁLCULO y la TRAZA, no el dictamen** — es la misma línea que `P570` trazó para el *composite score*.
+
+### P575 — Argentina: la receta del art. 1767, donde el deber lo escribe el CIVILISTA y el importe lo fija el REGULADOR DE SEGUROS *(nueva, pase 31 — regional, LATAM)*
+
+**Por qué es su propia receta.** Es el único régimen medido donde **responsabilidad OBJETIVA** (eximente única: caso fortuito) **y deber de asegurar** están en el **código civil**, con el importe **delegado a la autoridad aseguradora**. ⇒ **Tres interlocutores para un solo deber.**
+
+1. **Determinar el ÁMBITO antes que nada**: el art. 1767 **EXCLUYE la educación superior y universitaria.** ⇒ **Primera pregunta al cliente: ¿qué niveles opera? Un grupo con colegio y universidad tiene el deber en el colegio y NO en la universidad.** Esto parte el alcance del encargo en dos y hay que presupuestarlo así.
+2. **Identificar al OBLIGADO**: el **titular** del establecimiento, persona humana o jurídica — **no el director ni el docente** (cuya responsabilidad es SUBJETIVA). ⇒ En un grupo con varias sociedades titulares, **el deber se mapea sociedad por sociedad.**
+3. **Traer el importe de la fuente correcta**: la Superintendencia de Seguros de la Nación, **no** el ministerio de educación. ⚠️ **No está medido en esta KB: es el primer trabajo del encargo.**
+4. **Prueba de suficiencia**: la doctrina advierte que **no basta una póliza que cubra un riesgo ínfimo.** ⇒ El entregable incluye un **test de suficiencia** del capital asegurado contra la exposición real del centro (matrícula, actividades, transporte).
+5. **Reutilizar `P574`** con `jurisdicción = AR`, y el campo `norma citada` apuntando al artículo, no a una resolución educativa.
+
+⚠️ **Y el contraste que se vende solo en una reunión regional: Brasil tiene la MISMA responsabilidad objetiva y NO manda asegurar.** ⇒ Para un grupo con operación en los dos países, **el riesgo es igual y el expediente no.**
+
+### P576 — EMEA: la receta de la puerta de atrás — el deber no llega por la ley educativa, llega por la LICENCIA MUNICIPAL y por EMPLEAR *(nueva, pase 31 — regional, EMEA)*
+
+**La premisa, medida:** en EMEA **no se localizó ningún estatuto educativo** que obligue a un centro privado a tener RC o cobertura de *safeguarding*. `KCSIE 2026` impone deberes de protección **y ningún seguro**; el **RD 132/2010** español no menciona ninguno; y el **Gobierno de Asturias declara por escrito que la normativa vigente no impone esas pólizas**.
+
+1. **Buscar el deber donde SÍ está**: (a) ***employers' liability*** en UK — **obligatorio al emplear a alguien, mínimo `5 M £`**, y un colegio emplea; (b) **la licencia municipal de actividad / declaración responsable** en España, que es donde el ayuntamiento suele exigir la póliza de RC del local.
+2. **Tratar los importes de corredor como lo que son**: `5–10 M £` (*prep*), `10–25 M £` (*senior*) en UK y `150.000–600.000 €` en España son **guías COMERCIALES, no mínimos legales**. ⚠️ **Nunca entran en un SOW como obligación.**
+3. **Mapear el deber CONTRACTUAL, que en esta región pesa más que el regulatorio**: los contratos de comisionamiento de la autoridad local **sí** fijan límites de RC. ⇒ **El cliente no cumple una norma: cumple un PLIEGO.** Eso cambia el comprador (contratación, no *compliance*) y el entregable (matriz contrato-por-contrato).
+4. **Revisar la base temporal de la póliza**: la advertencia de *«claims made and reported»* **sin cobertura retroactiva** es el riesgo real en cobertura de abuso, donde el siniestro aparece años después. ⇒ **Ítem de revisión obligatorio en el expediente.**
+5. **Dejar escrito el CONFLICTO, no promediarlo**: una correduría sostiene que la LOE y normas autonómicas **exigen** RC; otra que es **opcional**; Cataluña se cita como obligatoria y **no se localizó la norma**; Madrid vía **Decreto 84/2019**, **sin confirmar**. ⇒ **Se entrega como registro de incertidumbre con la fuente al lado.**
+
+### P577 — 🛡️ La receta que evita el incidente: NUNCA clasificar una licencia por lo que dice la API, ni por el tamaño del fichero — el portón `DeepTutor` *(nueva, pase 31 — guardarraíl)*
+
+**El incidente que evita, y casi ocurre en este pase.** Un estudio busca sustrato educativo, encuentra `HKUDS/DeepTutor` (**66.034★**, el más estrellado del sector), lee `Apache-2.0` en la API, ve `11.408 B` (`+51 B` sobre el canónico), lo descarta como «apéndice rellenado» y lo mete en un entregable. **El fichero tiene el CUERPO editado en tres sitios, uno en §4 *Redistribution*, y el defecto YA se propagó a otro dueño byte a byte (`T194`).**
+
+**El portón, en el orden en que falla:**
+1. **`sha256` + bytes** del fichero servido. Si no coincide con la constante canónica → **no concluir nada todavía.**
+2. **`grant188`** (`head -188 | sha256sum`) para Apache-2.0: canónico `e0db33bdbd47`. **Un fallo significa «LÉELO», no «está modificada»** (`1068-R1`). ⚠️ **Y por `T195`: en ficheros de menos de 188 líneas `grant188` DEGENERA al hash del fichero y NO AVISA — no sirve para MIT/BSD.**
+3. **`diff` contra el canónico.** Es el único paso que distingue *apéndice rellenado* (legítimo) de *cuerpo editado* (bloqueo). **Clasificar las diferencias en inertes / sustantivas / destrozadas.**
+4. **Si el fichero no aparece, NO declarar ausencia**: añadir `COPYING.txt` y `license.txt` a los nombres (`1069-R1`, el caso Moodle) y **leer el manifiesto de empaquetado y la sección `License` del `README`** (`1068-R2`, el caso `coi-validator`).
+5. **Si existe fichero, comprobar que CONTIENE una concesión** (`T193`): `grep` de los marcadores de la licencia que dice ser. **Un `license.txt` de 19 B es un puntero; un LGPL de 8 KB que promete la GPL «al final» no la tiene.**
+6. **Si hay texto añadido después de conceder, leerlo entero** — ahí viven el foro de Berna de `openIMIS` y el rider de marca de Cyberismo.
+7. **Y en cada FORK, repetir el portón.** `T194` demuestra que el defecto viaja con la copia mientras el clasificador sigue diciendo `Apache-2.0`.
+
+⇒ 🟢 **Coste: siete comprobaciones automatizables. Evita: entregar al cliente un componente de `66.034★` cuya cláusula de redistribución no es la que el SOW declara.**
+
+### Pattern 28 — «El deber de asegurar no vive en la ley educativa: vive en cuatro cuerpos de derecho distintos, y el asesor cambia en cada región» — añadido `p1069`
+
+**Tres pases, tres vértices, y ahora el patrón está cerrado:** `p1068` midió lo que se exige al **ENTRAR** (garantía financiera), `p1067` lo que se exige al **SALIR** (el cierre), y `p1069` el riesgo **DURANTE** la operación (el seguro). **Los tres recaen sobre el MISMO obligado —el titular del centro— y los tres se compran en despachos distintos.**
+🔵 **Lo que este vértice añade y los otros dos no tenían: el deber se sale del derecho educativo.** La entrada y la salida se regulan con instrumentos educativos (acreditación, registro, *teach-out*). **El seguro no**: es código civil en LATAM, derecho laboral y ordenanza municipal en EMEA, mutual voluntaria en APAC y —sólo— estatuto educativo en North America.
+⇒ **Para el estudio eso tiene una consecuencia operativa y una comercial.** Operativa: **el cribado por vocabulario educativo NO encuentra este plano** (el censo de esta KB decía `26` y el plano estaba en cero). Comercial: **es el único de los tres vértices donde el entregable portable es un MODELO DE DATOS y el dictamen es irreductiblemente local.**

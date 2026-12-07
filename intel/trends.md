@@ -4602,3 +4602,77 @@ curl: (56) CONNECT tunnel failed, response 403
 ⇒ 🟢 **Comercialmente eso parte el encargo en dos y mejora la oferta: hay un trabajo que hay que tener hecho ANTES de la publicación y otro que tiene una ventana de tres meses DESPUÉS. Se puede vender en dos fases con fechas distintas.**
 ⚠️ **Por la regla heredada de `technology p29`: ésta es la comprobación 1 de 2. Si en el pase 31 sigue sin publicarse, se anota la fecha y NO se renomina más.**
 
+
+## Pase 31 (`p1069`, 2026-12-07) — el plano del SEGURO OBLIGATORIO del proveedor educativo: el tercer vértice, y el primero cuyo deber NO vive en la ley educativa
+
+### T192 — ★★★ El mismo riesgo está alojado en CUATRO CUERPOS DE DERECHO DISTINTOS, y sólo UNO de los cuatro es derecho educativo
+
+**Es el hallazgo central del pase y es estructural, no anecdótico.** `p1068` (`T184`) encontró que el mismo riesgo se **TARIFA** de cinco maneras. Este pase encuentra algo distinto y peor para quien busca: **el mismo deber está ESCRITO en cuatro sitios del ordenamiento según la región, y la vocabulario educativo sólo alcanza uno.**
+
+| Región | Dónde vive el deber | Forma del deber | ¿Lo encuentra una búsqueda con vocabulario educativo? |
+|---|---|---|---|
+| **North America** | 🟢 **Derecho EDUCATIVO** (estatuto estatal y contrato del autorizador) | **CIFRA EXPLÍCITA**: Florida `1002.88` (2026) exige RC con mínimo **`100.000 USD` por siniestro / `300.000 USD` agregado** y que la *coalition* figure como **asegurado adicional** | ✅ **Sí** |
+| **EMEA** | 🔴 **Derecho LABORAL + ORDENANZA MUNICIPAL** | *Employers' liability* obligatorio en UK (mínimo **`5 M £`**) por EMPLEAR, no por enseñar; en España el requisito operativo llega por la **licencia municipal de actividad** | ❌ **No** |
+| **LATAM** | 🔴 **CÓDIGO CIVIL** | Argentina **art. 1767 CCyC** (Ley 26.994): responsabilidad **OBJETIVA** y deber de contratar seguro **con el importe delegado a la autoridad de SEGUROS** | ❌ **No** |
+| **APAC** | 🔴 **ESQUEMA MUTUAL VOLUNTARIO** | Japón: *Gakkensai* / *Futaibaiseki* de **JEES**, producto de grupo para centros **miembros adherentes**, ejercicio 2026 desde **2026-04-01**. Singapur: *Educators Liability* **explícitamente NO obligatorio** | ❌ **No** |
+
+⇒ 🔴 **CONSECUENCIA METODOLÓGICA, Y EXPLICA EL CENSO DE ESTA KB: `insurance` medía `26` apariciones y el plano estaba en CERO. No era una laguna de esfuerzo: era que en TRES de las cuatro regiones el deber NO SE ESCRIBE CON PALABRAS DE EDUCACIÓN.** Es la forma fuerte de `T189` (*«el vocabulario jurídico de un plano puede estar enteramente ocupado»*): aquí **no está ocupado, está en OTRO CÓDIGO.**
+⇒ 🟢 **CONSECUENCIA COMERCIAL, Y ES LA QUE SE FACTURA: el OBLIGADO es el mismo en las cuatro regiones (el titular del centro), pero el ASESOR es distinto en cada una** — regulador educativo en NA, abogado laboralista y ayuntamiento en EMEA, civilista y Superintendencia de Seguros en LATAM, y una mutual sectorial en APAC. ⇒ **El encargo NO se puede plantillar por región desde un solo régimen. Lo único portable es el MODELO DE DATOS del requisito; el dictamen es local siempre.**
+
+### T193 — ★★★ El FICHERO de licencia y la CONCESIÓN de licencia son objetos distintos: CINCO ejemplares de concesión sin texto
+
+**`1068-R1` enseñó a hashear la concesión y no el fichero. Este pase encuentra el caso más duro: a veces NO HAY CONCESIÓN EN EL FICHERO QUE HASHEAR.** Cinco ejemplares, cuatro medidos hoy de primera mano y uno heredado:
+
+| Ejemplar | Lo que hay | Por qué no es una concesión |
+|---|---|---|
+| `theonlyoneH/coi-validator` | `README` declara **MIT dos veces** (insignia + `## License`) y remite a *«the LICENSE file»* | 🔴 **El fichero NO EXISTE** (16 sondas). **Referencia ROTA.** Y la MIT exige distribuir el aviso: **no hay aviso ni titular nombrado.** |
+| `frappe/education` | `master/license.txt`, **19 B**: `License: GNU GPL V3` | 🔴 **Un PUNTERO.** La GPL exige distribuir el texto completo; 19 B no lo hacen. Idéntico en `develop`. |
+| `openeducat/openeducat_erp` | LICENSE de 8.241 B que **afirma** incluir la GPL *«at the bottom»* y remite a un `COPYRIGHT` | 🔴 **`grep` de «GNU GENERAL PUBLIC LICENSE» → `0`. El `COPYRIGHT` → `404`. DOS referencias rotas.** |
+| `openimis/openimis-dist_dkr` | 1.852 B: AGPL v3 **por referencia a `www.gnu.org`** + descargo + **foro en Berna** | 🟡 Concede por referencia, **pero AÑADE condiciones** (aceptación del usuario, ley y foro suizos). |
+| `LibraryOfCongress/bagit-python` *(heredado, `1068-G3`)* | `pyproject.toml` `"License :: Public Domain"` + insignia `cc0` | 🟢 **Válida**: CC0 se incorpora por referencia a una URL canónica, y hay **dos declaraciones concordantes.** |
+
+⇒ ★★★ **LEY: un fichero puede EXISTIR, llamarse correctamente, ser hallado por todas las sondas y NO CONTENER UNA CONCESIÓN.** Los bytes y el `sha256` identifican el **FICHERO**; sólo la LECTURA identifica la **CONCESIÓN**.
+⇒ 🔵 **Y la gradación importa porque decide si se puede adoptar:** `bagit-python` es **adoptable** (referencia a texto canónico estable); `openimis` es **adoptable con riesgo declarado**; `frappe/education` y `coi-validator` son **preguntas de abogado**; `openeducat` es **el peor**, porque la referencia rota es a la licencia BASE sobre la que se construye la suya.
+
+### T194 — ★★★ Un texto de licencia defectuoso es un artefacto de CADENA DE SUMINISTRO: la misma Apache-2.0 mutada en DOS dueños, `66.034★` y `352★`
+
+**Medido hoy con `diff` contra el canónico.** `HKUDS/DeepTutor` (**66.034★**, el repositorio educativo más estrellado que ha medido este árbol) embarca `11.408 B` / `sha256:cd2f54e1e506` / `grant188:c12eff27e96e` frente al canónico `11.357 B` / `c71d239df917` / `e0db33bdbd47`. **`+51 B`: exactamente el desvío que se descarta como «apéndice rellenado».** No lo es: **el CUERPO está editado en tres sitios**, y uno —`excluding those notices` → `excluding **any** notices`, en **§4 Redistribution**— **amplía lo que un redistribuidor puede eliminar del fichero `NOTICE`**. El apéndice, además, contiene una frase destrozada que invoca una marca paraguas llamada ***«Alarm»***, ajena al proyecto.
+⇒ 🔴 **Y LA PROPAGACIÓN ESTÁ MEDIDA: `3yangyang9/DeepTutor-AILearning` (`352★`, OTRO dueño) lleva los MISMOS `11.408 B`, el MISMO `grant188` y el marcador `Alarm` DOS VECES.** Control: los otros repos de `HKUDS` (`LightRAG`, `AutoAgent`) son MIT limpia, **así que no es plantilla de organización: es el LINAJE de `DeepTutor`.** **GitHub clasifica los dos como `Apache-2.0`.**
+⇒ ★★★ **LEY: el defecto se bifurca con el código. Cada fork hereda la concesión defectuosa y el clasificador sigue diciendo `Apache-2.0` en cada eslabón. Primera vez que esta KB demuestra la misma concesión no canónica en dos dueños independientes.**
+⇒ 🟢 **Y VINDICA `1068-R1` SIN MATICES: ni la API (`Apache-2.0`) ni el tamaño (`+51 B`) ni el `sha256` solo habrían dado la alarma. `grant188` la dio, y sólo la LECTURA la explicó.**
+
+### T195 — ★★ Límite del instrumento heredado, encontrado al usarlo: `grant188` DEGENERA EN SILENCIO en los ficheros cortos
+
+**En las cuatro concesiones cortas que medí hoy, `grant188 == sha256` del fichero entero** (`coi-lint`, `ai-coi-agent-v3`, `ohs-document-parser`, `OpenMAIC`): `head -188` de un fichero de 21 líneas **es el fichero**. ⇒ ⚠️ **`grant188` no avisa de que ha degenerado. En un MIT de 1 KB no aporta NADA sobre el `sha256`, y da una falsa sensación de haber aislado la concesión.**
+⇒ 🟢 **ENMIENDA `1069-R2`: `grant188` es un instrumento PARA APACHE-2.0 y para licencias con apéndice rellenable. Para MIT/BSD hay que leer la línea de copyright (fue así como se cazó la plantilla sin ejecutar de `Kababa-AI`), y para los copyleft largos comparar contra la constante canónica.** **Un instrumento aplicado fuera de su rango no da error: da un número que parece bueno.**
+
+### T196 — ★★ `1069-R1`: una ausencia de DIECISÉIS SONDAS no es una ausencia — casi publiqué que Moodle no tiene licencia
+
+**`moodle/moodle` dio «sin fichero de licencia» en 8 nombres × 2 ramas.** La concesión está en **`COPYING.txt`**: `35.147 B` / `sha256:8ceb4b9ee5ad`, GPL-3.0, **reproducida IDÉNTICA en `main`, `master` y `MOODLE_405_STABLE`**. `frappe/education`, igual, en `license.txt`.
+⇒ ⛔ **`COPYING.txt` y `license.txt` ENTRAN EN LA LISTA DE NOMBRES DEL PROTOCOLO DE LA FLOTA** (que ya traía `apache-2.0.LICENSE` de `technology p29` y la rama `develop`).
+⇒ ★★ **LEY, y es la lección incómoda del pase: el NÚMERO de sondas no mide una ausencia. La mide haber leído el MANIFIESTO y el `README`** (`1068-R2`, que este pase confirma por tercera vez). **Dieciséis sondas sobre el LMS más desplegado del mundo daban un falso negativo que se habría compilado como dato.**
+
+### T197 — ★★ LATAM se INVIERTE respecto del pase anterior, y la causa es dónde está escrito el deber
+
+**`p1068` midió LATAM como NIL en el plano de la garantía de entrada. En el plano del seguro, LATAM es la región MEJOR DOTADA del mundo** — y no por política pública, sino porque **el deber está en el CÓDIGO CIVIL**, que es más antiguo y más estable que cualquier norma educativa. Argentina **art. 1767 CCyC**: responsabilidad **OBJETIVA** del titular, eximente **ÚNICA** (caso fortuito), **deber expreso de contratar seguro**, e **importe delegado a la autoridad en materia aseguradora**. ⚠️ **Y excluye la educación SUPERIOR y universitaria: el deber tiene FRONTERA DE NIVEL.**
+⇒ 🔵 **Y el contraste con Brasil es el dato vendible, porque son dos regímenes casi idénticos con resultado opuesto: Brasil tiene la MISMA responsabilidad objetiva del centro por el alumno bajo su guarda (Código Civil) y NO añade el deber de asegurar.** No hay ley federal brasileña que obligue; **sólo lo exige la legislación estatal o municipal donde exista** (no localicé ninguna de 2026: **nil informado, no silencio**).
+⇒ ⇒ **Misma responsabilidad, mandato de seguro opuesto. El riesgo del cliente es idéntico y su obligación documental no lo es.**
+
+### T198 — ★★ Las dos especies de ruido de este plano, y una es la propia voz del curador
+
+**(a) 🔴 LA MÁS DIFÍCIL DE VER QUE HA ENCONTRADO ESTE ÁRBOL: el ancla del plano colisiona con una FIGURA RETÓRICA DE LA PROPIA KB.** De las `26` apariciones de `insurance`, **tres son metáfora de la casa** (*«cheap insurance»*, *«`Gap 508-B`'s insurance is bought»*). ⇒ **`DIN` era subcadena, `DSAR` homónimo triple, `open source steward` una moda de producto; esto es la KB hablándose a sí misma.** **REGLA: antes de declarar un plano saturado, comprobar si el término es parte del ESTILO DE LA CASA.**
+**(b) ★★ `school` NO selecciona instituciones educativas: selecciona DEBERES ESCOLARES.** `school insurance` → **113 repos, CERO del plano**: un *bookmarklet* de trucos con 182★, un banco, y **cinco trabajos de clase** (*«school project - insurance company management simulator»*, *«Insurance project for school modules avaliation»*, *«my graduate school project»*). Es la simétrica del *«trabajo de curso duplicado»* de `technology p29`: **allí el ruido eran seis copias de un trabajo; aquí el ancla misma del sector atrae el ruido estudiantil.**
+**(c)** `coi tracking` → **2.309 y es SUBCADENA DE `coin`**: 8 de 8 primeros son criptomonedas (`cointop` 4.381★ a la cabeza). ⛔ **SATURADOS Y RETIRADOS: `coi tracking`, `school insurance`, `insurance` sin atribuir.** 🟢 **LIMPIO Y ÚTIL: `professional indemnity` (7).**
+
+### T199 — ★ `C6` de la OfS: COMPROBACIÓN 2 DE 2, el «otoño de 2026» VENCIÓ, y queda RETIRADA de nominación
+
+**Cumplida la orden fechada de `T191`** (*«si en el pase 31 sigue sin publicarse, se anota la fecha y NO se renomina más»*). **Comprobado hoy, 2026-12-07: la decisión final NO está publicada.** La consulta cerró el **2026-07-09** (la OfS anotó el cierre el **2026-07-13**) y la decisión se prometió para *«autumn 2026»*. **El otoño de 2026 ha terminado y no hay decisión: el deslizamiento ya no es un riesgo, es un hecho fechado.**
+🟢 **Dos cosas NUEVAS que la comprobación sí trajo:** (a) **la estructura de DOS fechas queda CORROBORADA por fuente independiente** — la condición entra en vigor **al publicarse** y los **requisitos de publicación tres meses después**; (b) **`C6` SUSTITUYE a `C1` (derecho del consumidor) y a `C3` (planes de protección del estudiante) por un deber único**, y el órgano del sector privado **celebró expresamente «the removal of standalone student protection plans»**. ⇒ 🔵 **Eso ATA este plano con el de `p1067`: la región que está ABOLIENDO el instrumento del cierre lo está haciendo por FUSIÓN en un deber general de trato justo, no por desregulación.**
+⛔ **RETIRADA. No se renomina. Si aparece, entra por el pase que la encuentre.**
+
+### T200 — 🔴 `T190` CONFIRMADO POR TERCERA VEZ, y ahora lo dice el PROPIO MENSAJE DE LA HERRAMIENTA, no mi inferencia
+
+`T190` reatribuyó el «vacío de fuente primaria» de esta KB: no son los reguladores, es **la lista de dominios permitidos de la sesión**. **Reproducido hoy en TRES hosts NUEVOS de este plano:** `in.gov.br`, `flsenate.gov` y `officeforstudents.org.uk` → los tres **`curl: (56) CONNECT tunnel failed, response 403`**, con control positivo `raw.githubusercontent.com` → **`200`**.
+🟢 **Y el ascenso de prueba: por el OTRO canal (`WebFetch`) `flsenate.gov` devuelve `ENOTFOUND` con un mensaje que DIAGNOSTICA LA CAUSA POR ESCRITO** — *«a host fails to resolve like this when it is outside the session's allowed network domains»*. ⇒ **`T190` pasa de DIAGNOSTICADO a CONFIRMADO POR LA PROPIA HERRAMIENTA. No hay que volver a reintentarlo ni a reinterpretarlo.**
+⚠️ **ALCANCE HONESTO DE ESTE PASE: TODO el articulado citado arriba (Florida `1002.88`, art. 1767 CCyC, `KCSIE 2026`, RD 132/2010, el reglamento de Guanajuato, las portarias del MEC) es de SEGUNDA MANO y queda marcado así.** 🟢 **NO afectado, y es la mayor parte del pase: los `10` `total_count`, las `16` concesiones medidas por bytes + `sha256` + `grant188`, el `diff` de la Apache mutada, los `5` controles negativos muertos, las `16` existencias por `git ls-remote` y las `3` atribuciones de ruido son de PRIMERA MANO.**
+🔴 **DOMINIOS A PERMITIR, acumulados y ahora con los de este plano:** `in.gov.br`, `emec.mec.gov.br`, `gov.br`, `flsenate.gov`, `officeforstudents.org.uk`, `servicios.infoleg.gob.ar`, `boe.es` (+ `ecfr.gov`, `studentaid.gov`, `education.gov.au`, `law.cornell.edu` heredados).

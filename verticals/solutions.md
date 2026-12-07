@@ -1487,3 +1487,20 @@ asumir en Brasil.
 
 **Ninguno de los cuatro está libre en el espacio de nombres abierto:** `surety` → **818** repos (seguros, *bail bonds*, *fintech*); `bank guarantee` → **196** (banca); `fianza` → **165** (**dos de los ocho primeros son bonos de la ECONOMÍA DE AGENTES de IA**); `ESOS` → capturado a la vez por **External Secrets Operator** de Kubernetes y por el pronombre español **«esos»**. ⇒ ⚠️ **Consecuencia práctica para quien busque proveedores o talento: NO se puede cribar este plano por palabra clave. Hay que cribar por JURISDICCIÓN y por REGISTRO.**
 
+
+## El tier vertical del seguro obligatorio: **CERO plataformas del plano en el mundo abierto, y el análogo funcional más cercano es de SALUD, lleva la AGPL por referencia y elige foro en Berna**
+
+🔵 **Pase 31 (`p1069`, 2026-12-07).** Buscado el tier de plataformas desplegables y personalizables del plano del seguro obligatorio del proveedor educativo. **Resultado medido: NINGUNA plataforma de gestión escolar del mundo abierto tiene módulo de seguros, pólizas o riesgo.** Lo digo como medición, no como impresión: lo busqué por plataforma y por módulo, y **lo único con «seguro» dentro es `openIMIS`, que es financiación SANITARIA.**
+
+| Plataforma | Repo | Licencia (medida hoy) | ¿Módulo de seguro / póliza / riesgo? | Papel realista |
+|---|---|---|---|---|
+| **Moodle** | https://github.com/moodle/moodle | 🟢 **GPL-3.0** `COPYING.txt` · 35.147 B · `sha256:8ceb4b9ee5ad` | ⛔ **No** | LMS. No es el sistema donde vive una póliza. |
+| **Gibbon** | https://github.com/GibbonEdu/core | ⚠️ **GPL-3.0** `main/LICENSE` · 35.121 B · `sha256:93178a43d6d3` | ⛔ **No** | 🟢 **El mejor candidato de ACOPLE: es el sistema de registro del centro, y una póliza es un registro con vigencia, importe y titular.** |
+| **OpenEduCat** | https://github.com/openeducat/openeducat_erp | 🔴 **LGPL-3.0, DOS referencias ROTAS** · 8.241 B · `sha256:528f84036800` | ⛔ **No** | ERP sobre Odoo. **Concesión incompleta tal como se distribuye: ver `repos/foundations.md`.** |
+| **Frappe Education** | https://github.com/frappe/education | 🔴 **«GPL-3.0» en 19 B** · `sha256:1fcecf395312` | ⛔ **No** | Módulo sobre Frappe. **El fichero de licencia es un PUNTERO, no una concesión.** |
+| **openIMIS** | https://github.com/openimis/openimis-dist_dkr | 🔴 **AGPL-3.0 por referencia + FORO EN BERNA** · 1.852 B · `sha256:aaff36f690e0` | 🟡 **Sí, pero de SALUD** | **El análogo funcional más cercano del mundo: gestiona esquemas de seguro, afiliación, cobertura y siniestros. NO es educación, y su rider de foro es un bloqueo comercial declarado.** |
+
+⇒ 🔴 **EL HUECO VERTICAL, FORMULADO COMO SE VENDE: no falta un «módulo de seguros». Falta el REGISTRO DEL REQUISITO.** Las cinco plataformas saben quién es el alumno, quién el centro y quién el titular; **ninguna sabe qué cobertura le exige SU jurisdicción, por cuánto, con qué vigencia y contra qué norma.** Y eso cambia por región de una manera que ninguna plantilla cubre: **una CIFRA en Florida (`100.000` / `300.000` USD), un ARTÍCULO del código civil en Argentina (art. 1767, con el importe delegado al regulador de seguros), una ORDENANZA MUNICIPAL en España, y un reglamento estatal CON EL IMPORTE AÚN SIN FIJAR en Guanajuato.**
+⇒ 🟢 **Por tanto el entregable vertical es de `~6` campos sobre `Gibbon` (jurisdicción · norma · tipo de cobertura · importe mínimo · vigencia · prueba documental), no un producto.** **Es la misma forma que `p1068` encontró para el registro del actor sobre Dependency-Track: la capa ausente es un MODELO DE DATOS.**
+
+⚠️ **CERO PERMISIVAS EN EL TIER VERTICAL, y es la cuarta vez que este árbol lo mide así.** `Moodle` y `Gibbon` son GPL, `OpenEduCat` LGPL con la concesión rota, `Frappe Education` un puntero de 19 B y `openIMIS` AGPL con rider. **Para un entregable cerrado, el acople es por INTEGRACIÓN (API/plugin), nunca por fork.**

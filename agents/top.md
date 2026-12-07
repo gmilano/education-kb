@@ -2375,3 +2375,23 @@ un expediente de decisión con trazabilidad, jamás una puerta automática. Un a
 
 ⚠️ **Lo que NO es este tier: `escrow` de matrícula por hitos (lo que hacen los dos Tuitio) NO es la garantía regulatoria.** El *escrow* protege el pago de UN estudiante; la garantía regulatoria responde ante el REGULADOR por TODOS. **Son dos objetos distintos con el mismo vocabulario financiero, y confundirlos en una propuesta es un error de alcance.**
 
+
+## El tier de agentes del seguro obligatorio del proveedor educativo: **`7` filas reales, CERO de educación, y la mejor del plano tiene `1` estrella — el sustrato lo construyó la gestión de proveedores de CONSTRUCCIÓN**
+
+🔵 **Plano del pase 31 (`p1069`, 2026-12-07): qué SEGURO se le exige a un proveedor educativo para poder operar.** TERCER vértice del triángulo de este árbol: `p1068` midió la **ENTRADA** (garantía financiera), `p1067` la **SALIDA** (el cierre), y faltaba el riesgo **DURANTE** la operación — responsabilidad civil, indemnización profesional y cobertura de *safeguarding*. **Nominado `(b) ★★★` por `p1068` y tomado aquí.** El censo anclado y la atribución del ruido están en `agents/trending.md`; **el titular es que `insurance` medía `26` en esta KB y el plano estaba en CERO.**
+
+🟢 **`7` filas, todas VIVAS por `git ls-remote`, todas con concesión medida hoy por ESTADO HTTP + BYTES CRUDOS + `sha256`.** No hay padding: **son siete porque encontré siete.**
+
+| Agente / herramienta | Repo | Licencia (medida hoy) | ★ | Push | Qué hace · para quién |
+|---|---|---|---|---|---|
+| **coi-lint** | https://github.com/AagamS06/coi-lint | 🟢 **MIT** `main/LICENSE` · **1.067 B** · `sha256:9a6a637367af` | 1 | 2026-11-23 | Valida certificados de seguro (COI) **contra los requisitos declarados de un proyecto**. **La pieza funcionalmente más cercana del mundo abierto, y es permisiva.** |
+| **ai-coi-agent-v3** | https://github.com/madezma-hub/ai-coi-agent-v3 | 🟢 **MIT** `main/LICENSE` · **1.056 B** · `sha256:1126322e2cc8` | 0 | 2026-09-16 | Cumplimiento de COI asistido por modelo. Autor único. |
+| **ohs-document-parser** | https://github.com/stuartclark-ml/ohs-document-parser | 🟢 **MIT** `main/LICENSE` · **1.088 B** · `sha256:b760a3449a54` | 0 | 2026-04-07 | Extracción de documentos de cumplimiento de salud y seguridad (avisos HSE). Adyacente, **pero el único parser permisivo con dominio regulatorio real.** |
+| **opencoi** | https://github.com/ajayasai/opencoi | ⚠️ **AGPL-3.0** `main/LICENSE` · **34.523 B** · `sha256:0d96a4ff68ad` | 1 | 2026-12-01 | Seguimiento de COI «explicable», OCR local. **El más fresco del plano.** ⚠️ Copyleft de red. |
+| **Kababa-AI** | https://github.com/Mhorfaith/Kababa-AI | ⚠️ **MIT con el campo SIN EJECUTAR** `main/LICENSE.txt` · **1.069 B** · `sha256:7b5110d95597` | 0 | 2024-09-25 | Cotización automática de **indemnización profesional**. ⚠️ Sirve al ASEGURADOR, no al proveedor. |
+| **coi-validator** | https://github.com/theonlyoneH/coi-validator | 🔴 **MIT DECLARADA DOS VECES EN EL `README`, FICHERO INEXISTENTE** (16 sondas + manifiestos) | 1 | 2026-04-07 | Extracción y validación automática de COI. |
+| **CoiVerify** | https://github.com/jjacob03/CoiVerify | ⛔ **SIN CONCESIÓN**, ausencia probada en DOS ejes (16 sondas + `README` de 8.860 B íntegro + manifiestos) | 0 | 2026-09-02 | Parseo de **ACORD 25** —el formulario estándar de COI— y API de validación. **Nombra el estándar del plano y no se puede usar.** |
+
+⇒ 🔴 **LA LECTURA QUE DECIDE EL ENCARGO: EL SUSTRATO EXISTE Y SIRVE AL COMPRADOR EQUIVOCADO.** Las siete piezas validan un COI **contra una cláusula de contrato de obra**. Un proveedor educativo necesita validarlo **contra una NORMA**: una cifra estatal (Florida), un artículo del código civil (Argentina), una ordenanza municipal (España) o un reglamento estatal cuyo importe **todavía no está fijado** (Guanajuato). ⇒ **La distancia no es de código, es el MODELO DE DATOS del requisito. Ése es el entregable, y no existe en ningún sitio del mundo abierto.**
+
+⚠️ **TECHO DEL TIER, DICHO SIN ADORNO: el máximo del plano es `1★`.** Cuatro de las siete son de autor único y dos no tienen concesión usable. **Por la regla de `p1067` (cuando el plano no tiene software propio, el sustrato se toma de la estantería adyacente), el tier de agentes de este plano es IP DE ESTUDIO, no adopción.** Lo adoptable es el **parser** (`coi-lint`, MIT); lo que hay que construir es el **registro del requisito por jurisdicción**.
