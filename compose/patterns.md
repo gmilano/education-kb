@@ -6183,3 +6183,59 @@ restricción del dominio.**
 ⇒ 🔴 **Consecuencia de cobro, y es la razón por la que este plano se confunde con el de entrada y se presupuesta mal:** el cliente de la salida es **insolvente o está a punto**. **Quien paga no es el proveedor: es el administrador nombrado (Chile), el fondo sectorial (TPS en Australia), el Estado custodio (EE. UU.) o la institución RECEPTORA del acervo (Brasil).** ⇒ **Si el SOW se firma con la entidad que cierra, el proyecto tiene el mismo riesgo de cobro que su cliente tiene de supervivencia. SE FIRMA CON EL QUE QUEDA.**
 🔵 **Y la segunda mitad del patrón es de alcance:** las cuatro regiones compran **el registro o el dinero**, y **ninguna compra la continuidad del alumno** (`T174`). ⇒ **Promete traspaso probado, reembolso calculable o plan redactado; NO prometas que el alumno termina la carrera, porque ningún regulador del plano ha asumido eso y no hay nadie a quien repercutírselo.**
 🟢 **Herencia explícita:** aplica `Pattern 25` (`p1066`, «la autorización es para EXPLOTAR, no para enseñar; y el obligado casi nunca es nacional») a su **acto inverso**, y hereda de `Pattern 23`/`Pattern 24` la regla de que el registro informa y la persona decide. 🔵 **Regla de censo que deja para los próximos pases, y es la generalización de `technology p29` (§127): CUANDO UN PLANO ESTÉ MEDIDO, BUSCA SU ACTO SIMÉTRICO —alta/baja, entrada/salida, concesión/revocación, matrícula/egreso— PORQUE CASI SIEMPRE ESTÁ EN CERO Y CASI NUNCA TIENE EL MISMO OBLIGADO.**
+
+## Pase 30 (`p1068`, 2026-12-07) — Recetas del plano de la garantía financiera de entrada al mercado educativo
+
+🔵 **Las cuatro recetas usan SÓLO piezas medidas en `repos/foundations.md` de este pase (licencia leída por bytes y `sha256`, existencia por `ls-remote`). Ninguna pieza GPL entra en un entregable propietario.**
+
+### P570 — El simulador del *composite score*: vender el cálculo, no el dictamen *(nueva, pase 30 — la receta base del plano)*
+
+**Cuándo.** Un cliente opera instituciones con ayuda federal del Título IV en EE. UU. y quiere saber, **antes del cierre del ejercicio**, si va a caer bajo `1,5` y cuánta carta de crédito le va a costar.
+
+**Montaje, pieza por pieza:**
+1. **Ingesta:** [`dgunning/edgartools`](https://github.com/dgunning/edgartools) (**MIT**, `1.100 B`/`249fb5021f07`, 2.923★) para los estados financieros depositados, y [`sec-gov/python-for-dera-financial-datasets`](https://github.com/sec-gov/python-for-dera-financial-datasets) (**CC0**, `6.669 B`) para los *XBRL Data Sets* — **del propio regulador y en dominio público**.
+2. **Normalización:** [`greedo/python-xbrl`](https://github.com/greedo/python-xbrl) (**Apache-2.0**, `grant188` verificado) o [`vladimir-aubrecht/StatementParser`](https://github.com/vladimir-aubrecht/StatementParser) (**Apache-2.0** `11.352 B`) para los estados que no vengan en XBRL.
+3. **Ratios:** [`piyushgupta344/fin-ratios`](https://github.com/piyushgupta344/fin-ratios) (**MIT**, `1.080 B`) — **el *composite score* es un conjunto PONDERADO de ratios, que es exactamente lo que esta librería hace.**
+4. **La fórmula y los tramos:** [`atulchhoda2019/generic-rules-engine`](https://github.com/atulchhoda2019/generic-rules-engine) (**MIT**, `1.068 B`) con una tabla de decisión: `≤1,4` → carta de crédito; `1,0–1,4` → certificación provisional (`34 CFR 668.175`); importe `≥10 %` de la ayuda del año anterior; `≥50 %` → tratado como responsable aun bajo `1,5`.
+5. **Libro defendible:** [`hupe1980/doubleentry`](https://github.com/hupe1980/doubleentry) (**MIT *o* Apache-2.0, se elige**) por ser **inmutable y a prueba de manipulación** — lo que hay que poder mostrar si el regulador pregunta de dónde salió un número.
+
+⛔ **NO usar `arrobalytics/django-ledger` (GPL-3.0, 1.400★) ni `manusimidt/py-xbrl` (GPL-3.0) en el entregable propietario, aunque sean los más maduros.**
+⚠️ **Lo que se vende es el CÁLCULO y la SIMULACIÓN, no el dictamen.** Y el descargo es obligatorio: fuentes contables de 2026 advierten de ***mandatory triggers*** que pueden exigir carta de crédito **aun con score ≥ 1,5**. **Un simulador que sólo modele el score promete una tranquilidad que la norma no da.**
+
+### P571 — La tabla de decisión estado por estado: el entregable es un MODELO DE DATOS, no un producto *(nueva, pase 30 — regional, North America)*
+
+**Cuándo.** Un operador multi-estado necesita saber cuánta fianza debe tener constituida en cada jurisdicción donde abre.
+
+**Por qué funciona.** Las exigencias estatales localizadas son **fórmulas cortas y heterogéneas**, no regímenes: Maine **20.000 USD** inicial y renovación por *«el mayor de: 10 % de la matrícula bruta de los 12 meses previos, o 20.000»*; Pensilvania mínimo **10.000** para nueva escuela; Nevada **10.000** o según matrícula, matriculación proyectada y duración del programa; Nebraska **20.000** u otra garantía que el departamento acepte; Oklahoma fianza corporativa o certificado de depósito por el importe que fije el consejo; Minnesota fianza corporativa continua si hay presencia física.
+**Montaje:** `generic-rules-engine` (**MIT**) como motor, una fila por jurisdicción con `{jurisdiccion, base_calculo, porcentaje, suelo, instrumentos_admitidos, periodicidad}`, y `fin-ratios` (**MIT**) para la base de ingresos. **Son ~6 campos: el valor está en la CURACIÓN de la tabla, no en el código.**
+⚠️ **Toda la tabla es de SEGUNDA MANO (`T190`: los dominios de los reguladores no están permitidos en esta sesión). Antes de meter una cifra en un SOW hay que verificarla contra la norma del estado.** ⚠️ **Y `New Mexico SB 306` (sesión 2026) añadiría fianza con importe caso por caso: localizado como PROYECTO, aprobación NO confirmada.**
+
+### P572 — Australia: la prima del fondo y la garantía bancaria son ALTERNATIVAS, y elegir entre ellas es un cálculo *(nueva, pase 30 — regional, APAC)*
+
+**Cuándo.** Un proveedor registrado en CRICOS quiere reducir el coste de su protección de matrícula.
+**El hecho que lo hace vendible:** el régimen australiano cobra una **levy del TPS con prima ajustada por riesgo** (las *settings* de 2026 se fijaron con el consejo final del TPS Advisory Board de **mayo de 2026**), **y la guía de registro en CRICOS admite una forma alternativa aprobada de aseguramiento, como una GARANTÍA BANCARIA**, para ciertos proveedores.
+⇒ 🟢 **Hay por tanto una comparación con dos términos —prima anual ajustada por riesgo *contra* coste de una garantía bancaria— y nadie la publica como herramienta.**
+**Montaje:** [`ruby-journal/cricos_scrape.rb`](https://github.com/ruby-journal/cricos_scrape.rb) (**MIT** `1.070 B`, ⚠️ **5 años sin empuje: contar con repararlo**) para el registro; `fin-ratios` (**MIT**) para el coste de capital de la garantía; `generic-rules-engine` (**MIT**) para los tramos de prima.
+⛔ **NO partir de `pdparker/cricos-dashboard-2025-2026`: es lo más fresco del plano (2026-07-27) y NO tiene concesión (68 sondas).** 🟢 **Pedirla es un correo, y es la acción más barata de APAC en este pase.**
+⚠️ **Las *settings* de 2026 y la alternativa de garantía bancaria son de segunda mano, y la segunda procede de un documento de registro ANTIGUO: confirmar vigencia antes de cotizar.**
+
+### P573 — 🛡️ La receta que evita el incidente: no confundir el *escrow* de matrícula con la garantía regulatoria *(nueva, pase 30 — guardarraíl)*
+
+**El incidente que evita.** Un equipo lee que existe *«escrow de matrícula sobre Stellar»* (los dos únicos artefactos temáticos del plano, [`tetedu/tuitio-frontend`](https://github.com/tetedu/tuitio-frontend) y [`tetedu/tuitio-contract`](https://github.com/tetedu/tuitio-contract), **Apache-2.0 verificado**, `0★`) y lo propone como solución de cumplimiento de la garantía exigida al entrar.
+🔴 **Son dos objetos distintos con el mismo vocabulario financiero:** el *escrow* por hitos protege **el pago de UN estudiante frente a SU proveedor**; la garantía regulatoria responde **ante el REGULADOR por TODOS los estudiantes** y debe estar constituida en un instrumento que el regulador ADMITA (fianza corporativa, carta de crédito, certificado de depósito, garantía bancaria). **Ninguna jurisdicción medida en este pase admite un *escrow* en cadena como instrumento de garantía.**
+**El guardarraíl, en tres comprobaciones antes de prometer nada:**
+1. **¿Quién es el beneficiario del instrumento?** Si no es el regulador o el estudiante por subrogación del regulador, no es la garantía del plano.
+2. **¿Está el instrumento en la lista de admitidos de ESA jurisdicción?** Si la norma dice *«corporate surety bond or certificate of deposit»*, la lista es cerrada.
+3. **¿La cifra la fija una FÓRMULA o un suelo?** Si es fórmula, hay producto (`P570`); si es suelo fijo, el trabajo es de trámite y se cotiza como tal.
+🟢 **Y el uso legítimo de Tuitio, que sí existe:** como **capa de confianza comercial** frente al estudiante en mercados donde NO hay garantía regulatoria —**es decir EMEA y LATAM, donde este pase no localizó ningún instrumento financiero**— vendida como diferenciador, **nunca como cumplimiento.**
+
+### Pattern 27 — «Lo que se exige al ENTRAR y lo que se exige al SALIR son dos deberes, dos obligados y dos compradores» — añadido `p1068`
+
+🔵 **El patrón transversal que deja este pase, leído contra `Pattern 26` de `p1067`.** `p1067` estableció que el CIERRE es un trámite propio. Este pase mide la ENTRADA y encuentra la asimetría que lo completa:
+
+- **Al ENTRAR el deber es FINANCIERO y, donde existe, es un NÚMERO** (fianza, carta de crédito, prima, activos). **El obligado es el PROVEEDOR y el comprador es su director financiero.**
+- **Al SALIR el deber es ARCHIVÍSTICO y es un ACTO** (custodiar el expediente, continuar el estudio, devolver tasas). **El obligado puede ser un TERCERO —custodio, Estado, fondo— y el comprador es el responsable de cumplimiento.**
+- 🔴 **Y la asimetría que decide la venta: las regiones que NO exigen garantía al entrar (EMEA y LATAM, medidas en este pase) son las mismas que SÍ regulan el cierre con detalle.** ⇒ **Regulan el DAÑO en vez del RIESGO: actúan cuando el proveedor ya cayó, en vez de cobrarle por adelantado la probabilidad de caer.**
+- 🟢 **Consecuencia comercial, y es la frase que va en la propuesta:** *«donde no hay garantía de entrada, el expediente de cierre es el ÚNICO activo que protege al estudiante — y por eso en EMEA y LATAM el trabajo de archivo no es administrativo, es la garantía misma.»*
+- ⚠️ **Y el error que este patrón evita:** vender el simulador de garantía (`P570`) en EMEA o LATAM. **No hay nada que simular porque no hay instrumento. Allí el entregable es el del pase 29, no el de éste.**
+

@@ -1463,3 +1463,27 @@ asumir en Brasil.
 🟢 **Lo que SÍ se compone, y es la lectura comercial de este tier.** La plataforma no existe, pero el plano **no necesita una plataforma educativa: necesita una tubería archivística**, y ésa está completa y medida (`repos/foundations.md`, 8 filas): **OCR (`tesseract`, Apache-2.0) → legibilidad (`OCRmyPDF`, MPL-2.0) → conformidad PDF/A (`veraPDF`, eligiendo MPL) → cotejo de metadatos (`apache/tika`, Apache-2.0) → destino institucional (`DSpace`, BSD-3-Clause)**. 🔴 **La única pieza que falta —el empaquetado con manifiesto— tiene implementación de referencia a `279★` y SIN concesión (`bagit-python`), así que se reimplementa el formato (`1067-G10`).** ⇒ **El `verticals` de este plano es, por primera vez en este árbol, una ESTANTERÍA PRESTADA que funciona mejor que la propia.**
 
 ⚠️ **Y una comparación de sistema personalizable, por honestidad de alcance:** de todo lo medido, el único sistema **desplegable y completo** que hace el trabajo del plano es **`archivematica`** — y es **AGPL-3.0**, copyleft de red. ⇒ **Se despliega para el cliente y se le entrega la operación; NO se empotra ni se revende como producto propio. Esa decisión hay que tomarla en la propuesta, no en el *sprint* 3.**
+
+## El tier vertical de la garantía financiera de entrada: **no hay plataforma del plano en ningún sitio, y el análogo funcional más cercano es de OTRO SECTOR, de UN país, y SIN concesión** — añadido `p1068`
+
+🔵 **Pase 30 (`p1068`, 2026-12-07).** Buscado el tier de plataformas desplegables del plano de la garantía financiera de entrada al mercado educativo. **Resultado: no existe.** No hay ningún Odoo/OpenMRS/Moodle de este deber — ni comercial abierto ni público.
+
+### El análogo funcional, y lo que le falta
+
+| Plataforma / artefacto | Repo | Licencia (MEDIDA) | Sector | Por qué es el análogo |
+|---|---|---|---|---|
+| Simulador de pólizas de cumplimiento | [`HelmerH7319/Simulador-polizas-cumplimiento-Colombia`](https://github.com/HelmerH7319/Simulador-polizas-cumplimiento-Colombia) | ⛔ **NINGUNA** — ausencia probada con **68 sondas** (17 nombres × 4 ramas) | **Obra civil, Colombia** | **Cotiza las pólizas de fianza que exigen los contratos**: es exactamente el acto del plano, en otro oficio |
+| Raspador del registro CRICOS | [`ruby-journal/cricos_scrape.rb`](https://github.com/ruby-journal/cricos_scrape.rb) | **MIT** ✅ `1.070 B` / `3badaeaa2890` | Educación internacional, Australia | Único artefacto con concesión que toca el registro donde vive la garantía |
+| Panel de cambios CRICOS 2025-2026 | [`pdparker/cricos-dashboard-2025-2026`](https://github.com/pdparker/cricos-dashboard-2025-2026) | ⛔ **NINGUNA** — ausencia probada con **68 sondas** | Educación internacional, Australia | El artefacto más FRESCO del plano (empuje **2026-07-27**) y no se puede adoptar |
+
+🔴 **Las tres filas son reales y verificadas; son tres porque hay tres. Dos de las tres no tienen concesión, y la que la tiene lleva 5 años sin empuje (2021-09-13).**
+
+### El patrón del tier, y es el TERCER pase consecutivo con la misma forma
+
+**`p1065` (reconocimiento del título) encontró «inventario, no integración». `p1066` (registro del proveedor de primera infancia) encontró que el único artefacto del lado del regulador no tenía concesión. `p1068` encuentra las dos cosas a la vez:** lo que existe de este plano es **INVENTARIO** (raspar y mostrar el registro), nunca **CUMPLIMIENTO** (calcular, constituir y mantener la garantía), **y lo más fresco no tiene concesión.**
+⇒ 🟢 **Lectura comercial: el tier vertical de este plano no se COMPONE, se CONSTRUYE — pero no desde cero, porque el sustrato contable existe y es permisivo** (ver `repos/foundations.md` de este pase, diez filas medidas). **La capa ausente no es un producto: es un MODELO DE DATOS de pocos campos más una tabla de decisión por jurisdicción.**
+
+### Los cuatro términos jurídicos del plano, y quién ocupa su nombre
+
+**Ninguno de los cuatro está libre en el espacio de nombres abierto:** `surety` → **818** repos (seguros, *bail bonds*, *fintech*); `bank guarantee` → **196** (banca); `fianza` → **165** (**dos de los ocho primeros son bonos de la ECONOMÍA DE AGENTES de IA**); `ESOS` → capturado a la vez por **External Secrets Operator** de Kubernetes y por el pronombre español **«esos»**. ⇒ ⚠️ **Consecuencia práctica para quien busque proveedores o talento: NO se puede cribar este plano por palabra clave. Hay que cribar por JURISDICCIÓN y por REGISTRO.**
+

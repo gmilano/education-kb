@@ -4,6 +4,43 @@ region: Global
 updated: 2026-12-07
 ---
 
+## `2026-12-07` (p1068) — **El plano de la GARANTÍA FINANCIERA DE ENTRADA: el mismo riesgo se tarifa de CINCO maneras y sólo UNA es computable. Y la identidad byte a byte de Apache-2.0 era el instrumento equivocado: lo que hay que hashear es la CONCESIÓN, no el FICHERO.**
+
+🔵 **Plano elegido por la nominación `(a)` de `p1067`, con el censo ATRIBUIDO UNA POR UNA antes de buscar.** El censo ingenuo dio `surety bond` **3**, `fianza` **3**, `escrow` **3** — y las **nueve** apariciones son **el propio bloque de nominación de `p1067`** (`intel/trends.md` L4506 y L4512), que escribió los términos para declararlos en cero. **Sustantivas: `0`. Plano virgen CONFIRMADO, no supuesto.**
+🔴 **HALLAZGO METODOLÓGICO (`T182`): UN BLOQUE DE NOMINACIÓN FABRICA APARICIONES DEL TÉRMINO QUE DECLARA EN CERO.** El pase que nomina contamina el censo del pase que ejecuta. ⇒ **REGLA: el censo de un término nominado se ancla al commit ANTERIOR al que lo nominó, o se atribuye una por una. `p1067` usó `git show HEAD:` y por eso midió bien; el pase 30 habría leído «3» y podría haber concluido «plano ya trabajado».**
+
+### El tier de agentes del plano, medido
+
+**DOS artefactos temáticos en todo el mundo abierto, y los dos son contratos de *escrow*, NO agentes.** Verificados por bytes:
+
+| Repo | Licencia | Medida de la concesión | ★ | Último empuje | Qué es |
+|---|---|---|---|---|---|
+| [`tetedu/tuitio-frontend`](https://github.com/tetedu/tuitio-frontend) | **Apache-2.0** ✅ | `11.350 B` / `ed83bdc80fcb` · **`grant188` = `e0db33bdbd47` = CANÓNICO** | `0★` | **2026-12-06** | *Web app* de *escrow* de matrícula por hitos sobre Stellar |
+| [`tetedu/tuitio-contract`](https://github.com/tetedu/tuitio-contract) | **Apache-2.0** ✅ | `11.350 B` / `ed83bdc80fcb` (fichero idéntico al anterior) | `0★` | 2026-11-08 | Contratos Soroban del mismo *escrow* |
+
+⛔ **El tier de AGENTES del plano es `0`, atribuido sobre `10` consultas de primera mano** (`total_count` de `search/repositories`): `tuition protection` **0** · `letter of credit education` **0** · `composite score title iv` **0** · `school bond compliance` **0** · `surety bond calculator` **0** · `private postsecondary licensure` **0** · `school licensure bond` **0** · `fianza educativa` **0** · `title iv financial responsibility` **2** (los dos son **volcados de *Terms of Service***: `mdxedia/Awsome-Cash` y `Rastaman4e/-1`) · `financial responsibility composite score` **1** (una **nota de prensa de mercado sanitario**). ⇒ **Ni un solo agente. El techo del tier temático es `0★`.**
+
+### Series de ruido nuevas, y una es de una clase que esta KB no tenía
+
+- 🔴 **#NUEVA · EL HOMÓNIMO INTERLINGÜE: `tuition bond` → `2` repos y los dos son bengalíes.** `mdyhakash/tuition-bondhu` y `nusratamaisha/tuition-bondhu-backend` son un *marketplace* de clases particulares: **«bondhu» (বন্ধু) es «amigo» en bengalí**, no «bono». ⇒ **No es colisión de subcadena ni homonimia de acrónimo: es un término jurídico inglés capturado por una palabra CORRIENTE DE OTRO IDIOMA dentro del mismo alfabeto. Primera de su clase en este árbol.**
+- 🔴 **#NUEVA · EL ACRÓNIMO CON DOBLE CAPTURA: `ESOS provider` → `9` repos, `0` del plano.** `ESOS` (la ley australiana) choche con **`ESO` = External Secrets Operator** de Kubernetes (`openmcp-project/service-provider-external-secrets`, `cloudygreybeard/demo-externalsecrets-template`…) **y además con el pronombre español «esos»** (`jumafe1/portable-hri-providers`: *«…cumplen esos contratos»*). **Capturado dos veces por dos mecanismos distintos a la vez.**
+- ⚠️ **`fianza` → `165`, `0` del plano, y DOS de los ocho primeros son de la ECONOMÍA DE AGENTES:** `TechnicallyKiller/Fianza` (MIT, *«Credit Infra for Agentic Economy on Stellar»*) y `sebassfc/fianza` (MIT, *«Refundable PayPal review bonds for AI-agent pull requests»*). El resto: ofrendas de iglesia (*«fianzas iglesia»*), finanzas personales y una empresa de orgánicos. ⇒ **TERCERA industria en que la flota ve un término jurídico capturado por una MODA DE NOMBRAR PRODUCTOS en el mismo ecosistema que lo regula** (tras `open source steward` en `technology p29`). **La ley se confirma fuera de su industria de origen.**
+- **`surety bond` → `59`, `0` del plano.** Especies: presentación comercial, *bail bonds*, *escrow* de obra para contratistas, un contrato inteligente de 2018, y **TRES repos de trabajo de clase homónimos y vacíos** (`TejaswiniPrabhu/SuretyBonds`, `Geetha4290/SuretyBonds`, `chiragranpura5/SuretyBonds`). **Confirma «el trabajo de curso duplicado» de `technology p29`.**
+- ⛔ **SATURADOS, no extraer más del nombre:** `surety` (818), `bank guarantee` (196), `fianza` (165), `caucion` (52), `ESOS` y `ESO` sin desambiguar, `CRICOS` sin filtrar por el homónimo `Circos`.
+
+### `1067-G10` REFUTADO: `bagit-python` SÍ tiene concesión, y es **CC0**
+
+🟢 **La corrección de mayor valor del pase.** `p1067` lo declaró *«AUSENCIA PROBADA»* y *«el bloqueo de licencia más caro del plano»*. **Es CC0 1.0 / dominio público — la concesión más permisiva que existe.** Dos declaraciones independientes, leídas de primera mano:
+1. `pyproject.toml`, línea 16: **`"License :: Public Domain"`**.
+2. `README.rst`, sección `License`: insignia **`cc0`** que apunta a `creativecommons.org/publicdomain/zero/1.0/`, más *«By contributing to this project, you agree to license your work under the same terms as those that govern this project's distribution.»*
+
+**Por qué `68` sondas de fichero no la vieron: la concesión NUNCA ESTUVO EN UN FICHERO.** ⚠️ **Matiz honesto que va al SOW: el repositorio declara la concesión pero NO contiene el texto legal de CC0 — está incorporado por referencia.** Es prueba más débil que un `LICENSE` con el texto, pero es una concesión, y las dos declaraciones concuerdan.
+🔴 **Y aquí está la lección, que es sobre la base y no sobre el repo: `p1067` DESCUBRIÓ la especie «licencia por referencia» (`T178`) Y DEJÓ ESTE CASO MAL CLASIFICADO EN EL MISMO PASE.** Tenía la regla y no la aplicó a su propio hueco abierto. ⇒ **REGLA: cuando un pase descubre una especie de concesión, debe RE-AUDITAR sus propias ausencias declaradas antes de cerrar.**
+
+### `1067-G9` CONFIRMADO, y la asimetría informa
+
+⛔ `openbankruptcyproject/closed-school` y `/false-certification`: **`68` sondas de fichero cada uno (17 nombres × 4 ramas, incluida `integration`) MÁS `7` ubicaciones de metadatos** (`package.json`, `pyproject.toml`, `composer.json`, `Gemfile`, `_config.yml`, `index.md`, `README.md`): **ninguna concesión.** Lo único jurídico del `README` es un **descargo** (*«…is not legal advice and does not create an attorney-client relationship»*), que **no es una concesión**. ⇒ **El mismo error de protocolo NO explica los dos huecos: `G10` era protocolo, `G9` es ausencia real. Sigue abierto, y pedirla sigue siendo la acción más barata.**
+
 ## `2026-12-07` (p1067) — **El plano del CIERRE del proveedor: la flota midió el acto de AUTORIZAR y tenía el acto de DESAUTORIZAR en cero. Y el término central del plano, `teach-out`, devuelve UN repo: un tutor que «teaches out loud»**
 
 🔵 **Plano del pase: el cierre del proveedor educativo** — custodia del expediente, continuidad del estudio y protección de las tasas pagadas. **Elegido con el censo hecho ANTES de buscar y ATRIBUIDO UNO POR UNO sobre los 8 ficheros rastreados:** `teach-out` **0** · `closed school` **0** · `school closure` **0** · `record custodian` **0** · `custodia del expediente` **0** · `retention schedule` **0** · `tuition protection` **0** · `student protection plan` **0** · `insolvency` **0** · `insolvencia` **0** · `quiebra` **0** · `closed-school discharge` **0** · `orderly wind` **0** · `continuity of study` **0** · `transcript custody` **0** · `reembolso` **0**. **Y los cuatro no-ceros, atribuidos:** `custodian` **2** (las dos son el *custodio de un estándar de datos*, 1EdTech/Open Badges — cero del plano); `refund` **1** (es un **enum de software**, `progress enum is \`refund\``); `cierre del centro` **1** (está en `1066-G2`, la **suspensión urgente de Ofsted**: régimen de licencia, no de cierre ordenado); `ESOS` **6** sensible a mayúsculas (**las 6 del plano del PATROCINIO, `p1006`**). **Plano virgen confirmado, no supuesto.**

@@ -2353,3 +2353,25 @@ un expediente de decisión con trazabilidad, jamás una puerta automática. Un a
 ⚠️ **ADVERTENCIA DE INSTRUMENTO, y es la decimosexta corrección de un `NOASSERTION` de la API en esta KB — esta vez en la dirección PELIGROSA.** `education-agent-skills` figura como `NOASSERTION` y sirve **CC BY-SA 4.0**. **No es una licencia ausente: es un copyleft de documentación**, y el fichero mide `1.230` B, **`46` B por encima del techo de la banda MIT de esta base** (`1.048`–`1.184`). ⇒ **Un filtro por tamaño lo habría tomado por MIT.** Y su `LICENSE`, **leído COMPLETO**, termina diciendo: *«This is a human-readable notice. The full legal terms are available at: …/legalcode»* ⇒ **el fichero NO ES la licencia** (`T177`, `T178`). 🔴 **Veredicto de uso: permite explotación comercial de forma expresa («even commercially», dos veces), pero obliga a liberar lo adaptado bajo la MISMA licencia. Sirve como referencia de diseño; NO se empotra en un entregable propietario.**
 
 🔵 **La frontera del producto en este plano, y es distinta de la de `p1066`.** Allí la salida útil era una sospecha sobre una empresa, y el riesgo era la difamación. **Aquí la salida útil es un ACTA: «estos `N` expedientes se entregaron a este custodio, con este formato, en esta fecha, con este *hash*».** El riesgo no es acusar a nadie: es **afirmar una entrega que no se puede probar**, y su víctima es el egresado que pide su certificado años después (ver `P569`). ⇒ **El agente inventaría, cotea y redacta el acta; la conformidad la firma una persona.**
+
+## El tier de agentes de la garantía financiera de entrada: **DOS artefactos temáticos en el mundo abierto, los dos son *escrow* y NINGUNO es un agente; el techo del tier es `0★`** — añadido `p1068`
+
+🔵 **Plano del pase 30 (`p1068`, 2026-12-07): qué garantía financiera se exige a un proveedor educativo AL ENTRAR al mercado.** Es el acto simétrico del plano del cierre (`p1067`), que midió qué pasa al SALIR. **Censo anclado y atribuido una por una antes de buscar: `surety bond`, `fianza` y `escrow` valían `3` cada uno en la KB y las nueve apariciones eran el propio bloque de nominación de `p1067`. Sustantivas: `0`.**
+
+### Las dos filas reales, verificadas por bytes
+
+| Nombre | Repo | Licencia (MEDIDA) | ★ | Último empuje | Descripción |
+|---|---|---|---|---|---|
+| Tuitio (frontend) | [`tetedu/tuitio-frontend`](https://github.com/tetedu/tuitio-frontend) | **Apache-2.0** ✅ `11.350 B` / `ed83bdc80fcb` · `grant188` **canónico** | `0★` | **2026-12-06** | *Web app* de *escrow* de matrícula liberado por hitos, sobre Stellar |
+| Tuitio (contratos) | [`tetedu/tuitio-contract`](https://github.com/tetedu/tuitio-contract) | **Apache-2.0** ✅ `11.350 B` / `ed83bdc80fcb` (fichero idéntico) | `0★` | 2026-11-08 | Contratos Soroban del mismo *escrow* de matrícula |
+
+**Son DOS filas porque sólo hay dos artefactos temáticos. No se rellena.** 🔵 **Y las dos son de la MISMA organización (`tetedu`), así que el plano no tiene dos proveedores: tiene uno.**
+
+### Por qué no hay un tier de agentes, atribuido sobre consultas de primera mano
+
+**`total_count` de `search/repositories`, medidos hoy:** `tuition protection` **0** · `letter of credit education` **0** · `composite score title iv` **0** · `school bond compliance` **0** · `surety bond calculator` **0** · `private postsecondary licensure` **0** · `school licensure bond` **0** · `fianza educativa` **0** · `garantia financiera` **8** (hipotecas, banca, gravámenes de vehículos — **cero educación**) · `poliza fianza` **3** (**obra civil colombiana**) · `tuition bond` **2** (**bengalí: «bondhu» = amigo**) · `surety bond` **59** (**cero del plano**) · `fianza` **165** (**cero del plano**).
+
+⇒ 🔴 **El acto más caro de la entrada al mercado educativo —constituir y mantener una garantía financiera— no tiene NI UN agente ni UNA herramienta de cumplimiento en abierto.** 🟢 **Y a diferencia de otros planos de este árbol, aquí la ausencia es una OPORTUNIDAD LIMPIA y no un muro: el instrumento de North America es una FÓRMULA sobre estados financieros auditados, es decir, es computable. Ver `compose/patterns.md` `P570`–`P573`.**
+
+⚠️ **Lo que NO es este tier: `escrow` de matrícula por hitos (lo que hacen los dos Tuitio) NO es la garantía regulatoria.** El *escrow* protege el pago de UN estudiante; la garantía regulatoria responde ante el REGULADOR por TODOS. **Son dos objetos distintos con el mismo vocabulario financiero, y confundirlos en una propuesta es un error de alcance.**
+

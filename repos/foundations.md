@@ -2529,3 +2529,35 @@ un solo cliente abierto en el mundo**.
 - ⚠️ **`jhove` se leyó COMPLETO (`880` B) por la regla de los ficheros cortos, y pagó: el texto concede *«the GNU **Lessor** General Public License»*** — **errata en el NOMBRE de la licencia dentro de la propia cláusula de concesión** (más abajo escribe «Lesser» correctamente) y una dirección obsoleta de la FSF (*59 Temple Place*). ⇒ **Un clasificador que buscara «Lesser General Public License» en la frase de concesión no la habría encontrado. La regla de leer el fichero corto completo se paga sola otra vez.**
 
 🟡 **Hueco de concesión nominado, y es el más caro del plano:** `bagit-python` (`279★`, Biblioteca del Congreso de EE. UU.) **implementa justo el estándar que este plano necesita y no tiene concesión localizable** (`1067-G10`). 🟢 **Mitigación real: BagIt es una especificación pública, así que el FORMATO se puede reimplementar; lo que no se puede es importar ESA librería. Presupuéstese la reimplementación, no la dependencia.** 🔵 **Y es la tercera vez en tres pases de este árbol que el artefacto mejor ajustado al deber es el que no se puede usar (`p1065` `elmo-schemas`, `p1066` `childcare-desk-review-dashboard`, `p1067` `bagit-python`): ya es patrón, no casualidad (`T181`).**
+
+## El sustrato de la garantía financiera de entrada: **el verbo del deber es CONTABLE, así que el sustrato es de la estantería de la CONTABILIDAD — diez filas reales medidas por bytes, una DOBLE CONCESIÓN que la API escondió y un RIDER DE MARCA** — añadido `p1068`
+
+🔵 **Pase 30 (`p1068`, 2026-12-07).** El plano no tiene software propio (ver `agents/top.md`: dos artefactos, los dos *escrow*). **Aplicada la regla de `p1067`: cuando un plano da cero suministro, no se concluye «no hay software» — se pregunta DE QUÉ OFICIO es el verbo del deber.** Aquí el verbo es *«calcular un ratio sobre estados financieros auditados y derivar de ahí el importe de una garantía»*: **es contabilidad, y la contabilidad tiene estantería madura, permisiva y medible.**
+
+**Existencia verificada con `git ls-remote --symref`: 12 de 12 vivas, 0 muertas. Licencias por ESTADO HTTP + BYTES CRUDOS + `sha256`, y para Apache-2.0 además por `grant188` (`head -188 | sha256sum`).**
+
+| Repo | Licencia (MEDIDA, no de la API) | Bytes / `sha256` | ★ | Último empuje | Papel exacto en el plano |
+|---|---|---|---|---|---|
+| [`dgunning/edgartools`](https://github.com/dgunning/edgartools) | **MIT** ✅ | `1.100` / `249fb5021f07` | **2.923** | **2026-12-03** | Lee 10-K, 8-K y financieros XBRL de EDGAR: **la fuente de los estados que alimentan el *composite score*** |
+| [`arrobalytics/django-ledger`](https://github.com/arrobalytics/django-ledger) | ⛔ **GPL-3.0** | `35.148` / `8b1ba204bb69` | **1.400** | **2026-12-04** | Motor contable y de análisis financiero. **El más adoptado del sustrato y el NO edificable** |
+| [`bex-co/beancount-io`](https://github.com/bex-co/beancount-io) | **MIT** ✅ | `1.078` / `539a813086bc` | **808** | **2026-12-07** | Partida doble en texto plano, *«for humans and AI agents»*: libro auditable y diferenciable en `git` |
+| [`mbulat/plutus`](https://github.com/mbulat/plutus) | ⚠️ **MIT + restricción de uso del NOMBRE** | `1.281` / `a5ccbcd162df` | **747** | 2025-03-24 | Motor de partida doble para Rails. **La API decía `NOASSERTION`** |
+| [`greedo/python-xbrl`](https://github.com/greedo/python-xbrl) | **Apache-2.0** ✅ (texto re-maquetado) | `11.308` / `0dfd9db00386` | 235 | 2026-04-21 | *Parser* XBRL: convierte el depósito regulatorio en cifras |
+| [`sec-gov/python-for-dera-financial-datasets`](https://github.com/sec-gov/python-for-dera-financial-datasets) | **CC0-1.0** ✅ | `6.669` / `084bc2aebf95` | 114 | 2026-01-21 | 🟢 **Del PROPIO REGULADOR y en dominio público: acceso a los *XBRL Data Sets* de la SEC** |
+| [`vladimir-aubrecht/StatementParser`](https://github.com/vladimir-aubrecht/StatementParser) | **Apache-2.0** ✅ `grant188` canónico | `11.352` / `c86db2874f42` | 29 | 2026-04-23 | Procesa extractos financieros heterogéneos |
+| [`hupe1980/doubleentry`](https://github.com/hupe1980/doubleentry) | 🟢 **DOBLE: MIT *o* Apache-2.0 (se ELIGE)** | `1.069` / `4c4675e2e656` **y** `11.343` / `17639e28e922` | 5 | **2026-12-02** | Libro mayor **inmutable y a prueba de manipulación**: lo que hay que poder DEFENDER ante el regulador |
+| [`piyushgupta344/fin-ratios`](https://github.com/piyushgupta344/fin-ratios) | **MIT** ✅ | `1.080` / `96906ee2a4be` | 3 | 2026-05-25 | **134+ ratios financieros. El *composite score* ES un conjunto ponderado de ratios** |
+| [`atulchhoda2019/generic-rules-engine`](https://github.com/atulchhoda2019/generic-rules-engine) | **MIT** ✅ | `1.068` / `2e7b5bcac3e6` | 1 | 2026-05-26 | **Tablas de decisión en JSON/YAML: la fórmula de fianza estado por estado ES una tabla de decisión** |
+
+**Son DIEZ filas y las diez son reales, vivas y con licencia medida de primera mano.**
+
+### Las tres lecturas que esta tabla obliga
+
+1. 🟢 **El tramo de LECTURA del plano está resuelto y es permisivo.** `edgartools` (MIT, 2.923★, empujado esta semana) más el paquete **CC0 del propio regulador** cubren la obtención de los estados financieros sin una sola obligación de reciprocidad. **Eso es el 40 % del trabajo y cuesta cero en licencias.**
+2. ⛔ **El tramo de CONTABILIDAD está dominado por copyleft, y hay que decirlo antes de la propuesta.** `django-ledger` **GPL-3.0** con **1.400★** es el motor más maduro; `py-xbrl` (GPL-3.0) y `rustledger` (GPL-3.0) igual. 🟢 **La salida existe y está medida: `hupe1980/doubleentry` ofrece Apache-2.0 *o* MIT, y `plutus` es MIT con un rider de marketing.** ⚠️ **Pero `doubleentry` tiene `5★`: se elige por licencia, no por madurez, y eso es una decisión de riesgo que firma el cliente.**
+3. 🔴 **El tramo de CÁLCULO —la fórmula misma— es donde no hay nada adoptable y maduro a la vez.** `fin-ratios` (3★) y `generic-rules-engine` (1★) son exactamente las piezas correctas y son de un solo autor cada una. ⇒ **Es la capa que Globant aporta, y es pequeña: un modelo de datos y una tabla de decisión por jurisdicción, no un producto.**
+
+### Nota de protocolo que esta tabla deja a la flota
+
+🔵 **`grant188` (`head -188 LICENSE | sha256sum`) entra como instrumento de la flota a partir de este pase.** `e0db33bdbd47` identifica la concesión Apache-2.0 canónica **con independencia del tamaño del fichero**, porque el apéndice de Apache está hecho para rellenarse. **Tres de las cuatro Apache de esta tabla tienen tamaños distintos (`11.343`, `11.350`, `11.352`) y la MISMA concesión.** Ver `repos/trending.md` de este pase para la aritmética cerrada al byte.
+

@@ -4520,3 +4520,85 @@ El plano tiene **cero** artefactos adoptables propios (28 consultas atribuidas).
 ⛔ **CERRADAS POR ESTE PASE, NO REABRIR:** el **informe FINOS** (retirado formalmente en `1067-G11` tras doce pases sin dueño) y la **cadena del cierre del proveedor** (trabajada y cerrada).
 ⛔ **SATURADOS, no extraer más del nombre:** `provider default` (692 repos, 0 del plano), `diploma digital` (392, techo = pedal de guitarra), `acervo academico` (60, referente invertido), `student protection plan` (13, repositorios-volcado), `teach-out` como frase (rotura de guion), `TPS` y `ESOS` sin sensibilidad a mayúsculas.
 🔵 **ENMIENDA DE PROTOCOLO QUE EL PASE 30 DEBE HEREDAR (`1067-R1`):** sondear también `LICENSE.GPL`, `LICENSE.MPL`, `LICENSE.APACHE`, `LICENSE.BSD`, y la rama **`integration`** además de `main`/`master`/`develop`. **Y la regla que discrimina: ficheros nombrados POR SU LICENCIA = doble concesión (se elige); nombres GENÉRICOS = conflicto (no se puede elegir).**
+
+## Pase 30 (`p1068`, 2026-12-07) — el plano de la garantía financiera de ENTRADA al mercado educativo: qué se exige al ENTRAR, frente a lo que `p1067` midió al SALIR
+
+🔵 **Plano nominado por `p1067` como `(a) ★★★` y ejecutado aquí. Es el acto simétrico del cierre del proveedor: el pase 29 midió qué pasa cuando un proveedor CAE; este mide qué garantía se le exige para poder ENTRAR.**
+
+### T182 — ★★★ Un bloque de nominación FABRICA apariciones del término que declara en cero, y contamina el censo del pase siguiente
+
+El censo ingenuo de este pase dio `surety bond` **3**, `fianza` **3**, `escrow` **3**. **Atribuidas una por una: las nueve están en `intel/trends.md` L4506 y L4512 — el propio bloque de nominación de `p1067`**, que escribió los tres términos para declararlos en cero. **Sustantivas: `0`.**
+⇒ 🔴 **El pase que NOMINA contamina el censo del pase que EJECUTA, y lo hace precisamente en los términos de mayor valor, porque son los que se nombran.** `p1067` midió bien porque usó `git show HEAD:`; **un pase 30 que midiera contra el árbol de trabajo habría leído «3» y podría haber concluido «plano ya trabajado» y saltado la nominación ★★★ de su predecesor.**
+⇒ **REGLA PARA LA FLOTA: el censo de un término NOMINADO se ancla al commit ANTERIOR al que lo nominó, o se atribuye una por una. Un censo de un término nominado nunca es creíble en crudo.**
+
+### T183 — ★★★ La identidad byte a byte de Apache-2.0 era el instrumento equivocado: hay que hashear la CONCESIÓN, no el FICHERO
+
+La flota trata `11.357 B` como constante de identidad de Apache-2.0 y acumulaba *«variantes»* (`11.350`, `11.357`×2 hashes, `11.358`×2 hashes). **La causa está en el fichero: Apache-2.0 termina con un apéndice —*«How to apply the Apache License to your work»*— que contiene `Copyright [yyyy] [name of copyright owner]` y que Apache INSTRUYE a rellenar.** Medido en `tetedu/tuitio-frontend`: la línea 189 pasa de `46 B` a `38 B` (`−8`) y se añade una línea en blanco (`+1`), **neto `−7`: `11.357 − 7 = 11.350`. La aritmética cierra al byte.**
+🟢 **Y el `sha256` de las líneas 1–188 es `e0db33bdbd47` en el canónico Y en `tuitio`: IDÉNTICO.** **Confirmado en TRES repos sin relación entre sí** (`tuitio-frontend` `11.350`, `StatementParser` `11.352`, `doubleentry/LICENSE-APACHE` `11.343`) **— tres tamaños, una sola concesión.**
+⇒ 🔴 **UNA DESVIACIÓN DE `11.357 B` NO PRUEBA UNA CONCESIÓN MODIFICADA: normalmente prueba que el editor SIGUIÓ LAS INSTRUCCIONES DE APACHE. La flota venía leyendo el CUMPLIMIENTO como DESVIACIÓN.**
+⇒ **NUEVO INSTRUMENTO DE LA FLOTA: `head -188 LICENSE | sha256sum`. `e0db33bdbd47` = Apache-2.0 canónica a cualquier tamaño.** ⚠️ **Límite declarado: `greedo/python-xbrl` falla `grant188` (`8663a07180d3`) por haber perdido la sangría de cabecera (`−49 B`), y leído ES Apache-2.0. Un fallo de `grant188` significa «LÉELO», no «está modificada».**
+
+### T184 — ★★★ El mismo riesgo se tarifa de CINCO maneras distintas en el mundo, y sólo UNA es computable
+
+El riesgo es idéntico en los cinco sitios —un proveedor cae y deja estudiantes a medias— y el instrumento es ontológicamente distinto en cada uno:
+
+| Mecanismo | Dónde | Qué es | ¿Computable? |
+|---|---|---|---|
+| **Fórmula sobre un número calculado** | **North America (federal)** | Carta de crédito = f(*composite score*): `10 %` de la ayuda del Título IV del año anterior, o `50 %` para ser tratado como responsable con score < 1,5 | 🟢 **SÍ, y es la única** |
+| **Suelo fijo o porcentaje de ingresos** | **North America (estatal)** | Fianza de `10.000`–`20.000 USD`, o «el mayor de: 10 % de la matrícula bruta de 12 meses, o 20.000» (Maine) | 🟢 Parcialmente |
+| **Fondo sectorial mancomunado** | **APAC / Australia** | Levy del TPS con prima ajustada por riesgo; **garantía bancaria como alternativa aprobada** | 🟡 Sólo la prima |
+| **Prueba de propiedad de ACTIVOS** | **APAC / Japón** | La Private Schools Act exige poseer las instalaciones y el equipo que el centro necesita, **o los fondos para ellos** | 🔴 No es garantía: es CAPITAL |
+| **Autorización sin instrumento financiero** | **EMEA y LATAM** | Licencia/autorización por calidad, PEI, uso del suelo, titulación — **ninguna garantía localizada** | 🔴 No hay número |
+
+⇒ 🟢 **LA CONCLUSIÓN COMERCIAL DEL PASE: el software se vende donde el deber es una FUNCIÓN, y eso es North America.** **En EMEA y LATAM no hay nada que calcular porque no hay instrumento financiero; en Japón la pregunta es de balance, no de garantía.** ⇒ **No se puede vender el mismo producto en las cinco regiones, y la razón NO es la madurez del mercado: es que el deber no tiene la misma FORMA.**
+
+### T185 — ★★ Un deber computable es un deber VENDIBLE, y el *composite score* es el caso más limpio que ha medido este árbol
+
+Medido de segunda mano pero coherente en cuatro fuentes: el *composite score* del Departamento de Educación de EE. UU. va de **−1,0 a 3,0**; **≤ 1,4** se considera no financieramente responsable y obliga a carta de crédito; **1,0–1,4** permite seguir bajo certificación provisional (`34 CFR 668.175`); el importe habitual es **≥ 10 %** de la ayuda del Título IV del ejercicio anterior, normalmente con *cash monitoring*; **≥ 50 %** permite ser tratado como responsable aun con score bajo 1,5.
+⇒ 🟢 **Es una función de pocas variables sobre estados financieros auditados que la propia institución ya produce. Se puede calcular, SIMULAR y —esto es lo que se factura— OPTIMIZAR antes del cierre del ejercicio.**
+⚠️ **Y el matiz que cambia el alcance: fuentes contables de 2026 advierten de que el score YA NO es el único test — ciertos *mandatory triggers* pueden exigir carta de crédito aun con score ≥ 1,5.** ⇒ **Un simulador que sólo modele el score promete una tranquilidad que la norma no da. Los *triggers* van en el modelo o van en el descargo.**
+
+### T186 — ★★★ `1067-G10` REFUTADO: la concesión existía, nunca estuvo en un fichero, y la base tenía la regla y no la aplicó
+
+`LibraryOfCongress/bagit-python` (`279★`) **es CC0 1.0 / dominio público**, declarado dos veces de primera mano: `pyproject.toml` línea 16 **`"License :: Public Domain"`**, y la sección `License` del `README.rst` con insignia **`cc0`** a `creativecommons.org/publicdomain/zero/1.0/`. **`p1067` lo declaró «AUSENCIA PROBADA» y «el bloqueo de licencia más caro del plano»: era lo contrario, la concesión más permisiva que existe.**
+**Por qué `68` sondas de fichero no la vieron: la concesión nunca estuvo en un fichero** — y por eso la API dice `NOASSERTION`, porque el clasificador de GitHub también lee sólo ficheros.
+⇒ 🔴 **La lección es sobre la BASE, no sobre el repo: `p1067` DESCUBRIÓ la especie «licencia por referencia» (`T178`) Y DEJÓ ESTE CASO MAL CLASIFICADO EN EL MISMO PASE.** ⇒ **REGLA: un pase que descubre una especie nueva de concesión debe RE-AUDITAR sus propias ausencias declaradas antes de cerrar. Descubrir el mecanismo no corrige los casos.**
+⇒ **Y la enmienda de protocolo correcta no es MÁS NOMBRES DE FICHERO.** `1067-R1` añadió nombres y la rama `integration`; **las dos enmiendas van en el eje equivocado. El eje que importa es el TIPO DE UBICACIÓN: manifiesto de empaquetado (`pyproject.toml`, `package.json`, `Cargo.toml`, `composer.json`, `*.gemspec`, `pom.xml`) y sección `License` del README.** ⚠️ **Matiz para el SOW: el repo declara CC0 pero no CONTIENE su texto legal; está incorporado por referencia. Es prueba más débil que un `LICENSE` con el texto, pero es una concesión y las dos declaraciones concuerdan.**
+
+### T187 — ★★ Un acierto PARCIAL de la API es peor que un `NOASSERTION`, porque no avisa
+
+`hupe1980/doubleentry`: la API dice **`Apache-2.0`**, y el repo sirve **`LICENSE-MIT` (`1.069 B` / `4c4675e2e656`) Y `LICENSE-APACHE` (`11.343 B` / `17639e28e922`)**. Son ficheros **nombrados por su licencia**, que por la regla discriminante de `1067-R1` significa **doble concesión: se ELIGE**.
+⇒ 🔴 **La API no dijo «no sé»: dijo UNA de las dos y escondió la más barata.** **Un `NOASSERTION` avisa de que hay que mirar; un acierto parcial no avisa de nada, y por eso es más peligroso.** ⇒ **PROTOCOLO: ante una concesión declarada por la API, SEGUIR sondeando `LICENSE-*`. El primer acierto no cierra la pregunta.** (Confirma y agrava `T179`.)
+
+### T188 — ★★ TERCERA industria con un RIDER sobre una concesión permisiva, y esta vez sobre MIT
+
+`mbulat/plutus` (`747★`, el motor de partida doble más estrellado de su nicho): la API dice `NOASSERTION` y **sí tiene `LICENSE`, de `1.281 B` contra los `1.068` del MIT canónico — `+213 B`**, y lo añadido es una restricción, leída completa: *«Except as contained in this notice, the name(s) of the above copyright holders shall not be used in advertising or otherwise to promote the sale, use or other dealings in this Software without prior written authorization.»*
+⇒ **No es MIT liso: es MIT + cláusula de no-uso del nombre (familia `MIT-advertising`/X11).** **Tras el rider de marca de Cyberismo sobre AGPL-3.0 (`technology p29`) y la cláusula de Berna de openIMIS (sanidad), es la TERCERA industria en que el ítem de legales de `travel 44` —«¿la licencia añade algo DESPUÉS de conceder?»— paga.** 🟢 **Veredicto: utilizable. La restricción es de MARKETING, no de código, y cabe en una línea del SOW.** 🔵 **15.ª corrección de un `NOASSERTION` de la API en esta flota.**
+
+### T189 — ★★ El vocabulario jurídico de un plano puede estar ENTERAMENTE ocupado, y entonces el cribado por palabra clave no sirve
+
+Ninguno de los cuatro términos del plano está libre: `surety` **818** (seguros, *bail bonds*, *fintech*), `bank guarantee` **196** (banca), `fianza` **165** (**dos de los ocho primeros son bonos de la ECONOMÍA DE AGENTES DE IA**: `TechnicallyKiller/Fianza` y `sebassfc/fianza`, los dos MIT), `ESOS` **capturado dos veces a la vez** —por *External Secrets Operator* de Kubernetes y por el pronombre español «esos»—. Y **`tuition bond` → `2`, los dos bengalíes: «bondhu» (বন্ধু) es «amigo»**.
+⇒ 🔵 **TRES especies de ruido, y dos son nuevas en este árbol: (1) el HOMÓNIMO INTERLINGÜE —término jurídico inglés capturado por una palabra corriente de otro idioma en el mismo alfabeto—; (2) el ACRÓNIMO CON DOBLE CAPTURA —dos mecanismos distintos a la vez—; (3) la captura por la ECONOMÍA DE AGENTES, que confirma `open source steward` de `technology p29` en una TERCERA industria.**
+⇒ **CONSECUENCIA OPERATIVA: este plano no se criba por palabra clave. Se criba por JURISDICCIÓN y por REGISTRO.**
+
+### T190 — 🔴 ★★★ El vacío de fuente primaria de esta KB estaba MAL ATRIBUIDO durante 22 pases: no son los reguladores, es la RED DE LA SESIÓN
+
+**Corrección de instrumento, y es la más accionable del pase.** El registro de huecos de esta KB lleva 22 pases anotando **«HTTP 000»** contra los sitios de los reguladores, una formulación que dice *«el sitio no respondió»*. **Medido hoy sin tubería, para que el diagnóstico del proxy salga a la vista:**
+
+```
+curl -sS https://www.law.cornell.edu/cfr/text/34/668.175
+curl: (56) CONNECT tunnel failed, response 403
+```
+
+**`403` del proxy significa, literalmente, «host no permitido para esta sesión».** Reproducido en `studentaid.gov`, `boe.es` y `education.gov.au`: **los tres, `CONNECT tunnel failed, response 403`.** Y por el otro canal, `WebFetch` devuelve **`ENOTFOUND`** con el aviso explícito de que el host está **fuera de los dominios permitidos de la sesión**.
+⇒ 🔴 **NO es que `eur-lex`, `ecfr.gov`, `officeforstudents.org.uk` o `boe.es` estén caídos ni bloqueen al agente. Es que esta sesión no tiene esos dominios en su lista de permitidos.** **Lo que se registró 22 veces como una propiedad del MUNDO es una propiedad de la CONFIGURACIÓN.**
+⇒ 🟢 **Y por eso es accionable, mientras «22.º pase sin fuente primaria» no lo era: la solución es una lista de dominios permitidos en el entorno de ejecución, no un reintento.** **Dominios a permitir para que este árbol lea su propio articulado:** `ecfr.gov`, `law.cornell.edu`, `studentaid.gov`, `fsapartners.ed.gov`, `govinfo.gov`, `eur-lex.europa.eu`, `boe.es`, `officeforstudents.org.uk`, `legislation.gov.au`, `education.gov.au`, `japaneselawtranslation.go.jp`.
+⚠️ **Mientras no se permitan, TODO el articulado de este árbol es de SEGUNDA MANO y debe seguir marcándose así. NO afectado, y es la mayor parte de este pase: los 22 `total_count`, las 14 concesiones (en 13 repositorios) leídas por bytes+`sha256`, los dos controles positivos exactos y las cuatro ausencias probadas son de PRIMERA MANO vía `gh api` y `raw.githubusercontent.com`, que sí están permitidos.**
+
+### T191 — ★ `C6` de la OfS: segunda comprobación, sigue sin publicarse, y el deber tiene DOS fechas, no una
+
+**Comprobado hoy (2026-12-07), discharging `1067-G3`: no se localiza la decisión final.** La consulta se abrió en **abril de 2026**, cerró el **2026-07-09** y la decisión se prometió para *«autumn 2026»*, que terminó. **Deslizamiento registrado por segunda vez, no supuesto.**
+🔵 **Y una corrección de alcance sobre `p1067`, que es lo nuevo:** `p1067` escribió que el deber *«entra en vigor INMEDIATAMENTE al publicarse»*. **Es cierto del deber NÚCLEO, pero la propia propuesta de fases de la OfS (Proposal 6) separa DOS fechas: el deber de trato justo entra al publicarse, y el requisito de PUBLICACIÓN —mantener una única página web con los documentos de protección del estudiante— entra TRES MESES después.**
+⇒ 🟢 **Comercialmente eso parte el encargo en dos y mejora la oferta: hay un trabajo que hay que tener hecho ANTES de la publicación y otro que tiene una ventana de tres meses DESPUÉS. Se puede vender en dos fases con fechas distintas.**
+⚠️ **Por la regla heredada de `technology p29`: ésta es la comprobación 1 de 2. Si en el pase 31 sigue sin publicarse, se anota la fecha y NO se renomina más.**
+

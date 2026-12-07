@@ -4,6 +4,75 @@ region: Global
 updated: 2026-12-07
 ---
 
+## `2026-12-07` (p1068) — **La identidad byte a byte de Apache-2.0 era el instrumento EQUIVOCADO: el fichero lleva un APÉNDICE que Apache MANDA editar, así que hay que hashear la CONCESIÓN (líneas 1–188), no el fichero. Tres repos independientes lo confirman en un solo pase.**
+
+🔵 **Controles positivos de este pase, EXACTOS, así que mis bytes son directamente comparables con los de la flota:** `apache/.github` `LICENSE` = **`11.357 B` / `c71d239df917`** y `rust-lang/rust` `LICENSE-MIT` = **`1.068 B` / `b71bd43a069c`**. **Los dos reproducen la constante canónica al byte y al hash.**
+
+### El hallazgo metrológico, y CORRIGE EL PROTOCOLO DE LA FLOTA (`T183`)
+
+La flota trata **`11.357 B`** como la constante de identidad de Apache-2.0 y lleva pases acumulando *«variantes»*: `11.350`, `11.357` (con **dos** hashes), `11.358` (con **dos** hashes). **La causa está en el propio fichero: Apache-2.0 no es sólo la concesión — termina con un APÉNDICE titulado *«How to apply the Apache License to your work»* que contiene el marcador `Copyright [yyyy] [name of copyright owner]` y que Apache INSTRUYE a rellenar.**
+
+Medido en `tetedu/tuitio-frontend` (**`11.350 B` / `ed83bdc80fcb`**), con la aritmética cerrada al byte:
+
+```
+diff canónico tuitio
+189c189
+<    Copyright [yyyy] [name of copyright owner]      (46 B)
+>    Copyright 2026 Tuitio contributors              (38 B)   -8 B
+201a202
+>                                                             +1 B  (línea en blanco final)
+                                                      neto:   -7 B  →  11.357 - 7 = 11.350 ✅
+```
+
+🟢 **Y la prueba decisiva: `sha256` de las líneas 1–188 (la CONCESIÓN, sin apéndice) = `e0db33bdbd47` en el canónico Y en `tuitio`. IDÉNTICO.** ⇒ 🔴 **UNA DESVIACIÓN DE `11.357 B` NO ES PRUEBA DE UNA CONCESIÓN MODIFICADA: casi siempre es prueba de que el editor SIGUIÓ LAS INSTRUCCIONES DE APACHE. La flota venía leyendo el CUMPLIMIENTO como DESVIACIÓN.** ⇒ **NUEVO INSTRUMENTO, de aplicación inmediata: `head -188 LICENSE | sha256sum`. `e0db33bdbd47` = concesión Apache-2.0 canónica, cualquiera que sea el tamaño del fichero.**
+
+**Confirmado TRES veces en este pase, en repos sin relación entre sí:**
+
+| Repo | Fichero | Bytes | `sha256` completo | `grant188` | Veredicto |
+|---|---|---|---|---|---|
+| `apache/.github` (control) | `LICENSE` | `11.357` | `c71d239df917` | **`e0db33bdbd47`** | canónico |
+| `tetedu/tuitio-frontend` | `LICENSE` | `11.350` | `ed83bdc80fcb` | **`e0db33bdbd47`** | ✅ concesión canónica, apéndice relleno |
+| `vladimir-aubrecht/StatementParser` | `LICENSE` | `11.352` | `c86db2874f42` | **`e0db33bdbd47`** | ✅ concesión canónica, apéndice relleno |
+| `hupe1980/doubleentry` | `LICENSE-APACHE` | `11.343` | `17639e28e922` | **`e0db33bdbd47`** | ✅ concesión canónica, apéndice relleno |
+| `greedo/python-xbrl` | `LICENSE` | `11.308` | `0dfd9db00386` | `8663a07180d3` ⚠️ | **Apache-2.0 REAL, texto RE-MAQUETADO** |
+
+⚠️ **El quinto es el límite del instrumento y se declara: `python-xbrl` falla `grant188` porque el fichero perdió la sangría de cabecera** (su primera línea es `Apache License` a columna 0; la canónica va centrada con 19 espacios), **`−49 B`**. **Leído: las palabras son las de Apache-2.0.** ⇒ **Un fallo de `grant188` significa «LÉELO», no «está modificada». El hash detecta también el re-maquetado, que es inocuo.**
+
+### El sustrato del plano, y es de OTRO OFICIO — diez filas verificadas
+
+**El verbo del deber de este plano es CONTABLE** (calcular un ratio sobre estados financieros auditados y derivar de ahí una garantía), **así que la estantería correcta es la de la contabilidad, no la de la educación.** Aplicando la regla de `p1067` (*«preguntar DE QUÉ OFICIO es el verbo del deber»*). Existencia por `git ls-remote --symref`: **12 de 12 vivas, 0 muertas.**
+
+| Repo | Licencia (MEDIDA) | Bytes / `sha256` | ★ | Empuje | Papel en el plano |
+|---|---|---|---|---|---|
+| [`dgunning/edgartools`](https://github.com/dgunning/edgartools) | **MIT** ✅ | `1.100` / `249fb5021f07` | **2.923** | **2026-12-03** | Lee 10-K/XBRL de EDGAR: la fuente de los estados financieros |
+| [`bex-co/beancount-io`](https://github.com/bex-co/beancount-io) | **MIT** ✅ | `1.078` / `539a813086bc` | **808** | **2026-12-07** | Partida doble en texto plano, *«for humans and AI agents»* |
+| [`greedo/python-xbrl`](https://github.com/greedo/python-xbrl) | **Apache-2.0** ✅ | `11.308` / `0dfd9db00386` | 235 | 2026-04-21 | *Parser* XBRL |
+| [`sec-gov/python-for-dera-financial-datasets`](https://github.com/sec-gov/python-for-dera-financial-datasets) | **CC0-1.0** ✅ | `6.669` / `084bc2aebf95` | 114 | 2026-01-21 | **Del PROPIO REGULADOR, en dominio público** |
+| [`mbulat/plutus`](https://github.com/mbulat/plutus) | ⚠️ **MIT + restricción de nombre** | `1.281` / `a5ccbcd162df` | **747** | 2025-03-24 | Motor de partida doble (Rails) |
+| [`hupe1980/doubleentry`](https://github.com/hupe1980/doubleentry) | 🟢 **DOBLE: MIT *o* Apache-2.0** | `1.069` / `4c4675e2e656` · `11.343` / `17639e28e922` | 5 | **2026-12-02** | Libro mayor **inmutable y a prueba de manipulación** |
+| [`vladimir-aubrecht/StatementParser`](https://github.com/vladimir-aubrecht/StatementParser) | **Apache-2.0** ✅ | `11.352` / `c86db2874f42` | 29 | 2026-04-23 | Procesa extractos financieros |
+| [`piyushgupta344/fin-ratios`](https://github.com/piyushgupta344/fin-ratios) | **MIT** ✅ | `1.080` / `96906ee2a4be` | 3 | 2026-05-25 | **134+ ratios: el *composite score* ES un conjunto ponderado de ratios** |
+| [`atulchhoda2019/generic-rules-engine`](https://github.com/atulchhoda2019/generic-rules-engine) | **MIT** ✅ | `1.068` / `2e7b5bcac3e6` | 1 | 2026-05-26 | **Tablas de decisión: la fórmula estado por estado ES una tabla de decisión** |
+| [`ruby-journal/cricos_scrape.rb`](https://github.com/ruby-journal/cricos_scrape.rb) | **MIT** ✅ | `1.070` / `3badaeaa2890` | 5 | 2021-09-13 | Raspador del registro CRICOS (⚠️ **5 años sin empuje**) |
+
+⛔ **COPYLEFT, NO EDIFICABLE para un entregable propietario, y es el más adoptado de su nicho:** [`arrobalytics/django-ledger`](https://github.com/arrobalytics/django-ledger) **GPL-3.0** (`35.148 B` / `8b1ba204bb69`), **1.400★**, empuje **2026-12-04**. **El motor contable más estrellado del sustrato es el que no se puede empotrar.** Igual `manusimidt/py-xbrl` (GPL-3.0, 155★) y `rustledger/rustledger` (GPL-3.0, 446★).
+
+### Dos correcciones de la API de GitHub, y la segunda es de una clase PEOR que `NOASSERTION`
+
+- 🔴 **`mbulat/plutus`: la API dice `NOASSERTION` y SÍ tiene `LICENSE`. `1.281 B` contra los `1.068` del MIT canónico = `+213 B`, y lo añadido es una RESTRICCIÓN, leída completa:** *«Except as contained in this notice, the name(s) of the above copyright holders shall not be used in advertising or otherwise to promote the sale, use or other dealings in this Software without prior written authorization.»* ⇒ **NO es MIT liso: es MIT + cláusula de no-uso del nombre (familia `MIT-advertising`/X11).** **TERCERA industria en que la flota encuentra un RIDER DE MARCA sobre una concesión permisiva** (tras el rider de marca de Cyberismo sobre AGPL-3.0 en `technology p29` y la cláusula de Berna de openIMIS en sanidad). **El ítem de legales de `travel 44` —«¿la licencia añade algo DESPUÉS de conceder?»— vuelve a pagar.** 🟢 **Veredicto: utilizable; la restricción es de MARKETING, no de código. Va al SOW en una línea: no citar al titular en material promocional.**
+- 🔴 **`hupe1980/doubleentry`: la API dice `Apache-2.0` Y EL REPO OFRECE LAS DOS — `LICENSE-MIT` (`1.069 B`) y `LICENSE-APACHE` (`11.343 B`).** Son **ficheros NOMBRADOS POR SU LICENCIA**, que por la regla discriminante de `1067-R1` significa **doble concesión: se ELIGE**. ⇒ ⚠️ **Clase PEOR que `NOASSERTION`: la API no dijo «no sé», dijo UNA de las dos y ESCONDIÓ la más barata.** **Un `NOASSERTION` avisa de que hay que mirar; un acierto parcial no avisa de nada.** ⇒ **PROTOCOLO: ante un repo con concesión declarada por la API, seguir sondeando `LICENSE-*`; el primer acierto NO cierra la pregunta.** (Confirma y agrava `T179` de `p1067`.)
+
+### Banda MIT: estable, y eso también es un dato
+
+**Seis medidas MIT nuevas, todas DENTRO de la banda `1.063–1.106` que esta KB ya tenía:** `1.068` (`generic-rules-engine`), `1.069` (`doubleentry`), `1.070` (`cricos_scrape.rb`), `1.078` (`beancount-io`), `1.080` (`fin-ratios`), `1.100` (`edgartools`). **La banda NO se ensancha este pase.** ⚠️ **Y `1.068` reproduce el TAMAÑO canónico de MIT con hash DISTINTO (`2e7b5bcac3e6` ≠ `b71bd43a069c`): confirma una vez más que el tamaño no identifica el texto.**
+
+### Ausencias PROBADAS este pase (`68` sondas cada una: 17 nombres × 4 ramas)
+
+- ⛔ `pdparker/cricos-dashboard-2025-2026` — **el artefacto APAC más fresco del plano (empuje 2026-07-27) y SIN concesión.**
+- ⛔ `HelmerH7319/Simulador-polizas-cumplimiento-Colombia` — **el análogo funcional más cercano de LATAM (cotizador de pólizas de cumplimiento) y SIN concesión.**
+- ⛔ `openbankruptcyproject/closed-school` y `/false-certification` — `68` sondas **+ 7 ubicaciones de metadatos**: nada (`1067-G9` CONFIRMADO).
+- 🟢 `LibraryOfCongress/bagit-python` — **`1067-G10` REFUTADO: es CC0, declarado en `pyproject.toml` y en el `README`, nunca en un fichero.** Ver `agents/trending.md` de este pase.
+
 ## `2026-12-07` (p1067) — **El protocolo de licencias de la flota es CIEGO a la doble concesión: `veraPDF` no sirve ningún `LICENSE` y sí sirve `LICENSE.GPL` + `LICENSE.MPL`. Y un `LICENSE` de `1.230` B dentro de la banda MIT resultó ser CC BY-SA 4.0 — con los dos sentidos del teorema de bytes ya probados**
 
 🔵 **Sustrato del plano del cierre del proveedor. 11 concesiones leídas por ESTADO HTTP + BYTES CRUDOS + `sha256` sobre la rama por defecto RESUELTA (`ls-remote --symref`), con 20-26 sondas por repo en los casos de ausencia. Existencia: 13 de 13 vivas, 0 muertas.**
