@@ -6483,3 +6483,66 @@ Los cinco vértices anteriores medían deberes que empujaban en un sentido: noti
 🔴 **Y el plano no tiene puerta de salida regulatoria:** el borrador de directrices del art. 6(3) establece que un sistema que hace *profiling* de personas es **invariablemente** de alto riesgo y **no puede acogerse al filtro**. La decisión sobre apoyos a un alumno con discapacidad **es *profiling* por construcción** ⇒ **se adopte el borrador o no, aquí no hay filtro** (T236).
 
 ⇒ ★★★ **CONSECUENCIA QUE INVIERTE LA CONVERSACIÓN DE CONSTRUIR-O-COMPRAR POR SEXTA VEZ, y esta vez con el motivo más fuerte: no es que el componente regulado no se venda — es que el ENTREGABLE NO ES UN COMPONENTE.** **Es un registro de `6` campos sobre un sustrato que ya existe, es maduro y hay que invocar sin incorporar.** **Lo más corto de los seis planos y lo más difícil de desintermediar, porque lo que se factura es el CRITERIO.**
+
+## Pase 35 (`p1073`, 2026-12-07) — Recetas del plano de la EJECUCIÓN DEL BORRADO
+
+### P589 — La receta base: **EL ORQUESTADOR DE SUPRESIÓN DE `7` ESTADOS**, porque `fides` se archivó y las piezas que quedan no hablan entre sí *(nueva, pase 35 — base)*
+
+🔵 **Por qué existe.** `ethyca/fides` (`485★`, Apache-2.0) era la única pieza abierta que orquestaba una solicitud de borrado de extremo a extremo y está **`archived: true`** desde `2026-08-06`; `ethyca/fidesops` lo precedió y está archivado desde `2022-11-30`. **Lo que queda sabe hacer PARTES del trabajo y ninguna sabe conducirlo.** Esta receta no construye un algoritmo: **construye la máquina de estados que falta y llama a piezas que ya existen y son permisivas.**
+
+**Los `7` estados, y el cuarto es el que nadie implementa:**
+1. **`recibida`** — la solicitud entra por el canal del centro.
+2. **`identidad_verificada`** — quién pide, y si tiene derecho (padre, alumno emancipado, tutor).
+3. **`alcance_resuelto`** — ¿dónde más vive este dato? ⇒ **`datahub-project/datahub`** (`13.056★`, Apache-2.0, `11.365 B`/`f71347a6c0f4`) o **`open-metadata/OpenMetadata`** (`15.970★`, Apache-2.0, `11.356 B`/`43070e2d4e53`) por linaje; **`microsoft/presidio`** (MIT, `1.084 B`/`f3e86ee59a49`) para encontrar PII en texto libre que el catálogo no ve.
+4. 🔴 **`suspension_comprobada`** — **EL ESTADO QUE DECIDE LA LICITUD Y EL QUE NO EXISTE EN NINGÚN PRODUCTO.** Consulta el registro de `P590` ANTES de ejecutar. **Sin este estado, en EE. UU. el borrado automático viola el `34 CFR §99.10(e)` en cuanto un padre pida inspeccionar.**
+5. **`ejecutada_por_sistema`** — una ejecución POR SISTEMA, no una global: **Moodle** por `admin/tool/dataprivacy` (núcleo, GPL-3.0); **Open edX** por la tubería de retiro (`scripts/retirement_bulk_status_update.py`, AGPL-3.0) ⚠️ **y los endpoints del LMS NO BASTAN: sin los trabajos de retiro aparte el dato NO se elimina**; **Oppia** por `core/domain/wipeout_service.py` (Apache-2.0) ⚠️ **que PSEUDONIMIZA, no borra**; **Kolibri** por `kolibri/core/auth/management/commands/deleteuser.py` (MIT).
+6. **`probada`** — ⇒ **`Paqads/crypto-shred-engine`** (MIT, `1.073 B`/`992630a6f40e`): clave AES-256-GCM **por registro** con cifrado de sobre, así que destruir la clave destruye el registro **y deja prueba**. **Es la única pieza del plano que borra Y prueba.** Alternativa de verificación: **`mJIAYI1/Proof-of-Deletion`** (Apache-2.0, `11.360 B`/`584d7b424888`).
+7. **`certificada`** — emite el certificado con los campos de `P591`.
+
+🔴 **Lo que esta receta NO debe hacer: borrar por fecha.** El reloj dispara una **propuesta**, nunca una ejecución. **El estado `4` puede devolverla al principio, y en Brasil la devuelve siempre (ver `P592`).**
+⚠️ **Licencias, dicho por adelantado para legales:** el orquestador puede ser cerrado (Apache-2.0 + MIT en los estados `3` y `6`), pero **los ejecutores `5` son GPL-3.0 (Moodle) y AGPL-3.0 (Open edX/Canvas)** ⇒ **se INVOCAN como proceso o por API, no se incorporan.** Es la frontera que `P248` ya había razonado: *«ship the checker, call the runtime»*.
+
+### P590 — **EL REGISTRO DE SUSPENSIONES**, porque las cuatro regiones suspenden el reloj por causas distintas y ninguna herramienta lo modela *(nueva, pase 35 — base)*
+
+🔵 **El hueco medido:** `"legal hold"` → `93` repos, techo `7★` **y es propietario** (*Mattermost Source Available License*); la única implementación OSI es `noamrazbuilds/legal-hold-manager` (MIT, `1.090 B`/`5c1168bd8375`) con **`1★`**. **No hay nada que comprar: hay que construirlo, y son `5` campos.**
+
+| campo | qué guarda | por qué |
+|---|---|---|
+| `expediente` | identificador del registro suspendido | la suspensión es **por registro**, no por titular |
+| `motivo` | inspección pendiente · litigio · obligación legal · guarda archivística | las cuatro formas medidas en `T247` |
+| `instrumento` | la norma concreta (`34 CFR §99.10(e)`, art. `17(3)(b)`, Portaria MEC `315/2018`…) | sin instrumento citado no es defendible |
+| `levantada_por` | quién la retiró y cuándo | una suspensión que nadie puede levantar es una retención perpetua encubierta |
+| `caduca` | fecha o **`null`** si es categórica | **Brasil necesita `null`; EE. UU. necesita «hasta que se resuelva la inspección»** |
+
+🔴 **`hold_trigger` tiene CUATRO formas, igual que `retention_clock` tenía cuatro (`P775-3`):** `evento_del_titular` (EE. UU., lo dispara un correo de un padre) · `prueba_de_instrumento` (EMEA, art. `17(3)(b)`/`(d)` con el filtro EDPB) · `fecha_futura` (India, `2027-05-13`) · `categoria_de_expediente` (Brasil, guarda permanente). ⇒ **Modelarlo como un booleano es el error que hace ilegal el sistema.**
+
+### P591 — **EL CERTIFICADO DE DESTRUCCIÓN**, y los campos no los inventamos: los dicta `gov.uk` *(nueva, pase 35 — regional, EMEA)*
+
+🟢 **Es la única parte del plano entero que ya está especificada por una norma pública**, y por eso es el entregable más fácil de vender en EMEA. Campos **dictados**, no diseñados: **descripción breve del dato** · **número de ficheros** · **quién autorizó la destrucción** · **constancia de que la destrucción fue EN EL SITIO y ante un empleado del centro** · **el certificado de la empresa externa**. 🔴 **La norma del sector que lo detalla (IRMS *Information Management Toolkit for Schools*, sección `5.7.3 Certificate of Destruction` en el índice de 2013) está DETRÁS DE UN MURO DE PAGO (`£46`/año de afiliación de centro) y no se leyó — declarado en `1073-G2`.** ⇒ **Construir sobre los campos públicos y DECIR en la propuesta que la especificación del sector no se consultó. El cliente tampoco la tiene, y ése es el argumento.**
+🔵 **Implementación:** emitir el certificado como artefacto firmado desde el estado `7` de `P589`; para el canal de mensajería del centro, **`zentrung/atlassian-evidence`** (MIT, `1.068 B`/`cc6df8799c5c`) exporta historial *tamper-evident* y sólo-lectura, que es la forma correcta de conservar la evidencia de lo que se destruyó sin conservar el dato destruido.
+
+### P592 — LATAM: la receta del **REGISTRO DE EXCEPCIÓN DE ARCHIVO**, porque aquí el entregable no es borrar sino PROBAR QUE NO SE PUEDE *(nueva, pase 35 — regional, LATAM)*
+
+🔴 **El hecho que la obliga:** la guía de LGPD de la **UNIPAMPA** declara guarda de `100` años y **en algunos casos PERMANENTE** (Portaria MEC `315/2018`) y concluye que **no es posible excluir los datos de ningún estudante, incluso desvinculado.** El art. `16, I` de la LGPD lo habilita. ⇒ **Una solicitud de supresión en educación superior brasileña se responde DENEGÁNDOLA, y la denegación tiene que ser motivada.**
+
+**La receta, `3` piezas:**
+1. **Tabla de categorías de expediente → instrumento de guarda → plazo.** Partir del enumerado de Mackenzie (histórico escolar, declaraciones, certificados, diplomas, registros de matrícula, actas) y de la tabla de temporalidad de la institución. ⚠️ **La Resolución CONARQ aplicable NO se leyó (`1073-G3`): la tabla hay que levantarla con el archivo del cliente, no copiarla de esta KB.**
+2. **Plantilla de respuesta motivada** al titular: categoría, instrumento, plazo, y el derecho que SÍ le queda (acceso, rectificación, portabilidad).
+3. ★★★ **LA SALIDA TÉCNICA, Y ES LA PIEZA CONTRAINTUITIVA DEL PASE: `arx-deidentifier/arx`** (Apache-2.0, `740★`, `10.351 B`/`eb3d7b548546`). **Cuando el deber de archivo impide borrar, anonimizar con garantía medible (*k*-anonimato y afines) saca el dato del ámbito de «dato personal» y DISUELVE el conflicto: el archivo conserva el registro y el titular deja de tener un dato personal retenido.** ⇒ **Es el único plano de esta KB donde la herramienta correcta NO es la que el deber nombra.** ⚠️ **Y requiere un dictamen local: no hay dictamen de la ANPD localizado sobre este conflicto.**
+
+### P593 — 🛡️ La receta que evita el incidente: **EL PORTÓN DE CINCO FORMAS**, porque un fichero de licencia puede NOMBRAR o PROHIBIR en vez de conceder *(nueva, pase 35 — guardarraíl)*
+
+🔵 **`1072-R4` daba tres formas; este pase midió las cinco en un solo pase.** El portón corre en la ingesta, antes de estanteriar cualquier dependencia:
+1. **Resolver `default_branch`** con `search/repositories` y sondear **esa rama primero**, sin parar en el primer `200` (`1072-R1`).
+2. **Sondear los `12` nombres SENSIBLES A LA CAJA** (`1072-R2`): `LICENSE`, `LICENSE.txt`, `LICENSE.md`, `COPYING`, `COPYING.txt`, `copying.txt`, `copying`, `license.txt`, `LICENSE-MIT`, `apache-2.0.LICENSE`, `LICENSE.GPL`, `LICENSE.MPL`. 🔴 **`frappe/education` sólo aparece con `license.txt` en minúsculas: las `12` en mayúsculas dan `404` en cuatro ramas.**
+3. **Clasificar por TAMAÑO antes de leer:** `< ~100 B` ⇒ **NOMBRA** (trátese como `NOASSERTION` con nota) · `~100`–`~800 B` ⇒ **APUNTA** (la concesión está en otro sitio; hay que ir) · `~800 B`–`~3 KB` que no sea MIT/BSD ⇒ **SOSPECHOSO: LEER ENTERO** (`mattermost` cabe aquí y **PROHÍBE**) · tamaño de familia conocida ⇒ **CONCEDE**, y aun así comparar contra las constantes publicadas.
+4. **Si GitHub dice `NOASSERTION`, NO concluir «desconocida»:** en este pase `NOASSERTION` resolvió a **GPL-3.0** (`ponlawat-w`, `35.178 B`), a **ECL-2.0 por puntero** (`archivesspace`, `748 B`), a **Apache-2.0 por puntero** (`mayan-edms`, `586 B`), a **GPL-3.0 nombrada en `19 B`** (`frappe/education`) y a **PROPIETARIA** (`mattermost`). **Cinco destinos distintos desde el mismo valor de campo.**
+5. **Probar la AUSENCIA, no suponerla:** `52` sondas (`13` nombres × `4` ramas) antes de escribir «sin licencia». **Seis repositorios de este pase la tienen probada así.**
+
+⚠️ **Y el guardarraíl hermano, para sondas de RUTA y no de licencia (`1073-R5`): resolver la rama de CÓDIGO aparte de la rama de licencia.** `moodle/moodle` sirve licencia y `README` en `main` y `master` y **`404` en toda ruta de código**; el código vive en `MOODLE_NNN_STABLE`. **Una sonda de ruta sobre `main` concluiría que Moodle no tiene máquina de privacidad.**
+
+### Pattern 32 — «**El fin de vida del dato es el único de los seis vértices donde el deber de HACER y el deber de NO HACER recaen sobre el MISMO acto, la MISMA institución y el MISMO expediente — y por eso el entregable no es un borrador, es un ÁRBITRO**» — añadido `p1073`
+
+🔵 Los cinco vértices anteriores de esta KB (notificación de brecha `p1070`, decisión automatizada `p1071`, fundamento lícito `p1072`, y antes garantía financiera y seguro obligatorio) tenían un deber y un obligado. **Este tiene DOS deberes que se contradicen sobre el mismo objeto:** el art. `5(1)(e)` del RGPD manda **no conservar**, la Portaria MEC `315/2018` manda **conservar para siempre**, el `34 CFR §99.10(e)` manda **no destruir ahora**, y la DPDP de India mandará **borrar en `2027`**. **Ninguno de los cuatro es una excepción al otro: son instrumentos de ordenamientos distintos que gobiernan el mismo expediente de un alumno que estudió en más de un país.**
+
+⇒ ★★★ **CONSECUENCIA QUE INVIERTE LA CONVERSACIÓN DE CONSTRUIR-O-COMPRAR POR SÉPTIMA VEZ, y con el motivo más fuerte de los siete: no es que el componente no se venda —es que lo que hay que entregar NO ES UN EJECUTOR, ES UN ÁRBITRO.** La máquina de borrar ya está pagada y desplegada (Moodle la trae en el núcleo, con caducidad automática de contextos; Oppia la trae con pruebas). **Lo que no existe en ningún sitio es la pieza que decide, para cada expediente y con el instrumento citado, SI HOY TOCA BORRAR O TOCA NO BORRAR.** ⇒ **Y eso es consultoría con un artefacto corto (`P589` + `P590` + `P591`), no un desarrollo de plataforma: `12` campos entre los dos registros, sobre sustrato permisivo que ya existe, invocando ejecutores copyleft sin incorporarlos.**
