@@ -1504,3 +1504,35 @@ asumir en Brasil.
 ⇒ 🟢 **Por tanto el entregable vertical es de `~6` campos sobre `Gibbon` (jurisdicción · norma · tipo de cobertura · importe mínimo · vigencia · prueba documental), no un producto.** **Es la misma forma que `p1068` encontró para el registro del actor sobre Dependency-Track: la capa ausente es un MODELO DE DATOS.**
 
 ⚠️ **CERO PERMISIVAS EN EL TIER VERTICAL, y es la cuarta vez que este árbol lo mide así.** `Moodle` y `Gibbon` son GPL, `OpenEduCat` LGPL con la concesión rota, `Frappe Education` un puntero de 19 B y `openIMIS` AGPL con rider. **Para un entregable cerrado, el acople es por INTEGRACIÓN (API/plugin), nunca por fork.**
+
+## El tier vertical del deber de notificar la brecha: **CERO plataformas del plano, el único artefacto EDUCATIVO del tier concede su licencia POR REFERENCIA EN `738 B`, y el análogo funcional más cercano es de SANIDAD** — añadido `p1070`
+
+🔵 **Pase 32 (`p1070`, 2026-12-07).** Buscada una plataforma vertical que gestione el **ciclo de la brecha de datos del alumno** (detección → registro → evaluación de riesgo → aviso a la autoridad → aviso a la familia → reclamación al proveedor). **No existe en ningún sitio del mundo abierto.** **Es el cuarto pase consecutivo con esta forma** (`p1067`, `p1068`, `p1069`, `p1070`), y por la regla de esta casa se escribe el NIL con lo que se buscó, en vez de rellenarlo.
+
+### Los NIL, con la consulta exacta que los produjo
+
+| Consulta (`search/repositories`) | `total_count` | Atribución |
+|---|---|---|
+| `school incident reporting GDPR` | **0** | Nada. Ni un repositorio en el mundo. |
+| `breach notification letter generator` | **0** | Nada. **El artefacto más obvio del plano —generar la carta— no existe.** |
+| `PII redaction agent education` | **0** | Nada. |
+| `student data privacy agreement` | **3** | **Los tres son ruido:** un volcado de documentación del W3C (`178★`, GPL-3.0), un repo-basura de `287★` sin licencia, y un comparador de métodos de evaluación (MIT, sin relación). |
+| `consent management education` | **9** | **UNO** sirve (`terracotta`, abajo); el resto es sanidad genética, un «remote access tool» y dos productos sin licencia. |
+
+### El único artefacto EDUCATIVO del tier, y su concesión hay que corregirla
+
+**[`zavora-ai/mcp-student-records`](https://github.com/zavora-ai/mcp-student-records)** — servidor MCP de expediente del alumno (alumnos, cursos, matrícula, notas) **con registro de accesos FERPA como característica de primera clase**, en Rust, `1★`, push 2026-08-13. **Es la única pieza del tier que sabe qué es un alumno.**
+
+🔴 **Esta base lo publica como «🟢 Apache-2.0 (payload-read)». CORREGIDO HOY CON BYTES: `main/LICENSE` = `738 B` · `sha256:b3886fcd4f82`, y leído COMPLETO es el ENCABEZADO de la Apache-2.0, no la licencia** — título, versión, la URL `apache.org/licenses/LICENSE-2.0`, el descargo `AS IS` y `Copyright 2026 Zavora AI`. **`738 B` no pueden contener un texto de `11.357 B`.** ⇒ **La concesión es POR REFERENCIA.** 🟢 **No es una reversión: el ánimo es Apache-2.0 y la incorporación por URL es corriente y por lo general eficaz.** ⚠️ **Pero la ficha debe decirlo, y explica por qué la API dice `NOASSERTION`.** **Tercer caso de concesión por referencia de esta base** — tras `openIMIS` (AGPL por referencia **+ foro en Berna**) y `openeducat` (LGPL que promete la GPL *«al final»* y no la incluye) — **y el único de los tres SIN cláusula añadida: es el caso BENIGNO de la especie, y sirve de control.**
+
+### El análogo funcional, y está en el sector equivocado
+
+**[`The-Swarm-Corporation/MedGuard`](https://github.com/The-Swarm-Corporation/MedGuard)** — MIT limpia (`1.074 B` · `187603d159fb`), `20★` — *«ensures HIPAA compliance for LLM agents»*. ⇒ 🔴 **Existe la pieza que garantiza el régimen de datos sensibles de UN sector sobre agentes LLM, y ese sector es SANIDAD.** **El equivalente educativo —el mismo patrón sobre FERPA/RGPD/LGPD y el expediente del alumno— NO EXISTE.** ⇒ ★★ **Y eso es una especificación de producto, no una queja: el hueco tiene una plantilla probada a la que mirar, en MIT, en el sector vecino.**
+
+**[`terracotta-education/terracotta`](https://github.com/terracotta-education/terracotta)** — Apache-2.0 (`11.323 B` · `6dc0e068dcf3`, **variante histórica auténtica del apéndice con llaves**, ver `repos/trending.md`), `22★`, push 2026-12-04 — *plug-in* de LMS para ensayos controlados aleatorizados en educación, **con gestión de consentimiento de participantes**. 🔵 **Es lo más cerca que el tier llega: una plataforma educativa real, permisiva, que ya modela CONSENTIMIENTO del alumno.** ⚠️ **Pero su objeto es la investigación educativa, no la brecha: no tiene registro de incidentes, ni reloj, ni cadena de encargados.**
+
+### El patrón del tier, por cuarta vez y ahora con una causa nueva
+
+⚠️ **CERO PERMISIVAS DESPLEGABLES DEL PLANO, y la causa aquí NO es la que este árbol viene midiendo.** En `p1067`–`p1069` el tier estaba vacío porque **el deber era raro y de nicho**. Este plano es lo contrario: **`student data privacy` da `356` repos y `FERPA` `292`.** ⇒ 🔴 **El tier está vacío NO POR ESCASEZ DE SUMINISTRO SINO POR DESALINEACIÓN: hay centenares de piezas de privacidad y ninguna está envuelta como plataforma para un centro educativo.** **Lo que falta no es código: es el ENVOLTORIO SECTORIAL.**
+
+⇒ 🟢 **Por tanto el entregable vertical es CONCRETO y es de ~7 campos sobre una plataforma educativa ya instalada (`Gibbon`, `Moodle` por LTI/REST, o el propio `terracotta`): `jurisdicción · rol (responsable/encargado) · reloj legal · destinatario del aviso · umbral de riesgo · evidencia de detección · reclamación al proveedor`.** **No es un producto de seguridad: es el EXPEDIENTE de la notificación, y es lo que un regulador pide y lo que ningún LMS tiene.** Ver `compose/patterns.md` **`P578`**.

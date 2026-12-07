@@ -4,6 +4,31 @@ region: Global
 updated: 2026-12-07
 ---
 
+## `2026-12-07` (p1070) — **🔴 EL HALLAZGO DEL PASE, Y ANULA UN INSTRUMENTO DE LA FLOTA: la MISMA paráfrasis de la Apache-2.0 aparece en TRES repos no relacionados con TRES tamaños y TRES `sha256` DISTINTOS. No es un *fork*: es REGENERACIÓN. Ninguna ficha de bytes-y-hash puede cazarla, y una de las tres ediciones cae DENTRO de la cláusula §4 de REDISTRIBUCIÓN.**
+
+🔵 **Plano del pase 32: el deber de NOTIFICAR LA BRECHA de datos del alumno** — quién notifica, en qué plazo, a quién, y qué debe la cadena de proveedores. Es el **CUARTO vértice** de la figura que este árbol cerró en `p1069`: `p1068` midió la **ENTRADA** (garantía financiera), `p1067` la **SALIDA** (el cierre), `p1069` la **OPERACIÓN** (el seguro) — y el riesgo que faltaba no es financiero sino **informacional**. Nominado como `(b) ★★★` por `p1069` y tomado aquí.
+
+### 🔴 EL CENSO ANCLADO CORRIGE A LA NOMINACIÓN QUE LO ORDENÓ, Y LA LECCIÓN ES NUEVA (`T201`)
+
+Medido contra `git show HEAD:` (el commit ANTERIOR a este pase) y **ATRIBUIDO UNO POR UNO**: `data breach` **2** · `FERPA` **145** · `student data` **52** · `COPPA` **39** · `GDPR` **37** · `biometric` **25** · `privacidad` **30** · `LGPD` **18** · `consentimiento` **13** · `DPIA` **6** · `ANPD` **6** · `datos personales` **4** · `72 hours` **3** · `PDPA` **1** · `student privacy` **1** — contra `breach notification` **0** · `brecha de datos` **0** · `data protection officer` **0** · `data processing agreement` **0** · `subprocessor` **0** · `subencargado` **0** · `encargado del tratamiento` **0** · `responsable del tratamiento` **0** · `data retention` **0** · `SDPC` **0** · `data minimisation` **0** · `supervisory authority` **0** · `autoridad de control` **0** · `AEPD` **0** · `ICO` **0** · `APPI` **0** · `PIPEDA` **0** · `72 horas` **0**.
+
+⚠️ **LA NOMINACIÓN DE `p1069` DIJO «`data breach` → `1`». SON `2`.** Y las **dos** son **la propia línea de nominación**: una la escribió `p1068` al proponer el plano, la otra `p1069` al re-proponerlo. ⇒ **CERO del plano, y es la SEGUNDA APARICIÓN de la especie que `T198` nombró hace un pase: la KB hablándose a sí misma.** Un censo de un solo término habría dicho «virgen, 1» y habría acertado por casualidad.
+
+⇒ ★★★ **PERO EL HALLAZGO DE MÉTODO ES EL OPUESTO Y ES MÁS GRAVE: LA NOMINACIÓN ANCLÓ EN UN SOLO TÉRMINO Y NO VIO QUE EL ESTATUTO DEL PLANO ESTÁ EN `145`.** `FERPA` aparece **145 veces** en esta base. Un censo honesto habría declarado el plano **SATURADO**. Lo que lo salva es la **ATRIBUCIÓN POR CO-OCURRENCIA**, y el resultado es tajante: de las 145 apariciones de `FERPA`, las que co-ocurren (±200 caracteres) con `breach` son **0**, con `notif` **0**, con `consent` **0**, con `access` **0**, con `disclos` **0**, con `sanction` **0**, con `fine` **0**. Sólo `audit` **3** y `enforce` **2**.
+
+⇒ 🔴 **ESPECIE NUEVA, Y EXTIENDE A §127 DE `technology-29`: UN ESTATUTO NOMBRADO 145 VECES CON CERO CO-OCURRENCIA OPERATIVA NO ES COBERTURA — ES UNA INSIGNIA.** Las 145 son *«FERPA-papered»*, *«aligned to FERPA»*, *«FERPA access logging as a feature»* y el **topic `ferpa` de GitHub**: etiquetas de producto y de repositorio, nunca el deber. `technology-29` enseñó a separar el **INSTRUMENTO** del **ACTOR**; este pase añade la hermana: **separar la INSIGNIA del DEBER.** ⇒ **LEY: antes de declarar un plano saturado por el recuento de su estatuto, medir con qué CO-OCURRE ese estatuto. Si no co-ocurre con ningún verbo del deber, lo que está saturado es el marketing, no el conocimiento.**
+
+⚠️ **Y la ironía es medible y vale dinero: las 145 insignias nombran al ÚNICO instrumento del plano QUE NO TIENE DEBER DE NOTIFICAR (ver `T203`).**
+
+### 🔴 ESPECIE DE RUIDO #27: `processor` COLISIONA CON «PROCESADOR DE TEXTOS» Y CON «RISC-V»
+
+`processor` da **8** y `controller` **8**. Atribuidos: de los 8 de `processor`, **UNO** es el rol del RGPD (*«For special-education records that is a **processor** question before it is a translation question — and it is the clause a Globant SOW must…»*); el resto son **`hwp`→Markdown de un procesador de textos coreano**, un **procesador RISC-V de 32 bits en FPGA** de una práctica de laboratorio, y un `…-contracts-feed-**processor**-func` del estante británico. ⇒ **El término jurídico central de la cadena de responsabilidad del plano es, en un corpus de software, un homónimo de hardware y de ofimática.** ⛔ **SATURADOS Y RETIRADOS: `processor` y `controller` sin atribuir, y `FERPA` sin medir co-ocurrencia.**
+
+### El tier de agentes del plano: `9` filas reales, y la mejor es BRASILEÑA con `352★`
+
+Ver `agents/top.md`. **Lo que invierte la historia habitual de este árbol: el artefacto más adoptado del plano no es norteamericano ni europeo — es `goul4rt/lgpd-skills`, MIT, `352★`, y cubre LGPD + resoluciones de la ANPD + ECA Digital**, que son exactamente los tres instrumentos que este pase verificó para LATAM. 🔴 **Y el agente MÁS EXACTAMENTE del plano del mundo tiene `0★`:** `oliverschmidtprietz/GDPR-Breach-Sentinel` (AGPL-3.0), *«GDPR Breach Response Sentinel Agent Skill — ENISA severity assessment, EDPB…»*. **El techo de adopción y la precisión temática están en extremos opuestos del tier.**
+
+
 ## `2026-12-07` (p1069) — **El tier de agentes del SEGURO OBLIGATORIO del proveedor educativo: `7` filas reales, CERO de educación, y la mejor del plano tiene `1` estrella. 🔴 Y el hallazgo no es la escasez: es que el censo de esta KB decía `26` y el plano estaba en CERO, porque `insurance` colisiona con la METÁFORA DE LA PROPIA CASA.**
 
 🔵 **Plano del pase 31: qué SEGURO se le exige a un proveedor educativo para poder operar.** Es el TERCER vértice del triángulo que este árbol viene midiendo: `p1068` midió la **entrada** (la garantía financiera), `p1067` midió la **salida** (el cierre), y faltaba el riesgo **DURANTE** la operación. Nominado como `(b) ★★★` por `p1068` y tomado aquí.

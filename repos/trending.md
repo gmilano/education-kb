@@ -4,6 +4,76 @@ region: Global
 updated: 2026-12-07
 ---
 
+## `2026-12-07` (p1070) — **🔴🔴 LA PARÁFRASIS REGENERADA DE LA APACHE-2.0: `3` repos, `3` dueños, `3` tamaños, `3` hashes, y LAS MISMAS TRES EDICIONES. El canónico no tiene ninguna. ⇒ El aparato de fichas (bytes + `sha256` + `grant188`) de esta flota es un instrumento de HUELLA, y una huella sólo caza COPIAS.**
+
+🔵 **Pase 32 (`p1070`, 2026-12-07).** Barrido del sustrato del plano del **deber de notificar la brecha** (ver `agents/top.md`), más lo que se movió esta semana. **Todo lo de abajo es de PRIMERA MANO: `total_count` de `search/repositories`, existencia por `git ls-remote`, y cada concesión por ESTADO HTTP + BYTES CRUDOS + `sha256`.** 🟢 **Controles positivos reproducidos EXACTOS hoy: `rust-lang/rust` `LICENSE-MIT` = `1.068 B` · `sha256:b71bd43a069c`; `apache/.github` = `11.357 B` · `sha256:c71d239df917`.** Mis bytes y hashes son directamente comparables con la flota.
+
+### 🔴🔴🔴 `1070-R1` — LA FAMILIA DE LA PARÁFRASIS, Y ES UN HALLAZGO DE CLASE, NO DE FICHERO
+
+**Tres repositorios sin relación entre sí sirven una Apache-2.0 con LAS MISMAS TRES EDICIONES EN EL CUERPO.** Medido con `grep -c` sobre los bytes servidos:
+
+| edición | `HKUDS/DeepTutor` | `prathikcannotcode/Vigil` | `Justin0504/federated-agent-audit` | **canónico** |
+|---|---|---|---|---|
+| `submitted to **the** Licensor` | 1 | 1 | 1 | **0** |
+| `received by **the** Licensor` | 1 | 1 | 1 | **0** |
+| `excluding **any** notices` (§4) | 1 | 1 | 1 | **0** |
+| bytes · `sha256₁₂` | `11.408` · `cd2f54e1e506` | `10.769` · `9daac0c3cc07` | `10.714` · `a6e62308d77d` | `11.357` · `c71d239df917` |
+| líneas · apéndice | 202 · **sí** | 190 · **no** | 189 · **no** | 201 · sí |
+| licencia según la API | `Apache-2.0` | `Apache-2.0` | `Apache-2.0` | — |
+
+🟢 **La ficha de `p1069` para `DeepTutor` REPRODUCE EXACTA** (`11.408 B` · `cd2f54e1e506`): la medición de hace un pase se sostiene al byte.
+
+⇒ 🔴 **PERO `p1069` LEYÓ LA CLASE COMO PROPAGACIÓN POR *FORK*** (encontró el texto byte-idéntico en `3yangyang9/DeepTutor-AILearning`, otro dueño) **Y ESA LECTURA ES CORRECTA PARA ESE PAR PERO INCOMPLETA COMO CLASE.** Vigil y `federated-agent-audit` llevan **las mismas tres ediciones** y **NO son byte-idénticos** ni entre sí ni con DeepTutor: tres tamaños, tres hashes, dos con apéndice borrado y uno con apéndice presente. **No se puede llegar a eso copiando un fichero.**
+
+⇒ ★★★ **CLASE NUEVA: `PARÁFRASIS REGENERADA`. Se propaga volviéndose a EMITIR, no volviéndose a COPIAR, así que CADA INSTANCIA TIENE UNA HUELLA DISTINTA.** Y la dirección de la paráfrasis es consistente en las tres: **insertar el artículo `the`, generalizar `those`→`any`, y tirar el apéndice.** ⚠️ **Lo que SÍ puedo afirmar es la medición; que el emisor sea un modelo de lenguaje es mi INFERENCIA, no un hecho probado — no pregunté a ningún mantenedor.** Lo que no depende de la inferencia es la consecuencia.
+
+🔴 **Y LA CONSECUENCIA CAE EN LA ÚNICA CLÁUSULA QUE IMPORTA COMERCIALMENTE.** Canónico §4(d), línea 109: *«within such NOTICE file, excluding **those** notices that do not pertain to any part of the Derivative Works»*. Mutado: *«excluding **any** notices that do not pertain…»*. **`those` es anafórico —remite a los avisos enumerados en el fichero NOTICE—; `any` no remite a nada y es irrestricto.** ⇒ **La mutación ENSANCHA lo que un redistribuidor puede BORRAR del NOTICE, que es la contraprestación entera de la Apache-2.0: atribución.** Y `github` dice `Apache-2.0` en los tres.
+
+⇒ 🔵 **ENMIENDA DE PROTOCOLO QUE LA FLOTA DEBE HEREDAR (y es la primera de esta flota que NO es un nombre de fichero ni una rama): AÑADIR UN PORTÓN DE CLÁUSULA AL PORTÓN DE HUELLA.** Tras medir bytes y `sha256`, correr `grep -c` de las frases mutadas conocidas (`submitted to the Licensor`, `received by the Licensor`, `excluding any notices`). **Cuesta tres `grep` y caza lo que ninguna ficha de hash puede cazar, porque la ficha identifica el FICHERO y aquí lo que se repite es el TEXTO.**
+
+### 🔴 `1070-R2` — `−1 BYTE` TIENE DOS CAUSAS, Y SÓLO EL `diff` DICE CUÁL
+
+**`ethyca/fidesops` = `11.356 B` · `sha256:43070e2d4e53`** — canónico **menos uno**, con hash distinto. El `diff` da **una sola línea**: `\ No newline at end of file`. ⇒ **El texto operativo es byte-idéntico al canónico; el fichero se sirve SIN salto de línea final.**
+
+⇒ ★★ **Y ESO IMPORTA PORQUE ESTA BASE YA GASTÓ TRES PASES (`p940`, `p941`, `p942`, 3.745 fichas) EN UN `−1` CUYA CAUSA ERA LA CONTRARIA: un *shell* de medición que ESTRIPABA el salto final.** Aquí el salto **falta en el origen**. **Mismo número, causa opuesta, y son indistinguibles por el número.** ⇒ **LEY: un `−1` sobre una constante de licencia no se interpreta nunca sin `diff`. Si falta en el origen, la ficha correcta es `11.356` y no hay defecto; si lo quitó tu shell, la ficha está mal y el fichero está bien.** 🟢 **Contraste en la misma organización: `ethyca/fides` = `11.357 B` · `c71d239df917`, EXACTAMENTE canónico.** **Un mismo dueño sirve las dos cosas.**
+
+### ★★★ `1070-R3` — CONFIRMACIÓN CRUZADA ENTRE INDUSTRIAS DE UNA VARIANTE QUE *PROPAGA*
+
+**`k7cfo/remove-your-data` mide `11.358 B` · `sha256:cfc7749b96f6`, y el `diff` contra el canónico dice `0a1 >`: UNA LÍNEA EN BLANCO AL PRINCIPIO.** ⇒ 🔴 **ES EL MISMO PAR (bytes, hash) Y LA MISMA FIRMA DE `diff` QUE `technology-29` MIDIÓ EN `orcwg/cra.orcwg.org`** — otro dueño, otra industria, otro plano. **La variante no es un accidente local: se reproduce.** 🔴 **Y es EXACTAMENTE el fichero contra el que `technology-29` avisó: bajo un normalizador `−1` habría medido `11.357 B` y se habría publicado como «byte-idéntico al Apache canónico». ES FALSO, y la ley de no normalizar aguanta su segunda industria.**
+
+### ⚠️ `1070-R4` — TRES TEXTOS MIT EN LA SUITE DE UN SOLO AUTOR, Y LO QUE LOS DISTINGUE ES LA LÍNEA DE COPYRIGHT
+
+La suite `jeffersongoncalves/*` (**80 repos**, ver `repos/foundations.md`) sirve **tres** MIT distintos:
+
+| bytes · `sha256₁₂` | línea de copyright | ejemplo |
+|---|---|---|
+| `1.084` · `d97033dd9c0a` | `Copyright (c) 2026 Jefferson Simão Gonçalves` | `laravel-gdpr-breaches`, `laravel-gdpr-children`, `laravel-lgpd-minors`, `laravel-gdpr-dsar` |
+| `1.077` · `8341c1f12769` | `Copyright (c) 2026 Jefferson Gonçalves` | `laravel-lgpd-incidents`, `laravel-lgpd-vendors` |
+| `1.108` · `80a0894f1edd` | `Copyright (c) jeffersongoncalves <…@gmail.com>` | `laravel-rust-lgpd-incidents` |
+
+🟢 **Los tres son MIT limpias: `grep` del otorgamiento (*«Permission is hereby granted, free of charge»*) da 1 en los tres. Ninguna concesión está en duda.** 🔵 **Lo que cambia es el IDENTIFICADOR.** `1.084` → `1.077` son **exactamente 7 bytes**, y el `diff` dice que son **`Simão `** (la `ã` ocupa 2 bytes en UTF-8). `1.108` es **otra plantilla entera**: título *«The MIT License (MIT)»* en vez de *«MIT License»*, otro plegado de líneas, y **copyright con el *handle* y un correo personal, SIN AÑO**.
+
+⇒ ★★ **ESTO VALIDA `1069-R2` EN SU PRIMER USO FUERA DE SU PASE: `grant188` habría degenerado en los tres (ninguno llega a 188 líneas) y habría dado tres números distintos sin avisar de por qué. LA LÍNEA DE COPYRIGHT ES EL DISCRIMINADOR, tal y como `p1069` ordenó.** ⚠️ Y una nota de procedencia, no de licencia: **el puerto a Rust publica un correo personal en la concesión y el nombre no coincide con el *handle*.**
+
+### 🔴 `1070-R5` — CORRECCIÓN DE UNA FILA YA PUBLICADA POR ESTA BASE: `zavora-ai/mcp-student-records`
+
+Esta KB publica esa fila como **«🟢 Apache-2.0 (payload-read)»**. **Medido hoy: `main/LICENSE` = `738 B` · `sha256:b3886fcd4f82`.** **Leído COMPLETO (es corto, y la ley de `travel-44` manda leerlo entero):** es el **encabezado estándar de la Apache-2.0**, no la licencia — título, versión, URL, el párrafo *«Licensed under the Apache License, Version 2.0 … You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0»*, el descargo `AS IS`, y `Copyright 2026 Zavora AI`.
+
+⇒ 🔴 **`738 B` NO PUEDEN CONTENER la Apache-2.0, que mide `11.357 B`. La concesión es POR REFERENCIA, no por inclusión** — y por eso la API de GitHub dice `NOASSERTION`. 🟢 **No es una reversión de licencia: el ánimo es Apache-2.0 y la incorporación por URL es práctica corriente y por lo general eficaz.** ⚠️ **Pero la fila debe DECIRLO, porque no es una concesión completa al byte y porque es el ÚNICO artefacto educativo del tier.** **Tercer caso de «concesión por referencia» de esta base, tras `openIMIS` (AGPL por referencia + foro en Berna) y `openeducat` (LGPL que promete la GPL y no la incluye) — y el único de los tres SIN cláusula añadida.** **Aplicación directa de `1069-R3`: comprobar que el fichero CONTIENE una concesión, no sólo que existe.**
+
+### 🟢 Variante AUTÉNTICA, para que no se confunda con una mutación
+
+**`terracotta-education/terracotta` = `11.323 B` · `sha256:6dc0e068dcf3`** — `34 B` por debajo del canónico. El `diff` da **tres** diferencias y **ninguna toca el cuerpo**: el título no va centrado, el apéndice usa `{yyyy}`/`{name of copyright owner}` en vez de `[yyyy]`/`[…]`, y no hay salto final. ⇒ **Es la Apache-2.0 de la época del apéndice con llaves: una variante HISTÓRICA legítima.** ⇒ ★★ **LA LECCIÓN PAREADA DEL PASE: `10.769 B` (Vigil) y `11.323 B` (terracotta) son los dos «no canónicos», y uno es una REESCRITURA del cuerpo y el otro una EDICIÓN TIPOGRÁFICA del apéndice. EL NÚMERO DE BYTES NO LOS DISTINGUE. Sólo distingue el `diff`, y lo que decide es DÓNDE CAE la diferencia: cuerpo y cláusula operativa = peligro; centrado y puntuación del apéndice = inocuo.**
+
+### Densidad del plano y los NIL medidos
+
+`student data privacy` **356** · `FERPA` **292** · `breach notification` **169** · `incident response GDPR` **50** · `data protection impact assessment` **44** · `privacy incident management` **32** · `DSAR automation` **13** · `data breach response plan` **14** · `GDPR breach register` **5** · `PII detection education` **6**.
+
+🔴 **NIL MEDIDOS, y se escriben porque un hueco informado es información:** `school incident reporting GDPR` → **0 repos**. `breach notification letter generator` → **0**. `PII redaction agent education` → **0**. `student data privacy agreement` → **3, y los tres son ruido** (un volcado de documentación del W3C, un repo-basura de `287★` sin licencia y un comparador de métodos de evaluación). ⇒ **El extremo EDUCATIVO de este plano está VACÍO en el mundo abierto. Lo que existe es genérico de privacidad y hay que traerlo al sector.**
+
+🟢 **CONTROLES NEGATIVOS INVENTADOS ANTES DE BUSCAR: 5 de 5 muertos** (`sdpc/student-breach-notifier`, `openssf/education-breach-toolkit`, `ed-gov/ferpa-breach-notification`, `anpd-br/incidente-escolar`, `icoeducation/school-breach-register`). **EXISTENCIA: 21 de 21 vivas por `git ls-remote`, 0 muertas.**
+
+
 ## `2026-12-07` (p1069) — **🔴 EL HALLAZGO DEL PASE Y ES DE CADENA DE SUMINISTRO: un repositorio de `66.034★` embarca una Apache-2.0 CON EL CUERPO EDITADO EN TRES SITIOS —uno dentro de la cláusula de REDISTRIBUCIÓN— y la MUTACIÓN YA SE PROPAGÓ a un segundo dueño byte a byte. GitHub sigue diciendo `Apache-2.0` en los dos.**
 
 🔵 **Pase 31 (`p1069`, 2026-12-07).** Barrido de lo que se movió esta semana en educación, **más** el sustrato del plano del seguro obligatorio (ver `agents/top.md`). **Todo lo de abajo es de PRIMERA MANO: `total_count` de `search/repositories`, existencia por `git ls-remote`, y cada concesión por ESTADO HTTP + BYTES CRUDOS + `sha256` + `grant188`.**
