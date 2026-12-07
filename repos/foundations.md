@@ -2626,3 +2626,30 @@ un solo cliente abierto en el mundo**.
 ### ⚠️ La fila que este estante NO acepta, y por qué está escrita aquí
 
 **`Justin0504/federated-agent-audit`** (Apache-2.0 según la API, `5★`, push 2026-11-07) **auditaría privacidad en sistemas multiagente** — CrewAI, LangGraph, AutoGen — y sería temáticamente perfecta para el plano. 🔴 **NO ENTRA EN LA TABLA: su `LICENSE` mide `10.714 B` · `a6e62308d77d` y lleva las TRES ediciones de cuerpo de la familia de la paráfrasis (`1070-R1`), incluida una DENTRO de la cláusula §4 de redistribución.** ⇒ **Es adoptable SÓLO con dictamen, y se publica como la pregunta de abogado que es, no como una fila verde.** Igual trato para **`The-Swarm-Corporation/MedGuard`** (MIT limpia, `1.074 B` · `187603d159fb`, `20★`): es **HIPAA para agentes LLM**, es decir **el análogo SANITARIO exacto de lo que este sector no tiene** — se cita como prueba de que el patrón es construible, no como pieza educativa.
+
+## El sustrato del quinto vértice: **el verbo del deber es EXPLICAR Y DEJAR REVISAR, así que el sustrato NO es el del modelo — es el de la TRAZA Y LA TARJETA. `9` filas reales, y la pieza que el régimen europeo vuelve OBLIGATORIA es la que el mercado trata como OPCIONAL** — añadido `p1071`
+
+🔵 **El plano no pide un calificador mejor: pide poder reconstruir, meses después, POR QUÉ se calificó así, CON QUÉ datos y QUIÉN lo aprobó.** Eso no se resuelve con una librería de equidad (eso es el **tier de agentes**, `agents/top.md`): se resuelve con **linaje de datos, versionado de modelo, registro de inferencias y documentación estructurada.** ⇒ **El sustrato del quinto vértice es el de MLOps, y la pieza específica del plano es la TARJETA DE MODELO.**
+
+| Repo | ★ | forks | Licencia **verificada** | bytes / `sha256` | Papel en el expediente |
+|---|---|---|---|---|---|
+| `github.com/interpretml/interpret` | `7.001` | `805` | **MIT** | `1.085 B` / `eef953090d96` | **El modelo explicable por construcción.** Si el calificador es un EBM, la explicación no se fabrica: se lee. |
+| `github.com/Trusted-AI/AIF360` | `2.888` | `932` | **Apache-2.0** | `11.372 B` / `9efbcabb11e0` | La batería de métricas que el expediente cita. |
+| `github.com/fairlearn/fairlearn` | `2.314` | `552` | **MIT** | `1.168 B` / `d5256e70bf84` | Disparidad por cohorte, con API estable. |
+| `github.com/microsoft/responsible-ai-toolbox` | `1.870` | `520` | **MIT** | `1.141 B` / `c2cfccb812fe` | **El formato de salida más cercano a un expediente auditable** del catálogo. |
+| `github.com/Trusted-AI/AIX360` | `1.811` | `329` | **Apache-2.0** | **`11.357 B` / `c71d239df917`** | Explicación segmentada por destinatario — el eje que el art. 22 exige. |
+| `github.com/dssg/aequitas` | `780` | `127` | **MIT** | `1.083 B` / `ee81b28e292c` | **Informe de sesgo para un decisor público.** La salida ya tiene forma de documento. |
+| `github.com/linkedin/LiFT` | `174` | `21` | **BSD-2-Clause** | `1.317 B` / `0c6c0989ee82` | Escala Spark: padrones de matrícula completos. |
+| `github.com/aws/amazon-sagemaker-clarify` | `76` | `41` | **Apache-2.0** (sin apéndice) | `10.142 B` / `09e8a9bcec80` | Sesgo + SHAP como paso de *pipeline*, no como *notebook*. |
+| `github.com/intersectional-fairness/isf` | `20` | `1` | **Apache-2.0** | `11.358 B` / `cfc7749b96f6` | **Intersección** de atributos: el caso educativo real (beca × género × territorio). |
+
+**`9` filas reales. Contadas: `9`.** **`4` MIT · `4` Apache-2.0 · `1` BSD-2-Clause. Las `9` adoptables sin fricción, `0` copyleft, `0` BSL.**
+
+### 🔴 El hueco de este estante, y es el más caro del plano
+
+**LA TARJETA DE MODELO NO TIENE PIEZA ANCLA ABIERTA.** Medido: `model card documentation` → **`74`** repos, y el primero es **`Sfedfcv/redesigned-pancake` (`287★`, SIN LICENCIA, push `2021`), que no es del plano** y que también encabezó `automated decision making audit`. El único del plano en las primeras filas es **`XDgov/model-card-generator` (`9★`, `NOASSERTION`, push `2025-01-13`)**. ⇒ **El artefacto que el AI Act convierte en documentación obligatoria del sistema de alto riesgo tiene, como mejor oferta abierta, `9` estrellas y una licencia que la API no sabe nombrar.** ⇒ 🟢 **Y por eso es ESPACIO DE PRODUCTO: la capa ausente es un MODELO DE DATOS de pocos campos (acto, cohorte, versión de modelo, versión de datos, métrica, aprobador humano, fecha, vía de revisión) sobre sustrato MIT/Apache ya maduro.** **No hay que construir el motor; hay que construir el formulario — y nadie lo ha hecho en abierto para educación.**
+
+### ⚠️ Las dos filas que este estante NO acepta, y por qué están escritas aquí
+
+- 🔴 **`SeldonIO/alibi` (`2.648★`)** — segundo más estrellado del plano, **excluido por licencia de SECTOR**: BSL cuya concesión adicional autoriza producción a **instituciones educativas sin ánimo de lucro** y **prohíbe** incorporarla a producto vendido a terceros. **`Change Date`: cuatro años por versión; `Change License`: Apache-2.0.** ⇒ **Condicional al comprador: legal para la universidad, ilegal en el entregable del estudio.**
+- ⚠️ **`ModelOriented/fairmodels` (`85★`, GPL-3.0, `35.149 B` / `3972dc9744f6`)** — **el único sustrato de equidad en R**, que es el lenguaje real de la investigación educativa. **Copyleft: sirve para el informe, no para el producto.** 🔵 **Y su `sha256` reproduce EXACTO en `marcos862/SaturdaysAI_Project_T2`, un repo sin relación alguna** ⇒ **constante GPL-3.0 publicable: `35.149 B` / `3972dc9744f6`.** Frente a `nusnlp/nea`, que mide **`35.141 B` / `589ed823e9a8`** — **`8 B` de diferencia, misma licencia.** ⇒ **Tercera familia (tras Apache-2.0 y CC-BY-4.0) en que se confirma que UNA LICENCIA NO TIENE UN TEXTO.**

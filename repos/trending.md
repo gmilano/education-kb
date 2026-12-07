@@ -4,6 +4,55 @@ region: Global
 updated: 2026-12-07
 ---
 
+## `2026-12-07` (p1071) — **🔴🔴 EL SUSTRATO DEL QUINTO VÉRTICE ESTÁ PARTIDO EN DOS Y LA GRIETA ES LA LÍNEA DEL ENCARGO: el tier que AUDITA la decisión es maduro, permisivo y tiene `7.001★`; el tier que TOMA la decisión —el acto que la ley regula— es TRABAJO DE CURSO, y su mejor repositorio de `admissions screening` tiene `0★` y NINGUNA licencia.**
+
+🔵 **Plano: la DECISIÓN AUTOMATIZADA sobre el alumno.** Existencia por `git ls-remote` (**`21` de `21` vivas, `0` muertas**), licencias por **ESTADO HTTP + BYTES CRUDOS + `sha256`** sobre `raw.githubusercontent.com`, con **los DOS controles positivos de la flota EXACTOS** (`rust-lang/rust` LICENSE-MIT = **`1.068 B` / `b71bd43a069c`**; `apache/.github` = **`11.357 B` / `c71d239df917`**) ⇒ **mis bytes y mis `sha256` son DIRECTAMENTE COMPARABLES con los de `technology-29` y `travel-44`.**
+
+⚠️ **`1070-R5` OBEDECIDO Y RECONFIRMADO: NO usé `curl -sI https://github.com/<slug>` como instrumento de existencia.** La orden genérica de la flota («verifica cada URL con `curl -sI`») produce en este entorno un **falso negativo universal**. Los canales válidos son **`git ls-remote`** y **`raw.githubusercontent.com`**, y los dos respondieron.
+
+### 🔴🔴🔴 `1071-R1` — EL TIER DE AUDITORÍA: maduro, permisivo y **CERO DE EDUCACIÓN**
+
+| repo | ★ | forks | licencia **verificada** | bytes / `sha256` | push | nota |
+|---|---|---|---|---|---|---|
+| `interpretml/interpret` | `7.001` | `805` | **MIT** | `1.085 B` / `eef953090d96` | `2026-11-23` | modelos *glassbox*: la explicación no es *post-hoc* |
+| `Trusted-AI/AIF360` | `2.888` | `932` | **Apache-2.0** | `11.372 B` / `9efbcabb11e0` | `2026-06-15` | canónico + salto inicial + copyright relleno |
+| `SeldonIO/alibi` | `2.648` | `267` | 🔴 **BSL — NO open source** | `4.435 B` / `fada84a8f7ef` | `2025-10-17` | API: `NOASSERTION`. **Ver `1071-C4`** |
+| `fairlearn/fairlearn` | `2.314` | `552` | **MIT** | `1.168 B` / `d5256e70bf84` | `2026-12-06` | **el más fresco del tier (ayer)** |
+| `microsoft/responsible-ai-toolbox` | `1.870` | `520` | **MIT** | `1.141 B` / `c2cfccb812fe` | `2026-12-05` | cuadro de mando, no librería |
+| `Trusted-AI/AIX360` | `1.811` | `329` | **Apache-2.0** | **`11.357 B` / `c71d239df917`** | `2026-09-05` | 🟢 **CANÓNICO EXACTO** |
+| `EthicalML/xai` | `1.270` | `187` | **MIT** | `1.091 B` / `812434fb2ff1` | `2025-11-29` | |
+| `dssg/aequitas` | `780` | `127` | **MIT** | `1.083 B` / `ee81b28e292c` | `2026-05-12` | **nacido para política pública**, no para ML |
+| `linkedin/LiFT` | `174` | `21` | **BSD-2-Clause** | `1.317 B` / `0c6c0989ee82` | `2025-12-19` | escala Spark |
+| `cosmicbboy/themis-ml` | `126` | `27` | **MIT** | `1.071 B` / `b7131b20351d` | 🔴 `2020-10-21` | muerto |
+| `ResponsiblyAI/responsibly` | `103` | `22` | **MIT** | `1.079 B` / `bed3f9e1f674` | 🔴 `2023-11-17` | muerto |
+| `ModelOriented/fairmodels` | `85` | `17` | ⚠️ **GPL-3.0** | `35.149 B` / `3972dc9744f6` | `2025-10-31` | copyleft; R |
+| `apple/dnikit` | `79` | `13` | **Apache-2.0** | `11.358 B` / `cfc7749b96f6` | `2026-09-25` | canónico + salto inicial |
+| `aws/amazon-sagemaker-clarify` | `76` | `41` | **Apache-2.0** (sin apéndice) | `10.142 B` / `09e8a9bcec80` | `2025-04-04` | cuerpo de concesión íntegro |
+| `intersectional-fairness/isf` | `20` | `1` | **Apache-2.0** | `11.358 B` / `cfc7749b96f6` | `2026-04-23` | **byte-idéntico a `dnikit`** |
+
+**`15` filas reales, contadas: `15`.** **`8` MIT · `4` Apache-2.0 · `1` BSD-2-Clause · `1` GPL-3.0 · `1` BSL.** ⇒ 🟢 **`13` de `15` adoptables sin fricción. Y CERO de las `15` es de educación: el tier entero viene de banca, RR. HH. y política pública.**
+
+### 🔴🔴 `1071-R2` — EL TIER DE DECISIÓN: el acto que la ley regula, y **NO HAY SUSTRATO**
+
+| consulta | `total_count` | mejor fila | ★ | licencia **verificada** | estado |
+|---|---|---|---|---|---|
+| `automated essay scoring` | `596` | `nusnlp/nea` | `207` | ⚠️ **GPL-3.0**, `35.141 B` / `589ed823e9a8` | 🔴 **muerto `2018-01-17`** |
+| `early warning system student dropout` | `161` | `marcos862/SaturdaysAI_Project_T2` | `8` | ⚠️ **GPL-3.0**, `35.149 B` / `3972dc9744f6` | muerto `2024-06-17` |
+| `AI grading assistant teacher` | `85` | `dalexdavis/openmarker` | `6` | **MIT**, `1.062 B` / `e7486fefc2bb` | 🟢 `2026-04-03` |
+| — | — | `laurauguc/grading_assistant` | `4` | **MIT**, `1.072 B` / `3b21045edbad` | `2025-08-11` |
+| `automated grading rubric LLM` | `21` | `Dmoayad/essay-grader-llm` | `2` | GPL-3.0 | — |
+| **`admissions screening`** | `42` | `aditi20703/AdmissionScreeningSystem` | 🔴 **`0`** | 🔴 **NINGUNA** | 🔴 **las 5 primeras: `0★` y sin licencia** |
+
+**`6` filas reales, contadas: `6`.** ⇒ **El techo del tier son `207★` de un repo MUERTO HACE OCHO AÑOS Y GPL. El mejor VIVO Y PERMISIVO del plano tiene `6★`.**
+
+### ★★★ El patrón del estante, y es nuevo en este árbol
+
+**En los cuatro vértices anteriores el sustrato existía y el problema era la LICENCIA** (`p1067` cierre, `p1068` entrada, `p1069` operación, `p1070` información: estanterías de `7`, `8`, `12` filas). **Aquí el sustrato existe para la MITAD del plano y no existe para la otra.** ⇒ **Primera vez que este árbol mide un plano PARTIDO: `15` filas maduras para auditar la decisión, `6` filas de juguete para tomarla.** **Y la grieta cae exactamente donde está el dinero: el acto regulado.**
+
+### ⚠️ La fila que este estante NO acepta, y está escrita aquí a propósito
+
+`SeldonIO/alibi` tiene `2.648★` y se queda **FUERA de lo adoptable** pese a ser el segundo más estrellado del tier, porque su BSL autoriza producción a **instituciones educativas sin ánimo de lucro** y **excluye** incorporarla a un producto vendido. **Se escribe en la tabla, marcada, en vez de omitirse: un estante que borra lo inadoptable obliga al siguiente pase a redescubrirlo.** ⇒ 🔵 **Si el cliente ES la universidad sin ánimo de lucro y despliega por su cuenta, `alibi` es legal para ÉL. La fila no es inútil: es CONDICIONAL AL COMPRADOR, y es la primera de esa clase en este árbol.**
+
 ## `2026-12-07` (p1070) — **🔴🔴 LA PARÁFRASIS REGENERADA DE LA APACHE-2.0: `3` repos, `3` dueños, `3` tamaños, `3` hashes, y LAS MISMAS TRES EDICIONES. El canónico no tiene ninguna. ⇒ El aparato de fichas (bytes + `sha256` + `grant188`) de esta flota es un instrumento de HUELLA, y una huella sólo caza COPIAS.**
 
 🔵 **Pase 32 (`p1070`, 2026-12-07).** Barrido del sustrato del plano del **deber de notificar la brecha** (ver `agents/top.md`), más lo que se movió esta semana. **Todo lo de abajo es de PRIMERA MANO: `total_count` de `search/repositories`, existencia por `git ls-remote`, y cada concesión por ESTADO HTTP + BYTES CRUDOS + `sha256`.** 🟢 **Controles positivos reproducidos EXACTOS hoy: `rust-lang/rust` `LICENSE-MIT` = `1.068 B` · `sha256:b71bd43a069c`; `apache/.github` = `11.357 B` · `sha256:c71d239df917`.** Mis bytes y hashes son directamente comparables con la flota.

@@ -2424,3 +2424,47 @@ un expediente de decisión con trazabilidad, jamás una puerta automática. Un a
 3. 🔴 **DOS DE LAS DIEZ TIENEN LA CONCESIÓN COMPROMETIDA Y LAS DOS LA DECLARAN COMO `Apache-2.0`:** `Vigil` (cuerpo mutado) y `remove-your-data` (variante no canónica). **Por la regla de este pase, el portón ya no es sólo de huella: es de CLÁUSULA (`1070-R1`).**
 
 ⚠️ **TECHO Y FORMA DEL TIER, SIN ADORNO: `352★` arriba, `0★` abajo, SIETE de las diez por debajo de `30★`, y SEIS son de autor único.** Por la regla de `p1067` (cuando el plano no tiene tier propio, se dice en vez de inflarlo): **esto no es un ecosistema, es una repisa de piezas sueltas de privacidad, y ninguna sabe qué es un alumno.**
+
+## El tier de agentes del QUINTO VÉRTICE — la decisión automatizada sobre el alumno: **`15` filas reales, el tier es MADURO Y PERMISIVO (`13`/`15` adoptables), y CERO filas son de educación — el instrumento que audita la decisión escolar lo construyeron la BANCA, los RR. HH. y la POLÍTICA PÚBLICA** — añadido `p1071`
+
+🔵 **Plano:** calificar, admitir, expulsar o predecir abandono con un modelo, y el derecho del alumno a explicación/revisión. **Quinto y último vértice de la serie:** `p1068` la ENTRADA del proveedor, `p1067` la SALIDA, `p1069` la OPERACIÓN, `p1070` la INFORMACIÓN — los cuatro de riesgo del **PROVEEDOR**; **éste es el primero de riesgo del SISTEMA.**
+
+⚠️ **Licencias verificadas UNA POR UNA por bytes crudos + `sha256` sobre `raw.githubusercontent.com`; existencia por `git ls-remote` (`21`/`21` vivas). Controles positivos de la flota EXACTOS.** 🔴 **NO se usó `curl -sI github.com`: en esta sesión devuelve `403` para todo repo, vivo o muerto (`1070-R5`).**
+
+| Agente / librería | Repo | ★ | Licencia **verificada** | bytes / `sha256` | Qué hace en este plano |
+|---|---|---|---|---|---|
+| **InterpretML** | `github.com/interpretml/interpret` | `7.001` | **MIT** | `1.085 B` / `eef953090d96` | Modelos *glassbox* (EBM): la explicación **es** el modelo, no una reconstrucción posterior. **La pieza ancla del tier.** |
+| **AIF360** | `github.com/Trusted-AI/AIF360` | `2.888` | **Apache-2.0** | `11.372 B` / `9efbcabb11e0` | `70+` métricas de equidad y `10+` mitigadores. El catálogo más amplio del plano. |
+| **Alibi Explain** | `github.com/SeldonIO/alibi` | `2.648` | 🔴 **BSL — NO open source** | `4.435 B` / `fada84a8f7ef` | Explicaciones contrafactuales (*«qué nota necesitabas»*). **CONDICIONAL AL COMPRADOR: ver aviso abajo.** |
+| **Fairlearn** | `github.com/fairlearn/fairlearn` | `2.314` | **MIT** | `1.168 B` / `d5256e70bf84` | Evaluación y reducción de disparidad por grupo. **Push `2026-12-06`: el más vivo del tier.** |
+| **Responsible AI Toolbox** | `github.com/microsoft/responsible-ai-toolbox` | `1.870` | **MIT** | `1.141 B` / `c2cfccb812fe` | Cuadro de mando que **une** error, equidad y explicación en UNA vista — el formato de un expediente. |
+| **AIX360** | `github.com/Trusted-AI/AIX360` | `1.811` | **Apache-2.0** | **`11.357 B` / `c71d239df917`** 🟢 canónico exacto | `8+` algoritmos de explicación con taxonomía de *a quién* se explica (alumno / docente / auditor). |
+| **XAI** | `github.com/EthicalML/xai` | `1.270` | **MIT** | `1.091 B` / `812434fb2ff1` | Caja de herramientas de sesgo orientada a *pre-procesado* de datos. |
+| **Aequitas** | `github.com/dssg/aequitas` | `780` | **MIT** | `1.083 B` / `ee81b28e292c` | **Auditoría de sesgo nacida para POLÍTICA PÚBLICA** (U. Chicago DSSG): su salida es un informe para un decisor, no un *notebook*. **La más cercana al entregable.** |
+| **LiFT** | `github.com/linkedin/LiFT` | `174` | **BSD-2-Clause** | `1.317 B` / `0c6c0989ee82` | Equidad a escala Spark: el único del tier pensado para un padrón de matrícula entero. |
+| **themis-ml** | `github.com/cosmicbboy/themis-ml` | `126` | **MIT** | `1.071 B` / `b7131b20351d` | Mitigación *«fairness-aware»*. 🔴 **MUERTO desde `2020-10-21`: se cita por sus métricas, no para depender.** |
+| **responsibly** | `github.com/ResponsiblyAI/responsibly` | `103` | **MIT** | `1.079 B` / `bed3f9e1f674` | Auditoría de sesgo en *embeddings* (relevante en corrección automática de texto). 🔴 muerto `2023`. |
+| **fairmodels** | `github.com/ModelOriented/fairmodels` | `85` | ⚠️ **GPL-3.0** | `35.149 B` / `3972dc9744f6` | Equidad en **R** — el lenguaje real de la investigación educativa. ⚠️ **Copyleft: no enlazar en producto cerrado.** |
+| **dnikit** | `github.com/apple/dnikit` | `79` | **Apache-2.0** | `11.358 B` / `cfc7749b96f6` | Introspección de redes (Apple). Útil sobre modelos de *proctoring*. |
+| **SageMaker Clarify** | `github.com/aws/amazon-sagemaker-clarify` | `76` | **Apache-2.0** | `10.142 B` / `09e8a9bcec80` | Sesgo pre/post entrenamiento + atribución SHAP. Librería usable **fuera** de SageMaker. |
+| **ISF** | `github.com/intersectional-fairness/isf` | `20` | **Apache-2.0** | `11.358 B` / `cfc7749b96f6` | **Equidad INTERSECCIONAL** (no «género» o «renta», sino su cruce) — la única del tier que lo hace, y es el caso educativo real. |
+
+**`15` filas reales. Contadas: `15`.** **Reparto de concesión: `8` MIT · `4` Apache-2.0 · `1` BSD-2-Clause · `1` GPL-3.0 · `1` BSL.**
+
+### Las tres lecturas que este tier obliga
+
+**1.ª — 🔴 `SeldonIO/alibi` NO ES ADOPTABLE POR GLOBANT, Y LO DICE SU PROPIA LICENCIA, POR SECTOR.** La API de GitHub la sirve como `NOASSERTION`. Leída completa (`4.435 B`, `51` líneas): es la **Business Source License**, que declara de sí misma ***«is not an Open Source license»***, con `Change License` Apache-2.0 y `Change Date` a **cuatro años de cada versión**. Su *Additional Use Grant* dice literalmente: ***«Non-profit educational institutions may use the Licensed Work for production use; provided, that such use does not include commercializing the Licensed Work or incorporating or including the Licensed Work into any models, products or services sold, licensed, marketed, or offered for sale to third-parties»***. ⇒ ★★★ **ESPECIE NUEVA: LA CONCESIÓN ACOTADA POR SECTOR. Es la primera licencia que esta base mide en la que el permiso se concede AL CLIENTE y se niega AL ESTUDIO.** **La universidad sin ánimo de lucro puede desplegarla; la consultora que se la implanta no puede incorporarla al entregable.** 🔵 **Uso legítimo que SÍ queda: recomendarla al cliente para que la despliegue ÉL, documentando que la licencia lo autoriza y Globant no la redistribuye. Es una recomendación, no una dependencia.**
+
+**2.ª — ★★★ CERO DE LAS `15` FILAS ES DE EDUCACIÓN, Y ESO NO ES UN HUECO: ES EL ARGUMENTO DE VENTA.** El tier lo construyeron `interpretml` y `microsoft` (banca/general), `Trusted-AI` (IBM), `linkedin` y `aws` (RR. HH. y nube), `dssg` (política pública), `apple`. **Ninguno pensaba en un alumno.** ⇒ **Nadie va a entregar al sector educativo un AIF360 «para colegios»: la adaptación del vocabulario —grupo protegido = cohorte de beca, resultado adverso = no admisión, disparidad = brecha de aprobados— ES el trabajo, y es trabajo de dominio, no de ingeniería.** **Sustrato permisivo y maduro + vocabulario ausente = exactamente la forma de encargo que un estudio factura.**
+
+**3.ª — 🔴 EL TIER QUE *TOMA* LA DECISIÓN NO EXISTE, Y LA LEY SÓLO REGULA ESE.** Medido el mismo día: `automated essay scoring` **`596`** repos con techo en `nusnlp/nea` (`207★`, **GPL-3.0**, **muerto desde `2018-01-17`**); `AI grading assistant teacher` **`85`** con techo en `dalexdavis/openmarker` (**`6★`**, MIT `1.062 B` / `e7486fefc2bb`, vivo `2026-04-03`); `early warning system student dropout` **`161`** con techo en `8★` GPL; y **`admissions screening` `42` repos cuyas CINCO primeras filas tienen `0★` y NINGUNA licencia.** ⇒ **No se puede comprar el componente regulado. Sólo se puede comprar el instrumento que prueba que se operó bien.** **El motor de decisión es a medida SIEMPRE; el expediente es adoptable.**
+
+### 🔴 Rechazadas en este pase — tres direcciones que habrían pasado un filtro de estrellas
+
+| repo | ★ | forks | licencia servida | por qué se rechaza |
+|---|---|---|---|---|
+| `DrJonaC/Pensieve` | `1.318` | `63` | MIT `1.064 B` / `caa5249bc065` | *«Copyright (c) 2026 DrJonaC»*: titular individual anónimo, sin organización ni procedencia, con `1.318★`. |
+| `jc2744-fintech/taxguard-xai` | `985` | `17` | MIT `1.056 B` / `06dcddbb6908` | 🔴 **`«Copyright (c) 2025»` y nada más — MIT CON EL TITULAR VACÍO.** La MIT exige conservar el aviso; **no hay a quién atribuir.** |
+| `Sfedfcv/redesigned-pancake` | `287` | `0` | **ninguna** | Encabezó `automated decision making audit` **y** `model card documentation`: dos consultas sin un término común. `0` forks, push `2021`. |
+
+⇒ ⚠️ **`0` forks con cientos de estrellas es el indicador más barato de este catálogo: nadie que lo estrella lo USA.**

@@ -6366,3 +6366,62 @@ grep -c 'excluding any notices'      LICENSE   # canónico: 0
 1. **Comercial:** el comprador no compra seguridad, compra **repartir una responsabilidad que no puede delegar**. La cláusula de **reembolso del coste de notificación** (`P580`) es el entregable con ROI más claro de los cuatro vértices.
 2. **Operativa:** el cribado por vocabulario educativo **no encuentra este plano** — `school incident reporting GDPR` da **0 repos** y `FERPA` da `145` **insignias sin un solo deber** (`T201`). Se entra por el vocabulario de **privacidad**, y se traduce al sector.
 3. **De riesgo propio:** es el primer plano donde **las piezas del sustrato traen el defecto de licencia dentro** (dos de diez agentes y una de las fundaciones candidatas), así que **el portón `P581` corre ANTES de la propuesta, no después.**
+
+## Pase 33 (`p1071`, 2026-12-07) — Recetas del plano de la DECISIÓN AUTOMATIZADA sobre el alumno
+
+🔵 **Las tres recetas parten de un hecho medido este pase y no de una preferencia de diseño: el tier que AUDITA la decisión es maduro y permisivo (`7.001★` MIT, `2.888★` Apache-2.0), y el tier que TOMA la decisión no existe (`admissions screening`: `42` repos, techo `0★`, ninguna licencia).** ⇒ **Ninguna receta propone adoptar un motor de decisión. Las tres construyen el EXPEDIENTE.**
+
+### P582 — La receta base: **EL EXPEDIENTE DE LA DECISIÓN**, porque el motor es a medida siempre y el expediente es lo único adoptable *(nueva, pase 33 — base)*
+
+**Problema.** El centro ya califica, admite o predice abandono con un modelo. El régimen no pide un modelo mejor: pide **reconstruir meses después por qué se decidió así, con qué datos, y quién lo aprobó.**
+
+**Piezas, todas verificadas este pase por bytes + `sha256`:**
+1. **`interpretml/interpret`** (`7.001★`, **MIT**, `1.085 B` / `eef953090d96`) — **el modelo es un EBM, no una caja negra con explicador encima.** La explicación se lee del modelo; no se reconstruye. **Esto es una decisión de arquitectura, no de herramienta: si el motor es un *gradient boosting* opaco, toda la receta se degrada a explicación *post-hoc* discutible.**
+2. **`fairlearn/fairlearn`** (`2.314★`, **MIT**, `1.168 B` / `d5256e70bf84`, push `2026-12-06`) — disparidad por cohorte. **Cohortes del dominio, no `sex`/`race` de la demo: beca sí/no, rural/urbano, primera generación universitaria, repetidor.**
+3. **`intersectional-fairness/isf`** (`20★`, **Apache-2.0**, `11.358 B` / `cfc7749b96f6`) — **el CRUCE de esas cohortes**, que es donde aparece el daño educativo real y lo que `fairlearn` por sí solo no mide.
+4. **`Trusted-AI/AIX360`** (`1.811★`, **Apache-2.0**, `11.357 B` / `c71d239df917` canónico exacto) — **explicación SEGMENTADA POR DESTINATARIO**: al alumno, al docente, al auditor. Tres textos distintos del mismo hecho.
+5. **`microsoft/responsible-ai-toolbox`** (`1.870★`, **MIT**, `1.141 B` / `c2cfccb812fe`) — **la vista única** que une error, equidad y explicación: el formato más cercano a un expediente que existe en abierto.
+
+**Cableado concreto.**
+- El LMS (Moodle / Open edX / Canvas) **sigue siendo la fuente de verdad y no se toca**: se lee por API. 🔴 **Un plugin de Moodle es obra derivada GPL-3.0 y un cambio en el núcleo de Canvas u Open edX cae bajo AGPL-3.0 con cláusula de red** ⇒ **el expediente vive FUERA del LMS, siempre.**
+- Cada inferencia emite **un registro de `8` campos**: `acto` (calificar/admitir/expulsar/predecir) · `sujeto` (seudónimo) · `cohortes` · `version_modelo` · `version_datos` · `salida` · `aprobador_humano` · `via_de_revision`. **Ése es el modelo de datos entero, y es el hueco de producto de `T223`: la tarjeta de modelo no tiene pieza ancla abierta (`model card documentation`: mejor oferta `9★` y `NOASSERTION`).**
+- `fairlearn` + `isf` corren **por cohorte y por cruce** en cada reentrenamiento, y su salida se adjunta al registro. `AIX360` genera los tres textos. `responsible-ai-toolbox` publica el cuadro.
+
+**Entregable.** No un calificador: **el expediente, la tarjeta de modelo y la vía de revisión** — IP del estudio, sin obra derivada del LMS.
+
+🔴 **Lo que esta receta NO usa, y hay que decirlo al cliente por escrito: `SeldonIO/alibi` (`2.648★`), la pieza técnicamente más atractiva del plano para contrafactuales (*«qué nota necesitabas»*), está EXCLUIDA.** Su BSL autoriza producción a instituciones educativas **sin ánimo de lucro** y **prohíbe** incorporarla a un producto vendido a terceros. 🔵 **Vía legítima que sí queda: recomendar que **el cliente** la despliegue por su cuenta, documentando que su licencia se lo permite y que Globant no la redistribuye.** **Es una recomendación, nunca una dependencia del entregable.**
+
+### P583 — APAC: la receta del **DOSSIER MINISTERIAL**, porque la región tiene la guía educativa y le falta el derecho *(nueva, pase 33 — regional, APAC)*
+
+**Por qué es distinta de la europea.** En EMEA el art. 22 del RGPD es derecho directamente aplicable y el entregable se defiende **ante un regulador**. En APAC la forma está invertida (`T224`): **Japón** tiene guía administrativa específica de educación —el documento de MEXT sobre aprovechamiento de datos educativos, **4.ª edición, centros públicos, `2026-04-23`**, que sitúa a consejos escolares y centros públicos como **`地方公共団体の機関`** sujetos al **capítulo 5 de la APPI**— **y no tiene equivalente del art. 22**, que sigue en la revisión trienal sin calendario previsible. **Singapur** pone el deber en el **marco ético del MOE** (intervención humana suficiente en decisiones apoyadas por IA), **no en la ley de datos**, y no se localizó guía del PDPC sobre decisiones automatizadas aplicada a alumnos.
+
+**Consecuencia de diseño, y es la receta:** **el entregable no se defiende ante un regulador sino ante un MINISTERIO, así que el documento rector no es un DPIA — es un dossier de conformidad con la guía administrativa.**
+- **Capa de evidencia idéntica a `P582`** (las piezas MIT/Apache no cambian: la ingeniería es la misma).
+- **Capa documental distinta:** el expediente se estructura **según los epígrafes de la guía de MEXT**, no según los artículos del RGPD, y cita el capítulo 5 de la APPI como fundamento del deber del centro público.
+- **Para Singapur**, el eje es la **intervención humana demostrable**: el campo `aprobador_humano` del registro deja de ser trazabilidad y pasa a ser **la prueba principal**.
+- 🟢 **Corea y Vietnam cambian el nivel de exigencia, no la receta:** la **AI Basic Act** coreana (en vigor `2026-01-22`) pide transparencia, evaluación de riesgo, supervisión humana y documentación para sistemas de alto impacto; **Vietnam** (ley de IA en vigor `2026-03-01`, con la **Decisión n.º 33/2026/QD-TTg** listando los sistemas de alto riesgo **e incluyendo educación**) convierte el dossier en **obligatorio por lista**, no por autoevaluación. ⇒ **En Vietnam no hay filtro que esquivar: si es educación, está dentro.**
+- ⚠️ **Australia:** TEQSA exige a **todos** los proveedores de educación superior un plan de acción institucional sobre riesgos de IA generativa ⇒ **el dossier tiene ya un destinatario con nombre.**
+
+⚠️ **Límite declarado: las tres fuentes japonesas son de SEGUNDA MANO** (`HTTP 000` por `curl` en `www.mext.go.jp`, `www.ppc.go.jp` y `www.cfiec.jp`, y `ENOTFOUND` por `WebFetch` en MEXT). **Antes de facturar un dossier japonés hay que leer el PDF de MEXT de primera mano.**
+
+### P584 — 🛡️ La receta que evita el incidente: **EL PORTÓN DE SECTOR**, porque una licencia puede permitirle al cliente lo que le prohíbe al estudio *(nueva, pase 33 — guardarraíl)*
+
+**El incidente que evita.** Un arquitecto filtra el plano por estrellas, ve `SeldonIO/alibi` con **`2.648★`** —segundo del tier—, consulta la API de GitHub, lee **`NOASSERTION`**, lo interpreta como «sin licencia declarada, probablemente permisiva como el resto del tier» y lo mete en el entregable. **El fichero real son `4.435 B` que dicen de sí mismos *«is not an Open Source license»* y excluyen literalmente *«incorporating or including the Licensed Work into any models, products or services sold… to third-parties»*.** ⇒ **El entregable se envía con una dependencia no-open-source cuya única producción autorizada es la de instituciones educativas sin ánimo de lucro: exactamente el cliente, y exactamente no el estudio.**
+
+**El portón, en cuatro pasos, y los cuatro son `grep` o `curl`:**
+1. **Nunca creer al campo `license` de la API.** Esta base lleva **más de una docena** de correcciones a ese campo, en los dos sentidos. **`NOASSERTION` no significa «sin licencia»: significa «el clasificador no supo».**
+2. **Traer el fichero y medirlo:** estado HTTP + **bytes** + **`sha256`**. **Y leerlo COMPLETO si es corto** — `alibi` cabe en `51` líneas y la cláusula que decide el contrato está en la línea del `Additional Use Grant`. **Un `head` habría visto «Parameters / Licensor / Licensed Work» y no la exclusión.**
+3. **Agotar las sondas antes de declarar ausencia.** `moodle/moodle` no tiene `LICENSE` ni `COPYING`: su concesión está en **`COPYING.txt`** (`35.147 B` / `8ceb4b9ee5ad`). **Un pase que pare en los nombres canónicos publica «sin licencia» sobre la LMS más desplegada del mundo.** **Nombres mínimos: `LICENSE`, `LICENSE.txt`, `LICENSE.md`, `COPYING`, `COPYING.txt`, `LICENSE-MIT`, `apache-2.0.LICENSE`; ramas mínimas: `main`, `master`, `develop`.**
+4. 🔴 **Y LA PREGUNTA NUEVA, QUE ESTE PASE AÑADE AL CHECKLIST DE LEGALES: «¿LA CONCESIÓN DEPENDE DE QUIÉN ES EL USUARIO?»** No «¿qué puedo hacer?» ni «¿qué debo devolver?», sino **«¿me lo permite A MÍ?»**. **Hasta este pase el catálogo de la flota tenía ejes de USO (`-NC`), de RECIPROCIDAD (GPL/AGPL) y de CONDICIÓN AÑADIDA (rider de marca). El de SECTOR es nuevo, y es el único que puede pasar una revisión técnica entera sin ser visto, porque el software funciona perfectamente — lo que falla es quién lo factura.**
+
+⚠️ **Y el portón de `p1070` sigue corriendo delante de éste:** tras bytes y `sha256`, `grep -c` de `submitted to the Licensor`, `received by the Licensor`, `excluding any notices` (canónico `0/0/0`). **Este pase lo corrió sobre `6` ficheros Apache-2.0 y dio `0/0/0` en seis de seis** ⇒ 🟢 **la familia de la paráfrasis no está aquí. El portón es barato y su primer resultado es un negativo limpio.**
+
+### Pattern 30 — «El quinto vértice es el único de los cinco cuyo obligado NO PUEDE COMPRAR EL COMPONENTE REGULADO — y por eso es el único donde el entregable del estudio es, necesariamente, un EXPEDIENTE y no un sistema» — añadido `p1071`
+
+Los cuatro vértices anteriores tenían sustrato: el problema era siempre la **licencia** (`p1067` cierre, `p1068` entrada, `p1069` operación, `p1070` información, con estanterías de `7`, `8` y `12` filas). **Este plano está PARTIDO, y es la primera vez que este árbol lo mide así:** `15` filas maduras y permisivas para **auditar** la decisión, `6` filas de juguete para **tomarla** — con `admissions screening` en `42` repos, techo `0★` y ninguna licencia, siendo uno de los tres actos que el Annex III y el art. 22 nombran por su nombre.
+
+⇒ **La grieta cae exactamente donde está el dinero: el acto regulado.** Y de ahí salen las tres consecuencias que hacen vendible el plano:
+
+1. **El motor de decisión es a medida SIEMPRE.** No por preferencia: por **ausencia de suministro**. Eso elimina la conversación de «¿no hay algo abierto que ya lo haga?», que en los cuatro vértices anteriores siempre aparecía.
+2. **La rendición de cuentas es adoptable, madura y permisiva** — y **cero de sus `15` filas es de educación.** El tier lo construyeron IBM, Microsoft, LinkedIn, AWS, Apple y la política pública de la Universidad de Chicago. **Traducir su vocabulario al del aula —grupo protegido = cohorte de beca, resultado adverso = no admisión, disparidad = brecha de aprobados— ES el encargo, y es trabajo de dominio, no de ingeniería.**
+3. 🔴 **Y el trabajo más grande ya está devengado sin que nadie lo haya pedido:** Moodle predice abandono, Open edX certifica por umbral y Canvas publica nota por regla, **los tres en software libre, en miles de centros, sin tarjeta de modelo ni vía de revisión.** ⇒ **El primer encargo del plano no es construir: es AUDITAR LO INSTALADO y decir si ya es un sistema de alto riesgo.** **Con fecha puesta: `2027-12-02`, por el Reglamento (UE) 2026/1744.**

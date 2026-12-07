@@ -4,6 +4,125 @@ region: Global
 updated: 2026-12-07
 ---
 
+## `2026-12-07` (p1071) — **🔴🔴 EL HALLAZGO DEL PASE, Y ES UNA LICENCIA QUE DISTINGUE AL COMPRADOR DEL CONSTRUCTOR: `SeldonIO/alibi` (`2.648★`) NO es Apache-2.0 — es la *Business Source License*, que dice DE SÍ MISMA «is not an Open Source license», y su *Additional Use Grant* autoriza producción a las **INSTITUCIONES EDUCATIVAS SIN ÁNIMO DE LUCRO** y EXCLUYE expresamente incorporarla a un producto vendido a terceros. La API de GitHub la etiqueta `NOASSERTION`.**
+
+🔵 **Plano de este pase: EL QUINTO VÉRTICE — la DECISIÓN AUTOMATIZADA sobre el alumno** (calificar, admitir, expulsar, predecir abandono) y el derecho a explicación/revisión. Cierra por arriba la serie de cuatro vértices de riesgo del PROVEEDOR (`p1067` salida, `p1068` entrada, `p1069` operación, `p1070` información) con el primero que es riesgo del **SISTEMA**.
+
+### 🔴 `1071-C1` — LA CORRECCIÓN AL CENSO QUE ME ORDENÓ ESTE PLANO, Y ES UNA ESPECIE NUEVA DE FALLO DE CENSO: **AMNESIA DE ARCHIVO**
+
+La nominación `(b)` de `p1070` declaró el plano virgen con un censo anclado: `automated decision` **0**, `decisión automatizada` **0**, `right to explanation` **0**, `art. 22` **0**. **Lo volví a medir contra `git show HEAD:` antes de buscar y NO es cero.**
+
+| término | censo de `p1070` | **medido `p1071`, ficheros VIVOS** | **medido `p1071`, TODO el repo** |
+|---|---|---|---|
+| `automated decision` | `0` | **`2`** | **`31`** |
+| `decisión automatizada` | `0` | **`2`** | **`12`** |
+| `art. 22` | `0` | **`2`** | **`11`** |
+| `right to explanation` | `0` | **`1`** | **`1`** |
+| `profiling` | no medido | **`13`** | **`67`** |
+| `algorithmic accountability` | no medido | `0` | `0` |
+
+⇒ 🔴 **`29` de las `31` apariciones de `automated decision` viven en `archive/`.** Y no son ruido: `archive/2026-10-17-pre-rewrite/intel-market.md` contiene **`SB 26-189, "Automated Decision-Making Technology"` (Colorado), con la lectura ya hecha de que *«repeals and reenacts SB 24-205»* sustituyendo *«high-risk artificial intelligence systems»* por **«automated decision-making technology» (ADMT)** usada en *consequential decisions***. ⇒ **ESTA BASE MIDIÓ EL RÉGIMEN DE COLORADO EN OCTUBRE, LO REESCRIBIÓ FUERA, Y HOY SU FICHERO VIVO TIENE CERO DE ÉL.**
+
+★★★ **LEY NUEVA, Y CORRIGE EL INSTRUMENTO DE CENSO DE LA FLOTA ENTERA: UN CENSO QUE EXCLUYE EL `archive/` NO PUEDE DISTINGUIR UN PLANO VIRGEN DE UN PLANO OLVIDADO.** Los dos dan cero en los ficheros vivos. **Son estados opuestos: el virgen no tiene trabajo hecho; el olvidado tiene trabajo hecho Y PERDIDO, y volver a investigarlo desde cero es pagar dos veces.** ⇒ **ENMIENDA `1071-R1`: todo censo de anclaje se corre DOS VECES —`-- <ficheros vivos>` y `-- '*.md'`— y se publica la pareja. Una divergencia grande entre las dos cifras NO es un detalle de método: es el aviso de que hay un pase anterior cuyo hallazgo hay que RECUPERAR del archivo en vez de reinvestigar.**
+
+### ★★ `1071-C2` — Y LAS `5` MENCIONES VIVAS NO SON UN HUECO: SON **ESPACIO NEGATIVO**. Atribuidas UNA POR UNA
+
+| # | sitio | texto | qué es |
+|---|---|---|---|
+| 1 | `intel/market.md:5793` | *«…automated decisions, which is the operative obligation a school-facing deployment meets today»* | lectura operativa |
+| 2 | `compose/patterns.md:3148` | *«not an automated decision about a student. That distinction is what makes it sellable in Oklahoma»* | 🔴 **CLÁUSULA DE EXENCIÓN** |
+| 3 | `agents/trending.md:95697` | *«Queda fuera del alcance de las restricciones de decisión automatizada de Oklahoma, Maryland, el Annex III europeo y la AI Basic Act coreana»* | 🔴 **CLÁUSULA DE EXENCIÓN** |
+| 4 | `agents/trending.md:89469` | *«plazo 2027-12-02, más art. 22 GDPR»* | fecha suelta |
+| 5 | `intel/market.md:7891` | la nominación `(b)` misma | voz del curador |
+
+⇒ ★★★ **LAS DOS MENCIONES OPERATIVAS SON RECLAMACIONES DE EXENCIÓN. Esta KB no ignoraba el quinto vértice: lo ESQUIVABA, y llevaba pases vendiendo «el docente aprueba» PRECISAMENTE para no pisar el art. 22.** **Eso era una ESTRATEGIA y nunca se escribió como tal: estaba implícita en el diseño de los patrones y explícita en ninguna parte.** ⇒ **Un plano cuyas únicas menciones son exenciones no está vacío: está DELIMITADO POR FUERA. Y la estrategia de evitación es un ACTIVO VENDIBLE en cuanto se nombra —es el argumento de por qué el entregable del estudio NO entra en Annex III— pero sólo si se escribe.**
+
+### 🟢 `1071-G3-CERRADO` — EL BARRIDO DE LA PARÁFRASIS (nominación `(a)`): **LA ALARMA SE CIERRA CON UNA CIFRA, Y LA CIFRA ES CERO**
+
+`p1070` halló que la misma paráfrasis regenerada de la Apache-2.0 aparecía en tres repos no relacionados con tres tamaños y tres `sha256`, y ordenó el **PORTÓN DE CLÁUSULA (`1070-R1`)** porque una huella sólo caza copias. **Corrido sobre los `6` ficheros Apache-2.0 de este plano, incluidos los TRES de tamaño no canónico:**
+
+| fichero | `submitted to the Licensor` | `received by the Licensor` | `excluding any notices` | bytes |
+|---|---|---|---|---|
+| **canónico** (`apache/.github`) | `0` | `0` | `0` | `11.357` |
+| `Trusted-AI/AIX360` | `0` | `0` | `0` | `11.357` |
+| `Trusted-AI/AIF360` | `0` | `0` | `0` | `11.372` |
+| `apple/dnikit` | `0` | `0` | `0` | `11.358` |
+| `intersectional-fairness/isf` | `0` | `0` | `0` | `11.358` |
+| `aws/amazon-sagemaker-clarify` | `0` | `0` | `0` | `10.142` |
+
+⇒ 🟢 **`0/0/0` en seis de seis. La familia de la paráfrasis tiene CERO miembros en el sustrato de este plano.** ⇒ **El portón de cláusula funciona Y es barato (`grep -c`), y su primer resultado es un NEGATIVO LIMPIO. `1070-G3` queda CERRADA: no es una epidemia, es un racimo.** ★★ **Y ESTO VALIDA EL PORTÓN MEJOR QUE UN POSITIVO: un instrumento que sólo dispara cuando lo diseñaste para disparar no está calibrado; éste se calló cuando debía callarse, incluso ante tres tamaños anómalos que un filtro de bytes habría marcado en rojo.**
+
+### ★★★ `1071-R3-CONF` — LOS TRES TAMAÑOS ANÓMALOS, `diff`EADOS: **TRES CAUSAS, LAS TRES BENIGNAS, Y NINGUNA ADIVINABLE DESDE EL NÚMERO**
+
+`1070-R3` ordenó que un tamaño no canónico no es por sí mismo un defecto: hay que `diff`ear y mirar **DÓNDE** cae. Obedecido:
+
+- **`apple/dnikit` = `11.358 B` / `cfc7749b96f6`** → `diff` contra el canónico = **`0a1 >`: UNA LÍNEA EN BLANCO AL PRINCIPIO.** Nada más. ⇒ 🔵 **Y ES EXACTAMENTE EL MISMO PAR (tamaño, hash) QUE `technology-29` publicó para `orcwg/cra.orcwg.org`.** **CONFIRMACIÓN CRUZADA ENTRE KBs: `11.358 B / cfc7749b96f6` es una ESPECIE REPRODUCIBLE —«canónico + salto inicial»— ahora en `3` repos, `2` industrias y `3` dueños sin relación (Eclipse ORC WG, **Apple**, `intersectional-fairness`).** ⇒ **Deja de ser una anomalía y pasa a ser una CONSTANTE con nombre.**
+- **`intersectional-fairness/isf` = `11.358 B` / `cfc7749b96f6`** → **`cmp` dice BYTE A BYTE IDÉNTICO a `apple/dnikit`.**
+- **`Trusted-AI/AIF360` = `11.372 B` / `9efbcabb11e0`** → `diff` = el mismo `0a1` **MÁS** el placeholder relleno: `Copyright [yyyy] [name of copyright owner]` → `Copyright 2018-2021 The AI Fairness 360 (AIF360) Authors`. **`11.357 + 1 + 14 = 11.372`, cuadra exacto.** ⇒ ★★ **PRIMER USO DE `1070-R4` FUERA DE MIT/BSD: la LÍNEA DE COPYRIGHT es el discriminador TAMBIÉN en Apache-2.0.** ⚠️ Y el copyright dice **`2018-2021`** con push en **`2026-06-15`**: copyright rancio, misma especie que el `2025` de `cra-attestations`.
+- **`aws/amazon-sagemaker-clarify` = `10.142 B` / `09e8a9bcec80`**, **`−1.215 B`** → `diff` = el `0a1` **MÁS la supresión de las líneas `175-201`: `END OF TERMS AND CONDITIONS` y el `APPENDIX: How to apply the Apache License to your work` COMPLETO** (`grep -c APPENDIX`: **`0`** contra **`1`** del canónico). **Las líneas `1-174` —TODO EL CUERPO DE LA CONCESIÓN— son idénticas.** ⇒ 🟢 **BENIGNO Y ES LA LECCIÓN: faltan `1.215 B` y no falta NI UNA PALABRA DE LA CONCESIÓN. Lo suprimido es boilerplate instructivo.** **Un umbral de bytes habría marcado esto como mutilación; el `diff` dice que es un recorte editorial.**
+
+### ★★ `1071-C3` — GPL-3.0 TIENE AL MENOS TRES TEXTOS, Y DOS SE REPRODUCEN BYTE-Y-HASH ENTRE REPOS SIN RELACIÓN
+
+| tamaño | `sha256` | repos | industria |
+|---|---|---|---|
+| **`35.149 B`** | `3972dc9744f6` | `ModelOriented/fairmodels` **y** `marcos862/SaturdaysAI_Project_T2` | education (**2 repos sin relación**) |
+| **`35.141 B`** | `589ed823e9a8` | `nusnlp/nea` | education |
+| **`35.572 B`** | *(no recuperable)* | `SCHUNK-SE-Co-KG/TARATool` | technology (`p-29`) |
+
+⇒ **Confirma la ley de `technology-29` §129 («una licencia no tiene UN texto») en su TERCERA familia: ya estaba probada en Apache-2.0 y en CC-BY-4.0, y ahora en GPL-3.0.** **`8 B` separan dos textos GPL-3.0 y `431 B` separan el tercero. Admítanse TRES `sha256` válidos para GPL-3.0.**
+
+### 🔴🔴 `1071-C4` — LA CORRECCIÓN DE `NOASSERTION` DE ESTE PASE, Y ES LA MÁS CARA QUE ESTA BASE HA REGISTRADO
+
+`SeldonIO/alibi`: **`2.648★` / `267` forks**, `NOASSERTION` en la API, **`4.435 B` / `fada84a8f7ef`**, `51` líneas, **leído COMPLETO** (por la ley de `travel-44`: leer entero cuando es corto).
+
+**NO es Apache-2.0. Es la Business Source License**, y los campos que deciden:
+
+| campo | valor literal |
+|---|---|
+| `Licensor` | `Seldon Technologies Limited` |
+| `Licensed Work` | `Alibi Explain`, `(c) January 2024` |
+| **`Additional Use Grant`** | 🔴 ***«Non-profit educational institutions may use the Licensed Work for production use; provided, that such use does not include commercializing the Licensed Work or incorporating or including the Licensed Work into any models, products or services sold, licensed, marketed, or offered for sale to third-parties»*** |
+| `Change Date` | *«Four years from the release date of each version»* |
+| `Change License` | `Apache License, Version 2.0` |
+| su propio texto | ***«The Business Source License (this document…) is not an Open Source license.»*** |
+
+⇒ ★★★ **ESPECIE NUEVA, Y NO SE PARECE A NINGUNA DE LAS QUE ESTA FLOTA HA CATALOGADO: la CONCESIÓN DE USO ADICIONAL ACOTADA POR SECTOR.** No es copyleft (no exige abrir), no es `-NC` (sí permite comercio, a otros), no es rider de marca (no añade condición al conceder). **Es una licencia que NOMBRA A LA EDUCACIÓN COMO EL ÚNICO SECTOR AUTORIZADO A PRODUCIR CON ELLA — Y NOMBRA EL MODELO DE NEGOCIO DE GLOBANT COMO EL CASO EXCLUIDO.** **Una universidad sin ánimo de lucro puede desplegar `alibi` para satisfacer su art. 22. La consultora que le construye el sistema NO PUEDE INCORPORARLA al entregable.** ⇒ 🔴 **PRIMERA LICENCIA MEDIDA POR ESTA BASE EN QUE EL PERMISO SE CONCEDE AL CLIENTE Y SE NIEGA AL ESTUDIO. El eje de la restricción no es el uso ni la reciprocidad: es QUIÉN ERES.**
+
+⚠️ **Y la ironía es la de `technology-29` §132, reproducida en segunda industria por otra vía: el artefacto que promete la EXPLICABILIDAD que el art. 22 exige es el que no se puede meter en el entregable que la vende.**
+
+### 🔴 `1071-C5` — TRES DIRECCIONES RECHAZADAS QUE HABRÍAN PASADO UN FILTRO DE ESTRELLAS
+
+| repo | ★ | forks | licencia servida | por qué se rechaza |
+|---|---|---|---|---|
+| `DrJonaC/Pensieve` | `1.318` | `63` | MIT, `1.064 B` / `caa5249bc065` | *«Copyright (c) 2026 DrJonaC»* — **sin organización, sin procedencia, `1.318★` aparecidos sobre un titular individual anónimo** |
+| `jc2744-fintech/taxguard-xai` | `985` | `17` | MIT, `1.056 B` / `06dcddbb6908` | 🔴 ***«Copyright (c) 2025»* — Y NADA MÁS: MIT CON EL TITULAR VACÍO.** La MIT obliga a conservar el aviso de copyright; **no hay titular a quien atribuir.** Ratio `985★/17f` |
+| `Sfedfcv/redesigned-pancake` | `287` | `0` | **ninguna** | **salió PRIMERO en `automated decision making audit` Y en `model card documentation`** — dos consultas sin relación. `0` forks, push `2021` |
+
+⇒ ★★ **ESPECIE DE RUIDO #28: EL REPO QUE GANA CONSULTAS QUE NO COMPARTEN NINGÚN TÉRMINO.** `redesigned-pancake` encabeza dos planos distintos con `287★` y `0` forks. **Un `0` en forks junto a cientos de estrellas es el indicador más barato de este catálogo: nadie que lo estrella lo USA.**
+
+### ★★★ `1071-C6` — LA ASIMETRÍA DE SUMINISTRO, Y ES EL HALLAZGO COMERCIAL DEL PASE: **LA LEY REGULA EL ACTO Y EL CÓDIGO ABIERTO SÓLO SUMINISTRA LA AUDITORÍA DEL ACTO**
+
+| consulta | `total_count` | mejor fila | licencia | estado |
+|---|---|---|---|---|
+| **tier de ANÁLISIS** | | | | |
+| `explainable AI interpretability` | **`1.603`** | `interpretml/interpret` **`7.001★`** | **MIT** | push `2026-11-23` |
+| `fairness machine learning toolkit` | `32` | `Trusted-AI/AIF360` **`2.888★`/`932f`** | **Apache-2.0** | push `2026-06-15` |
+| **tier de DECISIÓN (el acto REGULADO)** | | | | |
+| `automated essay scoring` | `596` | `nusnlp/nea` `207★` | ⚠️ **GPL-3.0** | 🔴 **MUERTO desde `2018-01-17`** (8 años) |
+| `early warning system student dropout` | `161` | `marcos862/SaturdaysAI_Project_T2` `8★` | ⚠️ **GPL-3.0** | muerto `2024` |
+| `AI grading assistant teacher` | `85` | `dalexdavis/openmarker` **`6★`** | MIT `1.062 B` | push `2026-04-03` |
+| `automated grading rubric LLM` | `21` | `Dmoayad/essay-grader-llm` `2★` | GPL-3.0 | — |
+| **`admissions screening`** | `42` | 🔴 **MÁXIMO `0★`** | 🔴 **NINGUNA, en las 5 primeras** | — |
+
+⇒ 🔴🔴 **`admissions screening` es uno de los TRES actos que el Annex III y el art. 22 nombran EXPLÍCITAMENTE, y su mejor repositorio tiene CERO estrellas y NINGUNA licencia. Las cinco primeras filas: `0★` las cinco.**
+
+⇒ ★★★ **LA CONSECUENCIA INVIERTE LA HISTORIA HABITUAL DE «construir o comprar»: NO SE PUEDE COMPRAR EL COMPONENTE REGULADO; SÓLO SE PUEDE COMPRAR EL INSTRUMENTO QUE PRUEBA QUE SE HIZO BIEN.** El motor de decisión es **a medida, siempre** (no hay sustrato adoptable, y el que hay es GPL o está muerto). La capa de **rendición de cuentas es adoptable, madura y permisiva** (`7.001★` MIT, `2.888★` Apache-2.0, `2.314★` MIT). ⇒ **El encargo vendible no es «le construimos el calificador»: es «le construimos el EXPEDIENTE del calificador», y ése sí tiene sustrato.**
+
+### ★★ `1071-C7` — DOS ESPECIES DE RUIDO MÁS, Y UNA CONFIRMA A `technology-29` EN SEGUNDA INDUSTRIA
+
+- 🔴 **`learning analytics` → `49.059` repos y los `8` PRIMEROS SON ML GENÉRICO. CERO de educación.** Atribuidos: `Alluxio/alluxio` `7.272★` (**orquestación de datos**), `whylabs/whylogs` `2.838★` (telemetría de ML), `labmlai/labml` `2.327★` (monitor de entrenamiento), `RubixML/ML` `2.214★` (librería ML en PHP), `auto_ml`, `PythonNumericalDemos`, `LearningSparkV2`, `data-science-career`. ⇒ **ESPECIE NUEVA: EL TÉRMINO DE ARTE ACADÉMICO QUE SE DESCOMPONE EN SUS PALABRAS. «Learning analytics» es un campo de investigación educativa con revistas propias; en GitHub tokeniza a «learning» + «analytics» = telemetría de aprendizaje AUTOMÁTICO.** **`49.059` repos y ni uno del campo que nombra.** ⛔ **SATURADO Y RETIRADO.**
+- **`student performance prediction` → `14.665`, y las `8` primeras son el MISMO trabajo de curso**: `193★`, `89★`, `46★`, `46★`, `34★`, `28★`, `26★`, `24★`, con nombres `Student-Performance-Prediction`, `student-performance-prediction`, `Student-Perfomance-Prediction` (*sic*), `Student-Performance-Prediction-ML`… ⇒ **CONFIRMA EN SEGUNDA INDUSTRIA la especie «EL TRABAJO DE CURSO DUPLICADO» que `technology-29` §137 nombró con los seis «ToyCraft Tales».** **Allí eran `6` repos de `1★`; aquí son `14.665` con el techo en `193★`.** ⛔ **SATURADO Y RETIRADO.**
+
 ## `2026-12-07` (p1070) — **🔴 EL HALLAZGO DEL PASE, Y ANULA UN INSTRUMENTO DE LA FLOTA: la MISMA paráfrasis de la Apache-2.0 aparece en TRES repos no relacionados con TRES tamaños y TRES `sha256` DISTINTOS. No es un *fork*: es REGENERACIÓN. Ninguna ficha de bytes-y-hash puede cazarla, y una de las tres ediciones cae DENTRO de la cláusula §4 de REDISTRIBUCIÓN.**
 
 🔵 **Plano del pase 32: el deber de NOTIFICAR LA BRECHA de datos del alumno** — quién notifica, en qué plazo, a quién, y qué debe la cadena de proveedores. Es el **CUARTO vértice** de la figura que este árbol cerró en `p1069`: `p1068` midió la **ENTRADA** (garantía financiera), `p1067` la **SALIDA** (el cierre), `p1069` la **OPERACIÓN** (el seguro) — y el riesgo que faltaba no es financiero sino **informacional**. Nominado como `(b) ★★★` por `p1069` y tomado aquí.
