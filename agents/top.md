@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # Top AI agents — education
@@ -2316,3 +2316,22 @@ un expediente de decisión con trazabilidad, jamás una puerta automática. Un a
 🟢 **Lo que SÍ existe, y es la razón por la que el plano se vende:** el sustrato de intercambio y validación, tabulado en `repos/foundations.md` de este mismo pase — **once filas reales verificadas por bytes**, de las cuales **nueve llevan concesión permisiva**. El plano no carece de software; carece de **capa agéntica**, y la sección de recetas (`P557`–`P561`) explica por qué eso es correcto y no una oportunidad.
 
 ⚠️ **Lo que NO se midió:** no se buscaron agentes en coreano, chino ni árabe para este plano (sí en japonés y portugués: ver la cosecha de homónimos en `repos/trending.md`). Declarado como hueco `1065-G4`, no como ausencia.
+
+## El tier de agentes del registro del proveedor de primera infancia: **tres artefactos, CERO concesiones, y el techo del plano es `6★`** — añadido `p1066`
+
+🔵 **Plano:** el **registro / licencia del proveedor de cuidado infantil** como acto administrativo — quién debe estar inscrito, quién inspecciona, qué suspende o cancela la inscripción, y qué recurso existe. Es la **tercera capa** de la primera infancia, y la única virgen: el derecho del progenitor lo cubre `p942`/`p979` (`repos/foundations.md:100`) y la idoneidad del personal la cubre `p1064`. Método y límites en `agents/top.md` (cabecera) y en `agents/trending.md` `1066-A1`–`1066-A7`.
+
+| Agente | Repo | ★ | `push` | Concesión (bytes propios servidos) | Región | Qué hace |
+|---|---|---|---|---|---|---|
+| Surelock Homes | [`oso95/Surelock-Homes`](https://github.com/oso95/Surelock-Homes) | **6** | `2026-03-08` | 🔴 **ninguna** — 10 rutas en `main` (rama resuelta por `ls-remote --symref`) | North America | Investigador de fraude sobre *«physically impossible childcare claims»*: reclamaciones de subvención imposibles en el tiempo |
+| AI Fraud Investigation | [`Guru1315/AI-Fraud-Investigation`](https://github.com/Guru1315/AI-Fraud-Investigation) | 1 | `2026-10-25` | 🔴 **ninguna** — 10 rutas, `main` | North America | **El mismo producto**: su propia descripción abre con *«Surelock Homes is an AI-powered fraud investigation agent»* |
+| ACECQA Service Risk Agent | [`JackyFan0429/ACECQA_Service_Risk_Agent`](https://github.com/JackyFan0429/ACECQA_Service_Risk_Agent) | 0 | `2026-08-25` | 🔴 **ninguna** — 10 rutas, `main` | **APAC** (Australia) | Riesgo por servicio sobre el marco NQF. Declara *«NOT affiliated with or endorsed by ACECQA»* |
+| Canary | [`CanaryInAMine/Canary`](https://github.com/CanaryInAMine/Canary) | 1 | `2026-01-05` | 🟢 **MIT** `1.077` B `3bf52014436d` (+ `462` B `6407d3884606` de descargo) | North America | Detección **local-first** de anomalías en registros públicos de cuidado infantil y de mayores |
+| CivicDataForge MCP | [`equinoxaifinance-rgb/civicdataforge-mcp`](https://github.com/equinoxaifinance-rgb/civicdataforge-mcp) | 0 | `2026-10-15` | 🟢 **MIT** `1.071` B `eb368b003786` | North America | Herramientas **MCP** sobre registros públicos, licencias de guardería incluidas: la puerta de transporte del plano |
+| carerules | [`BackPR/carerules`](https://github.com/BackPR/carerules) | 0 | `2026-10-28` | 🟢 **Apache-2.0** `11.358` B `cfc7749b96f6` | North America | Compara el **manual del operador** contra la **norma de licencia del Estado**: el acto previo a la inspección |
+
+🔴 **Seis filas reales, y la lectura es la que importa: los TRES artefactos con forma de agente —las tres primeras filas— NO TIENEN CONCESIÓN, y el techo de estrellas de todo el plano es `6`, que es justamente uno de ellos.** 🟢 **Las tres filas permisivas son herramientas, no agentes**: un detector de anomalías, un transporte MCP y un comparador documento-contra-norma. ⇒ **El agente del plano hay que construirlo; lo que se puede adoptar son sus insumos.**
+
+⚠️ **Y los dos defectos de licencia de este pase viven en esta tabla, en direcciones opuestas.** `CanaryInAMine/Canary` lo publica la API como `NOASSERTION` y sirve **MIT íntegro** con `462` B de descargo pegados tras un separador `---`; en cambio el techo del tier vertical (`Gracelaura/kindergarten-management-system-frontend`, **17★**) lo publica como **`MIT`** y **no sirve ningún fichero de licencia en 8 rutas** de su rama por defecto resuelta. ⇒ 🔴 **El campo `license` de la API no es ni suficiente ni necesario. Gradúa por los bytes servidos.** Cuenta en `agents/trending.md` `1066-A3` y `1066-A4`, banda y digests en `repos/trending.md` `1066-R1`.
+
+🔵 **La frontera del producto, y en este plano es más dura que de costumbre.** La salida útil del agente es *«este operador presenta un patrón anómalo»* — una sospecha sobre una empresa con nombre, dirección y empleados. **El propio proveedor del único detector del plano escribió la restricción DENTRO de su fichero de licencia**: *«Flagged items indicate statistical anomalies, not wrongdoing… should not be used to harass individuals… Consult legal counsel before publishing or acting on findings.»* ⇒ **Un falso positivo aquí no es un bug: es difamación.** El entregable es **triaje con expediente** —qué registro se leyó, qué regla se aplicó, qué umbral se cruzó y qué inspector humano decide—, nunca un veredicto. Sexta llegada independiente de «el registro informa, la persona decide» (ver `intel/trends.md` `T167`–`T171`).

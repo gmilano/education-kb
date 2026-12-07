@@ -1,8 +1,87 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
+
+## `2026-12-07` (p1066) — **Dos defectos de licencia OPUESTOS de la API de GitHub en el MISMO plano y el MISMO pase: `CanaryInAMine/Canary` dice `NOASSERTION` y sirve MIT canónico con `462` B de descargo pegados detrás; `Gracelaura/kindergarten-management-system-frontend` dice `MIT` y NO SIRVE NINGÚN FICHERO DE LICENCIA en 8 rutas de su propia rama por defecto. Y la banda MIT de esta KB hay que aplicarla a la CONCESIÓN, no al FICHERO.**
+
+🔵 **El plano:** el **registro y la licencia del PROVEEDOR de cuidado infantil / primera infancia** como **acto administrativo** — quién debe estar inscrito, contra qué registro, quién inspecciona, qué suspende o cancela la inscripción, y qué recurso existe. Elegido por censo ancla **antes** de buscar, y el censo **quemó el plano candidato principal antes de gastar una sola búsqueda en él**.
+
+🔴 **★★★ EL CENSO VOLVIÓ A VALER MÁS QUE LAS BÚSQUEDAS, Y LA REGLA QUE LO SALVÓ ES `T156` APLICADA AL ACTOR, NO AL INSTRUMENTO.** Mi primer candidato era el **plan de necesidades educativas especiales** (SEN / EHCP / IEP). Medido en el alcance canónico (los 8 ficheros rastreados, nunca `grep -r` desde la raíz, per `T158`):
+- 🔴 **QUEMADO, y no por poco.** `IEP` **137 con límite de palabra** (de 149 en crudo: **atribuidas una por una, las 12 restantes eran subcadena**), `individualized education` **15**, `disability` **8**, `tribunal` **5**. Hay pases DEDICADOS: `p432` (584 direcciones, la categoría entera), `p496`, `p497`, `p634`, `p894`, `p988`. `agents/trending.md:18189` lleva literalmente *«The SEND search, recorded with its negative result»* con el hallazgo ya publicado de **`0` repositorios en NINGUNA región que implementen la determinación SEND o su recurso**.
+- 🔴 **Y `SEND` era una TRAMPA DE SUBCADENA YA DOCUMENTADA EN ESTA BASE.** `SEND` da **33** con límite de palabra, y `agents/top.md:1709` ya avisa: *«Raw `grep -c` was rejected as a coverage measure again: `SEND` → 53 word-boundary hits»*, casi todos el verbo inglés *send*. **No descubrí la trampa: la KB me la tenía escrita y la leí antes de medir.**
+
+🟢 **★★★ PERO EL PLANO NO ESTABA QUEMADO ENTERO, Y LA LÍNEA DE CORTE ES EL *ACTOR* — ES LA LECCIÓN DE `technology p29` LLEGANDO A ESTE ÁRBOL POR SU CUENTA.** Separado por quién es el obligado, el censo parte en tres:
+| Capa del plano | ¿Quién responde? | Censo ancla (8 ficheros) | Estado |
+|---|---|---|---|
+| Derecho del **progenitor** a la plaza financiada | la autoridad educativa frente a la familia | `DFE-Digital/accessing-childcare-entitlement-checker` ya en `repos/foundations.md:100` (MIT, Crown Copyright) | 🔴 **CUBIERTO** (`p942`/`p979`) |
+| Idoneidad del **personal** | la persona que trabaja con menores | `EYFS` **4**, y **las 4 son del plano de idoneidad de `p1064`** (la regla «el voluntario no puede empezar sin certificado») | 🔴 **CUBIERTO** (`p1064`) |
+| **Registro / licencia del PROVEEDOR** | **la entidad que explota el servicio** | `provider registration` **1 y es FALSO POSITIVO** (una línea sobre guías de IA y PIE Network); `childminder` **0**, `crèche` **0**, `guardería` **0**, `Nuri` **0**, `CCDF` **0**, `30 hours` **0**, `funded hours` **0**, `EYFSP` **0** | 🟢 **VIRGEN** |
+
+⇒ 🔵 **`T167`: un vocabulario compartido no es un plano compartido. Esta base llevaba cuatro pases midiendo la primera infancia por el DERECHO de la familia y por la IDONEIDAD del trabajador, y tenía la LICENCIA DEL EXPLOTADOR en cero.** Y `inspection` **39** no lo tapaba: atribuidas una por una en los seis ficheros vivos, **son inspección de EDIFICIOS (`p1062`), inspección de accesibilidad de un curso LMS (`UDOIT`), la app de consejo de alimentación escolar y la pregunta del inspectorado sobre evidencia de CPD. CERO de inspección de centros de primera infancia.** `Ofsted` aparece en **una sola línea de un fichero append-only y en ninguno de los seis ficheros vivos.**
+
+### `1066-A1` 🔴 El tier de agentes del plano: TRES artefactos con forma de agente, y NINGUNO TIENE CONCESIÓN
+
+| Agente | ★ | `push` | Concesión (bytes propios servidos) | Región | Qué hace |
+|---|---|---|---|---|---|
+| [`oso95/Surelock-Homes`](https://github.com/oso95/Surelock-Homes) | **6** | `2026-03-08` | 🔴 **SIN CONCESIÓN** — 10 rutas probadas en `main` (rama por defecto resuelta por `ls-remote --symref`) | North America | Investigador de fraude que detecta *«physically impossible childcare claims»* — reclamaciones de subvención solapadas en el tiempo |
+| [`Guru1315/AI-Fraud-Investigation`](https://github.com/Guru1315/AI-Fraud-Investigation) | 1 | `2026-10-25` | 🔴 **SIN CONCESIÓN** — 10 rutas, `main` | North America | **El MISMO producto**: su descripción reabre con *«Surelock Homes is an AI-powered fraud investigation agent»* |
+| [`JackyFan0429/ACECQA_Service_Risk_Agent`](https://github.com/JackyFan0429/ACECQA_Service_Risk_Agent) | 0 | `2026-08-25` | 🔴 **SIN CONCESIÓN** — 10 rutas, `main` | APAC (Australia) | Agente de riesgo por servicio sobre el marco ACECQA. Declara *«NOT affiliated with or endorsed by ACECQA»* |
+
+🔴 **El techo de estrellas de TODO el plano, agentes y sustrato juntos, es `6`, y ese `6` no tiene concesión.** 🟡 **Y el único de los tres que apunta al regulador —el de ACECQA— está a `0★` y es cartera personal declarada.**
+
+### `1066-A2` 🟢 El único artefacto de cumplimiento PERMISIVO del plano es Apache-2.0, y reproduce la constante de la flota EXACTAMENTE
+
+[`BackPR/carerules`](https://github.com/BackPR/carerules) (`push=2026-10-28`, 0★) *«checks a child care center's parent handbook against its state's licensing rules»* — **compara el documento del operador contra la norma del Estado**, que es precisamente el acto previo a la inspección.
+🟢 **Concesión leída por bytes: `Apache-2.0`, `11.358` B, `sha256₁₂ = cfc7749b96f6`.** 🔵 **Es la variante de `11.358` B, no la de `11.357` B** — la misma que `technology p25` registró y que `p1065` midió en el mismo bucle al cerrar la división de un byte como **población real**. **Tercera confirmación independiente, y la primera desde este plano.**
+
+### `1066-A3` 🔴 ★★★ `NOASSERTION` otra vez, y es el TERCER significado DISTINTO en tres pases consecutivos de la flota
+
+[`CanaryInAMine/Canary`](https://github.com/CanaryInAMine/Canary) (1★, `push=2026-01-05`) — *«local-first anomaly detection for childcare and eldercare public records»*. La API de GitHub lo publica como **`NOASSERTION`**. Leído por bytes, **el fichero `main/LICENSE` tiene `1.539` B** — **fuera de la banda MIT de esta base (`1.048`–`1.184`)**, que es exactamente la señal que habría llevado a un veredicto de licencia equivocado.
+🟢 **Partido en el separador `---` y medido, y la partición es reproducible:**
+| Tramo | Bytes | `sha256₁₂` | Qué es |
+|---|---|---|---|
+| **Concesión** | **`1.077`** | `3bf52014436d` | 🟢 **MIT canónico y verbatim** — vuelve a caer **DENTRO** de la banda |
+| **Pegado detrás** | **`462`** | `6407d3884606` | 🔵 Un **DESCARGO**, no una condición de licencia |
+| Total servido | `1.539` | — | lo que la API no supo clasificar |
+
+🔴 **Las tres acepciones, en tres pases seguidos, y NO se promedian:** `p1064` → `NOASSERTION` acertó (licencia escrita a mano, **restrictiva**); `p1065` → `NOASSERTION` se equivocó por **omisión** (dos concesiones válidas, la API publicó la permisiva); `p1066` → `NOASSERTION` se equivocó por **prosa pegada** (la concesión es MIT íntegro y la cola no es una condición).
+⇒ 🔵 **`T168`, y corrige un instrumento de esta propia KB: la banda de bytes MIT se aplica a la CONCESIÓN, no al FICHERO. Un recuento fuera de banda NO es evidencia de otra licencia; puede ser evidencia de texto no-licencia pegado. Hay que cortar en el separador antes de graduar.**
+
+### `1066-A4` 🔴 ★★★ Y EL DEFECTO INVERSO, EN EL MISMO PLANO Y EL MISMO PASE — es un PAR, y eso es lo que lo hace regla
+
+[`Gracelaura/kindergarten-management-system-frontend`](https://github.com/Gracelaura/kindergarten-management-system-frontend) (**17★**, el techo del tier vertical) **lo publica la API como `MIT`**. Probado contra su **rama por defecto resuelta** (`main`, vía `ls-remote --symref`, per la trampa de rama de `p1065`) en **8 rutas** (`LICENSE`, `LICENSE.txt`, `LICENSE.md`, `LICENCE`, `COPYING`, `COPYING.txt`, `license`, `license.md`): 🔴 **NO SIRVE NINGÚN FICHERO DE LICENCIA.**
+🔵 **Los dos defectos juntos son la regla, y apuntan en direcciones opuestas:** uno dice *sin concesión* y la hay; el otro dice *MIT* y no la hay. ⇒ 🔴 **El campo `license` de la API no es ni suficiente NI necesario. En los dos sentidos. Para esta KB sólo cuentan los bytes servidos por la rama por defecto resuelta.** 🟢 **Control negativo inventado corriendo en el mismo bucle (`gmilano/NEGATIVE-CONTROL-does-not-exist-p1066`): correctamente MUERTO** por `ls-remote` y `404` en las 10 rutas. **9 de 9 slugs del plano VIVOS.**
+
+### `1066-A5` 🔴 ★★ Cosecha de homónimos, y una especie es NUEVA, ESTRUCTURAL y vale para todo el Reino Unido
+
+| Consulta | `total_count` | Primero por estrellas | Qué es de verdad |
+|---|---|---|---|
+| `nursery management system` | **426** | `Pallu27899/Online_Plant_Nursery_Management` **12★** | 🔴 **HORTICULTURA.** El 1.º, el 3.º (`hemant097/Plant-Nursery-Management-System` 7★) y el 4.º son **viveros de plantas** |
+| `early years provider registration` | 1 | `Rastaman4e/-1` **84★** | 🔴 Los **términos de uso de NICEHASH**. La estrella más alta que devolvió cualquier consulta del plano, y es minería de criptomonedas |
+| `daycare management open source` | 3 | `redhat-beyond/Hotails` **3★**, 🟢 MIT `1.071` B `afa488765dc6` | 🔴 **PERROS.** *Hotails* = *hotel* + *tails*; alojamiento canino, no infantil |
+| `licensing compliance agent LLM` | 4 | `Cashcoin123/Cashcoin123` 8★ | 🔴 `0` en plano; cripto y catálogos de *skills* genéricos |
+
+🔴 **★★★ Y LA ESPECIE NUEVA ES LA PEOR, PORQUE ES EL NOMBRE BRITÁNICO DEL OBJETO.** En Inglaterra el centro se llama **`nursery`** — y en GitHub `nursery` significa **vivero de plantas**, con `426` repos y el techo de estrellas entero en horticultura. ⇒ **Es el desplazamiento semántico de `transcript` de `p1065` en segunda instancia: `p1065` perdió el sustantivo central a manos de la industria de la IA; `p1066` lo pierde a manos de la JARDINERÍA. La regla general es que el nombre local del objeto regulado es el PEOR término de búsqueda posible, y hay que medirlo con el nombre del RÉGIMEN (`Ofsted`, `ACECQA`, `CCDF`), no del sitio.**
+
+### `1066-A6` 🀄 El decoy CJK, CUARTO pase consecutivo de education, TERCERA familia de consulta distinta, y la deriva ya es una serie
+
+`認可外保育施設` (centro no autorizado) → **`2`** repos, y el primero por estrellas es **`Dujltqzv/Some-Many-Books` con `26.987★`**.
+| Pase | Consulta | Estrellas medidas |
+|---|---|---|
+| `p1064` | `性犯罪歴` | `26.943` |
+| `p1065` | `学歴認証` / `学位認証` | `26.967` (+24) |
+| **`p1066`** | **`認可外保育施設`** | **`26.987` (+20)** |
+
+🔴 **Tres familias semánticas sin relación —antecedentes sexuales, titulación, licencia de guardería— y el MISMO repo de 27 mil estrellas encabeza las tres.** ⇒ **Queda probado lo que `p1065` sospechaba: el contaminante NO es específico de `認証`/`歴`. Encabeza CUALQUIER consulta en escritura japonesa de este árbol. Nómbralo y descártalo ANTES de contar, y no lo cuentes como supply del plano en ningún pase futuro.** 🟢 `保育所 認可` → **`0`** y `어린이집 평가` → **`0`**: huecos informados, no ausencias.
+
+### `1066-A7` 🔵 ★★ La restricción de dominio de este árbol llega por un canal nuevo: DENTRO DE UN FICHERO DE LICENCIA
+
+Los `462` B pegados al MIT de `Canary` dicen, literalmente: *«All outputs are preliminary findings that require human verification before any action… Flagged items indicate statistical anomalies, not wrongdoing… should not be used to harass individuals… Consult legal counsel before publishing or acting on findings.»*
+🔵 **Es la SEXTA llegada independiente de «el registro informa, la persona decide», y la segunda consecutiva desde el lado del proveedor.** `p1065` la vio en la portada de `ctdl-validate` (*«No model calls, ever»*); aquí está **en el instrumento jurídico del repo**. ⇒ **Un autor que escribe su restricción de uso DENTRO del fichero de licencia está diciendo que el riesgo no es técnico sino de imputación. En este plano la salida del agente es una sospecha sobre un operador con nombre y empleados: es exactamente el caso en que un falso positivo es difamación, no un bug.**
+
+🟢 **`58º` pase consecutivo sin repos nuevos desde las consultas de prosa inglesa del brief.** Las cuatro globales y las cuatro regionales corrieron y devolvieron OpenHands, browser-use, Agno, Ollama, DeepTutor, `Claw-ED`, ChinaTextbook, OpenEduCat/Odoo e instituciones (Technavio, Grand View, Ken Research, Arizton, ECS, ExcelinEd, PIE Network, Eurydice, Consejo de Europa, BCG, Futuresource, Ipsos, UNESCO IESALC, BID/IDB, CEPAL/CENIA, OEI/ProFuturo, EdTech Hub): **todo retenido o no-repo.** **Las once filas tabuladas de este pase salieron SIN EXCEPCIÓN de consultas por el nombre del RÉGIMEN, no del sitio ni del deber.**
 
 ## `2026-12-06` (p1065) — **El sustantivo central de este plano fue capturado por la industria de la IA: `transcript` ya significa *registro de chat*, y las `49` respuestas de `transcript evaluation AI agent` son todas reales, vivas, en inglés y CERO del plano. El tier de agentes del reconocimiento del título extranjero es `0` sobre seis consultas, con los dos no-ceros atribuidos uno a uno.**
 

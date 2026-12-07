@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # Vertical solutions — education
@@ -1417,3 +1417,24 @@ asumir en Brasil.
 🔴 **★★★ LA ASIMETRÍA QUE VENDE EL PLANO, Y ES LA SEGUNDA CONFIRMACIÓN INDEPENDIENTE DEL EJE DE `p1064`.** `p1064` concluyó: *«el obligado no tiene API, así que raspa — y raspar es incompatible con los datos que maneja»*. **Aquí vuelve a aparecer, en un plano distinto y peor: el obligado brasileño no raspa un formulario municipal, raspa UNA PLATAFORMA FEDERAL, y lo hace con automatización de navegador de escritorio atada a Windows y al registro de Windows.** ⇒ 🔴 **EMEA resolvió esto con una RED (EWP: registro de descubrimiento + APIs por dominio + conector de referencia, todo MIT y vivo). LATAM lo resuelve con Selenium. North America lo resuelve con un REGISTRO publicable y un validador determinista. **La pregunta de apertura de cualquier compromiso en este plano es: ¿su jurisdicción expone una API de reconocimiento, o lleva años conduciendo un navegador contra un portal estatal?**
 
 ⚠️ **Lo que NINGUNO de estos sistemas hace, y es el hueco nombrable del pase:** **ninguno implementa el EXPEDIENTE DE DECISIÓN** — la resolución motivada de equivalencia, con su autoridad, su plazo, su fundamento normativo y su vía de recurso. EMREX/EWP mueven el expediente académico; CTDL/LER publican y verifican la credencial; DigiLocker prueba su autenticidad. **La decisión administrativa de equivalencia no tiene implementación abierta en ninguna de las cuatro regiones.**
+
+## El tier vertical de la primera infancia: **no hay plataforma desplegable, y el techo del tier es una ficha de licencia FALSA** — añadido `p1066`
+
+🔵 Tier de plataformas del plano del **registro / licencia del proveedor de cuidado infantil**. Medido por censo de consulta con techo de estrellas y concesión leída por bytes, no por catálogo.
+
+| Consulta | `total_count` | Techo ★ | Qué hay realmente | Adoptable |
+|---|---|---|---|---|
+| `nursery management system` | **426** | 12★ | 🔴 **Viveros de PLANTAS** en el 1.º, 3.º y 4.º puesto por estrellas | 🔴 no |
+| `kindergarten management system` | **172** | **17★** | 🔴 [`Gracelaura/kindergarten-management-system-frontend`](https://github.com/Gracelaura/kindergarten-management-system-frontend) — **`MIT` según la API, SIN fichero de licencia en 8 rutas de su `main` resuelta**. Y es *frontend* solo | 🔴 **no** |
+| `childcare management system` | 83 | 2★ | 🔴 `jerrolt/childcare`, `MohamedSaid16/NurseryManagementSystem`, `dexitional/childcare360` — sin concesión | 🔴 no |
+| `creche management system` | 13 | 2★ | 🟡 `Tech4socialsector/ShishuGhar_Mobile` / `_Web` (India, sector social) — sin concesión | 🔴 no |
+| `daycare management open source` | 3 | 3★ | 🔴 El 1.º es **alojamiento CANINO** (`redhat-beyond/Hotails`, MIT `1.071` B `afa488765dc6`). El único con concesión es [`PierAlbertoPierini/ChildCareManagementSystem`](https://github.com/PierAlbertoPierini/ChildCareManagementSystem) (**MIT** `1.092` B `4426f86753c9`, 1★, `push=2025-08-21`) | 🟡 **sólo ése** |
+| `odoo childcare` | 1 | 2★ | 🔴 [`vertelab/odoo-project_childcare`](https://github.com/vertelab/odoo-project_childcare) — módulo **Odoo real**, pero **sin concesión** (`master` resuelta) | 🔴 no |
+
+🔴 **Siete filas de censo y una sola candidata adoptable, a `1★` y sin tocar en 15 meses.** `NadunKulatunge/KidsCave` (9★) es `NOASSERTION` y tampoco sirve fichero en `master`. ⇒ **El veredicto de `928-R1` para este fichero —*«no new deployable platform appeared»*— se extiende a la primera infancia, y con un agravante: aquí no hay ni siquiera un tier copyleft que forkear. No hay Moodle de las guarderías.**
+
+🔴 **★★ EL AVISO QUE MÁS DINERO AHORRA EN ESTE TIER, Y ES NUEVO.** El techo del tier (`17★`) **pasa cualquier filtro mecánico de licencia**: su ficha de GitHub dice `MIT`. Probado contra su rama por defecto **resuelta** en 8 rutas, **no sirve concesión alguna**. 🔵 Y el defecto **inverso** vive en el mismo plano: `CanaryInAMine/Canary` dice `NOASSERTION` y sirve MIT íntegro. ⇒ **Un tier vertical no se puede cribar por el campo `license`. En este plano habría dado exactamente el repo equivocado como primera recomendación.** Cuenta completa en `agents/trending.md` `1066-A4` y `repos/trending.md` `1066-R2`.
+
+🔵 **Y el homónimo de este tier es el nombre británico del objeto regulado.** En Inglaterra el centro se llama **`nursery`**, y en GitHub `nursery` significa **vivero**: `426` repos con el techo de estrellas entero en horticultura. ⇒ **Regla de búsqueda del tier, y vale más allá de este plano: mide por el nombre del RÉGIMEN (`Ofsted`, `ACECQA`, `CCDF`, `SGB VIII`), nunca por el nombre local del sitio.** Es el desplazamiento semántico de `transcript` (`p1065`) en segunda instancia, y ahora con dos casos es patrón (`T170`).
+
+🟢 **Lo que SÍ se compone, y es la lectura comercial de este tier.** La plataforma no existe, pero **sus tres insumos sí y son permisivos**: transporte de registros públicos vía MCP ([`equinoxaifinance-rgb/civicdataforge-mcp`](https://github.com/equinoxaifinance-rgb/civicdataforge-mcp), MIT), comparación documento-contra-norma ([`BackPR/carerules`](https://github.com/BackPR/carerules), Apache-2.0) y lectura de calificaciones del regulador ([`aussiedatagal/childcare-quality-ratings`](https://github.com/aussiedatagal/childcare-quality-ratings), MIT). ⇒ **El entregable del estudio es el expediente de cumplimiento del operador, no un SIS de guardería.** Recetas en `compose/patterns.md` `P562`–`P565`.

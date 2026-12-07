@@ -1,8 +1,76 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-06
+updated: 2026-12-07
 ---
+
+## `2026-12-07` (p1066) — **El campo `license` de la API de GitHub falló en los DOS sentidos sobre el mismo plano y en el mismo bucle: `NOASSERTION` sobre MIT canónico (+`462` B de descargo) y `MIT` sobre un repo que no sirve licencia en 8 rutas. Y la banda MIT aguanta un decimotercer sector consecutivo con SEIS lecturas, incluidas DOS de `1.071` B con `sha256` DISTINTO.**
+
+🔵 **Normalizador declarado y validado antes de publicar cifras:** bytes crudos con salto final incluido, leídos de `raw.githubusercontent.com` contra la **rama por defecto resuelta por `git ls-remote --symref`** (no `main` supuesto — la trampa de rama de `p1065`). 🟢 **Controles en el mismo bucle: `BackPR/carerules` Apache-2.0 = `11.358` B `cfc7749b96f6` reproduce la constante de la flota EXACTAMENTE, y `spdx/license-list-data` sirve `MIT.txt` a `1.078` B.** 🔵 **Sin offset: mis bytes son comparables con esta KB directamente.**
+
+### `1066-R1` 🟢 La banda MIT, decimotercer sector consecutivo, y el detalle nuevo es que los bytes NO IDENTIFICAN el fichero
+
+| Repo | Fichero | Licencia | Bytes | `sha256₁₂` |
+|---|---|---|---|---|
+| [`equinoxaifinance-rgb/civicdataforge-mcp`](https://github.com/equinoxaifinance-rgb/civicdataforge-mcp) | `main/LICENSE` | 🟢 **MIT** | **`1.071`** | `eb368b003786` |
+| [`redhat-beyond/Hotails`](https://github.com/redhat-beyond/Hotails) | `main/LICENSE` | 🟢 **MIT** | **`1.071`** | `afa488765dc6` |
+| [`CanaryInAMine/Canary`](https://github.com/CanaryInAMine/Canary) | `main/LICENSE` **(tramo de concesión)** | 🟢 **MIT** | **`1.077`** | `3bf52014436d` |
+| [`BufanZeng/daycare-finder`](https://github.com/BufanZeng/daycare-finder) | `main/LICENSE` | 🟢 **MIT** | **`1.084`** | `b1601413f012` |
+| [`aussiedatagal/childcare-quality-ratings`](https://github.com/aussiedatagal/childcare-quality-ratings) | `main/LICENSE` | 🟢 **MIT** | **`1.085`** | `ce781c9d719a` |
+| [`PierAlbertoPierini/ChildCareManagementSystem`](https://github.com/PierAlbertoPierini/ChildCareManagementSystem) | `main/LICENSE.md` | 🟢 **MIT** (*«The MIT License (MIT)»*) | **`1.092`** | `4426f86753c9` |
+| [`BackPR/carerules`](https://github.com/BackPR/carerules) | `main/LICENSE` | 🟢 **Apache-2.0** | **`11.358`** | `cfc7749b96f6` |
+
+🟢 **Las seis lecturas MIT caen dentro de la banda `1.048`–`1.184` que esta base tiene registrada; no la mueven.** 🔴 **★★ PERO LAS DOS PRIMERAS FILAS SON EL HALLAZGO: `1.071` B exactos, `sha256` DISTINTO.** La diferencia es la línea de copyright (`Copyright (c) 2026 Bryan Willi…` frente a `Copyright (c) 202…`), que casualmente ocupa lo mismo. ⇒ 🔵 **`T169`: el recuento de bytes es un DETECTOR DE ANOMALÍAS, no un identificador. Dos ficheros pueden coincidir al byte y no ser el mismo texto; y el mismo texto puede variar de bytes por el nombre del titular. Hay que publicar bytes **y** digest, nunca bytes solos — que es lo que esta KB ya hace y ahora tiene la prueba de por qué.**
+
+### `1066-R2` 🔴 ★★★ El defecto de licencia de este pase es un PAR DE OPUESTOS, y por eso es regla y no anécdota
+
+| Repo | Lo que dice la API | Lo que sirven los bytes | Veredicto |
+|---|---|---|---|
+| [`CanaryInAMine/Canary`](https://github.com/CanaryInAMine/Canary) | 🔴 `NOASSERTION` | 🟢 **MIT canónico `1.077` B** `3bf52014436d` **+ `462` B** `6407d3884606` de descargo tras un separador `---` | **La API se equivoca por PROSA PEGADA.** Totalmente permisivo |
+| [`Gracelaura/kindergarten-management-system-frontend`](https://github.com/Gracelaura/kindergarten-management-system-frontend) (**17★**) | 🟢 `MIT` | 🔴 **NADA.** 8 rutas probadas en la rama por defecto **resuelta** (`main`) | **La API se equivoca por AUSENCIA.** Sin concesión utilizable |
+
+🔴 **Dos repos del mismo plano, el mismo día, el mismo bucle, y el campo `license` falla en direcciones contrarias.** ⇒ **No es «la API infla» ni «la API deprime»: es que el campo no está acoplado al fichero. Para esta KB el campo `license` no es ni suficiente ni necesario, y el `17★` del tier vertical NO ES ADOPTABLE pese a lo que muestra su ficha.**
+🔵 **Y la partición de `Canary` corrige un instrumento propio:** `1.539` B es **fuera de banda**, y la causa no es otra licencia — es texto no-licencia detrás. **Corta en el separador, grada el tramo de concesión, y declara el resto como lo que es.**
+
+### `1066-R3` 🔴 El sustrato del plano: ocho filas reales, y tres de las ocho NO TIENEN CONCESIÓN
+
+| Repo | ★ | `push` | Concesión (bytes propios) | Región | Qué aporta |
+|---|---|---|---|---|---|
+| [`BackPR/carerules`](https://github.com/BackPR/carerules) | 0 | `2026-10-28` | 🟢 **Apache-2.0** `11.358` B `cfc7749b96f6` | North America | **El manual del operador contra la norma del Estado.** El único artefacto de cumplimiento permisivo del plano |
+| [`equinoxaifinance-rgb/civicdataforge-mcp`](https://github.com/equinoxaifinance-rgb/civicdataforge-mcp) | 0 | `2026-10-15` | 🟢 **MIT** `1.071` B `eb368b003786` | North America | **Herramientas MCP sobre registros públicos**, licencias de guardería entre ellos. La puerta de transporte |
+| [`CanaryInAMine/Canary`](https://github.com/CanaryInAMine/Canary) | 1 | `2026-01-05` | 🟢 **MIT** `1.077` B `3bf52014436d` (+`462` B de descargo) | North America | Detección local de anomalías en registros públicos de cuidado infantil y de mayores |
+| [`BufanZeng/daycare-finder`](https://github.com/BufanZeng/daycare-finder) | 0 | `2026-08-21` | 🟢 **MIT** `1.084` B `b1601413f012` | North America | Descubrimiento desde **datos públicos de licencia**, con proceso local |
+| [`aussiedatagal/childcare-quality-ratings`](https://github.com/aussiedatagal/childcare-quality-ratings) | 0 | `2026-10-08` | 🟢 **MIT** `1.085` B `ce781c9d719a` | **APAC** (Australia) | **Explora las calificaciones del NQS.** El único artefacto permisivo del régimen ACECQA |
+| [`tyed19/childcare-desk-review-dashboard`](https://github.com/tyed19/childcare-desk-review-dashboard) | 0 | `2026-10-21` | 🔴 **SIN CONCESIÓN** (10 rutas, `main` resuelta) | North America | **Triaje de patrones de licencia, MN + CA.** Exactamente la pieza del lado REGULADOR, y no se puede adoptar |
+| [`balanidiv/howsafeismydaycare`](https://github.com/balanidiv/howsafeismydaycare) | 0 | `2026-09-03` | 🔴 **SIN CONCESIÓN** (10 rutas, `main` resuelta) | North America | Consulta de licencia e **inspección** del HHSC de Texas |
+| [`tachyurgy/compliancekit`](https://github.com/tachyurgy/compliancekit) | 0 | `2026-10-28` | 🔴 **SIN CONCESIÓN** (10 rutas, `main` resuelta) | North America | SaaS de cumplimiento de licencia para centros, backend en Go |
+
+🔴 **Tres de las ocho filas no tienen concesión, y siete de las ocho son de North America** (contado mecánicamente sobre esta tabla: `3` de `8` sin concesión, `7` de `8` de North America, `1` de APAC)**.** 🔴 **`0` filas de EMEA y `0` de LATAM en todo el sustrato del plano** — y eso no es falta de régimen, es falta de código (ver `intel/market.md` de este pase). 🟢 **La única fila no-norteamericana es la australiana, y es MIT.**
+
+### `1066-R4` 🔴 El tier vertical NO EXISTE a escala de ancla, y el techo lo pone un homónimo
+
+| Consulta | `total_count` | Techo ★ | Qué hay de verdad |
+|---|---|---|---|
+| `nursery management system` | **426** | 12★ | 🔴 **Viveros de PLANTAS** en el 1.º, 3.º y 4.º puesto |
+| `kindergarten management system` | **172** | **17★** | 🔴 El techo es `Gracelaura/…-frontend`, **`MIT` según la API y SIN FICHERO DE LICENCIA en 8 rutas** |
+| `childcare management system` | 83 | 2★ | 🔴 `jerrolt/childcare`, `MohamedSaid16/NurseryManagementSystem`, `dexitional/childcare360` — **todos sin concesión** |
+| `creche management system` | 13 | 2★ | 🟡 `Tech4socialsector/ShishuGhar_Mobile`/`_Web` (India, sector social), **sin concesión** |
+| `daycare management open source` | 3 | 3★ | 🔴 El 1.º es **alojamiento CANINO** (`Hotails`); el único adoptable es `PierAlbertoPierini/ChildCareManagementSystem` (**MIT** `1.092` B `4426f86753c9`, 1★) |
+| `odoo childcare` | 1 | 2★ | 🔴 `vertelab/odoo-project_childcare` — módulo Odoo real, **sin concesión** (`master` resuelta) |
+
+🔴 **Conclusión del tier, medida y no supuesta: no hay plataforma desplegable del plano. `NadunKulatunge/KidsCave` (9★) es `NOASSERTION` y tampoco sirve fichero en `master`.** ⇒ **El veredicto de `928-R1` sobre `verticals/solutions.md` —«no new deployable platform»— se extiende a la primera infancia: el tier Moodle / Open edX / Canvas / OpenEduCat / Frappe sigue cerrado, y debajo de él este plano no tiene nada.**
+
+### `1066-R5` 🟢 Huecos informados del canal, declarados con su consulta exacta
+
+| Consulta | `total_count` | Lectura |
+|---|---|---|
+| `child care licensing inspection` | **`0`** | 🔴 **Cero.** El acto central del plano no nombra ni un repo |
+| `creche licenciamento` · `creche autorizacao funcionamento` | **`0`** y **`0`** | 🔴 LATAM no tiene supply bajo sus propios nombres |
+| `guarderia registro licencia` · `jardin infantil reconocimiento oficial` | **`0`** y **`0`** | 🔴 Confirmado en castellano por dos formas |
+| `保育所 認可` · `어린이집 평가` | **`0`** y **`0`** | 🟡 Japón y Corea: hueco informado, **no ausencia probada** (una consulta por idioma) |
+| `childcare inspection agent` · `early childhood regulator agent` | **`0`** y **`0`** | 🔴 El tier de agentes del lado regulador no existe por nombre funcional |
+
+🟢 **Verificación de existencia: 9 slugs del plano por `ls-remote`, `0` muertos, con control negativo inventado (`gmilano/NEGATIVE-CONTROL-does-not-exist-p1066`) correctamente MUERTO.** ⚠️ **`gh api repos/{slug}` sigue devolviendo error de permisos en esta sesión (Trend 61 de esta KB); `search/repositories -f q='repo:…'` y `raw.githubusercontent.com` son los dos canales que funcionan.**
 
 ## `2026-12-06` (p1065) — **Dos ficheros de licencia válidos y CONTRADICTORIOS en el mismo repo, y la API de GitHub publica el permisivo: `emrex-eu/elmo-schemas` lleva `LICENSE` = MIT `1.061` B *y* `LICENSE.txt` = EUPL-1.2 `13.793` B, en una organización que por lo demás es EUPL nueve de nueve. Y la división de un byte en Apache-2.0 queda CERRADA como población real, medidas las dos variantes en el mismo bucle.**
 
