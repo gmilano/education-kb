@@ -6425,3 +6425,61 @@ Los cuatro vértices anteriores tenían sustrato: el problema era siempre la **l
 1. **El motor de decisión es a medida SIEMPRE.** No por preferencia: por **ausencia de suministro**. Eso elimina la conversación de «¿no hay algo abierto que ya lo haga?», que en los cuatro vértices anteriores siempre aparecía.
 2. **La rendición de cuentas es adoptable, madura y permisiva** — y **cero de sus `15` filas es de educación.** El tier lo construyeron IBM, Microsoft, LinkedIn, AWS, Apple y la política pública de la Universidad de Chicago. **Traducir su vocabulario al del aula —grupo protegido = cohorte de beca, resultado adverso = no admisión, disparidad = brecha de aprobados— ES el encargo, y es trabajo de dominio, no de ingeniería.**
 3. 🔴 **Y el trabajo más grande ya está devengado sin que nadie lo haya pedido:** Moodle predice abandono, Open edX certifica por umbral y Canvas publica nota por regla, **los tres en software libre, en miles de centros, sin tarjeta de modelo ni vía de revisión.** ⇒ **El primer encargo del plano no es construir: es AUDITAR LO INSTALADO y decir si ya es un sistema de alto riesgo.** **Con fecha puesta: `2027-12-02`, por el Reglamento (UE) 2026/1744.**
+
+## Pase 34 (`p1072`, 2026-12-07) — Recetas del plano del FUNDAMENTO LÍCITO del dato de discapacidad
+
+🔵 **Por qué estas cuatro.** El plano no tiene componente comprable: `fairness toolkit disability` devuelve `2` repos con `0★` y el único repositorio de IEP con licencia del mundo tiene `1★`. **Así que las recetas no componen un producto: construyen un EXPEDIENTE sobre un sustrato de copyleft débil que hay que INVOCAR y no incorporar.** La cuarta es una **recuperación del `archive/`**, no una invención.
+
+### P585 — La receta base: **EL REGISTRO DE FUNDAMENTO**, porque la clasificación del dato está en disputa y la documentación no *(nueva, pase 34 — base)*
+
+**El problema.** El expediente de NEE/discapacidad puede ser o no dato de categoría especial según a qué fuente británica se lea (T235). **No se puede vender una clasificación discutible.** Lo que sí es defendible en los dos escenarios es **una condición del art. 9(2) elegida, escrita, fechada y atribuida.**
+
+**El sustrato, nombrado y con su licencia leída.**
+1. **Modelo de datos** — no existe en GitHub y es lo que se construye: **`6` campos** — `sujeto` · `clase_de_dato` · `condicion_art_9_2` (enumerado: `(a)` consentimiento explícito · `(b)` empleo/seguridad social · `(g)` interés público sustancial · `(h)` salud · `(j)` investigación) · `base_art_6` · `fecha_decision` · `revisor`.
+2. **Sustrato de conformidad del continente** — [`IBMa/equal-access`](https://github.com/IBMa/equal-access) (**Apache-2.0**, `11.362 B` / `9da592e47301`, `789★`) como motor de reglas embarcable, **y no `axe-core` para el núcleo del producto**: `axe-core` es **MPL-2.0** (`15.921 B` / `af175b9d96ee`) y contagia el fichero que se toque. **Si hace falta `axe-core`, se invoca como proceso.**
+3. **Material didáctico** — [`daisy/ace`](https://github.com/daisy/ace) (**MIT**, `LICENSE.txt` `1.073 B` / `1c70cf6f248b`) en CI sobre cada EPUB. **Es el validador del organismo que escribe la norma: riesgo de divergencia ≈ 0.**
+4. **Lectura del LMS** — por **API / LTI 1.3**, nunca por *fork*: Moodle es **GPL-3.0** (`COPYING.txt`, `35.147 B` / `8ceb4b9ee5ad`) y Open edX/Canvas **AGPL-3.0**.
+
+**El cableado.** `ace` y `equal-access` corren en CI y escriben hallazgos a una cola → un trabajador los normaliza al modelo de `6` campos → el registro se expone como servicio **fuera del LMS**, que lee alumnos y ajustes por API → cada escritura que toca `clase_de_dato = discapacidad` **exige** `condicion_art_9_2` no nula, o falla la validación. **La condición no es un campo opcional: es la restricción de integridad.**
+
+**Entregable.** Un servicio de registro + un informe por alumno que dice, en una página, **qué dato de discapacidad se trata, bajo qué condición del art. 9(2), con qué base del art. 6, desde cuándo y quién lo decidió.** 🟢 **Porta a las cinco regiones cambiando el enumerado de condiciones: el esqueleto no cambia.**
+
+### P586 — North America: la receta del **EXPEDIENTE DE LA PROHIBICIÓN**, porque la región es la única que a la vez MANDA y PROHÍBE el mismo acto *(nueva, pase 34 — regional, North America)*
+
+**Por qué aquí.** La regla final del Departamento de Educación sobre *Advancing AI in Education* **entró en vigor el `2026-05-13`** y obliga a los proyectos de IA financiados a cumplir el derecho federal de educación, discapacidad y derechos civiles, respaldando accesibilidad y **UDL**. **Y a la vez la guía de la ciudad de Nueva York lista la elaboración de IEP y planes 504 como uso PROHIBIDO**, mientras la mayoría de docentes de educación especial ya lo hace (T234). **`33` estados con guía para docentes a principios de 2026. No hay regla federal de IA sobre IEP.**
+
+**El cableado.** Tomar P585 y añadir **una tabla de actos por jurisdicción** con tres columnas: `acto` · `estado/distrito` · `permitido | prohibido | silencio`. Poblarla desde las guías estatales, **no desde el derecho federal**, que aquí es el canal del DINERO y no del deber. Conectar el registro de P585 para que **todo intento de generar o modificar un IEP compruebe la tabla antes de escribir** y, donde el acto esté prohibido, **produzca un borrador marcado como no-decisional con su traza de revisión humana obligatoria**.
+
+**Entregable.** **Una política de uso de IA en educación especial con su registro de decisiones y su tabla de actos prohibidos por jurisdicción**, más la evidencia de que el borrador asistido nunca fue la decisión. ⚠️ **La afirmación de que un resultado dispar puede activar responsabilidad bajo la Section 504 y el Title II de la ADA es de FUENTE SECUNDARIA (página de proveedor): se marca y se verifica contra material de la OCR antes de ponerla en un entregable.** ⚠️ **Canadá y México: HUECO DECLARADO, no cobertura.**
+
+### P587 — 🛡️ La receta que evita el incidente: **EL PORTÓN DE RAMA**, porque la licencia de una dependencia puede cambiar según la rama que se clone *(nueva, pase 34 — guardarraíl)*
+
+**El incidente que evita, y es real y está medido en este pase.** `blindpandas/bookworm` (`193★`, lector para personas ciegas) sirve **MIT** en `main` y **GPL-2.0-or-later** en `master` y `develop`. **La rama por defecto es `develop`: gobierna la GPL.** Un estudio que resuelva la licencia sondeando `main` primero —que es el orden heredado de la flota— **publica MIT sobre una dependencia copyleft fuerte, con bytes y `sha256` correctos.** La API de GitHub dice `NOASSERTION` y no avisa. ⇒ **Es el primer defecto de *concesión equivocada* de esta KB, y va en la dirección peligrosa.**
+
+**El portón, y son cuatro órdenes.** Para cada dependencia, **antes** de aceptarla:
+1. Obtener `default_branch` de `search/repositories`.
+2. Sondear la licencia **en la rama por defecto PRIMERO**, y luego en las demás — **sin parar en el primer `200`**.
+3. Comparar `sha256` entre ramas. **Si discrepan: la rama por defecto gobierna, y la discrepancia se registra en el expediente del entregable.**
+4. Nombres de sonda **sensibles a la caja**: `LICENSE`, `LICENSE.txt`, `LICENSE.md`, `COPYING`, `COPYING.txt`, **`copying.txt`**, **`copying`**, **`license.txt`**, `LICENSE-MIT`, `apache-2.0.LICENSE`, `LICENSE.GPL`, `LICENSE.MPL`. **`nvaccess/nvda` sólo aparece con `copying.txt` en minúsculas: la lista en mayúsculas de `1071-R3` publica «sin licencia» sobre el lector de pantalla libre más usado del mundo.**
+
+**Y una pregunta de legales que este pase añade al *checklist*.** Antes de citar un fichero `LICENSE` como la concesión: **¿este fichero CONCEDE, o APUNTA, o SUPLEMENTA?** `ckeditor5` sirve `170 B` que sólo dicen dónde está la licencia; `pa11y` sirve el suplemento LGPL-3.0 **sin el texto base de la GPL-3.0 que incorpora por referencia** (ausencia probada con `16` sondas). **Las tres formas pasan una ficha de bytes-y-hash sin despertar sospechas.**
+
+### P588 — ♻️ **RECUPERADA DEL `archive/`, no inventada: *«vender la TUBERÍA de accesibilidad, no la tecnología asistiva»*** *(recuperada, pase 34 — `P78` + `P248` del archivo)*
+
+🔵 **Procedencia, porque importa.** Esta receta **ya existía en esta KB y fue reescrita fuera.** La auditoría de `archive/` de este pase (T237) la recuperó siguiendo un único indicador: `assistive technology` aparece a **`8,3×`** entre archivo y vivos, contra una línea base de **`2,68×`**. Lo que estaba enterrado eran dos recetas: **`P78` — *«sell the accessibility pipeline, not the assistive technology»*** y **`P248` — *«the copyleft boundary for assistive technology: ship the checker, call the runtime»***.
+
+**La tesis, y este pase la CONFIRMA con licencias leídas.** El negocio no está en el artefacto que el alumno con discapacidad toca —ahí el techo del tier es **`3★`** y el mercado entero de software de accesibilidad digital son **`0,85–0,97 mil millones USD` en 2026**— sino en **la tubería que prueba la conformidad y el fundamento**, que es donde el sustrato es maduro y permisivo o débilmente copyleft. **Y la frontera arquitectónica que `P248` prescribió hace semanas es exactamente la que las licencias imponen ahora que están leídas: `axe-core` MPL-2.0 contagia por fichero y `pa11y` LGPL-3.0 contagia por *fork* pero no por enlace** ⇒ **embarcar el *checker*, INVOCAR el *runtime*.**
+
+**Y el añadido de este pase a la receta recuperada.** **`nvaccess/nvda` da la vía propietaria por escrito**: su `copying.txt` autoriza que un *plugin* o *driver* use componentes bajo otras licencias, con el ejemplo literal de un sintetizador de voz **propietario**. ⇒ **Donde `P78` decía «no vendas la tecnología asistiva», hoy hay una excepción nominada: SÍ se puede vender, si es un *add-on* de NVDA y respeta la frontera que el propio fichero dibuja.** 🔴 **Y el sustrato que `P248` daba por bueno hay que revisarlo: MathJax y KaTeX NO son intercambiables — MathJax emite MathML y alimenta al lector de pantalla, lo que bajo EN 301 549 es obligación y no preferencia. Ese hecho también estaba sólo en los `trending` y en ninguna receta.**
+
+### Pattern 31 — «**El fundamento lícito es el único de los seis planos donde las DOS obligaciones apuntan en direcciones opuestas sobre el MISMO dato — y por eso el entregable no es una decisión, es una JUSTIFICACIÓN FECHADA**» — añadido `p1072`
+
+Los cinco vértices anteriores medían deberes que empujaban en un sentido: notificar, registrar, explicar, asegurar, garantizar. **Este plano es distinto en especie.** Sobre el dato de discapacidad de un alumno recaen **dos deberes que se contradicen**:
+- **Hay que tratarlo**: el ajuste razonable es obligatorio, y no se puede ajustar lo que no se conoce.
+- **Hay que protegerlo de forma reforzada**: en la lectura funcional mayoritaria es **dato de categoría especial** del art. 9 del RGPD, por la vía de salud/discapacidad.
+
+⇒ 🔵 **Y como la clasificación misma está en disputa publicada (T235: el propio DfE invoca el art. 9(2)(g) mientras una guía para centros niega que las NEE sean categoría especial), el entregable NO PUEDE SER UNA CLASIFICACIÓN.** Tiene que ser **la justificación**: qué condición se eligió, con qué base, cuándo y quién. **Eso es defendible si la lectura funcional gana y sigue siendo defendible si gana la literal.**
+
+🔴 **Y el plano no tiene puerta de salida regulatoria:** el borrador de directrices del art. 6(3) establece que un sistema que hace *profiling* de personas es **invariablemente** de alto riesgo y **no puede acogerse al filtro**. La decisión sobre apoyos a un alumno con discapacidad **es *profiling* por construcción** ⇒ **se adopte el borrador o no, aquí no hay filtro** (T236).
+
+⇒ ★★★ **CONSECUENCIA QUE INVIERTE LA CONVERSACIÓN DE CONSTRUIR-O-COMPRAR POR SEXTA VEZ, y esta vez con el motivo más fuerte: no es que el componente regulado no se venda — es que el ENTREGABLE NO ES UN COMPONENTE.** **Es un registro de `6` campos sobre un sustrato que ya existe, es maduro y hay que invocar sin incorporar.** **Lo más corto de los seis planos y lo más difícil de desintermediar, porque lo que se factura es el CRITERIO.**

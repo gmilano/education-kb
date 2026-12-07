@@ -1561,3 +1561,29 @@ Las tres plataformas son **copyleft de red o fuerte**. **El expediente, los info
 
 - ★★ **`COPYING.txt` HAY QUE AÑADIRLO A LOS NOMBRES DE SONDA DE LA FLOTA.** `moodle/moodle` **NO TIENE** `LICENSE`, `LICENSE.txt`, `LICENSE.md` ni `COPYING` en `main` ni en `master`: **sus primeras sondas devolvieron ausencia.** La concesión vive en **`COPYING.txt`**, y mide **`35.147 B` / `8ceb4b9ee5ad`**, **idéntica en las TRES ramas probadas** (`main`, `master`, `MOODLE_405_STABLE`). ⇒ **Un pase que hubiera parado en las sondas canónicas habría publicado «sin licencia» sobre la LMS más desplegada del mundo.** **Misma lección que `apache-2.0.LICENSE` en `technology-29`: la ausencia sólo se declara con las sondas AGOTADAS, y la lista de nombres sigue estando incompleta.**
 - ★★★ **GPL-3.0 TIENE CUATRO TEXTOS MEDIDOS, Y LOS CUATRO SON ESTABLES:** `35.141 B` / `589ed823e9a8` (`nusnlp/nea`) · **`35.147 B` / `8ceb4b9ee5ad` (`moodle`, en 3 ramas)** · `35.149 B` / `3972dc9744f6` (`ModelOriented/fairmodels` **y** `marcos862/SaturdaysAI_Project_T2`, sin relación entre sí) · `35.572 B` (`technology-29`). **`431 B` de dispersión, misma concesión.** Y **AGPL-3.0 da DOS en este mismo pase**: `35.136 B` / `e12d78569742` (Open edX) contra `34.520 B` / `57c8ff33c9c0` (Canvas), **`616 B` aparte**. ⚠️ **Canvas queda a `−3 B` del `34.523` que midió la flota: NO NORMALIZADO, por la ley `technology-29` §128 — sumar o restar para hacer coincidir una constante puede MANUFACTURAR una identidad inexistente.**
+
+## El tier vertical del fundamento lícito: **CERO plataformas del plano, y el hallazgo es que las TRES grandes LMS abiertas ya tratan el dato de discapacidad SIN una condición del art. 9(2) escrita en ninguna parte** — añadido `p1072`
+
+| # | plataforma | licencia LEÍDA (bytes / `sha256`) | qué hace con el dato de discapacidad | ¿condición del art. 9(2) declarada? |
+|---|---|---|---|---|
+| 1 | [`moodle/moodle`](https://github.com/moodle/moodle) (`7.691★` / `7.723` forks) | **GPL-3.0** · `COPYING.txt` `35.147 B` / `8ceb4b9ee5ad` (medido en `p1071`) | Almacena ajustes de accesibilidad y perfiles de usuario; el *Analytics API* predice abandono sobre la misma base de alumnos | 🔴 **no** |
+| 2 | Open edX ([`openedx/edx-platform`](https://github.com/openedx/edx-platform)) | **AGPL-3.0** | Alojamiento de cursos y certificación por umbral; `open edx accessibility` → ⛔ **`3` repos en TODO GitHub** | 🔴 **no** |
+| 3 | Canvas (Instructure) | **AGPL-3.0** | Nota por regla de ponderación y alertas; ajustes de plazo por acomodación | 🔴 **no** |
+| 4 | [`openedx/paragon`](https://github.com/openedx/paragon) (`141★`) | **Apache-2.0** · `10.174 B` / `0d542e0c8804` | Sistema de diseño accesible: la única capa de accesibilidad SERIA del ecosistema Open edX | n/a (es UI) |
+| 5 | [`wiris/moodle-filter_wiris`](https://github.com/wiris/moodle-filter_wiris) (`17★`) | **GPL-3.0** · `34.880 B` / `e8817b4f2d75` | Matemática accesible (MathML) dentro de Moodle; empujado `2026-12-04` | n/a |
+| 6 | [`ponlawat-w/moodle-local_accessibility`](https://github.com/ponlawat-w/moodle-local_accessibility) (`3★`) | ⛔ **sin licencia declarada por la API** | El único *plugin* de accesibilidad de Moodle del plano, y tiene `3` estrellas | 🔴 **no** |
+| 7 | [`ckeditor/ckeditor5`](https://github.com/ckeditor/ckeditor5) (`10.518★`) | **GPL-2.0-or-later O comercial** · `3.173 B` / `f2e8b78facd3` | La superficie de autoría embarcada en Moodle: donde el contenido accesible se produce | n/a |
+
+### 🔴 El hallazgo del tier, y no estaba en ningún sitio de esta KB
+
+**`moodle accessibility plugin` → `28` repos. `open edx accessibility` → `3`.** Para las dos LMS abiertas más desplegadas del planeta. ⇒ **La capa de accesibilidad de las plataformas que los clientes YA EJECUTAN es, medida en repositorios, inexistente** — mientras el tier genérico de *checkers* web tiene `1.207`. **El esfuerzo abierto se ha concentrado donde el obligado es un sitio web corporativo y se ha evaporado donde el obligado es una escuela.**
+
+🔴🔴 **Y la consecuencia es más dura que un hueco de suministro: las tres grandes LMS abiertas TRATAN el dato de discapacidad —lo almacenan, lo usan para ajustes, y en el caso de Moodle lo tienen dentro del conjunto sobre el que corre predicción de abandono— y NINGUNA declara una condición del art. 9(2) del RGPD para hacerlo.** Esta KB ya había establecido en `p1071` que las tres **deciden** sobre el alumno sin tratarse como sistemas de alto riesgo. **Este pase añade la capa de abajo: tampoco tienen escrito POR QUÉ les está permitido tener el dato.** ⇒ **El primer encargo del plano no es construir ni auditar el modelo: es RECONSTRUIR EL FUNDAMENTO DE UN TRATAMIENTO QUE YA LLEVA AÑOS CORRIENDO.**
+
+### ⚠️ El aviso de concesión que este tier arrastra
+
+**Las tres plataformas son copyleft fuerte (GPL-3.0 / AGPL-3.0 × 2) y la superficie de autoría es de COMPRA.** ⇒ **El expediente del fundamento lícito vive FUERA del LMS y lee por API o LTI 1.3**; dentro, la licencia del entregable deja de ser una elección. **Y si el cliente quiere ese expediente en un producto cerrado con autoría conforme a WCAG, CKEditor hay que LICENCIARLO: su rama abierta es GPL-2.0-or-later y su propio fichero dice que bajo términos comerciales se puede borrar la copia de la GPL.**
+
+### 🔵 La medición de concesión que este tier aporta al protocolo de la flota
+
+**`ponlawat-w/moodle-local_accessibility` se queda en este fichero con la licencia SIN adjudicar por bytes, y se declara así en vez de afirmarse.** La API dice `NOASSERTION`; **no corrí las `33` sondas sobre él** porque entró al estante por su papel vertical y no por su concesión. ⇒ **Ítem abierto `1072-G8`, y es trabajo de un minuto para el pase 35.** **Mejor un hueco nombrado que una licencia inferida.**

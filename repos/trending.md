@@ -4,6 +4,55 @@ region: Global
 updated: 2026-12-07
 ---
 
+## `2026-12-07` (p1072) — **🔴🔴 EL SUSTRATO DE ESTE PLANO NO ES COPYLEFT NI PERMISIVO: ES COPYLEFT DÉBIL, Y ESO ES UNA TERCERA CATEGORÍA QUE EL HECHO N.º 1 DE ESTA KB NO TIENE. `axe-core` es MPL-2.0 y `pa11y` es LGPL-3.0 — los dos motores de accesibilidad más adoptados del mundo caen en el único casillero que el README no ofrece.**
+
+🔵 **Pase 34 (`p1072`) — el sustrato del FUNDAMENTO LÍCITO del dato de discapacidad.** El verbo del deber no es *comprobar* ni *decidir*: es **JUSTIFICAR POR QUÉ SE PUEDE TRATAR EL DATO**. Así que el sustrato se parte en dos tiers con madurez opuesta, y la grieta es la línea del encargo.
+
+🔴🔴 **EL HALLAZGO ESTRUCTURAL, Y CORRIGE EL README DE ESTA KB.** El hecho n.º 1 dice: *«Las plataformas son copyleft; las herramientas son permisivas.»* **En este plano es FALSO en los dos extremos, y las dos excepciones van en la misma dirección — hacia el medio:**
+| pieza | ★ | licencia LEÍDA (bytes / `sha256`) | categoría | ¿derivado cerrado? |
+|---|---|---|---|---|
+| [`GoogleChrome/lighthouse`](https://github.com/GoogleChrome/lighthouse) | `31.322` | **Apache-2.0** · `11.358 B` / `cfc7749b96f6` | permisiva | 🟢 sí |
+| [`dequelabs/axe-core`](https://github.com/dequelabs/axe-core) | `7.988` | **MPL-2.0** · `15.921 B` / `af175b9d96ee` | **copyleft DÉBIL por FICHERO** | 🟡 **sí, si no se modifican sus ficheros** |
+| [`pa11y/pa11y`](https://github.com/pa11y/pa11y) | `4.610` | **LGPL-3.0** · `7.651 B` / `da7eabb7bafd` | **copyleft DÉBIL por ENLACE** | 🟡 **sí, enlazando — no forkeando** |
+| [`nvaccess/nvda`](https://github.com/nvaccess/nvda) | `2.703` | **GPL-2.0-or-later + 2 excepciones** · `copying.txt` (minúsculas) `53.408 B` / `59380ebf6a04` | copyleft fuerte **con frontera escrita** | 🟢 **sí, DENTRO de un *plugin*** |
+| [`jsx-eslint/eslint-plugin-jsx-a11y`](https://github.com/jsx-eslint/eslint-plugin-jsx-a11y) | `3.632` | **MIT** · `LICENSE.md` `1.077 B` / `82b19019e25e` | permisiva | 🟢 sí |
+| [`ckeditor/ckeditor5`](https://github.com/ckeditor/ckeditor5) | `10.518` | **GPL-2.0-or-later O comercial** · puntero `170 B` / `6226a1b6b05e` → real `3.173 B` / `f2e8b78facd3` | doble, por COMPRA | 🔴 **sólo pagando** |
+| [`openedx/paragon`](https://github.com/openedx/paragon) | `141` | **Apache-2.0** · `10.174 B` / `0d542e0c8804` (SIN apéndice) | permisiva | 🟢 sí |
+| [`A11yance/aria-query`](https://github.com/A11yance/aria-query) | `308` | **Apache-2.0** · `10.236 B` / `c8df456c7ccb` (SIN apéndice) | permisiva | 🟢 sí |
+| [`IBMa/equal-access`](https://github.com/IBMa/equal-access) | `789` | **Apache-2.0** · `11.362 B` / `9da592e47301` | permisiva | 🟢 sí |
+| [`bbc/color-contrast-checker`](https://github.com/bbc/color-contrast-checker) | `106` | **Apache-2.0** · `11.333 B` / `6b14326de7e0` | permisiva | 🟢 sí |
+| [`blindpandas/bookworm`](https://github.com/blindpandas/bookworm) | `193` | 🔴 **`main`: MIT `1.074 B` / `7839d5ecaf33` · `master`+`develop`: GPL-2.0-or-later `18.693 B` / `26b07c6e1c1f`** | **DIVERGENTE POR RAMA** | 🔴 **NO: gobierna `develop` (rama por defecto) = GPL** |
+| [`wiris/moodle-filter_wiris`](https://github.com/wiris/moodle-filter_wiris) | `17` | **GPL-3.0** · `34.880 B` / `e8817b4f2d75` | copyleft fuerte | 🔴 no |
+
+⇒ 🔵 **LA LECTURA QUE DECIDE LA ARQUITECTURA, y es más fina que «copyleft sí / copyleft no»:** **MPL-2.0 contagia el FICHERO que tocas; LGPL-3.0 contagia si FORKEAS pero no si ENLAZAS.** Las dos admiten un producto cerrado **siempre que el motor quede intacto y al otro lado de una frontera de proceso o de módulo.** ⇒ **La arquitectura no es una preferencia de ingeniería: es la condición de la licencia. `axe-core` y `pa11y` se INVOCAN; no se incorporan.**
+★★★ **Y ESO ES EXACTAMENTE LA RECETA `P248` QUE ESTE PASE RECUPERÓ DEL `archive/`: *«The copyleft boundary for assistive technology: ship the checker, *call* the runtime»*.** **La KB ya había razonado esta frontera y la había reescrito fuera. Ver `intel/market.md` → `1072-G1`.**
+
+🔴 **EL TIER QUE NO EXISTE, MEDIDO ANTES DE AFIRMARLO.** Censo de densidad corrido este pase con `gh api search/repositories`:
+| consulta | repos | techo del tier |
+|---|---|---|
+| `accessibility checker` | **`1.207`** | `31.322★` |
+| `accessibility overlay` | `619` | — |
+| `accessibility remediation` | `359` | — |
+| `screen reader testing` | `194` | — |
+| `WCAG audit tool` | `148` | `166★` |
+| `EN 301 549` | `140` | — |
+| `alt text generation` | `106` | `138★` |
+| `assistive technology open source` | `73` | `293★` |
+| `AAC communication board` | `63` | ⛔ **`3★`** |
+| `IEP generator` | ⛔ **`31`** | ⛔ **`1★` con licencia** |
+| `moodle accessibility plugin` | `28` | `3★` real del plano |
+| `VPAT accessibility conformance` | `17` | — |
+| `special education software` | ⛔ **`16`** | ruido |
+| `open edx accessibility` | ⛔ **`3`** | `141★` (`paragon`) |
+| `fairness toolkit disability` | ⛔ **`2`** | ⛔ **`0★` las dos** |
+⇒ 🔴🔴 **`open edx accessibility` devuelve TRES repositorios en todo GitHub** para la segunda LMS abierta más grande del mundo, y el único serio es su **sistema de diseño** (`openedx/paragon`, Apache-2.0, empujado HOY). **`fairness toolkit disability` devuelve DOS, las dos con `0★`: la intersección entre la herramienta de equidad y la discapacidad está VACÍA.** ⇒ **El sector tiene `1.207` formas de comprobar un contraste de color y NINGUNA de comprobar si negó un apoyo por una razón ilícita.**
+
+🟢 **LA PIEZA DE CONTENIDO QUE SÍ ES MADURA Y ES LA MENOS OBVIA: el libro de texto.** `EPUB accessibility` → `237` repos, y el tier está **bien gobernado**: [`daisy/ace`](https://github.com/daisy/ace) (**MIT**, `LICENSE.txt` `1.073 B` / `1c70cf6f248b`, `102★`, **empujado `2026-12-07`**) es el validador de accesibilidad EPUB del **DAISY Consortium** — el organismo que escribe la norma. Más [`marisademeglio/eleventypub`](https://github.com/marisademeglio/eleventypub) (MIT, `87★`). ⇒ **Es el único sub-tier del plano donde el que ESCRIBE la norma también EMBARCA el validador bajo licencia permisiva. Si el entregable toca material didáctico, aquí no hay que construir: hay que integrar.**
+
+⚠️ **LAS DOS FILAS QUE ESTE ESTANTE NO ACEPTA, Y ESTÁN ESCRITAS PARA QUE NO SE REINVESTIGUEN:**
+- **`ASUCICREPO/PDF_Accessibility`** (**MIT** `1.064 B` / `5086e7f96808`, `138★`, Arizona State University AI Cloud Innovation Center): es **remediación de PDF, no del plano del fundamento lícito**, pero es **la única pieza de origen UNIVERSITARIO del tier y es permisiva**, así que entra en `agents/top.md` y no en el estante del sustrato.
+- **`jettbrains/-L-`** (`178★`, GPL-3.0): aparece en TRES de mis consultas (`assistive technology open source`, `open edx accessibility`, `EPUB accessibility`) y es **un volcado del *Strategic Highlights* del W3C de septiembre de 2019, sin empujar desde `2021-08-18`**. ⛔ **ESPONJA DE DESCRIPCIÓN (T103). Hay que retirarla antes de ordenar, o encabeza tres tiers a la vez.**
+
 ## `2026-12-07` (p1071) — **🔴🔴 EL SUSTRATO DEL QUINTO VÉRTICE ESTÁ PARTIDO EN DOS Y LA GRIETA ES LA LÍNEA DEL ENCARGO: el tier que AUDITA la decisión es maduro, permisivo y tiene `7.001★`; el tier que TOMA la decisión —el acto que la ley regula— es TRABAJO DE CURSO, y su mejor repositorio de `admissions screening` tiene `0★` y NINGUNA licencia.**
 
 🔵 **Plano: la DECISIÓN AUTOMATIZADA sobre el alumno.** Existencia por `git ls-remote` (**`21` de `21` vivas, `0` muertas**), licencias por **ESTADO HTTP + BYTES CRUDOS + `sha256`** sobre `raw.githubusercontent.com`, con **los DOS controles positivos de la flota EXACTOS** (`rust-lang/rust` LICENSE-MIT = **`1.068 B` / `b71bd43a069c`**; `apache/.github` = **`11.357 B` / `c71d239df917`**) ⇒ **mis bytes y mis `sha256` son DIRECTAMENTE COMPARABLES con los de `technology-29` y `travel-44`.**

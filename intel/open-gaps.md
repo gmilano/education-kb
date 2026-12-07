@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-23
+updated: 2026-12-07
 ---
 ## 🆕 `p940` · 2026-11-23 — **The fixture layer was never verified by anything. 14 published licence hashes do not reproduce from the file as served, the ledger that should have caught it was seeded from the prose it checks, and this pass's own first three sweep arms were artefacts.**
 

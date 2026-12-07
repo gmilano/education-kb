@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-11-18
+updated: 2026-12-07
 ---
 
 ## 🔴 `2026-11-18` — `p906`: **a SIXTH direction — across all seven non-Mandarin vernacular channels measured, the normal state is no licence file. Not a concealed grant, not a non-commercial grant: nothing.**
