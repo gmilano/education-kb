@@ -4,6 +4,61 @@ region: Global
 updated: 2026-12-07
 ---
 
+## `2026-12-07` (p1067) — **El plano del CIERRE del proveedor: la flota midió el acto de AUTORIZAR y tenía el acto de DESAUTORIZAR en cero. Y el término central del plano, `teach-out`, devuelve UN repo: un tutor que «teaches out loud»**
+
+🔵 **Plano del pase: el cierre del proveedor educativo** — custodia del expediente, continuidad del estudio y protección de las tasas pagadas. **Elegido con el censo hecho ANTES de buscar y ATRIBUIDO UNO POR UNO sobre los 8 ficheros rastreados:** `teach-out` **0** · `closed school` **0** · `school closure` **0** · `record custodian` **0** · `custodia del expediente` **0** · `retention schedule` **0** · `tuition protection` **0** · `student protection plan` **0** · `insolvency` **0** · `insolvencia` **0** · `quiebra` **0** · `closed-school discharge` **0** · `orderly wind` **0** · `continuity of study` **0** · `transcript custody` **0** · `reembolso` **0**. **Y los cuatro no-ceros, atribuidos:** `custodian` **2** (las dos son el *custodio de un estándar de datos*, 1EdTech/Open Badges — cero del plano); `refund` **1** (es un **enum de software**, `progress enum is \`refund\``); `cierre del centro` **1** (está en `1066-G2`, la **suspensión urgente de Ofsted**: régimen de licencia, no de cierre ordenado); `ESOS` **6** sensible a mayúsculas (**las 6 del plano del PATROCINIO, `p1006`**). **Plano virgen confirmado, no supuesto.**
+
+### `1067-A1` 🔴 ★★★ El tier de agentes del plano: DOS artefactos temáticos en todo el mundo abierto, los DOS SIN CONCESIÓN, y el techo de estrellas del plano es `0★`
+
+28 consultas corridas en inglés, español, portugués y japonés. Aciertos temáticos: **`openbankruptcyproject/closed-school`** y **`openbankruptcyproject/false-certification`**, referencias educativas sobre las vías de *Closed School* y *False Certification discharge* de los préstamos federales de EE. UU., mantenidas por una **501(c)(3) (EIN 41-5159631)**. **Concesión: ninguna, en 10 rutas sobre `main` RESUELTA por `ls-remote --symref`.**
+⇒ 🔴 **El plano no tiene tier de agentes: tiene dos documentos de referencia sin licencia a `0★`.** 🟢 **Dos filas reales y se publican dos. Sin relleno.**
+
+### `1067-A2` 🔴 ★★★ El término CENTRAL del plano devuelve UN repositorio, y es un accidente de tokenización del guion
+
+`teach-out plan` → **`1`** repo: **`VinayNarne/whiteboard-tutor`** (0★, MIT), *«An AI tutor that **teaches out** loud while it draws on a whiteboard»*.
+🔵 **El *teach-out* es el instrumento nuclear del régimen estadounidense de cierre —lo exige `34 CFR 602.19`/`602.24` a las acreditadoras— y en GitHub el término compuesto se parte y colisiona con un adverbio.** ⇒ **Especie nueva: NO es homónimo de dominio (`nursery`), NI de idioma (`esos`), NI de sector (`transcript`): es la ROTURA DEL GUION de un término de arte. Un término jurídico hifenado no se puede censar como frase; hay que censar el régimen por su ACTOR o por su EFECTO.**
+
+### `1067-A3` 🔴 `provider default` → **692** repos, y «default» significa lo contrario de lo que significa en la ley
+
+El término legal australiano (*provider default*: el proveedor incumple y se activa el TPS) devuelve **configuración de software**: el techo es `cyberpapiii/chipotlai-max` **1.598★** (*fork* de OpenCode), y el 3.º es `AIGNE-io/aigne-hub` (*«the **default** multi-provider LLM adapter»*). **Cero del plano.**
+⇒ ⛔ **SATURADO Y RETIRADO: `provider default` no se vuelve a usar. En el vocabulario de esta industria «default» es incumplimiento; en el de GitHub es valor predeterminado, y GitHub gana por volumen 692 a 0.**
+
+### `1067-A4` 🟡 Especie nueva de ruido: **EL REPOSITORIO-VOLCADO**, y encabeza por estrellas la consulta jurídica más específica del plano
+
+`student protection plan` → **`13`** repos. Techo: **`Sfedfcv/redesigned-pancake` `287★`**, cuya descripción empieza literalmente *«Skip to content github / docs Code Issues 80 Pull requests 35…»* — **es un raspado de las páginas de documentación de GitHub**. El 2.º, `jettbrains/-L-` (**178★**, GPL-3.0), es un **informe «W3C Strategic Highlights»**. **Ninguno es el instrumento de la OfS.**
+⇒ 🟢 **Firma de detección, barata y reutilizable por toda la flota: la descripción empieza con la NAVEGACIÓN de la página de origen («Skip to content», «Jump to»). Descártense ANTES de contar, igual que el decoy CJK.**
+
+### `1067-A5` 🔴 ★★★ Un censo insensible a mayúsculas puede colisionar con una palabra corriente DEL IDIOMA EN QUE ESTÁ ESCRITA LA PROPIA KB
+
+`ESOS` (la *Education Services for Overseas Students Act* australiana) medido con `grep -oihE '\bESOS\b'` daba **`34`** apariciones en los 8 ficheros. **Sensible a mayúsculas, `\bESOS\b` da `6`.** Y `\besos\b` insensible da **`34`**. ⇒ **`28` de las `34` eran la palabra española «esos».**
+🔵 **Esta KB narra en castellano y mide acrónimos latinos: la colisión es ESTRUCTURAL, no accidental, y afectaría igual a `SUS`, `ESTE`, `ESA`, `PARA`, `SIN`, `CON`.** ⇒ 🟢 **REGLA: todo censo de un acrónimo se corre SENSIBLE A MAYÚSCULAS, y si el acrónimo es una palabra del idioma de la base, se declara el par de cifras (insensible / sensible).** 🔵 **Es prima de la lección de `TPS` (`1067-A6`) pero distinta: allí el acrónimo se esconde DENTRO de otra palabra; aquí ES otra palabra.**
+
+### `1067-A6` 🔴 `TPS` → `18.402` coincidencias en crudo, `35` con `-o`, y **`0`** con límite de palabra: las 35 estaban dentro de `HTTPS`
+
+El *Tuition Protection Service* es el respaldo estatal australiano y el actor central del plano en APAC. **`\bTPS\b` sensible a mayúsculas → `0`.**
+⇒ **Tercera confirmación de la ley de subcadena de la flota (`DIN`, `CRA`, ahora `TPS`), y la peor hasta ahora por magnitud: `18.402` → `0`.** ⇒ **Un acrónimo de tres letras NUNCA se censa sin límite de palabra Y sin sensibilidad a mayúsculas. Las dos cosas, no una.**
+
+### `1067-A7` 🀄 El decoy CJK, QUINTO pase consecutivo, TRES consultas en un solo pase, y esta vez es el **100 %** del conjunto de resultados
+
+`閉校` (escuela cerrada) → **`7`** repos · `学籍簿` (registro de matrícula) → **`1`** repo · `廃校` (escuela abandonada) → **`21`** repos. **Las tres encabezadas por `Dujltqzv/Some-Many-Books`, `26.988★`.**
+
+| Pase | Consulta | Estrellas medidas |
+|---|---|---|
+| `p1064` | `性犯罪歴` | `26.943` |
+| `p1065` | `学歴認証` / `学位認証` | `26.967` (+24) |
+| `p1066` | `認可外保育施設` | `26.987` (+20) |
+| **`p1067`** | **`閉校` / `学籍簿` / `廃校`** | **`26.988` (+1)** |
+
+🔴 **Y la forma nueva es la más fuerte de la serie: con `学籍簿` devolviendo `1` repo en total, el decoy NO es el techo de estrellas — es el conjunto de resultados ENTERO.** ⇒ **`p1066` dijo «encabeza cualquier consulta en escritura japonesa de este árbol»; este pase lo endurece: en consultas japonesas de baja densidad, el decoy ES el resultado. Una lectura ingenua habría registrado «existe un artefacto japonés del plano con 27 mil estrellas».** ⚠️ **La deriva se desacelera (+24, +20, +1): registrada como observación, NO extrapolada.**
+
+### `1067-A8` 🔴 ★★★ LATAM: los CUATRO términos jurídicos del plano están ocupados, cada uno por un captor distinto — y uno de ellos es un REFERENTE INVERTIDO
+
+`acervo academico` → **60** (colecciones de apuntes y catálogos de biblioteca) · `acervo academico digital` → **7** (7 de 7 trabajos de clase de biblioteca, uno empujado el **`2026-12-03`**) · `diploma digital` → **392** (techo: **un pedal de reverb para guitarra STM32**) · `administrador de cierre` → **3** (las 3, **cierre de caja de punto de venta**).
+🔴 **El caso de `acervo acadêmico` es la especie nueva y no se detecta con filtros:** para el **MEC** es *el archivo de la secretaría **sobre** los alumnos*; para el desarrollador brasileño es *la colección de materiales **para** los alumnos*. **Mismas dos palabras, mismo idioma, mismo sector, poseedor INVERTIDO.** ⇒ **Sólo se ve atribuyendo los primeros resultados uno por uno.**
+⇒ 🔵 **Y la lectura que importa: Brasil declara `91 %` de acervo académico digital concluido (MEC, oct. 2026) y `0` código publicado. El `91 %` se construyó en privado.**
+
+🟢 **`59.º` pase consecutivo sin repos nuevos desde las consultas de prosa inglesa del *brief*.** Las cuatro globales y las cuatro regionales corrieron y devolvieron el reparto conocido (OpenHands, browser-use, DeepTutor, ChinaTextbook, OpenEduCat/Odoo —**LGPL-3.0, confirmado otra vez: ni MIT ni Apache**— e instituciones: Technavio, Grand View, Ken Research, ECS, ExcelinEd, PIE Network, Eurydice, Consejo de Europa, OCDE, BCG, Futuresource, Ipsos, UNESCO, BID, Fundación Ceibal, EdTech Hub, Digital Education Council). 🟢 **UNA alta real de industria, y NO es del plano: `GarethManning/education-agent-skills` (`1.103★`, `push 2026-12-05`, `165` *skills* docentes) — API `NOASSERTION`, bytes propios **CC BY-SA 4.0** `1.230` B `f952182df4eb`. Ver `1067-R2` y `1067-R3`: es la corrección de `NOASSERTION` más peligrosa que esta KB ha publicado.**
+
 ## `2026-12-07` (p1066) — **Dos defectos de licencia OPUESTOS de la API de GitHub en el MISMO plano y el MISMO pase: `CanaryInAMine/Canary` dice `NOASSERTION` y sirve MIT canónico con `462` B de descargo pegados detrás; `Gracelaura/kindergarten-management-system-frontend` dice `MIT` y NO SIRVE NINGÚN FICHERO DE LICENCIA en 8 rutas de su propia rama por defecto. Y la banda MIT de esta KB hay que aplicarla a la CONCESIÓN, no al FICHERO.**
 
 🔵 **El plano:** el **registro y la licencia del PROVEEDOR de cuidado infantil / primera infancia** como **acto administrativo** — quién debe estar inscrito, contra qué registro, quién inspecciona, qué suspende o cancela la inscripción, y qué recurso existe. Elegido por censo ancla **antes** de buscar, y el censo **quemó el plano candidato principal antes de gastar una sola búsqueda en él**.

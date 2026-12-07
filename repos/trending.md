@@ -4,6 +4,58 @@ region: Global
 updated: 2026-12-07
 ---
 
+## `2026-12-07` (p1067) — **El protocolo de licencias de la flota es CIEGO a la doble concesión: `veraPDF` no sirve ningún `LICENSE` y sí sirve `LICENSE.GPL` + `LICENSE.MPL`. Y un `LICENSE` de `1.230` B dentro de la banda MIT resultó ser CC BY-SA 4.0 — con los dos sentidos del teorema de bytes ya probados**
+
+🔵 **Sustrato del plano del cierre del proveedor. 11 concesiones leídas por ESTADO HTTP + BYTES CRUDOS + `sha256` sobre la rama por defecto RESUELTA (`ls-remote --symref`), con 20-26 sondas por repo en los casos de ausencia. Existencia: 13 de 13 vivas, 0 muertas.**
+
+### `1067-R1` 🔴 ★★★ ENMIENDA DE PROTOCOLO PARA TODA LA FLOTA: un proyecto con DOBLE LICENCIA es invisible a los 8 nombres canónicos, y se publicaría como «sin concesión»
+
+`veraPDF/veraPDF-library` **no sirve `LICENSE` en ninguna de las 8 rutas** que sondea esta flota (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`, `LICENCE`, `LICENSE-MIT`, `NOTICE`, `apache-2.0.LICENSE`). Ampliado el sondeo, sirve **DOS** ficheros, en la rama por defecto (**`integration`**, no `main` ni `master`) **y también** en `master`:
+- **`LICENSE.GPL`** → `35.142` B · `d62f065830aa`
+- **`LICENSE.MPL`** → `15.921` B · `af175b9d96ee`
+
+🔴 **Con el protocolo vigente se habría publicado un FALSO NEGATIVO sobre un componente adoptable** — exactamente la única clase de fallo que `intel/open-gaps.md` declara que esta base **no puede absorber**.
+⇒ 🟢 **ENMIENDA: añádanse `LICENSE.GPL`, `LICENSE.MPL`, `LICENSE.APACHE` y `LICENSE.BSD` a los nombres del protocolo** (que ya incorporó `apache-2.0.LICENSE` y la rama `develop` por `technology p29`; **este pase añade la rama `integration`**).
+⇒ ★★★ **Y LA REGLA QUE CIERRA LA CLASE QUE `1065-G3` DEJÓ ABIERTA, porque la discrimina el NOMBRE DEL FICHERO:** dos ficheros nombrados **por su licencia** (`.GPL` + `.MPL`) son una **DOBLE CONCESIÓN deliberada y el adoptante ELIGE**; dos ficheros con nombres **genéricos** (`LICENSE` MIT `1.061` B + `LICENSE.txt` EUPL-1.2 `13.793` B en `emrex-eu/elmo-schemas`) son un **CONFLICTO no resuelto y el adoptante NO puede elegir**. **El nombre del fichero es dato jurídico, no cosmético.** 🟢 **Para `veraPDF`, elíjase MPL en trabajo propietario.**
+
+### `1067-R2` 🔴 ★★★ El teorema de los bytes queda cerrado en los DOS sentidos, y el sentido nuevo es el peligroso: DENTRO de banda no prueba la MISMA licencia
+
+`p1066` (`T168`) probó que **salirse** de la banda MIT de esta base (`1.048`–`1.184` B) no es evidencia de otra licencia (`Canary`: `1.539` B y MIT íntegro). **Este pase prueba la simétrica:** `GarethManning/education-agent-skills` (**`1.103★`**, `push 2026-12-05`) sirve `main/LICENSE` de **`1.230` B · `f952182df4eb`** — **`46` B sobre el techo de la banda** — y **no es MIT: es `CC BY-SA 4.0`**, copyleft de documentación. **La API de GitHub lo publica como `NOASSERTION`: decimosexta corrección de un negativo de la API en esta KB.**
+⇒ 🔴 **Un filtro «fichero de ~1,2 KB ⇒ MIT» habría metido un ShareAlike en un entregable propietario.** ⇒ 🟢 **LEY CERRADA: el recuento de bytes es un DETECTOR DE ANOMALÍAS y NUNCA un identificador — fuera de banda no prueba otra licencia, dentro de banda no prueba la misma. Sólo el texto leído concede.**
+
+### `1067-R3` 🔴 ★★★ ESPECIE NUEVA: **LA LICENCIA POR REFERENCIA.** El fichero `LICENSE` puede no ser la licencia, y declararlo por escrito
+
+Leído **COMPLETO** (`1.230` B, por la regla de los ficheros cortos), el `LICENSE` de `education-agent-skills` termina: *«**This is a human-readable notice. The full legal terms are available at:** https://creativecommons.org/licenses/by-sa/4.0/legalcode»*.
+🔴 **El repositorio no contiene la concesión: contiene su RESUMEN y un enlace al texto vinculante.** Tres consecuencias:
+1. **Un *fixture* `(bytes, sha256)` de ese fichero NO CERTIFICA LOS TÉRMINOS.** Es el primer caso de este árbol en que el instrumento de verificación de esta KB mide un objeto que, **por diseño**, no es el objeto a verificar. ⚠️ **Se publica el *fixture* con esa advertencia pegada, no sin ella.**
+2. **Explica un `13,9×` de dispersión entre KB sin invocar ningún error:** `technology p29` midió CC-BY-SA-4.0 en **`17.144` B** (el *legalcode*); aquí mide **`1.230` B** (el *deed*). **Misma licencia, DOS FORMAS.** ⇒ **Para CC, comparar bytes SÓLO dentro de la misma forma; *deed* contra *legalcode* no es comparación.**
+3. **Veredicto de adoptabilidad, citado del texto:** permite uso **«even commercially»** (expreso, dos veces) **y** obliga a distribuir las adaptaciones **bajo la misma licencia**. ⇒ **`165` *skills* docentes a `1.103★` que NO se empotran en un entregable propietario sin liberar lo adaptado. Referencia de diseño: sí. Producto: no sin decisión de negocio.**
+
+### `1067-R4` 🟢 El sustrato del plano: ocho filas reales, y el hallazgo es que NO son de esta industria
+
+El plano dio **cero** artefactos adoptables. El verbo del deber —**validar, legibilizar, empaquetar y entregar** un archivo de expedientes— es el oficio de la **preservación digital**, y ahí el sustrato existe y se midió entero: `tesseract` **Apache-2.0** `11.358` B `cfc7749b96f6` · `apache/tika` **Apache-2.0** `33.976` B `53672d3e4a85` · `DSpace` **BSD-3-Clause** `1.504` B `baf9ee18d437` · `OCRmyPDF` **MPL-2.0** `16.725` B `1f256ecad192` · `veraPDF` **GPL o MPL** (ver `1067-R1`) · `jhove` **LGPL-2.1+** `880` B `089e03a38164` · `archivematica` **AGPL-3.0** `34.519` B `91b65277959e` · `bagit-python` **ninguna** (14 nombres sondeados).
+🔴 **Reparto contado mecánicamente: `3` permisivas, `1` doble, `1` débil, `2` copyleft fuerte, `1` sin concesión.** ⇒ **Sólo 3 de 8 se empotran sin condiciones: el reparto decide la ARQUITECTURA, no sólo el *bill of materials*.** 🔵 **Y encaja con el único requisito de formato del plano: Nueva York exige *searchable PDF* no propiedad de un tercero, que es `OCRmyPDF` + validación PDF/A + una cláusula de contrato.**
+
+### `1067-R5` 🔵 ★★ Tres confirmaciones cruzadas entre KB, y una errata dentro de una cláusula de concesión
+
+- 🟢 **`tesseract` reproduce EXACTAMENTE `11.358` B · `cfc7749b96f6`**, el par que `technology p29` midió en `orcwg/cra.orcwg.org` y `BackPR/carerules`. ⇒ **TERCER repositorio, TERCERA industria: la «constante Apache-2.0 con línea en blanco inicial» es texto real y recurrente, no anomalía.** Y `apache/tika` sirve su `LICENSE.txt` **también empezando por línea en blanco**, con `33.976` B porque incorpora avisos de terceros ⇒ **el mismo texto Apache con cola añadida: 11.358 y 33.976 B, misma concesión.**
+- 🟢 **La MPL aparece con DOS textos en un solo pase: `15.921` B (veraPDF) y `16.725` B (OCRmyPDF), `804` B de diferencia.** ⇒ **La ley de `technology p29` §129 se confirma en una TERCERA familia de licencia, y por primera vez dentro de un mismo pase.**
+- ⚠️ **`jhove` leído COMPLETO (`880` B) y paga la regla:** concede *«the GNU **Lessor** General Public License»* — **errata en el NOMBRE de la licencia DENTRO de la cláusula que concede** (más abajo escribe «Lesser» bien), más la dirección obsoleta de la FSF (*59 Temple Place*). ⇒ **Un clasificador que buscara la cadena correcta en la frase de concesión no la habría encontrado.**
+- 🔴 **`bagit-python`: `279★`, Biblioteca del Congreso de EE. UU., `14` nombres de fichero sondeados en `master` resuelta, `README` sin declaración localizable ⇒ AUSENCIA PROBADA.** Es la **implementación de referencia del estándar que este plano necesita**. 🟢 **Mitigación: BagIt es especificación pública — se reimplementa el formato, no se importa la librería.** 🔵 **Tercera vez en tres pases de este árbol que el artefacto MEJOR AJUSTADO al deber es el que no se puede usar (`elmo-schemas`, `childcare-desk-review-dashboard`, `bagit-python`): ya es patrón (`T181`).**
+
+### `1067-R6` ⛔ Controles negativos inventados ANTES de buscar: **5 de 5 muertos**, y los dos informativos dicen lo mismo que en `technology p29`
+
+`git ls-remote` sobre cinco repos plausibles y inexistentes: `usedgov/closed-school-discharge`, `officeforstudents/market-exit-plan`, `tps-gov-au/provider-default`, `mec-gov-br/acervo-academico`, `mineduc-cl/administrador-de-cierre`. **Los cinco: no existen.**
+⇒ 🔵 **NI EL DEPARTAMENTO DE EDUCACIÓN DE EE. UU., NI LA OfS, NI EL TPS, NI EL MEC, NI EL MINEDUC PUBLICAN EN GITHUB NADA DEL RÉGIMEN QUE ELLOS MISMOS ADMINISTRAN.** **Es la misma forma que `technology p29` halló con la Comisión Europea y CEN/CENELEC — y aquí, a diferencia de allí, NO hay fundación privada que llene el vacío: lo llena una 501(c)(3) de bancarrota con dos repos sin licencia.**
+
+### `1067-R7` ⚠️ ★★ El defecto del salto de línea final que `Gap 540` persiguió en los *fixtures* está TAMBIÉN en los ficheros de esta KB, y se delata como una DELECIÓN FANTASMA
+
+**Predije `0` deleciones para este pase** (las ocho cabeceras ya decían `updated: 2026-12-07`, así que no había línea de fecha que cambiar). **Salió `1`, en `intel/market.md`, y la atribuí antes de confirmar el pase:** `p1066` guardó ese fichero **sin salto de línea final**. Al añadir texto al final, `git` marca la última línea previa como borrada y re-añadida.
+🟢 **Probado, no supuesto: la línea vieja mide `542` B y la nueva `543` B — UN byte de diferencia, el `\n` — y `diff` confirma contenido idéntico; `git` imprime su propio `\ No newline at end of file`.**
+⇒ 🔵 **Es la MISMA clase de defecto que `Gap 540`/`p940` persiguió durante tres pases en los *fixtures* de licencia (digestos calculados un salto de línea por debajo del fichero servido), pero una capa más abajo: no en lo que esta KB MIDE, sino en lo que esta KB ESCRIBE.**
+⇒ 🟢 **REGLA PARA LA FLOTA, barata y verificable: toda predicción de deleciones debe contar `1` por cada fichero destino que no termine en `\n`. Y comprobarlo cuesta un comando: `tail -c1 FICHERO`.** 🔴 **Sin esta regla, un pase honesto que anuncia «cero deleciones» se contradice a sí mismo por un byte invisible, y el pase siguiente no puede distinguir ese ruido de una pérdida real de contenido.**
+🔵 **Nota de herencia, y se cumplió:** la línea tocada era precisamente `1066-G10`, cuyo propio texto ordenaba *«Decisión para `p1067`: retirarlo o adoptarlo con dueño»*. **Este pase la cumple: `1067-G11` RETIRA formalmente el informe FINOS del registro de education.**
+
 ## `2026-12-07` (p1066) — **El campo `license` de la API de GitHub falló en los DOS sentidos sobre el mismo plano y en el mismo bucle: `NOASSERTION` sobre MIT canónico (+`462` B de descargo) y `MIT` sobre un repo que no sirve licencia en 8 rutas. Y la banda MIT aguanta un decimotercer sector consecutivo con SEIS lecturas, incluidas DOS de `1.071` B con `sha256` DISTINTO.**
 
 🔵 **Normalizador declarado y validado antes de publicar cifras:** bytes crudos con salto final incluido, leídos de `raw.githubusercontent.com` contra la **rama por defecto resuelta por `git ls-remote --symref`** (no `main` supuesto — la trampa de rama de `p1065`). 🟢 **Controles en el mismo bucle: `BackPR/carerules` Apache-2.0 = `11.358` B `cfc7749b96f6` reproduce la constante de la flota EXACTAMENTE, y `spdx/license-list-data` sirve `MIT.txt` a `1.078` B.** 🔵 **Sin offset: mis bytes son comparables con esta KB directamente.**
