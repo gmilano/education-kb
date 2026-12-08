@@ -2744,3 +2744,115 @@ Sondeé rama-por-defecto-primero y **sin parar en el primer `200`** las `7` fila
 - 🔴 **`1` de `9` CORREGIDA, y en la dirección CARA:** `veraPDF` es **GPL-3.0 *o* MPL-2.0**, y la receta recuperada ordenaba tratarla como copyleft fuerte. ⇒ ***!!! **UN ERROR DE LICENCIA QUE *PROHÍBE* LO PERMITIDO NO DISPARA NINGUNA ALARMA: no rompe nada, no genera incidente, sólo ENCARECE LA ARQUITECTURA PARA SIEMPRE Y EN SILENCIO. Es el error de licencia más difícil de detectar porque su síntoma es una decisión de diseño, no un fallo.*** !!!***
 - ★★★ **Y LA REGLA QUE LO CAZÓ ES `1072-R1`, «NO PARES EN EL PRIMER `200`», CON LA INSTANCIA MÁS CONSECUENTE QUE LA FLOTA LE HA MEDIDO.** `LICENSE.GPL` precede a `LICENSE.MPL` en cualquier lista alfabética de nombres de licencia. **Una sonda que se detiene en el primer acierto lee GPL-3.0, coincide con lo que dice GitHub, pasa toda comprobación de coherencia — y publica una mitad.** ⇒ **Hasta hoy «no pares en el primer `200`» servía para no declarar ausencias falsas. Ahora sirve para algo peor: NO DECLARAR *LICENCIAS* FALSAS. Las dos mitades de una doble licencia son dos ficheros, y el campo SPDX de GitHub reporta UNA.**
 - 🔵 **Consecuencia de protocolo, `1074-R3`: tras recuperar material del `archive/`, RE-LEER TODA LICENCIA ANTES DE REPUBLICARLA.** Coste medido: `9` repos, `~1` minuto de sondas. Rendimiento medido: `1` corrección material sobre `354★`. **No se republica una licencia heredada; se republica una licencia LEÍDA.**
+
+## El sustrato de la COPIA EN FORMATO ACCESIBLE: **el verbo del deber es PODER, así que el sustrato NO es el del cumplimiento — es el de la IMPRENTA. `12` filas reales, `210.176★`, y `0` nombran el tratado** — añadido `p1075`
+
+> **Ordenado por estrellas, porque lo que se mide aquí es la INVERSIÓN INVERTIDA: el tier que ejecuta la excepción es gigantesco y el que la conoce está vacío.**
+
+🥇🥇🥇 **LA INVERSIÓN DE TIER MÁS EXTREMA QUE HA MEDIDO ESTA KB, Y ES UN CERO LIMPIO.** Sustrato que **EJECUTA** la copia en formato accesible: **`210.176★`, `12` filas, todas vivas al `2026-12-08`**. Tier que **NOMBRA** el instrumento que la vuelve lícita: **`0` repositorios, `0★`**.
+
+⇒ ***!!! **Y LA CAUSA NO ES LA DE LOS PLANOS ANTERIORES DE ESTA KB. Aquí la norma no es ignorada por lejana ni por nueva: es ignorada porque NO EXIGE NADA. Marrakech es una EXCEPCIÓN al derecho de autor — concede una LIBERTAD. Un repositorio no implementa una libertad: la usa. Por eso la imprenta tiene 210.176 estrellas y el tratado cero, y por eso el cero NO es un defecto del ecosistema.*** !!!
+
+| Pieza | Repo | Licencia (leída byte a byte) | `★` | Papel en la tubería |
+|---|---|---|---|---|
+| **Tesseract OCR** | https://github.com/tesseract-ocr/tesseract | **Apache-2.0** · `11.358 B`/`cfc7749b96f6` | `77.831` | El libro de papel → texto. **Entrada de la tubería.** Canónico. |
+| **pdf.js** | https://github.com/mozilla/pdf.js | **Apache-2.0** · `10.174 B`/`0d542e0c8804` | `54.255` | Render y extracción de PDF. ⚠️ **APÉNDICE AUSENTE** (`−1.184 B`): concede IGUAL. |
+| **OCRmyPDF** | https://github.com/ocrmypdf/OCRmyPDF | **MPL-2.0** · `16.725 B`/`1f256ecad192` | `35.520` | PDF escaneado → PDF con capa de texto. 🟢 **Copyleft DÉBIL: enlazable desde producto cerrado.** |
+| **calibre** | https://github.com/kovidgoyal/calibre | **GPL-3.0** · `35.149 B`/`3972dc9744f6` | `26.649` | Conversión de formatos (→ EPUB). 🔴 Copyleft fuerte: **servicio que se llama, no dependencia que se empaqueta.** |
+| **Open Library** | https://github.com/internetarchive/openlibrary | **AGPL-3.0** · `34.523 B`/`0d96a4ff68ad` | `7.007` | El CATÁLOGO: qué obra es, qué edición, qué ISBN. **Resuelve la identidad de la obra.** |
+| **Thorium Reader** | https://github.com/edrlab/thorium-reader | **BSD-3-Clause** · `1.506 B`/`e95e504f4268` | `2.977` | El lector de escritorio del beneficiario. 🟢 **El permisivo más maduro del tier.** |
+| **NVDA** | https://github.com/nvaccess/nvda | **GPL-2.0-or-later** · `53.408 B`/`59380ebf6a04` | `2.704` | Lector de pantalla. ⚠️ GitHub reporta **`NOASSERTION`**; el fichero concede. |
+| **EPUBCheck** | https://github.com/w3c/epubcheck | **BSD-3-Clause** · `1.561 B`/`30639fa2b228` | `2.010` | Valida que el EPUB producido **es** un EPUB. 🔵 **Tres titulares apilados: Adobe 2007, IDPF 2008, W3C 2017 — la licencia guarda la cadena de custodia del formato.** |
+| **EPUB specs** | https://github.com/w3c/epub-specs | 🔴 **PUNTERO de `167 B`** · `232da9c6c2b9` | `405` | La NORMA de accesibilidad de EPUB. **El fichero no concede: es una URL.** Ver abajo. |
+| **liblouis** | https://github.com/liblouis/liblouis | ⚠️ **DOS FICHEROS**: `COPYING` **GPL-3.0** `35.147 B`/`8ceb4b9ee5ad` + `COPYING.LESSER` **LGPL-2.1** `26.530 B`/`dc626520dcd5` | `362` | **Traducción a braille.** La pieza sin sustituto. Ver abajo: **la mitad enlazable.** |
+| **veraPDF** | https://github.com/veraPDF/veraPDF-library | **GPL-3.0** `35.142 B`/`d62f065830aa` **o MPL-2.0** `15.921 B`/`af175b9d96ee` | `354` | Valida PDF/UA. 🟢 **Heredado de `p1074` y RE-MEDIDO: la opción MPL SÍ se puede enlazar.** |
+| **Ace by DAISY** | https://github.com/daisy/ace | **MIT** · `1.073 B`/`1c70cf6f248b` | `102` | Comprobador de accesibilidad de EPUB del DAISY Consortium. 🟢 **El permisivo del oficio.** |
+
+**`12` filas reales, `12` vivas, `12` con concesión LEÍDA.** `2` Apache-2.0, `2` BSD-3, `2` GPL-3.0, `1` AGPL-3.0, `1` GPL-2.0+, `1` MPL-2.0, `1` MIT, `1` doble (GPL-3.0 + LGPL-2.1), `1` puntero.
+
+### 🥇 La pieza que decide la arquitectura: **`liblouis` sirve DOS licencias, y la mitad buena es la LGPL**
+
+`liblouis` es el traductor a braille y **no tiene sustituto abierto en este censo**. Sirve
+`COPYING` (**GPL-3.0**, `35.147 B`) *y* `COPYING.LESSER` (**LGPL-2.1**, `26.530 B`).
+
+⇒ 🟢 **CONSECUENCIA COMERCIAL, Y ES LA QUE SALVA EL ENCARGO: con la rama LGPL-2.1 la biblioteca se
+ENLAZA desde código propietario.** Un «liblouis = GPL-3.0 ⇒ no se puede» —que es lo que devuelve
+la etiqueta SPDX de GitHub— **habría tirado la única pieza irreemplazable del plano.** 🔵 Y lo
+confirma desde el otro lado `brailleapps/dotify-cli` (**LGPL-2.1**, `26.525 B`/`814cf1a7e79d`,
+`5★`, último empuje **2019-10-21**): el oficio del braille eligió LGPL, no GPL. ⚠️ **`dotify-cli`
+lleva siete años sin tocarse: está en la tabla como prueba de la familia de licencia, NO como
+recomendación.**
+
+### 🔴 QUINTA FORMA, confirmada con un espécimen nuevo: **la norma del plano concede por una URL de `167 B`**
+
+`w3c/epub-specs/LICENSE.md` son **`167 B`** y su contenido completo es:
+*«All documents in this Repository are licensed by contributors under the [W3C Software and
+Document License](…)»*. ⇒ **La concesión NO está en el repositorio.** Por eso GitHub dice
+`NOASSERTION`. 📌 **Y es el texto que DEFINE la accesibilidad de EPUB: para saber qué se puede
+hacer con la norma hay que salir a buscar una página de un tercero.**
+
+### 🔴🔴 OCTAVA FORMA DE FICHERO DE LICENCIA (`p1074` cerró en la séptima): **EL AÑADIDO QUE CONCEDE MÁS, y está en la LMS más grande del plano**
+
+`openedx/edx-platform` sirve **AGPL-3.0 con `+614 B` APPENDIDOS** (`35.136 B`/`e12d78569742`
+frente a `34.523 B` del AGPL canónico). El añadido dice, literalmente, que *«any public,
+independently available web service offered over the network and communicating with edX's
+copyrighted works by any form of inter-service communication, including but not limited to Remote
+Procedure Call (RPC) interfaces, is not a work based on our copyrighted work»*, y que el
+*Corresponding Source* **no** incluye el código de los servicios que sólo la sirven.
+
+⇒ ***!!! **OPEN EDX ES MÁS PERMISIVO QUE SU ETIQUETA. Un servicio propietario puede HABLAR con
+Open edX por RPC sin que la AGPL se lo tragüe. La regla habitual —«AGPL ⇒ no lo toques desde un
+SaaS cerrado»— es FALSA aquí, y lo es por 614 bytes que ninguna etiqueta SPDX muestra.*** !!!
+
+📌 **Y es un FALSO NEGATIVO que mi propio oráculo cometió antes de arreglarlo** (`1075-R1`): la
+primera versión del normalizador cortaba todo tras `END OF TERMS AND CONDITIONS` y daba el MISMO
+`grant_id` a los cuatro AGPL del plano. **Borraba exactamente la cláusula que decide.** Arreglado,
+probado, y el ejecutable lo imprime: `compose/code/p1075-licence-identity`.
+
+⚠️ **Y resuelve un conflicto de fuentes del material, en la dirección contraria a la mayoría:**
+una fuente comercial lista Open edX como **Apache-2.0** y dos como **AGPL-3.0**. **Leído el
+fichero: es AGPL-3.0.** La fuente de Apache está simplemente equivocada. **Conflicto DISUELTO por
+lectura del artefacto, no registrado.**
+
+### ⚠️ Ausencias PROBADAS, no supuestas: el DAISY Pipeline no trae concesión
+
+`15` sondas de ruta por repo (`LICENSE`, `.txt`, `.md`, `COPYING`, `NOTICE`, `LICENCE`,
+`doc/LICENSE`, `README.md`, …) por `raw.githubusercontent.com`, **estado HTTP, nunca longitud de
+cuerpo**:
+
+| Repo | `★` | Sondas | Con `200` | Veredicto |
+|---|---|---|---|---|
+| `daisy/pipeline` | `25` | `15` | `1` (sólo `README.md`) | 🔴 **SIN CONCESIÓN en la raíz** |
+| `daisy/pipeline-assembly` | `7` | `15` | `1` (sólo `README.md`) | 🔴 **SIN CONCESIÓN en la raíz** |
+| `daisy/obi` | `13` | `15` | **`0`** | 🔴 **Ni licencia NI README en la raíz** |
+| `daisy/ace-core` | n/d | `15` | `2` (`LICENSE.txt`, `README.md`) | 🟢 **SÍ tiene** — la API no lo indexa |
+
+⇒ 🔴 **El DAISY Pipeline 2 es la cadena de conversión de referencia del oficio y sus repos
+principales no publican concesión en la raíz.** 📌 **Antes de proponerlo, pedirla por *issue*: es
+barato y desbloquea el único orquestador maduro del plano.** ⚠️ **`daisy/obi` con `0`/`15` y
+`master` confirmado por `git ls-remote --symref`: la ausencia NO es un alias `HEAD` mal resuelto.**
+
+### 🟢 Instrumento: `daisy/epub-checker` está MUERTO, y el canal que lo dice es el código de salida
+
+`git ls-remote -h … >/dev/null 2>&1; e=$?` → **`128`**, igual que los tres controles inventados
+(`gmilano/NOT-REAL-aaa`, `daisy/this-does-not-exist`, `w3c/zzz-nope`). **Las otras `44` URL
+escritas en este pase dieron `0`: `44` VIVAS, `0` MUERTAS.**
+
+🔴 **Y el `422` de `gh api search/repositories` NO significa «no existe».** Cinco repos
+(`daisy/ace-core`, `readium/r2-shared-js`, `readium/readium-css`, `openedx/edx-platform`,
+`daisy/pipeline-mod-braille`) devuelven *«cannot be searched»* y **están vivos**: el índice de
+búsqueda no los tiene. 📌 **`422` del índice ⇒ cambiar de canal, no concluir ausencia.**
+🔴 **`curl -sI` sigue siendo canal muerto, séptimo pase consecutivo, y el prompt lo sigue
+prescribiendo.** Forma usada: `curl -s -o FILE -w '%{http_code}'`.
+
+### 🗑️ Archivados, dichos para que nadie los recomiende
+
+- 🔴 **`readium/readium-js` (`389★`, BSD-3-Clause) está `archived=true`, último empuje
+  `2022-04-11`.** Sale alto por estrellas y **está muerto**. El vivo es `edrlab/thorium-reader`.
+- 🔴 **`benetech/Diagram` (`3★`) `archived=true`, `2011-04-22`.** Es del DIAGRAM Center y es el
+  artefacto temáticamente MÁS exacto del plano (descripciones de imagen para libros de texto).
+  **Quince años sin tocar.** 🔵 **Su compañero `asakusuma/ImageDescService` está vivo pero
+  `2013-07-19` y SIN licencia.**
+
+📌 **Confirma por tercera vía la regla heredada: `archived` es un booleano gratis y las estrellas no
+se depre­cian. LEERLO antes de recomendar.**

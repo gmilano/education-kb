@@ -259,6 +259,25 @@ definición de hueco construible.**
 - 🔵 **Lectura económica, y es la que se lleva a una propuesta: una razón de `58×` entre el verbo COMPROBAR y el verbo DECLARAR no describe un mercado inmaduro — describe un mercado donde el lado barato está COMMODITIZADO y el lado que la ley exige NO SE HA CONSTRUIDO.** **No se vende el escaneo: el escaneo es gratis y hay `1.345` formas de hacerlo. Se vende el documento.**
 - ⚠️ **Y el denominador se declara (`P289`): las cifras salen de `4` consultas que devolvieron `~70` candidatos con metadata, de los que `23` sostienen una fila. No son el universo, son una población censada con un canal nombrado.**
 
+### La copia en formato accesible — **el plano NO tiene cifra propia en NINGUNA región, y el agregado disponible tiene una dispersión de `58x` que lo descalifica** — añadido `p1075`
+
+🔴 **No se localizó ninguna cifra de mercado de publicación accesible ni de *edtech* inclusiva**, y se dice en vez de rellenarla. Lo que hay es contexto general de publicación, con su dispersión:
+
+| Magnitud | Valor | Grado de fuente |
+|---|---|---|
+| Mercado global de publicación, 2026 | **~`307.000 M USD`** | comercial, dos agregadores coincidentes |
+| Mercado EE. UU. de publicación, 2026 | **~`65.800 M USD`**, `+2,4 %` anual hasta 2033 | comercial |
+| «Publicación digital», 2026 — estimación A | **~`173.000 M USD`** | comercial |
+| «Publicación digital», 2026 — estimación B | **~`56.500 M USD`** | comercial |
+| «Publicación digital», 2026 — estimación C | **~`3.000 M USD`** | comercial |
+| Autopublicación EE. UU., 2026 | **~`3.900 M USD`** | comercial |
+
+🔴 **La dispersión entre A y C es de `58x` EN EL MISMO AÑO BASE y para el mismo nombre de mercado.** ⇒ **El agregado no sirve para dimensionar este plano: no es dispersión, es desacuerdo sobre qué se está contando.** 📌 **No usar ninguna de las tres en una propuesta sin decir cuál se adopta y por qué.**
+
+🟢 **Las ÚNICAS cifras del plano con fuente institucional son de VOLUMEN, no de dinero, y están en `## Opportunities by region` → `### Global`:** catálogo del ABC (**`+1,2 M` títulos** / *«más de un millón»*, conflicto), entregas (**`225.000`** en 2024 frente a **`164.000`** en 2023, **`+37 %`**), entidades autorizadas (**`145`** / **`151`**, conflicto) y partes contratantes (**`105`** / **`103`** / **`128`**, tres recuentos distintos). **Ninguna promediada.**
+
+⚠️ **Y la cifra que todo el mundo cita —«menos del `10 %` de las obras publicadas es accesible»— NO ES CITABLE en este pase:** fuente comercial sin fecha que la atribuye al ABC. **Es la cifra con más poder retórico y menos respaldo del plano.**
+
 ## Key players
 
 **Proprietary / commercial.** Microsoft launched **Microsoft Elevate for Educators**
@@ -1579,6 +1598,16 @@ pasada consecutiva de la flota que lo declara.** `vulnerable sector check`, el n
 - ⚠️ **Y un segundo reloj, SIN CONFIRMAR y por eso marcado: una única fuente sitúa la regla de la §504 del HHS en `2026-05-11` y dice que NO se prorrogó.** **Importa para cualquier universidad con financiación del HHS y NO se pudo corroborar: `NO MEDIDO`, no «no existe».** 🔴 **Instituciones PRIVADAS: fuera del Título II (caen en el Título III) y por tanto fuera de esta fecha, con riesgo litigioso continuo según el material.**
 - ⇒ 🟢 **CONSECUENCIA COMERCIAL: es la única región donde el encargo se vende con REGLAMENTO, FECHA Y ESTÁNDAR en la mano, y donde el entregable recuperado de `P246`/`P594` se aplica tal cual.** **Y hay precedente del propio sector: `leenabathUSHE/ushe.edu-accessibility-acr` es el ACR 2026 de un sistema universitario estatal llevado en Git.**
 
+
+#### 🆕 Pase 37 (`p1075`, 2026-12-08) — North America · la copia en formato accesible: **la única región donde el deber es de PRÁCTICAS INTERNAS, así que no deja NINGÚN rastro público que auditar**
+
+- 🥇 **El instrumento, con cita: *Marrakesh Treaty Implementation Act*, `Public Law 115-261`, de `2018-10-09`, que añadió el `17 U.S.C. §121A`** al lado del §121 (Chafee) preexistente. Cubre la exportación e importación de copias accesibles por entidades autorizadas.
+- 🔵 **Lo que exige, y es la clave comercial de la región: PRÁCTICAS PROPIAS, no un expediente ante un regulador.** La entidad autorizada debe establecer y seguir sus propias prácticas para (a) confirmar que a quien sirve es **persona elegible**, (b) limitar la distribución a personas elegibles y otras entidades autorizadas, y (c) **respetar el mercado** de la obra.
+- 🔴 **Y por eso el censo da cero: un deber de PRÁCTICAS no produce documento público.** `"17 U.S.C. 121"` → **`0` repositorios**; `"authorized entity"` → `11` repos y **ninguno** del plano (son todos *blockchain*). **No hay nada que auditar desde fuera, y por tanto nada que censar.**
+- 🥇 **El tier de agentes de la región es el techo mundial del plano, y es público-universitario:** `ASUCICREPO/PDF_Accessibility` (**`138★`, MIT**, Arizona State University AI Cloud Innovation Center) y `CUNY-AI-Lab/pdf-accessibility` (MIT). 🔴 **El segundo sirve la licencia del primero byte a byte, con la titularidad `Copyright (c) 2025 ASU CIC`, y `fork=false` en los dos.**
+- ⚠️ **NO se localizó NINGUNA modificación, guía administrativa ni litigio de 2026 sobre el §121A**, ni ninguna fuente que lo ate a la NLS de la Biblioteca del Congreso. **HUECO DECLARADO, no cobertura.**
+- ⚠️ **Canadá y México no aparecieron en el material de este plano. HUECO DECLARADO.**
+- ⇒ 🟢 **CONSECUENCIA COMERCIAL: es la región donde el entregable NO es un informe de conformidad sino un MANUAL DE PRÁCTICAS con su registro de entregas, y lo compra el servicio jurídico de la biblioteca o del distrito, no el responsable de cumplimiento.** El riesgo que se vende es **infracción de derechos de autor**, no multa administrativa.
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -3392,6 +3421,17 @@ formadores (Farrer & Co, EPM, HR Connect), **no del texto del DfE**.
 - 🔴 **Ejecución, medida y no supuesta: el material describe la aplicación como IMPULSADA POR DENUNCIA y CORRECTIVA PRIMERO** —órdenes de arreglo con plazo antes que multas— **y un seguimiento no encontró NINGUNA multa monetaria impuesta a una empresa bajo una ley de la EAA a fecha `2026-11-28`.** ⚠️ **«No se encontró» no es «no existe», y así se publica.**
 - ⇒ 🟢 **CONSECUENCIA COMERCIAL, y son DOS ventas distintas: al centro PÚBLICO se le vende CONFORMIDAD (norma citada, declaración portante, `BIK-BITV` como metodología de lectura); al proveedor PRIVADO se le vende PREPARACIÓN FECHADA contra `2027-01-22`.** **El artefacto lleva `directive`, `standard_version` y `presumption_of_conformity` como campos de primera clase (`P597`), porque hoy la respuesta honesta para el privado es `no`.**
 
+
+#### 🆕 Pase 37 (`p1075`, 2026-12-08) — EMEA · la copia en formato accesible: **el PRIMER deber de esta KB que su propio legislador acaba de declarar SANO, y el hueco lo registra la Comisión, no yo**
+
+- 🥇 **Los instrumentos: Directiva (UE) `2017/1564` y Reglamento (UE) `2017/1563`**, que implementan Marrakech en la Unión (la Directiva hacia dentro, el Reglamento hacia terceros países).
+- 🥇🥇 **LA EVALUACIÓN, Y ES LO MÁS CITABLE DEL PLANO: `SWD(2025) 406`, documento de trabajo de la Comisión de `2025-12-11`**, que evalúa Directiva y Reglamento **juntos**. Documento de acompañamiento del Consejo: **`16776/25`** (`2025-12-12`). Conclusiones: el marco **mejoró el acceso** y **no se detectaron efectos no deseados sobre la disponibilidad comercial** de obras accesibles; evitar obligaciones excesivas sobre las entidades autorizadas **sigue siendo un objetivo válido**, también en el contexto del EAA.
+- 🥇 **EL HUECO QUE REGISTRA LA PROPIA COMISIÓN, y es el que decide el diseño de la tubería: la Directiva NO obliga a la entidad autorizada a comprobar si ya existe una versión accesible en el mercado.** Los interesados plantearon que eso genera **posible fricción con el Acto Europeo de Accesibilidad**.
+- ⇒ ***!!! **CONECTA DIRECTAMENTE CON `p1074`: EMEA tiene las DOS normas encima y empujan al mismo sitio por vías OPUESTAS — el EAA obliga al EDITOR a que el libro nazca accesible; Marrakech EXIME a la BIBLIOTECA de pedir permiso. Si el EAA funciona, la excepción se usa menos. Vender la tubería de Marrakech en EMEA sin mencionar el EAA es vender la mitad del problema.*** !!!
+- ⚠️ **Hay un paso posterior SIN RESULTADO: `WK 1978/2026 REV 1` del Consejo (`2026-02-06`) encarga un ESTUDIO sobre el impacto en disponibilidad e intercambio transfronterizo.** No se localizaron sus conclusiones. **Es el documento más valioso que queda abierto en la región.**
+- 🔵 **Reino Unido ratificó el Tratado por derecho propio tras el Brexit** (fuente: actualización de IFLA de febrero de 2026).
+- 🟢 **Y la región NO exige la compuerta de disponibilidad comercial**, lo que la hace la jurisdicción de despliegue más simple del plano (ver la matriz de portabilidad en `intel/trends.md` `T269`).
+- ⇒ 🟢 **CONSECUENCIA COMERCIAL: es la única región donde el encargo se vende con EVALUACIÓN OFICIAL EN LA MANO —`SWD(2025) 406`— y con un hueco declarado por el regulador, que es el mejor argumento de venta que existe: no hay que convencer al cliente de que el hueco está ahí.**
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -5182,6 +5222,16 @@ este plano; no se ejecutaron consultas en chino, coreano ni bahasa** (`1064-G5`)
 - 🔴 **HUECOS MEDIDOS, declarados para que no se lean como cobertura: India (GIGW) y Australia NO MEDIDOS — la consulta por nombre de régimen no devolvió material aplicable. Ausencia de MEDICIÓN, no de norma.** **China, Corea, Singapur, Taiwán, Hong Kong y Nueva Zelanda, sin medir.** ⚠️ **Y NO SE BUSCÓ EN VERNÁCULO (cuarta deuda consecutiva reconocida), aunque el material japonés localizado SÍ está en japonés.**
 - ⇒ 🟢 **CONSECUENCIA COMERCIAL: APAC es la única región donde la venta NO empieza por explicar el deber —ya se practica— sino por la INTEROPERABILIDAD del artefacto. Es la venta más técnica y la menos jurídica de las cuatro.**
 
+
+#### 🆕 Pase 37 (`p1075`, 2026-12-08) — APAC · la copia en formato accesible: **la región que tiene la excepción y le AÑADE la condición, y por eso es la única donde una tubería única FALLA por diseño legal**
+
+- 🥇 **Japón es la asimetría del plano, y es un BOOLEANO que cambia el grafo: adhesión en 2018, y limitó la excepción a los casos en que el formato accesible NO se puede obtener comercialmente en condiciones razonables.** ⇒ **La misma tubería que es lícita en la UE es ILÍCITA en Japón sin una consulta de mercado previa.** Receta **P601**.
+- 🥇 **Y la condición es OPCIONAL por diseño del Tratado: el art. 4(4) la hace opcional y obliga al Estado que la adopte a DEPOSITAR UNA NOTIFICACIÓN ante el Director General de la OMPI.** ⇒ 🟢 **La matriz de portabilidad regional es un DATO PÚBLICO, no una estimación.** 🔴 **HUECO: el registro no se pudo abrir en este entorno.**
+- 🔵 **India fue el PRIMER país en ratificar el Tratado.** ⚠️ Una actualización de IFLA de febrero de 2026 menciona un proyecto de ley ante la Presidencia que implementaría Marrakech, **pero la numeración de la nota está corrompida en la fuente y no se pudo atribuir al país. NO se adopta.**
+- 🔵 **Australia: ratificó en 2015, enmienda en 2017.** Según una presentación de la OMPI ya tenía excepciones previas, así que **no necesitaba reformar para ratificar**.
+- 🔴 **China: ratificó en febrero de 2022, en vigor en mayo de 2022, e IFLA marca varios puntos de su implementación como *«Unclear»* o *«No»*.** Es la mayor economía de la región con el estado de implementación menos claro.
+- ⚠️ **NO se midió** ninguna plataforma ni repositorio de este plano con origen en APAC. **HUECO DECLARADO.**
+- ⇒ 🟢 **CONSECUENCIA COMERCIAL: es la región donde el entregable lleva un COMPONENTE EXTRA que las demás no necesitan —la consulta de disponibilidad comercial y su registro como prueba— y donde por tanto el presupuesto es legítimamente mayor. Decirlo al presupuestar, no al entregar.**
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -6818,6 +6868,15 @@ Centroamérica y el Caribe sin medir en este plano** (`1064-G4`).
 - 🔵 **Contexto de capacidad que esta KB ya tenía y que aquí aprieta:** el **BID** documenta `193` soluciones y sostiene que el desafío de base sigue siendo el **ACCESO**; ProFuturo-OEI describe la adopción como muy limitada salvo excepciones. ⇒ **Para un piloto regional, `learningequality/kolibri` (MIT, `1.097 B`/`3c056b34a476`) es la base natural: su dominio es la BAJA CONECTIVIDAD, que es donde la accesibilidad falla por partida doble (ancho de banda y tecnología de apoyo).**
 - 🔴 **HUECOS MEDIDOS: Argentina, Chile y Colombia se apoyan en UNA SOLA fuente comercial cada uno; no se leyó ningún texto oficial (`T266`). México y Perú NO MEDIDOS. No se localizó ninguna obligación de accesibilidad ESPECÍFICA del sector educativo para 2026 en ningún país de la región.**
 
+
+#### 🆕 Pase 37 (`p1075`, 2026-12-08) — LATAM · la copia en formato accesible: **la región ratificó TEMPRANO y el obstáculo no es la norma, es la CAPACIDAD — y una fuente única amenaza el caso de negocio regional**
+
+- 🥇 **LATAM no llega tarde a este plano, y es la primera vez que esta KB puede decir eso de la región.** Ratificaciones: **Argentina 2014 o 2015** (🔴 conflicto de fuentes), **Brasil 2015**, **México 2015**, **Chile 2016**. **Todas ANTERIORES a la implementación estadounidense de 2018.**
+- 🔵 **Implementación, con su grado de fuente:** **Argentina** — **Ley 27.588** (2020), reforma de la ley de propiedad intelectual, con la copia destinada exclusivamente a beneficiarios y respeto a la integridad de la obra. **Brasil** — ratificado 2015, **promulgado en octubre de 2018**, y el decreto cubre **intercambio transfronterizo e importación**. **México** — enmienda de implementación en 2015. **Chile** — se apoya en una excepción **PRE-Marrakech**.
+- 🔴 **CONFLICTO REGISTRADO Y NO PROMEDIADO: una fuente profesional lista a Brasil, Chile y México como «aún no implementado», mientras los dos compendios de bibliotecas (ARL, EIFL) los dan por implementados con detalle.** Los compendios son de **2020-2021** ⇒ **el conflicto puede ser de ANTIGÜEDAD y no de hecho.** No se resuelve en este pase.
+- 🔴🔴 **EL RIESGO QUE DECIDE SI EL HUB REGIONAL ES VENDIBLE, Y ES DE UNA SOLA FUENTE: se sostiene que la excepción ARGENTINA se limita al TERRITORIO y NO cubre el intercambio transfronterizo.** ⇒ ***!!! **Eso es exactamente lo que el Tratado vino a habilitar. Si es cierto, Argentina NO puede ser el nodo del hub. VERIFICAR CONTRA LA LEY 27.588 ANTES DE PROPONER LA SEDE.*** !!!
+- 🔴 **CERO repositorios de este plano con origen LATAM**, ni en el tier de sustrato (`12` filas) ni en el de agentes (`12` filas).
+- ⇒ 🟢 **CONSECUENCIA COMERCIAL, y es distinta a la de los otros siete vértices: aquí el pitch NO es la norma —existe y es temprana— sino la CAPACIDAD. Ratificar es gratis; montar la entidad autorizada no.** 📌 **El entregable regional es el HUB: UNA entidad autorizada que sirva a varios países, que es justo lo que el art. 5 permite. Receta P602.**
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -7367,6 +7426,16 @@ quien tiene el artefacto; quien debe PEDIRLO al Estado no tiene superficie sobre
 - 🟢 **Las dos salidas si un encargo necesita un derivado CERRADO, y no son las más citadas: `sakaiproject/sakai` (ECL-2.0 leída entera, `11.120 B`/`0688f62d04f1`) es la única plataforma educativa grande cuya licencia lo permite, y `learningequality/kolibri` (MIT) es absorbible.**
 - 🥇 **La forma global del mercado, en una línea: el COMPROBADOR está commoditizado (`1.345` repos para `axe-core`) y el ARTEFACTO QUE LA LEY EXIGE no está construido (`23`).** **El eslabón que une los dos existe, es permisivo y tiene `0★`.** ⇒ **El entregable es el documento, no el escaneo** (`Pattern 33`).
 
+
+#### 🆕 Pase 37 (`p1075`, 2026-12-08) — Global · la copia en formato accesible: **el único vértice de esta KB donde la ley CONCEDE en vez de EXIGIR, y por eso no hay producto de cumplimiento que vender**
+
+- 🥇🥇🥇 **LA FORMA GLOBAL DEL MERCADO, EN UNA LÍNEA: la imprenta está COMMODITIZADA (`210.176★` en `12` repos vivos, todos con licencia leída byte a byte) y la ELEGIBILIDAD no existe (`0` repositorios nombran el Tratado, `0` el ABC, `0` la Directiva (UE) 2017/1564, `0` el 17 U.S.C. 121).** ⇒ **Lo que se vende no es la máquina: es la compuerta.**
+- 🥇 **Y la causa del cero NO es un defecto del ecosistema, que es lo que esta KB habría concluido hace ocho pases.** Marrakech es una **EXCEPCIÓN al derecho de autor**: concede una **LIBERTAD**. Un repositorio no implementa una libertad, **la usa**. 📌 **Un cero del lado de la norma no siempre es un hueco de mercado.**
+- 🥇 **El servicio real del plano NO es software libre, y conviene decirlo antes de proponer: el *ABC Global Book Service* de la OMPI** es el intercambio transfronterizo que el Tratado habilita, y es un **servicio centralizado**.
+- ⚠️ **CIFRAS CON SU CONFLICTO DECLARADO Y SIN PROMEDIAR.** Catálogo: **`+1,2 M` de títulos en `80` idiomas** (recopilación de noviembre de 2026 citando a ActuaLitté) **frente a** *«más de un millón»* de las páginas de 2025 del propio ABC. Entregas: **`225.000`** ficheros en **2024** frente a **`164.000`** en **2023** (**`+37 %`**, calculado por mí). Entidades autorizadas en el servicio: **`145`** (documento OMPI) **frente a `151`** (página del ABC, traducida automáticamente y sin fecha) — **las dos anteriores a las cifras de 2024-2025, así que probablemente las dos viejas**. Partes contratantes: **`105`** (sept. 2026) / **`103` partes que cubren `129` países** (marzo 2026) / IFLA cita una ratificación **`128`** el **2026-01-27**, en vigor **2026-04-27**: **TRES recuentos que cuentan cosas distintas.**
+- 🔴 **LA CIFRA MÁS CITADA DEL PLANO ES LA PEOR SOSTENIDA Y NO ES CITABLE: «menos del `10 %` de las obras publicadas incluye prestaciones usables por personas con discapacidad perceptiva»**, atribuida al ABC por un artículo comercial **sin fecha**. **Verificar contra el ABC antes de usarla en una propuesta.**
+- ⚠️ **NO se localizó NINGUNA cifra de mercado de publicación accesible ni de *edtech* inclusiva.** Lo único disponible es contexto general de publicación (mercado global **~`307.000 M USD`** en 2026, EE. UU. **~`65.800 M USD`**, con dispersión de hasta **`58x`** entre estimaciones de «publicación digital»: `173.000 M` / `56.500 M` / `3.000 M`). 🔴 **Esa dispersión descalifica al agregado para dimensionar este plano. HUECO DECLARADO, no cobertura.**
+- ⇒ 🟢 **POSICIONAMIENTO GLOBANT, y cambia el interlocutor: en los siete vértices anteriores el comprador era el responsable de cumplimiento y el riesgo era la multa. Aquí el comprador es el BIBLIOTECARIO y el ASESOR JURÍDICO, y el riesgo es PERDER LA EXCEPCIÓN —entregar a quien no es beneficiario, exportar a un país que no es parte, o amparar una copia donde ya existía la edición comercial—.** 📌 **Mismo trabajo técnico, otro presupuesto y otra urgencia.** `Pattern 34`.
 ## Declared gaps
 
 
@@ -8310,3 +8379,22 @@ exactamente igual que una cubierta.
 - **`1074-R6` — AUTO-PROBAR UN INSTRUMENTO CON UN DEFECTO *FABRICADO* DE RESPUESTA CONOCIDA, NO SÓLO CON PRESENCIA/AUSENCIA.** travel-45 probaba con un fichero CON y otro SIN; **eso no basta**: la primera versión de `P599` clasificaba toda edición operativa como benigna y **los tres especímenes reales le daban la razón**. Lo cazó una edición fabricada. ⇒ **Y la causa raíz es la regla de la flota aplicada a un sitio nuevo: «nunca ancles en un token cuyo espacio de colisión no hayas mirado» vale para el ANCLA DE UN INSTRUMENTO, no sólo para un término de búsqueda (`APPENDIX` colisiona consigo mismo `1.171` palabras antes).**
 - **`1074-R7` — `1072-R1` AMPLIADO: «NO PARES EN EL PRIMER `200`» YA NO SIRVE SÓLO PARA NO DECLARAR *AUSENCIAS* FALSAS, SINO PARA NO DECLARAR *LICENCIAS* FALSAS.** Dos instancias este pase y en las dos el fichero omitido ordenaba DESPUÉS alfabéticamente: `veraPDF` (`LICENSE.GPL` < `LICENSE.MPL`, y es doble licencia) y `chamilo` (`LICENSE` < `license.txt`). **El campo SPDX de GitHub reporta UNA mitad.**
 - **`1074-R8` — LA BANDA DE APACHE-2.0 ES EL APÉNDICE, IGUAL QUE LA DE MIT ES LA LÍNEA DE COPYRIGHT (`§297`), PERO CON UN FALSADOR REAL.** `3` de `4` especímenes confirman; el cuarto (`−68 B`) tenía cláusulas operativas editadas. **Nuevas ediciones medidas: `11.290` (EDITADA), `11.341`, `11.362`. Canónico `11.358`/`cfc7749b96f6` confirmado DOS veces más (`lighthouse`, `oppia`) ⇒ sexta confirmación, cuarta industria.** 🥇 **Y constante NUEVA, primera reproducción EXACTA de un GPL-3.0 entre dos proyectos sin relación: `35.147 B`/`8ceb4b9ee5ad` en `moodle/moodle` (`COPYING.txt`) y `chamilo/chamilo-lms` (`LICENSE`).** **ECL-2.0 leída entera por primera vez: `11.120 B`/`0688f62d04f1`. Banda MIT de este pase: `1.064` → `1.097` sobre `14` especímenes.**
+
+### Declared in `p1075`
+
+🔴 **Abiertos, nombrados y dejados abiertos en vez de rellenados con prosa.** Cada uno se buscó en la ventana del `2026-12-08` de este pase y **no** se resolvió.
+
+1. **El registro de notificaciones del art. 4(4) de la OMPI.** Es el documento que convierte la matriz de portabilidad regional (`T269`) en un dato operable en vez de una estimación: dice **qué países exigen la compuerta de disponibilidad comercial**. **No se pudo abrir `wipo.int` en este entorno.** Las dos filas que hay (UE no exige, Japón sí) son secundarias. **Es el ítem más valioso que queda abierto en todo el plano.**
+2. **Las conclusiones de `WK 1978/2026 REV 1`** (Consejo de la UE, `2026-02-06`): el estudio encargado sobre impacto en disponibilidad e intercambio transfronterizo. Se localizó el encargo, **no los resultados**.
+3. **Si la excepción argentina cubre el intercambio transfronterizo.** **UNA SOLA FUENTE** sostiene que se limita al territorio. Si es cierto, **Argentina no puede ser el nodo del hub LATAM** (`P602`). **Verificar contra la Ley 27.588.**
+4. **Si el conflicto LATAM es de HECHO o de FECHA.** Una fuente profesional da Brasil, Chile y México como «no implementado»; ARL y EIFL los dan por implementados, pero sus compendios son de **2020-2021**. **Registrado como conflicto, marcado como posiblemente temporal, no promediado.**
+5. **El estado real de implementación de China.** Ratificó en febrero de 2022 y **IFLA marca varios puntos como *«Unclear»* o *«No»***. Es la mayor economía de APAC con el estado menos claro.
+6. **Qué país es el de la nota corrompida de IFLA.** La actualización de febrero de 2026 menciona un proyecto de ley ante la Presidencia que implementaría Marrakech, **y la numeración de la nota está corrupta en la fuente**. Probablemente India. **NO adoptado.**
+7. **La cifra del «menos del `10 %`».** Es la estadística más citada del plano y su única fuente localizada es **un artículo comercial sin fecha**. **Verificar contra el ABC antes de usarla.**
+8. **Qué summary de entidades autorizadas es el vigente: `145` o `151`.** Las dos cifras son anteriores a las de entregas de 2024. **Probablemente las dos están viejas.**
+9. **Si Moodle, Canvas u Open edX traen exportación a EPUB accesible VALIDADA** (pasando `w3c/epubcheck` o `daisy/ace`). **Es la comprobación más valiosa que queda abierta del lado técnico**, porque decide si el entregable es un plugin o un producto.
+10. **Si alguno de los `12` agentes corre DENTRO de una LMS.** No medido. Convertiría el tier en producto.
+11. **La licencia del DAISY Pipeline 2.** `daisy/pipeline` y `daisy/pipeline-assembly` **no publican concesión en la raíz** (`15` sondas cada uno). **Pedirla por *issue* es barato y desbloquea el único orquestador maduro del plano.**
+12. **Canadá y México en este plano.** No aparecieron en el material. **HUECO, no cobertura.**
+13. **Ninguna plataforma ni repositorio de origen APAC o LATAM** entró en los dos tiers (`24` filas entre ambos). **Medido como cero, no supuesto.**
+14. **Cifra de mercado de publicación accesible o *edtech* inclusiva en CUALQUIER región.** No existe en este pase; el agregado disponible tiene **`58x` de dispersión** en el mismo año base (ver `## Market size`).

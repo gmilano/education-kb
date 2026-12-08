@@ -2587,3 +2587,77 @@ un expediente de decisión con trazabilidad, jamás una puerta automática. Un a
 - **`1handcoding/Game-ACR-Example`**, **`examinecom/vpat`**, **`ioppublishing/iopscience-vpat`**, **`arad2904/VPAT-Sample---ACR`**, **`TechDynamism/Network2Work-ACR`**, **`jeff-accessiblu/jeff-accessiblu.github.io`**: son **ACRs PUBLICADOS de un producto concreto**, no herramientas ni plantillas reutilizables. 🔵 **Se citan como denominador —el formato SÍ se practica fuera de educación— y se descartan como fila: un documento de un tercero sobre su propio producto no es un artefacto adoptable.**
 - **`goodwitch/ACRT`** (MIT): último empuje **`2019-08-01`**. **Siete años sin tocar y el formato VPAT ha cambiado de versión dos veces desde entonces** ⇒ descartada por rancia, no por licencia.
 - **`OpenMandrivaAssociation/texlive-tex-vpat`**: es el VPAT de TeX Live empaquetado para una distribución. **Fuera de plano.**
+
+## El tier de agentes de la COPIA EN FORMATO ACCESIBLE: **`12` filas reales, `9` con licencia LEÍDA BYTE A BYTE, y NINGUNA de las doce nombra el tratado que la vuelve lícita** — añadido `p1075`
+
+> **Ordenado por estrellas, porque en este plano la estrella mide quién fue ADOPTADO y el hallazgo es QUIÉN lo publicó.**
+
+🥇🥇 **EL HALLAZGO DEL TIER, Y ES SOCIOLÓGICO ANTES QUE TÉCNICO: LOS DOS MEJORES AGENTES DEL PLANO LOS PUBLICÓ UNA UNIVERSIDAD, NO UN PROVEEDOR.** `ASUCICREPO/PDF_Accessibility` (**`138★`**, MIT, Arizona State University AI Cloud Innovation Center) y `CUNY-AI-Lab/pdf-accessibility` (MIT) son el techo y la cola del mismo artefacto. ⇒ ***!!! **EN ESTE VÉRTICE EL COMPRADOR ES EL PROVEEDOR. No se entra vendiendo la herramienta: se entra integrando la que el cliente ya escribió, y el `12` de este tier dice que la escribió sin licencia o con una que no es suya.*** !!!
+
+| Agente | Repo | Licencia (leída) | `★` | Qué hace, y qué NO |
+|---|---|---|---|---|
+| **PDF Accessibility (ASU CIC)** | https://github.com/ASUCICREPO/PDF_Accessibility | **MIT** · `1.064 B`/`5086e7f96808` · titular **ASU CIC** | `138` | Remediación de PDF a escala sobre AWS; etiquetado estructural automatizado. **El techo del plano.** No conoce beneficiario ni frontera. |
+| **AI-Powered PDF Accessibility** | https://github.com/AIScientists-Dev/AI-Powered-PDF-Accessibility | 🔴 **NINGUNA** (sondeada) | `11` | Remediación PDF/UA vía **MCP**. 🔵 El único del tier con superficie de agente estándar. **Sin concesión ⇒ no adoptable.** |
+| **pdf_accessibility (motor)** | https://github.com/adamopoulosa1980/pdf_accessibility | **Apache-2.0** · `11.358 B`/`cfc7749b96f6` | `9` | Motor de remediación con etiquetado estructural por IA. 🟢 **Su licencia es BYTE-IDÉNTICA a la de `tesseract` (`77.831★`): la misma concesión canónica en un repo de `9★`.** |
+| **Omni Describer** | https://github.com/audioses/omni-describer | **MIT** · `1.065 B`/`39ffeeff6b55` | `5` | Audiodescripción de vídeo, imagen y PDF. Es la pieza de **AUDIO**, que el resto del tier no cubre. |
+| **alt-text-generator (Vinkle)** | https://github.com/svinkle/alt-text-generator | **MIT** · `1.069 B`/`98b9faa1cfce` | `2` | Descripciones de imagen «objetivas» con IA progresiva. |
+| **alt-text-generator (Sugg)** | https://github.com/jsugg/alt-text-generator | **MIT** · `1.072 B`/`34ea4ebd2552` | `2` | Servicio web de texto alternativo automático. ⚠️ **MISMO NOMBRE que la fila anterior, OTRO DUEÑO, los dos vivos.** |
+| **pdf-accessibility (CUNY)** | https://github.com/CUNY-AI-Lab/pdf-accessibility | 🔴 **MIT de OTRO** · `1.064 B`/`5086e7f96808` · titular **`ASU CIC`** | `1` | Remedia a WCAG 2.1 AA sobre AWS. **Ver el aviso de abajo: el licenciante no es CUNY.** |
+| **ai-accessibility-agent** | https://github.com/vincentcostet/ai-accessibility-agent | **MIT** · `1.070 B`/`cbe1e9ef4010` | `0` | Agente de accesibilidad con generación de texto alternativo. |
+| **web-accessibility-harness** | https://github.com/gverafei/web-accessibility-harness | **MIT** · `1.076 B`/`13475e7adf70` | `0` | **Arnés** LLM: contratos de intervención y orquestación de agentes. 🔵 El único que trata la remediación como experimento medible. |
+| **accessible-ai-agents** | https://github.com/Swanand33/accessible-ai-agents | **MIT** · `1.082 B`/`0a95b10486f3` | `0` | Multi-agente para accesibilizar contenido (visión). |
+| **a11y-agent** | https://github.com/ravibellamkonda/a11y-agent | ⚠️ **AGPL-3.0** · `34.523 B`/`8486a10c4393` | `0` | Acelera la remediación de accesibilidad. 🔴 **El único COPYLEFT FUERTE del tier: desplegable para un cliente, NO empotrable en un SaaS propietario.** |
+| **nmnh_image_accessibility** | https://github.com/sidatasciencelab/nmnh_image_accessibility | **MIT** · `1.090 B`/`67a3b571177f` · titular **Smithsonian OCIO Data Science Lab** | `0` | Descripciones de imagen por IA para colecciones del Smithsonian. **El museo, no la escuela.** |
+
+**`12` filas reales. `168★` en total — el `82 %` en una sola fila.** `9`/`12` MIT, `1` Apache-2.0, `1` AGPL-3.0, `1` SIN CONCESIÓN.
+
+### 🔴🔴 El aviso que cambia a quién se cita: `CUNY` sirve la licencia de `ASU`, y GitHub no lo muestra
+
+`CUNY-AI-Lab/pdf-accessibility` sirve un `LICENSE` **byte-idéntico** al de ASU, con la titularidad
+literal **`Copyright (c) 2025 ASU CIC`**. **`fork=false` en los DOS.** ASU se creó **2024-09-13**;
+CUNY, **2026-03-05**, dieciocho meses después. Pesan **`112.150 KB`** y **`110.590 KB`**.
+
+⇒ 🔴 **El grafo de forks de GitHub NO muestra la dependencia, y lo único que la delata es la
+identidad byte a byte del fichero de licencia.** ⇒ 🟢 **CONSECUENCIA: quien adopta «la
+herramienta de CUNY» adopta la concesión de ASU, y los arreglos de aguas arriba NO van a llegar
+solos porque no existe la arista.** 📌 **Citar el `owner/name` del LICENCIANTE, que aquí no es el
+del repositorio.** Ejecutable: `compose/code/p1075-licence-identity` (`same_file()`).
+
+### 🥇🥇 EL CERO QUE DEFINE EL PLANO: **`0` de `12` agentes sabe QUIÉN puede recibir la copia**
+
+Censo del `2026-12-08`, `gh api search/repositories`, el término entre comillas:
+
+| Término | Repos | En plano | Precisión |
+|---|---|---|---|
+| `"Marrakesh Treaty"` | **`0`** | — | — |
+| `"Accessible Books Consortium"` | **`0`** | — | — |
+| `"2017/1564"` (la Directiva de la UE) | **`0`** | — | — |
+| `"17 U.S.C. 121"` | **`0`** | — | — |
+| `"authorized entity"` | `11` | **`0`** | **`0 %`** |
+| `"print disabled"` | `8` | `3` | `37,5 %` |
+| `"accessible format"` | `292` | no atribuido | — |
+
+⇒ ***!!! **LOS DOCE AGENTES AUTOMATIZAN EL ART. 4(2)(a) DEL TRATADO —HACER LA COPIA— Y NINGUNO
+IMPLEMENTA EL 4(2)(b) NI EL 4(2)(c), QUE SON LAS CONDICIONES PARA CONSERVAR LA LIBERTAD:
+comprobar que el destinatario es beneficiario, limitar la distribución a beneficiarios y otras
+entidades autorizadas, y respetar la integridad de la obra. El tier fabrica la copia y no sabe a
+quién puede dársela.*** !!!
+
+📌 **Y eso es exactamente el entregable vendible, porque es la mitad que nadie ha escrito:** no el
+remediador (hay `138★` de remediador y está en MIT), sino **la compuerta de elegibilidad** que
+decide si esa copia puede salir, y hacia qué país. Receta **P600**.
+
+### ⚠️ Lo que el censo NO dice, dicho para que no se lea como cobertura
+
+- 🔴 **`"Marrakesh" agent` devuelve `3` repos y la precisión es `0 %`**: `laatabix/MarraSIM`
+  (simulador de tráfico de la CIUDAD de Marrakech), un *benchmark* de QAOA y un repo de talleres.
+  **Serie de ruido #33**, abajo en `intel/trends.md`.
+- ⚠️ **`arthurpanhku/DocSentinel` (`92★`, MIT) NO está en la tabla a propósito.** Sale en
+  `document remediation LLM agent` y es **ciberseguridad documental**, no accesibilidad. **Atribuido
+  y descartado**, no contado.
+- 🔴 **`6` de los `8` repos de `"accessibility remediation" agent` están SIN LICENCIA y TODOS a
+  `0★`** (`simple2226/a11y-agent`, `sushmitha-krithika/accessibility-agent-poc`,
+  `gaurav-nelson/CapyA11y`, `Handsomeboy990/curb`, `NehaChawdipande/accessibility-remediation-agent`,
+  `Muneebwasikhan/a11y-agent`). Vivos y recientes; **inservibles por falta de concesión, no por
+  calidad**.
+- ⚠️ **NO se midió** si alguno de los doce corre dentro de Moodle, Canvas u Open edX. Pendiente.

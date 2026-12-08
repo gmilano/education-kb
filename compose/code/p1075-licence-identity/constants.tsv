@@ -1,0 +1,36 @@
+# Constantes de licencia medidas en el pase 37 (p1075, 2026-12-08).
+# canal crudo = bytes del fichero + sha256[0:12] del fichero CRUDO (receta recuperada por
+# reproduccion contra la constante de p1074: veraPDF LICENSE.MPL = 15921 B / af175b9d96ee).
+# grant_id = sha256[0:12] de la CONCESION normalizada (ver licence_identity.py).
+repo	path	licencia	bytes	raw_sha256_12	nota
+daisy/ace	LICENSE.txt	MIT	1073	1c70cf6f248b	titular: DAISY Consortium
+ASUCICREPO/PDF_Accessibility	LICENSE	MIT	1064	5086e7f96808	titular: ASU CIC
+CUNY-AI-Lab/pdf-accessibility	LICENSE	MIT	1064	5086e7f96808	BYTE-IDENTICO a ASU; titular declarado ASU CIC; fork=false
+audioses/omni-describer	LICENSE	MIT	1065	39ffeeff6b55	titular: Draqoken
+svinkle/alt-text-generator	LICENSE	MIT	1069	98b9faa1cfce	titular: Scott Vinkle
+vincentcostet/ai-accessibility-agent	LICENSE	MIT	1070	cbe1e9ef4010	confirma tamano heredado 1070
+jsugg/alt-text-generator	LICENSE	MIT	1072	34ea4ebd2552	confirma tamano heredado 1072; MISMO NOMBRE que svinkle, otro dueno
+gverafei/web-accessibility-harness	LICENSE	MIT	1076	13475e7adf70	titular: Guillermo Vera-Amaro
+Swanand33/accessible-ai-agents	LICENSE	MIT	1082	0a95b10486f3	titular: AccessibleAI Contributors
+sidatasciencelab/nmnh_image_accessibility	LICENSE	MIT	1090	67a3b571177f	titular: Smithsonian OCIO Data Science Lab (el mas largo)
+tesseract-ocr/tesseract	LICENSE	Apache-2.0	11358	cfc7749b96f6	CANONICO con apendice
+adamopoulosa1980/pdf_accessibility	LICENSE	Apache-2.0	11358	cfc7749b96f6	byte-identico a tesseract (9 estrellas vs 77831)
+mozilla/pdf.js	LICENSE	Apache-2.0	10174	0d542e0c8804	APENDICE AUSENTE; termina en END OF TERMS; concede igual
+edrlab/thorium-reader	LICENSE	BSD-3-Clause	1506	e95e504f4268	
+readium/readium-css	LICENSE	BSD-3-Clause	1507	f47741fce46e	1 B sobre thorium
+w3c/epubcheck	LICENSE.md	BSD-3-Clause	1561	30639fa2b228	TRES titulares apilados: Adobe 2007, IDPF 2008, W3C 2017
+liblouis/liblouis	COPYING	GPL-3.0	35147	8ceb4b9ee5ad	liblouis sirve DOS ficheros
+liblouis/liblouis	COPYING.LESSER	LGPL-2.1	26530	dc626520dcd5	la mitad enlazable
+liblouis/liblouisutdml	COPYING	GPL-3.0	35147	8ceb4b9ee5ad	byte-identico a liblouis
+moodle/moodle	COPYING.txt	GPL-3.0	35147	8ceb4b9ee5ad	byte-identico: TERCER dueno del mismo GPL-3.0
+kovidgoyal/calibre	LICENSE	GPL-3.0	35149	3972dc9744f6	+2 B: la FSF movio /philosophy/why-not-lgpl.html a /licenses/
+veraPDF/veraPDF-library	LICENSE.GPL	GPL-3.0	35142	d62f065830aa	anotado por p1074; NO re-medido en este pase
+veraPDF/veraPDF-library	LICENSE.MPL	MPL-2.0	15921	af175b9d96ee	RE-MEDIDO: calibra el canal de p1074
+brailleapps/dotify-cli	LICENSE	LGPL-2.1	26525	814cf1a7e79d	-5 B sobre liblouis COPYING.LESSER
+instructure/canvas-lms	LICENSE	AGPL-3.0	34520	57c8ff33c9c0	http:// (version vieja de las URL)
+internetarchive/openlibrary	LICENSE	AGPL-3.0	34523	0d96a4ff68ad	https://
+ravibellamkonda/a11y-agent	LICENSE	AGPL-3.0	34523	8486a10c4393	MISMO TAMANO que openlibrary, HASH DISTINTO: solo un re-flujo
+openedx/edx-platform	LICENSE	AGPL-3.0 + ANADIDO	35136	e12d78569742	+614 B: recorte de red RPC; MAS PERMISIVO que la etiqueta
+ocrmypdf/OCRmyPDF	LICENSE	MPL-2.0	16725	1f256ecad192	
+w3c/epub-specs	LICENSE.md	puntero	167	232da9c6c2b9	NO concede: es una URL al W3C Software and Document License
+nvaccess/nvda	copying.txt	GPL-2.0-or-later	53408	59380ebf6a04	GitHub reporta NOASSERTION

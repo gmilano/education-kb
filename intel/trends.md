@@ -4928,3 +4928,271 @@ Esta flota tiene una regla fuerte y buena: **«tres posturas incompatibles: REG�
 ### T266 — 🔴 VACÍO DE FUENTE PRIMARIA, **25.ª PASADA CONSECUTIVA DE LA FLOTA — PERO EL DIAGNÓSTICO YA ES EXACTO Y ACCIONABLE, NO UNA QUEJA**
 
 `www.federalregister.gov`, `www.ecfr.gov`, `eur-lex.europa.eu`, `www.etsi.org` y `standards.etsi.org`: **los cinco fallan DNS por `curl`**, y `WebFetch` sobre el primero devuelve el motivo **literal**: *«a host fails to resolve like this when it is outside the session's allowed network domains»*. ⇒ **NO es un bloqueo europeo (travel-45 ya lo había ampliado a `ecfr.gov`) NI una caída: es LA POLÍTICA DE RED DEL ENTORNO, y ahora consta con la cadena de error que lo prueba.** **Sin leer en fuente primaria: `91 FR 20902`, 28 CFR 35.200, Directiva (UE) 2019/882, Directiva (UE) 2016/2102, EN 301 549 v4.1.1, JIS X 8341-3, Lei 13.146/2015 art. 63.** 📌 **ÍTEM DE CONFIGURACIÓN, con los hosts nombrados para que se pueda ejecutar sin volver a investigarlo: `federalregister.gov`, `ecfr.gov`, `eur-lex.europa.eu`, `etsi.org`, `standards.etsi.org`, `gov.uk`, `digital.go.jp`, `planalto.gov.br`, `infoleg.gob.ar`, `w3.org`.** ⚠️ **Todo lo normativo de este pase es SECUNDARIO y así se publica, fila por fila.**
+
+## Pase 37 (`p1075`, 2026-12-08) — el plano de la COPIA EN FORMATO ACCESIBLE: el OCTAVO VÉRTICE, y el primero en que la ley no EXIGE sino que PERMITE — así que no hay producto de cumplimiento, hay producto de ELEGIBILIDAD
+
+### T267 — 🥇🥇🥇 EL HALLAZGO ESTRUCTURAL, Y REESCRIBE EL `Pattern 33` DE `p1074` EN LUGAR DE CONTINUARLO
+
+En los **siete** vértices anteriores de esta KB el deber se cumple **HACIENDO** algo (vacunar,
+verificar, reconocer, registrar, cerrar, avisar, explicar, borrar) y `p1074` añadió el que se
+cumple **AFIRMANDO** algo (la declaración de accesibilidad). **Este octavo no se cumple: se USA.**
+
+El **Tratado de Marrakech** no impone una obligación al centro educativo: **crea una EXCEPCIÓN al
+derecho de autor**. Permite a una «entidad autorizada» fabricar y distribuir copias en formato
+accesible **sin permiso del titular**.
+
+⇒ ***!!! **NO SE PUEDE VENDER «LE PONEMOS EN CUMPLIMIENTO» DE UNA LIBERTAD. Lo que se vende es
+ACREDITAR QUE SE TIENE DERECHO A USARLA, y conservarla: las condiciones del art. 4(2) son
+requisitos para NO PERDER la excepción, no deberes autónomos. El comprador no es el responsable de
+cumplimiento: es el BIBLIOTECARIO y el ASESOR JURÍDICO.*** !!!
+
+📌 **NUEVA PREGUNTA DE FLOTA (§267): antes de construir el entregable, preguntar si la norma EXIGE
+o HABILITA. Si habilita, el entregable no es un informe de conformidad — es una COMPUERTA DE
+ELEGIBILIDAD, y la firma la pide otro departamento.**
+
+### T268 — 🥇🥇 LA ASIMETRÍA DEL PLANO, MEDIDA: **`210.176★` DE IMPRENTA CONTRA `0` REPOSITORIOS QUE NOMBREN EL TRATADO**
+
+Censo del `2026-12-08` por `gh api search/repositories`, término entre comillas:
+
+| Lado | Término | Repos | `★` |
+|---|---|---|---|
+| **El deber / la habilitación** | `"Marrakesh Treaty"` | **`0`** | **`0`** |
+| | `"Accessible Books Consortium"` | **`0`** | `0` |
+| | `"2017/1564"` | **`0`** | `0` |
+| | `"17 U.S.C. 121"` | **`0`** | `0` |
+| **El sustrato que la ejecuta** | `braille` | `7.234` | — |
+| | `"accessible format"` | `292` | — |
+| | (las `12` filas de `repos/foundations.md`) | `12` | **`210.176`** |
+
+🔵 **Y la causa es NUEVA para esta flota.** En `p1074` el ecosistema ignoraba una norma **joven**;
+en el pase 31 de `technology` el deber regulaba una tecnología que su ecosistema **no usa**. Aquí
+el ecosistema **hace exactamente lo que la norma habilita** y simplemente **no tiene nada que
+implementar**, porque una libertad no se implementa. 📌 **UN CERO DEL LADO DE LA NORMA NO ES
+SIEMPRE UN HUECO DE MERCADO: a veces es la forma correcta de que una LIBERTAD se vea en el código.**
+
+### T269 — 🥇🥇 EL BOOLEANO QUE DECIDE LA PORTABILIDAD, Y ES PÚBLICO POR DISEÑO
+
+El **art. 4(4)** del Tratado hace **OPCIONAL** la condición de **disponibilidad comercial** (sólo
+amparar la copia si no existe ya una accesible en el mercado en condiciones razonables) y obliga al
+Estado que la adopte a **depositar una notificación ante el Director General de la OMPI**.
+
+- **UE: NO la exige.** La propia evaluación de la Comisión **SWD(2025) 406** (2025-12-11) registra
+  que la Directiva **(UE) 2017/1564** *no obliga* a la entidad autorizada a comprobar si ya existe
+  una versión accesible en el mercado.
+- **Japón: SÍ la exige** — limitó la excepción a los casos en que el formato accesible no se puede
+  obtener comercialmente en condiciones razonables.
+
+⇒ ***!!! **LA MISMA TUBERÍA ES LÍCITA EN LA UE E ILÍCITA EN JAPÓN SIN UNA COMPUERTA DE MERCADO. Y
+la no-portabilidad es UN SOLO BOOLEANO que está PUBLICADO: hay un registro de notificaciones del
+art. 4(4). No se estima — se consulta.*** !!!
+
+📌 **NUEVA REGLA DE FLOTA (§269): cuando un tratado hace una condición OPCIONAL y obliga a
+notificarla, la matriz de portabilidad es un dato público. Buscar el registro ANTES de modelar la
+jurisdicción.** ⚠️ **`desconocido` no es `no exige`:** el ejecutable devuelve `None`, nunca `False`
+(ver `compose/code/p1075-licence-identity`). 🔴 **HUECO: el registro de la OMPI NO se pudo abrir en
+este entorno.** Las dos filas de arriba son **secundarias**, una de ellas oficial de la UE.
+
+### T270 — 🥇 EL DEBER REGIONAL DE EMEA, Y ES EL PRIMERO DE ESTA KB QUE SU PROPIO LEGISLADOR DECLARA **SANO**
+
+**Directiva (UE) 2017/1564** + **Reglamento (UE) 2017/1563**. La Comisión publicó su **evaluación**
+el **2025-12-11** (`SWD(2025) 406`); el documento de acompañamiento del Consejo es **`16776/25`**
+(2025-12-12). Conclusiones: el marco **mejoró el acceso** y **no se detectaron efectos no deseados
+sobre la disponibilidad comercial** de obras accesibles; evitar obligaciones excesivas sobre las
+entidades autorizadas **sigue siendo un objetivo válido**, también en el contexto del EAA.
+
+🥇 **Y el hueco lo registra la Comisión, no yo:** la Directiva **no exige** comprobar si ya existe
+una versión accesible en el mercado, y eso genera **posible fricción con el Acto Europeo de
+Accesibilidad**, que empuja a que el libro nazca accesible. ⚠️ **Hay un paso posterior sin
+resultado: `WK 1978/2026 REV 1` del Consejo (2026-02-06) encarga un ESTUDIO sobre disponibilidad e
+intercambio transfronterizo. No se localizaron sus conclusiones.**
+
+⇒ 🟢 **CONSECUENCIA, Y CONECTA DIRECTAMENTE CON `p1074`: si el EAA consigue que el libro nazca
+accesible, la excepción de Marrakech se usa MENOS. Son dos normas que empujan al mismo sitio por
+vías opuestas —una obliga al editor, la otra exime a la biblioteca— y el cliente europeo las tiene
+las DOS encima.** 📌 **Vender la tubería de Marrakech en EMEA sin mencionar el EAA es vender la
+mitad del problema.**
+
+### T271 — 🔵 NORTH AMERICA: el deber es de PRÁCTICAS INTERNAS, y por eso no deja rastro público
+
+**Marrakesh Treaty Implementation Act, Public Law 115-261** (2018-10-09), que añadió el
+**`17 U.S.C. §121A`** al lado del §121 preexistente. La entidad autorizada debe **establecer y
+seguir sus PROPIAS prácticas**: confirmar que a quien sirve es persona elegible, limitar la
+distribución a personas elegibles y otras entidades autorizadas, y respetar el mercado de la obra.
+
+⇒ 🔴 **Un deber de PRÁCTICAS no produce ningún documento público, así que no hay nada que censar ni
+auditar desde fuera — y por eso `"17 U.S.C. 121"` da `0` repositorios.** ⇒ 🟢 **CONSECUENCIA
+COMERCIAL: en esta región el entregable es un MANUAL DE PRÁCTICAS con su registro de entregas, y lo
+compra el servicio jurídico de la biblioteca.** ⚠️ **NO se localizó ninguna modificación, guía ni
+litigio de 2026 sobre el §121A, ni nada que ate la norma a la NLS. HUECO DECLARADO.**
+⚠️ **Canadá y México no aparecieron en el material de este plano: HUECO, no cobertura.**
+
+### T272 — 🥇 APAC: la región tiene la EXCEPCIÓN y le añade la CONDICIÓN, y eso la saca de la tubería común
+
+- **India**: **primer país en ratificar** el Tratado.
+- **Japón**: adhesión en **2018**; **exige la condición de disponibilidad comercial** (ver `T269`).
+- **Australia**: ratificó en **2015**, enmienda en **2017**; ya tenía excepciones previas, así que
+  —según una presentación de la OMPI— no necesitaba reformar para ratificar.
+- **China**: ratificó en **febrero de 2022**, en vigor **mayo de 2022**. 🔴 **IFLA marca varios
+  puntos de su implementación como *«Unclear»* o *«No»*.**
+
+⇒ 🔴 **Es la región donde una tubería única FALLA, y falla por diseño legal, no por madurez
+técnica.** 📌 **Japón es el caso que obliga a un grafo distinto: hay que consultar el mercado ANTES
+de amparar la copia.**
+
+### T273 — 🔴 LATAM: la región ratificó temprano y las fuentes se CONTRADICEN sobre si implementó
+
+| País | Ratificación | Implementación | Grado de fuente |
+|---|---|---|---|
+| **Argentina** | **2014** o **2015** 🔴 conflicto | **Ley 27.588** (2020), reforma de la ley de propiedad intelectual | secundaria |
+| **Brasil** | **2015** | promulgado **octubre de 2018**; el decreto cubre intercambio transfronterizo e importación | secundaria |
+| **Chile** | **2016** | se apoya en una excepción **PRE-Marrakech** | secundaria |
+| **México** | **2015** | enmienda de implementación **2015** | secundaria |
+
+🔴 **CONFLICTO REGISTRADO Y NO PROMEDIADO: una fuente profesional lista a Brasil, Chile y México
+como «aún no implementado», mientras los dos compendios de bibliotecas (ARL, EIFL) los dan por
+implementados con detalle.** Los compendios son de **2020-2021**, así que el conflicto puede ser de
+ANTIGÜEDAD y no de hecho. **No se resuelve en este pase.**
+
+⚠️ **Y un límite que, si es cierto, mata el caso de negocio regional:** una fuente sostiene que la
+excepción argentina **se limita al territorio** y **no cubre el intercambio transfronterizo**. 🔴
+**Es exactamente lo que el tratado vino a habilitar.** **UNA SOLA FUENTE. Verificar antes de
+proponer un hub regional.**
+
+⇒ 🟢 **CONSECUENCIA: en LATAM el argumento NO es la norma —que existe y es temprana— sino la
+CAPACIDAD: ratificar es gratis y montar la entidad autorizada no.** 📌 **El pitch es el hub: UNA
+entidad autorizada que sirva a varios países, que es justo lo que el tratado permite y lo que la
+duda argentina pone en riesgo.**
+
+### T274 — 🥇🥇 EL HALLAZGO DE MÉTODO DEL PASE, Y CORRIGE UN CANAL QUE ESTA KB USA EN CIENTOS DE FILAS
+
+Esta KB anota cada concesión como **`N B / hash12`** y **nunca escribió la receta**. La recuperé
+**por reproducción**: `veraPDF` `LICENSE.MPL` → **`15.921 B` / `af175b9d96ee`**, exactamente lo que
+anotó `p1074`. ⇒ **La receta es: bytes CRUDOS + `sha256[0:12]` del fichero CRUDO, SIN
+normalización.** Queda escrita en `compose/code/p1075-licence-identity/README.md`.
+
+🔴 **Y ENTONCES MEDÍ QUE ESE PAR NO ES LA IDENTIDAD DE LA CONCESIÓN. Los dos contraejemplos son
+reales:**
+
+- **(a) MISMA concesión, tamaños DISTINTOS.** **`10`** ficheros MIT de **10 dueños**: **`9` tamaños
+  crudos** (`1.064`–`1.090 B`) y **`9` hashes distintos**, que colapsan a **UN** `grant_id`
+  (`7c9b48b52dec`). **Toda la dispersión es la LONGITUD DE LA LÍNEA DE COPYRIGHT**: `ASU CIC`
+  (`1.064`) frente a `Smithsonian OCIO Data Science Lab` (`1.090`). **26 B de nombre, 26 B de
+  dispersión.** ⇒ **El canal heredado habría contado NUEVE concesiones donde hay UNA.**
+- **(b) MISMO tamaño, hash DISTINTO.** `internetarchive/openlibrary` y `ravibellamkonda/a11y-agent`
+  sirven AGPL-3.0 con **EXACTAMENTE `34.523 B`** y hashes distintos (`0d96a4ff68ad` /
+  `8486a10c4393`). **La única diferencia es dónde cae un salto de línea**: *«as published by / the
+  Free Software Foundation»* frente a *«as published / by the Free Software Foundation»*. **Palabras
+  idénticas. Tamaño idéntico. Digest distinto.**
+
+⇒ 🟢🟢 **ESTO CONFIRMA UNA AFIRMACIÓN QUE ESTA KB YA TENÍA ESCRITA Y NUNCA HABÍA PROBADO** —«una
+normalización que conserva saltos de línea no sobrevive a un re-flujo, y el recuento de bytes es
+MÁS robusto que el digest»— **Y LA SUPERA: aquí el recuento tampoco distingue.** 📌 **Encontré el
+espécimen de una regla que la KB sostenía por argumento.**
+
+### T275 — ★★★ LA TAXONOMÍA COMPLETA: **CUATRO causas benignas de divergencia y UNA que decide**
+
+Todas medidas sobre ficheros reales de este plano, y todas ejecutables.
+
+| Causa | Espécimen | Δ | ¿Concede distinto? |
+|---|---|---|---|
+| Línea de titularidad | `10` MIT | hasta `26 B` | **no** |
+| Re-flujo de líneas | `2` AGPL-3.0 | **`0 B`** | **no** |
+| `http` → `https` | `canvas-lms` vs `openlibrary` | `3 B` | **no** |
+| Apéndice presente/ausente | `tesseract` (`11.358 B`) vs `pdf.js` (`10.174 B`) | `1.184 B` | **no** |
+| **AÑADIDO del titular** | **`openedx/edx-platform`** | **`+614 B`** | **SÍ** |
+
+📌 **REGLA (§275): de las cinco causas por las que dos ficheros de la MISMA licencia divergen,
+CUATRO son ruido y UNA decide. El par `(bytes, hash)` las reporta las cinco igual. Por eso
+«hash distinto ⇒ licencia modificada ⇒ descartar» tira cuatro veces de cada cinco.**
+
+### T276 — 🔴🔴 EL FALSO NEGATIVO DE MI PROPIO ORÁCULO, Y HABRÍA COSTADO UNA DECISIÓN DE ARQUITECTURA (`1075-R1`)
+
+La primera versión del normalizador cortaba todo lo que seguía a `END OF TERMS AND CONDITIONS`. Al
+correrla contra los **cuatro** AGPL-3.0 reales del plano dio **el MISMO `grant_id` para los
+cuatro** — incluido `openedx/edx-platform`, que trae **`+614 B` APPENDIDOS** declarando que la
+comunicación entre servicios, **RPC incluido**, *no* es obra derivada.
+
+⇒ ***!!! **EL NORMALIZADOR BORRABA EXACTAMENTE LA CLÁUSULA QUE HACE A OPEN EDX MÁS PERMISIVO QUE SU
+ETIQUETA. Un normalizador que «limpia» la cola de un fichero de licencia es un normalizador que
+puede borrar la concesión extra.*** !!! **Arreglado con `rider()`, que la devuelve y la imprime.**
+
+🔴 **Y un segundo defecto propio (`1075-R2`), un falso POSITIVO:** `^\s*(copyright|\(c\)|©)` marcaba
+como aviso de titularidad una línea de **continuación de la §4 de Apache-2.0** (*«copyright notice
+that is included in or attached to the work»*). Consecuencia doble: **borraba texto de la concesión**
+e **inventaba un titular** —`tesseract` «pertenecía» a *notice that is included in…*—. Arreglado
+exigiendo que un aviso lleve año o `(c)`/`©`. **17/17 invariantes, `exit 0`.**
+
+📌 **CORRER EL ORÁCULO ANTES DE CREERME, Y EXTENDERLO EN LUGAR DE EMPEZAR OTRO.**
+
+### T277 — 🥇 LA IDENTIDAD DEL LICENCIANTE: **un `LICENSE` byte-idéntico es un DETECTOR DE COPIA cuando `fork=false`**
+
+`CUNY-AI-Lab/pdf-accessibility` sirve un `LICENSE` **byte-idéntico** al de
+`ASUCICREPO/PDF_Accessibility`, con titularidad **`Copyright (c) 2025 ASU CIC`**. **`fork=false` en
+los dos.** ASU: creado **2024-09-13**, `112.150 KB`. CUNY: **2026-03-05**, `110.590 KB`.
+
+⇒ 🔴 **El grafo de forks de GitHub NO muestra la dependencia entre dos repos de ~110 MB. Lo único
+que la delata es la identidad byte a byte del fichero de licencia.** ⇒ 🟢 **Quien adopta «la
+herramienta de CUNY» adopta la concesión de ASU, y los arreglos de aguas arriba no van a llegar
+solos.** 📌 **NUEVA REGLA (§277): `fork=false` no significa «independiente». Comparar los ficheros
+de licencia byte a byte antes de tratar dos repos como dos proveedores.**
+
+### T278 — 🔵 Y la identidad por NOMBRE vuelve a fallar, esta vez en el tier de agentes
+
+`svinkle/alt-text-generator` (MIT, `1.069 B`) y `jsugg/alt-text-generator` (MIT, `1.072 B`) son
+**dos repos VIVOS y DISTINTOS con el MISMO nombre**, de dueños distintos, con licencias de tamaño
+distinto y el mismo propósito. 📌 **Confirma por tercera vía la regla de la flota: el identificador
+es `owner/name`, nunca `name`.**
+
+### T279 — 🔴 SERIE DE RUIDO #33: **un tratado que se llama como una CIUDAD es incensable por su propio nombre**
+
+`marrakesh` → **`169` repos**, y el **top-12 por estrellas tiene PRECISIÓN `0 %`**:
+`Bouaskaoun/Aspect-Based-Sentiment-Analysis-of-Marrakesh-hotel-reviews` (`13★`, reseñas de
+hoteles), `AmineAfia/marrakesh` (`11★`, *«Context Engineering for devs»*), dos tutoriales de
+**MICCAI 2024** celebrado *en* Marrakech, un simulador de subastas, un `nodeschool`, un censo de
+población de la ciudad.
+
+📌 **Y es una causa NUEVA para esta KB: no es colisión de subcadena, ni homonimia triple, ni
+vocabulario de programador — es un TOPÓNIMO. El instrumento lleva el nombre del lugar donde se
+firmó, y el lugar tiene más repositorios que el instrumento.** 🟢 **El término limpio es el opuesto
+exacto: `"Marrakesh Treaty"` entre comillas → `0` repos, precisión indefinida pero RUIDO CERO.
+Publicar las DOS cifras: `169` sucio / `0` limpio.**
+
+### T280 — 🔴 SERIE DE RUIDO #34: **`"authorized entity"` lo ocupó el vocabulario de los CONTRATOS INTELIGENTES**
+
+`"authorized entity"` → **`11` repos, precisión `0 %`**. Los once son *blockchain*: capas de
+control de acceso en Clarity y Solidity, emisión de certificados NFT, registros de identidad en
+Aptos y Mandala Chain, verificación de licencias de conducir.
+
+📌 **La causa: «authorized entity» es, a la vez, un término del art. 2(c) de un tratado de la OMPI y
+el nombre habitual del modificador de acceso de un contrato inteligente. El término jurídico perdió
+su propio nombre contra una convención de programación.** ⇒ **Censar por ARTÍCULO + INSTRUMENTO
+(`"Marrakesh Treaty"`, `"2017/1564"`), nunca por el término de arte suelto.**
+
+### T281 — ⚠️ CIFRAS DEL PLANO, CON SU CONFLICTO DECLARADO Y SIN PROMEDIAR
+
+- **Catálogo del ABC Global Book Service**: **más de `1,2 millones` de títulos en `80` idiomas**
+  (recopilación de noviembre de 2026 citando a ActuaLitté) **frente a** *«más de un millón»* que
+  declaran las páginas de 2025 del propio ABC. 🔴 **Dos cifras, no promediadas.**
+- **Entregas**: **`225.000`** ficheros accesibles entregados en **2024**, frente a **`164.000`** en
+  **2023** (fuente: ABC). **`+37 %`**, calculado por mí.
+- **Entidades autorizadas en el servicio**: **`145`** (documento de la OMPI) **frente a `151`** (una
+  página del ABC, traducida automáticamente y sin fecha). 🔴 **Conflicto registrado; las dos son
+  ANTERIORES a las cifras de 2024-2025, así que probablemente las dos están viejas.**
+- **Partes contratantes**: **`105`** (septiembre de 2026) / **`103` partes que cubren `129` países**
+  (marzo de 2026) / IFLA habla de una ratificación **`128`** el **2026-01-27**, en vigor el
+  **2026-04-27**. 🔴 **TRES recuentos que cuentan cosas distintas. No se promedian.**
+- 🔴 **«Menos del `10 %` de las obras publicadas en el mundo incluye prestaciones usables por
+  personas con discapacidad perceptiva»**, atribuido al ABC por un artículo comercial **sin fecha**.
+  **Es la cifra más citada del plano y la que peor sostenida está. NO CITABLE sin verificar.**
+
+### T282 — 🔴 VACÍO DE FUENTE PRIMARIA, **26.ª PASADA CONSECUTIVA DE LA FLOTA — y en este plano el hueco tiene nombre y número**
+
+Sin leer: el **texto consolidado del Tratado de Marrakech** en la OMPI, el **registro de
+notificaciones del art. 4(4)** (que es el que convierte `T269` en un dato operable), la
+**`SWD(2025) 406`** completa, el **`WK 1978/2026 REV 1`** del Consejo, y el texto de
+`17 U.S.C. §121A` en una fuente oficial. Todo lo de arriba es secundario, parte oficial de la UE.
+
+🟢 **Y a diferencia de los pases anteriores, aquí el canal del CÓDIGO no salva nada: `"Marrakesh
+Treaty"` → `0` repos. Nadie ha comiteado este tratado.** 📌 **ESCALAR COMO PETICIÓN DE ENTORNO,
+acumulativa con los pases 29-36: `wipo.int`, `accessiblebooksconsortium.org`, `eur-lex.europa.eu`,
+`data.consilium.europa.eu`, `congress.gov`, `govinfo.gov`, `arl.org`, `repository.ifla.org`.**

@@ -6644,3 +6644,211 @@ Los cinco vértices anteriores medían deberes que empujaban en un sentido: noti
 - 🟢 **Reproducción entre pases, que es lo que separa esta KB de una nota de lectura: `3` valores de `p1073` re-medidos a ciegas y reproducidos EXACTO** (`canvas-lms` `34.520`/`57c8ff33c9c0`, `edx-platform` `35.136`/`e12d78569742`, `kolibri` `1.097`/`3c056b34a476`), más **la primera reproducción EXACTA de un GPL-3.0 entre dos proyectos sin relación** (`moodle` `COPYING.txt` y `chamilo` `LICENSE`: `35.147 B` y el mismo `8ceb4b9ee5ad`).
 - ⚠️ **Colisiones de tamaño MIT DENTRO de un solo pase, confirmando `§297` por tercera vía: `1.068 B` aparece TRES veces con TRES `sha256` distintos** (`pisan-labs/acr-draft` `d6dc3e9441c3`, `aaact-aatia/a11y-req` `47ca196ed86d`, `manoj9788/mcp-axe` `61e3a55325ff`) **y `1.072 B` DOS veces** (`VREAD-corp` `5fab2c589024`, `holmdigital` `24da7435221d`). **El tamaño de un MIT mide la línea de copyright, que es justo la que no concede nada.**
 - 🔵 **Banda MIT de este pase: `1.064` → `1.097` (`14` especímenes).** ECL-2.0 leída entera por primera vez: `11.120 B`/`0688f62d04f1`. CC0-1.0 confirmada en `7.048 B`/`a2010f343487`. Apache-2.0 nuevos: `11.290` (EDITADA), `11.341`, `11.362`; canónico `11.358`/`cfc7749b96f6` confirmado **dos veces más** (`lighthouse`, `oppia`).
+
+## Pase 37 (`p1075`, 2026-12-08) — Recetas del plano de la COPIA EN FORMATO ACCESIBLE, más el oráculo de identidad de concesión EJECUTADO
+
+### 📦 El ejecutable del pase: `compose/code/p1075-licence-identity`
+
+`python3 -I licence_identity.py` → **`17`/`17` invariantes, `exit 0`.** Sólo biblioteca estándar,
+sin red, con **ficheros de licencia REALES** en `fixtures/`. Implementa **P600** y **P603**.
+Trae `constants.tsv` con **`32` filas** de constantes medidas. 📌 **Corre esto antes de creer
+cualquier fila de licencia de este pase.**
+
+### P600 — **LA TUBERÍA DE LA ENTIDAD AUTORIZADA, CON LA COMPUERTA QUE NADIE HA ESCRITO** *(nueva, pase 37 — Global; 4-6 semanas)*
+
+El tier de agentes automatiza **fabricar** la copia y ninguno de los `12` sabe **a quién puede
+dársela** (`T267`, `agents/top.md`). La receta es la mitad que falta, y es la barata.
+
+```
+  [1] IDENTIDAD DE LA OBRA        internetarchive/openlibrary  (AGPL-3.0)  obra/edición/ISBN
+         |                        ⚠️ desplegable, NO empotrable
+         v
+  [2] ¿COMPUERTA DE MERCADO?      licence_identity.needs_market_check(jurisdicción)
+         |                        EU/US -> no   JP -> SÍ   no medido -> None (PARA)
+         v
+  [3] PRODUCCIÓN                  tesseract-ocr/tesseract  (Apache-2.0, 77.831★)
+         |                        ocrmypdf/OCRmyPDF        (MPL-2.0, enlazable)
+         |                        kovidgoyal/calibre       (GPL-3.0 -> SERVICIO, no librería)
+         |                        liblouis/liblouis        (LGPL-2.1 -> braille, ENLAZABLE)
+         v
+  [4] VALIDACIÓN                  w3c/epubcheck (BSD-3)  +  daisy/ace (MIT)
+         |                        veraPDF (opción MPL-2.0) si el entregable es PDF/UA
+         v
+  [5] 🔴 COMPUERTA DE ELEGIBILIDAD  <-- LO QUE NO EXISTE Y SE VENDE
+         |                        art. 4(2)(b): ¿el destinatario es persona beneficiaria?
+         |                        art. 4(2)(c): ¿sólo a beneficiarios y otras entidades autorizadas?
+         |                        art. 5: ¿la jurisdicción de DESTINO es parte del Tratado?
+         v
+  [6] REGISTRO DE ENTREGAS        exigido como PRÁCTICA por 17 U.S.C. §121A en North America
+```
+
+🟢 **Por qué es barata: los pasos `1`-`4` están hechos y suman `210.176★`. Lo que se construye es
+`5` y `6`, que son una tabla, una verificación y una bitácora.** 🔴 **Por qué nadie la ha hecho:
+`"authorized entity"` da `11` repos y los once son *blockchain* (`T280`).**
+
+⚠️ **Frontera de licencia del paso `3`, y decide el empaquetado:** `calibre` es **GPL-3.0** ⇒ se
+invoca como **proceso/servicio**, nunca se enlaza. `ocrmypdf` (**MPL-2.0**) y `liblouis`
+(**LGPL-2.1** por `COPYING.LESSER`) **sí** se enlazan desde código cerrado.
+
+### P601 — **EL GRAFO JAPONÉS: la misma tubería con una consulta de mercado delante** *(nueva, pase 37 — regional, APAC; 1-2 semanas sobre P600)*
+
+El art. 4(4) hace **opcional** la condición de disponibilidad comercial y obliga a **notificarla a
+la OMPI**; **Japón la exige y la UE no** (`T269`).
+
+```
+  ENTRADA: (obra, jurisdicción de destino)
+     |
+     +-- needs_market_check(j) == False  -> P600 paso [3]   (UE, EE. UU.)
+     |
+     +-- needs_market_check(j) == True   -> CONSULTA DE MERCADO  (Japón)
+     |        |  ¿existe edición accesible en condiciones razonables?
+     |        |     SÍ -> 🔴 NO AMPARADO por la excepción: COMPRARLA
+     |        |     NO -> P600 paso [3], y REGISTRAR la consulta como prueba
+     |
+     +-- needs_market_check(j) is None   -> 🔴 PARAR. Leer el registro del art. 4(4).
+```
+
+📌 **La compuerta cambia el GRAFO, no un parámetro: por eso una sola tubería no sirve para EMEA y
+APAC a la vez.** ⚠️ **`None` no es `False`.** El ejecutable lo garantiza con un invariante.
+
+### P602 — **EL HUB REGIONAL LATAM: una entidad autorizada que sirve a varios países** *(nueva, pase 37 — regional, LATAM; 6-8 semanas)*
+
+En LATAM la norma existe y es temprana (Argentina, Brasil, Chile, México ratificaron entre 2014 y
+2016); lo que falta es **capacidad** (`T273`). El art. 5 del Tratado permite que una entidad
+autorizada **exporte** a beneficiarios y entidades de otras partes.
+
+- **Núcleo**: `P600` desplegado **una vez**, con `openlibrary` para resolver la obra.
+- **Por país**: una fila de configuración con (a) ¿exige compuerta de mercado?, (b) ¿permite
+  intercambio transfronterizo?, (c) autoridad de registro de la entidad autorizada.
+- 🔴 **RIESGO QUE HAY QUE VERIFICAR ANTES DE VENDER ESTO, Y ES DE UNA SOLA FUENTE:** una fuente
+  sostiene que la excepción **argentina** se limita al territorio y **no** cubre el intercambio
+  transfronterizo. **Si es cierto, Argentina no puede ser el nodo del hub.** **Verificar contra la
+  Ley 27.588 antes de proponer la sede.**
+
+### P603 — 🛡️ **LA PUERTA DE IDENTIDAD DE CONCESIÓN: cuatro causas de ruido y una que decide** *(nueva, pase 37 — guardarraíl, EJECUTADA, 17/17)*
+
+Sustituye el gesto habitual —«el hash no coincide con el canónico ⇒ licencia modificada ⇒
+descartar»—, que **tira cuatro veces de cada cinco** (`T275`).
+
+```
+  fichero de licencia
+     |
+     v
+  raw_id()  = sha256[0:12] del CRUDO        <- el canal HEREDADO de esta KB; se conserva
+     |                                          porque hay cientos de filas anotadas así
+     v
+  grant_id() = sha256[0:12] de la CONCESIÓN
+     |   normaliza:  líneas de titularidad  (10 MIT -> 1 grant_id)
+     |               re-flujo de líneas     (par AGPL de 34.523 B)
+     |               http:// -> https://    (canvas vs openlibrary, 3 B)
+     |               apéndice de Apache     (tesseract vs pdf.js, 1.184 B)
+     v
+  rider()   = ¿hay AÑADIDO tras END OF TERMS que NO sea el apéndice canónico?
+     |
+     +-- no  -> misma concesión. SEGUIR.
+     +-- sí  -> 🔴 LEERLO. Puede conceder MÁS (openedx: +614 B, exime RPC)
+                           o puede conceder MENOS.
+```
+
+🔴 **Esta puerta FALLÓ DOS VECES contra los ficheros reales antes de pasar** (`1075-R1` falso
+negativo que borraba el añadido de Open edX; `1075-R2` falso positivo que inventaba titulares en
+Apache). **Las dos están arregladas y documentadas en el README.** ⚠️ **Y deja UNA separación
+benigna sin normalizar a propósito:** `calibre` se separa de `liblouis` porque la FSF **movió una
+página** (`/philosophy/why-not-lgpl.html` → `/licenses/`). **No se normalizan rutas de URL: una
+ruta puede apuntar a otra VERSIÓN de licencia.** ⇒ **De `2` ficheros marcados, `1` era un añadido
+real y `1` una mudanza. La puerta no decide: acota a quién mirar.**
+
+### P604 — **EL SERVICIO PROPIETARIO QUE HABLA CON LA LMS, Y LA SALIDA ES OPEN EDX** *(nueva, pase 37 — Global; 2-3 semanas)*
+
+Si el encargo necesita un componente **cerrado** junto a la LMS, la respuesta habitual («ninguna
+AGPL») es **falsa**:
+
+| Plataforma | Etiqueta SPDX | Lo que concede de verdad | ¿Servicio propietario por RPC? |
+|---|---|---|---|
+| `instructure/canvas-lms` | `AGPL-3.0` | AGPL-3.0 **tal cual** | 🔴 **no, sin análisis jurídico** |
+| `openedx/edx-platform` | `AGPL-3.0` | AGPL-3.0 **+ `614 B`** que eximen la comunicación entre servicios, **RPC incluido** | 🟢 **sí** |
+| `moodle/moodle` | `GPL-3.0` | GPL-3.0 | 🟢 sí (la GPL no alcanza al servicio en red) |
+
+📌 **Las dos primeras filas llevan LA MISMA ETIQUETA y no conceden lo mismo. Leer el fichero, no el
+campo.** Ejecutable: `licence_identity.py` sobre los dos `LICENSE`.
+
+### P605 — 🛡️ **LA PUERTA DE LICENCIANTE: `fork=false` no significa «independiente»** *(nueva, pase 37 — guardarraíl)*
+
+```
+  dos repos sospechosamente gemelos
+     |
+     v
+  same_file(LICENSE_A, LICENSE_B)   (raw_id del CRUDO)
+     |
+     +-- distinto -> dos licenciantes. Seguir.
+     +-- IDÉNTICO -> 🔴 leer holder(). Si el titular es el de UNO SOLO,
+                        el otro es una COPIA y GitHub no lo muestra
+                        (CUNY sirve `Copyright (c) 2025 ASU CIC`, fork=false
+                         en los dos, 18 meses de diferencia, ~110 MB cada uno)
+```
+
+⇒ 🟢 **Entregable: citar el `owner/name` del LICENCIANTE en la propuesta, y advertir que los
+arreglos de aguas arriba NO van a llegar solos porque no existe la arista de fork.**
+
+### Pattern 34 — «**En los ocho vértices de esta KB, siete imponen un DEBER y éste concede una LIBERTAD. Y por eso es el único donde el entregable no se puede llamar «cumplimiento»: una libertad no se cumple, se ACREDITA — y quien firma la acreditación no es el responsable de cumplimiento, es el bibliotecario y el abogado.**»
+
+Corolario operativo, que es lo que cambia la propuesta: en los siete vértices anteriores el riesgo
+del cliente es **la sanción por no hacer**. Aquí el riesgo es **perder la excepción por hacerlo
+mal** —entregar a quien no es beneficiario, exportar a un país que no es parte, o amparar una copia
+donde ya existía la edición comercial—. 📌 **El mismo trabajo técnico, vendido como riesgo de
+INFRACCIÓN DE DERECHOS DE AUTOR en lugar de riesgo de multa administrativa. Cambia el comprador,
+el presupuesto y la urgencia.**
+
+## Anti-patterns added 2026-12-08 (pase 37)
+
+- 🔴 **«El hash no coincide con el canónico ⇒ licencia modificada ⇒ descartar.»** Tira cuatro de
+  cada cinco: la titularidad, el re-flujo, el esquema de la URL y el apéndice no conceden nada
+  distinto (`T275`). Usar `P603`.
+- 🔴 **«El tamaño en bytes identifica la licencia.»** Dos AGPL-3.0 de **exactamente `34.523 B`**
+  conceden lo mismo y tienen hashes distintos; **`10` MIT de `9` tamaños** conceden lo mismo.
+  **Ni el tamaño ni el hash identifican.**
+- 🔴🔴 **«Normalizar el fichero de licencia cortando la cola tras `END OF TERMS`.»** Es el defecto
+  que yo mismo cometí (`1075-R1`): borra el añadido de Open edX, que es **la cláusula que decide si
+  puedes poner un servicio propietario al lado**.
+- 🔴 **«AGPL ⇒ no se puede tocar desde un SaaS cerrado.»** Falso para `openedx/edx-platform` por
+  `614 B` que ninguna etiqueta SPDX muestra (`P604`).
+- 🔴 **«liblouis es GPL-3.0, no sirve.»** Sirve **dos** ficheros y la rama **LGPL-2.1** es
+  enlazable. Descartarlo tira la **única pieza irreemplazable** del plano.
+- 🔴 **«`fork=false` ⇒ repositorio independiente.»** `P605`.
+- 🔴 **«`422` de la API de búsqueda ⇒ el repo no existe.»** Cinco repos vivos de este pase
+  devuelven `422`. Cambiar de canal (`git ls-remote`, código de salida).
+- 🔴 **«Vender cumplimiento de Marrakech.»** No hay cumplimiento que vender: es una excepción.
+  Se vende **elegibilidad** y **conservación de la excepción** (`Pattern 34`).
+- 🔴 **«Una sola tubería para las cuatro regiones.»** Japón exige compuerta de mercado y la UE no
+  (`P601`).
+- 🔴 **Censar `marrakesh` sin comillas.** `169` repos, precisión `0 %`: es una **ciudad** (`T279`).
+
+## Method notes added 2026-12-08 (pase 37)
+
+- 🟢 **La receta del canal de licencias de esta KB, recuperada por REPRODUCCIÓN y ahora escrita:**
+  **bytes CRUDOS + `sha256[0:12]` del fichero CRUDO, sin normalización.** Validada contra la
+  constante de `p1074` (`veraPDF` `LICENSE.MPL` = `15.921 B` / `af175b9d96ee`), exacta.
+  **El pase 38 ya no tiene que adivinarla:** está en
+  `compose/code/p1075-licence-identity/README.md`.
+- 🟢 **Canal de metadatos para repos arbitrarios:** `gh api search/repositories -f q='repo:O/N'`
+  devuelve `stargazers_count`, `license.spdx_id`, `archived`, `pushed_at`, `fork`, `created_at` y
+  `size`. ⚠️ **Falla con `422` para algunos repos vivos** (índice incompleto) ⇒ entonces
+  `git ls-remote -h URL >/dev/null 2>&1; e=$?`.
+- 🟢 **Liveness por CÓDIGO DE SALIDA, forma correcta** (`>/dev/null 2>&1; e=$?`, **nunca** tubería a
+  `wc -l`): **`44` URL escritas, `44` vivas, `0` muertas; `3` controles inventados a `128`**; y
+  `daisy/epub-checker` a `128` = **muerto**.
+- 🟢 **`git ls-remote --symref URL HEAD` da la rama por defecto**, y sirve para descartar que un
+  `404` de `raw.githubusercontent.com/.../HEAD/...` sea un alias mal resuelto. **Así se probó que
+  `daisy/obi` (`0`/`15` sondas) no tiene licencia NI README en la raíz**, y que su rama es `master`.
+- 🔴 **`curl -sI` sigue siendo canal muerto: SÉPTIMO pase consecutivo, y el prompt programado lo
+  sigue prescribiendo.** Forma que funciona: `curl -s -o FILE -w '%{http_code}'` — **estado, nunca
+  longitud de cuerpo**.
+- 🟢 **`archived` es un booleano gratis que esta flota ya aprendió a leer, y aquí salvó dos filas:**
+  `readium/readium-js` (`389★`, `archived=true`, `2022`) y `benetech/Diagram` (`archived=true`,
+  `2011`) **habrían entrado por estrellas y por exactitud temática.**
+- 🟢 **Censo por INSTRUMENTO entre comillas, nunca por término de arte suelto:** `"Marrakesh
+  Treaty"` → `0` limpio frente a `marrakesh` → `169` sucio (ratio de ruido **indefinido**, precisión
+  del sucio **`0 %`**). **Publicar las dos cifras.**
+- ⚠️ **Antes de registrar un conflicto de fuentes, preguntar si difieren en el HECHO o en la
+  FECHA.** El conflicto de LATAM (`T273`) puede ser de **antigüedad**: los compendios son de
+  2020-2021. **Registrado como conflicto y marcado como posiblemente temporal, no promediado.**

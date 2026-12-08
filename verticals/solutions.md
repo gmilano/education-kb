@@ -1651,3 +1651,68 @@ Las tres plataformas son **copyleft de red o fuerte**. **El expediente, los info
 - 🥇 **PRIMERA REPRODUCCIÓN EXACTA DE UN GPL-3.0 ENTRE DOS PROYECTOS SIN RELACIÓN: `moodle/moodle` (`COPYING.txt`) y `chamilo/chamilo-lms` (`LICENSE`) dan `35.147 B` Y EL MISMO `sha256` `8ceb4b9ee5ad`.** Dos LMS, dos países, dos equipos, el mismo fichero byte a byte. ⇒ **`35.147`/`8ceb4b9ee5ad` pasa a constante publicable, junto al `35.149`/`3972dc9744f6` que la flota ya tenía.**
 - 🟢 **TRES valores heredados de `p1073` REPRODUCEN EXACTO** medidos por mí sin mirar los suyos primero: `canvas-lms` `34.520`/`57c8ff33c9c0`, `edx-platform` `35.136`/`e12d78569742`, `kolibri` `1.097`/`3c056b34a476`. ⇒ **La práctica de publicar bytes+hash de esta KB es REPRODUCIBLE entre pases, y eso es lo que la separa de una nota de lectura.**
 - 🔵 **ECL-2.0 leída entera por primera vez: `11.120 B` / `0688f62d04f1`.** Se añade a la tabla de la flota, que sólo la tenía como puntero de `748 B`.
+
+## El plano de la COPIA EN FORMATO ACCESIBLE visto desde la plataforma que el cliente YA CORRE: **¿puede la LMS producir y ENTREGAR una copia en formato accesible, y a quién?** — añadido `p1075`
+
+🥇 **EL HALLAZGO DEL TIER VERTICAL, Y ES EL OPUESTO AL DE `p1074`: aquí la plataforma NO es el problema — el problema es que la plataforma no sabe QUIÉN es el beneficiario.** Las tres LMS abiertas ya almacenan el libro de texto, ya lo sirven y ya tienen roles; ninguna tiene el concepto de **«persona beneficiaria»** del art. 3 del Tratado ni de **«entidad autorizada»** del art. 2(c). ⇒ **La copia se puede fabricar dentro de la plataforma y no se puede ACREDITAR dentro de la plataforma.**
+
+| Plataforma | Repo | Licencia (leída byte a byte) | `★` | ¿Sirve al plano? |
+|---|---|---|---|---|
+| **Moodle** | https://github.com/moodle/moodle | **GPL-3.0** · `35.147 B`/`8ceb4b9ee5ad` | `7.693` | 🟢 **La más desplegable.** Guarda el recurso y el rol. 🔴 Copyleft fuerte: **se despliega para el cliente, NO se empotra.** |
+| **Open edX** | https://github.com/openedx/edx-platform | ⚠️ **AGPL-3.0 + AÑADIDO de `614 B`** · `35.136 B`/`e12d78569742` | n/d (índice `422`) | 🟢🟢 **LA SALIDA DEL PLANO.** Su añadido exime la comunicación por RPC ⇒ **un servicio propietario puede hablarle sin contagio.** Ver abajo. |
+| **Canvas LMS** | https://github.com/instructure/canvas-lms | **AGPL-3.0** · `34.520 B`/`57c8ff33c9c0` | `6.941` | 🔴 **AGPL SIN añadido.** Desplegable, **no** empotrable. Último empuje `2026-11-10`. |
+
+**`3` filas reales, `3` con licencia leída, `3` vivas. `0` de `3` conoce al beneficiario del tratado.**
+
+### 🥇🥇 La diferencia que decide la arquitectura entre dos AGPL, y son `614 B`
+
+`canvas-lms` y `edx-platform` llevan **la misma etiqueta SPDX** (`AGPL-3.0`) y **no conceden lo
+mismo**:
+
+- `instructure/canvas-lms` → AGPL-3.0 **tal cual**. Un servicio propietario que la invoque por red
+  entra en el alcance del art. 13 de la AGPL.
+- `openedx/edx-platform` → AGPL-3.0 **más una cláusula añadida** que declara que la comunicación
+  entre servicios, **RPC incluido**, *no* es obra derivada, y que el *Corresponding Source* no
+  incluye el código de los servicios que sólo la sirven.
+
+⇒ ***!!! **SI EL ENCARGO NECESITA QUE UN COMPONENTE PROPIETARIO HABLE CON LA LMS, LA RESPUESTA NO
+ES «NINGUNA AGPL»: ES OPEN EDX. Y la etiqueta SPDX —el campo que casi todo el mundo consulta—
+borra justo la diferencia que lo permite.*** !!!
+
+📌 **Regla: ante DOS plataformas con la misma etiqueta de copyleft, leer los dos ficheros. El que
+pesa más puede ser el más permisivo.** Ejecutable y probado: `compose/code/p1075-licence-identity`.
+
+### 🔴 Lo que NINGUNA de las tres trae, medido y no supuesto
+
+Censo de `gh api search/repositories` del `2026-12-08`:
+
+| Lo que el tratado exige acreditar | Término censado | Repos | En plano |
+|---|---|---|---|
+| Entidad autorizada (art. 2(c)) | `"authorized entity"` | `11` | **`0`** |
+| Persona beneficiaria (art. 3) | `"print disabled"` / `"print disability"` | `8` / `6` | `3` |
+| El propio instrumento | `"Marrakesh Treaty"` | **`0`** | — |
+| La Directiva de la UE | `"2017/1564"` | **`0`** | — |
+
+⇒ 🟢 **CONSECUENCIA COMERCIAL, Y ES LA MÁS BARATA DEL PLANO: la máquina de fabricar ya está
+instalada en casa del cliente (Moodle/Canvas/Open edX + `tesseract` + `ace`), y lo que falta es un
+REGISTRO DE ELEGIBILIDAD y una COMPUERTA DE SALIDA.** No es un motor: es un plugin con una tabla,
+una verificación y un registro de entregas. **Semanas, no trimestres.** Recetas **P600** y **P602**.
+
+### ⚠️ No hay plataforma del plano, y el análogo funcional más cercano es de OTRO OFICIO
+
+**`0` plataformas de «entidad autorizada» en el mundo abierto.** Lo más cercano es
+`internetarchive/openlibrary` (**AGPL-3.0**, `7.007★`), que resuelve **la identidad de la obra**
+(obra ↔ edición ↔ ISBN) — que es el primer campo que un expediente de entidad autorizada necesita
+y el que nadie más da abierto. 🔴 **Pero es AGPL-3.0 sin añadido: desplegable, no empotrable.**
+
+🔵 **El servicio real del plano NO es software libre y conviene decirlo: el *ABC Global Book
+Service* de la OMPI es el intercambio transfronterizo que el tratado habilita, y es un servicio
+centralizado, no un repositorio.** Cifras en `intel/market.md`, con su conflicto declarado.
+
+### ⚠️ HUECOS DECLARADOS de este tier vertical
+
+- **NO se midió** si Moodle, Canvas u Open edX traen exportación a EPUB accesible *validada*
+  (p. ej. pasando `w3c/epubcheck` o `daisy/ace`). Es la comprobación más valiosa que queda abierta.
+- **NO se midió** ninguna LMS de origen APAC o LATAM en este plano.
+- 🔴 **Open edX no da `★` por el `422` del índice de búsqueda.** Está vivo (`git ls-remote` → `0`);
+  **la estrella no se escribe porque no se midió**, no porque sea cero.
