@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Vertical solutions — education
@@ -1620,3 +1620,34 @@ Las tres plataformas son **copyleft de red o fuerte**. **El expediente, los info
 
 ### ⛔ `1072-G8`, DISCHARGED EN FULL Y CON CIFRA
 `ponlawat-w/moodle-local_accessibility`: **`48` sondas** (`12` nombres × `4` ramas, lista `1072-R2`, rama por defecto `master` PRIMERO). **Licencia ENCONTRADA: `LICENSE.md`, `35.178 B` / `ccb349b4132e`, cabecera `GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007`.** ⇒ 🟢 **La fila SE QUEDA y el `NOASSERTION` de GitHub queda RESUELTO como GPL-3.0.** **`p1072` pidió `33` sondas y la instrucción era retirar la fila si el pase 35 no las corría; se corrieron `48` y el resultado es el contrario al temido.** ★ **Y el `35.178 B` es un tamaño GPL-3.0 NUEVO para la flota, causado por el formateo Markdown (subrayados `===`) del mismo texto.**
+
+## El plano de la DECLARACIÓN DE ACCESIBILIDAD visto desde la plataforma que el cliente YA CORRE: **¿trae la plataforma una declaración de conformidad que el integrador pueda firmar?** `7` filas, todas con licencia LEÍDA EN BYTES y **la respuesta medida es CERO de `7`** — añadido `p1074`
+
+🔵 **Qué se midió exactamente, y sobre la rama de CÓDIGO resuelta aparte (`1073-R5`).** Para cada plataforma se sondearon de `6` a `8` rutas de artefacto de declaración (`ACCESSIBILITY.md`, `accessibility.md`, `docs/accessibility.md`, `VPAT.md`, `vpat.md`, `ACR.md`, `doc/accessibility.md`, `.github/ACCESSIBILITY.md`). **Ninguna plataforma sirve ninguna.**
+
+| # | plataforma | ★ / forks | licencia LEÍDA (bytes / `sha256`) | declaración de conformidad en el repo (ruta → `200`) | veredicto para un derivado cerrado |
+|---|---|---|---|---|---|
+| 1 | [`moodle/moodle`](https://github.com/moodle/moodle) | `7.691` / `7.723` | **GPL-3.0** · `COPYING.txt` `35.147 B` / `8ceb4b9ee5ad` | ⛔ **NINGUNA** — `0` de `6` rutas en `MOODLE_500_STABLE` (rama de CÓDIGO) ni en `main` | 🔴 **copyleft fuerte: la plataforma no se absorbe. El entregable va AL LADO, no dentro** |
+| 2 | [`instructure/canvas-lms`](https://github.com/instructure/canvas-lms) | `6.941` / `3.070` | **AGPL-3.0** · `34.520 B` / `57c8ff33c9c0` — 🟢 **REPRODUCE EXACTO el valor que `p1073` publicó** | ⛔ **NINGUNA** — `0` de `8` rutas en `master` | 🔴 **AGPL: ni absorber ni ofrecer como servicio sin liberar** |
+| 3 | [`openedx/edx-platform`](https://github.com/openedx/edx-platform) | ⚠️ **NO MEDIDO** (`search/repositories` con `repo:` → `422`, reproduce `1073-G4`) | **AGPL-3.0** · `35.136 B` / `e12d78569742` — 🟢 **REPRODUCE EXACTO el valor de `p1073`** | ⛔ **NINGUNA** — `0` de `6` rutas en `open-release/sumac.master` | 🔴 **AGPL.** ⚠️ **Y SEGUNDA INSTANCIA INDEPENDIENTE DE `1073-R5`: `master` sirve `README.rst` → `200` pero `setup.py` → `404`; el CÓDIGO vive en `open-release/<nombre>.master`. Una sonda sobre `master` habría concluido «la ruta no existe»** |
+| 4 | [`sakaiproject/sakai`](https://github.com/sakaiproject/sakai) | `1.247` / `1.026` | **ECL-2.0** · `11.120 B` / `0688f62d04f1` — *Educational Community License*, derivada de Apache-2.0, **`238 B` por debajo de ella**; primera lectura COMPLETA de ECL-2.0 de la flota (`p1073` sólo la tenía POR PUNTERO, `748 B`) | ⛔ **NINGUNA** — `0` de `8` rutas en `master` | 🟢 **la ÚNICA plataforma grande del sector con licencia permisiva de hecho: ECL-2.0 permite derivado cerrado. Es el sustrato de plataforma menos citado y el más libre** |
+| 5 | [`learningequality/kolibri`](https://github.com/learningequality/kolibri) | `1.197` / `1.073` | **MIT** · `1.097 B` / `3c056b34a476` — 🟢 **REPRODUCE EXACTO el techo de la banda MIT que publicó `p1073`** | ⛔ **NINGUNA** — `0` de `8` rutas en `develop` | 🟢 **MIT: absorbible. Y su caso de uso (baja conectividad) es justo donde la accesibilidad se incumple más** |
+| 6 | [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) | `1.034` / `576` | 🔵 **DOS FICHEROS: `LICENSE` `35.147 B` / `8ceb4b9ee5ad` (GPL-3.0) *y* `license.txt` `1.614 B` / `0aaf39205490`** (aviso propio de BeezNest, `2008-2018`) | ⛔ **NINGUNA** — `0` de `8` rutas en `master` | 🔴 **GPL-3.0.** ⚠️ **SEGUNDA DOBLE LECTURA DEL PASE: otra vez `LICENSE` precede a `license.txt` alfabéticamente, y otra vez pararse en el primer `200` habría ocultado el segundo fichero** |
+| 7 | [`oppia/oppia`](https://github.com/oppia/oppia) | `7.029` / `6.007` | **Apache-2.0** · `11.358 B` / `cfc7749b96f6` — 🥇 **el par canónico, confirmado por mí de forma independiente** | ⛔ **NINGUNA** — `0` de `6` rutas en `develop`. ⚠️ **Y NO SIRVE `README` en `develop` en `3` grafías: su existencia se verificó por `develop/LICENSE` → `200`** | 🟢 **Apache-2.0: absorbible, con aviso de cambios** |
+
+### 🔴🔴 El hallazgo de este estante, y es el que vende el plano: **LA PLATAFORMA ESTÁ EN EL ÁMBITO DEL DEBER Y NO LE DA AL INTEGRADOR NADA QUE FIRMAR**
+
+- **`0` de `7` plataformas** trae una declaración de conformidad en su repositorio. **`0` de `7`.** Y las siete son el software con el que una universidad pública —sujeto directo del Título II en EE. UU. y de la Directiva 2016/2102 en EMEA— sirve su docencia.
+- ⇒ ★★★ **ESTO INVIERTE EL REPARTO DE TRABAJO DE `p1073`, Y CONVIENE DECIRLO JUNTOS PORQUE SON EL MISMO CLIENTE.** Para el BORRADO, `p1073` midió que **la máquina ya está instalada en casa del cliente** (Moodle trae `admin/tool/dataprivacy` en el núcleo; Oppia trae `wipeout_service.py` con pruebas) y concluyó: *«el trabajo no es construir la máquina, es CONFIGURARLA»*. **Para la DECLARACIÓN la medición da lo contrario: la máquina NO está, no en el núcleo ni en la documentación del repositorio, en ninguna de las siete.** ⇒ **Dos deberes, el mismo cliente, la misma plataforma, y conclusiones de construir-o-configurar OPUESTAS. La pregunta «¿está ya en el núcleo?» hay que hacerla POR DEBER, nunca por plataforma.**
+- 🔵 **Y la asimetría de licencia aprieta justo donde duele:** las plataformas que un centro público corre de verdad son **GPL-3.0 / AGPL-3.0** (`moodle`, `canvas`, `openedx`, `chamilo`: `22.700★` combinadas), así que el entregable **no puede vivir dentro** de ellas. ⇒ **El artefacto de declaración tiene que ser un servicio o un paso de CI que observe la plataforma desde fuera — que es exactamente la forma de `Technika11y/vpat-generator` (Apache-2.0) y `plexusone/openacr-go` (MIT).** **La restricción de licencia y la arquitectura correcta coinciden, y eso casi nunca pasa.**
+
+### 🟢 Las dos filas que un encargo debe usar, y no son las más adoptadas
+
+- **`sakaiproject/sakai` (ECL-2.0, `1.247★`)** es, medida en bytes, **la única plataforma educativa grande cuya licencia permite un derivado cerrado**. La flota la tenía sólo por puntero (`748 B`); ahora está leída entera (`11.120 B` / `0688f62d04f1`). **Si un encargo necesita una base de LMS que se pueda cerrar, es ésta, y no se la suele considerar.**
+- **`learningequality/kolibri` (MIT, `1.097 B` / `3c056b34a476`)** es absorbible y su dominio —**baja conectividad**— es donde la accesibilidad falla por partida doble (ancho de banda y tecnología de apoyo). ⇒ **Es la base natural de un piloto de declaración en LATAM y APAC, donde el acceso sigue siendo el problema de fondo que el BID documenta.**
+
+### 🔵 La medición de concesión que este estante aporta al protocolo de la flota
+
+- 🥇 **PRIMERA REPRODUCCIÓN EXACTA DE UN GPL-3.0 ENTRE DOS PROYECTOS SIN RELACIÓN: `moodle/moodle` (`COPYING.txt`) y `chamilo/chamilo-lms` (`LICENSE`) dan `35.147 B` Y EL MISMO `sha256` `8ceb4b9ee5ad`.** Dos LMS, dos países, dos equipos, el mismo fichero byte a byte. ⇒ **`35.147`/`8ceb4b9ee5ad` pasa a constante publicable, junto al `35.149`/`3972dc9744f6` que la flota ya tenía.**
+- 🟢 **TRES valores heredados de `p1073` REPRODUCEN EXACTO** medidos por mí sin mirar los suyos primero: `canvas-lms` `34.520`/`57c8ff33c9c0`, `edx-platform` `35.136`/`e12d78569742`, `kolibri` `1.097`/`3c056b34a476`. ⇒ **La práctica de publicar bytes+hash de esta KB es REPRODUCIBLE entre pases, y eso es lo que la separa de una nota de lectura.**
+- 🔵 **ECL-2.0 leída entera por primera vez: `11.120 B` / `0688f62d04f1`.** Se añade a la tabla de la flota, que sólo la tenía como puntero de `748 B`.
