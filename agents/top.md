@@ -2661,3 +2661,74 @@ decide si esa copia puede salir, y hacia qué país. Receta **P600**.
   `Muneebwasikhan/a11y-agent`). Vivos y recientes; **inservibles por falta de concesión, no por
   calidad**.
 - ⚠️ **NO se midió** si alguno de los doce corre dentro de Moodle, Canvas u Open edX. Pendiente.
+
+## El tier de agentes de la ATESTACIÓN DE LA CREDENCIAL ACADÉMICA: **`24` filas reales, `22` con licencia LEÍDA BYTE A BYTE, `2` con AUSENCIA PROBADA con `19` sondas cada una, y el desequilibrio NO está en la calidad sino en el LADO DEL DEBER** — añadido `p1076`
+
+> **Ordenado por el LADO DEL DEBER y luego por estrellas, porque en este plano el lado
+> decide:** el deber europeo que entra en vigor el **2026-12-24** obliga a **ACEPTAR** una
+> credencial, no a emitirla, y el tier está construido para **EMITIR**. En la propia
+> organización de la Comisión Europea la razón es `590★` de emisor contra `132★` de
+> verificador — **`4,47:1`**.
+
+🔴🔴 **EL CERO QUE DEFINE EL PLANO, Y NO ES UN CERO DE CAPACIDAD: `1` de los `24` nombra
+el instrumento que obliga.** `"2024/1183"` → **`1` repo en todo GitHub**
+(`L3-iGrant/eudi-wallet-compliance`, `1★`), y `"eIDAS" diploma` → **`1`**, de
+**`2018-09-11`** y sin licencia, es decir anterior a eIDAS 2. El tier sabe hacer
+credenciales verificables; **no sabe que el 24 de diciembre alguien tiene que aceptarlas.**
+
+### El lado que el deber OBLIGA: VERIFICAR / aceptar la credencial
+
+| Agente | Repo | Licencia (leída) | ★ | Papel y qué le falta |
+|---|---|---|---|---|
+| EUDI Verifier Endpoint | https://github.com/eu-digital-identity-wallet/eudi-srv-verifier-endpoint | Apache-2.0 `9.425 B`/`30251107b551` | 68 | **El verificador de referencia de la UE.** `push 2026-12-08`. ⚠️ Estaba en `eudi-srv-web-verifier-endpoint-23220-4-kt`: **renombrado**, mismo `HEAD 545d3c743586` |
+| EUDI Web Verifier | https://github.com/eu-digital-identity-wallet/eudi-web-verifier | Apache-2.0 | 38 | Front del verificador. `push 2026-12-08` |
+| EUDI Multiplatform Verifier UI | https://github.com/eu-digital-identity-wallet/eudi-app-multiplatform-verifier-ui | **EUPL-1.2** `13.961 B`/`7fe97aa18fcf` | 16 | 🔴 **COPYLEFT**: es app, no librería. No se cierra en un producto propietario |
+| EUDI Android Verifier Core | https://github.com/eu-digital-identity-wallet/eudi-lib-android-verifier-core | Apache-2.0 | 5 | ⚠️ `push 2026-07-30`: **el más quieto del lado que obliga** |
+| Blockcerts verifier | https://github.com/blockchain-certificates/cert-verifier-js | MIT `1.067 B`/`6ff9a4636560` | 114 | Verifica credenciales académicas. Titular literal `Blockcerts`. `push 2026-12-08` |
+| OA Verify | https://github.com/Open-Attestation/oa-verify | Apache-2.0 | 7 | 🔴 **`archived=true`**. Es el verificador del sistema **nacional** de Singapur |
+| EUDI wallet compliance | https://github.com/L3-iGrant/eudi-wallet-compliance | Apache-2.0 **VARIANTE** `11.289 B`/`ad44693fcd3e` | 1 | 🥇 **EL ÚNICO REPO DEL MUNDO QUE NOMBRA EL REGLAMENTO.** Autodiagnóstico de conformidad. 🔴 Y su licencia está EDITADA (ver abajo) |
+
+**Suma del lado que obliga: `249★` en `7` filas.** Una de las siete está **archivada** y
+otra sirve una Apache-2.0 **modificada en sus cláusulas operativas**.
+
+### El lado que el deber NO obliga: EMITIR / portar la credencial
+
+| Agente | Repo | Licencia (leída) | ★ | Papel |
+|---|---|---|---|---|
+| ACA-Py | https://github.com/openwallet-foundation/acapy | Apache-2.0 `11.402 B`/`177aa43a6265` | 495 | El agente de credenciales más adoptado. Titular **Province of British Columbia**. ⚠️ Estaba en `hyperledger/aries-cloudagent-python` |
+| Blockcerts cert-issuer | https://github.com/blockchain-certificates/cert-issuer | MIT `1.096 B`/`06d87bf42a0a` | 429 | **La imprenta de diplomas del mundo abierto.** Titular `Media Lab Learning Initiative`. 🔴 `blockcerts/cert-issuer` es un **404** |
+| Credo-TS | https://github.com/digital-credential-frameworks/credo-ts | Apache-2.0 `11.606 B`/`3821bd64c075` | 364 | Marco de agentes TS. ⚠️ **Ha cambiado de dueño DOS veces** |
+| walt.id identity | https://github.com/walt-id/waltid-identity | Apache-2.0 `11.357 B`/`c71d239df917` | 332 | Emisor + verificador + wallet. 🟢 **Reproduce la constante Apache de `p1073`** |
+| EUDI Wallet (Android) | https://github.com/eu-digital-identity-wallet/eudi-app-android-wallet-ui | **EUPL-1.2** `13.961 B`/`7fe97aa18fcf` | 245 | La app de referencia. 🔴 Copyleft **con BOM de UTF-8** |
+| Bifold Wallet | https://github.com/digital-credential-frameworks/bifold-wallet | Apache-2.0 | 203 | Wallet de titular sobre Credo |
+| Procivis One Core | https://github.com/procivis/one-core | Apache-2.0 `11.340 B`/`d3685c06c1d8` | 163 | Pila completa. Titular `Procivis AG` |
+| Procivis One Wallet | https://github.com/procivis/one-wallet | Apache-2.0 | 153 | Wallet Apache-2.0 — alternativa **no copyleft** a la app de la UE |
+| EUDI Wallet (iOS) | https://github.com/eu-digital-identity-wallet/eudi-app-ios-wallet-ui | **EUPL-1.2** `13.961 B`/`7fe97aa18fcf` | 93 | Byte-idéntica a la Android |
+| Identus Cloud Agent | https://github.com/hyperledger-identus/cloud-agent | Apache-2.0 | 96 | Agente de credenciales |
+| Learner Credential Wallet | https://github.com/digitalcredentials/learner-credential-wallet | MIT `1.092 B`/`1032f65dd2f6` | 91 | 🥇 **Del MIT Digital Credentials Consortium: el único wallet escrito PARA educación** |
+| CREDEBL | https://github.com/credebl/platform | Apache-2.0 `11.380 B`/`080a73226bf8` | 75 | Plataforma de credenciales |
+| Sphereon SSI-SDK | https://github.com/sphereon-opensource/SSI-SDK | Apache-2.0 | 75 | SDK. ⚠️ `push 2026-07-03` |
+| Open Attestation | https://github.com/Open-Attestation/open-attestation | Apache-2.0 `11.370 B`/`3a932454c909` | 64 | 🔴🔴 **`archived=true`, `push 2025-03-04`.** Titular `Government Technology Agency` (SG) |
+| OpenCerts (web) | https://github.com/OpenCerts/opencerts-website | Apache-2.0 | 24 | 🥇 **El sistema NACIONAL de certificados académicos de Singapur.** `push 2026-12-07` |
+| OpenCerts (schema) | https://github.com/OpenCerts/open-certificate | Apache-2.0 | 37 | Esquema del certificado. `push 2026-11-20` |
+| Sunbird RC | https://github.com/Sunbird-RC/sunbird-rc-core | MIT `1.182 B`/`8686530ab5c7` | 28 | Registro de credenciales. Titular `International Institute of Information Technology` (India) |
+| ELMO schemas | https://github.com/emrex-eu/elmo-schemas | 🔴 **DOBLE**: MIT `1.061 B` **+ EUPL-1.2** `13.793 B` | 15 | 🥇 **El esquema del intercambio europeo de expedientes.** GitHub dice sólo MIT |
+| Koski → EDC | https://github.com/FindyFi/koski2edc | Apache-2.0 `11.350 B`/`3d4e754b1811` | 0 | Convierte el expediente nacional finlandés a European Digital Credentials. Titular `Findynet Cooperative` |
+| PHP European Learning Model | https://github.com/ild-thl/php-european-learning-model | GPL-3.0 | 0 | 🔴 Copyleft fuerte. Construye y valida el European Learning Model |
+| APAAR-SETU | https://github.com/DD1370/APAAR-SETU | **NINGUNA** | 0 | Ciclo académico integrado con DigiLocker (India). **Inservible por falta de concesión** |
+| Pramaan APAAR Student Hub | https://github.com/Lakshya-16/Pramaan-APAAR-Student-Hub | **NINGUNA** | 0 | ABC/APAAR verificable criptográficamente. `push 2026-12-07` |
+| Open Badges spec | https://github.com/1EdTech/openbadges-specification | 🔴 **SIN FICHERO** (19 sondas) | 206 | **El estándar fundacional de la insignia educativa, y no concede nada por escrito** |
+| e-Diploma Supplement (eIDAS) | https://github.com/uaegean-i4mLab/e-Diploma-Supplement-Service-web-app | **NINGUNA** | 0 | ⚠️ El ÚNICO repo que une `eIDAS` y `diploma`, y es de **`2018-09-11`**: anterior a eIDAS 2 |
+
+### Lo que este tier NO tiene, dicho como medición
+
+- 🔴 **`0` de los `24` implementa el art. 5f(2)**, que es el que obliga a las partes
+  usuarias privadas de los sectores listados a aceptar el wallet desde **2027-12-24**.
+- 🔴 **`0` de los `24` emite en el formato que exige la ÚNICA jurisdicción con deber de
+  EMISIÓN en vigor.** Brasil pide **XML + XAdES + certificado ICP-Brasil A3 o superior**;
+  el censo da `"diploma digital" XAdES` → **`0`**, `"ICP-Brasil" diploma` → **`0`**,
+  `XAdES diploma` → **`0`**, `"Portaria 554"` → **`0`**. **Cuatro ceros limpios.**
+- ⚠️ **NO se midió** si alguno de los `24` corre dentro de Moodle, Canvas u Open edX
+  como módulo instalable. Se midió sólo el rastro en el código de las LMS (ver
+  `verticals/solutions.md`).
+- ⚠️ **NO se midió** ninguna pieza de origen africano ni de Oriente Medio en este plano.

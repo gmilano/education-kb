@@ -1716,3 +1716,47 @@ centralizado, no un repositorio.** Cifras en `intel/market.md`, con su conflicto
 - **NO se midió** ninguna LMS de origen APAC o LATAM en este plano.
 - 🔴 **Open edX no da `★` por el `422` del índice de búsqueda.** Está vivo (`git ls-remote` → `0`);
   **la estrella no se escribe porque no se midió**, no porque sea cero.
+
+## El plano de la ATESTACIÓN DE LA CREDENCIAL ACADÉMICA visto desde la plataforma que el cliente YA CORRE: **¿puede la LMS emitir un título verificable, y puede ACEPTAR uno?** `7` filas, y la respuesta medida por RASTRO DE CÓDIGO es que **sólo UNA de las tres grandes sabe algo del asunto** — añadido `p1076`
+
+> **Medido por `gh api search/code` contra el repositorio real, NO por prosa de
+> vendedor.** ⚠️ **Y con un límite declarado antes del resultado: `0` resultados en
+> búsqueda de código puede significar «no indexado para ese repo», no «ausente». Por eso
+> abajo se publica el CONTRASTE entre repos con la MISMA forma de consulta, que es lo
+> único que esta medición soporta.**
+
+| Plataforma | Repo | Licencia | `openbadges` | `verifiable` | `eidas` | Veredicto |
+|---|---|---|---|---|---|---|
+| Moodle | https://github.com/moodle/moodle | GPL-3.0 `35.147 B`/`8ceb4b9ee5ad` (anclada `p1075`) | **5** | **12** | **5** | 🥇 **La ÚNICA de las tres con rastro, y la única que menciona `eidas`** |
+| Canvas LMS | https://github.com/instructure/canvas-lms | AGPL-3.0 `34.520 B`/`57c8ff33c9c0` (anclada `p1075`) | **0** | n/m | n/m | 🔴 Cero con la misma forma de consulta |
+| Open edX | https://github.com/openedx/edx-platform | AGPL-3.0 **+ AÑADIDO** `35.136 B`/`e12d78569742` | **0** | n/m | n/m | 🔴 Cero. 🟢 Pero su añadido de red lo hace **más permisivo que su etiqueta** |
+| Frappe Education | https://github.com/frappe/education | NOASSERTION (no leída) | n/m | n/m | n/m | ERP educativo; licencia **sin leer**, no se recomienda hasta leerla |
+| OpenCerts | https://github.com/OpenCerts/opencerts-website | Apache-2.0 | — | — | — | 🥇 Sistema **nacional** (Singapur). 🔴 **Su motor está archivado** |
+| Sunbird RC | https://github.com/Sunbird-RC/sunbird-rc-core | MIT `1.182 B`/`8686530ab5c7` | — | — | — | Registro de credenciales, origen India |
+| NL Wallet | https://github.com/MinBZK/nl-wallet | REUSE: EUPL + CC0 + `non-free` | — | — | — | Wallet **estatal**; el lado del TITULAR, no de la LMS |
+
+⇒ ***!!! **LA PLATAFORMA QUE EL CLIENTE EUROPEO YA CORRE NO PUEDE ACEPTAR UNA CREDENCIAL
+EL 24 DE DICIEMBRE, Y LA QUE MÁS CERCA ESTÁ ES LA COPYLEFT FUERTE. Moodle es GPL-3.0 y
+Canvas y Open edX son AGPL-3.0: en las tres, el integrador ENTREGA el módulo al cliente
+y NO lo incorpora a un SaaS propietario. En este plano no hay una sola LMS permisiva.*** !!!
+
+📌 **Y eso invierte la conclusión comercial respecto de `p1074`.** Allí el entregable era
+una declaración que el integrador podía firmar. **Aquí el entregable es un módulo
+copyleft dentro de la plataforma del cliente**, así que el modelo de negocio no es
+licencia: es **implantación y operación**. Dígase antes de la propuesta.
+
+### El hueco de plataforma, dicho como medición
+
+- 🔴 **`0` de las tres grandes LMS trae un verificador de wallet.** El deber del
+  **2026-12-24** recae sobre el **organismo del sector público** —la universidad pública
+  es uno— y lo que tiene que hacer es **ACEPTAR**. Ninguna de las tres sabe hacerlo.
+- 🟢 **El remediador existe, es permisivo y está vivo:**
+  `eu-digital-identity-wallet/eudi-srv-verifier-endpoint` (Apache-2.0, `push 2026-12-08`)
+  más `eudi-web-verifier` (Apache-2.0). **Se despliega AL LADO de la LMS, no dentro**, y
+  así el copyleft de la LMS no contamina nada. Receta `P606`.
+- ⚠️ **`badges repo:moodle/moodle path:badges` → `0`**, lo cual contradice el `5` de
+  `openbadges` en el mismo repo. 📌 **El cualificador `path:` NO es fiable en este canal;
+  no se concluya ausencia de un directorio a partir de él.** Se publica el fallo porque
+  es un instrumento que otro pase usaría a ciegas.
+- ⚠️ **NO se midió** ninguna LMS de origen LATAM, y es la región con el único deber de
+  emisión en vigor.

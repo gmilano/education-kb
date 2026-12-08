@@ -6852,3 +6852,217 @@ el presupuesto y la urgencia.**
 - ⚠️ **Antes de registrar un conflicto de fuentes, preguntar si difieren en el HECHO o en la
   FECHA.** El conflicto de LATAM (`T273`) puede ser de **antigüedad**: los compendios son de
   2020-2021. **Registrado como conflicto y marcado como posiblemente temporal, no promediado.**
+
+## Pase 38 (`p1076`, 2026-12-08) — Recetas del plano de la ATESTACIÓN DE LA CREDENCIAL ACADÉMICA, más el oráculo de concesión CORREGIDO POR SU PROPIO USO
+
+### 📦 El ejecutable del pase: `compose/code/p1076-grant-oracle-v2`
+
+`python3 -I grant_oracle_v2.py` → **25/25 invariantes, `exit 0`**, más `8`
+comprobaciones sobre los `24` ficheros de licencia reales del plano. **Extiende** el
+`licence_identity.py` de `p1075` (lo importa, no lo copia) y corrige los **tres falsos
+positivos** que el oráculo heredado produjo al aplicarse a este plano. `constants.tsv`
+trae `grant_v1` **y** `grant_v2` en columnas separadas porque la KB tiene cientos de
+filas escritas con las de `p1075`.
+
+### P606 — **EL VERIFICADOR AL LADO DE LA LMS, QUE ES LA MITAD QUE LA LEY PIDE Y EL TIER NO CONSTRUYÓ** *(nueva, pase 38 — EMEA; 3-5 semanas)*
+
+**El problema, dicho en una línea:** desde el **2026-12-24** un organismo del sector
+público —una universidad pública lo es— debe **ACEPTAR** el EUDI Wallet, y ninguna de las
+tres grandes LMS sabe hacerlo (`openbadge` → `0` en Canvas, `badge` → `0` en Open edX).
+
+**Las piezas, todas verificadas vivas el 2026-12-08:**
+
+| Pieza | Repo | Licencia | Papel |
+|---|---|---|---|
+| Verificador | https://github.com/eu-digital-identity-wallet/eudi-srv-verifier-endpoint | Apache-2.0 `9.425 B` | Recibe y valida la presentación |
+| Front del verificador | https://github.com/eu-digital-identity-wallet/eudi-web-verifier | Apache-2.0 | Pantalla de verificación |
+| OpenID4VP (JVM) | https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt | Apache-2.0 | El protocolo de presentación |
+| SD-JWT (JVM) | https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-sdjwt-kt | Apache-2.0 `9.425 B` | Divulgación selectiva |
+| Validador de confianza | https://github.com/eu-digital-identity-wallet/eudi-srv-trust-validator | Apache-2.0 | Lista de confianza |
+| Autodiagnóstico | https://github.com/L3-iGrant/eudi-wallet-compliance | Apache-2.0 **VARIANTE** | Conformidad con 2024/1183 |
+
+**El cableado, y el orden importa:**
+
+```
+  Wallet del estudiante (EUPL-1.2, o uno propio sobre las librerías Apache)
+            │  OpenID4VP + SD-JWT
+            ▼
+  eudi-srv-verifier-endpoint  ◄── eudi-srv-trust-validator (lista de confianza)
+            │  resultado firmado
+            ▼
+  Adaptador propietario (TUYO)  ──►  Moodle / Canvas / Open edX
+            │                         vía webservice, NO como plugin
+            ▼
+  eudi-web-verifier  (pantalla para el funcionario)
+```
+
+🛡️ **LA DECISIÓN DE ARQUITECTURA, Y ES LA RAZÓN DE SER DE LA RECETA: el verificador va
+AL LADO, nunca DENTRO.** Las tres LMS son copyleft fuerte (Moodle GPL-3.0, Canvas y Open
+edX AGPL-3.0). Un plugin dentro del árbol de la LMS arrastra la obligación; un **servicio
+separado que habla por webservice** no. 🟢 **Y las piezas del verificador son
+Apache-2.0**, así que el adaptador puede ser propietario.
+
+⚠️ **NO uses `eudi-app-multiplatform-verifier-ui` (`EUPL-1.2`) como base de un producto
+cerrado**: es app, es recíproca, y es la trampa del plano. Para la pantalla, parte de
+`eudi-web-verifier` (Apache-2.0).
+
+⚠️ **Y antes de prometer plazos:** `eudi-lib-jvm-presentation-exchange-kt` está
+**ARCHIVADO** (igual que su gemelo iOS). Averigua dónde se absorbió **antes** de
+estimar, no después.
+
+### P607 — **EL EMISOR BRASILEÑO, QUE ES EL ÚNICO DEBER DE EMISIÓN EN VIGOR Y NO TIENE OFERTA ABIERTA** *(nueva, pase 38 — regional, LATAM; 8-12 semanas)*
+
+**Por qué es la receta más valiosa del pase:** desde **2025-07-01** las instituciones del
+Sistema Federal de Ensino brasileño emiten el diploma de grado **sólo en digital**
+(Portaria MEC 70/2025, sobre 330/2018 y 554/2019), en **XML con firma XAdES** y
+certificado **ICP-Brasil A3 o superior**. Y el censo da **cuatro ceros**:
+`"diploma digital" XAdES` → `0`, `"ICP-Brasil" diploma` → `0`, `XAdES diploma` → `0`,
+`"Portaria 554"` → `0`.
+
+⇒ **No hay nada que forkear. Hay que construirlo, y eso es exactamente el encargo.**
+
+| Pieza | Repo / norma | Licencia | Papel |
+|---|---|---|---|
+| Modelo de datos | Portaria MEC 554/2019 (XSD del MEC) | norma | **NO está en GitHub** — hay que obtenerlo del MEC |
+| Firma XAdES | biblioteca XAdES del ecosistema Java/‌.NET | según elección | **La pieza que ningún repo del plano trae** |
+| Registro y custodia | https://github.com/Sunbird-RC/sunbird-rc-core | MIT `1.182 B` | Registro de credenciales reutilizable |
+| Verificación pública | https://github.com/blockchain-certificates/cert-verifier-js | MIT `1.067 B` | Verificador adaptable |
+
+🔴 **Lo que NO se puede reutilizar, y dígase en la propuesta:** las `2.387★` del plano
+hablan **W3C VC + SD-JWT + OpenID4VP**. Brasil pide **XML + XAdES + ICP-Brasil**. **No
+son el mismo problema con otro envoltorio: son otra familia criptográfica.** Un
+«ya tenemos la base, la adaptamos» es falso aquí.
+
+📌 **El comprador no es el responsable de cumplimiento: es la SECRETARÍA ACADÉMICA, que
+es quien registra el diploma y responde del acto.**
+
+### P608 — **EL EXPEDIENTE QUE CRUZA LA FRONTERA: EMREX/ELMO, Y SU MITAD COPYLEFT OCULTA** *(nueva, pase 38 — EMEA; 4-6 semanas)*
+
+| Pieza | Repo | Licencia leída | Papel |
+|---|---|---|---|
+| Esquema del expediente | https://github.com/emrex-eu/elmo-schemas | 🔴 **MIT `1.061 B` + EUPL-1.2 `13.793 B`** | El formato europeo de expediente |
+| Modelo europeo (PHP) | https://github.com/ild-thl/php-european-learning-model | 🔴 **GPL-3.0** | Construye y valida el European Learning Model |
+| Conversor nacional → EDC | https://github.com/FindyFi/koski2edc | Apache-2.0 `11.350 B` | **El patrón a copiar**: expediente nacional → EDC |
+
+🛡️ **LEE LAS DOS LICENCIAS DE `elmo-schemas` ANTES DE DISEÑAR.** GitHub reporta **MIT**;
+el repo **también** sirve una **EUPL-1.2** que concede idéntico a la de la Comisión
+(`b265314fe092`). Si la EUPL gobierna, el esquema es **recíproco** y la decisión de
+empaquetado cambia. **Pregúntalo por `issue` antes de escribir código**, no después.
+
+🟢 **`koski2edc` es el ejemplar a imitar y vale más que su `0★`:** demuestra el patrón
+completo —expediente nacional (Koski, Finlandia) a European Digital Credentials— en
+Apache-2.0 y con titular identificado (`Findynet Cooperative`). **La adopción no mide la
+utilidad de una plantilla.**
+
+### P609 — 🛡️ **LA PUERTA DE IDENTIDAD DE REPOSITORIO: `exit=0` + `422` SIGNIFICA RENOMBRADO** *(nueva, pase 38 — guardarraíl, EJECUTADA)*
+
+**El detector, y es gratis:**
+
+```bash
+git ls-remote -h "https://github.com/$R" >/dev/null 2>&1; live=$?   # NUNCA con | wc -l
+gh api -X GET search/repositories -f q="repo:$R" --jq '.total_count' 2>/dev/null
+# live=0 y la búsqueda da 422  =>  EL REPO EXISTE Y SE LLAMA DE OTRA MANERA
+```
+
+**Probado byte a byte:** `eudi-srv-web-verifier-endpoint-23220-4-kt` y
+`eudi-srv-verifier-endpoint` comparten `HEAD 545d3c743586c3d09a98a493b010a4c1ba238f45`.
+
+**Y los cuatro casos que encontró este pase son TRASPASOS DE DUEÑO, no simples
+renombrados:**
+
+| Nombre citado en la literatura | Dueño y nombre REALES hoy | ★ |
+|---|---|---|
+| `hyperledger/aries-cloudagent-python` | `openwallet-foundation/acapy` | 495 |
+| `openwallet-foundation/credo-ts` | `digital-credential-frameworks/credo-ts` (**segundo** traspaso) | 364 |
+| `GovTechSG/open-attestation` | `Open-Attestation/open-attestation` | 64 |
+| `eu-digital-identity-wallet/eudi-srv-web-verifier-endpoint-23220-4-kt` | `…/eudi-srv-verifier-endpoint` | 68 |
+
+📌 **REFINA LA REGLA DE IDENTIDAD DE LA FLOTA POR TERCERA VÍA.** `travel`-46 vio un repo
+con dos nombres; `technology`-31 vio dos repos con un nombre; **aquí `owner/name` es
+precisamente LO QUE CAMBIA.** ⇒ **Cita `owner/name` + `HEAD` + la FECHA en que lo
+mediste.** Sin las dos últimas, la cita caduca sin avisar.
+
+### P610 — 🛡️ **LA PUERTA DE MARCA: EL NOMBRE DEL PROYECTO PUEDE SER UNA ORGANIZACIÓN QUE NO LO CONTIENE** *(nueva, pase 38 — guardarraíl)*
+
+- `blockcerts/cert-issuer` → **`exit=128`**, igual que mis controles inventados.
+- La organización `Blockcerts` **SÍ existe** (sus repos resuelven `exit=0`) y contiene
+  **seis repositorios basura**: `text-document`, `java-script`, `permission.acl`,
+  `.CTO-file`, `package.json`, `.qry`.
+- Los artefactos reales están bajo **`blockchain-certificates/`**: `cert-issuer`
+  (`429★`, MIT), `cert-verifier-js` (`114★`, MIT), `cert-schema` (vivo).
+
+⇒ ***!!! **UNA BÚSQUEDA POR MARCA ENCUENTRA UNA ORGANIZACIÓN VIVA Y CERO ARTEFACTOS. Y la
+marca es «Blockcerts»: es el nombre con el que el proyecto se cita en toda la
+literatura.*** !!! 🔵 **Dentro del propio proyecto hay DOS titulares declarados:
+`cert-issuer` dice `Media Lab Learning Initiative` y `cert-verifier-js` dice literalmente
+`Blockcerts`.**
+
+📌 **Antes de poner una URL en una propuesta, resuélvela. Un `404` en el anexo técnico
+cuesta la credibilidad de las otras treinta filas.**
+
+### P611 — 🛡️ **LA PUERTA DE DEPENDENCIA ARCHIVADA: LEE `archived` EN LO QUE LA PLATAFORMA IMPORTA** *(nueva, pase 38 — guardarraíl)*
+
+**El caso que la motiva es un sistema NACIONAL de educación.** OpenCerts (Singapur)
+aprueba todas las comprobaciones de salud: `OpenCerts/opencerts-website` tiene
+`push 2026-12-07`. **Su motor no:** los `10` repositorios de la organización
+`Open-Attestation` están **todos** con `archived=true`.
+
+```bash
+# no basta con el artefacto: recórrele las dependencias de primer nivel
+for dep in $DEPS; do
+  gh api -X GET search/repositories -f q="repo:$dep" \
+    --jq '.items[] | "\(.archived) \(.pushed_at) \(.full_name)"'
+done
+```
+
+📌 **AMPLÍA LA REGLA DE `p1075`** («`archived` es un booleano gratis: LEERLO antes de
+recomendar una plataforma») **con el segundo salto: leerlo también en lo que la
+plataforma IMPORTA.** Las estrellas no se deprecian, el `pushed_at` de un archivado se
+congela, y **el frente puede estar vivísimo sobre un motor muerto**.
+
+### Pattern 35 — «**En los nueve vértices de esta KB, ocho imponen el deber a quien PRODUCE el documento y éste lo impone a quien lo RECIBE. Y por eso es el único donde el cliente no puede cumplir comprando una herramienta de emisión: tiene que aceptar algo que fabrica un tercero. El verbo del deber —emitir, aceptar, conservar, publicar— selecciona la mitad del tier, y las dos mitades no tienen el mismo tamaño: aquí `4,47` a `1`.**»
+
+## Anti-patterns added 2026-12-08 (pase 38)
+
+- 🔴 **«GitHub dice MIT, así que es MIT».** `emrex-eu/elmo-schemas` sirve **también** una
+  EUPL-1.2 de `13.793 B` que la API no reporta. **Lista el directorio raíz; no preguntes
+  por un solo nombre de fichero.**
+- 🔴 **«Hash distinto ⇒ licencia modificada ⇒ descartar».** Tres de los rechazos del
+  oráculo heredado en este plano eran **falsos positivos**, y uno tiraba la pieza insignia
+  de `429★`. **Mide la diferencia NORMALIZADA antes de juzgar.**
+- 🔴 **«Apache-2.0 según la etiqueta ⇒ Apache-2.0».** Dos repos sin relación sirven una
+  Apache con la cláusula de **MARCAS debilitada** y la **§9 retitulada**, y GitHub publica
+  las dos como `Apache-2.0` a secas.
+- 🔴 **«El plugin dentro de la LMS».** Las tres grandes son copyleft fuerte. El
+  verificador va **al lado**.
+- 🔴 **«Ya tenemos W3C VC, lo adaptamos a Brasil».** XML + XAdES + ICP-Brasil es **otra
+  familia criptográfica**, no otro envoltorio.
+- 🔴 **`git ls-remote ... | wc -l`.** `$?` es el de `wc` y **siempre es 0**. Forma
+  correcta: `git ls-remote -h "$URL" >/dev/null 2>&1; e=$?`.
+- 🔴 **`curl -sI` para comprobar que un repo existe.** **Séptimo pase consecutivo de canal
+  muerto**, y el prompt programado sigue prescribiéndolo. Usa el `exit` de `git ls-remote`,
+  y para ficheros `curl -s -o FILE -w '%{http_code}'`.
+- 🔴 **ORear un término entrecomillado con un sustantivo común sin comillas.**
+  `"OpenBadges" OR "Open Badges" education` → **`300.007` repos**, el #1 con `212.385★` y
+  sin relación alguna con el tema.
+- 🔴 **Confiar en el cualificador `path:`** de la búsqueda de código: en este pase
+  `badges repo:moodle/moodle path:badges` dio `0` mientras `openbadges repo:moodle/moodle`
+  daba `5`. **No concluyas ausencia de un directorio a partir de `path:`.**
+
+## Method notes added 2026-12-08 (pase 38)
+
+- 🟢 **Separa los prefijos antes de sumar una organización.** `eu-digital-identity-wallet`
+  contiene DOS planos: `eudi-*` (identidad, 69 repos, `1.907★`) y `av-*` (verificación de
+  edad, 14 repos, `480★`). Su **segundo** repo por estrellas (`310★`) pertenece al plano
+  que no estabas midiendo.
+- 🟢 **Clasifica el tier por el VERBO del deber antes de contarlo.** `verifier` /
+  `relyingparty` / `rpcentric` frente a `wallet` / `issuing` / `issuer` / `pid` convierte
+  `83` repos en una razón de `4,47:1` que es el hallazgo entero.
+- 🟢 **Una corrección sólo vale corrida.** `1076-R3` era invisible hasta que `1076-R2`
+  estuvo arreglado. **Arregla, vuelve a correr, y vuelve a mirar la diferencia residual.**
+- 🟢 **El censo por NÚMERO DE INSTRUMENTO sigue siendo el limpio:** `"2024/1183"` → `1`
+  repo, precisión `100 %`. Por nombre de programa o acrónimo, ruido: `"APAAR"` → `313`.
+- 🟢 **`has_bom()` cuesta una línea y explica `3` de `4` bytes.** Un BOM de UTF-8 es
+  invisible en todo diff y en todo visor, y separa dos ficheros idénticos.
+- 🟢 **Prueba la ausencia con un control POSITIVO EN EL MISMO REPO.** `19` rutas a `404`
+  no prueban nada si `HEAD` no resuelve; con `README.md` → `200` en el mismo repo, sí.

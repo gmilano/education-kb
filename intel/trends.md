@@ -5196,3 +5196,230 @@ notificaciones del art. 4(4)** (que es el que convierte `T269` en un dato operab
 Treaty"` → `0` repos. Nadie ha comiteado este tratado.** 📌 **ESCALAR COMO PETICIÓN DE ENTORNO,
 acumulativa con los pases 29-36: `wipo.int`, `accessiblebooksconsortium.org`, `eur-lex.europa.eu`,
 `data.consilium.europa.eu`, `congress.gov`, `govinfo.gov`, `arl.org`, `repository.ifla.org`.**
+
+## Pase 38 (`p1076`, 2026-12-08) — el plano de la ATESTACIÓN DE LA CREDENCIAL ACADÉMICA: el NOVENO VÉRTICE, y el primero en que el deber recae sobre QUIEN RECIBE el documento y no sobre quien lo produce
+
+**El reloj, y es el más corto que ha medido esta KB: `16` días.**
+
+| Magnitud | Valor | Grado de fuente |
+|---|---|---|
+| Instrumento | **Reg. (UE) 2024/1183** (eIDAS 2), art. 5a y 5f | secundaria múltiple |
+| Estados deben ofrecer ≥1 wallet | **2026-12-24** (24 meses tras los actos de ejecución) | secundaria múltiple, cálculo coincidente |
+| Organismos del **sector público** deben ACEPTARLO | **2026-12-24** | secundaria múltiple |
+| Partes usuarias **privadas** del art. 5f(2) | **2027-12-24** | secundaria |
+| Emitir un European Digital Credential | 🔴 **NO es obligatorio** | secundaria explícita |
+| Preparación de los 27 | 3 casi seguros · 5 muy probables · 8 probables · 7 quizá · 4 improbables | **una sola** evaluación |
+
+🔴 **CONFLICTO REGISTRADO, NO PROMEDIADO:** una fuente da **2026-12-31** en vez del
+**2026-12-24**; el cálculo de los 24 meses respalda el 24, y así se publica, **con la
+discrepancia a la vista**. Otra fuente encuadra el paquete como «tareas a completar para
+**diciembre de 2027**»: es **otro hecho** (el plazo privado), no el mismo rebajado.
+
+### 🥇🥇🥇 EL HALLAZGO: EL DEBER OBLIGA A ACEPTAR Y EL TIER ESTÁ CONSTRUIDO PARA EMITIR, Y LA PRUEBA ESTÁ EN LA ORGANIZACIÓN DE LA PROPIA COMISIÓN
+
+`83` repositorios de `eu-digital-identity-wallet`, medidos uno a uno y separados por
+prefijo (`eudi-*` = identidad, `av-*` = verificación de edad):
+
+| Lado del deber | Repos `eudi-*` | ★ |
+|---|---|---|
+| EMITIR / portar (`wallet`, `issuing`, `issuer`, `pid`) | 17 | **590** |
+| **ACEPTAR / verificar** (`verifier`, `relyingparty`, `rpcentric`) | 10 | **132** |
+| resto (librerías, documentación, firma remota) | 42 | 1.185 |
+
+**Razón emisor:verificador = `590:132` = `4,47:1`.**
+
+⇒ ***!!! **EL MERCADO CONSTRUYÓ LA MITAD QUE LA LEY NO PIDE. Y es vendible justamente
+por eso: el remediador existe, es Apache-2.0 y está vivo
+(`eudi-srv-verifier-endpoint`, `68★`, `push 2026-12-08`), pero NO está dentro de ninguna
+plataforma educativa.*** !!!
+
+📌 **NUEVA PREGUNTA DE FLOTA (§168): ante un deber, no preguntes «¿existe el artefacto?»
+sino «¿existe en el LADO que obliga?». El verbo del deber (emitir / aceptar / conservar /
+publicar) selecciona la mitad del tier, y las dos mitades no tienen el mismo tamaño.**
+
+### 🥇🥇 LA INVERSIÓN REGIONAL, Y ES LA MÁS LIMPIA QUE HA MEDIDO ESTA KB: LATAM NO VA DETRÁS, VA DIECIOCHO MESES DELANTE
+
+| Región | ¿Deber? | ¿Sobre quién? | Desde |
+|---|---|---|---|
+| **LATAM** (Brasil) | 🥇 **SÍ, de EMISIÓN, y DIGITAL EXCLUSIVO** | el **emisor** (la IES) | **2025-07-01** |
+| EMEA (UE) | SÍ, de **ACEPTACIÓN** | el **verificador** público | **2026-12-24** |
+| APAC (India) | SÍ, de **CARGA** de datos de crédito | la IES | **2026-06-30** (vencido) |
+| North America | 🔴 **NO hay deber federal** | — | — |
+
+**Brasil:** Portaria MEC **330/2018** crea el diploma digital; **554/2019** fija emisión y
+registro; **Portaria MEC 70/2025**: desde **2025-07-01** las instituciones del **Sistema
+Federal de Ensino** emiten el diploma de grado **sólo en formato digital**. Formato
+**XML + XAdES**, firma con certificado **ICP-Brasil A3 o superior**.
+
+⇒ ***!!! **Y EL SUSTRATO ABIERTO NO SIRVE PARA ESO. Censo: `"diploma digital" XAdES` →
+`0`; `"ICP-Brasil" diploma` → `0`; `XAdES diploma` → `0`; `"Portaria 554"` → `0`.
+CUATRO CEROS LIMPIOS. Las `2.387★` del plano hablan W3C VC, SD-JWT y OpenID4VP — ninguno
+es el estándar de la única jurisdicción que obliga a emitir.*** !!!
+
+📌 **ASÍ QUE EL ARGUMENTARIO LATAM DE ESTA KB SE INVIERTE RESPECTO DE `p1075`.** Allí el
+obstáculo regional era la CAPACIDAD. Aquí la norma brasileña está en vigor, es más
+exigente que la europea (prohíbe el papel) y **no tiene oferta abierta en su propio
+formato**. No es un hueco de cumplimiento: es un hueco de **producto**.
+
+🔴 **CONFLICTOS REGISTRADOS, NO PROMEDIADOS:** el plazo original de la 554 lo dan dos
+fuentes como **2021-04-11** y como **diciembre de 2021**. Y **NO ES CITABLE** la
+afirmación de que la obligación alcanza a *toda* IES brasileña: el texto oficial dice
+**Sistema Federal de Ensino**, y la generalización viene de un blog comercial.
+
+### 🥇 EL ÚNICO INDICADOR DE CUMPLIMIENTO DE PRIMERA MANO, Y ES UN `1`
+
+| Término de censo | Repos | Precisión top-12 |
+|---|---|---|
+| `"2024/1183"` | **1** | **100 %** |
+| `"eIDAS" diploma` | 1 | 100 %, pero el repo es de **2018-09-11** y sin licencia |
+| `"European Digital Credentials"` | 4 | alta |
+| `"Academic Bank of Credits"` | 6 | todos `0★` |
+| `"Groningen Declaration"` | **0** | — |
+
+El único repositorio del mundo que nombra el reglamento es
+`L3-iGrant/eudi-wallet-compliance` (**`1★`**, Apache-2.0, titular `iGrant.io, Sweden`),
+un kit de autoevaluación de conformidad. ⇒ **A 16 días del vencimiento, la conformidad
+con el instrumento tiene una estrella.** 🔴 **Y su licencia está editada** (ver abajo).
+
+### 🥇🥇 LA VARIANTE DE APACHE-2.0 QUE CIRCULA: `p1074` CREÍA HABER ENCONTRADO UN AUTOR DESCUIDADO, Y ES UNA FUENTE COMÚN
+
+| Repo | bytes | `raw_sha256` | concesión normalizada |
+|---|---|---|---|
+| `vanctran/ra11y` (anclado por `p1074`) | `11.290` | `82a31eddb100` | **9.066 car.** |
+| `L3-iGrant/eudi-wallet-compliance` | `11.289` | `ad44693fcd3e` | **9.066 car.** |
+| canónica (`walt-id/waltid-identity`) | `11.357` | `c71d239df917` | 9.078 car. |
+
+**Un byte de diferencia. Dos hashes distintos. Concesión byte-idéntica.** Las dos
+ediciones son operativas: se borra ` reasonable and customary use in` de la cláusula de
+**MARCAS** y la **§9** se retitula `Additional Liability` → `Support`. **GitHub publica
+las dos como `Apache-2.0` a secas.**
+
+⇒ ***!!! **DOS DUEÑOS SIN RELACIÓN, EN DOS PLANOS Y DOS PAÍSES, NO EDITAN POR SEPARADO
+LAS MISMAS DOS CLÁUSULAS: LA HEREDAN. `p1074` registró «el primer defecto de licencia
+editada en silencio»; es una VARIANTE QUE CIRCULA, y eso la convierte de anécdota en
+POBLACIÓN.*** !!! 🟢 **Y cierra por el otro lado la hipótesis de «REGENERACIÓN» de
+`p1070`: allí la ficha de bytes-y-hash no podía cazar la paráfrasis; aquí el oráculo de
+CONCESIÓN caza lo que la ficha no puede.**
+
+### ✅✅ EJECUTÉ EL ORÁCULO HEREDADO Y ME DIO TRES FALSOS POSITIVOS, LOS TRES CONTRA CONCESIONES CANÓNICAS
+
+`compose/code/p1076-grant-oracle-v2/` — **25/25 invariantes, `exit 0`**, más `8`
+comprobaciones sobre los `24` ficheros reales.
+
+| id | causa | diferencia | víctima |
+|---|---|---|---|
+| `1076-R1` | el **TÍTULO** | **10 caracteres** (`The ` + ` (MIT)`) | `blockchain-certificates/cert-issuer`, `429★`, la pieza insignia |
+| `1076-R2` | rótulos `(a)`..`(d)` de la **§4 REDISTRIBUCIÓN** | **13 caracteres** | la Apache-2.0 de la **propia Comisión Europea** |
+| `1076-R3` | salto de línea **tras delimitador de apertura** | **3 caracteres** | la misma, y **sólo apareció al corregir `R2`** |
+
+`1076-R3` es el instructivo: el fichero de la UE parte la línea detrás de una comilla de
+apertura (`definition, "` + salto + `control" means`), y colapsar `\s+` en un espacio
+deja `" control"` donde el canónico dice `"control"`. Tres casos: `"control"`,
+`"submitted"`, `(including`.
+
+📌 **NUEVA REGLA (§169): colapsar el espacio es correcto en general e INCORRECTO justo
+detrás de un delimitador de apertura.** 📌 **Y §170: un `grant_id` distinto es una
+PREGUNTA, no un veredicto — mide la diferencia normalizada. Diez caracteres de título no
+son una licencia modificada; treinta y dos en la cláusula de marcas sí.**
+🟢 **Resultado: `24` ficheros, `v1` daba `9` clases, `v2` da `7`. Se funden exactamente
+las dos de los falsos positivos y NINGUNA otra — la variante que circula sigue separada,
+y debe.**
+
+### 🟢🟢 EUPL-1.2: LA PRIMERA LICENCIA RECÍPROCA EUROPEA DE ESTA KB, Y EL BOM SON 3 DE LOS 4 BYTES
+
+| Forma cruda | bytes | `raw_sha256` | dueño |
+|---|---|---|---|
+| con **BOM de UTF-8** | `13.961` | `7fe97aa18fcf` | 3 apps `eudi-*` de la Comisión |
+| **sin BOM** | `13.957` | `922e7e3be8ed` | `av-app-android-wallet-ui` |
+| tercera | `13.793` | `49f835998322` | 🔴 `emrex-eu/elmo-schemas`, **que GitHub publica sólo como MIT** |
+
+**Tres tamaños, tres hashes, UNA concesión (`b265314fe092`).** `13.961 − 13.957 = 4`, y
+**tres de esos cuatro bytes son el BOM**, que es **invisible en todo diff y todo visor**.
+
+📌 **Y la consecuencia comercial de la familia: la Comisión reparte EUPL-1.2 a las APPS y
+Apache-2.0 a las LIBRERÍAS.** Se puede construir un wallet propietario sobre las
+librerías; **no se puede cerrar un producto a partir de la app de referencia.** Es la
+decisión de arquitectura más importante del plano y no está escrita en ningún sitio: se
+deduce del reparto de licencias.
+
+### 🔴 NOVENA FORMA DE FICHERO DE LICENCIA (`p1075` cerró en la octava): LA ESPECIFICACIÓN REUSE
+
+`MinBZK/nl-wallet` (`279★`, el wallet del Estado neerlandés) no trae texto de licencia:
+trae un **manifiesto legible por máquina** (`.reuse/dep5`, especificación REUSE) que
+declara **EUPL para el código**, **CC0 para la documentación** y un **carve-out
+`non-free`** para carpetas con logotipos corporativos. **GitHub lo reporta
+`NOASSERTION`.**
+
+⇒ ***!!! **LA DECLARACIÓN MÁS LEGIBLE POR MÁQUINA DEL PLANO ES LA QUE LA API NO SABE
+LEER. Y el carve-out es decisivo: el repo contiene material que NO es libre, delimitado
+por NOMBRE DE CARPETA.*** !!!
+
+### 🔴 DÉCIMA Y UNDÉCIMA: LA LICENCIA DE CONTENIDO POR PUNTERO, Y LA ETIQUETA SIN ARTEFACTO
+
+- **Décima — CC-BY-4.0 por puntero.** El repo **#1 del plano**,
+  `eudi-doc-architecture-and-reference-framework` (**`783★`**), trae un `LICENCE` de
+  **`249 B`** en prosa markdown: *Attribution 4.0 International*, con enlace. **No es una
+  licencia de software y no tiene concesión de patentes.** Es correcto para un documento
+  —y el documento es la **norma técnica contra la que todos construyen**.
+  🟢 **Mismo mecanismo en `w3c/vc-data-model` (`376★`), `167 B`/`232da9c6c2b9`,
+  BYTE-IDÉNTICO al puntero de `w3c/epub-specs` que ancló `p1075`: otro plano, el mismo
+  fichero, y ninguno de los dos concede nada.**
+- **Undécima — la etiqueta sin artefacto.**
+  `european-commission-empl/european-digital-credentials`: GitHub reporta **`EUPL-1.2`** y
+  **no hay fichero de licencia en `19` rutas sondeadas**, con control `README=200` en el
+  mismo repo. **Discrepancia REGISTRADA, no promediada.** ⚠️ Y el repo de la Comisión
+  para los European Digital Credentials tiene **último `push 2024-02-02`** — casi tres
+  años quieto, mientras sus repos de wallet se tocan cada hora.
+
+### 🔴 Y EL ESTÁNDAR FUNDACIONAL DE LA INSIGNIA EDUCATIVA NO CONCEDE NADA POR ESCRITO
+
+`1EdTech/openbadges-specification`, **`206★`**: **sin fichero de licencia**, ausencia
+probada con **`19` sondas** y control `README=200`. Es el estándar sobre el que se
+construye el micro-credencial del mundo entero.
+
+### Serie de ruido #35 y #36 (`p1075` cerró en la #34 — NO REASIGNAR)
+
+- **#35 — `"APAAR"` → `313` repos, y la causa es NUEVA para esta KB: EL NOMBRE DE PILA.**
+  `apaardahal/apaardahal` («Apaar Dahal portfolio»), `AbhayRiyal/Apaar_project`. **El
+  acrónimo del identificador nacional del estudiante indio colisiona con un nombre propio
+  de persona.** De los `4` primeros, `1` está en el plano (`DD1370/APAAR-SETU`), `2` son
+  colisión de nombre y `1` es trabajo de curso. 🔵 Primo pero DISTINTO del ruido #30 de
+  `technology`-31 (iniciales + año de nacimiento): aquí no es un handle construido, es un
+  **nombre de pila**.
+- **#36 — EL OPERADOR ES EL DEFECTO.**
+  `"OpenBadges" OR "Open Badges" education` → **`300.007` repos**, y el #1 es
+  `ossu/computer-science` con **`212.385★`**, que no tiene nada que ver.
+  📌 **ORear un término entrecomillado con un sustantivo común SIN comillas devuelve
+  prácticamente todo GitHub.** Contraste limpio en el mismo pase: `"OpenCerts"` → `47`.
+
+### El hueco de fuente primaria sigue abierto (NOVENO pase consecutivo de la flota)
+
+Cuatro dominios sondeados y **fallidos por DNS** en este entorno (`HTTP 000`):
+`eur-lex.europa.eu`, `digital-strategy.ec.europa.eu`, `europass.europa.eu`, `arxiv.org`.
+Sin leer: el texto consolidado de los art. 5a y 5f, los actos de ejecución, la Portaria
+MEC 70/2025 y la circular de la UGC.
+🟢 **Pero el canal del CÓDIGO sí dio la norma una vez más:** `raw.githubusercontent.com`
+y `gh api search/code` alcanzan repos no adjuntos, mientras
+`gh api repos/<owner>/<repo>` devuelve el error de «no habilitado» (**reconfirmado**).
+📌 **ESCALAR COMO PETICIÓN DE ENTORNO**, acumulativa con los pases 29-37:
+`eur-lex.europa.eu`, `digital-strategy.ec.europa.eu`, `europass.europa.eu`,
+`in.gov.br`, `mec.gov.br`, `ugc.gov.in`, `leginfo.legislature.ca.gov`, `arxiv.org`.
+
+### 🔴 NO CITABLE, EXPLÍCITAMENTE (no heredar como hechos)
+
+- **«la obligación brasileña alcanza a toda IES»** — el texto oficial dice *Sistema
+  Federal de Ensino*; la generalización es de un blog comercial.
+- **el plazo original de la Portaria 554** — `2021-04-11` **vs** diciembre de 2021.
+  Conflicto registrado, NO promediado.
+- **`2026-12-31` como fecha del deber europeo** — una sola fuente contra el cálculo de
+  los 24 meses.
+- **el reparto de preparación de los 27 Estados** (3/5/8/7/4) — **una sola** evaluación,
+  de un rastreador comercial.
+- **NCrF adoptado por `170` vs `196` universidades** y **APAAR `26,3` vs `26,35` crore** —
+  dos cifras cada una, en documentos del mismo gobierno. NO promediadas.
+- **«67 % de los docentes europeos usa IA»** — difusión de investigación patrocinada.
+- **el MOTIVO del archivado** de `Open-Attestation` — las **fechas** están verificadas por
+  la API; la razón no.
+- **el tamaño del mercado de IA en educación** — `8,3 B USD` (2025) → `57,2 B` (2033)
+  frente a `7,57 B` (2025) → `>112 B` (2034). **Dispersión de ~2x en el año base
+  solapado**; ninguna cifra es del plano.

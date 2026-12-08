@@ -2856,3 +2856,117 @@ prescribiendo.** Forma usada: `curl -s -o FILE -w '%{http_code}'`.
 
 📌 **Confirma por tercera vía la regla heredada: `archived` es un booleano gratis y las estrellas no
 se depre­cian. LEERLO antes de recomendar.**
+
+## El sustrato de la ATESTACIÓN DE LA CREDENCIAL ACADÉMICA: **el verbo del deber es ACEPTAR, así que el sustrato NO es el del emisor — es el de la ORGANIZACIÓN QUE PUBLICA LA NORMA Y SU PROPIA IMPLEMENTACIÓN. `83` repos de un solo dueño, medidos uno a uno** — añadido `p1076`
+
+> **Ordenado por estrellas dentro de cada mitad, porque en este plano el reparto de
+> estrellas ES el hallazgo:** la Comisión Europea publica **`83` repositorios** y el
+> primero por adopción no concede software — concede un **documento**.
+
+### El dueño es la propia autoridad: `eu-digital-identity-wallet`, `83` repos
+
+🥇🥇 **DOS PLANOS DENTRO DE UNA SOLA ORGANIZACIÓN, Y MEZCLARLOS CORROMPE LA MEDIDA.**
+
+| Prefijo | Repos | ★ | Qué es |
+|---|---|---|---|
+| `eudi-*` | 69 | **1.907** | El wallet de identidad — el plano de este pase |
+| `av-*` | 14 | **480** | **Verificación de EDAD**, que es OTRO deber |
+
+⚠️ **El segundo repo por estrellas de toda la organización (`av-app-android-wallet-ui`,
+`310★`) NO es el wallet de identidad: es la app de verificación de edad.** Un censo de
+«la organización del wallet de la UE» que no separe el prefijo atribuye `310★` al plano
+equivocado. 🔵 **Y la verificación de edad es tema educativo por derecho propio
+(menores): queda NOMINADA como vértice décimo, con el censo ya anclado aquí.**
+
+### El reparto de licencias de los `83`, y es el revés de lo que parece
+
+| Licencia | Repos | % repos | ★ | % ★ |
+|---|---|---|---|---|
+| Apache-2.0 | 63 | **75,9 %** | 647 | **27,1 %** |
+| NOASSERTION | 5 | 6,0 % | **906** | **38,0 %** |
+| EUPL-1.2 | 5 | 6,0 % | 684 | 28,7 % |
+| NONE (sin fichero) | 10 | 12,0 % | 150 | 6,3 % |
+| **Total** | **83** | 100 % | **2.387** | 100 % |
+
+⇒ ***!!! **LA COMISIÓN EUROPEA ES PERMISIVA DONDE NO IMPORTA Y ES ILEGIBLE DONDE SÍ.
+`63` de `83` repos son Apache-2.0 y sólo reúnen el `27 %` de la adopción; el `44 %` de
+las estrellas está en los `15` repos que NO declaran licencia de forma legible por una
+máquina (`NOASSERTION` + `NONE`).*** !!!
+
+### El sustrato propiamente dicho: `14` filas reales, todas vivas, `9` con concesión leída byte a byte
+
+| Pieza | Repo | Licencia (leída byte a byte) | ★ | Papel |
+|---|---|---|---|---|
+| ARF (marco de referencia) | https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework | 🔴 **CC-BY-4.0 POR PUNTERO**, `249 B`/`642eba3b157b` | **783** | **El #1 del plano, y NO ES SOFTWARE.** Es el documento normativo contra el que todos construyen |
+| EUDI Wallet Android | https://github.com/eu-digital-identity-wallet/eudi-app-android-wallet-ui | **EUPL-1.2** `13.961 B`/`7fe97aa18fcf` | 245 | App de referencia. 🔴 Recíproca |
+| NL Wallet | https://github.com/MinBZK/nl-wallet | 🔴 **REUSE/dep5** `478 B`/`b0daf09c55c9`: EUPL + CC0 + carve-out `non-free` | 279 | El wallet del **Estado neerlandés**, el nacional más adoptado |
+| W3C VC Data Model | https://github.com/w3c/vc-data-model | 🔴 **PUNTERO** `167 B`/`232da9c6c2b9` | 376 | 🟢 **BYTE-IDÉNTICO al puntero de `w3c/epub-specs` que ancló `p1075`.** Otro plano, el mismo fichero. **NO concede nada** |
+| ACA-Py | https://github.com/openwallet-foundation/acapy | Apache-2.0 `11.402 B`/`177aa43a6265` | 495 | El agente de credenciales más adoptado |
+| Credo-TS | https://github.com/digital-credential-frameworks/credo-ts | Apache-2.0 `11.606 B`/`3821bd64c075` | 364 | El fichero de licencia **más grande** del plano |
+| walt.id identity | https://github.com/walt-id/waltid-identity | Apache-2.0 `11.357 B`/`c71d239df917` | 332 | 🟢 **Constante canónica de `p1073` reproducida por un dueño NUEVO** |
+| Open Badges spec | https://github.com/1EdTech/openbadges-specification | 🔴 **SIN FICHERO**, ausencia probada con `19` sondas | 206 | El estándar de la insignia educativa |
+| Bifold Wallet | https://github.com/digital-credential-frameworks/bifold-wallet | Apache-2.0 | 203 | Wallet de titular |
+| EUDI OpenID4VCI (JVM) | https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt | Apache-2.0 | 48 | El protocolo de EMISIÓN |
+| EUDI PID Issuer | https://github.com/eu-digital-identity-wallet/eudi-srv-pid-issuer | Apache-2.0 | 43 | Emisor de la identidad base |
+| EUDI SD-JWT (JVM) | https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-sdjwt-kt | Apache-2.0 `9.425 B`/`30251107b551` | 28 | **Divulgación selectiva** — la pieza que permite enseñar el título sin enseñar la fecha de nacimiento |
+| Open Attestation | https://github.com/Open-Attestation/open-attestation | Apache-2.0 `11.370 B`/`3a932454c909` | 64 | 🔴🔴 **ARCHIVADO** |
+| ELMO schemas | https://github.com/emrex-eu/elmo-schemas | 🔴 **DOBLE**: MIT `1.061 B`/`c0d72c9b75d3` + **EUPL-1.2** `13.793 B`/`49f835998322` | 15 | El esquema educativo europeo |
+
+### 🔴🔴 SEIS REPOSITORIOS ARCHIVADOS DENTRO DE LA IMPLEMENTACIÓN DE REFERENCIA DE LA UE, A `16` DÍAS DEL VENCIMIENTO
+
+| Repo | ★ | Último `push` |
+|---|---|---|
+| https://github.com/eu-digital-identity-wallet/eudi-lib-android-iso18013-data-transfer | 11 | `2026-06-05` |
+| https://github.com/eu-digital-identity-wallet/eudi-lib-android-wallet-document-manager | 8 | `2026-06-05` |
+| https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-presentation-exchange-kt | 6 | `2026-04-09` |
+| https://github.com/eu-digital-identity-wallet/av-srv-web-verifier-endpoint-23220-4-kt | 4 | `2026-01-26` |
+| https://github.com/eu-digital-identity-wallet/eudi-lib-ios-presentation-exchange-swift | 3 | `2025-10-24` |
+| https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-trust-manager-kt | 0 | `2025-01-16` |
+
+📌 **`presentation-exchange` está archivado en las DOS plataformas (JVM e iOS).** Es la
+pieza que decide **qué** se pide y **qué** se entrega en una presentación. Archivada en
+ambas no significa abandonada: significa **absorbida** — y el integrador tiene que
+averiguar por dónde, porque el repo no lo dice.
+
+### 🔴🔴 Y EL CASO MÁS GRAVE DEL PASE ESTÁ FUERA DE EUROPA: UN SISTEMA NACIONAL SOBRE UN SUSTRATO ÍNTEGRAMENTE ARCHIVADO
+
+La organización **`Open-Attestation` tiene los `10` repositorios medidos con
+`archived=true`**, sin excepción:
+
+| Repo | ★ | Último `push` |
+|---|---|---|
+| https://github.com/Open-Attestation/open-attestation | 64 | `2025-03-04` |
+| https://github.com/Open-Attestation/document-store | 27 | `2025-01-07` |
+| https://github.com/Open-Attestation/open-attestation-cli | 18 | `2024-10-16` |
+| https://github.com/Open-Attestation/token-registry | 14 | `2024-06-21` |
+| https://github.com/Open-Attestation/ethers-contract-hooks | 11 | `2023-08-24` |
+| https://github.com/Open-Attestation/adr | 10 | `2025-03-11` |
+| https://github.com/Open-Attestation/oa-verify | 7 | `2025-09-19` |
+| https://github.com/Open-Attestation/verify-ui | 7 | `2025-06-19` |
+| https://github.com/Open-Attestation/decentralized-renderer-react-template | 7 | `2024-09-06` |
+| https://github.com/Open-Attestation/schemata | 5 | `2024-08-05` |
+
+Y **encima de ese sustrato corre OpenCerts, el sistema nacional de certificados
+académicos de Singapur**, cuya propia organización **sigue viva**:
+`OpenCerts/opencerts-website` tiene `push 2026-12-07` — **ayer**.
+
+⇒ ***!!! **UN SISTEMA NACIONAL DE EDUCACIÓN CON EL FRENTE MANTENIDO AYER Y EL MOTOR
+CRIPTOGRÁFICO ÍNTEGRAMENTE ARCHIVADO. Ninguna métrica del artefacto lo delata: hay que
+leer `archived` EN LA DEPENDENCIA, no en el artefacto.*** !!!
+
+📌 **AMPLÍA LA REGLA HEREDADA.** `p1075` cerró con «`archived` es un booleano gratis:
+LEERLO antes de recomendar una plataforma». **Este pase añade el segundo salto: leerlo
+también en lo que la plataforma IMPORTA.** OpenCerts aprueba la regla de `p1075` y
+suspende la de `p1076`.
+
+### Lo que NO se midió
+
+- ⚠️ **NO se leyó el fichero de licencia** de `bifold-wallet`, `one-wallet`,
+  `hyperledger-identus/cloud-agent`, `sphereon-opensource/SSI-SDK`,
+  `eudi-lib-jvm-openid4vci-kt`, `eudi-srv-pid-issuer` ni `OpenCerts/*`. Están
+  etiquetados, no leídos. **Queda nominado.**
+- ⚠️ **NO se midió** la EUPL-1.2 en sus **23 versiones lingüísticas**, todas igualmente
+  auténticas en derecho. Es el próximo golpe al instrumento de huella de esta flota y no
+  se pudo ejecutar: los dominios de la UE siguen bloqueados en este entorno.
+- 🔴 **NO hay ninguna fila de origen LATAM en este sustrato**, y no por falta de deber:
+  es la única región con obligación de EMISIÓN en vigor (ver `intel/market.md`).

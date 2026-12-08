@@ -278,6 +278,38 @@ definición de hueco construible.**
 
 ⚠️ **Y la cifra que todo el mundo cita —«menos del `10 %` de las obras publicadas es accesible»— NO ES CITABLE en este pase:** fuente comercial sin fecha que la atribuye al ABC. **Es la cifra con más poder retórico y menos respaldo del plano.**
 
+
+### La atestación de la credencial académica — **el plano NO tiene cifra propia en ninguna región, y el agregado disponible tiene una dispersión de `2x` en el año base solapado** — añadido `p1076`
+
+| Magnitud | Valor | Fuente / grado |
+|---|---|---|
+| IA en educación, 2025 | **`8,3` B USD** → `57,2` B en 2033 | Grand View Research (comercial) |
+| IA en educación, 2025 | **`7,57` B USD** → `>112` B en 2034 | otra consultora (comercial) |
+| **Dispersión en el año base solapado (2025)** | **`8,3` / `7,57` = `1,10x`** | — |
+| **Dispersión en el horizonte** | `57,2` B (2033) vs `>112` B (2034) ⇒ **`~2x`** | — |
+| EE. UU., IA en educación | `3.280` M USD (2025) → `15.250` M (2031) | Ken Research (comercial) |
+| Oportunidad Norteamérica 2025-2030 | `3,37` B USD | Technavio (comercial) |
+| APAC, cuota del mercado global de EdTech | **`>45 %`** | Ken Research (comercial) |
+| Actores EdTech en APAC | `3.000+` | Ken Research (comercial) |
+
+🔴 **NINGUNA de estas cifras es del plano.** Todas miden «IA en educación», que no es la
+atestación de credenciales: el plano no tiene mercado nombrado en ninguna de las fuentes
+consultadas. **Se dice en vez de rellenarlo.**
+
+🟢 **Lo que sí tiene cifra propia, y es la única del plano medida de primera mano:**
+
+| Magnitud del plano | Valor | Canal |
+|---|---|---|
+| Repos de la autoridad europea | **83** | API de GitHub, medidos uno a uno |
+| ★ del plano (`eudi-*`) | **1.907** | ídem |
+| Razón emisor:verificador | **`4,47:1`** | ídem, clasificado por el verbo del deber |
+| Repos del mundo que nombran `"2024/1183"` | **1**, con `1★` | censo |
+| Identificadores APAAR verificados (India) | `26,35` crore ≈ `263,5` M | gubernamental, **con conflicto `26,3`/`26,35`** |
+| Instituciones singapurenses en OpenCerts | `18+` desde 2019 | caso OCDE/OPSI |
+
+📌 **Y la asimetría que sí es monetizable no es un tamaño de mercado: es que la única
+región con deber de EMISIÓN en vigor (Brasil) tiene CUATRO CEROS de oferta abierta en su
+propio formato.** Eso no se estima: se cuenta.
 ## Key players
 
 **Proprietary / commercial.** Microsoft launched **Microsoft Elevate for Educators**
@@ -1608,6 +1640,41 @@ pasada consecutiva de la flota que lo declara.** `vulnerable sector check`, el n
 - ⚠️ **NO se localizó NINGUNA modificación, guía administrativa ni litigio de 2026 sobre el §121A**, ni ninguna fuente que lo ate a la NLS de la Biblioteca del Congreso. **HUECO DECLARADO, no cobertura.**
 - ⚠️ **Canadá y México no aparecieron en el material de este plano. HUECO DECLARADO.**
 - ⇒ 🟢 **CONSECUENCIA COMERCIAL: es la región donde el entregable NO es un informe de conformidad sino un MANUAL DE PRÁCTICAS con su registro de entregas, y lo compra el servicio jurídico de la biblioteca o del distrito, no el responsable de cumplimiento.** El riesgo que se vende es **infracción de derechos de autor**, no multa administrativa.
+
+#### 🆕 Pase 38 (`p1076`, 2026-12-08) — North America · la atestación de la credencial académica: **la región con más oferta y SIN DEBER FEDERAL: el título digital es una POLÍTICA ESTATAL y un INFORME, no una obligación**
+
+**Medición: `0` deberes federales de emisión o aceptación de credencial académica
+verificable.** Lo que existe es actividad estatal dispersa, y conviene no confundirla con
+una norma:
+
+| Jurisdicción / actor | Instrumento | Estado medido |
+|---|---|---|
+| Washington | **SB 6052** (sesión 2026) | **Proyecto**: crearía un entorno estatal de intercambio de expedientes digitales, bidireccional entre distritos, *charter* y postsecundaria |
+| Washington | **HB 2570** | **Proyecto**, presentado enero de 2026; texto no leído |
+| North Dakota | programa estatal | **En servicio**: ofrece a los alumnos de secundaria **monederos digitales** con expediente y diploma, ligados a estándares y competencias |
+| California | *California Career Passport* | **Informe** (2026): explora un monedero controlado por el aprendiz |
+| Indiana | e-transcript interoperable | Avanza hacia **obligatoriedad** en la postsecundaria pública |
+| MHEC | contrato marco de e-transcript | Contrato, no norma |
+| Federal | informe Third Way (mayo 2026) | **Recomendación**: infraestructura nacional sobre **W3C VC u Open Badges 3.0** |
+
+⇒ ***!!! **LA RECOMENDACIÓN FEDERAL NOMBRA EXACTAMENTE LOS DOS ESTÁNDARES DEL TIER
+ABIERTO (W3C VC y Open Badges 3.0) Y NO OBLIGA A NADIE. Así que en esta región no se vende
+cumplimiento: se vende INTEROPERABILIDAD ANTICIPADA, y el que firma es el registrador
+académico o el CIO del sistema estatal, no el responsable de cumplimiento.*** !!!
+
+🔴 **Y el estándar que la recomendación federal nombra NO CONCEDE NADA POR ESCRITO:**
+`1EdTech/openbadges-specification` (`206★`) **no tiene fichero de licencia** — ausencia
+probada con `19` sondas y control `README=200` en el mismo repo. **Una política pública
+nacional apuntando a un estándar sin licencia es un riesgo que se dice en la primera
+reunión, no en la última.**
+
+🔵 **El sustrato de la región sí es fuerte y permisivo:**
+`digitalcredentials/learner-credential-wallet` (`91★`, MIT `1.092 B`/`1032f65dd2f6`, del
+**MIT Digital Credentials Consortium**) es **el único monedero del censo escrito
+expresamente para educación**; y `blockchain-certificates/cert-issuer` (`429★`, MIT
+`1.096 B`/`06d87bf42a0a`, titular `Media Lab Learning Initiative`) es la imprenta de
+diplomas más adoptada del mundo abierto. ⚠️ **Pero se cita universalmente como
+«Blockcerts», y `github.com/blockcerts/cert-issuer` es un `404`.**
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -3432,6 +3499,61 @@ formadores (Farrer & Co, EPM, HR Connect), **no del texto del DfE**.
 - 🔵 **Reino Unido ratificó el Tratado por derecho propio tras el Brexit** (fuente: actualización de IFLA de febrero de 2026).
 - 🟢 **Y la región NO exige la compuerta de disponibilidad comercial**, lo que la hace la jurisdicción de despliegue más simple del plano (ver la matriz de portabilidad en `intel/trends.md` `T269`).
 - ⇒ 🟢 **CONSECUENCIA COMERCIAL: es la única región donde el encargo se vende con EVALUACIÓN OFICIAL EN LA MANO —`SWD(2025) 406`— y con un hueco declarado por el regulador, que es el mejor argumento de venta que existe: no hay que convencer al cliente de que el hueco está ahí.**
+
+#### 🆕 Pase 38 (`p1076`, 2026-12-08) — EMEA · la atestación de la credencial académica: **el deber más inminente que ha medido esta KB (`16` días) y recae sobre QUIEN RECIBE el título, no sobre la universidad que lo expide**
+
+| Magnitud | Valor | Grado de fuente |
+|---|---|---|
+| Instrumento | **Reg. (UE) 2024/1183** (eIDAS 2), art. 5a y 5f | secundaria múltiple |
+| Estados: ofrecer ≥1 monedero | **2026-12-24** | secundaria múltiple, cálculo coincidente |
+| **Sector público: ACEPTARLO** | **2026-12-24** | secundaria múltiple |
+| Partes usuarias privadas del art. 5f(2) | **2027-12-24** | secundaria |
+| **Emitir** un European Digital Credential | 🔴 **NO obligatorio** | secundaria explícita |
+
+⇒ ***!!! **LA ASIMETRÍA ES EL NEGOCIO ENTERO: EMITIR ES OPCIONAL Y ACEPTAR ES
+OBLIGATORIO. Una universidad pública europea puede seguir expidiendo diplomas en papel el
+25 de diciembre sin incumplir nada; lo que no puede es RECHAZAR un monedero notificado
+cuando el ciudadano lo presente para identificarse. El entregable no es una imprenta de
+títulos: es un VERIFICADOR.*** !!!
+
+🔴 **Y el tier está construido al revés.** En la organización de la propia Comisión
+(`eu-digital-identity-wallet`, `83` repos medidos uno a uno, `69` del prefijo `eudi-*`):
+
+| Lado del deber | Repos | ★ |
+|---|---|---|
+| EMITIR / portar | 17 | **590** |
+| **ACEPTAR / verificar** | 10 | **132** |
+
+**Razón `4,47:1` a favor de la mitad que la ley NO pide.**
+
+🔴 **La conformidad con el instrumento tiene UNA estrella.** Censo: `"2024/1183"` →
+**`1` repo en todo GitHub** (`L3-iGrant/eudi-wallet-compliance`, `1★`, Apache-2.0,
+titular `iGrant.io, Sweden`), y `"eIDAS" diploma` → **`1`**, de **`2018-09-11`** y sin
+licencia, anterior a eIDAS 2. `"Groningen Declaration"` → **`0`**.
+
+🔴🔴 **SEIS repositorios ARCHIVADOS dentro de la implementación de referencia de la UE a
+`16` días del vencimiento**, entre ellos `presentation-exchange` **en JVM y en iOS** —
+la pieza que decide qué se pide y qué se entrega en una presentación.
+
+🟢 **El reparto de licencias de la Comisión es una decisión de arquitectura no escrita:**
+**EUPL-1.2 (recíproca) a las APPS**, **Apache-2.0 a las LIBRERÍAS**. Se puede construir un
+monedero propietario sobre las librerías; **no se puede cerrar un producto partiendo de la
+app de referencia.**
+
+⚠️ **Y el repo de la Comisión para los European Digital Credentials está quieto:**
+`european-commission-empl/european-digital-credentials`, último `push 2024-02-02`, y
+**sin fichero de licencia en `19` rutas aunque GitHub reporte `EUPL-1.2`** — etiqueta sin
+artefacto, discrepancia registrada y **no promediada**.
+
+**Preparación de los 27:** 3 casi seguros · 5 muy probables · 8 probables · 7 quizá ·
+4 improbables, y algún Estado planifica despliegue nacional para **2028**. ⚠️ **Una sola
+evaluación, de un rastreador comercial: NO citable como dato firme.**
+
+🔵 **Lo educativo específico de la región, y es permisivo:** `emrex-eu/elmo-schemas`
+(`15★`) — el esquema del intercambio europeo de expedientes — 🔴 **sirve MIT **y**
+EUPL-1.2 (`13.793 B`), y GitHub sólo dice MIT**; y `FindyFi/koski2edc` (Apache-2.0,
+`0★`, titular `Findynet Cooperative`) demuestra el patrón completo expediente nacional
+finlandés → EDC. **La adopción no mide la utilidad de una plantilla.**
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -5232,6 +5354,59 @@ este plano; no se ejecutaron consultas en chino, coreano ni bahasa** (`1064-G5`)
 - 🔴 **China: ratificó en febrero de 2022, en vigor en mayo de 2022, e IFLA marca varios puntos de su implementación como *«Unclear»* o *«No»*.** Es la mayor economía de la región con el estado de implementación menos claro.
 - ⚠️ **NO se midió** ninguna plataforma ni repositorio de este plano con origen en APAC. **HUECO DECLARADO.**
 - ⇒ 🟢 **CONSECUENCIA COMERCIAL: es la región donde el entregable lleva un COMPONENTE EXTRA que las demás no necesitan —la consulta de disponibilidad comercial y su registro como prueba— y donde por tanto el presupuesto es legítimamente mayor. Decirlo al presupuestar, no al entregar.**
+
+#### 🆕 Pase 38 (`p1076`, 2026-12-08) — APAC · la atestación de la credencial académica: **la región con el deber MÁS MASIVO y ya VENCIDO, y con un sistema NACIONAL corriendo sobre un sustrato íntegramente ARCHIVADO**
+
+**India — el deber es de CARGA, y su plazo ya pasó:**
+
+| Magnitud | Valor | Grado de fuente |
+|---|---|---|
+| Deber | la UGC **obligó a todas las IES** a subir datos de crédito al portal **NAD-ABC** | factsheet gubernamental (**redacción corrupta en la fuente**) |
+| Plazo | **2026-06-30** — **VENCIDO** | factsheet gubernamental |
+| Identificadores APAAR verificados | **26,35 crore** (≈ `263,5` M), principios de julio de 2026 | gubernamental |
+| Validez jurídica del título digital | **IT Act, 2000** | portal NAD |
+| Universidades con NCrF adoptado | 🔴 **`170` vs `196`** | **dos cifras del mismo gobierno** |
+| Bharat Praman Chain | cadena soberana para credenciales verificables | **propuesta, NO obligación** |
+
+🔴 **CONFLICTOS REGISTRADOS, NO PROMEDIADOS:** `170` frente a `196` universidades con
+NCrF, y `26,3` frente a `26,35` crore de APAAR, en documentos del mismo gobierno. Y el
+texto del deber de la UGC **está corrupto en la fuente consultada**: se publica como
+secundaria, no como cita.
+
+⇒ ***!!! **EL DEBER MÁS GRANDE DEL PLANO POR NÚMERO DE SUJETOS NO ES DE EMISIÓN NI DE
+ACEPTACIÓN: ES DE CARGA EN UN PORTAL CENTRAL. Eso no se resuelve con un monedero: se
+resuelve con INTEGRACIÓN Y CALIDAD DE DATOS, y el comprador es el registrador académico.*** !!!
+
+🔴 **Y la oferta abierta india es trabajo de curso sin concesión:**
+`"Academic Bank of Credits"` → **`6` repos, TODOS a `0★`**; `DD1370/APAAR-SETU` y
+`Lakshya-16/Pramaan-APAAR-Student-Hub` (este último con `push 2026-12-07`) están **en el
+plano** y **sin licencia ninguna** — vivos, recientes e **inservibles por falta de
+concesión, no por calidad**. La única pieza india con licencia leída es
+`Sunbird-RC/sunbird-rc-core` (`28★`, MIT `1.182 B`/`8686530ab5c7`, titular
+`International Institute of Information Technology`).
+
+🔴🔴 **SINGAPUR — EL CASO MÁS GRAVE DEL PASE, Y ES UN SISTEMA NACIONAL.** OpenCerts
+(GovTech + Ministerio de Educación + Ngee Ann Polytechnic + SkillsFuture Singapore;
+registro mantenido por SSG; **18+ instituciones** desde 2019) corre sobre **Open
+Attestation**. Medición: **los `10` repositorios de la organización `Open-Attestation`
+están TODOS con `archived=true`**, con el motor
+(`Open-Attestation/open-attestation`, `64★`) en `push 2025-03-04`. Y la organización
+`OpenCerts` **sigue viva**: `opencerts-website` tiene `push 2026-12-07`.
+
+⇒ ***!!! **EL FRENTE MANTENIDO AYER, EL MOTOR CRIPTOGRÁFICO ÍNTEGRAMENTE ARCHIVADO.
+Ninguna métrica del artefacto lo delata — las estrellas no se deprecian y el `pushed_at`
+de un archivado se congela. Hay que leer `archived` EN LA DEPENDENCIA.*** !!!
+⚠️ **Las fechas están verificadas por la API; el MOTIVO del archivado no, y no se afirma.**
+
+🔵 **Y el traspaso de dueño lo delata el detector de este pase:** el repo se cita como
+`GovTechSG/open-attestation` y hoy vive en `Open-Attestation/open-attestation`
+(`exit=0` + búsqueda `422` ⇒ renombrado).
+
+**Resto de la región, medido como vacío o como adyacente:** no se midió deber de
+credencial académica verificable en China, Japón, Corea ni Australia. **UAE:** 25
+prohibiciones de IA generativa en escuelas (febrero de 2026) — **adyacente, no es este
+plano**. Ipsos 2026: menor apoyo a prohibir la IA en las aulas en los mercados asiáticos
+examinados.
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -6877,6 +7052,63 @@ Centroamérica y el Caribe sin medir en este plano** (`1064-G4`).
 - 🔴🔴 **EL RIESGO QUE DECIDE SI EL HUB REGIONAL ES VENDIBLE, Y ES DE UNA SOLA FUENTE: se sostiene que la excepción ARGENTINA se limita al TERRITORIO y NO cubre el intercambio transfronterizo.** ⇒ ***!!! **Eso es exactamente lo que el Tratado vino a habilitar. Si es cierto, Argentina NO puede ser el nodo del hub. VERIFICAR CONTRA LA LEY 27.588 ANTES DE PROPONER LA SEDE.*** !!!
 - 🔴 **CERO repositorios de este plano con origen LATAM**, ni en el tier de sustrato (`12` filas) ni en el de agentes (`12` filas).
 - ⇒ 🟢 **CONSECUENCIA COMERCIAL, y es distinta a la de los otros siete vértices: aquí el pitch NO es la norma —existe y es temprana— sino la CAPACIDAD. Ratificar es gratis; montar la entidad autorizada no.** 📌 **El entregable regional es el HUB: UNA entidad autorizada que sirva a varios países, que es justo lo que el art. 5 permite. Receta P602.**
+
+#### 🆕 Pase 38 (`p1076`, 2026-12-08) — LATAM · la atestación de la credencial académica: **LA ÚNICA REGIÓN DEL MUNDO CON DEBER DE EMISIÓN EN VIGOR, DIECIOCHO MESES ANTES QUE EUROPA Y MÁS EXIGENTE — Y SIN UNA SOLA LÍNEA DE OFERTA ABIERTA EN SU FORMATO**
+
+**Brasil — el deber es de EMISIÓN y es DIGITAL EXCLUSIVO:**
+
+| Magnitud | Valor | Grado de fuente |
+|---|---|---|
+| Creación del diploma digital | **Portaria MEC 330**, abril de 2018 | secundaria múltiple |
+| Reglas de emisión y registro | **Portaria MEC 554**, 2019-03-11 | secundaria múltiple + texto compilado |
+| **Obligación vigente** | **Portaria MEC 70/2025**: desde **2025-07-01** las IES del **Sistema Federal de Ensino** emiten el diploma de grado **sólo en digital** | secundaria |
+| Formato | **XML** con firma **XAdES** | secundaria (blog técnico) |
+| Firma | certificado **ICP-Brasil A3 o superior** | secundaria múltiple |
+| Plazo original de la 554 | 🔴 **2021-04-11 vs diciembre de 2021** | **dos fuentes discrepantes** |
+
+🔴 **NO CITABLE:** que la obligación alcance a **toda** IES brasileña. El texto oficial
+dice **Sistema Federal de Ensino**; la generalización viene de un blog comercial y se
+registra como **no verificada**.
+
+⇒ ***!!! **ESTO INVIERTE EL ARGUMENTARIO REGIONAL DE ESTA KB. En los ocho vértices
+anteriores LATAM aparecía como la región sin deber o sin capacidad. Aquí tiene el ÚNICO
+deber de emisión en vigor del plano, entró en vigor DIECIOCHO MESES antes que la
+obligación europea de aceptación, y es MÁS EXIGENTE porque PROHÍBE EL PAPEL.*** !!!
+
+🔴🔴 **Y EL HUECO ES TOTAL, MEDIDO COMO CUATRO CEROS LIMPIOS:**
+
+| Término de censo | Repos |
+|---|---|
+| `"diploma digital" XAdES` | **0** |
+| `"ICP-Brasil" diploma` | **0** |
+| `XAdES diploma` | **0** |
+| `"Portaria 554"` | **0** |
+| `"diploma digital"` (sin cualificar) | 30, y los `4` primeros a **`0★`**, sin licencia, uno de ellos un **fichero de Visual Paradigm** |
+
+⇒ ***!!! **LAS `2.387★` DEL PLANO HABLAN W3C VC, SD-JWT Y OpenID4VP. BRASIL PIDE XML +
+XAdES + ICP-Brasil. NO ES EL MISMO PROBLEMA CON OTRO ENVOLTORIO: ES OTRA FAMILIA
+CRIPTOGRÁFICA. Un «ya tenemos la base, la adaptamos» es FALSO aquí, y decirlo es lo que
+distingue una propuesta seria.*** !!!
+
+📌 **Así que el encargo LATAM de este plano no es cumplimiento ni capacitación: es
+CONSTRUCCIÓN, porque no hay nada que forkear.** Y el comprador no es el responsable de
+cumplimiento: es la **secretaría académica**, que registra el diploma y responde del acto.
+Receta `P607`.
+
+**El resto de la región, dicho como medición y como vacío:**
+
+| País | Estado medido |
+|---|---|
+| Perú | **Decreto Supremo 001-2021-MINEDU**: firma electrónica válida en certificados de educación **básica** — no títulos universitarios |
+| Colombia | **Sin normativa unificada** de diploma digital (fuente: repositorio universitario citando MinTIC 2020 y MinEducación 2025). El comunicado de 2026-03-11 es de **convalidación** de títulos extranjeros, no de título digital |
+| Honduras | **Propuesta** de emitir títulos y diplomas en digital desde 2025 con firma electrónica. **No consta aprobada** |
+| México | 🔴 **Sin normativa en las fuentes consultadas.** Sólo casos institucionales (Tecnológico de Monterrey, diploma físico + certificación digital desde 2018) |
+| Chile | 🔴 **No medido** en este pase: la búsqueda no devolvió normativa de diploma digital |
+| Argentina | 🔴 **No medido** |
+
+🔴 **Y `0` filas de origen LATAM en el sustrato de `24` piezas del plano.** No es falta de
+deber: es falta de **producto**. Es la asimetría regional más rentable que ha registrado
+esta KB.
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -7436,6 +7668,62 @@ quien tiene el artefacto; quien debe PEDIRLO al Estado no tiene superficie sobre
 - 🔴 **LA CIFRA MÁS CITADA DEL PLANO ES LA PEOR SOSTENIDA Y NO ES CITABLE: «menos del `10 %` de las obras publicadas incluye prestaciones usables por personas con discapacidad perceptiva»**, atribuida al ABC por un artículo comercial **sin fecha**. **Verificar contra el ABC antes de usarla en una propuesta.**
 - ⚠️ **NO se localizó NINGUNA cifra de mercado de publicación accesible ni de *edtech* inclusiva.** Lo único disponible es contexto general de publicación (mercado global **~`307.000 M USD`** en 2026, EE. UU. **~`65.800 M USD`**, con dispersión de hasta **`58x`** entre estimaciones de «publicación digital»: `173.000 M` / `56.500 M` / `3.000 M`). 🔴 **Esa dispersión descalifica al agregado para dimensionar este plano. HUECO DECLARADO, no cobertura.**
 - ⇒ 🟢 **POSICIONAMIENTO GLOBANT, y cambia el interlocutor: en los siete vértices anteriores el comprador era el responsable de cumplimiento y el riesgo era la multa. Aquí el comprador es el BIBLIOTECARIO y el ASESOR JURÍDICO, y el riesgo es PERDER LA EXCEPCIÓN —entregar a quien no es beneficiario, exportar a un país que no es parte, o amparar una copia donde ya existía la edición comercial—.** 📌 **Mismo trabajo técnico, otro presupuesto y otra urgencia.** `Pattern 34`.
+
+#### 🆕 Pase 38 (`p1076`, 2026-12-08) — Global · la atestación de la credencial académica: **el único vértice de esta KB donde el deber recae sobre QUIEN RECIBE el documento, y por eso el tier entero está construido en la mitad equivocada**
+
+| Magnitud | Valor |
+|---|---|
+| Repos medidos en la organización de la Comisión Europea | **83** |
+| de ellos del plano (`eudi-*`) | **69**, `1.907★` |
+| del plano **de verificación de edad** (`av-*`) | 14, `480★` |
+| ★ del lado **EMITIR** | **590** (17 repos) |
+| ★ del lado **ACEPTAR** | **132** (10 repos) |
+| **Razón emisor:verificador** | **`4,47:1`** |
+| Repos en todo GitHub que nombran `"2024/1183"` | **1** (`1★`) |
+| Ficheros de licencia leídos byte a byte | **24** |
+| Clases de concesión distintas | **7** (el oráculo de `p1075` daba `9`: dos eran falsos positivos) |
+
+⇒ ***!!! **EL CERO ESTRUCTURAL DEL PLANO: `0` de las tres grandes LMS del mundo
+(Moodle, Canvas, Open edX) puede ACEPTAR una credencial verificable, y aceptar es
+exactamente lo que la norma europea obliga a hacer desde el 2026-12-24. El remediador
+existe, es Apache-2.0 y se tocó hoy — y no está dentro de ninguna plataforma
+educativa.*** !!!
+
+🔴 **Y las tres LMS son COPYLEFT FUERTE** (Moodle GPL-3.0 `35.147 B`/`8ceb4b9ee5ad`;
+Canvas AGPL-3.0 `34.520 B`/`57c8ff33c9c0`; Open edX AGPL-3.0 **+ añadido**
+`35.136 B`/`e12d78569742`). **No hay una sola LMS permisiva en este plano**, así que el
+verificador se despliega **al lado** y no dentro — y el modelo de negocio es implantación
+y operación, no licencia.
+
+🥇 **El reparto de licencias de la autoridad es el revés de lo que parece:** `63` de `83`
+repos son Apache-2.0 (`75,9 %`) y reúnen sólo el `27,1 %` de la adopción; **el `44,3 %`
+de las estrellas está en los `15` repos que no declaran licencia legible por máquina.** El
+**#1 del plano** es un **documento**: el ARF, `783★`, **CC-BY-4.0 por un puntero de
+`249 B`**, sin concesión de patentes.
+
+🔴 **Tres estándares fundacionales del plano NO CONCEDEN NADA POR ESCRITO:**
+`1EdTech/openbadges-specification` (`206★`, **sin fichero**, `19` sondas),
+`w3c/vc-data-model` (`376★`, puntero de `167 B`/`232da9c6c2b9` **byte-idéntico** al de
+`w3c/epub-specs` que ancló `p1075`) y el propio ARF. **`1.365★` de norma y cero
+concesión de software.**
+
+🟢 **La familia de licencia nueva: EUPL-1.2** — primera recíproca europea de esta KB.
+Tres formas crudas (`13.793` / `13.957` / `13.961`), **una sola concesión**
+(`b265314fe092`), y **el BOM de UTF-8 son 3 de los 4 bytes** que separan las dos formas de
+la Comisión. Un BOM es **invisible en todo diff y todo visor**.
+
+🔴 **La variante de Apache-2.0 que CIRCULA:** `vanctran/ra11y` (`11.290 B`/`82a31eddb100`,
+anclada por `p1074`) y `L3-iGrant/eudi-wallet-compliance` (`11.289 B`/`ad44693fcd3e`) —
+**un byte, dos hashes, concesión byte-idéntica** (`9.066` caracteres): cláusula de
+**MARCAS debilitada** y **§9 retitulada** `Additional Liability` → `Support`. **GitHub
+publica las dos como `Apache-2.0`.** ⇒ **No es el descuido de un autor: es una fuente
+común, y eso la convierte de anécdota en población.**
+
+🔵 **Y la custodia del sustrato está en movimiento: `4` de los nombres citados en la
+literatura han cambiado de DUEÑO**, y `credo-ts` lo ha hecho **dos veces**
+(`hyperledger` → `openwallet-foundation` → `digital-credential-frameworks`). ⇒ **Cita
+`owner/name` + `HEAD` + la fecha de medición; sin las dos últimas la cita caduca sin
+avisar.**
 ## Declared gaps
 
 
@@ -8398,3 +8686,76 @@ exactamente igual que una cubierta.
 12. **Canadá y México en este plano.** No aparecieron en el material. **HUECO, no cobertura.**
 13. **Ninguna plataforma ni repositorio de origen APAC o LATAM** entró en los dos tiers (`24` filas entre ambos). **Medido como cero, no supuesto.**
 14. **Cifra de mercado de publicación accesible o *edtech* inclusiva en CUALQUIER región.** No existe en este pase; el agregado disponible tiene **`58x` de dispersión** en el mismo año base (ver `## Market size`).
+
+### Nominaciones para `p1077` (pase 39), con el censo ANCLADO antes de nominar
+
+1. 🥇 **EL VÉRTICE DÉCIMO YA ESTÁ MEDIDO A MEDIAS: LA VERIFICACIÓN DE EDAD.** La
+   organización de la Comisión contiene **`14` repos `av-*` con `480★`** que NO son de
+   este plano, y el segundo repo por estrellas de toda la organización
+   (`av-app-android-wallet-ui`, **`310★`**, EUPL-1.2) es el de verificación de edad.
+   Súmese `av-doc-technical-specification` (`99★`, NOASSERTION) y
+   `av-lib-android-zkp-age-icao` (`20★`, Apache-2.0, **pruebas de conocimiento cero**).
+   Es tema educativo por derecho propio (menores) y **tiene sustrato publicado por la
+   autoridad**. Censo anclado aquí: ***no hay que buscarlo, hay que medirlo.***
+2. 🥇 **OBTENER EL XSD DE LA PORTARIA 554 Y MEDIR SI EXISTE SIQUIERA UNA BIBLIOTECA
+   XAdES REUTILIZABLE.** Es el ítem más valioso del plano: cuatro ceros de censo
+   confirman el hueco, pero **no se midió el coste de llenarlo**. Sin el esquema no hay
+   estimación, y sin estimación no hay propuesta.
+3. **LEER LOS FICHEROS DE LICENCIA de las `7` filas etiquetadas y no leídas:**
+   `digital-credential-frameworks/bifold-wallet`, `procivis/one-wallet`,
+   `hyperledger-identus/cloud-agent`, `sphereon-opensource/SSI-SDK`,
+   `eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt`,
+   `eu-digital-identity-wallet/eudi-srv-pid-issuer`, `OpenCerts/opencerts-website`.
+4. 🥇 **MEDIR LA EUPL-1.2 EN SUS 23 VERSIONES LINGÜÍSTICAS**, todas igualmente auténticas
+   en derecho. Es el próximo golpe al instrumento de huella de esta flota: una licencia
+   con 23 secuencias de bytes canónicas rompe por diseño el par `(bytes, hash)`. **No se
+   pudo ejecutar: los dominios de la UE siguen bloqueados.**
+5. **PREGUNTAR POR `issue` A `emrex-eu` CUÁL DE SUS DOS LICENCIAS GOBIERNA** (MIT
+   `1.061 B` o EUPL-1.2 `13.793 B`). Decide si el esquema educativo europeo es permisivo
+   o recíproco, y es una pregunta de una línea.
+6. **PREGUNTAR POR `issue` A `1EdTech` QUE LICENCIE `openbadges-specification`**
+   (`206★`, sin fichero, ausencia probada con `19` sondas). Una política pública federal
+   estadounidense apunta a ese estándar.
+7. **AVERIGUAR DÓNDE SE ABSORBIÓ `presentation-exchange`**, archivado en JVM y en iOS.
+   Sin eso no hay estimación fiable para la receta `P606`.
+8. **RESOLVER EL CONFLICTO `170` vs `196`** universidades indias con NCrF, y
+   `26,3` vs `26,35` crore de APAAR: dos cifras del mismo gobierno, sin promediar.
+9. 🔴 **CHILE Y ARGENTINA NO SE MIDIERON** en este plano. Se declara el hueco en vez de
+   dejarlo en silencio: **el silencio se lee igual que la cobertura.**
+10. **MEDIR si Moodle `3.x`/`4.x` trae un verificador instalable**, ya que es la única de
+    las tres grandes LMS con rastro de `openbadges` (`5`), `verifiable` (`12`) y `eidas`
+    (`5`). ⚠️ **Y no usar el cualificador `path:` para ello: en este pase falló.**
+
+### Declared in `p1076`
+
+- **El deber europeo recae sobre el VERIFICADOR, no sobre el emisor**, y vence el
+  **2026-12-24** (`16` días desde la medición). Emitir un European Digital Credential
+  **no es obligatorio**.
+- **Razón emisor:verificador `4,47:1`** (`590★` / `132★`) en los `69` repos `eudi-*` de
+  la Comisión Europea, sobre `83` medidos uno a uno.
+- **Brasil es la única jurisdicción con deber de EMISIÓN en vigor** (`2025-07-01`,
+  Portaria MEC 70/2025), es **digital exclusivo**, y su formato (**XML + XAdES +
+  ICP-Brasil**) tiene **cuatro ceros** de oferta abierta.
+- **India: deber de CARGA en NAD-ABC, plazo `2026-06-30` VENCIDO**; `26,35` crore de
+  APAAR; oferta abierta a `0★` y **sin licencia**.
+- **Singapur: sistema nacional sobre un sustrato con los `10` repos ARCHIVADOS**, frente
+  a un frente tocado el `2026-12-07`.
+- **North America: `0` deberes federales.** Sólo política estatal y un informe que
+  recomienda W3C VC / Open Badges 3.0 — **y Open Badges no tiene licencia escrita**.
+- **`24` ficheros de licencia leídos byte a byte; `7` clases de concesión.** El oráculo
+  heredado daba `9`: **dos eran falsos positivos suyos** (`1076-R1`, `1076-R2`/`R3`).
+- **EUPL-1.2 incorporada como familia nueva** (`b265314fe092`): 3 formas crudas, una
+  concesión, **y el BOM explica 3 de los 4 bytes**.
+- **La variante de Apache-2.0 de `p1074` tiene un SEGUNDO dueño sin relación**
+  (`43e8305412cf`): un byte, dos hashes, concesión idéntica ⇒ **circula**.
+- **`4` traspasos de DUEÑO detectados** con `exit=0` + búsqueda `422`; `credo-ts` ha
+  cambiado **dos veces**.
+- **`blockcerts/cert-issuer` es un `404`** y la organización de la marca contiene **seis
+  repos basura**; los artefactos viven en `blockchain-certificates/`.
+- **Series de ruido #35 (`"APAAR"` → `313`, causa: NOMBRE DE PILA) y #36
+  (`"OpenBadges" OR "Open Badges" education` → `300.007`, causa: EL OPERADOR).**
+- **Novena, décima y undécima formas de fichero de licencia:** la especificación
+  **REUSE**, la **CC-BY-4.0 por puntero**, y la **etiqueta sin artefacto**.
+- 🔴 **Hueco de fuente primaria abierto por NOVENO pase consecutivo:** `eur-lex.europa.eu`,
+  `digital-strategy.ec.europa.eu`, `europass.europa.eu` y `arxiv.org` fallan por DNS
+  (`HTTP 000`) en este entorno.

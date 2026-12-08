@@ -1,0 +1,33 @@
+# Constantes de licencia medidas en el pase 38 (p1076, 2026-12-08), plano NOVENO:
+# la ATESTACION DE LA CREDENCIAL ACADEMICA.
+# canal crudo = bytes del fichero + sha256[0:12] del fichero CRUDO.
+# grant_v1 = oraculo de p1075 ; grant_v2 = este oraculo (corrige 1076-R1/R2/R3).
+# Canal de lectura: raw.githubusercontent.com/<slug>/HEAD/<path>. curl -sI SIGUE MUERTO.
+repo	path	etiqueta_github	bytes	raw_sha256_12	grant_v1	grant_v2	nota
+eu-digital-identity-wallet/eudi-app-android-wallet-ui	LICENSE.txt	EUPL-1.2	13961	7fe97aa18fcf	b265314fe092	b265314fe092	CON BOM de UTF-8 (3 B invisibles)
+eu-digital-identity-wallet/eudi-app-ios-wallet-ui	LICENSE.txt	EUPL-1.2	13961	7fe97aa18fcf	b265314fe092	b265314fe092	byte-identico al android
+eu-digital-identity-wallet/eudi-app-multiplatform-verifier-ui	LICENSE.txt	EUPL-1.2	13961	7fe97aa18fcf	b265314fe092	b265314fe092	byte-identico; es el VERIFICADOR
+eu-digital-identity-wallet/av-app-android-wallet-ui	LICENSE.txt	EUPL-1.2	13957	922e7e3be8ed	b265314fe092	b265314fe092	SIN BOM: -4 B, de los que 3 son el BOM
+emrex-eu/elmo-schemas	LICENSE.txt	MIT (!)	13793	49f835998322	b265314fe092	b265314fe092	EUPL-1.2 que GitHub NO reporta
+emrex-eu/elmo-schemas	LICENSE	MIT	1061	c0d72c9b75d3	7c9b48b52dec	fe2a9817987f	MIT canonica; el repo es DOBLE
+digital-credential-frameworks/credo-ts	LICENSE	Apache-2.0	11606	3821bd64c075	4a5e494e44b9	878d9e0d6fda	el mayor del plano
+openwallet-foundation/acapy	LICENSE	Apache-2.0	11402	177aa43a6265	4a5e494e44b9	878d9e0d6fda	titular: Province of British Columbia
+credebl/platform	LICENSE	Apache-2.0	11380	080a73226bf8	4a5e494e44b9	878d9e0d6fda	
+Open-Attestation/open-attestation	LICENSE	Apache-2.0	11370	3a932454c909	4a5e494e44b9	878d9e0d6fda	titular: Government Technology Agency (SG); ARCHIVADO
+walt-id/waltid-identity	LICENSE	Apache-2.0	11357	c71d239df917	4a5e494e44b9	878d9e0d6fda	REPRODUCE la constante de p1073 (ethyca/fides)
+FindyFi/koski2edc	LICENSE	Apache-2.0	11350	3d4e754b1811	4a5e494e44b9	878d9e0d6fda	titular: Findynet Cooperative (FI)
+procivis/one-core	LICENSE	Apache-2.0	11340	d3685c06c1d8	4a5e494e44b9	878d9e0d6fda	titular: Procivis AG
+eu-digital-identity-wallet/eudi-lib-jvm-sdjwt-kt	LICENSE	Apache-2.0	9425	30251107b551	b2723cbdd7ec	878d9e0d6fda	FALSO POSITIVO de v1: SI concede Apache-2.0
+eu-digital-identity-wallet/eudi-srv-verifier-endpoint	LICENSE	Apache-2.0	9425	30251107b551	b2723cbdd7ec	878d9e0d6fda	byte-identico; el VERIFICADOR de la UE
+vanctran/ra11y	LICENSE	Apache-2.0	11290	82a31eddb100	4d42b3367f99	43e8305412cf	VARIANTE: anotada por p1074, RE-MEDIDA aqui
+L3-iGrant/eudi-wallet-compliance	LICENSE	Apache-2.0	11289	ad44693fcd3e	4d42b3367f99	43e8305412cf	MISMA concesion que ra11y, 1 B y hash distintos
+Sunbird-RC/sunbird-rc-core	LICENSE	MIT	1182	8686530ab5c7	7c9b48b52dec	fe2a9817987f	titular: International Institute of Inf. Technology
+blockchain-certificates/cert-issuer	LICENSE	MIT	1096	06d87bf42a0a	dcdd5bec314a	fe2a9817987f	FALSO POSITIVO de v1 (titulo); titular Media Lab Learning Initiative
+digitalcredentials/learner-credential-wallet	LICENSE	MIT	1092	1032f65dd2f6	7c9b48b52dec	fe2a9817987f	titular: Digital Credentials Consortium
+blockchain-certificates/cert-verifier-js	LICENSE.md	MIT	1067	6ff9a4636560	7c9b48b52dec	fe2a9817987f	titular literal: Blockcerts
+MinBZK/nl-wallet	LICENSE.md	NOASSERTION	478	b0daf09c55c9	f77cdb5a13d1	f77cdb5a13d1	REUSE/dep5: EUPL + CC0 + carve-out non-free
+eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework	LICENCE	NOASSERTION	249	642eba3b157b	ed89ec6f2f21	ed89ec6f2f21	CC-BY-4.0 por PUNTERO; 783 estrellas, el #1 del plano
+w3c/vc-data-model	LICENSE.md	NOASSERTION	167	232da9c6c2b9	9f6883f3ff15	9f6883f3ff15	BYTE-IDENTICO al puntero de w3c/epub-specs (p1075)
+# AUSENCIA PROBADA con 19 sondas cada una + control README=200 en el MISMO repo:
+1EdTech/openbadges-specification	-	NONE	-	-	-	-	SIN FICHERO DE LICENCIA. 206 estrellas. El estandar fundacional de las insignias.
+european-commission-empl/european-digital-credentials	-	EUPL-1.2 (etiqueta)	-	-	-	-	SIN FICHERO en 19 rutas aunque GitHub reporta EUPL-1.2: etiqueta SIN artefacto
