@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Foundational repos — education
@@ -2970,3 +2970,59 @@ suspende la de `p1076`.
   se pudo ejecutar: los dominios de la UE siguen bloqueados en este entorno.
 - 🔴 **NO hay ninguna fila de origen LATAM en este sustrato**, y no por falta de deber:
   es la única región con obligación de EMISIÓN en vigor (ver `intel/market.md`).
+
+## El sustrato de la VERIFICACIÓN DE LA EDAD: **cuatro constantes de licencia nuevas o reproducidas, y la MIT llega a `11` titulares independientes a través de DOS industrias** — añadido `p1077`
+
+Normalización heredada sin cambios (borrar líneas `^\s*[Cc]opyright`, colapsar espacio, `md5`, prefijo de 12). **Todas las cifras de abajo salen de LEER EL FICHERO**, nunca del campo `spdx_id` de la API.
+
+| Familia | Normalizado | Huella | Titulares independientes medidos | Formas crudas |
+|---|---|---|---|---|
+| **MIT** | `1.032` | **`745e05f91f85`** | 🥇 **`4` NUEVOS aquí** + `7` de `technology-pase32` = **`11` en dos industrias** | `1.066` / `1.072` / `1.079` / `1.094` |
+| **GPL-3.0** | `34.041` | **`c1806a92d806`** | 🟢 **`3` (Moodle, Chamilo, ILIAS) — NUEVA para esta KB** | `35.147` en las tres, **idéntico** |
+| **AGPL-3.0** | `33.447` | **`4ad9e6f3b0d3`** | 🟢 **`2` (Instructure, Frappe) — NUEVA para esta KB** | `34.520` / `33.893` (**Δ`627`**) |
+| **Apache-2.0** | `10.056` | `b529026153b1` | Reproducida de `technology-pase32` en titular de `education` | `11.357` |
+
+**Las filas MIT, con la URL y el tamaño crudo que las distingue:**
+
+| Repo | Licencia leída | ★ | Papel |
+|---|---|---|---|
+| https://github.com/safytech/ulearn | MIT `1.066 B`/`745e05f91f85` | 701 | LMS en Laravel + ReactJS. **La fila permisiva #1 real del plano de plataformas** |
+| https://github.com/academico-sis/academico | MIT `1.094 B`/`745e05f91f85` | 417 | 🥇 **Gestión escolar en Laravel + Filament. `push 2026-12-09` — HOY.** El SIS permisivo vivo |
+| https://github.com/jcputney/scorm-again | MIT `1.072 B`/`745e05f91f85` | 371 | **Runtime SCORM en JavaScript.** La capa de interoperabilidad, no la plataforma |
+| https://github.com/openfun/richie | MIT `1.079 B`/`745e05f91f85` | 319 | CMS para portales educativos. Titular *France Université Numérique* |
+| https://github.com/eu-digital-identity-wallet/av-lib-android-zkp-age-icao | Apache-2.0 `11.357 B`/`b529026153b1` | 20 | ZKP de edad contra el chip ICAO del pasaporte |
+
+⇒ ***!!! **CUATRO TAMAÑOS CRUDOS DISTINTOS (`1.066`–`1.094`, rango `28 B`) Y UNA SOLA HUELLA NORMALIZADA. Los `28` bytes de diferencia son ÍNTEGRAMENTE la línea de copyright —titular y año— que la normalización borra. Es la demostración más limpia que esta KB tiene de que el verificador de «misma licencia» es la HUELLA NORMALIZADA y no `diff` ni el tamaño.*** !!! 📌 **Y la MIT `1.032`/`745e05f91f85` pasa a ser la constante más firme de la flota: `11` titulares independientes, `technology` + `education`, byte-idénticos tras normalizar.**
+
+### 🔴🔴 Un detector MÍO salió mal y lo cacé antes de publicar: **`grep Affero` NO distingue AGPL de GPL**
+
+Monté el discriminador obvio —buscar la palabra `Affero` en el fichero— y dio **`AGPL=True` en los `5` ficheros**, incluidos los **tres GPL-3.0**. La causa, leída del propio texto:
+
+| Fichero | Familia real | Título de su §13, leído |
+|---|---|---|
+| Moodle / Chamilo / ILIAS | GPL-3.0 | `13. Use with the GNU Affero General Public License.` |
+| Canvas / Frappe LMS | AGPL-3.0 | `13. Remote Network Interaction; Use with the GNU Genera…` |
+
+**La GPL-3.0 NOMBRA a la Affero en el título de su §13**, porque ahí es donde autoriza enlazar con código AGPL. ⇒ ***!!! **UN `grep Affero` ACIERTA `5` DE `5` Y POR TANTO SU INFORMACIÓN ES CERO, exactamente como el `curl -sI` que esta flota declara muerto desde hace ocho pases. El discriminador que SÍ funciona es la frase `Remote Network Interaction`: `2` de `2` en AGPL y `0` de `3` en GPL, con control en los dos sentidos.*** !!! 📌 **§171: para separar dos licencias de la MISMA familia hay que buscar la CLÁUSULA QUE UNA TIENE Y LA OTRA NO, nunca el NOMBRE de la licencia — que aparece en las dos por razones de compatibilidad.**
+
+### 🥇🥇🥇 La EUPL-1.2 multilingüe: **`p1076` la creía bloqueada, y el canal estaba abierto — pero mi primera medición dio CUATRO CEROS FALSOS**
+
+`p1076` nominó medir la EUPL-1.2 en sus **23 versiones lingüísticas** (todas igualmente auténticas en derecho) y lo dio por imposible: «no se pudo ejecutar: los dominios de la UE siguen bloqueados». **No hacía falta la UE: están en código comiteado.** Pero la primera pasada:
+
+| Consulta | Primera pasada (sin diacríticos) | Segunda pasada (con diacríticos) |
+|---|---|---|
+| `"Licencia Pública de la Unión Europea"` | **`0`** | **`382`** |
+| `"Licence Publique de l'Union européenne"` | **`0`** | **`414`** |
+| `"Licenza Pubblica dell'Unione europea"` | — | **`195`** |
+| `"Europäische Union Public Licence"` | **`0`** | `12` ⚠️ **no fiable, cadena probablemente errónea** |
+| `"EUROPEAN UNION PUBLIC LICENCE v. 1.2"` (control +) | `15.808` | `15.808` |
+| control negativo inventado | `0` | `0` |
+
+⇒ ***!!! **ESCRIBÍ LAS CONSULTAS SIN ACENTOS Y OBTUVE CEROS LIMPIOS SOBRE POBLACIONES DE CENTENARES. El cero de un término de-acentuado es INDISTINGUIBLE de una ausencia real: mismo valor, mismo formato, y el control positivo en inglés SEGUÍA FUNCIONANDO, así que la sonda parecía sana. Si lo hubiera publicado, esta KB afirmaría que los textos no ingleses de la EUPL no están comiteados en ningún sitio, cuando están en `382`, `414` y `195` repos.*** !!! 📌 **§173, y es la regla más transferible del pase: EN UN CORPUS CON DIACRÍTICOS, UN CONTROL POSITIVO EN INGLÉS NO VALIDA UNA CONSULTA ACENTUADA. El control tiene que llevar los MISMOS bytes no-ASCII que la consulta que se quiere creer.** 🟢 **Y el hallazgo sustantivo que sobrevive: la predicción de `p1076` se CONFIRMA — ≥`4` secuencias canónicas de bytes medidas para UNA sola licencia, todas auténticas en derecho ⇒ el par `(bytes, huella)` de esta flota se rompe POR DISEÑO en la EUPL.** ⚠️ **`19` lenguas sin medir y la alemana mal medida (`G1077-7`).**
+
+### Lo que NO se midió
+
+- ⚠️ **`openeducat/openeducat_erp` (`919★`, `NOASSERTION`) y `OS4ED/openSIS-Classic` (`355★`, ninguna): `1.274★` de licencia ILEGIBLE** en el tier de plataformas, y **no leí sus ficheros** (`G1077-13`).
+- ⚠️ **El fichero de licencia de `av-doc-technical-specification`** (`99★`, `NOASSERTION`), el repo #2 del plano (`G1077-3`).
+- 🟢 **Confirmado con control, no heredado: `1EdTech/openbadges-specification` (`206★`) NO tiene fichero de licencia.** `6` rutas (`LICENSE`, `LICENSE.md`, `LICENCE`, `COPYING`, `LICENSE.txt`, `license`) → **`404` las seis**, con control en el mismo repo `README.md` → **`200`, `2.604 B`**. `p1076` lo observó; queda reproducido por otra vía.
+- 🔴 **`edx-platform` NO es medible por el mejor canal de esta KB** y lo declaro sin resolver: `edx/edx-platform` y `openedx/edx-platform` resuelven ambos (`exit=0`) con **HEAD DISTINTO** (`0d3babac35c5` vs `e6d65a85f167`) y `search/repositories repo:` devuelve `0`/error para ambos. **No es un traspaso —los sha difieren— y no afirmo qué es** (`G1077-6`).

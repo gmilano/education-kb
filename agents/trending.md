@@ -1,8 +1,22 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
+
+## `2026-12-09` (p1077) — **🥇🥇🥇 EL DÉCIMO VÉRTICE MEDIDO, Y LA ASIMETRÍA DE `p1076` NO SÓLO SE REPRODUCE: EMPEORA `3,7×` PRECISAMENTE DONDE EL DEBER OBLIGA. En los `14` repos `av-*` (verificación de edad) de la Comisión Europea, `480★`, el lado MONEDERO suma `330★` y el lado VERIFICADOR —el que el art. 5f obliga— suma `20★` sobre `6` repos, con `1` ARCHIVADO y `3` a `0★`: `16,50 : 1` frente al `4,47 : 1` del plano de identidad. Y `OpenID4VP` = `0` en Moodle, Canvas, Frappe LMS y Chamilo, con controles en MILES: ninguna plataforma que un cliente educativo realmente corra sabe hablar el protocolo del deber que entra en vigor en `15` días.**
+
+**El plano.** `p1076` nominó este vértice con el censo a medias y escribió «no hay que buscarlo, hay que medirlo». Medido por `search/repositories user:eu-digital-identity-wallet`: **`83` repos** en la organización, **`64` `eudi-*` + `14` `av-*`**, y el censo `av-*` de `p1076` (`14` repos / `480★`) **se reproduce exactamente**.
+
+**La aritmética por verbo.** MONEDERO `2` repos / `330★`; EMITIR `2` / `5★`; **VERIFICAR `6` / `20★` con `1` archivado y `3` a `0★`**; librerías ZKP+API `3` / `26★`; especificación `1` / `99★`. ⇒ **`MONEDERO : VERIFICAR = 16,50 : 1`.** `p1076` midió `EMITIR : VERIFICAR = 4,47 : 1` en el plano de identidad. **El §168 se queda corto: la mitad obligada es tanto MÁS pequeña cuanto MÁS obliga.**
+
+**El cuarto modo de identidad de esta KB: SUSTITUCIÓN POR REESCRITURA.** `av-srv-web-verifier-endpoint-23220-4-kt` (`4★`, **archivado**, `HEAD 4dc5b926e3f0`) y `av-srv-verifier-endpoint` (`0★`, vivo, `HEAD 130befc0ee8d`): **ambos resuelven, HEAD DISTINTO** ⇒ no es traspaso (ahí el sha coincide) ni renombrado. 📌 **Y las estrellas NO migraron: ordenar este lado por estrellas selecciona el repo MUERTO.**
+
+**La regla de licencia por rol se reproduce en un segundo plano del mismo titular:** `apps = EUPL-1.2` (`2/2`), `librerías = Apache-2.0` (`3/3`), `servidores = Apache-2.0` (`4/4`). Única excepción: `av-banking-demo-credential-offer-app-android`, una `app` con licencia **NINGUNA**. ⇒ **Se construye sobre las librerías permisivas, no partiendo de la app recíproca.**
+
+**El borde vivo:** `av-lib-ios-longfellow-zkp` y `av-lib-ios-w3c-dc-api` se empujaron el **2026-12-08**, el día antes de medir — ZKP sobre mdoc y la W3C Digital Credentials API.
+
+**Regional, con el hueco de `p1076` cerrado a medias.** **EMEA** tiene deber con fecha (art. 5f, `2026-12-24`, `15` días) y el sustrato publicado por la propia autoridad. **North America no tiene deber federal**: >`130` proyectos en `31` estados, ≥`28` estados con guía ⇒ volumen sin exigibilidad, y el entregable es una **matriz de políticas por estado**, no un verificador. **APAC** es la región que menos apoya prohibir la IA en aulas (por debajo del `39 %` global) y más restringe al menor. **LATAM: Chile (ILIA `70,6`) tiene el ÚNICO gancho de política regional que apunta a este plano —un eje sobre niños, niñas y adolescentes— y `0` repos del plano con titular chileno o argentino** (Argentina ILIA `53,0`, programa PAIDEIA). ⚠️ `p1076` declaró «Chile y Argentina no se midieron»; quedan medidos en parte, y lo que sigue abierto está en `G1077-10`/`G1077-11`.
 
 ## `2026-12-08` (p1076) — **🥇🥇🥇 EL HALLAZGO DEL PASE, Y ES EL PRIMER DEBER DE ESTA KB QUE NO OBLIGA A QUIEN PRODUCE EL DOCUMENTO SINO A QUIEN LO RECIBE: desde el **2026-12-24** —`16` días— un organismo del sector público europeo debe **ACEPTAR** el EUDI Wallet (art. 5f, Reg. (UE) 2024/1183), mientras **EMITIR** un European Digital Credential sigue siendo **OPCIONAL**. Y el tier está construido en la mitad equivocada: en los `69` repos `eudi-*` de la propia Comisión Europea el lado EMISOR suma `590★` y el lado VERIFICADOR `132★` — **`4,47:1`**.**
 

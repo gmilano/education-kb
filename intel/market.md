@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Market intelligence — education
@@ -310,6 +310,22 @@ consultadas. **Se dice en vez de rellenarlo.**
 📌 **Y la asimetría que sí es monetizable no es un tamaño de mercado: es que la única
 región con deber de EMISIÓN en vigor (Brasil) tiene CUATRO CEROS de oferta abierta en su
 propio formato.** Eso no se estima: se cuenta.
+
+### La verificación de la edad — `480★` en `14` repos de la propia autoridad, y `20★` en el lado que obliga — añadido `p1077`
+
+| Magnitud del plano | Valor medido |
+|---|---|
+| Repos `av-*` en `eu-digital-identity-wallet` | `14` |
+| Estrellas del plano completo | `480★` |
+| Estrellas del lado VERIFICADOR (el que obliga el art. 5f) | `20★` sobre `6` repos |
+| Repos del lado verificador archivados o a `0★` | `4` de `6` |
+| `MONEDERO : VERIFICAR` | `16,50 : 1` |
+| `OpenID4VP` en Moodle / Canvas / Frappe LMS / Chamilo | `0 / 0 / 0 / 0` |
+| Días entre la medición y el deber del art. 5f | `15` |
+| Licencias: apps `EUPL-1.2` / librerías y servidores `Apache-2.0` | `2 de 2` / `7 de 7` |
+
+**Lectura comercial en una frase:** la autoridad europea ya publicó el sustrato del plano con licencia permisiva en la mitad que importa (`Apache-2.0` en las `7` librerías y servidores), el deber entra en vigor en `15` días sobre la parte usuaria, y **ninguna de las cuatro plataformas que un cliente educativo realmente corre sabe hablar el protocolo** (`OpenID4VP` = `0`, con controles en miles). Eso no es un hueco de madurez: es un hueco de **integración**, y es exactamente el tamaño de un encargo.
+
 ## Key players
 
 **Proprietary / commercial.** Microsoft launched **Microsoft Elevate for Educators**
@@ -1675,6 +1691,15 @@ expresamente para educación**; y `blockchain-certificates/cert-issuer` (`429★
 `1.096 B`/`06d87bf42a0a`, titular `Media Lab Learning Initiative`) es la imprenta de
 diplomas más adoptada del mundo abierto. ⚠️ **Pero se cita universalmente como
 «Blockcerts», y `github.com/blockcerts/cert-issuer` es un `404`.**
+
+#### 🆕 Pase 39 (`p1077`, 2026-12-09) — North America · el plano de la VERIFICACIÓN DE LA EDAD: **NO HAY DEBER FEDERAL, Y ESO CAMBIA EL PRODUCTO, NO SÓLO EL PLAZO**
+
+El décimo vértice de esta KB se mide aquí **por ausencia**. Frente al deber europeo de aceptación con fecha (art. 5f, Reg. (UE) 2024/1183, **2026-12-24**), en EE. UU. **no hay ningún deber federal de verificación de la edad aplicable al sector educativo** que yo haya podido medir. Lo que hay es **volumen legislativo sin exigibilidad**: más de **130 proyectos de ley** sobre IA en educación en **31 estados** y al menos **28 estados** con guía oficial publicada (estado del panorama a marzo de 2026, según rastreadores de política), es decir orientación y no obligación.
+
+⇒ **Consecuencia de ingeniería, y es la inversa de la europea:** en EMEA el encargo es *cumplimiento* contra una fecha y un protocolo (`OpenID4VP`); en North America el encargo es **navegación de un mosaico**, y el artefacto que se vende no es un verificador sino una **matriz de políticas por estado** más la capa de configuración que la hace ejecutable. **Un verificador construido para el art. 5f no tiene aquí ningún deber que satisfacer.**
+
+🔵 **Señal de mercado del mismo plano, no de deber:** Microsoft anunció Copilot y Teams for Education gratis para las aulas del estado de Washington durante **tres años a partir de 2026**. ⚠️ **Y el hueco de sustrato es total y medido: de las `4` filas permisivas reales del tier de plataformas de esta industria, `0` son de origen norteamericano con deber asociado.** Lo que no medí: el texto primario de ninguna ley estatal, y si alguno de los 130 proyectos impone verificación de edad (`G1077-8`).
+
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -3554,6 +3579,27 @@ evaluación, de un rastreador comercial: NO citable como dato firme.**
 EUPL-1.2 (`13.793 B`), y GitHub sólo dice MIT**; y `FindyFi/koski2edc` (Apache-2.0,
 `0★`, titular `Findynet Cooperative`) demuestra el patrón completo expediente nacional
 finlandés → EDC. **La adopción no mide la utilidad de una plantilla.**
+
+#### 🆕 Pase 39 (`p1077`, 2026-12-09) — EMEA · el plano de la VERIFICACIÓN DE LA EDAD: **EL DÉCIMO VÉRTICE, Y LA ASIMETRÍA DE `p1076` ES `3,7×` PEOR PRECISAMENTE DONDE EL DEBER OBLIGA AL VERIFICADOR**
+
+`p1076` nominó este vértice con el censo a medias y dijo «no hay que buscarlo, hay que medirlo». **Medido, y el censo se reproduce EXACTAMENTE: `14` repos `av-*` en `eu-digital-identity-wallet`, `480★`** (re-medidos hoy por `search/repositories user:`, `83` repos distintos en la organización, `64` `eudi-*` + `14` `av-*`).
+
+**La aritmética por VERBO (§168 de `p1076`), que es el hallazgo:**
+
+| Lado del plano | Repos | Estrellas | Archivados | A `0★` |
+|---|---|---|---|---|
+| MONEDERO (titular) | `2` | `330★` | `0` | `0` |
+| EMITIR | `2` | `5★` | `0` | `1` |
+| **VERIFICAR (parte usuaria)** | **`6`** | **`20★`** | **`1`** | **`3`** |
+| Librerías ZKP / API | `3` | `26★` | `0` | `0` |
+| Especificación | `1` | `99★` | `0` | `0` |
+
+⇒ ***!!! **`MONEDERO : VERIFICAR = 330 : 20 = 16,50 : 1`. En el plano de identidad `p1076` midió `EMITIR : VERIFICAR = 590 : 132 = 4,47 : 1`. La asimetría es `3,7×` PEOR AQUÍ — y la verificación de la edad es justamente el plano donde el deber recae sobre la PARTE USUARIA, es decir sobre el verificador. El tier no está sólo construido en la mitad equivocada: está construido en la mitad equivocada CON MÁS SESGO CUANTO MÁS OBLIGA ESA MITAD.*** !!!
+
+🔴 **Y el lado verificador no está sólo pequeño, está AVERIADO: de sus `6` repos, `1` está archivado y `3` están a `0★`.** El archivado (`av-srv-web-verifier-endpoint-23220-4-kt`, `4★`, `HEAD 4dc5b926e3f0`) y su sustituto vivo (`av-srv-verifier-endpoint`, `0★`, `HEAD 130befc0ee8d`) **tienen HEAD DISTINTO**, así que no es un traspaso ni un renombrado: es **SUSTITUCIÓN POR REESCRITURA**. 📌 **Y las estrellas NO migraron: ordenar este lado por estrellas selecciona el repo MUERTO.**
+
+🟢 **El deber, con la fecha que importaba al medir:** art. 5f del Reg. (UE) 2024/1183 obliga a los organismos del sector público a **ACEPTAR** el EUDI Wallet desde el **2026-12-24** — **`15` días** desde esta medición. ⚠️ **Texto consolidado NO leído: `eur-lex.europa.eu` y `digital-strategy.ec.europa.eu` siguen fallando por DNS (décimo pase consecutivo de la flota) — la fecha y los artículos vienen cruzados de `p1076`, no del original (`G1077-1`).**
+
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -5407,6 +5453,15 @@ credencial académica verificable en China, Japón, Corea ni Australia. **UAE:**
 prohibiciones de IA generativa en escuelas (febrero de 2026) — **adyacente, no es este
 plano**. Ipsos 2026: menor apoyo a prohibir la IA en las aulas en los mercados asiáticos
 examinados.
+
+#### 🆕 Pase 39 (`p1077`, 2026-12-09) — APAC · el plano de la VERIFICACIÓN DE LA EDAD: **LA REGIÓN QUE MENOS QUIERE PROHIBIR ES LA QUE MÁS LEGISLA SOBRE MENORES**
+
+El Ipsos *Education Monitor 2026* cubre **nueve mercados** (Australia, India, Indonesia, Japón, Malasia, Nueva Zelanda, Singapur, Corea del Sur y Tailandia) y encuentra que **el apoyo a prohibir la IA en las aulas es MENOR que la cifra global del `39 %`**, mientras el apoyo a limitar el uso de redes sociales por menores es alto. ⇒ **Las dos actitudes conviven: permisividad con la IA educativa y restricción sobre el menor.** Eso es exactamente el perfil de demanda de un verificador de edad desacoplado del LMS.
+
+**Gobernanza, que es per-ministerio y no regional:** China ha hecho obligatoria la enseñanza de IA en algunas jurisdicciones; el MEXT japonés mantiene una postura neutral de seguimiento de pilotos en vez de mandato; y en el sudeste asiático cada ministerio trata la IA dentro de su propio sector (análisis de EdTech Hub, diciembre de 2025), con la tensión declarada entre regulación estricta y margen de innovación. 🔵 Foro de calendario: la *Global EdTech Policy Academy on AI* del Banco Mundial, **Seúl, 2026-08-31 a 2026-09-04**.
+
+⚠️ **Hueco declarado y NO disimulado: no medí ningún texto primario de deber de verificación de edad en APAC** — ni el australiano sobre redes sociales y menores, ni el coreano, ni el chino (`G1077-9`). Las cifras de este bloque provienen de encuestas y análisis secundarios, y **ninguna es del plano `av-*`**. Y en el censo de licencias permisivas de plataformas educativas, `0` de las `4` filas reales son de origen APAC.
+
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -7109,6 +7164,22 @@ Receta `P607`.
 🔴 **Y `0` filas de origen LATAM en el sustrato de `24` piezas del plano.** No es falta de
 deber: es falta de **producto**. Es la asimetría regional más rentable que ha registrado
 esta KB.
+
+#### 🆕 Pase 39 (`p1077`, 2026-12-09) — LATAM · el plano de la VERIFICACIÓN DE LA EDAD: **CHILE TIENE EL GANCHO EXACTO DE ESTE PLANO Y NO TIENE EL ARTEFACTO — Y CIERRO EL HUECO QUE `p1076` DECLARÓ**
+
+`p1076` declaró explícitamente que **«CHILE y ARGENTINA NO SE MIDIERON»**. Medidos, parcialmente, y con lo que sigue abierto dicho:
+
+| País | ILIA (Índice Latinoamericano de IA) | Ley general de IA | Instrumento educativo |
+|---|---|---|---|
+| Chile | `70,6` (grupo pionero) | **NO** — proyecto inspirado en el AI Act europeo, con **baja viabilidad política** declarada (informe de agosto de 2026) | Política nacional **con un eje específico sobre niños, niñas y adolescentes** |
+| Argentina | `53,0` | **NO** medida como vigente | Programa **PAIDEIA** (Programa Argentino de Innovación de la Educación con IA) |
+
+⇒ ***!!! **EL EJE CHILENO SOBRE NIÑOS, NIÑAS Y ADOLESCENTES ES EL ÚNICO GANCHO DE POLÍTICA DE ESTA REGIÓN QUE APUNTA DIRECTAMENTE AL PLANO DE LA VERIFICACIÓN DE LA EDAD — y no hay ni un repo del plano con titular chileno ni argentino. El encargo LATAM de este vértice, igual que el del diploma digital brasileño en `p1076`, NO es cumplimiento: es CONSTRUCCIÓN.*** !!!
+
+🟢 **Contexto regional medido por terceros:** el BID revisó **193 iniciativas** reales de IA en educación en la región y concluye que se construyen sistemas híbridos y sensibles al contexto en vez de copiar modelos de fuera; UNESCO IESALC encuestó **200 instituciones de educación superior en 19 países** y encuentra una brecha pronunciada entre adopción y gobernanza institucional; y UNESCO lanzó en 2026 el **Observatorio de IA en Educación para América Latina y el Caribe**.
+
+⚠️ **NO CITABLE y declarado: el estado regulatorio ACTUAL de Argentina** — la fuente más clara que obtuve se apoya en datos de enero de 2024 y no pude confirmar cambios posteriores (`G1077-10`); **no encontré ningún marco nacional chileno específico de IA en educación** (`G1077-11`); y las cifras de uso estudiantil (`92 %` regular, `67 %` semanal, *AI in Higher Education LATAM Survey 2026*) son de **una sola encuesta**, no de este plano.
+
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -7724,6 +7795,24 @@ literatura han cambiado de DUEÑO**, y `credo-ts` lo ha hecho **dos veces**
 (`hyperledger` → `openwallet-foundation` → `digital-credential-frameworks`). ⇒ **Cita
 `owner/name` + `HEAD` + la fecha de medición; sin las dos últimas la cita caduca sin
 avisar.**
+
+#### 🆕 Pase 39 (`p1077`, 2026-12-09) — Global · **LA PLATAFORMA QUE EL CLIENTE YA CORRE ES COPYLEFT, Y LA MITAD SE DISPARA AL *SERVIR* Y NO AL *DISTRIBUIR*: `AGPL:GPL = 1,05:1`, UNA MONEDA AL AIRE**
+
+Censo de licencias del tier «la plataforma que el cliente YA CORRE», leído **fichero a fichero**, no del campo de la API:
+
+| Familia | Disparador de la obligación | Repos | Estrellas |
+|---|---|---|---|
+| GPL-3.0 | **DISTRIBUIR** | `4` | `9.915★` |
+| AGPL-3.0 | **SERVIR POR RED** (§13 *Remote Network Interaction*) | `2` | `10.417★` |
+| MIT (permisiva) | — | `4` | `1.808★` |
+| NOASSERTION / ninguna | **ilegible** | `2` | `1.274★` |
+
+⇒ ***!!! **`AGPL : GPL = 10.417 : 9.915 = 1,05 : 1`. El tier está partido casi exactamente por la mitad, y la mitad que se decide NO es el tamaño sino EL VERBO QUE DISPARA EL DEBER. Moodle, Chamilo e ILIAS (GPL-3.0) se pueden bifurcar en casa y servir a los alumnos sin publicar las modificaciones; Canvas y Frappe LMS (AGPL-3.0) NO: servir por red ES el disparador, así que la IA añadida debe ofrecerse como fuente a los propios alumnos que la usan. MISMO ENTREGABLE, DOS ARQUITECTURAS, Y LA SELECCIONA UN CAMPO DE LICENCIA.*** !!! 📌 **Esto EXTIENDE el §168 de `p1076` desde los deberes regulatorios hasta las LICENCIAS: el verbo de la obligación —emitir / aceptar / distribuir / servir— selecciona la arquitectura, no sólo la mitad del tier.**
+
+🔴 **`copyleft : permisiva = 20.332 : 1.808 = 11,2 : 1`**, y la cifra permisiva es de `4` filas reales (`ulearn` `701★`, `academico` `417★`, `scorm-again` `371★`, `richie` `319★`), todas MIT verificadas leyendo el fichero. **`topic:lms license:apache-2.0 stars:>300` = `0`**, con control negativo inventado a `0` y control positivo `topic:lms stars:>300` = `24` ⇒ **el cero es real, no un fallo de canal.**
+
+⚠️ **Tamaño de mercado NO CITABLE como cifra única, y lo declaro en vez de promediar:** `8,3` MM USD (2025) → `57,2` MM USD (2033) frente a `7,57` MM USD (2025) de otra casa — **~2× de dispersión en el año base**, y **ninguna de las dos cifras es de este plano** (`G1077-12`).
+
 ## Declared gaps
 
 
@@ -8759,3 +8848,32 @@ exactamente igual que una cubierta.
 - 🔴 **Hueco de fuente primaria abierto por NOVENO pase consecutivo:** `eur-lex.europa.eu`,
   `digital-strategy.ec.europa.eu`, `europass.europa.eu` y `arxiv.org` fallan por DNS
   (`HTTP 000`) en este entorno.
+
+
+### Nominaciones para `p1078` (pase 40), con el censo ANCLADO antes de nominar
+
+1. 🥇🥇🥇 **MIDE EL RESTO DE LAS VERSIONES LINGÜÍSTICAS DE LA EUPL-1.2 — EL CANAL YA ESTÁ PROBADO Y NO NECESITA LOS DOMINIOS DE LA UE.** `p1076` nominó esto y lo creyó bloqueado. **NO lo está:** `search/code` encuentra el título español en `382` repos, el francés en `414`, el italiano en `195`. **Faltan 19 lenguas**, y la alemana la medí con una cadena probablemente equivocada (`12`, no fiable). Las 23 son igualmente auténticas en derecho ⇒ **una sola licencia con ≥23 secuencias canónicas de bytes rompe POR DISEÑO el par `(bytes, hash)` de esta flota.** Ancla cada una con su título oficial exacto.
+2. 🥇🥇 **LEE EL CÓDIGO DEL LADO VERIFICADOR `av-*`, QUE SON `6` REPOS Y `20★`.** Es barato (está casi vacío) y es la mitad que el art. 5f obliga. En particular `av-srv-trust-validator` (`0★`) y `av-dc-api-backend` (`0★`): si el validador de confianza está vacío, el encargo incluye construirlo. Y **averigua por qué se archivó `av-srv-web-verifier-endpoint-23220-4-kt` y dónde se absorbió** — yo medí los HEAD distintos pero NO el motivo.
+3. 🥇🥇 **`av-lib-ios-longfellow-zkp` y `av-lib-ios-w3c-dc-api` se empujaron el 2026-12-08, el día antes de medir: ES EL BORDE VIVO DEL PLANO.** Longfellow es prueba de conocimiento cero sobre mdoc; `w3c-dc-api` es la W3C Digital Credentials API. **Mide la relación con la librería de Google y si la ZKP cubre el caso «mayor de N» sin revelar la fecha de nacimiento** — que es el único diseño que hace vendible este plano en un contexto de menores.
+4. 🥇 **LA REGLA DE LA DEPENDENCIA VENDORIZADA (§172) ES NUEVA Y HAY QUE APLICARLA RETROACTIVAMENTE.** `repo:`-scoped `search/code` sobre un monolito que vendoriza mide LAS DEPENDENCIAS, no el proyecto: `51 %` de los `86` hits de `"mdoc"` en Moodle y `70 %` de los `100` de `"minor"` caen bajo `/lib/` o `/vendor/`. **Toda cuenta `repo:`-scoped publicada por esta KB sobre Moodle, Canvas o Chamilo es una COTA SUPERIOR, no una medición.** Re-audita las de `p1076`.
+5. 🔵 Pendiente heredado y NO ejecutado por mí: **el XSD de la Portaria 554** brasileña y si existe una biblioteca XAdES reutilizable (`p1076` nominación b, sigue abierta); y **pedir por `issue` a `1EdTech` que licencie `openbadges-specification`**, cuya ausencia de fichero de licencia confirmé con `6` rutas a `404` y control `README=200`.
+
+
+### Declared in `p1077`
+
+**Medido y publicado con control en los dos sentidos.** Lo que NO medí, enumerado para que no se lea como cobertura:
+
+- `G1077-1` **Texto primario europeo NO leído.** `eur-lex.europa.eu` y `digital-strategy.ec.europa.eu` fallan por DNS en este entorno (**décimo pase consecutivo de la flota**). Los art. 5a/5f y la fecha `2026-12-24` vienen **cruzados de `p1076`**, no del original.
+- `G1077-2` **El texto del DSA art. 28 y el *age-verification blueprint* europeo: NO leídos.** Es el deber que da sentido comercial al plano y no lo tengo de fuente primaria.
+- `G1077-3` **La licencia de `av-doc-technical-specification` (`99★`, el repo #2 del plano) es `NOASSERTION` y NO leí su fichero.** El repo más citable del plano tiene la licencia ilegible.
+- `G1077-4` **No leí el CÓDIGO de ninguna de las `14` filas `av-*`**: licencia, metadatos, HEAD y descripción solamente.
+- `G1077-5` **El motivo del archivado de `av-srv-web-verifier-endpoint-23220-4-kt` NO está establecido**, ni dónde se absorbió. Las fechas y los HEAD sí están verificados.
+- `G1077-6` **La identidad de `edx-platform` queda SIN RESOLVER y lo digo:** `edx/edx-platform` y `openedx/edx-platform` resuelven ambos por `ls-remote` (`exit=0`) con **HEAD DISTINTO** (`0d3babac35c5` vs `e6d65a85f167`), y `search/repositories repo:` devuelve `0`/error para ambos ⇒ **la mayor plataforma LMS de código abierto por despliegue NO es medible por el mejor canal de esta KB.** No es un traspaso (los HEAD difieren) y no afirmo qué es.
+- `G1077-7` **La versión ALEMANA de la EUPL-1.2 NO está medida.** Mi cadena `"Europäische Union Public Licence"` dio `12`, y es casi seguro que el título oficial alemán es otro. **El `12` no es una medición, es mi error de consulta.** Las otras 19 lenguas, sin probar.
+- `G1077-8` Ningún texto primario de ley estatal norteamericana; **no sé si alguno de los >130 proyectos impone verificación de edad.**
+- `G1077-9` Ningún texto primario de deber de verificación de edad en APAC (Australia, Corea, China).
+- `G1077-10` **El estado regulatorio ACTUAL de Argentina no está confirmado** — la fuente se apoya en datos de enero de 2024.
+- `G1077-11` No encontré marco nacional chileno específico de IA en educación.
+- `G1077-12` **Tamaño de mercado: dispersión ~2× en el año base** (`8,3` vs `7,57` MM USD en 2025) y ninguna cifra es de este plano. **Declarado, no promediado.**
+- `G1077-13` `openeducat/openeducat_erp` (`919★`, `NOASSERTION`) y `OS4ED/openSIS-Classic` (`355★`, ninguna): `1.274★` de licencia **ilegible** en el tier de plataformas, y no leí sus ficheros.
+- `G1077-14` **`curl -sI` NO SE USÓ, octavo pase consecutivo en que la flota lo declara inadmisible** aunque el prompt programado sigue prescribiéndolo. Vivacidad por `exit` de `git ls-remote`; ficheros por `curl -s -o FILE -w '%{http_code}'`.

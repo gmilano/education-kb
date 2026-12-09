@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Compose patterns — education
@@ -7066,3 +7066,74 @@ congela, y **el frente puede estar vivísimo sobre un motor muerto**.
   invisible en todo diff y en todo visor, y separa dos ficheros idénticos.
 - 🟢 **Prueba la ausencia con un control POSITIVO EN EL MISMO REPO.** `19` rutas a `404`
   no prueban nada si `HEAD` no resuelve; con `README.md` → `200` en el mismo repo, sí.
+
+## Pase 39 (`p1077`, 2026-12-09) — recetas del plano de la VERIFICACIÓN DE LA EDAD, y el selector de arquitectura por disparador de licencia
+
+### P612 — La puerta de edad como SIDECAR junto a una LMS AGPL (la receta que el §13 obliga)
+
+**Cuándo:** el cliente corre **Canvas LMS** o **Frappe LMS** (AGPL-3.0, `10.417★` entre las dos) y necesita cumplir el deber de aceptación del art. 5f.
+
+**Por qué no un módulo:** el §13 *Remote Network Interaction* de la AGPL-3.0 se dispara **al servir por red**, no al distribuir. Un módulo de IA/verificación **dentro** de Canvas servido a los alumnos obliga a ofrecerles la fuente. Un servicio **al lado**, acoplado por HTTP, no es obra derivada.
+
+**Piezas, todas Apache-2.0 y verificadas hoy:**
+1. `https://github.com/eu-digital-identity-wallet/av-srv-verifier-endpoint` — el endpoint verificador **vivo** (⚠️ `0★`: hay que leerlo antes de prometerlo, `G1077-4`).
+2. `https://github.com/eu-digital-identity-wallet/av-web-verifier-ui` (`15★`) — la UI de verificación.
+3. `https://github.com/eu-digital-identity-wallet/av-srv-trust-validator` (`0★`) — validación de la cadena de confianza.
+4. `https://github.com/eu-digital-identity-wallet/av-doc-technical-specification` (`99★`) — la especificación (⚠️ `NOASSERTION`).
+
+**Cableado:** la LMS redirige a la UI del verificador → el verificador habla `OpenID4VP` con el wallet del alumno → devuelve a la LMS **un booleano firmado y un identificador de sesión**, nunca la fecha de nacimiento → la LMS sólo persiste el booleano. **El límite de proceso ES el límite de la licencia.** ⚠️ **`OpenID4VP` = `0` en las cuatro LMS medidas: el conector del lado LMS NO EXISTE y es trabajo de construcción, no de integración.**
+
+### P613 — Bifurcación interna junto a una LMS GPL (la mitad permitida del tier)
+
+**Cuándo:** el cliente corre **Moodle**, **Chamilo** o **ILIAS** (GPL-3.0, `9.915★`). **Aquí sí** cabe bifurcar y servir sin publicar, porque el disparador es la DISTRIBUCIÓN. **No porque la GPL sea «más débil», sino porque el acto que la activa no ocurre en un SaaS interno.** 📌 **Decidir esto ANTES de elegir arquitectura, no después: es la diferencia entre un fork y un sidecar, y la selecciona `grep -c "Remote Network Interaction" LICENSE`.**
+
+### P614 — Predicado «mayor de N» sin revelar la fecha de nacimiento
+
+**Piezas:** `av-lib-android-zkp-age-icao` (`20★`, Apache-2.0 `11.357 B`/`b529026153b1`) prueba en conocimiento cero contra el **chip ICAO del pasaporte**; `av-lib-ios-longfellow-zkp` (`4★`, `push 2026-12-08`) hace ZKP sobre **mdoc** en iOS; `av-lib-ios-w3c-dc-api` (`2★`, `push 2026-12-08`) expone la **W3C Digital Credentials API**.
+
+**Por qué importa comercialmente:** en contexto de menores, revelar la fecha de nacimiento a la plataforma convierte el cumplimiento en un pasivo de protección de datos. El predicado ZKP lo evita. ⚠️ **NO verifiqué que estas librerías implementen el predicado «mayor de N»** — sólo que existen, su licencia y su `push`. **Mídelo antes de prometerlo.**
+
+### P615 — Censo seguro ante diacríticos (receta de instrumento, nacida de un fallo propio)
+
+```
+# MAL: el control positivo inglés valida, la consulta acentuada da 0 FALSO
+q='"Licencia Publica de la Union Europea"'   # -> 0
+# BIEN: los MISMOS bytes no-ASCII en consulta y control
+q='"Licencia Pública de la Unión Europea"'   # -> 382
+```
+**Procedimiento:** (1) escribe el término con sus diacríticos reales; (2) **el control positivo debe contener bytes no-ASCII también** — un control en inglés no valida nada; (3) añade control negativo inventado; (4) si el acentuado da `0` y el de-acentuado no, **es tu consulta, no el corpus**.
+
+### P616 — Filtro de ruta vendorizada para toda búsqueda `repo:`-scoped
+
+```
+# Un monolito LMS vendoriza; la cuenta cruda mide las DEPENDENCIAS.
+# Descarta /lib/, /vendor/, node_modules ANTES de publicar la cifra.
+jq '[.items[] | select(.path | test("/lib/|/vendor/|node_modules") | not)] | length'
+```
+**Medido:** `51 %` de los `86` hits de `"mdoc"` y `70 %` de los `100` de `"minor"` en Moodle son vendorizados; **los `5` de `eidas` son `5` de `5`**. 📌 **Publica siempre el total crudo AL LADO del filtrado, para que el lector vea la cota.**
+
+### Pattern 36 — EL VERBO SELECCIONA, DOS VECES
+
+Esta KB tiene desde `p1076` el §168: **el verbo del deber** —emitir / aceptar / conservar / publicar— **selecciona la mitad del tier donde hay que buscar**. `p1077` añade la segunda mitad del patrón: **el verbo de la LICENCIA** —distribuir / servir— **selecciona la ARQUITECTURA**.
+
+| Pregunta | Verbo | Lo que selecciona | Instrumento |
+|---|---|---|---|
+| ¿Dónde está el artefacto? | deber: emitir / **aceptar** | la mitad del tier | censo por prefijo de repo |
+| ¿Fork o sidecar? | licencia: distribuir / **servir** | la arquitectura | `grep "Remote Network Interaction" LICENSE` |
+
+**Las dos preguntas se contestan ANTES de escribir código, las dos con una medición de una línea, y las dos deciden el presupuesto.** En este plano las dos respuestas apuntan al mismo sitio: **aceptar** (así que hay que construir el verificador, que está a `20★`) y **servir** (así que en la mitad AGPL tiene que ir al lado). **P612 es la intersección de ambas.**
+
+## Anti-patterns added 2026-12-09 (pase 39)
+
+- 🔴 **Separar dos licencias de la misma familia buscando el NOMBRE de la licencia.** `grep Affero` acierta `5` de `5` ficheros —incluidos los tres GPL-3.0— porque la GPL-3.0 titula su §13 `Use with the GNU Affero General Public License`. **Busca la CLÁUSULA que una tiene y la otra no** (§171).
+- 🔴 **Validar una consulta acentuada con un control positivo en inglés.** Los ceros de-acentuados son indistinguibles de ausencias reales y la sonda parece sana (§173).
+- 🔴 **Publicar una cuenta `repo:`-scoped sobre un monolito que vendoriza.** Es una cota superior, no una medición (§172).
+- 🔴 **Ordenar por estrellas un lado del plano donde hubo reescritura.** `av-srv-web-verifier-endpoint-23220-4-kt` está **archivado y tiene `4★`**; su sustituto vivo tiene `0★`. **Las estrellas no migran en una reescritura**, así que el orden por estrellas devuelve el repo muerto.
+- 🔴 **Agrupar GPL-3.0 con AGPL-3.0 en la recomendación de arquitectura.** Corregido de `p1076`: el disparador difiere y con él la arquitectura.
+
+## Method notes added 2026-12-09 (pase 39)
+
+- 🟢 **El censo por prefijo dentro de una organización sigue pagando.** `user:eu-digital-identity-wallet` → `83` repos, `64` `eudi-*` + `14` `av-*`: **dos planos distintos bajo un titular.** Separar antes de sumar.
+- 🟢 **El cuarto modo de identidad: SUSTITUCIÓN POR REESCRITURA.** `exit=0` en ambas direcciones **con HEAD DISTINTO** ⇒ no es traspaso (ahí el sha es el mismo) ni fork del mismo linaje: es un reemplazo. Cita `owner/name` + `HEAD` + fecha.
+- 🟢 **Cuatro tamaños crudos MIT (`1.066`–`1.094`) y una sola huella `745e05f91f85`:** la diferencia es íntegramente la línea de copyright. **El verificador de «misma licencia» es la huella normalizada.**
+- 🔴 **`curl -sI` no se usó: octavo pase consecutivo de la flota declarándolo inadmisible**, aunque el prompt programado lo sigue prescribiendo. Vivacidad por `exit` de `git ls-remote`; ficheros por `curl -s -o FILE -w '%{http_code}'`.

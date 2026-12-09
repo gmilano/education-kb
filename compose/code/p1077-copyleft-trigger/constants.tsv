@@ -1,0 +1,5 @@
+familia	norm_len	fp12	disparador	titulares_medidos	crudos_medidos	pase
+GPL-3.0	34041	c1806a92d806	DISTRIBUIR	3	35147;35147;35147	p1077
+AGPL-3.0	33447	4ad9e6f3b0d3	SERVIR	2	34520;33893	p1077
+MIT	1032	745e05f91f85	NINGUNO	11	1066;1072;1079;1094	p1077+technology-pase32
+Apache-2.0	10056	b529026153b1	NINGUNO	1	11357	p1077(repr. technology-pase32)

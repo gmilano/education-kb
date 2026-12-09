@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Vertical solutions — education
@@ -1760,3 +1760,66 @@ licencia: es **implantación y operación**. Dígase antes de la propuesta.
   es un instrumento que otro pase usaría a ciegas.
 - ⚠️ **NO se midió** ninguna LMS de origen LATAM, y es la región con el único deber de
   emisión en vigor.
+
+## El plano de la VERIFICACIÓN DE LA EDAD visto desde la plataforma que el cliente YA CORRE: **la mitad del tier se dispara al SERVIR y no al DISTRIBUIR, y `p1076` las trató como equivalentes** — añadido `p1077`
+
+Censo del tier «la plataforma que el cliente YA CORRE», con la licencia **leída del fichero** y no del campo de la API:
+
+| Plataforma | Repo | Licencia leída | ★ | `push` |
+|---|---|---|---|---|
+| Moodle | https://github.com/moodle/moodle | GPL-3.0 `35.147 B`/`c1806a92d806` | 7.701 | 2026-12-08 |
+| Canvas LMS | https://github.com/instructure/canvas-lms | **AGPL-3.0** `34.520 B`/`4ad9e6f3b0d3` | 6.945 | 2026-11-10 |
+| Frappe LMS | https://github.com/frappe/lms | **AGPL-3.0** `33.893 B`/`4ad9e6f3b0d3` | 3.472 | 2026-12-09 |
+| Chamilo | https://github.com/chamilo/chamilo-lms | GPL-3.0 `35.147 B`/`c1806a92d806` | 1.052 | 2026-12-09 |
+| Gibbon | https://github.com/GibbonEdu/core | GPL-3.0 | 648 | 2026-12-09 |
+| ILIAS | https://github.com/ILIAS-eLearning/ILIAS | GPL-3.0 `35.147 B`/`c1806a92d806` | 514 | 2026-12-09 |
+| OpenEduCat | https://github.com/openeducat/openeducat_erp | 🔴 **NOASSERTION** (no leída) | 919 | 2026-11-25 |
+| openSIS Classic | https://github.com/OS4ED/openSIS-Classic | 🔴 **NINGUNA** | 355 | 2026-10-26 |
+
+### 🥇🥇🥇 El hallazgo: **el disparador de la obligación, no la fuerza del copyleft**
+
+| Familia | Disparador | Repos | ★ | ¿Se puede bifurcar en casa y servir sin publicar? |
+|---|---|---|---|---|
+| GPL-3.0 | **DISTRIBUIR** | `4` | `9.915★` | 🟢 **SÍ** |
+| AGPL-3.0 | **SERVIR POR RED** (§13 *Remote Network Interaction*) | `2` | `10.417★` | 🔴 **NO** |
+
+⇒ ***!!! **`AGPL : GPL = 10.417 : 9.915 = 1,05 : 1`. UNA MONEDA AL AIRE. Y la diferencia no es de grado: la GPL-3.0 se dispara al ENTREGAR el binario, la AGPL-3.0 al SERVIRLO por red. Un cliente que corre Moodle puede bifurcarlo, meterle IA y servir a sus alumnos sin publicar nada. El MISMO trabajo sobre Canvas o Frappe LMS obliga a ofrecer la fuente a esos mismos alumnos, porque usarlo por red ES el acto que dispara el deber.*** !!!
+
+📌 **§174, y EXTIENDE el §168 de `p1076` desde los deberes regulatorios hasta las licencias.** `p1076` estableció que el VERBO del deber —emitir / aceptar / conservar / publicar— selecciona la mitad del tier. **Aquí el mismo patrón gobierna la ARQUITECTURA:** el verbo que dispara la licencia —distribuir / servir— decide si el entregable puede ser un *fork* interno o tiene que ser **un servicio al lado**. Mismo entregable, dos arquitecturas, y **lo selecciona un campo de licencia**.
+
+### 🔴 Corrección de un dato heredado de `p1076`
+
+`p1076` escribió: «Moodle es GPL-3.0 y Canvas y Open edX son AGPL-3.0: **en las tres**, el integrador ENTREGA el módulo al cliente y NO lo incorpora a un SaaS propietario». **Las familias están bien; la consecuencia agrupada NO.** «En las tres» es operativamente falso: en la GPL-3.0 el SaaS propietario sobre una bifurcación **no publicada** es lícito, porque no hay distribución; en la AGPL-3.0 no lo es, por el §13. ⇒ **La decisión de arquitectura se toma POR PLATAFORMA, no por «las LMS son copyleft».** Lo corrijo aquí en vez de heredarlo.
+
+### 🔴 El hueco de integración, medido con control en los dos sentidos
+
+**¿Sabe alguna de las plataformas que el cliente ya corre hablar el protocolo del deber?**
+
+| Término | Moodle | Canvas | Frappe LMS | Chamilo |
+|---|---|---|---|---|
+| **`OpenID4VP`** (el protocolo del art. 5f) | **`0`** | **`0`** | **`0`** | **`0`** |
+| `age verification` | `3` ⚠️ | `0` | `0` | `4` ⚠️ |
+| `eidas` | `5` ⚠️ | `0` | `0` | `1` ⚠️ |
+| `mdoc` | `86` ⚠️ | `2` | `5` | `80` ⚠️ |
+| **control `user`** | **14.976** | **7.440** | **740** | **5.024** |
+| **control `course`** | **6.976** | **6.656** | **826** | **5.240** |
+
+⇒ **`OpenID4VP` = `0` en las cuatro, con controles en MILES en el mismo canal y el mismo repo. El cero es real.** Ninguna plataforma educativa que un cliente realmente corra puede consumir una credencial de edad.
+
+### 🔴🔴 §172 — LA REGLA DE LA DEPENDENCIA VENDORIZADA, y corrige otra cifra de `p1076`
+
+**Los no-ceros de la tabla de arriba son FALSOS, y lo probé atribuyendo POR RUTA:**
+
+- **Los `5` hits de `eidas` en Moodle están los `5` bajo `public/lib/aws-sdk/`** (`DecryptionTraitV2.php`, `EncryptionTraitV3.php`, `DecryptionTraitV3.php`, `TextractClient.php`, `EntityResolutionClient.php`). **Es el SDK de AWS vendorizado. Nada que ver con eIDAS.** ⚠️ **`p1076` publicó «sólo moodle responde: `openbadges` 5, `verifiable` 12, `eidas` 5» — el `eidas 5` es `5` de `5` falsos positivos de una dependencia de terceros. Corregido.**
+- **De los `86` hits de `"mdoc"` en Moodle, `44` (`51 %`) caen bajo `/lib/` o `/vendor/`**; el resto son conversores `backup/converter/imscc*` y `backup/cc/`. **Ninguno es el mdoc de ISO 18013-5.**
+- De los `100` hits recuperados de `"minor"` en Moodle, **`70` (`70 %`) son vendorizados.**
+- Los `4` de `"age verification"` en Chamilo son `SystemUpdate.vue`, `SystemUpdateController.php` y **dos ficheros de traducción** (`id_ID.json`, `ms_MY.json`): cadenas de actualización del sistema y locales, no funcionalidad.
+
+⇒ ***!!! **UN MONOLITO LMS VENDORIZA SUS DEPENDENCIAS DENTRO DEL REPO, ASÍ QUE UNA BÚSQUEDA `repo:`-scoped MIDE LAS DEPENDENCIAS Y NO EL PROYECTO. Toda cuenta `repo:`-scoped que esta KB haya publicado sobre Moodle, Canvas o Chamilo es una COTA SUPERIOR, no una medición.*** !!! 📌 **Extiende la regla heredada «atribuye por RUTA, nunca por nombre de repo»: el discriminador no es sólo el nombre del repo sino el DIRECTORIO VENDORIZADO (`/lib/`, `/vendor/`, `node_modules`). Y conviene aplicarla retroactivamente.**
+
+### El hueco de plataforma, dicho como medición
+
+- 🟢 **El remediador existe, es permisivo y está vivo**, y es el mismo patrón que la receta `P606` de `p1076`: `av-srv-verifier-endpoint` + `av-web-verifier-ui` + `av-srv-trust-validator` (los tres **Apache-2.0**). **Se despliegan AL LADO de la LMS, nunca dentro** — y en el caso AGPL eso deja de ser una preferencia de diseño y pasa a ser **la condición para no disparar el §13**.
+- 🔴 **`topic:lms license:apache-2.0 stars:>300` = `0`**, con control positivo `topic:lms stars:>300` = `24` y control negativo inventado = `0`. **No hay una sola plataforma LMS Apache-2.0 de tamaño en GitHub.**
+- 🔴 **`copyleft : permisiva = 20.332 : 1.808 = 11,2 : 1`** en este tier.
+- ⚠️ **NO se midió** ninguna plataforma LMS de origen LATAM ni APAC, ni si alguna de las `4` filas permisivas puede alojar un verificador como módulo.

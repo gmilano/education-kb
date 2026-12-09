@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Top AI agents — education
@@ -2732,3 +2732,55 @@ otra sirve una Apache-2.0 **modificada en sus cláusulas operativas**.
   como módulo instalable. Se midió sólo el rastro en el código de las LMS (ver
   `verticals/solutions.md`).
 - ⚠️ **NO se midió** ninguna pieza de origen africano ni de Oriente Medio en este plano.
+
+## El tier de agentes de la VERIFICACIÓN DE LA EDAD: **`14` filas reales, `14` con URL y licencia verificadas hoy, y `6` de ellas en el lado que la ley obliga** — añadido `p1077`
+
+**El DÉCIMO VÉRTICE de esta KB.** `p1076` lo nominó con el censo a medias y escribió «NO HAY QUE BUSCARLO, HAY QUE MEDIRLO». Medido: la organización `eu-digital-identity-wallet` tiene **`83` repos** y contiene **dos planos**; el segundo es `av-*` (*age verification*), **`14` repos, `480★`**, y el censo de `p1076` se reproduce **exactamente**.
+
+| Pieza | Repo | Licencia | ★ | Papel y estado medido |
+|---|---|---|---|---|
+| AV wallet (Android) | https://github.com/eu-digital-identity-wallet/av-app-android-wallet-ui | EUPL-1.2 | 310 | 🥇 **El repo #1 del plano, y es del lado TITULAR, no del que obliga.** `push 2026-11-07` |
+| AV technical specification | https://github.com/eu-digital-identity-wallet/av-doc-technical-specification | 🔴 **NOASSERTION** | 99 | **El repo #2 y el más citable, con la licencia ILEGIBLE.** Fichero NO leído (`G1077-3`). `push 2026-09-02` |
+| ZKP de edad sobre ICAO | https://github.com/eu-digital-identity-wallet/av-lib-android-zkp-age-icao | Apache-2.0 `11.357 B`/`b529026153b1` | 20 | 🥇 **Prueba de conocimiento cero contra el chip del pasaporte (ICAO MRTD).** Leído del fichero. `push 2026-05-21` |
+| AV wallet (iOS) | https://github.com/eu-digital-identity-wallet/av-app-ios-wallet-ui | EUPL-1.2 | 20 | Gemelo iOS del repo #1. `push 2026-10-15` |
+| Verificador web (UI) | https://github.com/eu-digital-identity-wallet/av-web-verifier-ui | Apache-2.0 | 15 | **Lado VERIFICADOR.** La pieza más estrellada de la mitad que obliga, con `15★`. `push 2026-06-22` |
+| Emisor de referencia (Python) | https://github.com/eu-digital-identity-wallet/av-srv-web-issuing-avw-py | Apache-2.0 | 5 | Lado EMISOR. `push 2026-05-15` |
+| Verifier endpoint (viejo) | https://github.com/eu-digital-identity-wallet/av-srv-web-verifier-endpoint-23220-4-kt | Apache-2.0 | 4 | 🔴🔴 **`archived=true`. `HEAD 4dc5b926e3f0`.** Conserva las estrellas que su sustituto no tiene. `push 2026-01-26` |
+| Longfellow ZKP (iOS) | https://github.com/eu-digital-identity-wallet/av-lib-ios-longfellow-zkp | Apache-2.0 | 4 | 🟢 **`push 2026-12-08` — el día antes de medir. Borde vivo del plano.** ZKP sobre mdoc |
+| W3C Digital Credentials API (iOS) | https://github.com/eu-digital-identity-wallet/av-lib-ios-w3c-dc-api | Apache-2.0 | 2 | 🟢 **`push 2026-12-08`, también de ayer.** La API del navegador |
+| Verificador de cine | https://github.com/eu-digital-identity-wallet/av-verifier-frontend-cinema | Apache-2.0 | 1 | Lado VERIFICADOR. El caso de uso de referencia (sala de cine). `push 2026-06-22` |
+| DC API backend | https://github.com/eu-digital-identity-wallet/av-dc-api-backend | Apache-2.0 | 0 | Lado VERIFICADOR **a `0★`**. `push 2026-07-01` |
+| Trust validator | https://github.com/eu-digital-identity-wallet/av-srv-trust-validator | Apache-2.0 | 0 | 🔴 **Lado VERIFICADOR a `0★`, y es el validador de CONFIANZA.** `push 2026-10-12` |
+| Verifier endpoint (nuevo) | https://github.com/eu-digital-identity-wallet/av-srv-verifier-endpoint | Apache-2.0 | 0 | 🔴 **El sustituto VIVO del archivado, a `0★`. `HEAD 130befc0ee8d` — DISTINTO del viejo.** `push 2026-09-14` |
+| Demo bancaria de oferta | https://github.com/eu-digital-identity-wallet/av-banking-demo-credential-offer-app-android | 🔴 **NINGUNA** | 0 | **La única `app` del plano SIN licencia** — rompe la regla `apps = EUPL`. `push 2026-05-05` |
+
+### La aritmética por VERBO, que es el hallazgo del pase
+
+| Lado | Repos | ★ | Archivados | A `0★` |
+|---|---|---|---|---|
+| MONEDERO (titular) | `2` | `330★` | `0` | `0` |
+| EMITIR | `2` | `5★` | `0` | `1` |
+| **VERIFICAR (parte usuaria — la que obliga el art. 5f)** | **`6`** | **`20★`** | **`1`** | **`3`** |
+| Librerías ZKP / API | `3` | `26★` | `0` | `0` |
+| Especificación | `1` | `99★` | `0` | `0` |
+| **TOTAL** | **`14`** | **`480★`** | **`1`** | **`4`** |
+
+⇒ ***!!! **`MONEDERO : VERIFICAR = 330 : 20 = 16,50 : 1`. `p1076` midió en el plano de identidad `EMITIR : VERIFICAR = 590 : 132 = 4,47 : 1`. **LA ASIMETRÍA ES `3,7×` PEOR AQUÍ**, y la verificación de la edad es justamente el plano donde el deber recae sobre la PARTE USUARIA. El tier no está sólo construido en la mitad equivocada: **está tanto más sesgado cuanto más obliga esa mitad.*** !!!
+
+🟢 **La regla de licencia por rol de `p1076` SE REPRODUCE en un segundo plano de la misma organización, y sin excepción en las piezas de referencia:** `apps = EUPL-1.2` (**2 de 2**), `librerías = Apache-2.0` (**3 de 3**), `servidores = Apache-2.0` (**4 de 4**). 📌 **La consecuencia de arquitectura heredada se confirma: se construye sobre las LIBRERÍAS (Apache-2.0, permisiva), no partiendo de la app de referencia (EUPL-1.2, recíproca).** ⚠️ **La única excepción es `av-banking-demo-credential-offer-app-android`: una `app` con licencia NINGUNA, no con EUPL. La regla cubre las apps de referencia, no todo lo que se llame `app`.**
+
+### Identidad: un MODO NUEVO para esta KB — SUSTITUCIÓN POR REESCRITURA
+
+`p1076` ancló tres modos (traspaso de dueño, un repo con dos nombres, la organización de marca sin artefactos) y `technology-pase32` ancló el traspaso frente al fork por el sha compartido. **Aquí aparece el cuarto:**
+
+- `av-srv-web-verifier-endpoint-23220-4-kt` → `exit=0`, **`HEAD 4dc5b926e3f0`**, `archived=true`, `4★`
+- `av-srv-verifier-endpoint` → `exit=0`, **`HEAD 130befc0ee8d`**, vivo, `0★`
+
+**Los dos resuelven y los HEAD son DISTINTOS**, así que no es un traspaso (en un traspaso el sha es el MISMO en las dos direcciones) ni un renombrado. Es una **reescritura que sustituye**. ⇒ 📌 **Y el filo práctico: LAS ESTRELLAS NO MIGRAN EN UNA REESCRITURA. Ordenar este lado del plano por estrellas selecciona el repo ARCHIVADO.** ⚠️ **El motivo del archivado NO está establecido y no lo afirmo (`G1077-5`).**
+
+### Lo que este tier NO tiene, dicho como medición
+
+- 🔴 **`0` de las `14` filas es consumible por una LMS.** `OpenID4VP` → **`0` en Moodle, Canvas, Frappe LMS y Chamilo**, con controles en el mismo canal y repo en **miles** (`user` = 14.976 / 7.440 / 740 / 5.024). **El cero es real, no un fallo de canal.** Ver `verticals/solutions.md`.
+- 🔴 **`0` filas de origen LATAM, APAC, africano o de Oriente Medio.** Las `14` son de un solo titular: la Comisión Europea. **Este plano no tiene segunda fuente.**
+- ⚠️ **NO se leyó el CÓDIGO de ninguna de las `14`** (`G1077-4`): licencia, metadatos, `HEAD`, `archived`, `pushed_at` y descripción solamente.
+- ⚠️ **NO se midió** si la ZKP de `av-lib-android-zkp-age-icao` o de `av-lib-ios-longfellow-zkp` resuelve el predicado «mayor de N» sin revelar la fecha de nacimiento — **que es el único diseño que hace vendible este plano en contexto de menores.** Nominado para `p1078`.

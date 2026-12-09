@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Current trends — education
@@ -5423,3 +5423,19 @@ y `gh api search/code` alcanzan repos no adjuntos, mientras
 - **el tamaño del mercado de IA en educación** — `8,3 B USD` (2025) → `57,2 B` (2033)
   frente a `7,57 B` (2025) → `>112 B` (2034). **Dispersión de ~2x en el año base
   solapado**; ninguna cifra es del plano.
+
+## Pase 39 (`p1077`, 2026-12-09) — el plano de la VERIFICACIÓN DE LA EDAD: el DÉCIMO VÉRTICE, y el primero en que la asimetría del tier CRECE con la fuerza del deber en vez de encogerse
+
+**El décimo vértice de esta KB, nominado por `p1076` con el censo a medias.** Medido hoy: `14` repos `av-*` en `eu-digital-identity-wallet`, **`480★`**, censo reproducido **exactamente**.
+
+**1. La asimetría por verbo empeora precisamente donde el deber obliga.** `MONEDERO : VERIFICAR = 330 : 20 = 16,50 : 1`, frente al `EMITIR : VERIFICAR = 590 : 132 = 4,47 : 1` que `p1076` midió en el plano de identidad. **`3,7×` peor** — y la verificación de edad es el plano donde el deber recae sobre la parte usuaria, o sea el verificador. **El lado que obliga tiene `6` repos, `20★`, `1` archivado y `3` a `0★`.** ⇒ **El §168 de `p1076` («el verbo del deber selecciona la mitad del tier») se queda corto: la mitad obligada no sólo es la pequeña, es tanto MÁS pequeña cuanto MÁS obliga.**
+
+**2. El disparador de la licencia decide la arquitectura, y el tier está partido por la mitad.** En las plataformas que un cliente educativo ya corre: GPL-3.0 (disparo al **DISTRIBUIR**) `9.915★` sobre `4` repos; AGPL-3.0 (disparo al **SERVIR**, §13 *Remote Network Interaction*) `10.417★` sobre `2`. **`1,05 : 1`, una moneda al aire.** Moodle/Chamilo/ILIAS admiten bifurcación interna servida sin publicar; Canvas/Frappe LMS no. **Mismo entregable, dos arquitecturas, y lo selecciona un campo de licencia (§174).**
+
+**3. Ninguna plataforma que el cliente corra habla el protocolo del deber.** `OpenID4VP` → **`0` en Moodle, Canvas, Frappe LMS y Chamilo**, con controles `user`/`course` en **miles** en el mismo canal. El hueco no es de madurez: es de **integración**.
+
+**4. Dos instrumentos fallaron y los dos eran míos.** (a) **`grep Affero` NO separa AGPL de GPL** — la GPL-3.0 titula su §13 `Use with the GNU Affero General Public License`, así que acierta `5` de `5` y su información es **cero**; el discriminador válido es `Remote Network Interaction` (`2/2` vs `0/3`). (b) **Consultas de-acentuadas dieron CUATRO CEROS FALSOS** sobre poblaciones de `382` / `414` / `195` repos, con el control positivo inglés funcionando perfectamente todo el tiempo.
+
+**5. Dos cifras heredadas corregidas.** El `eidas = 5` de Moodle que `p1076` publicó como señal son **`5` de `5` falsos positivos bajo `public/lib/aws-sdk/`**; y la consecuencia «en las tres, el integrador ENTREGA el módulo» agrupa indebidamente GPL-3.0 con AGPL-3.0.
+
+**6. Regional, con el hueco de `p1076` cerrado a medias.** EMEA tiene el deber con fecha (art. 5f, **2026-12-24**, `15` días desde la medición) y el sustrato publicado por la propia autoridad. North America **no tiene deber federal**: tiene >`130` proyectos en `31` estados y ≥`28` estados con guía — volumen sin exigibilidad, así que el entregable es una **matriz de políticas**, no un verificador. APAC es la región que menos quiere prohibir la IA en aulas (por debajo del `39 %` global) y más restringe al menor. **LATAM: Chile (ILIA `70,6`) tiene el único gancho de política de la región que apunta a este plano —un eje sobre niños, niñas y adolescentes— y CERO repos del plano con titular chileno o argentino (Argentina, ILIA `53,0`, programa PAIDEIA).**
