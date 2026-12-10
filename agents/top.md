@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Top AI agents — education
@@ -2784,3 +2784,35 @@ otra sirve una Apache-2.0 **modificada en sus cláusulas operativas**.
 - 🔴 **`0` filas de origen LATAM, APAC, africano o de Oriente Medio.** Las `14` son de un solo titular: la Comisión Europea. **Este plano no tiene segunda fuente.**
 - ⚠️ **NO se leyó el CÓDIGO de ninguna de las `14`** (`G1077-4`): licencia, metadatos, `HEAD`, `archived`, `pushed_at` y descripción solamente.
 - ⚠️ **NO se midió** si la ZKP de `av-lib-android-zkp-age-icao` o de `av-lib-ios-longfellow-zkp` resuelve el predicado «mayor de N» sin revelar la fecha de nacimiento — **que es el único diseño que hace vendible este plano en contexto de menores.** Nominado para `p1078`.
+
+## El tier de agentes de la LICENCIA ILEGIBLE: **`11` filas reales, las `11` con licencia LEÍDA DEL FICHERO o del campo de la API, y la fila más valiosa del tier estaba INVISIBLE para el filtro `license:` de esta KB** — añadido `p1078`
+
+**El verbo del deber de este plano es CLASIFICAR, y lo ejerce un tercero que no es ni el cliente ni el integrador: el clasificador de licencias de la plataforma de alojamiento.** Cuando se rinde escribe `NOASSERTION`, y toda consulta `license:`-scoped de esta flota trata ese acuse como si fuera un hecho sobre los derechos. No lo es.
+
+**Agentes educativos permisivos — censo de hoy, licencia del campo de la API, vivacidad por `exit` de `git ls-remote` (`0` en las `5`, control negativo inventado `128`).**
+
+| agente | repo | ★ | licencia | lenguaje | push | qué hace |
+|---|---|---|---|---|---|---|
+| AI-For-Beginners | `github.com/microsoft/AI-For-Beginners` | `71.714` | MIT | Jupyter | `2026-12-03` | Currículo de `12` semanas / `24` lecciones; base para un tutor de contenidos propio |
+| DeepTutor | `github.com/HKUDS/DeepTutor` | `66.730` | **Apache-2.0** | Python | **`2026-12-10`** | Tutoría personalizada permanente; topics `ai-tutor`, `multi-agent-systems`, `interactive-learning` |
+| OpenMAIC | `github.com/THU-MAIC/OpenMAIC` | `46.622` | MIT | TypeScript | **`2026-12-10`** | Aula interactiva multiagente de un clic (lab MAIC, Tsinghua) |
+| ai-engineering-hub | `github.com/patchy631/ai-engineering-hub` | `42.351` | MIT | Jupyter | `2026-11-01` | Tutoriales de LLM, RAG y agentes; topics `mcp`, `rag`, `agents` |
+| 500-AI-Agents-Projects | `github.com/ashishpatel26/500-AI-Agents-Projects` | `41.248` | MIT | Python | `2026-11-24` | Catálogo de casos de agente por industria, educación incluida |
+
+🟢 **Las `5` son MIT o Apache-2.0 ⇒ las `5` son construibles por Globant sin disparar copyleft.** ⚠️ **Y las dos empujadas HOY son de APAC (HKUDS en Hong Kong, Tsinghua en Pekín): el borde vivo del tier de AGENTES es APAC, mientras el borde vivo del tier de DEBER es EMEA. Dos geografías, y esta KB las venía tratando como un frente único.**
+
+**El lado VERIFICADOR del plano de la edad, ahora medido en CÓDIGO y no sólo en estrellas** (nominación `2` de `p1078`, ejecutada). `6` filas, todas de `github.com/eu-digital-identity-wallet/`:
+
+| repo | ★ | licencia | tamaño | estado | lectura |
+|---|---|---|---|---|---|
+| `av-web-verifier-ui` | `15` | Apache-2.0 | `270 KB` | live | front de verificación |
+| `av-srv-verifier-endpoint` | `0` | Apache-2.0 | `2.195 KB` | live | endpoint vivo (reescritura del archivado) |
+| `av-verifier-frontend-cinema` | `1` | Apache-2.0 | `2.606 KB` | live | caso de uso sectorial |
+| `av-srv-trust-validator` | `0` | Apache-2.0 | **`339 KB`** | live | **NO está vacío: contesta la especulación de `p1077`** |
+| `av-dc-api-backend` | `0` | Apache-2.0 | **`142.053 KB`** | live | **el mayor cuerpo de código del plano, a CERO estrellas** |
+| `av-srv-web-verifier-endpoint-23220-4-kt` | `4` | Apache-2.0 | `1.436 KB` | **ARCHIVADO** | sustituido por reescritura, `push 2026-01-26` |
+
+⇒ ***!!! **`MONEDERO : VERIFICADOR` es `16,50 : 1` en estrellas (reproduce a `p1077` exactamente, y su `20★` incluía el archivado) y **`4,72 : 1` en bytes** (`695.402 KB` contra `147.463 KB` vivos). **Las estrellas sobrevaloran la asimetría `4,37×`.** El lado que la ley obliga está hambriento de ATENCIÓN, no de CÓDIGO.*** !!! 📌 **Para dimensionar un encargo, mide BYTES; para medir adopción, mide ESTRELLAS. `p1077` dimensionó con la métrica de adopción.**
+
+⚠️ **NO MEDIDO en estas `6` filas: sigo sin leer el CÓDIGO (`G1077-4` permanece abierto) — tengo tamaño, licencia, HEAD y estado, que es más que `p1077` pero no es el código.** ⚠️ **El MOTIVO del archivado sigue sin establecerse (`G1077-5`); el `push 2026-01-26` y el HEAD distinto sí están verificados.**
+

@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Compose patterns — education
@@ -7137,3 +7137,80 @@ Esta KB tiene desde `p1076` el §168: **el verbo del deber** —emitir / aceptar
 - 🟢 **El cuarto modo de identidad: SUSTITUCIÓN POR REESCRITURA.** `exit=0` en ambas direcciones **con HEAD DISTINTO** ⇒ no es traspaso (ahí el sha es el mismo) ni fork del mismo linaje: es un reemplazo. Cita `owner/name` + `HEAD` + fecha.
 - 🟢 **Cuatro tamaños crudos MIT (`1.066`–`1.094`) y una sola huella `745e05f91f85`:** la diferencia es íntegramente la línea de copyright. **El verificador de «misma licencia» es la huella normalizada.**
 - 🔴 **`curl -sI` no se usó: octavo pase consecutivo de la flota declarándolo inadmisible**, aunque el prompt programado lo sigue prescribiendo. Vivacidad por `exit` de `git ls-remote`; ficheros por `curl -s -o FILE -w '%{http_code}'`.
+
+## Pase 40 (`p1078`, 2026-12-10) — recetas del plano de la LICENCIA ILEGIBLE, y el verificador de licencia que lee el FICHERO en vez del campo
+
+### P617 — Bifurca OpenOLAT y sírvelo: el encargo que esta KB declaraba imposible
+
+**Para:** cliente institucional (universidad, ministerio, corporativo grande) que quiere LMS propio, servido por Globant, SIN publicar la bifurcación.
+
+1. **Base:** `git clone https://github.com/OpenOLAT/OpenOLAT` — `454★`, Java, `push 2026-12-10`, QTI + SCORM + IMSCP + evaluación nativos.
+2. **Verifica la licencia TÚ MISMO, no por el campo:** `curl -s -o L -w '%{http_code}' https://raw.githubusercontent.com/OpenOLAT/OpenOLAT/master/LICENSE` → `200`, `10.982 B`. Comprueba `grep -c "TERMS AND CONDITIONS FOR USE" L` = `1` y que las `9` rúbricas `1.`-`9.` están. **El campo de la API dice `NOASSERTION` y es irrelevante.**
+3. **Confirma que NO hay disparo por servicio:** `grep -c "Remote Network Interaction" L` = `0` (el discriminador del §171). Apache-2.0 no se dispara al SERVIR ni al DISTRIBUIR.
+4. **Conserva las dos declaraciones atributivas** del final del fichero (OLAT Zentrum / Universidad de Zúrich; frentix GmbH / OLAT 7.1). No imponen deberes — `you may not` = `0`, `prohibit` = `0` — pero son procedencia y se mantienen.
+5. **Añade el apéndice que falta:** el fichero NO trae `APPENDIX: How to apply the Apache License to your work`. Para los ficheros NUEVOS de Globant, trae la cabecera del canon (`raw 11.357 B`, norm `10.056`, `b529026153b1`).
+6. **Capa de IA encima:** `HKUDS/DeepTutor` (Apache-2.0) como tutor, enlazado por API. **Apache-2.0 + Apache-2.0: una sola familia de licencia en todo el entregable.**
+
+🟢 **Por qué esta receta no existía: `topic:lms license:apache-2.0 stars:>300` = `0` y la KB concluyó que no había base permisiva. La había.**
+
+### P618 — El verificador de licencia de dos fuentes, que es el arreglo del §175
+
+**Problema:** `license.spdx_id` y el fichero `LICENSE` discrepan, y la flota llevaba `11` pases leyendo sólo el campo.
+
+```bash
+# dos fuentes, y se informa la DISCREPANCIA en vez de elegir
+spdx=$(gh api -X GET search/repositories -f q="repo:$R" \
+  | python3 -I -c 'import json,sys;i=json.load(sys.stdin)["items"][0];print((i.get("license") or {}).get("spdx_id"))')
+for br in master main; do for p in LICENSE LICENSE.txt LICENSE.md COPYING LICENCE; do
+  c=$(curl -s -o L -w '%{http_code}' "https://raw.githubusercontent.com/$R/$br/$p")
+  [ "$c" = 200 ] && break 2
+done; done
+# clasifica por CLÁUSULA DIFERENCIAL, nunca por nombre (§171)
+grep -q "Remote Network Interaction" L && echo AGPL-like
+grep -q "TERMS AND CONDITIONS FOR USE" L && grep -q "Apache License" L && echo apache-like
+grep -qi "LESSER GENERAL PUBLIC" L && echo lgpl-like
+[ "$spdx" = NOASSERTION ] && echo "DISCREPANCIA: el campo se rindió, el fichero NO"
+```
+
+📌 **Devuelve `(campo, fichero, discrepancia)`. Un `NOASSERTION` con fichero legible es una OPORTUNIDAD: es un repo que los competidores filtran y descartan.**
+
+### P619 — La sonda de ausencia PROBADA, para no confundir «no lo leí» con «no existe»
+
+`OS4ED/openSIS-Classic` (`355★`) no tiene fichero de licencia, y eso hay que DEMOSTRARLO: `8` nombres (`LICENSE`, `LICENSE.txt`, `LICENSE.md`, `COPYING`, `COPYING.txt`, `LICENCE`, `licenses/LICENSE`, `NOTICE`) × `2` ramas (`master`, `main`) = **`16` sondas, ninguna `200`**, más un **control negativo con un repo inventado** que debe dar el mismo patrón. 📌 **Sin el control negativo, `16` fallos sólo prueban que tu bucle funciona mal.**
+
+### P620 — Dimensiona en BYTES, mide adopción en ESTRELLAS
+
+Para presupuestar el lado verificador del plano de la edad: `5` repos vivos, `16★`, **`147.463 KB`**. En estrellas la asimetría contra el monedero es `16,50 : 1`; en bytes **`4,72 : 1`**. 📌 **`av-dc-api-backend` son `142 MB` a `0★`: presupuestar por estrellas habría estimado «vacío, constrúyelo» cuando hay `142 MB` que leer antes de escribir una línea.** El tamaño sale del campo `size` de `search/repositories`, sin clonar.
+
+### P621 — Trae la GPL-3.0 de fuera cuando el repo la promete y no la trae
+
+En un encargo sobre `openeducat/openeducat_erp` (`919★`, LGPL-3.0, disparo por ENLAZAR): el `LICENSE` del repo dice que el texto de la GPL-3.0 está «at the bottom» y **no está** (`5` marcadores a `0`, el fichero acaba en el `§14` de la LGPL). **Paso obligatorio:** traer la GPL-3.0 de una fuente anclada, versionarla dentro del entregable y dejar constancia de qué texto se aplicó. ⚠️ **`www.gnu.org` da `403` en este entorno, así que el anclaje tiene que venir de un repo comiteado (`spdx/license-list-data` lo tiene) y no del FSF.**
+
+### Pattern 37 — El cero falso: tres causas, una disciplina
+
+**Antes de publicar cualquier `0`, exige las tres cosas:**
+
+1. **Control positivo que PASE** en la misma consulta sin la cláusula sospechosa (`topic:lms stars:>300` = `24` mientras el filtro de licencia daba `0`).
+2. **Control negativo con los MISMOS BYTES** que la consulta que quieres creer (`"…EUROPÄISCHE ZZZQQQ"` = `0`, con `Ä` y `Ü` reales). **Y además el título LEÍDO DEL ARTEFACTO**, porque la estructura del nombre no se conserva entre lenguas.
+3. **Control de la CLÁUSULA sospechosa en aislamiento** (`repo:X` = `1`, `repo:X topic:lms` = `1`, `repo:X license:apache-2.0` = `0` ⇒ la culpa es del campo de licencia y de nada más).
+
+📌 **Y una regla de código: `assert j > i` después de todo `find()`. Un `-1` silencioso produce un corte plausible y un veredicto falso.**
+
+## Anti-patterns added 2026-12-10 (pase 40)
+
+- 🔴 **Leer `license.spdx_id` y creer que es un hecho sobre los derechos.** `NOASSERTION` es un acuse de que el clasificador se rindió. `1.827★` de este tier estaban así marcados y `1.472★` tienen licencia legible en el fichero.
+- 🔴 **Filtrar un tier con `license:<spdx>` y publicar el cero.** Borra silenciosamente todo repo cuyo fichero el clasificador no supo parsear — es decir, precisamente los interesantes.
+- 🔴 **Usar `path:<componente>` para atribuir dependencias vendorizadas.** `path:` ancla al PRINCIPIO de la ruta: `path:lib` sobre Moodle (que enraíza en `public/`) es un cero garantizado sobre una población de `44`. Atribuye leyendo las rutas que devuelve la respuesta.
+- 🔴 **Adivinar el título de una licencia traduciendo el inglés.** El alemán sustituye el nombre entero (`OPEN-SOURCE-LIZENZ FÜR DIE EUROPÄISCHE UNION`), no lo traduce: `11` frente a `122`, con los diacríticos correctos en las dos.
+- 🔴 **Cortar con el resultado de `find()` sin comprobar que no es `-1`.** Produce un tramo plausible y un veredicto invertido, sin excepción y sin aviso.
+- 🔴 **Dimensionar un encargo por estrellas.** Sobrevaloró la asimetría del lado verificador `4,37×` y habría declarado vacío un repositorio de `142 MB`.
+
+## Method notes added 2026-12-10 (pase 40)
+
+- **Canal de medición de este pase:** `gh api -X GET search/repositories -f q='repo:O/N'` para metadatos (**funciona**, control positivo `moodle/moodle` = `1`); `gh api -X GET search/code` para rastro de código; `curl -s -o F -w '%{http_code}'` para ficheros; `exit` de `git ls-remote` para vivacidad (`0` vivo / `128` inexistente, **nunca con `| wc -l`**). ⚠️ **`gh api repos/O/N` NO sirve: devuelve «GitHub access to this repository is not enabled for this session» para todo repo no adjunto, con `exit=0` y cuerpo JSON — otro instrumento que falla EN SILENCIO. Usa `search/repositories` con `repo:`.**
+- ⚠️ **`curl -sI` NO SE USÓ: noveno pase consecutivo en que la flota lo declara inadmisible** aunque el prompt programado lo sigue prescribiendo.
+- ⚠️ **`search/repositories repo:openedx/edx-platform` y `repo:edx/edx-platform` siguen dando `0`** mientras `repo:moodle/moodle` da `1` (control positivo en la misma llamada) ⇒ **el cero de `edx-platform` es REAL y específico de ese repo, no un canal roto. `G1077-6` sigue abierto y ahora con control.**
+- **`total_count` a gran magnitud es una ESTIMACIÓN:** el control inglés de la EUPL dio `16.000` (redondo) frente al `15.808` de `p1077`. **Declarado, no citado.**
+- **Los textos oficiales de la EUPL traen BOM UTF-8** (`EF BB BF`): una comparación exacta contra la línea `1` falla aunque el título sea correcto.
+- **`www.gnu.org` → `403 connect_rejected`** por la política de red de la sesión: los canónicos de GPL/LGPL hay que anclarlos desde código comiteado.
+

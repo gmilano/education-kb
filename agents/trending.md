@@ -1,8 +1,62 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
+
+## `2026-12-10` (p1078) — **🥇🥇🥇 EL UNDÉCIMO VÉRTICE: `LA LICENCIA ILEGIBLE`. `topic:lms license:apache-2.0 stars:>300` = `0`, y esa es LA RESPUESTA EQUIVOCADA. `OpenOLAT/OpenOLAT` tiene `454★`, LLEVA `topic:lms`, se empujó HOY, y su fichero `LICENSE` contiene las secciones `1`-`9` de la Apache-2.0 con `9.028` caracteres normalizados IDÉNTICOS al canon — pero GitHub le asigna `NOASSERTION` y el filtro `license:` lo borra del mundo. Leer UN fichero movió el titular de esta KB de `11,26 : 1` a `9,00 : 1`, un `20,1 %`.**
+
+**El plano.** `p1077` cerró el plano de la verificación de la edad y publicó, con control positivo y negativo, que **`topic:lms license:apache-2.0 stars:>300` = `0`** ⇒ «no existe una plataforma LMS permisiva por encima de `300★`». La consulta es correcta, los controles eran correctos, y **la conclusión es falsa.**
+
+**El censo que lo rompe.** `OpenOLAT/OpenOLAT`: **`454★`**, `Java`, `push 2026-12-10` (HOY), y entre sus `17` topics está **`lms`**. Satisface las TRES cláusulas por separado.
+
+**El control de dos lados, que es lo único que lo demuestra.**
+
+| consulta | resultado | lectura |
+|---|---|---|
+| `repo:OpenOLAT/OpenOLAT` | `1` | el repo existe y es indexable |
+| `repo:OpenOLAT/OpenOLAT topic:lms` | `1` | **el topic NO explica el cero** |
+| `repo:OpenOLAT/OpenOLAT license:apache-2.0` | **`0`** | **el campo de licencia SÍ lo explica** |
+| `topic:lms license:apache-2.0 stars:>300` | `0` | el cero publicado por `p1077` |
+| `topic:lms stars:>300` | `24` | control positivo: la población existe |
+| `topic:lms license:apache-2.0` | `98` | el filtro NO está roto en general |
+| `topic:zzz-not-a-topic-999 license:apache-2.0` | `0` | control negativo |
+
+⇒ ***!!! **§175 — UN REPO QUE CUMPLE CADA CLÁUSULA POR SEPARADO NO ES DEVUELTO POR NINGUNA EN CONJUNCIÓN, Y LA CAUSA ES UN ÚNICO CAMPO DE METADATOS. El cero no está en el mundo: está en `license.spdx_id`. Esta KB publicó «no existe» cuando lo correcto era «no está etiquetado».*** !!!
+
+**Por qué `NOASSERTION`, leído del fichero y no supuesto.** `LICENSE` de OpenOLAT, `10.982 B`. Medido por conteo de ocurrencias:
+
+| cadena | OpenOLAT | canon Apache |
+|---|---|---|
+| `Apache License` | `1` | `4` |
+| `TERMS AND CONDITIONS FOR USE` | `1` | `1` |
+| `END OF TERMS AND CONDITIONS` | **`0`** | `1` |
+| `APPENDIX: How to apply` | **`0`** | `1` |
+
+Las `9` rúbricas `1.`-`9.` están **las `9`**, y el tramo `TERMS AND CONDITIONS FOR USE` → fin de `§9` es **`9.028` caracteres en los DOS, idéntico tras colapsar espacio**. Lo que falta es el cierre y el APÉNDICE; lo que sobra son **dos declaraciones ATRIBUTIVAS** (el OLAT Zentrum de la Universidad de Zúrich, y frentix GmbH sobre OLAT 7.1). 🟢 **Sondeé el añadido por verbos de obligación (`you may not` = `0`, `prohibit` = `0`): no imponen deberes, son procedencia.** ⇒ **OpenOLAT es Apache-2.0 en todos sus términos operativos y `NOASSERTION` en su metadato.**
+
+**La aritmética del titular, recomputada.** Copyleft `20.354★` en `6` repos (Moodle `7.703`, Canvas `6.946`, Frappe LMS `3.477`, Chamilo `1.054`, RosarioSIS `660`, ILIAS `514`). Permisivo MIT `1.808★` en `4` — **que reproduce EXACTAMENTE el `1.808` de `p1077`**. `20.354 : 1.808 = 11,26 : 1` (`p1077` publicó `11,2 : 1` ✓). **Con OpenOLAT en el lado permisivo: `20.354 : 2.262 = 9,00 : 1`.** 📌 **Un fichero leído = `20,1 %` del titular.**
+
+**§178 — Y LA ASIMETRÍA DE `p1077` SE ENCOGE `4,37×` CUANDO SE MIDE EN CÓDIGO EN VEZ DE EN ESTRELLAS (nominación 2, ejecutada).** El censo `av-*` reproduce: **`14` repos**. Pero esta vez medí el **tamaño**:
+
+| lado | repos vivos | estrellas | tamaño |
+|---|---|---|---|
+| MONEDERO | `2` | `330★` | **`695.402 KB`** |
+| VERIFICADOR | `5` | `16★` | **`147.463 KB`** |
+
+🟢 **`330 : 20 = 16,50 : 1` reproduce EXACTAMENTE a `p1077`** — y descubrí por qué: **su `20★` INCLUÍA el repo archivado** (`4★`); sólo los vivos dan `16★` y `20,62 : 1`. **Por TAMAÑO: `4,72 : 1`.** ⇒ ***!!! **LAS ESTRELLAS SOBREVALORAN LA ASIMETRÍA `4,37×`. El lado obligado está hambriento de ATENCIÓN, no de CÓDIGO. `av-dc-api-backend` son `142.053 KB` —`142 MB`, el mayor cuerpo de código del plano— **a `0★`**.*** !!! 🟢 **Y la especulación de `p1077` queda CONTESTADA: `av-srv-trust-validator` tiene `339 KB`, NO está vacío ⇒ el encargo NO incluye construirlo desde cero.** 📌 **El §168 se corrige: «la mitad obligada es la pequeña» es cierto en estrellas y mucho menos cierto en bytes. Mide las dos.**
+
+**El tier de agentes educativos permisivos, verificado hoy.** `5` filas reales, licencia del campo de la API, vivacidad por `exit` de `git ls-remote` (`0` en las `5`, control negativo `128`):
+
+| repo | ★ | licencia | lenguaje | push |
+|---|---|---|---|---|
+| `microsoft/AI-For-Beginners` | `71.714` | MIT | Jupyter | `2026-12-03` |
+| `HKUDS/DeepTutor` | `66.730` | **Apache-2.0** | Python | **`2026-12-10`** |
+| `THU-MAIC/OpenMAIC` | `46.622` | MIT | TypeScript | **`2026-12-10`** |
+| `patchy631/ai-engineering-hub` | `42.351` | MIT | Jupyter | `2026-11-01` |
+| `ashishpatel26/500-AI-Agents-Projects` | `41.248` | MIT | Python | `2026-11-24` |
+
+⚠️ **Y la asimetría REGIONAL que importa para un encargo: los dos repos empujados HOY son `DeepTutor` (HKUDS, Hong Kong) y `OpenMAIC` (THU-MAIC, Tsinghua) — el borde vivo del tier de agentes educativos es APAC, mientras el borde vivo del tier de DEBER es EMEA (`av-*`, Comisión Europea). Son dos geografías distintas y esta KB las había tratado como un solo frente.**
 
 ## `2026-12-09` (p1077) — **🥇🥇🥇 EL DÉCIMO VÉRTICE MEDIDO, Y LA ASIMETRÍA DE `p1076` NO SÓLO SE REPRODUCE: EMPEORA `3,7×` PRECISAMENTE DONDE EL DEBER OBLIGA. En los `14` repos `av-*` (verificación de edad) de la Comisión Europea, `480★`, el lado MONEDERO suma `330★` y el lado VERIFICADOR —el que el art. 5f obliga— suma `20★` sobre `6` repos, con `1` ARCHIVADO y `3` a `0★`: `16,50 : 1` frente al `4,47 : 1` del plano de identidad. Y `OpenID4VP` = `0` en Moodle, Canvas, Frappe LMS y Chamilo, con controles en MILES: ninguna plataforma que un cliente educativo realmente corra sabe hablar el protocolo del deber que entra en vigor en `15` días.**
 

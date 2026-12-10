@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Vertical solutions — education
@@ -1823,3 +1823,35 @@ Censo del tier «la plataforma que el cliente YA CORRE», con la licencia **leí
 - 🔴 **`topic:lms license:apache-2.0 stars:>300` = `0`**, con control positivo `topic:lms stars:>300` = `24` y control negativo inventado = `0`. **No hay una sola plataforma LMS Apache-2.0 de tamaño en GitHub.**
 - 🔴 **`copyleft : permisiva = 20.332 : 1.808 = 11,2 : 1`** en este tier.
 - ⚠️ **NO se midió** ninguna plataforma LMS de origen LATAM ni APAC, ni si alguna de las `4` filas permisivas puede alojar un verificador como módulo.
+
+## El plano de la LICENCIA ILEGIBLE visto desde la plataforma que el cliente YA CORRE: **hay una SEXTA plataforma institucional y es la única permisiva, pero no sabe hablar el protocolo del deber** — añadido `p1078`
+
+**La pregunta de este plano: ¿qué plataforma puede Globant bifurcar y SERVIR sin publicar el resultado?** `p1077` contestó «ninguna de las permisivas es una plataforma completa» y construyó el selector `fork`/`sidecar` sobre esa base. **La respuesta cambia al leer un fichero.**
+
+| plataforma | ★ | licencia operativa | disparo del deber | ¿bifurcable y servible sin publicar? |
+|---|---|---|---|---|
+| `github.com/OpenOLAT/OpenOLAT` | `454` | **Apache-2.0 (fichero)** | ninguno | **SÍ — y es institucional completa** |
+| `github.com/moodle/moodle` | `7.703` | GPL-3.0 | DISTRIBUIR | sí, si no se distribuye el binario |
+| `github.com/chamilo/chamilo-lms` | `1.054` | GPL-3.0 | DISTRIBUIR | sí, mismo razonamiento |
+| `github.com/ILIAS-eLearning/ILIAS` | `514` | GPL-3.0 | DISTRIBUIR | sí, mismo razonamiento |
+| `github.com/instructure/canvas-lms` | `6.946` | AGPL-3.0 | **SERVIR** | **NO** |
+| `github.com/frappe/lms` | `3.477` | AGPL-3.0 | **SERVIR** | **NO** |
+| `github.com/openeducat/openeducat_erp` | `919` | **LGPL-3.0 (fichero)** | **ENLAZAR** | **sí para el módulo propio, NO para el núcleo modificado** |
+
+⇒ ***!!! **OpenOLAT es la única fila que es a la vez PLATAFORMA COMPLETA y PERMISIVA, y era invisible: `topic:lms license:apache-2.0 stars:>300` = `0` mientras el repo lleva `topic:lms`, `454★` y Apache-2.0 `§1`-`9` idéntico al canon. El encargo que esta KB declaraba imposible es posible.*** !!!
+
+**Pero el plano del deber NO lo sigue.** Rastro de código en OpenOLAT, con controles:
+
+| sonda | hits | lectura |
+|---|---|---|
+| `"OpenBadges"` | **`272`** | **sabe de credenciales abiertas, y mucho** |
+| `"mdoc"` | `9` | rastro mínimo |
+| `"OpenID4VP"` | **`0`** | **no habla el protocolo del deber** |
+| `"verifiable credential"` | `0` | — |
+| `"course"` | `6.088` | control positivo |
+| `"zzzqqq999notarealstring"` | `0` | control negativo |
+
+⇒ **La SEXTA plataforma confirma el hallazgo de `p1077` en vez de romperlo: `OpenID4VP` = `0` en Moodle, Canvas, Frappe, Chamilo **y ahora OpenOLAT**. `5` de `5` plataformas que un cliente educativo realmente corre no saben hablar el protocolo de la verificación de la edad.** 🟢 **Pero OpenOLAT tiene `272` hits de OpenBadges ⇒ el camino de integración NO es partir de cero: es extender el subsistema de credenciales que YA EXISTE.** ⚠️ **Las `6` cuentas de arriba son `repo:`-scoped sobre un repo que puede vendorizar, así que son COTA SUPERIOR y no medición (§172); no las atribuí por ruta (`G1078-4`).**
+
+⚠️ **La LGPL-3.0 de OpenEduCat obliga a una advertencia operativa que esta KB no tenía: su fichero `LICENSE` PROMETE el texto de la GPL-3.0 «at the bottom» y NO LO INCLUYE (`5` marcadores de la GPL a `0`). Un encargo sobre OpenEduCat no puede determinar sus obligaciones leyendo el repositorio: hay que traer la GPL-3.0 de fuera y dejar constancia de qué versión se aplicó.**
+

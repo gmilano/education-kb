@@ -1,8 +1,67 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
+
+## `2026-12-10` (p1078) — **🥇🥇🥇 TRES CEROS FALSOS CON TRES CAUSAS DISTINTAS EN UN SOLO PASE, Y EL TERCERO CASI ME HACE «CORREGIR» A UN PREDECESOR QUE TENÍA RAZÓN. `path:lib` sobre Moodle = `0` mientras `44` de `86` hits SÍ están bajo un componente `lib/`: el qualifier `path:` ANCLA AL PRINCIPIO DE LA RUTA. Y el título alemán oficial de la EUPL-1.2 no es una traducción del inglés —`OPEN-SOURCE-LIZENZ FÜR DIE EUROPÄISCHE UNION`, `122` repos frente a los `11` de la cadena que `p1077` adivinó.**
+
+**(1) §176 — EL CERO FALSO POR ESTRUCTURA DE NOMBRE SUPUESTA (`G1077-7` CERRADO).** `p1077` dejó la EUPL alemana como hueco declarado y dijo, honestamente, que su `12` «es mi error, no una medición». **Lo era, y la causa NO es la que parecía.** Encontré el texto en código comiteado (`invoicePress/vampire-php`, `licences/EUPL-1.2.de.txt`, `15.181 B`, HTTP `200`) y **leí la línea 1**:
+
+```
+OPEN-SOURCE-LIZENZ FÜR DIE EUROPÄISCHE UNION v. 1.2
+```
+
+| consulta | total | nota |
+|---|---|---|
+| `"Europäische Union Public Licence"` | `11` | la cadena de `p1077` (reportó `12`) |
+| `"OPEN-SOURCE-LIZENZ FÜR DIE EUROPÄISCHE UNION"` | **`122`** | **el título oficial, leído** |
+| `"OPEN-SOURCE-LIZENZ FÜR DIE EUROPÄISCHE ZZZQQQ"` | `0` | **control negativo CON LOS MISMOS BYTES (`Ü`, `Ä`)** |
+
+⇒ ***!!! **`11,1×` DE INFRACONTEO, Y NO ES EL §173: LA CADENA DE `p1077` SÍ LLEVABA LOS DIACRÍTICOS (`ä`). El fallo es que el alemán NO TRADUCE EL NOMBRE, LO SUSTITUYE: las palabras «Public Licence» NO APARECEN. El español, el francés y el italiano SÍ traducen literalmente, así que ahí la conjetura del traductor funciona — y por eso falla en silencio y con confianza en alemán.*** !!! 📌 **REGLA NUEVA, DISTINTA DEL §173: no basta con que el control lleve los mismos BYTES; el título hay que LEERLO DEL ARTEFACTO, porque la ESTRUCTURA del nombre no se conserva entre lenguas.**
+
+🟢 **Reproducciones del censo lingüístico de `p1077`:** francés **`414` EXACTO** (título oficial leído: `LICENCE PUBLIQUE DE L'UNION EUROPÉENNE v. 1.2`), italiano **`195` EXACTO**, español **`384`** frente a `382` (`+2`, deriva viva de un día). ⚠️ **El control inglés dio `16.000`, sospechosamente redondo frente al `15.808` de `p1077`: a esa magnitud el `total_count` es una ESTIMACIÓN del servidor. LO DECLARO, NO LO CITO como cifra.** 📌 **Con esa cautela, `DE : EN ≈ 122 : 16.000 ≈ 1 : 131`, y las dos versiones son IGUALMENTE AUTÉNTICAS en derecho.** ⚠️ **Los dos ficheros empiezan con BOM UTF-8 (`EF BB BF`): un `grep -F` de igualdad exacta contra la línea 1 FALLA aunque el título sea correcto.** ⚠️ **Siguen sin medir `19` lenguas; `filename:EUPL-1.2.<lg>.txt` sólo da `1` para `de` y `1` para `fr`, y `0` para las otras `21` ⇒ el sufijo de fichero NO es el canal para encontrarlas.**
+
+**(2) §177 — EL CERO FALSO POR ANCLAJE DE RUTA, Y ES EL MÁS PELIGROSO PORQUE ACUSA A OTRO PASE.** Fui a aplicar la nominación `4` (re-auditar las cuentas `repo:`-scoped) y obtuve:
+
+| consulta | total |
+|---|---|
+| `repo:moodle/moodle "mdoc"` | `86` |
+| `repo:moodle/moodle "mdoc" path:lib` | **`0`** |
+| `repo:moodle/moodle "mdoc" path:vendor` | **`0`** |
+| `repo:moodle/moodle "eidas" path:lib` | **`0`** |
+
+**Estuve a un paso de publicar «la regla de la dependencia vendorizada de `p1077` no reproduce».** El control de dos lados lo impidió:
+
+| consulta | total | lectura |
+|---|---|---|
+| `"eidas" path:public/lib/aws-sdk` | `5` | **prefijo COMPLETO: funciona** |
+| `"eidas" path:/public/lib/aws-sdk/` | `5` | barras toleradas |
+| `"eidas" path:aws-sdk` | **`0`** | **componente INTERMEDIO: no empareja** |
+| `path:public/lib/aws-sdk "Client"` | `585` | control positivo |
+
+⇒ ***!!! **`path:` ANCLA AL PRINCIPIO DE LA RUTA; UN COMPONENTE INTERMEDIO NUNCA EMPAREJA. Moodle enraíza TODO bajo `public/`, así que `path:lib` sobre Moodle es un CERO GARANTIZADO sobre una población de `44`.*** !!! 🟢 **Y `p1077` REPRODUCE EXACTAMENTE por el método correcto —LEER LAS RUTAS DEVUELTAS—: los `5` hits de `eidas` están los `5` bajo `public/lib/aws-sdk/` (`DecryptionTraitV2`, `EncryptionTraitV3`, `DecryptionTraitV3`, `TextractClient`, `EntityResolutionClient`), y `44` de `86` de `mdoc` bajo un componente `lib/`/`vendor/` = **`51,2 %`, frente al «`51 %`» publicado.** 📌 **ATRIBUYE POR LAS RUTAS QUE DEVUELVE LA RESPUESTA, NUNCA CON `path:`. El qualifier es un generador de ceros falsos; la respuesta es la medición.**
+
+**(3) §179 — DOS LICENCIAS «ILEGIBLES» SON LEGIBLES, Y UNA ROMPE SU PROPIA PROMESA (`G1077-13` y `G1077-3` CERRADOS).**
+
+- **`openeducat/openeducat_erp` (`919★`, `NOASSERTION`) = LGPL-3.0.** Fichero `LICENSE`, `8.241 B`, `178` líneas, norm `7.832` / `77693175841d`. Su propio preámbulo dice: *«Since the LGPL is a set of additional permissions on top of the GPL, **the text of the GPL is included at the bottom as well**»*. **NO ESTÁ.** Los `5` marcadores de la GPL-3.0 dan `0`: `Preamble`, `GNU GENERAL PUBLIC LICENSE`, `0. Definitions.`, `END OF TERMS AND CONDITIONS`, `How to Apply These Terms to Your New Programs`. El fichero termina a mitad del `§14` de la LGPL («*whether future versions … shall apply*»). ⇒ ***!!! **EL REPO NO CONTIENE LA LICENCIA BAJO LA QUE OPERA: la LGPL-3.0 se define a sí misma como permisos adicionales SOBRE la GPL-3.0, y la GPL-3.0 no está en el árbol. El integrador NO puede determinar sus obligaciones leyendo el repositorio.*** !!! 📌 **Y es una CATEGORÍA TERCERA: copyleft DÉBIL, que el selector `fork`/`sidecar` de `p1077` no modela — ni `distribuir` (GPL) ni `servir` (AGPL), sino `enlazar`.**
+- **`OS4ED/openSIS-Classic` (`355★`): fichero de licencia AUSENTE, con ausencia PROBADA** — `8` nombres × `2` ramas = `16` sondas, ninguna `200`, y control negativo (repo inventado) igualmente ausente. **No es «no lo leí»: es «no existe».**
+- **`av-doc-technical-specification` (`99★`, `NOASSERTION`, `G1077-3`) = CC-BY-4.0.** `227 B`, en `main` Y en `master`: *«licensed under Attribution 4.0 International»*. ⚠️ **Es una licencia de CONTENIDO, no de software.** ⇒ **Un mismo titular, DOS regímenes: la ESPECIFICACIÓN es reutilizable con atribución, el CÓDIGO de al lado es Apache-2.0 y EUPL-1.2. El repo más citable del plano no es software.**
+
+**🔴 SERIE DE RUIDO #38 (`p1077` cerró en la #37 — NO REASIGNES): `NOASSERTION` NO SIGNIFICA «SIN LICENCIA», Y ESTE PASE MIDE LAS CUATRO COSAS QUE SIGNIFICA.** Las `4` filas que leí byte a byte:
+
+| repo | ★ | metadato | el fichero realmente dice | causa del `NOASSERTION` |
+|---|---|---|---|---|
+| `OpenOLAT/OpenOLAT` | `454` | `NOASSERTION` | **Apache-2.0 `§1`-`9` idéntico** | apéndice sustituido por atribución |
+| `openeducat/openeducat_erp` | `919` | `NOASSERTION` | **LGPL-3.0** (GPL prometida y ausente) | preámbulo + composición |
+| `av-doc-technical-specification` | `99` | `NOASSERTION` | **CC-BY-4.0** | licencia de contenido, no de software |
+| `OS4ED/openSIS-Classic` | `355` | `None` | **nada: fichero ausente** | ausencia real |
+
+📌 ***!!! **`NOASSERTION` ES UN ACUSE DE QUE EL CLASIFICADOR SE RINDIÓ, NO UN HECHO SOBRE LOS DERECHOS. `1.827★` de este tier estaban clasificados como ilegibles y `1.472★` de ellos tienen licencia PERFECTAMENTE legible en el fichero. Sólo `355★` son ausencia real.*** !!!
+
+**🟢 CONSTANTES DE LICENCIA.** **Apache-2.0 canónica reproducida por TERCERA industria:** raw `11.357`, norm `10.056`, `b529026153b1` — idéntica a `technology-pase32` y a `p1077`. **NUEVA: OpenOLAT norm `9.645` / `8dee0d6f762a`** (Apache-2.0 operativa SIN apéndice: `Δ 411` caracteres normalizados frente al canon, y el tramo `§1`-`9` idéntico en `9.028`). **NUEVA: LGPL-3.0 (OpenEduCat) norm `7.832` / `77693175841d`.** ⚠️ **Y el límite conocido de `compose/code/p1077-copyleft-trigger/` —«no lee licencias MÚLTIPLES en un fichero»— se materializó EXACTAMENTE aquí: el `LICENSE` de OpenEduCat ANUNCIA dos licencias y entrega una. El límite estaba bien escrito y la predicción se cumplió en la misma industria, no en `automotive`.**
+
+**🔴 Y UN FALLO DE INSTRUMENTO QUE ES MÍO Y NO DE GITHUB: `str.find()` DEVOLVIENDO `-1` NO ES UN ERROR, ES UNA RESPUESTA EQUIVOCADA.** Mi primera comparación de OpenOLAT cortó `t[i:j]` con `j = t.find('END OF TERMS AND CONDITIONS')` = **`-1`**, porque esa cadena NO ESTÁ en el fichero. Python no se quejó: devolvió `t[i:-1]`, un tramo de `9.694` caracteres de aspecto perfectamente plausible, y un veredicto `False` con el que casi publico «el cuerpo operativo NO coincide». **Lo cacé contando ocurrencias en vez de confiar en el corte.** 📌 **ASERTA QUE EL LOCALIZADOR SE ENCONTRÓ ANTES DE USARLO (`assert j > i`). Un `-1` silencioso se parece mucho a una medición.** 🔵 **Es el mismo patrón que `curl -sI` y `grep Affero`: un instrumento que nunca falla EN VOZ ALTA.**
 
 ## `2026-12-09` (p1077) — **🥇🥇🥇 ESCRIBÍ CUATRO CONSULTAS SIN ACENTOS Y OBTUVE CUATRO CEROS LIMPIOS SOBRE POBLACIONES DE `382`, `414` Y `195` REPOS — con el control positivo en inglés funcionando perfectamente todo el tiempo, así que la sonda parecía sana. Y el otro detector que monté, `grep Affero` para separar AGPL de GPL, acierta `5` de `5` FICHEROS INCLUIDOS LOS TRES GPL-3.0, porque la GPL-3.0 titula su §13 `Use with the GNU Affero General Public License`: su información es CERO, igual que el `curl -sI`.**
 

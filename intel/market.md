@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Market intelligence — education
@@ -326,6 +326,19 @@ propio formato.** Eso no se estima: se cuenta.
 
 **Lectura comercial en una frase:** la autoridad europea ya publicó el sustrato del plano con licencia permisiva en la mitad que importa (`Apache-2.0` en las `7` librerías y servidores), el deber entra en vigor en `15` días sobre la parte usuaria, y **ninguna de las cuatro plataformas que un cliente educativo realmente corre sabe hablar el protocolo** (`OpenID4VP` = `0`, con controles en miles). Eso no es un hueco de madurez: es un hueco de **integración**, y es exactamente el tamaño de un encargo.
 
+
+### La cifra de mercado de IA educativa sigue NO CITABLE, y en `p1078` la dispersión del año base EMPEORA — añadido `p1078`
+
+**`p1077` declaró `~2×` de dispersión en el año base (`8,3` frente a `7,57` MM USD en 2025) y se negó a promediar. Mantengo la negativa y la dispersión es PEOR al mirar 2026:**
+
+| fuente | 2026 | horizonte |
+|---|---|---|
+| Coherent Market Insights | `11,40` MM USD | `57,25` MM en 2033 |
+| agregado basado en HolonIQ | `~23` MM USD | — |
+| tercera casa | `~12,3` MM USD | — |
+| nota de prensa (noviembre 2026) | — | `136,79` MM en 2035 |
+
+⇒ ***!!! **`23 / 11,40 = 2,02×` DE DISPERSIÓN EN EL MISMO AÑO, Y PARA 2026, QUE YA CASI HA TERMINADO. No es incertidumbre de pronóstico: es desacuerdo sobre un año medible, lo que significa que las tres casas NO están contando la misma cosa. Y ninguna de las cuatro cifras es del plano de la licencia ni del tier de plataformas.*** !!! 📌 **DECLARADA, NUNCA PROMEDIADA, NUNCA CITADA COMO DATO DE ESTA KB (`G1078-6`).** 🔵 **La cifra que esta KB SÍ puede defender no es un tamaño de mercado: es `87 % / 26 % / 9 %` de UNESCO IESALC sobre uso, estrategia y evaluación en educación superior LATAM, porque tiene fuente nombrada, población definida y las tres cifras salen del mismo instrumento.**
 ## Key players
 
 **Proprietary / commercial.** Microsoft launched **Microsoft Elevate for Educators**
@@ -1700,6 +1713,16 @@ El décimo vértice de esta KB se mide aquí **por ausencia**. Frente al deber e
 
 🔵 **Señal de mercado del mismo plano, no de deber:** Microsoft anunció Copilot y Teams for Education gratis para las aulas del estado de Washington durante **tres años a partir de 2026**. ⚠️ **Y el hueco de sustrato es total y medido: de las `4` filas permisivas reales del tier de plataformas de esta industria, `0` son de origen norteamericano con deber asociado.** Lo que no medí: el texto primario de ninguna ley estatal, y si alguno de los 130 proyectos impone verificación de edad (`G1077-8`).
 
+
+#### La licencia ilegible en North America: **el tier de agentes es casi todo norteamericano y casi todo MIT, y ahí el campo de metadatos SÍ funciona** — añadido `p1078`
+
+`microsoft/AI-For-Beginners` (`71.714★`, MIT), `patchy631/ai-engineering-hub` (`42.351★`, MIT) y `ashishpatel26/500-AI-Agents-Projects` (`41.248★`, MIT) son los tres pilares del tier de agentes, y los tres tienen `spdx_id` limpio. ⇒ **El problema del `NOASSERTION` NO es uniforme por región: golpea a las PLATAFORMAS institucionales europeas (OpenOLAT en Suiza, OpenEduCat) y no a los repos de agente norteamericanos.** 📌 **Oportunidad: en North America el filtro `license:mit` es fiable, así que el descubrimiento automatizado funciona; el valor diferencial de Globant aquí NO es encontrar repos, es componerlos.**
+
+**Deber y calendario, por si fija el encargo.** `134` proyectos de ley de IA educativa en `31` estados en el ciclo 2026, centrados en privacidad del dato del alumno, límites de uso en aula y alfabetización en IA. **Ohio exige a los distritos política de uso de IA desde `2026-07-01`**; **Nueva York limita el uso en aula a noveno curso o superior**, con excepciones de diagnóstico y educación especial; Nueva Jersey exige instrucción en IA en K-12. A nivel federal, la *K-12 AI Literacy and Readiness Act* (H.R. 8747) pasó marcado en comité de la Cámara el `21` de julio y **el Congreso NO ha aprobado ninguna regla vinculante**. El Departamento de Educación fijó prioridades de subvención en IA el `2026-04-13`. Distritos: **Nueva York pausó la IA generativa de cara al alumno de 2-K a 8.º para el curso 2026-27**, y la oficina educativa de Washington D.C. prohíbe la IA en calificación, disciplina y decisiones de IEP.
+
+⚠️ **`G1078-2`: ninguno de estos textos está leído de fuente primaria** — vienen de rastreadores de política (MultiState y agregadores), no de `congress.gov` ni de boletines estatales. **El reparto `134`/`31` es de rastreador, igual que el `>130`/`31` que declaró `p1077`: la cifra se mueve y la fuente no es legal.** ⚠️ **Sigue sin medir si alguno de esos proyectos impone VERIFICACIÓN DE EDAD (`G1077-8` abierto).**
+
+**Jugadores.** Google (mil millones USD comprometidos para educación y formación en EE. UU., Gemini for Education gratis para centros), Microsoft y NVIDIA en la iniciativa de la Casa Blanca de septiembre de 2025. Canadá lanzó la estrategia nacional «AI for All» el `2026-06-04`.
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -3600,6 +3623,16 @@ finlandés → EDC. **La adopción no mide la utilidad de una plantilla.**
 
 🟢 **El deber, con la fecha que importaba al medir:** art. 5f del Reg. (UE) 2024/1183 obliga a los organismos del sector público a **ACEPTAR** el EUDI Wallet desde el **2026-12-24** — **`15` días** desde esta medición. ⚠️ **Texto consolidado NO leído: `eur-lex.europa.eu` y `digital-strategy.ec.europa.eu` siguen fallando por DNS (décimo pase consecutivo de la flota) — la fecha y los artículos vienen cruzados de `p1076`, no del original (`G1077-1`).**
 
+
+#### La licencia ilegible en EMEA: **las dos licencias que el clasificador no supo leer son EUROPEAS, y el deber que daba urgencia al plano se ha desplazado `16` meses** — añadido `p1078`
+
+**El hallazgo regional de este pase.** `OpenOLAT` (Suiza, frentix GmbH + Universidad de Zúrich, `454★`) y `openeducat_erp` (`919★`) son las dos plataformas cuyo `spdx_id` dice `NOASSERTION` mientras el fichero dice Apache-2.0 y LGPL-3.0. **Las dos son europeas, y la causa es la misma en las dos: el fichero lleva texto AÑADIDO —atribución institucional en OpenOLAT, preámbulo de composición en OpenEduCat— porque procede de un consorcio académico que documenta su procedencia dentro del propio `LICENSE`.** ⇒ ***!!! **LA PRÁCTICA EUROPEA DE DOCUMENTAR LA PROCEDENCIA DENTRO DEL FICHERO DE LICENCIA ES PRECISAMENTE LO QUE ROMPE EL CLASIFICADOR ⇒ EL TIER INSTITUCIONAL EUROPEO ESTÁ SISTEMÁTICAMENTE SUBREPRESENTADO EN CUALQUIER BÚSQUEDA `license:`-scoped. Es un sesgo de descubrimiento con causa estructural, no un accidente.*** !!! 📌 **Oportunidad directa y defendible: Globant puede encontrar base permisiva europea que los filtros estándar descartan. La receta `P618` es el instrumento.**
+
+**El deber, y la corrección de calendario que importa.** El Reglamento (UE) 2024/1689 es la base vinculante. **Las obligaciones de alto riesgo del Anexo III que cubren educación se desplazaron de agosto de 2026 a `2027-12-02` por el *Digital Omnibus*, que además sustituyó el deber de alfabetización en IA por un deber de APOYAR su desarrollo.** ⇒ **`p1076` y `p1077` construyeron la urgencia comercial del plano sobre un deber inminente; con `16` meses más de margen el argumento de venta cambia de «cumple ya» a «construye bien».** La Comisión y la OCDE publicaron el marco de alfabetización «AILit» el `2026-06-17`. La Global Privacy Assembly, con la CNIL francesa, adoptó en noviembre de 2026 una resolución NO vinculante que pide a los proveedores de edtech excluir seis funciones para menores de 18 — **sin sanciones, a diferencia del Reglamento**. Francia permite IA generativa en aula desde noveno curso (marco de junio de 2025).
+
+⚠️ **`G1078-1`: NADA de este párrafo está leído de fuente primaria. `eur-lex.europa.eu` y `digital-strategy.ec.europa.eu` siguen cayendo por DNS — UNDÉCIMO pase consecutivo de la flota.** La fecha `2027-12-02` y el cambio del deber de alfabetización vienen de comentario secundario. **El desplazamiento del Anexo III es la afirmación de MAYOR consecuencia de este pase y la que tiene la fuente MÁS débil: no la cites sin anclarla.**
+
+⚠️ **Un briefing del Parlamento Europeo señala que la mayoría de los Estados miembros que respondieron NO tienen presupuesto específico para política de IA educativa (encuesta de 2024).** ⇒ **Deber sin presupuesto: el mismo patrón que la asimetría del tier `av-*`.**
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -5462,6 +5495,16 @@ El Ipsos *Education Monitor 2026* cubre **nueve mercados** (Australia, India, In
 
 ⚠️ **Hueco declarado y NO disimulado: no medí ningún texto primario de deber de verificación de edad en APAC** — ni el australiano sobre redes sociales y menores, ni el coreano, ni el chino (`G1077-9`). Las cifras de este bloque provienen de encuestas y análisis secundarios, y **ninguna es del plano `av-*`**. Y en el censo de licencias permisivas de plataformas educativas, `0` de las `4` filas reales son de origen APAC.
 
+
+#### La licencia ilegible en APAC: **el borde vivo del código de agente educativo está AQUÍ, y es permisivo y limpio** — añadido `p1078`
+
+**El hallazgo regional.** Los dos agentes educativos empujados el día mismo de la medición (`2026-12-10`) son de APAC: **`HKUDS/DeepTutor`** (Hong Kong, `66.730★`, **Apache-2.0**, Python, tutoría personalizada permanente, topics `ai-tutor` y `multi-agent-systems`) y **`THU-MAIC/OpenMAIC`** (laboratorio MAIC de Tsinghua, `46.622★`, **MIT**, TypeScript, aula interactiva multiagente de un clic). ⇒ ***!!! **EL CÓDIGO DE AGENTE EDUCATIVO MÁS VIVO Y MÁS ESTRELLADO SE ESCRIBE EN APAC Y SE LICENCIA PERMISIVAMENTE, MIENTRAS LA OBLIGACIÓN QUE LO REGULARÁ SE ESCRIBE EN EMEA. Un encargo que componga los dos cruza una frontera de gobernanza, no sólo integra dos repositorios.*** !!! 🟢 **Y aquí el campo de licencia SÍ es fiable: `Apache-2.0` y `MIT` limpios en los dos ⇒ el sesgo del `NOASSERTION` es un fenómeno EMEA, no global.**
+
+**El deber, que en esta región ya es ley y no guía.** **Corea del Sur: Ley Marco de IA, primer estatuto integral de la región, en vigor desde `2026-01-22`.** **Vietnam: Ley de IA en vigor desde `2026-03-01`, con una decisión que nombra sistemas de alto riesgo y EDUCACIÓN entre seis sectores cubiertos.** Un informe regional de PECC cuenta seis economías miembro que llevaron instrumentos de IA dedicados hasta su entrada en vigor entre enero de 2025 y septiembre de 2026. **Japón mantiene guía en vez de ley vinculante**; **Australia se apoya en derecho existente** más guía voluntaria. China: plan de acción «IA + Educación» de abril de 2026 (aprendizaje adaptativo, portafolios digitales, contenido generativo), y **autoridades educativas provinciales y municipales fijan horas mínimas anuales de IA en primaria y secundaria desde 2025, con requisitos que difieren por jurisdicción**.
+
+**Adopción, desigual y con una cifra que vale.** Un informe patrocinado por Huawei: **calificación automatizada en el `59 %` de las universidades, pero tutores virtuales o chatbots sólo en el `30 %`**; plataformas de aprendizaje personalizado lideradas por Singapur (`57 %`), Malasia (`51 %`) y Hong Kong (`50 %`). **En la NTU de Singapur sólo el `5 %` de los cursos incorporaban IA a principios de 2026, con objetivo del `40 %` para 2030.** ⇒ **`59 : 30` ≈ `2 : 1` entre lo que automatiza al PROFESOR y lo que atiende al ALUMNO: la adopción empieza por el ahorro de coste, no por el aprendizaje.**
+
+⚠️ **`G1078-3`: ningún texto primario APAC leído** — ni la Ley Marco coreana, ni la Ley de IA vietnamita, ni el plan chino. Vienen de informes de firma legal, de PECC y de un paper patrocinado por un fabricante, que es parte interesada. **Las cifras del `59 %` / `30 %` son de ESE paper: una sola fuente con interés comercial. Declaradas, no citables.** ⚠️ **`G1077-9` (deber de verificación de edad en APAC) sigue abierto.**
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -7180,6 +7223,20 @@ esta KB.
 
 ⚠️ **NO CITABLE y declarado: el estado regulatorio ACTUAL de Argentina** — la fuente más clara que obtuve se apoya en datos de enero de 2024 y no pude confirmar cambios posteriores (`G1077-10`); **no encontré ningún marco nacional chileno específico de IA en educación** (`G1077-11`); y las cifras de uso estudiantil (`92 %` regular, `67 %` semanal, *AI in Higher Education LATAM Survey 2026*) son de **una sola encuesta**, no de este plano.
 
+
+#### La licencia ilegible en LATAM: **el plano NO tiene ninguna fila propia —cero repos, cero plataformas, cero agentes— y la asimetría uso/evaluación es `9,7 : 1`** — añadido `p1078`
+
+**Lo primero es el hueco, dicho antes de rellenarlo.** De las `11` filas del tier de este pase —`5` agentes, `5` plataformas permisivas, `1` especificación— **NINGUNA tiene titular latinoamericano.** Las `4` licencias ilegibles son europeas (`2`), estadounidense-institucional (`1`, OS4ED) y de la Comisión Europea (`1`). ⇒ **El plano de la licencia ilegible NO tiene presencia LATAM, y eso es información: el sesgo de descubrimiento que este pase documenta no perjudica a LATAM porque LATAM no tiene tier propio que descubrir en este plano.** 📌 **No inventé filas para igualar la cobertura regional.**
+
+**La cifra regional que sí vale, y es la más citable del pase.** UNESCO IESALC, educación superior de la región: **`87 %` de las universidades ya usan IA, `26 %` tienen estrategia formal y `9 %` evalúan su implantación.** ⇒ ***!!! **`87 : 9` ≈ `9,7 : 1` entre USO y EVALUACIÓN. Es la MISMA GEOMETRÍA que la asimetría del tier `av-*` (`16,50 : 1` en estrellas, `4,72 : 1` en bytes): la mitad que debería CONTROLAR es la pequeña. Dos planos sin relación causal y la misma forma — y en los DOS esta KB midió primero con la métrica de atención y tuvo que corregirla.*** !!! 📌 **Y el filo comercial: `87 − 26 = 61` puntos de universidades que usan IA SIN estrategia. Eso es el encargo de gobernanza, y es el más grande y mejor cuantificado de las cuatro regiones.**
+
+**Adopción docente, con la fuente nombrada.** TALIS 2024: **Brasil `56 %`, Chile `55 %`, Colombia `53 %`, Costa Rica `52 %` de profesores de secundaria habían usado IA en el año previo, frente a una media OCDE del `36 %`.** ⇒ **LATAM por ENCIMA de la media OCDE en uso docente, `+20` puntos en Brasil.** 🔵 **Es una encuesta OCDE con metodología publicada, no un agregado de proveedor: la cifra más sólida que esta KB tiene sobre LATAM en este plano.**
+
+**El deber, que es donde LATAM se separa.** **Perú es el caso operativo más claro: la Ley 31814 y su reglamento están EN VIGOR y sus obligaciones son EXIGIBLES, con educación entre los sectores cubiertos.** Brasil: el PL 2338/2023 sigue en la Cámara de Diputados, el texto aún puede cambiar y una fuente sitúa la votación después de las elecciones de octubre de 2026. Chile: proyecto del Ejecutivo que adopta la gramática basada en riesgo adaptándola a instituciones locales. Un estudio de la Universidad de los Andes contó **`716` instrumentos regulatorios, normas y proyectos relacionados con IA en `23` países y territorios**, la mayoría desde 2023 — **y los comentaristas advierten que eso apunta a fragmentación antes que a gobernanza.**
+
+**Jugadores.** UNESCO lanzó el Observatorio regional de IA en Educación para América Latina y el Caribe, con CAF, CENIA (Chile), Cetic.br/NIC.br, CEPAL, Ceibal, Fundación Santillana, Tecnológico de Monterrey y ProFuturo. Google y el BID anunciaron iniciativas para el sector público, incluida una academia de IA para funcionarios. Infraestructura: Microsoft comprometió `1.300` millones USD en México y `14.700` millones BRL en Brasil; AWS anuncia región en Chile para finales de 2026.
+
+⚠️ **`G1078-7`: el estado regulatorio de Argentina sigue SIN confirmar (`G1077-10` abierto, su fuente se apoyaba en datos de enero de 2024), y sigo sin encontrar marco nacional chileno específico de IA EN EDUCACIÓN distinto del proyecto general (`G1077-11` abierto).** ⚠️ **El `716` es de UN estudio académico y el `87/26/9` de UN informe de UNESCO IESALC: sólidos de origen, pero fuente única cada uno.**
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -7813,6 +7870,25 @@ Censo de licencias del tier «la plataforma que el cliente YA CORRE», leído **
 
 ⚠️ **Tamaño de mercado NO CITABLE como cifra única, y lo declaro en vez de promediar:** `8,3` MM USD (2025) → `57,2` MM USD (2033) frente a `7,57` MM USD (2025) de otra casa — **~2× de dispersión en el año base**, y **ninguna de las dos cifras es de este plano** (`G1077-12`).
 
+
+#### La licencia ilegible, visión Global: **`NOASSERTION` significa cuatro cosas distintas y esta flota las trataba como una** — añadido `p1078`
+
+**El hallazgo transversal, que no pertenece a ninguna región.** Leí los `4` ficheros del tier cuyo metadato declaraba la licencia indeterminable:
+
+| repo | ★ | metadato | el fichero dice | por qué se rindió el clasificador |
+|---|---|---|---|---|
+| `OpenOLAT/OpenOLAT` | `454` | `NOASSERTION` | **Apache-2.0 `§1`-`9` idéntico al canon** | apéndice sustituido por atribución institucional |
+| `openeducat/openeducat_erp` | `919` | `NOASSERTION` | **LGPL-3.0** | preámbulo de composición, GPL prometida y ausente |
+| `av-doc-technical-specification` | `99` | `NOASSERTION` | **CC-BY-4.0** | licencia de CONTENIDO, no de software |
+| `OS4ED/openSIS-Classic` | `355` | `None` | **nada: ausencia PROBADA** (`16` sondas) | ausencia real |
+
+⇒ ***!!! **`1.827★` MARCADOS COMO ILEGIBLES, Y `1.472★` DE ELLOS (`80,6 %`) TIENEN LICENCIA PERFECTAMENTE LEGIBLE EN EL FICHERO. SÓLO `355★` SON AUSENCIA REAL. `NOASSERTION` ES UN ACUSE DE RENDICIÓN DEL CLASIFICADOR, NUNCA UN HECHO SOBRE LOS DERECHOS DE EXPLOTACIÓN.*** !!!
+
+**La consecuencia medible sobre el titular de esta KB.** Copyleft `20.354★` : permisivo `1.808★` = **`11,26 : 1`** (reproduce el `11,2 : 1` de `p1077`, y su `1.808★` EXACTO). Con OpenOLAT reclasificado por su fichero: **`20.354 : 2.262 = 9,00 : 1`**. 📌 **Leer UN fichero movió el titular `20,1 %`. Y `openeducat_erp` (`919★`, LGPL-3.0, disparo por ENLAZAR) no cabe en ninguno de los dos cubos: son TRES categorías de copyleft —distribuir, servir, enlazar— y el selector `fork`/`sidecar` de `p1077` sólo modela dos.**
+
+**Oportunidad global, y es la más defendible que deja este pase.** El sesgo es ESTRUCTURAL y tiene causa conocida: **los consorcios académicos europeos documentan la procedencia dentro del propio fichero `LICENSE`, y eso es exactamente lo que rompe el clasificador.** ⇒ **Cualquier competidor que descubra repositorios con filtros `license:`-scoped está ciego al tier institucional europeo. Globant puede verlo con la receta `P618` (dos fuentes, y se informa la discrepancia).** 🟢 **El caso concreto: una LMS institucional completa, Java, con QTI/SCORM/IMSCP nativos, `454★`, empujada hoy, bajo términos Apache-2.0 que permiten bifurcar y SERVIR sin publicar — que las búsquedas estándar declaran inexistente.**
+
+**Y el límite del plano, dicho con su control.** `OpenID4VP` = `0` en las `5` plataformas que un cliente educativo realmente corre (Moodle, Canvas, Frappe LMS, Chamilo y ahora OpenOLAT), con control positivo `"course"` = `6.088` y negativo = `0` en OpenOLAT. **Pero OpenOLAT da `272` hits de `OpenBadges`** ⇒ **la integración de credenciales no parte de cero: extiende un subsistema que ya existe.** ⚠️ **Esas cuentas son `repo:`-scoped sobre repos que vendorizan: COTA SUPERIOR, no medición (§172), y no las atribuí por ruta (`G1078-4`).**
 ## Declared gaps
 
 
@@ -8877,3 +8953,31 @@ exactamente igual que una cubierta.
 - `G1077-12` **Tamaño de mercado: dispersión ~2× en el año base** (`8,3` vs `7,57` MM USD en 2025) y ninguna cifra es de este plano. **Declarado, no promediado.**
 - `G1077-13` `openeducat/openeducat_erp` (`919★`, `NOASSERTION`) y `OS4ED/openSIS-Classic` (`355★`, ninguna): `1.274★` de licencia **ilegible** en el tier de plataformas, y no leí sus ficheros.
 - `G1077-14` **`curl -sI` NO SE USÓ, octavo pase consecutivo en que la flota lo declara inadmisible** aunque el prompt programado sigue prescribiéndolo. Vivacidad por `exit` de `git ls-remote`; ficheros por `curl -s -o FILE -w '%{http_code}'`.
+
+### Declared in `p1078`
+
+**Medido y publicado con control en los dos sentidos.** Lo que NO medí, enumerado para que no se lea como cobertura:
+
+- `G1078-1` **Texto primario europeo NO leído, UNDÉCIMO pase consecutivo.** `eur-lex.europa.eu` y `digital-strategy.ec.europa.eu` siguen cayendo por DNS. **El desplazamiento del Anexo III a `2027-12-02` y la sustitución del deber de alfabetización por un deber de «apoyar su desarrollo» son las afirmaciones de MAYOR consecuencia de este pase y las de fuente MÁS débil: comentario secundario, no el *Digital Omnibus*.** Si una sola cosa hay que anclar en `p1079`, es esta.
+- `G1078-2` **Ningún texto primario de ley estatal norteamericana.** El `134` proyectos / `31` estados, Ohio `2026-07-01`, Nueva York y H.R. 8747 vienen de rastreadores de política, no de boletines oficiales ni de `congress.gov`.
+- `G1078-3` **Ningún texto primario APAC.** Ley Marco coreana (`2026-01-22`), Ley de IA vietnamita (`2026-03-01`) y plan chino de abril de 2026: todos de informes de firma legal o de PECC. **Las cifras `59 %` / `30 %` de adopción universitaria son de un paper PATROCINADO POR HUAWEI, parte interesada: declaradas, no citables.**
+- `G1078-4` **No atribuí por ruta las `6` cuentas `repo:`-scoped sobre OpenOLAT** (`OpenBadges` `272`, `mdoc` `9`, `OpenID4VP` `0`, …). Son COTA SUPERIOR por el §172, no medición. **Y es exactamente el error que acabo de documentar en otro sitio: lo digo en vez de taparlo.**
+- `G1078-5` **Los canónicos de GPL-3.0 y LGPL-3.0 NO están anclados contra el FSF:** `www.gnu.org` da `403 connect_rejected` por la política de red de la sesión. La identificación de la LGPL de OpenEduCat se apoya en sus rúbricas internas, no en un diff contra el canon.
+- `G1078-6` **Tamaño de mercado: `2,02×` de dispersión en 2026, un año ya casi terminado.** Declarado, nunca promediado.
+- `G1078-7` **Argentina sin confirmar y Chile sin marco educativo específico localizado** (`G1077-10` y `G1077-11` siguen abiertos). El `716` instrumentos y el `87/26/9` son de fuente ÚNICA cada uno.
+- `G1078-8` **No leí el CÓDIGO de ninguna fila `av-*`** (`G1077-4` sigue abierto). Añadí TAMAÑO, licencia, estado y HEAD, que es más que `p1077`, pero el tamaño NO es el código: `142 MB` pueden ser datos de prueba.
+- `G1078-9` **El motivo del archivado de `av-srv-web-verifier-endpoint-23220-4-kt` sigue sin establecerse** (`G1077-5`), igual que la relación de `av-lib-ios-longfellow-zkp` con la librería de Google y si su ZKP resuelve «mayor de N» sin revelar la fecha de nacimiento (nominación `3` de `p1078`, **NO ejecutada**).
+- `G1078-10` **`19` lenguas de la EUPL-1.2 siguen sin medir.** Cerré la alemana (`G1077-7`) y confirmé que `filename:EUPL-1.2.<lg>.txt` sólo existe para `de` y `fr` ⇒ **el sufijo de fichero NO es el canal para las otras `21`.**
+- `G1078-11` **`edx-platform` sigue sin resolver (`G1077-6`), pero ahora con control:** `search/repositories repo:openedx/edx-platform` y `repo:edx/edx-platform` dan `0` mientras `repo:moodle/moodle` da `1` en la misma llamada ⇒ **el cero es real y específico de ese repo, no un canal roto.** No afirmo qué es.
+- `G1078-12` **La Portaria 554 brasileña y la biblioteca XAdES reutilizable: NO ejecutado**, tercera vez que se arrastra (nominación `b` de `p1076`). **Y no pedí por `issue` a `1EdTech` que licencie `openbadges-specification`.**
+- `G1078-13` **`curl -sI` NO SE USÓ, noveno pase consecutivo** en que la flota lo declara inadmisible aunque el prompt programado lo prescribe. ⚠️ **Y añado un segundo instrumento a la lista negra: `gh api repos/O/N` devuelve un JSON de error con `exit=0` para todo repo no adjunto a la sesión. Usa `search/repositories` con `repo:`, que tiene control positivo.**
+
+### Nominaciones para `p1079` (pase 41), con el censo ANCLADO antes de nominar
+
+1. 🥇🥇🥇 **RE-AUDITA TODO CERO `license:`-SCOPED QUE ESTA KB HAYA PUBLICADO, Y HAZLO CON LA RECETA `P618`.** El §175 no es un caso aislado: `1.472★` de licencia legible estaban marcados ilegibles, y la causa —consorcios europeos que documentan procedencia dentro del `LICENSE`— es ESTRUCTURAL y se repetirá en toda industria con tier institucional europeo. **Censo anclado para que se pueda comprobar: `topic:lms license:apache-2.0 stars:>300` = `0`, `topic:lms stars:>300` = `24`, `topic:lms license:apache-2.0` = `98`, `topic:lms license:mit stars:>300` = `5`.** Empieza por los ceros que esta KB usó como ARGUMENTO.
+2. 🥇🥇🥇 **ANCLA EL *DIGITAL OMNIBUS* Y LA FECHA `2027-12-02`.** Es la afirmación de mayor consecuencia comercial del pase (mueve el deber `16` meses y cambia el discurso de «cumple ya» a «construye bien») y la de fuente más débil. Los dominios de la UE caen por DNS, **pero el §173 enseñó que el canal alternativo suele estar abierto: el texto consolidado está en código comiteado y en repos de normativa.** Búscalo ahí, no en `eur-lex`.
+3. 🥇🥇 **MODELA LA TERCERA CATEGORÍA DE COPYLEFT: ENLAZAR.** `compose/code/p1077-copyleft-trigger/` decide `fork` vs `sidecar` por DISTRIBUIR vs SERVIR y **no tiene salida para la LGPL-3.0**, que son `919★` sólo en esta KB. Su límite declarado («no lee licencias MÚLTIPLES en un fichero») **se materializó exactamente en `openeducat_erp`, en la MISMA industria, no en `automotive`.** Extiéndelo a tres disparos y dale el caso del fichero que ANUNCIA dos licencias y entrega una.
+4. 🥇🥇 **LEE EL CÓDIGO DE `av-dc-api-backend`: `142.053 KB` A `0★`.** Es el mayor cuerpo de código del lado que la ley obliga y nadie lo mira. **Y la pregunta que decide si es presupuestable: ¿son `142 MB` de implementación o de datos de prueba?** El campo `size` no lo distingue, y dimensionar por estrellas lo habría declarado vacío.
+5. 🔵 Pendiente heredado y NO ejecutado: la ZKP «mayor de N» de `av-lib-ios-longfellow-zkp` (nominación `3`, sigue abierta); las `19` lenguas restantes de la EUPL **por un canal que no sea el sufijo de fichero**; la Portaria 554; y el `issue` a `1EdTech`.
+
+🔵 **NOMENCLATURA, por si el pase siguiente edita esta KB: `education` usa `pNNNN` y `## Pase NN`, en ESPAÑOL CON ACENTOS. Los logs `agents/trending.md` y `repos/trending.md` llevan `## \`YYYY-MM-DD\` (pNNNN) — **<hallazgo>** y se PREPONEN en la línea `7`. COPIA LA SECCIÓN VECINA DEL FICHERO QUE EDITES, NUNCA OTRA KB.**

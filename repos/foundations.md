@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Foundational repos — education
@@ -3026,3 +3026,42 @@ Monté el discriminador obvio —buscar la palabra `Affero` en el fichero— y d
 - ⚠️ **El fichero de licencia de `av-doc-technical-specification`** (`99★`, `NOASSERTION`), el repo #2 del plano (`G1077-3`).
 - 🟢 **Confirmado con control, no heredado: `1EdTech/openbadges-specification` (`206★`) NO tiene fichero de licencia.** `6` rutas (`LICENSE`, `LICENSE.md`, `LICENCE`, `COPYING`, `LICENSE.txt`, `license`) → **`404` las seis**, con control en el mismo repo `README.md` → **`200`, `2.604 B`**. `p1076` lo observó; queda reproducido por otra vía.
 - 🔴 **`edx-platform` NO es medible por el mejor canal de esta KB** y lo declaro sin resolver: `edx/edx-platform` y `openedx/edx-platform` resuelven ambos (`exit=0`) con **HEAD DISTINTO** (`0d3babac35c5` vs `e6d65a85f167`) y `search/repositories repo:` devuelve `0`/error para ambos. **No es un traspaso —los sha difieren— y no afirmo qué es** (`G1077-6`).
+
+## El sustrato de la LICENCIA ILEGIBLE: **`1.827★` del tier de plataformas estaban marcados «sin licencia determinable» y `1.472★` de ellos tienen licencia PERFECTAMENTE legible en el fichero; sólo `355★` son ausencia real** — añadido `p1078`
+
+**La regla de este sustrato: el campo `license.spdx_id` y el fichero `LICENSE` son DOS fuentes distintas, y cuando discrepan la que vale en derecho es el fichero.** Las `4` discrepancias que leí byte a byte:
+
+| repo | ★ | metadato API | el fichero dice | bytes | norm / huella |
+|---|---|---|---|---|---|
+| `github.com/OpenOLAT/OpenOLAT` | `454` | `NOASSERTION` | **Apache-2.0 `§1`-`9`** | `10.982` | `9.645` / `8dee0d6f762a` |
+| `github.com/openeducat/openeducat_erp` | `919` | `NOASSERTION` | **LGPL-3.0** | `8.241` | `7.832` / `77693175841d` |
+| `github.com/eu-digital-identity-wallet/av-doc-technical-specification` | `99` | `NOASSERTION` | **CC-BY-4.0** | `227` | licencia de CONTENIDO |
+| `github.com/OS4ED/openSIS-Classic` | `355` | `None` | **ausente, ausencia PROBADA** | — | `16` sondas sin `200` |
+
+**El sustrato permisivo real, con OpenOLAT dentro por primera vez.** `5` filas, licencia verificada, vivacidad por `exit` de `ls-remote`:
+
+| repo | ★ | licencia | lenguaje | push | papel |
+|---|---|---|---|---|---|
+| `github.com/safytech/ulearn` | `701` | MIT | PHP | `2026-03-10` | LMS ligero |
+| `github.com/OpenOLAT/OpenOLAT` | `454` | **Apache-2.0 (por fichero)** | Java | **`2026-12-10`** | **LMS institucional completo: QTI, SCORM, IMSCP, evaluación** |
+| `github.com/academico-sis/academico` | `417` | MIT | PHP | `2026-12-09` | gestión académica |
+| `github.com/jcputney/scorm-again` | `371` | MIT | TypeScript | `2026-12-08` | runtime SCORM/AICC/xAPI |
+| `github.com/openfun/richie` | `319` | MIT | Python | `2026-12-10` | portal de catálogo de cursos |
+
+🟢 **OpenOLAT es la ÚNICA de las cinco que es una plataforma institucional completa; las otras cuatro son piezas.** ⇒ ***!!! **El «no hay LMS permisivo serio» que esta KB venía publicando era un artefacto de un campo de metadatos. Hay uno, en Java, con QTI y SCORM nativos, empujado hoy, y bajo términos Apache-2.0 que Globant puede bifurcar y servir sin publicar nada.*** !!!
+
+**El sustrato copyleft, para el contraste.** `6` filas, licencia del campo (coherente con el fichero en las `6`):
+
+| repo | ★ | licencia | disparo |
+|---|---|---|---|
+| `github.com/moodle/moodle` | `7.703` | GPL-3.0 | DISTRIBUIR |
+| `github.com/instructure/canvas-lms` | `6.946` | AGPL-3.0 | **SERVIR** (`§13 Remote Network Interaction`) |
+| `github.com/frappe/lms` | `3.477` | AGPL-3.0 | **SERVIR** |
+| `github.com/chamilo/chamilo-lms` | `1.054` | GPL-3.0 | DISTRIBUIR |
+| `github.com/francoisjacquet/rosariosis` | `660` | GPL-2.0 | DISTRIBUIR |
+| `github.com/ILIAS-eLearning/ILIAS` | `514` | GPL-3.0 | DISTRIBUIR |
+
+📌 **Aritmética del titular: copyleft `20.354★` : permisivo `1.808★` = `11,26 : 1` (reproduce el `11,2 : 1` de `p1077`, y su `1.808` EXACTO). Con OpenOLAT: `20.354 : 2.262 = 9,00 : 1`. Leer UN fichero movió el titular un `20,1 %`.** ⚠️ **Y `openeducat_erp` (`919★`, LGPL-3.0) no cabe en ninguno de los dos: copyleft DÉBIL, disparo por ENLACE. Son TRES categorías, no dos.**
+
+🟢 **Constantes: Apache-2.0 canónica `11.357` raw / `10.056` norm / `b529026153b1` reproducida por TERCERA industria** (`technology-pase32`, `p1077`, `p1078`). ⚠️ **`www.gnu.org` responde `403` por política de red de esta sesión (`connect_rejected`), así que los textos canónicos de GPL-3.0 y LGPL-3.0 NO los pude anclar contra el original del FSF; la identificación de la LGPL de OpenEduCat se apoya en sus propias rúbricas internas, no en un diff contra el canon (`G1078-5`).**
+
