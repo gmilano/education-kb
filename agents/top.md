@@ -2885,3 +2885,54 @@ campo produce ceros FALSOS (OpenOLAT: Apache-2.0 byte-idéntica marcada
 `NOASSERTION`). Este pase demuestra que **también produce ceros VERDADEROS**, y
 que sólo leer el fichero distingue un caso del otro. El canal más barato y
 decisivo fue el MANIFIESTO: `package.json` dice `BUSL-1.1` de frente.
+
+## El tier de OBSERVABILIDAD del registro automático, con la licencia leída del árbol: **`G1079-5` cerrado, y las dos piezas que la laguna señalaba como «las que más importan» (`51.125★`) NO son permisivas — una es Elastic License 2.0 y prohíbe el servicio gestionado, la otra es MIT con exclusión por directorio bajo copyright de ClickHouse, Inc.** — añadido `p1080`
+
+`G1079-5` declaró que **cuatro licencias del tier de agentes y las cinco del tier
+de observabilidad** estaban publicadas **por campo de la API, sin leer el
+fichero**, y nombró `langfuse` y `phoenix` como «las dos que más importan». Las
+he leído. 🔴 **La premisa de la laguna era del revés:** temía un **falso
+positivo** del campo, y el campo dice **`NOASSERTION`** en las dos — es decir,
+**no afirmó nada falso**. El riesgo real era leer ese `NOASSERTION` como
+«desconocido, probablemente bien», y hacerlo habría puesto en una arquitectura de
+cliente una pieza que **prohíbe por contrato el negocio del estudio**.
+
+Licencias leídas byte a byte por `raw.githubusercontent.com` el **2026-12-11**,
+con **canario de liveness de `raw` por repositorio** (9/9 vivos) y un control
+inventado que devolvió `NO LICENCE FILE IN 7 NAMES x 3 BRANCHES`. Estrellas por
+`search/repositories` el mismo día.
+
+| Agente / herramienta | ★ | Licencia **LEÍDA DEL ÁRBOL** | bytes / `sha256₁₂` | Campo API | Posición en el plano |
+|---|---|---|---|---|---|
+| `langflow-ai/langflow` | 157.236 | **MIT** | `1.065 B` / `48d4a7496209` | `MIT` | Orquestación visual; permisiva de punta a punta |
+| `browser-use/browser-use` | 123.238 | **MIT** | `1.069 B` / `135c57671b0e` | `MIT` | Control de navegador para el agente verificador |
+| `HKUDS/DeepTutor` | 66.893 | **Apache-2.0** (apéndice destrozado, `§6` intacta) | `11.408 B` / `cd2f54e1e506` | `Apache-2.0` | Tutoría; el campo acierta pese al `+51 B` |
+| `agno-agi/agno` | 43.465 | **Apache-2.0** (delta `−14 B` inerte) | `11.343 B` / `7504bf0fe32a` | `Apache-2.0` | Marco de agentes |
+| `langfuse/langfuse` | 38.500 | ⛔ **MIT con exclusión POR DIRECTORIO** + EE comercial | `1.646 B` / `9ee6ca42e813` · `ee/LICENSE` `2.633 B` / `760f5202be4f` | `NOASSERTION` | Traza de LLM. Las rutas `ee/`, `web/src/ee/`, `worker/src/ee/`, `packages/shared/src/server/ee/` exigen acuerdo con **ClickHouse, Inc.** |
+| `Arize-ai/phoenix` | 12.625 | ⛔ **Elastic License 2.0 — NO es open source** | `3.794 B` / `1c5916f5112e` | `NOASSERTION` | Evaluación/traza. **«You may not provide the software to third parties as a hosted or managed service»** |
+| `traceloop/openllmetry` | 7.571 | 🟢 **Apache-2.0 BYTE-IDÉNTICA al canon** | `11.357 B` / `c71d239df917` | `Apache-2.0` | **El sustituto permisivo del par anterior** |
+| `openlit/openlit` | 3.151 | 🟢 **Apache-2.0** (delta `−11 B` inerte) | `11.346 B` / `ff5c9af5dcef` | `Apache-2.0` | Segundo sustituto permisivo |
+| `All-Hands-AI/OpenHands` | **sin publicar** | **MIT** | `1.096 B` / `e1d1fa9f3a8d` | **`422`** | Agente de ingeniería. **No indexable: su ★ no se publica** |
+
+### Las dos prohibiciones, con sus palabras
+
+- **`Arize-ai/phoenix` (ELv2):** *«You may not provide the software to third
+  parties as a hosted or managed service, where the service provides users with
+  access to any substantial set of the features or functionality of the
+  software.»* 📌 **Es la MISMA forma de prohibición que `p1079` encontró en la
+  `BUSL-1.1` de `aulite`** («prestar auditoría de cumplimiento de IA como
+  servicio gestionado»). **Segunda aparición en dos pases, en el mismo plano, en
+  dueños distintos: no es una rareza, es el modelo de negocio del tier.**
+- **`langfuse/langfuse`:** el `LICENSE` raíz concede **«MIT Expat»** sólo al
+  contenido **fuera** de cuatro directorios nombrados, y remite a `ee/LICENSE`,
+  que exige *«a valid Langfuse Enterprise License»* con **Langfuse GmbH o
+  ClickHouse, Inc. (including any successor or permitted assignee)»*.
+  🔵 **Clase de licencia nueva para esta KB: MIT CON EXCLUSIÓN POR DIRECTORIO.**
+  No es open core declarado en prosa: está en el fichero de licencia, y el
+  escáner no puede resolverlo porque la frontera es una **ruta**, no un texto.
+
+⚠️ **Lo que NO medí:** `G1079-5` nombraba **nueve** filas (cuatro del tier de
+agentes, cinco del de observabilidad). He leído **nueve licencias**, pero no son
+necesariamente las mismas nueve: elegí las dos que la laguna priorizaba más siete
+vecinas del plano. **Las filas concretas que `G1079-5` enumeraba siguen sin
+cotejar una a una** — ver `G1080-6`.

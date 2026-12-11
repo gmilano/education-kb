@@ -1935,3 +1935,67 @@ months` en Moodle, y **los cinco están en librerías de terceros VENDORIZADAS**
 (`public/lib/phpspreadsheet/`, `public/lib/google2-service/`): ninguno es código
 de Moodle y ninguno habla de retención. **Si los hubiera contado en vez de
 leerlos, habría publicado «Moodle menciona seis meses 5 veces», que es falso.**
+
+## El plano del REGISTRO AUTOMÁTICO desde la pregunta que hace el cliente: **«¿puede la plataforma que YA CORRO conservar los registros seis meses?» — en `6` de `7` la respuesta es NO POR CONFIGURACIÓN, y en `4` es NO EXISTE EL AJUSTE** — añadido `p1080`
+
+`p1079` contestó esta pregunta para Moodle: **no hay ningún ajuste que sean seis
+meses**. La contesto para las otras seis y el resultado invierte la severidad del
+pase anterior. 📌 **El problema de Moodle —una escalera cerrada cuyo valor más
+cercano está corto entre `1` y `4` días— es el problema de la ÚNICA plataforma
+del censo que tiene escalera. En las demás no hay nada que esté corto porque no
+hay nada.**
+
+| Plataforma | ¿Hay ajuste? | Tipo | Unidad | Por omisión | ¿Cumple `≥ 6` meses por omisión? | ¿Es satisfacible **por configuración**? |
+|---|---|---|---|---|---|---|
+| **Moodle** | Sí | **Escalera cerrada** (12 opciones) | días | `0` = **no borrar nunca** | ⚠️ sí, pero **conservando para siempre** | ✅ Sí — `365` o `1000` |
+| **Canvas** | Sí | Entero libre | **meses** | `14` | ✅ Sí | ⚠️ Sí, pero **fuera de ámbito** |
+| **OpenOLAT** | Sí | Entero libre | días | `365` | ✅ Sí | ⚠️ Sí, pero **fuera de ámbito** |
+| **Chamilo** | Sí | Entero libre (`1`–`87600`) | horas | `720` (= 30 d) | ❌ No | ⚠️ Sí, pero **fuera de ámbito** |
+| **ILIAS** | **No** | — | — | — | ❌ **No medible** | ❌ **No** |
+| **Open edX** | **No** | — | — | — | ❌ **No medible** | ❌ **No** |
+| **Sakai** | **No** | — | — | — | ❌ **No medible** | ❌ **No** |
+| **Frappe LMS** | **No** | — | — | — | ❌ **No medible** | ❌ **No** |
+
+🟢 **Ocho plataformas censadas. `1` tiene control del registro GENERAL. `3` lo
+tienen sobre una clase estrecha que NO es el registro automático del art. 12. `4`
+no tienen control de ningún tipo.** Verificado en código: `compose/code/p1080-retention-denominator/`,
+**`PASS=44 / FAIL=0`**, con 14 controles negativos.
+
+### El dato que cambia la conversación comercial
+
+⚠️ **«Fuera de ámbito» no es un matiz: es la diferencia entre un ajuste y un
+entregable.** Un centro que ponga `auditor_partitions_keep_months = 6` en Canvas
+conserva seis meses de **seis tablas auditor** (altas de cuenta, autenticación,
+curso, cambio de nota, feature flag, seudónimo) y **cero meses** del registro de
+eventos del sistema de IA que el art. 12 obliga a emitir. 📌 **Un informe de
+conformidad que cite ese ajuste como prueba del art. 26(6) está citando el
+fichero equivocado**, y la puerta de `compose/` lanza `ScopeError` justamente ahí.
+
+### El denominador, y por qué corrige a `p1079`
+
+`p1079` tituló su pase «el primero en que el piso legal y el control de
+ingeniería están en **UNIDADES DISTINTAS**» — meses naturales frente a días
+enteros. 🔴 **Eso es cierto de Moodle y FALSO como generalización del dominio:
+el control de Canvas está denominado en MESES** (`auditor_partitions_keep_months`),
+de modo que «seis meses» se expresa **exacto y para toda fecha de inicio**, sin
+conversión y sin banda de `181`–`184` días.
+
+| Unidad del ajuste | ¿Expresa «6 meses» exacto? | Valor seguro para TODA fecha |
+|---|---|---|
+| **meses** (Canvas) | ✅ Sí, por construcción | `6` |
+| **días** (Moodle, OpenOLAT) | ❌ No — sólo aproxima | **`≥ 184`** |
+| **horas** (Chamilo) | ❌ No — sólo aproxima | **`≥ 4.416`** |
+
+📌 **La conformidad depende del DENOMINADOR del ajuste, no de la buena voluntad
+del administrador.** Y la plataforma que mejor lo expresa (Canvas) es la de
+Norteamérica, **que es la región donde no hay deber que expresar**.
+
+### Y el techo del RGPD, que el pase anterior no contó
+
+El art. 5(1)(e) RGPD obliga a que la conservación sea **finita**. La omisión de
+Moodle, `0` = *no borrar nunca*, **satisface el piso del art. 26(6) incumpliendo
+el techo del RGPD**. ⛔ **De las `12` opciones de la escalera, sólo `2` (`365` y
+`1000`) son lícitas bajo AMBOS deberes a la vez** — el mismo par que `p1079`
+contó para el piso, pero por una razón más: no basta que sean `≥ 184`, hace falta
+que **no sean infinitas**. 🔵 **Y la opción que un administrador LEE como «seis
+meses», `180 d`, sigue siendo ilícita por el piso.**

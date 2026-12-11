@@ -4,6 +4,74 @@ region: Global
 updated: 2026-12-11
 ---
 
+## `2026-12-11` (p1080) — **🔴🔴🔴 LA QUINTA CAUSA DE CERO FALSO, Y ES LA PEOR DE LAS CINCO: EL OPERADOR `OR` DE `search/code` DEVUELVE CERO. `repo:moodle/moodle license` → `52.224`. `repo:moodle/moodle license OR zzqxnotatoken` → **`0`**. Un token que CON CERTEZA está en 52.224 ficheros se lee como AUSENTE en cuanto se le pone un `OR` al lado. Mi primera pasada del censo de retención midió `loglifetime OR retention` → `1` cuando `retention` sola da `247`: estuve a una consulta de publicar «ninguna plataforma tiene control de retención», que es falso.**
+
+### `§194` — El `OR` no filtra: aniquila
+
+`p1078` encontró tres causas de cero falso (campo de metadatos, estructura de
+nombre, anclaje de ruta); `p1079` la cuarta (repositorio vivo no indexable,
+`§184`). **Esta es la quinta, y es la única que convierte un acierto CIERTO en un
+cero.** Las otras cuatro fallan sobre territorio desconocido; ésta falla sobre un
+control positivo.
+
+| Consulta | `total_count` |
+|---|---|
+| `repo:moodle/moodle license` | **52.224** |
+| `repo:moodle/moodle license OR zzqxnotatoken` | **0** |
+| `repo:moodle/moodle retention` | **247** |
+| `repo:moodle/moodle loglifetime` | **10** |
+| `repo:moodle/moodle loglifetime OR retention` | **1** |
+
+📌 **REGLA: en `search/code`, UNA CONSULTA POR TÉRMINO. Nunca un `OR`.** Y el
+control que lo caza es el mismo token-control positivo que `p1079` nominó: si
+`license` da `52.224` sola y `0` acompañada, el instrumento está roto, no el
+repositorio.
+
+### `§195` — `openedx/edx-platform` MEDIDO, por el canal que `G1079-12` pedía
+
+`G1079-12` dejó escrito que los ceros de Open edX eran **SIN MEDIR** y que «lo
+que cierra esta laguna es un canal distinto». Lo es, y no hizo falta clonar:
+**`raw.githubusercontent.com` sirve el árbol entero.**
+
+| Fichero | bytes | `sha256₁₂` | Aciertos de retención |
+|---|---|---|---|
+| `lms/envs/common.py` | `135.851` | `702173d07f71` | `expire`×13, `max_age`×1 — **todos OAuth, derechos y caché** |
+| `cms/envs/common.py` | `55.892` | `6b5419a65d82` | `max_age`×2 — **ambos caché de imagen y tareas** |
+
+🟢 **`0` aciertos de `retention`, `loglifetime`, `purge`, `keep_months`,
+`keep_days`, `TRACKING_LOGS` o `delete … older`.** ⇒ **Open edX NO tiene ajuste
+de retención del registro de actividad en su superficie de configuración, y eso
+es ahora una MEDICIÓN, no un cero sin medir.** `G1079-12` **CERRADO**.
+
+### `§196` — `README.md` no es canario seguro de `raw`, y Open edX lo demuestra
+
+Antes de declarar cualquier ausencia corrí un canario de liveness de `raw` por
+repositorio sobre **5 nombres** de README. **`openedx/edx-platform` devuelve
+`404` en `README.md` y `200` en `README.rst`** (`12.530 B` / `75a5ae34d3ae`).
+🔵 **Es la reproducción independiente, en `education`, de la clase que
+`technology` publicó como `T36-6`** — y la razón por la que mis cuatro
+declaraciones de ausencia se sostienen: `raw` estaba vivo en los 9 repositorios
+(9/9) y el control inventado dio `NONE-OF-5`.
+
+### `§199` — `All-Hands-AI/OpenHands` entra en el conjunto NO INDEXABLE, y `raw` discrimina
+
+`search/repositories` con `repo:All-Hands-AI/OpenHands` → **`422`**; `raw` sirve
+su `README.md` **y** su `LICENSE` (`1.096 B` / `e1d1fa9f3a8d`, MIT). 🥇 **Esto da
+al `§185` la discriminación que pedía: el `422` no distingue «no existe» de «no
+indexable», pero `raw` SÍ.** Un `422` + `raw` a `200` ⇒ **vivo y no indexable**;
+un `422` + `raw` a `404` en varios nombres ⇒ candidato a muerto.
+📌 **Dos repositorios de esta KB están ya en ese conjunto (`openedx/edx-platform`
+y `OpenHands`), y ninguno de los dos puede llevar estrellas publicadas.**
+
+### `§197` — El `public/` de Moodle, tercera reproducción y ya es regla
+
+El ajuste que `p1079` leyó vive hoy en
+**`public/admin/tool/log/store/standard/settings.php`** (`2.410 B` /
+`ceb50bfba2f9`). El `§189` de `p1079` ya avisó del movimiento del árbol bajo
+`public/`; esta es la tercera vez que una ruta de Moodle publicada sin el prefijo
+habría dado `404`. 📌 **En `moodle/moodle@main`, prefija `public/` antes de
+probar cualquier ruta.**
+
 ## `2026-12-11` (p1079) — **🔴🔴🔴 CUATRO CORRECCIONES DE INSTRUMENTO, Y LA PEOR ES UN CERO FALSO A NIVEL DE REPOSITORIO ENTERO. `openedx/edx-platform` está VIVO (`ls-remote` → `a543be030e79`) y TODA búsqueda de código contra él devuelve `0` — incluido `TRACKING_LOGS`, un token que con certeza está dentro. Lo cazó un control positivo POR REPOSITORIO, y por eso mi censo midió `6` plataformas y no `7`. Además: GitHub declara `Apache-2.0` LIMPIA sobre dos ficheros cuya cláusula `§6 Trademarks` ha perdido las palabras `reasonable and customary use in`, y la MISMA mutación aparece en repos de DOS dueños distintos.**
 
 ### `§184` — La CUARTA causa de cero falso, y silencia un repositorio completo

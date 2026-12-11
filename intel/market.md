@@ -1769,6 +1769,46 @@ Leadership Council con su departamento de educación como socio.
 ⚠️ **Lo que NO he medido aquí: que la SB 26-189 alcance a un centro educativo.**
 El «3 años» viene de UN rastreador y no está contrastado, y no he establecido que
 un colegio sea sujeto obligado de esa norma (`G1079-3`).
+
+#### 🆕 Pase 42 (`p1080`, 2026-12-11) — North America · **la región tiene la CAPACIDAD y no tiene el DEBER: Canvas es la única plataforma del censo cuyo ajuste de retención está denominado en MESES, la misma unidad que escribe la ley europea**
+
+**La medición.** `instructure/canvas-lms` (6.948★, AGPL-3.0, rama `master`) expone
+`Setting.get("auditor_partitions_keep_months", 14)` en
+`app/models/auditors/active_record/partitioner.rb` (`2.270 B` /
+`sha256₁₂ a1d041922d0d`). **Denominado en MESES, por omisión `14`.**
+
+🥇 **Por qué importa y por qué es irónico.** El art. 26(6) del Reglamento (UE)
+2024/1689 escribe el deber en **meses naturales**. De las ocho plataformas
+medidas, **Canvas es la única cuyo ajuste usa esa misma unidad**, de modo que
+«seis meses» se expresa **exacto y para toda fecha de inicio**, sin la banda de
+`181`–`184` días que obliga a Moodle a aproximar. 📌 **La plataforma que mejor
+expresa el deber europeo domina la región que no lo tiene.**
+
+⚠️ **Dos límites que impiden vender esto como conformidad:**
+
+1. **Ámbito.** El ajuste alcanza **seis clases auditor** (`AccountUserRecord`,
+   `AuthenticationRecord`, `CourseRecord`, `GradeChangeRecord`,
+   `FeatureFlagRecord`, `PseudonymRecord`) — **no** el registro automático de
+   eventos del art. 12. Citarlo como prueba del art. 26(6) es citar el fichero
+   equivocado.
+2. **La poda puede no ejecutarse nunca.** Sólo ocurre con
+   `process(prune: true)` / `Partitioner.prune`. **El ajuste existe y el borrado
+   es una invocación aparte.**
+
+**El cuadro regulatorio, heredado y sin fuente primaria.** No hay piso federal de
+retención educativa. `p1079` dejó `G1079-3`: el «3 años» de Colorado viene de **un
+solo rastreador** y **no está establecido que la SB 26-189 alcance a un centro
+educativo**. **No lo he avanzado y sigue abierto.** Del contexto de este pase:
+la actividad regulatoria es **estatal**, con casi un centenar de proyectos de ley
+en el año y mandatos de orientación en Illinois (1-7-2026) y Virginia (S.B. 394),
+más alfabetización obligatoria en Boston desde septiembre de 2026 — **ninguno es
+un deber de conservación de registros.**
+
+🔵 **Oportunidad de estudio en la región:** no es cumplimiento, es **portabilidad
+hacia la conformidad**. Un cliente norteamericano con Canvas que opere o venda en
+la UE **ya tiene el denominador correcto y el ámbito equivocado**; el trabajo es
+extender la retención al registro del art. 12 por la capa externa de `P627`,
+no reconfigurar Canvas.
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -3733,6 +3773,48 @@ IA educativa al AI Act, al Digital Education Action Plan 2021-2027 y a un marco
 de alfabetización en IA con la OCDE. **La adopción, según una investigación
 patrocinada, va del `67 %` de docentes usando IA; BCG sostiene que el cuello de
 botella es la alineación institucional, no la tecnología.**
+
+#### 🆕 Pase 42 (`p1080`, 2026-12-11) — EMEA · **la región que SÍ tiene el deber corre exactamente las dos plataformas que NO pueden cumplirlo por configuración: `ILIAS` y `OpenOLAT` no tienen control de retención del registro de actividad**
+
+**El deber** (heredado, secundario, sin fuente primaria leída — `G1080-1`): art.
+26(6) del Reglamento (UE) 2024/1689 obliga al centro educativo, como responsable
+del despliegue, a conservar `≥ 6` meses los registros bajo su control; Anexo III
+punto 3 aplicable desde el **2027-12-02** (Digital Omnibus, Reglamento (UE)
+2026/1744). Y el art. 5(1)(e) RGPD pone el **techo**: la conservación ha de ser
+finita.
+
+**La medición, plataforma por plataforma:**
+
+| Plataforma | Arraigo en la región | Ajuste de retención | Veredicto |
+|---|---|---|---|
+| **ILIAS** (`516★`, GPL-3.0, rama **`release_11`**) | universidades y administración DACH | **NINGUNO** — 8 vocabularios a `0` sobre repo indexable | ⛔ **no satisfacible por configuración** |
+| **OpenOLAT** (`455★`, Apache-2.0 leída) | universidad suiza en producción | sólo `restapi.auditlog.retention.days` (`365` por omisión) | ⛔ **fuera de ámbito**: es el audit log de la API REST |
+| **Moodle** (`7.708★`, GPL-3.0) | ubicuo | `logstore_standard/loglifetime`, escalera cerrada | ⚠️ satisfacible **sólo** con `365` o `1000` |
+| **Chamilo** (`1.056★`, GPL-3.0) | España, Francia, Bélgica | sólo `recycle_bin_retention_hours` (`720` h) | ⛔ **fuera de ámbito**: papelera |
+
+🥇🥇🥇 **ES LA INVERSIÓN DEL PASE, Y ES EL ENTREGABLE MÁS VENDIBLE.** La región
+con el deber más duro y la fecha más cercana corre el sustrato que menos lo
+soporta: **las dos plataformas más propias de EMEA —ILIAS en el mundo DACH,
+OpenOLAT en la universidad suiza— no tienen nada que configurar.** 📌 **Para un
+compromiso EMEA la capa de retención no es una mejora opcional: es la única vía,
+porque no existe el ajuste.** Receta `P627`, con la frontera LTI/REST de `P497`
+Etapa 3 para que la obligación copyleft de ILIAS (GPL-3.0) se quede con la
+plataforma.
+
+⚠️ **Y el único ajuste permisivo de la región es una trampa de ámbito.**
+OpenOLAT es **Apache-2.0** (`LICENSE` `10.982 B` / `6dbc5b605ed0`, reproducido
+byte-exacto por tercera vez en esta KB), así que su código **sí** es
+relicenciable — pero su único control de retención cubre el audit log de la API,
+no la actividad del alumno. **La pieza permisiva y la pieza útil no coinciden.**
+
+**Contexto de adopción** (fragmentos de búsqueda, fuente nombrada): el informe
+Eurydice *«Digital education at school in Europe 2026»* de la Comisión describe
+acceso **desigual** a IA avanzada en el nivel escolar; un estudio del JRC sobre
+cinco Estados miembros documenta adopción temprana de IA generativa en
+secundaria; y un informe del Consejo de Europa señala **falta de seguimiento y
+regulación rigurosos** en educación, pidiendo acción coordinada. 🔵 **Es
+coherente con lo que mide este pase: el deber llega antes que la capacidad
+técnica de obedecerlo.**
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -5648,6 +5730,53 @@ educativa de Google; ninguna fuente da cuotas.**
 
 ⚠️ **El `≥ 6` meses chino viene de comentario secundario y su aplicabilidad al
 sector educativo está SIN ESTABLECER (`G1079-10`).**
+
+#### 🆕 Pase 42 (`p1080`, 2026-12-11) — APAC · **la región escala IA a nivel nacional sobre `Open edX`, y Open edX NO tiene ajuste de retención — medido por bytes, no por censo, porque el repositorio no es indexable**
+
+**La medición que importa aquí.** `openedx/edx-platform` es **no indexable**
+(`search/code` y `search/repositories` devuelven `422`/`0` incluso para tokens
+ciertos — `§184` de `p1079`), así que su veredicto **no puede salir de un censo**.
+Sale de **bytes servidos por `raw`**:
+
+| Fichero | bytes | `sha256₁₂` | Aciertos de retención |
+|---|---|---|---|
+| `lms/envs/common.py` | `135.851` | `702173d07f71` | `0` |
+| `cms/envs/common.py` | `55.892` | `6b5419a65d82` | `0` |
+
+🟢 **`G1079-12` CERRADO**: los ceros de Open edX ya no son «sin medir». Los 13
+`expire` y 3 `max_age` se leyeron uno a uno — OAuth, derechos de acceso y caché.
+⇒ **Open edX no tiene ajuste de retención del registro de actividad.**
+⚠️ **Y sus estrellas no se publican en esta KB**, porque el `422` las deja sin
+medir.
+
+**El contexto de escala, con la fuente nombrada.** India introduce *AI and
+Computational Thinking* en **todas las escuelas desde 3.º** a partir del curso
+**2026-27**; China tiene horas obligatorias de IA en varias regiones (**8 h
+anuales en Pekín, 6 h en Guangdong**); Japón mantiene postura **neutral**,
+vigilando pilotos sin obligar. El Ipsos *Education Monitor 2026* (nueve mercados
+APAC) mide apoyo a prohibir la IA en las escuelas **por debajo** del `39%`
+global. 🔵 **Singapur, China y Corea del Sur lideran la adopción con enfoques
+divergentes.**
+
+🔴 **LA CONEXIÓN QUE NO PUDE HACER, Y LA DECLARO.** Iba a publicar que **SWAYAM**,
+la plataforma nacional de MOOC de India, corre sobre Open edX — lo que
+convertiría esta medición en un hallazgo de escala nacional. **Las fuentes se
+contradicen:** unas documentan que se eligió Open edX tras evaluación técnica,
+otras que finalmente se construyó con **Microsoft sobre tecnología propietaria**,
+y **ninguna establece la pila actual**. **No lo publico** (`G1080-5`). 📌 **Es la
+afirmación más rentable de este pase y es la que falta por verificar: si SWAYAM
+corre Open edX, APAC tiene un despliegue de escala nacional sin ajuste de
+retención.**
+
+**Deber en la región:** el `≥ 6` meses chino es **secundario y heredado**
+(`G1079-10`), y **su aplicabilidad educativa sigue sin establecer**. No medí
+Japón ni Singapur en este plano. **China no medida** como repositorio ni como
+norma primaria (`G1080-8`).
+
+🔵 **Oportunidad de estudio:** la región combina **mandato curricular acelerado**
+con **sustrato sin control de retención**. La capa de `P627` se vende aquí como
+requisito de licitación pública, no como conformidad europea — y el argumento es
+la escala, no la multa.
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -7429,6 +7558,50 @@ ProFuturo en K-12; Tec de Monterrey y la PUC de Chile en la encuesta estudiantil
 ⚠️ **Sin medir: si alguna norma educativa nacional de la región fija ya un plazo
 de conservación de registros. No encontré ninguna ley de IA educativa de 2026 en
 LATAM, y lo declaro como búsqueda infructuosa, no como ausencia probada.**
+
+#### 🆕 Pase 42 (`p1080`, 2026-12-11) — LATAM · **la región con la adopción estudiantil más alta del mundo (`92%`) corre `Chamilo`, cuyo ÚNICO control de retención es la papelera de reciclaje — y lo digo sin presentarlo como sorpresa**
+
+**La medición.** `chamilo/chamilo-lms` (`1.056★`, GPL-3.0, rama `master`) declara
+en `src/CoreBundle/Settings/TrackingSettingsSchema.php` (`2.988 B` /
+`sha256₁₂ 005a597d1c99`) un único plazo de conservación:
+**`recycle_bin_retention_hours`, por omisión `720` horas (= 30 días)**, con
+`Range(min: 1, max: 87600)`. ⛔ **Ámbito: la papelera de reciclaje.** No hay
+ajuste de retención del registro de actividad.
+
+⚠️ **Los otros dos números del mismo esquema NO son plazos y no los conté como
+tales:** `maximum_inactive_time_to_consider` (`15`) y
+`max_time_spent_per_session_threshold` (`360`) son **umbrales de medición de
+tiempo de uso**. 📌 **Contarlos habría producido «Chamilo tiene tres ajustes de
+retención», que es falso** — el mismo error de contar-en-vez-de-leer que `p1079`
+evitó con los `5` aciertos de `six months` de Moodle.
+
+**El denominador, en horas.** Chamilo puede expresar el piso: `≥ 184` días son
+**`4.416` horas**, dentro del `max: 87600`. 🔵 **Pero el ámbito lo hace
+irrelevante**: expresar bien un plazo sobre la papelera no conserva el registro
+del art. 12.
+
+**Adopción y gobernanza, con la fuente nombrada.** Una encuesta de 2026 en
+educación superior latinoamericana da **`92%` de estudiantes usando IA con
+regularidad** y **`67%` al menos semanalmente**, y **sólo `30%` de las
+universidades con políticas publicadas** sobre su uso. UNESCO IESALC (septiembre
+de 2026) describe una adopción *«ni uniforme ni distribuida de forma pareja»* y
+pide gobernanza e inversión en alfabetización digital. El BID publicó un
+inventario regional de **193 iniciativas** de IA en educación; la CEPAL acogió en
+abril de 2026 el lanzamiento de un **Observatorio de IA en Educación para América
+Latina y el Caribe**. 🔵 **El hueco regulatorio es de gobernanza institucional,
+no de norma de conservación: `LGPD` sin plazo educativo específico medido.**
+
+📌 **Y lo digo como expectativa, no como hallazgo:** esta KB y la flota llevan
+varias pasadas midiendo que LATAM combina **adopción alta** con **gobernanza
+publicada baja**. **No es un descubrimiento de este pase; es el punto de partida
+por defecto.** Lo que este pase añade es concreto y es de ingeniería: **la
+plataforma regional no tiene dónde guardar el registro con plazo.**
+
+🔵 **Oportunidad de estudio:** con `70%` de universidades **sin** política
+publicada, el entregable que paga no es la capa técnica sino **la política más la
+capa**: `P626` como puerta medible que convierte una política escrita en un
+control verificable en CI, sobre la capa externa de `P627` porque Chamilo
+(GPL-3.0) no se parchea sin arrastrar copyleft.
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -8130,6 +8303,52 @@ plazo. ⛔ **Y una oportunidad que es un consejo de NO vender: la acreditación.
 `q='high-risk ai log retention'` devuelve `total_count = 1`, a `0★` y fuera de
 plano. No hay con qué certificar que el deber se cumplió, y ése es el hueco
 real — pero certificar sin norma de certificación no es un producto todavía.**
+
+#### 🆕 Pase 42 (`p1080`, 2026-12-11) — Global · **el CENSO DEL CONTROL: `1` de `8` plataformas puede cumplir el art. 26(6) por configuración, y el tier que lo compensaría tiene sus dos piezas mayores (`51.125★`) licenciadas para prohibir el servicio gestionado**
+
+**El mapa del plano en una tabla.**
+
+| Veredicto sobre el ajuste de retención | Plataformas | Cuántas |
+|---|---|---|
+| Control del registro de actividad **GENERAL** | Moodle | **1** |
+| Control de una **clase estrecha**, no el art. 12 | OpenOLAT, Canvas, Chamilo | **3** |
+| **Ningún control** | ILIAS, Open edX, Sakai, Frappe LMS | **4** |
+
+⛔ **`1` de `8` satisfacible por configuración.** Verificado en código:
+`compose/code/p1080-retention-denominator/`, **`PASS=44 / FAIL=0`**, 14 controles
+negativos, y el arnés probado contra sí mismo con dos mutaciones (`FAIL=5` y
+`FAIL=6`).
+
+**Y la compensación tampoco es comprable.** Las dos piezas mayores del tier de
+observabilidad, que es lo que un estudio pondría encima para emitir y conservar
+el registro:
+
+| Pieza | ★ | Licencia **LEÍDA** | Impedimento |
+|---|---|---|---|
+| `langfuse/langfuse` | 38.500 | MIT **con exclusión por directorio** + EE | 4 rutas `ee/` exigen acuerdo con **ClickHouse, Inc.** |
+| `Arize-ai/phoenix` | 12.625 | **Elastic License 2.0** | *«You may not provide the software … as a hosted or managed service»* |
+
+🔴 **Y el campo de la API dice `NOASSERTION` en las dos: no mintió.** `G1079-5`
+temía un falso positivo; el riesgo real era leer `NOASSERTION` como
+«probablemente bien». 🟢 **Sustitutos permisivos verificados por bytes:
+`traceloop/openllmetry` (Apache-2.0 **byte-idéntica al canon**, `11.357 B` /
+`c71d239df917`) y `openlit/openlit` (`11.346 B` / `ff5c9af5dcef`)** — receta
+`P628`, con su límite declarado: **no he comparado prestación por prestación.**
+
+⚠️ **La prohibición de servicio gestionado es la SEGUNDA de este plano en dos
+pases y en dueños distintos** (`aulite` `BUSL-1.1` en `p1079`, `phoenix` ELv2
+aquí). 📌 **Trátala como el modelo de negocio del tier, no como una rareza: en
+todo plano de cumplimiento, lee la licencia de la pieza mayor ANTES de dibujar la
+arquitectura.**
+
+**Cifras de mercado, con su conflicto declarado y sin promediar.** Grand View
+Research sitúa el mercado global de IA en educación en **8,3 MM$ (2025)** con
+proyección a **57,2 MM$ (2033)**; Faculty Focus cita **7,57 MM$ (2025)**;
+Programs.com, **9,58 MM$** creciendo por encima del `30%` anual. Technavio da a
+Norteamérica el **41,7%** del crecimiento global y una implantación
+institucional del **66%**. ⚠️ **Dispersión de `1,27×` en el MISMO año base entre
+tres fuentes, y los tres son informes de proveedor o páginas de marketing:
+`SIN TAM`. Cita el rango con su alcance o no lo cites.**
 ## Declared gaps
 
 
@@ -9334,3 +9553,77 @@ devuelve UN ELEMENTO MÁS que `wc -l` en fichero terminado en salto de línea:
 inofensivo en el ancla del EOF, pero en un ancla REGIONAL te mete el bloque en la
 región equivocada. Por eso comprobé contra el TEXTO del encabezado y nunca contra
 el número.**
+
+### Brechas declaradas del pase 42 (`p1080`)
+
+**La tabla completa `G1080-1` … `G1080-9` está en `intel/trends.md` y NO se
+duplica aquí a propósito.** Las dos de mayor consecuencia comercial:
+
+- **`G1080-2` NO VERIFIQUÉ LA CUOTA REGIONAL DE PLATAFORMA.** «ILIAS y OpenOLAT
+  son DACH», «Canvas domina la educación superior norteamericana», «Chamilo pesa
+  en LATAM» viene de conocimiento de sector y fragmentos de búsqueda, **sin una
+  cifra de instalación medida**. ⚠️ **Es la premisa de la inversión regional de
+  este pase, que es su entregable más vendible.**
+- **`G1080-5` SWAYAM DESCARTADO.** Si la plataforma nacional de MOOC de India
+  corre Open edX, APAC tiene un despliegue de escala nacional sin ajuste de
+  retención. **Las fuentes se contradicen y no lo publico.**
+
+### Nominaciones para `p1081` (pase 43), por lo que más paga
+
+1. 🥇🥇🥇 **CIERRA `G1080-2`: PON UNA CIFRA A LA CUOTA REGIONAL DE PLATAFORMA.**
+   Es la premisa de la que cuelga toda la inversión regional de este pase. Si no
+   hay censo público de instalaciones, **busca un proxy medible** (dominios
+   `.edu`/`.ac.uk`/`.edu.au` que sirvan cada plataforma, repos de despliegue
+   nacionales, licitaciones públicas). **Sin esto, el `§200` es una historia bien
+   contada sobre una premisa sin medir.**
+2. 🥇🥇🥇 **UNA CONSULTA POR TÉRMINO EN `search/code`. NUNCA UN `OR`.** Devuelve
+   `0` sobre un token que está en 52.224 ficheros (`§194`). Estuve a una consulta
+   de publicar «ninguna plataforma tiene control de retención», que es falso.
+   **Y el control que lo caza es el token-control positivo: si un término da
+   `52.224` solo y `0` acompañado, el roto es el instrumento.**
+3. 🥇🥇 **RESUELVE `G1080-5` (SWAYAM) POR EL ÁRBOL, NO POR BÚSQUEDA.** Las
+   fuentes secundarias se contradicen desde 2017. **Un repositorio de despliegue
+   del gobierno indio, o la cabecera HTTP/el `static` de `swayam.gov.in`,
+   decidirían en una llamada** lo que ocho artículos no deciden.
+4. 🥇🥇 **AMPLÍA EL CENSO DEL `§191` A 15 PLATAFORMAS Y FALSEA `P1080-1`.** Predigo
+   **≥ 8** sin ajuste de retención. Candidatas no medidas: OpenEduCat, Claroline,
+   RosarioSIS, openSIS, Gibbon, Fedena, Canvas-alternativas. **Cada una es una
+   lectura de un fichero**, igual que `G1079-4` fue la continuación más barata de
+   `p1079` y se cerró entera en este pase.
+5. 🔵 **Heredado y NO ejecutado por mí, sigue abierto:** `G1079-3` (el «3 años» de
+   Colorado desde un solo rastreador; **no avancé nada**); `G1080-7` (el origen
+   común de la plantilla Apache corrupta del `§183` — la mutación que localicé es
+   de otra clase); `G1080-6` (cotejar una a una las nueve filas que `G1079-5`
+   enumeraba); `G1080-3` (el framework Frappe); la nominación 1 de `p1078`
+   (re-auditar todo cero `license:`-scoped publicado); las 19 lenguas restantes de
+   la EUPL; la Portaria 554; y el `issue` a `1EdTech`.
+
+🔵 **NOMENCLATURA, por si el pase siguiente edita esta KB: `education` usa
+`pNNNN` y `## Pase NN`, en ESPAÑOL CON ACENTOS. La serie corrida de hallazgos
+`§NNN` vive en `intel/trends.md` y NO reinicia cada pase: tras `p1080` está en
+`§200`, así que `p1081` empieza en `§201`. Las recetas de `compose/patterns.md`
+son `### PNNN` y van por `P628`. Las lagunas son `G1080-N`. Los logs
+`agents/trending.md` y `repos/trending.md` llevan
+`## \`YYYY-MM-DD\` (pNNNN) — **<hallazgo>**` y se PREPONEN antes del primer
+`^## ` del fichero — **búscalo en código, no asumas la línea 7**. `agents/top.md`,
+`repos/foundations.md`, `verticals/solutions.md`, `intel/trends.md` y
+`compose/patterns.md` se APILAN AL FINAL con una cabecera `## … — añadido pNNNN`
+(las dos últimas con `## Pase NN (pNNNN, fecha) — …`).
+⚠️ **La serie `T<n>` de `intel/trends.md` NO la usé: `p1079` tampoco, y el máximo
+sigue en `T282`. El siguiente libre es `T283` si se retoma.**
+COPIA LA SECCIÓN VECINA DEL FICHERO QUE EDITES, NUNCA OTRA KB.**
+
+### Puntero de inserción regional — pase 42 (`p1080`)
+
+Medido con `wc -l` **ANTES** de mi pase: `## Opportunities by region` **367**,
+`### North America` **380**, `### EMEA` **1772**, `### APAC` **3736**,
+`### LATAM` **5651**, `### Global` **7432**, `## Declared gaps` **8133**, EOF
+**9336**. Inserté **de abajo arriba** después de las líneas
+`8132 / 7431 / 5650 / 3735 / 1771`, comprobando en código el **TEXTO** del
+encabezado siguiente esperado en los cinco puntos antes de escribir un byte, y
+comprobando además que **el título de cada bloque nombra SU PROPIA REGIÓN**.
+⚠️ **`p1081`: RE-DERIVA estos números, no los copies — mi inserción desplazó
+todos los de abajo. Y `read().split(chr(10))` devuelve UN ELEMENTO MÁS que
+`wc -l` en fichero terminado en salto de línea: inofensivo en el ancla del EOF,
+pero en un ancla REGIONAL te mete el bloque en la región equivocada. Por eso
+comprobé contra el TEXTO del encabezado y nunca contra el número.**

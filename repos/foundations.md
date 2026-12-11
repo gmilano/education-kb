@@ -3137,3 +3137,70 @@ paramétricos de la MIT. **Ni una palabra de la concesión se mueve.**
 **Apache-2.0, `3` lecturas nuevas y NINGUNA byte-idéntica al canon:** `11.351` /
 `11.309` / `11.308 B`. ⚠️ **Y las tres son casos distintos — ver `§182` y `§183`,
 porque dos de ellas NO son Apache-2.0 aunque GitHub diga que sí.**
+
+## El sustrato del REGISTRO AUTOMÁTICO visto POR PLATAFORMA: **el deber del art. 26(6) no falla por un valor mal elegido — falla porque en `6` de `7` plataformas NO HAY AJUSTE QUE ELEGIR, y en `4` de ellas no existe control de ningún tipo** — añadido `p1080`
+
+`p1079` midió **una** plataforma (Moodle) y dejó `G1079-4`: «los valores por
+omisión de retención de Open edX, Canvas, Chamilo, ILIAS, OpenOLAT y Frappe LMS
+están **SIN MEDIR**. Cada uno es una lectura de un fichero: es la continuación
+más barata y directa de este pase.» **Las he leído todas. `G1079-4` CERRADO.**
+
+Método: `git ls-remote --symref` para la **rama por omisión real** (ILIAS es
+`release_11`, **no** `master` ni `main`), canario de liveness de `raw` por
+repositorio sobre 5 nombres de README, lectura por bytes del fichero de ajustes,
+y —donde el veredicto es **ausencia**— **varios vocabularios sobre un repositorio
+cuya indexabilidad está probada con un token-control positivo**.
+
+| Plataforma | Repo | ★ | Licencia | Rama por omisión | Ajuste de retención | Fichero leído (bytes / `sha256₁₂`) |
+|---|---|---|---|---|---|---|
+| Moodle | `moodle/moodle` | 7.708 | GPL-3.0 | `main` | `logstore_standard/loglifetime` | `public/admin/tool/log/store/standard/settings.php` (`2.410` / `ceb50bfba2f9`) |
+| OpenOLAT | `OpenOLAT/OpenOLAT` | 455 | Apache-2.0 (leída) | `master` | `restapi.auditlog.retention.days` | `src/main/java/org/olat/restapi/RestModule.java` (`10.198` / `f319b8d96dc0`) |
+| Canvas | `instructure/canvas-lms` | 6.948 | AGPL-3.0 | `master` | `auditor_partitions_keep_months` | `app/models/auditors/active_record/partitioner.rb` (`2.270` / `a1d041922d0d`) |
+| Chamilo | `chamilo/chamilo-lms` | 1.056 | GPL-3.0 | `master` | `recycle_bin_retention_hours` | `src/CoreBundle/Settings/TrackingSettingsSchema.php` (`2.988` / `005a597d1c99`) |
+| ILIAS | `ILIAS-eLearning/ILIAS` | 516 | GPL-3.0 | **`release_11`** | **NINGUNO** | `components/ILIAS/WebDAV/src/Config.php` (`2.232` / `40a8a3587990`) |
+| Open edX | `openedx/edx-platform` | **sin publicar** | AGPL-3.0 | `master` | **NINGUNO** | `lms/envs/common.py` (`135.851` / `702173d07f71`) + `cms/envs/common.py` (`55.892` / `6b5419a65d82`) |
+| Sakai | `sakaiproject/sakai` | 1.249 | ECL-2.0 | `master` | **NINGUNO** | `default.sakai.properties` (`257.294` / `07527c4bc18b`) |
+| Frappe LMS | `frappe/lms` | 3.481 | AGPL-3.0 | `develop` | **NINGUNO** | — (5 vocabularios a `0`, repo indexable `ctl=277`) |
+
+### Cómo se sostiene cada **ausencia**, una por una
+
+Esta KB publica «ausente en los nombres convencionales», nunca «ausente» a secas.
+
+- **ILIAS** — repositorio **indexable** (`ctl=12.432`). Ocho vocabularios:
+  `loglifetime` `0`, `log retention` `0`, `log_expire` `0`, `logclean` `2`,
+  `prune log` `2`, y los genéricos `ilLog` `717` y `log age` `2.224`. **El único
+  acierto de `retention` en todo el árbol es
+  `getDeletedObjectsRetentionPeriod()` en el componente WebDAV — retención de
+  OBJETOS BORRADOS, no de registros.** Fuera de ámbito, leído y descartado.
+- **Open edX** — **no indexable** (`§184`), así que el censo no sirve y el
+  veredicto sale de **bytes**: `0` aciertos de `retention`, `loglifetime`,
+  `purge`, `keep_months`, `keep_days`, `TRACKING_LOGS` ni `delete … older` en los
+  **191.743 B** de sus dos ficheros de ajustes. Los 13 `expire` y los 3 `max_age`
+  son OAuth, derechos de acceso y caché, **leídos uno a uno**.
+- **Sakai** — `default.sakai.properties`, **257.294 B**, el fichero canónico de
+  configuración: `0` aciertos de retención. Los 9 `expire` son sesión, caché,
+  token y notificación, **leídos uno a uno**.
+- **Frappe LMS** — repositorio **indexable** (`ctl=277`): `retention`,
+  `loglifetime`, `keep_logs`, `clear_log`, `log_settings`, **los cinco a `0`**.
+  ⚠️ **Límite declarado:** `frappe/lms` es una app sobre el framework Frappe;
+  **no medí el framework** (`G1080-3`).
+
+### Y las tres que SÍ tienen control no cubren el registro del art. 12
+
+🔴 **De las cuatro plataformas con ajuste, sólo Moodle lo tiene sobre el registro
+de actividad GENERAL.** Las otras tres lo tienen sobre una clase estrecha:
+
+- **OpenOLAT** → `restapi.auditlog.retention.days`, por omisión **`365`** vía
+  `@Value("${restapi.auditlog.retention.days:365}")`, con `days <= 0` ⇒
+  **borrado desactivado**. Ámbito: **el audit log de la API REST**, no la
+  actividad del alumno.
+- **Canvas** → `Setting.get("auditor_partitions_keep_months", 14)`. Ámbito: **seis
+  clases auditor** (`AccountUserRecord`, `AuthenticationRecord`, `CourseRecord`,
+  `GradeChangeRecord`, `FeatureFlagRecord`, `PseudonymRecord`). ⚠️ **Y la poda
+  sólo ocurre si se invoca `Partitioner.prune`** (`process(prune: true)`): el
+  ajuste existe y puede no ejecutarse nunca.
+- **Chamilo** → `recycle_bin_retention_hours`, por omisión **`720` h (= 30 días)**,
+  `Range(min: 1, max: 87600)`. Ámbito: **la papelera de reciclaje**. Los otros dos
+  números del mismo esquema (`maximum_inactive_time_to_consider` `15`,
+  `max_time_spent_per_session_threshold` `360`) son **umbrales de medición de
+  tiempo, no plazos de conservación** — leídos para no contarlos mal.

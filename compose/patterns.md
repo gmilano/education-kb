@@ -7401,3 +7401,152 @@ falla en las dos cláusulas, UNA queda partida. NO es «cuatro de cinco».**
 - 🔵 **Leer el acierto, no contarlo.** Los `5` aciertos de `six months` en Moodle
   están TODOS en librerías vendorizadas. Contarlos habría producido el dato falso
   «Moodle menciona seis meses 5 veces».
+
+## Pase 42 (`p1080`, 2026-12-11) — recetas del CENSO DEL CONTROL: la capa de retención que `4` plataformas no tienen, y el sustituto permisivo del tier de observabilidad
+
+### `P626` — Puerta de conformidad de retención, EJECUTABLE y con el denominador dentro
+
+**Qué resuelve.** Dado (plataforma, valor del ajuste), responde si el art. 26(6)
+se cumple **para toda fecha de inicio**, si el art. 5(1)(e) RGPD se respeta, y si
+el ajuste **alcanza siquiera** el registro del art. 12. Codifica el `§192`: la
+unidad del ajuste decide el veredicto.
+
+**Dónde está.** `compose/code/p1080-retention-denominator/`
+(`p1080_retention_gate.py` **7.379 B** / `sha256₁₂ ab94179b2432`, más
+`p1080_retention_gate_test.py`). Sin red, sin credenciales, sólo biblioteca
+estándar. **Censo fijado en el módulo con la evidencia por bytes de cada fila.**
+
+**Cómo se ejecuta y qué dio.**
+
+```
+cd compose/code/p1080-retention-denominator && python3 -I p1080_retention_gate_test.py
+==== PASS=44  FAIL=0 ====
+```
+
+**Los `14` controles negativos, cada uno con su diagnóstico propio:**
+
+| Mutación inyectada | Excepción esperada |
+|---|---|
+| convertir un ajuste en MESES a días con `30.44` | `UnitError` |
+| afirmar que el audit log de la API REST cubre el art. 12 | `ScopeError` |
+| afirmar que la papelera de reciclaje cubre el art. 12 | `ScopeError` |
+| afirmar que las 6 clases auditor cubren el art. 12 | `ScopeError` |
+| ajustar un control inexistente (×4: ILIAS, Open edX, Sakai, Frappe LMS) | `ScopeError` |
+| derivas del vocabulario cerrado de región (×6: `Latam`, `Brazil`, `Europe`, `latam`, `LatAm`, `Brasil`) | `VocabError` |
+
+🟢 **Y el arnés se probó CONTRA SÍ MISMO, porque un test que nunca falla no es un
+test.** Dos mutaciones inyectadas en el módulo:
+
+| Mutación en el módulo | Resultado |
+|---|---|
+| `FLOOR_SAFE_DAYS` `184` → `180` (**el error que el pase existe para impedir**) | `PASS=39 FAIL=5` |
+| declarar que Open edX **sí** tiene control | `PASS=38 FAIL=6` |
+
+Restaurado y re-ejecutado: **`PASS=44 FAIL=0`**, módulo byte-idéntico
+(`7.379 B` / `ab94179b2432`).
+
+### `P627` — La CAPA DE RETENCIÓN EXTERNA, para las `4` plataformas donde el deber no es satisfacible por configuración
+
+**Para quién.** Un compromiso EMEA sobre **ILIAS** u **OpenOLAT**, o APAC sobre
+**Open edX** — las plataformas del `§191` sin control de retención. **No es una
+mejora: es la única vía, porque no hay ajuste que poner.**
+
+**Por qué fuera de la plataforma y no un parche.** ILIAS (`GPL-3.0`), Open edX
+(`AGPL-3.0`) y Sakai (`ECL-2.0`): parchear el proceso arrastra la obligación
+copyleft al código del estudio. 📌 **Se mantiene la frontera de `P497` Etapa 3:
+la capa vive FUERA del proceso de la LMS y se integra por LTI/REST**, de modo que
+la obligación se queda con la plataforma.
+
+**Cómo se cablea, con las piezas que este pase verificó por bytes:**
+
+1. **Captación** — `traceloop/openllmetry` (`11.357 B` / `c71d239df917`,
+   **Apache-2.0 byte-idéntica al canon**) emite la traza del sistema de IA por
+   OpenTelemetry. **No se instrumenta la LMS**: se instrumenta el servicio de IA
+   que el estudio sí posee.
+2. **Persistencia con plazo** — almacén propio del estudio con el plazo en
+   **MESES** y no en días, por el `§192`. Si ha de ir en días, **`≥ 184`**, nunca
+   `180`.
+3. **Puerta** — `P626` como prueba de regresión en CI: un cambio de
+   configuración que baje el plazo por debajo del piso **rompe la build**.
+4. **Borrado** — trabajo de purga que hace FINITO el plazo, por el `§193`. ⚠️ **No
+   copiar la omisión de Moodle (`0` = no borrar nunca): satisface el art. 26(6) e
+   incumple el art. 5(1)(e) RGPD.**
+5. **Lo que NO se promete al cliente** — el ajuste de la plataforma. En ILIAS,
+   Open edX, Sakai y Frappe LMS **no existe**, y el informe debe decirlo.
+
+**Postura de licencia del resultado:** `Apache-2.0` de punta a punta en la capa
+(OpenLLMetry + código del estudio), con la LMS copyleft **al otro lado** de la
+frontera LTI/REST. **Permisiva y revendible.**
+
+### `P628` — Sustitución del tier de observabilidad NO permisivo
+
+**El problema que resuelve.** Las dos piezas mayores del tier (`51.125★`)
+**prohíben el negocio**: `Arize-ai/phoenix` es **ELv2** y veta el servicio
+gestionado; `langfuse/langfuse` es **MIT con exclusión por directorio** bajo
+ClickHouse, Inc. Una arquitectura que las coloque en una plataforma gestionada
+del estudio es un problema contractual, no técnico.
+
+| Pieza a sustituir | ★ | Impedimento | Sustituto verificado | ★ | Licencia leída |
+|---|---|---|---|---|---|
+| `Arize-ai/phoenix` | 12.625 | ELv2: veta el servicio gestionado | `traceloop/openllmetry` | 7.571 | **Apache-2.0** `11.357 B` / `c71d239df917` |
+| `langfuse/langfuse` | 38.500 | 4 directorios `ee/` con EE comercial | `openlit/openlit` | 3.151 | **Apache-2.0** `11.346 B` / `ff5c9af5dcef` |
+
+⚠️ **Lo que esta receta NO afirma: paridad funcional.** El sustituto cuesta
+`−41.587★` de madurez agregada y **no he comparado prestación por prestación**.
+Lo que afirma es que **la pieza sustituida no puede ir en una oferta gestionada**
+y que estas dos sí. 🔵 **Uso legítimo de las originales: despliegue del propio
+cliente, en su infraestructura, sin que el estudio lo preste como servicio.** Esa
+distinción es la que decide, y conviene ponerla por escrito en la propuesta.
+
+## Predicciones del pase 42, selladas ANTES de que nadie las puntúe
+
+⚠️ **Declaro lo que NO hice: estas se sellan AHORA, no antes de medir. No son
+aciertos míos; son para el pase 43+. Falséalas.**
+
+- **`P1080-1`** — **El `4` de `8` sin control no bajará; subirá al ampliar el
+  censo.** Predigo que un censo de 15 plataformas dará **≥ 8** sin ajuste de
+  retención, porque el control no es una prestación esperada de una LMS.
+- **`P1080-2`** — **Ningún proveedor de LMS añadirá un ajuste denominado en MESES
+  antes del 2027-12-02.** La unidad natural del ingeniero es el día; la de la ley,
+  el mes. Canvas lo tiene por accidente de particionado, no por conformidad.
+- **`P1080-3`** — **La prohibición de servicio gestionado aparecerá en una TERCERA
+  pieza del tier de observabilidad o de cumplimiento en los próximos 3 pases.**
+  Van dos en dos pases (`aulite` BUSL-1.1, `phoenix` ELv2), dueños distintos.
+- **`P1080-4`** — **`G1080-2` (cuota regional de plataforma) no se cerrará con
+  búsqueda**, porque no existe censo público de instalaciones por región; hará
+  falta una fuente de pago o un proxy medible.
+
+## Anti-patterns añadidos 2026-12-11 (pase 42)
+
+- ⛔ **Citar un ajuste de retención sin citar su ÁMBITO.**
+  `auditor_partitions_keep_months = 6` conserva seis meses de **seis tablas
+  auditor** y cero del registro del art. 12. **Es el fichero equivocado**, y
+  `P626` lanza `ScopeError` exactamente ahí.
+- ⛔ **Comparar plazos entre plataformas sin normalizar el DENOMINADOR.** `14`
+  meses (Canvas), `365` días (OpenOLAT) y `720` horas (Chamilo) no se ordenan a
+  ojo, y leer el `14` como días invierte el veredicto.
+- ⛔ **Usar `OR` en `search/code`.** Devuelve `0`. Un término por consulta.
+- ⛔ **Tratar `NOASSERTION` como «desconocido, probablemente bien».** En este
+  pase significó **ELv2** y **MIT con exclusión por directorio**. Es un aviso.
+- ⛔ **Deducir materialidad del delta de bytes de una licencia.** `−14` inerte,
+  `−11` inerte, `+51` inerte, `−48` **material**.
+
+## Method notes añadidas 2026-12-11 (pase 42)
+
+- 🔵 **Resuelve la rama por omisión, no la supongas.** `ILIAS-eLearning/ILIAS` es
+  **`release_11`**. `git ls-remote --symref … HEAD` cuesta una llamada.
+- 🔵 **Canario de liveness de `raw` por repositorio y sobre VARIOS nombres.** Open
+  edX sirve `README.rst` y da `404` en `README.md`.
+- 🔵 **Un token-control positivo POR REPOSITORIO.** `openedx/edx-platform` y
+  `All-Hands-AI/OpenHands` dan `422`: sus ceros son **sin medir** y sus estrellas
+  **no se publican**.
+- 🔵 **`raw` discrimina lo que el `422` no.** `422` + `raw` `200` ⇒ vivo y no
+  indexable.
+- 🔵 **Localiza el delta de licencia y LEE el tramo.** `SequenceMatcher` sobre el
+  canon; tres localizados, tres inertes, y la `§6` operativa intacta en las tres.
+- 🔵 **Muta tu propio arnés.** `184`→`180` dio `FAIL=5`; declarar control en Open
+  edX dio `FAIL=6`. Sin esas dos corridas, `PASS=44` no significa nada.
+- 🔵 **La sonda de vocabulario acotado, dos veces.** Antes de buscar mató cuatro
+  planos duplicados (`FERPA` 194, `LGPD` 80, `retention` 144); después confirmó
+  que el plano era nuevo (`auditor_partitions_keep_months` `0`,
+  `recycle_bin_retention_hours` `0`, `restapi.auditlog.retention` `0`).

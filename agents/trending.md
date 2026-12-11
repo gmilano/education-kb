@@ -4,6 +4,56 @@ region: Global
 updated: 2026-12-11
 ---
 
+## `2026-12-11` (p1080) — **🥇🥇🥇 `G1079-5` CERRADO, Y SU PREMISA ERA DEL REVÉS: las dos piezas mayores del tier de observabilidad —`51.125★` juntas— NO SON PERMISIVAS. `Arize-ai/phoenix` es **Elastic License 2.0** y prohíbe literalmente «provide the software to third parties as a hosted or managed service»; `langfuse/langfuse` es **MIT con exclusión POR DIRECTORIO** (`ee/`, `web/src/ee/`, `worker/src/ee/`, `packages/shared/src/server/ee/`) bajo copyright de **ClickHouse, Inc.** 🔴 **Y el campo de la API NO mintió: dice `NOASSERTION` en las dos. `G1079-5` temía un FALSO POSITIVO y el riesgo real era el contrario — un `NOASSERTION` leído como «desconocido, probablemente bien».**
+
+### El tier, con la licencia LEÍDA DEL ÁRBOL y no del campo
+
+Nueve repos, licencia leída byte a byte por `raw.githubusercontent.com` el
+2026-12-11, con canario de liveness de `raw` por repositorio y un control
+inventado que devolvió `NO LICENCE FILE IN 7 NAMES x 3 BRANCHES`.
+
+| Repo | ★ | Licencia **LEÍDA** | bytes / `sha256₁₂` | Qué aporta, y qué prohíbe |
+|---|---|---|---|---|
+| `langflow-ai/langflow` | 157.236 | MIT | `1.065 B` / `48d4a7496209` | Orquestación visual; permisiva de punta a punta |
+| `browser-use/browser-use` | 123.238 | MIT | `1.069 B` / `135c57671b0e` | Control de navegador para agentes de verificación |
+| `HKUDS/DeepTutor` | 66.893 | Apache-2.0 (**apéndice destrozado, `§6` INTACTA**) | `11.408 B` / `cd2f54e1e506` | Tutoría personalizada; concesión operativa sana |
+| `agno-agi/agno` | 43.465 | Apache-2.0 (delta `−14 B` **inerte**) | `11.343 B` / `7504bf0fe32a` | Marco de agentes; titular «2025-2026 Agno Inc.» |
+| `langfuse/langfuse` | 38.500 | **MIT con exclusión por directorio** + EE | `1.646 B` / `9ee6ca42e813` · `ee/LICENSE` `2.633 B` / `760f5202be4f` | Traza de LLM. ⛔ Las 4 rutas `ee/` exigen acuerdo comercial con ClickHouse, Inc. |
+| `Arize-ai/phoenix` | 12.625 | **Elastic License 2.0 — NO es open source** | `3.794 B` / `1c5916f5112e` | Evaluación/traza. ⛔ **Prohíbe el servicio gestionado por contrato** |
+| `traceloop/openllmetry` | 7.571 | Apache-2.0 **BYTE-IDÉNTICA al canon** | `11.357 B` / `c71d239df917` | 🟢 El sustituto permisivo del par anterior |
+| `openlit/openlit` | 3.151 | Apache-2.0 (delta `−11 B` **inerte**) | `11.346 B` / `ff5c9af5dcef` | 🟢 Segundo sustituto permisivo |
+| `All-Hands-AI/OpenHands` | **no publico ★** | MIT | `1.096 B` / `e1d1fa9f3a8d` | Agente de ingeniería. **`422` en `search/repositories`: NO INDEXABLE** |
+
+⚠️ **`All-Hands-AI/OpenHands` no lleva estrellas en esta tabla a propósito.**
+`search/repositories` con `repo:All-Hands-AI/OpenHands` devuelve **`422`**, igual
+que `openedx/edx-platform` (`§184` de `p1079`), mientras `raw` **sí sirve** su
+`README.md` y su `LICENSE`. **Declararlo es más barato que inventarlo** — es la
+misma decisión que `T36-3` tomó en `technology`.
+
+### El hallazgo de método: el delta de bytes de una Apache NO informa de su materialidad
+
+Tres Apache-2.0 comparadas contra el canon (`11.357 B` / `c71d239df917`) con
+`difflib.SequenceMatcher`, **localizando** el tramo y leyéndolo:
+
+- `agno` **`−14 B`**: el hueco `[yyyy] [name of copyright owner]` rellenado con
+  «2025-2026 Agno Inc.». **INERTE.**
+- `openlit` **`−11 B`**: el mismo hueco, «2026 Aman Agarwal». **INERTE.**
+- `DeepTutor` **`+51 B`**: el **apéndice** «How to apply» está destrozado por un
+  buscar-y-reemplazar («Please also get an *"Alarm or alarm"* copyright header»,
+  «*arranty* (Alarm is the umbrella trademark…)»), con titular «Copyright 2025
+  Data Intelligence Lab, The University of Hong Kong». 🟢 **La cláusula
+  operativa `§6 Trademarks` conserva `reasonable and customary use in` en LAS
+  TRES: la concesión está sana y el destrozo vive en el apéndice.**
+
+🔴 **Y esto CORRIGE la nominación 4 de `p1079` en un punto:** el `§183` describía
+una mutación que **pierde** palabras de la `§6` operativa, es decir **material**.
+Lo que yo encuentro en `DeepTutor` es otra clase, **inerte**, y el delta de bytes
+no las distingue: `−14` inerte, `−11` inerte, `+51` apéndice, y el `§183` era
+`−48` **material**. 📌 **El signo y el tamaño del delta no portan información.
+LOCALIZA, y luego LEE EL TRAMO LOCALIZADO.** Una regla «delta ⇒ sospechoso»
+habría marcado las tres igual, y una regla «delta pequeño ⇒ ruido de formato»
+habría absuelto al `§183`.
+
 ## `2026-12-11` (p1079) — **🥇🥇🥇 EL DUODÉCIMO VÉRTICE: `EL REGISTRO AUTOMÁTICO`. El art. 26(6) obliga al colegio a conservar los registros «al menos seis meses», y seis meses naturales son `181`–`184` días: la escalera CERRADA de Moodle (`0, 1000, 365, 180, 150, …`) NO TIENE NI UN VALOR en esa banda, y `180 d` —el que cualquier administrador LEE como «seis meses»— está corto entre `1` y `4` días PARA TODA FECHA DE INICIO POSIBLE. `9` de `12` opciones rompen el piso. Y la pieza de `222★` del plano es `BUSL-1.1` y prohíbe por contrato, con nombre y apellido, «prestar auditoría de cumplimiento de IA como servicio gestionado».**
 
 **El deber, con sus tres sujetos.** Art. 12 del Reglamento (UE) 2024/1689: el

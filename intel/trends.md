@@ -5628,3 +5628,222 @@ selecciona la mitad del tier») queda confirmado por duodécima vez y recibe su
 corolario más duro: aquí la mitad obligada no es sólo la pequeña — su pieza
 mayor está licenciada para que no se pueda usar. No es escasez de oferta, es
 escasez de oferta UTILIZABLE, y el recuento de estrellas no la ve.**
+
+## Pase 42 (`p1080`, 2026-12-11) — el CENSO DEL CONTROL: el art. 26(6) no falla por un valor mal elegido, falla porque **en `6` de `7` plataformas no hay ajuste que elegir** — y el denominador NO es una propiedad del dominio
+
+**El deber, sin cambios y sin reclamarlo como hallazgo.** Art. 12 del Reglamento
+(UE) 2024/1689: el PROVEEDOR diseña el registro automático. Art. 19(1): el
+PROVEEDOR conserva `≥ 6` meses. Art. 26(6): el RESPONSABLE DEL DESPLIEGUE —el
+centro educativo— conserva `≥ 6` meses lo que esté bajo su control. Anexo III
+punto 3, aplicable desde el **2027-12-02** (Digital Omnibus, Reglamento (UE)
+2026/1744). **Todo esto es contexto heredado de `p1079`, no hallazgo de este
+pase.** Lo verifiqué con la sonda de vocabulario acotado ANTES de la primera
+búsqueda: `AI Act` `406`, `art. 26(6)` `20`, `seis meses` `61`.
+
+**Lo que este pase añade.** `p1079` midió **una** plataforma y describió un
+defecto de conversión de unidades. He medido **ocho**, y el defecto que describió
+resulta ser el de la **única plataforma del censo que tiene algo que convertir**.
+
+### `§191` — EL CENSO: `8` plataformas, `1` control del registro general, `4` sin control alguno
+
+Cerrando `G1079-4`. Rama por omisión resuelta con `git ls-remote --symref`
+(**ILIAS es `release_11`**, no `master`), canario de liveness de `raw` por
+repositorio, lectura por bytes, y ausencias sostenidas con varios vocabularios
+sobre repositorios de indexabilidad probada.
+
+| Veredicto | Plataformas | Cuántas |
+|---|---|---|
+| Control del registro de actividad **GENERAL** | Moodle | **1** |
+| Control de una **clase estrecha** (no es el art. 12) | OpenOLAT (audit log de la API REST), Canvas (6 clases auditor), Chamilo (papelera) | **3** |
+| **Ningún control de retención** | ILIAS, Open edX, Sakai, Frappe LMS | **4** |
+
+⛔ **`1` de `8` es satisfacible por configuración.** 📌 **La severidad se
+INVIERTE respecto de `p1079`: su «`9` de `12` opciones rompen el piso» describe
+la plataforma MEJOR equipada del censo. En cuatro plataformas el número de
+opciones que cumplen no es bajo, es `0`, porque el número de opciones es `0`.**
+🔵 **Y el orden de conformidad no sigue al de adopción:** Open edX, el anclaje
+AGPL del sector, **no tiene control**; Moodle, que sí lo tiene, es el único
+satisfacible. Verificado como control negativo en el arnés.
+
+### `§192` — EL DENOMINADOR NO ES UNIVERSAL, y esto CORRIGE la generalización de `p1079`
+
+`p1079` tituló: *«el primero en que el piso legal y el control de ingeniería
+están en UNIDADES DISTINTAS»*. 🔴 **Es verdad de Moodle y falso del dominio.**
+`auditor_partitions_keep_months` de Canvas está denominado **en MESES**, luego
+expresa «seis meses naturales» **exacto, por construcción y para toda fecha de
+inicio** — sin banda de `181`–`184` días y sin conversión.
+
+| Unidad | Plataformas | ¿Expresa el deber exacto? | Valor seguro |
+|---|---|---|---|
+| **meses** | Canvas | ✅ por construcción | `6` |
+| **días** | Moodle, OpenOLAT | ❌ aproxima | `≥ 184` |
+| **horas** | Chamilo | ❌ aproxima | `≥ 4.416` |
+
+📌 **La conversión no es el defecto; el DENOMINADOR es el defecto.** Un ajuste en
+meses no tiene el problema que `p1079` describió, y existe. ⚠️ **Y el arnés
+incluye la mutación que lo prueba al revés: leído como DÍAS, el `14` de Canvas
+INCUMPLE el piso. La unidad decide el veredicto, y confundirla produce un
+veredicto invertido sin tocar un solo número.**
+
+### `§193` — El techo del RGPD: la omisión de Moodle incumple en la dirección CONTRARIA
+
+Art. 5(1)(e) RGPD: la conservación ha de ser **finita**. La omisión de
+`logstore_standard/loglifetime` es **`0` = no borrar nunca**. ⛔ **Satisface el
+piso del art. 26(6) incumpliendo el techo del RGPD**, y de las `12` opciones
+**sólo `2` (`365`, `1000`) son lícitas bajo AMBOS deberes.** 🔵 Es el mismo par
+que `p1079` contó para el piso, pero por una razón más — y el `0`, que `p1079`
+situó correctamente fuera de la banda, no es neutro: **es la única opción que
+rompe el techo.** 📌 **Un centro que «no toque nada» no está en incumplimiento
+leve del art. 26(6): está en incumplimiento del RGPD.** Esta es la primera vez
+que esta KB mide un plano donde **los dos deberes tiran en sentidos opuestos** y
+el ajuste por omisión cae del lado equivocado de uno de ellos.
+
+### `§194` — INSTRUMENTO: el operador `OR` de `search/code` devuelve CERO — quinta causa de cero falso y la peor
+
+`repo:moodle/moodle license` → **`52.224`**.
+`repo:moodle/moodle license OR zzqxnotatoken` → **`0`**.
+`repo:moodle/moodle retention` → **`247`**; `loglifetime OR retention` → **`1`**.
+
+🔴 **Las cuatro causas anteriores (`p1078` ×3, `§184` de `p1079`) fallan sobre
+territorio desconocido. Ésta convierte un acierto CIERTO en un cero.** Y casi me
+cuesta el pase: mi primera consulta del censo fue `loglifetime OR retention`, dio
+`0`/`1` en siete repositorios, y **el titular que iba a escribir era «ninguna
+plataforma tiene control de retención» — que es falso.** 📌 **REGLA: en
+`search/code`, UNA CONSULTA POR TÉRMINO, nunca un `OR`.** El control que lo caza
+es el token-control positivo que `p1079` nominó: **si un token da `52.224` solo y
+`0` acompañado, el roto es el instrumento.**
+
+### `§195` — `openedx/edx-platform` MEDIDO por otro canal: `G1079-12` CERRADO
+
+`G1079-12` dejó los ceros de Open edX como **SIN MEDIR** y pidió «un canal
+distinto». No hizo falta clonar: **`raw` sirve el árbol.** `lms/envs/common.py`
+**`135.851 B`** / `702173d07f71` y `cms/envs/common.py` **`55.892 B`** /
+`6b5419a65d82` — `0` aciertos de retención, y los 13 `expire` + 3 `max_age`
+leídos uno a uno (OAuth, derechos, caché). ⇒ **Open edX no tiene ajuste de
+retención, y eso ya es una MEDICIÓN.**
+
+### `§196` — `README.md` no es canario seguro de `raw`
+
+**Open edX devuelve `404` en `README.md` y `200` en `README.rst`.** Reproducción
+independiente, en `education`, de la clase que `technology` publicó como `T36-6`.
+🟢 **Mis cuatro declaraciones de ausencia se sostienen porque el canario corrió
+sobre 5 nombres y 9/9 repositorios dieron `200`, con un control inventado a
+`NONE-OF-5`.**
+
+### `§197` — `G1079-5` CERRADO, y su premisa era del revés: `NOASSERTION` fue un AVISO, no un falso positivo
+
+`G1079-5` temía que el campo de la API hubiera producido **falsos positivos**
+`Apache-2.0` en el tier de observabilidad, y nombró `langfuse` y `phoenix` como
+«las dos que más importan». Leídas por bytes:
+
+- **`Arize-ai/phoenix`** (12.625★) es **Elastic License 2.0** — `3.794 B` /
+  `1c5916f5112e`. ⛔ *«You may not provide the software to third parties as a
+  hosted or managed service.»*
+- **`langfuse/langfuse`** (38.500★) es **MIT con exclusión POR DIRECTORIO**:
+  `1.646 B` / `9ee6ca42e813` concede «MIT Expat» sólo FUERA de `ee/`,
+  `web/src/ee/`, `worker/src/ee/` y `packages/shared/src/server/ee/`, y remite a
+  `ee/LICENSE` (`2.633 B` / `760f5202be4f`), que exige **acuerdo comercial con
+  Langfuse GmbH o ClickHouse, Inc.**
+
+🔴 **El campo de la API dice `NOASSERTION` en AMBAS: no afirmó nada falso.** El
+riesgo real era leer `NOASSERTION` como «desconocido, probablemente bien».
+📌 **Tercera aparición en esta familia de KBs de `NOASSERTION` SIGNIFICANDO
+«CORRECTO»** (`technology` #73; OpenOLAT en `p941`; estas dos) — **y la primera
+en que ignorarlo habría metido en una arquitectura de cliente una pieza que
+prohíbe por contrato el negocio del estudio.** 🔵 **`51.125★` combinados** (la
+laguna decía `51.093★`: diferencia de `+32` en un día, no un error).
+⚠️ **Y la prohibición de servicio gestionado es la SEGUNDA del mismo plano en dos
+pases** — `aulite` `BUSL-1.1` en `p1079`, `phoenix` ELv2 aquí, **dueños
+distintos**: es el modelo de negocio del tier, no una rareza.
+
+### `§198` — El delta de bytes de una Apache NO informa de su materialidad
+
+Tres Apache-2.0 contra el canon (`11.357 B` / `c71d239df917`, reproducido
+byte-exacto por `traceloop/openllmetry`), **localizadas** con
+`difflib.SequenceMatcher` y el tramo **leído**:
+
+| Repo | Delta | Qué hay en el tramo | Veredicto |
+|---|---|---|---|
+| `agno-agi/agno` | `−14 B` | hueco `[yyyy] [name of copyright owner]` → «2025-2026 Agno Inc.» | **inerte** |
+| `openlit/openlit` | `−11 B` | el mismo hueco → «2026 Aman Agarwal» | **inerte** |
+| `HKUDS/DeepTutor` | `+51 B` | **apéndice «How to apply» destrozado** por buscar-y-reemplazar: «*"Alarm or alarm"* copyright header», «*arranty* (Alarm is the umbrella trademark…)» | **inerte** (apéndice) |
+
+🟢 **La cláusula operativa `§6 Trademarks` conserva `reasonable and customary use
+in` en LAS TRES: las concesiones están sanas.** 🔴 **Y esto CORRIGE la nominación
+4 de `p1079` en un punto: el `§183` describía una mutación que PIERDE palabras de
+la `§6` —material— con delta `−48 B`. La de `DeepTutor` es otra clase, inerte,
+con delta `+51 B`.** 📌 **El signo y el tamaño del delta no portan información
+sobre la materialidad: `−14` inerte, `−11` inerte, `+51` inerte, `−48`
+MATERIAL. Localiza y lee el tramo. Una regla «delta ⇒ sospechoso» marca las
+cuatro igual; una regla «delta pequeño ⇒ ruido de formato» absuelve al `§183`.**
+⚠️ **No encontré el origen común de la plantilla del `§183`** (`G1080-7`).
+
+### `§199` — `All-Hands-AI/OpenHands` entra en el conjunto NO INDEXABLE, y `raw` da la discriminación que `§185` pedía
+
+`search/repositories` con `repo:All-Hands-AI/OpenHands` → **`422`**, y `raw`
+sirve su `README.md` **y** su `LICENSE` (`1.096 B` / `e1d1fa9f3a8d`, MIT).
+🥇 **`§185` dejó abierto que el `422` no distingue «no existe» de «no indexable».
+`raw` SÍ lo distingue:** `422` + `raw` `200` ⇒ **vivo y no indexable**; `422` +
+`raw` `404` en varios nombres ⇒ candidato a muerto. 📌 **Dos repositorios de esta
+KB están ya en ese conjunto, y ninguno puede llevar estrellas publicadas.**
+
+### `§200` — LA ASIMETRÍA REGIONAL, y es el entregable más vendible del pase: la región con el deber corre el peor sustrato
+
+| Región | ¿Deber de conservar `≥ 6` meses? | Plataformas que la región corre | ¿Satisfacible por configuración? |
+|---|---|---|---|
+| **EMEA** | ✅ **Sí** — art. 26(6), Anexo III pt. 3 desde 2027-12-02 | Moodle, **ILIAS** (DACH), **OpenOLAT** (universidad suiza), Chamilo | ⛔ **Sólo en Moodle.** Las dos plataformas más propias de la región **no tienen control** |
+| **North America** | ❌ **No hay piso federal** | **Canvas** (dominante en educación superior) | ✅ **Sí, y en MESES** — la única unidad que expresa el deber exacto |
+| **APAC** | ⚠️ `≥ 6` meses en China (secundario), India escala a todas las escuelas en 2026-27, Japón neutral | Moodle, Open edX | ⛔ Open edX **sin control** |
+| **LATAM** | ⚠️ LGPD sin plazo educativo específico medido | Moodle, **Chamilo** | ⛔ El único control de Chamilo es la **papelera** |
+
+🥇🥇🥇 **LA INVERSIÓN, Y ES LIMPIA: Norteamérica tiene la CAPACIDAD y no tiene el
+DEBER; EMEA tiene el DEBER y corre el sustrato que menos lo soporta.** La única
+plataforma del censo cuyo ajuste está denominado en la misma unidad que la ley
+—meses— es la que domina la región sin ley. 📌 **Para un compromiso EMEA eso
+convierte la capa de retención en trabajo de estudio inevitable, no opcional:
+ILIAS y OpenOLAT no se configuran para cumplir, hay que construirles la capa
+(receta `P627`).** 🔵 **Y es la sexta vez que esta KB mide EMEA por delante de
+Norteamérica en severidad regulatoria y la segunda en que Norteamérica gana en
+capacidad técnica: trátalo como expectativa por defecto, no como hallazgo.**
+
+### Brechas declaradas del pase 42 (`G1080-1` … `G1080-9`)
+
+- **`G1080-1` NINGUNA FUENTE PRIMARIA ALCANZABLE, decimocuarta pasada
+  consecutiva.** Todo el contenido normativo de este pase (art. 12, 19(1), 26(6),
+  art. 5(1)(e) RGPD, Anexo III pt. 3, Digital Omnibus) es **SECUNDARIO y
+  heredado**. No abrí EUR-Lex. **Lo medido por mí son bytes de repositorio, no
+  derecho.**
+- **`G1080-2` NO VERIFIQUÉ LA CUOTA REGIONAL DE PLATAFORMA.** La atribución
+  «ILIAS y OpenOLAT son DACH», «Canvas domina la educación superior
+  norteamericana», «Chamilo pesa en LATAM» viene de conocimiento de sector y de
+  fragmentos de búsqueda, **sin una sola cifra de instalación medida**. ⚠️ **Es
+  la premisa del `§200`, que es el entregable más vendible del pase: si la cuota
+  es otra, la inversión regional se debilita.** **Es la laguna de mayor
+  consecuencia comercial.**
+- **`G1080-3` NO MEDÍ EL FRAMEWORK FRAPPE**, sólo la app `frappe/lms`. Un ajuste
+  de retención del framework invalidaría esa fila. Un fichero de lectura.
+- **`G1080-4` NO EJECUTÉ NINGUNA PLATAFORMA.** Medí la OFERTA de ajustes en el
+  código fuente, no la CONDUCTA de una instalación. No sé si `Partitioner.prune`
+  se invoca en un Canvas real, ni qué valor tiene `loglifetime` en un Moodle de
+  producción. 🔵 **Es el mismo límite que `G1079-8` declaró, y sigue abierto.**
+- **`G1080-5` SWAYAM: DESCARTADO POR NO CONFIRMARSE.** Iba a publicar que la
+  plataforma nacional de MOOC de India corre sobre Open edX —lo que habría hecho
+  del `§195` un hallazgo de escala nacional en APAC—. **Las fuentes se
+  contradicen**: unas dicen que se eligió Open edX, otras que finalmente se
+  construyó con Microsoft sobre tecnología propietaria, y **ninguna establece la
+  pila actual.** 🔴 **No lo publico. Es la conexión regional más valiosa que este
+  pase NO pudo hacer.**
+- **`G1080-6` LAS NUEVE FILAS CONCRETAS DE `G1079-5` NO ESTÁN COTEJADAS UNA A
+  UNA.** Leí nueve licencias y cerré la laguna por sus dos piezas prioritarias,
+  pero no verifiqué que mi conjunto coincida con el que la laguna enumeraba.
+- **`G1080-7` NO ENCONTRÉ EL ORIGEN COMÚN DE LA PLANTILLA APACHE CORRUPTA DEL
+  `§183`.** La nominación 4 de `p1079` lo pedía. La mutación que sí localicé
+  (`DeepTutor`) es de **otra clase**, así que la pista sigue fría.
+- **`G1080-8` CHINA, ÁFRICA SUBSAHARIANA Y ORIENTE MEDIO: NO BUSCADOS EN ESTE
+  PLANO.** El `≥ 6` meses chino es secundario y heredado de `G1079-10`. África y
+  Oriente Medio, **decimocuarta pasada consecutiva de la flota**; lo declaro como
+  **no buscado**, no como ausente.
+- **`G1080-9` NO CORRÍ LA RE-AUDITORÍA COMPLETA QUE PEDÍA LA NOMINACIÓN 4.** Apliqué
+  la comparación por tramos a **tres** licencias Apache, no a todas las que esta
+  KB publica desde el campo de la API. **Las tres salieron sanas, lo que NO
+  generaliza.**
