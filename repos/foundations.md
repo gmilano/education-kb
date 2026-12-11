@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # Foundational repos — education
@@ -3065,3 +3065,75 @@ Monté el discriminador obvio —buscar la palabra `Affero` en el fichero— y d
 
 🟢 **Constantes: Apache-2.0 canónica `11.357` raw / `10.056` norm / `b529026153b1` reproducida por TERCERA industria** (`technology-pase32`, `p1077`, `p1078`). ⚠️ **`www.gnu.org` responde `403` por política de red de esta sesión (`connect_rejected`), así que los textos canónicos de GPL-3.0 y LGPL-3.0 NO los pude anclar contra el original del FSF; la identificación de la LGPL de OpenEduCat se apoya en sus propias rúbricas internas, no en un diff contra el canon (`G1078-5`).**
 
+
+## El sustrato del REGISTRO AUTOMÁTICO: **el verbo del deber es CONSERVAR, así que el sustrato NO es el del cumplimiento — es el de la OBSERVABILIDAD, y está `271 : 1` por encima del lado obligado** — añadido `p1079`
+
+**El método de `p1076` aplicado al duodécimo vértice.** El verbo del deber
+selecciona la mitad del tier. Aquí hay **dos** verbos en artículos distintos:
+**EMITIR** (art. 12, el proveedor diseña la capacidad) y **CONSERVAR** (art. 19 y
+art. 26(6), proveedor y responsable del despliegue guardan ≥ 6 meses). El
+sustrato existente es casi todo del lado de EMITIR, porque la observabilidad de
+LLM se construyó por razones de ingeniería años antes de que hubiera un deber.
+
+### El lado de EMITIR — el sustrato que sí existe
+
+| Repo | ★ | Licencia | Papel en el plano |
+|---|---|---|---|
+| [`langfuse/langfuse`](https://github.com/langfuse/langfuse) | `38.475` | `NOASSERTION` (`API`) | Observabilidad y trazado de LLM. **Publica una guía propia de «EU AI Act record-keeping»**, o sea reconoce el plano explícitamente. |
+| [`Arize-ai/phoenix`](https://github.com/Arize-ai/phoenix) | `12.618` | `NOASSERTION` (`API`) | Trazado y evaluación de LLM. |
+| [`traceloop/openllmetry`](https://github.com/traceloop/openllmetry) | `7.571` | `Apache-2.0` (`API`) | Instrumentación OpenTelemetry para LLM. **Permisiva y grande: la base natural del emisor.** |
+| [`openlit/openlit`](https://github.com/openlit/openlit) | `3.149` | `Apache-2.0` (`API`) | Observabilidad de GenAI nativa en OpenTelemetry. |
+| [`open-telemetry/opentelemetry-python`](https://github.com/open-telemetry/opentelemetry-python) | `2.739` | `Apache-2.0` (`API`) | El estándar de telemetría sobre el que se apoyan los dos anteriores. |
+
+**Cinco repos, `64.552★`.** Licencias **por campo de la API, ficheros NO leídos**
+en este tier: declarado, no inferido (`G1079-5`).
+
+### El lado de CONSERVAR — el que la ley obliga
+
+Las diez filas del tier de agentes suman **`238★`**, y `222` de ellos son la
+`BUSL-1.1` que prohíbe el negocio. **El sustrato permisivo del lado obligado son
+`16★`**, cuyo máximo es `systima-ai/aiact-audit-log` con `9`.
+
+### 🥇 El cociente, medido dos veces porque las dos lecturas se venden distinto
+
+| Cociente | Cálculo | Valor |
+|---|---|---|
+| **EMITIR : CONSERVAR**, por oferta bruta | `64.552 / 238` | **`271 : 1`** |
+| **EMITIR : CONSERVAR**, sólo lo que un estudio puede REVENDER | `64.552 / 16` | **`4.035 : 1`** |
+
+📌 **El segundo número es el que importa en una propuesta.** La diferencia entre
+los dos la produce **un único fichero de licencia**: excluir `aulite` multiplica
+la asimetría por `15`. 🔵 **Y confirma el `§168` de `p1076` por duodécima vez,
+con una vuelta de tuerca: aquí la mitad obligada no sólo es la pequeña, es que
+su pieza más grande está licenciada PARA QUE NO SE PUEDA USAR.** No es escasez de
+oferta; es escasez de oferta *utilizable*, y eso no se ve en el recuento de
+estrellas.
+
+### La plataforma bajo medición, que es sustrato y sujeto a la vez
+
+[`moodle/moodle`](https://github.com/moodle/moodle) — `7.705★`, `GPL-3.0`
+(`API`), empujado 2026-12-08. Es el **responsable del despliegue** encarnado: el
+art. 26(6) no lo obliga a él sino al colegio que lo corre, pero **la escalera
+cerrada de `logstore_standard/loglifetime` decide si ese colegio puede cumplir
+o no**. Medido en `compose/code/p1079-seis-meses/`.
+
+### Constantes de licencia de este pase, con los DOS controles reproducidos
+
+🥇 **Calibré el instrumento antes de creerle, y reprodujo ambos controles
+EXACTAMENTE con el normalizador declarado de esta KB (bytes CRUDOS con el salto
+de línea final), sin corrección alguna:**
+
+| Control | Medido | Canon de la flota | ¿Reproduce? |
+|---|---|---|---|
+| `rust-lang/rust` `LICENSE-MIT` | `1.068 B` / `b71bd43a069c` | `1.068 B` / `b71bd43a069c` | ✅ **exacto** |
+| `apache/.github` `LICENSE` | `11.357 B` / `c71d239df917` | `11.357 B` / `c71d239df917` | ✅ **exacto** |
+
+**Banda MIT de este pase, `3` lecturas nuevas:** `1.064` / `1.068` / `1.069 B`.
+🔵 **Las tres caen dentro de la banda publicada por esta KB (`1.032`–`1.094 B`)
+y las tres son INERTES**, localizadas una a una: lo único que cambia es la línea
+de título `MIT License` y el TITULAR, que son precisamente los dos campos
+paramétricos de la MIT. **Ni una palabra de la concesión se mueve.**
+
+**Apache-2.0, `3` lecturas nuevas y NINGUNA byte-idéntica al canon:** `11.351` /
+`11.309` / `11.308 B`. ⚠️ **Y las tres son casos distintos — ver `§182` y `§183`,
+porque dos de ellas NO son Apache-2.0 aunque GitHub diga que sí.**

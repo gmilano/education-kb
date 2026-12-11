@@ -1,0 +1,13 @@
+{
+  "_comment": "SNAPSHOT PINNED p1079. Source: moodle/moodle, public/admin/tool/log/store/standard/settings.php, fetched 2026-12-11 via raw.githubusercontent.com at ref HEAD (f9d73c4aefc3). The upstream ladder may change; the published numbers stay reproducible against this snapshot.",
+  "repo": "moodle/moodle",
+  "path": "public/admin/tool/log/store/standard/settings.php",
+  "head": "f9d73c4aefc3",
+  "setting": "logstore_standard/loglifetime",
+  "default_value": 0,
+  "default_meaning": "neverdeletelogs",
+  "unit": "days",
+  "ladder_days": [0, 1000, 365, 180, 150, 120, 90, 60, 35, 10, 5, 2],
+  "is_closed_select": true,
+  "governs": "the entire standard log store, with no per-class distinction"
+}

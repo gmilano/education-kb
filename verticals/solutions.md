@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # Vertical solutions — education
@@ -1855,3 +1855,83 @@ Censo del tier «la plataforma que el cliente YA CORRE», con la licencia **leí
 
 ⚠️ **La LGPL-3.0 de OpenEduCat obliga a una advertencia operativa que esta KB no tenía: su fichero `LICENSE` PROMETE el texto de la GPL-3.0 «at the bottom» y NO LO INCLUYE (`5` marcadores de la GPL a `0`). Un encargo sobre OpenEduCat no puede determinar sus obligaciones leyendo el repositorio: hay que traer la GPL-3.0 de fuera y dejar constancia de qué versión se aplicó.**
 
+
+## El plano del REGISTRO AUTOMÁTICO visto desde la plataforma que el cliente YA CORRE: **¿puede la LMS conservar los registros seis meses? En Moodle la respuesta es que NO HAY NINGÚN AJUSTE QUE SEAN SEIS MESES, y en Norteamérica no hay ninguno que cumpla, punto** — añadido `p1079`
+
+La pregunta que un cliente educativo hace de verdad no es «¿existe un agente de
+cumplimiento?». Es: **«el art. 26(6) me obliga a conservar los registros seis
+meses; ¿puede la LMS que ya corro hacerlo?»** Se mide en el fichero de ajustes,
+no en el folleto.
+
+### La respuesta, medida en el código de Moodle
+
+`moodle/moodle`, `public/admin/tool/log/store/standard/settings.php`, `HEAD` =
+`f9d73c4aefc3`. El ajuste es `logstore_standard/loglifetime`, un
+`admin_setting_configselect` — **una lista CERRADA**, no un campo libre:
+
+`0`(=nunca borrar, **y es el valor por omisión**), `1000`, `365`, `180`, `150`,
+`120`, `90`, `60`, `35`, `10`, `5`, `2` días.
+
+🥇🥇🥇 **Seis meses naturales son `181`–`184` días, nunca `180`** (calculado sobre
+toda fecha de inicio posible en `compose/code/p1079-seis-meses/`, controles
+dentro del bucle). Por tanto:
+
+| Opción | ¿Cumple el piso de seis meses? | Nota |
+|---|---|---|
+| `0` (nunca borrar) | sí, cualquier piso | ⚠️ choca con el art. 5(1)(e) RGPD |
+| `1000 d` | sí | sobre-retiene `5,4×` |
+| `365 d` | sí | sobre-retiene `2×` |
+| **`180 d`** | ⛔ **NO** | **corta entre `1` y `4` días, SIEMPRE** |
+| `150`…`2 d` | ⛔ no | de `31` a `182` días cortos |
+
+⛔ **`9` de `12` opciones rompen el piso. `0` opciones caen DENTRO de la banda.**
+Y la trampa es la que un administrador bienintencionado pisa: **`180 d` es el
+valor que cualquiera LEE como «seis meses» y es el único que está corto por poco
+—entre uno y cuatro días— lo bastante poco para que nadie lo note en una
+auditoría de diseño y lo bastante para incumplir.**
+
+📌 **Y es UN SOLO ajuste GLOBAL para todo el almacén de registros, sin
+distinguir CLASES.** El colegio no puede conservar seis meses los registros del
+sistema de alto riesgo y borrar antes los demás: el mismo número gobierna los
+dos. **La dirección del RGPD (suprimir pronto) y la del art. 26(6) (conservar
+≥ 6 meses) pasan por el mismo selector y no se pueden satisfacer a la vez.**
+
+### 🥇 La inversión regional, que es el hallazgo vendible del tier
+
+**Norteamérica es la región MÁS estricta, no la más laxa.** El piso de 3 años de
+la Colorado SB 26-189 son **`1.095`–`1.096` días**, así que **`1000 d` —la opción
+finita más grande de la escalera— también se queda corta, y NINGUNA opción finita
+cumple.** El único ajuste conforme de Moodle en Norteamérica es **`0` = no borrar
+nunca**. Añádase que el registro de divulgaciones de FERPA (34 CFR 99.32) se
+conserva *mientras se conserve el expediente*, que varias universidades clasifican
+como PERMANENTE, y el resultado es que **en Norteamérica la ley y la escalera
+empujan juntas hacia «no borrar nunca», mientras en la UE eso mismo es un riesgo
+de minimización.** Misma plataforma, mismo ajuste, dos lecturas legales opuestas.
+
+### ¿Nombra alguna plataforma el deber? El censo, con control POR REPOSITORIO
+
+| Plataforma | ★ | Licencia (`API`) | `2024/1689` | `Article 12`/`26`/`26(6)` | ¿Medible? |
+|---|---|---|---|---|---|
+| [`moodle/moodle`](https://github.com/moodle/moodle) | `7.705` | `GPL-3.0` | `0` | `0` | ✅ sí (`loglifetime`=10) |
+| [`instructure/canvas-lms`](https://github.com/instructure/canvas-lms) | `6.947` | `AGPL-3.0` | `0` | `0` | ✅ sí (`ActiveRecord`=918) |
+| [`frappe/lms`](https://github.com/frappe/lms) | `3.479` | `AGPL-3.0` | `0` | `0` | ✅ sí (`frappe`=1.190) |
+| [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) | `1.055` | `GPL-3.0` | **`1`** | `0` | ✅ sí (`Chamilo`=6.616) |
+| [`ILIAS-eLearning/ILIAS`](https://github.com/ILIAS-eLearning/ILIAS) | `515` | `GPL-3.0` | `0` | `0` | ✅ sí (`ilias`=12.992) |
+| [`OpenOLAT/OpenOLAT`](https://github.com/OpenOLAT/OpenOLAT) | `454` | `NOASSERTION`→**Apache-2.0 real** (`p1078`) | `0` | `0` | ✅ sí (`olat`=18.496) |
+| [`openedx/edx-platform`](https://github.com/openedx/edx-platform) | — | — | **SIN MEDIR** | **SIN MEDIR** | ⛔ **NO — ver `§184`** |
+
+**De las `6` plataformas MEDIBLES: `0` nombran un artículo del Reglamento, y
+exactamente `1` —Chamilo, en una plantilla de ajustes— nombra el Reglamento.**
+La capacidad del art. 12 existe en todas (todas registran eventos); **lo que no
+existe en ninguna es la noción de que ese registro tenga un plazo debido.**
+
+⚠️ **Open edX está VIVO y NO ES MEDIBLE por este canal, y eso no es lo mismo que
+un cero** (`§184`). Lo declaro sin medir, no ausente — la regla de `p1078` sobre
+«no lo leí» frente a «no existe».
+
+🔴 **Y los `37` aciertos de `AI Act` en Moodle, los `14` de Chamilo y los `8` de
+OpenOLAT están CONTADOS Y NO LEÍDOS** (`G1079-6`). Sí leí los `5` de `six
+months` en Moodle, y **los cinco están en librerías de terceros VENDORIZADAS**
+(`public/lib/phpspreadsheet/`, `public/lib/google2-service/`): ninguno es código
+de Moodle y ninguno habla de retención. **Si los hubiera contado en vez de
+leerlos, habría publicado «Moodle menciona seis meses 5 veces», que es falso.**

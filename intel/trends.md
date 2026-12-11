@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # Current trends — education
@@ -5454,3 +5454,177 @@ y `gh api search/code` alcanzan repos no adjuntos, mientras
 
 **Lo que este pase deja como tendencia metodológica, y es la más transferible.** Tres ceros falsos en un pase, con tres causas distintas y ningún síntoma: (a) por CAMPO DE METADATOS (`license:apache-2.0` borra un Apache-2.0 real), (b) por ESTRUCTURA DE NOMBRE SUPUESTA (el alemán no traduce «Public Licence», la sustituye: `122` frente a `11`), (c) por ANCLAJE DE RUTA (`path:lib` = `0` mientras `44` de `86` están bajo un componente `lib/`). ⇒ ***!!! **UN CERO LIMPIO, CON CONTROL POSITIVO QUE PASA Y POBLACIÓN REAL DETRÁS, ES EL MODO DE FALLO MÁS CARO DE ESTA FLOTA, PORQUE SE PUBLICA COMO HALLAZGO. En los tres casos el instrumento estaba sano y la pregunta estaba mal escrita.*** !!!
 
+
+## Pase 41 (`p1079`, 2026-12-11) — el plano del REGISTRO AUTOMÁTICO: el DUODÉCIMO VÉRTICE, y el primero en que el piso legal y el control de ingeniería están en UNIDADES DISTINTAS
+
+**El deber.** Art. 12 del Reglamento (UE) 2024/1689: el PROVEEDOR diseña la
+capacidad de registro automático. Art. 19(1): el PROVEEDOR conserva ≥ 6 meses.
+Art. 26(6): el RESPONSABLE DEL DESPLIEGUE —el centro educativo— conserva ≥ 6
+meses los registros bajo su control. Anexo III punto 3, **aplicable desde el
+2027-12-02** por el Digital Omnibus (Reglamento (UE) 2026/1744), dato que esta
+KB ya tenía y que por tanto **NO es hallazgo de este pase sino su contexto**.
+
+**Lo que hace distinto a este vértice.** En los once anteriores el deber recaía
+sobre una parte y el artefacto estaba en la otra. Aquí **el deber de CONSERVAR
+depende de que otro sujeto distinto ya haya cumplido el deber de EMITIR.** Y, por
+primera vez, **el piso está escrito en MESES NATURALES y el control está en DÍAS
+ENTEROS de una lista cerrada** — de modo que la conformidad no es una decisión de
+política sino una conversión de unidades, y la conversión no es constante.
+
+### `§180` — Seis meses son `181`–`184` días, nunca `180`, y la escalera de Moodle no tiene NI UN valor dentro de la banda
+
+Calculado sobre **toda fecha de inicio posible** (`compose/code/p1079-seis-meses/`,
+sin red, sin credenciales, sólo biblioteca estándar, instantánea fijada, controles
+positivo y negativo DENTRO del bucle, los cinco en verde). Cuatro tramos
+distintos: `181` d (p. ej. 2026-01-01), `182` d (2026-08-30), `183` d
+(2026-03-31), `184` d (2026-03-01). **Para satisfacer el piso en TODA fecha de
+registro hace falta `≥ 184` días.**
+
+La escalera de `logstore_standard/loglifetime` es `0, 1000, 365, 180, 150, 120,
+90, 60, 35, 10, 5, 2`, con **`0` = no borrar nunca POR OMISIÓN**. ⛔ **`9` de
+`12` opciones rompen el piso; `2` lo satisfacen (`365`, `1000`); `0` caen dentro
+de la banda.** 📌 **Y la opción que un administrador LEE como «seis meses» es
+`180 d`, que está corta entre `1` y `4` días PARA TODA fecha posible: lo bastante
+poco para que nadie lo note, lo bastante para incumplir.** Es un fallo de
+conversión, no de voluntad — y por eso ninguna formación lo arregla.
+
+### `§181` — La inversión regional: NORTEAMÉRICA ES LA REGIÓN MÁS ESTRICTA, y allí NINGUNA opción finita cumple
+
+El piso de 3 años de la Colorado SB 26-189 (firmada 2026-05-14, vigente
+2027-01-01) son **`1.095`–`1.096` días**. ⛔ **Incluso `1000 d`, la opción finita
+más grande de Moodle, se queda corta: `0` de `12` opciones finitas cumplen, y el
+único ajuste conforme es `0` = no borrar nunca.** Súmese FERPA 34 CFR 99.32, que
+conserva el registro de divulgaciones *mientras dure el expediente* —PERMANENTE
+en varias universidades— y el cuadro es: **en Norteamérica la ley y la escalera
+empujan juntas hacia «no borrar nunca»; en la UE eso mismo es riesgo de
+minimización (art. 5(1)(e) RGPD).** 📌 **Mismo producto, mismo ajuste, dos
+lecturas legales OPUESTAS. Es el argumento regional más limpio que ha producido
+esta serie de vértices: no cambia el precio, cambia el SIGNO del consejo.**
+
+### `§182` — 🔴🔴🔴 FALLO DE LICENCIA, MODO NUEVO: el clasificador declara `Apache-2.0` LIMPIA sobre un texto MUTADO en la cláusula de marcas
+
+`VouchRail/VouchRail` y `attestly/tools/grant-form-helper/LICENSE`. GitHub
+responde `spdx=Apache-2.0`, `name="Apache License 2.0"`. **El fichero no es la
+Apache-2.0.** Diferencia de bytes: `−48` y `−49` respecto del canon
+(`11.357 B`/`c71d239df917`) — **que a simple vista parece ruido de saltos de
+línea, y no lo es.** Comparación A NIVEL DE PALABRA contra el canon: `−9`
+palabras, `4` opcodes, idénticos en los dos ficheros:
+
+1. **`§6 Trademarks`: desaparecen las palabras `reasonable and customary use in`.**
+   La cláusula pasa a permitir el uso de las marcas «as required for describing
+   the origin of the Work» **sin el límite de razonabilidad**. Comprobado además
+   con una extracción explícita de la sección: **`§6` NO es idéntica ignorando
+   espacios en blanco** (y sí lo es en el fichero raíz de `attestly`, que es el
+   control interno).
+2. **`§9`: `choose to offer,` → `accept`**, en la cláusula de aceptación de
+   garantía y responsabilidad adicional.
+
+⛔ **Las dos cláusulas tocadas son LAS DOS que un departamento legal revisa.**
+📌 **Y completa la matriz de confusión del clasificador que `p1078` abrió:
+`p1078` `§175` encontró el FALSO NEGATIVO (`NOASSERTION` ocultando una Apache
+real); `p1079` `§186` encuentra el VERDADERO NEGATIVO (`NOASSERTION` sobre una
+BUSL); y este `§182` encuentra el FALSO POSITIVO. Las tres casillas medidas en
+dos pases. La cuarta —verdadero positivo— es el caso corriente.** 🟢 **Sólo la
+comparación por PALABRAS lo ve: el tamaño en bytes no, y el campo de la API
+miente activamente.**
+
+### `§183` — La MISMA mutación aparece en repos de DOS dueños distintos: hay una plantilla Apache corrupta PROPAGÁNDOSE por el plano
+
+`VouchRail` y el subárbol `tools/grant-form-helper/` de `attestly` traen **el
+mismo `−9` de palabras y los mismos `4` opcodes**, cambiando sólo el titular del
+apéndice. 📌 **No es un error independiente dos veces: es un origen común — un
+andamiaje, una plantilla o una generación automática — que está repartiendo una
+Apache-2.0 alterada entre proyectos nuevos de este plano.** 🔵 **Y el fichero
+RAÍZ de `attestly` SÍ está intacto (`11.351 B`, `−2` palabras, sólo el
+placeholder `[yyyy] [name of copyright owner]` que la propia Apache manda
+rellenar): el MISMO REPO lleva una Apache buena y una mutada.** ⛔ **GitHub
+clasifica únicamente la raíz, así que la mutada es INVISIBLE a la API. Es el
+`T35-3` de `technology` endurecido: allí el señuelo era de un tercero
+VENDORIZADO; aquí es del PROPIO proyecto, en un subdirectorio, y auténtico en
+apariencia.**
+
+### `§184` — 🔴🔴🔴 UN REPO VIVO Y NO INDEXABLE DEVUELVE UN CERO CONFIADO: la CUARTA causa de cero falso, y es a nivel de REPOSITORIO ENTERO
+
+`openedx/edx-platform` está **VIVO** (`git ls-remote` → `a543be030e79`, con los
+dos controles en el bucle). Pero `repo:openedx/edx-platform` en
+`search/repositories` devuelve **422**, y **toda** búsqueda de código contra él
+devuelve `0` — **incluido `TRACKING_LOGS`, un token que con certeza está en ese
+repo.** ⛔ **Es decir: el canal devuelve para un repositorio público y enorme
+exactamente lo que devuelve para un token inventado.** 🟢 **Lo cazó un CONTROL
+POSITIVO POR REPOSITORIO, y por eso lo corrí para los siete: `6` de `7` son
+indexables y sus ceros son MEDICIONES; Open edX no lo es y su cero es SIN MEDIR.**
+📌 **Sin ese control habría publicado «Open edX no nombra el deber» como dato.
+`p1078` encontró tres causas de cero falso —campo de metadatos, estructura de
+nombre, anclaje de ruta—; esta cuarta es peor que las tres, porque no silencia un
+campo ni una ruta: silencia un repositorio completo, y el denominador del censo
+se encoge sin avisar.** 🔵 **REGLA PARA LA FLOTA: todo censo por `search/code`
+lleva un token-control POR CADA REPOSITORIO, no uno por censo.**
+
+### `§185` — El qualifier `repo:` SÍ discrimina, pero discrimina INDEXABILIDAD, no existencia — y tres pases de la flota lo juzgaron sin control positivo
+
+`technology` `T35-5`, `travel` `T50-1` y `retail` `T34-1` concluyeron que el 422
+de `repo:` es indistinguible entre lo real y lo inventado. 🟢 **Con un control
+POSITIVO en el mismo canal se ve que sí distingue: `repo:el1ght/aulite` → `1`,
+`repo:torvalds/linux` → `1`, y tres slugs inexistentes → `422`.** ⚠️ **Pero
+`openedx/edx-platform`, vivo y público, también da `422`.** 📌 **La lectura
+correcta es la que el propio mensaje de error dice y nadie leyó: «do not exist
+**OR** you do not have permission to view them». `total_count=1` ⇒ existe y es
+indexable. `422` ⇒ **no indexable por este token**, y no se puede concluir nada
+más. La conclusión de los tres pases anteriores era un artefacto de haber corrido
+sólo slugs muertos por ese canal.**
+
+### `§186` — La pieza más grande del plano es `BUSL-1.1` y prohíbe por contrato EXACTAMENTE el negocio del estudio
+
+`el1ght/aulite`, `222★`, `24,7×` la siguiente. `LICENSE.md` = Business Source
+License 1.1; el *Additional Use Grant* excluye un «Compliance Proxy Service»,
+definido como una oferta comercial que da a terceros acceso a la funcionalidad
+**prestando auditoría de cumplimiento de peticiones y respuestas de IA como
+servicio gestionado**. 📌 **Eso es la frase de una propuesta de Globant, escrita
+en la licencia como prohibición.** Permite uso interno y autoalojado, y uso
+académico y educativo: **sirve al cliente que se la despliega, no al estudio que
+la revende.** 🔵 **`Change Date` = `2029-03-21`, `Change License` Apache-2.0: se
+vuelve permisiva QUINCE MESES DESPUÉS del 2027-12-02, o sea cuando la urgencia ya
+pasó.** 🥇 **Y aquí `NOASSERTION` es CORRECTO — el verdadero negativo que cierra
+la matriz de `§182`. El canal decisivo y más barato fue el MANIFIESTO:
+`package.json` dice `BUSL-1.1` sin ambigüedad (cuarta vez que el método del
+manifiesto de `retail` `T34-8` paga).**
+
+### `§187` — Mi propio heurístico de «palabra de concesión» dio FALSO POSITIVO sobre la MIT, y lo publico porque el instrumento era mío
+
+Marqué «¿toca el diff alguna palabra de concesión?» con una expresión regular
+(`grant|license|copyright|patent|warranty|…`). **Dio `NO INERTE` para las tres
+MIT**, que son inertes. Causa: **los dos campos paramétricos de la MIT —la línea
+de título `MIT License` y la línea del titular del `copyright`— CONTIENEN esas
+palabras.** 📌 **El heurístico detecta la presencia de la palabra, no la
+modificación de la cláusula. La regla correcta es la que `technology` `T35-7`
+formuló y yo repetí en mi propia carne: LOCALIZA y luego LEE EL TRAMO; no te
+creas una bandera por palabra clave — y menos cuando la bandera es tuya.**
+
+### `§188` — `NOASSERTION` no informa en NINGUNA de las dos direcciones, y lo prueba el repo de copyleft más famoso del mundo
+
+`torvalds/linux`, `257.727★`, `spdx=NOASSERTION`, `name="Other"`. 📌 **El campo
+no dice «sin licencia», ni «permisiva», ni «copyleft»: dice «no he podido
+clasificarla». Con `p1078` (falso cero sobre Apache) y `§186` (acierto sobre
+BUSL), `NOASSERTION` queda establecido como un campo de ENTROPÍA CERO: obliga a
+leer el fichero siempre, y no permite ni una inferencia por defecto.**
+
+### `§189` — El `§177` de `p1078` se reproduce con una causa NUEVA: Moodle movió su árbol bajo `public/`
+
+`path:admin/tool/log repo:moodle/moodle` → `0`, mientras
+`loglifetime filename:settings.php` → `1` y la ruta real es
+`public/admin/tool/log/store/standard/settings.php`. 🟢 **`p1078` acertó la
+mecánica (`path:` ancla al PRINCIPIO de la ruta) y este pase le añade la causa
+concreta en el repo más consultado de esta KB: el prefijo `public/`.** 📌 **Y la
+consecuencia práctica: toda ruta de Moodle citada por pases anteriores a la
+reorganización está mal escrita en esta KB.**
+
+### `§190` — `271 : 1` en oferta bruta, `4.035 : 1` en oferta UTILIZABLE, y la diferencia la produce UN SOLO FICHERO DE LICENCIA
+
+Lado EMITIR (observabilidad): `64.552★` sobre `5` repos. Lado CONSERVAR (el que
+la ley obliga): `238★` sobre `10`. **`271 : 1`.** Excluyendo la `BUSL-1.1` que
+no se puede revender: `16★`, es decir **`4.035 : 1`**. 📌 **Excluir un fichero
+multiplica la asimetría por `15`. El `§168` de `p1076` («el verbo del deber
+selecciona la mitad del tier») queda confirmado por duodécima vez y recibe su
+corolario más duro: aquí la mitad obligada no es sólo la pequeña — su pieza
+mayor está licenciada para que no se pueda usar. No es escasez de oferta, es
+escasez de oferta UTILIZABLE, y el recuento de estrellas no la ve.**

@@ -1,8 +1,112 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
+
+## `2026-12-11` (p1079) — **🔴🔴🔴 CUATRO CORRECCIONES DE INSTRUMENTO, Y LA PEOR ES UN CERO FALSO A NIVEL DE REPOSITORIO ENTERO. `openedx/edx-platform` está VIVO (`ls-remote` → `a543be030e79`) y TODA búsqueda de código contra él devuelve `0` — incluido `TRACKING_LOGS`, un token que con certeza está dentro. Lo cazó un control positivo POR REPOSITORIO, y por eso mi censo midió `6` plataformas y no `7`. Además: GitHub declara `Apache-2.0` LIMPIA sobre dos ficheros cuya cláusula `§6 Trademarks` ha perdido las palabras `reasonable and customary use in`, y la MISMA mutación aparece en repos de DOS dueños distintos.**
+
+### `§184` — La CUARTA causa de cero falso, y silencia un repositorio completo
+
+`p1078` encontró tres (campo de metadatos, estructura de nombre, anclaje de
+ruta). Esta es peor: `repo:openedx/edx-platform` → **422**, y `search/code`
+contra él devuelve `0` para todo, **igual que para un token inventado**, mientras
+`git ls-remote` lo da **VIVO**. 🟢 **Lo detectó un CONTROL POSITIVO POR
+REPOSITORIO —un token que con certeza está en cada repo— que corrí para los
+siete: `6` indexables (sus ceros son MEDICIONES), `1` no indexable (su cero es
+SIN MEDIR).** 📌 **REGLA: un token-control por CADA repositorio del censo, no
+uno por censo. Sin él habría publicado «Open edX no nombra el deber» como dato,
+y el denominador se habría encogido sin avisar.**
+
+### `§185` — El `422` de `repo:` discrimina INDEXABILIDAD, no existencia: tres pases de la flota lo juzgaron sin control positivo
+
+`technology` `T35-5`, `travel` `T50-1` y `retail` `T34-1` concluyeron que el 422
+es indistinguible entre real e inventado. 🟢 **Con control POSITIVO en el mismo
+canal sí distingue: `repo:el1ght/aulite` → `1`, `repo:torvalds/linux` → `1`,
+tres slugs inventados → `422`.** ⚠️ **Pero Open edX, vivo y público, también da
+`422`.** 📌 **La lectura correcta es la que el propio mensaje de error dice y
+nadie leyó: «do not exist OR you do not have permission to view them».
+`total_count=1` ⇒ existe y es indexable; `422` ⇒ no indexable por este token, y
+nada más. La conclusión de los tres pases era un artefacto de haber corrido sólo
+slugs muertos por ese canal.**
+
+### `§182` — FALLO DE LICENCIA, MODO NUEVO: el FALSO POSITIVO del clasificador
+
+`VouchRail/VouchRail` (`11.309 B`/`9fbcecdb0651`) y
+`attestly/tools/grant-form-helper/LICENSE` (`11.308 B`/`8b1f347f700e`). GitHub:
+`spdx=Apache-2.0`, `name="Apache License 2.0"`. **No son la Apache-2.0.** `−48` y
+`−49 B` frente al canon `11.357 B`/`c71d239df917` — **que parece ruido de saltos
+de línea y no lo es.** A nivel de PALABRA: `−9` palabras, `4` opcodes, idénticos
+en los dos:
+
+1. **`§6 Trademarks` pierde `reasonable and customary use in`** ⇒ permite usar las
+   marcas «as required for describing the origin of the Work» **sin el límite de
+   razonabilidad**. Comprobado con extracción explícita de la sección: `§6` **no
+   es idéntica ignorando espacios**, y **sí lo es** en el fichero raíz de
+   `attestly`, que hizo de control interno.
+2. **`§9`: `choose to offer,` → `accept`**, en la cláusula de garantía y
+   responsabilidad adicional.
+
+⛔ **Las dos cláusulas tocadas son las dos que revisa un departamento legal.**
+📌 **Completa la matriz del clasificador abierta por `p1078`: falso negativo
+(`p1078` `§175`), verdadero negativo (`§186`, BUSL) y falso positivo (aquí).
+Tres casillas medidas en dos pases.** 🟢 **Sólo la comparación por PALABRAS lo
+ve: los bytes no, y el campo de la API miente activamente.**
+
+### `§183` — La misma mutación en DOS dueños distintos ⇒ una plantilla Apache corrupta PROPAGÁNDOSE
+
+Mismo `−9` de palabras y mismos `4` opcodes en `VouchRail` y en el subárbol de
+`attestly`, cambiando sólo el titular del apéndice. 📌 **No es el mismo error dos
+veces por azar: es un origen común repartiendo una Apache alterada por este
+plano.** 🔵 **Y el fichero RAÍZ de `attestly` está INTACTO (`11.351 B`, `−2`
+palabras, sólo el placeholder `[yyyy] [name of copyright owner]` que la propia
+Apache manda rellenar): el MISMO REPO lleva una Apache buena y una mutada, y
+GitHub sólo clasifica la raíz, así que la mutada es INVISIBLE a la API.** ⛔ **Es
+el `T35-3` de `technology` endurecido: allí el señuelo era de un tercero
+VENDORIZADO; aquí es del propio proyecto, en un subdirectorio, y auténtico en
+apariencia.**
+
+### `§187` — Mi propio heurístico dio FALSO POSITIVO sobre la MIT, y el instrumento era mío
+
+Marqué «¿toca el diff una palabra de concesión?» con una regex
+(`grant|license|copyright|patent|warranty|…`) y dio **`NO INERTE` para las tres
+MIT**, que son inertes. Causa: **los dos campos paramétricos de la MIT —la línea
+de título `MIT License` y la del titular— CONTIENEN esas palabras.** 📌 **El
+heurístico detecta la presencia de la palabra, no la modificación de la cláusula.
+LOCALIZA Y LEE EL TRAMO; no te creas una bandera por palabra clave, y menos
+cuando es tuya** (`technology` `T35-7`, repetido en carne propia).
+
+### `§188` — `NOASSERTION` es un campo de ENTROPÍA CERO
+
+`torvalds/linux`, `257.727★`, `spdx=NOASSERTION`, `name="Other"`. 📌 **Con
+`p1078` (falso cero sobre Apache) y `§186` (acierto sobre BUSL), queda
+establecido: el campo no dice «sin licencia» ni «permisiva» ni «copyleft», dice
+«no he podido clasificarla». Obliga a leer el fichero siempre y no permite NI UNA
+inferencia por defecto.**
+
+### `§189` — El `§177` se reproduce con una causa nueva: Moodle movió su árbol bajo `public/`
+
+`path:admin/tool/log repo:moodle/moodle` → `0`, mientras la ruta real es
+`public/admin/tool/log/store/standard/settings.php` y
+`loglifetime filename:settings.php` → `1`. 🟢 **`p1078` acertó la mecánica
+(`path:` ancla al PRINCIPIO de la ruta); este pase añade la causa concreta en el
+repo más consultado de esta KB.** 📌 **Consecuencia: toda ruta de Moodle citada
+por pases anteriores a la reorganización está mal escrita aquí.**
+
+### Metrología, con los DOS controles reproducidos exactos
+
+| Control | Medido | Canon flota | ¿Reproduce? |
+|---|---|---|---|
+| `rust-lang/rust` `LICENSE-MIT` | `1.068 B`/`b71bd43a069c` | `1.068 B`/`b71bd43a069c` | ✅ exacto |
+| `apache/.github` `LICENSE` | `11.357 B`/`c71d239df917` | `11.357 B`/`c71d239df917` | ✅ exacto |
+
+**Banda MIT, `3` lecturas nuevas:** `1.064` / `1.068` / `1.069 B`, **las tres
+dentro de la banda `1.032`–`1.094` de esta KB y las tres INERTES**, localizadas:
+sólo cambian la línea de título y el titular. **Apache, `3` lecturas nuevas y
+NINGUNA byte-idéntica:** `11.351` / `11.309` / `11.308` — y **dos de las tres no
+son Apache** (`§182`). 🔵 **Nota de calibración: calibré contra los controles
+ANTES de creerle al instrumento, con el normalizador declarado de esta KB (bytes
+CRUDOS con el salto final), y no hubo que corregir nada.**
 
 ## `2026-12-10` (p1078) — **🥇🥇🥇 TRES CEROS FALSOS CON TRES CAUSAS DISTINTAS EN UN SOLO PASE, Y EL TERCERO CASI ME HACE «CORREGIR» A UN PREDECESOR QUE TENÍA RAZÓN. `path:lib` sobre Moodle = `0` mientras `44` de `86` hits SÍ están bajo un componente `lib/`: el qualifier `path:` ANCLA AL PRINCIPIO DE LA RUTA. Y el título alemán oficial de la EUPL-1.2 no es una traducción del inglés —`OPEN-SOURCE-LIZENZ FÜR DIE EUROPÄISCHE UNION`, `122` repos frente a los `11` de la cadena que `p1077` adivinó.**
 

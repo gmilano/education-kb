@@ -1,8 +1,82 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
+
+## `2026-12-11` (p1079) — **🥇🥇🥇 EL DUODÉCIMO VÉRTICE: `EL REGISTRO AUTOMÁTICO`. El art. 26(6) obliga al colegio a conservar los registros «al menos seis meses», y seis meses naturales son `181`–`184` días: la escalera CERRADA de Moodle (`0, 1000, 365, 180, 150, …`) NO TIENE NI UN VALOR en esa banda, y `180 d` —el que cualquier administrador LEE como «seis meses»— está corto entre `1` y `4` días PARA TODA FECHA DE INICIO POSIBLE. `9` de `12` opciones rompen el piso. Y la pieza de `222★` del plano es `BUSL-1.1` y prohíbe por contrato, con nombre y apellido, «prestar auditoría de cumplimiento de IA como servicio gestionado».**
+
+**El deber, con sus tres sujetos.** Art. 12 del Reglamento (UE) 2024/1689: el
+PROVEEDOR diseña la capacidad de registro automático. Art. 19(1): el PROVEEDOR
+conserva `≥ 6` meses. Art. 26(6): el RESPONSABLE DEL DESPLIEGUE —el centro
+educativo— conserva `≥ 6` meses lo que esté bajo su control. Anexo III punto 3,
+aplicable **desde el 2027-12-02** (Digital Omnibus, Reglamento (UE) 2026/1744),
+dato que **esta KB ya tenía: es el contexto del pase, no su hallazgo.**
+
+⚠️ **La asimetría nueva respecto de los once vértices anteriores: el deber de
+CONSERVAR depende de que OTRO SUJETO haya cumplido antes el deber de EMITIR.** El
+colegio no puede cumplir el art. 26(6) salvo que su proveedor haya cumplido el
+art. 12. No son dos lados desiguales: es un lado que **no puede actuar solo**.
+
+### La asimetría regional, y es el entregable más vendible del pase
+
+| Región | Instrumento | Piso | Días (peor caso) | Aplica | Qué se vende |
+|---|---|---|---|---|---|
+| **EMEA** | 2024/1689 art. 26(6) y 19(1) | 6 meses | **`≥ 184 d`** | `2027-12-02` | **Conformidad**, y es el único sitio donde hay deber con fecha |
+| **North America** | Colorado SB 26-189 (deroga la SB 24-205) | **3 años** | **`≥ 1.096 d`** | `2027-01-01` | ⚠️ **El piso es `6×` el europeo** |
+| **APAC** | China: etiquetado art. 9 + Marco 3.0 §5.3.6 (NO vinculante) | 6 meses | `≥ 184 d` | ya aplicable | Mismo NÚMERO, **disparador distinto** |
+| **LATAM** | Brasil PL 2338/2023, en comisión especial de la Cámara | **SIN FIJAR** | — | no es ley | **Manda registrar y no dice cuánto** |
+
+🥇🥇 **LA INVERSIÓN: NORTEAMÉRICA ES LA REGIÓN MÁS ESTRICTA, NO LA MÁS LAXA.** El
+piso de 3 años son `1.095`–`1.096` días, así que **incluso `1000 d` —la opción
+finita más grande de Moodle— se queda corta, y NINGUNA opción finita cumple: el
+único ajuste conforme allí es `0` = no borrar nunca.** Súmese FERPA 34 CFR 99.32,
+que conserva el registro de divulgaciones mientras dure el expediente
+(PERMANENTE en varias universidades). 📌 **Mismo producto, mismo ajuste, dos
+consejos de signo OPUESTO: en Norteamérica «no borrar nunca» es lo conforme; en
+la UE es riesgo de minimización (art. 5(1)(e) RGPD). No cambia el precio: cambia
+la recomendación.**
+
+⛔ **En APAC no vendas «cumplimiento educativo»: el número de China coincide con
+el europeo por coincidencia, no por diseño** — su disparador es el ETIQUETADO de
+contenido y el marco que recomienda seis meses **no es vinculante**. **En LATAM
+no vendas conformidad: el piso está sin fijar, así que la conformidad es
+inverificable por construcción. Vende la CAPACIDAD de registrar, que el PL 2338
+sí exige, y queda posicionado para cuando la Cámara fije el plazo.**
+
+### El censo de producto
+
+**`10` filas reales**, URL comprobada hoy con `git ls-remote` y **los dos
+controles DENTRO del bucle** (`torvalds/linux` VIVO, slug inventado MUERTO):
+`24/24` vivas. **`6` licencias LEÍDAS DEL ÁRBOL byte a byte, `4` declaradas sin
+medir.** Sin fila de cabecera y sin fila de ejemplo.
+
+⛔ **El aviso que vale más que la tabla.** `el1ght/aulite` tiene `222★` —`24,7×`
+la siguiente— y **un estudio de servicios no puede construir sobre ella**. Su
+`LICENSE.md` es **Business Source License 1.1** y el *Additional Use Grant*
+excluye un «Compliance Proxy Service»: «a commercial offering that allows third
+parties to access the functionality of the Licensed Work by providing AI
+request/response compliance auditing as a managed service». 📌 **Es la frase de
+una propuesta de Globant escrita como prohibición.** Permite uso interno,
+autoalojado, académico y educativo: **sirve al cliente que se la despliega, no a
+quien la revende.** 🔵 **`Change Date` `2029-03-21` ⇒ se vuelve Apache-2.0
+QUINCE MESES DESPUÉS de que el deber entre en vigor, o sea cuando la urgencia ya
+pasó.**
+
+**Lo utilizable del plano son `9★`**: `systima-ai/aiact-audit-log` (MIT
+`1.064 B`/`bbf9f9303ff8`), implementación de referencia del registro del art. 12.
+📌 **`271 : 1` de asimetría EMITIR : CONSERVAR en oferta bruta; `4.035 : 1` en
+oferta que un estudio puede REVENDER. Un solo fichero de licencia multiplica la
+asimetría por `15`.**
+
+### Y lo que ninguna plataforma sabe
+
+De las `6` plataformas educativas MEDIBLES (Moodle, Canvas, Frappe LMS, Chamilo,
+ILIAS, OpenOLAT): **`0` nombran el art. 12, el 19 o el 26(6)**, y exactamente
+**`1`** (Chamilo, en una plantilla de ajustes) nombra `2024/1689`. 📌 **La
+capacidad del art. 12 está en todas —todas registran eventos—. Lo que no está en
+ninguna es la idea de que ese registro tenga un PLAZO DEBIDO.** ⚠️ **Open edX
+está VIVO y NO ES MEDIBLE por este canal: su cero es SIN MEDIR, no ausencia.**
 
 ## `2026-12-10` (p1078) — **🥇🥇🥇 EL UNDÉCIMO VÉRTICE: `LA LICENCIA ILEGIBLE`. `topic:lms license:apache-2.0 stars:>300` = `0`, y esa es LA RESPUESTA EQUIVOCADA. `OpenOLAT/OpenOLAT` tiene `454★`, LLEVA `topic:lms`, se empujó HOY, y su fichero `LICENSE` contiene las secciones `1`-`9` de la Apache-2.0 con `9.028` caracteres normalizados IDÉNTICOS al canon — pero GitHub le asigna `NOASSERTION` y el filtro `license:` lo borra del mundo. Leer UN fichero movió el titular de esta KB de `11,26 : 1` a `9,00 : 1`, un `20,1 %`.**
 

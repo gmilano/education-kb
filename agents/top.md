@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # Top AI agents — education
@@ -2816,3 +2816,72 @@ otra sirve una Apache-2.0 **modificada en sus cláusulas operativas**.
 
 ⚠️ **NO MEDIDO en estas `6` filas: sigo sin leer el CÓDIGO (`G1077-4` permanece abierto) — tengo tamaño, licencia, HEAD y estado, que es más que `p1077` pero no es el código.** ⚠️ **El MOTIVO del archivado sigue sin establecerse (`G1077-5`); el `push 2026-01-26` y el HEAD distinto sí están verificados.**
 
+
+## El tier de agentes del REGISTRO AUTOMÁTICO: **`10` filas reales, `6` con licencia LEÍDA DEL ÁRBOL byte a byte, y la fila más grande del tier —`222★`— está licenciada para PROHIBIR exactamente el negocio que un estudio construiría sobre ella** — añadido `p1079`
+
+**El plano.** El duodécimo vértice: el deber de CONSERVAR los registros que el
+sistema genera por sí mismo. Tres artículos, tres sujetos distintos del
+Reglamento (UE) 2024/1689: **art. 12** obliga al PROVEEDOR a *diseñar* la
+capacidad de registro automático; **art. 19(1)** obliga al PROVEEDOR a
+*conservar* lo registrado al menos seis meses; **art. 26(6)** obliga al
+RESPONSABLE DEL DESPLIEGUE —el colegio, la universidad— a conservar al menos
+seis meses los registros que estén bajo su control. Para el Anexo III punto 3
+(educación) **se aplica desde el 2027-12-02**, no desde 2026-08-02: el Digital
+Omnibus, Reglamento (UE) 2026/1744, lo aplazó, y esta KB ya lo tenía medido.
+
+⚠️ **La asimetría que define el plano, y es nueva respecto de los once vértices
+anteriores: el deber de CONSERVAR recae sobre quien NO construye la capacidad de
+EMITIR.** Un colegio no puede cumplir el art. 26(6) salvo que su proveedor haya
+cumplido el art. 12 antes. No es un plano de dos lados desequilibrados; es un
+plano en el que **un lado depende de que el otro ya haya actuado**.
+
+### Las filas
+
+Columna `Licencia` : **`FICHERO`** = leída del árbol byte a byte por este pase;
+**`API`** = sólo el campo de la API de GitHub, **fichero NO leído**, declarado
+sin medir. La distinción es obligatoria en esta KB desde `p1078`.
+
+| Agente / repo | ★ | Licencia | Fuente | Qué hace en el plano |
+|---|---|---|---|---|
+| [`el1ght/aulite`](https://github.com/el1ght/aulite) | `222` | ⛔ **BUSL-1.1** `3.483 B`/`77f3f82ba159` | `FICHERO` | Proxy de cumplimiento delante de las llamadas al LLM: audita petición y respuesta y las escribe en una traza. **NO es código abierto** — ver el aviso de abajo. |
+| [`systima-ai/aiact-audit-log`](https://github.com/systima-ai/aiact-audit-log) | `9` | **MIT** `1.064 B`/`bbf9f9303ff8` | `FICHERO` | Implementación de referencia del registro del art. 12 para el Vercel AI SDK. **La mayor del tier que un estudio puede usar de verdad.** |
+| [`policyrails/infrarails`](https://github.com/policyrails/infrarails) | `5` | `NOASSERTION` | `API` | Carriles de política sobre infraestructura de IA. Licencia **SIN MEDIR** (`G1079-5`). |
+| [`AiAgentKarl/agent-audit-trail-mcp`](https://github.com/AiAgentKarl/agent-audit-trail-mcp) | `1` | **MIT** `1.068 B`/`2b723d4e5521` | `FICHERO` | Traza de auditoría de agentes expuesta como servidor MCP. |
+| [`Rmasood1122/evidence-verify`](https://github.com/Rmasood1122/evidence-verify) | `1` | `Apache-2.0` | `API` | Verificación de evidencia de cumplimiento. Fichero **SIN LEER**. |
+| [`attestly/attestly`](https://github.com/attestly/attestly) | `0` | **Apache-2.0** `11.351 B`/`43b31b5c5021` | `FICHERO` | Atestación de evidencia. ⚠️ **Lleva DOS Apache y sólo una está intacta** — ver `§182`. |
+| [`VouchRail/VouchRail`](https://github.com/VouchRail/VouchRail) | `0` | ⚠️ **Apache-2.0 MODIFICADA** `11.309 B`/`9fbcecdb0651` | `FICHERO` | Carriles de evidencia verificable. **GitHub la declara `Apache-2.0` limpia y no lo es** (`§182`). |
+| [`synthetic-data-news/ai-decision-logging-spec`](https://github.com/synthetic-data-news/ai-decision-logging-spec) | `0` | **MIT** `1.069 B`/`24314e00c536` | `FICHERO` | Especificación de registro de decisiones de IA. Empujada el 2026-12-09. |
+| [`obielin/agenttrace`](https://github.com/obielin/agenttrace) | `0` | `NOASSERTION` | `API` | Trazado de agentes. Licencia **SIN MEDIR**. |
+| [`iambilotta/spring-aiact`](https://github.com/iambilotta/spring-aiact) | `0` | `NOASSERTION` | `API` | Arranque del AI Act para Spring. Licencia **SIN MEDIR**. |
+
+**Diez filas, todas con URL comprobada hoy por `git ls-remote` con control
+positivo (`torvalds/linux` VIVO) y control negativo (`gmilano/invented-p1079-negative-control`
+MUERTO) DENTRO del mismo bucle: `24/24` vivas.** Seis licencias leídas del árbol,
+cuatro declaradas sin medir. No hay fila de cabecera ni fila de ejemplo.
+
+### ⛔ El aviso que vale más que la tabla
+
+**`el1ght/aulite` tiene `222★` —`24,7×` más que el siguiente— y un estudio de
+servicios NO PUEDE construir sobre ella.** Su `LICENSE.md` es una **Business
+Source License 1.1**, y su *Additional Use Grant* dice literalmente que puedes
+usar la obra **salvo** para un «Compliance Proxy Service», definido como «a
+commercial offering that allows third parties to access the functionality of the
+Licensed Work by providing AI request/response compliance auditing as a managed
+service». 📌 **Es exactamente el negocio que Globant construiría.** Permite uso
+interno, autoalojado para operaciones propias, y uso no comercial, académico y
+educativo — **lo que sí sirve a un cliente educativo que se la despliega a sí
+mismo, y no al estudio que se la quiere revender como servicio.**
+
+🔵 **Y la fecha importa más que la cláusula:** el `Change Date` es **2029-03-21**,
+con `Change License` Apache-2.0. El deber se aplica el **2027-12-02**. **La obra
+se vuelve permisiva QUINCE MESES DESPUÉS de que el deber entre en vigor**, es
+decir, justo cuando la urgencia de cumplimiento ya ha pasado. El `package.json`
+lo dice sin rodeos (`license: BUSL-1.1`, `private: true`), y `src/license.ts` +
+`src/license-public.pem` son un verificador de firma RSA con planes `free`/`pro`.
+
+🥇 **Consecuencia metodológica, y es la inversa de `p1078`:** GitHub le asigna
+`NOASSERTION`, y **esta vez `NOASSERTION` ES CORRECTO**. `p1078` demostró que el
+campo produce ceros FALSOS (OpenOLAT: Apache-2.0 byte-idéntica marcada
+`NOASSERTION`). Este pase demuestra que **también produce ceros VERDADEROS**, y
+que sólo leer el fichero distingue un caso del otro. El canal más barato y
+decisivo fue el MANIFIESTO: `package.json` dice `BUSL-1.1` de frente.

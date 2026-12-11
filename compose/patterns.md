@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # Compose patterns — education
@@ -7214,3 +7214,190 @@ En un encargo sobre `openeducat/openeducat_erp` (`919★`, LGPL-3.0, disparo por
 - **Los textos oficiales de la EUPL traen BOM UTF-8** (`EF BB BF`): una comparación exacta contra la línea `1` falla aunque el título sea correcto.
 - **`www.gnu.org` → `403 connect_rejected`** por la política de red de la sesión: los canónicos de GPL/LGPL hay que anclarlos desde código comiteado.
 
+
+## Pase 41 (`p1079`, 2026-12-11) — recetas del plano del REGISTRO AUTOMÁTICO, y la calculadora de piso de retención que convierte meses naturales en días
+
+### P622 — El sidecar de conservación, porque la escalera de la LMS no tiene «seis meses»
+
+**El problema medido.** `logstore_standard/loglifetime` es una lista CERRADA sin
+ningún valor en la banda de `181`–`184` días, con un único ajuste GLOBAL para
+todo el almacén, y por omisión `0` = no borrar nunca (`§180`).
+
+**La receta, con los repos concretos.**
+
+1. **Deja `loglifetime` en `0`** en Moodle. Es la única opción que no incumple el
+   piso en ninguna región, y el arreglo del RGPD **no va en ese selector**.
+2. **Exporta el flujo de eventos a un almacén propio** con un `logstore` externo,
+   o leyendo la tabla del almacén estándar con la tarea programada ya existente
+   (`public/admin/tool/log/store/standard/classes/task/cleanup_task.php` es el
+   punto de referencia de cómo Moodle borra).
+3. **Instrumenta el lado de EMITIR con lo que ya es grande y permisivo**:
+   [`traceloop/openllmetry`](https://github.com/traceloop/openllmetry) (`7.571★`,
+   Apache-2.0) sobre
+   [`open-telemetry/opentelemetry-python`](https://github.com/open-telemetry/opentelemetry-python)
+   (`2.739★`, Apache-2.0). Si el cliente quiere interfaz de producto en vez de
+   biblioteca, [`openlit/openlit`](https://github.com/openlit/openlit) (`3.149★`,
+   Apache-2.0) es la opción permisiva; `langfuse` y `phoenix` son más grandes y
+   su licencia está **sin leer** por este pase (`G1079-5`), así que no las pongas
+   en un contrato sin leerlas.
+4. **Aplica la retención POR CLASE en el sidecar, no en la LMS**: los registros
+   del sistema de alto riesgo a `≥ 184` días (`≥ 1.096` si el cliente es de
+   Norteamérica), el resto a lo que pida minimización. **Eso es precisamente lo
+   que el selector único de Moodle no puede hacer y es la razón de ser de la
+   receta.**
+5. **Modela el contenido del registro sobre el art. 12(2)**: identificación de
+   riesgos, seguimiento post-comercialización y vigilancia del funcionamiento por
+   el responsable del despliegue. [`systima-ai/aiact-audit-log`](https://github.com/systima-ai/aiact-audit-log)
+   (`9★`, MIT `1.064 B`/`bbf9f9303ff8`) es la implementación de referencia que un
+   estudio **sí puede** usar y relicenciar.
+
+⛔ **NO construyas esto sobre [`el1ght/aulite`](https://github.com/el1ght/aulite)
+aunque sea la pieza de `222★` del plano: su BUSL-1.1 prohíbe por contrato
+prestar auditoría de cumplimiento como servicio gestionado (`§186`).** Vale para
+que el cliente se la autoaloje; no vale para el estudio.
+
+### P623 — La calculadora de piso: convierte el plazo de la ley a días ANTES de tocar un ajuste
+
+`compose/code/p1079-seis-meses/` — biblioteca estándar, sin red, sin
+credenciales, instantáneas fijadas, controles dentro del bucle.
+
+```
+python3 -I compose/code/p1079-seis-meses/seis_meses.py
+```
+
+**Úsala al revés de como parece.** No sirve para saber si Moodle cumple: sirve
+para **convertir el plazo que el abogado del cliente te da en meses o años al
+número de días del PEOR CASO**, que es lo único que un ajuste acepta. Seis meses
+= `≥ 184` d. Tres años = `≥ 1.096` d. 📌 **Añade el piso de tu región a
+`snapshot_floors.json` y vuelve a correrla; no cambies el código.**
+
+### P624 — La sonda de indexabilidad POR REPOSITORIO, que es el arreglo del `§184`
+
+Antes de publicar cualquier cero obtenido con `search/code`, por cada repositorio
+del censo:
+
+```
+# control POSITIVO: un token que CON SEGURIDAD está en ese repo
+gh api -X GET search/code -f q='<token-cierto> repo:<owner>/<name>' --jq '.total_count'
+# control NEGATIVO: un token inventado
+gh api -X GET search/code -f q='zzqqflarn1079 repo:<owner>/<name>' --jq '.total_count'
+# y la liveness por un canal INDEPENDIENTE
+GIT_TERMINAL_PROMPT=0 git ls-remote https://github.com/<owner>/<name> HEAD | grep -cE '^[0-9a-f]{40}'
+```
+
+Si el positivo da `0` **el repositorio no es medible por ese canal** y su cero es
+**SIN MEDIR**, no ausencia — aunque `ls-remote` lo dé vivo. **Uno por
+repositorio, no uno por censo.** Fue la diferencia entre medir `6` plataformas y
+creer que medía `7`.
+
+### P625 — El verificador de licencia por PALABRAS, que es el arreglo del `§182`
+
+El verificador por bytes de `p1078` encuentra el falso negativo. **No encuentra
+el falso positivo**, porque `−48 B` sobre `11.357` parece ruido de formato.
+Añade un segundo paso:
+
+1. Enumera el árbol completo con `git ls-tree -r HEAD` y **lee la RUTA COMPLETA**;
+   descarta `vendor/`, `node_modules/`, `third_party/`, `test*/fixtures/`.
+2. **Rechaza como no medible todo fichero de modo `120000` (enlace simbólico) y
+   todo fichero de menos de `100 B`** (la nominación (e) de `technology`).
+3. Normaliza a **secuencia de palabras** (`re.findall(r'\S+', texto)`) y compara
+   contra el canon con `difflib.SequenceMatcher` **a nivel de palabra**, no de
+   carácter. Un re-ajuste de líneas da `0` opcodes de palabra; una mutación real
+   los da.
+4. **Extrae y compara las cláusulas que un abogado mira** —`§6 Trademarks` y
+   `§9`— ignorando espacios en blanco. Es lo que separó `VouchRail` (mutada) del
+   fichero raíz de `attestly` (intacto).
+5. ⛔ **No concluyas «inerte» con una expresión regular de palabras clave: la
+   línea de título y el titular de la MIT contienen `License` y `copyright` y
+   disparan un falso positivo (`§187`). LOCALIZA Y LEE EL TRAMO.**
+
+## Predicciones del pase 41, puntuadas contra el sello
+
+`compose/predicciones_p1079.md`, sha256
+`f4c44d8b816cb059697d9ca4562a76baa9c0d1924e94e1dd576c32184d5ca6f2`, `3.389 B`,
+selladas **2026-12-11T01:36:37Z** — **antes de la primera búsqueda web, del
+primer `curl`, del primer `gh api` y de la primera medición de licencia.**
+
+- **`P1` CUMPLE, con el denominador corregido a la baja por mi propio control.**
+  De las `6` plataformas MEDIBLES: `0` nombran el art. 12, el 19 o el 26(6);
+  exactamente `1` (Chamilo) nombra `2024/1689`. Predije «ninguna nombra un
+  artículo y como máximo una nombra el Reglamento»: las dos cláusulas se
+  sostienen. ⚠️ **El denominador bajó de `7` a `6` porque Open edX resultó no
+  medible (`§184`), no porque yo lo eligiera.**
+- **`P2` FALLA, en las DOS cláusulas.** Predije `total_count ≤ 5` y mejor
+  resultado `< 50★`. Medido: `14` y `15` en las dos consultas centrales del plano
+  y `222★` en `el1ght/aulite`. 📌 **Lo digo como fallo y no lo maquillo.** Lo que
+  SÍ sobrevive, y es cosa distinta de la predicción: **el `222★` es `BUSL-1.1` y
+  prohíbe el negocio, así que el máximo de oferta PERMISIVA del plano son `9★`.**
+  La predicción estaba mal escrita —medía estrellas donde debía medir licencia—,
+  y esa es mi culpa, no un matiz.
+- **`P3` CUMPLE y muy por encima del umbral.** Predije `≥ 100 : 1`; medido
+  **`271 : 1`** en bruto y **`4.035 : 1`** en oferta utilizable.
+- **`P4` CUMPLE y queda más afilada de lo que predije.** Acerté que un único
+  ajuste global impide satisfacer a la vez el RGPD y el art. 26(6). **No había
+  previsto que la escalera no tuviera NINGÚN valor en la banda de seis meses, ni
+  que `180 d` estuviera corto siempre.**
+- **`P5` PARTIDA.** Primera cláusula CUMPLE: las tres MIT (`1.064`, `1.068`,
+  `1.069 B`) caen en la banda `1.032`–`1.094` de esta KB y las tres son inertes,
+  localizadas. Segunda cláusula **FALLA**: **ninguna** Apache reproduce el canon
+  byte a byte (`11.351`, `11.309`, `11.308` frente a `11.357`). Lo más cerca es
+  el fichero raíz de `attestly`, idéntico POR PALABRAS salvo el placeholder del
+  apéndice que la propia Apache manda rellenar — pero **predije «byte a byte» y
+  byte a byte no se cumple.**
+
+📌 **Marcador honesto: TRES cumplen (una de ellas muy por encima del umbral), UNA
+falla en las dos cláusulas, UNA queda partida. NO es «cuatro de cinco».**
+
+## Anti-patterns added 2026-12-11 (pase 41)
+
+- ⛔ **Elegir `180 días` para cumplir un plazo de «seis meses».** Está corto
+  entre `1` y `4` días para toda fecha de inicio posible. Un plazo en meses
+  naturales se convierte siempre por el PEOR CASO: `≥ 184 d`.
+- ⛔ **Resolver la retención en el selector global de la LMS.** Gobierna todas las
+  clases de registro a la vez, así que cualquier número que elijas incumple el
+  art. 26(6) o la minimización. La retención por clase va en un sidecar (`P622`).
+- ⛔ **Publicar un cero de `search/code` sin control positivo POR REPOSITORIO.**
+  Un repositorio vivo y no indexable devuelve exactamente lo que devuelve un
+  token inventado (`§184`).
+- ⛔ **Leer `422` de `repo:` como «no existe».** Significa «no indexable por este
+  token», y un repo público enorme también lo produce (`§185`).
+- ⛔ **Creer el campo `license` de la API en cualquiera de las dos direcciones.**
+  `NOASSERTION` oculta Apache reales (`p1078`) y acierta sobre BUSL (`§186`);
+  `Apache-2.0` se declara sobre textos mutados (`§182`). El campo es de entropía
+  cero (`§188`).
+- ⛔ **Concluir «licencia inerte» con una expresión regular de palabras clave.**
+  Falso positivo garantizado sobre la MIT (`§187`).
+- ⛔ **Vender «cumplimiento del art. 26(6)» en Norteamérica como si la UE fuera
+  el techo.** El piso de Colorado es `6×` el europeo y allí ninguna opción finita
+  de Moodle cumple (`§181`).
+- ⛔ **Construir el producto del plano sobre `el1ght/aulite`.** Su BUSL prohíbe
+  nominalmente el servicio gestionado de auditoría de cumplimiento.
+
+## Method notes added 2026-12-11 (pase 41)
+
+- 🥇 **La sonda de vocabulario acotado sobre la KB pagó DOS VECES en un pase.**
+  Antes de la primera búsqueda mató cuatro planos ya cubiertos (`ai literacy`
+  106, `FRIA` 35, `proctor` 742, `LTI` 1.563). Y después salvó el titular: iba a
+  publicar el aplazamiento del Digital Omnibus como hallazgo y la sonda mostró
+  `118` menciones de `Digital Omnibus` y `261` de `2 de diciembre de 2027` **ya
+  en esta KB**. 📌 **Cuesta un `grep` y evita publicar como descubrimiento lo que
+  la KB ya sabía. Córrela también DESPUÉS de encontrar algo grande, no sólo
+  antes.**
+- 🥇 **Calibrar el instrumento contra DOS controles antes de creerle.** Los dos
+  canon reprodujeron exactos (`1.068 B`/`b71bd43a069c`, `11.357 B`/`c71d239df917`)
+  con el normalizador declarado de esta KB, sin corrección. Lo que sigue es
+  comparable con la flota por construcción.
+- 🥇 **Ejecutar algo, sólo biblioteca estándar, con instantánea fijada.** Fue el
+  mejor hallazgo del pase y no necesitó ninguna dependencia ni una llamada de
+  red. La escalera cambia aguas arriba; las cifras publicadas siguen siendo
+  reproducibles contra `snapshot_loglifetime.json`.
+- 🥇 **Sellar predicciones con hash antes de la primera medición, y puntuarlas
+  contra el sello.** `P2` falló en las dos cláusulas y está escrito como fallo.
+- 🔴 **Cuando un patch sobre el propio script sale mal, reescribe el fichero
+  completo.** Intenté parchear `seis_meses.py` con un `replace` y escribí Python
+  roto dentro; lo reescribí entero y se verificó corriéndolo desde su ruta
+  definitiva. **No se publica un script que no se ha vuelto a correr desde donde
+  queda commiteado.**
+- 🔵 **Leer el acierto, no contarlo.** Los `5` aciertos de `six months` en Moodle
+  están TODOS en librerías vendorizadas. Contarlos habría producido el dato falso
+  «Moodle menciona seis meses 5 veces».

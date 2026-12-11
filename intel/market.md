@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # Market intelligence — education
@@ -1723,6 +1723,52 @@ El décimo vértice de esta KB se mide aquí **por ausencia**. Frente al deber e
 ⚠️ **`G1078-2`: ninguno de estos textos está leído de fuente primaria** — vienen de rastreadores de política (MultiState y agregadores), no de `congress.gov` ni de boletines estatales. **El reparto `134`/`31` es de rastreador, igual que el `>130`/`31` que declaró `p1077`: la cifra se mueve y la fuente no es legal.** ⚠️ **Sigue sin medir si alguno de esos proyectos impone VERIFICACIÓN DE EDAD (`G1077-8` abierto).**
 
 **Jugadores.** Google (mil millones USD comprometidos para educación y formación en EE. UU., Gemini for Education gratis para centros), Microsoft y NVIDIA en la iniciativa de la Casa Blanca de septiembre de 2025. Canadá lanzó la estrategia nacional «AI for All» el `2026-06-04`.
+
+#### 🆕 Pase 41 (`p1079`, 2026-12-11) — North America · el plano del REGISTRO AUTOMÁTICO: **la región MÁS ESTRICTA del plano, y la primera vez en doce vértices que Norteamérica NO es la laxa**
+
+**El deber.** No hay piso federal de retención de registros de IA. Lo fija el
+estado: la **Colorado SB 26-189**, firmada el `2026-05-14`, **deroga y sustituye
+la SB 24-205** de 2024 y es **vigente desde el `2027-01-01`**; entre sus
+obligaciones figura **conservar registros TRES AÑOS**. Texas **TRAIGA (HB 149)**
+está vigente desde el `2026-01-01` pero se articula sobre la INTENCIÓN, no sobre
+el impacto, y **no crea un deber general de evaluación previa**; no he podido
+confirmar que imponga retención (`G1079-3`).
+
+Y por debajo de todo eso, lo que ya obliga hoy: **FERPA, 34 CFR 99.32**, exige
+llevar un registro de divulgaciones de datos del alumno y **conservarlo mientras
+se conserve el expediente académico**, que varias universidades clasifican como
+**PERMANENTE**. FERPA no fija plazos generales de conservación —eso viene de la
+ley estatal y de la política del centro—, pero **sí ancla el registro de
+divulgaciones al expediente, que es el plazo más largo de todos.**
+
+🥇🥇 **La medición que da la vuelta al argumento regional.** Tres años son
+**`1.095`–`1.096` días** (calculado sobre toda fecha de inicio en
+`compose/code/p1079-seis-meses/`). La escalera cerrada de Moodle tope finito es
+`1000 d`. ⛔ **Por tanto NINGUNA opción finita de Moodle cumple en Norteamérica:
+`11` de `12` rompen el piso y el único ajuste conforme es `0` = no borrar
+nunca.** 📌 **El piso norteamericano es `6×` el europeo. Doce vértices seguidos
+han vendido Norteamérica como «sin deber, así que postura probatoria y no
+cumplimiento»; en ESTE plano eso es falso y el consejo se invierte.**
+
+**La consecuencia comercial, y es de signo contrario al resto de la KB.** En la
+UE «no borrar nunca» es riesgo de minimización (art. 5(1)(e) RGPD); **aquí la ley
+estatal y FERPA empujan juntas hacia la conservación larga o indefinida, y el
+ajuste por omisión de Moodle (`0`) ya es el conforme.** ⇒ **El entregable
+norteamericano NO es alargar la retención: es demostrar QUÉ se conservó y poder
+producirlo en un litigio o ante el fiscal general (TRAIGA se aplica por el AG,
+con penas civiles de hasta `200.000 USD` por infracción). Postura probatoria,
+otra vez — pero esta vez sobre un deber de retención que SÍ existe.**
+
+**Jugadores y contexto de adopción** (de rastreadores, no de fuente legal,
+`G1079-3`): más de `130` proyectos de ley de IA educativa en `31` estados en el
+ciclo 2026 y al menos `28` estados con guía oficial publicada; la acción federal
+sigue siendo ejecutiva. Microsoft lleva Copilot y Teams for Education gratis a
+las aulas del estado de Washington desde 2026; Carolina del Norte creó un AI
+Leadership Council con su departamento de educación como socio.
+
+⚠️ **Lo que NO he medido aquí: que la SB 26-189 alcance a un centro educativo.**
+El «3 años» viene de UN rastreador y no está contrastado, y no he establecido que
+un colegio sea sujeto obligado de esa norma (`G1079-3`).
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -3633,6 +3679,60 @@ finlandés → EDC. **La adopción no mide la utilidad de una plantilla.**
 ⚠️ **`G1078-1`: NADA de este párrafo está leído de fuente primaria. `eur-lex.europa.eu` y `digital-strategy.ec.europa.eu` siguen cayendo por DNS — UNDÉCIMO pase consecutivo de la flota.** La fecha `2027-12-02` y el cambio del deber de alfabetización vienen de comentario secundario. **El desplazamiento del Anexo III es la afirmación de MAYOR consecuencia de este pase y la que tiene la fuente MÁS débil: no la cites sin anclarla.**
 
 ⚠️ **Un briefing del Parlamento Europeo señala que la mayoría de los Estados miembros que respondieron NO tienen presupuesto específico para política de IA educativa (encuesta de 2024).** ⇒ **Deber sin presupuesto: el mismo patrón que la asimetría del tier `av-*`.**
+
+#### 🆕 Pase 41 (`p1079`, 2026-12-11) — EMEA · el plano del REGISTRO AUTOMÁTICO: **el único deber con fecha, y la conformidad falla por una CONVERSIÓN DE UNIDADES, no por falta de capacidad**
+
+**El deber, con sus tres sujetos y sus tres artículos.** Reglamento (UE)
+2024/1689: **art. 12** obliga al PROVEEDOR a diseñar la capacidad de registro
+automático de eventos durante el ciclo de vida del sistema; **art. 19(1)** obliga
+al PROVEEDOR a conservar los registros bajo su control **al menos seis meses**;
+**art. 26(6)** obliga al **RESPONSABLE DEL DESPLIEGUE** —el centro educativo— a
+conservar **al menos seis meses** los registros bajo su control, salvo que otra
+norma de la Unión o nacional, en particular de protección de datos, exija otro
+plazo. El art. 12(2) fija para qué sirven: identificar riesgos y modificaciones
+sustanciales, vigilancia post-comercialización por el proveedor y vigilancia del
+funcionamiento por el responsable del despliegue. El art. 21 obliga a dar acceso
+a esos registros a la autoridad competente si lo pide motivadamente.
+
+**Calendario.** Anexo III punto 3 (educación) **se aplica desde el `2027-12-02`**,
+no desde el `2026-08-02`: el **Digital Omnibus on AI, Reglamento (UE) 2026/1744**
+—publicado en el DOUE el `2026-07-24` y en vigor desde el `2026-07-27`— aplazó la
+fecha vía art. 113 modificado. 🔵 **Esto NO es hallazgo de este pase: esta KB ya
+lo tenía (`118` menciones de «Digital Omnibus», `261` de «2 de diciembre de
+2027»), y lo verifiqué contra varias fuentes secundarias independientes que
+coinciden en el número de reglamento, las dos fechas y el mecanismo.
+Respuesta PARCIAL a la nominación `2` de `p1078`: confirmado por convergencia
+secundaria, NO por texto primario (`G1079-1`).**
+
+🥇🥇🥇 **El hallazgo: la capacidad existe en toda plataforma educativa libre y el
+PLAZO no cabe en ella.** Seis meses naturales son **`181`–`184` días**, nunca
+`180`. La escalera cerrada de `logstore_standard/loglifetime` de Moodle es
+`0, 1000, 365, 180, 150, 120, 90, 60, 35, 10, 5, 2`. ⛔ **`9` de `12` opciones
+rompen el piso; `0` opciones caen DENTRO de la banda; y `180 d` —el valor que
+cualquier administrador LEE como «seis meses»— está corto entre `1` y `4` días
+para toda fecha de inicio posible.** 📌 **Un centro europeo que elija `180`
+creyendo cumplir, incumple. Y el error es invisible en una auditoría de diseño
+porque la cifra parece correcta.**
+
+📌 **Y el conflicto de dirección pasa por el MISMO selector.** `loglifetime` es
+UN ajuste GLOBAL para todo el almacén de registros, sin clases. La dirección del
+RGPD (suprimir pronto, art. 5(1)(e)) y la del art. 26(6) (conservar `≥ 6` meses)
+no se pueden satisfacer a la vez con un solo número. **La única salida es
+retención POR CLASE fuera de la LMS, que es la receta `P622`.**
+
+**Oferta y deber.** De las `6` plataformas educativas MEDIBLES, **`0` nombran el
+art. 12, el 19 o el 26(6)** y exactamente `1` (Chamilo) nombra `2024/1689`.
+⇒ **EMEA es la única región donde el deber tiene fecha, y por tanto la única que
+tolera precio de CONFORMIDAD — pero lo que se vende no es «añadir registro»
+(todas registran ya): es la CONVERSIÓN y la SEPARACIÓN POR CLASES.**
+
+**Contexto institucional.** El Consejo de Europa levantó en Bett UK (enero 2026)
+un comité de expertos sobre gobernanza de IA y EdTech, y su informe apoya reglas
+específicas de educación sobre la base del AI Act y el RGPD. La Comisión liga la
+IA educativa al AI Act, al Digital Education Action Plan 2021-2027 y a un marco
+de alfabetización en IA con la OCDE. **La adopción, según una investigación
+patrocinada, va del `67 %` de docentes usando IA; BCG sostiene que el cuello de
+botella es la alineación institucional, no la tecnología.**
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -5505,6 +5605,49 @@ El Ipsos *Education Monitor 2026* cubre **nueve mercados** (Australia, India, In
 **Adopción, desigual y con una cifra que vale.** Un informe patrocinado por Huawei: **calificación automatizada en el `59 %` de las universidades, pero tutores virtuales o chatbots sólo en el `30 %`**; plataformas de aprendizaje personalizado lideradas por Singapur (`57 %`), Malasia (`51 %`) y Hong Kong (`50 %`). **En la NTU de Singapur sólo el `5 %` de los cursos incorporaban IA a principios de 2026, con objetivo del `40 %` para 2030.** ⇒ **`59 : 30` ≈ `2 : 1` entre lo que automatiza al PROFESOR y lo que atiende al ALUMNO: la adopción empieza por el ahorro de coste, no por el aprendizaje.**
 
 ⚠️ **`G1078-3`: ningún texto primario APAC leído** — ni la Ley Marco coreana, ni la Ley de IA vietnamita, ni el plan chino. Vienen de informes de firma legal, de PECC y de un paper patrocinado por un fabricante, que es parte interesada. **Las cifras del `59 %` / `30 %` son de ESE paper: una sola fuente con interés comercial. Declaradas, no citables.** ⚠️ **`G1077-9` (deber de verificación de edad en APAC) sigue abierto.**
+
+#### 🆕 Pase 41 (`p1079`, 2026-12-11) — APAC · el plano del REGISTRO AUTOMÁTICO: **el MISMO NÚMERO que la UE con un DISPARADOR distinto, así que el artefacto sirve por coincidencia y el argumento de venta NO**
+
+🥇 **La coincidencia que hay que saber antes de entrar en la sala.** China exige
+**conservar registros al menos SEIS MESES** —el mismo número que el art. 26(6)—
+pero **por una razón que no tiene nada que ver con la educación**: sus reglas de
+etiquetado de IA (art. 9) obligan a conservar los registros asociados `≥ 6` meses
+**cuando el proveedor entrega salida SIN etiquetar a petición del usuario**, y
+sólo si el acuerdo de usuario fija los deberes de etiquetado de éste. Además, el
+**AI Safety Governance Framework 3.0**, en su sección `5.3.6`, **recomienda**
+conservar registros de sistema y de actividad `≥ 6` meses y auditarlos — **y ese
+marco NO ES VINCULANTE**.
+
+📌 **Consecuencia operativa: el mismo ajuste de `≥ 184` días sirve en China y en
+la UE, y eso es una coincidencia aritmética, no una convergencia regulatoria.**
+⛔ **NO vendas «cumplimiento del art. 26(6)» en APAC: el disparador chino es el
+CONTENIDO y su etiquetado, no la decisión educativa de alto riesgo. Vende la
+capacidad de registro y etiquetado del contenido generado, que es donde China sí
+aprieta, y reutiliza el artefacto sin reutilizar el argumento.**
+
+**Lo que NO encontré, y lo escribo porque el silencio parece cobertura.** No hay
+en estos resultados ninguna regla de retención de registros **específica de
+educación** para China ni para ningún otro país de APAC (`G1079-10`). Emiratos
+introdujo en febrero de 2026 un conjunto de prohibiciones de IA generativa para
+centros —idoneidad por edad, privacidad, integridad académica y exámenes— pero la
+fuente es un blog de mercado secundario y **no he verificado el documento del
+ministerio**. Hong Kong tiene una nota de investigación del LegCo (2025) sobre
+regulación de IA en educación cuyo contenido no pude leer. **Singapur y Japón: no
+medido en este plano.**
+
+**Adopción y jugadores.** APAC es la mayor cuota regional de EdTech global, pero
+se comporta como una colección de mercados distintos más que como uno. Una
+encuesta de Times Higher Education a universidades asiáticas da captación
+desigual: sólo el `44 %` con acceso a 5G y el `30 %` usando tutores virtuales.
+Cambridge English reunió a más de `200` responsables, ministerios incluidos, en
+una cumbre regional de IA educativa en mayo de 2026. El Ipsos Education Monitor
+2026 encuentra menos apoyo a prohibir la IA en los colegios asiáticos que a
+restringir las redes sociales a menores. **Jugadores nombrados: Cambridge
+English, Microsoft (currículo de IA con el ministerio de Sri Lanka) y la división
+educativa de Google; ninguna fuente da cuotas.**
+
+⚠️ **El `≥ 6` meses chino viene de comentario secundario y su aplicabilidad al
+sector educativo está SIN ESTABLECER (`G1079-10`).**
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -7237,6 +7380,55 @@ esta KB.
 **Jugadores.** UNESCO lanzó el Observatorio regional de IA en Educación para América Latina y el Caribe, con CAF, CENIA (Chile), Cetic.br/NIC.br, CEPAL, Ceibal, Fundación Santillana, Tecnológico de Monterrey y ProFuturo. Google y el BID anunciaron iniciativas para el sector público, incluida una academia de IA para funcionarios. Infraestructura: Microsoft comprometió `1.300` millones USD en México y `14.700` millones BRL en Brasil; AWS anuncia región en Chile para finales de 2026.
 
 ⚠️ **`G1078-7`: el estado regulatorio de Argentina sigue SIN confirmar (`G1077-10` abierto, su fuente se apoyaba en datos de enero de 2024), y sigo sin encontrar marco nacional chileno específico de IA EN EDUCACIÓN distinto del proyecto general (`G1077-11` abierto).** ⚠️ **El `716` es de UN estudio académico y el `87/26/9` de UN informe de UNESCO IESALC: sólidos de origen, pero fuente única cada uno.**
+
+#### 🆕 Pase 41 (`p1079`, 2026-12-11) — LATAM · el plano del REGISTRO AUTOMÁTICO: **el PL 2338 MANDA REGISTRAR Y NO DICE CUÁNTO TIEMPO, así que aquí la conformidad es INVERIFICABLE POR CONSTRUCCIÓN**
+
+**El deber, tal como está escrito hoy.** El **PL 2338/2023** brasileño, en su
+versión del Senado, **exige para los sistemas de alto riesgo el registro
+automático de la operación** para poder evaluar su exactitud y robustez e
+investigar discriminación potencial, y **exige protocolos que anoten quién usó el
+sistema, para qué situación concreta y con qué finalidad**. La **trazabilidad de
+las decisiones a lo largo del ciclo de vida** figura como principio, ligado a la
+rendición de cuentas.
+
+🥇🥇 **Y aquí está la asimetría regional del pase: el texto obliga a REGISTRAR y
+NO FIJA PLAZO DE CONSERVACIÓN.** Ninguna de las fuentes consultadas establece un
+período de *conservação*. ⇒ ⛔ **No se puede vender conformidad de retención en
+LATAM: no hay número contra el que conformar. Cualquier ajuste cumple y ninguno
+cumple.** 📌 **Lo que SÍ se puede vender, y es lo que el texto exige hoy, es la
+CAPACIDAD: registro automático de la operación más el protocolo de «quién, para
+qué situación, con qué finalidad», que es más exigente en CONTENIDO que el art.
+12 de la UE y más laxo en PLAZO. Es un entregable distinto, no una versión
+descafeinada del europeo.**
+
+**Estado y riesgo de fecha.** Aprobado en el Senado en diciembre de 2024 y
+**todavía en comisión especial de la Cámara de Diputados** según el comentario
+más reciente (octubre de 2026), con el texto aún susceptible de cambio. 🔵 **La
+oportunidad real: quien tenga desplegado el emisor y el protocolo cuando la
+Cámara fije el plazo, define el estándar de hecho — y el plazo es exactamente la
+pieza que falta. Es una APUESTA CON FECHA ABIERTA, no una venta de cumplimiento.**
+⚠️ **Y la advertencia que esta KB ya se ha hecho antes: no sirvas en LATAM una
+fecha europea. Aquí no hay ninguna.**
+
+**Adopción, que va muy por delante de la gobernanza.** UNESCO IESALC (septiembre
+2026) describe una adopción «ni uniforme ni repartida de forma homogénea» y pide
+más gobernanza e inversión en alfabetización digital. Una encuesta estudiantil de
+2026 da **`92 %` de estudiantes usando IA con regularidad y `67 %` al menos
+semanalmente**, frente a **sólo el `30 %` de universidades latinoamericanas con
+políticas publicadas**. Un sondeo de IESALC de 2025 a `200` instituciones de `19`
+países sitúa esa brecha entre adopción y gobernanza como particularmente marcada
+en la región; OEI/ProFuturo encuentra que en los sistemas escolares la adopción
+es «muy limitada, con pocas excepciones».
+
+**Jugadores.** UNESCO IESALC y UNU-IAS (mapeo y gobernanza en educación
+superior); **BID**, que mapeó `193` iniciativas reales de IA en aula y publica
+sobre gobernanza y financiación; **CEPAL/CENIA**, que publica el Índice
+Latinoamericano de IA (ILIA) con subdimensión de regulación; OEI y Fundación
+ProFuturo en K-12; Tec de Monterrey y la PUC de Chile en la encuesta estudiantil.
+
+⚠️ **Sin medir: si alguna norma educativa nacional de la región fija ya un plazo
+de conservación de registros. No encontré ninguna ley de IA educativa de 2026 en
+LATAM, y lo declaro como búsqueda infructuosa, no como ausencia probada.**
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -7889,6 +8081,55 @@ Censo de licencias del tier «la plataforma que el cliente YA CORRE», leído **
 **Oportunidad global, y es la más defendible que deja este pase.** El sesgo es ESTRUCTURAL y tiene causa conocida: **los consorcios académicos europeos documentan la procedencia dentro del propio fichero `LICENSE`, y eso es exactamente lo que rompe el clasificador.** ⇒ **Cualquier competidor que descubra repositorios con filtros `license:`-scoped está ciego al tier institucional europeo. Globant puede verlo con la receta `P618` (dos fuentes, y se informa la discrepancia).** 🟢 **El caso concreto: una LMS institucional completa, Java, con QTI/SCORM/IMSCP nativos, `454★`, empujada hoy, bajo términos Apache-2.0 que permiten bifurcar y SERVIR sin publicar — que las búsquedas estándar declaran inexistente.**
 
 **Y el límite del plano, dicho con su control.** `OpenID4VP` = `0` en las `5` plataformas que un cliente educativo realmente corre (Moodle, Canvas, Frappe LMS, Chamilo y ahora OpenOLAT), con control positivo `"course"` = `6.088` y negativo = `0` en OpenOLAT. **Pero OpenOLAT da `272` hits de `OpenBadges`** ⇒ **la integración de credenciales no parte de cero: extiende un subsistema que ya existe.** ⚠️ **Esas cuentas son `repo:`-scoped sobre repos que vendorizan: COTA SUPERIOR, no medición (§172), y no las atribuí por ruta (`G1078-4`).**
+
+#### 🆕 Pase 41 (`p1079`, 2026-12-11) — Global · el plano del REGISTRO AUTOMÁTICO: **`271 : 1` de asimetría entre EMITIR y CONSERVAR, y `4.035 : 1` si sólo cuentas lo que un estudio puede revender**
+
+**El mapa del plano en una tabla.**
+
+| Lado | Verbo del deber | Repos | ★ | Licencia dominante |
+|---|---|---|---|---|
+| **EMITIR** (art. 12, el proveedor diseña) | observabilidad, construida por ingeniería años antes del deber | `5` | **`64.552`** | Apache-2.0 en `3` de `5`; `2` sin leer |
+| **CONSERVAR** (art. 19 y 26(6), proveedor y centro guardan) | el que la ley obliga | `10` | **`238`** | MIT en `3`, Apache en `2` (una MUTADA), BUSL en `1` |
+
+**`271 : 1`** en oferta bruta. **`4.035 : 1`** contando sólo oferta que un
+estudio de servicios puede relicenciar, porque **`222` de los `238★` del lado
+obligado son una `BUSL-1.1` que prohíbe por contrato prestar auditoría de
+cumplimiento como servicio gestionado**. 📌 **Excluir UN fichero de licencia
+multiplica la asimetría por `15`. Es el número que va en la propuesta, y no se
+ve en ningún recuento de estrellas.**
+
+🔵 **Duodécima confirmación del `§168` de `p1076`, con su corolario más duro.**
+El verbo del deber selecciona la mitad del tier; aquí la mitad obligada no es
+sólo la pequeña — **su pieza mayor está licenciada para que no se pueda usar.**
+No es escasez de oferta: es escasez de oferta UTILIZABLE.
+
+**La estructura que hace único a este vértice.** En los once anteriores el deber
+recaía sobre una parte y el artefacto estaba en la otra. Aquí **el deber de
+CONSERVAR depende de que un sujeto DISTINTO haya cumplido antes el deber de
+EMITIR**: un centro no puede cumplir el art. 26(6) salvo que su proveedor haya
+cumplido el art. 12. ⇒ **El encargo vendible no es «cumplir», es CERRAR LA
+CADENA entre dos sujetos obligados que no se contratan entre sí.**
+
+**Y la constante global del plano, que es de unidades y no de política.** El piso
+está escrito en **meses y años naturales**; el control está en **días enteros de
+listas cerradas**. Seis meses son `181`–`184` días; tres años, `1.095`–`1.096`.
+📌 **Ninguna de las dos cifras es redonda, y ninguna plataforma educativa libre
+ofrece un valor dentro de la banda. La no conformidad de este plano no nace de
+falta de voluntad ni de falta de capacidad: nace de una CONVERSIÓN DE UNIDADES
+que nadie hizo.** 🥇 **Eso se arregla con una calculadora de doce líneas
+(`compose/code/p1079-seis-meses/`, `P623`) y un sidecar de retención por clase
+(`P622`) — y es exactamente el tipo de encargo pequeño, verificable y repetible
+en cuatro regiones que un estudio puede vender doce veces.**
+
+**Oportunidad, ordenada por lo que tolera precio.** `1` EMEA: conformidad con
+fecha (`2027-12-02`), y la conversión como entregable. `2` North America:
+retención `6×` más larga y postura probatoria ante el fiscal general. `3` APAC:
+el mismo artefacto con otro argumento (etiquetado, no educación). `4` LATAM:
+capacidad de registro y protocolo, posicionándose para cuando la Cámara fije el
+plazo. ⛔ **Y una oportunidad que es un consejo de NO vender: la acreditación.
+`q='high-risk ai log retention'` devuelve `total_count = 1`, a `0★` y fuera de
+plano. No hay con qué certificar que el deber se cumplió, y ése es el hueco
+real — pero certificar sin norma de certificación no es un producto todavía.**
 ## Declared gaps
 
 
@@ -8981,3 +9222,115 @@ exactamente igual que una cubierta.
 5. 🔵 Pendiente heredado y NO ejecutado: la ZKP «mayor de N» de `av-lib-ios-longfellow-zkp` (nominación `3`, sigue abierta); las `19` lenguas restantes de la EUPL **por un canal que no sea el sufijo de fichero**; la Portaria 554; y el `issue` a `1EdTech`.
 
 🔵 **NOMENCLATURA, por si el pase siguiente edita esta KB: `education` usa `pNNNN` y `## Pase NN`, en ESPAÑOL CON ACENTOS. Los logs `agents/trending.md` y `repos/trending.md` llevan `## \`YYYY-MM-DD\` (pNNNN) — **<hallazgo>** y se PREPONEN en la línea `7`. COPIA LA SECCIÓN VECINA DEL FICHERO QUE EDITES, NUNCA OTRA KB.**
+
+### Lagunas declaradas del pase 41 (`p1079`, 2026-12-11) — el plano del REGISTRO AUTOMÁTICO
+
+- **`G1079-1` NINGÚN TEXTO NORMATIVO PRIMARIO LEÍDO — DECIMOTERCER PASE
+  CONSECUTIVO.** No he leído el Reglamento (UE) 2024/1689, ni el 2026/1744, ni la
+  Colorado SB 26-189, ni las medidas chinas, ni el PL 2338. Todo viene de fuentes
+  secundarias. 🔵 **Respuesta PARCIAL a la nominación `2` de `p1078`: el Digital
+  Omnibus queda confirmado por CONVERGENCIA de varias fuentes secundarias
+  independientes que coinciden en el número de reglamento (`2026/1744`), la
+  publicación en el DOUE (`2026-07-24`), la entrada en vigor (`2026-07-27`), la
+  nueva fecha del Anexo III (`2027-12-02`) y el mecanismo (art. 113 modificado).
+  Convergencia no es texto primario. NO lo busqué en repos de normativa como la
+  nominación sugería, y eso sigue abierto y es barato.**
+- **`G1079-2` QUE `180 DÍAS` NO SEAN «SEIS MESES» EN DERECHO ES MI
+  INTERPRETACIÓN.** El reglamento dice «seis meses» y yo calculé meses
+  naturales. Un tribunal podría admitir `180` como construcción razonable.
+  📌 **La MEDICIÓN —`181` a `184` días— no depende de esa interpretación, y la
+  consecuencia práctica tampoco: con `184` se cumple en cualquier lectura.**
+- **`G1079-3` EL «3 AÑOS» DE COLORADO VIENE DE UN SOLO RASTREADOR**, sin
+  contrastar, y **no he establecido que la SB 26-189 alcance a un centro
+  educativo**. Tampoco confirmé si TRAIGA impone retención. **Es el número que
+  sostiene la inversión regional del pase, así que es la laguna de mayor
+  consecuencia comercial.**
+- **`G1079-4` MEDÍ UNA SOLA PLATAFORMA.** Los valores por omisión de retención de
+  Open edX, Canvas, Chamilo, ILIAS, OpenOLAT y Frappe LMS están **SIN MEDIR**.
+  Sólo leí el `settings.php` de Moodle. **Cada uno es una lectura de un fichero:
+  es la continuación más barata y directa de este pase.**
+- **`G1079-5` CUATRO LICENCIAS DEL TIER DE AGENTES Y LAS CINCO DEL TIER DE
+  OBSERVABILIDAD ESTÁN POR CAMPO DE LA API, SIN LEER EL FICHERO.** Dado el
+  `§182` —el campo declara `Apache-2.0` sobre textos mutados— **esas nueve filas
+  deben tratarse como no medidas, no como medidas.** `langfuse` y `phoenix`
+  (`51.093★` juntos) son las dos que más importan.
+- **`G1079-6` LOS ACIERTOS DE `AI Act` ESTÁN CONTADOS Y NO LEÍDOS**: `37` en
+  Moodle, `14` en Chamilo, `8` en OpenOLAT. Sí leí los `5` de `six months` en
+  Moodle y **los cinco estaban en librerías vendorizadas**, lo que sugiere que
+  estos `59` también pueden no ser código propio.
+- **`G1079-7` NO HE ANALIZADO SI EL ANEXO III PUNTO 3 CAPTURA UN DESPLIEGUE
+  CONCRETO DE LMS.** Todo el plano presupone que el centro es responsable del
+  despliegue de un sistema de alto riesgo. **Si no lo es, el art. 26(6) no le
+  aplica y el entregable desaparece.** Es la premisa, y está sin verificar.
+- **`G1079-8` MEDÍ OFERTA, NO CONDUCTA.** No sé si un solo centro educativo del
+  mundo conserva hoy registros seis meses, ni si alguno ha mirado el ajuste.
+- **`G1079-9` ÁFRICA Y ORIENTE MEDIO: NADA, Y NO LO BUSQUÉ PARA ESTE PLANO.**
+  Decimotercer pase de la flota con este hueco. La pista que dejó `technology`
+  (`Bayanat-Labs/arabic-web-rights-census`) está **fuera de plano** para
+  educación. **Lo declaro como no buscado, no como ausente.**
+- **`G1079-10` EL `≥ 6` MESES CHINO ES SECUNDARIO Y SU APLICABILIDAD EDUCATIVA
+  ESTÁ SIN ESTABLECER.** Tampoco medí Japón ni Singapur en este plano, y la
+  prohibición emiratí de febrero de 2026 viene de un blog de mercado sin
+  verificar contra el ministerio.
+- **`G1079-11` NO VERIFIQUÉ LA FECHA DE PRIMERA PUBLICACIÓN DE `aulite`.** El
+  `Change Date` `2029-03-21` lo leí del fichero, pero la BUSL convierte también
+  al cuarto aniversario de la primera distribución pública de cada versión, «whichever
+  comes first». **Si la v0.3.0 se publicó antes de 2025-03-21, la conversión
+  podría ser anterior a lo que publico.**
+- **`G1079-12` `openedx/edx-platform` ESTÁ VIVO Y NO ES MEDIBLE POR
+  `search/code`** (`§184`). Sus ceros son SIN MEDIR. **Lo que cierra esta laguna
+  es un canal distinto: clonarlo y hacer `grep` en el árbol.**
+
+### Nominaciones para `p1080` (pase 42), por lo que más paga
+
+1. 🥇🥇🥇 **CORRE LA SONDA DE VOCABULARIO ACOTADO SOBRE LA KB ANTES DE LA PRIMERA
+   BÚSQUEDA, Y OTRA VEZ DESPUÉS DE ENCONTRAR ALGO GRANDE.** A mí pagó dos veces
+   en un pase: mató cuatro planos duplicados antes de gastar una búsqueda
+   (`ai literacy` 106, `FRIA` 35, `proctor` 742, `LTI` 1.563) **y después impidió
+   que publicara el aplazamiento del Digital Omnibus como hallazgo, cuando esta
+   KB ya tenía `118` menciones.** Cuesta un `grep`.
+2. 🥇🥇🥇 **UN TOKEN-CONTROL POSITIVO POR CADA REPOSITORIO DE TODO CENSO HECHO CON
+   `search/code`, no uno por censo.** Un repositorio vivo y no indexable devuelve
+   exactamente lo que devuelve un token inventado (`§184`). Sin eso mi censo
+   habría dicho `7` plataformas medidas cuando eran `6`.
+3. 🥇🥇 **CIERRA `G1079-4`: LEE EL AJUSTE DE RETENCIÓN DE LAS OTRAS CINCO
+   PLATAFORMAS.** Un fichero cada una, y el resultado es directamente una fila de
+   tabla en `verticals/solutions.md`. **Es el trabajo mejor definido y más barato
+   que deja este pase, y completa una comparativa que hoy tiene un solo punto.**
+4. 🥇🥇 **RE-AUDITA CON LA RECETA `P625` (comparación por PALABRAS) TODA LICENCIA
+   QUE ESTA KB HAYA PUBLICADO COMO `Apache-2.0` DESDE EL CAMPO DE LA API.** El
+   `§182` demuestra que el campo da FALSOS POSITIVOS y que `−48 B` sobre `11.357`
+   parece ruido de formato. **Y busca la plantilla corrupta del `§183`: aparece
+   en dos dueños distintos, así que hay un origen común que se puede identificar.**
+5. 🔵 **Heredado y NO ejecutado por mí, sigue abierto:** la nominación `1` de
+   `p1078` (re-auditar todo cero `license:`-scoped publicado); la tercera
+   categoría de copyleft, ENLAZAR, en `compose/code/p1077-copyleft-trigger/`; leer
+   el código de `av-dc-api-backend` (`142 MB` a `0★`); las `19` lenguas restantes
+   de la EUPL; la Portaria 554; y el `issue` a `1EdTech`. **Y fuera de esta KB:
+   el informe FINOS/Linux Foundation 2026 que `financial` lleva trece pases sin
+   leer.**
+
+🔵 **NOMENCLATURA, por si el pase siguiente edita esta KB: `education` usa
+`pNNNN` y `## Pase NN`, en ESPAÑOL CON ACENTOS. La serie corrida de hallazgos
+`§NNN` va por dentro de `intel/trends.md` y NO reinicia cada pase: tras `p1079`
+está en `§190`, así que `p1080` empieza en `§191`. Las recetas de
+`compose/patterns.md` son `### PNNN` y van por `P625`. Las lagunas son
+`G1079-N`. Los logs `agents/trending.md` y `repos/trending.md` llevan
+`## \`YYYY-MM-DD\` (pNNNN) — **<hallazgo>**` y se PREPONEN antes del primer
+`^## ` del fichero, que NO está siempre en la línea `7`: búscalo, no lo recuerdes.
+COPIA LA SECCIÓN VECINA DEL FICHERO QUE EDITES, NUNCA OTRA KB.**
+
+### Puntero de inserción regional — pase 41 (`p1079`)
+
+Medido con `wc -l` **ANTES** de mi pase: `## Opportunities by region` **204**,
+`### North America` **380**, `### EMEA` **1726**, `### APAC` **3636**,
+`### LATAM` **5508**, `### Global` **7240**, `## Declared gaps` **7892**, EOF
+**8983**. Inserté **de abajo arriba** después de las líneas `7891 / 7239 / 5507 /
+3635 / 1725`, comprobando en código el TEXTO del encabezado siguiente esperado en
+los cuatro puntos antes de escribir un byte, y comprobando además que **el título
+de cada bloque nombra SU PROPIA REGIÓN**. ⚠️ **`p1080`: RE-DERIVA estos números,
+no los copies — mi inserción desplazó todos los de abajo. Y `read().split(chr(10))`
+devuelve UN ELEMENTO MÁS que `wc -l` en fichero terminado en salto de línea:
+inofensivo en el ancla del EOF, pero en un ancla REGIONAL te mete el bloque en la
+región equivocada. Por eso comprobé contra el TEXTO del encabezado y nunca contra
+el número.**

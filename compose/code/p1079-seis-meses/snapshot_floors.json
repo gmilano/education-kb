@@ -1,0 +1,31 @@
+{
+  "_comment": "SNAPSHOT PINNED p1079 (2026-12-11). Retention floors as this pass read them from SECONDARY sources; none is a primary normative text (see gap G1079-1). Each entry records the unit the LAW uses, not days, because the conversion is the whole point of this script.",
+  "EMEA": {
+    "instrument": "Reglamento (UE) 2024/1689 art. 26(6) (responsable del despliegue) y art. 19(1) (proveedor)",
+    "floor": {"calendar_months": 6},
+    "applies_from": "2027-12-02",
+    "applies_from_source": "Reglamento (UE) 2026/1744 (Digital Omnibus on AI), en vigor 2026-07-27, aplaza el Anexo III de 2026-08-02 a 2027-12-02",
+    "trigger": "ser responsable del despliegue de un sistema de alto riesgo del Anexo III punto 3 (educacion)"
+  },
+  "North America": {
+    "instrument": "Colorado SB 26-189 (deroga y sustituye la SB 24-205), firmada 2026-05-14",
+    "floor": {"calendar_years": 3},
+    "applies_from": "2027-01-01",
+    "trigger": "uso de IA para ayudar a tomar decisiones consecuentes sobre personas",
+    "also": "FERPA 34 CFR 99.32: el registro de divulgaciones se conserva MIENTRAS se conserve el expediente academico; varias universidades lo clasifican como PERMANENTE. Sin piso federal en dias."
+  },
+  "APAC": {
+    "instrument": "China: reglas de etiquetado de IA (art. 9) y AI Safety Governance Framework 3.0 seccion 5.3.6 (NO vinculante)",
+    "floor": {"calendar_months": 6},
+    "applies_from": "ya aplicable",
+    "trigger": "suministrar salida SIN etiquetar a peticion del usuario; el marco 3.0 recomienda registros de sistema y de actividad",
+    "note": "MISMO NUMERO que la UE, DISPARADOR DISTINTO: contenido/etiquetado, no decision educativa de alto riesgo"
+  },
+  "LATAM": {
+    "instrument": "Brasil PL 2338/2023 (aprobado en el Senado 12-2024, en comision especial de la Camara a 10-2026)",
+    "floor": null,
+    "applies_from": null,
+    "trigger": "sistemas de alto riesgo: exige registro automatico de la operacion y traza de las decisiones",
+    "note": "MANDA REGISTRAR Y NO DICE CUANTO TIEMPO. El piso esta SIN FIJAR."
+  }
+}
