@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # Vertical solutions — education
@@ -1999,3 +1999,84 @@ el techo del RGPD**. ⛔ **De las `12` opciones de la escalera, sólo `2` (`365`
 contó para el piso, pero por una razón más: no basta que sean `≥ 184`, hace falta
 que **no sean infinitas**. 🔵 **Y la opción que un administrador LEE como «seis
 meses», `180 d`, sigue siendo ilícita por el piso.**
+
+## El plano de la CUOTA DE PLATAFORMA desde la pregunta que hace el cliente: **«¿cuál es MI plataforma, y puede conservar los registros seis meses?» — en `13` de `15` la respuesta es NO POR CONFIGURACIÓN, y en `9` es NO EXISTE EL AJUSTE** — añadido `p1081`
+
+**La pregunta real del cliente** no es «¿qué LMS es mejor?». Es: **«corro esto
+desde 2014; ¿me sirve para el art. 26(6) o tengo que construir algo?»**. El
+censo de `15` responde eso, plataforma a plataforma, con la evidencia por bytes
+detrás de cada fila.
+
+### El censo completo, ordenado por lo que el cliente puede hacer mañana
+
+| Plataforma | Repo | Licencia medida | ¿Cumple el art. 26(6) por configuración? | Qué tiene que hacer el estudio |
+|---|---|---|---|---|
+| **Moodle** | `moodle/moodle` | `GPL-3.0` | **Configurable, pero la escalera es CERRADA** | la escalera no tiene valor en `181`–`184`; hay que subir a `365 d` y justificar el exceso ante el art. 5(1)(e) RGPD |
+| **Frappe framework** | `frappe/frappe` | `MIT`, `1.118 B` | **SÍ, campo libre en DÍAS** | poner **`≥ 184`**, nunca `180`; omisión `30 d` |
+| OpenOLAT | `OpenOLAT/OpenOLAT` | `Apache-2.0` | **No** — audit log de la API REST | capa externa |
+| Canvas | `instructure/canvas-lms` | `AGPL-3.0` | **No** — `6` clases auditor | capa externa |
+| Chamilo | `chamilo/chamilo-lms` | `GPL-3.0` | **No** — papelera de reciclaje | capa externa |
+| **Gibbon** | `GibbonEdu/core` | `GPL-3.0`, `35.121 B` | **No** — y por una razón nueva | ver abajo: el control es una **FECHA**, no un plazo |
+| ILIAS | `ILIAS-eLearning/ILIAS` | `GPL-3.0` | **No existe el ajuste** | capa externa |
+| Open edX | `openedx/edx-platform` | `AGPL-3.0` | **No existe el ajuste** | capa externa |
+| Sakai | `sakaiproject/sakai` | `ECL-2.0` | **No existe el ajuste** | capa externa |
+| Frappe LMS | `frappe/lms` | `AGPL-3.0`, `license.txt` | **No existe el ajuste** | **el framework sí lo tiene; la app no** |
+| OpenEduCat | `openeducat/openeducat_erp` | `LGPL-3.0` ⚠️ incompleta | **No existe el ajuste** | capa externa **+ revisar la licencia** |
+| Claroline | `claroline/Claroline` | `AGPL-3.0`, `34.616 B` | **No existe el ajuste** | capa externa |
+| RosarioSIS | `francoisjacquet/rosariosis` | `GPL-2.0`, `15.214 B` | **No existe el ajuste** | capa externa |
+| openSIS-Classic | `OS4ED/openSIS-Classic` | **sin licencia en el árbol** | **No existe el ajuste** | capa externa **+ pedir la licencia por escrito** |
+| Fedena | `projectfedena/fedena` | **sin licencia en el árbol** | **No existe el ajuste** | capa externa **+ pedir la licencia por escrito** |
+
+### 🥇 Gibbon: el único control del censo que es una FECHA y no un PLAZO
+
+`modules/System Admin/dataRetention.php` + `src/Domain/System/DataRetentionGateway.php`
++ `dataRetentionProcess.php` + un test de aceptación. **Es un control de
+retención real y bien construido**, pero leído por dentro:
+
+> `Cutoff Date` — *«Include users with an end date preceding this date. Last
+> login is used as a fallback.»*
+
+⇒ 🔴 **Tres desajustes contra el art. 26(6), y los tres importan:**
+1. **Es una FECHA DE CORTE, no un plazo.** El deber dice «conservar al menos seis
+   meses»; esto pide «borra lo anterior a tal día». **No hay ningún campo donde
+   escribir `184`.** Un administrador diligente que lo ejecute cada trimestre
+   puede borrar registros de `2` meses de antigüedad sin violar ningún ajuste.
+2. **El sujeto son USUARIOS, no el registro de actividad del art. 12.** El
+   ámbito lo fija `dataRetentionDomains`: datos personales.
+3. **El verbo es BORRAR.** Es una herramienta de supresión RGPD, es decir el
+   deber CONTRARIO al del art. 26(6).
+
+📌 **Y es el caso más instructivo del censo para una propuesta: la plataforma que
+PARECE tenerlo resuelto —tiene un módulo llamado literalmente «Data Retention»—
+es la que puede llevar al cliente a un incumplimiento con más confianza.** 🥇 **Un
+grep por el nombre del módulo da un falso positivo de conformidad. Hay que leer
+el campo.**
+
+### 🥇🥇 La pregunta de licencia que el cliente no sabe que está haciendo
+
+**`frappe/frappe` es MIT y `frappe/lms` es AGPL-3.0.** El cliente dice «corro
+Frappe». **Son dos respuestas opuestas:**
+
+- Si el estudio extiende el **framework** (MIT) → puede entregar propietario.
+- Si toca la **app LMS** (AGPL-3.0) → copyleft de red, y servirla por HTTP ya
+  dispara la obligación.
+
+⇒ 📌 **Antes de prometer un entregable propietario sobre «Frappe», hay que
+preguntar QUÉ Frappe.** Y lo mismo, en otra dirección, con `openSIS` y `Fedena`:
+**sin fichero de licencia en el árbol no hay concesión que invocar**, así que lo
+que el estudio necesita no es un análisis, es **una licencia por escrito del
+titular**. 🔵 **Eso es trabajo de contrato, no de ingeniería, y conviene
+descubrirlo en la semana 1 y no en la 9.**
+
+### Lo que esto significa para un compromiso, por tipo de cliente
+
+- **Cliente con Moodle** (el caso más común en EMEA y LATAM): tiene el control,
+  **no tiene el valor**. Trabajo pequeño y bien definido: subir a `365 d` y
+  documentar la minimización. **No vender un proyecto; vender un informe.**
+- **Cliente con Open edX, ILIAS, Sakai, Claroline, RosarioSIS, openSIS, Fedena u
+  OpenEduCat** (`9` de `15`): **no hay ajuste que poner.** La capa externa de
+  `P630` es la única vía, y las licencias copyleft de la mayoría obligan a que
+  viva **fuera** del proceso de la plataforma.
+- **Cliente con Gibbon o Canvas**: tiene algo que se llama como el deber y no lo
+  cumple. **El entregable más valioso es la lista de lo que su control NO
+  cubre.**

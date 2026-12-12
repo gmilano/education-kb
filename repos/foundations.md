@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # Foundational repos — education
@@ -3204,3 +3204,92 @@ de actividad GENERAL.** Las otras tres lo tienen sobre una clase estrecha:
   números del mismo esquema (`maximum_inactive_time_to_consider` `15`,
   `max_time_spent_per_session_threshold` `360`) son **umbrales de medición de
   tiempo, no plazos de conservación** — leídos para no contarlos mal.
+
+## El sustrato de la CUOTA DE PLATAFORMA: **la AGPL-3 canónica queda fijada por DOS dueños independientes en `34.520 B`, y con esa constante en la mano `claroline` deja de ser «sin licencia determinable» y pasa a ser AGPL-3 con `3` bytes de `https`** — añadido `p1081`
+
+**Por qué este sustrato no es el del cumplimiento.** El `§201` mide que `13` de
+`15` plataformas no pueden satisfacer el art. 26(6) por configuración. Así que el
+sustrato que el estudio necesita **no está dentro de la plataforma**: está en la
+capa de retención externa y en las constantes de licencia que deciden si esa capa
+puede vivir en un entregable propietario.
+
+### Constantes de licencia fijadas por bytes en este pase
+
+Todas leídas de `raw.githubusercontent.com` sobre la **rama por omisión real**.
+🔴 **Ninguna de las siete plataformas nuevas está en `main`** (`19.0`, `15.0`,
+`mobile`, `master`, `v31.0.00`, `master`, `develop`): pedir `/main/LICENSE`
+habría dado `404` siete veces y se habría registrado como «sin licencia».
+
+| Licencia | Bytes | `sha256₁₂` | Fijada en | Confirmaciones independientes |
+|---|---|---|---|---|
+| **AGPL-3.0 canónica** | `34.520` | `57c8ff33c9c0` | `mastodon/mastodon`, `nextcloud/server` | **`2` dueños distintos, mismo hash** |
+| **GPL-3.0 canónica** | `35.121` | `93178a43d6d3` | `GibbonEdu/core` | 1 |
+| **GPL-2.0 canónica** | `15.214` | `d954e14e5c75` | `francoisjacquet/rosariosis` | 1 |
+| **Apache-2.0 canónica** | `11.357` | `c71d239df917` | `traceloop/openllmetry` (`p1080`) | reproducida en `p1081` |
+| **MIT de Frappe** | `1.118` | `bc6001a54ffc` | `frappe/frappe` | titular `Frappe Technologies Pvt. Ltd.`, `2016-2021` |
+| **LGPL-3.0 de OpenEduCat** | `8.241` | `528f84036800` | `openeducat/openeducat_erp` | ⚠️ **INCOMPLETA, ver abajo** |
+
+### 🥇 `claroline/Claroline` deja de ser un cero del filtro: es AGPL-3.0
+
+Con la constante AGPL-3 en la mano, el fichero de Claroline (`34.616 B`) se
+descompone: **`93 B` de título propio** (`Claroline Connect License` +
+`Copyright (c) 2013 Claroline Consortium`) y **`34.523 B` de cuerpo**. Las `3`
+bytes que separan ese cuerpo de la canónica, aisladas con `difflib` **antes de
+acusar a nadie** (regla de `travel`): **tres `http:` → `https:`**
+(`fsf.org`, `gnu.org` ×2) y **un reajuste de línea de las palabras ` by`**.
+**Cambio semántico: CERO.**
+
+⇒ 📌 **Esto continúa la nominación 1 de `p1078` (re-auditar todo cero
+`license:`-scoped publicado): `350★` que esta KB podía estar contando como «sin
+licencia determinable» son AGPL-3.0 perfectamente legible.** 🔴 **Y la
+consecuencia para el estudio es la contraria a una buena noticia: AGPL-3.0 es
+copyleft de red. Saber que es AGPL es peor que no saberlo, y es lo correcto.**
+
+### 🥇🥇 `openeducat/openeducat_erp` — el fichero de licencia se autodesmiente
+
+`919★`, ERP educativo, y su `LICENSE` dice en su línea 4:
+
+> `OpenEduCat is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3`
+> `(LGPLv3), as included below. Since the LGPL is a set of additional`
+> `permissions on top of the GPL, the text of the GPL is included at the`
+> `bottom as well.`
+
+**No lo está.** Medido: `8.241 B`, `178` líneas, **`0`** apariciones de
+`TERMS AND CONDITIONS`, **`0`** de `How to Apply These Terms`, y el fichero
+termina a media LGPL («…for the Library.»). **La GPL-3 canónica, fijada en este
+mismo pase, son `35.121 B`: no cabe en `8.241 B`.**
+
+⇒ 🔴 **La LGPL-3 es, por su propio texto, un conjunto de permisos adicionales
+SOBRE la GPL-3. El fichero la incorpora por referencia y la omite.** 📌 **Sexta
+causa de `NOASSERTION` catalogada por esta KB, y la PRIMERA en que el clasificador
+de GitHub tiene razón: la concesión es genuinamente incompleta.** ⚠️ **No soy
+abogado y no digo que la licencia sea inválida; digo que el documento que la
+concede está incompleto y que eso es un riesgo que se mide en una llamada.**
+
+### Ausencias REALES, distinguidas de los falsos ceros
+
+| Repo | ★ | API | Fichero | Veredicto |
+|---|---|---|---|---|
+| `OS4ED/openSIS-Classic` | `355` | `null` | **ninguno de `7` nombres** | **ausencia real** |
+| `projectfedena/fedena` | `547` | `null` | **ninguno de `7` nombres** | **ausencia real** |
+
+⇒ **`902★` de SIS sin licencia alguna en el árbol.** 🥇 **Y el contraste es el
+hallazgo: `null` en la API resultó ser ausencia real en `2` de `2`, mientras
+`NOASSERTION` resultó ser licencia legible en `1` de `2` y concesión incompleta en
+el otro.** 📌 **`null` y `NOASSERTION` NO son el mismo síntoma y esta KB los venía
+metiendo en el mismo cubo. `null` = no hay fichero. `NOASSERTION` = hay fichero y
+el detector no lo nombra, por razones opuestas entre sí.**
+
+⚠️ **Añádanse a la lista de nombres a sondear `license.txt` EN MINÚSCULA**
+(`frappe/lms` la tiene ahí, `33.893 B` / `db1a87ba81e8`) **y `mit.LICENSE`**
+(`technology`, `p·pase 37`). Van ya `7` nombres y los `7` han hecho falta.
+
+### 🔴 Defecto de instrumento nuevo, y es de los caros
+
+**`curl -sS` sin `-f` escribe el cuerpo del `404` en el fichero de salida.** Una
+de mis llamadas registró así una «licencia de `14 B`» cuyo contenido literal era
+`404: Not Found`. **Las lecturas buenas de este pase se salvaron porque iban
+cerradas con `-w '%{http_code}'` y comparaban contra `200`.** 📌 **Nunca deducir
+que un fichero existe de que `curl` haya dejado bytes: comprobar el código HTTP.
+Un `404` de `14 B` es indistinguible de una licencia corta si sólo se mira
+`wc -c`.**

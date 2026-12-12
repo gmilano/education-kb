@@ -1,8 +1,49 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
+
+## `2026-12-12` (p1081) — **🥇🥇🥇 EL MISMO DETECTOR DE LICENCIAS COMETE LOS DOS ERRORES OPUESTOS, MEDIDOS EN EL MISMO PASE. `claroline/Claroline` es AGPL-3 con `3` bytes de diferencia (`http:`→`https:`) y un título propio de `93 B`: la API dice **`NOASSERTION`**. `HKUDS/DeepTutor` (`66.951★`) lleva **`4` mutaciones**, `3` dentro del texto normativo —incluida `excluding those notices` → `excluding any notices` en la cláusula `§4(d)` del NOTICE— y la API dice **`Apache-2.0` limpio**. Falso negativo sobre un texto idéntico; falso positivo sobre un texto mutado. `license.spdx_id` detecta NOMBRE DE FICHERO Y FORMATO, no licencia.**
+
+🥇🥇 **Y LA MUTACIÓN SE PROPAGA, CON MECANISMO MEDIDO.** El apéndice de DeepTutor
+sustituye la instrucción canónica de Apache por texto de otro proyecto: «Please
+also get an **"Alarm or alarm"** copyright header… (*Alarm is the umbrella
+trademark for a collection of Open Source projects*)». Buscada la frase exacta,
+aparecen **`3`** ficheros, y **los `3` son copias de la licencia de DeepTutor
+vendorizadas en manifiestos de terceros**:
+
+| Repo tercero | Ruta | Bytes / `sha256₁₂` | ¿Idéntico al upstream? |
+|---|---|---|---|
+| `skillcoco/skillcoco` | `licenses/APACHE-2.0-DeepTutor.txt` | `11.408 B` / `cd2f54e1e506` | **SÍ, byte a byte** |
+| `nimiplatform/nimi` | `apps/web/public/demo/third-party-licenses/deeptutor.txt` | `11.408 B` / `cd2f54e1e506` | **SÍ, byte a byte** |
+| `onionviolet/itembank` | `prototypes/competition/LICENSE-DeepTutor.txt` | `11.409 B` / `4c2cfb3435b5` | casi (`+1 B`) |
+
+⇒ 📌 **El vector de propagación son los MANIFIESTOS DE LICENCIAS DE TERCEROS —
+exactamente los ficheros que lee un auditor.** El texto mutado viaja intacto
+porque nadie compara bytes al vendorizar. ⚠️ **No cierra `G1080-7`**: la mutación
+de `p1080` era una SUPRESIÓN en `§6 Trademarks`, y ésta son inserciones de
+artículo más un sinónimo —la huella de un texto **re-escrito**, no de un
+`find-and-replace`—. **Pero el mecanismo de difusión sí queda medido.**
+
+🔴 **DEFECTO DE INSTRUMENTO, y es nuevo: el cualificador `path:LICENSE` NO
+encuentra `LICENSE-DeepTutor.txt`.** La frase exacta sola devuelve **`3`**; la
+misma frase con `path:LICENSE` devuelve **`0`**. ⇒ **`path:LICENSE` no es un
+prefijo: descarta `LICENSE-*.txt` y las variantes en minúscula.** 📌 **Un censo de
+licencias construido con `path:LICENSE` se deja fuera justo las copias
+vendorizadas.** ⚠️ **Y la frase devuelve `3` copias pero NO el `LICENSE` de
+DeepTutor mismo** — sexta sospecha de cero falso a nivel de repositorio
+(`§194`, `p1080`); **no lo publico como medido** (`G1081-10`).
+
+🟢 **EL TIER: `7` agentes, `7` con licencia leída por bytes del árbol, `7` vivos
+por `ls-remote`, `6` MIT + `1` Apache-2.0.** Y por primera vez en la flota
+**`7/7` pasan LAS DOS comprobaciones**: la concesión y la atribución. Las `6` MIT
+van de `1.063` a `1.072 B` y difieren **sólo** en su línea de copyright, con
+titular nombrado **y año** (`2026`) en las seis. Contra `T37-1b` de `technology`,
+donde `3/3` pasaban la concesión y `0/3` la atribución.
+
+⚠️ **`2` de las `7` filas tienen `0★`** y lo digo en la tabla: están verificadas,
+no traccionadas. **`7` filas reales valen más que `12` con relleno.**
 
 ## `2026-12-11` (p1080) — **🥇🥇🥇 `G1079-5` CERRADO, Y SU PREMISA ERA DEL REVÉS: las dos piezas mayores del tier de observabilidad —`51.125★` juntas— NO SON PERMISIVAS. `Arize-ai/phoenix` es **Elastic License 2.0** y prohíbe literalmente «provide the software to third parties as a hosted or managed service»; `langfuse/langfuse` es **MIT con exclusión POR DIRECTORIO** (`ee/`, `web/src/ee/`, `worker/src/ee/`, `packages/shared/src/server/ee/`) bajo copyright de **ClickHouse, Inc.** 🔴 **Y el campo de la API NO mintió: dice `NOASSERTION` en las dos. `G1079-5` temía un FALSO POSITIVO y el riesgo real era el contrario — un `NOASSERTION` leído como «desconocido, probablemente bien».**
 

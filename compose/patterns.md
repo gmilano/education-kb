@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # Compose patterns — education
@@ -7550,3 +7550,224 @@ aciertos míos; son para el pase 43+. Falséalas.**
   planos duplicados (`FERPA` 194, `LGPD` 80, `retention` 144); después confirmó
   que el plano era nuevo (`auditor_partitions_keep_months` `0`,
   `recycle_bin_retention_hours` `0`, `restapi.auditlog.retention` `0`).
+
+## Pase 43 (`p1081`, 2026-12-12) — recetas de la CUOTA DE PLATAFORMA: la puerta del censo, el reconciliador de licencias por bytes y el detector de falsos positivos de conformidad
+
+### `P629` — Puerta del censo de plataforma, EJECUTABLE y con las `15` dentro
+
+**Qué resuelve.** Dada la plataforma que el cliente YA CORRE, responde en una
+llamada: (a) ¿es satisfacible el art. 26(6) **por configuración**? (b) si no,
+**por qué no** —no existe el ajuste, o existe y su ámbito no es el art. 12—, y
+(c) si existe, **qué valor hay que poner** respetando el `§192`.
+
+**Dónde está.** `compose/code/p1081-platform-census/`
+(`p1081_census.py` **7.048 B** / `sha256₁₂ 2ea127385d72`, más
+`p1081_census_test.py` **5.088 B** / `c7fe2d1ceda6`). Sin red, sin credenciales,
+sólo biblioteca estándar. **El censo de `15` va fijado en el módulo con la
+evidencia por bytes de cada fila.**
+
+**Cómo se ejecuta y qué dio.**
+
+```
+cd compose/code/p1081-platform-census && python3 -I p1081_census_test.py
+==== PASS=53  FAIL=0 ====
+```
+
+⚠️ **`python3 -I` quita el directorio del script de `sys.path`**, así que el test
+hace `sys.path.insert(0, dirname(abspath(__file__)))` — igual que
+`p1080_retention_gate_test.py`.
+
+**Los `12` controles negativos, cada uno con su diagnóstico propio:**
+
+| Mutación inyectada | Excepción esperada |
+|---|---|
+| ajuste en `semanas` / en `horas` (×2) | `UnitError` |
+| plataforma fuera del censo (`Blackboard`, `Moodle Workplace`) | `ScopeError` |
+| licencia de un repo no medido en este pase (`moodle/moodle`) | `LicenceError` |
+| derivas del vocabulario cerrado de región (×7: `Latam`, `Brazil`, `Europe`, `latam`, `LatAm`, `Brasil`, `Iberia`) | `VocabError` |
+
+🟢 **Y el arnés se probó CONTRA SÍ MISMO, porque un test que nunca falla no es un
+test.** Tres mutaciones inyectadas en el módulo:
+
+| Mutación en el módulo | Resultado |
+|---|---|
+| `FLOOR_SAFE_DAYS` `184` → `180` (**el error que el pase existe para impedir**) | `PASS=48 FAIL=5` |
+| declarar que Gibbon tiene control `general` | **aborta** con `UnitError: unidad no soportada: None` |
+| borrar `Fedena` del censo | **aborta** con `ScopeError: plataforma fuera del censo` |
+
+Restaurado y re-ejecutado: **`PASS=53 FAIL=0`**, módulo byte-idéntico
+(`7.048 B` / `2ea127385d72`).
+
+🔴 **Y LA LECCIÓN DE MÉTODO DEL PASE SALIÓ DE AQUÍ.** Mi **primer** intento de la
+tercera mutación dio `PASS=53 FAIL=0` y estuve a punto de publicar «el arnés no
+detecta una plataforma borrada». **Era falso: mi `sed` llevaba `12` espacios de
+indentación y el fichero tiene `11`, así que la mutación NUNCA SE APLICÓ.**
+Comprobado con `grep -c '"Fedena"'` y repetido con `re.sub`, el arnés **sí**
+aborta. 📌 **Una mutación que no se aplica es indistinguible de un arnés que no le
+importa. Verifica que la mutación entró ANTES de interpretar el resultado** —y
+sigue valiendo la regla de `technology`: **cuando el test y la medición real
+discrepan, sospecha primero del banco de pruebas.**
+
+### `P630` — La CAPA DE RETENCIÓN EXTERNA, ahora con las `9` plataformas donde es la ÚNICA vía
+
+**Para quién.** Los `9` clientes del censo sin ajuste alguno: **ILIAS**,
+**Open edX**, **Sakai**, **Frappe LMS**, **OpenEduCat**, **Claroline**,
+**RosarioSIS**, **openSIS-Classic**, **Fedena**. **No es una mejora: es la única
+vía, porque no hay ajuste que poner.** Extiende `P627` de `4` a `9` plataformas.
+
+**Por qué fuera de la plataforma y no un parche.** ILIAS (`GPL-3.0`), Open edX y
+Claroline (`AGPL-3.0`), RosarioSIS (`GPL-2.0`), OpenEduCat (`LGPL-3.0`), Sakai
+(`ECL-2.0`): parchear el proceso arrastra la obligación copyleft al código del
+estudio. 📌 **Se mantiene la frontera de `P497` Etapa 3: la capa vive FUERA del
+proceso de la LMS y se integra por LTI/REST.** 🔴 **Y en `openSIS-Classic` y
+`Fedena` hay una razón adicional y más grave: NO HAY FICHERO DE LICENCIA en el
+árbol (`7` nombres sondeados), así que no hay concesión que invocar para
+derivar nada.** ⇒ **En esas dos, el paso 0 no es técnico: es pedir licencia por
+escrito al titular.**
+
+**Cómo se cablea, con las piezas que este pase verificó por bytes:**
+
+1. **Captación** — `traceloop/openllmetry` (`Apache-2.0` canónica,
+   `11.357 B` / `c71d239df917`, **constante reproducida en este pase**) emite la
+   traza del sistema de IA por OpenTelemetry. **No se instrumenta la LMS**: se
+   instrumenta el servicio de IA que el estudio sí posee.
+2. **Persistencia con plazo** — almacén propio del estudio, **plazo en MESES**
+   por el `§192`. Si ha de ir en días, **`≥ 184`**, nunca `180`.
+3. **Puerta** — `P629` como prueba de regresión en CI: una configuración que baje
+   del piso **rompe la build**.
+4. **Agente encima** — del tier verificado en `agents/top.md`: `OpenMAIC`
+   (`MIT`, `46.902★`) si el encargo es aula multiagente, `lms-front` (`MIT`,
+   `52★`) si hace falta el LTI/MCP ya hecho, `ai-tutor-agent` (`MIT`) si lo que
+   se quiere es la rúbrica. 🔵 **Los tres son MIT con titular y año, así que el
+   entregable del estudio puede ser propietario — al contrario que la plataforma
+   de debajo.**
+
+### `P631` — DETECTOR DE FALSOS POSITIVOS DE CONFORMIDAD (el caso Gibbon)
+
+**Qué resuelve.** Impide el error más caro que este pase encontró: **concluir que
+una plataforma cumple porque tiene un módulo con el nombre del deber.**
+
+**El caso que lo motiva.** `GibbonEdu/core` tiene
+`modules/System Admin/dataRetention.php`, una clase `DataRetentionGateway`, un
+proceso y un test de aceptación. **Un `grep` por «retention» da verde.** Leído el
+campo: es un **`Cutoff Date`** —«*Include users with an end date preceding this
+date*»— sobre **datos personales de usuarios**, con el verbo **BORRAR**. ⇒ **Tres
+desajustes contra el art. 26(6): es una FECHA y no un plazo, el sujeto son
+USUARIOS y no el registro del art. 12, y el verbo es el CONTRARIO al del deber.**
+
+**El procedimiento, tres preguntas en este orden, y las tres contra el árbol:**
+
+1. **¿UNIDAD?** ¿Hay un campo donde escribir un número de días o meses? Si lo que
+   hay es una **fecha**, el deber no es expresable. *(Gibbon: falla aquí.)*
+2. **¿ÁMBITO?** ¿El objeto es el registro de actividad automático, o una clase
+   estrecha? *(Canvas: `6` clases auditor. Chamilo: papelera. OpenOLAT: audit log
+   de la API REST. Las tres fallan aquí.)*
+3. **¿VERBO?** ¿Conservar, o suprimir? Un control RGPD de borrado es el deber
+   **contrario**. *(Gibbon falla también aquí.)*
+
+🥇 **Y el entregable comercial sale de la receta, no al revés: el cliente no paga
+por «cumplir» —`syft` emite un SBOM gratis y Moodle ya tiene un desplegable—.
+PAGA POR LA LISTA DE LO QUE SU CONTROL NO CUBRE.** Ninguna de las `15`
+plataformas la produce. **`P631` la produce, y en `6` de `15` casos
+—los `4` de clase estrecha más los `2` configurables en la unidad equivocada— esa
+lista es lo único que separa al cliente de un incumplimiento con cara de verde.**
+
+## Predicciones del pase 43, puntuadas contra el sobre sellado
+
+**Sobre:** `compose/predicciones_p1081.md`, **`3.774 B` / `sha256₁₂ 59d272cae22b`**,
+sellado **antes** de la primera `WebSearch` y de la primera llamada a
+`search/repositories`. **Resultado: `5` ACIERTOS · `1` PARCIAL · `2` FALLOS.**
+
+- ✅ **`P1081-1` ACIERTA.** Predijo `> 2x` de dispersión en la cuota: medido
+  **`2,76x`** (Moodle en Europa, `25 %` vs `69 %`). **Y el hallazgo supera la
+  predicción: el proxy duro tiene el denominador autoseleccionado al `≈ 24 %`.**
+- ✅ **`P1081-2` ACIERTA.** Predijo `≥ 5` de las `7` nuevas sin ajuste: medidas
+  **`6`**. **Y confirma `P1080-1`** (`≥ 8` de `15`: medidos `9`).
+- ✅ **`P1081-3` ACIERTA `3` de `3`** (predijo `≥ 2` de `3`). El defecto del `OR`
+  es del instrumento, no de `moodle/moodle`.
+- ❌ **`P1081-4` FALLA, y falla productivamente.** Predijo `≥ 2 : 1` copyleft;
+  medido **`4,36 : 1` PERMISIVO**. **Pero todo el peso permisivo es un framework
+  de propósito general**, y restringido a plataformas específicas de educación el
+  copyleft gana **totalmente** (`6.060★` vs `0★`). ⇒ 🥇 **El fallo produjo el
+  hallazgo transversal del pase (`§204`): la ley de licencia es una propiedad del
+  CORTE DEL CENSO, no del plano. `technology` dijo «no es una ley de la flota»;
+  esto añade que tampoco es una ley del plano.**
+- ✅ **`P1081-5` ACIERTA, y es la PRIMERA vez en cuatro industrias que la cláusula
+  de inmensurabilidad AGUANTA.** Predijo `≥ 1` cero de `3` términos: salieron
+  **`3` de `3`**. 📌 **`travel` la rompió por contaminación, `technology` por
+  precisión, `retail` por otra vía, y `technology` concluyó «dejad de esperar un
+  cero». El cero vuelve, y la diferencia de FORMA es medible: los tres términos
+  son frases de cumplimiento de varias palabras SIN nombre de producto dentro.**
+  ⇒ **La cláusula no está rota: discrimina por la forma del término.**
+- ⚠️ **`P1081-6` PARCIAL.** La mitad de fuentes primarias **ACIERTA** —cero
+  alcanzables, decimoquinta pasada (`swayam.gov.in` `403`, `stats.moodle.org`
+  `ENOTFOUND`)—. La mitad de «LATAM será la región con menos material medible»
+  **FALLA**: LATAM resultó la región **mejor documentada** del pase (UNESCO
+  IESALC `200` instituciones en `19` países, `92 %`/`67 %` de uso estudiantil,
+  BID con `193` soluciones, CEPAL/ILIA). 📌 **Lo que LATAM no tiene es
+  REGULACIÓN, no evidencia. Dejar de confundir las dos cosas: `p1080` ya midió a
+  Brasil como la jurisdicción más estricta del mundo en otro plano.**
+- ❌ **`P1081-7` FALLA.** Predijo resolver SWAYAM en `≤ 3` llamadas por árbol o
+  cabecera HTTP: el host está **bloqueado** y `search/repositories` tocó el
+  **límite secundario** en esa consulta. **`G1080-5` sigue abierto como
+  `G1081-4`.**
+- ✅ **`P1081-8` ACIERTA por cuarta vez consecutiva.** `4` de `7` licencias
+  discrepan del campo de la API. **Y el hallazgo es que el mismo síntoma tiene
+  causas OPUESTAS:** `null` fue ausencia real en `2` de `2`; `NOASSERTION` fue
+  licencia legible en uno y **concesión genuinamente incompleta** en el otro.
+
+🥇 **La regla se mantiene y ha funcionado por cuarta vez: `≥ 2` predicciones han
+de poder fallar contra algo YA MEDIDO Y PUBLICADO.** Aquí `P1081-2` podía fallar
+contra `P1080-1`, `P1081-3` contra el `§194`, y `P1081-4` contra la constante
+`7.584 : 1` que `technology` publicó. **Las dos que fallaron son las que
+produjeron hallazgo.**
+
+## Anti-patterns añadidos 2026-12-12 (pase 43)
+
+- 🔴 **Buscar `retention` en una KB de educación.** En un SIS significa
+  `'Rolling / Retention Options'` —promoción de matrícula—, cadena **idéntica**
+  en `francoisjacquet/rosariosis` y `OS4ED/openSIS-Classic`, dueños distintos.
+  **Da `> 0`, que es peor que dar `0`:** un cero se investiga, un falso positivo
+  se publica.
+- 🔴 **Deducir que un fichero existe de que `curl` haya dejado bytes.** `curl -sS`
+  sin `-f` escribe el cuerpo del `404` en el fichero de salida; registré así una
+  «licencia de `14 B`» cuyo contenido era `404: Not Found`. **Cerrar siempre con
+  `-w '%{http_code}'` y comparar contra `200`.**
+- 🔴 **Usar `path:LICENSE` para censar licencias.** No es un prefijo: **descarta
+  `LICENSE-DeepTutor.txt` y las variantes en minúscula**. La frase exacta sola da
+  `3`; con `path:LICENSE`, `0` — y lo que se pierde son justo las copias
+  vendorizadas.
+- 🔴 **Pedir `/main/LICENSE`.** **Ninguna** de las `7` plataformas nuevas está en
+  `main` (`19.0`, `15.0`, `mobile`, `master`, `v31.0.00`, `master`, `develop`):
+  habrían sido `7` `404` registrados como «sin licencia».
+- 🔴 **Tratar `null` y `NOASSERTION` como el mismo cubo.** `null` = no hay
+  fichero (ausencia real en `2` de `2`). `NOASSERTION` = hay fichero y el
+  detector no lo nombra, **por razones opuestas entre sí**.
+- 🔴 **Concluir conformidad desde el nombre de un módulo.** `dataRetention.php`
+  en Gibbon da verde a un `grep` y es una fecha de corte de borrado RGPD: la
+  unidad, el ámbito y el **verbo** están los tres mal. **Usar `P631`.**
+- 🔴 **Interpretar el resultado de una mutación sin comprobar que la mutación
+  entró.** Mi `sed` falló por un espacio de indentación y el arnés pareció ciego.
+
+## Method notes añadidas 2026-12-12 (pase 43)
+
+- ✅ **Controles negativos ANTES de registrar un solo número:** dos búsquedas de
+  tonterías = `0`, repositorio inventado correctamente muerto por `ls-remote`.
+- ✅ **Token-control positivo POR REPOSITORIO antes de creer un cero.** Los `7`
+  repos del censo dieron `> 0` (`106`–`2.568`), así que ninguno de mis ceros es
+  un cero falso a nivel de repositorio como el `openedx/edx-platform` de `p1080`.
+- ✅ **`difflib` antes de acusar a nadie** (regla de `travel`): aisló los `3` bytes
+  de Claroline (`http:`→`https:` ×3 + un reajuste de línea) y las `4` mutaciones
+  de DeepTutor, **separando la concesión `§1`–`§9` del apéndice no normativo**.
+  📌 **Separar el hash de la CONCESIÓN del hash del FICHERO: aquí el fichero
+  difería y había que saber si la concesión también. Difería.**
+- ✅ **Constante de licencia confirmada por DOS dueños independientes** antes de
+  publicarla: AGPL-3.0 = `34.520 B` / `57c8ff33c9c0` en `mastodon/mastodon` y
+  `nextcloud/server`.
+- ⚠️ **`search/repositories` tiene límite secundario** y lo toqué: espaciar las
+  consultas `6`–`8 s`. `gh api repos/{owner}/{repo}` sigue en `403` para repos no
+  adjuntos (**18.ª confirmación**); el sustituto sigue siendo
+  `search/repositories -f q='repo:owner/name'`.
+- ⚠️ **`grep -c` sale con código `1` en cero** y un bucle `for` cuyo último
+  `[ ... ]` es falso devuelve `1`: envolver en `{ ...; || true; }` para no leer un
+  fallo donde no lo hay.

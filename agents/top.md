@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # Top AI agents — education
@@ -2936,3 +2936,75 @@ agentes, cinco del de observabilidad). He leído **nueve licencias**, pero no so
 necesariamente las mismas nueve: elegí las dos que la laguna priorizaba más siete
 vecinas del plano. **Las filas concretas que `G1079-5` enumeraba siguen sin
 cotejar una a una** — ver `G1080-6`.
+
+## El tier de agentes de la CUOTA DE PLATAFORMA: **`7` filas reales, las `7` con licencia LEÍDA DEL ÁRBOL byte a byte y `ls-remote` vivo, y el detector de GitHub comete en este tier el error EXACTAMENTE OPUESTO al que comete en el tier de plataformas** — añadido `p1081`
+
+**Qué se buscaba.** Agentes que un estudio pueda poner **encima** de la
+plataforma que el cliente ya corre, dado que el `§201` mide que `13` de `15`
+plataformas no pueden satisfacer el art. 26(6) por configuración: si el deber no
+es satisfacible dentro de la LMS, el agente y su traza viven fuera.
+
+**Cómo se verificó cada fila.** `search/repositories` para ★/licencia/rama por
+omisión/`pushed_at` (`gh api repos/{owner}/{repo}` sigue dando `403` en
+repositorios no adjuntos, **18.ª confirmación**), `git ls-remote` para liveness,
+y **`raw.githubusercontent.com` para los bytes de la licencia**, sondeando
+`7` nombres de fichero (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `license.txt`,
+`COPYING`, `mit.LICENSE`, `LICENCE`) sobre la **rama por omisión real**.
+
+| Agente | Repo | ★ | Licencia (API) | Licencia (bytes del fichero) | Titular | Qué hace |
+|---|---|---|---|---|---|---|
+| DeepTutor | `github.com/HKUDS/DeepTutor` | `66.951` | `Apache-2.0` | `11.408 B` / `cd2f54e1e506` | `Copyright 2025 Data Intelligence Lab, The University of Hong Kong` | Tutoría personalizada permanente; el proyecto educativo más grande del plano |
+| OpenMAIC | `github.com/THU-MAIC/OpenMAIC` | `46.902` | `MIT` | `1.065 B` / `ba2525637432` | `Copyright (c) 2026 THU-MAIC` | Aula multiagente: genera diapositivas, cuestionarios y actividades, con corrección y realimentación |
+| BloomTutor | `github.com/Li-Evan/BloomTutor` | `362` | `MIT` | `1.069 B` / `7d574cf3632e` | `Copyright (c) 2026 Li Zhengping` | Tutor socrático adaptativo; skill de Claude Code **y** app web autoalojable |
+| ai-tutor | `github.com/lynote-ai/ai-tutor` | `209` | `MIT` | `1.063 B` / `7a1aecaf14eb` | `Copyright (c) 2026 Lynote` | Convierte apuntes y PDF en itinerario y cuestionario; **sólo enseña frases que puede citar** |
+| lms-front | `github.com/guillermoscript/lms-front` | `52` | `MIT` | `1.072 B` / `49fe7bbe74ba` | `Copyright (c) 2026 Guillermo Marin` | LMS multiinquilino con tutor por **MCP**; el único del tier que es una LMS entera |
+| ai-tutor-agent | `github.com/vulinh1704/ai-tutor-agent` | `0` | `MIT` | `1.071 B` / `e70d1d08d60a` | `Copyright (c) 2026 Vu Linh Truong` | Arranque FastAPI + LangGraph con pistas socráticas y **corrección por rúbrica** |
+| AI-Teaching-Agent | `github.com/littlecookie0722/AI-Teaching-Agent` | `0` | `MIT` | `1.069 B` / `297c4cba7b33` | `Copyright (c) 2026 littlecookie` | Lado docente: genera prácticas, exámenes y flujos de corrección con DSL y revisión humana |
+
+⚠️ **`2` de las `7` filas tienen `0★`** (`ai-tutor-agent`, `AI-Teaching-Agent`).
+**Van en la tabla porque están verificadas, no porque tengan tracción**: repo
+vivo, licencia leída por bytes, titular con nombre. **No se recomiendan para
+producción; se listan como arranques.** Son `0★`, y decirlo vale más que
+inflar el tier.
+
+### La regla de las dos comprobaciones: `7/7` pasan la concesión, `7/7` pasan la atribución
+
+`technology` (`T37-1b`) midió un tier donde `3/3` pasaban el hash de la
+concesión y `0/3` la atribución. **Aquí pasan las dos**, y es la primera vez en
+la flota: las `6` MIT van de `1.063` a `1.072 B`, **difieren sólo en su línea de
+copyright**, y las `6` nombran a un titular **con año** (`2026`). Ningún
+`purl authors`, ningún colectivo sin año, ninguna plantilla sin rellenar.
+
+### 🥇🥇🥇 El hallazgo del tier: el MISMO detector comete los DOS errores opuestos, medidos en el mismo pase
+
+`HKUDS/DeepTutor` declara `Apache-2.0` y **la API lo da por LIMPIO**. Medido
+contra la constante Apache-2.0 que `p1080` fijó
+(`traceloop/openllmetry`, `11.357 B` / `c71d239df917`), el fichero tiene
+**`+51 B`** y **`4` mutaciones, `3` de ellas DENTRO del texto normativo**
+(concesión `§1`–`§9`: canon `10.145 B` / `6ccaba228d51` vs DeepTutor
+`10.152 B` / `b54f5cc1b32f` — **NO son byte-idénticas**):
+
+| Dónde | Canon | DeepTutor | Clase |
+|---|---|---|---|
+| título | `Apache License` | un espacio inicial más | cosmética |
+| `§1` Definiciones | `submitted to Licensor` | `submitted to **the** Licensor` | artículo insertado |
+| `§1` Definiciones | `received by Licensor` | `received by **the** Licensor` | artículo insertado |
+| `§4(d)` cláusula NOTICE | `excluding **those** notices` | `excluding **any** notices` | **sustitución léxica en texto normativo** |
+| apéndice (no normativo) | «We also recommend that a file or class name and description of purpose be included…» | «Please also get an **"Alarm or alarm"** copyright header… (**Alarm is the umbrella trademark for a collection of Open Source projects**)» | **texto de OTRO proyecto** |
+
+⇒ 🔴 **Contrástese con el `§205`: `claroline/Claroline` es AGPL-3 semánticamente
+IDÉNTICA (3 bytes de `http`→`https`) y la API dice `NOASSERTION`; `DeepTutor`
+lleva `4` mutaciones, una en `§4(d)`, y la API dice `Apache-2.0` limpio.**
+**El mismo detector, en el mismo pase, falso-negativo en un caso y
+falso-positivo en el otro.** 📌 **Confirma `T37-1` de `technology` —`license.spdx_id`
+es un detector de NOMBRE DE FICHERO Y FORMATO, no de licencia— y le añade la
+dirección que faltaba: tolera mutaciones del cuerpo y rechaza títulos.**
+
+⚠️ **Y no cierra `G1080-7`.** `p1080` buscaba el origen común de una plantilla
+Apache corrupta cuya mutación era una **supresión** en `§6 Trademarks`
+(`reasonable and customary use in`). La de aquí es de **otra clase**: inserciones
+de artículo y un sinónimo, que es la huella de un texto **re-escrito o
+re-generado**, no de un `find-and-replace`. 🪙 **Pero deja una pista nueva y
+barata: el apéndice nombra un paraguas llamado «Alarm». Buscar ese término en
+ficheros `LICENSE` es una consulta y podría dar el origen común que `G1080-7`
+persigue.**

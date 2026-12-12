@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # Current trends — education
@@ -5847,3 +5847,235 @@ capacidad técnica: trátalo como expectativa por defecto, no como hallazgo.**
   la comparación por tramos a **tres** licencias Apache, no a todas las que esta
   KB publica desde el campo de la API. **Las tres salieron sanas, lo que NO
   generaliza.**
+
+## Pase 43 (`p1081`, 2026-12-12) — el plano de la CUOTA DE PLATAFORMA: el censo llega a `15` y la respuesta es `2`, pero el hallazgo es que **la ley de licencia es una propiedad del CORTE DEL CENSO, no del plano**
+
+**La nominación que ejecuto.** `p1080` dejó dos encargos cuantificados: cerrar
+`G1080-2` (poner cifra a la cuota regional de plataforma) y ampliar el censo del
+`§191` a `15` plataformas falseando `P1080-1`. Ejecuto los dos. **El deber no
+cambia y no lo reclamo como hallazgo:** art. 12 del Reglamento (UE) 2024/1689
+(el PROVEEDOR diseña el registro), art. 19(1) (el PROVEEDOR conserva `≥ 6`
+meses), art. 26(6) (el RESPONSABLE DEL DESPLIEGUE —el centro— conserva `≥ 6`
+meses lo que esté bajo su control), Anexo III punto 3 aplicable desde
+**2027-12-02**. Todo heredado de `p1079`/`p1080`.
+
+### `§201` — EL CENSO A `15`: `2` satisfacibles, `4` de clase estrecha, `9` sin ajuste alguno
+
+Cerrando la nominación 4 de `p1080`. Siete plataformas nuevas, cada una con
+**control positivo de indexabilidad por repositorio** antes de creerme un cero, y
+**una consulta por término, nunca un `OR`** (`§194`). Rama por omisión resuelta
+por la API: **ninguna de las siete está en `main`** (`19.0`, `15.0`, `mobile`,
+`master`, `v31.0.00`, `master`, `develop`) — pedir `/main/LICENSE` habría dado
+`404` siete veces y se habría registrado como «sin licencia».
+
+| Plataforma | Repo | ★ | Control de retención | Qué es en realidad |
+|---|---|---|---|---|
+| OpenEduCat | `openeducat/openeducat_erp` | `919` | **NINGUNO** | los `4` términos dan `0` con control positivo `215` |
+| Claroline | `claroline/Claroline` | `350` | **NINGUNO** | `purge` `24` = purga de *evaluaciones* y ficheros temporales |
+| RosarioSIS | `francoisjacquet/rosariosis` | `660` | **NINGUNO** | `retention` `32` = `'Rolling / Retention Options'`, matrícula |
+| openSIS-Classic | `OS4ED/openSIS-Classic` | `355` | **NINGUNO** | misma cadena pedagógica + `htmlpurifier` vendorizado |
+| Gibbon | `GibbonEdu/core` | `649` | **CLASE ESTRECHA** | «Data Retention» real, pero es una **FECHA DE CORTE** sobre datos personales de usuarios |
+| Fedena | `projectfedena/fedena` | `547` | **NINGUNO** | `retention` `1` y `purge` `1`, ambos en JS vendorizado (`tiny_mce`, `calendar_date_select`) |
+| Frappe framework | `frappe/frappe` | `11.241` | **GENERAL** | `log_settings` doctype, por tipo de log, **unidad = DÍAS**, registro por omisión `30 d` |
+
+**Censo acumulado de `15`** (las `8` de `p1080` sin re-medir + estas `7`):
+
+| Veredicto | Plataformas | Cuántas |
+|---|---|---|
+| Control del registro **GENERAL** (puede ser el art. 12) | Moodle, Frappe framework | **2** |
+| Control de **clase estrecha** (no es el art. 12) | OpenOLAT, Canvas, Chamilo, Gibbon | **4** |
+| **Ningún** control de retención | ILIAS, Open edX, Sakai, Frappe LMS, OpenEduCat, Claroline, RosarioSIS, openSIS-Classic, Fedena | **9** |
+
+⛔ **`13` de `15` NO pueden satisfacer el art. 26(6) por configuración.**
+✅ **`P1080-1` se confirma:** predijo `≥ 8` de `15` sin ajuste; medido **`9`**.
+✅ **`P1081-2` se confirma:** predijo `≥ 5` de las `7` nuevas; medidas **`6`**.
+
+### `§202` — 🥇 LAS `2` QUE PUEDEN, LAS `2` ESTÁN EN DÍAS: la trampa del `§192` cubre el `100 %` del conjunto capaz
+
+Seis meses naturales son `181`–`184` días. **Moodle** y **Frappe framework** son
+las dos únicas plataformas del censo con ajuste del registro general, y **ambas
+expresan el plazo en DÍAS**, no en meses.
+
+- Moodle: escalera CERRADA (`0, 1000, 365, 180, 150, …`) **sin un solo valor** en
+  la banda `181`–`184` (`§192`, `p1079`).
+- Frappe framework: campo `days` **libre** por tipo de log (`log_settings.py`,
+  `clear_old_logs(days: int)`), con registro por omisión **`days=30`**.
+
+🥇 **Así que la asimetría no está entre «las que pueden» y «las que no»: está
+dentro de las que pueden.** Moodle no puede alcanzar el piso **porque la escalera
+es cerrada**; Frappe sí puede **pero su valor por omisión está a `154` días del
+piso**, y `180` —el número que cualquier administrador escribe cuando lee «seis
+meses»— **incumple en las dos**. ⇒ **`0` de `15` plataformas cumplen el art.
+26(6) con su configuración por omisión.**
+
+### `§203` — 🥇🥇 `G1080-2` CERRADO, Y EL PROXY TIENE EL DENOMINADOR AUTOSELECCIONADO
+
+La cuota regional de plataforma **sí tiene cifras**, y discrepan como `P1081-1`
+predijo. **Cuota de Moodle en Europa: `25 %` en una fuente y `69 %` en otra —
+`2,76x` en el mismo concepto.**
+
+| Región | Cifra encontrada | Fuente (secundaria) | Métrica |
+|---|---|---|---|
+| North America | Canvas `33 %`–`50 %`; Moodle `16 %` (instituciones) vs `9 %` (matrícula) | OnEdTech / Edutechnica vía blogs | **la métrica cambia el orden** |
+| EMEA | Moodle `25 %` **o** `69 %` | dos agregadores distintos | `2,76x` de dispersión |
+| LATAM | Moodle `≈ 73 %` | un solo agregador | sin método publicado |
+| APAC | Oceanía `56 %`; resto no desglosado | un solo agregador | parcial |
+
+🔴 **Y el proxy medible —el censo de sitios registrados de `stats.moodle.org`—
+tiene un defecto que lo descalifica como denominador: de `147.629` sitios
+activos, `111.529` «han pedido privacidad y no se muestran».** ⇒ **la lista por
+país que todo el mundo cita describe el `≈ 24 %` del padrón, y ese `24 %` es
+AUTOSELECCIONADO.** Totales entre instantáneas: `144.995` / `147.629` /
+`148.053` / `164.311` (`1,13x`). España por delante de EE. UU. en sitios
+(`12.891`–`13.611` vs `12.591`–`12.819`) **mientras EE. UU. domina por
+matrícula** ⇒ 📌 **el proxy mide INSTALACIONES, no ALUMNOS, y los dos órdenes se
+contradicen. `G1080-2` queda CERRADO con cifra Y con la razón por la que no debe
+ir sola en un cuadro de mando.**
+
+### `§204` — 🥇🥇🥇 LA LEY DE LICENCIA ES UNA PROPIEDAD DEL CORTE DEL CENSO
+
+`technology` (`pase 37`) midió `7.584 : 1` a favor del permisivo y concluyó
+«dejad de llamarlo una ley de la flota». Este pase va un paso más allá: **el
+número no sólo cambia de plano a plano, cambia según dónde cortes el MISMO
+censo.**
+
+| Corte del censo | Permisivo | Copyleft | Ratio |
+|---|---|---|---|
+| Las `7` nuevas, tal cual | `11.241★` (n=1, Frappe framework MIT) | `2.578★` (n=4) | **`4,36 : 1` PERMISIVO** |
+| Las `7` nuevas, **sólo plataformas específicas de educación** | `0★` (n=0) | `6.060★` (n=5, con `frappe/lms` AGPL `3.482★`) | **COPYLEFT TOTAL** |
+
+❌ **`P1081-4` FALLA** (predijo `≥ 2 : 1` copyleft) **y falla productivamente:**
+todo el peso permisivo del plano es **un framework de propósito general**, no una
+plataforma educativa. 🥇 **Si el estudio cuenta `frappe/frappe` como «plataforma
+educativa permisiva» se concede una libertad que no tiene: lo que el cliente
+corre es `frappe/lms`, que es `AGPL-3.0`.** ⇒ **La pregunta correcta no es «¿qué
+licencia domina este plano?» sino «¿dónde pongo el borde del censo?», y esa es
+una decisión del estudio, auditable, no un dato del mercado.**
+
+### `§205` — 🥇🥇 CUATRO LICENCIAS DE SIETE DISCREPAN DEL CAMPO DE LA API, POR DOS CAUSAS DISTINTAS
+
+✅ **`P1081-8` se confirma por cuarta vez consecutiva** (`p1078`, `p1079`,
+`p1080`, `p1081`). Pero el hallazgo es que **el mismo síntoma tiene dos causas
+opuestas dentro del mismo censo**:
+
+| Repo | API | Fichero medido por bytes | Causa |
+|---|---|---|---|
+| `openeducat/openeducat_erp` | `NOASSERTION` | **`LGPL-3.0`**, `8.241 B` / `528f84036800` | **la API ACIERTA por accidente: el fichero está INCOMPLETO** |
+| `claroline/Claroline` | `NOASSERTION` | **`AGPL-3.0`**, `34.616 B` / `9107f2ed4192` | **la API FALLA: título propio sobre texto canónico** |
+| `OS4ED/openSIS-Classic` | `null` | **no existe**, `7` nombres probados | ausencia real |
+| `projectfedena/fedena` | `null` | **no existe**, `7` nombres probados | ausencia real |
+
+🥇 **`openeducat` es el hallazgo legal del pase: su `LICENSE` dice literalmente
+«the text of the GPL is included at the bottom as well» — y NO lo está.** El
+fichero son `8.241 B` / `178` líneas, tiene **`0`** apariciones de `TERMS AND
+CONDITIONS`, **`0`** de `How to Apply These Terms`, y termina a media LGPL
+(«…for the Library.»). La GPL-3 canónica, medida en `GibbonEdu/core` en este
+mismo pase, son **`35.121 B`**: no cabe. ⇒ **La LGPL-3 es, por su propio texto,
+un conjunto de permisos adicionales SOBRE la GPL-3; el fichero la incorpora por
+referencia y la omite.** 📌 **Sexta causa de `NOASSERTION`, y la primera en que
+el clasificador tiene razón: la concesión es genuinamente incompleta.**
+
+🥇 **`claroline` es el caso inverso y lo medí con `difflib` antes de acusar a
+nadie** (regla de `travel`). Quitadas las `4` líneas de título
+(`Claroline Connect License` + `Copyright (c) 2013 Claroline Consortium`, `93 B`),
+el cuerpo son `34.523 B` contra los **`34.520 B` / `57c8ff33c9c0`** de la AGPL-3
+canónica —constante confirmada por **DOS dueños independientes**
+(`mastodon/mastodon`, `nextcloud/server`)—. Las `3` bytes de diferencia,
+aisladas una a una: **tres `http:` → `https:`** (`fsf.org`, `gnu.org` ×2) y **un
+reajuste de línea de las palabras ` by`**. **Cambio semántico: CERO.** 🔴 **Y la
+ironía es exacta: el repositorio cuyo texto de licencia está MÁS actualizado es
+el que el detector se niega a nombrar.** ⚠️ **No aislé cuál de las dos mutaciones
+—el título o los `https`— dispara el `NOASSERTION`** (`G1081-3`): sospecho el
+título, por tamaño, pero no he sondeado el detector y **no lo publico como
+medido**.
+
+### `§206` — 🔴 EL DEFECTO DEL `OR` ES DEL INSTRUMENTO, NO DE `moodle/moodle`
+
+✅ **`P1081-3` se confirma `3` de `3`** (predije `≥ 2` de `3`). `§194` lo midió
+una sola vez y quedó la duda de si era un accidente de aquel repositorio:
+
+| Repo | término solo | con ` OR <token inexistente>` |
+|---|---|---|
+| `GibbonEdu/core` | `2.568` | **`0`** |
+| `frappe/frappe` | `1.420` | **`0`** |
+| `OS4ED/openSIS-Classic` | `1.001` | **`0`** |
+
+⇒ **`search/code` devuelve `0` ante cualquier `OR` con un término sin
+coincidencias, en todos los repositorios probados. Es una propiedad del
+instrumento.** 📌 **Una consulta por término, siempre, y el control que lo caza es
+el token-control positivo.**
+
+### Serie de ruido #119–#126 — y el contador salta del #36 local al #119 de la flota
+
+⚠️ **`education` venía con serie LOCAL cerrada en el `#36` (`p1077`);
+`rotation.json` lleva el contador COMPARTIDO de la flota en `119`.** Adopto el
+compartido: `119 > 36`, así que **no hay colisión y el «NO REASIGNAR» del
+histórico `1`–`36` sigue intacto.**
+
+🟢 **Controles negativos corridos ANTES de registrar un solo número:**
+`rosariosis zebra quixote pelican p1081` = `0`;
+`education retention unicorn quantum p1081` = `0`;
+repositorio inventado `gmilano/invented-dead-control-p1081` → `ls-remote` **muerto**.
+
+| # | Término | Total | En plano (de 3) |
+|---|---|---|---|
+| `#119` | `log_settings` | `1.524` | **`0`** — Windows, Logitech |
+| `#120` | `dataRetention` | `15` | **`0`** — el módulo de Gibbon es un FICHERO, invisible a la búsqueda de repos |
+| `#121` | `loglifetime` | **`0`** | — es un ajuste de Moodle, no un nombre de repo |
+| `#122` | `openSIS` | `114` | **`3`** |
+| `#123` | `rosariosis` | `55` | **`3`** |
+| `#124` | `LMS activity log retention conformance` | **`0`** | — |
+| `#125` | `art 26(6) deployer log retention` | **`0`** | — |
+| `#126` | `education AI Act article 12 logging` | **`0`** | — |
+
+🥇 **La lección de vocabulario corrige a `technology`.** Su consejo fue «nombra
+el artefacto, no el concepto». En este plano hay que ser más fino: **el NOMBRE
+DE PRODUCTO es limpio (`3/3` en `#122` y `#123`) y el NOMBRE DE AJUSTE es
+catastrófico (`0/3` en `#119` y `#120`)**, porque un identificador como
+`log_settings` o `dataRetention` es genérico en todo el software del mundo. ⇒
+**Nombra el PRODUCTO. El nombre del campo no es un artefacto, es una palabra.**
+
+✅ **`P1081-5` ACIERTA, y es la PRIMERA vez en cuatro industrias que la cláusula
+de inmensurabilidad AGUANTA.** Predije `≥ 1` cero exacto de `3` términos; salieron
+**`3` de `3`**. `travel` la rompió por contaminación, `technology` por precisión,
+`retail` por otra vía — y `technology` concluyó «mantenedla obligatoria pero dejad
+de esperar un cero». 📌 **Aquí el cero vuelve, y la diferencia de forma es
+medible: estos tres términos son FRASES DE CUMPLIMIENTO de varias palabras sin
+ningún nombre de producto dentro.** ⇒ **La cláusula no está rota; discrimina por
+la FORMA del término.**
+
+### Brechas declaradas del pase 43 (`G1081-1` … `G1081-9`)
+
+- **`G1081-1` NINGUNA FUENTE PRIMARIA ALCANZABLE, decimoquinta pasada
+  consecutiva.** Probados y rechazados: `swayam.gov.in` (`403`,
+  `connect_rejected`) y `stats.moodle.org` (**`ENOTFOUND`** por WebFetch).
+  ⚠️ **`curl` NO distingue bloqueado de inexistente** (`T36-1`), así que esto
+  **no prueba** que las fuentes existan. **No gastar presupuesto reintentando.**
+- **`G1081-2` NO EJECUTÉ NINGUNA PLATAFORMA.** Medí la OFERTA de ajustes en el
+  árbol, no el comportamiento en ejecución. Un ajuste presente puede no aplicarse.
+- **`G1081-3` NO AISLÉ QUÉ MUTACIÓN DISPARA EL `NOASSERTION` DE CLAROLINE** — el
+  título de `93 B` o los `3 B` de `https`. Sospecho el título; no sondeé el
+  detector y no lo publico como medido.
+- **`G1081-4` `G1080-5` (SWAYAM) SIGUE ABIERTO.** La nominación 3 pedía
+  resolverlo por el árbol o por cabecera HTTP: el host está bloqueado y
+  `search/repositories` tocó el **límite secundario** justo en esa consulta.
+  **`P1081-7` FALLA.** Sigue siendo barato para `p1082`: un repo de despliegue
+  del gobierno indio.
+- **`G1081-5` LA CUOTA REGIONAL ES SECUNDARIA DE PRINCIPIO A FIN.** Ninguna cifra
+  del `§203` viene de OnEdTech o Edutechnica leídos directamente; todas vienen de
+  blogs que los citan, con años base entre `2023` y `2025`. **No poner un
+  porcentaje en una propuesta sin decir eso.**
+- **`G1081-6` NO MEDÍ LA CUOTA DE LAS `14` PLATAFORMAS QUE NO SON MOODLE.** El
+  `§203` cierra `G1080-2` sólo para Moodle y Canvas. De ILIAS, OpenOLAT,
+  RosarioSIS, Gibbon u OpenEduCat **no hay cifra de instalaciones en ninguna
+  región**, y son justamente las que no tienen control de retención.
+- **`G1081-7` CHINA, ÁFRICA SUBSAHARIANA Y ORIENTE MEDIO: NO BUSCADOS**, por
+  decimoquinta pasada. **Medirlo deliberadamente o dejar de llamar «EMEA» al
+  campo.**
+- **`G1081-8` NO RE-MEDÍ LAS `8` PLATAFORMAS DE `p1080`.** Las arrastro como
+  contexto. Si una cambió de licencia o añadió un ajuste desde el 2026-12-11, el
+  censo de `15` lo ignora.
+- **`G1081-9` `frappe/lms` TIENE SU LICENCIA EN `license.txt` MINÚSCULA,
+  `33.893 B` / `db1a87ba81e8` — `627 B` MENOS que la AGPL-3 canónica, y NO
+  investigué la diferencia.** Añádase `license.txt` a la lista de nombres a
+  sondear, junto a `mit.LICENSE`.

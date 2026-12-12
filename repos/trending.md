@@ -1,8 +1,49 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-11
+updated: 2026-12-12
 ---
+
+## `2026-12-12` (p1081) — **🔴🔴🔴 EL DEFECTO DEL `OR` ES DEL INSTRUMENTO, NO DE `moodle/moodle`: REPRODUCE `3` DE `3`. `GibbonEdu/core` `2.568`→**`0`**, `frappe/frappe` `1.420`→**`0`**, `OS4ED/openSIS-Classic` `1.001`→**`0`** en cuanto se añade ` OR <token inexistente>`. `§194` lo midió una vez y quedaba la duda de si era un accidente de aquel repositorio: no lo era. UNA CONSULTA POR TÉRMINO, SIEMPRE, y el control que lo caza es el token-control positivo.**
+
+🥇🥇 **EL CENSO LLEGA A `15` PLATAFORMAS Y LA RESPUESTA ES `2`.** Cerrando la
+nominación 4 de `p1080` con `7` plataformas nuevas, cada una con control positivo
+de indexabilidad antes de creerme un cero:
+
+| Plataforma | Repo | ★ | Licencia (bytes) | Control del art. 12 |
+|---|---|---|---|---|
+| Frappe framework | `frappe/frappe` | `11.241` | `MIT`, `1.118 B` / `bc6001a54ffc` | **SÍ** — `log_settings`, por tipo de log, **en DÍAS**, omisión `30 d` |
+| OpenEduCat | `openeducat/openeducat_erp` | `919` | `LGPL-3.0`, `8.241 B` / `528f84036800` | **NO** — los `4` términos `0`, control positivo `215` |
+| RosarioSIS | `francoisjacquet/rosariosis` | `660` | `GPL-2.0`, `15.214 B` / `d954e14e5c75` | **NO** — `retention` es pedagógico |
+| Gibbon | `GibbonEdu/core` | `649` | `GPL-3.0`, `35.121 B` / `93178a43d6d3` | **clase estrecha** — fecha de corte, sin plazo |
+| Fedena | `projectfedena/fedena` | `547` | **sin fichero**, `7` nombres probados | **NO** — los hits están en JS vendorizado |
+| openSIS-Classic | `OS4ED/openSIS-Classic` | `355` | **sin fichero**, `7` nombres probados | **NO** — misma cadena pedagógica |
+| Claroline | `claroline/Claroline` | `350` | `AGPL-3.0`, `34.616 B` / `9107f2ed4192` | **NO** — `purge` son evaluaciones |
+
+⛔ **Acumulado: `2` generales, `4` de clase estrecha, `9` sin ajuste = `15`.
+`13` de `15` NO pueden cumplir el art. 26(6) por configuración.** ✅ **`P1080-1`
+predijo `≥ 8` sin ajuste: medidos `9`.**
+
+🥇🥇🥇 **Y EL HALLAZGO ESTÁ DENTRO DE LAS DOS QUE PUEDEN: LAS DOS ESTÁN EN DÍAS.**
+Seis meses naturales son `181`–`184` días. **Moodle** tiene escalera CERRADA sin
+un valor en esa banda; **Frappe framework** tiene campo `days` libre pero su
+registro por omisión es **`30 d`**, a `154` días del piso. ⇒ **`0` de `15`
+plataformas cumplen con su configuración por omisión, y `180` —el número que
+cualquier administrador escribe al leer «seis meses»— incumple en ambas.**
+
+🔴 **LA CONTAMINACIÓN SEMÁNTICA DEL PLANO, y es de una forma nueva para la
+flota:** en un SIS, `retention` **no es** retención de registros, es
+`'Rolling / Retention Options'` —la promoción de matrícula—. Y la cadena es
+**IDÉNTICA** en `francoisjacquet/rosariosis` y `OS4ED/openSIS-Classic`, dos
+dueños distintos (`_rollingRetentionOptions` en el `lang_en.php` del segundo).
+⇒ **La misma palabra es término de dominio Y término de cumplimiento en la misma
+industria.** 📌 **Buscar `retention` en una KB de educación mide la cosa
+equivocada, y da `> 0`, que es peor que dar `0`.**
+
+🪙 **`G1080-3` CERRADO (el framework Frappe):** lo tiene **el framework**, no la
+app. `frappe/frappe` es `MIT` con `log_settings`; `frappe/lms` es `AGPL-3.0` y no
+tiene ajuste. ⇒ 🔴 **Contar `frappe/frappe` como «plataforma educativa permisiva»
+concede una libertad que el cliente no tiene: lo que corre es `frappe/lms`.**
 
 ## `2026-12-11` (p1080) — **🔴🔴🔴 LA QUINTA CAUSA DE CERO FALSO, Y ES LA PEOR DE LAS CINCO: EL OPERADOR `OR` DE `search/code` DEVUELVE CERO. `repo:moodle/moodle license` → `52.224`. `repo:moodle/moodle license OR zzqxnotatoken` → **`0`**. Un token que CON CERTEZA está en 52.224 ficheros se lee como AUSENTE en cuanto se le pone un `OR` al lado. Mi primera pasada del censo de retención midió `loglifetime OR retention` → `1` cuando `retention` sola da `247`: estuve a una consulta de publicar «ninguna plataforma tiene control de retención», que es falso.**
 
