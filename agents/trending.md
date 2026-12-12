@@ -4,6 +4,91 @@ region: Global
 updated: 2026-12-12
 ---
 
+## `2026-12-12` (p1082) — **🥇🥇🥇 LA PROPAGACIÓN DE LA LICENCIA MUTADA ES `18,7×` MAYOR DE LO QUE ESTA KB PUBLICÓ, Y LAS `3` COINCIDENCIAS DE `p1081` ERAN FICHEROS DE ESTA PROPIA KB.** Censo real: **`56` repositorios de terceros**, `69` ficheros, **`52` byte a byte idénticos** al upstream. `p1081` buscó `"Alarm is the umbrella trademark"`, obtuvo `3` y lo publicó como «`3` repos de terceros llevan el Apache-2.0 mutado». Los `3` son **`gmilano/education-kb`**: `archive/2026-10-31-p568-pre-rewrite/repos-foundations.md`, `evidence/apache-deviation-recheck.2026-10-27-p488.tsv` y `evidence/deeptutor-paraphrase-propagation.2026-10-13-p170.tsv`. **ESTA KB SE INDEXÓ A SÍ MISMA Y LLAMÓ A ESO PROPAGACIÓN.**
+
+🥇🥇🥇 **Y LA CAUSA NO ES LA QUE `p1081` NOMBRÓ.** Culpó al cualificador
+`path:LICENSE`. El cualificador es un problema real (ver `§209`), pero **no es
+este**: la frase buscada **CRUZA UN SALTO DE LÍNEA** en el fichero de verdad.
+En `HKUDS/DeepTutor/LICENSE`, líneas 187–188:
+
+```
+      to the Apache License and the Disclaimer of Warranty (Alarm is
+      the umbrella trademark for a collection of Open Source projects).
+```
+
+La frase `Alarm is the umbrella trademark` está partida entre `is` y `the`. En
+los ficheros de esta KB el mismo texto fue **re-fluido a una sola línea** dentro
+de una celda TSV o de un párrafo Markdown. ⇒ **La consulta no encontró el corpus
+canónico: encontró el subconjunto RE-FLUIDO del corpus, que resultó ser esta KB.**
+
+🔬 **Medido con tres consultas sobre el MISMO fichero, una sola frase cada una,
+NUNCA un `OR`:**
+
+| # | Frase | ¿Cruza salto? | Total | De terceros |
+|---|---|---|---|---|
+| `#176` | `"Alarm is the umbrella trademark"` | **SÍ** | `3` | **`0`** |
+| `#177` | `"umbrella trademark for a collection of Open Source projects"` | no | **`76`** | **`69`** |
+| `#178` | `"is the umbrella trademark for a collection of Open Source projects"` | **SÍ** | `2` | **`0`** |
+
+**Añadir UNA palabra que cae al otro lado del salto colapsa `76` → `2`.** Y los
+tres conjuntos se diferencian **ÚNICAMENTE** por ficheros de `education-kb`:
+`T − N` = `{evidence/apache-deviation-recheck…}`, `N − T` = `∅`,
+`P − T` = `{archive/…, evidence/deeptutor-paraphrase…}`. **Ningún portador de
+terceros lleva una variante con otro nombre: los `69` llevan `Alarm`.**
+
+### El censo de fidelidad: `56` repos, `69` ficheros, `4` divergencias
+
+Todos descargados con la puerta `-w '%{http_code}'` contra `200` (**`56/56`
+a `200`**), ref `HEAD` —nunca `/main/`, que para `frappe/lms` habría dado `404`
+porque su rama es `develop`—.
+
+| Veredicto | Cuenta | Qué significa |
+|---|---|---|
+| Idénticos byte a byte al upstream (`11.408 B` / `cd2f54e1e506`) | **`52`** | copia literal, mutaciones incluidas |
+| Concesión normativa idéntica (`9.992 B` / `4c0ec2ec1571`) | **`55`** | difieren sólo en título o copyright |
+| Llevan la marca `Alarm or alarm` | **`56` de `56`** | la estirpe es `100 %` del censo |
+| Concesión DISTINTA de la del upstream | **`1`** | `onionviolet/itembank` |
+
+🥇🥇🥇 **LA INVERSIÓN: EL ÚNICO PORTADOR QUE DIVERGE, DIVERGE HACIA LO
+CORRECTO.** `onionviolet/itembank` (`3★`, MIT en la raíz) es el único cuya
+concesión no coincide con la de DeepTutor —y es porque **restauró el texto
+CANÓNICO de Apache** en `§4(d)`:
+
+```
+- within such NOTICE file, excluding any notices that do not      <- DeepTutor
++ within such NOTICE file, excluding those notices that do not    <- itembank = CANÓNICO
+```
+
+⇒ 📌 **Una comprobación «¿coincide con su upstream?» marca como defecto el
+ÚNICO fichero honesto del censo y aprueba los `55` corrompidos. La referencia
+tiene que ser el TEXTO CANÓNICO DE LA LICENCIA, nunca el upstream del que se
+copió.** `itembank` repara **sólo** la mutación con peso semántico y conserva
+las otras dos: `9.994 B` = canónica `9.986` + los dos `the` (ver `§208`).
+
+### 🔴 `2` de `56` DESPOJAN LA ATRIBUCIÓN, y la API los declara `Apache-2.0` limpios
+
+La licencia de DeepTutor dice `Copyright 2025 Data Intelligence Lab, The
+University of Hong Kong`. Apache-2.0 `§4(a)`/`§4(c)` obliga a conservar los
+avisos de copyright.
+
+| Repo | ★ | `license.spdx_id` | Línea de copyright servida | Veredicto |
+|---|---|---|---|---|
+| `Nguyen1976/master-everything` | `2` | **`Apache-2.0`** | `Copyright 2026 The Master Everything Authors` | **titular SUSTITUIDO** |
+| `ldcr6/Skat` | `0` | **`Apache-2.0`** | *(ninguna)* | **línea BORRADA** |
+
+**Y la concesión de los dos es byte a byte la de DeepTutor.** ⇒ 📌 **Concesión
+y atribución son DOS preguntas. Un fichero puede tener la concesión intacta e
+incumplir la licencia. El arnés `p1082` comprueba las dos.**
+
+🔵 **El origen del paraguas «Alarm» queda CERRADO como inexistente fuera de la
+estirpe, y eso FALSA `P1082-1`.** La plantilla **sin el nombre**
+(`"copyright header and make that the reference"`) devuelve **`74`**, y los `74`
+son estirpe DeepTutor más un fichero de esta KB. Si otro proyecto usara la misma
+plantilla con su propio nombre, aparecería ahí. **No aparece.** `G1080-7`
+—perseguida desde tres pases— se cierra: **la mutación es endógena de
+`HKUDS/DeepTutor`, no heredada de una plantilla ajena circulante.** Límite
+declarado: sólo prueba ausencia *en el índice de `search/code`* (`G1082-4`).
+
 ## `2026-12-12` (p1081) — **🥇🥇🥇 EL MISMO DETECTOR DE LICENCIAS COMETE LOS DOS ERRORES OPUESTOS, MEDIDOS EN EL MISMO PASE. `claroline/Claroline` es AGPL-3 con `3` bytes de diferencia (`http:`→`https:`) y un título propio de `93 B`: la API dice **`NOASSERTION`**. `HKUDS/DeepTutor` (`66.951★`) lleva **`4` mutaciones**, `3` dentro del texto normativo —incluida `excluding those notices` → `excluding any notices` en la cláusula `§4(d)` del NOTICE— y la API dice **`Apache-2.0` limpio**. Falso negativo sobre un texto idéntico; falso positivo sobre un texto mutado. `license.spdx_id` detecta NOMBRE DE FICHERO Y FORMATO, no licencia.**
 
 🥇🥇 **Y LA MUTACIÓN SE PROPAGA, CON MECANISMO MEDIDO.** El apéndice de DeepTutor

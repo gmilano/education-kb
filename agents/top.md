@@ -3008,3 +3008,131 @@ re-generado**, no de un `find-and-replace`. 🪙 **Pero deja una pista nueva y
 barata: el apéndice nombra un paraguas llamado «Alarm». Buscar ese término en
 ficheros `LICENSE` es una consulta y podría dar el origen común que `G1080-7`
 persigue.**
+
+## El tier de agentes de la INTEGRIDAD DE LA CONCESIÓN: **`10` filas reales, las `10` con licencia LEÍDA DEL ÁRBOL byte a byte y `ls-remote` vivo, y el agente MÁS ESTRELLADO del tier —`29.521★`— NO TIENE LICENCIA NINGUNA, probado por `clone --depth 1` + `find` y no por un `404`** — añadido `p1082`
+
+**Qué pregunta responde este tier y qué pregunta NO responde el campo de la
+API.** `license.spdx_id` contesta «¿qué licencia es esto, aproximadamente?».
+Un estudio necesita contestar otra: **«¿es este texto la licencia SIN
+MODIFICAR, y conserva la atribución que esa licencia exige?»** Son preguntas
+distintas y este pase mide la distancia entre las dos.
+
+⚠️ **Y hay una TERCERA pregunta que este tier tampoco responde: si el agente
+FUNCIONA.** `G1082-2`: no ejecuté ninguno de los `10`. Lo medido aquí son
+ficheros de texto y metadatos de repositorio, no comportamiento en ejecución.
+**Nada de esta tabla dice que `DeepTutor` tutorice bien, ni que `OATutor`
+despliegue.** Para eso hace falta un pase de ejecución que esta KB no ha hecho.
+
+Las `10` filas: `ls-remote` vivo el **2026-12-12** (`24/24` handles publicados
+vivos, con `2/2` controles inventados correctamente muertos), licencia
+descargada con la puerta `-w '%{http_code}'` contra `200`, ref `HEAD` —nunca
+`/main/`—, y la familia determinada **por los bytes**, no por el campo.
+
+### Las filas
+
+| Agente | ★ | Rama | Fichero de concesión | Bytes | `sha256₁₂` | Familia POR BYTES | `license.spdx_id` | Veredicto de integridad |
+|---|---|---|---|---|---|---|---|---|
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | `67.023` | `main` | `LICENSE` | `11.408` | `cd2f54e1e506` | Apache-2.0 | `Apache-2.0` | 🔴 **`3` MUTACIONES NORMATIVAS** · concesión `9.992`/`4c0ec2ec1571` |
+| [`JushBJJ/Mr.-Ranedeer-AI-Tutor`](https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor) | `29.521` | `main` | — | — | — | **NINGUNA** | `None` | ⛔ **SIN CONCESIÓN** · ausencia PROBADA (12 ficheros, `0` coincidencias) |
+| [`Nutlope/llamatutor`](https://github.com/Nutlope/llamatutor) | `2.055` | `main` | — | — | — | **NINGUNA** | `None` | ⛔ **SIN CONCESIÓN** · ausencia PROBADA (46 ficheros, `0` coincidencias) |
+| [`HugeCatLab/ChatTutor`](https://github.com/HugeCatLab/ChatTutor) | `1.334` | `main` | `LICENSE` | `34.522` | `20b067f86de3` | AGPL-3.0 | `AGPL-3.0` | ⚠️ `3 B` de `http:`→`https:` · colapsado `33.690`/`2cd0fb7883a3` |
+| [`plastic-labs/tutor-gpt`](https://github.com/plastic-labs/tutor-gpt) | `938` | `main` | `LICENSE` | `35.149` | `3972dc9744f6` | GPL-3.0 | `GPL-3.0` | ⚠️ `4 B` de `https` + deriva de URL · colapsado `34.283`/`972a178adada` |
+| [`CAHLR/OATutor`](https://github.com/CAHLR/OATutor) | `292` | `main` | `LICENSE` | `1.105` | `5baaaf977a28` | MIT | `MIT` | 🟢 **permisiva y coherente** |
+| [`GeminiLight/gen-mentor`](https://github.com/GeminiLight/gen-mentor) | `138` | `main` | `LICENSE` | `7.048` | `a2010f343487` | CC0-1.0 | `CC0-1.0` | 🟢 renuncia, no concesión — ver el aviso de abajo |
+| [`ArnaudGuiovanna/tutor-mcp`](https://github.com/ArnaudGuiovanna/tutor-mcp) | `119` | `main` | `LICENSE` | `1.073` | `1e05c9440068` | MIT | `MIT` | 🟢 **permisiva y coherente** |
+| [`TinyPandaGame/deeptutor-mobile`](https://github.com/TinyPandaGame/deeptutor-mobile) | `41` | `main` | `LICENSE` | `11.375` | `32fac82add94` | Apache-2.0 | `Apache-2.0` | 🔴 **estirpe DeepTutor: las `3` mutaciones** |
+| [`ideas-edu/ideas`](https://github.com/ideas-edu/ideas) | `28` | `master` | **`LICENSE.txt`** | `11.558` | `49bbe9114e49` | Apache-2.0 | `Apache-2.0` | 🟢 **CANÓNICO** · concesión `9.986`/`b3d6253ef414` |
+
+🔵 **`ideas-edu/ideas` sólo está en la tabla porque la escalera probó
+`LICENSE.txt`.** Con el nombre `LICENSE` a secas da `404`. Es la fila que
+sostiene `§209` y la razón por la que esta KB deja de censar con `path:LICENSE`.
+
+### La regla de las DOS comprobaciones: `8/8` pasan concesión; la atribución se mide en OTRA población
+
+De las `8` filas CON fichero de licencia, las `8` contienen una cláusula
+operativa y una familia determinable. **La atribución es otra cosa, y se midió sobre una población DISTINTA**: el
+censo completo de la estirpe DeepTutor (`56` portadores, de los que sólo `2`
+están en la tabla de arriba). Ahí **`54/56` conservan el aviso y `2/56` —el
+`3,6 %`— lo despojan, con la API declarando a los dos `Apache-2.0` limpios** (`Nguyen1976/master-everything` lo sustituye por el suyo;
+`ldcr6/Skat` lo borra). ⇒ 📌 **Comprobar la concesión y parar es insuficiente:
+la concesión puede ser byte a byte perfecta en un fichero que incumple
+`§4(a)`/`§4(c)`.** Implementado como `attribution_kept()` en
+`compose/code/p1082-grant-integrity/`.
+
+### 🥇🥇🥇 El hallazgo del tier: el detector NO se equivoca — contesta otra pregunta, y el umbral está PUBLICADO EN SU CÓDIGO
+
+`p1081` concluyó que `license.spdx_id` «detecta NOMBRE DE FICHERO Y FORMATO, no
+licencia». **Este pase mide el mecanismo y la conclusión se vuelve más útil y
+menos acusatoria.** El detector de GitHub es
+[`licensee/licensee`](https://github.com/licensee/licensee) (`921★`, **MIT**,
+`LICENSE.md` `1.088 B` / `90b6aa3feb94`), y su propio código dice:
+
+- `lib/licensee.rb:22` → **`CONFIDENCE_THRESHOLD = 98`**
+- `lib/licensee/matchers/dice.rb` → emparejador por **coeficiente de Dice**
+  sobre conjuntos de palabras, con un **suelo de bigramas** a la mitad del
+  umbral «para rechazar contenido barajado adversarialmente»
+- `lib/licensee/content_helper.rb:58,63,77` → **normaliza y RE-AJUSTA las
+  líneas** antes de hashear
+
+⇒ **Un texto que coincide en `≥ 98 %` se declara esa licencia.** Las `3`
+palabras mutadas de DeepTutor, sobre `1.607` palabras de fichero, dejan la
+similitud en:
+
+| Normalización | Similitud Dice | ¿Supera el umbral `98`? |
+|---|---|---|
+| Sólo la concesión normativa (`3` palabras cambiadas de `1.419`) | **`99,8592 %`** | **sí**, por `1,86` puntos |
+| Fichero completo (incluye el apéndice sustituido y el copyright) | **`98,0769 %`** | **sí**, por `0,08` puntos |
+
+📌 **Las dos cotas superan el umbral, así que el veredicto «`Apache-2.0`
+limpio» es COMPORTAMIENTO ESPERADO, no un defecto del detector.** El detector
+está contestando «¿qué licencia es, aproximadamente?» y acierta. El error es de
+quien lee esa respuesta como «el texto está sin modificar».
+⚠️ **Y el margen del fichero completo es de `0,08` puntos: con el umbral en
+`98,1` la estirpe entera se caería del lado del rechazo.** Un veredicto que
+depende de la tercera cifra decimal de una constante ajena no es una base sobre
+la que un estudio deba firmar nada.
+🔴 **`G1082-1`: NO EJECUTÉ `licensee`.** Los dos porcentajes son MI
+reimplementación de su estadística, con el umbral **leído de su fuente**; su
+normalización real descarta título, versión y copyright y re-ajusta líneas, y
+eso **no** lo repliqué. Instalar la gema fue **denegado** en este entorno. **La
+conclusión cualitativa —`3` palabras de `1.607` no pueden tumbar un umbral del
+`98 %`— es robusta a cualquier normalización razonable; los dos decimales NO
+son citables como «la confianza de GitHub».**
+
+### ⛔ El aviso que vale más que la tabla
+
+🔴 **`31.576★` de este tier —el `31,1 %` de sus `101.489★`— están en repos SIN
+NINGUNA CONCESIÓN, y son el `91,6 %` si se descuenta `DeepTutor`.** `Mr.-Ranedeer-AI-Tutor` (`29.521★`) y `llamatutor`
+(`2.055★`) no tienen fichero de licencia, ni mención de licencia en el README,
+ni `NOTICE`. **Sin concesión expresa el derecho de autor por defecto reserva
+TODOS los derechos**: un estudio no puede copiarlos, modificarlos ni
+redistribuirlos, por mucho que estén en GitHub y por muchas estrellas que
+tengan. **El agente de tutoría más popular del ecosistema es inutilizable
+comercialmente.**
+
+🟢 **Y aquí el campo de la API acierta donde mi instrumento habría dudado:
+`None` significó AUSENCIA REAL en `2` de `2`.** Con `p1081` (`2` de `2`) van
+**`4` de `4`**: 📌 **`null` = no hay fichero. `NOASSERTION` = hay fichero y el
+detector no lo nombra. NO son el mismo cubo, y sólo el segundo necesita que
+alguien lea bytes.**
+
+⚠️ **Cómo se probó la ausencia, porque el método importa más que el resultado:**
+`curl` por `12` nombres de fichero (`LICENSE`, `LICENSE.md`, `LICENSE.txt`,
+`LICENCE`, `license.txt`, `license`, `LICENSE-MIT`, `COPYING`, `COPYING.txt`,
+`LICENSE.rst`, `docs/License.txt`, `mit.LICENSE`) da `404` doce veces, y **doce
+`404` NO prueban ausencia** —podría ser un nombre decimotercero—. Lo que la
+prueba es `git clone --depth 1` + `find -iname '*licen*' -o -iname '*copying*'
+-o -iname 'NOTICE*' -o -iname '*reuse*'` sobre el árbol completo: **`0`
+coincidencias en `12` ficheros rastreados y `0` en `46`**, más `0` menciones de
+licencia en el README. 📌 **Regla heredada de `p1081` y confirmada: el único
+instrumento que prueba una ausencia es el árbol entero.**
+
+🟢 **`gen-mentor` es el caso que corrige a este pase, no al detector.** Su
+`LICENSE` de `7.048 B` es un **CC0 1.0 Universal** legítimo, y mi propio
+clasificador lo llamó `NO-ES-LICENCIA` en la primera ejecución porque **CC0 no
+CONCEDE: RENUNCIA**, y no contiene ninguna de las cuatro fórmulas de concesión
+que la puerta buscaba. **El campo de la API decía `CC0-1.0` y tenía razón; el
+instrumento equivocado era el mío.** Corregido con una familia de RENUNCIA y
+fijado como aserción de regresión. ⇒ 📌 **En el pase cuya tesis es «el detector
+falla», el detector acertó y el instrumento propio falló. Por eso el arnés se
+EJECUTA y no se lee.**

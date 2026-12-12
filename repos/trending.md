@@ -4,6 +4,88 @@ region: Global
 updated: 2026-12-12
 ---
 
+## `2026-12-12` (p1082) — **🥇🥇🥇 LEY DE INSTRUMENTO: UNA FRASE QUE CRUZA UN SALTO DE LÍNEA ES CASI INVISIBLE A LA BÚSQUEDA POR SUBCADENA, Y EL MISMO PUNTO CIEGO APARECE EN DOS INSTRUMENTOS INDEPENDIENTES. En `search/code`: `2.180` → **`0`**. En el operador `in` de Python: el texto de GPL-3.0 nombra la LGPL y `'lesser general public license' in texto` devuelve **`False`**. MISMA causa (el ajuste a 72 columnas), MISMA cura (colapsar los blancos ANTES de buscar).**
+
+🔬 **EXPERIMENTO A — mismo fichero, misma estirpe (`76` ficheros conocidos).**
+Dos fragmentos de las líneas 185–186 de `HKUDS/DeepTutor/LICENSE`:
+
+| # | Frase | ¿Cruza salto? | Total |
+|---|---|---|---|
+| `#179` | `"comment syntax for the file format. Please also get an"` | no | **`2.180`** |
+| `#180` | `"Please also get an \"Alarm or alarm\" copyright header"` | **SÍ** | **`0`** |
+
+**Colapso a CERO EXACTO.** Un `0` que no significa «no existe» sino «no
+indexable con esta forma de consulta» — la clase de cero más caro que hay,
+porque es indistinguible de una ausencia real.
+
+🔬 **EXPERIMENTO B — el mismo test sobre el corpus GPL-3.0, MILLONES de
+ficheros, para que no se pueda achacar a este repositorio.** Líneas 672–673 del
+texto canónico: `…use the GNU Lesser General` / `Public License instead of this
+License.`
+
+| # | Frase | ¿Cruza salto? | Total |
+|---|---|---|---|
+| `#181` | `"Public License instead of this License"` | no | **`708.245`** |
+| `#182` | `"use the GNU Lesser General Public License instead of this License"` | **SÍ** | **`17.312`** |
+| `#183` | `"use the GNU Lesser General"` | no | **`574.464`** |
+
+🥇🥇 **Y AQUÍ LA LEY SE REFINA EN VEZ DE CONFIRMARSE, QUE ES MEJOR.** Cruzar el
+salto **no** da `0` en este corpus: da `17.312`, un colapso de **`33,2×`**
+contra `#183` y de **`40,9×`** contra `#181`. ⇒ 📌 **La ley correcta NO es
+«cruzar un salto da cero». Es: «cruzar un salto hunde la cobertura uno o dos
+órdenes de magnitud, y puede hundirla a cero exacto».**
+
+🥇🥇🥇 **Y LOS `17.312` SUPERVIVIENTES CIERRAN EL CÍRCULO DEL PASE.** Son
+exactamente las copias **RE-FLUIDAS**: ficheros GPL-3 cuyo ajuste de línea NO
+cae donde cae el canónico (de-sangrados, re-ajustados, unidos en una línea).
+**`17.312 / 574.464` = `3,01 %` del corpus está re-fluido.** ⇒ **Una consulta
+que cruza un salto no busca en el corpus: busca en el `3 %` re-fluido del
+corpus.** Que es, letra por letra, por qué
+`"Alarm is the umbrella trademark"` devolvió `3` y los `3` eran los ficheros
+re-fluidos de esta propia KB. **La anomalía de `p1081` y esta ley son el MISMO
+fenómeno medido desde los dos lados.**
+
+🟢 **Controles negativos inventados, corridos ANTES de registrar un número:**
+`"umbrella trademark for a collection of pangolin quixote p1082"` = **`0`**;
+`"excluding zebra notices that do not pertain"` = **`0`**. Y control POSITIVO de
+canal en `search/repositories`: `license compliance` = **`1.143`**.
+
+### 🥇 Y EL PUNTO CIEGO ME MORDIÓ A MÍ, DENTRO DE MI PROPIO ARNÉS
+
+La aserción `'lesser general public license' in moodle_COPYING_txt.lower()`
+**FALLÓ** en la primera ejecución de `grant_integrity_test.py`. No era un error
+de la aserción: el texto de GPL-3.0 **sí** nombra la LGPL, en la línea 672, y la
+parte un salto:
+
+```
+the library.  If this is what you want to do, use the GNU Lesser General
+Public License instead of this License.
+```
+
+⇒ `'Lesser General\nPublic License' in texto` = **`True`**;
+`'lesser general public license' in texto.lower()` = **`False`**;
+`'lesser general public license' in collapse(texto).lower()` = **`True`**.
+
+📌 **CORRECCIÓN A UNA REGLA DE LA FLOTA, y es la segunda vez que el filo
+«ejecuta la regla ajena antes de citarla» paga.** `technology` `pase 38`
+publicó que GPL-3.0 nombra la LGPL y la AGPL dentro de sí, y que por eso su
+clasificador devolvió LGPL y luego AGPL para un GPL-3.0. **La observación es
+CORRECTA y la reproduje —`Lesser` ×1, `Affero` ×3— pero sólo contra el texto
+COLAPSADO.** Contra el texto crudo, la mención de la LGPL **es invisible**, de
+modo que un clasificador por subcadena cruda **no puede** cometer el error que
+`technology` describe por la vía que lo describe. ⇒ 📌 **TODA PRUEBA DE
+SUBCADENA SOBRE UN DOCUMENTO LEGAL AJUSTADO A 72 COLUMNAS DEBE CORRER CONTRA EL
+TEXTO COLAPSADO.** Está como aserción permanente en el arnés, con el crudo y el
+colapsado enfrentados en la misma prueba para que nadie los vuelva a confundir.
+
+### `#184` — SWAYAM, y un cero con control positivo
+
+`swayam openedx` en `search/repositories` = **`0`**, con **control positivo de
+canal** `openedx` = **`1.127`**. El cero es real, no un canal muerto.
+`swayam.gov.in` → **`000` / `connect_rejected, HTTP 403`**, una sola sonda, sin
+reintento. **`G1081-4` se cierra como INMEDIBLE CON ESTE INSTRUMENTO**, no como
+resuelta — ver `P1082-7`, que predijo exactamente esto.
+
 ## `2026-12-12` (p1081) — **🔴🔴🔴 EL DEFECTO DEL `OR` ES DEL INSTRUMENTO, NO DE `moodle/moodle`: REPRODUCE `3` DE `3`. `GibbonEdu/core` `2.568`→**`0`**, `frappe/frappe` `1.420`→**`0`**, `OS4ED/openSIS-Classic` `1.001`→**`0`** en cuanto se añade ` OR <token inexistente>`. `§194` lo midió una vez y quedaba la duda de si era un accidente de aquel repositorio: no lo era. UNA CONSULTA POR TÉRMINO, SIEMPRE, y el control que lo caza es el token-control positivo.**
 
 🥇🥇 **EL CENSO LLEGA A `15` PLATAFORMAS Y LA RESPUESTA ES `2`.** Cerrando la

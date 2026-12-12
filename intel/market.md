@@ -1880,6 +1880,59 @@ cumplimiento que nadie exige: es el INFORME DE COMPRA que el Departamento de
 Educación no ha escrito, con la lista de lo que el control de su plataforma NO
 cubre.**
 
+
+#### North America — pase 44 (`p1082`): el plano de la integridad de la concesión
+
+**Lo que paga aquí, en una frase:** Norteamérica es la región que **más gasta y
+peor sabe qué compra**, y la integridad de la concesión es exactamente el hueco
+entre las dos cosas. *EdWeek* titula que las escuelas **gastan miles de millones
+en IA y no consiguen averiguar qué merece la pena comprar**, y el Departamento
+de Educación de EEUU **apenas ha dado orientación a los distritos sobre compras
+de IA** (secundarias las dos).
+
+**Regulación: federal por vía ejecutiva, sustancia en los estados.**
+
+- Las órdenes ejecutivas entre **2025 y principios de 2026** produjeron un marco
+  nacional de IA en educación, planes de acción por agencia y un grupo de
+  trabajo de IA en K-12 (Education Commission of the States, **secundaria**).
+- Un **marco nacional de política de IA de la Casa Blanca de marzo de 2026**
+  puso formación y educación en el centro. 🔴 **Contraste REGISTRADO y NO
+  promediado:** el *America's AI Action Plan* anterior traía **cero iniciativas
+  específicas de educación**.
+- **Más de `1.000` proyectos de ley de IA presentados en 2025**, y la PIE
+  Network siguió **cerca de `100` proyectos estatales** este año que afectan
+  directamente al uso de IA por estudiantes en K-12.
+- Ejemplos con fecha: **Illinois** obliga al consejo estatal a publicar guía
+  para distritos y docentes **antes del 2026-07-01**; **Virginia** `S.B. 394`
+  manda guía que incluya formación docente; **Utah** `H.B. 44` deja a cada
+  agencia local regular las gafas de IA del alumnado. **Columbus City Schools**
+  adoptó política formal por unanimidad **antes del mandato de Ohio de julio de
+  2026**; el **NYC DOE** publicó guía preliminar en **marzo de 2026**.
+
+**Cifras, con la dispersión declarada.** Un informe proyecta el mercado
+estadounidense de IA en educación de **`3.280 M USD` (2025)** a
+**`15.250 M USD` (2031)**; Technavio describe la implantación de IA a escala de
+institución **subiendo al `66 %`** y el paso de pilotos a adopción sistémica,
+mientras otras fuentes describen la adopción como **fragmentada** y a los
+responsables de distrito **desbordados**. 🔴 **Adopción sistémica y adopción
+fragmentada son afirmaciones incompatibles sobre la misma región y el mismo año:
+se registran las dos.**
+
+**Lo que este plano añade a un compromiso norteamericano.** 🔴 **No hay mandato
+federal de procedencia de software abierto en educación**, igual que `technology`
+`pase 38` midió que no hay mandato federal de factura electrónica. ⇒ **El
+entregable de Norteamérica se CONSTRUYE, no se adopta.** Pero la compra pública
+estadounidense sí audita documentación, y ahí la medición de este pase muerde:
+un inventario que dice `Apache-2.0` sobre un texto con `3` mutaciones
+normativas **pasa el escáner y falla la auditoría documental**, porque el auditor
+compara contra el texto de referencia. **Un distrito que gasta sin saber qué
+compra es exactamente el cliente que no detectará esto hasta la auditoría.**
+⇒ Entrar con `P632` en la puerta de entrada y el hash canónico en el SBOM.
+
+🔴 **Hueco `G1082-7` en esta región: Canadá y México no aparecieron en ninguna
+de las búsquedas.** No se publica ninguna afirmación sobre sus marcos. «North
+America» en este bloque significa, de hecho, **Estados Unidos**.
+
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -3928,6 +3981,60 @@ legal detrás** — y el estudio entra por la capa de retención externa de `P63
 que además **debe** vivir fuera del proceso porque ILIAS es `GPL-3.0`, Canvas y
 Claroline `AGPL-3.0` y Sakai `ECL-2.0`.
 
+
+#### EMEA — pase 44 (`p1082`): el plano de la integridad de la concesión
+
+**Lo que paga aquí:** EMEA es la única región donde la integridad de la
+documentación técnica es **obligación legal y no buena práctica**, porque el
+**AI Act clasifica la educación como de ALTO RIESGO**. Esto convierte el
+hallazgo de este pase de una cuestión de higiene en un requisito de expediente.
+
+**Regulación, con los conflictos registrados.**
+
+- El **AI Act** clasifica educación como alto riesgo, y esa clasificación ha
+  empujado a **quince países** a arrancar trabajo relacionado (secundaria).
+- 🔴 **CONFLICTO DE FECHAS REGISTRADO Y NO PROMEDIADO:** una fuente afirma
+  «aplicación plena **en agosto de 2026**» y **ella misma advierte de que puede
+  estar desactualizada**. **No se publica una fecha de aplicación.** Toda
+  afirmación regulatoria de este bloque es **SECUNDARIA**: `eur-lex.europa.eu`
+  no se sondeó en este pase y `G1082-5` registra cero fuentes primarias por
+  decimosexta pasada.
+- La Comisión publicó **dos informes en septiembre de 2026**: uno sobre el
+  impacto de la IA generativa y las tecnologías digitales en la enseñanza, y un
+  **Eurydice** sobre integración de tecnología digital en la escuela, que
+  concluye que **el acceso a IA avanzada a nivel de centro sigue siendo
+  desigual**.
+- Existe un **marco de alfabetización en IA** para primaria y secundaria como
+  referencia común, y guías de la Comisión que cubren **AI Act + RGPD** juntos.
+
+**Adopción por delante de las reglas, medido.** Un estudio del **JRC** encontró
+que, en los primeros tiempos de la IA generativa, **las políticas estaban
+ausentes o en desarrollo** en la mayoría de los casos reportados; en educación
+de adultos, docentes y formadores **la han adoptado con entusiasmo pero en gran
+medida de forma autónoma y sin marco regulatorio claro**. En **España** la
+adopción queda **a iniciativa del profesorado individual**; **Italia** publicó
+guías ministeriales con criterios de riesgo **alineados al AI Act**; **Rumanía**
+es uno de los **únicos cuatro países de la UE sin políticas de integración de
+IA** en la escuela y está entre los **tres últimos** en uso declarado por
+estudiantes. El JRC señala además **dependencia excesiva** de la IA para
+completar tareas y **menor pensamiento independiente**.
+
+**Lo que este plano añade a un compromiso EMEA.** El expediente técnico de un
+sistema de alto riesgo incluye el inventario de componentes y sus licencias.
+🔴 **Un `Apache-2.0` con el texto modificado rompe la trazabilidad de ese
+expediente**, y el `3,6 %` de copias que **despojan el aviso de copyright**
+(`2` de `56`) lo rompe de forma material: no se puede acreditar la cadena de
+atribución de un componente cuyo titular original ha sido borrado del fichero.
+⚠️ **Y la pieza de cumplimiento más completa del sustrato, `fosslight`, es
+AGPL-3.0**: resuelve el problema y su licencia prohíbe empotrarla en el producto
+con el que se resolvería. **En EMEA, donde el copyleft institucional es norma
+(EUPL recíproca, `p1081`), esa trampa es más probable, no menos.** ⇒ `ort`
+(Apache-2.0) y `licensee` (MIT) son las opciones empotrables.
+
+🔴 **Hueco `G1082-7`, decimosexta pasada: Oriente Medio y África subsahariana no
+se buscaron.** Todo lo de arriba es **la UE**. **Medirlo deliberadamente o dejar
+de llamar «EMEA» al campo.**
+
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -5934,6 +6041,68 @@ adjunta a una licitación** — y como Japón e India son **co-firmantes** de la
 norteamericana de minimums (este árbol, `p·pase 37` de `technology`), **un solo
 dossier sirve para dos regiones.**
 
+
+#### APAC — pase 44 (`p1082`): el plano de la integridad de la concesión
+
+🥇🥇🥇 **APAC es la única región que este pase puede situar con una fuente
+PRIMARIA, y la fuente es el propio fichero de licencia.**
+`HKUDS/DeepTutor` —`67.023★`, el agente educativo más estrellado del
+ecosistema— declara **dentro de su `LICENSE`**:
+`Copyright 2025 Data Intelligence Lab, The University of Hong Kong`.
+⇒ **El Apache-2.0 mutado que se ha copiado a `56` repositorios de terceros
+nació en APAC, y eso no es una inferencia sobre nombres de usuario: son bytes
+servidos por el repositorio.** Es la única atribución regional que este pase
+publica (ver `G1082-3`).
+
+**Y el canal de propagación también está fechado:** DeepTutor apareció en
+**GitHub Trending el 2026-10-30** (secundaria). ⇒ 📌 **La mutación no se
+propagó por una comunidad ni por una región: viajó por el ranking de
+popularidad de GitHub, que es un canal global. Una pieza de APAC con `67.023★`
+exporta su defecto de licencia al mundo en semanas.**
+
+**Regulación: la región más prescriptiva y la más laxa, a la vez.**
+
+- **China es la más prescriptiva del mundo medido:** educación en IA
+  **obligatoria** en algunas regiones, con **`8` horas anuales en Pekín** y
+  **`6` horas en la provincia de Guangdong** (secundaria). Es un mandato con
+  número y con unidad, que es más de lo que ofrece cualquier otra región de este
+  pase.
+- **Japón va en sentido contrario:** gobierno **deliberadamente no
+  intervencionista**, monitorizando pilotos en vez de mandar adopción.
+- **Singapur, China y Corea del Sur** se describen como los que lideran la
+  adopción, **con enfoques netamente distintos entre sí**.
+- **ASEAN:** cada ministerio es responsable de integrar la IA en su propio
+  sector; EdTech Hub argumenta que regular estricto es difícil con una
+  tecnología que evoluciona así, y que sobre-regular ahoga la innovación. En el
+  Sudeste Asiático **el profesorado ya usa IA, a menudo sin formación ni apoyo
+  institucional**.
+
+**Opinión pública, con una cifra regional contra la global.** El **Ipsos
+Education Monitor 2026** cubre **nueve mercados APAC** (Australia, India,
+Indonesia, Japón, Malasia, Nueva Zelanda, Singapur, Corea del Sur, Tailandia).
+Global: **`73 %`** apoya prohibir redes sociales a menores de 14 y **`39 %`**
+cree que la IA debería prohibirse en las escuelas; **en APAC el apoyo a prohibir
+la IA es MENOR que la cifra global, y la dirección no es consistente dentro de
+la región.**
+
+**Mercado.** APAC se describe como **la región de crecimiento más rápido**, con
+un **CAGR del `20,9 %` para 2024–2029** (⚠️ cifra de página de investigación de
+proveedor, **secundaria y direccional**). Norteamérica sigue liderando ingresos.
+
+**Lo que este plano añade a un compromiso APAC.** Si el upstream más copiado del
+vertical es de la región, **un estudio que trabaje aquí está más cerca del
+origen del defecto y puede arreglarlo en la fuente**: una incidencia o un PR a
+`HKUDS/DeepTutor` restaurando las tres palabras de `§1` y `§4(d)` limpia de
+golpe la procedencia de `56` repositorios. **Es la intervención más barata y de
+mayor alcance que este pase identifica, y está en APAC.**
+
+🔴 **Huecos de esta región: `G1082-7`** (China aparece sólo por horas lectivas;
+no se midió su marco de IA educativa) y **`G1081-4`/`G1082-5`**: **SWAYAM sigue
+sin resolver**, `swayam.gov.in` → `000` / `403`, y `swayam openedx` = `0` con
+control positivo `openedx` = `1.127`. **Si la plataforma nacional de MOOC de
+India corre Open edX, APAC tiene un despliegue de escala nacional cuya
+procedencia no está medida.**
+
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -7803,6 +7972,57 @@ y que no tiene una sola política escrita.** 🔵 **Se vende la GOBERNANZA que s
 propio estudio dice que le falta, con la conformidad europea como subproducto
 —no al revés.**
 
+
+#### LATAM — pase 44 (`p1082`): el plano de la integridad de la concesión
+
+**La corrección de `p1081` se mantiene y conviene repetirla, porque la flota se
+equivocó seis veces en la dirección contraria: lo que LATAM no tiene es
+REGULACIÓN, no EVIDENCIA.** Esta región vuelve a ser una de las mejor
+documentadas del pase en adopción, y sigue siendo la que menos obligación legal
+específica presenta.
+
+**Evidencia, que es abundante.**
+
+- El **BID** catalogó **`193` soluciones** de IA educativa en América Latina y
+  el Caribe, y subraya los sistemas sensibles al contexto.
+- **UNESCO IESALC** estudió **`200` instituciones en `19` países** y concluye
+  que **la brecha entre adopción y gobernanza institucional es
+  particularmente pronunciada**; un responsable del instituto lo resume en que
+  **faltan políticas formales de uso de IA en las universidades de América
+  Latina**.
+- Una encuesta estudiantil de 2026 (Tecnológico de Monterrey y universidades
+  socias) reporta **`92 %` de uso regular y `67 %` al menos semanal**.
+- 🔴 **CONFLICTO REGISTRADO Y NO PROMEDIADO:** el estudio **ProFuturo/OEI** de
+  2025 describe la adopción regional como **«muy limitada, con pocas
+  excepciones»**, lo que es **incompatible** con el `92 %` de uso estudiantil
+  regular de la encuesta de 2026. **Poblaciones, años base y unidades distintas
+  (institución frente a estudiante), y no se promedia.**
+- El **índice ILIA** de CEPAL incluye una **subdimensión de regulación** dentro
+  de su sección de gobernanza; en **México** se describe que la IA generativa
+  está **forzando alineamiento regulatorio, reforma institucional y rediseño
+  curricular**.
+- 🔴 **La restricción de fondo que el BID señala no es la IA: es el ACCESO.**
+
+**Lo que este plano añade a un compromiso LATAM.** 🔴 **No se halló ninguna
+norma latinoamericana específica sobre procedencia o licencia de software
+abierto en educación**, y se dice explícitamente en vez de dejarlo en silencio:
+**un silencio se lee como cobertura.** ⇒ **Vender cumplimiento de licencia como
+obligación legal en LATAM sería el séptimo caso de la flota vendiendo a esta
+región un cumplimiento que su ley no exige** (`financial` `p33`, `legal` `p37`,
+`healthcare` `p33`, `media` `p99`, `retail` `p37`, `travel` `p53`). **No se
+hace.**
+
+**Dónde sí paga, y es un argumento mejor.** El catálogo de **`193` soluciones**
+del BID y las **`200` instituciones** de IESALC son precisamente una población
+con **adopción alta y gobernanza declaradamente ausente**. ⇒ **Aquí la
+integridad de la concesión no se vende como cumplimiento sino como
+PREPARACIÓN**: una institución que adoptó `92 %` sin políticas formales tiene un
+inventario que nadie ha mirado, y `P632` + `P633` lo auditan en horas. **El
+argumento es «sabrás qué tienes antes de que te lo pregunten», no «la ley te
+obliga».** Y como el **`31,1 %` de las estrellas del tier de agentes está en
+piezas SIN concesión ninguna**, la probabilidad de que un inventario no auditado
+contenga algo inutilizable es alta en cualquier región, LATAM incluida.
+
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -8592,6 +8812,64 @@ pero el horizonte se abre: **`57,2 MM USD` a 2033 (CAGR `25,9 %`) frente a
 `> 112 MM USD` a 2034**, y Technavio proyecta **`45 %` CAGR 2025-2030** contra el
 `29,2 %` de Ken Research para EE. UU. ⇒ **`≈ 2x` en el horizonte y `1,5x` en el
 CAGR. No poner un número de mercado en una propuesta sin la horquilla.**
+
+
+#### Global — pase 44 (`p1082`): el plano de la integridad de la concesión
+
+**Por qué este plano es GLOBAL y no regional, dicho con la medición en la mano.**
+Las constantes de licencia fijadas en este pase —Apache-2.0 concesión
+`9.986 B` / `b3d6253ef414`, AGPL-3.0 colapsada `33.687 B` / `0a7e77a9ebe3`— son
+**textos idénticos en todas las jurisdicciones**: no tienen variante regional,
+no se traducen y no dependen de ninguna ley local. Y el canal por el que la
+mutación llegó a `56` repositorios es **GitHub Trending**, que tampoco es
+regional. ⇒ 📌 **Es el reverso exacto del plano de `technology` `pase 38`
+(mandato de factura electrónica), donde la geografía del deber lo explicaba
+todo. Aquí la geografía no explica nada y el ranking de popularidad lo explica
+casi todo.**
+
+**Tamaño de mercado, con la dispersión declarada y sin promediar.**
+
+| Fuente | Base | Proyección | Dispersión |
+|---|---|---|---|
+| Grand View Research | `11,4 B USD` (2026) | `57,2 B USD` (2033) | — |
+| Otra estimación citada | `7,57 B USD` (2025) | `> 112 B USD` (2034) | **`~2x` en el año base** |
+
+🔴 **Las dos series son incompatibles: `11,4 B` en 2026 contra `7,57 B` en 2025
+implica un salto que ninguna de las dos justifica, y los horizontes (2033 frente
+a 2034) no son comparables.** Todas son firmas de investigación de estilo
+proveedor con metodologías distintas. **Direccionales, no citables como tamaño.**
+🟢 **Adopción, que es el dato más sólido del bloque:** un informe de Microsoft de
+2025 sitúa en **`86 %`** las organizaciones educativas que ya usan IA
+generativa.
+
+**Tendencias globales convergentes en las fuentes de este pase:** la
+personalización pasa **de piloto a expectativa**; la IA pasa **de herramienta a
+infraestructura institucional**; el alivio de carga docente es el motor real,
+con el *burnout* como contexto; y el eje se desplaza **de contenido a
+resultados**, con formación profesional y certificaciones ganando peso. ⚠️ Una
+voz del sector matiza que **la tutoría con IA ha sido más promesa que producto**
+y que 2026 podría cambiarlo — matiz que este pase puede contrastar con bytes:
+**el agente de tutoría más estrellado del mundo, `29.521★`, no tiene licencia
+que permita usarlo en un producto.**
+
+**La cifra global que este plano aporta, y que no está en ningún informe de
+mercado:**
+
+| Magnitud medida el 2026-12-12 | Valor |
+|---|---|
+| Repositorios de terceros que redistribuyen un Apache-2.0 mutado | **`56`** |
+| Ficheros | **`69`** · `52,2 %` invisibles a `path:LICENSE` |
+| Copias byte a byte idénticas al upstream mutado | **`52`** |
+| Copias que conservan las `3` mutaciones normativas | **`55` de `56`** |
+| Copias que despojan el aviso de copyright del titular | **`2`** (`3,6 %`) |
+| Copias que REPARAN la mutación semántica | **`1`** (`onionviolet/itembank`) |
+| Estrellas del tier de agentes en piezas SIN concesión alguna | **`31.576`** (`31,1 %`) |
+
+⇒ **La conclusión comercial global: en este vertical la pregunta «¿qué licencia
+tiene?» está resuelta y automatizada, y la pregunta «¿es ese el texto de esa
+licencia, y conserva la atribución?» no la contesta nadie por defecto.** Esa
+asimetría es el servicio que un estudio puede vender en cualquier región, y las
+recetas `P632`–`P634` lo entregan con `65` aserciones en verde.
 
 ## Declared gaps
 
@@ -9957,3 +10235,100 @@ metido los cinco bloques en la región equivocada. ⚠️ **`p1082`: RE-DERIVA e
 números. Y `read().split(chr(10))` devuelve UN ELEMENTO MÁS que `wc -l` en
 fichero terminado en salto de línea: inofensivo en el ancla del EOF, fatal en una
 regional. Comprueba contra el TEXTO, nunca contra el número.**
+
+
+### Declared in `p1082`
+
+**La tabla completa `G1082-1` … `G1082-9` está en `intel/trends.md` y NO se
+duplica aquí.** Las tres que cambian una decisión comercial:
+
+- **`G1082-1` NO EJECUTÉ EL DETECTOR.** Las similitudes `99,86 %` / `98,08 %`
+  son MI reimplementación de la estadística de `licensee`, con el umbral `98`
+  leído de su fuente. **No poner esos decimales en una propuesta como «la
+  confianza de GitHub».** La conclusión cualitativa sí es citable.
+- **`G1082-3` LA REGIÓN DE LOS `56` PORTADORES NO ESTÁ MEDIDA.** La única
+  atribución regional publicable de este pase es la del upstream, y está
+  **dentro de su fichero de licencia** (`The University of Hong Kong`).
+  **Ninguna afirmación de autoría por región para los portadores.**
+- **`G1082-9` EL CENSO MIDE COPIAS DE TEXTO, NO DISTRIBUCIÓN.** Un `LICENSE` en
+  `docs/` de un repo dormido no tiene la misma consecuencia que uno dentro de un
+  paquete publicado, y **la consecuencia legal depende de la segunda**. ⇒ **No
+  decirle a un cliente «hay `56` infractores»: hay `56` copias, y cuántas
+  distribuyen está sin medir.**
+
+### Nominaciones para `p1083` (pase 45), por lo que más paga
+
+1. 🥇🥇🥇 **CIERRA `G1081-6` / `G1082-6`: PON CIFRA A LAS `14` PLATAFORMAS QUE NO
+   SON MOODLE.** Lleva **DOS pases nominada y sin ejecutar**, y es la que más
+   paga comercialmente de todo el backlog: sin ella el `§201` describe un
+   problema que no se puede dimensionar. Proxies posibles: dominios
+   `.edu`/`.ac.uk`/`.edu.au` por plataforma, licitaciones públicas, repos de
+   despliegue nacionales. **No volver a cambiar de plano sin tocarla.**
+2. 🥇🥇🥇 **ARREGLA EL DEFECTO EN LA FUENTE: UNA INCIDENCIA O UN PR A
+   `HKUDS/DeepTutor`.** Restaurar `submitted to Licensor`, `received by
+   Licensor` y `excluding those notices` **limpia la procedencia de `56`
+   repositorios de golpe**. Es la intervención de mayor alcance y menor coste
+   que este pase identifica. ⚠️ **Decisión de la persona, no del pase: abrir una
+   incidencia en un repo de terceros es una acción hacia fuera y no se hace sin
+   que alguien lo apruebe.** Dejo medido el qué y el dónde.
+3. 🥇🥇 **RE-CENSA LA ESTIRPE Y MIDE LA DERIVA (`G1082-8`).** `DeepTutor` tuvo
+   `pushed_at` el mismo día de este pase y subió `72★` en 24 h. **Si el upstream
+   corrige, los `56` no se enteran, y la diferencia entre «upstream corregido» y
+   «copias corrompidas» es exactamente lo que `P632` detecta.** Repetir el censo
+   con `-repo:gmilano/education-kb` y comparar contra las constantes publicadas.
+4. 🥇🥇 **MIDE QUIÉN DISTRIBUYE DE VERDAD (`G1082-9`).** De los `56`, ¿cuántos
+   publican paquete (npm, PyPI, imagen de contenedor) con el texto mutado
+   dentro? Eso convierte `56` copias en `N` infracciones y es la cifra que un
+   cliente puede usar.
+5. 🥇 **PIDE PERMISO PARA `gem install licensee` Y CIERRA `G1082-1`** con la
+   confianza REAL del detector sobre los `14` ficheros de `fixtures/`, que ya
+   están en el repo y no necesitan red.
+6. 🔵 **Heredado y NO ejecutado por mí, sigue abierto:** `G1079-3` (el «3 años»
+   de Colorado); `G1080-6` (cotejar una a una las nueve filas de `G1079-5`);
+   las 19 lenguas restantes de la EUPL; la Portaria 554; el `issue` a `1EdTech`;
+   y **China, África subsahariana y Oriente Medio, decimosexta pasada sin
+   medir** (`G1082-7`).
+
+🔵 **NOMENCLATURA, por si el pase siguiente edita esta KB: `education` usa
+`pNNNN` y `## Pase NN`, en ESPAÑOL CON ACENTOS.** La serie corrida de hallazgos
+`§NNN` vive en `intel/trends.md` y NO reinicia cada pase: **tras `p1082` está en
+`§214`, así que `p1083` empieza en `§215`.** Las recetas de
+`compose/patterns.md` son `### PNNN` y **van por `P634`**. Las lagunas son
+`G1082-N`. Los logs `agents/trending.md` y `repos/trending.md` llevan
+`## \`YYYY-MM-DD\` (pNNNN) — **<hallazgo>**` y se PREPONEN antes del primer
+`^## ` del fichero — **búscalo en código, no asumas la línea 7**. `agents/top.md`,
+`repos/foundations.md`, `verticals/solutions.md`, `intel/trends.md` y
+`compose/patterns.md` se APILAN AL FINAL con una cabecera `## … — añadido pNNNN`
+(las dos últimas con `## Pase NN (pNNNN, fecha) — …`).
+⚠️ **La serie `T<n>` sigue sin usarse: el máximo sigue en `T282` y el siguiente
+libre es `T283` si se retoma.** `p1082` tampoco la retomó.
+⚠️ **Serie de ruido: `p1082` usó `#176`–`#184` TOMÁNDOLOS DEL CAMPO COMPARTIDO
+`noise_series_next` de `rotation.json`, que marcaba `176`, y lo deja en `185`.**
+`p1081` había escrito que lo dejaba en `127`, pero otra industria avanzó el campo
+a `176` entre medias; **adoptar el contador compartido significa tomar del campo,
+así que el tramo `127`–`175` NO es de `education`.** El histórico local `1`–`36`
+y `119`–`126` sigue intacto y **no se reasigna**.
+**COPIA LA SECCIÓN VECINA DEL FICHERO QUE EDITES, NUNCA OTRA KB.**
+
+### Puntero de inserción regional — pase 44 (`p1082`)
+
+Medido con `wc -l` **ANTES** de mi pase: `## Opportunities by region` **400**,
+`### North America` **413**, `### EMEA` **1883**, `### APAC` **3931**,
+`### LATAM` **5937**, `### Global` **7806**, `## Declared gaps` **8596**, EOF
+**9959**. Inserté **de abajo arriba** después de las líneas
+`8595 / 7805 / 5936 / 3930 / 1882`, comprobando en código el **TEXTO** del
+encabezado siguiente en los cinco puntos antes de escribir un byte, y además que
+**el título de cada bloque nombra SU PROPIA REGIÓN** (auditoría de deriva:
+censo **`1/1/1/1/1`**, cada bloque confirmado caminando HACIA ARRIBA desde su
+marcador hasta su encabezado de región).
+
+🔴 **TERCER PASE CONSECUTIVO EN QUE RE-DERIVAR NO ES UNA FORMALIDAD: el puntero
+publicado por `p1081` (`367 / 380 / 1812 / 3818 / 5780 / 7605 / 8352 / 9629`)
+estaba desfasado en `33`, `33`, `71`, `113`, `157`, `201`, `244` y `330`
+líneas.** Copiarlo habría metido los cinco bloques en la región equivocada.
+⚠️ **`p1083`: RE-DERIVA estos números.** Y `read().split(chr(10))` devuelve UN
+ELEMENTO MÁS que `wc -l` en fichero terminado en salto de línea: inofensivo en el
+ancla del EOF, **fatal en una regional**. **Comprueba contra el TEXTO, nunca
+contra el número**, y asevera que `^## Opportunities by region$` casa
+**exactamente una vez como LÍNEA COMPLETA** (hoy casa `1` vez como línea y `5`
+como subcadena suelta).

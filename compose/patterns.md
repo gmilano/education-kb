@@ -7771,3 +7771,255 @@ produjeron hallazgo.**
 - ⚠️ **`grep -c` sale con código `1` en cero** y un bucle `for` cuyo último
   `[ ... ]` es falso devuelve `1`: envolver en `{ ...; || true; }` para no leer un
   fallo donde no lo hay.
+
+## Pase 44 (`p1082`, 2026-12-12) — recetas de la INTEGRIDAD DE LA CONCESIÓN: la puerta que compara contra el canónico y no contra el upstream, el censo que no se indexa a sí mismo, y el triaje de un byte
+
+### `P632` — Puerta de integridad de concesión, EJECUTABLE, con `65` aserciones en verde
+
+**Problema que resuelve.** Un escáner de cumplimiento (`licensee`, `ort`,
+`fosslight`) contesta «¿qué licencia es?». Un estudio que redistribuye necesita
+contestar **«¿es el texto SIN MODIFICAR y conserva la atribución?»**. En el
+censo de este pase la primera respuesta es correcta y la segunda es **NO en `55`
+de `56`** copias del mismo Apache-2.0.
+
+**Piezas, todas reales y verificadas en este pase:**
+
+| Pieza | Licencia | Papel en la receta |
+|---|---|---|
+| `compose/code/p1082-grant-integrity/grant_integrity.py` | de esta KB | fija constantes, extrae la concesión, clasifica, comprueba atribución |
+| [`licensee/licensee`](https://github.com/licensee/licensee) `921★` | **MIT** | primer filtro: ¿qué licencia es? Empotrable, umbral ajustable |
+| [`oss-review-toolkit/ort`](https://github.com/oss-review-toolkit/ort) `2.129★` | **Apache-2.0** | inventario y política en CI |
+| ⛔ [`fosslight/fosslight`](https://github.com/fosslight/fosslight) `203★` | AGPL-3.0 | **NO empotrar**: copyleft de red |
+
+**Cómo se cablea, y el orden importa:**
+
+1. **`licensee` con el umbral BAJADO** (por defecto `98`; bajarlo a `~85`) para
+   que los textos mutados salgan como *candidatos* en vez de como limpios.
+2. **`grant_integrity.classify()`** sobre los bytes servidos. **La puerta de
+   CLÁUSULA OPERATIVA va ANTES que las de familia** —regla de `technology`
+   `pase 38`— porque un `LICENSE` puede ser un puntero en prosa que nombra dos
+   licencias sin contener ninguna. **Y cuenta como operativa una RENUNCIA
+   (CC0, Unlicense), no sólo una concesión** — defecto propio de `p1082`.
+3. **`apache_integrity()` / `agpl_integrity()`**: comparar contra la
+   **CONSTANTE CANÓNICA**, no contra el upstream.
+   🔴 **Este es el paso que todo el mundo hace al revés.** Comparar contra el
+   upstream marca como defecto a `onionviolet/itembank` —el único de `56` que
+   REPARÓ `§4(d)`— y aprueba los `55` corrompidos.
+4. **`attribution_kept(texto, titular)`**: Apache-2.0 `§4(a)`/`§4(c)`. `2` de
+   `56` pasan el paso 3 y fallan este.
+5. **Archivar el hash CANÓNICO** en el SBOM, junto al hash del fichero servido.
+   Si divergen, el SBOM lo dice en vez de esconderlo.
+
+**Constantes que la receta trae puestas:** Apache-2.0 concesión
+`9.986 B` / `b3d6253ef414` (`4` dueños, `4` tamaños crudos); AGPL-3.0 colapsada
+`33.687 B` / `0a7e77a9ebe3`; AGPL-3.0 cruda `34.520 B` / `57c8ff33c9c0`;
+estirpe DeepTutor `9.992 B` / `4c0ec2ec1571`.
+
+**Ejecutado, no leído:** `python3 -I grant_integrity_test.py` →
+**`65/65` aserciones en verde, exit `0`**, contra `14` ficheros de licencia
+REALES en `fixtures/` (`268 KB`), para que corra con los hosts bloqueados.
+🥇 **Y el arnés cazó DOS defectos que leyendo el código no se veían:** (1) CC0
+clasificado `NO-ES-LICENCIA` porque renuncia en vez de conceder; (2) mi propia
+aserción sobre GPL-3.0 nombrando a la LGPL, **que falla contra el texto crudo y
+sólo pasa contra el colapsado** (`§210`).
+
+### `P633` — Censo de propagación que NO se indexa a sí mismo
+
+**Problema que resuelve.** `p1081` publicó `3` portadores y había `56`. El
+error no fue de conteo: fue de instrumento, **tres veces a la vez**.
+
+**Las cuatro reglas, en orden de cuánto cuestan si se omiten:**
+
+1. 🔴 **EXCLUIR EL PROPIO REPOSITORIO.** Esta KB está en GitHub, así que es
+   parte del corpus que consulta. `-f q='… -repo:gmilano/education-kb'`, o
+   informar «propio» y «de terceros» por separado. **Nunca un total a secas.**
+   Omitirla fue el `100 %` del error de `p1081`: sus `3` hallazgos eran sus `3`
+   ficheros.
+2. 🔴 **ELEGIR UNA FRASE QUE NO CRUCE UN SALTO DE LÍNEA.** Descargar el fichero
+   de verdad, mirar dónde ajusta, y elegir una frase **contenida en una línea**.
+   `#177` (`76`) contra `#178` (`2`): la misma frase con tres palabras más
+   delante. Si hay que buscar una frase larga, buscarla **colapsada** sobre
+   ficheros ya descargados, no contra el índice.
+3. 🔴 **NO USAR `path:LICENSE`.** No es un prefijo: descarta `LICENSE-*.txt`,
+   `license.txt`, `COPYING.GPL`, `LICENSES/…`, `THIRD_PARTY_NOTICES.txt`.
+   Ciega el **`52,2 %`** del censo de la estirpe y el **`100 %`** de una muestra
+   del corpus GPL-3. **Y lo que oculta son justo las copias vendorizadas.**
+4. 🔴 **UNA CONSULTA POR TÉRMINO, NUNCA UN `OR`** (`§206`, `3` de `3`), y
+   **gatear cada cero con un control positivo** del canal
+   (`openedx` = `1.127` convirtió el `0` de `swayam openedx` en dato).
+
+**Y después del censo, la fidelidad:** descargar con
+`-w '%{http_code}'` contra `200` (un `curl -sS` sin `-f` escribe el cuerpo del
+`404` en el fichero: `elastic/logstash` dejó `14 B` de `404: Not Found` en esta
+misma sesión y la puerta lo cazó), ref **`HEAD`** y nunca `/main/`
+(`frappe/lms` está en `develop`), y clasificar por bytes.
+
+### `P634` — Triaje de un comando: ¿este delta de bytes merece una auditoría?
+
+**Problema que resuelve.** Un fichero de licencia que no cuadra con la
+constante dispara una auditoría cara, sección por sección. **La mayoría de las
+veces no hace falta.**
+
+```python
+from grant_integrity import delta_is_whitespace, collapse, sha12
+if delta_is_whitespace(servido, canonico):
+    veredicto = 'FORMATO: misma licencia, re-sangrada o re-ajustada. CERRAR.'
+else:
+    veredicto = 'TEXTO: hay palabras distintas. AUDITAR con difflib.'
+```
+
+**Validado con un positivo y un negativo en el mismo arnés:**
+
+| Sujeto | Δ crudo | `delta_is_whitespace` | Veredicto correcto |
+|---|---|---|---|
+| `frappe/lms` vs AGPL-3.0 | **`−627 B`** | `True` | AGPL-3.0 verbatim, de-sangrado |
+| `HKUDS/DeepTutor` vs Apache-2.0 | `+50 B` | `False` | `3` mutaciones normativas |
+
+🥇 **Lo contraintuitivo, y es el valor de la receta: el delta GRANDE era
+inocuo y el PEQUEÑO era el grave.** `627 B` de sangría no cambian nada;
+`50 B`, de los que `6` están en el texto normativo, cambian qué documento se
+redistribuye. ⇒ **El tamaño del delta no ordena la gravedad. Córrase el test de
+un comando antes de abrir el `difflib`.**
+
+## Predicciones del pase 44, puntuadas contra el sobre sellado
+
+**Sobre:** `compose/predicciones_p1082.md`, **`5.955 B` / `sha256₁₂
+584b39b638ae`**, sellado **`2026-12-12T14:35:18Z`**, antes de la primera
+`WebSearch` y antes de la primera llamada a `search/code` o
+`search/repositories`. **Resultado: `5` ACIERTOS · `1` ACIERTO TRIVIAL ·
+`2` FALLOS · `1` INTESTABLE.**
+
+- ❌ **`P1082-1` FALLA, y falla cerrando una laguna de tres pases.** Predijo que
+  el paraguas «Alarm» se rastrearía hasta un proyecto de propósito general con
+  la frase legítima en su `NOTICE`. **La plantilla SIN el nombre devuelve `74` y
+  los `74` son estirpe DeepTutor.** ⇒ **`G1080-7` se cierra: la mutación es
+  ENDÓGENA de `HKUDS/DeepTutor`, no heredada de una plantilla circulante.** Lo
+  que yo leí como «propagación de una plantilla ajena» es **un solo origen con
+  `56` copias**, que es una historia distinta y más simple.
+- ✅ **`P1082-2` ACIERTA, y por más margen del que pedí.** Pedí `≥ 2` ficheros
+  de concesión nuevos; medidos **`36` de `69`** a nombres que `path:LICENSE` no
+  ve (`52,2 %`), más `ideas-edu/ideas` en `LICENSE.txt` en la escalera del tier.
+- ❌ **`P1082-3` FALLA, y produce la ley del pase.** Predijo que los `627 B` de
+  `frappe/lms` vivirían en el apéndice y/o el título y que `§0`–`§17` serían
+  byte-idénticos. **Están repartidos por los tres tramos** porque la causa es
+  una transformación GLOBAL de blancos. ⇒ `P634`, y la constante COLAPSADA que
+  es invariante a sangría.
+- ✅ **`P1082-4` ACIERTA por QUINTA vez consecutiva**, y el hallazgo refina la
+  racha en vez de alargarla. Discrepancias medidas: `DeepTutor` (`Apache-2.0`
+  limpio sobre `3` mutaciones normativas), `Skat` y `master-everything`
+  (`Apache-2.0` limpio sobre atribución despojada), `itembank` (`MIT` en la raíz
+  mientras sirve un Apache mutado en el árbol), `nimi` (`NOASSERTION`).
+  🥇 **Pero `§211` corrige la LECTURA de la racha: con `CONFIDENCE_THRESHOLD =
+  98` leído en la fuente del detector, declarar limpia una estirpe al `98,08 %`
+  es comportamiento ESPERADO. Llevamos cinco pases acusando al detector de
+  fallar cuando lo que falla es la pregunta que le hacemos.**
+- ✅ **`P1082-5` ACIERTA `3` de `3`** (pedí `≥ 1`), segunda vez consecutiva que
+  la cláusula aguanta y **con la misma FORMA** que la hizo aguantar en `p1081`:
+  frases de cumplimiento de varias palabras sin nombre de producto dentro.
+  📌 **La regla de forma se confirma en un plano distinto del que la descubrió.**
+- ✅ **`P1082-6` ACIERTA.** `swayam.gov.in` → `000` / `connect_rejected 403`.
+  **Decimosexta pasada consecutiva sin una sola fuente primaria.**
+- ✅ **`P1082-7` ACIERTA, y era una predicción deliberadamente pesimista.**
+  `p1081` predijo resolver SWAYAM en `≤ 3` llamadas y falló; yo predije que NO
+  se resolvería. `swayam openedx` = `0` con control positivo `openedx` = `1.127`.
+  **`G1081-4` se cierra como INMEDIBLE CON ESTE INSTRUMENTO, no como resuelta.**
+  📌 **Predecir el fracaso de una medición es legítimo y es información; lo que
+  no es legítimo es no intentarla. La intenté con `2` sondas y un control.**
+- ⬜ **`P1082-8` INTESTABLE — y esto es un fallo de SELLADO, no de predicción.**
+  Predije que la propagación no tendría firma regional, con un umbral
+  (`> 60 %`) y una separación declarada (`2,4×`). **La única medición disponible
+  habría sido inferir el país del nombre de usuario de `56` cuentas, que esta KB
+  tiene PROHIBIDO** (`G1081-7`). ⇒ 🥇 **REGLA NUEVA DE SELLADO: una predicción
+  sólo es testable si la MEDICIÓN que necesita es una que se tiene PERMITIDO
+  hacer. Comprobarlo AL SELLAR, no al puntuar.** Complementa la regla de
+  `technology` `pase 38` (exigir separación mínima o declarar intestable): esa
+  cubre predicciones que no se pueden *distinguir*; ésta, las que no se pueden
+  *medir*. **Yo cumplí la de `technology` y caí en la otra.**
+- ✅ **`P1082-9` ACIERTA TRIVIALMENTE y lo digo así a propósito.** Predijo que
+  `G1081-6` no se cerraría. No se cerró **porque cambié de plano y no la
+  toqué**. ⇒ 🔴 **Una predicción sobre MI PROPIA inacción no es una predicción.
+  No volver a sellar ninguna.** `G1081-6` sigue siendo la nominación que más
+  paga comercialmente y lleva dos pases sin ejecutar.
+
+🥇 **La regla de las `🎯` funciona por QUINTA vez: `4` de las `9` podían fallar
+contra algo YA MEDIDO Y PUBLICADO, y las `2` que fallaron son las que
+produjeron hallazgo transversal** (`P1082-1` → `G1080-7` cerrada;
+`P1082-3` → `P634` y la constante invariante). 📌 **Y el patrón ya es
+estadístico, no anecdótico: en `p1081` fallaron `2` y las `2` produjeron
+hallazgo; aquí igual. Lo que acierta confirma; lo que falla enseña. Sellar
+predicciones cómodas desperdicia el pase.**
+
+## Anti-patterns añadidos 2026-12-12 (pase 44)
+
+- 🔴 **Censar con `search/code` sin excluir el propio repositorio.** Una KB
+  publicada en GitHub es parte del corpus que consulta. `p1081` publicó sus
+  propios `3` ficheros de evidencia como «`3` repos de terceros». **Excluir
+  `repo:gmilano/education-kb` o informar propio y terceros por separado.**
+- 🔴 **Buscar una frase sin mirar dónde ajusta la línea en el fichero real.**
+  `76` → `2` añadiendo tres palabras que caen al otro lado del salto. **El cero
+  que produce es indistinguible de una ausencia real.**
+- 🔴 **Comparar un fichero de licencia contra el UPSTREAM del que se copió.**
+  Marca como defecto el único fichero reparado de `56` y aprueba los `55`
+  corrompidos. **La referencia es el texto canónico de la licencia.**
+- 🔴 **Deducir de un delta de bytes que falta una cláusula.** `627 B` de
+  diferencia y no faltaba nada: era sangría, repartida por los tres tramos.
+  **Córrase `delta_is_whitespace` primero.**
+- 🔴 **Ordenar la gravedad por el tamaño del delta.** `−627 B` inocuo,
+  `+50 B` grave.
+- 🔴 **Comprobar la concesión y parar.** `2` de `56` tienen la concesión byte a
+  byte perfecta y han borrado el aviso de copyright del titular. **Son dos
+  preguntas.**
+- 🔴 **Suponer que toda licencia CONCEDE.** CC0 y Unlicense **renuncian**, y un
+  detector de cláusula operativa que sólo busca fórmulas de concesión declara
+  `NO-ES-LICENCIA` un CC0 perfectamente válido. **Defecto propio, cazado al
+  ejecutar.**
+- 🔴 **Probar una subcadena contra el texto CRUDO de un documento legal.**
+  Ajustado a 72 columnas, `'lesser general public license'` **no aparece** en un
+  GPL-3.0 que la nombra. **Colapsar primero.**
+- 🔴 **Sellar una predicción cuya medición está prohibida** (`P1082-8`), o
+  **sellar una predicción sobre la propia inacción** (`P1082-9`). Las dos
+  consumen un hueco del sobre y no enseñan nada.
+
+## Method notes añadidas 2026-12-12 (pase 44)
+
+- ✅ **Sobre sellado ANTES de la primera búsqueda y de la primera llamada a la
+  API**, con bytes y hash publicados (`5.955 B` / `584b39b638ae`,
+  `2026-12-12T14:35:18Z`). Quinta vez que la regla de las `🎯` paga.
+- ✅ **EJECUTAR la regla ajena antes de citarla, tercera vez en la flota que el
+  filo paga y PRIMERA vez que el resultado es que la regla heredada estaba
+  BIEN.** La constante AGPL-3.0 cruda de `p1081` (`34.520 B` / `57c8ff33c9c0`)
+  reproduce exacta en `2/2` dueños, y la fixture `db1a87ba81e8` de `frappe/lms`
+  reproduce al byte. ⚠️ **En cambio la observación de `technology` sobre GPL-3.0
+  nombrando a la LGPL sólo se sostiene contra el texto COLAPSADO.**
+- ✅ **Constante confirmada por `4` dueños independientes sobre `4` tamaños
+  crudos distintos** antes de publicarla (`11.358` · `11.358` · `13.575` ·
+  `30.191` → una concesión). **Proporción de `2,66×` entre tamaños crudos con
+  una sola licencia dentro.**
+- ✅ **`difflib` antes de acusar a nadie**, y separando la concesión del
+  apéndice. Aisló las `3` mutaciones de DeepTutor, los `3` bytes de `https` de
+  ChatTutor y la reparación de `§4(d)` de `itembank`.
+- ✅ **Aislar la variable de un clasificador cerrado por DIFERENCIAL entre dos
+  sujetos** en vez de sondear la caja: cerró `G1081-3` sin una sola sonda al
+  detector.
+- ✅ **Probar una ausencia con `clone --depth 1` + `find`, nunca con `404`.**
+  `12` nombres de fichero dan `404` y no prueban nada; el árbol completo sí
+  (`0` coincidencias en `12` ficheros y en `46`).
+- ✅ **Puerta `-w '%{http_code}'` contra `200` en toda descarga.** Cazó
+  `elastic/logstash` escribiendo `14 B` de `404: Not Found`.
+- ✅ **Muestrear antes de publicar un mecanismo inferido.** Iba a escribir que
+  los `17.312` supervivientes «son las copias re-fluidas» como inferencia;
+  `20` de `20` muestreados lo confirmaron, y de paso salió que el `50 %` son
+  Markdown. **Un mecanismo medido cuesta una consulta más que un mecanismo
+  supuesto.**
+- ✅ **Re-derivar el puntero regional en vez de copiarlo, TERCER pase
+  consecutivo que es load-bearing.** El de `p1081` está desfasado entre `33` y
+  `330` líneas.
+- ⚠️ **`python3 -I` quita el directorio del script de `sys.path`**: un
+  `import` del propio módulo falla. `sys.path.insert(0, dirname(abspath(
+  __file__)))` explícito.
+- ⚠️ **`search/repositories` tiene límite secundario**: espaciar `6`–`8 s`.
+  `gh api repos/{owner}/{repo}` sigue en `403`; el sustituto sigue siendo
+  `search/repositories -f q='repo:owner/name'` — **19.ª confirmación**, y volvió
+  a importar: `frappe/lms` está en `develop` e `ideas-edu/ideas` en `master`.
+- ⚠️ **`gem install` fue DENEGADO y no lo rodeé.** `G1082-1` lo declara en vez
+  de publicar un número como si fuera del detector.

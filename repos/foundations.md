@@ -3293,3 +3293,112 @@ cerradas con `-w '%{http_code}'` y comparaban contra `200`.** 📌 **Nunca deduc
 que un fichero existe de que `curl` haya dejado bytes: comprobar el código HTTP.
 Un `404` de `14 B` es indistinguible de una licencia corta si sólo se mira
 `wc -c`.**
+
+## El sustrato de la INTEGRIDAD DE LA CONCESIÓN: **la concesión operativa de Apache-2.0 queda fijada por CUATRO dueños independientes en `9.986 B` sobre CUATRO tamaños crudos distintos, y con esa constante en la mano `frappe/lms` deja de ser una pregunta abierta y pasa a ser AGPL-3.0 verbatim con `627` caracteres de sangría quitados** — añadido `p1082`
+
+### Constantes de licencia fijadas por bytes en este pase
+
+🥇🥇🥇 **APACHE-2.0, CONCESIÓN OPERATIVA = `9.986 B` / `b3d6253ef414`.** Regla
+declarada junto al hash, como manda esta flota: se extrae de
+`TERMS AND CONDITIONS FOR USE` hasta `END OF TERMS AND CONDITIONS` inclusive, se
+quitan blancos por la DERECHA y las líneas vacías, **y NO se toca la sangría**.
+Confirmada en `4/4` dueños independientes:
+
+| Dueño | Fichero crudo | `sha256₁₂` crudo | Concesión | `sha256₁₂` concesión |
+|---|---|---|---|---|
+| [`kubernetes/kubernetes`](https://github.com/kubernetes/kubernetes) | `11.358 B` | `cfc7749b96f6` | `9.986 B` | **`b3d6253ef414`** |
+| [`apache/kafka`](https://github.com/apache/kafka) | `11.358 B` | `cfc7749b96f6` | `9.986 B` | **`b3d6253ef414`** |
+| [`tensorflow/tensorflow`](https://github.com/tensorflow/tensorflow) | `13.575 B` | `71c6915d0426` | `9.986 B` | **`b3d6253ef414`** |
+| [`grpc/grpc`](https://github.com/grpc/grpc) | `30.191 B` | `58c86a3f2b5c` | `9.986 B` | **`b3d6253ef414`** |
+| [`ideas-edu/ideas`](https://github.com/ideas-edu/ideas) | `11.558 B` | `49bbe9114e49` | `9.986 B` | **`b3d6253ef414`** |
+
+🔴 **Y esto REFUERZA la ley de `technology` `pase 38` con un caso más extremo:
+`11.358` contra `30.191 B` crudos —una proporción de `2,66×`— y UNA SOLA
+concesión.** `grpc/grpc` mete `~19 KB` de avisos de terceros en el mismo
+fichero. **Un censo de licencias por tamaño de fichero habría declarado cinco
+licencias distintas donde hay una.** Está como aserción en el arnés: *tres
+tamaños crudos distintos → un solo hash de concesión*.
+
+🥇🥇 **AGPL-3.0: DOS constantes, y la segunda es la que sobrevive al mundo
+real.**
+
+| Regla | Valor | Qué resiste | Qué la rompe |
+|---|---|---|---|
+| **CRUDA** (fichero servido tal cual) | `34.520 B` / `57c8ff33c9c0` | nada | **cualquier re-sangrado** |
+| **COLAPSADA** (todo run de blancos → un espacio) | **`33.687 B` / `0a7e77a9ebe3`** | sangría, ajuste de línea, CRLF | una palabra cambiada |
+
+🟢 **La constante CRUDA heredada de `p1081` REPRODUCE EXACTA**:
+[`mastodon/mastodon`](https://github.com/mastodon/mastodon) `LICENSE` y
+[`nextcloud/server`](https://github.com/nextcloud/server) `COPYING` dan los dos
+`34.520 B` / `57c8ff33c9c0`. **Ejecuté la regla ajena antes de citarla y aguantó
+—segunda vez en la flota que ese filo se usa y primera vez que el resultado es
+que la regla heredada estaba BIEN.**
+
+### 🥇🥇🥇 `G1081-9` CERRADA: los `627 B` de `frappe/lms` no están en ninguna sección
+
+[`frappe/lms`](https://github.com/frappe/lms) (**`3.484★`**, `1.632` forks, rama
+**`develop`**, `pushed_at` 2026-12-12) sirve su concesión en **`license.txt`
+MINÚSCULA**: `33.893 B` / `db1a87ba81e8` — reproduce **al byte** la medición de
+`p1081`. Son `627 B` MENOS que la AGPL-3.0 canónica, y `p1081` dejó la
+diferencia sin investigar.
+
+**No es una cláusula ausente. Es sangría.** Contabilidad exacta:
+
+| Magnitud | Canónica | `frappe/lms` | Delta |
+|---|---|---|---|
+| Fichero crudo | `34.520 B` | `33.893 B` | **`−627`** |
+| Caracteres de blanco a la IZQUIERDA, en todo el fichero | `642` | `15` | **`−627`** |
+| Número de líneas | `662` | `662` | **`0`** |
+| Fichero COLAPSADO | `33.687 B` / `0a7e77a9ebe3` | `33.687 B` / `0a7e77a9ebe3` | **IDÉNTICO** |
+
+🥇 **El delta de bytes coincide EXACTAMENTE con el total de sangría quitada, y
+el texto colapsado es el mismo hash.** ⇒ **`frappe/lms` es AGPL-3.0 verbatim,
+de-sangrado. Copyleft de red, sin ambigüedad, y el `license.txt` minúscula no
+cambia nada.**
+
+📌 **Y ESTO FALSA MI PROPIA `P1082-3` DE FORMA PRODUCTIVA.** Predije que los
+`627 B` vivirían en el apéndice y/o el título, y que `§0`–`§17` serían
+byte-idénticos. **Están repartidos por los TRES tramos** —preámbulo `−79`,
+cuerpo normativo `−460`, apéndice `−68`— porque la causa es una transformación
+GLOBAL, no una sección que falte. ⇒ 🥇 **LEY NUEVA, y es barata de aplicar:
+un delta de bytes en un fichero de licencia NO SE LOCALIZA si la causa es de
+formato. El test que lo decide en una línea es `delta_is_whitespace(a,b)`: si
+los dos colapsan al mismo hash, no hay cláusula que buscar, por grande que sea
+el delta.** Con control negativo en el mismo arnés: el delta de `+50 B` de
+DeepTutor devuelve `False`, porque el suyo **sí** es texto.
+
+### Las piezas de cumplimiento, que son el sustrato REAL de este plano
+
+🔵 **Halladas por el control POSITIVO de la cláusula de inmensurabilidad**
+(`license compliance` = `1.143`), no por una búsqueda del plano. Las tres vivas
+y con licencia leída del árbol:
+
+| Repo | ★ | Licencia | Qué hace | Qué NO hace |
+|---|---|---|---|---|
+| [`licensee/licensee`](https://github.com/licensee/licensee) | `921` | **MIT** (`LICENSE.md`, `1.088 B` / `90b6aa3feb94`) | **ES el detector que produce `license.spdx_id`**. Dice + umbral `98` | no dice si el texto está MODIFICADO |
+| [`oss-review-toolkit/ort`](https://github.com/oss-review-toolkit/ort) | `2.129` | **Apache-2.0** | análisis, escaneo y evaluación de cumplimiento en CI | no fija constantes canónicas por bytes |
+| [`fosslight/fosslight`](https://github.com/fosslight/fosslight) | `203` | AGPL-3.0 | gestión de cumplimiento y SBOM | 🔴 **AGPL: copyleft de red, mal candidato a empotrar en producto** |
+
+📌 **La conclusión comercial del sustrato: `licensee` es MIT y es el detector
+mismo, así que un estudio puede correrlo, bajarle el umbral y auditar su propio
+inventario. `ort` es Apache-2.0 y empotrable. `fosslight` resuelve el mismo
+problema y su licencia prohíbe el modelo de negocio con el que se resolvería.**
+La elección no es por funcionalidad: es por licencia.
+
+### Las plataformas de educación re-medidas en este pase
+
+| Plataforma | ★ | Rama | Fichero | Bytes | `sha256₁₂` | Familia POR BYTES | Integridad |
+|---|---|---|---|---|---|---|---|
+| [`moodle/moodle`](https://github.com/moodle/moodle) | `7.710` | `main` | `COPYING.txt` | `35.147` | `8ceb4b9ee5ad` | GPL-3.0 | colapsado `34.281` / `0366f6619935` |
+| [`frappe/lms`](https://github.com/frappe/lms) | `3.484` | `develop` | `license.txt` | `33.893` | `db1a87ba81e8` | AGPL-3.0 | **canónica invariante** |
+| [`HugeCatLab/ChatTutor`](https://github.com/HugeCatLab/ChatTutor) | `1.334` | `main` | `LICENSE` | `34.522` | `20b067f86de3` | AGPL-3.0 | `3 B` de `https` |
+
+🥇🥇 **Y `moodle` contra `tutor-gpt` demuestra una TERCERA clase de mutación
+que esta KB no tenía catalogada: LA DERIVA DE URL.** Los dos sirven GPL-3.0; sus
+textos colapsados difieren en `2 B` y la diferencia completa es `4` inserciones
+de `s` (`http:`→`https:`) **más** `philosophy` → `licenses` en la ruta de
+`gnu.org/…/why-not-lgpl.html`. ⇒ **Catálogo de mutaciones de licencia medidas
+hasta ahora en esta KB: (1) sustitución de palabra normativa, (2) `http`→`https`,
+(3) deriva de ruta de URL, (4) transformación de blancos/sangría, (5) despojo de
+atribución.** Las cinco pasan un detector con umbral del `98 %`; sólo la (1) y la
+(5) tienen consecuencias legales.

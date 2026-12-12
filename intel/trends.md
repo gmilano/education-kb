@@ -6079,3 +6079,274 @@ la FORMA del término.**
   `33.893 B` / `db1a87ba81e8` — `627 B` MENOS que la AGPL-3 canónica, y NO
   investigué la diferencia.** Añádase `license.txt` a la lista de nombres a
   sondear, junto a `mit.LICENSE`.
+
+## Pase 44 (`p1082`, 2026-12-12) — el plano de la INTEGRIDAD DE LA CONCESIÓN: la propagación era `18,7×` mayor, las `3` coincidencias que la medían eran de esta propia KB, y la causa es una ley de instrumento que se reproduce en dos corpus y dentro de mi propio arnés
+
+### `§207` — 🥇🥇🥇 LA KB SE INDEXÓ A SÍ MISMA Y LLAMÓ A ESO PROPAGACIÓN
+
+`p1081` publicó, como nominación `1` y «el hallazgo más barato y más grande que
+dejo abierto», que `3` repositorios de terceros llevaban vendorizado el
+Apache-2.0 mutado de `HKUDS/DeepTutor`, `2` byte a byte. **La consulta devuelve
+`3` hoy también. Los `3` son `gmilano/education-kb`**: su `archive/`, su
+`evidence/apache-deviation-recheck.2026-10-27-p488.tsv` y su
+`evidence/deeptutor-paraphrase-propagation.2026-10-13-p170.tsv`.
+
+**El censo real es `56` repositorios de terceros y `69` ficheros** —`18,7×` los
+`3` publicados—, de los que **`52` son byte a byte idénticos** al upstream
+(`11.408 B` / `cd2f54e1e506`) y **`56` de `56`** llevan la marca
+`Alarm or alarm`. Descarga con puerta `%{http_code}` contra `200`: **`56/56`**.
+
+📌 **La clase de defecto, que no es «contar mal»: UNA KB PUBLICADA EN GITHUB ES
+PARTE DEL CORPUS QUE CONSULTA.** Cualquier censo que esta base haga con
+`search/code` se mide a sí misma, y su propia evidencia es indistinguible de un
+hallazgo externo salvo que se mire el campo `repository`. ⇒ **REGLA NUEVA Y
+OBLIGATORIA: todo censo de `search/code` de esta KB excluye
+`repo:gmilano/education-kb` explícitamente, o informa por separado «propio» y
+«de terceros». Nunca un total a secas.**
+
+### `§208` — Las TRES mutaciones normativas de la estirpe, aisladas, y la aritmética que cierra
+
+`difflib` antes de acusar a nadie (regla de `travel`), y separando la CONCESIÓN
+operativa del apéndice no normativo (regla de `p1081`):
+
+| # | Sección | Canónico | DeepTutor | Δ bytes |
+|---|---|---|---|---|
+| 1 | `§1` *Contribution* | `submitted to Licensor` | `submitted to **the** Licensor` | `+4` |
+| 2 | `§1` *Contributor* | `received by Licensor` | `received by **the** Licensor` | `+4` |
+| 3 | `§4(d)` *NOTICE* | `excluding **those** notices` | `excluding **any** notices` | `−2` |
+
+**Concesión canónica `9.986 B` + `4` + `4` − `2` = `9.992 B`**, que es
+exactamente lo medido (`4c0ec2ec1571`). Y el apéndice sustituye la instrucción
+canónica de Apache por la frase del paraguas «Alarm», `+50 B` en el fichero.
+🔵 **Sólo la mutación `3` tiene peso semántico**: cambia el alcance del deber de
+atribución del `NOTICE`. Las otras dos son cosméticas, **y aun así hacen que el
+texto redistribuido no sea «una copia de esta Licencia».**
+
+### `§209` — 🔴 `path:LICENSE` DESCARTA LA MITAD DEL CENSO, Y EN OTRO CORPUS LO DESCARTA TODO
+
+`p1081` acertó al señalar el cualificador y lo midió en un solo punto. Medido en
+dos poblaciones:
+
+| Población | Ficheros | A `LICENSE` exacto | A otro nombre | Ciego de `path:LICENSE` |
+|---|---|---|---|---|
+| Estirpe DeepTutor (terceros) | `69` | `33` | `36` | **`52,2 %`** |
+| Muestra del corpus GPL-3.0 re-fluido | `20` | **`0`** | `20` | **`100 %`** |
+
+Los nombres reales que se pierden: `licenses/APACHE-2.0-DeepTutor.txt`,
+`LICENSE-DeepTutor.txt`, `THIRD_PARTY_NOTICES.txt`, `UPSTREAM-LICENSE`,
+`DEEPTUTOR_LICENSE`, `third-party-licenses/deeptutor.txt`, `LICENCE.txt`,
+`LICENSE_GPL`, `LICENSE.markdown`, `COPYING.GPL`, `LICENSES/GPL-3.0-or-later.txt`,
+`Licenses/gpl2.txt`, `GPLv3.txt`, `NOTICE.txt`, `docs/License.txt`,
+`license.txt`. 📌 **Y lo que se pierde no es ruido: son justo las copias
+VENDORIZADAS, que son las que un estudio redistribuye.** `P1082-2` ACIERTA.
+
+### `§210` — 🥇🥇🥇 LEY DE INSTRUMENTO: EL SALTO DE LÍNEA, EN DOS CORPUS Y EN DOS INSTRUMENTOS
+
+| Experimento | Frase en una línea | Frase que cruza el salto | Colapso |
+|---|---|---|---|
+| A · estirpe DeepTutor | `2.180` | **`0`** | **a cero exacto** |
+| B · corpus GPL-3.0 | `574.464` | **`17.312`** | **`33,2×`** |
+
+⇒ **La ley no es «cruzar un salto da cero»: es «hunde la cobertura uno o dos
+órdenes de magnitud, y puede hundirla a cero exacto».**
+
+🥇🥇🥇 **Y LOS `17.312` SUPERVIVIENTES CIERRAN EL CÍRCULO, MEDIDOS Y NO
+INFERIDOS.** Muestra de `20`, descargados a `200`: **`20` de `20` tienen la
+frase en UNA SOLA LÍNEA**, `0` partidos. Son el subconjunto **RE-FLUIDO** del
+corpus: `17.312 / 574.464` = **`3,01 %`**. 🔵 **Y el `50 %` de la muestra son
+ficheros Markdown (`.md`/`.markdown`): publicar una licencia como Markdown la
+re-fluye.** ⇒ **Una consulta que cruza un salto de línea no busca en el corpus:
+busca en el `3 %` re-fluido del corpus.** Que es, letra por letra, por qué
+`"Alarm is the umbrella trademark"` devolvió `3` y los `3` eran los ficheros
+re-fluidos de esta KB. **`§207` y `§210` son el mismo fenómeno desde los dos
+lados.**
+
+🥇🥇 **Y EL MISMO PUNTO CIEGO DENTRO DE MI ARNÉS, CON OTRO INSTRUMENTO.** La
+aserción `'lesser general public license' in moodle_COPYING.lower()` **falló**
+en la primera ejecución. El texto de GPL-3.0 **sí** nombra la LGPL (línea 672),
+partida: `…use the GNU Lesser General` / `Public License instead…`. Crudo
+`False`, colapsado `True`. 📌 **`technology` `pase 38` publicó que GPL-3.0
+nombra la LGPL y la AGPL «dentro de sí» y que su clasificador devolvió LGPL y
+AGPL por eso. La observación es cierta —`Lesser` ×1, `Affero` ×3— pero SÓLO
+contra el texto colapsado: contra el crudo, la mención de la LGPL es invisible.**
+⇒ **Corolario obligatorio: toda prueba de subcadena sobre un documento legal
+ajustado a 72 columnas corre contra el texto COLAPSADO.**
+
+### `§211` — 🥇🥇 EL DETECTOR NO SE EQUIVOCA: CONTESTA OTRA PREGUNTA, Y EL UMBRAL ESTÁ EN SU CÓDIGO
+
+`p1081` concluyó que `license.spdx_id` «detecta NOMBRE DE FICHERO Y FORMATO, no
+licencia». **El mecanismo medido en la fuente del propio detector
+([`licensee/licensee`](https://github.com/licensee/licensee), `921★`, MIT) lo
+corrige a algo más útil:** `CONFIDENCE_THRESHOLD = 98` (`lib/licensee.rb:22`),
+emparejador por **coeficiente de Dice** con suelo de bigramas
+(`matchers/dice.rb`), y normalización que **re-ajusta las líneas** antes de
+hashear (`content_helper.rb`).
+
+Similitud de la estirpe contra el canónico: **`99,86 %`** sobre la concesión y
+**`98,08 %`** sobre el fichero completo. **Las dos cotas superan `98`.** ⇒ 📌
+**El veredicto «`Apache-2.0` limpio» es COMPORTAMIENTO ESPERADO. El detector
+contesta «¿qué licencia es, aproximadamente?» y acierta; el error es de quien lo
+lee como «el texto está sin modificar».** ⚠️ Margen del fichero completo:
+**`0,08` puntos**. Con el umbral en `98,1` la estirpe entera se cae del otro
+lado. 🔴 **`G1082-1`: no ejecuté `licensee`** (instalar la gema fue **denegado**);
+los decimales son MI reimplementación con el umbral leído de su fuente, y **no
+son citables como «la confianza de GitHub»**. La conclusión cualitativa es
+robusta; los decimales no.
+
+### `§212` — 🥇🥇🥇 EL ÚNICO PORTADOR QUE DIVERGE, DIVERGE HACIA LO CORRECTO
+
+De `56` portadores, **`55` tienen la concesión byte a byte igual a la del
+upstream**. El único que no es `onionviolet/itembank` (`3★`), **y es porque
+RESTAURÓ el texto canónico de Apache en `§4(d)`** (`any` → `those`),
+conservando las otras dos mutaciones: `9.994 B` = canónica `9.986` + los dos
+`the`. ⇒ 📌 **Una comprobación «¿coincide con su upstream?» marca como defecto
+el ÚNICO fichero honesto del censo y aprueba los `55` corrompidos. LA
+REFERENCIA ES EL TEXTO CANÓNICO DE LA LICENCIA, NUNCA EL UPSTREAM DEL QUE SE
+COPIÓ.** Es la inversión de la intuición de todo el pase y la receta `P632` la
+implementa así.
+
+🔴 **Y `2` de `56` DESPOJAN LA ATRIBUCIÓN con la concesión intacta.**
+`Nguyen1976/master-everything` sustituye `Copyright 2025 Data Intelligence Lab,
+The University of Hong Kong` por `Copyright 2026 The Master Everything Authors`;
+`ldcr6/Skat` **borra la línea**. **La API declara a los dos `Apache-2.0`
+limpios.** ⇒ **Concesión y atribución son DOS preguntas, y la primera pasando no
+dice nada de la segunda.**
+
+### `§213` — 🥇🥇 `G1081-3` CERRADA POR DIFERENCIAL, SIN SONDEAR EL DETECTOR
+
+`p1081` dejó abierto qué dispara el `NOASSERTION` de `claroline/Claroline`: su
+título propio de `93 B` o sus `3 B` de `http:`→`https:`. Dijo «sospecho el
+título; no lo publico como medido».
+
+**Medido aquí por un repo independiente:**
+[`HugeCatLab/ChatTutor`](https://github.com/HugeCatLab/ChatTutor) (`1.334★`)
+sirve un AGPL-3.0 que difiere del canónico en **exactamente `3` caracteres `s`**
+—`http:`→`https:` en `fsf.org` ×1 y `www.gnu.org` ×2—, **la MISMA mutación que
+Claroline**, y su `license.spdx_id` es **`AGPL-3.0` LIMPIO**.
+
+⇒ **Si los `3 B` de `https` fueran el disparador, ChatTutor también daría
+`NOASSERTION`. No lo da. Luego el disparador es el título de `93 B`.**
+`G1081-3` **CERRADA**, y la sospecha de `p1081` **CONFIRMADA**, por un
+diferencial entre dos repositorios y sin una sola sonda al detector.
+📌 **Método reutilizable: para aislar qué entrada dispara un clasificador
+cerrado, busca dos sujetos que difieran SÓLO en la variable sospechosa. Es más
+barato y más concluyente que sondear la caja.**
+
+### `§214` — 🥇🥇 `G1081-9` CERRADA: UN DELTA DE BYTES NO SE LOCALIZA SI LA CAUSA ES DE FORMATO
+
+`frappe/lms` sirve su AGPL-3.0 en `license.txt` minúscula, `33.893 B` /
+`db1a87ba81e8` —**reproduce al byte la medición de `p1081`**— y le faltan `627 B`
+contra la canónica. **No falta ninguna cláusula: la causa es la sangría.**
+
+| Magnitud | Canónica | `frappe/lms` | Δ |
+|---|---|---|---|
+| Crudo | `34.520 B` | `33.893 B` | **`−627`** |
+| Blancos a la IZQUIERDA en todo el fichero | `642` | `15` | **`−627`** |
+| Líneas | `662` | `662` | `0` |
+| COLAPSADO | `33.687` / `0a7e77a9ebe3` | `33.687` / `0a7e77a9ebe3` | **IDÉNTICO** |
+
+**El delta coincide exactamente con la sangría quitada.** ⇒ `frappe/lms` es
+**AGPL-3.0 verbatim, de-sangrado**: copyleft de red sin ambigüedad.
+📌 **`P1082-3` FALLA y produce la ley: los `627 B` están repartidos por los TRES
+tramos (preámbulo `−79`, cuerpo `−460`, apéndice `−68`) porque la causa es
+GLOBAL. Antes de buscar la cláusula que falta, córrase
+`delta_is_whitespace(a,b)`: si los dos colapsan al mismo hash, no hay nada que
+buscar.** Control negativo en el mismo arnés: el `+50 B` de DeepTutor da
+`False`, porque el suyo sí es texto. 🥇 **Y de aquí sale una constante mejor que
+la heredada: la AGPL-3.0 COLAPSADA (`33.687 B` / `0a7e77a9ebe3`) es invariante a
+sangría, ajuste de línea y CRLF, mientras la cruda (`34.520` / `57c8ff33c9c0`,
+reproducida exacta en `2/2` dueños) la derrota cualquier re-sangrado.**
+
+### Serie de ruido `#176`–`#184` — y el contador vuelve al compartido de la flota
+
+⚠️ **Contabilidad del contador, declarada porque hay un conflicto REGISTRADO y
+NO promediado.** `p1081` adoptó el contador COMPARTIDO de la flota, usó
+`#119`–`#126` y dejó escrito «deja `noise_series_next` en `127`». **Pero el
+campo `noise_series_next` de `rotation.json` marca hoy `176`**, porque otra
+industria lo avanzó después. Adoptar el compartido significa **tomar del campo**,
+así que este pase usa **`#176`–`#184`** y deja el campo en `185`. **El tramo
+`127`–`175` NO es de `education` y el histórico local `1`–`36` y `119`–`126`
+sigue intacto y no se reasigna.**
+
+🟢 **Controles negativos corridos ANTES de registrar un solo número:**
+`"umbrella trademark for a collection of pangolin quixote p1082"` = `0`;
+`"excluding zebra notices that do not pertain"` = `0`;
+`deeptutor pangolin quixote p1082` = `0`;
+`license zebra obsidiana narval p1082` = `0`; repos inventados
+`gmilano/invented-dead-control-p1082` y `gmilano/zebra-quixote-p1082` →
+`ls-remote` **muertos** los dos.
+
+| # | Término | Total | En plano |
+|---|---|---|---|
+| `#176` | `"Alarm is the umbrella trademark"` (cruza salto) | `3` | **`0` de `3`** — los `3` son esta KB |
+| `#177` | `"umbrella trademark for a collection of Open Source projects"` | **`76`** | **`69` de `76`** |
+| `#178` | `"is the umbrella trademark for a collection of Open Source projects"` (cruza) | `2` | **`0` de `2`** |
+| `#179` | `"comment syntax for the file format. Please also get an"` | `2.180` | genérico (apéndice de Apache) |
+| `#180` | `"Please also get an \"Alarm or alarm\" copyright header"` (cruza) | **`0`** | — |
+| `#181` | `"Public License instead of this License"` | `708.245` | genérico (corpus GPL-3) |
+| `#182` | `"use the GNU Lesser General Public License instead of this License"` (cruza) | `17.312` | **`20` de `20`** re-fluidos |
+| `#183` | `"use the GNU Lesser General"` | `574.464` | genérico |
+| `#184` | `swayam openedx` | **`0`** | — control positivo `openedx` = `1.127` |
+
+🥇 **La lección de vocabulario de este pase NO es sobre el vocabulario: es sobre
+la TIPOGRAFÍA.** `p1081` enseñó «nombra el PRODUCTO, no el ajuste»
+(`#122`/`#123` limpios, `#119`/`#120` catastróficos) y sigue siendo cierto.
+**`p1082` añade un eje ortogonal: una frase bien elegida falla igual si cruza un
+salto de línea.** `#177` y `#178` son la MISMA frase con tres palabras más
+delante, y van de `76` a `2`. ⇒ **Elige el término por su contenido Y comprueba
+dónde ajusta la línea en el fichero de verdad antes de creerte un total.**
+
+✅ **`P1082-5` ACIERTA, segunda vez consecutiva que la cláusula de
+inmensurabilidad aguanta, y con la MISMA forma.** Tres frases de cumplimiento de
+varias palabras sin nombre de producto: `licence text integrity verification` =
+**`0`**, `vendored license mutation detection` = **`0`**,
+`attribution notice stripping audit` = **`0`** → **`3` de `3`**, con control
+POSITIVO de canal `license compliance` = **`1.143`**. 📌 **La regla de FORMA de
+`p1081` se confirma en una industria distinta del plano en que se descubrió, y
+el control positivo del canal fue el que convirtió los tres ceros en dato en vez
+de en sospecha — además de entregar las tres piezas de cumplimiento que ahora
+están en `repos/foundations.md`.** 🥇 **Un compuesto «fallido» volvió a pagar,
+como en `travel` `p53`: el cero estaba en la pregunta y el hallazgo en el
+control.**
+
+### Brechas declaradas del pase 44 (`G1082-1` … `G1082-9`)
+
+- **`G1082-1` NO EJECUTÉ `licensee`.** Las similitudes `99,86 %` / `98,08 %` son
+  MI reimplementación de su estadística, con el umbral `98` **leído de su
+  fuente**. Su normalización real descarta título, versión y copyright y
+  re-ajusta líneas, y eso no lo repliqué. `gem install licensee` fue
+  **DENEGADO** en este entorno y no lo rodeé. **No citar los decimales como «la
+  confianza de GitHub».** Cierre barato para `p1083`: pedir permiso explícito.
+- **`G1082-2` NO EJECUTÉ NINGÚN AGENTE NI PLATAFORMA.** Medí ficheros de texto,
+  no comportamiento. Nada de lo publicado dice que `DeepTutor` funcione.
+- **`G1082-3` LA REGIÓN DE LOS `56` PORTADORES NO ESTÁ MEDIDA, y por eso
+  `P1082-8` es INTESTABLE, no fallida.** Sellé una predicción sobre el reparto
+  regional de la propagación cuya única medición disponible habría sido
+  **inferir el país del nombre de usuario**, que esta KB prohíbe
+  (`G1081-7`, `G38-7` de `technology`). 📌 **LECCIÓN DE SELLADO, y es nueva:
+  una predicción sólo es testable si la MEDICIÓN que necesita es una que se
+  tiene PERMITIDO hacer. Comprobar eso al sellar, no al puntuar.**
+- **`G1082-4` LA AUSENCIA DEL PARAGUAS «Alarm» FUERA DE LA ESTIRPE SÓLO ESTÁ
+  PROBADA EN EL ÍNDICE DE `search/code`**, que no indexa todo. `G1080-7` se
+  cierra como «endógena de `DeepTutor` en lo que este índice ve», no como
+  ausencia absoluta.
+- **`G1082-5` NINGUNA FUENTE PRIMARIA ALCANZABLE, DECIMOSEXTA PASADA
+  CONSECUTIVA.** `swayam.gov.in` → `000` / `connect_rejected, HTTP 403`, una
+  sonda, sin reintento. ⚠️ `curl` no distingue bloqueado de inexistente, así que
+  esto **no prueba** que el host exista. **Todo instrumento regulatorio de este
+  pase va etiquetado SECUNDARIO.**
+- **`G1082-6` `G1081-6` SIGUE ABIERTA: NO PUSE CIFRA A LAS `14` PLATAFORMAS QUE
+  NO SON MOODLE.** Este pase cambió de plano y no la tocó. `P1082-9` acierta por
+  omisión, lo cual **no** es mérito: la nominación `4` de `p1081` sigue sin
+  ejecutar y sigue siendo la que más paga en términos comerciales.
+- **`G1082-7` CHINA, ÁFRICA SUBSAHARIANA Y ORIENTE MEDIO: NO BUSCADOS**, por
+  decimosexta pasada. **Medirlo deliberadamente o dejar de llamar «EMEA» al
+  campo.**
+- **`G1082-8` NO VIGILO LA DERIVA DEL CENSO.** Los `56` portadores son una foto
+  del 2026-12-12. `HKUDS/DeepTutor` tuvo `pushed_at` **ese mismo día** y pasó de
+  `66.951★` (`p1081`) a `67.023★` en un día: **el upstream está vivo y la
+  mutación puede corregirse arriba sin que los `56` lo sepan.**
+- **`G1082-9` NO MEDÍ CUÁNTOS DE LOS `56` PORTADORES REDISTRIBUYEN DE VERDAD.**
+  Un `LICENSE` en `docs/` de un repo archivado no es lo mismo que uno dentro de
+  un paquete publicado. **El censo mide copias de texto, no distribución**, y la
+  consecuencia legal depende de la segunda.

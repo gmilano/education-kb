@@ -2080,3 +2080,74 @@ descubrirlo en la semana 1 y no en la 9.**
 - **Cliente con Gibbon o Canvas**: tiene algo que se llama como el deber y no lo
   cumple. **El entregable más valioso es la lista de lo que su control NO
   cubre.**
+
+## El plano de la INTEGRIDAD DE LA CONCESIÓN desde la pregunta que hace el cliente: **«¿puedo usar esto, y qué tengo que conservar si lo uso?» — en `2` de `10` agentes la respuesta es NO, y en `55` de `56` copias de un mismo Apache-2.0 el texto que se redistribuye NO es el texto de Apache** — añadido `p1082`
+
+**Por qué este plano es de plataforma y no sólo de agentes.** Una plataforma de
+educación se entrega *con* su inventario de terceros: el LMS, los módulos, y
+ahora los agentes que se le cuelgan encima. El artefacto que decide si esa
+entrega es legal no es el código: es el fichero de texto que se copia al lado.
+Este pase midió ese fichero en `56` copias de un mismo upstream y en `10`
+agentes, y la respuesta cambia según **cuál** de las dos preguntas se haga.
+
+### Las plataformas y el sustrato, ordenados por lo que el cliente puede hacer mañana
+
+| Sistema | ★ | Licencia POR BYTES | ¿Puede un estudio relicenciar el derivado? | ¿Qué obliga a conservar? |
+|---|---|---|---|---|
+| [`CAHLR/OATutor`](https://github.com/CAHLR/OATutor) | `292` | **MIT** | **sí** | aviso de copyright + texto MIT |
+| [`ArnaudGuiovanna/tutor-mcp`](https://github.com/ArnaudGuiovanna/tutor-mcp) | `119` | **MIT** | **sí** | aviso de copyright + texto MIT |
+| [`ideas-edu/ideas`](https://github.com/ideas-edu/ideas) | `28` | **Apache-2.0 canónico** | **sí** | `NOTICE` + avisos + cambios marcados |
+| [`GeminiLight/gen-mentor`](https://github.com/GeminiLight/gen-mentor) | `138` | **CC0-1.0** (renuncia) | **sí, sin condiciones** | nada — es renuncia, no concesión |
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | `67.023` | Apache-2.0 **MUTADO** | sí, con cautela | 🔴 el aviso de **HKU** y el texto **TAL CUAL LO RECIBIÓ** |
+| [`moodle/moodle`](https://github.com/moodle/moodle) | `7.710` | **GPL-3.0** | no: derivado GPL | código fuente del derivado |
+| [`frappe/lms`](https://github.com/frappe/lms) | `3.484` | **AGPL-3.0** | no: copyleft **de red** | fuente incluso sirviéndolo por red |
+| [`HugeCatLab/ChatTutor`](https://github.com/HugeCatLab/ChatTutor) | `1.334` | **AGPL-3.0** | no: copyleft de red | fuente incluso sirviéndolo por red |
+| [`JushBJJ/Mr.-Ranedeer-AI-Tutor`](https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor) | `29.521` | ⛔ **NINGUNA** | **NO. Nada.** | todos los derechos reservados |
+| [`Nutlope/llamatutor`](https://github.com/Nutlope/llamatutor) | `2.055` | ⛔ **NINGUNA** | **NO. Nada.** | todos los derechos reservados |
+
+🔴 **La lectura que cambia una propuesta: el eje NO es permisivo-contra-copyleft
+en este plano, es CONCEDE-contra-NO-CONCEDE.** Las dos piezas con más estrellas
+después de DeepTutor —`31.576★` juntas— no conceden nada. **Un cliente que
+llegue con «queremos algo como Mr. Ranedeer» está pidiendo una pieza que no se
+puede usar, y eso se le dice en la primera reunión, no en la auditoría previa al
+despliegue.**
+
+### 🥇 La pregunta que el cliente no sabe que está haciendo
+
+Cuando un cliente pregunta «¿es Apache-2.0?», la respuesta útil tiene **dos**
+partes, y este pase mide que la segunda casi nunca se da:
+
+1. **¿Qué licencia es?** — la contesta `license.spdx_id`, gratis, y acierta.
+2. **¿Es el texto de esa licencia SIN MODIFICAR, y conserva la atribución?** —
+   no la contesta nadie por defecto, y en el censo de este pase la respuesta es
+   **NO en `55` de `56` copias** para la primera mitad y **NO en `2` de `56`**
+   para la segunda.
+
+**Por qué importa, en términos del contrato y no de la ideología:** Apache-2.0
+`§4` obliga a entregar *una copia de esta Licencia* y a conservar los avisos de
+copyright y atribución. Si lo que se redistribuye es un Apache-2.0 con tres
+palabras cambiadas en `§1` y `§4(d)`, **lo que se ha entregado al cliente no es
+«una copia de esta Licencia»**, y el SBOM que dice `Apache-2.0` describe un
+documento que no existe con ese nombre. El riesgo no es que alguien demande: es
+que **la cadena de atribución que el cliente firma no reproduce**, y eso sale a
+la luz en la *due diligence* de la ronda siguiente o de la adquisición.
+
+### Lo que esto significa para un compromiso, por tipo de cliente
+
+- **Universidad o ministerio (compra pública, auditoría formal).** Exigirán
+  inventario con licencia **y** procedencia. 🔴 **Un `Apache-2.0` mutado pasa el
+  escáner y falla la auditoría documental**, porque el auditor compara el texto
+  entregado con el texto de referencia, no con el upstream. ⇒ Usar `P632` en la
+  puerta de entrada y archivar el hash canónico, no el del upstream.
+- **EdTech privada que va a levantar capital.** El problema real son las `2`
+  piezas sin concesión: **`31.576★` de tracción que no se puede incorporar.** Si
+  ya están dentro, hay que sacarlas antes de la *due diligence*, no después.
+- **Cliente que quiere SaaS multi-inquilino.** `frappe/lms` y `ChatTutor` son
+  **AGPL-3.0**: servir por red dispara la obligación de fuente. `moodle` es
+  GPL-3.0, que no la dispara al servir pero sí al distribuir. **La diferencia
+  entre las dos decide la arquitectura, así que se decide antes de escribirla.**
+- **Cliente que sólo quiere un piloto.** `OATutor` (MIT, Berkeley, `pushed_at`
+  2026-12-12) y `tutor-mcp` (MIT) son las dos únicas piezas del censo que un
+  estudio puede copiar, modificar y relicenciar sin condiciones de reciprocidad
+  — y `tutor-mcp` además ya habla MCP, así que entra en una composición de
+  agentes sin capa de adaptación.
