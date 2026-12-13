@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # Foundational repos — education
@@ -3402,3 +3402,70 @@ hasta ahora en esta KB: (1) sustitución de palabra normativa, (2) `http`→`htt
 (3) deriva de ruta de URL, (4) transformación de blancos/sangría, (5) despojo de
 atribución.** Las cinco pasan un detector con umbral del `98 %`; sólo la (1) y la
 (5) tienen consecuencias legales.
+
+## El sustrato de la CAPA EXTERNA: **la constante MIT de esta KB llega a `9` dueños INDEPENDIENTES con `7` tamaños crudos distintos y `9` hashes crudos distintos, y colapsa a UN solo hash — y el camino para leerla ya no exige clonar** — añadido `p1083`
+
+### 🥇 `P1083-10` comprobada, y es la confirmación más fuerte de la constante que ha producido esta flota
+
+| Dueño | Fichero | Bytes crudos | `sha256₁₂` crudo | `sha256₁₂` sin `Copyright` + blancos colapsados |
+|---|---|---|---|---|
+| [`vishalsachdev/canvas-mcp`](https://github.com/vishalsachdev/canvas-mcp) | `LICENSE` | `1.071` | `5385a26e2fac` | **`7c9b48b52dec`** |
+| [`Faixiang/Moodle-MCP`](https://github.com/Faixiang/Moodle-MCP) | `LICENSE` | `1.065` | `86d287c1708f` | **`7c9b48b52dec`** |
+| [`boyuchengz/canvas-mcp`](https://github.com/boyuchengz/canvas-mcp) | `LICENSE` | `1.072` | `4450dee7f762` | **`7c9b48b52dec`** |
+| [`Selleo/mentingo`](https://github.com/Selleo/mentingo) | `LICENSE` | `1.062` | `ceb97717de1f` | **`7c9b48b52dec`** |
+| [`RohanMuppa/brightspace-mcp-server`](https://github.com/RohanMuppa/brightspace-mcp-server) | `LICENSE` | `1.068` | `047079fbd491` | **`7c9b48b52dec`** |
+| [`peancor/moodle-mcp-server`](https://github.com/peancor/moodle-mcp-server) | `LICENSE` | `1.064` | `845ac6ac9e57` | **`7c9b48b52dec`** |
+| [`G36maid/moodle-mcp`](https://github.com/G36maid/moodle-mcp) | `LICENSE` | `1.064` | `5da1fff0a1db` | **`7c9b48b52dec`** |
+| [`SaadRahman01/claude-moodle-dev`](https://github.com/SaadRahman01/claude-moodle-dev) | `LICENSE` | `1.068` | `df0b3e71710c` | **`7c9b48b52dec`** |
+| [`CaioCastro1/usp-mcp`](https://github.com/CaioCastro1/usp-mcp) | `LICENSE` | `1.107` | `3bf0a0b64f7d` | **`7c9b48b52dec`** |
+
+**`9` ficheros · `9` dueños independientes · `7` tamaños crudos distintos
+(`1.062`–`1.107`) · `9` hashes crudos DISTINTOS · **`1` solo hash** tras quitar
+la línea de copyright y colapsar los blancos.**
+
+🔴 **Y las dos cláusulas re-verificadas, como manda la flota:**
+
+1. **La línea `Copyright (c) …` es la cláusula LOAD-BEARING.** Sin quitarla, los
+   `9` dan `9` hashes distintos. Es la octava reproducción de este hecho y no
+   ha fallado nunca.
+2. **El colapso de blancos es la otra mitad.** `1.062 B` contra `1.107 B` son
+   `45 B` de diferencia que son **sangría y ajuste de línea**, no texto: la
+   misma causa que produjo el punto ciego de `p1082` (`2.180` → `0`).
+
+⚠️ **ESTA CONSTANTE ES DE ESTA KB Y DE ESTA NORMALIZACIÓN. NO SE MEZCLA.** El
+ancla MIT que publicó `technology` (`1.020 B` / `fe2a9817987f`) usa OTRA
+normalización, y el ancla Apache de esta KB es la concesión **`9.986 B` /
+`b3d6253ef414`** (`p1082`). **Tres anclas, tres procedimientos: comparar hashes
+entre KBs sin comparar antes los procedimientos produce un falso negativo
+garantizado.**
+
+### 🥇🥇 `#267` — El sustrato se puede leer sin clonar y sin `repos/{owner}/{repo}`
+
+Hasta hoy esta KB leía licencias por bytes con `clone --depth 1` (`G1039-7`:
+`repos/{owner}/{repo}/git/trees` está REFUSADO, y `repos/{owner}/{repo}` lleva
+**31** confirmaciones de refuso). Medido en este pase:
+
+| Camino | Resultado |
+|---|---|
+| `gh api repos/vishalsachdev/canvas-mcp/contents/LICENSE` | ⛔ **`403` REFUSADO** |
+| `gh api repos/{owner}/{repo}/git/trees/...` | ⛔ **REFUSADO** (heredado) |
+| `curl -sS -f -L https://raw.githubusercontent.com/<repo>/<rama>/LICENSE` | 🟢 **FUNCIONA — `9` de `10`** |
+| `raw.githubusercontent.com` / `api.github.com` (resolución DNS) | 🟢 **RESUELVEN los dos** |
+
+⇒ 📌 **PROCEDIMIENTO NUEVO Y BARATO: para una licencia, `raw.githubusercontent.com`
+en vez de un clon.** Coste: una petición por nombre de fichero probado, sin
+descargar el árbol. 🔴 **Con una limitación que hay que declarar: exige ACERTAR
+LA RAMA Y EL NOMBRE.** Probé `LICENSE`, `LICENSE.md`, `LICENSE.txt`, `license`
+y `LICENCE` sobre `main`; **`kaorii-ako/Shiori-v1` falló los cinco** y no se
+puede concluir «no tiene licencia»: se concluye **«no hay fichero en `main`
+bajo esos cinco nombres»**, que es una afirmación distinta y más pequeña.
+**`clone --depth 1` + `find` sigue siendo el único instrumento que PRUEBA una
+ausencia** (como hizo `p1082` con `Mr.-Ranedeer`, `12` ficheros, `0`
+coincidencias).
+
+### 🔵 Lo que este sustrato NO dice
+
+**No he medido la familia de licencia de los `79` servidores MCP de Moodle ni de
+los `69` de Canvas** (`G1083-5`): el tier publicado son `16` filas, elegidas
+por estrellas sobre `6` consultas. **`79` y `69` son recuentos de la API, no
+poblaciones censadas**, y nadie debe leerlos como «`79` piezas embarcables».

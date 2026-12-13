@@ -1,0 +1,77 @@
+{
+ "vishalsachdev/canvas-mcp": {
+  "fichero": "LICENSE",
+  "bytes": 1071,
+  "sha12_crudo": "5385a26e2fac",
+  "sha12_colapsado": "7c4b6a60cc0f",
+  "sha12_sin_copyright": "7c9b48b52dec",
+  "familia": "MIT"
+ },
+ "Faixiang/Moodle-MCP": {
+  "fichero": "LICENSE",
+  "bytes": 1065,
+  "sha12_crudo": "86d287c1708f",
+  "sha12_colapsado": "e210d661b4c5",
+  "sha12_sin_copyright": "7c9b48b52dec",
+  "familia": "MIT"
+ },
+ "boyuchengz/canvas-mcp": {
+  "fichero": "LICENSE",
+  "bytes": 1072,
+  "sha12_crudo": "4450dee7f762",
+  "sha12_colapsado": "44474bbfbf50",
+  "sha12_sin_copyright": "7c9b48b52dec",
+  "familia": "MIT"
+ },
+ "Selleo/mentingo": {
+  "fichero": "LICENSE",
+  "bytes": 1062,
+  "sha12_crudo": "ceb97717de1f",
+  "sha12_colapsado": "e7bd473b7af5",
+  "sha12_sin_copyright": "7c9b48b52dec",
+  "familia": "MIT"
+ },
+ "RohanMuppa/brightspace-mcp-server": {
+  "fichero": "LICENSE",
+  "bytes": 1068,
+  "sha12_crudo": "047079fbd491",
+  "sha12_colapsado": "5c92c9e4ae81",
+  "sha12_sin_copyright": "7c9b48b52dec",
+  "familia": "MIT"
+ },
+ "peancor/moodle-mcp-server": {
+  "fichero": "LICENSE",
+  "bytes": 1064,
+  "sha12_crudo": "845ac6ac9e57",
+  "sha12_colapsado": "07ae56d3cf17",
+  "sha12_sin_copyright": "7c9b48b52dec",
+  "familia": "MIT"
+ },
+ "G36maid/moodle-mcp": {
+  "fichero": "LICENSE",
+  "bytes": 1064,
+  "sha12_crudo": "5da1fff0a1db",
+  "sha12_colapsado": "12f0946e6313",
+  "sha12_sin_copyright": "7c9b48b52dec",
+  "familia": "MIT"
+ },
+ "CaioCastro1/usp-mcp": {
+  "fichero": "LICENSE",
+  "bytes": 1107,
+  "sha12_crudo": "3bf0a0b64f7d",
+  "sha12_colapsado": "ed280b9d16e7",
+  "sha12_sin_copyright": "7c9b48b52dec",
+  "familia": "MIT"
+ },
+ "SaadRahman01/claude-moodle-dev": {
+  "fichero": "LICENSE",
+  "bytes": 1068,
+  "sha12_crudo": "df0b3e71710c",
+  "sha12_colapsado": "10751370a183",
+  "sha12_sin_copyright": "7c9b48b52dec",
+  "familia": "MIT"
+ },
+ "kaorii-ako/Shiori-v1": {
+  "fichero": null
+ }
+}

@@ -1,0 +1,277 @@
+{
+ "filas": {
+  "vishalsachdev/canvas-mcp": {
+   "stars": 349,
+   "license": "MIT",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "Berserk-hub150/moodle-ai-skill-navigator": {
+   "stars": 280,
+   "license": "GPL-3.0",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "Faixiang/Moodle-MCP": {
+   "stars": 211,
+   "license": "MIT",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "boyuchengz/canvas-mcp": {
+   "stars": 120,
+   "license": "MIT",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "Selleo/mentingo": {
+   "stars": 120,
+   "license": "MIT",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "DMontgomery40/mcp-canvas-lms": {
+   "stars": 104,
+   "license": "NINGUNA",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "RohanMuppa/brightspace-mcp-server": {
+   "stars": 75,
+   "license": "MIT",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "loyaniu/moodle-mcp": {
+   "stars": 64,
+   "license": "NINGUNA",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "kaorii-ako/Shiori-v1": {
+   "stars": 49,
+   "license": "MIT",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "peancor/moodle-mcp-server": {
+   "stars": 46,
+   "license": "MIT",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "SaadRahman01/claude-moodle-dev": {
+   "stars": 46,
+   "license": "MIT",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "G36maid/moodle-mcp": {
+   "stars": 32,
+   "license": "MIT",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "CaioCastro1/usp-mcp": {
+   "stars": 30,
+   "license": "MIT",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "onbirdev/moodle-webservice_mcp": {
+   "stars": 23,
+   "license": "GPL-3.0",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "saylordotorg/moodle-local_ai_course_assistant": {
+   "stars": 22,
+   "license": "GPL-3.0",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "infinitimeless/LMStudio-MCP": {
+   "stars": 175,
+   "license": "MIT",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "sakaiproject/sakai": {
+   "stars": 1249,
+   "license": "ECL-2.0",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "primefaces/sakai-vue": {
+   "stars": 1137,
+   "license": "MIT",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "mob-sakai/UIEffect": {
+   "stars": 7750,
+   "license": "MIT",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "GibbonEdu/core": {
+   "stars": 649,
+   "license": "GPL-3.0",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "ILIAS-eLearning/ILIAS": {
+   "stars": 517,
+   "license": "GPL-3.0",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "chamilo/chamilo-lms": {
+   "stars": 1056,
+   "license": "GPL-3.0",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "atharvadeosthale/google-classroom-clone": {
+   "stars": 20,
+   "license": "NINGUNA",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "kippnorcal/google_classroom": {
+   "stars": 25,
+   "license": "GPL-3.0",
+   "liveness": "VIVO",
+   "archived": true
+  },
+  "faizan45640/google-classroom-mcp-server": {
+   "stars": 7,
+   "license": "MIT",
+   "liveness": "VIVO",
+   "archived": false
+  },
+  "quetzal-obsidiana/narval-criptozoico-pangolina": {
+   "stars": null,
+   "license": "ERROR",
+   "liveness": "MUERTO(rc=128)",
+   "archived": null
+  }
+ },
+ "mcp_por_plataforma": {
+  "moodle": {
+   "total_api": 358,
+   "pagina1": 100,
+   "con_mcp_en_nombre_de_repo": 79,
+   "ejemplos": [
+    "12dora/waseda-moodle-mcp",
+    "1RAFTIK1/mirea-moodle-mcp",
+    "1alexandrer/moodle-mcp",
+    "1alexandrer/moodle-mcp-2"
+   ]
+  },
+  "canvas-lms": {
+   "total_api": 188,
+   "pagina1": 100,
+   "con_mcp_en_nombre_de_repo": 69,
+   "ejemplos": [
+    "1337isnot1337/canvas-lms-mcp",
+    "1jehuang/canvas-cli-and-mcp",
+    "Aadi-FTC-12868/canvas-mcp",
+    "Alejandro-Valadez/canvas-mcp"
+   ]
+  },
+  "openedx": {
+   "total_api": 5,
+   "pagina1": 5,
+   "con_mcp_en_nombre_de_repo": 4,
+   "ejemplos": [
+    "RomkaSk/openedx-index-mcp",
+    "blend-ed/openedx-mcp",
+    "blend-ed/tutor-contrib-openedxmcp",
+    "kad-xyz/spbstu-mcp"
+   ]
+  },
+  "chamilo": {
+   "total_api": 1,
+   "pagina1": 1,
+   "con_mcp_en_nombre_de_repo": 0,
+   "ejemplos": []
+  },
+  "ilias": {
+   "total_api": 12,
+   "pagina1": 12,
+   "con_mcp_en_nombre_de_repo": 7,
+   "ejemplos": [
+    "Arudchayan/adam-mcp",
+    "DenizAltunkapan/ilias-mcp",
+    "NoteSupreme/claude-seo-skills-mcp",
+    "keremilgaz/ilias-mcp"
+   ]
+  },
+  "openolat": {
+   "total_api": 2,
+   "pagina1": 2,
+   "con_mcp_en_nombre_de_repo": 2,
+   "ejemplos": [
+    "patrickemoore/olat-mcp",
+    "vctrchappot/OpenOLAT-MCP"
+   ]
+  },
+  "sakai": {
+   "total_api": 7,
+   "pagina1": 7,
+   "con_mcp_en_nombre_de_repo": 5,
+   "ejemplos": [
+    "BuriAhmad/sakai-mcp",
+    "Joeboy77/ug-sakai-mcp",
+    "jtayped/sakai-mcp",
+    "pius-code/sakai-mcp"
+   ]
+  },
+  "claroline": {
+   "total_api": 0,
+   "pagina1": 0,
+   "con_mcp_en_nombre_de_repo": 0,
+   "ejemplos": []
+  },
+  "rosariosis": {
+   "total_api": 0,
+   "pagina1": 0,
+   "con_mcp_en_nombre_de_repo": 0,
+   "ejemplos": []
+  },
+  "brightspace": {
+   "total_api": 57,
+   "pagina1": 57,
+   "con_mcp_en_nombre_de_repo": 41,
+   "ejemplos": [
+    "AndrasBogdanAndrei/brightside-brightspace-mcp",
+    "AnonymousOnyx22/brightspace-d2l-mcp",
+    "AnonymousOnyx22/brightspace-mcp-site",
+    "AnonymousOnyx22/syllabus-calendar-mcp"
+   ]
+  },
+  "blackboard": {
+   "total_api": 113,
+   "pagina1": 100,
+   "con_mcp_en_nombre_de_repo": 49,
+   "ejemplos": [
+    "AhmTb/uaeu-blackboard-mcp",
+    "Awannaphasch2016/blackboard-mcp",
+    "BxnIceLemon/learnjcu-mcp",
+    "BxnIceLemon/minerva-mcp"
+   ]
+  },
+  "google classroom": {
+   "total_api": 59,
+   "pagina1": 59,
+   "con_mcp_en_nombre_de_repo": 47,
+   "ejemplos": [
+    "Aaradhya-Dev-Tamrakar/google-classroom-mcp",
+    "Allam-dev/FEE_MCP",
+    "AnonymousOnyx22/google-classroom-student-mcp",
+    "Dooc-Nuken/google-workspace-mcp"
+   ]
+  }
+ }
+}

@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # Current trends — education
@@ -6350,3 +6350,133 @@ control.**
   Un `LICENSE` en `docs/` de un repo archivado no es lo mismo que uno dentro de
   un paquete publicado. **El censo mide copias de texto, no distribución**, y la
   consecuencia legal depende de la segunda.
+
+## Pase 45 (`p1083`, 2026-12-13) — el plano de la CAPA EXTERNA: `G1081-6` se cierra a la tercera nominación, y lo que faltaba no era la CIFRA sino la UNIDAD — con una corrección a una conclusión que esta KB ya había publicado
+
+### `§215` 🥇🥇🥇 La laguna más nominada del árbol se cierra, y el hallazgo es que las cinco cifras NO SON COMPARABLES
+
+`G1081-6` / `G1082-6` llevaba **tres pases nominada** («pon cifra a las `14`
+plataformas que no son Moodle») y dos sin ejecutar. Cerrada hoy: **hay cifra
+para `5` de `15`**, y **ninguna de las cinco la produce el mismo instrumento**.
+Moodle `161.020` sitios de **registro voluntario** (su propio proyecto, que
+ADMITE subconteo) · Chamilo `95.000+` portales **acumulados desde 2010** (su
+editor, nunca decrementado) · Canvas `8.809` clientes **derivados de una
+filtración criminal** · ILIAS `284` instalaciones **escritas a mano** · Google
+Classroom `≈ 9,36 %` «**por recuento de organizaciones**». ⇒ 📌 **PONERLAS EN
+UNA COLUMNA Y ORDENARLAS ES EL ERROR. `161.020 : 95.000 : 8.809 : 284` no es
+una clasificación: es un registro opt-in, un acumulado histórico, un botín de
+`ShinyHunters` y una hoja de cálculo comunitaria.** **Lo que falta no es la
+CIFRA, es la UNIDAD — y dos pases la nominaron como si un número la zanjara.**
+
+### `§216` 🥇 La contradicción interna que lo prueba sin salir de una sola plataforma
+
+La comunidad de ILIAS lista **`284`** instalaciones conocidas en `docu.ilias.de`.
+El catálogo de la Comisión Europea dice de ILIAS *«miles de instalaciones
+activas en todo el mundo, con millones de usuarios»*. **Las dos son fuentes de
+ILIAS y difieren más de `10×`.** ⇒ 📌 **No hace falta comparar plataformas para
+descalificar la columna: una sola plataforma ya se contradice consigo misma
+según si cuenta a mano o se describe en prosa.** **Es el control interno más
+barato que este árbol ha encontrado para una cifra de cuota: pide DOS fuentes
+DEL MISMO proyecto antes de pedir dos proyectos.**
+
+### `§217` 🥇🥇🥇 LEY DE INSTRUMENTO: `in:name` barre el `full_name`, dueño incluido — un filtro que debería restringir AMPLÍA
+
+`sakai` → `2.020`; `sakai in:name` → **`3.336`**. Imposible para un
+subconjunto. Pasa en **`5` de `15`** plataformas, hasta **`2,04×`**
+(`gibbonedu`). **Precisión de la página 1 de `sakai in:name`: `1` de `12`.**
+Los **cuatro** modos de fallo, separados y nombrados: **HOMÓNIMO DE PERSONA**
+(`ilias` es un nombre de pila griego; `mob-sakai` es un desarrollador de Unity
+con `16.662★` por delante del dato), **HOMÓNIMO DE PRODUCTO** (`primefaces/sakai-*`
+es una plantilla de administración llamada Sakai), **HOMÓNIMO DE LA PROPIA
+ORGANIZACIÓN** (`gibbonedu` devuelve el inventario completo de `GibbonEdu`) y
+**HOMÓNIMO DE ACRÓNIMO** (`lms mcp server` trajo `LMStudio-MCP`, `175★`: `LMS`
+casó con *LM Studio*). ⇒ 📌 **GENERALIZA LA LEY DE `technology` DE LOS NÚMEROS A
+LOS NOMBRES: un nombre discrimina sólo si es raro COMO LOGIN, no sólo como
+palabra.** `openolat`, `rosariosis`, `chamilo` y `claroline` funcionan;
+`sakai`, `ilias` y `canvas` miden a otra persona.
+
+### `§218` 🥇🥇 CORRECCIÓN A `T246`: el buscador LEE lo que el fetch no resuelve, así que la ceguera era del INSTRUMENTO, no del entorno
+
+`T246` concluyó —sobre EUR-Lex— que *«el hueco es estructural y los pases
+siguientes deberían dejar de gastar una pata en ello»*. **Correcto sobre el
+FETCH; falso sobre la PATA.** Medido: **`11` de `11`** hosts de este pase NO
+RESUELVEN (`edutechnica.com`, `onedtech.philhillaa.com`, `stats.moodle.org`,
+`moodle.net`, `6sense.com`, `cubite.io`, `moodle.org`, `docs.moodle.org`,
+`docu.ilias.de`, `beeznest.com`, `enlyft.com`) **y el contenido de cuatro de
+ellos llegó igualmente, citado por el buscador** — incluidas las cuatro cifras
+que cerraron `§215`. ⇒ 📌 **UN `getaddrinfo ENOTFOUND` NO DICE «ESTE DATO ES
+INALCANZABLE»: DICE «NO LO PUEDES VERIFICAR TÚ MISMO».** La consecuencia es de
+**PROCEDENCIA** (etiquétalo **SECUNDARIO CON CITA DE PRIMARIA**), no de
+disponibilidad. **Y la pata paga: cerró la laguna más nominada del árbol.**
+🔵 **Esto NO reabre EUR-Lex como fuente primaria: sigue sin leerse. Reabre la
+BÚSQUEDA como instrumento legítimo cuando el fetch muere.**
+
+### `§219` 🥇 La razón ENVOLTORIO:REIMPLEMENTACIÓN de `technology` NO se reproduce… hasta que se separa el EJERCICIO del PRODUCTO
+
+`technology` (pase 39) nominó para `education`: *«busca un plano con un
+GRATIS-CERRADO dominante y predice la razón envoltorio:reimplementación»*, y
+midió `3 : 0` con SISTEMA. Sellé `≥ 3 : 1` para Google Classroom y el crudo dio
+**`35 : 18` = `1,9 : 1`** — **fallo**. Pero las `18` «reimplementaciones» son:
+techo **`20★`**, mediana **`2★`**, **`16` de `18` SIN LICENCIA**, con
+descripciones *«A very basic»*, *«Not Finished Yet»*, *«Using HTML CSS And
+JavaScript»* y una literalmente titulada ***«Mid term project»***. ⇒ 📌 **LA LEY
+SE SALVA CON UNA CORRECCIÓN, NO SE ROMPE: exigiendo licencia usable Y `≥ 21★`
+para contar como competidor, la razón pasa de `1,9 : 1` a **`35 : 0`** — la
+misma forma exacta que `technology`.** 🥇 **Y la ley nueva, propia de esta
+industria: UN CENSO DE EDUCACIÓN TIENE QUE SEPARAR EL EJERCICIO DEL PRODUCTO, O
+MIDE LAS AULAS EN VEZ DEL MERCADO.** En educación el producto dominante **es
+también un enunciado de práctica**, y eso contamina todo censo de «alternativas».
+
+### `§220` 🥇 La constante de no-licencia deja de ser una constante y pasa a ser un TERMÓMETRO con tres puntos
+
+Reparto del lado envoltorio de Google Classroom (`100` únicos, deduplicados por
+nombre ANTES de contar): **`NINGUNA` `62`** · `MIT` `22` · `GPL-3.0` `8` ·
+`Apache-2.0` `2` · resto `6`. **Sin concesión usable: `63,0 %`.** La flota tenía
+`≈ 30 %` (población mixta) y `54,1 %` (población industrial, `technology`).
+⇒ 📌 **`26,7 %` → `54,1 %` → `63,0 %`: LA TASA DE NO-LICENCIA MIDE LA
+POBLACIÓN, NO EL PLANO, Y AHORA TIENE ESCALA.** Y la causa de este `63 %` es la
+MISMA que la de las `18` reimplementaciones de `§219`: **una población
+estudiantil.** Un solo hecho explica los dos números.
+
+### `§221` 🥇🥇 La capa externa que esta KB lleva cuatro pases recetando existe, y está construida donde NO hace falta
+
+Moodle **`79`** servidores MCP · Canvas **`69`** · Blackboard `49` · Google
+Classroom `47` · Brightspace `41` · ILIAS `7` · Sakai `5` · Open edX `4` ·
+OpenOLAT `2` · **Chamilo `0` · Claroline `0` · RosarioSIS `0`**. Las tres de
+`0` están entre las que `p1081` declaró **«no existe el ajuste»**. Y las dos
+propietarias juntas (`90`) superan a las siete abiertas juntas (`18`),
+**`5,0 : 1`**. ⇒ 📌 **LA CAPA DE AGENTES SIGUE EL TAMAÑO DE MERCADO, NO LA
+NECESIDAD TÉCNICA. El deber muerde en las de `0` y la oferta está en las de
+`79`.** Es la laguna comercial más limpia de este árbol, y **Chamilo —`95.000+`
+portales declarados, cero capa— es el caso de LATAM**.
+
+### `§222` 🟢 `#267`: se puede leer la licencia por bytes sin clonar, y `gh api repos/{owner}/{repo}/contents` suma su 31.ª negativa
+
+`contents/LICENSE` → **`403` REFUSADO**; **`raw.githubusercontent.com` RESUELVE**
+y sirve el fichero con `curl -sS -f -L`. Con él, `9` filas del tier llevan
+licencia leída del fichero: **`9` dueños independientes, `7` tamaños crudos
+(`1.062`–`1.107`), `9` hashes crudos distintos, `1` solo hash
+(`7c9b48b52dec`)** al quitar `Copyright (c) …` y colapsar blancos (**octava**
+reproducción de que esa línea es la cláusula load-bearing). 🔴 **Limitación
+declarada: exige acertar rama y nombre, así que NO prueba una ausencia.**
+`kaorii-ako/Shiori-v1` falló `5` nombres en `main` y por eso se publica como
+**«`MIT` por campo, sin verificar»**, no como «sin licencia».
+
+### `§223` 🟢 `G1081-7` deliberadamente medido tras DIECISÉIS pasadas, y las tres sondas dan resultados DISTINTOS
+
+Nominación auto-vinculante `P1083-9` cumplida: **medí las tres.** **China: NO es
+un cero** — plan «IA + Educación» del Ministerio de Educación (abril 2026),
+multiagencia, con sistema de alfabetización en IA en todos los niveles y
+formación continua, **IA incorporada a los exámenes de habilitación docente**,
+soporte a escuelas rurales por plataformas nacionales, objetivo 2030, y mención
+expresa a **seguridad del dato y protección de la información personal**.
+**África subsahariana: Sudáfrica tiene borrador de política nacional de IA**
+(Gaceta, aviso `3880` de 2026, `2026-04-10`) con componente educativo
+(currículos STEAM, centros comunitarios) — ⚠️ **y una fuente dice que el
+borrador fue derogado el `2026-04-27`: conflicto SIN RESOLVER, no se publica
+como vigente** (`G1083-3`). **Oriente Medio: sólo EAU** — `25` prohibiciones de
+IA generativa en escuelas, Ministerio de Educación, febrero 2026. ⇒ 📌 **Las
+tres ausencias NO eran la misma ausencia: China tenía política densa y nadie
+había mirado; Sudáfrica tiene un documento en disputa; Oriente Medio tiene un
+país y un vacío.** **Declarar «no medido» durante dieciséis pases ocultó tres
+situaciones distintas.**

@@ -1,0 +1,44 @@
+=== VERIFICACION FILA A FILA ===
+repo                                              estrellas licencia      liveness      
+vishalsachdev/canvas-mcp                                349 MIT           VIVO          
+Berserk-hub150/moodle-ai-skill-navigator                280 GPL-3.0       VIVO          
+Faixiang/Moodle-MCP                                     211 MIT           VIVO          
+boyuchengz/canvas-mcp                                   120 MIT           VIVO          
+Selleo/mentingo                                         120 MIT           VIVO          
+DMontgomery40/mcp-canvas-lms                            104 NINGUNA       VIVO          
+RohanMuppa/brightspace-mcp-server                        75 MIT           VIVO          
+loyaniu/moodle-mcp                                       64 NINGUNA       VIVO          
+kaorii-ako/Shiori-v1                                     49 MIT           VIVO          
+peancor/moodle-mcp-server                                46 MIT           VIVO          
+SaadRahman01/claude-moodle-dev                           46 MIT           VIVO          
+G36maid/moodle-mcp                                       32 MIT           VIVO          
+CaioCastro1/usp-mcp                                      30 MIT           VIVO          
+onbirdev/moodle-webservice_mcp                           23 GPL-3.0       VIVO          
+saylordotorg/moodle-local_ai_course_assistant            22 GPL-3.0       VIVO          
+infinitimeless/LMStudio-MCP                             175 MIT           VIVO          
+sakaiproject/sakai                                     1249 ECL-2.0       VIVO          
+primefaces/sakai-vue                                   1137 MIT           VIVO          
+mob-sakai/UIEffect                                     7750 MIT           VIVO          
+GibbonEdu/core                                          649 GPL-3.0       VIVO          
+ILIAS-eLearning/ILIAS                                   517 GPL-3.0       VIVO          
+chamilo/chamilo-lms                                    1056 GPL-3.0       VIVO          
+atharvadeosthale/google-classroom-clone                  20 NINGUNA       VIVO          
+kippnorcal/google_classroom                              25 GPL-3.0       VIVO          ARCHIVADO
+faizan45640/google-classroom-mcp-server                   7 MIT           VIVO          
+quetzal-obsidiana/narval-criptozoico-pangolina         None ERROR         MUERTO(rc=128)
+
+=== CAPA MCP POR PLATAFORMA (¿existe capa externa?) ===
+  moodle             total_api=  358  mcp-en-nombre-de-repo= 79
+  canvas-lms         total_api=  188  mcp-en-nombre-de-repo= 69
+  openedx            total_api=    5  mcp-en-nombre-de-repo=  4
+  chamilo            total_api=    1  mcp-en-nombre-de-repo=  0
+  ilias              total_api=   12  mcp-en-nombre-de-repo=  7
+  openolat           total_api=    2  mcp-en-nombre-de-repo=  2
+  sakai              total_api=    7  mcp-en-nombre-de-repo=  5
+  claroline          total_api=    0  mcp-en-nombre-de-repo=  0
+  rosariosis         total_api=    0  mcp-en-nombre-de-repo=  0
+  brightspace        total_api=   57  mcp-en-nombre-de-repo= 41
+  blackboard         total_api=  113  mcp-en-nombre-de-repo= 49
+  google classroom   total_api=   59  mcp-en-nombre-de-repo= 47
+
+escrito verifica_p1083.json

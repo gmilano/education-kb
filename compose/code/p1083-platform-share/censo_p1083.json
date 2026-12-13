@@ -1,0 +1,1224 @@
+{
+ "plataformas": {
+  "Moodle": {
+   "token": "moodle",
+   "total": 37666,
+   "en_nombre": 31102,
+   "en_nombre_unicos_pagina1": 100,
+   "nota_precision": "raro: acronimo propio",
+   "top": [
+    {
+     "full_name": "moodle/moodle",
+     "stars": 7711,
+     "license": "GPL-3.0",
+     "desc": "Moodle - the world's open source learning platform"
+    },
+    {
+     "full_name": "KEV0143/Moodle_PluginPoll",
+     "stars": 1719,
+     "license": null,
+     "desc": "2"
+    },
+    {
+     "full_name": "moodlehq/moodleapp",
+     "stars": 1016,
+     "license": "Apache-2.0",
+     "desc": "The Moodle App"
+    },
+    {
+     "full_name": "C0D3D3V/Moodle-DL",
+     "stars": 675,
+     "license": "GPL-3.0",
+     "desc": "Moodle-DL downloads course content fast from Moodle (eg. lecture pdfs)"
+    },
+    {
+     "full_name": "moodlehq/moodle-docker",
+     "stars": 582,
+     "license": "GPL-3.0",
+     "desc": "A docker environment for moodle developers"
+    },
+    {
+     "full_name": "Berserk-hub150/moodle-ai-skill-navigator",
+     "stars": 280,
+     "license": "GPL-3.0",
+     "desc": "AI-powered Moodle plugin for tutoring, quizzes, mind maps, RAG course materials and more."
+    },
+    {
+     "full_name": "trampgeek/moodle-qtype_coderunner",
+     "stars": 250,
+     "license": "GPL-2.0",
+     "desc": "CodeRunner: A moodle quiz question type that runs student-submitted program code in a sandbox to check if it satisfies a given set of tests."
+    },
+    {
+     "full_name": "microsoft/o365-moodle",
+     "stars": 218,
+     "license": "GPL-3.0",
+     "desc": "Office 365 and Azure Active Directory plugins for Moodle"
+    },
+    {
+     "full_name": "Faixiang/Moodle-MCP",
+     "stars": 211,
+     "license": "MIT",
+     "desc": "Zero-dependency MCP server for the Moodle Web Service API — read-only course, assignment, quiz, deadline and file tools for Claude, Cursor and any MCP client. A"
+    },
+    {
+     "full_name": "moodlehq/moodlemobile",
+     "stars": 198,
+     "license": "Apache-2.0",
+     "desc": "Moodle Mobile"
+    },
+    {
+     "full_name": "willianmano/moodle-theme_moove",
+     "stars": 196,
+     "license": "GPL-3.0",
+     "desc": "A Moodle Boost child theme"
+    },
+    {
+     "full_name": "Azure/Moodle",
+     "stars": 187,
+     "license": "MIT",
+     "desc": "Tooling and guidance on deploying Scalable Moodle Clusters on Azure."
+    }
+   ]
+  },
+  "Canvas LMS": {
+   "token": "canvas-lms",
+   "total": 2204,
+   "en_nombre": 524,
+   "en_nombre_unicos_pagina1": 100,
+   "nota_precision": "AMBIGUO solo: 'canvas' es termino grafico; uso el token compuesto",
+   "top": [
+    {
+     "full_name": "instructure/canvas-lms",
+     "stars": 6949,
+     "license": "AGPL-3.0",
+     "desc": "The open LMS by Instructure, Inc."
+    },
+    {
+     "full_name": "DMontgomery40/mcp-canvas-lms",
+     "stars": 104,
+     "license": null,
+     "desc": "Version 2.2 - 54 tools available - an MCP server for interacting with the Canvas LMS API. This server allows you to manage courses, assignments, enrollments, an"
+    },
+    {
+     "full_name": "rockymadden/canvas-lms-cloud",
+     "stars": 50,
+     "license": null,
+     "desc": ":cloud: Automagically configure, deploy, and host the open source Canvas LMS on everything from simple local virtual machine instance to a horizontally scaling,"
+    },
+    {
+     "full_name": "Code-with-Ski/Canvas-LMS-Mods",
+     "stars": 33,
+     "license": "MIT",
+     "desc": "A browser extension to provides modifications to the Canvas LMS to improve the user experience visually and functionally."
+    },
+    {
+     "full_name": "doldsimo/lti-1.3-canvas-lms",
+     "stars": 29,
+     "license": "MIT",
+     "desc": "lti-1.3-canvas-lms"
+    },
+    {
+     "full_name": "rakheegit/Canvas_LMS",
+     "stars": 22,
+     "license": null,
+     "desc": "Learning management system using MERN stack, Kafka"
+    },
+    {
+     "full_name": "ahamana/canvas-lms-docker",
+     "stars": 21,
+     "license": "MIT",
+     "desc": "Dockerized Canvas LMS Self-hosted Configuration"
+    },
+    {
+     "full_name": "jhuckabee/canvas-lms-dev-box",
+     "stars": 13,
+     "license": null,
+     "desc": "A virtual machine for developing and testing Canvas LMS"
+    },
+    {
+     "full_name": "artevelde-uas/canvas-lms-app",
+     "stars": 12,
+     "license": "ISC",
+     "desc": "App for building custom JS & CSS for Canvas LMS themes"
+    },
+    {
+     "full_name": "NishantJLU/canvas-lms",
+     "stars": 11,
+     "license": null,
+     "desc": "A high-fidelity Canvas LMS clone featuring 5 pre-configured courses (Mathematics, Python, Psychology, Robotics, Design Thinking) built using React, Vite, and Va"
+    },
+    {
+     "full_name": "bruchris/canvas-lms-mcp",
+     "stars": 10,
+     "license": "MIT",
+     "desc": "Canvas LMS MCP server — read courses, assignments, submissions, rubrics, quizzes; grade and comment from any AI agent"
+    },
+    {
+     "full_name": "wgwz/canvas-lms-tools",
+     "stars": 10,
+     "license": "Apache-2.0",
+     "desc": "Tools and Libraries for Canvas LMS Integration"
+    }
+   ]
+  },
+  "Open edX": {
+   "token": "openedx",
+   "total": 1127,
+   "en_nombre": 1185,
+   "en_nombre_unicos_pagina1": 100,
+   "nota_precision": "raro: compuesto propio",
+   "top": [
+    {
+     "full_name": "openedx/openedx-platform",
+     "stars": 8270,
+     "license": "AGPL-3.0",
+     "desc": "The Open edX LMS & Studio, powering education sites around the world!"
+    },
+    {
+     "full_name": "openedx-unsupported/configuration",
+     "stars": 821,
+     "license": "AGPL-3.0",
+     "desc": "A collection of edx configuration scripts and utilities that edx.org uses to deploy openedx."
+    },
+    {
+     "full_name": "openedx/codejail",
+     "stars": 476,
+     "license": "Apache-2.0",
+     "desc": "Secure code execution"
+    },
+    {
+     "full_name": "openedx/XBlock",
+     "stars": 471,
+     "license": "Apache-2.0",
+     "desc": "Framework for building custom learning components that run in the Open edX LMS!"
+    },
+    {
+     "full_name": "openedx-unsupported/devstack",
+     "stars": 404,
+     "license": "AGPL-3.0",
+     "desc": "Get up and running quickly to develop or extend Open edX services"
+    },
+    {
+     "full_name": "openedx-unsupported/edx-app-android",
+     "stars": 299,
+     "license": "Apache-2.0",
+     "desc": "The Open edX mobile app for Android!"
+    },
+    {
+     "full_name": "openedx-unsupported/edx-app-ios",
+     "stars": 231,
+     "license": "Apache-2.0",
+     "desc": "The Open edX mobile app for iOS!"
+    },
+    {
+     "full_name": "openedx-unsupported/ease",
+     "stars": 215,
+     "license": "AGPL-3.0",
+     "desc": "EASE (Enhanced AI Scoring Engine) is a library that allows for machine learning based classification of textual content.  This is useful for tasks such as scori"
+    },
+    {
+     "full_name": "openedx-unsupported/edx-documentation",
+     "stars": 170,
+     "license": "NOASSERTION",
+     "desc": "[DEPRECATED] documentation for Open edX; please see docs.openedx.org"
+    },
+    {
+     "full_name": "openfun/openedx-docker",
+     "stars": 141,
+     "license": "AGPL-3.0",
+     "desc": ":whale: A best practice Docker image of Open edX"
+    },
+    {
+     "full_name": "openedx/paragon",
+     "stars": 141,
+     "license": "Apache-2.0",
+     "desc": "💎 An accessible, theme-ready design system built for learning applications and Open edX."
+    },
+    {
+     "full_name": "openedx-unsupported/ecommerce",
+     "stars": 137,
+     "license": "AGPL-3.0",
+     "desc": "(Deprecated) Service for managing edX's product catalog and handling orders for those products"
+    }
+   ]
+  },
+  "Chamilo": {
+   "token": "chamilo",
+   "total": 328,
+   "en_nombre": 284,
+   "en_nombre_unicos_pagina1": 100,
+   "nota_precision": "raro: nombre inventado",
+   "top": [
+    {
+     "full_name": "chamilo/chamilo-lms",
+     "stars": 1056,
+     "license": "GPL-3.0",
+     "desc": "Chamilo is a learning management system focused on ease of use and accessibility"
+    },
+    {
+     "full_name": "chamilo/pclzip",
+     "stars": 21,
+     "license": "AGPL-3.0",
+     "desc": "Unofficial PclZip library loosely maintained for PHP 7.4 by the Chamilo team, from static PclZip 2.8.4"
+    },
+    {
+     "full_name": "chamilo/docker-chamilo",
+     "stars": 16,
+     "license": "AGPL-3.0",
+     "desc": "Official Docker container for Chamilo LMS"
+    },
+    {
+     "full_name": "chamilo/mobile",
+     "stars": 16,
+     "license": "AGPL-3.0",
+     "desc": "PhoneGap mobile app"
+    },
+    {
+     "full_name": "chamilo/chash",
+     "stars": 16,
+     "license": "GPL-3.0",
+     "desc": "Chamilo Shell"
+    },
+    {
+     "full_name": "22phuber/docker-compose-chamilo-lms",
+     "stars": 13,
+     "license": null,
+     "desc": "Chamilo LMS docker compose"
+    },
+    {
+     "full_name": "chamilo/chamilo-wordpress",
+     "stars": 11,
+     "license": "GPL-3.0",
+     "desc": "Chamilo integration plugin for Wordpress"
+    },
+    {
+     "full_name": "beeznest/chamilo-lms-icpna",
+     "stars": 6,
+     "license": "NOASSERTION",
+     "desc": "Fork with project-specific changes"
+    },
+    {
+     "full_name": "Ziad-Sakr/Chamilo-CVE-2023-4220-Exploit",
+     "stars": 6,
+     "license": null,
+     "desc": "This is an Exploit for Unrestricted file upload in big file upload functionality in Chamilo-LMS for this location \"/main/inc/lib/javascript/bigupload/inc/bigUpl"
+    },
+    {
+     "full_name": "chamilo/docs",
+     "stars": 5,
+     "license": null,
+     "desc": "General documentation repo for Chamilo LMS"
+    },
+    {
+     "full_name": "Rai2en/CVE-2023-4220-Chamilo-LMS",
+     "stars": 5,
+     "license": "Apache-2.0",
+     "desc": "This is a script written in Python that allows the exploitation of the Chamilo's LMS software security flaw described in CVE-2023-4220"
+    },
+    {
+     "full_name": "febinrev/CVE-2021-46398_Chamilo-LMS-RCE",
+     "stars": 5,
+     "license": null,
+     "desc": "Chamilo LMS v1.11.14 was discovered to contain a zero click code injection vulnerability which allows attackers to execute arbitrary code via a crafted plugin. "
+    }
+   ]
+  },
+  "ILIAS": {
+   "token": "ilias",
+   "total": 2410,
+   "en_nombre": 2816,
+   "en_nombre_unicos_pagina1": 100,
+   "nota_precision": "AMBIGUO: nombre de persona y la Iliada",
+   "top": [
+    {
+     "full_name": "ILIAS-eLearning/ILIAS",
+     "stars": 517,
+     "license": "GPL-3.0",
+     "desc": "GitHub repository for official ILIAS release branches and development branches (trunk)"
+    },
+    {
+     "full_name": "DeOldSax/iliasDownloaderTool",
+     "stars": 49,
+     "license": "GPL-2.0",
+     "desc": "synchronize, manage and download the files from your e-learning platform https://www.ilias.de/"
+    },
+    {
+     "full_name": "FliegendeWurst/KIT-ILIAS-downloader",
+     "stars": 49,
+     "license": "GPL-3.0",
+     "desc": "Downloader for https://ilias.studium.kit.edu/"
+    },
+    {
+     "full_name": "ilias-ant/pydatagovgr",
+     "stars": 48,
+     "license": "MIT",
+     "desc": "A Pythonic client for the official https://data.gov.gr API."
+    },
+    {
+     "full_name": "ilias-sp/ansible-setup-passwordless-ssh",
+     "stars": 44,
+     "license": "MIT",
+     "desc": "Ansible playbook to exchange ssh keys with your remote user@hosts for passwordless ssh logins"
+    },
+    {
+     "full_name": "ilias-vrg/ilias",
+     "stars": 40,
+     "license": "MIT",
+     "desc": "ILIAS: Instance-Level Image retrieval At Scale"
+    },
+    {
+     "full_name": "ilias-sp/Twitch-Chat-Bot-PHP",
+     "stars": 40,
+     "license": "MIT",
+     "desc": "This is Izy. A full of features bot for Twitch Chat in PHP!"
+    },
+    {
+     "full_name": "ilias-ant/adversarial-validation",
+     "stars": 25,
+     "license": null,
+     "desc": "A tiny framework to perform adversarial validation of your training and test data."
+    },
+    {
+     "full_name": "igorw/ilias",
+     "stars": 23,
+     "license": "MIT",
+     "desc": "Naive LISP implementation in PHP."
+    },
+    {
+     "full_name": "KeioRoboticsAssociation/nhk2021_ilias",
+     "stars": 23,
+     "license": "GPL-3.0",
+     "desc": "NHK Robocon 2021 - Ilias"
+    },
+    {
+     "full_name": "ilias-ant/hyperspectral-images",
+     "stars": 21,
+     "license": null,
+     "desc": "Processing of HSIs: spectral unmixing and classification."
+    },
+    {
+     "full_name": "fluxapps/ILIAS-Pegasus",
+     "stars": 19,
+     "license": "GPL-3.0",
+     "desc": "An ILIAS Companion App"
+    }
+   ]
+  },
+  "OpenOLAT": {
+   "token": "openolat",
+   "total": 47,
+   "en_nombre": 37,
+   "en_nombre_unicos_pagina1": 37,
+   "nota_precision": "raro: compuesto propio",
+   "top": [
+    {
+     "full_name": "OpenOLAT/OpenOLAT",
+     "stars": 455,
+     "license": "NOASSERTION",
+     "desc": "Learning Management System OpenOlat"
+    },
+    {
+     "full_name": "klemens/openolat",
+     "stars": 12,
+     "license": "NOASSERTION",
+     "desc": "Git mirror of the official openolat hg repository (automatically updated). Contains extensions xman, autolat and a simple shibboleth authenticator in correnspon"
+    },
+    {
+     "full_name": "BlackRose01/docker-openolat",
+     "stars": 6,
+     "license": null,
+     "desc": "Create a Dockerimage for OpenOlat"
+    },
+    {
+     "full_name": "OpenOLAT/openmeetingsws",
+     "stars": 5,
+     "license": "Apache-2.0",
+     "desc": "Interfaces to integrate the OpenMeetings Classroom in the LMS OpenOLAT"
+    },
+    {
+     "full_name": "OpenOLAT/OpenOLAT-docs",
+     "stars": 4,
+     "license": null,
+     "desc": "The OpenOlat documentation project"
+    },
+    {
+     "full_name": "OpenOLAT/OpenOLAT-gatling",
+     "stars": 2,
+     "license": "Apache-2.0",
+     "desc": "Gatling performance tests for OpenOLAT"
+    },
+    {
+     "full_name": "OpenOLAT/viterows",
+     "stars": 2,
+     "license": "Apache-2.0",
+     "desc": "Interfaces to integrate the Vitero Classroom in the LMS OpenOLAT"
+    },
+    {
+     "full_name": "mcdeck/openolat-docker",
+     "stars": 1,
+     "license": null,
+     "desc": ""
+    },
+    {
+     "full_name": "yvespp/OpenOLAT-deploy",
+     "stars": 1,
+     "license": null,
+     "desc": "Packages OpenOLAT as a Docker image"
+    },
+    {
+     "full_name": "yvmeis/datagenerator-openolat",
+     "stars": 1,
+     "license": "Apache-2.0",
+     "desc": "\"datagenerator-openolat\" is a system that enables random and customized generation of data for OpenOLAT instances."
+    },
+    {
+     "full_name": "tilmanmoser/openolat-docker",
+     "stars": 1,
+     "license": null,
+     "desc": ""
+    },
+    {
+     "full_name": "vctrchappot/OpenOLAT-MCP",
+     "stars": 1,
+     "license": "MIT",
+     "desc": "A unified MCP server and REST API for OpenOLAT, enabling AI agents and external applications to access courses, documents, assignments, announcements, and acade"
+    }
+   ]
+  },
+  "Sakai": {
+   "token": "sakai",
+   "total": 2020,
+   "en_nombre": 3336,
+   "en_nombre_unicos_pagina1": 100,
+   "nota_precision": "AMBIGUO: apellido japones muy comun",
+   "top": [
+    {
+     "full_name": "mob-sakai/UIEffect",
+     "stars": 7750,
+     "license": "MIT",
+     "desc": "UIEffect is an open-source package that allows you to intuitively apply rich UI effects directly from the Inspector or via code. Combine various filters, such a"
+    },
+    {
+     "full_name": "mob-sakai/ParticleEffectForUGUI",
+     "stars": 6067,
+     "license": "MIT",
+     "desc": "Render particle effect in UnityUI(uGUI). Maskable, sortable, and no extra Camera/RenderTexture/Canvas."
+    },
+    {
+     "full_name": "mob-sakai/SoftMaskForUGUI",
+     "stars": 2845,
+     "license": "MIT",
+     "desc": "Enhance Unity UI (uGUI) with advanced soft-masking features to create more visually appealing effects!"
+    },
+    {
+     "full_name": "sakaiproject/sakai",
+     "stars": 1249,
+     "license": "ECL-2.0",
+     "desc": "Sakai is a freely available, feature-rich technology solution for learning, teaching, research and collaboration. Sakai is an open source software suite develop"
+    },
+    {
+     "full_name": "primefaces/sakai-vue",
+     "stars": 1137,
+     "license": "MIT",
+     "desc": ""
+    },
+    {
+     "full_name": "primefaces/sakai-react",
+     "stars": 1002,
+     "license": "MIT",
+     "desc": "Free React Admin Template "
+    },
+    {
+     "full_name": "mob-sakai/UnmaskForUGUI",
+     "stars": 997,
+     "license": "MIT",
+     "desc": "A reverse masking solution for uGUI element in Unity."
+    },
+    {
+     "full_name": "primefaces/sakai-ng",
+     "stars": 950,
+     "license": "MIT",
+     "desc": "Free Angular Admin Template by PrimeNG"
+    },
+    {
+     "full_name": "mob-sakai/UpmGitExtension",
+     "stars": 816,
+     "license": "MIT",
+     "desc": "This package extends the UI of Unity Package Manager (UPM) for the packages installed from git repository."
+    },
+    {
+     "full_name": "primefaces/sakai-vue-cli",
+     "stars": 463,
+     "license": "MIT",
+     "desc": "Free Vue Admin Template by PrimeVue"
+    },
+    {
+     "full_name": "mob-sakai/ShinyEffectForUGUI",
+     "stars": 455,
+     "license": "MIT",
+     "desc": "Shiny effect of uGUI, which does not need mask or normal map."
+    },
+    {
+     "full_name": "who-jonson/sakai-nuxt",
+     "stars": 300,
+     "license": "MIT",
+     "desc": "Starter Admin Template based on Nuxt 3 and PrimeVue 3"
+    }
+   ]
+  },
+  "Gibbon": {
+   "token": "gibbonedu",
+   "total": 23,
+   "en_nombre": 47,
+   "en_nombre_unicos_pagina1": 47,
+   "nota_precision": "AMBIGUO solo: 'gibbon' es un simio; uso el token compuesto",
+   "top": [
+    {
+     "full_name": "GibbonEdu/core",
+     "stars": 649,
+     "license": "GPL-3.0",
+     "desc": "Gibbon is a flexible, open source school management platform designed to make life better for teachers, students, parents and leaders."
+    },
+    {
+     "full_name": "PaulLebmann/docker-gibbonedu",
+     "stars": 14,
+     "license": "GPL-3.0",
+     "desc": "docker - setup to get started running the gibbon school platform"
+    },
+    {
+     "full_name": "GibbonEdu/docs",
+     "stars": 11,
+     "license": null,
+     "desc": "Where we maintain user and developer docs for the Gibbon project."
+    },
+    {
+     "full_name": "GibbonEdu/website",
+     "stars": 10,
+     "license": "GPL-3.0",
+     "desc": "The gibbonedu.org website, created with Hugo and Tailwind CSS"
+    },
+    {
+     "full_name": "GibbonEdu/module-helpdesk",
+     "stars": 5,
+     "license": null,
+     "desc": "A Help Desk module for Gibbon. "
+    },
+    {
+     "full_name": "GibbonEdu/module-tripPlanner",
+     "stars": 3,
+     "license": null,
+     "desc": "A Trip Planner Module for Gibbon."
+    },
+    {
+     "full_name": "GibbonEdu/module-masteryTranscript",
+     "stars": 3,
+     "license": null,
+     "desc": "This module allows schools to implement Mastery Transcript (https://mastery.org), with functionality to create, track and issue credits. Students undertake lear"
+    },
+    {
+     "full_name": "GibbonEdu/i18n",
+     "stars": 2,
+     "license": null,
+     "desc": "Where we maintain i18n language files for the Gibbon project."
+    },
+    {
+     "full_name": "GibbonEdu/module-freeLearning",
+     "stars": 2,
+     "license": null,
+     "desc": "Free Learning is a module which enables a student-focused and student-driven pedagogy that goes by the same name as the module. Read more about Free Learning at"
+    },
+    {
+     "full_name": "GibbonEdu/module-badges",
+     "stars": 2,
+     "license": null,
+     "desc": "The Badges module allows a school to define and assign a range of badges or awards to users. Badges recognise, for example, student progress, staff professional"
+    },
+    {
+     "full_name": "GibbonEdu/module-professionalDevelopment",
+     "stars": 2,
+     "license": null,
+     "desc": "Creating a new module for recording staff professional development"
+    },
+    {
+     "full_name": "GibbonEdu/theme-darkness",
+     "stars": 2,
+     "license": null,
+     "desc": "A darker Gibbon"
+    }
+   ]
+  },
+  "Claroline": {
+   "token": "claroline",
+   "total": 94,
+   "en_nombre": 104,
+   "en_nombre_unicos_pagina1": 100,
+   "nota_precision": "raro: nombre inventado",
+   "top": [
+    {
+     "full_name": "claroline/Claroline",
+     "stars": 350,
+     "license": "NOASSERTION",
+     "desc": "Learning management system"
+    },
+    {
+     "full_name": "claroline/Distribution",
+     "stars": 53,
+     "license": "GPL-3.0",
+     "desc": "Official Claroline Connect LMS Distribution"
+    },
+    {
+     "full_name": "claroline/CoreBundle",
+     "stars": 16,
+     "license": "GPL-3.0",
+     "desc": ""
+    },
+    {
+     "full_name": "claroline/ScormBundle",
+     "stars": 14,
+     "license": null,
+     "desc": ""
+    },
+    {
+     "full_name": "claroline/SurveyBundle",
+     "stars": 7,
+     "license": "GPL-3.0",
+     "desc": ""
+    },
+    {
+     "full_name": "matthieu-hackwitharts/claroline-CVEs",
+     "stars": 4,
+     "license": null,
+     "desc": ""
+    },
+    {
+     "full_name": "claroline/FrontEndBundle",
+     "stars": 2,
+     "license": "GPL-3.0",
+     "desc": "Symfony bundle gathering front-end (js, css, etc.) dependencies of the Claroline platform."
+    },
+    {
+     "full_name": "claroline/ForumBundle",
+     "stars": 2,
+     "license": "GPL-3.0",
+     "desc": ""
+    },
+    {
+     "full_name": "TeamRocketScience/Claroline-TRS-Edition",
+     "stars": 2,
+     "license": "GPL-2.0",
+     "desc": "Modified & fixed version of Claroline"
+    },
+    {
+     "full_name": "claroline/claroline-docker",
+     "stars": 2,
+     "license": null,
+     "desc": "A Docker image for Claroline Connect"
+    },
+    {
+     "full_name": "GianiNavette/ClarolinePlus",
+     "stars": 2,
+     "license": "Apache-2.0",
+     "desc": "Claroline+ permet de rendre Claroline encore plus utile ! Dark mode, sauvegarde, tourner pdf et + encore !"
+    },
+    {
+     "full_name": "claroline/claroline-docker-compose",
+     "stars": 2,
+     "license": null,
+     "desc": ""
+    }
+   ]
+  },
+  "RosarioSIS": {
+   "token": "rosariosis",
+   "total": 55,
+   "en_nombre": 33,
+   "en_nombre_unicos_pagina1": 33,
+   "nota_precision": "raro: compuesto propio",
+   "top": [
+    {
+     "full_name": "francoisjacquet/rosariosis",
+     "stars": 660,
+     "license": "GPL-2.0",
+     "desc": "RosarioSIS Student Information System for school management. GitLab mirror: https://gitlab.com/francoisjacquet/rosariosis/"
+    },
+    {
+     "full_name": "octoleo/docker-rosariosis",
+     "stars": 1,
+     "license": "MIT",
+     "desc": "mirror of https://git.vdm.dev/octoleo/docker-rosariosis"
+    },
+    {
+     "full_name": "DocStem/WagonsRoll-Lite-Rosariosis",
+     "stars": 1,
+     "license": "MIT",
+     "desc": "Wagons Roll from FinTech Integration into Rosario SIS: Allows organizations to create a Pickup coordinated through simple text."
+    },
+    {
+     "full_name": "aldindugolli/rosariosis",
+     "stars": 0,
+     "license": "CC0-1.0",
+     "desc": "LMS System"
+    },
+    {
+     "full_name": "Treeffe/rosariosis",
+     "stars": 0,
+     "license": "GPL-2.0",
+     "desc": "Projet licence professionnelle "
+    },
+    {
+     "full_name": "fakir-hu/rosariosis",
+     "stars": 0,
+     "license": null,
+     "desc": ""
+    },
+    {
+     "full_name": "ianjaay/rosariosis",
+     "stars": 0,
+     "license": "GPL-2.0",
+     "desc": ""
+    },
+    {
+     "full_name": "kabaln/RosarioSIS",
+     "stars": 0,
+     "license": "GPL-2.0",
+     "desc": ""
+    },
+    {
+     "full_name": "TVMTV/rosarioSIS",
+     "stars": 0,
+     "license": null,
+     "desc": ""
+    },
+    {
+     "full_name": "PHP-Sources/RosarioSIS",
+     "stars": 0,
+     "license": null,
+     "desc": "RosarioSIS - Logiciel open source complet de gestion scolaire (School Information System)"
+    },
+    {
+     "full_name": "omaben/rosariosis",
+     "stars": 0,
+     "license": null,
+     "desc": "gestion d'une ecole"
+    },
+    {
+     "full_name": "Beans-2005/ROSARIOSIS",
+     "stars": 0,
+     "license": null,
+     "desc": ""
+    }
+   ]
+  },
+  "OpenEduCat": {
+   "token": "openeducat",
+   "total": 190,
+   "en_nombre": 173,
+   "en_nombre_unicos_pagina1": 100,
+   "nota_precision": "raro: compuesto propio",
+   "top": [
+    {
+     "full_name": "openeducat/openeducat_erp",
+     "stars": 919,
+     "license": "NOASSERTION",
+     "desc": "Comprehensive Open Source ERP for Educational Institutes"
+    },
+    {
+     "full_name": "OpenEducationAnalytics/OpenEducationAnalytics",
+     "stars": 277,
+     "license": "CC-BY-4.0",
+     "desc": "This project provides open source Education Analytics solutions built on Azure."
+    },
+    {
+     "full_name": "apfeuti/openeducationday2020",
+     "stars": 7,
+     "license": "MIT",
+     "desc": "Kurs Scratch mit Lego Boost am Open Education Day 2020"
+    },
+    {
+     "full_name": "gerkovink/openeducationbook",
+     "stars": 3,
+     "license": "CC0-1.0",
+     "desc": ""
+    },
+    {
+     "full_name": "jerryeechan/openeducationresource",
+     "stars": 3,
+     "license": null,
+     "desc": ""
+    },
+    {
+     "full_name": "Mlawrence95/OpenEducation-Project",
+     "stars": 2,
+     "license": null,
+     "desc": "A project to construct an open-source, ML-powered education tool"
+    },
+    {
+     "full_name": "OmdenaAI/openeducation-workshops",
+     "stars": 1,
+     "license": "GPL-3.0",
+     "desc": "Omdena Open Education Workshop Series "
+    },
+    {
+     "full_name": "CognitiveEcosystemsLab/OpenEducationalData",
+     "stars": 1,
+     "license": "CC-BY-SA-4.0",
+     "desc": "Open datasets for Learning Analytics and Educational Data Mining"
+    },
+    {
+     "full_name": "suzichan/openeducationweekend",
+     "stars": 1,
+     "license": null,
+     "desc": "Archivos sobre responsive web design tomados de code jobs"
+    },
+    {
+     "full_name": "mandrasch/openeducationtagger",
+     "stars": 1,
+     "license": "CC0-1.0",
+     "desc": "👩‍💻🔎 Collect freely accessible teaching/learning resources"
+    },
+    {
+     "full_name": "asperitus/docker-openeducat",
+     "stars": 1,
+     "license": null,
+     "desc": ""
+    },
+    {
+     "full_name": "devendrabhamu12/OpenEducation",
+     "stars": 1,
+     "license": null,
+     "desc": "Android frontend for a student app built with Jetpack Compose and MVVM. It integrates with a Spring Boot backend, featuring JWT authentication, Retrofit API cal"
+    }
+   ]
+  },
+  "openSIS": {
+   "token": "opensis",
+   "total": 115,
+   "en_nombre": 92,
+   "en_nombre_unicos_pagina1": 92,
+   "nota_precision": "raro-ish: compuesto propio",
+   "top": [
+    {
+     "full_name": "OS4ED/openSIS-Classic",
+     "stars": 355,
+     "license": null,
+     "desc": "openSIS is a commercial grade, secure, scalable & intuitive Student Information System, School Management Software from OS4ED. Has all functionalities to run si"
+    },
+    {
+     "full_name": "OpenSIST/OpenSIST.github.io",
+     "stars": 115,
+     "license": "GPL-3.0",
+     "desc": "An open-source overseas graduate application information-sharing platform for ShanghaiTech University"
+    },
+    {
+     "full_name": "kusum18/opensis",
+     "stars": 7,
+     "license": "GPL-2.0",
+     "desc": "OpenSIS, A school management software"
+    },
+    {
+     "full_name": "whdgns5059/openSISE",
+     "stars": 3,
+     "license": null,
+     "desc": ""
+    },
+    {
+     "full_name": "dredix84/openSIS-ID-Card-Addon",
+     "stars": 2,
+     "license": null,
+     "desc": "This is a addon for openSIS which will allow the creation of ID cards based on student data"
+    },
+    {
+     "full_name": "jlahm/Belize-openSIS",
+     "stars": 2,
+     "license": "GPL-2.0",
+     "desc": "Belize openSIS enhancement project"
+    },
+    {
+     "full_name": "XhantiMda/openSIS.Net",
+     "stars": 1,
+     "license": null,
+     "desc": "openSIS school management software written in Dotnet core with Angular UI. API based, database agnostic."
+    },
+    {
+     "full_name": "pandeiro/docker-opensis",
+     "stars": 1,
+     "license": "Unlicense",
+     "desc": "A Docker image for OpenSIS"
+    },
+    {
+     "full_name": "waleCloud/opensis",
+     "stars": 1,
+     "license": null,
+     "desc": "A portal system for handling "
+    },
+    {
+     "full_name": "azmikamis/opensis-customized",
+     "stars": 1,
+     "license": "GPL-2.0",
+     "desc": "Customized Student Management System for Pakistani school"
+    },
+    {
+     "full_name": "Metekia/openSIS-College-Edition",
+     "stars": 1,
+     "license": null,
+     "desc": "Customized openSIS Student Information System for Colleges and Higher Education Institutions."
+    },
+    {
+     "full_name": "lmartinezh/opensis-ml",
+     "stars": 0,
+     "license": "GPL-2.0",
+     "desc": "openSIS multilingual software for educational institutions"
+    }
+   ]
+  },
+  "Fedena": {
+   "token": "fedena",
+   "total": 212,
+   "en_nombre": 187,
+   "en_nombre_unicos_pagina1": 100,
+   "nota_precision": "raro: nombre inventado",
+   "top": [
+    {
+     "full_name": "projectfedena/fedena",
+     "stars": 547,
+     "license": null,
+     "desc": "Fedena SIS"
+    },
+    {
+     "full_name": "projectfedena/project_fedena",
+     "stars": 66,
+     "license": "Apache-2.0",
+     "desc": "Open Source School/Campus Management Rails Application."
+    },
+    {
+     "full_name": "projectfedena/fedena_v2.1",
+     "stars": 32,
+     "license": null,
+     "desc": ""
+    },
+    {
+     "full_name": "maninc/fedena",
+     "stars": 13,
+     "license": null,
+     "desc": "Project Fedena open source school management system based on Ruby on Rails."
+    },
+    {
+     "full_name": "tachyons/project_fedena",
+     "stars": 7,
+     "license": "NOASSERTION",
+     "desc": "project fedena fork with Rails LTS and ruby 2.5 for security, speed and easy deployment"
+    },
+    {
+     "full_name": "reynaldobarrosjr/fedena_br",
+     "stars": 7,
+     "license": "Apache-2.0",
+     "desc": "Tradução para o Português do projeto Fedena"
+    },
+    {
+     "full_name": "mazhar266/fedena",
+     "stars": 5,
+     "license": "Apache-2.0",
+     "desc": "Fedena, Open Source School Management System"
+    },
+    {
+     "full_name": "railskipl/fedena",
+     "stars": 5,
+     "license": "Apache-2.0",
+     "desc": ""
+    },
+    {
+     "full_name": "SumitMunot/fedena-upgradation",
+     "stars": 5,
+     "license": "MIT",
+     "desc": ""
+    },
+    {
+     "full_name": "passion8/fedena-install",
+     "stars": 5,
+     "license": null,
+     "desc": "Fedena Installation for ubuntu"
+    },
+    {
+     "full_name": "ahammednafih/dockerize-fedena",
+     "stars": 5,
+     "license": null,
+     "desc": "Docker setup for Fedena"
+    },
+    {
+     "full_name": "tachyons/fedena-sdk-ruby",
+     "stars": 5,
+     "license": "MIT",
+     "desc": "Ruby wrapper for fedena api"
+    }
+   ]
+  },
+  "Frappe LMS": {
+   "token": "frappe lms",
+   "total": 162,
+   "en_nombre": 93,
+   "en_nombre_unicos_pagina1": 93,
+   "nota_precision": "compuesto: 'frappe' es el framework",
+   "top": [
+    {
+     "full_name": "frappe/lms",
+     "stars": 3486,
+     "license": "AGPL-3.0",
+     "desc": "Easy to Use, 100% Open Source Learning Management System"
+    },
+    {
+     "full_name": "sd2001/Frappe-LMS",
+     "stars": 2,
+     "license": "MIT",
+     "desc": "Tasks for Frappe: API Endpoints for a Library Management System"
+    },
+    {
+     "full_name": "HS831/frappe-lms",
+     "stars": 1,
+     "license": null,
+     "desc": "The Library Management System is a full-stack web application designed to facilitate the management of books and members within a library environment. It aims t"
+    },
+    {
+     "full_name": "RitvikSardana/frappe_LMS",
+     "stars": 1,
+     "license": null,
+     "desc": "A Library Management System build with Frappe Framework"
+    },
+    {
+     "full_name": "Raxen001/custom-frappe-lms",
+     "stars": 1,
+     "license": "GPL-3.0",
+     "desc": "guys if you can fix my code please do. "
+    },
+    {
+     "full_name": "maskeddefender/lms-frappe",
+     "stars": 0,
+     "license": "MIT",
+     "desc": ""
+    },
+    {
+     "full_name": "Honey-Badger23/FrappeLMS",
+     "stars": 0,
+     "license": "MIT",
+     "desc": ""
+    },
+    {
+     "full_name": "idkohli/frappeLMS",
+     "stars": 0,
+     "license": null,
+     "desc": ""
+    },
+    {
+     "full_name": "Gulinur-ux/frappe-lms2",
+     "stars": 0,
+     "license": "MIT",
+     "desc": ""
+    },
+    {
+     "full_name": "Faizullin/lms3-frappe-lms-app",
+     "stars": 0,
+     "license": "AGPL-3.0",
+     "desc": ""
+    },
+    {
+     "full_name": "Gulinur-ux/Frappe-LMS",
+     "stars": 0,
+     "license": "MIT",
+     "desc": "Learning Management System"
+    },
+    {
+     "full_name": "Visual2002/Frappe_LMS",
+     "stars": 0,
+     "license": "AGPL-3.0",
+     "desc": ""
+    }
+   ]
+  },
+  "Google Classroom": {
+   "token": "google classroom",
+   "total": 3856,
+   "en_nombre": 1411,
+   "en_nombre_unicos_pagina1": 100,
+   "nota_precision": "GRATIS-CERRADO: no tiene upstream abierto",
+   "top": [
+    {
+     "full_name": "Manitej66/google-classroom-automation",
+     "stars": 37,
+     "license": null,
+     "desc": "This is a Python automation script that attends online classes (Google classroom) on your behalf"
+    },
+    {
+     "full_name": "evanimenon/google-classroom-downloader",
+     "stars": 26,
+     "license": "MIT",
+     "desc": "Google Classroom doesn’t let you bulk download files, so I wrote a tool that does it for you."
+    },
+    {
+     "full_name": "kippnorcal/google_classroom",
+     "stars": 25,
+     "license": "GPL-3.0",
+     "desc": "Google Classroom Data Pipeline"
+    },
+    {
+     "full_name": "jozsefsallai/discord-google-classroom",
+     "stars": 21,
+     "license": "MIT",
+     "desc": "a discord bot that sends notifications to a channel about updates in google classroom"
+    },
+    {
+     "full_name": "atharvadeosthale/google-classroom-clone",
+     "stars": 20,
+     "license": null,
+     "desc": "A very basic Google Classroom Clone made using React and Firebase "
+    },
+    {
+     "full_name": "eduardopenedo/google_classroom_downloader",
+     "stars": 18,
+     "license": "MIT",
+     "desc": "👨‍🏫 Download assets from Google Classroom easy"
+    },
+    {
+     "full_name": "seanpm2001/Stop-using-Google-Classroom",
+     "stars": 14,
+     "license": "GPL-3.0",
+     "desc": "An article on the illegal predatory practices of Google Classroom and other reasons why you should stop using it for Education."
+    },
+    {
+     "full_name": "google-research/codegen-classroom",
+     "stars": 13,
+     "license": "Apache-2.0",
+     "desc": ""
+    },
+    {
+     "full_name": "SaahilNotSahil/google-classroom-scraper",
+     "stars": 8,
+     "license": "MIT",
+     "desc": "Automatically download all Google Classroom material"
+    },
+    {
+     "full_name": "dowzhong/node-google-classroom",
+     "stars": 8,
+     "license": null,
+     "desc": ""
+    },
+    {
+     "full_name": "faizan45640/google-classroom-mcp-server",
+     "stars": 7,
+     "license": "MIT",
+     "desc": ""
+    },
+    {
+     "full_name": "amirhallaji/AP-project-Google-Classroom-Server-part",
+     "stars": 7,
+     "license": null,
+     "desc": "AP Project"
+    }
+   ]
+  }
+ },
+ "controles": {
+  "chamilo quetzal obsidiana retencion": 0,
+  "ilias narval criptozoico instalaciones": 0,
+  "openolat pangolina cuota sil4": 0
+ }
+}

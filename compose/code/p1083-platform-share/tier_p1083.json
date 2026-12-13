@@ -1,0 +1,1018 @@
+{
+ "classroom": {
+  "total": 1411,
+  "pagina1": 100,
+  "unicos": 100,
+  "licencias": {
+   "NINGUNA": 62,
+   "MIT": 22,
+   "GPL-3.0": 8,
+   "Apache-2.0": 2,
+   "GPL-2.0": 1,
+   "BSD-3-Clause": 1,
+   "NOASSERTION": 1,
+   "Unlicense": 1,
+   "CC0-1.0": 1,
+   "AGPL-3.0": 1
+  },
+  "clases": {
+   "ENVOLTORIO": 35,
+   "REIMPLEMENTACION": 18,
+   "SIN CLASIFICAR": 47
+  },
+  "reimplementaciones": [
+   {
+    "full_name": "atharvadeosthale/google-classroom-clone",
+    "stars": 20,
+    "license": null,
+    "desc": "A very basic Google Classroom Clone made using React and Firebase "
+   },
+   {
+    "full_name": "NaveenDanj/google-classroom-clone",
+    "stars": 6,
+    "license": null,
+    "desc": "Google classroom clone build with next.js , Recoil (State management lib) ,  firebase , Chakra UI and Tailwind CSS"
+   },
+   {
+    "full_name": "Apoorva-Shukla/google-classroom-clone",
+    "stars": 6,
+    "license": null,
+    "desc": "Google classroom clone built on top of Django web framework"
+   },
+   {
+    "full_name": "ankur12-1610/Google-Classroom-Clone",
+    "stars": 3,
+    "license": null,
+    "desc": "Google Classroom clone made with React and Django Rest Framework."
+   },
+   {
+    "full_name": "SAYEM5522/Google-ClassRoom-clone",
+    "stars": 3,
+    "license": null,
+    "desc": ""
+   },
+   {
+    "full_name": "msafadi/google-classroom-clone",
+    "stars": 3,
+    "license": null,
+    "desc": ""
+   },
+   {
+    "full_name": "huseyin-ensari/Google-Classroom-Clone-App",
+    "stars": 3,
+    "license": null,
+    "desc": "Mern Stack Google Classroom App"
+   },
+   {
+    "full_name": "niteshsh4rma/google-classroom-clone",
+    "stars": 2,
+    "license": null,
+    "desc": ""
+   },
+   {
+    "full_name": "A7abhilash/google-classroom-clone",
+    "stars": 2,
+    "license": null,
+    "desc": ""
+   },
+   {
+    "full_name": "yefim94/google-classroom_UI",
+    "stars": 2,
+    "license": null,
+    "desc": "This is a cool google classroom classroom overview clone, that uses vanilla CSS features such as grid and Flexbox!"
+   },
+   {
+    "full_name": "ShadmanShariar/Google_Classroom_Clone",
+    "stars": 2,
+    "license": "MIT",
+    "desc": "Google Classroom Clone - Web App (Not Finished Yet)"
+   },
+   {
+    "full_name": "SubhadeepZilong/Google-Classroom-Clone",
+    "stars": 2,
+    "license": "MIT",
+    "desc": "Google Classroom Clone aims at providing a LMS like Google Classroom "
+   },
+   {
+    "full_name": "aimanshahid800/google-classroom-clone",
+    "stars": 2,
+    "license": null,
+    "desc": ""
+   },
+   {
+    "full_name": "mustafa-raza-26/Google-Classroom-UI",
+    "stars": 2,
+    "license": null,
+    "desc": "Fully Google Classroom Clone Using HTML CSS And JavaScript"
+   },
+   {
+    "full_name": "ankur12-1610/google-classroom-clone-frontend",
+    "stars": 2,
+    "license": null,
+    "desc": ""
+   },
+   {
+    "full_name": "JiteshBoliya/Google-Classroom-Clone_FE",
+    "stars": 2,
+    "license": null,
+    "desc": ""
+   },
+   {
+    "full_name": "AfaqDevz/Google-Classroom",
+    "stars": 1,
+    "license": null,
+    "desc": "Made Google Classroom clone using HTML and CSS"
+   },
+   {
+    "full_name": "trinhhoanglong2000/GoogleClassroomClone",
+    "stars": 1,
+    "license": null,
+    "desc": "Mid term project"
+   }
+  ]
+ },
+ "tier_candidatos": {
+  "vishalsachdev/canvas-mcp": {
+   "stars": 349,
+   "license": "MIT",
+   "desc": "Canvas LMS MCP server — up to 102 tools and 8 agent skills for students & educators. Works with Claude, Cursor, Codex, and 40+ agents.",
+   "pushed_at": "2026-12-12T16:55:43Z"
+  },
+  "Berserk-hub150/moodle-ai-skill-navigator": {
+   "stars": 280,
+   "license": "GPL-3.0",
+   "desc": "AI-powered Moodle plugin for tutoring, quizzes, mind maps, RAG course materials and more.",
+   "pushed_at": "2026-12-08T22:38:43Z"
+  },
+  "Faixiang/Moodle-MCP": {
+   "stars": 211,
+   "license": "MIT",
+   "desc": "Zero-dependency MCP server for the Moodle Web Service API — read-only course, assignment, quiz, deadline and file tools for Claude, Cursor and any MCP",
+   "pushed_at": "2026-12-09T08:13:32Z"
+  },
+  "infinitimeless/LMStudio-MCP": {
+   "stars": 175,
+   "license": "MIT",
+   "desc": "A Model Control Protocol (MCP) server that allows Claude to communicate with locally running LLM models via LM Studio.",
+   "pushed_at": "2026-11-09T18:10:23Z"
+  },
+  "boyuchengz/canvas-mcp": {
+   "stars": 120,
+   "license": "MIT",
+   "desc": "Read-only MCP server that connects Claude, ChatGPT and other AI assistants to Canvas LMS.",
+   "pushed_at": "2026-12-04T20:46:33Z"
+  },
+  "Selleo/mentingo": {
+   "stars": 120,
+   "license": "MIT",
+   "desc": "Open-source AI-native LMS with AI Mentor & role-play. Self-hosted alternative to Moodle, Docebo, TalentLMS, Thinkific, Teachable and Open edX.",
+   "pushed_at": "2026-12-11T17:12:50Z"
+  },
+  "DMontgomery40/mcp-canvas-lms": {
+   "stars": 104,
+   "license": null,
+   "desc": "Version 2.2 - 54 tools available - an MCP server for interacting with the Canvas LMS API. This server allows you to manage courses, assignments, enrol",
+   "pushed_at": "2026-05-31T23:10:16Z"
+  },
+  "RohanMuppa/brightspace-mcp-server": {
+   "stars": 75,
+   "license": "MIT",
+   "desc": "MCP server for Brightspace (D2L). Works with any school.",
+   "pushed_at": "2026-12-13T01:53:07Z"
+  },
+  "loyaniu/moodle-mcp": {
+   "stars": 64,
+   "license": null,
+   "desc": "A Model Context Protocol (MCP) server implementation that provides capabilities to interact with Moodle LMS",
+   "pushed_at": "2026-11-06T22:27:55Z"
+  },
+  "kaorii-ako/Shiori-v1": {
+   "stars": 49,
+   "license": "MIT",
+   "desc": "Open-source AI study companion — Google Classroom sync, Gemini AI plans, SRS flashcards, GPA predictor, AI quiz, MCP server for Claude Code. Try demo ",
+   "pushed_at": "2026-07-25T10:24:26Z"
+  },
+  "peancor/moodle-mcp-server": {
+   "stars": 46,
+   "license": "MIT",
+   "desc": "",
+   "pushed_at": "2026-02-22T10:37:13Z"
+  },
+  "SaadRahman01/claude-moodle-dev": {
+   "stars": 46,
+   "license": "MIT",
+   "desc": "Moodle development toolkit for AI coding assistants. Skills for XMLDB, Hooks API, PHPUnit, Behat, AMD, privacy/GDPR, security, accessibility. Native C",
+   "pushed_at": "2026-12-09T10:07:03Z"
+  },
+  "G36maid/moodle-mcp": {
+   "stars": 32,
+   "license": "MIT",
+   "desc": "MCP server that lets AI agents operate Moodle: courses, assignments, forums, grades and files-as-markdown.",
+   "pushed_at": "2026-12-01T13:17:59Z"
+  },
+  "CaioCastro1/usp-mcp": {
+   "stars": 30,
+   "license": "MIT",
+   "desc": "Pergunte em português sobre a USP pelo seu assistente: cardápio dos bandejões, prazos e material do e-Disciplinas, catálogo de disciplinas do JupiterW",
+   "pushed_at": "2026-12-04T20:29:42Z"
+  },
+  "lucanardinocchi/canvas-mcp": {
+   "stars": 28,
+   "license": null,
+   "desc": "MCP server that connects Claude to Canvas LMS - manage coursework through natural conversation",
+   "pushed_at": "2026-05-08T04:24:55Z"
+  },
+  "harrystaley/open-source-data-science-degree-python": {
+   "stars": 28,
+   "license": null,
+   "desc": "Curated open-source curriculum offering a comprehensive data science education with Python, covering CS basics, AI, MLOps, and more.",
+   "pushed_at": "2026-08-04T02:07:54Z"
+  },
+  "onbirdev/moodle-webservice_mcp": {
+   "stars": 23,
+   "license": "GPL-3.0",
+   "desc": "A Moodle web service plugin that implements the MCP for seamless integration with AI assistants",
+   "pushed_at": "2026-11-18T18:34:03Z"
+  },
+  "saylordotorg/moodle-local_ai_course_assistant": {
+   "stars": 22,
+   "license": "GPL-3.0",
+   "desc": "SOLA - Saylor Online Learning Assistant: AI-powered learning coach Moodle plugin",
+   "pushed_at": "2026-12-12T23:42:06Z"
+  },
+  "edx/edx-ora": {
+   "stars": 20,
+   "license": "AGPL-3.0",
+   "desc": "[ARCHIVED] edX ORA (Open Response Assessor) allows for the peer, instructor, and AI assessment of problems on the edX platform.",
+   "pushed_at": "2026-08-05T14:47:43Z"
+  },
+  "1alexandrer/moodle-mcp": {
+   "stars": 18,
+   "license": "MIT",
+   "desc": "MCP server template for moodle.com educational platform",
+   "pushed_at": "2026-04-21T22:34:14Z"
+  },
+  "r1ckyIn/canvas-ed-mcp": {
+   "stars": 18,
+   "license": "MIT",
+   "desc": "MCP server for Canvas LMS and Ed Discussion integration",
+   "pushed_at": "2026-08-14T06:45:47Z"
+  },
+  "ictinnovations/ictexam-mcp": {
+   "stars": 17,
+   "license": "MIT",
+   "desc": "MCP server for ICTExam — read exams, gradebooks and item analysis; parse papers with AI and publish exams. By ICT Innovations.",
+   "pushed_at": "2026-10-26T07:10:11Z"
+  },
+  "openedx/openedx-ai-extensions": {
+   "stars": 17,
+   "license": "AGPL-3.0",
+   "desc": "An edx-platform plugin that will house tools and helpers for working with AI.",
+   "pushed_at": "2026-12-10T19:44:34Z"
+  },
+  "yedidiaklein/moodle-local_aiquestions": {
+   "stars": 16,
+   "license": "NOASSERTION",
+   "desc": "A Moodle local plugin for AI based auto question generation, based on ChatGPT.",
+   "pushed_at": "2025-08-16T20:38:44Z"
+  },
+  "nialvape/utn-mcp": {
+   "stars": 14,
+   "license": "ISC",
+   "desc": "Servidor MCP no oficial de la UTN: conectá tu agente (Claude, ChatGPT, etc.) al aula virtual para consultar cursos, leer apuntes, usar los foros y ent",
+   "pushed_at": "2026-11-25T06:40:47Z"
+  },
+  "plyght/canvas-mcp": {
+   "stars": 14,
+   "license": null,
+   "desc": "Canvas LMS MCP server",
+   "pushed_at": "2025-10-30T05:04:36Z"
+  },
+  "zs-andy/lms-cli": {
+   "stars": 13,
+   "license": "MIT",
+   "desc": "Multi-school Canvas, Blackboard & Moodle CLI and default-read-only MCP server (with opt-in audited writes) for any AI agent harness.",
+   "pushed_at": "2026-12-07T07:32:07Z"
+  },
+  "Noam-Marom/academic-students": {
+   "stars": 13,
+   "license": "MIT",
+   "desc": "A complete study toolkit for AI assistants — Claude, Codex, Gemini CLI, Cursor, Copilot: assignment coaching, professor-style grade estimates, academi",
+   "pushed_at": "2026-11-11T17:37:41Z"
+  },
+  "r-huijts/canvas-mcp": {
+   "stars": 13,
+   "license": "MIT",
+   "desc": "Model Context Protocol server for Canvas LMS",
+   "pushed_at": "2026-09-21T13:54:41Z"
+  },
+  "SonAIengine/ku-portal-mcp": {
+   "stars": 13,
+   "license": "MIT",
+   "desc": "MCP server for Korea University KUPID portal & Canvas LMS — notices, schedules, library seats, assignments, grades from Claude",
+   "pushed_at": "2026-10-03T11:48:13Z"
+  },
+  "infinitimeless/claude-lmstudio-bridge": {
+   "stars": 13,
+   "license": null,
+   "desc": "MCP server to bridge Claude with local LLMs running in LM Studio",
+   "pushed_at": "2025-03-21T13:27:26Z"
+  },
+  "IsaacAnwar/moodle-mcp": {
+   "stars": 12,
+   "license": "MIT",
+   "desc": "Give Claude (or any MCP agent) read-only access to your Moodle: courses, materials, deadlines, grades. Claude Code plugin with guided setup.",
+   "pushed_at": "2026-11-16T19:43:42Z"
+  },
+  "shalonjovan/lms_mcp": {
+   "stars": 12,
+   "license": "GPL-2.0",
+   "desc": "this is an mcp server to access and automate the ai access for lms",
+   "pushed_at": "2026-07-09T05:49:03Z"
+  },
+  "SaadRahman01/moodle-mcp": {
+   "stars": 11,
+   "license": "MIT",
+   "desc": "Model Context Protocol server giving AI assistants live access to moodledev.io docs, Hooks API, capabilities, XMLDB, and the Moodle Jira tracker.",
+   "pushed_at": "2026-12-09T07:47:46Z"
+  },
+  "haanhtuandev/vgu-mcp": {
+   "stars": 11,
+   "license": null,
+   "desc": "MCP server written in Go, enabling VGU students to interact with Moodle through their AI agent.",
+   "pushed_at": "2026-09-03T09:01:55Z"
+  },
+  "kc0506/ntucool": {
+   "stars": 11,
+   "license": "MIT",
+   "desc": "NTU COOL CLI + MCP server (Rust). Canvas LMS-based study tool surface for AI agents and humans.",
+   "pushed_at": "2026-07-10T06:46:21Z"
+  },
+  "kemalyy/edumints-scorm-mcp": {
+   "stars": 11,
+   "license": "MIT",
+   "desc": "Open-source MCP server that assembles interactive, SCORM-compliant e-learning courses. Self-hostable. By edumints.com.",
+   "pushed_at": "2026-11-26T13:32:27Z"
+  },
+  "mindylab/lmsmob_chat": {
+   "stars": 11,
+   "license": "NOASSERTION",
+   "desc": "Android chat client for LM Studio local server with OpenAI-compatible API, MCP/server tools, chat history, and LAN support.",
+   "pushed_at": "2026-09-06T21:22:50Z"
+  },
+  "EdmundD28/moodle-codex": {
+   "stars": 10,
+   "license": "MIT",
+   "desc": "Local-first, read-only Moodle plugin for Codex with reproducible setup, bounded file parsing, and course change tracking.",
+   "pushed_at": "2026-11-11T06:15:52Z"
+  },
+  "bruchris/canvas-lms-mcp": {
+   "stars": 10,
+   "license": "MIT",
+   "desc": "Canvas LMS MCP server — read courses, assignments, submissions, rubrics, quizzes; grade and comment from any AI agent",
+   "pushed_at": "2026-12-11T12:22:21Z"
+  },
+  "vishalsachdev/learning-design-pillars": {
+   "stars": 10,
+   "license": "MIT",
+   "desc": "Claude Code skills for applying evidence-based learning design principles (Four Pillars framework) with Canvas LMS integration via canvas-mcp",
+   "pushed_at": "2026-12-12T03:18:53Z"
+  },
+  "openklas/openklas": {
+   "stars": 10,
+   "license": null,
+   "desc": "MCP server for University Learning Management System (KLAS).",
+   "pushed_at": "2026-06-27T20:22:17Z"
+  },
+  "AnonymousOnyx22/brightspace-d2l-mcp": {
+   "stars": 10,
+   "license": "NOASSERTION",
+   "desc": "Brightspace D2L MCP server for Claude, ChatGPT, Cursor and Copilot. Knows what you already handed in, so it only tells you what is actually left. Due ",
+   "pushed_at": "2026-11-12T19:14:25Z"
+  },
+  "infinitimeless/Claude-LMStudio-Bridge_V2": {
+   "stars": 9,
+   "license": "MIT",
+   "desc": "A bridge MCP server that allows Claude to communicate with locally running LLM models via LM Studio",
+   "pushed_at": "2025-03-21T17:22:32Z"
+  },
+  "kad-xyz/spbstu-mcp": {
+   "stars": 8,
+   "license": "MIT",
+   "desc": "MCP server for SPbPU (Polytech) students: dl.spbstu.ru Moodle, university mail and openedu.ru for Claude",
+   "pushed_at": "2026-12-07T00:55:22Z"
+  },
+  "akshsgaur/CMUCanvasMCPSErver": {
+   "stars": 8,
+   "license": null,
+   "desc": "MCP server integrating Canvas LMS with Claude Desktop for AI-powered academic management. Provides direct access to courses, assignments, deadlines, a",
+   "pushed_at": "2025-08-02T23:55:28Z"
+  },
+  "fluki3-06s/songngan-mcp": {
+   "stars": 8,
+   "license": "MIT",
+   "desc": "Self-hosted MCP server for Google Classroom. Let Claude, Cursor or any AI read your assignments, due dates, attached files and grades.",
+   "pushed_at": "2026-11-16T16:09:04Z"
+  },
+  "cgrevisse/moodle-qbank_genai": {
+   "stars": 8,
+   "license": "NOASSERTION",
+   "desc": "Generative AI Question Bank Moodle plugin",
+   "pushed_at": "2026-12-09T12:17:13Z"
+  },
+  "kltn-moolde/moodle-adaptive-learning-plugin": {
+   "stars": 8,
+   "license": "MIT",
+   "desc": "Adaptive STEM learning system using Q-learning to personalize educational pathways. Integrated with Moodle via LTI 1.3. Achieves 22.5% score improveme",
+   "pushed_at": "2026-02-14T06:25:44Z"
+  },
+  "matheussilvano/moodle-mcp": {
+   "stars": 7,
+   "license": "MIT",
+   "desc": "Community MCP server connecting a student's own Moodle account to Claude Code, Codex and ChatGPT (independent, not affiliated with any institution)",
+   "pushed_at": "2026-11-11T03:07:45Z"
+  },
+  "kesaruhasun/mcp-sliit-courseweb": {
+   "stars": 7,
+   "license": "MIT",
+   "desc": "A Model Context Protocol (MCP) server to automate SLIIT Courseweb (Moodle). List modules, track academic deadlines, check assignment status, and bulk-",
+   "pushed_at": "2026-10-18T07:17:31Z"
+  },
+  "Waldo0926/monash-study-kit": {
+   "stars": 7,
+   "license": "MIT",
+   "desc": "Local-first MCP server & CLI for Monash students: Moodle, Ed, OnTrack, whole-unit export, optional mail & attendance | Monash学生本地MCP学习助手，支持Moodle、Ed、O",
+   "pushed_at": "2026-12-07T01:37:12Z"
+  },
+  "Deeptanshuu/mydy-lms-helper": {
+   "stars": 7,
+   "license": "MIT",
+   "desc": "A terminal UI application and MCP server for interacting with the MyDy (Moodle-based) LMS at D.Y. Patil institutions. View attendance, browse courses,",
+   "pushed_at": "2026-11-01T17:35:08Z"
+  },
+  "ahnopologetic/canvas-lms-mcp": {
+   "stars": 7,
+   "license": "MIT",
+   "desc": "",
+   "pushed_at": "2026-02-21T14:49:11Z"
+  },
+  "faizan45640/google-classroom-mcp-server": {
+   "stars": 7,
+   "license": "MIT",
+   "desc": "",
+   "pushed_at": "2025-07-28T14:58:33Z"
+  },
+  "seajhawk/lmstudio-mcp": {
+   "stars": 7,
+   "license": "MIT",
+   "desc": "MCP server to help with managing models in local LM Studio",
+   "pushed_at": "2026-02-22T16:43:17Z"
+  },
+  "NinjasCL/airnotifier-moodle-bridge": {
+   "stars": 7,
+   "license": "MIT",
+   "desc": "A replacement API for AirNotifier Moodle Plugin that connects directly to Firebase and other Push Notification Providers",
+   "pushed_at": "2026-12-02T03:06:37Z"
+  },
+  "michael-milette/moodle-local_aiid": {
+   "stars": 7,
+   "license": "NOASSERTION",
+   "desc": "AI Instructional Designer for Moodle enables content creators to easily generate and create courses in Moodle LMS using GPT artificial intelligence. T",
+   "pushed_at": "2024-04-25T19:38:57Z"
+  },
+  "ArinaAi/moodle-local_arina_prism_sense": {
+   "stars": 7,
+   "license": null,
+   "desc": "An AI-powered Moodle plugin for automated curriculum generation and intelligent content processing, integrating Arina Prism Sense capabilities directl",
+   "pushed_at": "2026-06-29T10:09:34Z"
+  },
+  "ink-waffle/moodle-mcp": {
+   "stars": 6,
+   "license": null,
+   "desc": "MCP server for any Moodle site: courses, deadlines, grades, forums, messages, search and downloads",
+   "pushed_at": "2026-10-01T14:42:09Z"
+  },
+  "Ilya-Grigoryev/moodle-student-mcp": {
+   "stars": 6,
+   "license": "MIT",
+   "desc": "MCP server for Moodle LMS – tools for site info, courses, contents, and assignments",
+   "pushed_at": "2026-10-27T16:34:35Z"
+  },
+  "iDavi/usp-mcp": {
+   "stars": 6,
+   "license": "GPL-3.0",
+   "desc": "MCP para integração com sistemas estudantis da Universidade de São Paulo: Moodle, JupiterWeb, etc.",
+   "pushed_at": "2026-07-10T02:56:09Z"
+  },
+  "Jabir-Srj/moodle-connector": {
+   "stars": 6,
+   "license": "MIT",
+   "desc": "MCP Moodle connector for mytimes.taylors.edu.my - fetch courses, grades, assignments, deadlines, materials. Uses token auth + caching.",
+   "pushed_at": "2026-03-30T00:19:38Z"
+  },
+  "HHBYTe/uab-campus-mcp": {
+   "stars": 6,
+   "license": "MIT",
+   "desc": "MCP server for UAB Campus Virtual, with local and self-hosted transports",
+   "pushed_at": "2026-11-15T18:32:07Z"
+  },
+  "giacomomaria81/scorm-mcp-server": {
+   "stars": 6,
+   "license": "MIT",
+   "desc": "Turn HTML, Claude Design bundles or mobile-learning exports into LMS-ready SCORM 2004/1.2 packages — and validate any SCORM zip. Offline, tracked, MIT",
+   "pushed_at": "2026-09-03T21:50:34Z"
+  },
+  "zainf2327/mcp-classroom": {
+   "stars": 6,
+   "license": null,
+   "desc": "A stateless Model Context Protocol (MCP) server for Google Classroom. Connect AI assistants (Claude, Cursor, Windsurf) to your classroom to auto-grade",
+   "pushed_at": "2026-05-28T08:38:51Z"
+  },
+  "GhaithAlHallak8/moodler-mcp": {
+   "stars": 5,
+   "license": "MIT",
+   "desc": "Moodle LMS MCP server: talk to your Moodle in plain English",
+   "pushed_at": "2026-09-19T03:14:52Z"
+  },
+  "Snaw80/moodle-mcp": {
+   "stars": 5,
+   "license": "MIT",
+   "desc": "MCP server exposing Moodle Web Services to Claude, Cursor, and other AI assistants",
+   "pushed_at": "2026-06-13T13:29:01Z"
+  },
+  "threos/mcp4lms": {
+   "stars": 5,
+   "license": "AGPL-3.0",
+   "desc": "Connect Claude (or any MCP client) to your university's Moodle LMS: read-only access to courses, deadlines, assignments, grades and course files.",
+   "pushed_at": "2026-10-18T15:38:57Z"
+  },
+  "ardhifnoor/lmstudio-web-mcp": {
+   "stars": 5,
+   "license": "MIT",
+   "desc": "Lightweight local MCP server giving LM Studio models web search + page fetching (no API keys)",
+   "pushed_at": "2026-05-28T16:51:47Z"
+  },
+  "jqyyy23/Canvas-LMS-MCP-": {
+   "stars": 4,
+   "license": null,
+   "desc": "Read-only MCP server for Canvas LMS: deadlines, announcements, and grades in Claude. Uses your browser session, so no admin token needed.",
+   "pushed_at": "2026-09-27T05:00:03Z"
+  },
+  "admin978/canvas-mcp": {
+   "stars": 4,
+   "license": "MIT",
+   "desc": "Local-first Canvas LMS MCP server. Stdio transport, ~125 lines of Python.",
+   "pushed_at": "2026-07-23T14:17:18Z"
+  },
+  "CorCvusRamboChen/canvas-session-mcp": {
+   "stars": 4,
+   "license": "MIT",
+   "desc": "Connect Claude, Cursor, Codex & other AI assistants to Canvas LMS with your normal login — no access token needed. Read-only MCP server.",
+   "pushed_at": "2026-10-05T13:27:48Z"
+  },
+  "jasp-nerd/courseforge": {
+   "stars": 4,
+   "license": "Apache-2.0",
+   "desc": "AI-powered Canvas LMS course creator, MCP server, agent skills, and an IMSCC/Common Cartridge toolkit that turn a syllabus into an importable Canvas c",
+   "pushed_at": "2026-07-19T12:46:47Z"
+  },
+  "hafidzrafi/lms-polinema-mcp": {
+   "stars": 4,
+   "license": "MIT",
+   "desc": "LMS State Polytechnic of Malang MCP Server",
+   "pushed_at": "2026-09-24T02:21:23Z"
+  },
+  "gafapa/moodle-local_moodlia": {
+   "stars": 4,
+   "license": "NOASSERTION",
+   "desc": "Moodle local plugin exposing MoodlIA automation over REST and MCP",
+   "pushed_at": "2026-11-26T12:37:23Z"
+  },
+  "JohannsenLum/canvas-api-mcp": {
+   "stars": 3,
+   "license": "MIT",
+   "desc": "Canvas MCP server for Canvas LMS: 16 curated student tools plus a gateway reaching all 1,116 Canvas API endpoints",
+   "pushed_at": "2026-08-15T04:15:42Z"
+  },
+  "tomtranjr/canvas-control": {
+   "stars": 3,
+   "license": "MIT",
+   "desc": "A CLI and MCP server for Canvas LMS — list courses, download files from multiple content sources, check grades, export reports, resume interrupted dow",
+   "pushed_at": "2026-03-24T02:56:15Z"
+  },
+  "orionkabeza/canvas-mcp": {
+   "stars": 3,
+   "license": null,
+   "desc": "MCP server wrapping the Canvas LMS REST API so Claude can act as a study assistant",
+   "pushed_at": "2026-09-03T10:59:45Z"
+  },
+  "elliott-leow/canvas-downloader": {
+   "stars": 3,
+   "license": null,
+   "desc": "Backup your courses from Canvas LMS, create context for a language model, and interact with your course content through MCP",
+   "pushed_at": "2026-12-01T18:49:08Z"
+  },
+  "adriasantacreu/google-classroom-mcp": {
+   "stars": 3,
+   "license": "MIT",
+   "desc": "",
+   "pushed_at": "2026-11-01T18:10:10Z"
+  },
+  "Universita-di-Ferrara/moodle-aiprovider_gemini": {
+   "stars": 3,
+   "license": "GPL-3.0",
+   "desc": "A Moodle AI provider plugin that integrates Google's Gemini AI models into Moodle's AI framework. Supports text generation, image generation, and text",
+   "pushed_at": "2026-08-06T08:28:03Z"
+  },
+  "dired-ufla/moodle-block_smartedu": {
+   "stars": 3,
+   "license": "GPL-3.0",
+   "desc": "A Moodle LMS block plugin that leverages the potential of AI to enhance education.",
+   "pushed_at": "2026-05-22T18:03:48Z"
+  },
+  "alvarogregori/moodle-ai-course-assistant": {
+   "stars": 3,
+   "license": null,
+   "desc": "Moodle AI Course Assistant block plugin",
+   "pushed_at": "2026-10-26T12:44:13Z"
+  },
+  "rohitaryal/kiit-moodle-plugin": {
+   "stars": 3,
+   "license": "MIT",
+   "desc": "Attach  an AI buddy  🧞 to your KIIT moodle let it solve for you.",
+   "pushed_at": "2024-06-28T19:08:42Z"
+  },
+  "dta121/moodle-local_aireader": {
+   "stars": 3,
+   "license": "GPL-3.0",
+   "desc": "Moodle 4.5+/5.x local plugin: AI-narrated 'Listen to this content' player for mod_page and mod_book. Cache-first OpenAI TTS, multi-language translatio",
+   "pushed_at": "2026-10-02T15:28:16Z"
+  },
+  "X5GON/x5moodle": {
+   "stars": 3,
+   "license": "BSD-2-Clause",
+   "desc": "New Moodle activity plugin based  on  2  key  ideas:  1) providing AI-based smart tools for delivering open resources as a support during the course s",
+   "pushed_at": "2021-02-28T19:57:12Z"
+  },
+  "UsamaSadiq/OSSvitals": {
+   "stars": 3,
+   "license": "AGPL-3.0",
+   "desc": "Daily dashboards for open-source organizations, built from public data on a published method. Open edX: health grades for ~170 repositories across 9 m",
+   "pushed_at": "2026-12-13T00:41:28Z"
+  },
+  "Drastixs/mcp-canvas-lms": {
+   "stars": 2,
+   "license": "MIT",
+   "desc": "Canvas LMS MCP server with automatic OAuth authentication via the Canvas mobile app flow",
+   "pushed_at": "2026-12-05T08:49:46Z"
+  },
+  "lcrzhang/canvas-mcp": {
+   "stars": 2,
+   "license": "MIT",
+   "desc": "Read-only MCP server for Canvas LMS with deny-by-default scoping",
+   "pushed_at": "2026-10-16T23:41:33Z"
+  },
+  "Fireiscoolsolo/canvas-lms-mcp-server": {
+   "stars": 2,
+   "license": "MIT",
+   "desc": "Self-hosted Canvas LMS MCP server for students: 237 tools in Claude on the web, desktop and phone, with an OAuth-protected tunnel and multi-computer f",
+   "pushed_at": "2026-11-23T01:14:23Z"
+  },
+  "Fireiscoolsolo/canvas-lms-mcp-local": {
+   "stars": 2,
+   "license": "MIT",
+   "desc": "Canvas LMS MCP server for students: 237 tools for grades, deadlines and assignments in Claude Desktop and other AI apps. Runs on your computer. Free W",
+   "pushed_at": "2026-11-22T17:52:35Z"
+  },
+  "semyonfox/canvas-mcp": {
+   "stars": 2,
+   "license": "MIT",
+   "desc": "MCP server for Canvas LMS. Read-only by default, for students using their own access token.",
+   "pushed_at": "2026-12-11T15:35:48Z"
+  },
+  "tylergibbs1/canvas-mcp": {
+   "stars": 2,
+   "license": "MIT",
+   "desc": "MCP server for Canvas LMS over the REST API — coursework, deadlines, grades, submissions, discussions, and messages for AI agents.",
+   "pushed_at": "2026-06-08T18:19:25Z"
+  },
+  "hunterschep/canvas-lms-codex-plugin": {
+   "stars": 2,
+   "license": "MIT",
+   "desc": "Community-built Canvas LMS plugin for Codex with student-focused MCP tools.",
+   "pushed_at": "2026-04-28T04:43:37Z"
+  },
+  "colehollander10-netizen/canvas-student-mcp-server": {
+   "stars": 2,
+   "license": null,
+   "desc": "MCP server for Canvas LMS - gives Claude access to your grades, assignments, files, and announcements as a student.",
+   "pushed_at": "2026-04-02T19:41:04Z"
+  },
+  "HernanDiaz/moodle-local_aigrader": {
+   "stars": 2,
+   "license": "NOASSERTION",
+   "desc": "AI Grader Pro — Moodle plugin for AI-assisted assignment grading (PHP, Moodle 4.5 LTS)",
+   "pushed_at": "2026-11-28T22:18:14Z"
+  },
+  "AIMoveCAOR/moodle-plugin-ai": {
+   "stars": 2,
+   "license": null,
+   "desc": "A PHP plugin for Moodle server. Serves as a companion block plugin to show a chat interface with knowledge of the current content on the Moodle course",
+   "pushed_at": "2026-08-03T12:57:32Z"
+  },
+  "cursiveinc/moodle-local_assignmentnotice": {
+   "stars": 2,
+   "license": null,
+   "desc": "AI Assessment Scale plugin for Moodle Assignments",
+   "pushed_at": "2026-07-20T17:49:07Z"
+  },
+  "Alex6092/assignfeedback_ai": {
+   "stars": 2,
+   "license": null,
+   "desc": "A Moodle plugin able to generate assignment feedback with LLM",
+   "pushed_at": "2026-12-11T08:04:45Z"
+  },
+  "kaduvelasco/moodle-dev-mcp": {
+   "stars": 2,
+   "license": "GPL-3.0",
+   "desc": "MCP server that connects AI assistants (Claude, Gemini and others) directly to Moodle's internal structure to accelerate plugin development",
+   "pushed_at": "2026-05-20T18:22:15Z"
+  },
+  "alphabees-25/moodle-block_alphabees": {
+   "stars": 2,
+   "license": "GPL-3.0",
+   "desc": "Alphabees' plugin integrates a powerful AI tutor chat widget into Moodle, enabling precise placement through Moodle's block structure. It seamlessly c",
+   "pushed_at": "2026-11-18T12:28:04Z"
+  },
+  "kaduvelasco/lumina-mdle-dev": {
+   "stars": 2,
+   "license": "GPL-3.0",
+   "desc": "MCP server that connects AI assistants (Claude, Gemini and others) directly to Moodle's internal structure to accelerate plugin development.",
+   "pushed_at": "2026-05-27T20:35:46Z"
+  },
+  "DrKat0m/EDURA": {
+   "stars": 2,
+   "license": null,
+   "desc": "EDURA is an AI-powered Moodle plugin designed to help train pre-service teachers in active listening strategies, supporting families of children who u",
+   "pushed_at": "2025-06-02T02:44:51Z"
+  },
+  "pengusto/google-classroom-mcp": {
+   "stars": 1,
+   "license": "NOASSERTION",
+   "desc": "Local Google Classroom MCP for teachers: validated tools, scheduled drafts, file attachments and paginated course access.",
+   "pushed_at": "2026-12-02T22:46:57Z"
+  },
+  "vTanco/google-classroom-mcp": {
+   "stars": 1,
+   "license": "MIT",
+   "desc": "Extensión de Claude para docentes: prepara tareas, materiales y anuncios de Google Classroom hablando con Claude. Instalación en un clic, gratis y de ",
+   "pushed_at": "2026-11-15T16:55:03Z"
+  },
+  "SalShah20/classroom_mcp": {
+   "stars": 1,
+   "license": null,
+   "desc": "MCP server for Google Classroom",
+   "pushed_at": "2026-03-11T02:33:09Z"
+  },
+  "OmarNiazi/classroom-mcp": {
+   "stars": 1,
+   "license": "MIT",
+   "desc": "Google Classroom MCP server for students: let your AI assistant see your classes, what's due, and announcements. Read-only.",
+   "pushed_at": "2026-10-06T19:47:40Z"
+  },
+  "Fawzankhan-404/Classroom-Desk": {
+   "stars": 1,
+   "license": "Apache-2.0",
+   "desc": "Open-source integration that brings authorized Google Classroom course and coursework context to ChatGPT through MCP.",
+   "pushed_at": "2026-12-11T09:32:24Z"
+  },
+  "Shiv-D-Coder/google-mcp-agent": {
+   "stars": 1,
+   "license": "MIT",
+   "desc": "A unified FastMCP-powered agent that connects Gmail, Google Drive, and Google Classroom for intelligent email and file automation.",
+   "pushed_at": "2025-07-27T18:04:51Z"
+  },
+  "keenglomerate/classroom-scribe": {
+   "stars": 1,
+   "license": null,
+   "desc": "Google Classroom integration for LLMs and AI agents (MCP). Pulls course lists, active coursework, announcements, and organizes upcoming assignments in",
+   "pushed_at": "2026-07-15T09:48:49Z"
+  },
+  "Allam-dev/FEE_MCP": {
+   "stars": 1,
+   "license": null,
+   "desc": "Personal College Hub MCP server unifying Gmail, Google Classroom, and read-only WhatsApp into SQLite FTS5, with Google Calendar & Tasks tools.",
+   "pushed_at": "2026-12-02T18:53:22Z"
+  },
+  "Kimmahone/edu-workspace-mcp": {
+   "stars": 1,
+   "license": "MIT",
+   "desc": "Google Workspace for Education MCP server for Docs, Sheets, Slides, Forms, Drive, and Classroom",
+   "pushed_at": "2026-11-15T00:48:19Z"
+  },
+  "himanshuuem/lab-autograder": {
+   "stars": 1,
+   "license": "MIT",
+   "desc": "Auto-grades lab assignments from Google Classroom: extracts code from PDFs, runs it in a Docker sandbox, checks outputs and plagiarism, publishes grad",
+   "pushed_at": "2026-10-22T16:13:53Z"
+  },
+  "mattporritt/moodle-tiny_ai": {
+   "stars": 1,
+   "license": "NOASSERTION",
+   "desc": "A TinyMCE Plugin that uses AI (ChatGPT) to assist with generating content",
+   "pushed_at": "2023-04-30T11:35:42Z"
+  },
+  "sachin-zzz/moodle-local_savian_ai": {
+   "stars": 1,
+   "license": "NOASSERTION",
+   "desc": "Moodle Plugin",
+   "pushed_at": "2026-02-21T09:42:57Z"
+  },
+  "septiandwica/moodle-ainotebook": {
+   "stars": 1,
+   "license": null,
+   "desc": "AI Notebook Moodle LMS Plugin",
+   "pushed_at": "2026-12-08T05:34:46Z"
+  },
+  "mahnoorarif26/AI-Plugin-For-Moodle": {
+   "stars": 1,
+   "license": null,
+   "desc": "AI-powered Moodle LTI 1.3 plugin that auto-generates quizzes and assignments from PDF lecture material using Groq LLaMA-3.3-70B, Flask, Firebase Fires",
+   "pushed_at": "2026-10-24T14:54:01Z"
+  },
+  "septiandwica/netrago": {
+   "stars": 1,
+   "license": null,
+   "desc": "NetraGo Moodle Proctoring AI Plugin ",
+   "pushed_at": "2026-12-01T07:47:54Z"
+  },
+  "YahiaKhattab/AI-OpenEdx": {
+   "stars": 1,
+   "license": null,
+   "desc": "",
+   "pushed_at": "2026-06-14T17:05:46Z"
+  },
+  "muhammadusamahoyrr/edx": {
+   "stars": 1,
+   "license": "NOASSERTION",
+   "desc": "An AI tutor for Open edX that answers only from the course it lives in — and refuses when it can't. Grounded RAG with a confidence gate, citations, an",
+   "pushed_at": "2026-08-21T02:35:17Z"
+  },
+  "ag2-mcp-servers/google-classroom-api": {
+   "stars": 0,
+   "license": null,
+   "desc": "MCP Server generated by mcp.ag2.ai",
+   "pushed_at": "2025-07-16T13:51:40Z"
+  },
+  "Santadegyat/google-classroom-mcp": {
+   "stars": 0,
+   "license": "MIT",
+   "desc": "google-classroom-mcp",
+   "pushed_at": "2026-12-03T21:06:15Z"
+  },
+  "PrahanG/Google-Classroom-MCP": {
+   "stars": 0,
+   "license": "MIT",
+   "desc": "",
+   "pushed_at": "2025-11-25T05:54:16Z"
+  },
+  "ICubeVK/google-classroom-mcp": {
+   "stars": 0,
+   "license": null,
+   "desc": "",
+   "pushed_at": "2026-12-09T20:50:41Z"
+  },
+  "riqisu/google-classroom-mcp": {
+   "stars": 0,
+   "license": "MIT",
+   "desc": "MCP server that gives DeepSeek (and any MCP-capable agent) read-only access to Google Classroom.",
+   "pushed_at": "2026-12-10T08:06:08Z"
+  },
+  "shimahikojin/google-classroom-mcp": {
+   "stars": 0,
+   "license": null,
+   "desc": "MCP Server for Google Classroom API - manage assignments from Claude Code",
+   "pushed_at": "2026-04-11T14:20:33Z"
+  },
+  "akkraraphonom/google-classroom-mcp": {
+   "stars": 0,
+   "license": null,
+   "desc": "Read-only Google Classroom and Drive MCP for Codex",
+   "pushed_at": "2026-11-17T10:33:45Z"
+  },
+  "tirbofish/google-classroom-mcp": {
+   "stars": 0,
+   "license": null,
+   "desc": "An MCP for Google classroom without using GCP Google OAuth",
+   "pushed_at": "2026-07-26T09:08:10Z"
+  },
+  "goldentalent626/google-classroom-mcp": {
+   "stars": 0,
+   "license": null,
+   "desc": "",
+   "pushed_at": "2026-10-31T14:33:52Z"
+  },
+  "prokhorind/google-classroom-mcp": {
+   "stars": 0,
+   "license": null,
+   "desc": "",
+   "pushed_at": "2026-07-14T19:55:35Z"
+  },
+  "alanmagno1/google-classroom-mcp": {
+   "stars": 0,
+   "license": "MIT",
+   "desc": "MCP server for Google Classroom: courses, pending assignments, submissions and materials from Claude, with several Google accounts",
+   "pushed_at": "2026-09-22T21:33:46Z"
+  },
+  "Aaradhya-Dev-Tamrakar/google-classroom-mcp": {
+   "stars": 0,
+   "license": "MIT",
+   "desc": "",
+   "pushed_at": "2026-10-15T11:45:33Z"
+  },
+  "elijah629/classroom-mcp": {
+   "stars": 0,
+   "license": null,
+   "desc": "Google Classroom MCP",
+   "pushed_at": "2026-10-12T01:44:55Z"
+  },
+  "AStheTECH/mewcp-google-classroom": {
+   "stars": 0,
+   "license": "NOASSERTION",
+   "desc": "Google Classroom MCP Server | MewCP",
+   "pushed_at": "2026-11-10T14:03:15Z"
+  },
+  "Mugen-Ibi/Classroom-MCP": {
+   "stars": 0,
+   "license": "MIT",
+   "desc": "Google ClassroomのMCPサーバー",
+   "pushed_at": "2026-10-29T22:36:08Z"
+  },
+  "coder-smookki/DDD_structure_EDX_to_OpenAI": {
+   "stars": 0,
+   "license": null,
+   "desc": "A project with a DDD code structure. The interaction of services such as EDS and OpenAI is used",
+   "pushed_at": "2024-08-06T11:28:27Z"
+  },
+  "AI2030XIAOCHEN/ai2030-openedx-import-temp": {
+   "stars": 0,
+   "license": null,
+   "desc": "Temporary: AI 2030 Open edX course import file. Will be deleted.",
+   "pushed_at": "2026-11-21T23:11:09Z"
+  },
+  "FusionAI-Academy/openedx-source-releases": {
+   "stars": 0,
+   "license": null,
+   "desc": "Public source archives for Fusion AI Academy Open edX deployments",
+   "pushed_at": "2026-09-13T14:16:23Z"
+  },
+  "moocupv/lti-ai-grader": {
+   "stars": 0,
+   "license": "Apache-2.0",
+   "desc": "Flexible LTI 1.0 AI grader with configurable prompt and LLM. Tested with Open edx and Moodle",
+   "pushed_at": "2026-12-11T22:57:58Z"
+  },
+  "Unique-Computing-LLC/Questions_generator": {
+   "stars": 0,
+   "license": null,
+   "desc": "AI-powered question generation system using AWS Bedrock Claude models for Open edX",
+   "pushed_at": "2026-11-12T15:07:57Z"
+  },
+  "moocupv/lti-ai-grader-no-linux": {
+   "stars": 0,
+   "license": null,
+   "desc": "Flexible LTI 1.0 AI grader with configurable prompt and LLM but without linux. Tested with Open edx and Moodle",
+   "pushed_at": "2026-06-13T13:41:36Z"
+  },
+  "innotelinc/atheniq-evo": {
+   "stars": 0,
+   "license": "AGPL-3.0",
+   "desc": "AthenIQ Evo — Open edX LMS + OpenMAIC AI classrooms + Signara credentials + AthenIQ console, joined by one integration bridge",
+   "pushed_at": "2026-12-11T06:05:12Z"
+  },
+  "giovannifrontera/ai-wiki-graph-RAG-lms": {
+   "stars": 0,
+   "license": "AGPL-3.0",
+   "desc": "LTI 1.3 backend for AI-driven knowledge ecosystems. RAG + semantic knowledge graph + D3.js UI for Moodle, Canvas, Blackboard, Sakai and Open edX.",
+   "pushed_at": "2026-05-30T12:40:58Z"
+  },
+  "asyntai/tutor-contrib-asyntai": {
+   "stars": 0,
+   "license": "MIT",
+   "desc": "Tutor plugin that adds the Asyntai AI chat assistant to Open edX. It answers learner questions from your own content.",
+   "pushed_at": "2026-11-07T05:16:25Z"
+  },
+  "sonukumarsingh01/titaned-orbit-learning-platform": {
+   "stars": 0,
+   "license": null,
+   "desc": "TitanEd Orbit: TitanEd's AI-centric learning platform on Open edX. Studio and LMS frontend, branding and theming system (project showcase)",
+   "pushed_at": "2026-11-24T09:24:39Z"
+  },
+  "amirtds/amirtds": {
+   "stars": 0,
+   "license": null,
+   "desc": "LMS Engineer · Open edX & Moodle Developer · Canvas LTI 1.3 · Founder of Cubite. Building educational platforms since 2013.",
+   "pushed_at": "2026-04-29T18:53:17Z"
+  }
+ }
+}

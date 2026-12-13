@@ -1,8 +1,93 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
+
+## `2026-12-13` (p1083) — **🥇🥇🥇 LA CAPA DE AGENTES ESTÁ `79 : 0` A FAVOR DE LA PLATAFORMA QUE MENOS LA NECESITA. `G1081-6` SE CIERRA, PERO NO CON UNA CIFRA: CON CINCO UNIDADES INCONMENSURABLES, Y UNA DE ELLAS SALE DE UNA FILTRACIÓN CRIMINAL.** Moodle —que `p1081` declaró **configurable**— tiene **`79`** servidores MCP con `mcp` en el nombre del repositorio. Chamilo, Claroline y RosarioSIS —las que `p1081` declaró **«no existe el ajuste»**— tienen **`0`, `0` y `0`**. La capa externa que esta KB lleva cuatro pases recetando **existe, es casi toda MIT, y está construida exactamente donde no hace falta.**
+
+### 🥇 `G1081-6` / `G1082-6`: tres pases nominada, cerrada hoy — y el hallazgo es que **la cifra existe y NO se puede ordenar**
+
+Las cuatro fuentes que la propia laguna nombraba (`edutechnica.com`,
+`onedtech.philhillaa.com`, `stats.moodle.org`, `moodle.net`) **NO RESUELVEN en
+esta sesión: 4 de 4** (`G1083-1`). Y aun así la cifra llegó —por el buscador, no
+por el fetch— para cinco plataformas. El problema nunca fue que no hubiera
+número: **es que no hay dos plataformas contadas por el mismo instrumento.**
+
+| Plataforma | Cifra publicada | Unidad | Quién cuenta | Clase de procedencia |
+|---|---|---|---|---|
+| **Moodle** | **`161.020`** sitios registrados (`412.226.523` usuarios, `242` países) | sitios con registro **voluntario** | el propio proyecto (`moodle.org/stats`) | 🟡 **registro opt-in que ADMITE subconteo** |
+| **Chamilo** | **`95.000+`** portales · `43 M+` cuentas | portales **acumulados desde 2010** | BeezNest, su editor (10-11-2026) | 🔴 **marketing acumulado, nunca decrementado** |
+| **Canvas** | **`8.809`** clientes en `50` países | clientes | análisis de proveedor sobre **datos filtrados** | ⛔ **DERIVADA DE UNA FILTRACIÓN CRIMINAL** |
+| **ILIAS** | **`284`** instalaciones conocidas | entradas **escritas a mano** | wiki de la comunidad (`docu.ilias.de`) | 🔴 **lista curada a mano** |
+| **Google Classroom** | `≈ 9,36 %` de cuota · `150`–`170 M` usuarios | **«por recuento de organizaciones»** | agregadores terciarios | 🔴 **terciaria, sin año base** |
+
+🔴 **Y la contradicción interna de ILIAS lo dice todo: su propia comunidad lista
+`284` instalaciones mientras el catálogo de la Comisión Europea dice «miles de
+instalaciones activas». Las dos son fuentes de ILIAS y difieren más de `10×`.**
+⇒ 📌 **`161.020` contra `95.000` contra `8.809` contra `284` NO ES UNA
+CLASIFICACIÓN. Es un registro opt-in, un acumulado histórico, un botín de
+`ShinyHunters` y una hoja de cálculo comunitaria, puestos en la misma columna.**
+**Dos pases nominaron esta laguna como si un número la zanjara. El número
+existe cinco veces y no se puede ordenar: lo que falta no es la CIFRA, es la
+UNIDAD.**
+
+### 🥇🥇 El tier de este pase: la capa externa, medida plataforma por plataforma
+
+`15` filas, las `15` con `ls-remote` **VIVO** (sin `--exit-code`, lección `#86`)
+y **`9` con la licencia LEÍDA POR BYTES** vía `raw.githubusercontent.com`
+(`#267`). Tabla completa en `agents/top.md`.
+
+| Plataforma | Servidores MCP (con `mcp` en el nombre del **repo**) | ¿Tiene control de retención? (`p1081`) |
+|---|---|---|
+| **Moodle** | **`79`** | 🟡 configurable, escalera cerrada |
+| **Canvas** | **`69`** | 🔴 no — `6` clases auditor |
+| Blackboard *(propietaria)* | `49` | n/a |
+| **Google Classroom** *(gratis-cerrada)* | `47` | n/a |
+| Brightspace *(propietaria)* | `41` | n/a |
+| ILIAS | `7` | ⛔ **no existe el ajuste** |
+| Sakai | `5` | ⛔ **no existe el ajuste** |
+| Open edX | `4` | ⛔ **no existe el ajuste** |
+| OpenOLAT | `2` | 🔴 no — audit log de la API REST |
+| **Chamilo** | **`0`** | 🔴 no — papelera de reciclaje |
+| **Claroline** | **`0`** | ⛔ **no existe el ajuste** |
+| **RosarioSIS** | **`0`** | ⛔ **no existe el ajuste** |
+
+🔴 **Las dos propietarias juntas (`49` + `41` = `90`) tienen MÁS capa externa que
+las SIETE abiertas juntas (`7+5+4+2+0+0+0` = `18`), razón `5,0 : 1`.** ⇒ 📌 **LA
+CAPA DE AGENTES SIGUE EL TAMAÑO DE MERCADO, NO LA NECESIDAD TÉCNICA.** Es la
+laguna comercial más limpia que este árbol ha medido: **el deber del art. 26(6)
+muerde en las que tienen `0`, y la oferta está en las que tienen `79`.**
+
+### 🔴 Y el par mutuamente excluyente hizo su trabajo: `P1083-1` CAYÓ
+
+Predije `≤ 2` plataformas con cuenta de fuente propia. Hay **al menos `3`**
+(Moodle, Chamilo vía editor, ILIAS). **El fallo es el hallazgo:** di por hecho
+que la laguna seguía abierta porque el dato no existía, y llevaba dos pases
+abierta porque **nadie había mirado con el instrumento correcto**, que era el
+buscador y no el fetch.
+
+| id | predicción (sellada antes de buscar) | resultado |
+|---|---|---|
+| `P1083-1` | `≤ 2` de `14` con cifra propia | 🔴 **FALLO** — al menos `3` |
+| `P1083-2` | envoltorio:reimplementación `≥ 3:1` | 🟡 **PARCIAL** — crudo `1,9:1`; con umbral de competencia **`35:0`** |
+| `P1083-3` | par excluyente, apuesto por **(a)** | 🟢 **ACIERTO** — (a) gana, (b) cae como estaba diseñado |
+| `P1083-4` | `3/3` ceros en controles impronunciables | 🟢 **ACIERTO** — `3/3` |
+| `P1083-5` | dos proxies discrepan en el orden | 🟢 **ACIERTO** — Sakai `#1` por GitHub y `~#8` por cuota |
+| `P1083-6` | MIT familia modal del lado envoltorio | 🟢 **ACIERTO con matiz** — MIT `22 %` es la licencia modal; la moda ABSOLUTA es **NINGUNA `62 %`** |
+| `P1083-7` | `< 2` envoltorios LATAM/APAC locales | 🟢 **ACIERTO** — `1` (`CaioCastro1/usp-mcp`, USP, en portugués) |
+| `P1083-8` | censo de `10`–`45` filas *(sellada para fallar)* | 🔴 **FALLO** — `1.411` / `3.856`, entre `31×` y `94×` fuera |
+| `P1083-9` | mido al menos una de las tres ausencias | 🟢 **ACIERTO** — medí **las tres** |
+| `P1083-10` | las constantes de licencia aguantan | 🟢 **ACIERTO FUERTE** — `9/9` colapsan a un hash |
+| `P1083-11` | aparece un repo existente-pero-vacío | ⚪ **NO REPRODUCIDO** — `25/25` con refs |
+
+**`7` aciertos · `1` parcial · `2` fallos · `1` no reproducido.** 📌 **CUARTO
+PASE CONSECUTIVO DE LA FLOTA EN QUE TODOS LOS ACIERTOS SON DE FORMA Y ORDEN
+(`-3`, `-4`, `-5`, `-7`, `-9`, `-10`) Y TODOS LOS FALLOS SON DE RECUENTO (`-1`
+«≤ 2», `-8` «10–45»). LA LEY «SELLA FORMAS Y ÓRDENES, NO CIFRAS» AGUANTA EN EL
+PASE `45`.** Sobre: `compose/predicciones_p1083.md`, **`5.052 B` /
+`sha256₁₂ 86a08ff63836`**, sellado `2026-12-13T02:36:05Z` antes de la primera
+búsqueda y re-verificado byte-idéntico contra la copia guardada fuera del repo.
 
 ## `2026-12-12` (p1082) — **🥇🥇🥇 LA PROPAGACIÓN DE LA LICENCIA MUTADA ES `18,7×` MAYOR DE LO QUE ESTA KB PUBLICÓ, Y LAS `3` COINCIDENCIAS DE `p1081` ERAN FICHEROS DE ESTA PROPIA KB.** Censo real: **`56` repositorios de terceros**, `69` ficheros, **`52` byte a byte idénticos** al upstream. `p1081` buscó `"Alarm is the umbrella trademark"`, obtuvo `3` y lo publicó como «`3` repos de terceros llevan el Apache-2.0 mutado». Los `3` son **`gmilano/education-kb`**: `archive/2026-10-31-p568-pre-rewrite/repos-foundations.md`, `evidence/apache-deviation-recheck.2026-10-27-p488.tsv` y `evidence/deeptutor-paraphrase-propagation.2026-10-13-p170.tsv`. **ESTA KB SE INDEXÓ A SÍ MISMA Y LLAMÓ A ESO PROPAGACIÓN.**
 

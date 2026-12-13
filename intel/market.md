@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # Market intelligence — education
@@ -1933,6 +1933,47 @@ compra es exactamente el cliente que no detectará esto hasta la auditoría.**
 de las búsquedas.** No se publica ninguna afirmación sobre sus marcos. «North
 America» en este bloque significa, de hecho, **Estados Unidos**.
 
+
+#### North America — pase 45 (`p1083`): la cifra de instalaciones más precisa de la región este año **salió de una filtración criminal**, y la capa de agentes se concentra en las plataformas propietarias
+
+🔴🔴 **El dato que hay que decirle a un cliente de Canvas, y su procedencia.**
+La cuenta de instalaciones más precisa que existe hoy para Canvas es
+**`8.809` clientes en `50` países**, y **no la publica ningún rastreador: sale
+del análisis de los datos de una intrusión.** Instructure la descubrió el
+**`2026-04-29`**; `ShinyHunters` reclamó **`9.000` centros y `275 M` usuarios**
+con un archivo de **`3,65 TB`** (cifras **que Instructure no ha confirmado**).
+Instructure **sí confirmó** exposición de nombres, correos, identificadores de
+alumno y algunos mensajes privados, y un **segundo** acceso el `2026-05-07`,
+detenido ~`10` minutos después. **Segundo compromiso confirmado por el mismo
+actor en unos ocho meses** (el anterior, septiembre 2025, por ingeniería social
+contra su entorno Salesforce). ⇒ 📌 **Semana 1 de cualquier encargo sobre
+Canvas en la región: rotación de credenciales de API, vigilancia de *phishing*
+personalizado e inventario de cuentas *Free-For-Teacher*.** En K-12 arrastra
+**FERPA y COPPA**.
+
+🟡 **La regulación sigue siendo estatal, y el volumen está medido.** Marcos
+federales por **orden ejecutiva** entre 2025 y principios de 2026, sin
+iniciativas específicas de educación en el *AI Action Plan*; **cerca de `100`
+proyectos de ley estatales en un año** que afectan al uso de IA por alumnos en
+K-12. Ejemplos con fecha: **Illinois** obliga a su consejo estatal de educación
+a publicar guía para distritos **antes del `2026-07-01`**; **Boston** es el
+primer gran distrito que exige alfabetización en IA a todos los alumnos de
+secundaria; **Nueva York** publicó guía preliminar con manual previsto para
+junio de 2026. **El Departamento de Educación federal ha dado poca guía de
+compra**, y los distritos gastan «miles de millones» sin saber qué comprar.
+
+🟢 **Y la capa de agentes de la región refleja su parque, no su necesidad.**
+Las dos plataformas propietarias dominantes en Norteamérica acumulan
+**Blackboard `49`** y **Brightspace `41`** servidores MCP, contra **`18`** de
+las siete abiertas juntas. **Canvas `69`** — y su pieza más capaz,
+[`DMontgomery40/mcp-canvas-lms`](https://github.com/DMontgomery40/mcp-canvas-lms)
+(`104★`, `54` herramientas), **NO TIENE LICENCIA NINGUNA**, así que no se puede
+embarcar. La embarcable es
+[`vishalsachdev/canvas-mcp`](https://github.com/vishalsachdev/canvas-mcp)
+(`349★`, **MIT leída por bytes**, `1.071 B` / `5385a26e2fac`) y, para D2L,
+[`RohanMuppa/brightspace-mcp-server`](https://github.com/RohanMuppa/brightspace-mcp-server)
+(`75★`, **MIT por bytes**). ⚫ **Canadá y México: NO MEDIDOS en este pase**
+(`G1083-6`); las sondas de la región devolvieron EE. UU. casi en exclusiva.
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -4035,6 +4076,59 @@ con el que se resolvería. **En EMEA, donde el copyleft institucional es norma
 se buscaron.** Todo lo de arriba es **la UE**. **Medirlo deliberadamente o dejar
 de llamar «EMEA» al campo.**
 
+
+#### EMEA — pase 45 (`p1083`): las dos plataformas de la región son las que MENOS capa externa tienen de todo el censo abierto, y la cifra de instalaciones de una de ellas se contradice `10×` consigo misma
+
+🥇 **El hallazgo regional, y es una laguna vendible.** ILIAS y OpenOLAT son las
+plataformas institucionales de la región (ILIAS `38 %` de sus clientes en
+Alemania, `11 %` en Italia; OpenOLAT **`46 %` en Suiza y `25 %` en Alemania**,
+sobre una muestra de proveedor de ~`61` organizaciones; OpenOLAT desciende del
+OLAT de la Universidad de Zúrich). **Capa de agentes medida: ILIAS `7`,
+OpenOLAT `2`** — contra `79` de Moodle y `69` de Canvas. Y **las dos están en el
+grupo que `p1081` declaró incapaz de cumplir el art. 26(6)**: ILIAS **no tiene
+el ajuste** y OpenOLAT sólo registra el *audit log* de su API REST. ⇒ 📌 **En
+EMEA el deber con fecha coincide con el vacío de herramienta: es el encargo de
+«construir», no de «integrar».**
+
+🔴 **Y la cifra de ILIAS se descalifica sola, sin salir de ILIAS.** Su propia
+comunidad lista **`284`** instalaciones conocidas (lista escrita a mano, con
+Justus-Liebig-Universität Gießen ~`46.850` usuarios y Universität Bern
+~`44.000`), mientras **el catálogo de la Comisión Europea dice de ILIAS «miles
+de instalaciones activas con millones de usuarios»**. **Más de `10×` entre dos
+fuentes del mismo proyecto.** Y una alianza universitaria alemana afirma que
+**«el `90 %` de las universidades alemanas usa una LMS de código abierto —
+ILIAS, Moodle o Stud.IP»**, que es una cifra de advocacy sin auditar.
+⇒ 📌 **No poner ninguna de las tres en una propuesta sin decir cuál es y de
+dónde sale** (`P638`).
+
+🟢 **La fecha de la región: CONFIRMADA desde un canal nuevo, y sin cambios.**
+Búsqueda independiente de este pase: **Reglamento (UE) 2026/1744** (*Digital
+Omnibus on AI*), publicado en el DOUE el **`2026-07-24`**, en vigor el
+**`2026-07-27`**, mueve el alto riesgo del **anexo III —que incluye
+educación— del `2026-08-02` al `2027-12-02`**; anexo I al `2028-08-02`; dos
+prohibiciones nuevas y el marcado de contenido generativo al `2026-12-02`.
+**No se movió:** transparencia del **art. 50** desde el `2026-08-02`, deberes
+del *deployer* del art. 26, la **evaluación de impacto en derechos
+fundamentales del art. 27** antes de poner en uso un sistema de alto riesgo, el
+deber de alfabetización en IA (art. 4) desde `2025-02-02` y la **prohibición del
+reconocimiento de emociones en centros educativos** desde esa misma fecha.
+⚫ **`N`-ésima confirmación SECUNDARIA: el DOUE sigue sin leerse —
+`eur-lex.europa.eu` no resuelve en esta sesión—, así que esto CORROBORA lo que
+la KB ya publicó y no lo eleva a primaria** (`G1083-1`). 🔵 **Lo nuevo de este
+pase no es la fecha: es que `§218` demuestra que el buscador alcanza fuentes
+que el fetch no, así que la ceguera de EUR-Lex es del INSTRUMENTO.**
+
+🟡 **Gobernanza y adopción, para contexto de propuesta.** El Consejo de Europa
+publicó en marzo de 2026 el informe de su tercera conferencia de trabajo, con
+una «brújula» de IA y educación anclada en derechos humanos sobre el AI Act y
+el RGPD, y lanzó un comité de expertos en gobernanza de IA y EdTech en Bett UK
+2026; la Comisión publicó informes Eurydice sobre integración de lo digital y la
+IA; el marco de alfabetización en IA se desarrolla **con la OCDE**. Adopción
+desigual y **secundaria**: `67 %` de docentes usando herramientas de IA
+(Futuresource), `87 %` de alumnos encuestados usándolas al menos una vez por
+semana (Epson), Lituania por encima de la media europea, **España con uso
+extendido y sin reglas nacionales**. BCG (abril 2026) sitúa el obstáculo
+principal en lo **organizativo**, no en lo técnico.
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -6103,6 +6197,57 @@ control positivo `openedx` = `1.127`. **Si la plataforma nacional de MOOC de
 India corre Open edX, APAC tiene un despliegue de escala nacional cuya
 procedencia no está medida.**
 
+
+#### APAC — pase 45 (`p1083`): **China deja de ser un cero tras DIECISÉIS pasadas sin medir, y lo que aparece es la política más densa de las cuatro regiones** — mientras la plataforma de escala nacional de la región sigue con `4` piezas de capa
+
+🥇🥇 **`G1081-7` medido deliberadamente (compromiso `P1083-9`), y China NO estaba
+vacía: nadie había mirado.** El Ministerio de Educación anunció en **abril de
+2026** un plan de acción multiagencia **«IA + Educación»** cuyo objetivo
+declarado es un **sistema de alfabetización en IA que abarque todos los niveles
+de escolarización y el aprendizaje a lo largo de la vida**, con apoyo explícito
+a escuelas **rurales y remotas** mediante plataformas nacionales, y objetivo de
+sistema completo **para 2030**. **La IA se incorpora a los exámenes de
+habilitación y certificación docente** — un instrumento de política mucho más
+coercitivo que una guía. Y una reunión ministerial de marzo de 2026 ató la
+integración a **la seguridad del dato y la protección de la información
+personal**. ⚫ Una fuente menos fiable (boletín personal) añade que el currículo
+nacional es obligatorio desde 2025 y **no se publica sin verificar**
+(`G1083-7`). ⇒ 📌 **Dieciséis pases declarando «no medido» ocultaron, en el caso
+de China, no una ausencia de dato sino una ausencia de sonda.**
+
+🔴 **Y la asimetría de herramienta de la región sigue intacta.** **Open edX** es
+la plataforma de despliegue de escala nacional en APAC y tiene **`4`** servidores
+MCP y **no tiene ajuste de retención** (`p1081`). **Sakai `5`** — y su proxy de
+nombre es el peor del censo: `sakai in:name` devuelve `3.336` filas de las que
+**`1` de `12` en la primera página es la plataforma**, porque `mob-sakai` es un
+desarrollador de efectos de Unity con `16.662★` por delante del dato, y
+`primefaces/sakai-*` es una plantilla de administración homónima (`§217`).
+⇒ 📌 **Censar APAC por el nombre de su plataforma produce un número que no es
+de la plataforma.**
+
+🟡 **Mercado y adopción, secundarios.** Un informe cuenta **`3.000+` actores** en
+EdTech APAC, con **China como mayor bolsa de ingresos por país** y Japón
+sosteniendo adopción institucional de alto valor; otro atribuye a APAC **más del
+`45 %`** de la cuota global (cifras de proveedor, años base dispares, **no
+citables sin horquilla**). Encuesta de universidades asiáticas: **adopción de
+tutores virtuales `30 %`** y sólo **`44 %`** con acceso a red 5G — ⇒ **la
+restricción es de conectividad, no de interés**. Ipsos registra **menor apoyo a
+prohibir la IA en las aulas** en los mercados asiáticos medidos.
+
+🟢 **Oriente Medio, la segunda de las tres ausencias: hay exactamente UN país.**
+**EAU**: el Ministerio de Educación introdujo **`25` prohibiciones de IA
+generativa en escuelas en febrero de 2026**. Fuera de EAU, **las sondas
+devolvieron CERO instrumentos regulatorios de IA educativa** — y eso se publica
+como cero medido, no como silencio (`G1083-8`). **Organismos y foros con fecha,
+por si sirven de puerta de entrada:** Cambridge English reunió a `200+` líderes
+de Asia-Pacífico en mayo de 2026 incluyendo ministerios; EdTech Hub hizo un
+seminario de sudeste asiático en marzo de 2026; y el Banco Mundial celebró su
+*Global EdTech Policy Academy* sobre IA en **Seúl, 31-08 a 04-09-2026**.
+
+🔵 **Heredado y todavía sin resolver: `G1081-4` / `G1082-5`, SWAYAM.** Si la
+plataforma nacional de MOOC de India corre Open edX, APAC tiene un despliegue de
+escala nacional sin ajuste de retención **y con `4` piezas de capa**. **Las
+fuentes se contradicen desde 2017 y no se publica.**
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -8023,6 +8168,56 @@ obliga».** Y como el **`31,1 %` de las estrellas del tier de agentes está en
 piezas SIN concesión ninguna**, la probabilidad de que un inventario no auditado
 contenga algo inutilizable es alta en cualquier región, LATAM incluida.
 
+
+#### LATAM — pase 45 (`p1083`): **la plataforma con más portales declarados de la región tiene CERO capa de agentes**, y por primera vez el despliegue nacional aparece con nombre, versión y expediente de contratación
+
+🥇🥇 **El caso de negocio más limpio que ha medido este árbol, y es de esta
+región.** **Chamilo** declara —por boca de su editor, BeezNest, a
+`2026-11-10`— **`95.000+` portales instalados desde 2010 y `43 M+` cuentas de
+usuario**, con presencia hispanohablante dominante. **Capa de agentes medida:
+`0`.** Cero servidores MCP, contra `79` de Moodle y `69` de Canvas. Y Chamilo
+**no puede cumplir el art. 26(6) por configuración**: su único control de
+retención es la papelera de reciclaje (`p1080`). ⇒ 📌 **Deber que muerde +
+parque grande + CERO herramienta = el encargo de «construir» mejor definido de
+las cuatro regiones.** ⚠️ **Con la unidad declarada: `95.000` son portales
+ACUMULADOS DESDE 2010 por su propio editor, nunca decrementados, y no son
+comparables con los `161.020` sitios de registro voluntario de Moodle** (`§215`,
+`P638`).
+
+🥇 **Y por primera vez el despliegue nacional de la región está citable con
+versión y expediente.** **Colombia**: el portal **«Colombia Aprende»** del
+Ministerio de Educación Nacional corre **Moodle `5.1` sobre PHP `8.4` y MariaDB
+`11.5`**, con proceso de selección **`SA-MEN-09-2026`** para carga y
+configuración. **Chile**: **ChileCompra** licitó soporte y administración de
+Moodle y declara correr su plataforma de capacitación sobre un **Moodle `4.4.6`
+personalizado**. ⇒ 📌 **Son expedientes de contratación pública con versión
+nombrada: el proxy que `G1081-6` pedía («licitaciones públicas, repos de
+despliegue nacionales») FUNCIONA en LATAM, y es el único sitio donde ha dado
+primaria.** 🔴 **Brasil y México: NO ENCONTRADOS.** La sonda de licitación
+nacional para los dos países **devolvió cero** y se publica como cero medido
+(`G1083-9`), no como ausencia de parque.
+
+🟢 **La única fila identificablemente latinoamericana de todo el tier de
+agentes.** [`CaioCastro1/usp-mcp`](https://github.com/CaioCastro1/usp-mcp) —
+`30★`, **MIT leída por bytes** (`1.107 B` / `3bf0a0b64f7d`), descripción **en
+portugués**, servidor MCP para consultar la **Universidade de São Paulo**
+(«carga horaria, asignaturas») desde un asistente. **`1` de `16` filas.**
+⇒ Confirma la predicción `P1083-7` y la ley de flota: **el envoltorio casi no
+tiene región**; cuando la tiene, es una universidad concreta resolviendo su
+propio problema.
+
+🟡 **Adopción altísima, gobernanza ausente — y ahora con la fuente dicha.**
+`92 %` de estudiantes usando IA con regularidad y `67 %` al menos semanalmente
+(encuesta LATAM 2026 difundida por el Tecnológico de Monterrey); UNESCO-IESALC
+(encuesta regional de `200` instituciones en `19` países) describe adopción
+**desigual, con brecha entre privadas y públicas** y **falta de políticas
+formales** en las universidades; un análisis sobre el ILIA de la CEPAL sitúa a
+LAC en **`14 %` de las visitas globales a herramientas de IA con `11 %` de los
+internautas**. Actores a los que acudir: **BID**, **OEI/ProFuturo** (que señalan
+adopción muy limitada en los sistemas escolares), **CEPAL** (índice ILIA, con
+subdimensión de regulación) y **UNU**. ⇒ 📌 **La brecha de LATAM no es de ley ni
+de interés: es de GOBERNANZA Y DE HERRAMIENTA, y las dos están ahora medidas —
+`0` políticas formales mayoritarias y `0` servidores MCP para su plataforma.**
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -8871,6 +9066,64 @@ licencia, y conserva la atribución?» no la contesta nadie por defecto.** Esa
 asimetría es el servicio que un estudio puede vender en cualquier región, y las
 recetas `P632`–`P634` lo entregan con `65` aserciones en verde.
 
+
+#### Global — pase 45 (`p1083`): `G1081-6` cerrada a la tercera nominación, y la respuesta es que **las cinco cifras existen y NO se pueden ordenar** — más la capa de agentes `5,0 : 1` a favor de lo propietario
+
+🥇🥇🥇 **La laguna más nominada de este árbol, cerrada — y mal planteada.**
+Tres pases pidieron «pon cifra a las `14` plataformas que no son Moodle». Hay
+cifra para **`5` de `15`**, y **ninguna la produce el mismo instrumento**:
+
+| Plataforma | Cifra | **Unidad** | Quién cuenta | Clase de procedencia |
+|---|---|---|---|---|
+| Moodle | **`161.020`** sitios · `412.226.523` usuarios · `242` países | sitios de **registro voluntario** | el propio proyecto | 🟡 **opt-in, ADMITE subconteo** |
+| Chamilo | **`95.000+`** portales · `43 M+` cuentas | portales **acumulados desde 2010** | su editor (BeezNest, `2026-11-10`) | 🔴 **acumulado, nunca decrementado** |
+| Canvas | **`8.809`** clientes, `50` países | clientes | proveedor sobre **datos filtrados** | ⛔ **FILTRACIÓN CRIMINAL** |
+| ILIAS | **`284`** instalaciones | entradas **a mano** | wiki de su comunidad | 🔴 **lista curada** |
+| Google Classroom | `≈ 9,36 %` · `150`–`170 M` usuarios | **«recuento de organizaciones»** | agregadores | 🔴 **terciaria, sin año base** |
+| Open edX | — | — | **no lo siguen los rastreadores de campus** | ⚫ **sin cifra** |
+| OpenOLAT, Sakai, Claroline, RosarioSIS, OpenEduCat, openSIS, Fedena, Frappe LMS, Gibbon | — | — | — | ⚫ **sin cifra propia** |
+
+📌 **`161.020 : 95.000 : 8.809 : 284` NO ES UNA CLASIFICACIÓN**, y ordenarla
+sería el error que `P638` existe para impedir. **Lo que faltaba no era la CIFRA:
+era la UNIDAD.** Y el reparto sigue siendo abrumadoramente de Moodle por
+cualquier medida: por sitios registrados (`161.020`, con **España `13.964` por
+delante de EE. UU. `12.404`** y Alemania `9.737`) y por el hecho de que
+**`134.575` de los `161.020` tienen entre `0` y `1.000` usuarios** ⇒ **el parque
+de Moodle es una cola larga de instalaciones pequeñas, no un conjunto de
+despliegues nacionales**, lo que cambia de arriba abajo a quién se le vende qué.
+
+🥇🥇 **La capa de agentes, censada por plataforma: sigue al mercado, no a la
+necesidad.** Moodle `79` · Canvas `69` · **Blackboard `49`** · Google Classroom
+`47` · **Brightspace `41`** · ILIAS `7` · Sakai `5` · Open edX `4` · OpenOLAT
+`2` · **Chamilo `0` · Claroline `0` · RosarioSIS `0`**. **Las dos propietarias
+(`90`) superan a las siete abiertas juntas (`18`): `5,0 : 1`.** Y las tres de
+`0` están entre las que **«no existe el ajuste»** del art. 26(6). ⇒ 📌 **EL
+DEBER MUERDE DONDE LA OFERTA ES CERO.**
+
+🥇 **El gratis-cerrado dominante: el abierto lo ENVUELVE y no compite — pero
+hubo que separar el deber de clase del producto.** Censo de `100` repos únicos
+de Google Classroom: `35` envoltorios, `18` «reimplementaciones», `47` sin
+clasificar. Crudo: `1,9 : 1`, contra `≥ 3 : 1` predicho ⇒ **fallo aparente**.
+Las `18` tienen techo `20★`, mediana `2★`, **`16` sin licencia**, y una se
+titula ***«Mid term project»***. **Con umbral de competencia declarado (licencia
+usable Y `≥ 21★`): `35 : 0`** — la forma exacta que `technology` midió con
+SISTEMA (`3 : 0`). ⇒ 📌 **LEY PROPIA DE ESTA INDUSTRIA: UN CENSO DE EDUCACIÓN
+TIENE QUE SEPARAR EL EJERCICIO DEL PRODUCTO, O MIDE LAS AULAS EN VEZ DEL
+MERCADO.**
+
+🟢 **Y la tasa de no-licencia se convierte en termómetro con escala:**
+`26,7 %` (población mixta) → `54,1 %` (industrial, `technology`) → **`63,0 %`
+(estudiantil, este pase)**. **Un solo hecho —la población es estudiantil—
+explica a la vez las `18` reimplementaciones y el `63 %`.**
+
+🟡 **Cifra de mercado de IA educativa: sigue NO CITABLE sin horquilla, y la
+dispersión no mejora.** Grand View `8,3 B USD` (2025) → `11,4 B USD` (2026);
+FacultyFocus cita `7,57 B` (2025); Programs.com `9,58 B` creciendo `> 30 %`
+anual. **`7,57`–`9,58 B` para el mismo año base solapado = `1,27×` de
+dispersión**, y son tres proveedores distintos. Adopción: `86 %` de
+organizaciones educativas usando IA generativa (Microsoft, vía FacultyFocus) y
+`≈ 54 %` de estudiantes usándola cada semana (G2). ⇒ **No poner un número de
+mercado en una propuesta sin la horquilla y el proveedor.**
 ## Declared gaps
 
 
@@ -10332,3 +10585,116 @@ ancla del EOF, **fatal en una regional**. **Comprueba contra el TEXTO, nunca
 contra el número**, y asevera que `^## Opportunities by region$` casa
 **exactamente una vez como LÍNEA COMPLETA** (hoy casa `1` vez como línea y `5`
 como subcadena suelta).
+
+### Lagunas declaradas en `p1083`
+
+- **`G1083-1` LAS CUATRO FUENTES QUE LA PROPIA LAGUNA NOMBRABA NO RESUELVEN, Y
+  ONCE EN TOTAL.** `edutechnica.com`, `onedtech.philhillaa.com`,
+  `stats.moodle.org`, `moodle.net`, `6sense.com`, `cubite.io`, `moodle.org`,
+  `docs.moodle.org`, `docu.ilias.de`, `beeznest.com`, `enlyft.com`: **`11` de
+  `11`**. ⇒ **TODA cifra de cuota de este pase es SECUNDARIA CON CITA DE
+  PRIMARIA.** 🟢 **Pero ver `§218`: el buscador SÍ las lee, así que la pata paga
+  y la etiqueta es de procedencia, no de disponibilidad.**
+- **`G1083-2` NO HE CENSADO LAS POBLACIONES, SÓLO SUS RECUENTOS.** `79` y `69`
+  son `total_count` de la API filtrado por `mcp` en el nombre del repositorio.
+  **Nadie debe leer «`79` piezas embarcables»:** el tier verificado son `16`
+  filas elegidas por estrellas sobre `6` consultas.
+- **`G1083-3` EL BORRADOR SUDAFRICANO ESTÁ EN DISPUTA.** Gaceta, aviso `3880` de
+  2026, `2026-04-10`, y una fuente dice **derogado el `2026-04-27`**. **No se
+  publica como vigente.**
+- **`G1083-4` NUEVE LICENCIAS LEÍDAS POR BYTES, SIETE DEL CAMPO DE LA API.** Las
+  siete marcadas 🟡 en `agents/top.md` **no son licencias leídas**, y esta KB
+  tiene publicado que ese campo comete los dos errores opuestos.
+- **`G1083-5` NO MEDÍ LA FAMILIA DE LICENCIA DE LOS `79` + `69`.** El reparto de
+  licencias publicado (`62 %` sin licencia) es del lado **Google Classroom**, no
+  del lado Moodle ni Canvas. **No extrapolar.**
+- **`G1083-6` CANADÁ Y MÉXICO NO MEDIDOS.** Las sondas de Norteamérica
+  devolvieron EE. UU. casi en exclusiva.
+- **`G1083-7` EL CURRÍCULO OBLIGATORIO CHINO DESDE 2025 VIENE DE UN BOLETÍN
+  PERSONAL** y no se publica sin verificar.
+- **`G1083-8` ORIENTE MEDIO FUERA DE EAU: CERO MEDIDO.** Es un cero de sonda,
+  publicado como tal, no un silencio.
+- **`G1083-9` BRASIL Y MÉXICO: LICITACIÓN NACIONAL NO ENCONTRADA.** Cero medido.
+  Colombia y Chile sí aparecieron, con versión y expediente.
+- **`G1083-10` `kaorii-ako/Shiori-v1`: `5` NOMBRES DE FICHERO PROBADOS EN
+  `main`, NINGUNO.** Eso **no prueba** ausencia de licencia: para eso hace falta
+  `clone --depth 1` + `find`.
+- **`G1083-11` `P1083-11` NO REPRODUCIDO.** `25/25` filas con refs; ningún repo
+  existente-pero-vacío en esta población. **Declarado, no silenciado.**
+
+🔵 **Heredadas y NO cerradas por mí:** `G1081-4`/`G1082-5` (SWAYAM);
+`G1082-1` (confianza real del detector: necesita `licensee`, que **requiere
+permiso explícito**); `G1082-3` (la región de los `56` portadores);
+`G1082-8` (re-censo de la estirpe DeepTutor); `G1082-9` (quién distribuye de
+verdad); `G1079-3` (los «3 años» de Colorado); `G1080-6`; las 19 lenguas de la
+EUPL; la Portaria 554; el *issue* a `1EdTech`.
+
+### Nominaciones para `p1084` (pase 46), por lo que más paga
+
+1. 🥇🥇🥇 **CONSTRUYE EL ESLABÓN QUE FALTA, PORQUE YA SABES DÓNDE ESTÁ: UN
+   SERVIDOR MCP DE RETENCIÓN PARA CHAMILO.** `95.000+` portales declarados,
+   **`0`** piezas de capa, **sin ajuste de retención** y región hispanohablante.
+   Es la única celda del árbol donde coinciden deber, parque y vacío total.
+   **Empieza midiendo la API de Chamilo**, no escribiendo código.
+2. 🥇🥇🥇 **CENSA LAS POBLACIONES DE `79` Y `69`, NO SUS RECUENTOS (`G1083-2`).**
+   Con `P635` y licencia por bytes (`P636`, que ya no exige clonar), el coste es
+   bajo y responde la pregunta que un cliente hace de verdad: *«de esas `79`,
+   ¿cuántas puedo embarcar?»* **Predice la tasa sin licencia ANTES de medir:
+   la escala de `§220` dice que una población de integradores debería estar
+   más cerca del `30 %` que del `63 %`.**
+3. 🥇🥇 **USA EL PROXY QUE SÍ DIO PRIMARIA: LAS LICITACIONES PÚBLICAS.** Colombia
+   (`SA-MEN-09-2026`, Moodle `5.1`) y Chile (Moodle `4.4.6`) salieron con
+   versión y expediente. **Repite la sonda para Brasil y México en portugués y
+   español con el nombre del ministerio** (`G1083-9`), y para Canadá y México en
+   Norteamérica (`G1083-6`).
+4. 🥇 **RE-MIDE LA ASIMETRÍA `5,0 : 1` CON OTRO INSTRUMENTO.** Si la capa sigue
+   al mercado y no a la necesidad, la razón propietaria:abierta debería
+   reproducirse en plugins y en *actions*, no sólo en MCP. **Si no se reproduce,
+   es un artefacto del hype de MCP y hay que decirlo.**
+5. 🔵 **SIGUE SIN HACER Y SIGUE NECESITANDO A UNA PERSONA:** la incidencia o PR a
+   `HKUDS/DeepTutor` (nominación `#2` de `p1082`, que limpiaría la procedencia de
+   `56` repositorios de golpe) y `gem install licensee` (`#5`). **Dos pases
+   consecutivos declarándolas sin ejecutarlas: son acciones hacia fuera o
+   instalaciones, y no se hacen sin aprobación explícita.** Queda medido el qué
+   y el dónde.
+
+🔵 **NOMENCLATURA, por si el pase siguiente edita esta KB: `education` usa
+`pNNNN` y `## Pase NN`, en ESPAÑOL CON ACENTOS.** La serie corrida `§NNN` vive en
+`intel/trends.md` y NO reinicia: **tras `p1083` está en `§223`, así que `p1084`
+empieza en `§224`.** Las recetas de `compose/patterns.md` son `### PNNN` y **van
+por `P638`**. Las lagunas son `G1083-N`. Los logs `agents/trending.md` y
+`repos/trending.md` llevan `## \`YYYY-MM-DD\` (pNNNN) — **<hallazgo>**` y se
+PREPONEN antes del primer `^## ` del fichero — **búscalo en código: hoy salió
+`7` en los dos, pero `p1082` ya advirtió de no asumirlo.** `agents/top.md`,
+`repos/foundations.md`, `verticals/solutions.md`, `intel/trends.md` y
+`compose/patterns.md` se APILAN AL FINAL con `## … — añadido pNNNN` (las dos
+últimas con `## Pase NN (pNNNN, fecha) — …`).
+⚠️ **La serie `T<n>` sigue sin usarse: máximo `T282`, siguiente libre `T283`.**
+⚠️ **Serie de ruido: `p1083` usó `#259`–`#267` TOMÁNDOLOS del campo compartido
+`noise_series_next` de `rotation.json`, que marcaba `259`, y lo deja en `268`.**
+El histórico local `1`–`36`, `119`–`126` y `176`–`184` sigue intacto y **no se
+reasigna**; el tramo `185`–`258` **no es de `education`**.
+**COPIA LA SECCIÓN VECINA DEL FICHERO QUE EDITES, NUNCA OTRA KB.**
+
+### Puntero de inserción regional — pase 45 (`p1083`)
+
+Medido con `grep -n` **ANTES** de mi pase: `## Opportunities by region` **400**,
+`### North America` **413**, `### EMEA` **1936**, `### APAC` **4038**,
+`### LATAM` **6106**, `### Global` **8026**, `## Declared gaps` **8874**, EOF
+**10334**. Inserté **de abajo arriba** después de las líneas
+`8873 / 8025 / 6105 / 4037 / 1935`, comprobando en código el **TEXTO** del
+encabezado siguiente en los cinco puntos antes de escribir un byte, y que **el
+título de cada bloque nombra SU PROPIA REGIÓN** (auditoría de deriva: censo
+**`1/1/1/1/1`**, cada bloque confirmado caminando HACIA ARRIBA hasta un
+encabezado cuyo texto es EXACTAMENTE un nombre de región).
+
+🔴 **CUARTO PASE CONSECUTIVO EN QUE RE-DERIVAR NO ES UNA FORMALIDAD: el puntero
+publicado por `p1082` (`400 / 413 / 1883 / 3931 / 5937 / 7806 / 8596 / 9959`)
+estaba desfasado en `0`, `0`, `+53`, `+107`, `+169`, `+220`, `+278` y `+375`
+líneas.** Las dos primeras anclas acertaron y las seis siguientes no: **un
+puntero que acierta las primeras entradas NO está vigente.**
+⚠️ **`p1084`: RE-DERIVA estos números.** `^## Opportunities by region$` casa
+**exactamente `1` vez como LÍNEA COMPLETA** y `7` como subcadena suelta: un
+`str.index()` sobre el fichero corrompería ~`650 KB`. Y `read().split(chr(10))`
+devuelve un elemento MÁS que `wc -l` en fichero terminado en salto de línea:
+inofensivo en el ancla del EOF, **fatal en una regional.**

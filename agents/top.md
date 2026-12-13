@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # Top AI agents — education
@@ -3136,3 +3136,83 @@ instrumento equivocado era el mío.** Corregido con una familia de RENUNCIA y
 fijado como aserción de regresión. ⇒ 📌 **En el pase cuya tesis es «el detector
 falla», el detector acertó y el instrumento propio falló. Por eso el arnés se
 EJECUTA y no se lee.**
+
+## El tier de agentes de la CAPA EXTERNA DE LA PLATAFORMA: **`15` filas reales, las `15` con `ls-remote` VIVO y `9` con la licencia LEÍDA POR BYTES vía `raw.githubusercontent.com`, y el tier está `79 : 0` a favor de la plataforma que MENOS necesita la capa** — añadido `p1083`
+
+Este tier es la respuesta material a lo que esta KB lleva cuatro pases
+recetando. `p1080`, `p1081` y `p1082` publicaron que **en `13` de `15`
+plataformas el art. 26(6) no se puede cumplir por configuración** y que por
+tanto *«hay que poner una capa externa»*. **La capa existe.** Este es su censo.
+
+| Agente | ★ | Plataforma que toca | Licencia | Cómo se determinó | `ls-remote` |
+|---|---|---|---|---|---|
+| [`vishalsachdev/canvas-mcp`](https://github.com/vishalsachdev/canvas-mcp) | `349` | **Canvas** | **MIT** | 🟢 **bytes** `1.071 B` / `5385a26e2fac` | VIVO |
+| [`Berserk-hub150/moodle-ai-skill-navigator`](https://github.com/Berserk-hub150/moodle-ai-skill-navigator) | `280` | **Moodle** | `GPL-3.0` | 🟡 campo de la API | VIVO |
+| [`Faixiang/Moodle-MCP`](https://github.com/Faixiang/Moodle-MCP) | `211` | **Moodle** | **MIT** | 🟢 **bytes** `1.065 B` / `86d287c1708f` | VIVO |
+| [`infinitimeless/LMStudio-MCP`](https://github.com/infinitimeless/LMStudio-MCP) | `175` | ⛔ **NINGUNA — falso positivo** | **MIT** | 🟡 campo | VIVO |
+| [`boyuchengz/canvas-mcp`](https://github.com/boyuchengz/canvas-mcp) | `120` | **Canvas** (sólo lectura) | **MIT** | 🟢 **bytes** `1.072 B` / `4450dee7f762` | VIVO |
+| [`Selleo/mentingo`](https://github.com/Selleo/mentingo) | `120` | **es una LMS entera, no una capa** | **MIT** | 🟢 **bytes** `1.062 B` / `ceb97717de1f` | VIVO |
+| [`DMontgomery40/mcp-canvas-lms`](https://github.com/DMontgomery40/mcp-canvas-lms) | `104` | **Canvas** (`54` herramientas) | ⛔ **NINGUNA** | 🟡 campo = `None` | VIVO |
+| [`RohanMuppa/brightspace-mcp-server`](https://github.com/RohanMuppa/brightspace-mcp-server) | `75` | **Brightspace (D2L)** | **MIT** | 🟢 **bytes** `1.068 B` / `047079fbd491` | VIVO |
+| [`loyaniu/moodle-mcp`](https://github.com/loyaniu/moodle-mcp) | `64` | **Moodle** | ⛔ **NINGUNA** | 🟡 campo = `None` | VIVO |
+| [`kaorii-ako/Shiori-v1`](https://github.com/kaorii-ako/Shiori-v1) | `49` | **Google Classroom** (sync) | `MIT` **sin verificar** | 🔴 **campo dice MIT y NO hay fichero en `main` bajo `5` nombres** | VIVO |
+| [`peancor/moodle-mcp-server`](https://github.com/peancor/moodle-mcp-server) | `46` | **Moodle** | **MIT** | 🟢 **bytes** `1.064 B` / `845ac6ac9e57` | VIVO |
+| [`SaadRahman01/claude-moodle-dev`](https://github.com/SaadRahman01/claude-moodle-dev) | `46` | **Moodle** (desarrollo) | **MIT** | 🟢 **bytes** `1.068 B` / `df0b3e71710c` | VIVO |
+| [`G36maid/moodle-mcp`](https://github.com/G36maid/moodle-mcp) | `32` | **Moodle** | **MIT** | 🟢 **bytes** `1.064 B` / `5da1fff0a1db` | VIVO |
+| [`CaioCastro1/usp-mcp`](https://github.com/CaioCastro1/usp-mcp) | `30` | **USP (Brasil)** — en portugués | **MIT** | 🟢 **bytes** `1.107 B` / `3bf0a0b64f7d` | VIVO |
+| [`onbirdev/moodle-webservice_mcp`](https://github.com/onbirdev/moodle-webservice_mcp) | `23` | **Moodle** (plugin de servicio web) | `GPL-3.0` | 🟡 campo | VIVO |
+| [`saylordotorg/moodle-local_ai_course_assistant`](https://github.com/saylordotorg/moodle-local_ai_course_assistant) | `22` | **Moodle** (SOLA, de Saylor) | `GPL-3.0` | 🟡 campo | VIVO |
+
+**`16` filas servidas, de las cuales `15` tocan de verdad una plataforma: la
+`17.ª` del censo bruto, `harrystaley/open-source-data-science-degree-python`
+(`28★`), es un CURRÍCULUM y no un agente, y queda fuera declarada.**
+
+### 🔴 Las dos filas que hay que leer antes de prometer nada
+
+- **`infinitimeless/LMStudio-MCP` (`175★`) NO TOCA NINGUNA PLATAFORMA
+  EDUCATIVA.** Entró en el censo porque la consulta `lms mcp server` casó
+  `LMS` con **LM Studio**, que es un ejecutor local de modelos. **La dejo en la
+  tabla, marcada, porque borrarla destruiría la prueba del modo de fallo**
+  (`#265`): quien repita este censo la volverá a ver.
+- **`Selleo/mentingo` (`120★`, MIT por bytes) NO ES UNA CAPA: ES UNA LMS
+  COMPLETA, «AI-native», autoalojable.** Es la única fila del tier que compite
+  con las `15` plataformas en vez de envolverlas, y por eso es la más
+  interesante comercialmente **y la que más hay que mirar antes de recomendar**:
+  sustituir una LMS institucional no es poner una capa.
+
+### 🟢 Lo embarcable, dicho sin adornos
+
+**`10` de `16` son MIT** y `9` de esas `10` con el texto leído del fichero.
+`3` son `GPL-3.0` (los dos plugins que viven DENTRO de Moodle lo son por
+obligación: un plugin de Moodle hereda la GPL del anfitrión). **`2` no tienen
+licencia ninguna** —`DMontgomery40/mcp-canvas-lms` (`104★`, `54` herramientas,
+la pieza más capaz del lado Canvas) y `loyaniu/moodle-mcp`— ⇒ 🔴 **la fila más
+funcional del lado Canvas no se puede embarcar, y hay que decirlo en la primera
+reunión, no en la novena.**
+
+### 🥇 Y la asimetría que convierte este tier en una propuesta
+
+| Plataforma | servidores MCP | ¿puede cumplir el art. 26(6) por configuración? |
+|---|---|---|
+| Moodle | **`79`** | 🟡 configurable, pero la escalera no tiene valor entre `181` y `184 d` |
+| Canvas | **`69`** | 🔴 no |
+| Blackboard *(propietaria)* | `49` | n/a |
+| Google Classroom *(gratis-cerrada)* | `47` | n/a |
+| Brightspace *(propietaria)* | `41` | n/a |
+| ILIAS | `7` | ⛔ **no existe el ajuste** |
+| Sakai | `5` | ⛔ **no existe el ajuste** |
+| Open edX | `4` | ⛔ **no existe el ajuste** |
+| OpenOLAT | `2` | 🔴 no |
+| **Chamilo** | **`0`** | 🔴 no |
+| **Claroline** | **`0`** | ⛔ **no existe el ajuste** |
+| **RosarioSIS** | **`0`** | ⛔ **no existe el ajuste** |
+
+📌 **LA CAPA DE AGENTES SIGUE EL TAMAÑO DE MERCADO, NO LA NECESIDAD TÉCNICA:
+`90` servidores para las dos propietarias contra `18` para las siete abiertas
+(`5,0 : 1`), y `0` para las tres en que el deber muerde más fuerte.** Es la
+laguna más limpia que ha medido este árbol, y **Chamilo es el caso de negocio
+de LATAM**: `95.000+` portales declarados por su editor y **cero** capa externa.
+
+⚠️ **`G1083-4`: las licencias marcadas 🟡 vienen del CAMPO de la API, y esta KB
+tiene publicado (`p1081`, `p1082`) que ese campo comete los dos errores
+opuestos. No son licencias leídas y no deben citarse como tales.**

@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # Vertical solutions — education
@@ -2151,3 +2151,65 @@ la luz en la *due diligence* de la ronda siguiente o de la adquisición.
   estudio puede copiar, modificar y relicenciar sin condiciones de reciprocidad
   — y `tutor-mcp` además ya habla MCP, así que entra en una composición de
   agentes sin capa de adaptación.
+
+## El plano de la CAPA EXTERNA desde la pregunta que hace el cliente: **«¿cuánta capa de agentes existe YA para MI plataforma?» — en `3` de `12` la respuesta es CERO, y son justamente tres de las que no tienen ajuste de retención** — añadido `p1083`
+
+Cuatro pases de este árbol terminan en la misma frase: *«hay que poner una capa
+externa»*. Ningún pase había medido **cuánta capa existe ya**. Medido hoy,
+exigiendo `mcp` en el nombre del **repositorio** y no del dueño (para no comer
+el barrido de `full_name` de `#259`):
+
+| ¿Qué corre el cliente? | Servidores MCP | ¿Cumple el art. 26(6) por configuración? | Qué significa para el estudio |
+|---|---|---|---|
+| **Moodle** | **`79`** | 🟡 configurable, sin valor entre `181`–`184 d` | 🟢 **ecosistema maduro: el trabajo es ELEGIR e integrar, no construir** |
+| **Canvas** | **`69`** | 🔴 no — `6` clases auditor | 🟢 maduro, **pero la pieza más capaz (`54` herramientas) NO TIENE LICENCIA** |
+| Blackboard *(propietaria)* | `49` | n/a | 🟡 hay capa, no hay código de la plataforma |
+| Google Classroom *(gratis-cerrada)* | `47` | n/a | 🟡 capa abundante, `63 %` **sin licencia usable** |
+| Brightspace *(propietaria)* | `41` | n/a | 🟡 `RohanMuppa/brightspace-mcp-server`, `75★`, **MIT por bytes** |
+| **ILIAS** | `7` | ⛔ **no existe el ajuste** | 🔴 **construir**, y es EMEA (DE/CH) |
+| **Sakai** | `5` | ⛔ **no existe el ajuste** | 🔴 **construir** |
+| **Open edX** | `4` | ⛔ **no existe el ajuste** | 🔴 **construir**, y es el despliegue nacional de APAC |
+| **OpenOLAT** | `2` | 🔴 no — audit log de la API REST | 🔴 **construir**, y es EMEA (CH `46 %`, DE `25 %`) |
+| **Chamilo** | **`0`** | 🔴 no — papelera de reciclaje | 🔴🔴 **CERO. `95.000+` portales declarados y ni una pieza. Es el caso LATAM.** |
+| **Claroline** | **`0`** | ⛔ **no existe el ajuste** | 🔴🔴 **CERO** |
+| **RosarioSIS** | **`0`** | ⛔ **no existe el ajuste** | 🔴🔴 **CERO** |
+
+### 🥇 La frase que se puede decir en una primera reunión, y está medida
+
+**«Si corre Moodle o Canvas, el problema es de integración: hay `79` y `69`
+piezas y el trabajo es elegirlas y auditarles la licencia. Si corre Chamilo,
+Claroline o RosarioSIS, no hay nada que elegir: hay `0`, y el trabajo es
+construir.»**
+
+Y el reparto de esfuerzo que se deriva, también medido: **`90` servidores para
+las dos plataformas propietarias (Blackboard `49` + Brightspace `41`) contra
+`18` para las siete abiertas juntas (`5,0 : 1`).** ⇒ 📌 **LA CAPA EXTERNA SIGUE
+EL TAMAÑO DE MERCADO, NO LA NECESIDAD TÉCNICA.** El art. 26(6) muerde más
+fuerte justo donde la oferta es `0`.
+
+### 🔴 Y una plataforma del censo cambió de categoría: hay una LMS abierta «AI-native» con licencia permisiva
+
+[`Selleo/mentingo`](https://github.com/Selleo/mentingo) — `120★`, **MIT leída
+por bytes (`1.062 B` / `ceb97717de1f`)**, autoalojable, con mentor de IA y
+*role-play* incorporados. **Es la primera fila que este árbol encuentra que no
+envuelve una LMS sino que la SUSTITUYE, y la única permisiva del grupo.**
+⚠️ **Dicho con la cautela que merece: `120★` no es una plataforma institucional.
+Las `15` del censo mueven matrículas nacionales; ésta no ha demostrado todavía
+que aguante una.** **No se propone como reemplazo de Moodle; se propone como
+punto de partida cuando no hay plataforma heredada que respetar.**
+
+### 🔴 El riesgo que un cliente de Canvas tiene que oír este trimestre
+
+La cifra de instalaciones más precisa que existe hoy para Canvas —**`8.809`
+clientes en `50` países**— **no viene de un rastreador: viene del análisis de
+los datos de una filtración**. Instructure descubrió la intrusión el
+**`2026-04-29`**; `ShinyHunters` reclamó **`9.000` centros y `275 M` usuarios**
+(cifras **no confirmadas** por Instructure), con un archivo de `3,65 TB`.
+Instructure **sí ha confirmado** exposición de nombres, correos, identificadores
+de alumno y algunos mensajes privados, y una **segunda** vía de acceso el
+`2026-05-07`. Es el **segundo** compromiso confirmado por el mismo actor en unos
+ocho meses. ⇒ 📌 **PARA UN ENCARGO SOBRE CANVAS, LA ROTACIÓN DE CREDENCIALES DE
+API Y EL INVENTARIO DE CUENTAS *Free-For-Teacher* SON TRABAJO DE LA SEMANA 1, NO
+DE LA FASE 2** — y en K-12 arrastran FERPA y COPPA. ⚫ **Todo este párrafo es
+SECUNDARIO: no se ha leído la página de incidencia de Instructure, que no
+resuelve en esta sesión** (`G1083-1`).

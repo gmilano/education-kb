@@ -1,0 +1,38 @@
+=== GOOGLE CLASSROOM — lado envoltorio ===
+  total_count declarado por la API : 1411
+  items servidos en pagina 1       : 100
+  unicos tras deduplicar por nombre: 100
+  licencias: {'NINGUNA': 62, 'MIT': 22, 'GPL-3.0': 8, 'Apache-2.0': 2, 'GPL-2.0': 1, 'BSD-3-Clause': 1, 'NOASSERTION': 1, 'Unlicense': 1, 'CC0-1.0': 1, 'AGPL-3.0': 1}
+  clases   : {'SIN CLASIFICAR': 47, 'ENVOLTORIO': 35, 'REIMPLEMENTACION': 18}
+  RAZON ENVOLTORIO:REIMPLEMENTACION = 35:18 = 1.9:1
+
+=== TIER: agentes/instrumentos que TOCAN LA PLATAFORMA ===
+  moodle mcp                 total=358
+  canvas lms mcp             total=161
+  google classroom mcp       total=59
+  lms mcp server             total=281
+  moodle ai plugin           total=182
+  open edx ai                total=18
+  candidatos unicos tras deduplicar por nombre: 147
+
+  top 18 por estrellas:
+    vishalsachdev/canvas-mcp                           349* MIT          Canvas LMS MCP server — up to 102 tools and 8 agent skills
+    Berserk-hub150/moodle-ai-skill-navigator           280* GPL-3.0      AI-powered Moodle plugin for tutoring, quizzes, mind maps,
+    Faixiang/Moodle-MCP                                211* MIT          Zero-dependency MCP server for the Moodle Web Service API 
+    infinitimeless/LMStudio-MCP                        175* MIT          A Model Control Protocol (MCP) server that allows Claude t
+    boyuchengz/canvas-mcp                              120* MIT          Read-only MCP server that connects Claude, ChatGPT and oth
+    Selleo/mentingo                                    120* MIT          Open-source AI-native LMS with AI Mentor & role-play. Self
+    DMontgomery40/mcp-canvas-lms                       104* None         Version 2.2 - 54 tools available - an MCP server for inter
+    RohanMuppa/brightspace-mcp-server                   75* MIT          MCP server for Brightspace (D2L). Works with any school.
+    loyaniu/moodle-mcp                                  64* None         A Model Context Protocol (MCP) server implementation that 
+    kaorii-ako/Shiori-v1                                49* MIT          Open-source AI study companion — Google Classroom sync, Ge
+    peancor/moodle-mcp-server                           46* MIT          
+    SaadRahman01/claude-moodle-dev                      46* MIT          Moodle development toolkit for AI coding assistants. Skill
+    G36maid/moodle-mcp                                  32* MIT          MCP server that lets AI agents operate Moodle: courses, as
+    CaioCastro1/usp-mcp                                 30* MIT          Pergunte em português sobre a USP pelo seu assistente: car
+    lucanardinocchi/canvas-mcp                          28* None         MCP server that connects Claude to Canvas LMS - manage cou
+    harrystaley/open-source-data-science-degree-python    28* None         Curated open-source curriculum offering a comprehensive da
+    onbirdev/moodle-webservice_mcp                      23* GPL-3.0      A Moodle web service plugin that implements the MCP for se
+    saylordotorg/moodle-local_ai_course_assistant       22* GPL-3.0      SOLA - Saylor Online Learning Assistant: AI-powered learni
+
+escrito tier_p1083.json

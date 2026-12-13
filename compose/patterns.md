@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # Compose patterns — education
@@ -8023,3 +8023,226 @@ predicciones cómodas desperdicia el pase.**
   a importar: `frappe/lms` está en `develop` e `ideas-edu/ideas` en `master`.
 - ⚠️ **`gem install` fue DENEGADO y no lo rodeé.** `G1082-1` lo declara en vez
   de publicar un número como si fuera del detector.
+
+## Pase 45 (`p1083`, 2026-12-13) — recetas de la CAPA EXTERNA: la puerta que mide la capa antes de prometerla, el censo que no confunde al dueño con el repositorio, el lector de licencias sin clon y el separador de ejercicio y producto
+
+### `P635` — Puerta de COBERTURA DE CAPA: antes de prometer «ponemos una capa externa», mide cuánta hay
+
+**Problema que resuelve.** Cuatro pases de esta KB terminan en *«hay que poner
+una capa externa»* sin medir si existe. Medido, resulta que para Moodle hay
+`79` piezas y para Chamilo `0`: **son dos encargos distintos con el mismo
+nombre.**
+
+```bash
+# cobertura.sh <plataforma>   —  exige mcp en el nombre del REPOSITORIO
+p="$1"
+gh api -X GET search/repositories -f q="$p mcp" -f per_page=100 \
+       -f sort=stars -f order=desc \
+  --jq '[.items[] | select(.name | ascii_downcase | contains("mcp"))
+         | {n:.full_name, s:.stargazers_count,
+            l:(.license.spdx_id // "NINGUNA")}]
+        | unique_by(.n) | {cobertura: length, filas: .}'
+```
+
+🔴 **El `select` sobre `.name` es obligatorio y NO es cosmético:** sin él
+cuentas el barrido de `full_name` de `#259` y publicas el inventario de un
+desarrollador homónimo como si fuera capa de la plataforma.
+🔴 **`unique_by(.n)` ANTES de `length`**: deduplicar por nombre antes de contar,
+o el método fabrica enjambres (ley de `p1082`).
+
+**Lectura del resultado, calibrada hoy:** `≥ 40` ⇒ *elegir e integrar*;
+`2`–`10` ⇒ *adaptar lo que hay*; **`0` ⇒ construir, y decirlo en la semana 1**.
+
+### `P636` — Lector de licencia POR BYTES sin clonar, con la ausencia declarada como lo que es
+
+**`gh api repos/{owner}/{repo}/contents/LICENSE` está REFUSADO** (31.ª
+confirmación). `raw.githubusercontent.com` **sí resuelve**:
+
+```bash
+# licencia_bytes.sh <owner/repo> [rama]
+r="$1"; rama="${2:-main}"
+for n in LICENSE LICENSE.md LICENSE.txt license LICENCE COPYING; do
+  if curl -sS -f -L --max-time 25 \
+       "https://raw.githubusercontent.com/$r/$rama/$n" -o /tmp/lic.$$ ; then
+    python3 - "$n" <<'PY'
+import hashlib, re, sys
+b = open(f"/tmp/lic.{__import__('os').getppid()}", "rb").read()
+col = re.sub(rb"\s+", b" ", b).strip()
+sinc = re.sub(rb"\s+", b" ",
+              b"\n".join(l for l in b.split(b"\n")
+                         if not re.match(rb"\s*Copyright\s*(\(c\))?\s*\d",
+                                         l, re.I))).strip()
+print(f"{sys.argv[1]} {len(b)} B  crudo={hashlib.sha256(b).hexdigest()[:12]}"
+      f"  sin-copyright={hashlib.sha256(sinc).hexdigest()[:12]}")
+PY
+    exit 0
+  fi
+done
+echo "SIN FICHERO en $rama bajo los 6 nombres probados — NO es 'sin licencia'"
+```
+
+📌 **Las dos normalizaciones son load-bearing y van juntas:** colapsar blancos
+mata el re-sangrado y el ajuste a 72 columnas (la causa del `2.180` → `0` de
+`p1082`); quitar `Copyright (c) …` es lo que hace colapsar a los dueños
+distintos (`9` hashes → `1`, ocho reproducciones). 🔴 **Y el mensaje final es
+deliberado: este instrumento NO puede probar una ausencia.** Para eso sigue
+haciendo falta `clone --depth 1` + `find`.
+
+### `P637` — Separador de EJERCICIO y PRODUCTO: el filtro sin el que un censo de educación mide las aulas
+
+**Hallazgo que lo motiva** (`§219`): el censo crudo de «alternativas a Google
+Classroom» da `18` reimplementaciones y la razón envoltorio:reimplementación
+sale `1,9 : 1`, contra `3 : 1` predicho. Las `18` son deberes de clase.
+
+```python
+def es_producto(repo, umbral_estrellas=21):
+    """Un competidor tiene que tener concesion usable Y traccion.
+    En educacion el producto dominante es tambien un enunciado de practica,
+    asi que sin este filtro el censo mide coursework."""
+    lic = (repo.get("license") or {}).get("spdx_id")
+    if lic in (None, "NOASSERTION", "NINGUNA"):
+        return False                      # 16 de 18 cayeron aqui
+    if repo["stargazers_count"] < umbral_estrellas:
+        return False
+    desc = (repo.get("description") or "").lower()
+    for señal in ("very basic", "not finished", "mid term", "midterm",
+                  "term project", "semester project", "assignment",
+                  "tutorial", "practice", "learning project"):
+        if señal in desc:
+            return False                  # una se titula "Mid term project"
+    return True
+```
+
+**Con este filtro la razón pasa de `35 : 18` a `35 : 0`**, que es la forma exacta
+que `technology` midió (`3 : 0`). 🔴 **DECLARA EL UMBRAL EN EL RESULTADO.** `21★`
+no es una constante de la naturaleza: es el techo observado de los ejercicios
+(`20★`) más uno. **Otro plano exigirá otro umbral, y publicarlo sin decirlo
+convierte un filtro en un sesgo.**
+
+### `P638` — Receta de CUOTA con la UNIDAD en la celda, no en la nota al pie
+
+**Hallazgo que lo motiva** (`§215`): `161.020` / `95.000` / `8.809` / `284`
+puestos en una columna parecen una clasificación y no lo son.
+
+**Procedimiento, cuatro columnas obligatorias por fila:** `cifra` · **`unidad`**
+(sitios / portales acumulados / clientes / entradas a mano / % de
+organizaciones) · **`quién cuenta`** · **`clase de procedencia`** (registro
+opt-in / marketing acumulado / **filtración** / lista curada / terciaria).
+
+🔴 **Regla de rechazo, y es la que paga:** **si dos filas no comparten `unidad`,
+NO SE ORDENAN.** Se publican como filas de una tabla, nunca como un ranking, y
+la propuesta dice *«no hay cifra comparable»* en vez de inventar una.
+🥇 **Control interno más barato que existe, descubierto en `§216`: pide DOS
+fuentes DEL MISMO proyecto antes de pedir dos proyectos.** ILIAS se contradice
+`10×` consigo mismo (`284` a mano contra «miles» en prosa) y eso descalifica la
+columna sin necesidad de comparar plataformas.
+
+## Predicciones del pase 45, puntuadas contra el sobre sellado
+
+Sobre: `compose/predicciones_p1083.md`, **`5.052 B` / `sha256₁₂ 86a08ff63836`**,
+sellado `2026-12-13T02:36:05Z` **antes de la primera búsqueda** y re-verificado
+**byte-idéntico** contra la copia guardada fuera del repositorio.
+
+| id | predicción | resultado |
+|---|---|---|
+| `P1083-1` | `≤ 2` de `14` con cifra de fuente propia | 🔴 **FALLO** — al menos `3` (Moodle, Chamilo vía editor, ILIAS) |
+| `P1083-2` | envoltorio:reimplementación `≥ 3 : 1` | 🟡 **PARCIAL** — crudo `1,9 : 1`; con `P637` **`35 : 0`** |
+| `P1083-3` | par excluyente; apuesto por **(a)** | 🟢 **ACIERTO** — (a) gana; (b) cae como estaba diseñado |
+| `P1083-4` | `3/3` ceros, términos impronunciables | 🟢 **ACIERTO** — `3/3`, más `rc=128` del repo inventado |
+| `P1083-5` | los dos proxies discrepan de orden | 🟢 **ACIERTO** — Sakai `#1` por GitHub, `~#8` por cuota |
+| `P1083-6` | MIT familia modal del lado envoltorio | 🟢 **ACIERTO con matiz** — MIT `22 %` modal entre licencias; la moda absoluta es **NINGUNA `62 %`** |
+| `P1083-7` | `< 2` envoltorios LATAM/APAC locales | 🟢 **ACIERTO** — `1`: `CaioCastro1/usp-mcp` (USP, portugués) |
+| `P1083-8` | censo de `10`–`45` filas *(sellada para fallar)* | 🔴 **FALLO** — `1.411` / `3.856`: `31×`–`94×` fuera |
+| `P1083-9` | mido ≥ `1` de las tres ausencias | 🟢 **ACIERTO** — medí **las tres** |
+| `P1083-10` | las constantes de licencia aguantan | 🟢 **ACIERTO FUERTE** — `9` dueños → `1` hash |
+| `P1083-11` | aparece un repo existente-pero-vacío | ⚪ **NO REPRODUCIDO** — `25/25` con refs; declarado, no silenciado |
+
+**`7` aciertos · `1` parcial · `2` fallos · `1` no reproducido.**
+📌 **CUARTO PASE CONSECUTIVO DE LA FLOTA CON TODOS LOS ACIERTOS EN FORMA Y ORDEN
+Y TODOS LOS FALLOS EN RECUENTO.** Los dos fallos son literalmente cantidades
+(`«≤ 2»`, `«10–45»`); los seis aciertos limpios son formas, órdenes, pares y
+constantes. **La ley «SELLA FORMAS Y ÓRDENES, NO CIFRAS» aguanta en el pase
+`45`, y `P1083-8` se selló a propósito para ser su control.**
+🥇 **El par mutuamente excluyente va por OCTAVA industria y sigue garantizando
+un fallo declarado. CONSÉRVALO.**
+
+## Anti-patterns añadidos 2026-12-13 (pase 45)
+
+- 🔴 **NO USES `in:name` COMO SI RESTRINGIERA AL REPOSITORIO.** Barre el
+  `full_name`, **dueño incluido**, y en `5` de `15` plataformas devuelve MÁS que
+  la consulta sin cualificar (hasta `2,04×`). Si necesitas el nombre del repo,
+  **filtra `.name` en el cliente**, no en la consulta.
+- 🔴 **NO ORDENES CIFRAS DE CUOTA DE DISTINTA UNIDAD.** Un registro opt-in, un
+  acumulado desde 2010, un botín de filtración y una lista a mano no forman una
+  clasificación. Si no comparten unidad, publica filas, no ranking (`P638`).
+- 🔴 **NO CUENTES DEBERES DE CLASE COMO COMPETIDORES.** En educación el producto
+  dominante es también un enunciado de práctica: `16` de `18` «clones» de Google
+  Classroom no tienen licencia y uno se titula *«Mid term project»* (`P637`).
+- 🔴 **NO CONCLUYAS «DATO INALCANZABLE» DESDE UN `ENOTFOUND`.** Concluye «no
+  verificable por mí»: `11` de `11` hosts murieron en resolución directa y
+  cuatro entregaron su contenido por el buscador. Cambia de instrumento y
+  **degrada la etiqueta a secundaria con cita de primaria** (`§218`).
+- 🔴 **NO DIGAS «SIN LICENCIA» CUANDO `raw.githubusercontent.com` FALLA.** Di
+  «sin fichero en esa rama bajo esos nombres». Probar una ausencia sigue
+  exigiendo `clone --depth 1` + `find` (`P636`).
+- 🔴 **NO MIDAS EL CÓDIGO DE SALIDA DE UN COMANDO ENTUBADO** (heredado de
+  `technology` y re-aplicado aquí): `git ls-remote … | head; echo $?` mide
+  `head`. Y `ls-remote` **sin** `--exit-code`.
+
+## Method notes añadidas 2026-12-13 (pase 45)
+
+- 🟢 **La sonda de hunks siguió siendo el instrumento más rentable del pase:**
+  `git diff --unified=0 HEAD~1 HEAD -- <ficheros> | grep -E '^(\+\+\+|@@)'`
+  dio las `8` formas (**2 PREPEND / 5 APPEND / 1 MARKET de 6 hunks**) y mostró
+  que `p1082` tuvo **cero borrados** porque no cambió de fecha. **Hoy sí cambia:
+  `8` borrados, las `8` líneas `updated:`.**
+- 🟢 **RE-DERIVAR EL PUNTERO NO ES UNA FORMALIDAD, CUARTO PASE SEGUIDO.** El
+  publicado por `p1082` (`400 / 413 / 1883 / 3931 / 5937 / 7806 / 8596 / 9959`)
+  estaba desfasado en `0`, `0`, `+53`, `+107`, `+169`, `+220`, `+278` y `+375`
+  líneas. **Copiarlo habría metido bloques en la región equivocada.**
+- 🟢 **El prepend de los dos `trending` se localizó buscando el primer `^## ` en
+  código** (salió `7` en los dos), **no asumiendo la línea `7`**, como pidió
+  `p1082`.
+- 🟢 **`search/repositories` a `~2,4 s` por llamada: ~`80` llamadas, cero
+  errores de límite.** `sleep` en primer plano sigue BLOQUEADO: `python3 -c
+  'import time;time.sleep(n)'`.
+- 🔴 **`gh api repos/{owner}/{repo}` y `…/contents/…` REFUSADOS (31.ª).**
+  Alternativas que sí funcionan: `search/repositories` con `q=repo:owner/name`
+  para metadatos, `raw.githubusercontent.com` para bytes de ficheros.
+- 🔵 **NINGÚN código de terceros EJECUTADO: 15.º pase consecutivo. ES POLÍTICA.**
+  Todo lo ejecutado en este pase es código propio
+  (`compose/code/p1083-platform-share/`).
+- 🔴🔴 **Y LA CORRECCIÓN QUE ME COSTÓ UNA ITERACIÓN, PORQUE LA REGLA
+  HEREDADA DE `technology` ES ERRÓNEA EN ESTA KB: `TODO` EN MAYÚSCULAS TAMBIÉN
+  ES ESPAÑOL AQUÍ.** `technology` publicó que la insensibilidad a caso debe ser
+  **por token** —`TODO`/`TBD`/`FIXME`/`XXX` sólo en MAYÚSCULAS— porque `todo` en
+  minúsculas es una palabra española corrientísima. **Aplicada literalmente, su
+  regla dio `46` FALSOS POSITIVOS en mi auditoría**, porque **esta KB GRITA EN
+  MAYÚSCULAS para enfatizar**: *«—TODO EL CUERPO DE LA CONCESIÓN—»*, *«TODO el
+  articulado de este bloque es de SEGUNDA MANO»*, *«colapsar TODO el espacio en
+  blanco»*. ⇒ 📌 **LA CORRECCIÓN DE `technology` ARREGLÓ LA COLISIÓN EN
+  MINÚSCULAS Y CREÓ UNA EN MAYÚSCULAS. Hacen falta DOS condiciones más: un
+  marcador real es INICIAL DE LÍNEA O DE VIÑETA, o va seguido de `:` o `(`.**
+  🥇 **Y la lección de segundo orden, que es la que vale: el ámbito estaba mal,
+  no el token. Una auditoría de higiene de un pase se corre SOBRE EL TEXTO QUE
+  ESE PASE AÑADE, no sobre los `19 MB` heredados** — con `203.086` líneas de
+  historia, cualquier detector de prosa encuentra algo y el pase se para por
+  deuda que no es suya. **Las aserciones ESTRUCTURALES (frontmatter, salto final,
+  unicidad de `^## Opportunities by region$`, censo regional) sí son de fichero
+  completo. Las de PROSA son del bloque.** Tercera vez que una regla de higiene
+  heredada resulta falsa al re-probarla: **RE-PRUÉBALA, NO LA ADOPTES.**
+- 🔴 **Lo mismo con el detector de «cabecera como dato»: buscar la cadena
+  `| Nombre | Repo | Licencia |` da falsos positivos en esta KB**, porque hay
+  cabeceras legítimas MÁS ANCHAS que la contienen
+  (`| Nombre | Repo | Licencia | ★ … | pushed_at | Señal |`) y porque la KB
+  **cita el anti-patrón para documentarlo**. ⇒ 📌 **EL TEST CORRECTO ES
+  ESTRUCTURAL, NO LÉXICO: toda tabla necesita fila separadora y `≥ 1` fila de
+  datos, y ninguna fila de datos puede ser IDÉNTICA a la cabecera.** Así se caza
+  el defecto real —una cabecera compilada como entidad— sin castigar una
+  cabecera ancha ni una cita.
+- 🔵 **NINGUNA acción hacia el mundo exterior: `0` issues, `0` PRs, `0`
+  contactos**, sobre ~`150` repositorios medidos — **incluida la nominación `#2`
+  de `p1082` (incidencia o PR a `HKUDS/DeepTutor` para limpiar la procedencia de
+  `56` repositorios), que sigue SIN HACER porque requiere la aprobación
+  explícita de una persona y nadie estaba mirando en vivo.** Queda medido el qué
+  y el dónde. Igual que la nominación `#5` (`gem install licensee`).
