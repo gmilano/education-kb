@@ -1,8 +1,62 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-13
+updated: 2026-12-15
 ---
+
+## `2026-12-15` (p1084) — **🥇🥇🥇 LA ASIMETRÍA `5,0 : 1` DE `p1083` NO SE REPRODUCE CON OTRO INSTRUMENTO: SE INVIERTE A `1 : 6,65`. Y LA INVERSIÓN ES MÁS FUERTE QUE LOS CRUDOS, PORQUE `blackboard plugin` ACIERTA `1` DE `10` E `ilias plugin` ACIERTA `8` DE `8`.** La nominación `#4` pedía exactamente esto. Resultado: la capa de AGENTES sigue al tamaño de mercado, pero **la capa de INTEGRACIÓN sigue a la EXTENSIBILIDAD** — y ésa es la que lleva veinte años construida.
+
+### `#270` — Las dos razones, mismas `9` plataformas, mismo día
+
+| instrumento | `2` propietarias | `7` abiertas | razón |
+|---|---|---|---|
+| `<plataforma> mcp` | **`173`** | `25` | `6,92 : 1` **propietarias** |
+| `<plataforma> plugin` | `63` | **`419`** | `6,65 : 1` **abiertas** |
+
+Crudos del lado *plugins*: ILIAS **`213`** · Open edX `147` · Sakai `20` ·
+Claroline `19` · Chamilo `15` · RosarioSIS `4` · OpenOLAT `1` ·
+Blackboard `55` · Brightspace `8`. Y fuera del denominador: **Moodle `4.761`.**
+📌 **Moodle e ILIAS tienen directorio y API de *plugins*; Blackboard y
+Brightspace tienen equipo comercial. `§221` no medía dónde hace falta la capa:
+medía dónde hay presupuesto de *developer relations*, y eso es una propiedad de
+MCP en 2026.** `§221` no se borra, se le pone ÁMBITO.
+
+### `#271`–`#278` — El recuento NO distingue ecosistema de homónimo; la PRECISIÓN sí
+
+`canvas in:name` **`121.184`** · `moodle in:name` **`31.163`** · `edx` `11.612` ·
+`sakai` `3.346` · `ilias` `2.823` · `studium` `1.535` · `lectern` `425` ·
+`chamilo` `285` · `courseforge` `170` · `moocp` `116` · `claroline` `104` ·
+`openolat` `37` · `rosariosis` `33`.
+
+🥇🥇 **Los dos números grandes significan lo CONTRARIO.** Página 1 de
+`moodle in:name`: **`12` de `12` son Moodle real** (`moodle/moodle` `7.718★`,
+`moodlehq/moodleapp`, `moodlehq/moodle-docker`, `microsoft/o365-moodle`,
+`Azure/Moodle`, `C0D3D3V/Moodle-DL`, `trampgeek/moodle-qtype_coderunner`,
+`Faixiang/Moodle-MCP`). Página 1 de `canvas in:name`: **`1` de `12`** —
+`instructure/canvas-lms` (`6.949★`) aparece **en el puesto `9`**, por detrás de
+`html2canvas` (`31.917★`), `motion-canvas`, `react-canvas` y `canvas-confetti`.
+⇒ 📌 **`31.163` es un ECOSISTEMA; `121.184` es un HOMÓNIMO. Mismo orden de
+magnitud aparente, lectura opuesta. La ley de `§217` se refina: lo que califica
+un token no es su RECUENTO, es la PRECISIÓN DE SU CABEZA.**
+
+### `#278` — El token que devolvió la capa de OTRA plataforma en OTRO continente
+
+🥇 **`studium in:name` = `1.535`, y `0` de `12` filas de la página 1 tienen que
+ver con Chamilo** —es «estudio» en alemán y en latín—. La única educativa es
+**`StudiUM/moodle-report_lpmonitoring`, un *plugin* de MOODLE de la Universidad
+de Montreal**, que es lo que cerró `G1083-6` (Canadá). **Buscar el token de una
+plataforma devolvió la capa de otra, en otro continente, y resolvió una laguna
+regional que la sonda regional no había resuelto.**
+
+### `#279` — El corte de versión que decide un proyecto, y que sólo se ve mirando las RAMAS
+
+`chamilo/chamilo-lms`: **`master` es la línea `2.x`/`3.x`** (`14.070` ficheros,
+`public/`, `assets/vue/`, `src/CoreBundle/ApiResource/`, API Platform), etiquetas
+hasta **`v3.0.2`**, y el `Rest.php` clásico **sólo existe en la rama `1.11.x`**
+(`main/inc/lib/webservices/Rest.php`, **`184.343 B` / `5.472` líneas /
+`sha256₁₂ 3670b312ac49`**). 🔴 **Los `95.000+` portales declarados son
+abrumadoramente `1.11`: clonar `master` para medir la API es el error que cuesta
+el proyecto.** ⇒ 🔧 **Antes de medir una API, enumera RAMAS y ETIQUETAS.**
 
 ## `2026-12-13` (p1083) — **🥇🥇🥇 LEY DE INSTRUMENTO: `in:name` NO RESTRINGE AL NOMBRE DEL REPOSITORIO, BARRE EL `full_name` — DUEÑO INCLUIDO. UN FILTRO QUE DEBERÍA RESTRINGIR **AMPLÍA** EN `5` DE `15` PLATAFORMAS, HASTA `2,04×`.** `sakai` da `2.020`; `sakai in:name` da **`3.336`**. Es imposible para un subconjunto, y la causa es que el cualificador casa contra `dueño/repo`. En la página 1 de `sakai in:name`, **`7` de `12` filas casan por el DUEÑO** y **sólo `1` de `12` es la plataforma Sakai LMS**: precisión **`8,3 %`**.
 

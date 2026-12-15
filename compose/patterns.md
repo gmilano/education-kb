@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 # Compose patterns — education
@@ -8246,3 +8246,121 @@ un fallo declarado. CONSÉRVALO.**
   `56` repositorios), que sigue SIN HACER porque requiere la aprobación
   explícita de una persona y nadie estaba mirando en vivo.** Queda medido el qué
   y el dónde. Igual que la nominación `#5` (`gem install licensee`).
+
+## Recetas `P639`–`P643` — añadido `p1084`
+
+### `P639` — Servidor MCP de RETENCIÓN para Chamilo: lo que hay que medir ANTES de escribir código
+
+**Es la nominación `#1` de `p1083`, hecha como la pidió: midiendo primero.**
+
+**Piezas reales, con su procedencia:**
+- **Anfitrión:** `github.com/chamilo/chamilo-lms`, **rama `1.11.x`** (GPL-3.0).
+- **Superficie de datos:** `main/inc/lib/webservices/Rest.php`
+  (**`184.343 B` / `5.472` líneas / `sha256₁₂ 3670b312ac49`**), `5` acciones:
+  `get_user_last_connexion` · `get_user_total_connexion_time` ·
+  `get_user_progress_and_time_in_session` · `get_session_user_first_connexion` ·
+  `course_lp_progress`.
+- **Modelo de datos de referencia (NO copiar el código, leer el MODELO):**
+  `github.com/StudiUM/moodle-report_lpmonitoring` (GPL-3.0, Université de
+  Montréal, `MATURITY_STABLE`).
+- **Esqueleto de servidor del que partir:** `github.com/Faixiang/Moodle-MCP`
+  (**MIT por bytes**, sin dependencias, sólo lectura) — misma forma
+  (`web service` + `token`), otra plataforma.
+
+**El cableado, en el orden en que hay que hacerlo:**
+1. 🔴 **Pregunta la VERSIÓN antes que nada.** `1.11.x` tiene `Rest.php`; `2.x`/
+   `3.x` son API Platform y **la ruta no existe**. Esta pregunta decide el
+   producto entero, no un detalle de implementación.
+2. 🔴 **Resuelve el PERMISO antes del código.** `webservice_enable_adminonly_api`
+   (líneas `4429` y `4478`) guarda `getAllUsersApiKeys()` y `getUserApiKey()`:
+   **leer la retención de otro usuario pasa por su clave, y ese interruptor es
+   configuración de servidor del CLIENTE**, no del integrador. Sin eso, el
+   alcance real es «el alumno consulta lo suyo», que es otro producto.
+3. 🟢 Envuelve las `5` acciones como herramientas MCP **de sólo lectura**, una
+   por acción, con el `api_key` + `username` del flujo `authenticate`.
+4. 🟢 Deriva el indicador de riesgo del MODELO de `lpmonitoring`: progreso por
+   itinerario **×** tiempo conectado **×** días desde la última conexión.
+5. 🔴 **Pon al humano en la decisión.** Marcar a un alumno como «en riesgo» es
+   una decisión sobre una persona: ver `§232` y los vértices de decisión
+   automatizada de esta KB. **El agente PROPONE; el tutor decide.**
+
+⚠️ **Lo que NO está hecho y hay que decir:** las `9` acciones están **leídas en
+el código, no llamadas** (`G1084-9`) — no hay portal de pruebas propio y no se
+toca uno ajeno. **La receta es un plano verificado, no un artefacto probado.**
+
+### `P640` — Elegir servidor MCP de Moodle o Canvas con los CUATRO filtros, en ese orden
+
+**El error caro es filtrar por estrellas.** Orden correcto, medido en `§224`:
+
+1. **¿Está atado a una instancia?** → el filtro más barato y el único
+   irreparable. `usp-mcp`, `itu-mcp`, `spbstu-mcp`, `tuwel-mcp`,
+   `uab-campus-mcp`… son clientes de UN campus. **`22` de `120` en Moodle.**
+2. **¿Tiene licencia EN LA RAÍZ?** → `git clone --filter=blob:none
+   --no-checkout` + `ls-tree -r` + filtrar `^(vendor|node_modules|third_party)/`.
+   **No vale el campo de la API y no vale cualquier fichero del árbol** (`§226`).
+3. **¿Vivo y no archivado?** → `pushed_at` dentro de `365 d`.
+4. **¿Sólo lectura o escribe?** → `bruchris/canvas-lms-mcp` **pone notas y
+   comentarios**: eso cae del lado de la decisión sobre el alumno.
+
+**Resultado de aplicarlo:** `120 → 57` en Moodle (`2,11 ×`) y `120 → 58` en
+Canvas (`2,07 ×`). **Punto de partida recomendado:**
+`Faixiang/Moodle-MCP` (MIT, `211★`) para Moodle, `boyuchengz/canvas-mcp`
+(MIT, `120★`, **sólo lectura por diseño**) para Canvas.
+🔴 **NO IMPORTAR:** `DMontgomery40/mcp-canvas-lms` (`104★`, `54` herramientas) y
+`loyaniu/moodle-mcp` — **ausencia de licencia PROBADA por árbol completo**.
+
+### `P641` — Auditoría de licencia que no se deja engañar por `vendor/`
+
+**El fallo que esta receta evita es real y está medido:** `fluxapps/LiveVoting`
+tiene `17` ficheros de licencia y **`0` suyos**.
+
+1. `git clone --filter=blob:none --no-checkout <repo>` — **bytes sin ejecutar
+   nada**, y sin `--depth` si luego hay que razonar sobre historia.
+2. `git ls-tree --name-only HEAD` → **sólo la RAÍZ** para la concesión del
+   proyecto.
+3. `git ls-tree -r --name-only HEAD` → el árbol completo **para la lista de
+   materiales**, clasificando por prefijo: `vendor/`, `node_modules/`,
+   `third_party/` **son de otros**.
+4. Nombres a probar en la raíz: `LICENSE`, `LICENCE`, `COPYING`, `COPYING.txt`,
+   `UNLICENSE`, `NOTICE` — **`onbirdev/moodle-webservice_mcp` usa `COPYING.txt`**
+   y `technology` encontró un `LICENSE_BUILD_RUN_SCRIPTS`.
+5. **Canonicaliza sólo si es MIT:** quita `^Copyright` y colapsa blancos ⇒ debe
+   dar `7c9b48b52dec`. **Con Apache-2.0 NO lo hagas:** tres copias legítimas dan
+   `9.986`, `10.982` y `11.358 B` por culpa del apéndice.
+6. **Caso con BOM de verdad:** `zs-andy/lms-cli` trae `vendor/blackboard/LICENSE`,
+   `vendor/canvas/LICENSE` y `vendor/moodle/LICENSE` **además** de su MIT de
+   raíz: su concesión es MIT y su lista de materiales tiene `4` entradas.
+
+### `P642` — Medir una asimetría de ecosistema sin que la mida el hype
+
+**Lo que `§227` hizo mal y bien, como procedimiento reutilizable:**
+
+1. Mide la razón con **DOS instrumentos** de madurez distinta (`mcp` y
+   `plugin`). Si el signo no coincide, **la razón era del instrumento**.
+2. **Mide la PRECISIÓN de la página 1 de cada lado antes de dividir.**
+   `blackboard plugin` acierta `1/10` (el resto son *blackboards* de agentes y
+   de Unreal Engine); `ilias plugin` acierta `8/8`. **Sin esto, el numerador y
+   el denominador no están en la misma unidad.**
+3. **Usa el recuento sólo con la precisión al lado:** `moodle in:name` `31.163`
+   con `12/12` es un ECOSISTEMA; `canvas in:name` `121.184` con `1/12` es un
+   HOMÓNIMO. **El número no distingue; la precisión sí.**
+4. Declara el corte: `§221` midió `5,0 : 1` **excluyendo a Moodle y Canvas** del
+   denominador. **Una razón sin su corte declarado no es una razón.**
+
+### `P643` — Capa de agentes sobre una plataforma ABIERTA, con la licencia en la mesa
+
+Para un encargo sobre ILIAS, Moodle o Chamilo **no se parte de cero**: hay
+`213`, `4.761` y `15` *plugins*. Lo que falta es la capa de agentes **encima**.
+
+| capa | pieza | licencia (bytes) | consecuencia |
+|---|---|---|---|
+| transporte/API | `github.com/hrz-unimr/Ilias.RESTPlugin` | GPL (`35.122 B`) | 🟢 *plugin* del anfitrión: copyleft heredado |
+| conversacional | `github.com/surlabs/AIChatForILIAS` | **AGPL-3.0** (`34.523 B`) | 🔴 **cláusula de red: un SaaS obliga a publicar fuente** |
+| retención | `github.com/StudiUM/moodle-report_lpmonitoring` | GPL-3.0 | 🟢 modelo de datos reutilizable |
+| agente | `github.com/Faixiang/Moodle-MCP` | **MIT** (`1.065 B`) | 🥇 **la única pieza de esta pila que no arrastra copyleft** |
+
+📌 **La pila tiene una regla de oro: el copyleft entra por el ANFITRIÓN y por la
+capa conversacional, y sale por el AGENTE.** El agente MCP habla por API, no
+enlaza código ⇒ **la frontera de licencia es la frontera de proceso.** 🔴 **Si en
+cambio se EMPOTRA `AIChatForILIAS` en el producto, la AGPL cruza esa frontera y
+se lleva el SaaS por delante. Eso se decide en la semana 1.**

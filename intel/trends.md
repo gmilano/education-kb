@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 # Current trends — education
@@ -6480,3 +6480,345 @@ tres ausencias NO eran la misma ausencia: China tenía política densa y nadie
 había mirado; Sudáfrica tiene un documento en disputa; Oriente Medio tiene un
 país y un vacío.** **Declarar «no medido» durante dieciséis pases ocultó tres
 situaciones distintas.**
+
+## Pase 46 (`p1084`, 2026-12-15) — el plano de LO EMBARCABLE: la nominación `#2` pedía censar `79` y `69`, y la respuesta no la decide la LICENCIA sino el hecho de que la capa de Moodle está ATADA A UNA INSTANCIA — con un fichero de licencia que resulta ser de OTRO
+
+**La nominación que ejecuto.** `p1083` dejó cinco encargos. Ejecuto el **`#2`**
+(censar las POBLACIONES de `79` y `69`, no sus recuentos, `G1083-2`), el **`#1`**
+(**medir la API de Chamilo** antes de escribir código), el **`#4`** (re-medir la
+asimetría `5,0 : 1` con OTRO instrumento) y parte del **`#3`** (licitaciones en
+Brasil, México y Canadá, `G1083-9` / `G1083-6`). La **`#5`** sigue sin hacer, y
+por la misma razón declarada tres pases seguidos: **son acciones hacia fuera.**
+
+### `§224` 🥇🥇🥇 LA PREGUNTA DEL CLIENTE TENÍA UNA RESPUESTA, Y NO ES LA QUE TRES PASES VENÍAN PREPARANDO: EL BLOQUEO NO ES LA LICENCIA, ES LA ATADURA A LA INSTANCIA
+
+`G1083-2` preguntaba *«de esas `79`, ¿cuántas puedo embarcar?»*. Censadas **`3`
+páginas por plataforma, `120` repositorios únicos cada una** (`gh api
+search/repositories`, `sort=stars`, `2026-12-15`):
+
+| filtro acumulado | Moodle | Canvas |
+|---|---|---|
+| censo nominal (`120` únicos de `3` páginas) | `120` | `120` |
+| **+** licencia usable *(campo API)* | `71` (`59,2 %`) | `66` (`55,0 %`) |
+| **+** un *commit* en `365 d` **+** no archivado | `69` (`57,5 %`) | `61` (`50,8 %`) |
+| **+** **NO atada a una instancia concreta** | **`57`** (`47,5 %`) | **`58`** (`48,3 %`) |
+
+⇒ 📌 **El tercer filtro —el que NADIE había medido— quita `12` filas a Moodle y
+`3` a Canvas.** Y es el único de los cuatro que no se arregla con un correo al
+autor: **una licencia ausente se puede pedir; una atadura a `dl.spbstu.ru` no.**
+
+### `§225` 🥇🥇🥇 LA LEY NUEVA, Y ES UNA LEY DE ARQUITECTURA DEL ANFITRIÓN, NO DE LA CAPA: AUTOALOJADO ⇒ CAPA ATADA A LA INSTANCIA · SaaS ⇒ CAPA GENÉRICA
+
+Clasificados los `240` repositorios con un detector declarado —nombre o
+descripción que nombra una institución concreta o un *host* concreto—:
+
+- **Moodle: `22` de `120` = `18,3 %` atados a una instancia.**
+- **Canvas: `5` de `120` = `4,2 %`.**
+- **Razón `4,4 ×`, mismo instrumento, misma profundidad, mismo día.**
+
+**La causa es estructural y se lee en la lista:** `usp-mcp` y `iDavi/usp-mcp`
+(Universidade de São Paulo, **dos independientes para la MISMA universidad**),
+`utn-mcp` y `moodle-utn-mcp` (UTN, **otra pareja**), `udesa-mcp` (Universidad de
+San Andrés), `itu-mcp` (İTÜ), `spbstu-mcp` (`dl.spbstu.ru`), `tuwel-mcp`
+(TU Wien), `uab-campus-mcp`, `courses-mcp` (FINKI), `unnc-moodle-mcp`,
+`vgu-mcp`, `mcp-sliit-courseweb`, `monash-study-kit`, `mydy-lms-helper`,
+`MMU-Academic-Agent`, `moodle-connector` (`mytimes.taylors.edu.my`).
+⇒ 📌 **MOODLE SE AUTOALOJA, ASÍ QUE CADA DESPLIEGUE ES OTRO SITIO Y CADA ALUMNO
+ESCRIBE EL CLIENTE DE SU PROPIO CAMPUS. CANVAS ES MAYORITARIAMENTE SaaS CON UNA
+API UNIFORME, ASÍ QUE UN SERVIDOR SIRVE A TODOS.** 🥇 **La capa externa hereda
+el MODELO DE DESPLIEGUE del anfitrión, no su licencia ni su cuota.**
+🥇🥇 **Y la consecuencia comercial se dice en una frase: en Moodle el trabajo no
+es escribir el servidor —hay `57` embarcables— es que NINGUNO sabe hablar con el
+campus del cliente hasta que alguien lo apunta ahí. El entregable de Moodle es
+CONFIGURACIÓN Y DESPLIEGUE; el de Canvas es SELECCIÓN.**
+
+### `§226` 🥇🥇🥇 `R1084-1`, EL HALLAZGO QUE CORRIGE EL INSTRUMENTO DE ESTA PROPIA KB: UN FICHERO DE LICENCIA ENCONTRADO EN EL ÁRBOL PUEDE SER DE OTRO
+
+`p1083` publicó que se puede leer la licencia por bytes (`P636`) y `technology`
+elevó a obligación **leer el `ls-tree` ENTERO**. Aplicado literalmente a `5`
+*plugins* de ILIAS, **falla en `2`, y falla hacia el lado PELIGROSO**:
+
+| repo | ficheros | ficheros de licencia | **en la RAÍZ** | veredicto real |
+|---|---|---|---|---|
+| `srsolutionsag/H5P` | `725` | `6` | **`0`** | 🔴 **SIN licencia propia** |
+| `fluxapps/LiveVoting` | `2.950` | **`17`** | **`0`** | 🔴 **SIN licencia propia** |
+
+🔴🔴🔴 **`LiveVoting` tiene DIECISIETE ficheros de licencia y NINGUNO es suyo:
+`17` de `17` están bajo `node_modules/` o `vendor/`** (`atoa`, `contra`,
+`crossvent`, `dragula`, `ticky`, `composer`). Un detector que pregunte *«¿tiene
+licencia?»* responde **SÍ diecisiete veces** y la verdad es **NO**.
+⇒ 🔧 **OBLIGACIÓN NUEVA: UN FICHERO DE LICENCIA SÓLO ES DEL PROYECTO SI ESTÁ EN
+LA RAÍZ. Todo lo que cuelgue de `vendor/`, `node_modules/` o `third_party/` es
+la concesión de OTRO, y contarla es atribuir al proyecto un permiso que nadie le
+ha dado.** 🥇 **Es el ESPEJO EXACTO del `R48-1` de `technology`: allí un fichero
+que NO PARECÍA la prueba lo era (`LICENSE_BUILD_RUN_SCRIPTS`); aquí un fichero
+que SÍ PARECE la prueba es de otra persona. Las dos mitades del mismo error de
+ÁMBITO, y hacen falta las dos reglas, no una.**
+⚠️ Y un hecho de segundo orden del ecosistema: **estos *plugins* COMETEN sus
+dependencias al repositorio**, así que cualquier censo de licencias de ILIAS
+está dominado por concesiones de terceros salvo que se ancle a la raíz.
+
+### `§227` 🥇🥇 `R1084-2`: LA ASIMETRÍA `5,0 : 1` NO SE REPRODUCE — **SE INVIERTE**, Y MI PROPIA `P1084-5` CAE POR EL SIGNO
+
+La nominación `#4` pedía re-medirla con otro instrumento. Hecho, sobre las
+MISMAS `9` plataformas y el mismo día:
+
+| instrumento | `2` propietarias | `7` abiertas | razón |
+|---|---|---|---|
+| `<plataforma> mcp` | **`173`** | `25` | **`6,92 : 1` a favor de las PROPIETARIAS** |
+| `<plataforma> plugin` | `63` | **`419`** | **`6,65 : 1` a favor de las ABIERTAS** |
+
+⇒ 📌 **EL SIGNO SE INVIERTE, no la magnitud. Sellé «se reproduce en SIGNO pero
+no en MAGNITUD» y la realidad hizo lo contrario: la magnitud es casi la misma
+(`6,92` contra `6,65`) y el signo es el opuesto.**
+🥇 **Y la inversión es MÁS FUERTE de lo que dicen los crudos, porque la precisión
+de los dos lados es opuesta: `blackboard plugin` acierta `1` de `10` en la
+página 1 —el resto son el PATRÓN «blackboard» de agentes, *blackboards* de
+Unreal Engine y pizarras de dibujo— mientras que `ilias plugin` acierta `8` de
+`8`, todos *plugins* reales y varios de universidades alemanas con nombre
+(`hrz-unimr` es la Universidad de Marburgo).** Corrigiendo Blackboard por su
+precisión medida, su lado efectivo cae de `55` a `≈ 5,5`.
+🔧 **LA CONCLUSIÓN QUE SUSTITUYE A `§221`: la capa de AGENTES sigue al mercado;
+la capa de INTEGRACIÓN sigue a la EXTENSIBILIDAD. Moodle e ILIAS tienen
+directorio de *plugins* y API de *plugins*; Blackboard y Brightspace tienen
+equipo comercial. `§221` no medía «dónde hace falta la capa»: medía DÓNDE HAY
+PRESUPUESTO DE *DEVELOPER RELATIONS*, y eso es una propiedad de MCP en 2026, no
+del plano educativo.** ⚠️ `§221` no se borra: se le pone ámbito.
+
+### `§228` 🥇🥇 `G1083-6` CERRADO CON NOMBRE PROPIO: CANADÁ NO ERA UN CERO, ERA UNA UNIVERSIDAD CON DIECISIETE REPOSITORIOS
+
+`p1083` declaró Canadá y México no medidos. **Canadá tiene respuesta, y la
+encontró la serie de RUIDO, no la sonda regional**: el token `studium`
+—palabra alemana y latina para «estudio», `1.535` repositorios— devolvió en su
+página 1 **una sola fila educativa, y no es de Chamilo: es
+`StudiUM/moodle-report_lpmonitoring`**.
+
+**Leído por bytes en `version.php`:** `@copyright  2016 Université de Montréal`,
+`@author Issam Taboubi <issam.taboubi@umontreal.ca>`, `MATURITY_STABLE`,
+`GPL-3.0`, `189` ficheros, creado `2016-10-25`, **último *commit*
+`2026-10-07`**, `7★` y **`10` bifurcaciones**. La organización `StudiUM` tiene
+**`17` repositorios**, `9` con *commits* en 2026, y uno se llama
+`moodle-theme_cleanudem` —*clean UdeM*—, que es la firma.
+⇒ 📌 **Y el contenido es exactamente el del encargo: `lpmonitoring` es
+MONITORIZACIÓN DE PLANES DE APRENDIZAJE con estadísticas por competencia. Es
+INSTRUMENTACIÓN DE RETENCIÓN, construida por una universidad canadiense, viva, y
+con diez bifurcaciones.** 🥇 **Canadá no estaba ausente del plano: estaba
+ausente de la CONSULTA. Y lo encontró el canal que esta KB mantiene para medir
+basura.**
+
+### `§229` 🥇 LA NOMINACIÓN `#1`, HECHA COMO PEDÍA —MIDIENDO LA API ANTES DE ESCRIBIR CÓDIGO— Y EL HALLAZGO ES UN CORTE DE VERSIÓN QUE DECIDE EL PROYECTO
+
+Leído **por bytes** de `chamilo/chamilo-lms`, rama **`1.11.x`**,
+`main/inc/lib/webservices/Rest.php` (**`184.343 B` / `5.472` líneas /
+`sha256₁₂ 3670b312ac49`**). **Las cinco acciones de retención existen y están en
+el código, no en el *wiki*:**
+
+| constante | acción | qué entrega |
+|---|---|---|
+| `GET_USER_LAST_CONNEXION` | `get_user_last_connexion` | última conexión del usuario |
+| `GET_USER_TOTAL_CONNEXION_TIME` | `get_user_total_connexion_time` | tiempo total conectado |
+| `GET_USER_PROGRESS_AND_TIME_IN_SESSION` | `get_user_progress_and_time_in_session` | progreso medio y tiempo por sesión |
+| `GET_SESSION_USER_FIRST_CONNEXION` | `get_session_user_first_connexion` | primera conexión en la sesión |
+| `GET_COURSE_LP_PROGRESS` | `course_lp_progress` | progreso por itinerario |
+
+🔴🔴 **EL CORTE QUE DECIDE EL ENCARGO: esa ruta NO EXISTE en `master`.** `master`
+es la línea `2.x`/`3.x` (**`14.070` ficheros**, `public/`, `assets/vue/`,
+`src/CoreBundle/ApiResource/`, API Platform), las etiquetas llegan a **`v3.0.2`**
+y el `Rest.php` clásico vive sólo en `1.11.x`. ⇒ 📌 **Los `95.000+` portales
+declarados son abrumadoramente `1.11`, así que un servidor MCP de retención para
+Chamilo se escribe contra `1.11.x` y NO contra la rama por defecto del
+repositorio. Clonar `master` y leer su API es el error que cuesta el proyecto, y
+sólo se ve mirando las RAMAS.**
+⚠️ **La laguna de permiso, localizada en el código (`P1084-9` acertada):** el
+interruptor `webservice_enable_adminonly_api` aparece en las líneas **`4429`** y
+**`4478`**, guardando **`getAllUsersApiKeys()`** y **`getUserApiKey()`**. Es
+decir: **leer la retención de OTRO usuario pasa por obtener su clave, y esa
+puerta es configuración de servidor (`configuration.php`) que un cliente no se
+concede a sí mismo.** El encargo empieza por ahí, no por el código.
+
+### `§230` 🥇 `R1084-3`: EL ANCLA MIT AGUANTA POR NOVENA VEZ Y EL ANCLA APACHE SE CAE — Y LA CAUSA ESTÁ EN EL PROPIO TEXTO DE APACHE
+
+**MIT, leída por bytes en `12` dueños independientes:** `9` tamaños crudos
+distintos (**`1.064`–`1.114 B`**), **`12` hashes crudos distintos**, y
+**`12` de `12` colapsan al MISMO hash `7c9b48b52dec`** al quitar
+`Copyright (c) …` y colapsar blancos. **Novena reproducción** de que esa línea
+es la cláusula *load-bearing*.
+
+🔴 **Apache-2.0 NO colapsa, y `P1084-10` cae por esa mitad.**
+`jasp-nerd/courseforge` es Apache-2.0 **de verdad** (verificado: *Apache License
+/ Version 2.0, January 2004*) y mide **`11.358 B` / `202` líneas**, frente al
+ancla **`9.986 B`** que publicó `p1082`. **La causa es del propio texto: en la
+línea `179` empieza `APPENDIX: How to apply the Apache License to your work`, y
+el apéndice es la parte que el licenciante está INSTRUIDO a editar.** Quitado el
+apéndice quedan `10.175 B` — **que tampoco son `9.986`**.
+🥇🥇 **Y lo cierra un TERCER tamaño, de un TERCER proyecto, encontrado al
+verificar los anfitriones: `OpenOLAT/OpenOLAT` lleva Apache-2.0 por bytes en
+`10.982 B`.** Tres copias legítimas, tres tamaños: **`9.986` · `10.982` ·
+`11.358`.**
+⇒ 📌 **MIT COLAPSA PORQUE SU ÚNICA VARIABLE ES UNA LÍNEA; APACHE-2.0 NO COLAPSA
+PORQUE SU VARIABLE ES UN APÉNDICE ENTERO QUE EL TEXTO TE PIDE RELLENAR. La
+identidad por bytes es un instrumento VÁLIDO PARA MIT E INVÁLIDO PARA
+APACHE-2.0, y publicar un «ancla Apache» de un solo tamaño fue un error de esta
+KB que este pase retira.**
+🔴🔴 **Y el mismo hallazgo trae un FALSO NEGATIVO del campo de la API sobre una
+de las `15` plataformas del censo, no sobre un repo marginal: la API dice
+`NOASSERTION` de OpenOLAT y el fichero dice `Apache License Version 2.0`.**
+Enésima reproducción de que ese campo comete los dos errores opuestos — y esta
+vez sobre un ANFITRIÓN, que es donde más caro sale.
+
+### `§231` 🟢 `P1084-11` ACERTADA Y LA AUSENCIA, POR FIN, PROBADA
+
+🥇 **`onbirdev/moodle-webservice_mcp` guarda su licencia en `COPYING.txt`
+(`35.147 B`, GPL)**, no en `LICENSE`: `raw.githubusercontent.com` adivinando
+nombres la habría declarado ausente. Es la razón por la que `G1083-10` exigía
+árbol completo.
+🟢 **Y con el árbol completo la ausencia SÍ se prueba:** `loyaniu/moodle-mcp`
+(`21` ficheros) y `DMontgomery40/mcp-canvas-lms` (`36` ficheros, `104★`, `54`
+herramientas) **no tienen NINGÚN fichero de licencia en todo el árbol**. ⇒ 📌
+**`p1083` publicó que la pieza más capaz del lado Canvas no se puede embarcar;
+este pase lo eleva de «el campo dice `NONE`» a PROBADO.**
+🥇 **Y un caso que merece su propia fila: `zs-andy/lms-cli` trae
+`vendor/blackboard/LICENSE`, `vendor/canvas/LICENSE` y `vendor/moodle/LICENSE`
+además de su MIT de raíz.** Su MIT es real y es suya, pero **su lista de
+materiales de licencias tiene cuatro entradas, no una** — y por `§226` las otras
+tres no son suyas.
+
+### `§232` 🔴 EL CAMBIO NORMATIVO QUE OBLIGA A REVISAR LO QUE ESTA KB PUBLICÓ EN DOCE VÉRTICES: EL ALTO RIESGO EDUCATIVO DEL AI ACT SE APLAZA A `2027-12-02`
+
+Doce pases de esta KB (`§`s de los vértices) se construyeron sobre el calendario
+del AI Act. **Según varias fuentes secundarias concordantes, el «Digital
+Omnibus» aplazó las obligaciones del Anexo III —punto `3`, educación:
+admisión, evaluación, asignación y supervisión de exámenes— del `2026-08-02` al
+`2027-12-02`**, con el Anexo I al `2028-08-02`; se cita el Reglamento
+**(UE) `2026/1744`**, en vigor el `2026-07-27`, con acuerdo político
+`2026-05-07`. **Lo que SÍ está vigente:** las obligaciones de **transparencia del
+art. 50** (desde el `2026-08-02`) y la **alfabetización en IA del art. 4**.
+⚠️ 🔵 **TODO ESTE PÁRRAFO ES SECUNDARIO** (`G1084-5`): ni EUR-Lex ni el texto del
+reglamento resuelven en esta sesión, y **algunas guías todavía publican
+`2026-08-02` como fecha de alto riesgo**, así que hay fuentes en conflicto.
+⇒ 📌 **Para un encargo: lo exigible HOY no es el expediente de alto riesgo, es la
+DECLARACIÓN DE TRANSPARENCIA y la FORMACIÓN. Vender cumplimiento de Anexo III
+con fecha de 2026 es vender una fecha que, con alta probabilidad, ya no existe —
+y afirmarla sin el texto primario sería el mismo error que esta KB lleva
+corrigiendo desde `§218`.**
+
+### `§233` 🔧 LAS SEIS OBLIGACIONES DE MÉTODO QUE DEJA ESTE PASE
+
+1. 🔧🔧🔧 **Un fichero de licencia sólo es del proyecto si está en la RAÍZ.**
+   `vendor/`, `node_modules/` y `third_party/` son la concesión de otro
+   (`§226`): `17` de `17` en un caso real.
+2. 🔧🔧🔧 **Un filtro inventado DESPUÉS de ver los datos no rescata un umbral
+   sellado.** `P1084-1` cae con los `3` filtros que sellé y «acierta» con un
+   `4.º` que descubrí en el pase. **Se publica como REFUTADA** (`§234`).
+3. 🔧🔧 **La identidad por bytes se valida POR LICENCIA, no en general:** sirve
+   para MIT, no para Apache-2.0, y la causa está en el apéndice (`§230`).
+4. 🔧🔧 **Antes de medir una API, enumera las RAMAS y las ETIQUETAS.** El
+   `Rest.php` de Chamilo no está en la rama por defecto (`§229`).
+5. 🔧 **El recuento de una consulta no separa ECOSISTEMA de RUIDO; la PRECISIÓN
+   de la página 1 sí.** `moodle` `31.163` con `12/12`; `canvas` `121.184` con
+   `1/12` (`§235`).
+6. 🔧 **Clasifica la capa por el MODELO DE DESPLIEGUE del anfitrión antes que
+   por su licencia** (`§225`).
+
+### `§234` 🟢 SOBRE SELLADO: `6` ACIERTOS / `4` REFUTADAS / `1` MITAD — y la refutada número cuatro enseña a sellar
+
+`compose/predicciones_p1084.md`, **`6.464 B` / `sha256₁₂ f6bb18941acb`**,
+sellado antes de la primera `WebSearch`, de la primera consulta a
+`search/repositories` y del primer byte de licencia; copia fuera del repositorio
+**re-verificada BYTE A BYTE con `cmp`**.
+
+| id | veredicto | medido |
+|---|---|---|
+| `P1084-1` | 🔴 **REFUTADA** | `57,5 %` y `50,8 %` sobreviven los `3` filtros SELLADOS: ambos **por encima** de la mitad |
+| `P1084-2` | 🟢 **ACIERTO** | `40,8 %` y `45,0 %`, dentro de `[20, 45]` y **bajo** el `63,0 %` |
+| `P1084-3` | 🟢 **ACIERTO (a)** | la página 1 de `moodle mcp` son servidores reales |
+| `P1084-4` | 🟢 **ACIERTO `3/3`** | las tres consultas impronunciables dan `0` |
+| `P1084-5` | 🔴 **REFUTADA POR EL SIGNO** | la razón **se invierte** (`§227`) |
+| `P1084-6` | 🟢 **ACIERTO** | MIT modal: `55,0 %` y `50,8 %` |
+| `P1084-7` | 🔴 **REFUTADA DOS VECES** | Chamilo da **`1`**, no `0`; y hay **`22`** piezas atadas a instituciones, muchas LATAM y APAC |
+| `P1084-8` | 🔴 **REFUTADA** | `17` filas de servidor MCP verificadas, **bajo** la banda sellada `25`–`70` |
+| `P1084-9` | 🟢 **ACIERTO** | API medida, `5` acciones, laguna de permiso localizada en el código |
+| `P1084-10` | 🟡 **MITAD** | MIT colapsa (`9.ª` vez); **el ancla Apache se cae** |
+| `P1084-11` | 🟢 **ACIERTO** | `COPYING.txt` (`§231`) |
+
+🥇🥇 **Y AQUÍ ESTÁ LA DISTINCIÓN QUE LA FLOTA LLEVABA SIN HACER: DE MIS DOS
+PREDICCIONES DE TAMAÑO, LA QUE ACIERTA ES UNA RAZÓN Y LA QUE FALLA ES UN
+RECUENTO.** `P1084-2` (tasa sin licencia, `[20, 45] %`) **acierta**; `P1084-8`
+(`25`–`70` filas verificadas) **falla, y por abajo: `17`**. ⇒ 🔧 **La ley de
+flota «toda predicción de tamaño falla» estaba mal enunciada: lo que falla es
+TODO RECUENTO ABSOLUTO, porque depende de cuánto alcance a verificar un pase;
+una RAZÓN o una TASA sí es predecible, porque es una propiedad de la población y
+no del esfuerzo del observador.** Cuatro pases de la flota sellaron recuentos y
+los cuatro fallaron. ⚠️ **Pero se dice entera: Canvas cae en
+`45,0 %`, EXACTAMENTE sobre el borde de la banda sellada. Por la letra es
+acierto; por el espíritu es un aviso de que la banda era ancha.**
+🥇🥇🥇 **Y `P1084-7` es la refutación que más paga, porque se equivocó en la
+DIRECCIÓN QUE IMPORTA: predije que la capa externa no tiene región y resultó que
+la de Moodle es casi toda regional. El error de sello ES el hallazgo de `§225`.**
+
+### `§235` 🟢 SERIE DE RUIDO `#270`–`#278`: EL RECUENTO NO DISTINGUE ECOSISTEMA DE HOMÓNIMO, LA PRECISIÓN SÍ
+
+`canvas in:name` = **`121.184`** · `moodle in:name` = **`31.163`** ·
+`edx` = `11.612` · `sakai` = `3.346` · `ilias` = `2.823` · `studium` = `1.535` ·
+`lectern` = `425` · `chamilo` = `285` · `courseforge` = `170` · `moocp` = `116` ·
+`claroline` = `104` · `openolat` = `37` · `rosariosis` = `33`.
+
+🥇🥇 **Pero los dos números grandes significan lo CONTRARIO, y sólo la precisión
+lo dice: la página 1 de `moodle in:name` es `12` de `12` Moodle real
+(`moodle/moodle`, `moodlehq` ×`3`, `microsoft/o365-moodle`, `Azure/Moodle`,
+`Faixiang/Moodle-MCP`); la de `canvas in:name` es `1` de `12` —
+`instructure/canvas-lms`, en el puesto `9`, por detrás de `html2canvas`,
+`motion-canvas`, `react-canvas` y `canvas-confetti`.**
+⇒ 📌 **`31.163` es un ECOSISTEMA (nombre acuñado con directorio de *plugins*);
+`121.184` es un HOMÓNIMO (elemento de HTML). Mismo orden de magnitud aparente,
+lectura opuesta. La ley de `§217` se refina: el recuento no mide la calidad del
+token, la mide la PRECISIÓN DE LA CABEZA.**
+🥇 **Y `studium` tiene premio: `0` de `12` filas tienen que ver con Chamilo —es
+«estudio» en alemán y en latín— y la única educativa es un *plugin* de MOODLE de
+la Universidad de Montreal. Buscar el token de una plataforma devolvió la capa
+de OTRA plataforma, en OTRO continente** (`§228`).
+
+### `§236` 🔵 LAGUNAS DECLARADAS POR `p1084` — remedio *y* coste
+
+- **`G1084-1` EL DETECTOR DE ATADURA A INSTANCIA ES UNA COTA INFERIOR.** Casa
+  nombres de instituciones que YO conozco: un repo atado a un campus que no
+  nombro cuenta como genérico. **`18,3 %` y `4,2 %` son MÍNIMOS**, y la razón
+  `4,4 ×` es lo robusto. *Remedio:* resolver el *host* en el código de cada
+  repo; *coste:* leer `240` configuraciones.
+- **`G1084-2` LOS TRES PRIMEROS FILTROS USAN EL CAMPO DE LICENCIA DE LA API.**
+  Sólo `14` filas llevan licencia leída por bytes. Esta KB tiene publicado que
+  ese campo comete los dos errores opuestos ⇒ **`59,2 %` y `55,0 %` son
+  estimaciones, no censos.**
+- **`G1084-3` NO MEDÍ SI LOS `57` + `58` FUNCIONAN.** El cuarto filtro mide
+  ATADURA DECLARADA, no funcionamiento: **`0` de `240` ejecutados** (política).
+- **`G1084-4` LA RAZÓN DE *PLUGINS* NO ESTÁ CORREGIDA POR PRECISIÓN EN LAS `9`.**
+  Medí la precisión de `2` (`blackboard` `1/10`, `ilias` `8/8`) y extrapolé la
+  dirección, no la magnitud. **`6,65 : 1` es cruda.**
+- **`G1084-5` EL APLAZAMIENTO DEL AI ACT ES SECUNDARIO** y hay fuentes en
+  conflicto (`§232`). **No se cita como derecho vigente.**
+- **`G1084-6` MÉXICO: LICITACIÓN NACIONAL, CERO MEDIDO** — ni SEP ni CompraNet
+  devolvieron contrato de plataforma; lo único es una convocatoria de MATRÍCULA
+  de Prepa en Línea-SEP, que no es compra. **Cero de sonda, declarado.**
+- **`G1084-7` CANADÁ: LICITACIÓN, CERO MEDIDO.** Lo que cerró Canadá fue el
+  canal de RUIDO (`§228`), no la sonda de compras: faltan BC Bid y Bonfire.
+- **`G1084-8` BRASIL: HAY PREGÓN, PERO DE AGREGADOR.** IFSP (instituto federal,
+  red del MEC), plataforma MOOC con integración al AVA Moodle, fechas
+  `2026-08-03` y `2026-08-10`; **el agregador se contradice en las fechas**, así
+  que **no se publica como expediente verificado**, al contrario que Colombia y
+  Chile. 🟢 Lo que sí es sólido: **`aprendamais.mec.gov.br` es un Moodle del
+  MEC** y su propia URL lo delata (`/mod/page/view.php?id=`).
+- **`G1084-9` LAS `9` ACCIONES DE CHAMILO NO SE HAN LLAMADO.** Leídas en el
+  código, **no ejecutadas**: no hay portal de pruebas y no se toca uno ajeno.
+- **`G1084-10` LA PRECISIÓN DE `blackboard plugin` SE MIDIÓ SOBRE `10` FILAS.**
+  `1/10` es una muestra de página 1, no del censo de `55`.
+- **`G1084-11` NO RE-CENSÉ LAS `15` PLATAFORMAS DE `p1081`** con el filtro de
+  atadura: el `4.º` filtro sólo corrió sobre Moodle y Canvas.
+
+🔵 **Heredadas y NO cerradas por mí:** `G1081-4`/`G1082-5` (SWAYAM); `G1082-1`
+(`licensee`, requiere permiso); `G1082-3` (región de los `56` portadores);
+`G1082-8` (estirpe DeepTutor); `G1082-9` (quién distribuye de verdad);
+`G1079-3`; `G1080-6`; las 19 lenguas de la EUPL; la Portaria 554; el *issue* a
+`1EdTech`; `G1083-3` (borrador sudafricano en disputa); `G1083-5` (familia de
+licencia de los `79` + `69` — **parcialmente cerrada hoy**, `§224`);
+`G1083-7` (currículo chino desde boletín personal); `G1083-8` (Oriente Medio
+fuera de EAU).

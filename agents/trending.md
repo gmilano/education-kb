@@ -1,8 +1,70 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-13
+updated: 2026-12-15
 ---
+
+## `2026-12-15` (p1084) — **🥇🥇🥇 LA PREGUNTA «DE ESAS `79`, ¿CUÁNTAS PUEDO EMBARCAR?» TIENE RESPUESTA, Y EL FILTRO QUE DECIDE NO ES LA LICENCIA: ES QUE `18,3 %` DE LA CAPA DE MOODLE ESTÁ ATADA A UN CAMPUS CONCRETO, CONTRA `4,2 %` EN CANVAS.** Censadas `3` páginas por plataforma (`120` repositorios únicos cada una), los cuatro filtros dejan **`57` de `120`** en Moodle y **`58` de `120`** en Canvas. Pero la caída que nadie había medido es la cuarta: **Moodle se autoaloja, así que cada alumno escribe el cliente de SU campus; Canvas es SaaS, así que un servidor sirve a todos.** La capa externa hereda el MODELO DE DESPLIEGUE del anfitrión.
+
+### 🥇 `G1083-2` cerrada: los cuatro filtros, en orden, con el coste de cada uno
+
+| filtro acumulado | Moodle | Canvas |
+|---|---|---|
+| censo nominal | `120` | `120` |
+| **+** licencia usable *(campo API)* | `71` (`59,2 %`) | `66` (`55,0 %`) |
+| **+** vivo `≤ 365 d` **+** no archivado | `69` (`57,5 %`) | `61` (`50,8 %`) |
+| **+** **no atada a una instancia** | **`57`** (`47,5 %`) | **`58`** (`48,3 %`) |
+
+**`2,11 ×` y `2,07 ×` de caída desde el recuento nominal.** Y la asimetría del
+cuarto filtro es la noticia: **quita `12` filas a Moodle y `3` a Canvas.**
+📌 **Una licencia ausente se le puede PEDIR al autor; una atadura a
+`dl.spbstu.ru` no.** Las `22` filas atadas de Moodle son `usp-mcp` ×`2` (USP),
+`utn-mcp` ×`2` (UTN), `udesa-mcp`, `itu-mcp`, `spbstu-mcp`, `tuwel-mcp`
+(TU Wien), `uab-campus-mcp`, `vgu-mcp`, `monash-study-kit`,
+`mcp-sliit-courseweb`, `mydy-lms-helper`, `MMU-Academic-Agent`,
+`unnc-moodle-mcp`, `courses-mcp` (FINKI) — **dos universidades con DOS servidores
+independientes cada una, lo que dice que ni siquiera dentro de un campus se
+reutiliza.**
+
+### 🔴 El reparto de licencias, que cierra `G1083-5` por la mitad medida
+
+**Moodle (`n = 120`):** MIT `66` (`55,0 %`) · NINGUNA `32` (`26,7 %`) ·
+GPL-3.0 `10` · NOASSERTION `4` · Apache-2.0 `3` · ISC `2` · AGPL-3.0 `2` ·
+WTFPL `1`. **Sin licencia usable: `40,8 %`.** Vivos `96,7 %`.
+**Canvas (`n = 120`):** MIT `61` (`50,8 %`) · NINGUNA `53` (`44,2 %`) ·
+Apache-2.0 `4` · NOASSERTION `1` · ISC `1`. **Sin licencia usable: `45,0 %`.**
+Vivos `90,8 %`.
+📌 **La escala de `§220` aguanta: `26,7 %` (mixta) → `40,8 %` / `45,0 %`
+(integradores) → `54,1 %` (industrial) → `63,0 %` (estudiantil).** Los
+integradores de MCP caen donde la nominación `#2` predijo, **más cerca del
+`30 %` que del `63 %`** — y es la primera predicción de TAMAÑO que acierta en
+varios pases. ⚠️ **Canvas cae en `45,0 %`, exactamente sobre el borde de la banda
+sellada `[20, 45]`: por la letra es acierto, por el espíritu es un aviso.**
+
+### 🥇🥇 MIT por bytes: `12` dueños, `9` tamaños, `12` hashes crudos, **UN** hash canónico
+
+`1.064`–`1.114 B`, **`12` de `12` colapsan a `7c9b48b52dec`** quitando
+`Copyright (c) …` y colapsando blancos. **Novena reproducción** de que esa línea
+es la cláusula *load-bearing*. 🔴 **Pero el ancla APACHE se cae:**
+`jasp-nerd/courseforge` es Apache-2.0 real y mide **`11.358 B`**, no los
+`9.986 B` que publicó `p1082`; la causa está en el texto —`APPENDIX: How to
+apply the Apache License to your work`, línea `179`— **que el licenciante está
+instruido a editar.** ⇒ 📌 **La identidad por bytes vale para MIT y NO vale para
+Apache-2.0.**
+
+### 🔴🔴 Y el defecto de instrumento que este pase se corrige a sí mismo
+
+`fluxapps/LiveVoting` tiene **`17` ficheros de licencia y ninguno es suyo**:
+`17` de `17` cuelgan de `node_modules/` o `vendor/`, `0` en la raíz.
+`srsolutionsag/H5P`, igual: `6` de `6` en `vendor/`. ⇒ 🔧 **UN FICHERO DE
+LICENCIA SÓLO ES DEL PROYECTO SI ESTÁ EN LA RAÍZ.** Es el espejo exacto del
+`R48-1` de `technology`: allí un fichero que no parecía la prueba lo era; aquí
+uno que sí lo parece es de otro.
+🟢 **Con el árbol completo la ausencia por fin se PRUEBA:**
+`DMontgomery40/mcp-canvas-lms` (`104★`, `54` herramientas, `36` ficheros) y
+`loyaniu/moodle-mcp` (`21` ficheros) **no tienen ningún fichero de licencia**.
+🥇 **Y `onbirdev/moodle-webservice_mcp` la guarda en `COPYING.txt`** (`35.147 B`,
+GPL): adivinando nombres se habría declarado ausente.
 
 ## `2026-12-13` (p1083) — **🥇🥇🥇 LA CAPA DE AGENTES ESTÁ `79 : 0` A FAVOR DE LA PLATAFORMA QUE MENOS LA NECESITA. `G1081-6` SE CIERRA, PERO NO CON UNA CIFRA: CON CINCO UNIDADES INCONMENSURABLES, Y UNA DE ELLAS SALE DE UNA FILTRACIÓN CRIMINAL.** Moodle —que `p1081` declaró **configurable**— tiene **`79`** servidores MCP con `mcp` en el nombre del repositorio. Chamilo, Claroline y RosarioSIS —las que `p1081` declaró **«no existe el ajuste»**— tienen **`0`, `0` y `0`**. La capa externa que esta KB lleva cuatro pases recetando **existe, es casi toda MIT, y está construida exactamente donde no hace falta.**
 

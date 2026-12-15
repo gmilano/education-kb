@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 # Top AI agents — education
@@ -3216,3 +3216,102 @@ de LATAM**: `95.000+` portales declarados por su editor y **cero** capa externa.
 ⚠️ **`G1083-4`: las licencias marcadas 🟡 vienen del CAMPO de la API, y esta KB
 tiene publicado (`p1081`, `p1082`) que ese campo comete los dos errores
 opuestos. No son licencias leídas y no deben citarse como tales.**
+
+## El tier de LO EMBARCABLE: `120` + `120` censados y los cuatro filtros aplicados — añadido `p1084`
+
+**Cerrando la nominación `#2` de `p1083` (`G1083-2`).** `p1083` publicó los
+RECUENTOS (`79`, `69`); esto censa las POBLACIONES: `3` páginas por plataforma,
+**`120` repositorios únicos cada una**, `gh api search/repositories`,
+`sort=stars`, `2026-12-15`. **Existencia de cada fila re-verificada con
+`git ls-remote` DESPUÉS de escribirla; licencia leída POR BYTES del árbol
+completo (`git ls-tree -r` + `cat-file`), no del campo de la API.**
+
+### 🥇 Lado Moodle — filas con licencia LEÍDA DEL FICHERO
+
+| Agente | Repo | Licencia (bytes) | ★ | último *commit* | Señal |
+|---|---|---|---|---|---|
+| Moodle-MCP | `github.com/Faixiang/Moodle-MCP` | MIT (`1.065 B`, `canon 7c9b48b52dec`) | `211` | `2026-12-09` | 🥇 sin dependencias, sólo lectura; la cabeza del plano |
+| moodle-mcp-server | `github.com/peancor/moodle-mcp-server` | MIT (`1.064 B`, `canon 7c9b48b52dec`) | `46` | `2026-02-22` | 🟡 vivo pero `9` meses quieto |
+| claude-moodle-dev | `github.com/SaadRahman01/claude-moodle-dev` | MIT *(campo; árbol con `LICENSE`)* | `46` | `2026-12-09` | 🥇 herramientas de DESARROLLO Moodle (XMLDB, Behat, privacidad) |
+| moodle-mcp | `github.com/G36maid/moodle-mcp` | MIT (`1.064 B`, `canon 7c9b48b52dec`) | `32` | `2026-12-01` | 🟢 cursos, foros, notas, ficheros a *markdown* |
+| moodle-mcp *(plantilla)* | `github.com/1alexandrer/moodle-mcp` | MIT (`1.074 B`, `canon 7c9b48b52dec`) | `18` | `2026-04-21` | 🟢 plantilla de arranque |
+| ictexam-mcp | `github.com/ictinnovations/ictexam-mcp` | MIT (`1.114 B`, `canon 7c9b48b52dec`) | `17` | `2026-10-26` | 🟢 **el único de dueño EMPRESA** del lado Moodle |
+| lms-cli | `github.com/zs-andy/lms-cli` | MIT (`1.077 B`, `canon 7c9b48b52dec`) | `13` | `2026-12-14` | 🥇 **multi-plataforma** (Canvas + Blackboard + Moodle); ver aviso de BOM |
+| moodle-mcp | `github.com/IsaacAnwar/moodle-mcp` | MIT (`1.068 B`, `canon 7c9b48b52dec`) | `12` | `2026-11-16` | 🟢 sólo lectura, instalación guiada |
+| moodle-webservice_mcp | `github.com/onbirdev/moodle-webservice_mcp` | GPL-3.0 (**`COPYING.txt`**, `35.147 B`) | `23` | `2026-11-18` | 🔴 *plugin* DENTRO de Moodle ⇒ copyleft heredado |
+
+### 🥇 Lado Canvas — filas con licencia LEÍDA DEL FICHERO
+
+| Agente | Repo | Licencia (bytes) | ★ | último *commit* | Señal |
+|---|---|---|---|---|---|
+| canvas-mcp | `github.com/vishalsachdev/canvas-mcp` | MIT (`1.071 B`, `canon 7c9b48b52dec`) | `350` | `2026-12-14` | 🥇🥇 `102` herramientas, `455` ficheros; la pieza más grande del plano |
+| canvas-mcp | `github.com/boyuchengz/canvas-mcp` | MIT (`1.072 B`, `canon 7c9b48b52dec`) | `120` | `2026-12-04` | 🥇 **sólo lectura por diseño** |
+| canvas-mcp | `github.com/r-huijts/canvas-mcp` | MIT (`1.065 B`, `canon 7c9b48b52dec`) | `13` | `2026-09-21` | 🟢 servidor MCP limpio |
+| canvas-lms-mcp | `github.com/bruchris/canvas-lms-mcp` | MIT (`1.070 B`, `canon 7c9b48b52dec`) | `10` | `2026-12-15` | 🥇 **escribe notas y comentarios** ⇒ Anexo III, ver `§232` |
+| courseforge | `github.com/jasp-nerd/courseforge` | **Apache-2.0 (`11.358 B`)** | `4` | `2026-07-19` | 🟢 sílabo → curso importable (IMSCC); **rompe el ancla Apache** |
+
+### 🔴 Lo que NO se puede embarcar, y ahora está PROBADO por árbol completo
+
+| Repo | ★ | árbol | veredicto |
+|---|---|---|---|
+| `github.com/DMontgomery40/mcp-canvas-lms` | `104` | `36` ficheros, **`0` de licencia** | 🔴 **SIN licencia, PROBADO** — y es la pieza de `54` herramientas |
+| `github.com/loyaniu/moodle-mcp` | `66` | `21` ficheros, **`0` de licencia** | 🔴 **SIN licencia, PROBADO** |
+| `github.com/srsolutionsag/H5P` | `15` | `725` ficheros, `6` de licencia, **`0` en la raíz** | 🔴 **las `6` son de `vendor/`: NO es su concesión** |
+| `github.com/fluxapps/LiveVoting` | `15` | `2.950` ficheros, **`17`** de licencia, **`0` en la raíz** | 🔴🔴 **`17` de `17` son de terceros** |
+
+⇒ 📌 **`p1083` dijo «el campo dice `NONE`». Este pase lo eleva a PROBADO para los
+dos primeros, y descubre dos casos NUEVOS en que un detector ingenuo habría
+dicho que SÍ tienen licencia** (`§226`).
+
+### 🥇 La capa que SÍ existe sobre una plataforma ABIERTA, que `§221` daba por ausente
+
+| Pieza | Repo | Licencia (bytes) | ★ | Señal |
+|---|---|---|---|---|
+| AIChatForILIAS | `github.com/surlabs/AIChatForILIAS` | **AGPL-3.0** (`34.523 B`) | `10` | 🔴 **AGPL: cláusula de red.** Un SaaS encima OBLIGA a publicar fuente |
+| Ilias.RESTPlugin | `github.com/hrz-unimr/Ilias.RESTPlugin` | GPL (`35.122 B`) | `10` | 🟢 API REST para ILIAS, **Universidad de Marburgo** |
+| InteractiveVideo | `github.com/DatabayAG/InteractiveVideo` | GPL (`35.141 B`) | `30` | 🟢 vídeo interactivo, dueño EMPRESA |
+| moodle-report_lpmonitoring | `github.com/StudiUM/moodle-report_lpmonitoring` | GPL-3.0 | `7` | 🥇🥇 **retención real: planes de aprendizaje y estadística por competencia. `@copyright 2016 Université de Montréal`, `MATURITY_STABLE`, `10` bifurcaciones** |
+
+⚠️ **`AIChatForILIAS` es la fila que hay que decir en la primera reunión: es la
+ÚNICA capa de IA conversacional sobre una plataforma abierta de este tier, y es
+AGPL-3.0. Para un despliegue SaaS de cliente, eso no es un detalle de licencia,
+es una decisión de arquitectura.**
+
+### 🥇🥇 Y la asimetría de `p1083` RE-MEDIDA, que se INVIERTE
+
+| Plataforma | `<nombre> mcp` | `<nombre> plugin` | precisión pág. 1 |
+|---|---|---|---|
+| Moodle | `369` | **`4.761`** | `12/12` *(`in:name`)* |
+| Canvas | `165` | `57` | `1/12` *(`in:name`)* |
+| Blackboard *(propietaria)* | `116` | `55` | **`1/10`** 🔴 |
+| Google Classroom *(gratis-cerrada)* | `60` | `11` | no medida |
+| Brightspace *(propietaria)* | `57` | `8` | no medida |
+| D2L *(propietaria)* | `36` | no medida | no medida |
+| ILIAS | `12` | **`213`** | **`8/8`** 🥇 |
+| Sakai | `7` | `20` | no medida |
+| Open edX | `3` | `147` | no medida |
+| OpenOLAT | `2` | `1` | no medida |
+| **Chamilo** | **`1`** | `15` | no medida |
+| **Claroline** | **`0`** | `19` | no medida |
+| **RosarioSIS** | **`0`** | `4` | no medida |
+
+📌 **`2` propietarias `:` `7` abiertas = `173 : 25` (`6,92 : 1`) en MCP y
+`63 : 419` (`1 : 6,65`) en *plugins*. EL SIGNO SE INVIERTE.** La capa de AGENTES
+sigue al mercado; **la capa de INTEGRACIÓN sigue a la EXTENSIBILIDAD** (`§227`).
+⚠️ **Y Chamilo deja de ser `0`: tiene `1`, `github.com/minchiox/studium` (`0★`,
+MIT `1.077 B`, `canon 7c9b48b52dec`, `2026-11-08`). Un `1` con cero estrellas no
+cambia la oportunidad, pero sí convierte un «no existe» en un «existe y nadie lo
+usa», que es una frase distinta ante un cliente.**
+
+### 🔴 El filtro que decide el proyecto y que no estaba medido
+
+**`22` de `120` filas del lado Moodle (`18,3 %`) están ATADAS A UNA INSTITUCIÓN
+CONCRETA** —`usp-mcp` ×`2`, `utn-mcp` ×`2`, `udesa-mcp`, `itu-mcp`,
+`spbstu-mcp`, `tuwel-mcp`, `uab-campus-mcp`, `vgu-mcp`, `monash-study-kit`,
+`mcp-sliit-courseweb`, `mydy-lms-helper`, `MMU-Academic-Agent`,
+`unnc-moodle-mcp`, `courses-mcp`— **frente a `5` de `120` (`4,2 %`) en Canvas:
+razón `4,4 ×`.** ⇒ 📌 **Moodle se autoaloja ⇒ la capa se ata al campus.
+Canvas es SaaS ⇒ la capa es genérica** (`§225`). **En Moodle el entregable es
+CONFIGURACIÓN Y DESPLIEGUE; en Canvas es SELECCIÓN.**
+⚠️ **`G1084-1`: el detector casa instituciones que el autor conoce, así que
+`18,3 %` y `4,2 %` son COTAS INFERIORES. Lo robusto es la razón.**

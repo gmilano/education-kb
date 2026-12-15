@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 # Vertical solutions — education
@@ -2213,3 +2213,75 @@ API Y EL INVENTARIO DE CUENTAS *Free-For-Teacher* SON TRABAJO DE LA SEMANA 1, NO
 DE LA FASE 2** — y en K-12 arrastran FERPA y COPPA. ⚫ **Todo este párrafo es
 SECUNDARIO: no se ha leído la página de incidencia de Instructure, que no
 resuelve en esta sesión** (`G1083-1`).
+
+## El corte de versión que decide un encargo sobre Chamilo — añadido `p1084`
+
+**Chamilo es la celda que `p1083` señaló como la única donde coinciden deber,
+parque y vacío total** (`95.000+` portales declarados, capa externa en `0`).
+Este pase mide la plataforma antes de proponer nada, y encuentra que **la
+decisión de arquitectura se toma en la elección de RAMA, no en el lenguaje.**
+
+| línea | rama | API de retención | estado |
+|---|---|---|---|
+| **`1.11.x`** | `1.11.x` | `main/inc/lib/webservices/Rest.php`, **`184.343 B`**, `5` acciones de retención | 🟢 **es donde está el parque** |
+| `2.x` | `2.0` | API Platform (`src/CoreBundle/ApiResource/`) | 🟡 reescritura |
+| `3.x` | `3.0` / `master` | API Platform, `14.070` ficheros, etiquetas hasta **`v3.0.2`** | 🟡 lo nuevo, sin parque |
+
+🔴 **Clonar `master` para «ver la API» devuelve una plataforma que casi ningún
+portal del parque está ejecutando.** ⇒ 📌 **PARA UN ENCARGO DE CHAMILO, LA
+PRIMERA PREGUNTA AL CLIENTE NO ES «¿QUÉ QUIERE AUTOMATIZAR?» SINO «¿QUÉ VERSIÓN
+CORRE?», Y LA RESPUESTA CAMBIA EL PRODUCTO ENTERO.** Es la misma forma que esta
+KB ya publicó para el ajuste de retención: **el deber muerde igual en las dos
+líneas, y el instrumento para cumplirlo existe sólo en una.**
+
+### 🥇 Las plataformas abiertas de este plano, con su capa de integración RE-MEDIDA
+
+`p1083` publicó que la capa externa sigue al tamaño de mercado. Con el
+instrumento de *plugins* —el que lleva veinte años construido— **el orden es el
+contrario**:
+
+| Plataforma | licencia del anfitrión | `<nombre> plugin` | lectura |
+|---|---|---|---|
+| **Moodle** | GPL-3.0 *(bytes)* | **`4.761`** | 🥇 directorio y API de *plugins*; el ecosistema más grande del plano |
+| **ILIAS** | GPL-3.0 *(bytes)* | **`213`** | 🥇 precisión `8/8`; *plugins* de universidades alemanas con nombre |
+| **Open edX** | AGPL-3.0 *(`35.136 B`, bytes)* | `147` | 🟢 ecosistema real |
+| **Sakai** | ECL-2.0 | `20` | 🟡 pequeño |
+| **Claroline** | GPL-3.0 | `19` | 🔴 **el anfitrión lleva sin *commit* desde `2021-07-13`** |
+| **Chamilo** | GPL-3.0 | `15` | 🔴 **`15` *plugins* y `1` pieza de capa de agentes** |
+| **RosarioSIS** | GPL-2.0 | `4` | 🔴 mínimo |
+| **OpenOLAT** | **Apache-2.0 (`10.982 B`, leída por bytes)** | `1` | 🔴 mínimo; ⚠️ **la API dice `NOASSERTION`: FALSO NEGATIVO** |
+| Blackboard *(propietaria)* | — | `55`, **precisión `1/10`** | ⚫ el crudo está inflado por homónimos |
+| Brightspace *(propietaria)* | — | `8` | ⚫ |
+
+📌 **`7` abiertas `419` contra `2` propietarias `63`: `6,65 : 1` A FAVOR DE LAS
+ABIERTAS**, justo el signo contrario al `5,0 : 1` que midió MCP. **La capa de
+AGENTES sigue al mercado; la de INTEGRACIÓN sigue a la EXTENSIBILIDAD.** Para
+Globant la consecuencia es directa: **sobre una plataforma abierta no se parte de
+cero, se parte de un directorio de *plugins*; lo que falta no es la integración,
+es la capa de AGENTES encima de ella.**
+
+### 🔴 Y la pieza de IA que ya existe sobre una plataforma abierta, con su cláusula
+
+**`github.com/surlabs/AIChatForILIAS`** — chat de IA para los usuarios de ILIAS,
+**AGPL-3.0 leída por bytes (`34.523 B`)**. ⚠️ **AGPL tiene cláusula de red: un
+despliegue SaaS para un cliente obliga a ofrecer el código fuente a los usuarios
+del servicio.** ⇒ 📌 **Es la única capa conversacional sobre plataforma abierta
+de este censo y su licencia es la más exigente del plano. Eso se dice en la
+primera reunión, no en la novena** — es el mismo aviso que esta KB dio para
+`DMontgomery40/mcp-canvas-lms`, pero por la razón opuesta: **allí no hay
+concesión; aquí la hay y es fuerte.**
+
+### 🔴🔴 Y una corrección a esta propia KB, encontrada al verificar los anfitriones
+
+**`OpenOLAT/OpenOLAT` lleva `Apache License Version 2.0` LEÍDA POR BYTES
+(`LICENSE`, `10.982 B`, `26.248` ficheros) y el campo de la API dice
+`NOASSERTION`.** Es un **FALSO NEGATIVO sobre una de las `15` plataformas del
+censo**, no sobre un repositorio marginal, y reproduce por enésima vez la ley que
+esta KB tiene publicada: **ese campo comete los dos errores opuestos.**
+
+🥇🥇 **Y de paso cierra el asunto del «ancla Apache» con TRES tamaños de TRES
+proyectos distintos: `9.986 B` (`p1082`), `10.982 B` (OpenOLAT) y `11.358 B`
+(`jasp-nerd/courseforge`).** ⇒ 📌 **Apache-2.0 NO TIENE UN TAMAÑO CANÓNICO, y la
+causa está en su propio texto: el `APPENDIX: How to apply the Apache License to
+your work` es la parte que el licenciante está INSTRUIDO a editar. La identidad
+por bytes vale para MIT —`12` de `12` colapsan— y NO vale para Apache-2.0.**

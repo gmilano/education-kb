@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 # Foundational repos — education
@@ -3469,3 +3469,95 @@ coincidencias).
 los `69` de Canvas** (`G1083-5`): el tier publicado son `16` filas, elegidas
 por estrellas sobre `6` consultas. **`79` y `69` son recuentos de la API, no
 poblaciones censadas**, y nadie debe leerlos como «`79` piezas embarcables».
+
+## El sustrato de la RETENCIÓN, leído por bytes — añadido `p1084`
+
+**Cerrando la nominación `#1` de `p1083`, que pedía EMPEZAR MIDIENDO LA API.**
+Todo lo de esta sección está leído con `git clone --filter=blob:none
+--no-checkout` + `ls-tree -r` + `cat-file blob`: **bytes, sin ejecutar nada.**
+
+### 🥇🥇 El dato de retención de Chamilo existe, y está en una RAMA que no es la de por defecto
+
+| repo | rama | fichero | bytes | `sha256₁₂` |
+|---|---|---|---|---|
+| `github.com/chamilo/chamilo-lms` | **`1.11.x`** | `main/inc/lib/webservices/Rest.php` | `184.343` | `3670b312ac49` |
+
+**Las cinco acciones de retención, leídas como constantes del código:**
+
+| constante | acción | qué entrega |
+|---|---|---|
+| `GET_USER_LAST_CONNEXION` | `get_user_last_connexion` | última conexión |
+| `GET_USER_TOTAL_CONNEXION_TIME` | `get_user_total_connexion_time` | tiempo total conectado |
+| `GET_USER_PROGRESS_AND_TIME_IN_SESSION` | `get_user_progress_and_time_in_session` | progreso medio y tiempo por sesión |
+| `GET_SESSION_USER_FIRST_CONNEXION` | `get_session_user_first_connexion` | primera conexión en la sesión |
+| `GET_COURSE_LP_PROGRESS` | `course_lp_progress` | progreso por itinerario |
+
+🔴🔴 **EL CORTE DE VERSIÓN, que es el hallazgo de ingeniería del pase:** esa ruta
+**NO EXISTE en `master`**. `master` es `2.x`/`3.x` (`14.070` ficheros, `public/`,
+`assets/vue/`, `src/CoreBundle/ApiResource/`, API Platform) y las etiquetas
+llegan a **`v3.0.2`**; las ramas publicadas incluyen `1.9.x`, `1.10.x`,
+**`1.11.x`**, `2.0`, `3.0` y `master`. ⇒ 📌 **Los `95.000+` portales declarados
+por el editor son abrumadoramente `1.11`. Un servidor MCP de retención para
+Chamilo se escribe contra `1.11.x`; clonar la rama por defecto y leer su API es
+el error que cuesta el proyecto.** 🔧 **Obligación: antes de medir una API,
+enumera las RAMAS y las ETIQUETAS** — `git ls-remote --heads` y `--tags` bastan.
+
+⚠️ **La laguna de permiso, localizada en el fichero:** el interruptor
+`webservice_enable_adminonly_api` aparece en las líneas **`4429`** y **`4478`**
+guardando **`getAllUsersApiKeys()`** y **`getUserApiKey()`**. **Leer la retención
+de OTRO usuario pasa por obtener su clave, y esa puerta es configuración de
+servidor que el cliente concede, no el integrador.** Es el primer punto del
+encargo, antes que una línea de código.
+
+### 🥇 El sustrato de retención que YA está construido, y es canadiense
+
+| repo | licencia | ★ / bifurcaciones | creado | último *commit* |
+|---|---|---|---|---|
+| `github.com/StudiUM/moodle-report_lpmonitoring` | GPL-3.0 | `7` / **`10`** | `2016-10-25` | `2026-10-07` |
+
+Leído en `version.php`: **`@copyright  2016 Université de Montréal`**,
+`@author Issam Taboubi <issam.taboubi@umontreal.ca>`, **`MATURITY_STABLE`**,
+`189` ficheros. La organización `StudiUM` publica **`17` repositorios**, `9` con
+*commits* en 2026, e incluye `moodle-theme_cleanudem` —*clean UdeM*—, que es la
+firma. ⇒ 📌 **Monitorización de planes de aprendizaje con estadística por
+competencia es EXACTAMENTE la instrumentación de retención del encargo de
+Chamilo, y existe, estable, con diez bifurcaciones.** 🥇 **Antes de escribir el
+servidor de Chamilo hay que leer este *plugin*: define el MODELO DE DATOS que un
+gestor de planes de aprendizaje espera ver.**
+⚠️ GPL-3.0, y es un *plugin* de Moodle: **el copyleft es heredado del anfitrión**,
+no una elección del autor. Reutilizar su MODELO es libre; copiar su CÓDIGO dentro
+de un producto cerrado, no.
+
+### 🥇 Los otros `17` repositorios de `StudiUM`, por si el encargo es canadiense
+
+`moodle-mod_concordance` (GPL-3.0, `2026-11-17`) · `moodle-report_cmcompetency`
+(GPL-3.0, `2026-09-11`) · `moodle-tool_cmcompetency` (GPL-3.0) ·
+`moodle-qtype_tcs` (GPL-3.0) · `moodle-tool_cohortsync` (sin licencia) ·
+`moodle-mod_syllabus` (MIT) · `moodle-quiz_markspersection` (sin licencia) ·
+`moodle-mod_wikifilter` (NOASSERTION) · `moodle-quiz_randomsummary` ·
+`moodle-report_combinedcalendar` · `moodle-local_notebook`.
+⚠️ **`6` de los `15` listados por la API no declaran licencia**, lo que en un
+*plugin* de Moodle es una contradicción con la GPL del anfitrión y **una
+pregunta para el autor, no una conclusión** (`G1084-2`).
+
+### 🔴 Lo que este sustrato CORRIGE de `p1083`
+
+`p1083` publicó `raw.githubusercontent.com` como procedimiento barato y declaró
+su limitación («exige acertar rama y nombre»). **Este pase encuentra el caso:
+`onbirdev/moodle-webservice_mcp` guarda su licencia en `COPYING.txt`**, que no
+estaba entre los cinco nombres probados. 🔧 **Y añade una limitación NUEVA y más
+grave, que no es del `raw` sino del ÁRBOL COMPLETO: `fluxapps/LiveVoting` tiene
+`17` ficheros de licencia y `0` en la raíz —todos de `node_modules/` y
+`vendor/`—, y `srsolutionsag/H5P` tiene `6`, todos de `vendor/`. UN FICHERO DE
+LICENCIA SÓLO ES DEL PROYECTO SI ESTÁ EN LA RAÍZ.**
+
+### 🔵 Lo que este sustrato NO dice
+
+- **No he llamado a ninguna de las `9` acciones de Chamilo** (`G1084-9`): están
+  leídas en el código, no ejecutadas. No hay portal de pruebas propio y **no se
+  toca uno ajeno**.
+- **No he verificado los `95.000+` portales**, que siguen siendo una cifra del
+  editor acumulada desde 2010 y nunca decrementada (`§215`).
+- **No he medido qué versión corre cada portal.** Que `1.11` domine es
+  inferencia del calendario de versiones, **no un censo** — y es justo el número
+  que convertiría esta sección en una propuesta cerrada.
