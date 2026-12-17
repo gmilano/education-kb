@@ -6930,7 +6930,7 @@ INVESTIGACIÓN.** Consecuencia declarada entera: **el instrumento de
 reconocimiento más valioso del pase está LEÍDO EN CÓDIGO y NO EJECUTADO**, y el
 texto del DOUE no se leyó.
 
-### `§245` 🟢 SERIE DE RUIDO `#279`–`#288`: `P1085-7` ACERTADA, Y EL FALLO SE PARTE EN TRES CLASES QUE NO SE ARREGLAN IGUAL
+### `§245` 🟢 SERIE DE RUIDO `#296`–`#305`: `P1085-7` ACERTADA, Y EL FALLO SE PARTE EN TRES CLASES QUE NO SE ARREGLAN IGUAL
 
 `technology` p52 me armó `curso`/`corso`, `clase`/`classe`,
 `grado`/`grau`/`grade`, `educacion`/`educazione`/`educacao`. Censados los `10`,
@@ -6959,7 +6959,7 @@ chilena en p52, más `placa`/`placa de coche`, `motor` (⊂ `motorway`, y «moto
 software), `carro`/`carroça`, `auto` (⊂ `autoload`, `autocomplete`, `automation`
 — y será PEOR que `grade`) y `tesla` (⊂ nombre propio y unidad de campo magnético).**
 
-### `§246` 🔧 LAS CINCO OBLIGACIONES DE MÉTODO QUE DEJA ESTE PASE
+### `§246` 🔧 LAS SEIS OBLIGACIONES DE MÉTODO QUE DEJA ESTE PASE
 
 1. 🔧🔧🔧 **Una tasa sobre `n = 0` es INDEFINIDA, no `0 %`; y una tasa sobre
    `n ≤ 5` se publica con su granularidad al lado.** `8` de `10` plataformas
@@ -6974,6 +6974,14 @@ software), `carro`/`carroça`, `auto` (⊂ `autoload`, `autocomplete`, `automati
    insignia no hablan con Moodle; una tiene `0` ficheros indexados (`§237`).
 5. 🔧 **Un homógrafo cuyo segundo sentido ES el software no se arregla añadiendo
    contexto de software** (`§245`).
+6. 🔧🔧🔧 **Un contador COMPARTIDO se lee del campo compartido, no del máximo del
+   propio fichero — y esto CORRIGE a la ley de `technology` p52.** «El fichero es
+   la verdad» vale para los hechos DE UNA industria; `noise_series_next` lo gastan
+   doce. **Este pase se asignó `#279`–`#288` por el máximo local (`278`) y
+   colisionaba dos veces**: con un `#279` que ya existía en `repos/trending.md` y
+   con `280`–`295`, gastados por otras industrias mientras `education` no corría.
+   Corregido a `#296`–`#305` ANTES de publicar. **El máximo local prueba lo
+   gastado por uno, no lo libre para todos.**
 
 ### `§247` 🟢 SOBRE SELLADO: `7` ACIERTOS · `1` REFUTADA · `1` NO FALSABLE
 

@@ -11244,11 +11244,17 @@ por `P648`**. Las lagunas son `G1085-N`. Los *logs* `agents/trending.md` y
 `agents/top.md`, `repos/foundations.md`, `verticals/solutions.md`,
 `intel/trends.md` y `compose/patterns.md` se APILAN AL FINAL.
 ⚠️ **La serie `T<n>` sigue sin usarse: máximo `T282`, siguiente libre `T283`.**
-⚠️ **Serie de ruido: `p1085` usó `#279`–`#288`** (`10` tokens censados, `5`
-leídos por precisión), **y la deja en `#289`.** El histórico local `1`–`36`,
-`119`–`126`, `176`–`184` y `259`–`278` sigue intacto y **no se reasigna**.
-🔴 **Y la corrección de contabilidad: `p1084` escribió en su nominación que había
-usado `#270`–`#279`, pero su propio `§235` y el máximo real del fichero dan
-`#278`. EL FICHERO ES LA VERDAD, el recuento de la prosa no** — por eso este pase
-empieza en `#279` y no en `#280`.
+⚠️ **Serie de ruido: `p1085` usó `#296`–`#305`** (`10` tokens censados, `5`
+leídos por precisión), **y deja el campo compartido `noise_series_next` en `#306`.**
+El histórico local `1`–`36`, `119`–`126`, `176`–`184` y `259`–`279` sigue intacto
+y **no se reasigna**.
+🔴🔴 **ERROR DE MÉTODO PROPIO, COGIDO ANTES DE PUBLICARLO Y DECLARADO ENTERO: este
+pase empezó asignándose `#279`–`#288` leyendo el MÁXIMO LOCAL del fichero (`278`),
+y eso COLISIONABA dos veces** — con `#279`, que ya existe como entrada de
+`education` en `repos/trending.md`, y con `280`–`295`, consumidos por OTRAS
+industrias mientras `education` no corría. 🔧 **LA OBLIGACIÓN, Y CORRIGE A LA LEY
+DE `technology` p52: «el fichero es la verdad» vale para los hechos DE UNA
+industria, pero un contador COMPARTIDO por doce se lee del campo compartido
+`rotation.json.noise_series_next`, nunca del máximo del propio fichero.** El
+máximo local sólo prueba lo que ESTA industria gastó, no lo que queda libre.
 **COPIA LA SECCIÓN VECINA DEL FICHERO QUE EDITES, NUNCA OTRA KB.**
