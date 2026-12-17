@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 # Top AI agents — education
@@ -3315,3 +3315,87 @@ Canvas es SaaS ⇒ la capa es genérica** (`§225`). **En Moodle el entregable e
 CONFIGURACIÓN Y DESPLIEGUE; en Canvas es SELECCIÓN.**
 ⚠️ **`G1084-1`: el detector casa instituciones que el autor conoce, así que
 `18,3 %` y `4,2 %` son COTAS INFERIORES. Lo robusto es la razón.**
+
+## Pase 47 (`p1085`, 2026-12-17) — El CUARTO FILTRO aplicado a las plataformas que `p1084` no censó, y lo que mide no es lo que decide
+
+**Nominación `#1` de `p1084`, hecha como pedía.** `p1084` midió la ATADURA A
+INSTANCIA sólo en Moodle (`18,3 %`) y Canvas (`4,2 %`), y dejó dicho que aplicar
+ese filtro a las `13` plataformas restantes era «la prueba más barata y más
+decisiva del árbol». Se aplicó. **La prueba es barata y NO es decisiva, por una
+razón que no estaba en la lista de hipótesis.**
+
+### 🥇🥇🥇 El plano completo, leído fila a fila (`23` filas, ninguna de cabecera)
+
+Censo propio con `gh api search/repositories`, una consulta por plataforma,
+**todas las filas LEÍDAS** antes de publicar su recuento (obligación `§233-5`).
+Licencia **leída por bytes** desde `raw.githubusercontent.com` pidiendo
+`default_branch` ANTES (deuda `7` de `p1084`), y clasificada con el instrumento
+commiteado `evidence/licence-gate.p1085.py`.
+
+| Agente / servidor MCP | Repo | Licencia (bytes) | ★ | Plataforma | ¿Atado a instancia? |
+|---|---|---|---|---|---|
+| `ilias-mcp` | https://github.com/DenizAltunkapan/ilias-mcp | MIT (`1.073 B`) | 14 | ILIAS | 🟢 genérico |
+| `ilias-mcp` (Konstanz) | https://github.com/keremilgaz/ilias-mcp | MIT (`1.068 B`) | 2 | ILIAS | 🔴 **Universidad de Konstanz** |
+| `ilias-mcp` (ILIAS/Moodle) | https://github.com/smlfg/ilias-mcp | MIT (`1.078 B`) | 1 | ILIAS | 🟢 genérico |
+| `adam-mcp` | https://github.com/Arudchayan/adam-mcp | GPL-3.0 (`35.149 B`) | 2 | ILIAS 10 | 🔴 **Universidad de Basilea (ADAM)** |
+| `ilias-cli` | https://github.com/smlfg/ilias-cli | MIT (`1.069 B`) | 1 | ILIAS | 🟢 genérico |
+| `ilias-mcp` (descarga) | https://github.com/pascalhubacher/ilias-mcp | GPL-3.0 (`35.149 B`) | 0 | ILIAS | 🟢 genérico |
+| `ilias-mcp` (KIT) | https://github.com/wiestju/ilias-mcp | MIT (`1.069 B`) | 0 | ILIAS | 🔴 **KIT, vía Shibboleth** |
+| `ilias_portal` | https://github.com/Lectio-Lab/ilias_portal | MIT (`1.067 B`) | 0 | ILIAS | 🟢 genérico |
+| `studium-autopilot` | https://github.com/studium-autopilot/app | MIT (`1.070 B`) | 0 | ILIAS | 🔴 **Universidad de Tubinga** |
+| `ug-sakai-mcp` | https://github.com/Joeboy77/ug-sakai-mcp | MIT (`1.095 B`) | 3 | Sakai | 🔴 **Universidad de Ghana** |
+| `sakai-mcp` | https://github.com/jtayped/sakai-mcp | MIT (`1.068 B`) | 2 | Sakai | 🟢 genérico |
+| `sakai-mcp` | https://github.com/pius-code/sakai-mcp | **NONE** | 0 | Sakai | 🔵 sin descripción ⇒ cota inferior |
+| `sakai-mcp` (Azure) | https://github.com/BuriAhmad/sakai-mcp | **NONE** | 0 | Sakai | 🟢 genérico |
+| `sakai-tasks-mcp` | https://github.com/sayt25606-rgb/sakai-tasks-mcp | Apache-2.0 (`11.357 B`) | 1 | Sakai | 🟢 genérico |
+| `openedx-mcp` | https://github.com/blend-ed/openedx-mcp | AGPL-3.0 (`34.524 B`) | 3 | Open edX | 🟡 **genérico pero de FABRICANTE** |
+| `tutor-contrib-openedxmcp` | https://github.com/blend-ed/tutor-contrib-openedxmcp | AGPL-3.0 (`34.524 B`) | 2 | Open edX | 🟡 **mismo fabricante** |
+| `OpenOLAT-MCP` | https://github.com/vctrchappot/OpenOLAT-MCP | MIT (`1.068 B`) | 1 | OpenOLAT | 🟢 genérico |
+| `olat-mcp` | https://github.com/patrickemoore/olat-mcp | Apache-2.0 (`11.358 B`) | 0 | OpenOLAT | 🔴 **OLAT de la UZH** |
+| `studium` | https://github.com/minchiox/studium | MIT (`1.077 B`) | 0 | Chamilo | 🟢 genérico (italiano) |
+| `utn-mcp` | https://github.com/nialvape/utn-mcp | **ISC** (`748 B`) | 14 | Moodle | 🔴 UTN — **y es el MÁS genérico del plano** |
+| `usp-mcp` | https://github.com/CaioCastro1/usp-mcp | MIT (`1.107 B`) | 30 | Moodle | 🔴 **`edisciplinas.usp.br` EN EL CÓDIGO** |
+| `usp-mcp` | https://github.com/iDavi/usp-mcp | GPL-3.0 (`35.149 B`) | 6 | *(no es Moodle)* | 🔴🔴 **atado a `heidy-backend.fly.dev`, del propio autor** |
+| `moodle-utn-mcp` | https://github.com/NicolasViruel/moodle-utn-mcp | **NONE** | 2 | Moodle | 🔵 **`0` ficheros indexados** |
+
+**`23` filas reales, `0` filas de ejemplo, `0` cabeceras como dato.**
+**`23/23` verificadas vivas con `git ls-remote`** (⚠️ `curl -sI` NO discrimina,
+ley de `technology` p52) contra **`1/1` control inventado MUERTO**.
+
+### 🥇🥇🥇 Lo que el cuarto filtro mide, y lo que de verdad decide: discrepan EN LOS DOS SENTIDOS
+
+El filtro pregunta **«¿la descripción nombra una institución?»**. Esa pregunta
+tiene **cuatro respuestas distintas que se imprimen iguales**, y sólo una es
+buena noticia:
+
+1. 🔴 **ATADURA HONESTA EN CÓDIGO** — `CaioCastro1/usp-mcp` lleva
+   `https://edisciplinas.usp.br` escrito en `usp_mcp/moodle/cliente.py`. El
+   filtro acierta.
+2. 🥇 **ATADURA QUE GENERALIZA** — `nialvape/utn-mcp` nombra la UTN **y está
+   parametrizado sobre `30` campus** (`src/aula-virtual/client/regionals.ts`),
+   con SSO por regional y sondeo de capacidad. **El filtro lo DESCARTA y es la
+   pieza más embarcable del plano.**
+3. 🔴🔴 **ATADURA QUE EL FILTRO NO VE, Y ES LA PEOR** — `iDavi/usp-mcp` no habla
+   con Moodle: envuelve `https://heidy-backend.fly.dev`, **un backend del propio
+   autor en capa gratuita**. El filtro lo lee como genérico. **Un campus al menos
+   sobrevive al alumno; una cuenta `fly.dev` personal, no.**
+4. 🟡 **GENÉRICO PORQUE ES DE UN SOLO FABRICANTE** — las `2` filas de Open edX
+   son de `blend-ed`, cuyos `15` repositorios (`tutor-*`, `frontend-app-*`) son
+   **una línea de producto AGPL-3.0**. `0 %` de atadura y aun así no es
+   ecosistema.
+
+🥇 **LA LEY: el cuarto filtro lee la DESCRIPCIÓN; la embarcabilidad vive en el
+CÓDIGO, y las dos discrepan en ambos sentidos.** El repositorio que más alto
+grita el nombre de un campus es el más reutilizable, y uno que no nombra
+ninguno está atado a un *free tier* personal.
+📌 **El predictor no es «¿se nombra una institución?» sino «¿CUÁNTOS DESPLIEGUES
+corre la institución nombrada?».** La UTN *es* `30` campus, así que nombrarla
+OBLIGÓ a la multi-tenencia.
+
+### 🔴 Y el homónimo nuevo que el censo de `ILIAS` regala
+
+`ilias` casa **`Ilia`/`Ilias`, nombre propio griego y ruso**:
+`snowwhiteman42/snowwhiteman42` es el README de perfil de *Ilia Smirnov*.
+Y `sakai` casa la **plantilla `sakai-ng` de PrimeNG**
+(`OsmosysSoftware/osmosys-portal-generator`) y `Sakaira`. **`3` de `12` filas de
+ILIAS y `2` de `7` de Sakai fuera de plano, descartadas POR LECTURA.**

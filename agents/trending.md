@@ -1,8 +1,18 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-15
+updated: 2026-12-17
 ---
+
+## `2026-12-17` (p1085) — **🥇🥇🥇 EL CUARTO FILTRO LEE LA DESCRIPCIÓN Y LA EMBARCABILIDAD VIVE EN EL CÓDIGO: DISCREPAN EN LOS DOS SENTIDOS. El repositorio que más alto grita el nombre de un campus (`nialvape/utn-mcp`, UTN) está parametrizado sobre `30` CAMPUS y es la pieza MÁS embarcable del plano; y uno que no nombra ninguno (`iDavi/usp-mcp`) está atado a `heidy-backend.fly.dev`, un backend del PROPIO AUTOR en capa gratuita.** El filtro de `p1084` descarta al primero y aprueba al segundo. 📌 **El predictor no es «¿se nombra una institución?» sino «¿CUÁNTOS DESPLIEGUES corre la institución nombrada?»: la UTN *es* `30` campus, así que nombrarla OBLIGÓ a la multi-tenencia.**
+
+🥇🥇 **`P1085-1` ACERTADA — LA CLASE `(D)` DEL SOBRE SE COME EL PLANO: en `8` de las `10` plataformas abiertas la tasa de atadura NO SE PUEDE CALCULAR.** `5` están a `0/0` (Claroline, RosarioSIS, openSIS, Gibbon, `frappe/education`) y `3` están CUANTIZADAS (`n ≤ 2`: Open edX, OpenOLAT, Chamilo). 🔴 **El `18,3 %` de Moodle no es EXPRESABLE por debajo de `6` repositorios en plano**, así que la prueba que `p1084` llamó «la más decisiva del árbol» —¿se parece Open edX a Canvas?— **salió `0/2` y no decide nada.** 🔴🔴 **Y el error que `0/0` fabrica es el PERMISIVO: imprime `0 %` y archiva cinco plataformas como «capa genérica embarcable» cuando lo que dicen es «NO HAY CAPA».**
+
+🥇 **`P1085-3` ACERTADA — ENTRE CAMPUS VARÍAN TRES COSAS, NO DOS, Y LA TERCERA NO ES DEL PROGRAMADOR.** `baseUrl` + proveedor de SSO + **si el campus tiene habilitado el *web service* `moodle_mobile_app` siquiera**. En `nialvape/utn-mcp`: `5` campus `verified`, `22` `candidate`, **`3` `unsupported` por servicio NO HABILITADO**, y `27` de `30` por login directo contra `3` por SSO. ⇒ **«el producto es una semana» es falso: es un proyecto de DESCUBRIMIENTO por campus.**
+
+🔴 **`P1085-8` REFUTADA Y SE COBRA SIN MAQUILLAR: sellé «concesión por debajo del `60 %`» y salió `87,0 %` (`20` de `23`, licencia LEÍDA POR BYTES).** La capa MCP es la población MÁS licenciada que esta KB ha medido, y la causa es de herramienta, no de virtud: `npm init` y `uv init` escriben un fichero de licencia. **Sellé el suelo de un plano de PATENTES (`52,1 %`) sobre un plano de ANDAMIAJE.**
+
+🔧 **EL INSTRUMENTO COMMITEADO SE EJECUTÓ Y SE ROMPIÓ SOLO: `licence-gate.p738.py` devolvió `UNCLASSIFIED` sobre un `ISC` inequívoco (`nialvape/utn-mcp`), donde el campo de la API ACERTABA.** 🔴 **Y la ironía es el hallazgo: el propio *docstring* de `p738` NOMBRA `ISC` (la trampa del manifiesto de `cast-org/clusive`) y no tenía regla para él — nombrar una licencia en un comentario no es implementarla.** Reparado en `evidence/licence-gate.p1085.py`, **con guarda de precisión `0BSD`** (la cláusula ISC es casi la de `0BSD`; las separa la reserva de aviso de copyright) y **regresión: `19/20` veredictos idénticos, `1` corregido, `2/2` controles sintéticos separados**. ⚠️ **Polaridad del error: CONSERVADORA**, al revés que la trampa de rama por defecto de `p1084` — infra-declara una concesión embarcable, así que cuesta OPORTUNIDAD, no riesgo.
 
 ## `2026-12-15` (p1084) — **🥇🥇🥇 LA PREGUNTA «DE ESAS `79`, ¿CUÁNTAS PUEDO EMBARCAR?» TIENE RESPUESTA, Y EL FILTRO QUE DECIDE NO ES LA LICENCIA: ES QUE `18,3 %` DE LA CAPA DE MOODLE ESTÁ ATADA A UN CAMPUS CONCRETO, CONTRA `4,2 %` EN CANVAS.** Censadas `3` páginas por plataforma (`120` repositorios únicos cada una), los cuatro filtros dejan **`57` de `120`** en Moodle y **`58` de `120`** en Canvas. Pero la caída que nadie había medido es la cuarta: **Moodle se autoaloja, así que cada alumno escribe el cliente de SU campus; Canvas es SaaS, así que un servidor sirve a todos.** La capa externa hereda el MODELO DE DESPLIEGUE del anfitrión.
 

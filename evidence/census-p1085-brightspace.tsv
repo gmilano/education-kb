@@ -1,0 +1,57 @@
+RohanMuppa/brightspace-mcp-server	MIT	75	main	MCP server for Brightspace (D2L). Works with any school.
+pranav-vijayananth/brightspace-mcp-server	Apache-2.0	6	main	Building a MCP server for Purdue students to connect their Brightspace accounts
+Evandabest/brightspace-mcp	NONE	11	main	
+viftode4/my-tudelft-mcp	MIT	8	main	Unofficial local MCP for TU Delft Brightspace courses, materials and student workflows.
+joshuasoup/d2l-mcp	NONE	12	main	i hated checking and signing into brightspace so i built an mcp server connection to Poke[@interactionco]
+JhostinAleck/brightspace-mcp	MIT	17	main	MCP server for D2L Brightspace with multi-strategy authentication (TOTP, OAuth, browser, etc.), retry/circuit breaker/cache tiers, and opt-in write operations.
+AnonymousOnyx22/brightspace-d2l-mcp	NOASSERTION	10	main	Brightspace D2L MCP server for Claude, ChatGPT, Cursor and Copilot. Knows what you already handed in, so it only tells you what is actually left. Due dates, grades and course files at any school with normal SSO sign-in.
+chrldb/mcgill-mycourses-mcp	Apache-2.0	0	main	[Unmaintained] MCP server for McGill myCourses (Brightspace). Use brightspace-mcp-server --mcgill instead.
+NorthProt-Inc/brightspace-mcp	MIT	3	main	MCP server for D2L Brightspace LMS — access courses, assignments, grades, and content from Claude Code
+RohanMuppa/Brightspace-API	MIT	3	main	Get your Brightspace (D2L) info without opening Brightspace. Log in once, then pull your courses, grades, due dates, assignments, announcements, syllabus, rosters, files and lecture transcripts from your own scripts or the terminal, on demand or on a schedule. Read-only. Works with any school. For Claude or ChatGPT, see brightspace-mcp-server.
+fishernick/BrightspaceMCP	NONE	0	master	
+AnonymousOnyx22/brightspace-mcp-site	NONE	0	main	Website for the Brightspace D2L MCP Server (brightspace-mcp.netlify.app)
+XiyaoWang0519/Brightspace_MCP	NONE	0	main	MCP server for D2L Brightspace (USC) APIs
+Chat2L/brightspace-mcp	MIT	0	main	Free, open-source Brightspace (D2L) MCP server. Ask Claude, Cursor or Codex what's due, your grades and announcements, using your own Brightspace sign-in. Want answers from inside your lectures? Chat2L does that.
+n35da/brightspace-mcp	NONE	1	main	Read-only MCP server for Brightspace (D2L) courses at any institution
+BoyK07/brightspace-mcp	NONE	1	main	
+SpiralSky/brightspace-mcp	MIT	1	main	Read-only Model Context Protocol (MCP) bridge for D2L Brightspace through the Campus Assistant backend.
+micho911/brightspace-mcp	MIT	1	main	MCP server for D2L Brightspace, written in Go
+michaelcadilhac/brightspace-mcp	NONE	0	main	MCP server for D2L Brightspace
+iaxworthy/brightspace-mcp	MIT	0	main	
+xyspg/nyu-brightspace-mcp	MIT	0	main	
+WayneWei228/brightspace-hub-mcp	MIT	0	main	MCP server for Waterloo / D2L Brightspace students: deadlines, announcements, grades, Piazza — ask your AI what's due
+mcreed-mlri/brightspace-admin-mcp	NONE	0	main	
+Exhabition/brightspace-mcp-rs	NONE	0	main	Read-only MCP server for D2L Brightspace
+wynn-dev/brightspace-mcp-server	MIT	0	main	MCP server for Brightspace (D2L)
+Yxxxxs/Brightspace-mcp-server	AGPL-3.0	0	main	Brightspace MCP Server with generic SSO support
+Matias-Sanmiguel/brightspace-facultad-mcp	MIT	0	main	MCP local para consultar materias, actividades, consignas, noticias y documentos de Brightspace UADE con un navegador dedicado.
+Proscled/personal-brightspace-mcp	MIT	1	main	Local read-only Brightspace MCP prototype with synthetic tests and prebuilt TypeScript output.
+AndrasBogdanAndrei/brightside-brightspace-mcp	MIT	0	main	Brightspace MCP server and tray app. One click, and Claude, GPT, Gemini or any AI catches you up on every D2L deadline, grade and announcement.
+gmntl/darkspace	MIT	0	main	MCP server for D2L Brightspace 
+gotsevrossen/Brightspace_legal_MCP	Apache-2.0	0	main	
+lflowers01/academic-dashboard	NOASSERTION	2	main	A private, local dashboard for Purdue Brightspace on Windows: calendar, to-do list, exams, announcements and Windows notifications. Set up by Claude Code or Codex.
+LiamVDB1/ufora-ai	MIT	3	main	Unofficial read-only CLI and MCP integration for UGent Ufora
+khin101wastaken/brightspace-context	MIT	0	main	Local-first NYU Brightspace catalog, on-demand document retrieval, and desktop MCP bridge.
+yasharisherenow/mun-d2l-mcp	Apache-2.0	0	main	Private read-only MCP server for MUN Brightspace
+SpiralSky/personal-app	NONE	2	main	Local study assistant for D2L Brightspace: read-only MCP server, course sync, deadlines dashboard, and Outlook email triage.
+yeuktin/d2l-mcp-assistant	NONE	1	main	An MCP-powered AI assistant that connects with D2L/Brightspace course content.
+hamza-paracha/brightside	MIT	0	main	Read-only D2L Brightspace monitor, versioned course downloads, and MCP server
+SilkePilon/windesheim-mcp	MIT	0	main	MCP server for Windesheim students: Ans (deadlines, rubric feedback, hand-in) and Brightspace, with one headless login + Authenticator number 2FA
+MattModeCode/avenue-sync	MIT	2	main	Let your AI download McMaster Avenue (D2L) course files. Mac and Windows tray app with a CLI and MCP server.
+CloudDown/student-mcp	MIT	1	main	Local MCP server that brings Moodle, Omnivox and Brightspace into your AI assistant. Rust, one-click installers for Windows, macOS and Linux.
+udaysinghkanwar/amicooked	MIT	2	main	Ask your AI if you're cooked. A local MCP server for D2L Brightspace: grades, deadlines and announcements in Claude and ChatGPT.
+Miguel121699/academic-assistant	NONE	0	main	AI-powered academic assistant — MCP server + agent for GitHub, Brightspace, Outlook, and local files
+u-hashmi/desire2learn-mcp	NONE	0	main	MCP server for D2L Brightspace (Valence API) - bring courses, assignments, content, and discussions into Claude, ChatGPT, or any MCP client.
+danieltyukov/tudelft-mcp	MIT	0	main	MCP server for TU Delft students: Brightspace, OSIRIS, MyTimetable and the Study Guide for Claude, ChatGPT, Cursor, Codex and any MCP client
+sahildayal/mycourses-mcp	MIT	0	main	MCP server for D2L Brightspace (built for RIT myCourses) - check deadlines, read course material, submit assignments and post to discussions from any MCP client
+anishgowda0/school-mcp	MIT	1	main	Your Purdue student life in Claude & Codex: Brightspace, Gradescope, myPurdue, myPurduePlan and BoilerClasses. What's due, degree planning, transcript, class search. No API keys.
+frederikngh/dtu-learn-mcp	MIT	1	main	Unofficial, read-only MCP server, CLI and Claude Code plugin for DTU Learn (Brightspace). Runs on your own machine; your login never leaves it.
+0jas0jas/mycourses-extras	NONE	0	main	Companion MCP server to brightspace-mcp-server for McGill myCourses2: submit assignments, post to discussions, courses as Claude project folders
+JesseTho/lamaku-mcp	MIT	0	main	MCP server for Lamakū (UH Mānoa D2L Brightspace). Reads courses and authors into them: pages, media, discussions, assignments, course packages. FERPA guard on student identities, every write previewed before it lands.
+CarlSvejstrup/dtu-learn-mcp	MIT	0	main	DTU Learn MCP server and API client: use your DTU Learn (Brightspace/D2L) courses, deadlines, slides and Panopto lecture transcripts with Claude and other AI assistants. Unofficial student project.
+drunkencoders-hq/neyvu-connectors	MIT	0	main	Neyvu connector layer: read-only LMS adapters (Moodle, Canvas, Brightspace) and an MCP server, over synthetic fixtures
+TysonChernen/study-videos-kit	MIT	0	main	Your AI finds what's on your test, checks YouTube transcripts, and builds one page that plays only the minutes you need. MCP servers for Claude Desktop, Claude Code and ChatGPT desktop.
+AnonymousOnyx22/syllabus-calendar-mcp	MIT	0	main	
+AlfonsoMac-Feller/fellers-agenda	MIT	0	main	Agent-run weekly agenda for students: pulls your LMS, calendar, and project deadlines into one interactive page. Zero-code setup with Claude Code.
+alrawi10/studie-os	MIT	1	main	Studie OS: studiesystem til Claude (Code, Desktop, Cowork) – LMS (Canvas/Moodle/Brightspace/itslearning) → NotebookLM → Anki, Motion-lignende planlægning i Apple Kalender og Siri-indbakke. Til danske universitetsstuderende.
+sais03687/student-agent	NONE	0	main	A study assistant that plugs into your Canvas or Brightspace, your calendar, and Notion. It remembers what you keep getting wrong and plans your revision around it, so studying actually sticks. Practice project to learn how to use Mem0 and mcp's, prep for hackathon.

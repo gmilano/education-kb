@@ -1,0 +1,100 @@
+yctimlin/mcp_excalidraw	MIT	2761	main	MCP server and Claude Code skill for Excalidraw — programmatic canvas toolkit to create, edit, and export diagrams via AI agents with real-time canvas sync.
+vishalsachdev/canvas-mcp	MIT	350	main	Canvas LMS MCP server — up to 102 tools and 8 agent skills for students & educators. Works with Claude, Cursor, Codex, and 40+ agents.
+shader-effects-inc/shaders	MIT	6188	main	The canvas where agents ship magic.
+boyuchengz/canvas-mcp	MIT	120	main	Read-only MCP server that connects Claude, ChatGPT and other AI assistants to Canvas LMS.
+DMontgomery40/mcp-canvas-lms	NONE	104	main	Version 2.2 - 54 tools available - an MCP server for interacting with the Canvas LMS API. This server allows you to manage courses, assignments, enrollments, and grades within Canvas.
+n00bvn/CanvasMCPClient	MIT	79	production	Canvas MCP Client is an open-source, self-hostable dashboard application built around an infinite, zoomable, and pannable canvas. It provides a unified interface for interacting with multiple MCP (Model Context Protocol) servers through a flexible, widget-based system.
+CopilotKit/open-multi-agent-canvas	NONE	566	main	The open-source multi-agent chat interface that lets you manage multiple agents in one dynamic conversation and add MCP servers for deep research
+Tenney95/AI-Canvas-tauri	NOASSERTION	493	master	AI画布、AI短剧创作工具：免费、轻量的无限画布，支持短剧剧本、角色管理、分镜、图像/视频生成和短剧剪辑，集成 ComfyUI、Agent、MCP。Free AI canvas and short drama maker.
+doop-design/doop	AGPL-3.0	2807	main	The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in.
+icebird1998/drawio-scientific-illustrator	MIT	1482	main	Live MCP control of the visible draw.io canvas for step-by-step scientific illustration in Codex.
+BeatAPI/BeatDesign	Apache-2.0	402	main	Local-first AI canvas and timeline. Any MCP agent. Open-source alternative to Higgsfield.
+awdr74100/figwright	MIT	1759	main	Free, two-way Figma MCP server. Turn designs into framework-aware code, and push code back to the canvas. Works with Claude Code, Cursor, Codex, and any MCP client.
+lucanardinocchi/canvas-mcp	NONE	29	main	MCP server that connects Claude to Canvas LMS - manage coursework through natural conversation
+TranHoaiHung/figma-ui-mcp	MIT	274	main	AI can draw UI directly on the Figma canvas via JavaScript, and read existing designs back as structured data. Works with Claude Code, Cursor, VS Code, and Windsurf. No API KEY required.
+aqm857886159/Nomi	AGPL-3.0	708	main	Local-first AI filmmaking & infinite-canvas studio for macOS & Windows — script, storyboard, Seedance/Kling/Nano Banana/MAGI-2/HappyWan generation, timeline & MCP.
+aryankeluskar/canvas-mcp	ISC	12	master	Query your courses, find resources, and chat with your upcoming assignments. >2k users in March 2026
+weike-zhang/architecture-canvas	Apache-2.0	161	main	Chat with your documents to create and refine editable architecture diagrams. Local workspace, Excalidraw canvas, optional Tavily search.
+r-huijts/canvas-mcp	MIT	13	main	Model Context Protocol server for Canvas LMS
+mbcrosiersamuel/canvas-mcp	NONE	12	main	An MCP Server for Canvas / Instructure to help pull Assignment details and deadlines
+hoangpm96/reqwise-figma-mcp	MIT	111	main	An MCP server that lets AI agents read and draw on the Figma canvas — safely. Paired with a Figma plugin, it provides structured verification, safe-by-default drawing, and resilient multi-window support for Claude Code, Codex, Cursor, and other MCP clients.
+Shashwatpog/poke-canvas-mcp	MIT	9	main	mcp to integrate canvas with poke
+ZhuYichuan/infinite-canvas	MIT	74	main	专为 ComfyUI 打造的开源无限画布 AI 创作工作台：纯前端直连自建与云端算力（首选推荐 LightCC 镜像开箱即用），工作流槽位驱动 UI，涵盖生图/全能参考视频/首尾帧，集成 Canvas Agent 与插件生态。Pure frontend infinite canvas for ComfyUI.
+ronak-create/FableCut	MIT	856	main	Zero-dependency browser video editor that AI agents can drive — JSON timeline, MCP + REST, live-reloading UI
+blueberrycongee/termcanvas	MIT	422	main	An infinite canvas desktop app for visually managing terminals
+lassejlv/loora	AGPL-3.0	145	main	A canvas design tool your agent can edit. Arrange structured UI nodes on the canvas; connect Claude, Codex, Cursor, or opencode over MCP
+krispuckett/rounds	MIT	150	main	A local canvas of everything your Claude Code sessions make.
+jpzk/opensidian	GPL-3.0	493	main	A privacy-first, open-source, markdown PKM tool with graphs, canvas and community plugins
+JohannsenLum/canvas-api-mcp	MIT	3	main	Canvas MCP server for Canvas LMS: 16 curated student tools plus a gateway reaching all 1,116 Canvas API endpoints
+zxkane/mcp-server-amazon-bedrock	MIT	25	main	Model Context Procotol(MCP) server for using Amazon Bedrock Nova Canvas to generate images
+shlokkhemani/rabbithole	MIT	338	main	An infinite canvas for learning — select text, ask, and answers branch out as documents. MCP server for Claude Code, Codex, and any agent.
+du-du-wang/silicon-canvas	MIT	76	main	Help AI create clear, beautiful, and consistent chip visuals—from architecture diagrams and dataflows to polished product renders.
+ZSeven-W/openpencil	MIT	7636	main	The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil.
+atuizz/posewear	MIT	2735	main	12 个视觉参考图库与浏览器无限画布 AI 创作台（5,700+ 素材、中英提示词、多图对比、ComfyUI & MCP）· Visual reference library & infinite-canvas AI studio in the browser
+SpaceZephyr/cowrite	MIT	92	main	Local AI co-writing canvas with MCP and bundled Image2, HTML diagram, and writing skills
+peters/horizon	MIT	734	main	GPU-accelerated terminal board that puts all your sessions on an infinite canvas
+bruchris/canvas-lms-mcp	MIT	10	main	Canvas LMS MCP server — read courses, assignments, submissions, rubrics, quizzes; grade and comment from any AI agent
+sirioberati/showhow	MIT	85	main	Explainer reels drawn in code: every move lands on a spoken word, every render is checked. Free and open source, from tein.
+chenxiachan/thoughtdag	MIT	851	main	Your thinking deserves a map: an infinite canvas where LLM conversations grow into an editable thought graph. Wires are the context.
+szczyglis-dev/py-gpt	NOASSERTION	2062	master	Desktop AI Assistant powered by GPT, Gemini, Claude, Grok, Ollama, DeepSeek, Perplexity, and more - chat, agents, tools, MCP, plugins, RAG, vision, voice, image and video generation, speech synthesis and speech recognition, web search, memory, presets, canvas, assistants, themes, computer use. Windows, Linux, and Mac.
+flowith-ai/canvas-cowork	MIT	46	main	Flowith in your agent: Claude Code, Codex, Cursor and more make pictures, clips, sound and 3D on your Flowith canvas. Hosted MCP plugins, a skill, and a zero-dependency CLI.
+ahnopologetic/canvas-lms-mcp	MIT	7	main	
+CallSymmetryEcho/trace-canvas	MIT	47	main	A transit map of parallel AI agent work: threads and records on a canvas, a git-style branch graph and a timeline. Claude Code hooks, MCP server and skill; no dependencies.
+SanSaSane/krita-mcp	CC0-1.0	22	main	An MCP server that lets Claude drive Krita: layers, drawing, filters, export - and read the canvas back as a PNG so it can see what it painted.
+HBAI-Ltd/Toonflow-app	MIT	24727	master	短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.
+XinaTian/MROffice	AGPL-3.0	4476	main	MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex.
+DeepanshuMishraa/sheet	MIT	154	main	A local-first desktop app for UI design, with an infinite canvas, interactive prototypes, and live agent editing over MCP.
+hrbj18/doubao-infinite-canvas	NONE	16	main	Canvas Studio：豆包 / Dola 的 Windows 本地视频无限画布与 MCP 任务工作台
+zinan92/park-studio	MIT	92	main	Local-first, Agent-First open-source Creator OS: MCP + SSE live canvas, daily benchmark auto-teardown, dual-mode video cut, 12-platform safe CDP autofill, Douyin AI Avatar & analytics.
+r1ckyIn/canvas-ed-mcp	MIT	18	main	MCP server for Canvas LMS and Ed Discussion integration
+plyght/canvas-mcp	NONE	14	master	Canvas LMS MCP server
+SonAIengine/ku-portal-mcp	MIT	13	main	MCP server for Korea University KUPID portal & Canvas LMS — notices, schedules, library seats, assignments, grades from Claude
+openflowkit/openflowkit	MIT	1058	main	Free, open-source diagram canvas. Draw it, write it as code (Mermaid, D2, Structurizr in), ask any AI model or a local one, let Claude Code edit it live over MCP, or map a GitHub repo with every arrow cited to a file and line. MIT, local-first, no account.
+Tavotto/Tavotto	AGPL-3.0	828	main	AI drew your research figure. Tavotto makes it publication-ready: edit matplotlib and AI-generated figures on a canvas, lay out multi-panel pages in mm, check journal rules before export. Scripts stay untouched.
+whystrohm/shotkit	Apache-2.0	104	main	Plan and review films shot by shot. A Claude Code plugin and Canvas for Mac.
+AsifKabirAntu/figsor	NONE	73	master	Figsor is an MCP server that bridges Cursor to Figma, enabling chat-driven design creation and editing - directly on your Figma canvas.
+giangdvdotdev/aseprite-mcp	MIT	15	main	MCP server that lets an AI assistant draw in Aseprite — live, in the real editor, on your canvas.
+Bearisbug/Quilt	Apache-2.0	102	main	AI-native infinite-canvas design tool: describe an app, get multi-screen HTML designs on an infinite canvas, click through them as a prototype, and let your local coding agent read and write the canvas over MCP.
+Sayhi-bzb/CharDesk	MIT	435	main	A Unicode canvas for humans and AI. Draw diagrams, interfaces, and slides as editable text.
+tiwe0/GeoChat	Apache-2.0	139	master	Canvas-first local AI math & geometry workbench powered by GeoGebra — construct, visually verify, animate & explain 2D/3D math with BYOK LLMs + DSH plugin.
+Kirito14IT/prompt-spider-ui	MIT	135	main	机械蜘蛛逐词抓取提示词，用蛛网、星轨、星云和信号织谱展示分流。支持分支回看，也可通过 MCP 实时展示 Agent 任务。 | Canvas 2D spider for exploring prompt decisions and live MCP agent events.
+rps321321/obsidian-mcp-pro	MIT	35	master	The most feature-complete MCP server for Obsidian vaults — 23 tools + 3 resources for search, read, write, tags, link analysis, graph traversal, and canvas. Also ships as an Obsidian plugin (github.com/rps321321/obsidian-mcp-pro-plugin).
+NoahWeiss123/CanvasMCP-Poke	NONE	6	main	This is a locally hosted read-only MCP server to give tools to Poke to read Canvas data: courses, assignments, files, pages, modules, announcements, discussions, quizzes, calendar events, and to-dos.
+Horosheff/cursor-jr	MIT	11	main	CursorJr — русскоязычный субагент-наставник для Cursor: автоматизация, MCP, Rules, Skills, Canvas и обучение новичков
+pskoett/pmx-canvas	MIT	34	main	PMX Canvas is a shared board where you and your AI agents collect and present the data and evidence behind your work. Curate that material into context for your agent's next step, then bring the results back onto the board to review and build on. You both add and edit material on the same board, in real time. Pin context to focus input and output.
+blacksmithers/vaultforge	MIT	16	main	Local MCP server for Obsidian vault operations — search, intelligence, canvas tools
+slothflowlabs/duckle	Apache-2.0	1613	main	Open-source ETL/ELT on DuckDB for every environment: build data pipelines on a visual canvas, in Python or in SQL, then run them self-hosted on your servers, in Docker or Kubernetes, or in any cloud. 440+ components: dbt, CDC, data quality, reverse ETL, lineage, Talend job import, MCP for AI agents. No account, no per-row billing.
+yunwoong7/aws-nova-canvas-mcp	MIT	4	main	MCP server for generating and editing images using AWS Bedrock’s Nova Canvas model
+ZhangDongyang800/Aseprite_MCP	MIT	17	main	Most Aseprite MCPs give AI hands. This one gives it eyes — it draws, looks at the canvas, and fixes its own pixels.
+bazylhorsey/mcp-server-obsidian	MIT	23	master	MCP server for Obsidian vaults: notes, search, knowledge graph, canvas, Dataview-style queries, templates and periodic notes. Reads the vault folder directly; no plugin needed.
+leyscore/kalka	MIT	58	main	Design editor whose canvas is real HTML and CSS
+Pugbread/Terminal-64	MIT	17	master	Canvas-based terminal emulator with multi-agent Claude Code, widgets, and MCP — Tauri + React + xterm.js
+preset-io/agor	NOASSERTION	1513	main	Multiplayer AI: Bring your team and agents together
+hoainho/podium-mcp	MIT	6	main	One MCP server, 51 tools for AI agents on mobile + canvas UIs: iOS & Android automation, Maestro E2E, evidenced assertions, React Native/Metro debugging — plus a no-vision canvas/WebGL brain (Pixi/Konva/Fabric/Phaser/Three/Babylon) that drives game UIs like DOM elements, ~5x cheaper than screenshot loops.
+monteslu/vibe-eyes	MIT	54	main	MCP server that lets LLMs see what is happening in browser games and apps, through vectorized canvas snapshots and debug information.
+archyne/archyne	MIT	62	main	A visual editor for Mermaid diagrams — draw on a canvas, get Mermaid code. Local-first: no server, no accounts.
+ThHanke/ontosphere	NOASSERTION	283	main	Browser-based RDF/ontology knowledge graph editor — load RDF from files, URLs or SPARQL endpoints; author nodes and edges on the canvas; run OWL-RL reasoning; apply multi-algorithm layout and clustering. AI-native via MCP tool surface and relay bridge. Fully client-side, no backend required.
+uxpilot-ai/frontend-design-skill	Apache-2.0	213	main	Free frontend design skill for Claude Code, Codex and Cursor: designs your UI on a UX Pilot canvas, then builds it in your code
+aleksakarac/obsidian-mcp	MIT	8	main	Enhanced Obsidian MCP server with hybrid plugin control - filesystem-native and API-based tools for Tasks, Dataview, Kanban, Canvas, and more
+utpalsinghdev/open-canvas	Apache-2.0	12	main	A local-first visual design editor with artboards, editable text, shapes, images, SVG/PDF export, and local MCP control.
+bonguynvan/tradecanvas	MIT	164	main	TradeCanvas, the open-source chart library for trading apps: candlesticks to Renko, 138 indicators, 76 drawing tools and a full trading UI (orders on the chart, replay, depth). MIT, zero dependencies, Canvas 2D or WebGL; React, Vue, Svelte, TypeScript.
+KimDaeYu/datalake-canvas	Apache-2.0	1	main	Open-source, Figma-style visual analytics canvas: connect query/transform/chart nodes, powered by MCP data sources and an LLM agent.
+GrinZero/open-game-studio	NOASSERTION	42	main	Open Game Studio: a local game production workbench for Codex with immutable assets, visual canvases, character workflows, and MCP Apps.
+maybepratikk/paper-mirror	MIT	73	main	Preview your paper designs live in your browser while you work in the canvas - free and open source!
+nexu-io/codex-slides	MIT	1022	master	🎨 Open-source AI slide studio inside Codex: image-native decks, every slide a full visual canvas. ⚡ 10+ high-quality slides in ~4–5 minutes — Fast mode renders every page in parallel. 🔍 Watch the whole chain live: research → outline → style → render → edit → present → export PDF/PPTX. 🖥️ Browser-first · zero API keys · durable projects.
+nextbound/bragi-canvas-skill	NONE	2	main	Bragi Canvas MCP skill for AI agents
+chen-985211/cleancode	MIT	119	main	A desktop canvas for coding with multiple AI agents. Run Claude Code and Codex side by side, jump from diagrams to source code, and automate terminal workflows.
+54yyyu/school-mcp	NONE	8	main	A Model Context Protocol (MCP) server for academic tools, integrating with Canvas and Gradescope platforms.
+BBAIGC/BBTV-AI-Canvas	NONE	31	main	BBTV AI Canvas（BBTV 无限画布）· Windows 本地 AI 无限画布软件。支持 ComfyUI 图片与视频生成、智能分镜、高清放大及 MCP 智能体控制；本地功能永久免费。
+ZSeven-W/codex-openpencil	MIT	160	main	Codex plugin for OpenPencil — an interactive Rust/WASM canvas for AI-assisted UI design. Create editable .op files from prompts, refine selected elements, generate image assets, and install with one prompt on macOS, Windows, and Linux.
+Pallo-Studio/straye	AGPL-3.0	29	main	The open-source Paper alternative. Design on a real HTML canvas with your team and your agents.
+DemonGatanjieu/Anomalous_Model_Browser	MIT	282	main	Zero-custom-nodes local companion for ComfyUI: visual model & workflow asset manager, 1-click SHA-256 missing-model fix, canvas save slots, and a traceable MCP AI workbench. | ComfyUI 零自定义节点本地伴侣：模型与工作流资产复用、哈希修缺模型、画布存档，与每步可追溯的 MCP AI 工作台。
+dmarienko/skena	MIT	9	main	A VS Code extension that renders JSON Canvas (.canvas) files as interactive node graphs with rich content previews, connected to a markdown knowledge vault. Your research, code, and ideas - on one stage.
+chindris-mihai-alexandru/cf_ai_canvas	NONE	4	main	AI-powered collaborative canvas and remote MCP server on Cloudflare Workers
+RajdeepDevelopment/smoke-monkey-canvas	NOASSERTION	7	main	Local-first visual multi-agent AI swarm canvas & MCP client in TypeScript with SQLite persistence, cron scheduling, and native desktop apps
+wassermanproductions/wassermans-filmmaker-suite	NONE	193	main	Wasserman's Filmmaker Suite — ScriptBreak, Cork Board, Master Canvas, Blockout, Motion Previs Studio, Storyboard Reference Studio, Circle Take, Stem Studio, and the Unofficial DaVinci MCP: AI-native filmmaking from script to final mix.uggested Donation of $30 if you you can to help me keep making these tools.https://ko-fi.com/samwasserman
+akshsgaur/CMUCanvasMCPSErver	NONE	8	main	MCP server integrating Canvas LMS with Claude Desktop for AI-powered academic management. Provides direct access to courses, assignments, deadlines, and to-do items, enabling students to streamline academic planning through Claude's conversational AI. Built for CMU but adaptable to any Canvas instance.
+zs-andy/lms-cli	MIT	13	main	Multi-school Canvas, Blackboard & Moodle CLI and default-read-only MCP server (with opt-in audited writes) for any AI agent harness.
+talhaorak/tldraw-mcp	MIT	3	main	MCP server for managing local tldraw canvas files (.tldr)
+nbkdoesntknowcoding/mnema	NOASSERTION	6	main	The context engine for AI work. Mnema is a collaborative knowledge workspace that publishes your team's docs, decisions, and workflows to any MCP-aware AI client (Claude, ChatGPT, Cursor, and more) — so your agents answer from your context, not their training data.
+tidydesigns/tidy	Apache-2.0	106	main	Tidy is an open-source agentic development environment for engineers and designers. Apache-2.0.

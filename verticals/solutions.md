@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 # Vertical solutions — education
@@ -2285,3 +2285,74 @@ proyectos distintos: `9.986 B` (`p1082`), `10.982 B` (OpenOLAT) y `11.358 B`
 causa está en su propio texto: el `APPENDIX: How to apply the Apache License to
 your work` es la parte que el licenciante está INSTRUIDO a editar. La identidad
 por bytes vale para MIT —`12` de `12` colapsan— y NO vale para Apache-2.0.**
+
+## Pase 47 (`p1085`, 2026-12-17) — El cuarto filtro sobre las plataformas ABIERTAS, y por qué la tabla de `p1084` no se puede completar
+
+### 🥇🥇🥇 `P1085-1` ACERTADA: en `8` de las `10` plataformas abiertas la tasa de atadura NO SE PUEDE CALCULAR
+
+El sobre sellado nombró, antes de medir, una clase que la nominación `#1` no
+contemplaba: **`(D)` LA TASA INDEFINIDA**. Es la que se come el plano.
+
+| Plataforma abierta | Capa MCP censada | En plano (leída) | Atados | Tasa | Veredicto del instrumento |
+|---|---|---|---|---|---|
+| **ILIAS** | `12` | `9` | `4` | **`44,4 %`** | 🟢 calculable |
+| **Sakai** | `7` | `5` | `1` | **`20,0 %`** | 🟡 calculable, **`1` repo decide** |
+| **Open edX** | `3` | `2` | `0` | `0,0 %` | 🔴 **CUANTIZADA** (`n=2` ⇒ sólo `0/50/100 %`) |
+| **OpenOLAT** | `2` | `2` | `1` | `50,0 %` | 🔴 **CUANTIZADA** |
+| **Chamilo** | `1` | `1` | `0` | `0,0 %` | 🔴 **CUANTIZADA** (`n=1` ⇒ sólo `0/100 %`) |
+| **Claroline** | **`0`** | `0` | — | **INDEFINIDA** | 🔴🔴 `0/0` |
+| **RosarioSIS** | **`0`** | `0` | — | **INDEFINIDA** | 🔴🔴 `0/0` |
+| **openSIS** | **`0`** | `0` | — | **INDEFINIDA** | 🔴🔴 `0/0` |
+| **Gibbon** | **`0`** | `0` | — | **INDEFINIDA** | 🔴🔴 `0/0` |
+| **frappe/education** | **`0`** | `0` | — | **INDEFINIDA** | 🔴🔴 `0/0` |
+
+🔴 **`5` indefinidas (`0/0`) + `3` cuantizadas (`n ≤ 2`) = `8` de `10`.**
+🔴🔴 **Y el error que esto fabrica es el PERMISIVO, el peligroso: un *pipeline*
+ingenuo imprime `0/0` como `0 %` y archiva CINCO plataformas junto a Canvas
+(`4,2 %`), es decir, como «capa genérica y embarcable», cuando lo que dicen no
+es «no hay atadura» sino «NO HAY CAPA».**
+
+### 🥇🥇🥇 La prueba que `p1084` llamó «la más decisiva del árbol» NO SE PUEDE CORRER
+
+La nominación `#1` fijó el experimento: *«si Open edX —autoalojado pero
+desplegado por consorcios grandes— se parece a Canvas, la ley es del TAMAÑO DEL
+DESPLIEGUE, no del modelo»*. **Open edX salió `0/2` = `0 %`, que es
+Canvas-like.** 🔴 **Y no decide nada: con `n = 2` los únicos valores
+expresables son `0 %`, `50 %` y `100 %`. El `18,3 %` de Moodle NO ES
+EXPRESABLE en ninguna plataforma con menos de `6` repositorios en plano.**
+⇒ **La hipótesis `(A)`/`(B)` de `§225` es, en `8` de `10` plataformas, NO
+FALSABLE con este instrumento** — y eso no es un resultado negativo, es un
+defecto de diseño del experimento que sólo se ve al correrlo.
+📌 **En Sakai, `1` solo repositorio (`Joeboy77/ug-sakai-mcp`, Universidad de
+Ghana) mueve la tasa de `0 %` a `20 %`.** La cifra que más se parece al
+`18,3 %` de Moodle la decide **una persona en Accra**.
+
+### 🥇 `P1085-2` ACERTADA POR EL SIGNO: la partición «autoalojado vs SaaS» NO se reproduce
+
+Las `5` plataformas con capa son **TODAS autoalojadas**, así que `§225` predice
+que todas se parezcan a Moodle (`18,3 %`). Medido: **`0 %`, `0 %`, `20 %`,
+`44,4 %`, `50 %`** — un rango de `0` a `50` puntos **dentro de una sola clase**.
+**ILIAS (`44,4 %`) y OpenOLAT (`50 %`) están a `2,4×` y `2,7×` de Moodle**, y
+las dos son plataformas de universidades germanófonas, cada una desplegada por
+unas decenas de instituciones distintas.
+🔧 **`§225` no se borra: se le pone ÁMBITO.** Vale para contrastar un extremo
+SaaS con un extremo autoalojado a `n = 120`; no ordena las autoalojadas entre sí.
+
+### 🔴 La clase `(F)` del sobre, CONFIRMADA: `0 %` de atadura que no es ecosistema
+
+Las `2` filas de Open edX son **del mismo dueño**, `blend-ed`, cuyos `15`
+repositorios (`tutor-contrib-*`, `frontend-app-*`, `frontend-component-header`)
+son **una línea de producto de un proveedor de servicios Open edX, toda
+AGPL-3.0**. El filtro dice `0 %` atado = «genérico». 🔴 **Pero un ecosistema de
+un solo fabricante no es un ecosistema, y la AGPL-3.0 impone exactamente la
+obligación que `P497` manda mantener FUERA del proceso del cliente.**
+
+### 🔵 Lo que este plano NO dice
+
+- **No midió si alguna de las `23` piezas FUNCIONA.** `0` de `23` ejecutados, por
+  política (`15.º` pase). El filtro mide atadura DECLARADA y, ahora, atadura
+  LEÍDA EN CÓDIGO en `3` casos; no funcionamiento.
+- **No re-censó Blackboard (`115`), Google Classroom (`61`) ni Brightspace (`57`)**
+  con el cuarto filtro: son plataformas PROPIETARIAS, así que su capa no es
+  sustrato que Globant pueda construir, y sus recuentos están contaminados
+  (`blackboard` es palabra común inglesa).

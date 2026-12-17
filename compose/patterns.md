@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 # Compose patterns — education
@@ -8364,3 +8364,108 @@ capa conversacional, y sale por el AGENTE.** El agente MCP habla por API, no
 enlaza código ⇒ **la frontera de licencia es la frontera de proceso.** 🔴 **Si en
 cambio se EMPOTRA `AIChatForILIAS` en el producto, la AGPL cruza esa frontera y
 se lleva el SaaS por delante. Eso se decide en la semana 1.**
+
+## Recetas `P644`–`P648` — añadido `p1085`
+
+### `P644` — Decidir si una plataforma abierta TIENE capa antes de prometer integración
+
+**Problema que evita:** `p1084` dejó una tabla de tasas de atadura y `p1085`
+descubrió que **`8` de `10` plataformas abiertas no pueden producir esa tasa**.
+Prometer «elegimos e integramos piezas» sobre Claroline o RosarioSIS es prometer
+sobre `0` repositorios.
+
+1. Censa la capa: `gh api -X GET search/repositories -f q='<plataforma> mcp'`.
+2. **LEE TODAS LAS FILAS.** El recuento no separa plano de homónimo: `ilias` casa
+   el nombre propio `Ilia`, `sakai` casa la plantilla `sakai-ng` de PrimeNG,
+   `blackboard` es palabra común inglesa.
+3. Aplica la **PUERTA DE GRANULARIDAD**, que es la aportación de este pase:
+   - `n == 0` ⇒ **INDEFINIDA**. No escribas `0 %`. Escribe «no hay capa».
+   - `n <= 5` ⇒ publica la tasa **con su granularidad**: a `n = 2` los únicos
+     valores posibles son `0/50/100 %`.
+   - `n >= 6` ⇒ la tasa es comparable con el `18,3 %` de Moodle.
+4. Si sale INDEFINIDA, el entregable **no es integración: es construcción**, y el
+   presupuesto cambia de orden de magnitud.
+
+```bash
+# puerta de granularidad, en una línea de shell
+n=$(gh api -X GET search/repositories -f q="$P mcp" -f per_page=1 --jq .total_count)
+[ "$n" -eq 0 ] && echo "INDEFINIDA: no hay capa" || \
+  echo "n=$n ; valores expresables cada $(python3 -c "print(round(100/$n,1))") puntos"
+```
+
+### `P645` — Auditar la ATADURA de una pieza leyendo el CÓDIGO, no la descripción
+
+**Problema que evita:** `§237` midió que el filtro por descripción **se equivoca
+en los dos sentidos**. Cuatro comprobaciones, en este orden, sobre el repo:
+
+1. **¿Hay un *host* escrito a mano?**
+   `grep -rnE 'https?://[a-z0-9.-]+' src/` → si aparece un campus
+   (`edisciplinas.usp.br`), es atadura honesta: se parametriza y listo.
+2. 🔴 **¿El *host* es del PROPIO AUTOR?** Busca `fly.dev`, `herokuapp.com`,
+   `vercel.app`, `onrender.com`, `ngrok`. **Ésta es la peor atadura y el filtro
+   no la ve**: `iDavi/usp-mcp` envuelve `heidy-backend.fly.dev`. Un campus
+   sobrevive al alumno; una cuenta gratuita personal, no. **Descartar.**
+3. 🥇 **¿Hay una TABLA de despliegues?** `grep -rliE 'regional|campus|tenant|instances'`
+   → si existe (como `regionals.ts`), la pieza es multi-tenant **aunque nombre
+   una institución**, y es la más valiosa del plano.
+4. **¿Hay código?** `gh api -X GET search/code -f q="repo:<owner>/<name>"`.
+   Si `total_count == 0`, no hay nada que auditar
+   (`NicolasViruel/moodle-utn-mcp`).
+
+### `P646` — Sondear si el campus de un cliente puede servirse, ANTES de escribir código
+
+**Instrumento leído en `nialvape/utn-mcp` y NO EJECUTADO desde este entorno
+(`G1085-3`): verificar antes de venderlo.** Moodle contesta
+`tool_mobile_get_public_config` **sin autenticación**, de modo que la pregunta
+más cara de una primera reunión se responde con una llamada:
+
+```bash
+curl -s "https://CAMPUS/webservice/rest/server.php\
+?moodlewsrestformat=json&wsfunction=tool_mobile_get_public_config" \
+ | python3 -c "import json,sys; d=json.load(sys.stdin); \
+print('release',d.get('release'),'| typeoflogin',d.get('typeoflogin'), \
+'| idps',len(d.get('identityproviders') or []))"
+```
+
+- Responde con JSON ⇒ el servicio está habilitado ⇒ **`candidate`**.
+- `typeoflogin` y `identityproviders` dicen **si entra por login directo o por
+  SSO**, que es la segunda variable del proyecto.
+- Error o nada ⇒ **`unsupported`**: el administrador no lo habilitó, y eso
+  **no lo arregla el programador**. En la UTN le pasa a `3` de `30` campus.
+
+⚠️ Úsese sólo contra campus del propio cliente o portales que el cliente
+autorice: es lectura no autenticada de configuración pública, pero sigue siendo
+un sistema ajeno.
+
+### `P647` — Parametrizar por campus un servidor MCP de Moodle, copiando el único que existe
+
+**No construyas desde cero: `nialvape/utn-mcp` (`ISC`, permisiva) ya resuelve
+`30` campus.** El patrón que hay que copiar son tres piezas:
+
+1. **Tabla de despliegues** con `{ id, name, baseUrl, sso?, support }` —
+   `src/aula-virtual/client/regionals.ts`.
+2. **Estados de soporte de TRES valores, no dos**: `verified` (alguien entró y
+   usó las *tools*) · `candidate` (servicio habilitado, sin verificar) ·
+   `unsupported` (**sin servicio, o login desconocido**). Un booleano
+   «¿soportado?» miente en los `22` casos intermedios.
+3. **Resolución en tiempo de ejecución**: `const { baseUrl } = await
+   session.getRegional()`, nunca una constante de módulo.
+
+**Licencias de las piezas a componer:** `utn-mcp` `ISC` (`748 B`, leída por
+bytes) ⇒ permisiva, Globant puede derivar y relicenciar.
+🔴 **No la compongas con `blend-ed/openedx-mcp` ni con nada `AGPL-3.0` en el
+mismo proceso**: mantén la frontera LTI/REST de `P497`.
+
+### `P648` — Censar una industria en castellano sin que el propio software sea el ruido
+
+**Regla de tres clases, de `§245`, porque no se arreglan igual:**
+
+| Clase | Ejemplo | Remedio |
+|---|---|---|
+| **COLOCACIÓN** | `grade` → `production-grade` (`0/10`) | descartar el token; no es homógrafo, es adjetivo |
+| **SUBCADENA** | `curso` ⊂ `cursor`, `grado` ⊂ `gradoop` | `in:name` con límite de palabra, o censar el plegado ASCII |
+| 🔴 **HOMÓGRAFO DEL PROPIO SOFTWARE** | `clase`/`classe` = clase escolar **y** clase de POO (`4/10`) | **añadir contexto de software LO EMPEORA**; hay que anclar al dominio: `clase` + `aula`/`alumno`/`docente` |
+
+**Y mide SIEMPRE precisión de página 1 antes de publicar un recuento**
+(`§233-5`): `educacao` da `10.102` crudos con `10/10`, y `grade` da `317.587`
+con `0/10`. **El recuento mayor es el peor dato.**

@@ -1,0 +1,100 @@
+loyaniu/moodle-mcp	NONE	68	main	A Model Context Protocol (MCP) server implementation that provides capabilities to interact with Moodle LMS
+peancor/moodle-mcp-server	MIT	46	main	
+onbirdev/moodle-webservice_mcp	GPL-3.0	24	main	A Moodle web service plugin that implements the MCP for seamless integration with AI assistants
+1alexandrer/moodle-mcp	MIT	18	master	MCP server template for moodle.com educational platform
+ictinnovations/ictexam-mcp	MIT	17	main	MCP server for ICTExam — read exams, gradebooks and item analysis; parse papers with AI and publish exams. By ICT Innovations.
+nialvape/utn-mcp	ISC	14	main	Servidor MCP no oficial de la UTN: conectá tu agente (Claude, ChatGPT, etc.) al aula virtual para consultar cursos, leer apuntes, usar los foros y entregar tareas.
+SaadRahman01/moodle-mcp	MIT	11	main	Model Context Protocol server giving AI assistants live access to moodledev.io docs, Hooks API, capabilities, XMLDB, and the Moodle Jira tracker.
+SaadRahman01/claude-moodle-dev	MIT	46	main	Moodle development toolkit for AI coding assistants. Skills for XMLDB, Hooks API, PHPUnit, Behat, AMD, privacy/GDPR, security, accessibility. Native Claude Code plugin + adapters.
+Faixiang/Moodle-MCP	MIT	211	main	Zero-dependency MCP server for the Moodle Web Service API — read-only course, assignment, quiz, deadline and file tools for Claude, Cursor and any MCP client. Actively maintained · v1.5.0 · 10 tools · docs in 10 languages.
+matheussilvano/moodle-mcp	MIT	7	main	Community MCP server connecting a student's own Moodle account to Claude Code, Codex and ChatGPT (independent, not affiliated with any institution)
+jtuttas/MoodleMcp	MIT	1	main	
+EduardoKrausME/moodle-local_mcp	GPL-3.0	4	master	
+G36maid/moodle-mcp	MIT	32	main	MCP server that lets AI agents operate Moodle: courses, assignments, forums, grades and files-as-markdown.
+ink-waffle/moodle-mcp	NONE	6	main	MCP server for any Moodle site: courses, deadlines, grades, forums, messages, search and downloads
+iliagrig/moodle-student-mcp	MIT	6	main	MCP server for Moodle LMS – tools for site info, courses, contents, and assignments
+kesaruhasun/mcp-sliit-courseweb	MIT	7	main	A Model Context Protocol (MCP) server to automate SLIIT Courseweb (Moodle). List modules, track academic deadlines, check assignment status, and bulk-sync course materials directly through AI agents like Claude.
+IsaacAnwar/moodle-mcp	MIT	12	main	Give Claude (or any MCP agent) read-only access to your Moodle: courses, materials, deadlines, grades. Claude Code plugin with guided setup.
+kad-xyz/spbstu-mcp	MIT	8	main	MCP server for SPbPU (Polytech) students: dl.spbstu.ru Moodle, university mail and openedu.ru for Claude
+zs-andy/lms-cli	MIT	13	main	Multi-school Canvas, Blackboard & Moodle CLI and default-read-only MCP server (with opt-in audited writes) for any AI agent harness.
+lmscloud-io/moodle-mcp-server	GPL-3.0	2	main	
+GhaithAlHallak8/moodler-mcp	MIT	5	main	Moodle LMS MCP server: talk to your Moodle in plain English
+dddanielliu/NCCU-Moodle-MCP	NONE	0	main	MCP for NCCU Moodle
+Snaw80/moodle-mcp	MIT	5	main	MCP server exposing Moodle Web Services to Claude, Cursor, and other AI assistants
+CaioCastro1/usp-mcp	MIT	30	main	Pergunte em português sobre a USP pelo seu assistente: cardápio dos bandejões, prazos e material do e-Disciplinas, catálogo de disciplinas do JupiterWeb. Servidores MCP não-oficiais.
+mahmutmft/courses-mcp	GPL-3.0	4	master	Read-only MCP server for FINKI Moodle. Connect AI agents to your enrolled courses, browse resources, and search course material through faculty CAS authentication.
+haanhtuandev/vgu-mcp	NONE	11	main	MCP server written in Go, enabling VGU students to interact with Moodle through their AI agent.
+EdmundD28/moodle-codex	MIT	10	main	Local-first, read-only Moodle plugin for Codex with reproducible setup, bounded file parsing, and course change tracking.
+Jawadh-Salih/moodle-mcp-server	MIT	1	main	A Model Context Protocol (MCP) server that connects Claude to any Moodle LMS. Built for students — view courses, grades, assignments, deadlines, and notifications through Claude.
+GorkaRuiz9/mcp_moodle	NONE	4	main	
+sebasfn9710dev/moodle-mcp-forum-summarizer	MIT	1	master	MCP server for Moodle, browse courses, forums, discussions, and posts directly from Claude Desktop, with optional AI-powered summaries for quick insights and gap detection.
+MarkyMarkMa/unnc-moodle-mcp	MIT	4	main	非官方 UNNC Moodle 课件同步工具：macOS + Chrome，包含首次设置向导与 Codex skill。
+iDavi/usp-mcp	GPL-3.0	6	main	MCP para integração com sistemas estudantis da Universidade de São Paulo: Moodle, JupiterWeb, etc.
+robertofabiot/moodle-mcp	NONE	3	main	Servidor MCP escrito en Rust que conecta tu cuenta de Moodle con asistentes de IA (Claude, Cursor, Codex). Gestiona cursos, notas, archivos, tareas, cuestionarios y foros desde el chat.
+Jabir-Srj/moodle-connector	MIT	6	master	MCP Moodle connector for mytimes.taylors.edu.my - fetch courses, grades, assignments, deadlines, materials. Uses token auth + caching.
+leshamblin/MoodleMCP	MIT	2	main	An MCP server that lets an AI assistant read and write Moodle in plain language. Reads, writes, and safety limits are kept separate, so nothing touches live data by accident.
+Nasus20202/MoodleMCP	NONE	2	main	Remote Model Context Protocol server for Moodle running on Cloudflare Workers
+User14562/MoodleMCP	NONE	2	main	A MCP Server for the Moodle Website.
+Lappom/urca-moodle-mcp	MIT	3	main	Connecte ton assistant IA au Moodle de l'Université de Reims (URCA) : cours, échéances, dépôt de devoirs avec confirmation + skills
+varbelaiz/moodle-cli	MIT	1	main	Command line client and MCP server for Moodle: courses, materials, assignments, quizzes and grades, without a browser.
+gafapa/moodle-local_moodlia	NOASSERTION	4	main	Moodle local plugin exposing MoodlIA automation over REST and MCP
+changazo/udesa-mcp	Apache-2.0	4	main	Permitile a tu agente de IA ver (o tocar) tu Campus Virtual (Moodle) de manera segura.
+HHBYTe/uab-campus-mcp	MIT	6	main	MCP server for UAB Campus Virtual, with local and self-hosted transports
+threos/mcp4lms	AGPL-3.0	5	main	Connect Claude (or any MCP client) to your university's Moodle LMS: read-only access to courses, deadlines, assignments, grades and course files.
+yatuk/itu-mcp	MIT	20	main	İTÜ öğrencileri için MCP sunucusu. Ödevlerini, notlarını, yoklamanı ve ders programını Claude, ChatGPT, Codex veya Cursor'a sorabilirsin.
+ImArjunJ/moocp	MIT	4	main	Moodle for your AI CLI.
+Mattlo0546/moodle-mcp	MIT	2	main	Moodle MCP server for Claude, Codex & Cursor: courses, deadlines, materials and lecture-slide download. University SSO sign-in, no token. UCL, King's KEATS, LSE, Cambridge, Warwick & any Moodle.
+ralstonraphael/moodle-mcp	MIT	2	main	Your Moodle as MCP tools for Claude: deadlines, course files, grades, announcements. Plus a moodle CLI.
+Neudron/moodle-mcp	NONE	2	main	Moodle course extractor + MCP server in Rust (token-file auth, offline-first sync)
+junior941230/moodle-mcp	NONE	2	main	
+bounchich1/moodle-mcp-server	NONE	2	main	Moodle coursework plugin for Codex
+MikaDerBre/moodlemcpconnector	NONE	3	main	This Python script connects to the Moodle API for use in LMStudio or other applications via MCP.
+CarlosAndreFerreira/moodle-obsidian-mcp	MIT	2	main	MCP server for Moodle with SSO login, server-side prompt-injection defenses and Obsidian sync
+1RAFTIK1/mirea-moodle-mcp	MIT	2	main	MCP-сервер: Claude Desktop ↔ СДО РТУ МИРЭА (online-edu.mirea.ru) — дедлайны, материалы, сдача работ, дашборд
+haolamnm/moodle-mcp-srv	Apache-2.0	2	main	Your Moodle dashboard, available to AI.
+ABINETHACKER/MUSTer_MCP	MIT	2	main	📚 Simplify LLM access to the M.U.S.T. campus system, enabling smooth interactions with schedules, assignments, and course materials.
+NicolasViruel/moodle-utn-mcp	NONE	2	master	Agente conectado via MCP para el consumo de la informacion de la facultad
+csmediapro/moodle-mcp-server	AGPL-3.0	2	main	Open-source MCP server that connects AI agents to Moodle LMS data through Moodle Web Services.
+kaduvelasco/moodle-dev-mcp	GPL-3.0	2	main	MCP server that connects AI assistants (Claude, Gemini and others) directly to Moodle's internal structure to accelerate plugin development
+Equisdo/fich-mcp	MIT	4	main	Compañero local read-only MCP para el e-FICH (Moodle FICH-UNL): cache de cursos, búsqueda de PDFs, calendario y anuncios, expuesto a Claude/ChatGPT/Codex
+yunfenglong/lectern	NOASSERTION	5	main	Cloud MCP suite for Ed Discussion, Moodle and OnTrack with private SSO
+RichtsfeldJulian/tuwel-mcp	NONE	3	main	A mcp server students can use to give AI agents access to TUWEL (TU Wien Moodle)
+KunyQi/moodle-downloader	MIT	4	main	🎓 一键同步 UNSW Moodle 课件，然后让 AI 陪你复习 | Sync your Moodle course materials, then let AI revise them with you — built-in MCP server for Claude Code, Obsidian export, spaced-repetition planning
+Waldo0926/monash-study-kit	MIT	7	main	Local-first MCP server & CLI for Monash students: Moodle, Ed, OnTrack, whole-unit export, optional mail & attendance | Monash学生本地MCP学习助手，支持Moodle、Ed、OnTrack与整课导出
+Gray-Advantage/MIREA-SDO-MCP	MIT	3	main	MCP-сервер для СДО РТУ МИРЭА (Moodle): дисциплины, материалы, файлы, задания и оценки — только на чтение
+hoangcoderr/TDTUElearningMCP	NONE	4	main	MCP server for TDTU E-learning, enabling AI assistants to access and interact with courses, assignments, grades, and learning resources.
+college-things/moodle-mcp	ISC	1	main	moodle-mcp
+DeepLearningHarness-Team/Moodle-MCP	NONE	0	main	Moodle-MCP
+Sergio-Oracle/mcp-moodle	NONE	0	main	mcp-moodle
+giacomomaria81/scorm-mcp-server	MIT	6	main	Turn HTML, Claude Design bundles or mobile-learning exports into LMS-ready SCORM 2004/1.2 packages — and validate any SCORM zip. Offline, tracked, MIT.
+RoeeLanger/MoodleMCP	NONE	0	main	
+Niclassslua/MoodleMCP	MIT	0	main	
+stivenson/moodle_scraper	NOASSERTION	2	main	MCP Server: Scrapers con IA para Moodle: cursos, tareas y reportes. LangGraph, Playwright, Ollama, Agent-Skills.
+jamestesting0/tum-mcp	MIT	2	main	An unofficial, unified study platform integrating Moodle, Artemis, TUM Live, and TUMonline to streamline academic workflows.
+EmreAI/claude-mcp	NONE	2	main	MCP servers that connect Claude to the tools you already use, starting with Moodle.
+theredbluepill/moodle-mcp-server	Apache-2.0	0	main	Moodle MCP Server
+leandrobocon/leandrobocon-moodle-mcp	MIT	0	main	MCP para moodle
+Deeptanshuu/mydy-lms-helper	MIT	7	main	A terminal UI application and MCP server for interacting with the MyDy (Moodle-based) LMS at D.Y. Patil institutions. View attendance, browse courses, check assignments and grades, read announcements, and download course materials.
+wingkit123/MMU-Academic-Agent	MIT	6	main	Local-first, read-only, DPAPI-encrypted MCP server & Google Calendar sync engine for MMU eBwise (Moodle) and CLIC (PeopleSoft)
+Cyprien-png/HEIG-Kit	MIT	3	main	Student toolkit: A course knowledge base and study materials, as a CLI, MCP server and Claude Code plugin.
+KoukeNeko/Moodle-CLI	MIT	2	main	Independent Moodle command-line client and MCP server: courses, assignments, quizzes, grades and calendars, with a versioned JSON contract for scripts and agents.
+ShinonomeLabo/moodle-mcp	MIT	1	main	MCP Server for Moodle
+goschool-ai/moodle-nitro	GPL-3.0	2	main	Moodle as an MCP server: teachers run their course from Claude or Microsoft Copilot, with their own Moodle permissions. Part of the GoSchool product family.
+MattSeb15/moodle-student-bridge	MIT	2	main	MCP bridge for students: connect Claude to your Moodle (deadlines, assignments, quizzes, files, grades) using your own mobile-app token — no admin API token needed.
+Iris0o/mirea-mcp	NONE	2	main	MCP server for MIREA Moodle (online-edu.mirea.ru): courses, assignments, grades, quizzes, file upload/delete, SSO login helper
+ijaureguialzo/moodle-mcp	Apache-2.0	0	master	Configuración de MCP en moodle.
+gustavowkayser/moodle-mcp	MIT	0	main	A MCP server for the Moodle Web Services API
+asamagaio/moodle-mcp	MIT	0	main	Read-only MCP server for Moodle: courses, materials, deadlines, forums and grades. Each person signs in with their own account.
+neevets/moodle-mcp	MIT	0	main	An MCP server for interacting with Moodle education
+MarcosNahuel/moodle-mcp	MIT	1	main	MCP server for Moodle. Lets AI agents publish pedagogical content via Web Services with guaranteed idempotency.
+Marcus2012/MCP_Moodle	NONE	0	main	
+falkenslab/moodle-mcp	MIT	1	main	MCP server for agents to work in Moodle
+Bali0531-RC/mcp-moodle	MIT	0	main	Read-only MCP server for Moodle: deadlines, courses, quizzes, forums and lecture slides for your AI assistant. Works with SSO.
+daviludvig/moodle-mcp	MIT	0	develop	Ask your AI about your Moodle
+MatveiMKS/moodle-mcp	MIT	0	main	Read-only MCP server connecting Claude to the Université Côte d'Azur Moodle (courses, deadlines, assignments, files). Includes an AI-agent setup runbook.
+kaufmann-dev/moodle-mcp	NONE	0	main	Hosted read-only MCP server that lets Claude search Moodle courses, read and download files, and track deadlines and grades
+jctovar/mcp-moodle	NONE	0	main	A simple moodle mcp, useful for user operations
+dsamborschi/moodle-mcp	NONE	0	master	
+raztassa2000-eng/moodle-mcp	MIT	0	main	Talk to your Moodle: an MCP server that lets Claude read courses, deadlines, grades and files
+smirnovlad/moodle-mcp	NONE	0	main	An MCP (Model Context Protocol) server for Moodle LMS, enabling AI assistants to interact with courses, assignments, grades, and calendar events.
+Fbenhaddou/moodle-mcp	NONE	1	main	Read-only Moodle connector for Claude: an MCP server you deploy to your own free Cloudflare account

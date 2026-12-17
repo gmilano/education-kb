@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 # Current trends — education
@@ -6822,3 +6822,213 @@ de OTRA plataforma, en OTRO continente** (`§228`).
 licencia de los `79` + `69` — **parcialmente cerrada hoy**, `§224`);
 `G1083-7` (currículo chino desde boletín personal); `G1083-8` (Oriente Medio
 fuera de EAU).
+
+## Pase 47 (`p1085`, 2026-12-17) — El cuarto filtro corrido sobre las plataformas que faltaban
+
+### `§237` 🥇🥇🥇 LA LEY DEL PASE: EL FILTRO LEE LA DESCRIPCIÓN, LA EMBARCABILIDAD VIVE EN EL CÓDIGO, Y DISCREPAN EN LOS DOS SENTIDOS
+
+`§225` dejó un filtro que pregunta **«¿la descripción nombra una institución?»** y
+trata el «sí» como no-embarcable. Corrido sobre `23` filas leídas una a una, esa
+pregunta tiene **cuatro respuestas que se imprimen iguales**:
+
+1. 🔴 **Atadura honesta en código** — `CaioCastro1/usp-mcp` lleva
+   `https://edisciplinas.usp.br` en `usp_mcp/moodle/cliente.py`.
+2. 🥇 **Atadura que generaliza** — `nialvape/utn-mcp` nombra la UTN **y está
+   parametrizado sobre `30` campus**. *El filtro lo descarta; es la pieza más
+   embarcable del plano.*
+3. 🔴🔴 **Atadura invisible al filtro, y es la peor** — `iDavi/usp-mcp` envuelve
+   `heidy-backend.fly.dev`, backend del propio autor. *El filtro lo aprueba.*
+4. 🟡 **Genérico por ser de un solo fabricante** — las `2` filas de Open edX son
+   de `blend-ed` (`15` repos, línea de producto AGPL-3.0).
+
+🥇 **EL PREDICTOR CORRECTO NO ES SI SE NOMBRA UNA INSTITUCIÓN, SINO CUÁNTOS
+DESPLIEGUES CORRE LA INSTITUCIÓN NOMBRADA.** La UTN *es* `30` campus: nombrarla
+**obligó** a la multi-tenencia. Una universidad de un campus produce un cliente
+con el *host* escrito a mano.
+📌 **Encadena con `technology` p52** («lo que decide el ecosistema es el CANAL DE
+MÁQUINA que ofrece el titular del registro») **y la extiende**: aquí lo que
+decide no es el canal del anfitrión sino **la CARDINALIDAD del anfitrión**.
+
+### `§238` 🥇🥇🥇 `P1085-1` ACERTADA: EN `8` DE `10` PLATAFORMAS ABIERTAS LA TASA NO SE PUEDE CALCULAR, Y EL `0/0` FABRICA EL ERROR PERMISIVO
+
+`5` plataformas a `0/0` (Claroline, RosarioSIS, openSIS, Gibbon,
+`frappe/education`) y `3` cuantizadas por `n ≤ 2` (Open edX `0/2`, OpenOLAT
+`1/2`, Chamilo `0/1`). **El `18,3 %` de Moodle no es EXPRESABLE por debajo de
+`6` repositorios en plano.** 🔴 **La prueba que la nominación `#1` llamó «la más
+barata y más decisiva del árbol» salió `0/2` y NO DECIDE NADA.**
+🔴🔴 **Un `0/0` impreso como `0 %` archiva cinco plataformas junto a Canvas
+(`4,2 %`) como «capa genérica embarcable», cuando lo que dicen es «NO HAY CAPA».**
+🔧 **OBLIGACIÓN: una tasa sobre `n = 0` no es `0 %`, es INDEFINIDA, y una tasa
+sobre `n ≤ 5` hay que publicarla con su GRANULARIDAD al lado.** En Sakai,
+`1` repositorio (Universidad de Ghana) mueve la tasa de `0 %` a `20 %`.
+
+### `§239` 🥇🥇 `P1085-2` ACERTADA POR EL SIGNO: `§225` NO ORDENA LAS AUTOALOJADAS ENTRE SÍ
+
+Las `5` plataformas con capa son **todas autoalojadas** y `§225` predice que
+todas se parezcan a Moodle. Medido: **`0 %`, `0 %`, `20,0 %`, `44,4 %`,
+`50,0 %`** — `0` a `50` puntos **dentro de una sola clase**. ILIAS y OpenOLAT
+están a `2,4×` y `2,7×` de Moodle. 🔧 **`§225` no se borra: se le pone ÁMBITO** —
+vale para contrastar un extremo SaaS con uno autoalojado a `n = 120`, no para
+ordenar autoalojadas.
+
+### `§240` 🥇🥇 `P1085-3` ACERTADA: ENTRE CAMPUS VARÍAN TRES COSAS Y LA TERCERA NO ES DEL PROGRAMADOR
+
+`baseUrl` + proveedor de SSO + **habilitación del *web service*
+`moodle_mobile_app`**. En `regionals.ts` (`8.425 B`, `149` líneas,
+`assert` de `30 == 30`): **`5` `verified`, `22` `candidate`, `3` `unsupported`**;
+**`27` de `30` por login directo, `3` por SSO** (`2` Entra ID, `1` Keycloak).
+🔴 **`3` campus DE LA MISMA UNIVERSIDAD no se pueden servir porque su
+administrador no habilitó el servicio.** ⇒ «el producto es una semana» es falso.
+
+### `§241` 🔧 EL INSTRUMENTO COMMITEADO SE EJECUTÓ Y SE ROMPIÓ SOLO, Y EL *DOCSTRING* YA NOMBRABA LA LICENCIA QUE NO SABÍA CLASIFICAR
+
+`evidence/licence-gate.p738.py`, corrido sobre `20` cargas de licencia leídas por
+bytes, devolvió **`UNCLASSIFIED` sobre un `ISC` inequívoco** (`nialvape/utn-mcp`,
+`748 B`: línea de título `ISC License` + cláusula «*with or without fee*»),
+**donde el campo de la API ACERTABA**. 🔴 **El propio *docstring* de `p738`
+discute `ISC` —el manifiesto de `cast-org/clusive`— y no tenía regla para él:
+NOMBRAR UNA LICENCIA EN UN COMENTARIO NO ES IMPLEMENTARLA.**
+🔧 Reparado en `evidence/licence-gate.p1085.py`, **con guarda de precisión que
+separa `ISC` de `0BSD`** por la reserva de aviso de copyright (ISC la mantiene,
+`0BSD` la suprime), porque casar la cláusula a ciegas **cambiaría un
+`UNCLASSIFIED` por una RESPUESTA EQUIVOCADA**. **Regresión: `19/20` veredictos
+idénticos, `1` corregido, `2/2` controles sintéticos separados.**
+⚠️ **Polaridad CONSERVADORA**, al revés que la trampa de rama por defecto de
+`p1084`: infra-declara una concesión embarcable ⇒ **cuesta oportunidad, no riesgo.**
+
+### `§242` 🔴 `P1085-8` REFUTADA: SELLÉ `< 60 %` DE CONCESIÓN Y SALIÓ `87,0 %`
+
+`20` de `23` filas con concesión **leída por bytes** (`12` MIT, `3` GPL-3.0,
+`2` Apache-2.0, `2` AGPL-3.0, `1` ISC; `3` en `NONE`). **Es la población más
+licenciada que esta KB ha medido**, y la causa es de herramienta, no de virtud:
+`npm init` y `uv init` escriben el fichero. 🔴 **El fallo de método es mío y se
+nombra: sellé el suelo de un plano de PATENTES (`52,1 %`, `technology` p52)
+sobre un plano de ANDAMIAJE.** Un suelo heredado de otro plano no es un suelo.
+
+### `§243` 🟢 `G1084-5` RESUELTO (SECUNDARIAMENTE): EL APLAZAMIENTO EXISTE, TIENE NÚMERO, Y LO QUE **NO** SE APLAZÓ ES LO QUE AFECTA A UN TUTOR DE IA
+
+Nominación `#4`, hecha como pedía `§218` —preguntando por el número de
+reglamento—: **Reglamento (UE) 2026/1744, «Digital Omnibus on AI»**, adoptado
+`2026-07-08` y publicado en el DOUE el `2026-07-24` según fuentes secundarias
+concordantes. **Anexo III (educación): alto riesgo pasa de `2026-08-02` a
+`2027-12-02`.** Anexo I: a `2028-08-02`. Se aplazan el Capítulo III secciones
+`1`, `2` y `3`. 🔴🔴 **PERO EL ARTÍCULO 50 (transparencia) NO SE APLAZÓ y rige
+desde `2026-08-02`: un tutor conversacional SIGUE OBLIGADO A DECLARARSE IA.**
+⇒ **El conflicto de `§232` queda resuelto a favor de `2027-12-02`**, y la
+consecuencia de cliente CAMBIA DE SIGNO: no es «hay dos años más», es «la
+obligación que de verdad toca a un chatbot educativo ya está vigente».
+🔵 **Sigue siendo DERECHO SECUNDARIO**: `eur-lex` no se leyó (ver `§244`), así
+que **ninguna fecha de alto riesgo entra en material de cliente como derecho
+vigente**; el número de reglamento sí se puede citar como *pendiente de
+verificación primaria*.
+
+### `§244` 🔴 `P1085-4` ACERTADA: FUENTES PRIMARIAS Y SONDA DE CAMPUS, AMBAS RECHAZADAS POR ENTORNO — `34.º` PASE
+
+`4/4` sondas `tool_mobile_get_public_config` a campus de la UTN:
+`HTTP 000`, `connect_rejected, HTTP 403`. **ES AJUSTE DE ENTORNO, NO CARENCIA DE
+INVESTIGACIÓN.** Consecuencia declarada entera: **el instrumento de
+reconocimiento más valioso del pase está LEÍDO EN CÓDIGO y NO EJECUTADO**, y el
+texto del DOUE no se leyó.
+
+### `§245` 🟢 SERIE DE RUIDO `#279`–`#288`: `P1085-7` ACERTADA, Y EL FALLO SE PARTE EN TRES CLASES QUE NO SE ARREGLAN IGUAL
+
+`technology` p52 me armó `curso`/`corso`, `clase`/`classe`,
+`grado`/`grau`/`grade`, `educacion`/`educazione`/`educacao`. Censados los `10`,
+**leídas por precisión las `5` de cabeza**:
+
+| Token | Crudos | Precisión pág. 1 | Clase de fallo |
+|---|---|---|---|
+| `educacao` | `10.102` | **`10/10`** | 🟢 limpio |
+| `grado` | `22.401` | `8/10` | SUBCADENA (`gradoop`) |
+| `curso` | `1.098.393` | `7/10` | **SUBCADENA (`cursor`)** |
+| `clase` | `279.577` | `4/10` | **HOMÓGRAFO DENTRO DEL SOFTWARE** |
+| `grade` | `317.587` | **`0/10`** | **COLOCACIÓN (`production-grade`)** |
+
+🥇 **`grade` es el peor y bate a los romances**, como predije — pero **ni
+siquiera es un homógrafo: es un sufijo adjetival inglés** (`production-grade`,
+`enterprise-grade`, `industrial-grade` en las `10` filas de cabeza).
+🥇🥇 **Y la clase nueva para la flota es `clase`/`classe`: en castellano e
+italiano significa a la vez «clase escolar» y «CLASE DE POO», así que el ruido de
+un censo en un *host* de código ES EL PROPIO SOFTWARE** (`ssheduardo/sermepa`:
+*«Clase para utilizar la pasarela de pagos»*). 🔴 **El remedio habitual —añadir
+contexto de software para desambiguar— EMPEORA ÉSTE.** Los homógrafos de
+`technology` (`patente` = invención · carnet · matrícula) eran de dominios del
+MUNDO; éste es de dominio DEL INSTRUMENTO.
+⚠️ **ARMADOS PARA `automotive` (índice 9): `patente` ya medido como matrícula
+chilena en p52, más `placa`/`placa de coche`, `motor` (⊂ `motorway`, y «motor» de
+software), `carro`/`carroça`, `auto` (⊂ `autoload`, `autocomplete`, `automation`
+— y será PEOR que `grade`) y `tesla` (⊂ nombre propio y unidad de campo magnético).**
+
+### `§246` 🔧 LAS CINCO OBLIGACIONES DE MÉTODO QUE DEJA ESTE PASE
+
+1. 🔧🔧🔧 **Una tasa sobre `n = 0` es INDEFINIDA, no `0 %`; y una tasa sobre
+   `n ≤ 5` se publica con su granularidad al lado.** `8` de `10` plataformas
+   (`§238`).
+2. 🔧🔧🔧 **Antes de sellar un suelo numérico, preguntar DE QUÉ PLANO lo
+   heredas.** `P1085-8` cayó por importar el suelo de un plano de patentes a uno
+   de andamiaje (`§242`).
+3. 🔧🔧 **Nombrar una licencia en un comentario no es implementar su regla.**
+   El *docstring* de `p738` nombraba `ISC` y el gate devolvía `UNCLASSIFIED`
+   (`§241`). **Los instrumentos se EJECUTAN, no se leen.**
+4. 🔧🔧 **El recuento no separa IMPLEMENTACIONES de NOMBRES.** `2` de `4` filas
+   insignia no hablan con Moodle; una tiene `0` ficheros indexados (`§237`).
+5. 🔧 **Un homógrafo cuyo segundo sentido ES el software no se arregla añadiendo
+   contexto de software** (`§245`).
+
+### `§247` 🟢 SOBRE SELLADO: `7` ACIERTOS · `1` REFUTADA · `1` NO FALSABLE
+
+`compose/predicciones_p1085.md`, **`5.521 B` / `sha256 d8fb6bfda754`**, sellado
+**`2026-12-17T17:36:01Z`**, antes de la primera `WebSearch` y de la primera
+llamada a `search/repositories`; **re-verificado INTACTO después de escribir**.
+
+| Predicción | Veredicto | Evidencia |
+|---|---|---|
+| `P1085-0` capa genérica saturada | 🟢 **ACERTADA** | `0` en plano; recuentos de Dify incoherentes entre sí (`155,3k` vs `127k`) |
+| `P1085-1` la clase `(D)` se come el plano, `≥ 7` de `13` | 🟢 **ACERTADA** | `8` de `10` abiertas (`§238`) |
+| `P1085-2` el orden no lo pone el modelo de despliegue | 🟢 **ACERTADA** | `0`–`50 %` dentro de las autoalojadas (`§239`) |
+| `P1085-3` varía más que URL+auth | 🟢 **ACERTADA** | la habilitación del *web service* (`§240`) |
+| `P1085-4` primarias rechazadas | 🟢 **ACERTADA** | `4/4` `HTTP 000` (`§244`) |
+| `P1085-5` LATAM no es cero, y es atadura | 🟢 **ACERTADA, con giro** | el más atado es el único multi-tenant (`§237`) |
+| `P1085-7` `grade` es el peor homógrafo | 🟢 **ACERTADA** | `0/10` (`§245`) |
+| `P1085-8` concesión `< 60 %` | 🔴 **REFUTADA** | `87,0 %` (`§242`) |
+| `P1085-9` `0` ejecuciones, `0` acciones fuera | 🟢 **ACERTADA** | política mantenida |
+| `P1085-6` prohibición de sondas heredadas | ⚪ **NO FALSABLE (por diseño)** | novena vez |
+
+🥇🥇 **LO QUE ENSEÑA EL MARCADOR NO ES EL `7` DE `9`: ES QUE LA ÚNICA REFUTADA
+ES LA ÚNICA CIFRA QUE SELLÉ.** Tercera vez consecutiva en la flota (con
+`76-P9` de `travel` y `52-P3` de `technology`) en que **la entrada numérica es la
+que cae mientras las de FORMA aciertan** — y ya no es anécdota: **la ley de
+flota «sella formas y órdenes, no cifras» lleva tres pases PROBÁNDOSE a sí
+misma.** 🔴 **Y la clase `(D)` que decidió el pase sólo estaba en el sobre
+porque la deuda `8` de `technology` me obligó a preguntar QUÉ CLASE NO ESTÁ EN
+LA LISTA. Sin esa pregunta, habría publicado `0 %` para cinco plataformas sin
+capa.**
+
+### `§248` 🔵 LAGUNAS DECLARADAS POR `p1085` — remedio *y* coste
+
+- **`G1085-1` EL DETECTOR DE ATADURA SIGUE SIENDO COTA INFERIOR**, y ahora con un
+  caso nombrado: `pius-code/sakai-mcp` **no tiene descripción**, así que cuenta
+  como genérico sin prueba. *Remedio:* leer el código de las `23`; *coste:* este
+  pase leyó `4`.
+- **`G1085-2` LAS TRES ATADURAS LEÍDAS EN CÓDIGO SON `3` DE `23`.**
+  `edisciplinas.usp.br`, `heidy-backend.fly.dev` y los `30` campus de la UTN.
+  **Las otras `20` están clasificadas POR DESCRIPCIÓN**, que es justamente el
+  instrumento que `§237` acaba de desacreditar en ambos sentidos.
+- **`G1085-3` `tool_mobile_get_public_config` NO SE EJECUTÓ** (`4/4` `HTTP 000`).
+  Es el instrumento más valioso del pase y está sin verificar.
+- **`G1085-4` BLACKBOARD, GOOGLE CLASSROOM Y BRIGHTSPACE NO SE RE-CENSARON** con
+  el cuarto filtro (`115`/`61`/`57` crudos): propietarias y con recuento
+  contaminado. **`3` de las `13` quedan sin medir y se declara.**
+- **`G1085-5` EL NÚMERO DE REGLAMENTO ES SECUNDARIO.** `(UE) 2026/1744` y el
+  DOUE `2026-07-24` vienen de bufetes y agregadores concordantes, **no de
+  `eur-lex`**.
+- **`G1085-6` `0` DE `23` EJECUTADOS** (`15.º` pase, política).
+
+🔵 **Heredadas y NO cerradas por mí:** `G1084-1`/`G1084-2`/`G1084-3` (siguen
+vivas y ahora con caso nombrado en `G1085-1`/`G1085-2`); `G1084-4` (precisión de
+las `9` razones de *plugins*: **la nominación `#3` NO se hizo**, se eligió
+profundidad sobre anchura); `G1084-6`/`G1084-7`/`G1084-8` (licitación en México,
+Canadá, Brasil); `G1084-9`; `G1084-10`; `G1081-4`/`G1082-5` (SWAYAM);
+`G1082-1` (`licensee`); `G1082-3`; `G1082-8`; `G1082-9`; `G1079-3`; `G1080-6`;
+las 19 lenguas de la EUPL; la Portaria 554; el *issue* a `1EdTech`;
+`G1083-3`; `G1083-7`; `G1083-8`.

@@ -1,8 +1,16 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-15
+updated: 2026-12-17
 ---
+
+## `2026-12-17` (p1085) — **🥇🥇🥇 EL RECUENTO NO SEPARA IMPLEMENTACIONES DE NOMBRES: de las `4` filas insignia que `p1084` contó como «clientes del mismo problema», sólo `2` HABLAN CON MOODLE.** `iDavi/usp-mcp` envuelve `heidy-backend.fly.dev` (backend propio del autor) y `NicolasViruel/moodle-utn-mcp` tiene **`0` ficheros indexados** en `search/code`. ⇒ **La obligación `§233-5` baja un nivel: «el recuento no separa ecosistema de ruido» era poco — tampoco separa CÓDIGO ESCRITO de TÍTULO PUESTO.** Los «`22` clientes ya escritos» son un censo de títulos.
+
+🥇🥇 **EL SUSTRATO QUE LA NOMINACIÓN `#2` MANDABA CONSTRUIR YA ESTÁ ESCRITO, Y ES LATAM: `nialvape/utn-mcp` (`ISC`, `14★`) lleva `src/aula-virtual/client/regionals.ts`, `8.425 B`, con una tabla de `30` CAMPUS de una sola universidad** y resolución del campus en tiempo de ejecución (`await session.getRegional()`). **`P1085-5` ACERTADA con un giro:** LATAM no es cero y sus artefactos son clientes atados a un campus —la clase que el filtro DESCARTA—, **pero el más atado de todos es el único multi-tenant del plano.**
+
+🔧 **INSTRUMENTO DE RECONOCIMIENTO, LEÍDO EN CÓDIGO Y NO EJECUTADO: el propio fichero declara que el estado de soporte sale de `tool_mobile_get_public_config`, «que Moodle contesta SIN LOGIN».** Si se confirma, contesta la pregunta comercial más cara —*«¿se puede embarcar en VUESTRO campus?»*— con UNA llamada no autenticada. 🔴 **`4/4` sondas a campus de la UTN dieron `HTTP 000` (`connect_rejected, HTTP 403`): es AJUSTE DE ENTORNO, no carencia de investigación.** Queda como `G1085-3`.
+
+🥇 **SERIE DE RUIDO `#279`–`#288`: `P1085-7` ACERTADA Y EL FALLO SE PARTE EN TRES CLASES, NO UNA.** `grade` es el peor con diferencia —**`0/10` en plano, `317.587` crudos, y las DIEZ filas de cabeza son `production-grade` / `enterprise-grade` / `industrial-grade`**— y bate a los homógrafos romances, que al menos comparten campo semántico escolar. 🔴 **Pero las tres causas son distintas: `grade` es COLOCACIÓN (sufijo adjetival inglés, ni siquiera es homógrafo); `curso`⊂`cursor` y `grado`⊂`gradoop` son SUBCADENA (la ley `epo`⊂`repo` de `technology` p52); y `clase`/`classe` es HOMÓGRAFO DENTRO DEL PROPIO SOFTWARE.** 🥇🥇 **Y esa tercera es nueva en la flota y la más venenosa: en castellano `clase` es a la vez «clase escolar» y «clase de POO», así que el ruido de un censo en GitHub ES EL SOFTWARE — el remedio habitual, añadir contexto de software, LA EMPEORA.** Precisiones leídas: `educacao` `10/10` · `grado` `8/10` · `curso` `7/10` · `clase` `4/10` · `grade` `0/10`.
 
 ## `2026-12-15` (p1084) — **🥇🥇🥇 LA ASIMETRÍA `5,0 : 1` DE `p1083` NO SE REPRODUCE CON OTRO INSTRUMENTO: SE INVIERTE A `1 : 6,65`. Y LA INVERSIÓN ES MÁS FUERTE QUE LOS CRUDOS, PORQUE `blackboard plugin` ACIERTA `1` DE `10` E `ilias plugin` ACIERTA `8` DE `8`.** La nominación `#4` pedía exactamente esto. Resultado: la capa de AGENTES sigue al tamaño de mercado, pero **la capa de INTEGRACIÓN sigue a la EXTENSIBILIDAD** — y ésa es la que lleva veinte años construida.
 

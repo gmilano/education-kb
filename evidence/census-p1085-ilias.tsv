@@ -1,0 +1,12 @@
+DenizAltunkapan/ilias-mcp	MIT	14	main	MCP server for the ILIAS platform that provides authenticated course discovery and structured tool access for LLM clients. Primarily designed for the Ilias University of Stuttgart 
+keremilgaz/ilias-mcp	MIT	2	main	Ask Claude about your ILIAS courses. A read-only MCP server for University of Konstanz ILIAS: deadlines, files, news and change detection.
+smlfg/ilias-mcp	MIT	1	main	MCP server for ILIAS/Moodle (forked from ilias-cli) - Human-Agent-Interface
+Arudchayan/adam-mcp	GPL-3.0	2	main	Local-first read-only MCP server for University of Basel ADAM (ILIAS 10). SWITCH edu-ID stays in Chrome.
+smlfg/ilias-cli	MIT	1	main	ILIAS CLI (später MCP) – Login-Vergleich mehrerer Modelle
+pascalhubacher/ilias-mcp	GPL-3.0	0	main	This is a mcp server to connect to ilias and download all the files of all and save it to your local pc.
+wiestju/ilias-mcp	MIT	0	main	CLI and MCP server for ILIAS (KIT via Shibboleth), with a pluggable login-provider architecture
+Lectio-Lab/ilias_portal	MIT	0	main	Official repo for Lectio Lab's MCP Server for ILIAS platform
+Lectio-Lab/website.github.io	MIT	0	main	The official website of Lectio Lab, made for the MCP server of ILIAS.
+NoteSupreme/claude-seo-skills-mcp	NONE	0	main	Free read-only MCP server serving two open-source SEO skill packs (Claude SEO by AgriciDaniel, SEO Skills by Ilias Ism) to any AI agent.
+studium-autopilot/app	MIT	0	main	Studium Autopilot: the app for Wirtschaftswissenschaft students at the University of Tübingen (iPhone, iPad, Android, Windows)
+snowwhiteman42/snowwhiteman42	NONE	0	main	Profile README for Ilia Smirnov - PhD chemist pivoting to applied AI and data analysis: LLM evaluation, prompt engineering, Custom GPTs, Python automation, MCP workflows. Featured: an evidence-bound LLM CV-tailoring engine, an AI-enablement toolkit, a mental-math trainer, and two data/LLM Telegram bots.

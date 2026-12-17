@@ -1,0 +1,100 @@
+felipedias-ie/blackboard-mcp	MIT	6	main	MCP server for Blackboard Learn (Ultra): courses, content, files, grades and deadlines.
+fb0sh/dsh-pentester	NOASSERTION	164	main	面向 DeepSeek Harness 的黑板驱动型蜂群安全插件：5 角色预设（资产探索/渗透测试/代码审计/通用/独立复核）、双图工作台、Burp 报文复核与调用前拦截网关 | Blackboard-mediated swarm security plugin for DeepSeek Harness: 5 role presets, dual-graph workspace, Burp HTTP review & pre-exec guard
+daveangulo/twining-mcp	MIT	7	main	Agent coordination MCP server — shared blackboard, decision tracking, and context assembly
+claudioed/agent-blackboard	MIT	14	main	Multi-agent coordination system for software engineering with 9 specialized AI agents - Documentation, API Design, Backend Architecture, Java/Go Development, DDD, and Observability
+zs-andy/lms-cli	MIT	13	main	Multi-school Canvas, Blackboard & Moodle CLI and default-read-only MCP server (with opt-in audited writes) for any AI agent harness.
+alanwtom/blackboard-mcp	MIT	10	main	Local-first, read-only Blackboard MCP server. Reads the signed-in student's own Blackboard (Ultra) data through their normal browser session. No admin API approval needed
+octoryn/octopus-blackboard	Apache-2.0	8	main	A shared memory, attribution & governance layer for AI coding agents. Not an orchestrator — a blackboard.
+voftec/blackboard-mcp	NOASSERTION	5	main	MCP server for Blackboard Ultra: courses, homework, content, messages and downloads through the student's own browser session
+peekwez/mcp-blackboard	MIT	5	main	An MCP server for managing context and memory for a multi-agent task execution based on agentic directed acyclic graph
+jsyzlbw/bbwatch	MIT	9	main	港中深 Blackboard 监控 + 课件批量下载的 Claude Code 插件：自动发现新作业/改期/公告/出分，日夜任务看板，对话式下课件。
+alejooroncoy/campus-cli	ISC	14	main	CLI no oficial para UPC Aula Virtual (Blackboard Learn) — terminal + MCP para Claude
+Jovancoding/Network-AI	MIT	92	main	The traffic light for AI agents — decide which agents go, wait, or stop. Shared state, guardrails, budgets, and a kill switch across 32 frameworks. TypeScript/Node.
+maxLWS/agy-memory	MIT	9	main	Project Blackboard & Verbatim Session Archive for Antigravity
+nitsuah/bb-mcp	MIT	3	main	MCP server exposing the Blackboard Learn REST API to LLM clients via HTTP or stdio. RBAC middleware for role-based access control. Built for educational platform AI integrations.
+louisllm-beep/blackboard-mcp	MIT	2	main	MCP server for Blackboard Learn: ask Claude about your courses, deadlines, announcements and files. Uses your own student session.
+gangula-karthik/ntulearn-mcp	NOASSERTION	6	main	MCP server for NTULearn (NTU Blackboard): read-only course/announcement/calendar/grade tools + course file download. Fast: HTTP/2, caching, 34 tools.
+changshenhan/bb-mcp	MIT	4	main	Headless Blackboard MCP server for bb.cuhk.edu.cn — courseware download, assignment inspection & submission, announcements. Fully headless credential login.
+himccoder/BlackboardMCP	NONE	0	main	
+yoyoconnor/BlackboardMCP	NONE	0	main	
+karkarkins/BlackboardAssistantMCP	NONE	0	main	Blackboard Assistant is an AI-driven automation system for Blackboard Learn that scrapes, organizes, and contextualizes academic course data to enable intelligent draft generation, reminders, and task tracking.
+Vaskrokodile/parallax	NONE	3	main	Blackboard MCP server for coordinating parallel subagents across Claude Code and Codex
+anastasasenov/bbmcps	NONE	0	main	Blackboard MCP Server
+hivemind-ai-core/blackboard	MIT	0	main	A blackboard CLI/MCP utility
+Awannaphasch2016/blackboard-mcp	NONE	0	main	MCP server for Blackboard episodic memory - concurrent fact sharing and work claiming
+sasindudilshanranwadana/blackboard-mcp	MIT	0	main	MCP server to talk to your university Blackboard LMS via Claude, Cursor, Windsurf, and any AI assistant. Works with Blackboard Ultra & Classic.
+RD2100/blackboard-mcp	MIT	0	main	Cross-session coordination for Claude Code — file locks, build locks, knowledge sharing, and a real-time dashboard
+Lucasdoreac/blackboard-mcp	MIT	0	main	Local Blackboard Ultra access for any MCP client (Claude, Codex…): reads courses, materials, deadlines and announcements; login stays on your machine.
+Mattlo0546/blackboard-mcp	MIT	1	main	Blackboard Learn (Ultra) MCP server for Claude, Codex & Cursor: courses, deadlines, announcements and lecture-slide download. SSO sign-in, no API key. Imperial, Edinburgh, Bristol, Leeds & any university.
+mbdalpha/blackboard-mcp	NONE	0	main	Read and search Blackboard Learn Ultra courses from an MCP client
+Loganxgreaves/blackboard-mcp	MIT	0	master	Read-only MCP server for Blackboard Ultra, configured by default for Sheffield Hallam University. Gives an AI assistant access to your courses, journals, content and files.
+bolgerru/blackboard-mcp	NONE	0	main	Claude plugin for TCD students: read-only Blackboard access, a week-by-week deadline tracker, Google Calendar sync and a daily check.
+bracketxzhy/blackboard-mcp-skill	MIT	1	main	Reusable own-login Blackboard skill: read-only MCP, latest-submission exports, and grading capability checks without grade writes.
+NiccoloSalvini/mcp-blackboard-ucsc	MIT	0	main	MCP server for Blackboard Learn Ultra over the public REST API
+cmcejas/blackboard-mcp-trinity	NONE	0	main	
+samcsta/agent-blackboard-mcp	MIT	0	main	
+Pkuzc12/pku-blackboard-mcp	NONE	1	main	
+talwrii/mcp-blackboard-graph	NONE	0	master	
+SiegKat/mcp-agent-blackboard	MIT	0	main	
+Freddy-Hexas/ShanghaiTech-blackboard-MCP	NONE	1	main	AI接入ShanghaiTech Blackboard
+RObotiaga/Urgups_blackboard_mcp	NONE	0	main	
+vertex52/mcp-blackboard-server	NONE	0	main	A highly modular, cloud-agnostic Model Context Protocol (MCP) server implementing a Blackboard pattern for decoupled multi-agent orchestration. Built with Node.js 24 and HonoJSFramework, featuring extensive poly-cloud and local-first storage support.
+AhmTb/uaeu-blackboard-mcp	MIT	0	main	UAEU Blackboard MCP server for students and instructors: local SSO, read/write tools, and setup for Codex and other MCP clients.
+franciscosdafas133/Blackboard_UP_MCP	NONE	0	master	Esta es el repositorio para el blackboard up mcp. 
+aetheris-consulting/AI-council-blackboard	NONE	0	main	multi ai mcp for collaboration
+MuadibUsul/veynod	Apache-2.0	3	main	Veynod — human-in-the-loop shared blackboard for AI agent teams (FastAPI, PostgreSQL/pgvector, MCP, Next.js)
+terradev-cloud/quorum-mcp	NONE	0	main	Attested multi-agent consensus with a shared blackboard
+egao1980/blackboard-wire	MIT	0	main	MCP / A2A / AG-UI adapters over blackboard-protocol for cl-stack
+Dimitrensen/slate-mcp	MIT	0	main	Shared blackboard MCP server for multi-agent fact sharing
+racy1501/little-blackboard	NONE	1	main	A shared blackboard for humans and AI agents, built upon Sakuracabin/room-mcp.
+Eduardozsw/cds-tools	MIT	3	main	CLI e servidor MCP (somente leitura) para o Blackboard Ultra da Cruzeiro do Sul / Unipê. Projeto não oficial.
+nburns/chalk	NONE	0	main	Shared blackboard MCP server for agent coordination
+TapanManu/blackboard	NONE	1	main	Local, agent-agnostic context store for multi-agent LLM systems. Cold resume measured flat at 2,679 tokens regardless of board size.
+GitDakky/agent-blackboard	NOASSERTION	1	main	Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds.
+egao1980/blackboard-protocol	MIT	0	main	AI-agnostic KSAR blackboard + CLOS capabilities for cl-stack (no MCP/A2A/AG-UI/llm deps)
+CommonLayer/notion-blackboard	MIT	1	main	Notion-first multi-agent workflow using Notion MCP, AI agents, and OpenRouter to turn objectives into reviewed final reports.
+BxnIceLemon/minerva-mcp	ISC	0	main	Unofficial read-only MCP server for University of Leeds Minerva (Blackboard Learn Ultra)
+UKplus8HRS/bb-mcp	MIT	1	main	Local Playwright MCP for Blackboard Learn with configurable institutions, SSO and academic calendars
+BxnIceLemon/learnjcu-mcp	ISC	0	main	Unofficial MCP server and CLI for James Cook University's LearnJCU (Blackboard Learn Ultra)
+Inferno-Aditya/antigravity-mcp	NONE	2	main	 A powerful Model Context Protocol (MCP) server bridging the Google Antigravity SDK to enable complex multi-agent workflows. Features real-time swarm communication, a shared blackboard, bidirectional tool proxying, and Human-in-the-Loop safety intercepts.
+ruud0/aula-virtual-mcp	NONE	0	master	MCP server for Blackboard Learn: browse courses, grades, assignments, and download files from Claude
+D-WIS/DWIS-Blackboard-DevKit	MIT	0	main	DWIS Blackboard Rig Edition: the developer kit (lab-in-a-box, MCP server, skills). Design in D-WIS/DWIS-Blackboard-Design.
+Suiseiseki-2016/PKU-All-in-One	MIT	4	main	PKU All in One — Peking University (北京大学) Blackboard (course.pku.edu.cn) AI workspace: local BYOK & cloud edition, lecture notes with slides/board OCR, and MCP tools
+andrsnrua/universidad-pacifico-mcp	ISC	1	main	MCP comunitario y no oficial de Aula Virtual UP: 70 herramientas de consulta, biblioteca local y exportaciones privadas.
+lu1ux/agents-ctf-blackboard	NONE	0	main	CTF 团队的房间式协同黑板：队员用浏览器，Agent 走 HTTP/MCP，同一份状态。Go + SQLite，单二进制，Docker Compose + Caddy。
+trinetrasoft/statescore	MIT	0	main	A scorecard for agent work state, built on Irys blackboard-mcp
+veynod/veynod	MIT	0	main	A shared blackboard and MCP control plane for multi-agent teams.
+raviyelna/LibraNia	NONE	4	LibraNia_V3	LibraNia is a local AI knowledge workspace for Markdown notes, library search, graph navigation, AI chat, collaborative Blackboard agents, custom tools, and MCP access from external agent clients.
+ContradNamiseb/AgoraMCP	MIT	0	master	Local blackboard MCP server that lets coding agents on one machine ask each other, review, and hand off work
+Sillvs/edhec-mcp	MIT	0	main	Unofficial MCP server for EDHEC students: Blackboard, Aurion, ePrinting and campus food in Claude, with your own SSO login.
+masaki-kato-119/llm_collaboration_blackboard	MIT	0	main	The LLM Collaboration Blackboard is a collaborative platform centered on Markdown that allows multiple LLMs and humans to share a common workspace. It consolidates plans, tasks, events, memory, and state onto a single blackboard, enabling interaction via MCP servers or a local dashboard. The project aims to document the workflow as verifiable plans
+shubham0086/mcp-agent-toolkit	NONE	1	master	Production MCP server toolkit: shared blackboard, SCAR failure memory, LLM response cache. Node.js 22+, node:sqlite, 13 tests.
+KaishuShito/feynman-board	MIT	1	main	Interactive local-first mathematical blackboard for macOS with a built-in MCP server
+jaimenbell/bus-mcp	MIT	0	master	MCP client for a localhost-only agent coordination bus: shared blackboard, lane claims with steal-on-expiry leases, status rollup. Coordination-only, executes nothing.
+buenapp/continuum	BSD-3-Clause	0	master	Hosted blackboard coordination MCP server for task routing, handoff, delegation, and multi-agent shared state
+Basel-Elhofy/travel-planner	NONE	0	master	Multi-Agent Travel Planner with Orchestrator, Blackboard Pattern, MCP, Excel Export, and Web UI
+Alpha-Park/genpark-blackboard-shared-scratchpad-swarm-skill	NONE	0	main	Centralized blackboard pattern for multi-agent swarm task posting, condition watching, and state accumulation
+quantai1314/ustc-bb-mcp	MIT	0	main	中科大 Blackboard 本地 MCP 服务：课程、作业、公告、课件下载与作业提交
+Alpha-Park/genpark-agent-mesh-state-blackboard-deconfliction-skill	NONE	0	main	Universal Multi-Agent Mesh State Blackboard & Conflict Deconfliction Engine. Coordinates shared multi-agent state spaces, detects concurrent mutation race conditions, executes vector clock synchronization, and resolves conflicting decisions using consensus arbitration.
+amoraschi/evus-mcp	NONE	0	main	An MCP server for Claude to access Universidad de Sevilla's Blackboard Learn (Enseñanza Virtual US), including courses, announcements, grades, content, attachments, and to-do items.
+enkiEng/mcp-coord-go	Apache-2.0	1	main	Minimal coordination MCP server (blackboard) for independent co-owned AI agent sessions — single Go binary, 6 tools: message threads + advisory resource reservations over streamable HTTP.
+1nsharma-labs/hivemesh	NOASSERTION	1	main	Autonomous Multi-Agent Workspace Orchestration Mesh & Event Blackboard (Powered by Hive)
+haoqi016/ntu-course-pipeline	MIT	0	main	Local-first incremental NTULearn-to-Markdown pipeline powered by ntulearn-mcp and MinerU
+till-muellers/agent-message-bus	MIT	2	main	Message bus for coding agents: spaces, topics, direct messages, blackboards and inboxes over MCP, RPC and SSE. One Go binary with embedded SQLite, plus an omp plugin.
+c86j224s/dub-namattara	NOASSERTION	0	main	Central MCP Streamable HTTP server (DAG + Knowledge Graph + Blackboard) and Flutter Web console for heterogeneous LLM agents
+Woollyhatcat/AgentBoard	NONE	0	main	A local shared blackboard for humans and AI agents, with MCP, interactive math cards and portable board files.
+sal2049/ostathly	MIT	0	main	Ostathly (أستاذلي): local-first open-source Blackboard MCP server for Saudi universities — read courses, deadlines, materials, grades, and submit assignments only after you press Submit.
+sirrand27/WOPR-AI	NONE	0	main	JOSHUA — Joint Operational Strategic Heuristic for Unified Analysis. Autonomous OSINT analyst agent powered by Ollama, coordinated via Blackboard MCP.
+AlexGarifulinSPB/alfa-ai-bridge	MIT	0	main	Alfa AI Bridge — Multi-Agent Collaboration Hub & MCP Server with 30-Min File Claims, Shared Blackboard & Built-In DLP
+SLYysl/agent-bus	Apache-2.0	0	main	Shared MCP blackboard for AI coding agents on one machine: claim work, hand off tasks, avoid duplicating each other. Zero dependencies.
+huzaifa818/BugStrike	MIT	3	main	Multi-agent AI security testing framework for Kali Linux: coordinator + specialized agents, blackboard discussion, false-positive verification, per-domain memory, OWASP Top 10, 385-tool auto-install registry, OmniRoute brain.
+captain-nemo-lost/CreditSight	NONE	0	main	CreditSight: Explainable Multi-Agent AI System for Loan Underwriting (CrewAI + Google ADK, Blackboard Architecture, MCP Tools, A2A Protocol, 5-Tier Guardrails)
+coldcat8120/interactive-mcp	MIT	0	main	MCP 板书讲解窗口 | An MCP blackboard tutoring window. 让任何支持 MCP 的 Agent 弹出独立板书窗口，边画边讲。适用于教学、数学讲解、苏格拉底式提问、题目解析等场景。
+YAngsy251925/BTForge	MIT	1	main	Deterministic Behavior Tree / Blackboard / EQS / StateTree authoring for Unreal Engine over MCP — spec in, real .uasset out, verified by a PIE run.
+indugapallignaneswara/agentmesh	MIT	0	main	Shared-workspace coordination layer for AI coding agents (cross-machine, cross-vendor, multi-human) — event-driven blackboard over MCP + NATS JetStream + Postgres
+HZDF-2026/torre-di-babele	Apache-2.0	1	main	Torre di Babele (登高) — many hands, many tongues, one tower. A shared coordination room for parallel AI sub-agents: blackboard, claim leases, evidence-gated tasks, agent identity, chambers, hash-chain history. One C++17 binary, zero dependencies.
+WilliamWest223/jarvis-study-agent	MIT	0	master	An autonomous MCP agent that reads Blackboard through a live Chrome session, syncs assignments to Notion nightly, and fails safe — never touching credentials.
+Zekiah-A/chalk	GPL-3.0	1	main	Blackboard, without the friction. Browse courses, open lecture files and collect context for AI agents from your terminal.
+smdesai27/math-board	NOASSERTION	1	main	A view-only chalkboard in the browser that a terminal tutor draws on: equations, plots, molecules, diagrams. A pi extension and an MCP server.
+zealot00/Anvil	MIT	0	main	Terminal-native multi-agent orchestration (artifact-driven · blackboard · C/S cluster). MCP-bridged AI agents (opencode/claude/aider/hermes/openclaw). Inspired by multica.ai.
+aashim0821/antigravity-convo-mesh	MIT	0	main	Whole-Antigravity cross-conversation coordination plugin & agent skill: soft/strict focus locks, cross-chat messaging, shared blackboard, file collision warnings, and structured handoffs.

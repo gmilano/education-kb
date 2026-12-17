@@ -1,0 +1,2 @@
+vctrchappot/OpenOLAT-MCP	MIT	1	main	A unified MCP server and REST API for OpenOLAT, enabling AI agents and external applications to access courses, documents, assignments, announcements, and academic schedules.
+patrickemoore/olat-mcp	Apache-2.0	0	main	MCP server for UZH's OLAT: courses, folders, files and forums from your own OLAT session. Read-only, self-hosted per student.

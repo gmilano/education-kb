@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 # Foundational repos — education
@@ -3561,3 +3561,69 @@ LICENCIA SÓLO ES DEL PROYECTO SI ESTÁ EN LA RAÍZ.**
 - **No he medido qué versión corre cada portal.** Que `1.11` domine es
   inferencia del calendario de versiones, **no un censo** — y es justo el número
   que convertiría esta sección en una propuesta cerrada.
+
+## El sustrato de la MULTI-TENENCIA POR CAMPUS, leído en código — añadido `p1085`
+
+La nominación `#2` de `p1084` pedía construir «el servidor MCP parametrizable
+por campus, que es el producto que el censo pide a gritos», y mandaba empezar
+**midiendo qué varía entre `usp-mcp` y `utn-mcp`**: *«si lo único que cambia es
+URL y autenticación, el producto es una semana»*.
+
+### 🥇🥇🥇 Medido: NO es una semana, y el producto YA ESTÁ ESCRITO
+
+**`nialvape/utn-mcp` (`ISC`, `14★`, `748 B` de licencia leída por bytes) ES el
+servidor parametrizable que la nominación pedía construir.** Su
+`src/aula-virtual/client/regionals.ts` (`8.425 B`, `149` líneas) lleva una tabla
+de **`30` campus de UNA sola universidad**, y el cliente resuelve el campus en
+tiempo de ejecución (`const { baseUrl } = await session.getRegional()`).
+
+**Distribución de soporte, contada dentro del array `REGIONALS` (líneas `36`–`79`,
+con `assert len(names)==len(sup)==30`):**
+
+| Estado | Campus | Qué significa, en las palabras del propio fichero |
+|---|---|---|
+| `verified` | **`5`** | «alguien ya entró y usó las *tools*» |
+| `candidate` | **`22`** | tiene `moodle_mobile_app` habilitado ⇒ «casi seguro anda» |
+| `unsupported` | **`3`** | **«no tiene el servicio habilitado»**, o entra por un login desconocido |
+
+**Autenticación: `27` de `30` entran por login directo de Moodle; `3` por SSO**
+(`2` Microsoft Entra ID, `1` Keycloak propio de la regional).
+
+### 🥇🥇🥇 La TERCERA variable, que es la que mata el plazo
+
+Entre campus **no varían dos cosas, varían TRES**: `baseUrl`, proveedor de SSO
+y —la decisiva— **si el campus tiene habilitado el *web service* `moodle_mobile_app`
+siquiera**. 🔴 **Esa tercera no está en manos del programador: es un ajuste del
+ADMINISTRADOR de cada campus.** Por eso `3` de `30` campus *de la misma
+universidad* no se pueden servir, y `22` de `30` son conjeturas sin verificar.
+📌 **`P1085-3` ACERTADA:** la nominación predecía URL+auth; el plano dice
+URL+auth+HABILITACIÓN, y la tercera es la que convierte «una semana» en un
+proyecto de descubrimiento por campus.
+
+### 🔧 El instrumento de reconocimiento que esto deja, LEÍDO EN CÓDIGO y NO EJECUTADO
+
+El propio fichero declara de dónde saca el estado de los no-`verified`:
+**`tool_mobile_get_public_config`, que «Moodle contesta SIN LOGIN»** (octubre de
+2026). Si se confirma, responde la pregunta comercial más cara —*«¿esto se puede
+embarcar en VUESTRO campus?»*— **con UNA llamada no autenticada y antes de
+escribir una línea**. 🔴 **No se ejecutó: `4/4` sondas a campus de la UTN
+devolvieron `HTTP 000` (`connect_rejected, HTTP 403`) por política de red de
+este entorno.** Es **AJUSTE DE ENTORNO, no carencia de investigación**, y queda
+como `G1085-3` con remedio y coste declarados.
+
+### 🔴 Y el recuento de «22 clientes ya escritos» no cuenta implementaciones
+
+`p1084` contó `22` repositorios que «resuelven el mismo problema campus a
+campus». Leídas las `4` filas insignia (USP ×2, UTN ×2), **no resuelven el mismo
+problema y dos ni siquiera hablan con Moodle**:
+
+| Repo | ¿Cliente de Moodle? | Evidencia leída |
+|---|---|---|
+| `nialvape/utn-mcp` | 🟢 sí, multi-campus | `moodle-api.ts`, `regionals.ts`, `30` campus |
+| `CaioCastro1/usp-mcp` | 🟢 sí, un campus | `edisciplinas.usp.br` en `usp_mcp/moodle/cliente.py` |
+| `iDavi/usp-mcp` | 🔴 **NO** | envuelve `heidy-backend.fly.dev`, backend del autor |
+| `NicolasViruel/moodle-utn-mcp` | 🔴 **NO** | `search/code` da **`0` ficheros indexados** |
+
+🥇 **La obligación `§233-5` baja un nivel: el recuento no separa ecosistema de
+ruido, y TAMPOCO separa IMPLEMENTACIONES de NOMBRES.** `22` es un censo de
+títulos. **Sólo `2` de las `4` filas insignia son clientes de Moodle.**

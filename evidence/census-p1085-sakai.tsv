@@ -1,0 +1,7 @@
+Joeboy77/ug-sakai-mcp	MIT	3	main	
+jtayped/sakai-mcp	MIT	2	main	mcp server for a student's sakai lms account: courses, assignments, files, grades, notifications, tasks and submission
+pius-code/sakai-mcp	NONE	0	master	
+BuriAhmad/sakai-mcp	NONE	0	main	Azure infrastructure, operations, and MCP services for a Sakai development environment
+sayt25606-rgb/sakai-tasks-mcp	Apache-2.0	1	main	Unofficial local MCP server for Sakai LMS: ask AI about assignment deadlines, quizzes, announcements and course materials.
+sakairahq/sakaira-marketplace	Apache-2.0	0	main	Plugins and skills that connect AI assistants to Sakaira, the remote MCP server for AI images, video, voice and music.
+OsmosysSoftware/osmosys-portal-generator	MIT	0	main	Scaffold production-ready Angular 21 portals with PrimeNG, Tailwind CSS, and sakai-ng layout. Includes auth, CRUD pages, AI tooling (Claude Code skills, MCP servers), and Osmosys coding standards.
