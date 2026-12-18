@@ -1,0 +1,21 @@
+slug	p1085_veredicto	p1086_veredicto_codigo	cambia	evidencia_ruta	evidencia_linea
+DenizAltunkapan/ilias-mcp	generico	ATADO_POR_DEFECTO_uni-stuttgart	SI	src/core/config.py	72
+keremilgaz/ilias-mcp	atado_Konstanz	ATADO_CONFIRMADO_uni-konstanz	NO	README.md	-
+smlfg/ilias-mcp	generico	MULTITENANTE_3_instituciones_2_plataformas	SI	tests/test_server.py	100
+Arudchayan/adam-mcp	atado_Basilea	ATADO_CONFIRMADO_adam.unibas.ch	NO	multiples	-
+smlfg/ilias-cli	generico	MULTITENANTE_registro_hhn+mannheim+hs-mannheim	SI	src/ilias_core/config.py	77
+pascalhubacher/ilias-mcp	generico	MULTITENANTE_28_IdP_SWITCH-AAI_defecto_unibe	SI	README.md + .env.example	-
+wiestju/ilias-mcp	atado_KIT	FALSA_ATADURA_providers_KIT_es_1_de_2	SI	src/ilias_mcp/providers/kit.py	17
+Lectio-Lab/ilias_portal	generico	SOLO_LOCALHOST_sin_despliegue	SI	README.md	-
+studium-autopilot/app	atado_Tubinga	ATADO_CONFIRMADO_y_mas_estrecho_1_facultad	NO	README.md	3,76
+Joeboy77/ug-sakai-mcp	atado_Ghana	ATADO_CONFIRMADO + CAPA_GRATUITA	NO	src/ug_sakai_mcp/config.py	6
+jtayped/sakai-mcp	generico	GENERICO_CONFIRMADO_solo_example.edu	NO	multiples	-
+pius-code/sakai-mcp	cota_inferior_sin_descripcion	ATADO_Ghana_RESUELTO	SI	test.py	8
+BuriAhmad/sakai-mcp	generico	NO_ES_CLIENTE_infra_Azure_de_desarrollo	SI	README.md	5
+sayt25606-rgb/sakai-tasks-mcp	generico	GENERICO_CONFIRMADO_SAKAI_HOST_vacio	NO	src/config.py	66
+blend-ed/openedx-mcp	generico_de_fabricante	CONFIRMADO_fabricante	NO	multiples	-
+blend-ed/tutor-contrib-openedxmcp	generico_de_fabricante	CONFIRMADO_fabricante_docker	NO	multiples	-
+vctrchappot/OpenOLAT-MCP	generico	ATADO_OCULTO_bms-w_en_manifest_extension	SI	extension/manifest.json + src/olat/landing.ts	8,13
+patrickemoore/olat-mcp	atado_UZH	ATADO_CONFIRMADO + CAPA_GRATUITA	NO	multiples	-
+minchiox/studium	generico	GENERICO_CONFIRMADO_url_en_primer_arranque	NO	README.md	55
+NicolasViruel/moodle-utn-mcp	0_ficheros_indexados	ATADO_tup.sied.utn.edu.ar_Y_TIENE_CODIGO	SI	.env.example + src/index.ts	-

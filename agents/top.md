@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Top AI agents — education
@@ -3399,3 +3399,130 @@ OBLIGÓ a la multi-tenencia.
 Y `sakai` casa la **plantilla `sakai-ng` de PrimeNG**
 (`OsmosysSoftware/osmosys-portal-generator`) y `Sakaira`. **`3` de `12` filas de
 ILIAS y `2` de `7` de Sakai fuera de plano, descartadas POR LECTURA.**
+
+## Pase 48 (`p1086`, 2026-12-18) — Las `20` filas que `p1085` clasificó POR DESCRIPCIÓN, leídas AHORA EN CÓDIGO: cambia la mitad
+
+**Nominación `#1` de `p1085`, hecha como pedía, incluido lo que pedía de
+verdad: el SIGNO sellado antes de medir.** `p1085` cerró su pase con `3` de `23`
+ataduras leídas en código y `20` clasificadas por la descripción, que es el
+instrumento que su propio `§237` acababa de desacreditar «en los dos sentidos».
+Este pase lee las `20`.
+
+**Instrumento, y hubo que componerlo porque los dos canales obvios están
+cerrados:** `codeload.github.com` da **`403`** (canal de árbol completo
+**NUEVO y caído**) y `gh api repos/.../git/trees` da **`403`** fuera de
+`gmilano/*` (**`13.ª` vez**). Lo que SÍ compone un lector de bytes es
+**`search/code` como ENUMERADOR** —consultando el término `http`, que devuelve
+exactamente los ficheros que contienen una URL— **más `raw.githubusercontent.com`
+como LECTOR**. Resultado: **`691` ficheros leídos por bytes, `691` de `691` a
+`200`** (`3` dieron `429` y entraron al reintentar), `default_branch` pedido
+ANTES a `search/repositories` (`3` de `23` no son `main`: `blend-ed/*` y
+`pius-code/sakai-mcp` son `master`).
+
+### 🥇🥇🥇 El veredicto fila a fila (`20` filas reales, `0` de cabecera, `0` de ejemplo)
+
+| Repo | `p1085` (descripción) | `p1086` (código) | ¿Cambia? | Dónde está la prueba |
+|---|---|---|---|---|
+| https://github.com/DenizAltunkapan/ilias-mcp | 🟢 genérico | 🔴 **defecto `ilias3.uni-stuttgart.de`** | **SÍ** | `src/core/config.py:72` |
+| https://github.com/keremilgaz/ilias-mcp | 🔴 Konstanz | 🔴 confirmado `ilias.uni-konstanz.de` | no | `README.md` |
+| https://github.com/smlfg/ilias-mcp | 🟢 genérico | 🥇 **multi-instancia, `2` plataformas** | **SÍ** | `tests/test_server.py:100` |
+| https://github.com/Arudchayan/adam-mcp | 🔴 Basilea | 🔴 confirmado `adam.unibas.ch` | no | varios |
+| https://github.com/smlfg/ilias-cli | 🟢 genérico | 🥇 **registro de `3` instituciones** | **SÍ** | `src/ilias_core/config.py:77` |
+| https://github.com/pascalhubacher/ilias-mcp | 🟢 genérico | 🥇🥇 **`28` IdP de SWITCH-AAI** | **SÍ** | `README.md` + `.env.example` |
+| https://github.com/wiestju/ilias-mcp | 🔴 KIT | 🟡 **falsa atadura: KIT es `1` de `2` proveedores** | **SÍ** | `src/ilias_mcp/providers/kit.py:17` |
+| https://github.com/Lectio-Lab/ilias_portal | 🟢 genérico | 🔵 **sólo `localhost`: sin despliegue** | **SÍ** | `README.md` |
+| https://github.com/studium-autopilot/app | 🔴 Tubinga | 🔴🔴 confirmado **y más estrecho: UNA facultad** | no | `README.md:3,76` |
+| https://github.com/Joeboy77/ug-sakai-mcp | 🔴 Ghana | 🔴 confirmado **+ capa gratuita** | no | `src/ug_sakai_mcp/config.py:6` |
+| https://github.com/jtayped/sakai-mcp | 🟢 genérico | 🟢 confirmado (sólo `sakai.example.edu`) | no | varios |
+| https://github.com/pius-code/sakai-mcp | 🔵 cota inferior | 🔴 **ATADO a Ghana — cota RESUELTA** | **SÍ** | `test.py:8` |
+| https://github.com/BuriAhmad/sakai-mcp | 🟢 genérico | 🔵 **no es cliente: infra Azure de desarrollo** | **SÍ** | `README.md:5` |
+| https://github.com/sayt25606-rgb/sakai-tasks-mcp | 🟢 genérico | 🟢🥇 confirmado: `SAKAI_HOST = ""` | no | `src/config.py:66` |
+| https://github.com/blend-ed/openedx-mcp | 🟡 fabricante | 🟡 confirmado | no | varios |
+| https://github.com/blend-ed/tutor-contrib-openedxmcp | 🟡 fabricante | 🟡 confirmado (`lms:8000`/`cms:8000`) | no | varios |
+| https://github.com/vctrchappot/OpenOLAT-MCP | 🟢 genérico | 🔴🔴 **atado a `olat.bms-w.ch` EN EL MANIFIESTO** | **SÍ** | `extension/manifest.json:8` |
+| https://github.com/patrickemoore/olat-mcp | 🔴 UZH | 🔴 confirmado **+ capa gratuita** | no | varios |
+| https://github.com/minchiox/studium | 🟢 genérico | 🟢 confirmado: URL en el primer arranque | no | `README.md:55` |
+| https://github.com/NicolasViruel/moodle-utn-mcp | 🔵 `0` ficheros indexados | 🔴 **ATADO, y TIENE código** | **SÍ** | `.env.example` + `src/index.ts` |
+
+**`10` de `20` veredictos CAMBIAN = `50,0 %`** (`n = 20`, granularidad `5` puntos).
+🥇 **`P1086-8`, la única cifra sellada, ACERTADA y por el doble: sellé `≥ 25 %`
+(`≥ 5` filas) y salieron `10`.**
+**`23/23` direcciones del plano siguen vivas** por `git ls-remote`, **`0`
+archivadas**, **`0` incidencias `422`** en `search/repositories` esta barrida, y
+**la columna de licencia de `p1085` SE SOSTIENE en `23` de `23`** contra el campo
+SPDX de la API.
+
+### 🥇🥇🥇 El SIGNO: la asimetría sale `2 : 1` como sellé — y la clase que DOMINA no es ninguna de las dos
+
+El sobre predijo que las **ataduras ocultas** (declarado genérico, atado en
+código) superarían a las **falsas ataduras** (declarado atado, genérico en
+código) **al menos `2:1`**, con este mecanismo declarado antes de medir: *la
+descripción es material de venta, así que sesga hacia proclamar genericidad.*
+
+| clase de corrección | filas | cuáles |
+|---|---|---|
+| 🔴 atadura OCULTA (genérico → atado) | **`2`** | `DenizAltunkapan`, `vctrchappot` |
+| 🟡 atadura FALSA (atado → genérico) | **`1`** | `wiestju` |
+| 🥇 **genérico → MULTI-INSTANCIA** | **`3`** | `smlfg/ilias-cli`, `smlfg/ilias-mcp`, `pascalhubacher` |
+| 🔵 cota inferior → resuelta a ATADO | `2` | `pius-code`, `NicolasViruel` |
+| 🔵 reclasificado fuera de la clase | `2` | `Lectio-Lab`, `BuriAhmad` |
+
+🥇 **`P1086-1` ACERTADA EN EL BORDE EXACTO (`2:1`) Y SE COBRA CON SU LETRA
+PEQUEÑA: la corrección más frecuente no vive en el eje que la nominación
+nombró.** Son `3` filas de **«declarado genérico, medido MULTI-INSTANCIA»**, más
+que cualquiera de los dos sentidos del eje atado/genérico.
+📌 **LA LEY: el error dominante de la descripción no es equivocar SI hay
+atadura, es equivocar CUÁNTAS INSTANCIAS hay.** El filtro es binario y la
+magnitud que decide es un RECUENTO: `1` campus · `3` instituciones ·
+`28` IdP · `30` campus. `p1085` lo rozó al cerrar —*«¿CUÁNTOS DESPLIEGUES corre
+la institución nombrada?»*— y este pase lo mide: **la casilla binaria no puede
+expresar la respuesta, así que la columna «¿atado?» está mal construida, no mal
+rellenada.**
+
+### 🔴 `P1086-2` REFUTADA, y se cobra sin maquillar
+
+Sellé que la atadura oculta dominante **no sería un campus** sino `localhost` y
+capas gratuitas del desarrollador. **Falso: las `2` ataduras ocultas son
+campus** (Stuttgart y BMS Winterthur). Las capas gratuitas **existen —
+`vercel.app`, `pages.dev`, `trycloudflare.com`, `workers.dev`, `klare.app`,
+`fly.dev` en `3` repositorios— pero NUNCA solas**: siempre encima de un campus ya
+declarado. ⇒ 🥇 **Eso no es la clase `(A)` del sobre, es la clase `(F)` que el
+propio sobre nombró: la DOBLE ATADURA.** `Joeboy77/ug-sakai-mcp` apunta a
+`sakai.ug.edu.gh` **y** publica su propio puente en `ug-sakai.vercel.app`;
+`patrickemoore/olat-mcp` hace lo mismo con `olat-mcp.student.workers.dev`.
+📌 **Para un encargo esto es peor que la atadura simple: el campus sobrevive al
+alumno, y la cuenta gratuita que hace de puente, no — y es la que está en la
+ruta de datos.**
+
+### 🔴🔴 `(C)` NO ERA UN CASO, ERAN `7`, Y «`0` FICHEROS INDEXADOS» NO SIGNIFICA «`0` FICHEROS»
+
+El sobre nombró la clase `(C)` —el repositorio sin código— con **un** caso
+esperado. **`search/code` devolvió `0` ficheros para `7` de las `23` filas**:
+`keremilgaz`, `pascalhubacher`, `Lectio-Lab`, `studium-autopilot`, `BuriAhmad`,
+`minchiox` y `NicolasViruel`.
+🥇🥇 **Y al sondear rutas estándar por `raw`, `5` de esas `7` SÍ tienen código
+servido.** `NicolasViruel/moodle-utn-mcp` —que `p1085` publicó como «`0` ficheros
+indexados» y leyó como título sin código— **sirve `src/index.ts` (`8.162 B`),
+`package.json`, `.env.example` y `README.md`, y su `.env.example` apunta a
+`tup.sied.utn.edu.ar`.**
+🔧 **LEY, y es la de `enterprise` pase 58 bajando un nivel: «no indexado» y «no
+existe» son afirmaciones distintas, y eso vale para los FICHEROS igual que para
+los repositorios.** `search/code` contesta desde un índice; sólo `raw` contesta
+desde el contenido. **`p1085` convirtió un silencio del índice en un hecho sobre
+el autor, y este pase lo retira.**
+
+### 🥇🥇 `(D)` CONFIRMADA Y DECISIVA: las dos ataduras más importantes NO están en el código fuente
+
+- **`vctrchappot/OpenOLAT-MCP`** fija `olat.bms-w.ch` en
+  **`extension/manifest.json` → `host_permissions`** y en `.env.example`. Un
+  `host_permissions` **no es una variable de entorno**: cambiarlo obliga a editar
+  y volver a empaquetar la extensión. **Es la atadura más dura del plano y vive
+  en un fichero que un `grep` de `.ts`/`.py` no mira.**
+- **`pascalhubacher/ilias-mcp`** lleva su registro de `28` IdP **en el
+  `README.md`**.
+
+⇒ 🔧 **`P645` se extiende en `P649`: sus cuatro `grep` miraban fuentes.**
+`.env.example`, `manifest.json`, `docker-compose.yml` y `README.md` son
+**donde la convención de MCP manda poner la URL del servidor**, así que un
+detector de atadura que no los lea **tiene un punto ciego colocado justo donde
+está el dato.**

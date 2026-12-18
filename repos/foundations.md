@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Foundational repos — education
@@ -3627,3 +3627,101 @@ problema y dos ni siquiera hablan con Moodle**:
 🥇 **La obligación `§233-5` baja un nivel: el recuento no separa ecosistema de
 ruido, y TAMPOCO separa IMPLEMENTACIONES de NOMBRES.** `22` es un censo de
 títulos. **Sólo `2` de las `4` filas insignia son clientes de Moodle.**
+
+## El sustrato MULTI-INSTANCIA que estaba escrito y esta KB tenía clasificado como «genérico» — añadido `p1086`
+
+`p1085` encontró **un** servidor MCP parametrizado por campus (`nialvape/utn-mcp`,
+`30` campus de UNA universidad) y lo llamó «el producto que el censo pide a
+gritos». Leyendo el código de las otras `20` filas aparecen **tres más**, y el
+mayor de los tres es de otra magnitud: **no parametriza campus de una
+universidad, parametriza UNIVERSIDADES de un país.**
+
+### 🥇🥇🥇 `pascalhubacher/ilias-mcp` — la federación académica suiza entera, en un `README`
+
+| repo | licencia | ★ | rama | último *push* | registro |
+|---|---|---|---|---|---|
+| https://github.com/pascalhubacher/ilias-mcp | GPL-3.0 | `0` | `main` | `2026-08-09` | **`28` IdP de SWITCH-AAI** |
+
+Leídos por bytes en `README.md` (`13.516 B`) y `.env.example` (`267 B`), los
+**`28` proveedores de identidad** cubren prácticamente toda la enseñanza
+superior suiza más Liechtenstein: `idp.epfl.ch` · `aai-logon.ethz.ch` ·
+`aai-idp.uzh.ch` · `aai-idp.unibe.ch` · `aai-logon.unibas.ch` ·
+`aai.unifr.ch` · `aai.unil.ch` · `idp.unige.ch` · `aai.unisg.ch` ·
+`aai-logon.unilu.ch` · `aai-login.unine.ch` · `login2.usi.ch` ·
+`login2.supsi.ch` · `aai.zhaw.ch` · `aai-logon.zhdk.ch` ·
+`aai-logon.fhnw.ch` · `aai-logon.hes-so.ch` · `aai-logon.bfh.ch` ·
+`idp.hslu.ch` · `aai-logon.ost.ch` · `idp.ffhs.ch` · `aai-login.fhgr.ch` ·
+`aai-login.phbern.ch` · `aai-login.kalaidos-fh.ch` · `aai-logon.fh-hwz.ch` ·
+`aai.insel.ch` · `aai-logon.vho-switchaai.ch` · **`aai-logon.uni.li`**.
+Su `.env.example` fija `ILIAS_URL=https://ilias.unibe.ch` e
+`ILIAS_INSTITUTION=https://aai-idp.unibe.ch/idp/shibboleth`, es decir
+**defecto en Berna y registro de federación**.
+
+🥇 **Es la clase `(E)` del sobre de este pase —«la atadura cuya instancia es un
+PAÍS»— y aparece realizada como FEDERACIÓN, que es la forma que la hace
+vendible:** en Suiza la identidad académica está federada (SWITCH edu-ID), así
+que **una integración contra la federación sirve a todas sus instituciones a la
+vez**. `Arudchayan/adam-mcp` (Basilea) lo dice desde el otro lado: su propia
+descripción declara «SWITCH edu-ID stays in Chrome».
+⚠️ **GPL-3.0 y `0 ★`:** el valor está en el **registro** —`28` pares
+(institución, IdP) que alguien ya recopiló— y un registro de hechos públicos
+**no es la parte protegible**; el código sí. 🔴 **Copiar su código a un producto
+cerrado, no.** Y `0 ★` con último *push* en agosto: **el registro hay que
+re-verificarlo antes de prometerlo.**
+
+### 🥇 `smlfg/ilias-cli` y `smlfg/ilias-mcp` — el registro que cruza DOS plataformas
+
+| repo | licencia | ★ | último *push* | instancias integradas |
+|---|---|---|---|---|
+| https://github.com/smlfg/ilias-cli | MIT | `1` | `2026-12-06` | `3`, en `2` plataformas |
+| https://github.com/smlfg/ilias-mcp | MIT | `1` | `2026-11-14` | hereda el registro |
+
+Leído en `src/ilias_core/config.py` (líneas `77`–`103`), `BUILTIN_INSTANCES`
+contiene **tres perfiles y no son de la misma plataforma**:
+
+| clave | institución | plataforma | `base_url` | autenticación |
+|---|---|---|---|---|
+| `hhn` *(defecto)* | Hochschule Heilbronn | ILIAS | `https://ilias.hs-heilbronn.de` | `oidc-keycloak` |
+| `uni-mannheim` | Universität Mannheim | ILIAS | `https://ilias.uni-mannheim.de` | `saml-shibboleth` |
+| `hs-mannheim` | Hochschule Mannheim | **Moodle** | `https://moodle.hs-mannheim.de` | *mobile webservice* |
+
+Y `config.toml` admite `[instances.<clave>]` para añadir más **sin tocar
+código**, con `_resolve_instance()` resolviendo `--instance` > `config.toml` >
+`hhn`.
+🥇🥇 **ÉSTE es el hallazgo de arquitectura del pase: la abstracción que el
+registro obliga a construir no es «varios campus», es «varias PLATAFORMAS».**
+En cuanto el registro admite Heilbronn (ILIAS) y Mannheim (Moodle) a la vez, el
+cliente deja de ser un cliente de ILIAS y pasa a ser un cliente del *concepto*
+«área de estudiante». 📌 **Para Globant eso invierte el orden de construcción:
+el producto correcto no es un servidor MCP por plataforma que luego se
+multiplica por campus, es un REGISTRO de (institución → plataforma → método de
+login) con adaptadores detrás.** 🔴 **Y corrige la columna «Plataforma» de la
+tabla de `p1085`, que da `ILIAS` para los dos repos de `smlfg`: son de ILIAS *y*
+de Moodle.** MIT en los dos, que es la licencia que esto necesita.
+
+### 🥇 `wiestju/ilias-mcp` — la falsa atadura, y es la plantilla de adaptador
+
+| repo | licencia | ★ | último *push* | forma |
+|---|---|---|---|---|
+| https://github.com/wiestju/ilias-mcp | MIT | `0` | `2026-12-16` | `providers/base.py` + `providers/kit.py` |
+
+`p1085` lo marcó **🔴 atado a KIT vía Shibboleth**. El código dice otra cosa:
+hay un paquete **`src/ilias_mcp/providers/`** con `base.py` y `kit.py`, KIT es
+**un proveedor de `2`**, su `default_base_url` vive **dentro de la clase del
+proveedor** (`providers/kit.py:17`) y en `.env.example` la línea
+`ILIAS_BASE_URL=https://ilias.studium.kit.edu` está **COMENTADA**.
+📌 **Es la pieza con la forma correcta y sin el contenido: la arquitectura de
+`smlfg` pero con un solo proveedor escrito.** Último *push* `2026-12-16` —
+**el repositorio más reciente del plano**— y MIT. **`providers/base.py` es la
+interfaz que un registro federado necesita implementar.**
+
+### 🔵 Lo que este sustrato NO dice
+
+- **`0` de los `4` ejecutados.** `16.º` pase de política: se leen bytes, no se
+  corre código ajeno. Ningún `npm install`, ningún `uv run`.
+- **Ninguno de los `28` IdP suizos se sondeó.** Son infraestructura de terceros
+  y **nadie mira en vivo**; la lista está **leída**, no **verificada contra los
+  servidores**. Es `G1086-2`.
+- **`pascalhubacher` tiene `0 ★` y `smlfg/*` tienen `1 ★`.** El sustrato más
+  valioso del plano es, por estrellas, invisible — que es la ley `T68` de esta
+  KB reapareciendo con un caso que paga.

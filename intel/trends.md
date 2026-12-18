@@ -1,11 +1,12 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Current trends — education
 
+**Doscientas ochenta y cuatro tendencias, recontadas mecánicamente en `p1086`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **284**; `T283`–`T284` añadidas en `p1086`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número). 🔴🔴 **ESTA LÍNEA DECÍA «Doscientas trece» Y ESTABA SETENTA Y UNA CORTA — `T214`–`T282` se añadieron a lo largo de `p1071`–`p1085` y NINGUNO de esos quince pases volvió a correr el comando. ES, CON MUCHO, LA DERIVA MÁS LARGA QUE HA REGISTRADO ESTE BANNER (la peor anterior eran 27) y la DÉCIMA recurrencia del defecto que esta frase existe para detener.** 🔵 **El patrón de la recurrencia es ya el hallazgo: la deriva no crece por descuido de un pase, crece porque CADA pase añade tendencias y NINGUNO paga el recuento — así que el error es proporcional al trabajo hecho, no al trabajo mal hecho.** ⚠️ **El defecto heredado de numeración SIGUE VIVO y no se tapa: `T104`–`T109` existen DOS VECES cada una (una como `## T<n>` del cuerpo y otra como `### T<n>` dentro de un bloque de pase), así que **284 es el número de IDENTIFICADORES distintos, no de tendencias distintas**; siguen 6 colisiones vivas desde antes de `p1066` y renumerarlas rompería toda referencia cruzada publicada. 🔵 **El siguiente libre es `T285`.** 🔵 No editar este número a mano. *(banner anterior:* **Doscientas trece tendencias, recontadas mecánicamente en `p1070`** (`grep -hoE '^#{2,4} T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **213**, sin duplicados; `T201`–`T213` añadidas en `p1070`, comando ejecutado después de escribirlas y antes de escribir este número). 🔴 **ESTA LÍNEA DECÍA «Ciento setenta y tres» y ESTABA VEINTISIETE CORTA: `T174`–`T200` se añadieron en `p1067`, `p1068` y `p1069` y NINGUNO de los tres volvió a correr el comando. ES LA DERIVA MÁS LARGA QUE HA REGISTRADO ESTE BANNER: 27 identificadores, batiendo la peor anterior, que era de 18 — y la novena recurrencia del defecto que esta frase existe para detener.** ⚠️ **El defecto heredado de numeración SIGUE VIVO y no se tapa: `T104`–`T109` existen DOS VECES cada una (una como `## T<n>` del cuerpo y otra como `### T<n>` dentro de un bloque de pase), así que **213 es el número de IDENTIFICADORES distintos, no de tendencias distintas**; hay 6 colisiones vivas desde antes de `p1066`. `p1070` no añadió ninguna nueva (`T201`–`T213` verificadas sin duplicado con `grep -cE` una por una).** 🔵 **El siguiente libre es `T214`.** 🔵 No editar este número a mano. *(banner anterior:* **Ciento setenta y tres tendencias, recontadas mecánicamente en `p1066`** (`grep -hoE '^#{2,4} T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **173**; `T167`–`T173` añadidas en `p1066`, comando ejecutado después de escribirlas y antes de escribir este número). 🔴 **ESTA LÍNEA DECÍA «ciento cuarenta y una» hasta `p1066`: la escribió `p1063` y quedó RANCIA durante `p1064` y `p1065`, que añadieron `T142`–`T166` sin tocar el recuento. El encabezado de un fichero de esta base NO ES UNA FUENTE: cuenta siempre.** ⚠️ **Y el recuento tiene un defecto heredado que NO se arregla con este comando: `T104`–`T109` existen DOS VECES cada una, una vez como `## T<n>` del cuerpo y otra como `### T<n>` dentro de un bloque de pase. `sort -u` las cuenta una sola vez, así que **173 es el número de IDENTIFICADORES distintos, no de tendencias distintas**; hay 6 colisiones de numeración vivas desde antes de `p1066`. `p1066` no añadió ninguna nueva (`T167`–`T173` verificadas sin duplicado) y declara la deuda en vez de taparla.** 🔴 **ESTA LÍNEA DECÍA *«One hundred and ten»* Y EL DEFECTO NO ERA LA DERIVA HABITUAL: ERA EL INSTRUMENTO.** El comando que este banner manda usar, `grep -cE '^## T[0-9]+'`, cuenta **116** — pero **31 tendencias viven a nivel `### `** (pases 22 a 25 las publican dentro de la sección del pase) y **el comando no las ve**. ★★★ **Y ESE INSTRUMENTO CIEGO CAUSÓ UNA COLISIÓN DE NUMERACIÓN REAL, no solo un recuento corto: `T104`, `T105`, `T106`, `T107`, `T108` y `T109` DESIGNAN CADA UNA DOS TENDENCIAS DISTINTAS** (las de nivel `##` son del plano de alimentación escolar y asistencia; las de nivel `###`, del plano del viaje casa-escuela). Un pase escribió seis tendencias a nivel `###`, el contador del pase siguiente no pudo verlas, y reasignó sus seis números. 🔵 **147 encabezados `T` para 141 números distintos: la diferencia son exactamente esas seis colisiones.** 🔵 **EL COMANDO CORRECTO, y es el que este banner manda desde ahora, cuenta NÚMEROS DISTINTOS EN TODOS LOS NIVELES: `grep -hoE '^#{2,4} T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l`. El siguiente libre es `T142`.** 🔴 **Las seis colisiones NO se renumeran en este pase: renumerar rompería toda referencia cruzada publicada. Se declaran, y quien las resuelva debe hacerlo con un pase dedicado.** 🔵 No editar este número a mano. *(banner anterior:* **One hundred and ten trends, re-counted mechanically in `p987`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **110**; `T109`–`T110` added in `p987`, command run after writing them and before writing this number). 🔴 **This line read *"Ninety"* and was EIGHTEEN short on arrival — `T91`–`T108` were added across the passes after `p965` and not one of them re-ran the command. That is the longest drift this banner has ever recorded, beating the previous worst of eight, and the eighth recurrence of the defect this sentence exists to stop.** 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Ninety trends, re-counted mechanically in `p965`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **90**; `T85`–`T90` added in `p965`, command run after writing them and before writing this number — 🟢 **two passes running that the rule has held, and the second consecutive pass this banner has been correct on arrival rather than corrected on the next pass**). 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Eighty-four trends, re-counted mechanically in `p942`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **84**; `T84` added in `p942`, command run after writing it and before writing this number). 🔴 **This line read *"Seventy-seven"* and was SIX short on arrival: `T78`–`T83` were added across `p939`–`p941` and not one of those passes re-ran the command — the seventh recurrence of the drift this sentence exists to stop, and the second-longest it has recorded.** 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Seventy-seven trends, re-counted mechanically in `p938`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **77**; `T77` added in `p938`, command run after writing it and before writing this number — 🟢 **two passes running that the rule has held, and the second time this banner has been correct on arrival rather than corrected on the next pass**). 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Seventy-six trends, re-counted mechanically in `p937`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **76**; `T75`–`T76` added in `p937`, command run after writing them and before writing this number). 🔴 **This line read *"Sixty-seven"* and was SEVEN short on arrival: `T68`–`T74` were added across `p928`–`p930` and not one of those passes re-ran the command — the longest drift this banner has recorded, and the sixth recurrence. 🔵 `p930` in particular added `T73`–`T74` in the same pass that published a licence census computed over prose cells; both errors have the same cause, which is a number written by hand where a command was available.** 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Sixty-seven trends, re-counted mechanically in `p927`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **67**; `T63`–`T67` added in `p927`, command run after writing them and before writing this number — 🟢 **three passes running that the rule has held**). 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Sixty-two trends, re-counted mechanically in `p926`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **62**; `T61`–`T62` added in `p926`, command run after writing them and before writing this number — 🟢 **two passes running that the rule has held, and the first time this banner has been correct on arrival rather than corrected on the next pass**). 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Sixty trends, re-counted mechanically in `p925`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **60**; `T59`–`T60` added in `p925`, command run after writing them and before writing this number). *)* 🔴 **This line read *"Fifty-six"* and was four short — `T57`–`T58` were added in `p922` and neither that pass nor the two after it re-ran the command, which is the fifth recurrence of the drift this sentence exists to stop.** 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Fifty-six trends, re-counted mechanically in `p921`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **56**; `T55`–`T56` added in `p921`, command run after writing them and before writing this number — 🟢 three passes running that the rule has held. *(prior banner:* **Fifty-four trends, re-counted mechanically in `p920`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **54**; `T53`–`T54` added in `p920`, and the command was run after writing them and before writing this number. 🟢 Two passes running that the rule has held.*)* *(prior banner:* **Fifty-two trends, re-counted mechanically in `p919`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **52**; `T51`–`T52` added in `p919`, and the command was run after writing them and before writing this number. `T50` was added in `p918` without this banner being re-run, which is the drift this sentence exists to catch — caught one pass later this time.)*) (*prior banner:* **Forty-nine trends, re-counted mechanically in `p917`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **49**; `T48`–`T49` added in `p917`, and the command was run before the word was written, not after). (*prior banner:* **Forty-seven trends, re-counted mechanically in `p916`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **47**; `T44`–`T47` added in `p916`. 🔵 The rule this line has now carried through four passes finally held: `p916` ran the command rather than editing the word.).) (*prior banner:* **Forty-three trends, re-counted mechanically in `p915`** (🔴 **this line read *"Thirty-nine"* and was four short — `T40`–`T42` were added in `p914` and `T43` in `p915`, and `p914` incremented nothing. That is the *third* consecutive recurrence of the drift this very sentence was written to stop, which makes the rule worth restating as a procedure rather than a warning: 🔵 the count is `grep -cE '^## T[0-9]+' intel/trends.md`, it is **43**, and a pass that adds a trend re-runs that command instead of editing the word.*)* (🔴 this line read *"Thirty-one"* and was **eight short**: `T32`–`T38` were added in `p908`–`p912` and `T39` in `p913`. `compose/patterns.md` carries the rule — *a pass that adds one should re-count, not increment* — and this file drifted the same way and further. 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** `T37` is **materially corrected in `p913`** and `T38` has a second chapter added in `p913`.) (**T30 and T31 added in `p907`** — the LMS-to-agent bridge being built per-institution on the *user's own credentials*, which needs no institutional consent; and the agent-skill marketplaces having no education tier at all, which makes `T26`'s distribution channel measurably empty. Both are the first trends in this file derived from **global code search**, an instrument this base had recorded as unusable; **T29 added in `p906`** — vernacular open education supply measured across eight languages and found to be a single-country phenomenon, with *no licence at all* the default state in the other seven; **T26 added in `p903`** — the unit of publication shifting from the*)* *)*
 **Doscientas trece tendencias, recontadas mecánicamente en `p1070`** (`grep -hoE '^#{2,4} T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **213**, sin duplicados; `T201`–`T213` añadidas en `p1070`, comando ejecutado después de escribirlas y antes de escribir este número). 🔴 **ESTA LÍNEA DECÍA «Ciento setenta y tres» y ESTABA VEINTISIETE CORTA: `T174`–`T200` se añadieron en `p1067`, `p1068` y `p1069` y NINGUNO de los tres volvió a correr el comando. ES LA DERIVA MÁS LARGA QUE HA REGISTRADO ESTE BANNER: 27 identificadores, batiendo la peor anterior, que era de 18 — y la novena recurrencia del defecto que esta frase existe para detener.** ⚠️ **El defecto heredado de numeración SIGUE VIVO y no se tapa: `T104`–`T109` existen DOS VECES cada una (una como `## T<n>` del cuerpo y otra como `### T<n>` dentro de un bloque de pase), así que **213 es el número de IDENTIFICADORES distintos, no de tendencias distintas**; hay 6 colisiones vivas desde antes de `p1066`. `p1070` no añadió ninguna nueva (`T201`–`T213` verificadas sin duplicado con `grep -cE` una por una).** 🔵 **El siguiente libre es `T214`.** 🔵 No editar este número a mano. *(banner anterior:* **Ciento setenta y tres tendencias, recontadas mecánicamente en `p1066`** (`grep -hoE '^#{2,4} T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **173**; `T167`–`T173` añadidas en `p1066`, comando ejecutado después de escribirlas y antes de escribir este número). 🔴 **ESTA LÍNEA DECÍA «ciento cuarenta y una» hasta `p1066`: la escribió `p1063` y quedó RANCIA durante `p1064` y `p1065`, que añadieron `T142`–`T166` sin tocar el recuento. El encabezado de un fichero de esta base NO ES UNA FUENTE: cuenta siempre.** ⚠️ **Y el recuento tiene un defecto heredado que NO se arregla con este comando: `T104`–`T109` existen DOS VECES cada una, una vez como `## T<n>` del cuerpo y otra como `### T<n>` dentro de un bloque de pase. `sort -u` las cuenta una sola vez, así que **173 es el número de IDENTIFICADORES distintos, no de tendencias distintas**; hay 6 colisiones de numeración vivas desde antes de `p1066`. `p1066` no añadió ninguna nueva (`T167`–`T173` verificadas sin duplicado) y declara la deuda en vez de taparla.** 🔴 **ESTA LÍNEA DECÍA *«One hundred and ten»* Y EL DEFECTO NO ERA LA DERIVA HABITUAL: ERA EL INSTRUMENTO.** El comando que este banner manda usar, `grep -cE '^## T[0-9]+'`, cuenta **116** — pero **31 tendencias viven a nivel `### `** (pases 22 a 25 las publican dentro de la sección del pase) y **el comando no las ve**. ★★★ **Y ESE INSTRUMENTO CIEGO CAUSÓ UNA COLISIÓN DE NUMERACIÓN REAL, no solo un recuento corto: `T104`, `T105`, `T106`, `T107`, `T108` y `T109` DESIGNAN CADA UNA DOS TENDENCIAS DISTINTAS** (las de nivel `##` son del plano de alimentación escolar y asistencia; las de nivel `###`, del plano del viaje casa-escuela). Un pase escribió seis tendencias a nivel `###`, el contador del pase siguiente no pudo verlas, y reasignó sus seis números. 🔵 **147 encabezados `T` para 141 números distintos: la diferencia son exactamente esas seis colisiones.** 🔵 **EL COMANDO CORRECTO, y es el que este banner manda desde ahora, cuenta NÚMEROS DISTINTOS EN TODOS LOS NIVELES: `grep -hoE '^#{2,4} T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l`. El siguiente libre es `T142`.** 🔴 **Las seis colisiones NO se renumeran en este pase: renumerar rompería toda referencia cruzada publicada. Se declaran, y quien las resuelva debe hacerlo con un pase dedicado.** 🔵 No editar este número a mano. *(banner anterior:* **One hundred and ten trends, re-counted mechanically in `p987`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **110**; `T109`–`T110` added in `p987`, command run after writing them and before writing this number). 🔴 **This line read *"Ninety"* and was EIGHTEEN short on arrival — `T91`–`T108` were added across the passes after `p965` and not one of them re-ran the command. That is the longest drift this banner has ever recorded, beating the previous worst of eight, and the eighth recurrence of the defect this sentence exists to stop.** 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Ninety trends, re-counted mechanically in `p965`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **90**; `T85`–`T90` added in `p965`, command run after writing them and before writing this number — 🟢 **two passes running that the rule has held, and the second consecutive pass this banner has been correct on arrival rather than corrected on the next pass**). 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Eighty-four trends, re-counted mechanically in `p942`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **84**; `T84` added in `p942`, command run after writing it and before writing this number). 🔴 **This line read *"Seventy-seven"* and was SIX short on arrival: `T78`–`T83` were added across `p939`–`p941` and not one of those passes re-ran the command — the seventh recurrence of the drift this sentence exists to stop, and the second-longest it has recorded.** 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Seventy-seven trends, re-counted mechanically in `p938`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **77**; `T77` added in `p938`, command run after writing it and before writing this number — 🟢 **two passes running that the rule has held, and the second time this banner has been correct on arrival rather than corrected on the next pass**). 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Seventy-six trends, re-counted mechanically in `p937`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **76**; `T75`–`T76` added in `p937`, command run after writing them and before writing this number). 🔴 **This line read *"Sixty-seven"* and was SEVEN short on arrival: `T68`–`T74` were added across `p928`–`p930` and not one of those passes re-ran the command — the longest drift this banner has recorded, and the sixth recurrence. 🔵 `p930` in particular added `T73`–`T74` in the same pass that published a licence census computed over prose cells; both errors have the same cause, which is a number written by hand where a command was available.** 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Sixty-seven trends, re-counted mechanically in `p927`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **67**; `T63`–`T67` added in `p927`, command run after writing them and before writing this number — 🟢 **three passes running that the rule has held**). 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Sixty-two trends, re-counted mechanically in `p926`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **62**; `T61`–`T62` added in `p926`, command run after writing them and before writing this number — 🟢 **two passes running that the rule has held, and the first time this banner has been correct on arrival rather than corrected on the next pass**). 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Sixty trends, re-counted mechanically in `p925`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **60**; `T59`–`T60` added in `p925`, command run after writing them and before writing this number). *)* 🔴 **This line read *"Fifty-six"* and was four short — `T57`–`T58` were added in `p922` and neither that pass nor the two after it re-ran the command, which is the fifth recurrence of the drift this sentence exists to stop.** 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** *(prior banner:* **Fifty-six trends, re-counted mechanically in `p921`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **56**; `T55`–`T56` added in `p921`, command run after writing them and before writing this number — 🟢 three passes running that the rule has held. *(prior banner:* **Fifty-four trends, re-counted mechanically in `p920`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **54**; `T53`–`T54` added in `p920`, and the command was run after writing them and before writing this number. 🟢 Two passes running that the rule has held.*)* *(prior banner:* **Fifty-two trends, re-counted mechanically in `p919`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **52**; `T51`–`T52` added in `p919`, and the command was run after writing them and before writing this number. `T50` was added in `p918` without this banner being re-run, which is the drift this sentence exists to catch — caught one pass later this time.)*) (*prior banner:* **Forty-nine trends, re-counted mechanically in `p917`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **49**; `T48`–`T49` added in `p917`, and the command was run before the word was written, not after). (*prior banner:* **Forty-seven trends, re-counted mechanically in `p916`** (`grep -cE '^## T[0-9]+' intel/trends.md` → **47**; `T44`–`T47` added in `p916`. 🔵 The rule this line has now carried through four passes finally held: `p916` ran the command rather than editing the word.).) (*prior banner:* **Forty-three trends, re-counted mechanically in `p915`** (🔴 **this line read *"Thirty-nine"* and was four short — `T40`–`T42` were added in `p914` and `T43` in `p915`, and `p914` incremented nothing. That is the *third* consecutive recurrence of the drift this very sentence was written to stop, which makes the rule worth restating as a procedure rather than a warning: 🔵 the count is `grep -cE '^## T[0-9]+' intel/trends.md`, it is **43**, and a pass that adds a trend re-runs that command instead of editing the word.*)* (🔴 this line read *"Thirty-one"* and was **eight short**: `T32`–`T38` were added in `p908`–`p912` and `T39` in `p913`. `compose/patterns.md` carries the rule — *a pass that adds one should re-count, not increment* — and this file drifted the same way and further. 🔵 The count is `grep -cE '^## T[0-9]+' intel/trends.md`; **do not hand-edit it.** `T37` is **materially corrected in `p913`** and `T38` has a second chapter added in `p913`.) (**T30 and T31 added in `p907`** — the LMS-to-agent bridge being built per-institution on the *user's own credentials*, which needs no institutional consent; and the agent-skill marketplaces having no education tier at all, which makes `T26`'s distribution channel measurably empty. Both are the first trends in this file derived from **global code search**, an instrument this base had recorded as unusable; **T29 added in `p906`** — vernacular open education supply measured across eight languages and found to be a single-country phenomenon, with *no licence at all* the default state in the other seven; **T26 added in `p903`** — the unit of publication shifting from the*)*
 application to the agent-addressable curriculum corpus, the first trend in this file derived from a
 non-English repository channel; **T25 added in `p902`** — the licence trap moving from code to the data
@@ -7040,3 +7041,176 @@ Canadá, Brasil); `G1084-9`; `G1084-10`; `G1081-4`/`G1082-5` (SWAYAM);
 `G1082-1` (`licensee`); `G1082-3`; `G1082-8`; `G1082-9`; `G1079-3`; `G1080-6`;
 las 19 lenguas de la EUPL; la Portaria 554; el *issue* a `1EdTech`;
 `G1083-3`; `G1083-7`; `G1083-8`.
+
+## Pase 48 (`p1086`, 2026-12-18) — Las `20` filas leídas en código, y la puerta de granularidad vuelta contra esta KB
+
+### `§249` 🥇🥇🥇 EL ERROR DOMINANTE DE LA DESCRIPCIÓN NO ES EL SENTIDO, ES LA DIMENSIÓN
+
+La nominación `#1` de `p1085` entregó un eje de dos sentidos —atadura oculta
+contra falsa atadura— y pidió predecir el signo. **El signo sale como lo sellé
+(`2 : 1` a favor de la atadura oculta, en el borde exacto de la predicción), y
+aun así la clase MÁS FRECUENTE no está en ese eje**: `3` filas pasan de
+«genérico» a **multi-instancia**, más que cualquiera de los dos sentidos.
+
+🥇 **LA LEY: la casilla «¿atado a instancia?» es BINARIA y la magnitud que
+decide la embarcabilidad es un RECUENTO** — `1` campus, `3` instituciones,
+`28` IdP de una federación, `30` campus de una universidad. **La columna no está
+mal rellenada: está mal construida.** `p1085` rozó esto al cerrar («¿CUÁNTOS
+DESPLIEGUES corre la institución nombrada?») y este pase lo mide: **ninguna
+respuesta de ese recuento cabe en un booleano**, así que todo veredicto de
+atadura publicado por esta KB **antes de `p1086` es, como mucho, el signo de una
+cantidad que nunca se escribió.**
+
+### `§250` 🔴🔴 «`0` FICHEROS INDEXADOS» NO ES «`0` FICHEROS», Y ESTA KB PUBLICÓ LO SEGUNDO
+
+`search/code` devolvió `0` ficheros para **`7` de las `23`** filas del plano. Al
+sondear rutas estándar por `raw.githubusercontent.com`, **`5` de esas `7`
+sirven código**. El caso que se cobra es propio: `p1085` publicó
+`NicolasViruel/moodle-utn-mcp` como «`0` ficheros indexados» y lo leyó como
+**título sin código**, concluyendo que «los `22` clientes ya escritos son un
+censo de títulos». **El repositorio sirve `src/index.ts` (`8.162 B`),
+`package.json`, `.env.example` y `README.md`.**
+
+🔧 **Es la ley de `enterprise` pase 58 bajando un nivel: `search/*` contesta
+desde un ÍNDICE y sostiene «no indexado»; sólo el canal de contenido sostiene
+«no existe». Vale para los FICHEROS igual que para los repositorios.**
+🔴 **Y el daño tiene forma conocida: un silencio del instrumento se publicó como
+un hecho sobre el autor.** Se retira.
+
+### `§251` 🥇 LA PUERTA DE GRANULARIDAD, VUELTA CONTRA ESTA KB (nominación `#4`)
+
+`§238` obliga a publicar una tasa con su granularidad cuando `n ≤ 5`. **Esta KB
+lleva `48` pases publicando porcentajes.** Medido mecánicamente sobre los ocho
+ficheros de contenido:
+
+| fichero | `%` publicados | sin `n` localizable | con `n ≤ 5` |
+|---|---|---|---|
+| `agents/trending.md` | `2.648` | `2.589` | `15` |
+| `repos/trending.md` | `1.796` | `1.742` | `16` |
+| `intel/market.md` | `790` | `785` | `5` |
+| `intel/trends.md` | `241` | `237` | `3` |
+| `compose/patterns.md` | `118` | `115` | `2` |
+| `agents/top.md` | `50` | `47` | `1` |
+| `repos/foundations.md` | `50` | `46` | `0` |
+| `verticals/solutions.md` | `36` | `32` | `4` |
+| **TOTAL** | **`5.729`** | **`5.593`** | **`46`** |
+
+🥇 **`P1086-5` ACERTADA EN LA DIRECCIÓN:** `intel/market.md` publica `790`
+porcentajes y **`785` sin `n` localizable (`99,4 %`)**, mientras
+`verticals/solutions.md` —el fichero donde viven las tablas de censo— es
+**el más disciplinado del corpus (`88,9 %` desnudos)**. El defecto está en la
+NARRACIÓN, no en el cálculo, tal como sellé.
+🔴 **Pero la magnitud destruye el encuadre de mi propia predicción: no es que
+«algunos» porcentajes pierdan el denominador — son `5.593` de `5.729`, el
+`97,6 %`.** ⇒ **`§238` es una regla que esta KB cumple en el `2,4 %` de los
+casos.**
+
+⚠️ **LÍMITE DEL INSTRUMENTO, declarado y NO promediado:** la sonda busca un `n`
+en ±`220` caracteres con un patrón estrecho (`n = N`, `X de Y`, `(X of Y)`), y
+**no sabe distinguir una tasa PROPIA sin denominador de una cifra de TERCEROS
+que nunca tuvo uno** (tamaños de mercado, tasas de adopción de consultoras,
+porcentajes citados de informes). ⇒ 🔵 **`97,6 %` es COTA SUPERIOR del defecto,
+no su medida.** Lo que sí es una tasa con denominador real: **de los `136`
+porcentajes con un `n` localizable, `46` (`33,8 %`) descansan sobre `n ≤ 5`.**
+**Ese `33,8 %` es la cifra citable; el `97,6 %` es un techo.**
+
+### `§252` 🔵 LAGUNAS DECLARADAS POR `p1086` — remedio *y* coste
+
+- **`G1086-1` NO HAY CANAL DE ÁRBOL COMPLETO.** `codeload.github.com` da `403`
+  (canal nuevo, caído) y `gh api repos/.../git/trees` da `403` fuera de
+  `gmilano/*` (`13.ª` vez). *Remedio:* permitir `codeload.github.com` en la
+  política de red; *coste:* hoy obliga a componer `search/code` + `raw`, que
+  **tiene el punto ciego de `§250`**.
+- **`G1086-2` LOS `28` IdP DE SWITCH-AAI ESTÁN LEÍDOS, NO VERIFICADOS.** Y el
+  repo lleva sin *push* desde `2026-08-09`. *Remedio:* resolución DNS de los
+  `28`; *coste:* son sistemas de terceros ⇒ **se declara y NO se hace**.
+- **`G1086-3` LAS `2` FILAS AÚN INDETERMINADAS.** `BuriAhmad/sakai-mcp` (infra
+  Azure, reclasificado fuera de la clase) y `studium-autopilot/app` (atado a
+  Tubinga por `README`, sin fichero de configuración servido): **ninguna de las
+  dos tiene su atadura leída en un fichero de configuración**. `2` de `23`.
+- **`G1086-4` `G1085-3` SIGUE ABIERTA Y AHORA POR DECISIÓN, NO POR RED.**
+  `tool_mobile_get_public_config` contra campus de la UTN es una **acción hacia
+  fuera contra infraestructura de terceros**. `p1085` la dejó por `HTTP 000`;
+  `p1086` la deja **por política, con nadie mirando en vivo**, y la distinción
+  se publica: **la nominación `#2` se DECLINA, no se aplaza.**
+- **`G1086-5` LA SONDA DE GRANULARIDAD NO SEPARA TASA PROPIA DE CIFRA AJENA**
+  (`§251`). *Remedio:* marcar las tasas propias al escribirlas; *coste:* `48`
+  pases de retroactividad.
+- **`G1086-6` `intel/open-gaps.md` LLEVA RANCIO DESDE `p940`** (`2026-11-23`,
+  `updated: 2026-12-07`) mientras las lagunas reales se publican en
+  `intel/trends.md`. **Dos sitios para lo mismo y uno miente por omisión.**
+  *Remedio:* un pase dedicado que lo unifique; `p1086` **no lo toca y lo
+  declara**.
+- **`G1086-7` `0` DE `23` EJECUTADOS** (`16.º` pase, política).
+
+🔵 **Heredadas y NO cerradas por mí:** `G1085-4` (Blackboard / Google Classroom /
+Brightspace sin re-censar, **segunda vez**); `G1085-5` (`eur-lex` sin leer,
+`35.º` pase); `G1084-4` (precisión de las `9` razones de *plugins*: **la
+nominación `#3` NO se hizo, TERCERA vez consecutiva, y se dice**);
+`G1084-6`/`G1084-7`/`G1084-8`; `G1084-9`; `G1084-10`; `G1081-4`/`G1082-5`
+(SWAYAM); `G1082-1` (`licensee`); `G1082-3`; `G1082-8`; `G1082-9`; `G1079-3`;
+`G1080-6`; las 19 lenguas de la EUPL; la Portaria 554; el *issue* a `1EdTech`;
+`G1083-3`; `G1083-7`; `G1083-8`.
+
+### `§253` 🟢 SOBRE SELLADO: `6` ACIERTOS · `2` REFUTADAS · `1` PARCIAL · `2` NO FALSABLES
+
+`compose/predicciones_p1086.md`, **`8.000 B` / `sha256 c750e0040fb3`**, sellado
+antes de la primera `WebSearch`, de la primera consulta a `gh api search/*` y
+del primer `git ls-remote` del pase. **Recomputado al cerrar: BYTE-IDÉNTICO.**
+
+| id | veredicto | qué pasó |
+|---|---|---|
+| `P1086-0` | 🥇 **ACERTADA** | `0` repositorios nuevos en plano; **`48.ª`** consecutiva |
+| `P1086-1` | 🥇 **ACERTADA EN EL BORDE** | `2 : 1`, el mínimo que sellé — y la clase dominante está fuera del eje (`§249`) |
+| `P1086-2` | 🔴 **REFUTADA** | las `2` ataduras ocultas son CAMPUS; la capa gratuita aparece sólo como DOBLE atadura |
+| `P1086-3` | 🟡 **PARCIAL** | cláusula 1 (existe canal de árbol) **FALSA**, `403`; cláusula 2 (clase `(D)` obliga a extender `P645`) **CIERTA y decisiva** |
+| `P1086-4` | 🥇 **ACERTADA** | `eur-lex` sin leer, `35.º` pase |
+| `P1086-5` | 🥇 **ACERTADA EN DIRECCIÓN** | `market.md` `99,4 %` desnudo contra `solutions.md` `88,9 %` — y la magnitud rompe mi encuadre (`§251`) |
+| `P1086-6` | 🔵 NO FALSABLE (prohibición) | `0` acciones hacia fuera, **`19.ª`** consecutiva |
+| `P1086-7` | 🔵 NO FALSABLE (orden) | no hizo falta sacrificar nada: las `8` medibles se midieron |
+| `P1086-8` | 🥇 **ACERTADA, Y POR EL DOBLE** | sellé `≥ 25 %` (`≥ 5` filas) y salieron **`10` de `20` = `50,0 %`** |
+| `P1086-9` | 🥇 **ACERTADA** | `0` de `23` ejecutados, `16.º` pase |
+| `P1086-10` | 🥇 **ACERTADA** | `noise_series_next` valía **`346`**, no `306`: `40` consumidos por otras industrias |
+
+🥇 **Las clases que el sobre nombró y la nominación no contenía pagaron el
+pase: `(C)` (`7` casos, no `1`), `(D)` (las dos ataduras más duras) `(E)` (la
+federación suiza) y `(F)` (la doble atadura).** **`4` de `4` clases
+pre-registradas aparecieron en los datos**, y es la primera vez que esta KB
+nombra cuatro y acierta las cuatro.
+
+### `T283` — La capa externa de un LMS converge al REGISTRO FEDERADO, y la licencia se parte en dos piezas
+
+Cuatro registros abiertos medidos en una sola población de `23` repositorios
+(`wiestju` la interfaz · `smlfg` el modelo de `2` plataformas · `nialvape` los
+`30` campus · `pascalhubacher` los `28` IdP de SWITCH-AAI). **La dirección es
+una sola: de «un cliente por campus» a «un registro de instituciones con
+adaptadores detrás».** Lo nuevo, y es lo que decide un encargo, es que **el
+artefacto se parte en dos piezas con regímenes distintos**: el **registro**
+—pares `(institución, IdP, plataforma, método de login)`— son **hechos públicos
+recopilados**, y el **código** que lo recorre lleva la licencia del repositorio.
+`pascalhubacher/ilias-mcp` es GPL-3.0 **y su lista sigue siendo consultable**.
+📌 **Implicación de entrega: se adopta el DATO y se reimplementa el CÓDIGO, que
+es lo contrario de lo que hace un equipo que mira la insignia de licencia y
+descarta el repositorio entero.**
+⚠️ Evidencia: `repos/foundations.md` (`p1086`), `agents/top.md` tabla de `20`
+filas, `evidence/atadura-adjudicada.2026-12-18-p1086.tsv`.
+
+### `T284` — El canal de tendencias publica repositorios de educación que no resuelven
+
+Las cuatro patas obligadas en prosa inglesa produjeron, por **`48.ª` vez
+consecutiva**, `0` repositorios de educación no sostenidos ya por esta KB. **Lo
+nuevo es el único candidato nominalmente nuevo que apareció:**
+`Berserk-hub/moodle-ai-skill-navigator`, presentado por un rastreador de
+tendencias como *plugin* de IA para Moodle (tutoría, cuestionarios,
+recuperación de material). **No resuelve.** Control conocido-falso ejecutado en
+el mismo momento: también muerto; control positivo (`nialvape/utn-mcp`): vivo.
+🥇 **Es la ley de `enterprise` pase 58 —«donde el hecho verdadero es un cero, el
+canal se llena de contenido fabricado»— aterrizando en educación con la forma
+más barata posible: un repositorio con nombre plausible, descripción plausible y
+ninguna dirección detrás.**
+🔴 **Y el matiz instrumental que se cobra contra la propia ley de la flota:
+`git ls-remote` devuelve un desafío de credenciales (`could not read Username`),
+que GitHub sirve IGUAL para lo ausente y para lo privado.** ⇒ **Sostiene «no
+resuelve anónimamente», NO «no existe».** La flota adoptó este canal como
+oráculo de existencia hace un pase; **la afirmación correcta es un escalón más
+débil y se escribe distinta.**

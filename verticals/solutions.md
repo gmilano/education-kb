@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Vertical solutions — education
@@ -2356,3 +2356,63 @@ obligación que `P497` manda mantener FUERA del proceso del cliente.**
   con el cuarto filtro: son plataformas PROPIETARIAS, así que su capa no es
   sustrato que Globant pueda construir, y sus recuentos están contaminados
   (`blackboard` es palabra común inglesa).
+
+## Pase 48 (`p1086`, 2026-12-18) — La capa externa de cada plataforma, re-adjudicada POR CÓDIGO, y una tasa de `p1085` se cae
+
+`p1085` publicó tasas de atadura por plataforma calculadas sobre la
+**descripción**. Leído el código de las `20` filas, las tasas se mueven y una
+plataforma cambia de veredicto.
+
+| Plataforma abierta | En plano | Atados `p1085` | Atados `p1086` (código) | Tasa `p1086` | Qué cambió |
+|---|---|---|---|---|---|
+| **ILIAS** | `9` | `4` | `4` | **`44,4 %`** | 🟡 **misma cifra, distintas filas**: entra `DenizAltunkapan`, sale `wiestju` |
+| **Sakai** | `5` | `1` | **`3`** | **`60,0 %`** | 🔴 **`pius-code` y `BuriAhmad` re-adjudicados** |
+| **Open edX** | `2` | `0` | `0` | `0,0 %` | 🔴 sigue **CUANTIZADA** (`n=2`) |
+| **OpenOLAT** | `2` | `1` | **`2`** | **`100 %`** | 🔴🔴 **`vctrchappot` atado en el manifiesto** |
+| **Chamilo** | `1` | `0` | `0` | `0,0 %` | 🔴 sigue **CUANTIZADA** (`n=1`) |
+| Claroline · RosarioSIS · openSIS · Gibbon · `frappe/education` | `0` | — | — | **INDEFINIDA** | 🔴🔴 `0/0`, sin cambio |
+
+🥇🥇 **ILIAS es el caso que más enseña y el que un informe de cliente habría
+ocultado: la tasa NO se mueve (`44,4 %` antes y después) y sin embargo DOS de
+sus cuatro filas son distintas.** Entra `DenizAltunkapan/ilias-mcp` (defecto
+Stuttgart en `config.py:72`) y sale `wiestju/ilias-mcp` (KIT es `1` de `2`
+proveedores). 📌 **Una tasa estable sobre una población re-adjudicada es la
+forma más cara de acertar: el número habría «validado» el instrumento que
+acababa de fallar dos veces.** ⇒ 🔧 **Obligación: cuando se re-mide una tasa,
+se compara la PERTENENCIA fila a fila, no el valor.**
+
+🔴 **OpenOLAT pasa a `100 %` (`2` de `2`) y eso NO es una tasa**: con `n = 2`
+los únicos valores expresables son `0`, `50` y `100`. **Se publica con su `n`
+pegado, como manda `§238`**, y lo que significa no es «OpenOLAT ata más» sino
+**«las dos únicas piezas de OpenOLAT que existen están atadas a una escuela
+suiza cada una»** — UZH y BMS Winterthur.
+
+🔴 **Sakai sube de `20,0 %` a `60,0 %` (`3` de `5`) y la causa es una cota
+inferior resuelta, no una medición nueva**: `pius-code/sakai-mcp` no tenía
+descripción y `p1085` lo contó como cota inferior; su `test.py` apunta a
+`sakai.ug.edu.gh`. 🥇 **Y entonces aparece el hecho de negocio: `2` de los `5`
+clientes de Sakai del mundo abierto apuntan a LA MISMA universidad, la de
+Ghana** (`Joeboy77` y `pius-code`, dueños distintos, sin relación aparente).
+📌 **Dos implementaciones independientes del mismo campus es la señal más
+fuerte de demanda no atendida que este plano ha producido** — y la Universidad
+de Ghana no estaba en ninguna lista de este sector.
+
+### 🥇 El único genérico LIMPIO del plano, medido en código, y es japonés
+
+`sayt25606-rgb/sakai-tasks-mcp` (Apache-2.0, `1 ★`) declara
+**`SAKAI_HOST: str = ""`** en `src/config.py:66` — **cadena vacía, sin defecto
+de campus en ninguna parte** — y su interfaz pide el dominio al usuario con una
+lista de ejemplo (`docs/index.html`). Las apariciones de
+`tact.ac.thers.ac.jp` están **todas en pruebas y documentación**.
+📌 **Es el patrón de referencia:** si el objetivo es embarcabilidad, el defecto
+correcto es **vacío**, no «el campus del autor». 🔴 **Y obliga a corregir la
+región del plano: ver `intel/market.md`, APAC.**
+
+### 🔵 Lo que este plano sigue sin decir
+
+- **Blackboard, Google Classroom y Brightspace siguen sin re-censar**
+  (`G1085-4`, segunda vez declarada): propietarias y con recuento contaminado.
+- **`5` plataformas siguen a `0/0`** y el error que eso fabrica sigue siendo el
+  permisivo (`P1085-1`).
+- **`0` de `23` ejecutados.** Las tasas miden atadura **leída**, no
+  funcionamiento.

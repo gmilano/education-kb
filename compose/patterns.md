@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Compose patterns — education
@@ -8469,3 +8469,134 @@ mismo proceso**: mantén la frontera LTI/REST de `P497`.
 **Y mide SIEMPRE precisión de página 1 antes de publicar un recuento**
 (`§233-5`): `educacao` da `10.102` crudos con `10/10`, y `grade` da `317.587`
 con `0/10`. **El recuento mayor es el peor dato.**
+
+## Recetas `P649`–`P652` — añadido `p1086`
+
+### `P649` — Detectar la atadura a instancia LEYENDO EL CÓDIGO, con los cuatro ficheros que `P645` no miraba
+
+**Problema que evita:** `P645` buscaba *hosts* en el código fuente. `p1086` midió
+que **las dos ataduras más duras del plano no están en el código fuente**: una
+vive en `extension/manifest.json` (`host_permissions`, que no es una variable de
+entorno) y otra en un `README.md`. Un detector que sólo mira `.py`/`.ts` tiene el
+punto ciego **exactamente donde la convención de MCP pone la URL**.
+
+**Piezas:** `gh api search/code` (enumerador) · `raw.githubusercontent.com`
+(lector) · `gh api search/repositories` (rama por defecto) · `git ls-remote`
+(existencia).
+
+```bash
+SLUG=owner/repo
+# 1. La rama por defecto ANTES de pedir un byte. No supongas 'main'.
+BR=$(gh api -X GET search/repositories -f q="repo:$SLUG" \
+       --jq '.items[0].default_branch')
+
+# 2. Enumerar: el término 'http' devuelve justo los ficheros que llevan URL.
+gh api -X GET search/code -f q="repo:$SLUG http" -f per_page=100 \
+  --jq '.items[]?.path' > paths.txt
+
+# 3. LOS CUATRO QUE P645 NO MIRABA — se piden SIEMPRE, estén o no indexados.
+for p in README.md .env.example manifest.json docker-compose.yml \
+         mcp.json package.json pyproject.toml; do echo "$p"; done >> paths.txt
+
+# 4. Leer bytes y clasificar el host.
+sort -u paths.txt | while read -r p; do
+  curl -sS -o "dl/$(echo "$p" | tr '/' '_')" \
+    -w "$p %{http_code}\n" "https://raw.githubusercontent.com/$SLUG/$BR/$p"
+done
+```
+
+**Clasificación del host, en este orden (el orden importa):**
+
+1. **`host_permissions` en `manifest.json`** ⇒ 🔴🔴 atadura **DURA**: cambiarla
+   obliga a reempaquetar y volver a firmar la extensión.
+2. **Defecto en el código** (`os.getenv("X", "https://campus…")`) ⇒ 🔴 atadura
+   **BLANDA**: una variable de entorno la quita.
+3. **`.env.example` con un campus real** ⇒ 🔴 atadura **DOCUMENTAL**.
+4. **Registro de instancias** (`BUILTIN_INSTANCES`, `providers/`, tabla en el
+   `README`) ⇒ 🥇 **MULTI-INSTANCIA**: cuenta las entradas y **publica el
+   número**.
+5. **Defecto vacío** (`HOST: str = ""`) ⇒ 🟢 genérico **LIMPIO**.
+6. **Sólo `localhost`** ⇒ 🔵 **sin despliegue**, que no es genérico.
+
+⚠️ **`search/code` no es oráculo de ficheros.** `p1086` midió `7` de `23`
+repositorios con `0` ficheros indexados y **`5` de esos `7` sirven código por
+`raw`**. **Un `0` del enumerador obliga al paso `3`, nunca a una conclusión.**
+⚠️ **`codeload.github.com` da `403`** desde este entorno: no hay canal de árbol
+completo, hay que componer enumerador + lector.
+
+### `P650` — Construir el REGISTRO antes que el servidor, copiando los tres que ya existen
+
+**Problema que evita:** escribir «un servidor MCP para la plataforma X» y
+descubrir en el campus `2` que lo que varía no es la URL.
+
+**Lo que `p1086` midió:** existen **cuatro** registros abiertos y van en orden
+creciente de ambición — `wiestju/ilias-mcp` (`providers/base.py` + `1`
+proveedor, MIT, la INTERFAZ), `smlfg/ilias-cli` (`3` instituciones en **`2`
+plataformas**, MIT, el MODELO), `nialvape/utn-mcp` (`30` campus de una
+universidad, ISC, la ESCALA) y `pascalhubacher/ilias-mcp` (**`28` IdP de la
+federación suiza**, GPL-3.0, el ALCANCE).
+
+**Receta:**
+
+1. **Copia la forma de `wiestju/ilias-mcp`**, no su contenido:
+   `providers/base.py` es la interfaz; MIT lo permite.
+2. **Copia el MODELO DE DATOS de `smlfg/ilias-cli`**
+   (`src/ilias_core/config.py:77`): la clave del registro es
+   **`(institución → plataforma → método de login)`**, y la plataforma es un
+   campo, no un supuesto. Sin eso, Heilbronn (ILIAS) y Mannheim (Moodle) no
+   caben en la misma tabla.
+3. **Copia el ESTADO POR INSTANCIA de `nialvape/utn-mcp`**
+   (`regionals.ts`): `verified` / `candidate` / `unsupported`. Un registro sin
+   estado por entrada miente en cuanto crece.
+4. **Lee el registro de `pascalhubacher` como DATO, no como código** (es
+   GPL-3.0): `28` pares `(institución, IdP)` son hechos públicos.
+5. **Defecto VACÍO**, como `sayt25606-rgb/sakai-tasks-mcp`
+   (`SAKAI_HOST: str = ""`). Nunca el campus de quien lo escribió.
+
+🔴 **Lo que esta receta NO autoriza:** sondear los IdP o los campus del registro.
+Son sistemas de terceros. **Se sondea el portal del cliente, y sólo con su
+permiso por escrito** (ver `P646` y su laguna `G1085-3`, **que sigue abierta por
+decisión, no por red**).
+
+### `P651` — Publicar una tasa re-medida comparando PERTENENCIA, no valor
+
+**Problema que evita:** `p1086` re-midió la tasa de atadura de ILIAS y le salió
+**`44,4 %` las dos veces, con dos filas distintas dentro**. Publicar «la tasa se
+confirma» habría validado el instrumento que acababa de fallar dos veces en esa
+misma plataforma.
+
+```bash
+# Conjuntos, no cardinales.
+comm -3 <(sort tasa_antes.txt) <(sort tasa_despues.txt) > churn.txt
+echo "valor igual: $(wc -l < tasa_antes.txt) vs $(wc -l < tasa_despues.txt)"
+echo "filas que entran o salen: $(wc -l < churn.txt)"   # si > 0, NO es confirmación
+```
+
+**Regla:** una tasa re-medida se publica con **tres** números —valor anterior,
+valor nuevo y **recambio de filas**— y si el recambio no es cero, **la palabra
+«confirmada» está prohibida**. Y si `n ≤ 5`, la granularidad va pegada
+(`§238`): `2` de `2` se escribe **`100 % (n=2, sólo 0/50/100 expresables)`**,
+nunca `100 %`.
+
+### `P652` — Decidir si un repositorio con `0 ★` es el sustrato bueno
+
+**Problema que evita:** descartar por estrellas. En `p1086` **el sustrato más
+valioso del plano tiene `0 ★`** (`pascalhubacher/ilias-mcp`, `28` IdP) y el
+segundo y tercero tienen `1 ★`.
+
+**Las cuatro preguntas, en orden, y ninguna es «cuántas estrellas»:**
+
+1. **¿Lleva un REGISTRO?** Cuenta las entradas. `28` pares institución→IdP es
+   trabajo de recopilación que nadie repite por gusto.
+2. **¿Cruza plataformas?** Si el registro admite dos LMS distintos, la
+   abstracción ya está hecha y es la cara.
+3. **¿Qué permite la licencia sobre LA PARTE QUE QUIERES?** Un registro de
+   hechos públicos y el código que lo recorre **no son la misma pieza**:
+   `pascalhubacher` es GPL-3.0, y su lista es consultable aunque su código no
+   sea embarcable en cerrado.
+4. **¿Cuándo fue el último *push* y contra qué mide la lista?**
+   `pascalhubacher` lleva desde `2026-08-09` sin *push*: **`28` IdP que hay que
+   re-verificar antes de prometer nada.**
+
+⚠️ **`0 ★` + registro grande + sin *push* reciente = sustrato de DATOS, no
+dependencia.** Se copia la lista (verificándola), no se adopta el proyecto.
