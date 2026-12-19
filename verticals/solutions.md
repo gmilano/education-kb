@@ -2460,3 +2460,36 @@ plataforma peor cubierta cuando es la única con cobertura universal.
   NO se ha hecho, y por mandato de la propia nominación de `p1086` se DEGRADA
   AQUÍ a decisión explícita y se RETIRA de la lista de nominaciones.** Cuatro
   pases arrastrándola la convirtieron en adorno. Ver `intel/trends.md` `§259`.
+
+## Pase 50 (`p1088`, 2026-12-19) — La capa externa `∀` separada por concesión: qué plataforma deja embarcar y cuál no
+
+La adjudicación de este pase cruza **cobertura universal** con **concesión**, y para una
+`studio` las dos columnas juntas deciden más que cualquiera por separado.
+
+| plataforma | pieza `∀` medida | concesión | ¿embarcable en un derivado cerrado? |
+|---|---|---|---|
+| **Sakai** (Apereo, Apache-2.0) | `jtayped/sakai-mcp` | **MIT** | 🟢 **Sí** — y la guarda de mismo origen ya viene probada |
+| **Moodle** (GPL) / genérico | `minchiox/studium` | **MIT** | 🟢 **Sí** — trae su propio LMS simulado; el núcleo Moodle sigue siendo `GPL` y no se toca si se integra POR API |
+| **Open edX** (AGPLv3) | `blend-ed/openedx-mcp` | **AGPL-3.0** | 🔴 **No sin abrir el derivado** — copyleft de red, y la plataforma de abajo ya es `AGPLv3` |
+| **Open edX vía `tutor`** | `blend-ed/tutor-contrib-openedxmcp` | **AGPL-3.0** (fichero idéntico al anterior) | 🔴 **No** — y además su `∀` depende de que el cliente ya corra `tutor` |
+| **Moodle (UTN, Argentina)** | `NicolasViruel/moodle-utn-mcp` | 🔴 **SIN FICHERO DE LICENCIA** (clon verificado) | ⛔ **No, y no por copyleft: por ausencia de concesión.** Sin permiso expreso no hay derecho de uso que heredar |
+
+🥇 **La regla de venta que sale de esta tabla, y es nueva porque antes la columna de
+cobertura y la de concesión se miraban por separado: la cobertura universal NO compra nada
+si la concesión no deja embarcar.** Las `2` piezas `AGPL` de `blend-ed` son `∀` **reales**
+—están parametrizadas y una está probada— y aun así son las menos utilizables de las `4`
+para un encargo que entregue binario cerrado. Al revés, `minchiox/studium` y
+`jtayped/sakai-mcp` son `∀` **y** `MIT`: **son las dos únicas piezas de las `23` que
+combinan cobertura universal con concesión permisiva**, y por eso son el punto de partida
+por defecto de esta KB para un encargo multi-institución.
+
+⚠️ **Lo que esta tabla NO dice:** que Open edX esté descartado. Dice que **la capa MCP de
+`blend-ed` no se puede cerrar**. Integrar Open edX por API desde una capa propia sigue
+siendo posible; lo que no se puede es derivar de `openedx-mcp` y no publicar.
+
+🟢 **CONTROL POSITIVO de este pase, declarado en esta misma sección (obligación `H1` de
+`p1087`): los `5` repositorios reales se clonaron **VIVOS** por el mismo canal y en el mismo
+momento (`HEAD` `80812ad` · `92b4a51` · `1c5424d` · `77fe4e4` · `b498ab2`), mientras el
+control conocido-falso `gmilano/repo-inventado-control-1088` salió **MUERTO**. ⇒ **Las
+ausencias publicadas en esta sección (`0` promesas, `0` ficheros de prueba, `0` repositorios
+nuevos, la licencia ausente) son del MUNDO y no del instrumento.**

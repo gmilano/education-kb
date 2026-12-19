@@ -8714,3 +8714,93 @@ virtuales»).
 4. **¿La lista está VERIFICADA o sólo LEÍDA?** 🔴 En esta sesión sólo puede estar
    LEÍDA: el resolutor es una lista blanca y `switch.ch` no está en ella
    (`G1087-1`). **Dilo antes de prometer alcance.**
+
+## Recetas `P657`–`P660` — añadido `p1088`
+
+Las cuatro salen del plano de este pase: la clase `∀` adjudicada por la FORMA DE SU PRUEBA,
+y la concesión cruzada con la cobertura. **Toda pieza nombrada aquí está clonada y verificada
+en `agents/top.md` (pase 50) o `repos/foundations.md` (`p1088`).**
+
+### `P657` — Capa multi-institución embarcable, `MIT` de punta a punta
+
+**Para:** un encargo que debe servir a `N` campus con un solo despliegue **y entregar binario
+cerrado o código propietario**.
+**Piezas:** `https://github.com/minchiox/studium` (MIT, `∀` PROBADO) como núcleo de cliente,
+`https://github.com/jtayped/sakai-mcp` (MIT, `∀` PROBADO) cuando el LMS de destino es Sakai.
+**Cableado:** `studium` aporta `packages/core` con `registrableDomain` (lista de sufijos
+públicos) y la clasificación de peticiones (`classifyRequest`); se le añade un perfil por
+institución —no un *fork*—, porque el *host* ya es entrada. Para Sakai se monta `sakai-mcp`
+detrás de la misma interfaz y se reutiliza su `same_host(BASE, url)` como guarda de origen.
+**Por qué estas dos y no las del fabricante:** son **las `2` únicas de las `23` capas
+externas que cruzan cobertura universal (`∀`) con concesión permisiva (`MIT`)**.
+**Prueba de aceptación que ya existe y no hay que escribir:** el test de contrato de
+`apps/mock-lms` de `studium` y los `4` vectores adversarios de `sakai-mcp` (homógrafo
+`sakai.example.edu.evil.example` incluido).
+**Postura de licencia del resultado:** cerrable. **Estimación:** `3`–`5` semanas para `2`–`3`
+instituciones, la mayor parte en perfiles y autenticación, no en el núcleo.
+
+### `P658` — Puerta de `∀` antes de prometerle cobertura a un cliente (correr ANTES de `P657`)
+
+**Para:** no repetir el error que este pase midió — adjudicar «sirve a cualquier despliegue»
+por la presencia o ausencia de una cadena de *host*.
+**Instrumento, en este orden:**
+1. `git clone --depth 1` de la pieza — **no la API, no `curl -sI`**: los dos fallan PERMISIVO
+   (`technology` 62, `travel` 80) y **un instrumento que falla permisivo no tiene signo**.
+2. `ls -A` de la raíz **y** campo `license` del empaquetado: si faltan los dos, la concesión
+   está **CONFIRMADA AUSENTE**, que no es «permisiva por defecto».
+3. Localizar el directorio de pruebas. **Si no existe:** ¿es un *plugin* de un orquestador
+   (`tutor`, Helm, Docker Compose)? Si sí → **`∀` por DELEGACIÓN**; si no → **PROMESA**.
+4. Si existe: **leer el ROL de cada literal de *host***, no contarlos. ¿Es el parámetro de una
+   guarda de origen? ¿Un vector de lista de sufijos públicos? ¿Una inyección por `settings`?
+   → **`∀` PROBADO.** ¿Está cableado como destino real? → **ATADO.**
+**Lo que esta puerta habría cazado:** `0` de `39` *hosts* de las pruebas eran objetivos de
+despliegue, y un censo por `grep` los habría contado como ataduras —**infravalorando la
+cobertura, que es la dirección en que este instrumento falla siempre**.
+**Coste:** un clon y una lectura por pieza. **Entregable:** una fila por pieza con
+`cobertura · concesión · ROL de la evidencia`, que es la obligación `I1` de la puerta.
+
+### `P659` — Encargo sobre Open edX sin heredar `AGPL` en el derivado
+
+**Para:** cuando el cliente ya corre Open edX y pide una capa agéntica **propietaria**.
+**El problema medido:** `https://github.com/blend-ed/openedx-mcp` y
+`https://github.com/blend-ed/tutor-contrib-openedxmcp` son **`AGPL-3.0`** (`34.524 B`, **el
+mismo fichero byte a byte en las dos**), y la plataforma de abajo ya es `AGPLv3`. Su `∀` es
+real —una probada por `settings`, la otra por delegación a `tutor`— **y aun así son las menos
+embarcables de las `4`**.
+**Cableado que sí funciona:** **no derivar de `openedx-mcp`.** Hablar con Open edX **por su
+API** desde una capa propia, tomando de `blend-ed` únicamente **el mapa de la superficie**
+(qué extremos existen y cómo se autentican), que es información, no código.
+**Alternativa si el cliente acepta abrir:** desplegar `tutor-contrib-openedxmcp` tal cual
+—`∀` por delegación, el *host* lo pone `tutor`— y **publicar el derivado**. Es la vía rápida.
+**Postura del resultado:** cerrable sólo por la primera vía. **Estimación:** `6`–`9` semanas
+por la vía propia; `1`–`2` por la de `tutor` si se acepta `AGPL`.
+🔴 **Lo que NO se puede hacer:** derivar de `openedx-mcp` y no publicar. El copyleft es de
+red: basta con servirlo por HTTP para que la obligación se dispare.
+
+### `P660` — Retrofit de una capa sin concesión (el caso `NicolasViruel`, y es el caso LATAM)
+
+**Para:** la situación real de `1` de las `23` filas del plano: código útil, vivo, **sin
+ningún fichero de licencia**.
+**Lo medido:** `https://github.com/NicolasViruel/moodle-utn-mcp`, clon `b498ab2`, raíz
+listada entera: **sin `LICENSE`, sin campo `license` en `package.json` (`9` claves), sin
+mención en `README.md`.**
+**La regla, y no es negociable:** sin concesión expresa **no hay derecho de uso que
+heredar** — ni siquiera para leer y adaptar. Esto NO es `AGPL` (restrictivo pero claro) ni
+`NOASSERTION` (que `technology` 62 midió que puede ser la concesión más permisiva que
+existe): es **ausencia**.
+**Cableado:** (a) **pedirle al autor que añada un `LICENSE`** — es una acción hacia fuera, de
+coste nulo para él y desbloqueante para cualquiera; (b) mientras tanto, **reimplementar** la
+funcionalidad desde la documentación de Moodle, no desde su código; (c) usar
+`minchiox/studium` (MIT) como núcleo y tratar el caso UTN como **un perfil más**, que es
+precisamente para lo que `studium` está parametrizado.
+**Estimación:** `(c)` es `1`–`2` semanas y evita el problema entero.
+⚠️ **Esta receta lleva `21` pases pidiendo `(a)` y declarando que nadie la ejecuta: esta
+sesión no abre *issues* mientras nadie mire en vivo. Se escribe para que quien sí pueda, lo
+haga.**
+
+🟢 **CONTROL POSITIVO de este pase, declarado en esta misma sección (obligación `H1` de
+`p1087`): los `5` repositorios reales se clonaron **VIVOS** por el mismo canal y en el mismo
+momento (`HEAD` `80812ad` · `92b4a51` · `1c5424d` · `77fe4e4` · `b498ab2`), mientras el
+control conocido-falso `gmilano/repo-inventado-control-1088` salió **MUERTO**. ⇒ **Las
+ausencias publicadas en esta sección (`0` promesas, `0` ficheros de prueba, `0` repositorios
+nuevos, la licencia ausente) son del MUNDO y no del instrumento.**

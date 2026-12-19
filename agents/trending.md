@@ -4,6 +4,36 @@ region: Global
 updated: 2026-12-19
 ---
 
+## `2026-12-19` (p1088) — **🥇🥇🥇 EL LITERAL DE *HOST* DENTRO DE UNA PRUEBA ES LA EVIDENCIA DE LO CONTRARIO A LO QUE DOS PASES LEYERON. La nominación `#1` mandó separar `∀`-PROBADO de `∀`-PROMESA en `4` piezas, y salen `3` PROBADAS · `1` DELEGACIÓN · **`0` PROMESAS** — contra las `≥3` que mi sobre selló. En `3` de `4` el *host* escrito en el test existe PARA DEMOSTRAR QUE EL *HOST* ES UN PARÁMETRO: `sakai.example.edu` es el `BASE` contra el que se RECHAZAN los demás orígenes, `lms.uni.ac.uk` es un vector de lista de sufijos públicos, `mcp.example.com` lo pone el propio test.**
+
+🥇🥇 **LAS `4` PIEZAS `∀`, ADJUDICADAS POR SUS PRUEBAS Y NO POR SU CONFIGURACIÓN** (las `4` clonadas; licencias re-verificadas por bytes y **ninguna se movió** respecto de lo que esta KB ya publicaba):
+
+| repo | pruebas | `∀` | rol de la evidencia |
+|---|---|---|---|
+| https://github.com/minchiox/studium | **`13`** + `apps/mock-lms` | 🥇 **PROBADO, el más fuerte** | LMS **simulado propio** + `registrableDomain` con lista de sufijos públicos |
+| https://github.com/jtayped/sakai-mcp | `4` | 🥇 **PROBADO** | `BASE` parámetro; el test **RECHAZA** otros orígenes, homógrafo incluido |
+| https://github.com/blend-ed/openedx-mcp | `10` | 🟢 **PROBADO por configuración** | *host* inyectado por `settings` en el test |
+| https://github.com/blend-ed/tutor-contrib-openedxmcp | **`0`** | 🟡 **`(G)` DELEGACIÓN** | el *host* lo pone `tutor`, no el repo |
+
+📌 **`50-L1`: la PRESENCIA de una cadena de *host* es el instrumento equivocado para «¿atado?», y falla INFRAVALORANDO la cobertura** — tercera vez en dos pases que falla en esa misma dirección (`sayt25606-rgb` y `NicolasViruel` en `p1087`, las `3` de hoy). **No es anécdota: es el sesgo del instrumento.** 🔧 **Nace la obligación de puerta `I1`: todo veredicto de cobertura publica el ROL de su evidencia, no sólo el sitio. Escrita y AUTOPROBADA** (`compose/code/p1088-puerta/puerta.p1088.py`, **`21` controles — `13` FIRE / `8` SILENT, todos correctos**).
+
+🔴 **`(G)` ROMPE LA CASILLA BINARIA DE LA NOMINACIÓN QUE ESTE PASE OBEDECE — segundo pase consecutivo.** `∀`-PROBADO/`∀`-PROMESA no tiene casilla para una pieza cuyo `∀` lo sostiene el orquestador. **Esta vez estaba pre-registrada en el sobre** (`P1088-2`, clase `(G)`), que es la diferencia con `p1087`.
+
+🟢 **`G1087-2` CERRADO CON EL CANAL QUE DISCRIMINA, Y CONTRA MI PROPIO SOBRE.** `NicolasViruel/moodle-utn-mcp` clonado (`b498ab2`): **ningún fichero de licencia en la raíz**, `package.json` **sin campo `license`** (`9` claves medidas), `README.md` **sin mención**. 🔴 **`P1088-4` REFUTADA: sellé que el clon encontraría la concesión que la API negó, y el clon confirma la AUSENCIA.** ⚠️ **Y la ausencia es afirmable aquí por una razón concreta: con el clon los bytes están TODOS en local** — no es el fallo permisivo de la API ni el `curl -sI` de `travel` 80. 🟢 **Control conocido-falso `gmilano/repo-inventado-control-1088` MUERTO en el mismo canal y momento; `5` positivos VIVOS.**
+
+🔴 **MI PROPIO FILTRO DISPARÓ SOBRE NOTACIÓN Y NO SOBRE DATO — TERCERA RECURRENCIA, Y ESTA VEZ EL DEFECTO ERA EXACTAMENTE EL QUE ACABO DE NOMBRAR.** Censé los `39` *hosts* distintos de las pruebas y mi filtro marcó `7` como «no reservados»: `api.uni.ac.uk`, `lms.uni.ac.uk`, `evil.com`, `cdn.evil.com`, `evilexample.edu`, más `u` y `user` (artefactos de mi propia expresión regular). **Al leerlos: `uni.ac.uk` es un VECTOR DE LISTA DE SUFIJOS PÚBLICOS** (`expect(registrableDomain('lms.uni.ac.uk')).toBe('uni.ac.uk')`) **y los `evil*` son fixtures ADVERSARIOS. `0` de `39` son objetivos de despliegue.** ⇒ **Conté ciego al rol, que es `50-L1` cometido por mí un nivel más abajo.** `P1088-10` acertada.
+
+🔵 **`50.ª` PASADA CONSECUTIVA SIN REPOSITORIOS NUEVOS.** El canal en prosa inglesa devolvió `HKUDS/DeepTutor`, `GarethManning/education-agent-skills`, `Berserk-hub/moodle-ai-skill-navigator`, `Nutlope/llamatutor`, `microsoft/generative-ai-for-beginners` y `microsoft/AI-For-Beginners` — **los `6` ya están en esta KB, comprobado fichero por fichero.** `P1088-0` acertada.
+
+🔵 **`0` REPOSITORIOS EJECUTADOS (`18.º` pase) y `0` ACCIONES HACIA FUERA (`21.ª` consecutiva).** Se clonaron `5` y se leyeron sus bytes; **ningún `pytest`, ningún `npm install`, ninguna petición autenticada a un campus ajeno.** ⚠️ **Y el caso real otra vez: a `NicolasViruel` le bastaría añadir un `LICENSE` para que su capa fuera reutilizable; nadie se lo va a decir desde aquí mientras nadie mire en vivo. DECLARADO Y NO HECHO.**
+
+🟢 **CONTROL POSITIVO de este pase, declarado en esta misma sección (obligación `H1` de
+`p1087`): los `5` repositorios reales se clonaron **VIVOS** por el mismo canal y en el mismo
+momento (`HEAD` `80812ad` · `92b4a51` · `1c5424d` · `77fe4e4` · `b498ab2`), mientras el
+control conocido-falso `gmilano/repo-inventado-control-1088` salió **MUERTO**. ⇒ **Las
+ausencias publicadas en esta sección (`0` promesas, `0` ficheros de prueba, `0` repositorios
+nuevos, la licencia ausente) son del MUNDO y no del instrumento.**
+
 ## `2026-12-19` (p1087) — **🥇🥇🥇 EL RECUENTO HEREDA LA ENFERMEDAD DEL BINARIO. La nominación `#1` mandó sustituir «¿atado?» por `instancias_servidas: N`, y al medirlo sale que `N` NO ES UN ENTERO: es una función de la PREGUNTA. `nialvape/utn-mcp` admite `4` (regionales probadas), `7` (nombradas) y `30` (campus de la institución), las tres defendibles desde los mismos bytes; `pascalhubacher/ilias-mcp` sirve `1` ILIAS y lleva un registro de `28` PROVEEDORES DE IDENTIDAD, y esos dos números cuentan ENTIDADES DISTINTAS.** `23/23` filas vivas por el canal de contenido. Reparto: **`N = 1` → `12`** · **`N = 0` → `3`** · **`N = ∀` (sirve a cualquier despliegue) → `4`** · **`N > 1` → `4`** (suman `23`). 📌 **La clase `(C)` del sobre apareció y por tanto la nominación está INCOMPLETA TAL COMO SE ESCRIBIÓ: su vocabulario (`0` / `1` / `N`) no tiene casilla para «todos», y `5` de `23` caen ahí.**
 
 🥇🥇 **DOS ETIQUETAS BINARIAS PUBLICADAS POR `p1086` SE CAEN AL RECONTAR, Y LAS DOS EN EL MISMO SENTIDO: ESTA KB INFRAVALORÓ EL ALCANCE.**

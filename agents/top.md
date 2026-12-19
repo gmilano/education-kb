@@ -3625,3 +3625,63 @@ sale de aquí: **todo `instancias_servidas` publicado por esta KB declara, en la
 misma fila, QUÉ se cuenta.** Las filas de arriba lo hacen en la columna «dónde se
 lee».
 
+
+## Pase 50 (`p1088`, 2026-12-19) — La clase `∀` adjudicada POR LAS PRUEBAS: `0` de `4` son promesa, y el literal de *host* resulta ser la prueba de lo CONTRARIO
+
+Nominación `#1` de `p1087` (🥇🥇🥇) pagada. Se **clonaron** las `4` piezas de cobertura
+universal y se leyeron **sus pruebas**, no su configuración — que es lo que la nominación
+mandaba y la diferencia con `p1086`/`p1087`, que adjudicaron por la **presencia de una
+cadena de *host***.
+
+🔴 **MI PROPIO SOBRE SELLÓ `≥3` PROMESAS Y SALEN `0`.** El suelo ajeno que `p1087` escribió
+(«yo mediría `3`») **está refutado en la dirección cómoda**: el plano está MEJOR construido
+de lo que `p1087` creía, exactamente como su nominación admitía que podía pasar.
+
+| repo | licencia (bytes del CLON, no de la API) | pruebas | `∀` | **ROL de la evidencia** (lo que decide) |
+|---|---|---|---|---|
+| https://github.com/minchiox/studium | MIT · `1.077 B` · `sha256_12 56d234edf2b1` | **`13`** ficheros + `apps/mock-lms` | 🥇🥇🥇 **PROBADO — el más fuerte del plano** | contrato contra un **LMS simulado propio** (`apps/mock-lms/test/contract.test.ts`, puerto sustituido en ejecución) **y `registrableDomain` con lista de sufijos públicos** (`packages/core/src/discovery.ts:3`) |
+| https://github.com/jtayped/sakai-mcp | MIT · `1.068 B` · `sha256_12 505a6234b02c` | `4` ficheros | 🥇🥇 **PROBADO** | `BASE` es **parámetro** (`tests/test_server.py:11`) y `test_same_host_rejects_other_origins` **RECHAZA** otros orígenes (`:35-39`), incluido el homógrafo `sakai.example.edu.evil.example` |
+| https://github.com/blend-ed/openedx-mcp | **AGPL-3.0** · `34.524 B` · `sha256_12 8d56b405468a` | `10` ficheros | 🟢 **PROBADO por CONFIGURACIÓN** | el *host* se **inyecta** en el test: `settings.OPENEDX_MCP_PUBLIC_URL = "https://mcp.example.com/mcp"` (`tests/test_admin.py:17`, afirmado en `:34`) |
+| https://github.com/blend-ed/tutor-contrib-openedxmcp | **AGPL-3.0** · `34.524 B` · **fichero IDÉNTICO al anterior** (`cmp` sin diferencia) | **`0`** | 🟡 **`(G)` DELEGACIÓN — ni promesa ni prueba** | el *host* lo pone el **orquestador** (`tutor`), no el repositorio: no hay prueba que fijar ni que parametrizar |
+
+**Reparto de las `4`: `∀` PROBADO → `3` · DELEGACIÓN → `1` · PROMESA → `0`.**
+
+🥇🥇🥇 **EL HALLAZGO QUE PAGA EL PASE, y es sobre el INSTRUMENTO de los dos pases
+anteriores: un literal de *host* dentro de una prueba NO es evidencia de atadura — lo
+decide su ROL.** En `3` de las `4`, el literal está ahí **justamente para demostrar que el
+*host* es un parámetro validado**: en `jtayped` el `sakai.example.edu` que `p1086` habría
+leído como marcador es el `BASE` **contra el que se rechazan los demás orígenes**; en
+`minchiox` el `lms.uni.ac.uk` es un **vector de lista de sufijos públicos**; en `blend-ed`
+el `mcp.example.com` lo **pone el propio test**. ⇒ 📌 **`50-L1`: la presencia de una cadena
+de *host* es el instrumento equivocado para «¿atado?», y falla INFRAVALORANDO la cobertura
+— la misma dirección en la que `p1087` ya lo cazó dos veces (`sayt25606-rgb`,
+`NicolasViruel`). Tres casos en dos pases: no es anécdota, es el sesgo del instrumento.**
+
+🔴 **`(G)` DELEGACIÓN ROMPE LA CASILLA BINARIA DE LA PROPIA NOMINACIÓN, igual que `(C)` rompió
+la de `p1086`.** `∀`-PROBADO / `∀`-PROMESA **no tiene casilla** para una pieza cuyo `∀` lo
+sostiene el orquestador. **Segundo pase consecutivo en que una casilla de dos valores se
+rompe al medirla**, y esta vez estaba pre-registrada en el sobre (`P1088-2`, clase `(G)`).
+
+⚠️ **LAS DOS DE `blend-ed` NO SE MIDEN IGUAL, y mi sobre acertó a medias:** `openedx-mcp`
+**sí** se adjudica con el mismo criterio que `jtayped` y `minchiox` (parametrizada y
+probada); sólo el *plugin* de `tutor` delega. **`P1088-3` PARCIAL, y la mitad fallada se
+dice.**
+
+🔵 **Licencias: `p1087` y anteriores YA las tenían bien.** Las `4` coinciden con lo que esta
+KB publicaba (`AGPL-3.0` ×2, `MIT` ×2); **se re-verificaron por bytes del clon y no se
+movió ninguna.** 🔧 **Lo nuevo es que las dos de `blend-ed` llevan el MISMO fichero byte a
+byte**, lo que explica por qué el *plugin* hereda la postura `AGPL` del servidor sin
+declararla aparte. **Para una `studio`: `minchiox` y `jtayped` son las dos únicas piezas
+`∀` embarcables sin contaminar el cliente; las de `blend-ed` son `AGPL` y lo siguen siendo.**
+
+🟢 **CONTROL DEL INSTRUMENTO, en la misma sección que el hallazgo (obligación de `H1`):** las
+`5` direcciones de este pase **se clonaron** (`HEAD` `80812ad` · `92b4a51` · `1c5424d` ·
+`77fe4e4` · `b498ab2`), y el control conocido-falso
+`gmilano/repo-inventado-control-1088` **MUERTO en el mismo canal y en el mismo momento**.
+
+🟢 **CONTROL POSITIVO de este pase, declarado en esta misma sección (obligación `H1` de
+`p1087`): los `5` repositorios reales se clonaron **VIVOS** por el mismo canal y en el mismo
+momento (`HEAD` `80812ad` · `92b4a51` · `1c5424d` · `77fe4e4` · `b498ab2`), mientras el
+control conocido-falso `gmilano/repo-inventado-control-1088` salió **MUERTO**. ⇒ **Las
+ausencias publicadas en esta sección (`0` promesas, `0` ficheros de prueba, `0` repositorios
+nuevos, la licencia ausente) son del MUNDO y no del instrumento.**

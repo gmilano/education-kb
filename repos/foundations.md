@@ -3780,3 +3780,44 @@ permisiva con patente expresa, y lleva cuatro clientes reales dentro.**
   `NicolasViruel` (`0` → `2`). **Se corrigieron ANTES del *commit*, y el caso se
   deja escrito porque la cifra inventada más peligrosa de este pase fue una
   LICENCIA, que es justo la columna que el encargo usa para decidir.**
+
+## El sustrato `∀` contado por la FORMA DE SU PRUEBA, y no por el *host* que lleva escrito — añadido `p1088`
+
+`p1087` dejó la clase `∀` («sirve a cualquier despliegue») adjudicada **por ausencia de
+instancia empaquetada**, y pidió distinguir *parametrizado y probado* de *parametrizado y
+nunca ejecutado* (`G1087-3`). Se ha hecho **clonando y leyendo las pruebas**. El resultado
+cambia qué se puede recomendar como sustrato:
+
+| repo | licencia | qué lo hace sustrato `∀` | lo que un encargo hereda |
+|---|---|---|---|
+| https://github.com/minchiox/studium | MIT | **Trae su propio LMS simulado** (`apps/mock-lms`) y un test de CONTRATO contra él; además **razona sobre dominios arbitrarios** con lista de sufijos públicos (`registrableDomain('lms.uni.ac.uk') → 'uni.ac.uk'`, nunca `ac.uk`) | un cliente nuevo se añade **configurando**, y el contrato ya está cubierto por pruebas que no dependen de ningún campus |
+| https://github.com/jtayped/sakai-mcp | MIT | Guarda de **mismo origen parametrizada**: `same_host(BASE, url)` con `BASE` inyectado, y `4` vectores adversarios incluidos el homógrafo `sakai.example.edu.evil.example` | la validación de origen **ya está escrita y probada**: no hay que añadirla por cliente |
+| https://github.com/blend-ed/openedx-mcp | **AGPL-3.0** | *Host* inyectado por `settings` en el propio test (`OPENEDX_MCP_PUBLIC_URL`), con `10` ficheros de prueba y `pytest.ini`/`tox.ini` versionados | 🔴 **copyleft de red: el `∀` es real pero la concesión NO es embarcable sin abrir el derivado** |
+| https://github.com/blend-ed/tutor-contrib-openedxmcp | **AGPL-3.0** | **No tiene pruebas**, y no las necesita para ser `∀`: es un *plugin* de `tutor` y el *host* lo pone el orquestador | 🟡 **`∀` por DELEGACIÓN — depende de que el cliente ya corra `tutor`**, no del repositorio |
+
+🥇 **La lección de sustrato, y es reutilizable fuera de `education`: la pieza más portable
+del plano es la que TRAE SU PROPIO SIMULADOR.** `minchiox/studium` es la única de las `23`
+capas externas que publica un LMS falso con el que probar el contrato; eso es lo que
+convierte «parametrizado» en «parametrizado y probado» **sin pedirle una instancia a
+nadie**. 📌 **Criterio de corte que esta KB adopta para `∀`: `∀`-PROBADO exige una prueba
+cuyo *host* sea entrada; si el *host* lo pone un orquestador, es `∀` por DELEGACIÓN; si no
+hay prueba ni orquestador, es PROMESA.** Con este criterio, de las `4`: `3` · `1` · `0`.
+
+🔴 **Y la fila sin concesión del plano se cierra por el canal que discrimina (`G1087-2`).**
+`https://github.com/NicolasViruel/moodle-utn-mcp`, clonada (`HEAD b498ab2`, `2026-10-19`):
+raíz = `.env.example · .gitignore · .mcp.json · README.md · materias · package-lock.json ·
+package.json · src · tsconfig.json` — **ningún fichero de licencia**, `package.json` **sin
+campo `license`** (claves medidas: `dependencies, description, devDependencies, engines,
+name, private, scripts, type, version`) y **`README.md` sin una sola mención de licencia**.
+🟢 **Esta ausencia SÍ es afirmable y la razón importa: con el clon, los bytes están todos
+aquí** — a diferencia de la API y de `curl -sI`, que fallan PERMISIVO (`technology` 62).
+**Control conocido-falso MUERTO en el mismo canal y momento.** ⇒ **`0` de `23` filas del
+plano quedan con licencia desconocida; `1` de `23` queda con licencia CONFIRMADA AUSENTE,
+que no es lo mismo y no se debe redondear a «permisiva».**
+
+🟢 **CONTROL POSITIVO de este pase, declarado en esta misma sección (obligación `H1` de
+`p1087`): los `5` repositorios reales se clonaron **VIVOS** por el mismo canal y en el mismo
+momento (`HEAD` `80812ad` · `92b4a51` · `1c5424d` · `77fe4e4` · `b498ab2`), mientras el
+control conocido-falso `gmilano/repo-inventado-control-1088` salió **MUERTO**. ⇒ **Las
+ausencias publicadas en esta sección (`0` promesas, `0` ficheros de prueba, `0` repositorios
+nuevos, la licencia ausente) son del MUNDO y no del instrumento.**

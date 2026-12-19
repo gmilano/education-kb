@@ -4,6 +4,23 @@ region: Global
 updated: 2026-12-19
 ---
 
+## `2026-12-19` (p1088) — **🥇🥇🥇 EL SUSTRATO `∀` MÁS PORTABLE DEL PLANO ES EL QUE TRAE SU PROPIO SIMULADOR, y eso es medible: `minchiox/studium` publica un `apps/mock-lms` con test de CONTRATO contra él, y es la única de las `23` capas externas que lo hace. Por eso su `∀` no es una promesa: se puede comprobar sin pedirle una instancia a nadie.**
+
+🥇🥇 **CRITERIO DE CORTE QUE ESTA KB ADOPTA PARA `∀`, y es reutilizable fuera de `education`:** `∀`-PROBADO exige **una prueba cuyo *host* sea ENTRADA**; si el *host* lo pone un orquestador, es **`∀` por DELEGACIÓN**; si no hay prueba ni orquestador, es **PROMESA**. Aplicado a las `4`: **`3` · `1` · `0`.** Esto cierra `G1087-3`, que pedía exactamente distinguir *parametrizado y probado* de *parametrizado y nunca ejecutado*.
+
+🔴 **LA COBERTURA UNIVERSAL Y LA CONCESIÓN SON COLUMNAS DISTINTAS, Y CRUZARLAS CAMBIA LA RECOMENDACIÓN.** Las `2` piezas de `blend-ed` son `∀` **reales** —una probada, la otra por delegación— **y son las menos embarcables de las `4`**, porque llevan `AGPL-3.0` (`34.524 B`, **el MISMO fichero byte a byte en las dos**, `cmp` sin diferencia). ⇒ **`minchiox/studium` y `jtayped/sakai-mcp` son las dos ÚNICAS de las `23` que combinan cobertura universal con concesión permisiva (`MIT`), y pasan a ser el punto de partida por defecto de esta KB para un encargo multi-institución.** ⚠️ **No dice que Open edX esté descartado: dice que la capa MCP de `blend-ed` no se puede cerrar.**
+
+🟢 **`G1087-2` PAGADO Y CERRADO. `NicolasViruel/moodle-utn-mcp` NO TIENE CONCESIÓN, y ahora está comprobado en vez de insinuado.** Clon `b498ab2` (`2026-10-19`), raíz completa listada: `.env.example · .gitignore · .mcp.json · README.md · materias · package-lock.json · package.json · src · tsconfig.json`. **Sin `LICENSE`/`LICENCE`/`COPYING`/`UNLICENSE`; `package.json` sin campo `license`; `README.md` sin mención.** 🔴 **Se dice en los términos exactos: `1` de `23` queda con licencia CONFIRMADA AUSENTE — que NO es «permisiva por defecto» y NO se redondea.**
+
+🔵 **`0` REPOSITORIOS NUEVOS SOSTENIDOS POR EL CANAL DE TENDENCIAS, `50.ª` consecutiva.** Las `4` búsquedas globales y las `4` regionales devolvieron **política y adopción, y ni un repositorio adjudicable que esta KB no tuviera ya**. 🟢 **Y el cero se publica con su control, como exige `H1`: el canal SÍ devolvió repositorios (`6` nombrados), lo que falla no es el canal — es que todos estaban ya censados.**
+
+🟢 **CONTROL POSITIVO de este pase, declarado en esta misma sección (obligación `H1` de
+`p1087`): los `5` repositorios reales se clonaron **VIVOS** por el mismo canal y en el mismo
+momento (`HEAD` `80812ad` · `92b4a51` · `1c5424d` · `77fe4e4` · `b498ab2`), mientras el
+control conocido-falso `gmilano/repo-inventado-control-1088` salió **MUERTO**. ⇒ **Las
+ausencias publicadas en esta sección (`0` promesas, `0` ficheros de prueba, `0` repositorios
+nuevos, la licencia ausente) son del MUNDO y no del instrumento.**
+
 ## `2026-12-19` (p1087) — **🔴🔴🔴 LEY DE INSTRUMENTO, Y ES LA PEOR QUE HA MEDIDO ESTA KB PORQUE ANULA UN CONTROL: EL RESOLUTOR DE NOMBRES DE ESTA SESIÓN ES UNA LISTA BLANCA, Y EL CONTROL CONOCIDO-FALSO ES SILENCIOSO ANTE ÉL.** La nominación `#2` pedía resolver por DNS los `28` IdP de SWITCH-AAI. Salen **`28` de `28` «no resuelve»** — y el cero **NO ES DE SUIZA**: `google.com`, `cloudflare.com`, `wikipedia.org`, `example.com`, `eur-lex.europa.eu`, `switch.ch` y `arxiv.org` **tampoco resuelven**, mientras `github.com`, `api.github.com`, `raw.githubusercontent.com`, `pypi.org`, `registry.npmjs.org`, `anthropic.com` y `claude.ai` **sí**. El `nameserver` de `/etc/resolv.conf` es **`203.0.113.53`, que está en `203.0.113.0/24` — TEST-NET-3, el rango de DOCUMENTACIÓN de la RFC 5737.**
 
 | sonda | resuelve | qué prueba |
