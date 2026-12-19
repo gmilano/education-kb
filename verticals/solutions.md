@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # Vertical solutions — education
@@ -2416,3 +2416,47 @@ región del plano: ver `intel/market.md`, APAC.**
   permisivo (`P1085-1`).
 - **`0` de `23` ejecutados.** Las tasas miden atadura **leída**, no
   funcionamiento.
+
+## Pase 49 (`p1087`, 2026-12-19) — La capa externa por PLATAFORMA, contada por despliegues servidos: Sakai adelanta a ILIAS y la causa no es el tamaño del mercado
+
+`p1083` midió la capa externa **por número de repositorios** y `p1084`–`p1086`
+por **atadura**. Este pase la cuenta por **despliegues reales empaquetados**
+(`instancias_servidas`), que es la magnitud que decide si una pieza se puede
+embarcar en un encargo sin reescribirla.
+
+| plataforma | piezas en el plano | Σ instancias reales empaquetadas | instancias POR PIEZA | pieza con el registro mayor | licencia, leída por bytes |
+|---|---|---|---|---|---|
+| **Moodle** | `4` | **`8`** | 🥇 **`2,00`** | `nialvape/utn-mcp` (`4` probadas) | **ISC** `748 B` `2ad14eb14513` |
+| **Sakai** | `5` | **`6`** (+ `1` pieza `∀`) | **`1,50`** sobre las `4` con entero | `sayt25606-rgb/sakai-tasks-mcp` (`4`) | **Apache-2.0** `11.357 B` `c71d239df917` |
+| **ILIAS** | `9` | **`9`** | 🔴 **`1,00` exacto** | `smlfg/ilias-cli` (`3`) | **MIT** `1.069 B` `c428be647d34` |
+| **OpenOLAT** | `2` | **`2`** | **`1,00`** | `vctrchappot/OpenOLAT-MCP` (`1`) | *(sin medir este pase)* |
+| **Open edX** | `2` | **`∀`** (fabricante) | — | `blend-ed/openedx-mcp` | *(sin medir este pase)* |
+| *genérico sin plataforma* | `1` | **`∀`** | — | `minchiox/studium` | *(sin medir este pase)* |
+
+🥇🥇 **El hallazgo no es un orden, es una CONSTANTE: ILIAS da `1,00` instancias
+por pieza, exacto, con `9` piezas y `9` instancias.** Nueve repositorios
+distintos, nueve despliegues distintos, **ni un solo registro compartido**. La
+causa es estructural y ya estaba escrita en `p1084`: **ILIAS se autoaloja, así
+que cada estudiante escribe el cliente de SU campus.** Lo nuevo es que ahora
+tiene número y el número es la unidad.
+⇒ 🔧 **El recuento de REPOSITORIOS mide ESFUERZO DUPLICADO; el de INSTANCIAS mide
+ALCANCE.** ILIAS es la plataforma con MÁS piezas (`9` de `23`) y la de MENOR
+alcance por pieza. **Moodle, con menos de la mitad de piezas, dobla su alcance**
+— y lo dobla por una sola razón: **sus dos piezas argentinas sirven a
+instituciones que son multi-campus por construcción.**
+
+🔴 **Open edX no cabe en la columna y eso es el hallazgo, no un hueco.** Sus dos
+piezas son del FABRICANTE (`blend-ed`) y sirven a *cualquier* despliegue: su
+`instancias_servidas` es **`∀`**, que **no es comparable con `4` ni con `1`**. Una
+tabla que lo forzara a un entero mentiría en la dirección cara: parecería la
+plataforma peor cubierta cuando es la única con cobertura universal.
+
+### 🔵 Lo que este plano sigue sin decir
+
+- **Blackboard, Google Classroom y Brightspace siguen sin re-censar**
+  (`G1085-4`, TERCERA vez declarada): propietarias y con recuento contaminado.
+- **`0` de `23` ejecutados.** Las cifras miden alcance **leído**, no funcionamiento.
+- 🔴 **La corrección por precisión de las `9` razones de *plugins* (`G1084-4`)
+  NO se ha hecho, y por mandato de la propia nominación de `p1086` se DEGRADA
+  AQUÍ a decisión explícita y se RETIRA de la lista de nominaciones.** Cuatro
+  pases arrastrándola la convirtieron en adorno. Ver `intel/trends.md` `§259`.

@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # Foundational repos — education
@@ -3725,3 +3725,58 @@ interfaz que un registro federado necesita implementar.**
 - **`pascalhubacher` tiene `0 ★` y `smlfg/*` tienen `1 ★`.** El sustrato más
   valioso del plano es, por estrellas, invisible — que es la ley `T68` de esta
   KB reapareciendo con un caso que paga.
+
+## El sustrato del REGISTRO que ya existe, contado por lo que SIRVE y no por lo que NOMBRA — añadido `p1087`
+
+`p1086` cerró con que la capa externa de un LMS **converge al registro federado**
+(`T283`) y nombró cuatro implementaciones parciales. Este pase las cuenta, y el
+censo reordena cuál es el sustrato real: **no es la que lleva el registro más
+grande, es la que lleva el registro que DESPLIEGA.**
+
+| repo | licencia | ★ | último *push* | instancias REALES empaquetadas | qué cuenta su registro |
+|---|---|---|---|---|---|
+| https://github.com/sayt25606-rgb/sakai-tasks-mcp | **Apache-2.0** `11.357 B` `c71d239df917` | `1` | `2026-10-22` | **`4` universidades japonesas** | DESPLIEGUES de Sakai (`src/config.py:58`) |
+| https://github.com/smlfg/ilias-cli | MIT `1.069 B` `c428be647d34` | `1` | `2026-12-06` | **`3` instituciones, `2` plataformas** | DESPLIEGUES de ILIAS y Moodle (`src/ilias_core/config.py:77`) |
+| https://github.com/NicolasViruel/moodle-utn-mcp | *(NINGÚN fichero de licencia servido)* | `2` | `2026-10-19` | **`2` orígenes aprobados** | DESPLIEGUES de Moodle, en lista blanca forzada |
+| https://github.com/nialvape/utn-mcp | ISC `748 B` `2ad14eb14513` | **`14`** | `2026-11-25` | **`4` probadas / `7` nombradas** | REGIONALES de una sola universidad |
+| https://github.com/pascalhubacher/ilias-mcp | GPL-3.0 | `0` | `2026-08-09` | **`1` ILIAS** | 🔴 **PROVEEDORES DE IDENTIDAD (`28`), no despliegues** |
+
+🥇🥇 **El sustrato embarcable de este plano es `sayt25606-rgb/sakai-tasks-mcp`, y
+esta KB lo tenía clasificado como «genérico sin instancia».** Es **Apache-2.0 leída por
+bytes** (`11.357 B`, `sha256_12 c71d239df917`), tiene un registro de `4`
+universidades reales en producción —Nagoya (THERS), Kioto, TUAT y la
+Metropolitana de Tokio— y usa `SAKAI_HOST` como **respaldo** para una quinta.
+Es decir: **la forma que `T283` pedía ya está escrita, bajo una concesión
+permisiva con patente expresa, y lleva cuatro clientes reales dentro.**
+
+### 🔵 Lo que este sustrato NO dice
+
+- **`0` de `23` ejecutados.** `17.º` pase de política: se leen bytes, no se corre
+  código ajeno. Ningún `npm install`, ningún `uv run`.
+- 🔴 **Ninguno de los `28` IdP suizos se resolvió, y ahora se sabe POR QUÉ: el
+  resolutor de esta sesión es una LISTA BLANCA** y `switch.ch` no está en ella.
+  🟢 **CONTROL POSITIVO EXTERNO, que es el único que caza esto: `google.com` y
+  `wikipedia.org` TAMPOCO resuelven, mientras `github.com` sí** — un positivo
+  elegido dentro del canal privilegiado habría certificado el instrumento como
+  sano. ⚠️ **El control conocido-falso (`zzqxnotahost-p1087-control.ch`) fue
+  SILENCIOSO: también falló.** **El `28/28` «no resuelve» es un CERO DE
+  INSTRUMENTO y no se publica como dato sobre Suiza.** Es `G1087-1`, y sustituye
+  a `G1086-2` con la causa escrita.
+- ⚠️ **`NicolasViruel/moodle-utn-mcp` no sirvió fichero de licencia** por
+  `raw.githubusercontent.com` en ninguna de las rutas probadas. **Se declara como
+  ausencia DEL CANAL, no como ausencia de concesión** — la ley de `p1086` sobre
+  `search/code` vale igual aquí: `404` de `raw` sostiene «no hay contenido
+  público en esa ruta», no «no existe».
+- **Las estrellas siguen sin medir nada de esto.** El registro de `4`
+  universidades japonesas tiene **`1 ★`** y el de `3` instituciones alemanas
+  **`1 ★`**, mientras `nialvape/utn-mcp` —que cubre regionales de UNA
+  universidad— tiene **`14 ★`**. Es `T68` otra vez, con tres casos que pagan.
+- 🔴 **Y una laguna DE ESTE PASE, que es un defecto mío y no del plano
+  (`G1087-4`): las cinco filas de esta tabla se escribieron primero por
+  INFERENCIA desde la narración de `p1086`, y al verificarlas contra
+  `search/repositories` y contra los bytes de `raw` cambiaron `5` de `15`
+  celdas** — la LICENCIA de `sayt25606-rgb` (`MIT` → `Apache-2.0`), sus
+  estrellas y su *push*, las estrellas de `nialvape` (`1` → `14`) y las de
+  `NicolasViruel` (`0` → `2`). **Se corrigieron ANTES del *commit*, y el caso se
+  deja escrito porque la cifra inventada más peligrosa de este pase fue una
+  LICENCIA, que es justo la columna que el encargo usa para decidir.**

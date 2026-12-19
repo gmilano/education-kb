@@ -1,7 +1,42 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-07
+updated: 2026-12-19
+---
+# ⛔ REGISTRO CERRADO EN `p940` — TUMBA PUESTA POR `p1087` (pase 49)
+
+🔴 **ESTE FICHERO NO ES EL REGISTRO VIVO DE LAGUNAS DE ESTA KB. El registro vivo
+es `intel/trends.md`.** La nominación `#4` de `p1086` pidió unificar los dos; al
+medirlos (`§257`) la respuesta fue que **no se unifican, se tumba uno** — y éste
+es el tumbado. Medido en código el `2026-12-19`:
+
+| medida | este fichero | `intel/trends.md` |
+|---|---|---|
+| entrada más nueva | **`p940`, `2026-11-23`** | `p1087`, `2026-12-19` |
+| `updated:` que traía | 🔴 **`2026-12-07`** — FALSAMENTE FRESCO por 14 días | correcto |
+| identificadores `NNN-GN` | **`241`** | `59` |
+| identificadores `G<n>-<n>` | 🔴 **`0`** | `68` |
+
+🔴 **Las dos gramáticas de identificador son imágenes especulares.** Este fichero
+escribe `920-G3`; el registro vivo escribe `G1086-2`. **Por eso un `grep` de
+`G[0-9]+-[0-9]+` sobre este fichero devuelve `0` y parece que no tiene lagunas:
+las tiene, escritas al revés.**
+
+🥇 **Y el defecto dominante NO es la contradicción, es la ORFANDAD.** Intersección
+con el registro vivo: **`20`**. Unión `280` contra suma `300`. ⇒ **`221` de los
+`241` identificadores de este fichero no aparecen en ningún otro sitio.**
+
+**Por qué se TUMBA y no se fusiona:** mover `241` identificadores rompería toda
+referencia cruzada ya publicada en esta KB, que es un coste cierto a cambio de un
+beneficio que nadie ha pedido. **La tumba cuesta este párrafo y dice la verdad.**
+
+⚠️ **Qué hacer con lo de abajo:** se conserva ÍNTEGRO como histórico y **sigue
+siendo citable como lo que era al escribirse** — pero **ninguna laguna de este
+fichero debe leerse como VIVA sin comprobarla contra `intel/trends.md`**, porque
+`146` pases han corrido desde `p940` y este registro no los vio. **El
+`updated: 2026-12-19` de la cabecera data ESTA TUMBA, no el contenido.**
+*(Receta `P655`.)*
+
 ---
 ## 🆕 `p940` · 2026-11-23 — **The fixture layer was never verified by anything. 14 published licence hashes do not reproduce from the file as served, the ledger that should have caught it was seeded from the prose it checks, and this pass's own first three sweep arms were artefacts.**
 

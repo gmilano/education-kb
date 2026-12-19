@@ -1,8 +1,30 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
+
+## `2026-12-19` (p1087) — **🔴🔴🔴 LEY DE INSTRUMENTO, Y ES LA PEOR QUE HA MEDIDO ESTA KB PORQUE ANULA UN CONTROL: EL RESOLUTOR DE NOMBRES DE ESTA SESIÓN ES UNA LISTA BLANCA, Y EL CONTROL CONOCIDO-FALSO ES SILENCIOSO ANTE ÉL.** La nominación `#2` pedía resolver por DNS los `28` IdP de SWITCH-AAI. Salen **`28` de `28` «no resuelve»** — y el cero **NO ES DE SUIZA**: `google.com`, `cloudflare.com`, `wikipedia.org`, `example.com`, `eur-lex.europa.eu`, `switch.ch` y `arxiv.org` **tampoco resuelven**, mientras `github.com`, `api.github.com`, `raw.githubusercontent.com`, `pypi.org`, `registry.npmjs.org`, `anthropic.com` y `claude.ai` **sí**. El `nameserver` de `/etc/resolv.conf` es **`203.0.113.53`, que está en `203.0.113.0/24` — TEST-NET-3, el rango de DOCUMENTACIÓN de la RFC 5737.**
+
+| sonda | resuelve | qué prueba |
+|---|---|---|
+| `github.com` · `raw.githubusercontent.com` · `api.github.com` | 🟢 **sí** | control positivo DENTRO del canal privilegiado — **y por eso NO SIRVE** |
+| `pypi.org` · `registry.npmjs.org` · `anthropic.com` · `claude.ai` | 🟢 sí | el resto de la lista blanca |
+| `google.com` · `cloudflare.com` · `wikipedia.org` · `example.com` | 🔴 **no** | control positivo FUERA del canal — **es el que caza el defecto** |
+| `switch.ch` · `eur-lex.europa.eu` · `arxiv.org` | 🔴 no | las tres fuentes primarias que esta KB lleva pases sin poder leer |
+| `zzqxnotahost-p1087-control.ch` (conocido-falso) | 🔴 no | 🔴 **SILENCIOSO: coincide con el instrumento roto y no distingue nada** |
+
+🥇🥇🥇 **LA LEY, Y GENERALIZA A TODA LA FLOTA: un control conocido-falso NO puede detectar un instrumento que falla hacia el «no». Sólo un control POSITIVO discrimina, y sólo si se elige FUERA del canal que el arnés privilegia.** Un control positivo sobre `github.com` habría **certificado como sano** un resolutor que no ve `8` de `17` nombres. 🔧 **Esta KB venía usando «control conocido-falso muerto + control positivo vivo» como par suficiente; el par es suficiente sólo si el positivo es EXTERNO. Nace la comprobación `H1` de la puerta de este pase.**
+
+🔴 **CORRECCIÓN A OTRA KB DE LA FLOTA, Y SE DICE AUNQUE NO SE TOQUE SU FICHERO.** `technology` pase 62 publicó `G62-4` como **«`arxiv.org` NO RESUELVE desde esta sesión»** y lo trató como un hecho sobre `arxiv`. **No lo es: es una propiedad de la lista blanca de la sesión**, medida aquí con `arxiv.org` al lado de `google.com` y `wikipedia.org`. ⇒ 🔧 **El enunciado correcto no nombra al servidor, nombra al resolutor.** Cualquier laguna de la flota redactada como «el *host* X no resuelve» hereda este defecto de atribución.
+
+🔵 **CONSECUENCIA PARA LA NOMINACIÓN `#2`: NO ES PAGADERA DESDE ESTA SESIÓN, y el motivo es el ENTORNO, no la política.** Se declara como `G1087-1` y **no se intenta por una vía alternativa**: la única que queda es HTTP contra los campus, que es exactamente lo que `G1086-4` declina. 🔴 **Los `28` siguen siendo una lista LEÍDA, no verificada — igual que al abrir el pase, y ahora con la causa escrita.**
+
+🥇 **Y SÍ SE PAGÓ LO QUE EL README SOSTIENE POR SÍ MISMO, QUE ERA MÁS DE LO QUE YO SELLÉ.** El sobre predijo (`P1087-2`) que los `28` estarían escritos como abreviaturas de institución y que el DNS no podría adjudicarlos sin fabricar nombres. **REFUTADO: el `README` lleva `28` FQDN REALES**, uno por fila, en la forma `https://<host>/idp/shibboleth`. 🔴 **La causa de mi error es la que esta KB más persigue: sellé una predicción sobre el `README` leyendo la REPRESENTACIÓN que `p1086` hizo del `README` —que lista ETHZ, EPFL, UZH…— en vez del `README`.** El artefacto tenía el dato; mi sobre midió la narración de esta KB.
+
+🥇 **LO QUE EL REGISTRO SUIZO SÍ ACREDITA, Y CONTRADICE LA REGLA DE VENTA DE `p1086` (`P1087-3` ACERTADA): `aai-logon.uni.li` es LIECHTENSTEIN.** `27` de `28` son `.ch` y **uno está fuera de la jurisdicción**. `p1086` cerró con «donde hay federación, el alcance del contrato es nacional»; el propio registro que lo sostiene **cruza una frontera**. ⇒ 🔧 **La regla correcta es: el alcance del contrato es el de la FEDERACIÓN, y una federación no tiene por qué coincidir con un país.** Además `aai.insel.ch` (Inselspital, hospital universitario de Berna) y `aai-logon.vho-switchaai.ch` **no son universidades**: la federación incluye tiers sanitario y de «organizaciones virtuales».
+
+🔵 **Y una pieza del plano que el instrumento de este pase declara MAL por construcción, dicha antes de que la encuentre otro: `studium-autopilot/app` sale con `0` *hosts* de despliegue** porque su atadura —Universidad de Tubinga, facultad de economía y empresa— **está escrita como NOMBRE, no como FQDN** (`README.md:3`). 🔴 **El nulo del extractor no es el nulo del repositorio**, y por eso su `instancias_servidas` se adjudica a **`1` por lectura, no por extracción.**
 
 ## `2026-12-18` (p1086) — **🥇🥇🥇 CUATRO REGISTROS MULTI-INSTANCIA EN UNA POBLACIÓN DE `23`, Y VAN EN ORDEN CRECIENTE DE AMBICIÓN: la INTERFAZ (`wiestju`, `providers/base.py`, `1` proveedor, MIT), el MODELO (`smlfg/ilias-cli`, `3` instituciones en `2` PLATAFORMAS, MIT), la ESCALA (`nialvape/utn-mcp`, `30` campus, ISC) y el ALCANCE (`pascalhubacher/ilias-mcp`, `28` IdP de SWITCH-AAI, GPL-3.0).** La capa externa de un LMS converge al REGISTRO FEDERADO (`T283`), y esta KB tenía tres de los cuatro clasificados como «genéricos».
 

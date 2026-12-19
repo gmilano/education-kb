@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # Compose patterns — education
@@ -8600,3 +8600,117 @@ segundo y tercero tienen `1 ★`.
 
 ⚠️ **`0 ★` + registro grande + sin *push* reciente = sustrato de DATOS, no
 dependencia.** Se copia la lista (verificándola), no se adopta el proyecto.
+
+## Recetas `P653`–`P656` — añadido `p1087`
+
+### `P653` — Dictamen de ALCANCE de una capa externa de LMS (`instancias_servidas`), con la pregunta declarada
+
+**Problema del encargo.** El cliente pregunta «¿cuánto de esto me sirve ya?» y la
+respuesta habitual es un booleano («está atado / no está atado») que `§254`
+acaba de demostrar inadjudicable.
+
+**Receta, concreta y reproducible sin API:**
+
+1. **Resuelve el repositorio por el canal de CONTENIDO, no por el de índice.**
+   `curl -s -o f -w '%{http_code}' https://raw.githubusercontent.com/<owner>/<repo>/<rama>/<ruta>`
+   sobre `main` y `master`. Un `200` sostiene «sirve ese fichero»; un `404`
+   sostiene «no hay contenido público en esa ruta», **nunca «no existe»**
+   (`§250`, `p1086`).
+2. **Baja los CINCO sitios donde la convención MCP pone la URL del servidor**
+   (`P645`/`P649`): `.env.example`, `README.md`, `docker-compose.yml`,
+   `extension/manifest.json` y el `config.*` del paquete. 🔴 **Un `grep` de
+   `.ts`/`.py` tiene un punto ciego justo donde está el dato.**
+3. **Extrae *hosts* con un TLD de lista cerrada, no con `\.[a-z]+`.** Sin esto el
+   extractor devuelve `os.getenv`, `urllib.parse` y `verify-release.mjs` como
+   dominios: medido en este pase, `85` *hosts* buenos contra `~120` basura en la
+   primera pasada (`§260`, `P1087-10`).
+4. **Descarta marcadores y infraestructura ajena al LMS:** `example.{com,edu,org}`,
+   `your-moodle.com`, `tu-dominio.com`, `app.ejemplo.com`, y `ngrok`, `tailscale`,
+   `trycloudflare`, `vercel`, `fly.dev`, `login.microsoftonline.com`.
+5. **Adjudica `N` Y PUBLICA LA PREGUNTA** en la misma fila: `0` (sin despliegue),
+   `1`, `N` (registro), **`∀`** (parametrizado sin instancia empaquetada).
+6. **Si salen varios enteros defendibles, publícalos todos**, como
+   `nialvape/utn-mcp` → `4` probadas / `7` nombradas / `30` de la institución.
+
+**Entregable:** una tabla por pieza con `instancias_servidas`, la clase, el
+fichero y la LÍNEA donde se lee, y la pregunta que el número responde.
+
+---
+
+### `P654` — Control POSITIVO EXTERNO: cómo no publicar el cero de tu propio arnés
+
+**Problema.** `§256` midió que los `28` IdP de SWITCH-AAI dan `28/28` «no
+resuelve» **y que el cero es del instrumento**: el resolutor de esta sesión es una
+lista blanca. 🔴 **El control conocido-falso fue SILENCIOSO** — también falló, de
+acuerdo con un instrumento roto.
+
+**Receta:**
+
+1. Antes de publicar cualquier ausencia, corre **dos** controles, no uno:
+   - **conocido-falso** (debe fallar) — detecta el instrumento PERMISIVO;
+   - **positivo EXTERNO** (debe tener éxito) — detecta el instrumento RESTRICTIVO.
+2. 🥇 **El positivo se elige FUERA del canal que el arnés privilegia.** En esta
+   sesión, `github.com` resuelve y `google.com` no: **un positivo sobre
+   `github.com` habría certificado como sano un resolutor ciego a `8` de `17`
+   nombres.** Para DNS usa `google.com` o `wikipedia.org`; para HTTP, un *host*
+   que no sea `*.githubusercontent.com`.
+3. Si el positivo externo falla, **el resultado no es un dato: es un cero de
+   instrumento.** Publícalo como laguna con la causa, y **no busques vía
+   alternativa si la única que queda está prohibida por política.**
+
+**Instrumento, ejecutado en este pase:**
+```
+python3 -I -c "import socket
+for h in ['github.com','google.com','wikipedia.org','<objetivo>']:
+    try: print('VIVO  ',h,socket.getaddrinfo(h,None)[0][4][0])
+    except Exception as e: print('MUERTO',h,type(e).__name__)"
+cat /etc/resolv.conf   # 203.0.113.53 esta en TEST-NET-3 (RFC 5737)
+```
+
+---
+
+### `P655` — Tumba de registro duplicado: cuando «unificar» es la respuesta equivocada
+
+**Problema.** `intel/open-gaps.md` (`5,4 MB`) e `intel/trends.md` son dos
+registros de lagunas. La nominación `#4` pidió unificarlos. **Medido, no se
+unifican: se TUMBA uno.**
+
+**Receta, y el orden importa:**
+
+1. **Mide la gramática de identificadores de cada registro ANTES de comparar
+   contenido.** Aquí son imágenes especulares: `open-gaps.md` usa `NNN-GN`
+   (`920-G3`) y **`0`** del otro esquema; `trends.md` usa **los dos** (`59` + `68`).
+   🔴 Un `grep` de `G[0-9]+-[0-9]+` sobre `open-gaps.md` devuelve **`0`** y parece
+   un fichero sin lagunas.
+2. **Mide la frescura contra el CONTENIDO, no contra el *frontmatter*.** Aquí
+   `updated: 2026-12-07` sobre una entrada más nueva de **`2026-11-23`**: el
+   *frontmatter* está **FALSAMENTE FRESCO** por 14 días.
+3. **Decide por huérfanos, no por contradicciones.** Intersección `20`; unión
+   `280` contra suma `300`. **`221` de los `241` identificadores de `open-gaps.md`
+   no aparecen en ningún otro registro** ⇒ el defecto dominante es **ORFANDAD**.
+4. **Tumba, no fusiones:** sella el registro muerto con una nota de cierre en su
+   cabecera, apunta al vivo, arregla el `updated:` mentiroso y **no muevas
+   `241` identificadores** cuyas referencias cruzadas publicadas se romperían.
+
+---
+
+### `P656` — Regla de venta de integración LMS, corregida: el alcance es el de la FEDERACIÓN, no el del país
+
+**Corrige `P652`.** `p1086` cerró con «antes de ofertar integración LMS en un
+país, pregunta si hay federación de identidad; donde la hay, el alcance del
+contrato es NACIONAL». **El propio registro que lo sostiene cruza una frontera:**
+de los `28` IdP de SWITCH-AAI, `27` son `.ch` y **`aai-logon.uni.li` es
+LIECHTENSTEIN**. Y dos no son universidades: `aai.insel.ch` (hospital
+universitario de Berna) y `aai-logon.vho-switchaai.ch` («organizaciones
+virtuales»).
+
+**Las cuatro preguntas, en este orden:**
+
+1. **¿Hay federación de identidad?** Si no, el alcance es el campus.
+2. **¿Cuál es el PERÍMETRO de la federación?** Se lee de su lista de miembros, no
+   del país donde está la sede. Puede cruzar fronteras.
+3. **¿Qué TIERS incluye además del universitario?** Sanidad y «organizaciones
+   virtuales» cambian el interlocutor contractual y el régimen de datos.
+4. **¿La lista está VERIFICADA o sólo LEÍDA?** 🔴 En esta sesión sólo puede estar
+   LEÍDA: el resolutor es una lista blanca y `switch.ch` no está en ella
+   (`G1087-1`). **Dilo antes de prometer alcance.**

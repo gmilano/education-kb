@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # Top AI agents — education
@@ -3526,3 +3526,102 @@ el autor, y este pase lo retira.**
 **donde la convención de MCP manda poner la URL del servidor**, así que un
 detector de atadura que no los lea **tiene un punto ciego colocado justo donde
 está el dato.**
+
+## Pase 49 (`p1087`, 2026-12-19) — Las `23` filas con la casilla binaria convertida en RECUENTO, y el recuento resulta no ser un entero
+
+🥇🥇🥇 **La nominación `#1` de `p1086` mandó re-emitir la columna «¿atado?» como
+`instancias_servidas: N`. Se ha hecho sobre las `23` filas, leyendo los bytes
+servidos de cada repositorio, y el resultado cumple la predicción sellada y a la
+vez DESCALIFICA EL VOCABULARIO QUE LA NOMINACIÓN PROPUSO.**
+
+**Definición publicada, para que el número sea auditable:**
+`instancias_servidas: N` = número de DESPLIEGUES REALES Y DISTINTOS del LMS
+anfitrión a los que el repositorio sirve **tal como viene empaquetado**, contado
+desde su configuración o su registro.
+`0` = ningún despliegue real (sólo `localhost`, o infraestructura de desarrollo
+del propio autor) · `1` = exactamente un despliegue real · `N ≥ 2` = registro de
+`N` despliegues reales · **`∀` = parametrizado SIN ninguna instancia real
+empaquetada, es decir sirve a cualquier despliegue.**
+
+🔴 **`∀` NO ESTABA EN LA NOMINACIÓN, y es `5` de `23`.** La nominación escribió el
+vocabulario `0` / `1` / `N`, que no tiene casilla para «todos». Es la clase `(C)`
+del sobre sellado, y su aparición **obliga a declarar incompleta la propia
+nominación que este pase obedece.**
+
+### Las `23` filas, recontadas
+
+| repo | lo que `p1086` publicó | `instancias_servidas` | clase | dónde se lee |
+|---|---|---|---|---|
+| https://github.com/DenizAltunkapan/ilias-mcp | 🟢 genérico, defecto Stuttgart | `1` | — | `src/core/config.py` + `.env.example` → `ilias3.uni-stuttgart.de` |
+| https://github.com/keremilgaz/ilias-mcp | 🔴 Konstanz | `1` | — | `README.md` + `tests/test_server.py` → `ilias.uni-konstanz.de` |
+| https://github.com/smlfg/ilias-mcp | 🥇 multi-instancia, `2` plataformas | `0` propias · **hereda `3`** | — | sin *host* propio; el registro vive en `ilias-cli` |
+| https://github.com/Arudchayan/adam-mcp | 🔴 Basilea | `1` | — | `.env.example` + `README.md` → `adam.unibas.ch` |
+| https://github.com/smlfg/ilias-cli | 🥇 registro de `3` instituciones | **`3`** | — | `src/ilias_core/config.py` → `hs-heilbronn`, `uni-mannheim`, `hs-mannheim` |
+| https://github.com/pascalhubacher/ilias-mcp | 🥇🥇 «`28` IdP de SWITCH-AAI» | **`1` LMS / `28` IdP** | **`(C)`** | `.env.example:1` `ILIAS_URL=https://ilias.unibe.ch`; los `28` son `ILIAS_INSTITUTION` |
+| https://github.com/wiestju/ilias-mcp | 🟡 falsa atadura: KIT `1` de `2` | `1` | **`(B)`** | `providers/kit.py` es real; `providers/base.py` lleva `ilias.example.edu`, un marcador |
+| https://github.com/Lectio-Lab/ilias_portal | 🔵 sólo `localhost` | **`0`** | **`(A)`** | `README.md` + `docker-compose.yml`, sin un solo FQDN de despliegue |
+| https://github.com/studium-autopilot/app | 🔴🔴 Tubinga, UNA facultad | `1` **por lectura** | — | `README.md:3` — la atadura es un NOMBRE, no un FQDN |
+| https://github.com/Joeboy77/ug-sakai-mcp | 🔴 Ghana + capa gratuita | `1` | — | `src/ug_sakai_mcp/config.py` → `sakai.ug.edu.gh` |
+| https://github.com/jtayped/sakai-mcp | 🟢 genérico (`sakai.example.edu`) | **`∀`** | **`(C)`** | sólo marcador; ninguna instancia empaquetada |
+| https://github.com/pius-code/sakai-mcp | 🔴 atado a Ghana | `1` | — | `test.py:8` → `sakai.ug.edu.gh` |
+| https://github.com/BuriAhmad/sakai-mcp | 🔵 no es cliente: infra Azure | **`0`** | **`(A)`** | `README.md:3,5` — «future MCP services», «do not deploy code to Azure» |
+| https://github.com/sayt25606-rgb/sakai-tasks-mcp | 🟢🥇 genérico, `SAKAI_HOST = ""` | **`4`** | **`(B)`** | `src/config.py:58` `UNIVERSITY_PRESETS` — OCHO líneas sobre el `SAKAI_HOST` que se leyó |
+| https://github.com/blend-ed/openedx-mcp | 🟡 fabricante | **`∀`** | **`(C)`** | sin instancia empaquetada: sirve a cualquier Open edX |
+| https://github.com/blend-ed/tutor-contrib-openedxmcp | 🟡 fabricante | **`∀`** | **`(C)`** | ídem, como *plugin* de `tutor` |
+| https://github.com/vctrchappot/OpenOLAT-MCP | 🔴🔴 atado en el manifiesto | `1` | — | `extension/manifest.json` → `olat.bms-w.ch` (+ `landingpage.bmsw-server.ch`, misma organización) |
+| https://github.com/patrickemoore/olat-mcp | 🔴 UZH + capa gratuita | `1` | — | `README.md` → `lms.uzh.ch` |
+| https://github.com/minchiox/studium | 🟢 URL en el primer arranque | **`∀`** | **`(C)`** | `README.md:55` |
+| https://github.com/NicolasViruel/moodle-utn-mcp | 🔴 **ATADO**, y tiene código | **`2`** | **`(B)`** | `README.md:3,12` — `tup.sied.utn.edu.ar` **y** `utnsannicolas.quinttos.com`, en lista blanca forzada |
+| https://github.com/nialvape/utn-mcp | 🥇 «`30` campus» | **`4` / `7` / `30`** | **`(C)`** | `README.md:132` — `4` regionales PROBADAS, `7` NOMBRADAS, `30` campus de la INSTITUCIÓN |
+| https://github.com/iDavi/usp-mcp | 🔴 `heidy-backend.fly.dev` | `1` | — | `tests/test_server.py` → `edisciplinas.usp.br` (el *backend* del autor no es un LMS) |
+| https://github.com/CaioCastro1/usp-mcp | 🔴 atadura honesta, `2` sistemas | **`1` institución / `2` sistemas** | **`(C)`** | `README.md` + `.env.example` → `edisciplinas.usp.br`; `uspdigital` NO es un LMS |
+
+**Reparto: `N = 1` → `12` · `N = 0` → `3` · `N = ∀` → `4` · `N > 1` → `4`.** Suman `23`.
+🟢 **La clase MODAL es `N = 1` con `12` de `23`**, y **`N > 1` sale exactamente `4`**,
+que es el suelo que `p1086` escribió y que este pase selló sin tocarlo.
+
+🔴 **ERROR DE PADRÓN DE ESTE PASE, DECLARADO Y CORREGIDO ANTES DEL *COMMIT* (`G1087-6`).**
+Armé las `23` como «las `20` filas de la tabla de `p1086` más `3` inferidas», y una de
+las tres la inferí mal: metí `peancor/moodle-mcp-server` —que esta KB sí sigue, pero en
+OTRO censo— y dejé fuera **`CaioCastro1/usp-mcp`**, que `p1086` cuenta explícitamente
+entre las `4` de LATAM. 🟢 **Lo cazó cuadrar mi recuento regional contra el de `p1086`:
+yo daba `3` de LATAM y `p1086` daba `4`, y la diferencia era la fila que faltaba.**
+🔧 **Un padrón armado por inferencia desde una tabla y no por lectura del padrón es el
+mismo defecto que `§254` describe un nivel más abajo: conté sin declarar de dónde salía
+la lista.** La fila de `peancor` se retira de esta tabla; su medida (`∀`,
+`README.md` → `your-moodle.com`) queda aquí dicha **y marcada como FUERA del plano de
+las `23`**, porque se midió y borrarla sería peor que declararla.
+
+🥇 **Y `CaioCastro1/usp-mcp` refuerza `T285` con un tercer caso de unidad ambigua:**
+`p1086` lo publicó como «`2` sistemas» (`edisciplinas.usp.br` + `uspdigital.usp.br`).
+**Son `2` SISTEMAS de UNA institución, y sólo uno es un LMS** — `e-Disciplinas` es el
+Moodle de la USP; `uspdigital` es el sistema académico. ⇒ **`1` despliegue de LMS
+servido, `2` sistemas integrados: otra vez dos números correctos contando cosas
+distintas.** MIT verificado por bytes (`1.107 B`, `sha256_12 3bf0a0b64f7d`, idéntico al
+fixture ya publicado), **`30 ★`**, *push* `2026-12-04`.
+
+### 🥇🥇🥇 `(C)` CONFIRMADA Y DECISIVA: `N` no es una propiedad del repositorio
+
+Dos filas lo prueban con los mismos bytes leídos dos veces:
+
+- **`nialvape/utn-mcp` admite TRES enteros defendibles.** `README.md:132` nombra
+  Buenos Aires (FRBA), Córdoba (FRC), Resistencia (FRRE) y Tucumán (FRT) como
+  **«ya están probadas»** ⇒ `4`. Añade el aula del SIED (TUP), Haedo (FRH) y San
+  Nicolás (FRSN) con su mecánica de *login* descrita ⇒ `7`. Y la UTN **es** `30`
+  campus, que es de donde `p1086` sacó su cifra ⇒ `30`. **Ninguno de los tres es
+  un error: responden a tres preguntas distintas** (¿cuántas probadas? ¿cuántas
+  nombradas? ¿cuántas tiene la institución?).
+- **`pascalhubacher/ilias-mcp` da `1` y `28`, y cuentan COSAS DISTINTAS.**
+  `.env.example` fija `ILIAS_URL=https://ilias.unibe.ch` —**UN** ILIAS— y
+  `ILIAS_INSTITUTION` es el IdP Shibboleth, del que el `README` tabula `28`.
+  **`p1086` puso `28` en la columna de instancias; `28` es el tamaño del registro
+  de IDENTIDAD, no el de despliegues servidos.**
+
+⇒ 🔧 **LEY `T285`: sustituir un BOOLEANO por un RECUENTO no cura la casilla, le
+sube la resolución al mismo defecto. El recuento es una propiedad del par
+(repositorio, PREGUNTA), y una tabla que publique `N` sin publicar la pregunta
+es tan inadjudicable como el booleano que vino a sustituir.** La obligación que
+sale de aquí: **todo `instancias_servidas` publicado por esta KB declara, en la
+misma fila, QUÉ se cuenta.** Las filas de arriba lo hacen en la columna «dónde se
+lee».
+
