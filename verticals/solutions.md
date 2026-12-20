@@ -2814,3 +2814,51 @@ education data management» y tiene **1★**. 🔴 **No se acredita como platafo
 por qué: el nombre de usuario es `udisepluslogin`, el repositorio no tiene código de plataforma y
 el portal oficial de UDISE+ no se publica en GitHub.** Clasificada `ESCUELA_UNICA` (educativa, NO
 reutilizable) en la puerta de este pase. **Una autodescripción no es una credencial.**
+
+## Pase 60 (`p1098`, 2026-12-20) — Alemania NO tiene una plataforma: tiene DIECISÉIS, una por Land, todas cerradas salvo la de Renania del Norte-Westfalia — y por eso el estrato es de clientes
+
+`p1095` midió Francia y encontró **una** plataforma cerrada (Pronote) con un ecosistema de clientes
+no oficiales. `p1096` midió el mundo árabe y encontró plataformas **estatales** cerradas
+(Madrasati, Massar) con un estrato de extensiones. `p1097` midió India y encontró lo contrario: la
+plataforma estatal **abierta** y el **dato** cerrado. **Alemania es el cuarto caso y es el de
+Francia multiplicado por la estructura federal: la competencia educativa es de los *Länder*, así
+que no hay una plataforma nacional sino una por Estado federado.**
+
+### Las plataformas del estrato alemán, y quién las controla
+
+| plataforma | ámbito | ¿abierta? | ecosistema medido en este pase |
+|---|---|---|---|
+| **WebUntis** (Untis GmbH, Austria) | horarios y sustituciones, DE/AT/CH | 🔴 **CERRADA, comercial** | **el mayor del estrato**: 30 clientes no oficiales, `214★` el mayor |
+| **IServ** (IServ GmbH, Braunschweig) | servidor escolar completo | 🔴 **CERRADA, comercial** | 13 clientes no oficiales, varios declarados *«unofficial»* |
+| **LOGINEO NRW** | LMS estatal de Renania del Norte-Westfalia | 🔴 **CERRADA** (el LMS) | 6 conversores y clientes, todos `0★`, casi todos GPL-3.0 |
+| **mebis** / **ByCS** | plataforma estatal de Baviera | 🔴 **CERRADA** | 6 clientes; *token* contaminado por el **MEB turco** |
+| **LernSax** (WebWeaver / DigiOnline) | plataforma estatal de Sajonia | 🔴 **CERRADA** | 10 clientes, el mayor `14★` MIT |
+| **Schulportal Hessen** (LANIS) | portal estatal de Hesse | 🔴 **CERRADA** | `lanis-mobile/lanis`, **98★ GPL-3.0**, escrita por alumnos |
+| 🥇 **SVWS-NRW** | **interfaz de administración escolar** de Renania del Norte-Westfalia | 🟢 **ABIERTA, BSD-3-Clause** | `SVWS-NRW/SVWS-SchuelerOnline2.0`, titular `Schulverwaltung NRW` |
+
+📌 **`60-L6` — LA FEDERACIÓN NO MULTIPLICA EL ECOSISTEMA, LO FRAGMENTA.** Seis plataformas
+estatales distintas producen **seis estratos de clientes de `0★` a `14★`**, mientras que **una
+sola plataforma comercial pan-germánica (WebUntis) produce un estrato de `214★`**. ⇒ **El tamaño
+del ecosistema de clientes no lo fija que la plataforma sea cerrada —todas lo son— sino CUÁNTOS
+CLIENTES COMPARTEN LA MISMA API.** Extiende el eje de federación de `p1091`–`p1094` del lado del
+*host* al lado del PRODUCTO.
+
+### Lo que esto significa para un encargo, dicho sin adornos
+
+🟢 **Construible hoy, sin pedir permiso:** la capa de **conector**. `SchoolUtils/WebUntis` (MIT),
+`Leo-Aqua/IServAPI` (MIT), `okok7711/lernsax` (MIT), `IsAvaible/dart-webuntis` (BSD-3-Clause),
+`MoFa-Development/plan-b` (Apache-2.0) y, en la capa de plataforma, **sólo `SVWS-NRW`
+(BSD-3-Clause)**.
+
+🔴 **NO construible sin decisión jurídica:** toda la capa de plataforma de verdad. Moodle
+**GPL-3.0**, Open edX **AGPL-3.0**, Canvas **AGPL-3.0**, Chamilo **GPL-3.0**, Odoo y OpenEduCat
+**LGPL-3.0** — **las seis leídas POR BYTES en este pase, no por la columna de la API**. ⚠️ **Y
+una advertencia concreta: las páginas de producto de OpenEduCat describen la edición comunitaria
+como «Open Source, 100 % free» y su propio glosario presenta Odoo como «marco de código abierto»
+SIN nombrar licencia; la búsqueda web de este pase no devolvió NI UNA fuente que confirmara
+MIT o Apache para ninguna de las dos. El fichero dice LGPL-3.0 en ambos casos.**
+
+🔵 **Por abrir antes de decidir:** `python-webuntis/python-webuntis` (**83★**) sale `NOASSERTION`.
+**`62-L4` de `technology` lo dejó escrito: `NOASSERTION` no es señal de riesgo, es señal de
+«ábrelo» —allí una colección `NOASSERTION` resultó ser CC0-1.0, la concesión más permisiva que
+existe—, y esta KB no tiene medida propia que lo contradiga.** Este pase no lo abrió y lo declara como laguna `G1098-5`.

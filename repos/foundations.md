@@ -4223,3 +4223,73 @@ esquinas, y las cuatro están nombradas.**
 licencia y 9 sin él (32,1 % sin concesión)**. La cobertura declarada por
 `search/repositories` sobre las filas reutilizables es **22,2 % (B) · 19,4 % (A) · 22,4 % (C)**
 ⇒ dentro del intervalo `[0 %, 45 %]` que el sobre selló sin dirección (`59-P1e`).
+
+## Pase 60 (`p1098`) — El sustrato alemán es una CAPA DE CLIENTES sobre plataformas cerradas, y el único permisivo de la capa de PLATAFORMA lo publica un Estado: Renania del Norte-Westfalia en BSD-3-Clause
+
+`p1097` midió que en hindi el cúmulo que paga es el **censo escolar nacional** y sus extractores.
+En alemán no hay nada equivalente: **el cúmulo que paga es el ecosistema de clientes NO OFICIALES
+de WebUntis e IServ**, dos plataformas comerciales cerradas. **64 de las 119 filas de Clase A son
+exactamente eso**, y es donde vive casi todo el código permisivo del estrato.
+
+### El cúmulo WebUntis — el más reutilizable medido en alemán
+
+| repo | licencia (vía) | ★ | qué aporta |
+|---|---|---|---|
+| `github.com/SchoolUtils/WebUntis` | **MIT** (API de búsqueda) | **214** | cliente JavaScript de la API de WebUntis: la pieza canónica del cúmulo |
+| `github.com/JonasJoKuJonas/homeassistant-WebUntis` | **MIT** | **160** | componente de Home Assistant: horario, exámenes y ausencias en domótica |
+| `github.com/ninocss/UntisPlus` | **MIT** | 48 | cliente Flutter con horario limpio y vista de exámenes |
+| `github.com/untisapi/untis4j` | **LGPL-3.0** | 32 | API de Java para WebUntis |
+| `github.com/TobiasFranek/webuntis` | **MIT** | 28 | biblioteca de acceso a la API JSON-RPC |
+| `github.com/python-webuntis/python-webuntis` | 🔵 **NOASSERTION** | **83** | *bindings* de Python — **`62-L4` dice ÁBRELO, no lo descartes** |
+| `github.com/mrousavy/WebUntisSharp` | **MIT** | 14 | envoltorio .NET de la API JSON |
+| `github.com/IsAvaible/dart-webuntis` | **BSD-3-Clause** | 5 | envoltorio asíncrono en Dart |
+| `github.com/MoFa-Development/plan-b` | **Apache-2.0** | 7 | tabla de sustituciones minimalista |
+
+### El cúmulo IServ, LernSax, mebis y LOGINEO — el mismo patrón, una escala menor
+
+| repo | licencia (vía) | ★ | qué aporta |
+|---|---|---|---|
+| `github.com/Leo-Aqua/IServAPI` | **MIT** (API de búsqueda) | 19 | módulo de Python contra el servidor escolar IServ |
+| `github.com/okok7711/lernsax` | **MIT** | 14 | envoltorio de la API de LernSax (Sajonia) |
+| `github.com/githuber110/ranzenpost` | **MIT** | 9 | la jornada escolar IServ dentro de Home Assistant |
+| `github.com/alexcoder04/iserv2go` | **AGPL-3.0** | 5 | biblioteca y CLI de Go, declarada *unofficial* |
+| `github.com/MaximilianHausen/better-mebis` | **MIT** | 2 | mejoras de interfaz sobre `lernplattform.mebis.bayern.de` |
+| `github.com/CDittich/LogineoNRW_LMS_Manager` | **GPL-3.0** | 0 | gestor del LMS de LOGINEO NRW |
+| `github.com/lanis-mobile/lanis` | **GPL-3.0** | **98** | app del **Schulportal de Hesse**, escrita por *«una gruppe schüler»* |
+
+### 🥇 La capa de PLATAFORMA, verificada POR BYTES: ni una sola permisiva, y una excepción estatal
+
+Clonadas las nueve con `git clone --depth 1 --filter=blob:none --sparse` y leído el fichero de
+licencia **por bytes y por su línea de título**, no por la API:
+
+| plataforma | repo | fichero | bytes | licencia POR BYTES |
+|---|---|---|---|---|
+| Moodle | `github.com/moodle/moodle` | `COPYING.txt` | 35.147 | **GPL-3.0** |
+| Open edX | `github.com/openedx/edx-platform` | `LICENSE` | 35.136 | **AGPL-3.0** |
+| Canvas LMS | `github.com/instructure/canvas-lms` | `LICENSE` | 34.520 | **AGPL-3.0** |
+| Chamilo | `github.com/chamilo/chamilo-lms` | `LICENSE` | 35.147 | **GPL-3.0** |
+| Odoo | `github.com/odoo/odoo` | `LICENSE` | 43.529 | **LGPL-3.0** |
+| OpenEduCat (ERP educativo sobre Odoo) | `github.com/OpenEduCat/openeducat_erp` | `LICENSE` | 8.241 | **LGPL-3.0** |
+| **SVWS-NRW** | `github.com/SVWS-NRW/SVWS-SchuelerOnline2.0` | `LICENSE` | 1.527 | 🥇 **BSD-3-Clause**, titular **«Schulverwaltung NRW»** |
+| DeepTutor | `github.com/HKUDS/DeepTutor` | `LICENSE` | 11.408 | **Apache-2.0** |
+| LlamaTutor | `github.com/Nutlope/llamatutor` | — | — | 🔴 **NINGUNO EN TODO EL ÁRBOL** |
+
+📌 **`60-L4` — EN EDUCACIÓN, LO PERMISIVO NO ESTÁ EN LA PLATAFORMA: ESTÁ EN EL CLIENTE.** Seis de
+las seis plataformas grandes son copyleft (cuatro fuertes GPL/AGPL, dos LGPL) y **ninguna es
+MIT/Apache/BSD**. En cambio, de las 65 filas reutilizables de Clase A, **27 son permisivas**, y
+son casi todas envoltorios de API. ⇒ **Para un encargo que no puede aceptar copyleft, la capa
+construible es la de CONECTOR, no la de plataforma. Y es una conclusión de BYTES, no de la
+columna `license` de nadie.**
+
+🥇 **La excepción invierte la ley regional de `p1095`.** `p1095` dejó escrito que en Francia el
+Estado publica el protocolo y no se obliga; **aquí un Estado alemán (Renania del Norte-Westfalia,
+16,7 millones de habitantes) publica su interfaz de administración escolar en BSD-3-Clause**, la
+concesión más permisiva de las nueve medidas. ⇒ 📌 **`60-L5`: «el Estado cierra» no es una ley
+europea, es una ley FRANCESA. El contraejemplo está a una frontera de distancia y lleva el nombre
+del titular en el fichero (`Copyright (c) 2022, Schulverwaltung NRW`).**
+
+🔴 **Y el caso de coste nulo más caro medido nunca aquí: `Nutlope/llamatutor` (2.056★, heredado de
+`p1096`) NO TIENE FICHERO DE LICENCIA EN NINGUNA PARTE DEL ÁRBOL.** Comprobado con
+`git ls-tree -r --name-only HEAD | grep -iE 'licen[cs]e|copying'` ⇒ **vacío**. Un tutor de IA
+citado por media prensa del sector que **hoy nadie puede reutilizar legalmente**, y a cuyo autor le
+bastaría con añadir un fichero.

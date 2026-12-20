@@ -4,6 +4,62 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1098) — **🥇🥇🥇 EL SUSTRATO ALEMÁN ES UNA CAPA DE CLIENTES SOBRE PLATAFORMAS CERRADAS, Y LA CAPA DE PLATAFORMA NO TIENE NI UNA LICENCIA PERMISIVA — SALVO LA QUE PUBLICA UN ESTADO ALEMÁN EN BSD-3-CLAUSE.** El cúmulo que paga para un encargo en Alemania no es ninguna plataforma: son los **clientes NO OFICIALES de WebUntis e IServ**, `64` de las `119` filas de Clase A.
+
+### `98-R8` — Las nueve plataformas, leídas POR BYTES y no por la columna de la API
+
+Clonadas con `git clone --depth 1 --filter=blob:none --sparse` y leído el título del fichero de licencia:
+
+| plataforma | repo | fichero | bytes | licencia POR BYTES |
+|---|---|---|---|---|
+| Moodle | `moodle/moodle` | `COPYING.txt` | 35.147 | **GPL-3.0** |
+| Open edX | `openedx/edx-platform` | `LICENSE` | 35.136 | **AGPL-3.0** |
+| Canvas LMS | `instructure/canvas-lms` | `LICENSE` | 34.520 | **AGPL-3.0** |
+| Chamilo | `chamilo/chamilo-lms` | `LICENSE` | 35.147 | **GPL-3.0** |
+| Odoo | `odoo/odoo` | `LICENSE` | 43.529 | **LGPL-3.0** |
+| OpenEduCat | `OpenEduCat/openeducat_erp` | `LICENSE` | 8.241 | **LGPL-3.0** |
+| **SVWS-NRW** | `SVWS-NRW/SVWS-SchuelerOnline2.0` | `LICENSE` | 1.527 | 🥇 **BSD-3-Clause** — `Copyright (c) 2022, Schulverwaltung NRW` |
+| DeepTutor | `HKUDS/DeepTutor` | `LICENSE` | 11.408 | **Apache-2.0** |
+| LlamaTutor | `Nutlope/llamatutor` | — | — | 🔴 **NINGUNO EN TODO EL ÁRBOL** |
+
+📌 **`T328`: en educación lo permisivo vive en el CLIENTE, no en la PLATAFORMA.** Seis de seis plataformas grandes son copyleft; de las 65 filas reutilizables de Clase A, **27 son permisivas** y casi todas son envoltorios de API.
+
+🥇 **`T329`: un Estado alemán publica en BSD-3-Clause.** Renania del Norte-Westfalia (16,7 M hab.) publica su interfaz de administración escolar con la concesión más permisiva de las nueve. ⇒ **«El Estado cierra» no era una ley europea: era una ley FRANCESA generalizada de más.**
+
+🔴 **El caso de coste nulo más caro medido nunca aquí:** `Nutlope/llamatutor` (**2.056★**, heredado de `p1096`) **no tiene fichero de licencia en ninguna parte del árbol** — comprobado con `git ls-tree -r --name-only HEAD | grep -iE 'licen[cs]e|copying'` ⇒ **vacío**. Un tutor de IA muy citado que **hoy nadie puede reutilizar legalmente**.
+
+### `98-R9` — El cúmulo WebUntis: lo más reutilizable del estrato alemán
+
+| repo | licencia (vía) | ★ | qué aporta |
+|---|---|---|---|
+| `SchoolUtils/WebUntis` | **MIT** (API de búsqueda) | **214** | cliente JS canónico de la API |
+| `JonasJoKuJonas/homeassistant-WebUntis` | **MIT** | **160** | componente de Home Assistant |
+| `python-webuntis/python-webuntis` | 🔵 **NOASSERTION** | **83** | *bindings* de Python — **ÁBRELO, no lo descartes** |
+| `ninocss/UntisPlus` | **MIT** | 48 | cliente Flutter con vista de exámenes |
+| `untisapi/untis4j` | **LGPL-3.0** | 32 | API de Java |
+| `TobiasFranek/webuntis` | **MIT** | 28 | biblioteca de la API JSON-RPC |
+| `jot-koehler/webuntis-family-cards` | **MIT** | 23 | tarjetas Lovelace para familias |
+| `makubi/SchoolPlanner4Untis` | **GPL-3.0** | 22 | gestión del horario en Android |
+| `IsAvaible/dart-webuntis` | **BSD-3-Clause** | 5 | envoltorio asíncrono en Dart |
+
+### `98-R10` — IServ, LernSax, mebis y LOGINEO: el mismo patrón, una escala menor
+
+| repo | licencia | ★ | plataforma |
+|---|---|---|---|
+| `lanis-mobile/lanis` | **GPL-3.0** | **98** | Schulportal Hessen — escrita por *«una gruppe schüler»* |
+| `Leo-Aqua/IServAPI` | **MIT** | 19 | IServ |
+| `okok7711/lernsax` | **MIT** | 14 | LernSax (Sajonia) |
+| `githuber110/ranzenpost` | **MIT** | 9 | IServ en Home Assistant |
+| `alexcoder04/iserv2go` | **AGPL-3.0** | 5 | IServ, declarado *unofficial* |
+| `MaximilianHausen/better-mebis` | **MIT** | 2 | mebis (Baviera) |
+| `CDittich/LogineoNRW_LMS_Manager` | **GPL-3.0** | 0 | LOGINEO NRW |
+
+📌 **`60-L6`: la federación no multiplica el ecosistema, lo FRAGMENTA.** Seis plataformas estatales producen seis estratos de `0★`–`14★`; **una sola API comercial compartida (WebUntis) produce uno de `214★`**. El tamaño no lo fija que la plataforma sea cerrada —todas lo son— sino **cuántos clientes comparten la misma API**.
+
+### `98-R11` — Verificación y operador
+
+**33 de 33 *slugs* citados VIVOS por `git ls-remote`**; control inventado `gmilano/repo-inventado-control-60` **MUERTO**. 🔴 **`gh api repos/{owner}/{repo}` devuelve el cuerpo de rechazo para los 9 repositorios de plataforma (fuera del ámbito de la sesión): la obligación 67 NO es pagable por esa vía, tal como dejó escrito `p1097`. `search/repositories` SÍ funciona**, y de ahí —y sólo de ahí— salen las licencias marcadas «API de búsqueda». **Las de la tabla `98-R8` son de BYTES.**
+
 ## `2026-12-20` (p1097) — **🥇🥇🥇 EL SUSTRATO UDISE+: EL ACRÓNIMO NACIONAL VUELVE A SER EL *TOKEN* LIMPIO (`186` REPOS, `9` PIEZAS DE DATO REALES) — Y LOS TRES REPOSITORIOS MÁS GRANDES DEL ESTRATO NO TIENEN FICHERO DE LICENCIA.** La nominación `#1` mandó censar en hindi. El cúmulo que paga para un encargo no es ninguna plataforma: es el **censo escolar nacional** y sus extractores.
 
 ### `97-R5` — `59-L3`: en este estrato, TAMAÑO y LICENCIA apuntan en direcciones contrarias

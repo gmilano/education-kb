@@ -4276,3 +4276,82 @@ capturan, porque aquí el fichero existe, es MIT íntegra y pasa cualquier detec
 ⇒ **No hay ecosistema agéntico educativo hindi de comunidad: hay un fabricante y seis proyectos
 personales.** Esta afirmación es **descriptiva sobre 8 filas**, no una tasa (misma cautela que
 `G1096-6`).
+
+## Pase 60 (`p1098`, 2026-12-20) — La capa agéntica alemana son CINCO filas de 357, y las dos lecturas en competencia quedan refutadas A LA VEZ: no gana el *token* que se teclea ni el que se translitera, gana el que tiene DETRÁS UNA PLATAFORMA CERRADA
+
+La nominación `#2` de `p1097` mandó censar alemán **para arbitrar entre `T319`** («gana la
+transliteración») **y `59-L1`** («gana la clase que la comunidad teclea»), porque en alemán las dos
+dejan de coincidir. Se hizo: **14 *tokens*, 4 clases, orden B → A → C → D sellado en
+`compose/predicciones_p1098.md` antes de la primera búsqueda** (10.254 B,
+`sha256_12 708d1d2a2e4a`, `2026-12-20T09:38:46Z`).
+
+🔴 **La premisa de la nominación era FALSA y se corrigió en el sobre, antes de medir.** La
+nominación afirma que en alemán «la Clase C no existe» porque el alemán ya está en alfabeto
+latino. **No es cuestión de lengua sino de CANAL: los *slugs* de GitHub admiten sólo
+`[A-Za-z0-9._-]`, así que `schüler` NO PUEDE aparecer en un nombre de repositorio y `schueler`
+SÍ.** El alemán sí tiene tercera clase — el **plegado de diéresis** (`ü`→`ue`) — y es el análogo
+funcional exacto de la transliteración hindi.
+
+### `98-R1` — El marcador por clase, con la puerta en verde (30 asertos, 0 rojos)
+
+| clase | qué es | *tokens* | filas | contaminación | reutilizables | **reut. + licenciadas** | reut. + permisivas |
+|---|---|---|---|---|---|---|---|
+| **B** | ortografía nativa CON diéresis | `schüler` `prüfung` `schülerverwaltung` | 64 | **35,9 %** | 17 | **9** | 6 |
+| **A** | nombre de producto / acrónimo | `logineo` `webuntis` `iserv` `mebis` `lernsax` | 119 | 34,5 % | **65** | **45** | **27** |
+| **C** | **plegado ASCII** de las mismas palabras de B | `schueler` `pruefung` `schuelerverwaltung` | 82 | 22,0 % | 21 | **5** | 3 |
+| **D** | **control**: palabra alemana SIN diéresis | `grundschule` `unterricht` `lehrer` | 89 | **10,1 %** | 31 | **15** | 7 |
+
+📌 **`60-L1` — LAS DOS LECTURAS SELLADAS PIERDEN, Y PIERDEN CONTRA LA MISMA FILA.** `T319`
+predecía `C`; `59-L1` predecía `B`. Gana **`A` por 5,0× sobre `B` y por 9,0× sobre `C`** en
+reutilizables-y-licenciadas. ⇒ **La clase que paga no es una propiedad del *token* —ni de su
+escritura, ni de su tecleo, ni de su romanización—: es una propiedad del MUNDO que hay detrás.
+`64` de las `119` filas de `A` son `CLIENTE_NO_OFICIAL` de una plataforma CERRADA** (WebUntis,
+IServ, LernSax, mebis, LOGINEO). **`T319` no se corrige: se SUBORDINA. Era una regularidad de
+dos censos cuyo verdadero predictor nadie había separado.**
+
+🥇 **Y el patrón ya estaba medido en esta KB, en otra región.** `p1095` (pase 57) encontró que el
+estrato francés es de **clientes** porque Pronote es una plataforma **cerrada**; `p1096` que el
+árabe es de **extensiones** porque Madrasati y Massar son **estatales cerradas**; `p1097` que
+India invierte el patrón porque la plataforma estatal **sí** es abierta y lo cerrado es el **dato**.
+**Alemania reproduce a Francia, no a India.** ⇒ 📌 **`60-L2`: el eje que predice la forma del
+ecosistema es `plataforma CERRADA / plataforma ABIERTA / dato CERRADO`, y la lengua del *token*
+sólo decide por qué puerta se entra al censo.**
+
+### `98-R2` — La capa agéntica alemana: CINCO filas de 357, y se dicen las cinco
+
+| agente | repo | licencia (vía) | ★ | qué hace |
+|---|---|---|---|---|
+| **KI-Companion** | `github.com/University-of-Kassel/ki-companion-studiengangsentwicklung` | **Apache-2.0** (API de búsqueda) | 2 | *chatbot* + herramienta de **verificación formal de reglamentos de estudios** de la Universidad de Kassel |
+| **ePäko** | `github.com/lindnerju/ePaeko` | **MIT** (API de búsqueda) | 3 | asistente interactivo de **elección de asignaturas de examen** para el Abitur de Berlín |
+| **Lehrer (asistente)** | `github.com/ankit96/lehrer` | **Apache-2.0** (API de búsqueda) | 1 | *personal assistant for teaching* |
+| **MausOrbit Education** | `github.com/kmzentral-hash/MausOrbit-Education` | **MIT** (API de búsqueda) | 1 | 17 juegos de aprendizaje y cinco mundos interactivos con IA |
+| **Debugging-Buddies** | `github.com/JFKLehrer/Debugging-Buddies` | 🔴 **SIN LICENCIA** | 10 | herramienta colaborativa para que alumnos compartan y depuren código erróneo |
+
+🔴 **Y tres más que NO se pueden recomendar, dichas por su nombre:** `lehrer-tools/lehrer-agent`
+(6★, *«Lehrer Agent zur Unterrichtsvorbereitung, Testerstellung»*, **sin licencia**),
+`AlejandroMova/Lehrer` (1★, *Claude Skill* de recorrido de bases de código, **sin licencia**) y
+`KarliAitema/EduFunds-Grundschule` (0★, *«KI-gestützte Förderplattform für deutsche
+Grundschulen»*, **sin licencia**). **Los tres están VIVOS por `git ls-remote` y los tres son
+inutilizables por un encargo.**
+
+📌 **`60-L3`: la capa agéntica alemana es `5/357 = 1,4 %`, y NO es una laguna del censo.** El
+alemán tiene 64 clientes de plataforma y 5 agentes: **el esfuerzo de la comunidad está en
+ENVOLVER plataformas cerradas, no en construir agentes.** Es el mismo reparto que `p1096` midió
+en árabe (3 agentes de 412) y lo contrario de hindi, donde la capa agéntica la pone **Microsoft**
+(`microsoft/Shiksha-Copilot` y `microsoft/Agentic-Shiksha`, ambos **MIT verificado POR BYTES en
+este pase**, 977 y 1.045 ficheros).
+
+### `98-R3` — El cero LATAM de este pase es de ALCANCE y se dice sin vender
+
+**Este censo es alemán: su cosecha cae ENTERA en EMEA.** No se midió ni un artefacto LATAM nuevo,
+y **eso no es un hallazgo sobre LATAM** — es el alcance que la nominación fijó. Lo que sí se tocó
+de LATAM son las **12 filas LATAM de las 17** re-derivadas (ver `98-R6`), y ahí el resultado es
+**negativo para el instrumento, no para la región**.
+
+### Verificación (obligación 67, pagada por el instrumento que SÍ discrimina)
+
+**33 de 33 *slugs* citados VIVOS por `git ls-remote`**; control inventado
+`gmilano/repo-inventado-control-60` **MUERTO**. 🔴 **`gh api repos/{owner}/{repo}` sigue siendo
+INSERVIBLE fuera del ámbito de la sesión: devuelve el cuerpo de rechazo para los 9 repositorios de
+plataforma. `search/repositories` SÍ funciona, y de ahí —y sólo de ahí— salen las licencias
+marcadas «API de búsqueda».**

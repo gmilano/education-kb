@@ -1,0 +1,2126 @@
+{
+ "filas": [
+  {
+   "decisivos_mios": [
+    "img.shields.io",
+    "lobehub.com",
+    "intraconsulta.unlam.edu.ar",
+    "miel.unlam.edu.ar",
+    "c.id",
+    "p.id",
+    "archivo.name",
+    "t.id",
+    "ruta.name",
+    "m.id",
+    "alumno2.unlam.edu.ar"
+   ],
+   "decisivos_snapshot": [
+    "miel.unlam.edu.ar",
+    "intraconsulta.unlam.edu.ar",
+    "alumno2.unlam.edu.ar"
+   ],
+   "hosts": [
+    {
+     "donde": "README.md",
+     "host": "img.shields.io",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "pypi.org",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "glama.ai",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "lobehub.com",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "unlam-mcp.vercel.app",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "docs.astral.sh",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "intraconsulta.unlam.edu.ar",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "miel.unlam.edu.ar",
+     "in_production": true
+    },
+    {
+     "donde": "glama.json",
+     "host": "glama.ai",
+     "in_production": true
+    },
+    {
+     "donde": "server.json",
+     "host": "static.modelcontextprotocol.io",
+     "in_production": true
+    },
+    {
+     "donde": "server.json",
+     "host": "unlam-mcp.vercel.app",
+     "in_production": true
+    },
+    {
+     "donde": "server.json",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "pyproject.toml",
+     "host": "unlam-mcp.vercel.app",
+     "in_production": true
+    },
+    {
+     "donde": "pyproject.toml",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "uv.lock",
+     "host": "pypi.org",
+     "in_production": true
+    },
+    {
+     "donde": "uv.lock",
+     "host": "files.pythonhosted.org",
+     "in_production": true
+    },
+    {
+     "donde": "src/unlam_mcp/parsers.py",
+     "host": "miel.unlam.edu.ar",
+     "in_production": true
+    },
+    {
+     "donde": "src/unlam_mcp/miel.py",
+     "host": "miel.unlam.edu.ar",
+     "in_production": true
+    },
+    {
+     "donde": "src/unlam_mcp/miel.py",
+     "host": "c.id",
+     "in_production": true
+    },
+    {
+     "donde": "src/unlam_mcp/miel.py",
+     "host": "p.id",
+     "in_production": true
+    },
+    {
+     "donde": "src/unlam_mcp/miel.py",
+     "host": "archivo.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/unlam_mcp/miel.py",
+     "host": "t.id",
+     "in_production": true
+    },
+    {
+     "donde": "src/unlam_mcp/archivos.py",
+     "host": "ruta.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/unlam_mcp/server.py",
+     "host": "m.id",
+     "in_production": true
+    },
+    {
+     "donde": "src/unlam_mcp/server.py",
+     "host": "ruta.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/unlam_mcp/intraconsulta.py",
+     "host": "alumno2.unlam.edu.ar",
+     "in_production": true
+    },
+    {
+     "donde": "src/unlam_mcp/intraconsulta.py",
+     "host": "intraconsulta.unlam.edu.ar",
+     "in_production": true
+    }
+   ],
+   "n_decisivos_mios": 11,
+   "n_decisivos_snapshot": 3,
+   "n_hosts_entradas": 28,
+   "n_hosts_unicos": 18,
+   "p1095_rederivado": "CAMPUS_WIRED",
+   "p1095_snapshot": "CAMPUS_WIRED",
+   "p1096_error": null,
+   "p1096_rederivado": "CAMPUS_WIRED",
+   "p1096_snapshot": "CAMPUS_WIRED",
+   "slug": "blasestevez/unlam-mcp"
+  },
+  {
+   "decisivos_mios": [
+    "git-scm.com",
+    "claude.ai",
+    "aula.lamolina.edu.pe",
+    "os.name",
+    "img.dk",
+    "img.lt"
+   ],
+   "decisivos_snapshot": [
+    "aula.lamolina.edu.pe"
+   ],
+   "hosts": [
+    {
+     "donde": "README.md",
+     "host": "git-scm.com",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "docs.astral.sh",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "astral.sh",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "claude.ai",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "aula.lamolina.edu.pe",
+     "in_production": true
+    },
+    {
+     "donde": "moodle_mcp.py",
+     "host": "aula.lamolina.edu.pe",
+     "in_production": true
+    },
+    {
+     "donde": "moodle_mcp.py",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "tests/test_setup.py",
+     "host": "github.com",
+     "in_production": false
+    },
+    {
+     "donde": "tests/test_setup.py",
+     "host": "os.name",
+     "in_production": false
+    },
+    {
+     "donde": "tests/test_errors.py",
+     "host": "github.com",
+     "in_production": false
+    },
+    {
+     "donde": "docs/arquitectura.html",
+     "host": "github.com",
+     "in_production": false
+    },
+    {
+     "donde": "docs/arquitectura.html",
+     "host": "img.dk",
+     "in_production": false
+    },
+    {
+     "donde": "docs/arquitectura.html",
+     "host": "img.lt",
+     "in_production": false
+    }
+   ],
+   "n_decisivos_mios": 6,
+   "n_decisivos_snapshot": 1,
+   "n_hosts_entradas": 14,
+   "n_hosts_unicos": 9,
+   "p1095_rederivado": "CAMPUS_WIRED",
+   "p1095_snapshot": "CAMPUS_WIRED",
+   "p1096_error": null,
+   "p1096_rederivado": "CAMPUS_WIRED",
+   "p1096_snapshot": "CAMPUS_WIRED",
+   "slug": "DanfleEG/moodle-mcp-unalm"
+  },
+  {
+   "decisivos_mios": [
+    "modelcontextprotocol.io",
+    "fcefyn.aulavirtual.unc.edu.ar",
+    "autenticar.unc.edu.ar",
+    "t.name",
+    "result.serverinfo.name",
+    "example.edu"
+   ],
+   "decisivos_snapshot": [
+    "fcefyn.aulavirtual.unc.edu.ar"
+   ],
+   "hosts": [
+    {
+     "donde": "README.md",
+     "host": "modelcontextprotocol.io",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "docs.astral.sh",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "fcefyn.aulavirtual.unc.edu.ar",
+     "in_production": true
+    },
+    {
+     "donde": ".env.example",
+     "host": "fcefyn.aulavirtual.unc.edu.ar",
+     "in_production": true
+    },
+    {
+     "donde": "uv.lock",
+     "host": "pypi.org",
+     "in_production": true
+    },
+    {
+     "donde": "uv.lock",
+     "host": "files.pythonhosted.org",
+     "in_production": true
+    },
+    {
+     "donde": "src/fcefyn_mcp/client.py",
+     "host": "fcefyn.aulavirtual.unc.edu.ar",
+     "in_production": true
+    },
+    {
+     "donde": "src/fcefyn_mcp/client.py",
+     "host": "autenticar.unc.edu.ar",
+     "in_production": true
+    },
+    {
+     "donde": "src/fcefyn_mcp/client.py",
+     "host": "t.name",
+     "in_production": true
+    },
+    {
+     "donde": "tests/test_mcp.py",
+     "host": "result.serverinfo.name",
+     "in_production": false
+    },
+    {
+     "donde": "tests/test_client.py",
+     "host": "fcefyn.aulavirtual.unc.edu.ar",
+     "in_production": false
+    },
+    {
+     "donde": "tests/test_client.py",
+     "host": "example.edu",
+     "in_production": false
+    },
+    {
+     "donde": "tests/test_client.py",
+     "host": "autenticar.unc.edu.ar",
+     "in_production": false
+    }
+   ],
+   "n_decisivos_mios": 6,
+   "n_decisivos_snapshot": 1,
+   "n_hosts_entradas": 14,
+   "n_hosts_unicos": 10,
+   "p1095_rederivado": "CAMPUS_WIRED",
+   "p1095_snapshot": "CAMPUS_WIRED",
+   "p1096_error": null,
+   "p1096_rederivado": "CAMPUS_WIRED",
+   "p1096_snapshot": "CAMPUS_WIRED",
+   "slug": "bernoulli2005/fcefyn-mcp"
+  },
+  {
+   "decisivos_mios": [
+    "img.shields.io",
+    "modelcontextprotocol.io",
+    "aula.usm.cl",
+    "pipx.pypa.io",
+    "keepachangelog.com",
+    "semver.org",
+    "www.conventionalcommits.org",
+    "claude.app",
+    "os.name",
+    "p.name",
+    "matrix.os",
+    "otro-sitio.ejemplo.com",
+    "moodle.ejemplo.cl"
+   ],
+   "decisivos_snapshot": [
+    "aula.usm.cl"
+   ],
+   "hosts": [
+    {
+     "donde": "README.md",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "img.shields.io",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "modelcontextprotocol.io",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "aula.usm.cl",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "docs.astral.sh",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "astral.sh",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "pipx.pypa.io",
+     "in_production": true
+    },
+    {
+     "donde": "SPEC.md",
+     "host": "aula.usm.cl",
+     "in_production": true
+    },
+    {
+     "donde": "pyproject.toml",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "CHANGELOG.md",
+     "host": "keepachangelog.com",
+     "in_production": true
+    },
+    {
+     "donde": "CHANGELOG.md",
+     "host": "semver.org",
+     "in_production": true
+    },
+    {
+     "donde": "CHANGELOG.md",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "CONTRIBUTING.md",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "CONTRIBUTING.md",
+     "host": "www.conventionalcommits.org",
+     "in_production": true
+    },
+    {
+     "donde": "src/aula_mcp/cli.py",
+     "host": "aula.usm.cl",
+     "in_production": true
+    },
+    {
+     "donde": "src/aula_mcp/cli.py",
+     "host": "claude.app",
+     "in_production": true
+    },
+    {
+     "donde": "src/aula_mcp/cli.py",
+     "host": "os.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/aula_mcp/config.py",
+     "host": "aula.usm.cl",
+     "in_production": true
+    },
+    {
+     "donde": "src/aula_mcp/servicio.py",
+     "host": "p.name",
+     "in_production": true
+    },
+    {
+     "donde": ".github/workflows/tests.yml",
+     "host": "matrix.os",
+     "in_production": false
+    },
+    {
+     "donde": "tests/test_basico.py",
+     "host": "aula.usm.cl",
+     "in_production": false
+    },
+    {
+     "donde": "tests/test_basico.py",
+     "host": "otro-sitio.ejemplo.com",
+     "in_production": false
+    },
+    {
+     "donde": "tests/test_basico.py",
+     "host": "moodle.ejemplo.cl",
+     "in_production": false
+    },
+    {
+     "donde": "tests/test_basico.py",
+     "host": "os.name",
+     "in_production": false
+    },
+    {
+     "donde": "tests/conftest.py",
+     "host": "moodle.ejemplo.cl",
+     "in_production": false
+    },
+    {
+     "donde": "tests/fixtures/moodle.json",
+     "host": "moodle.ejemplo.cl",
+     "in_production": false
+    },
+    {
+     "donde": "tests/fixtures/moodle.json",
+     "host": "otro-sitio.ejemplo.com",
+     "in_production": false
+    },
+    {
+     "donde": "tests/fixtures/moodle.json",
+     "host": "youtube.com",
+     "in_production": false
+    }
+   ],
+   "n_decisivos_mios": 13,
+   "n_decisivos_snapshot": 1,
+   "n_hosts_entradas": 28,
+   "n_hosts_unicos": 17,
+   "p1095_rederivado": "CAMPUS_WIRED",
+   "p1095_snapshot": "CAMPUS_WIRED",
+   "p1096_error": null,
+   "p1096_rederivado": "CAMPUS_WIRED",
+   "p1096_snapshot": "CAMPUS_WIRED",
+   "slug": "muitomou/moodle-mcp-aula-usm"
+  },
+  {
+   "decisivos_mios": [
+    "modelcontextprotocol.io",
+    "virtual.ucsp.edu.pe",
+    "code.claude.com",
+    "git-scm.com",
+    "otro-sitio.com",
+    "example.com"
+   ],
+   "decisivos_snapshot": [
+    "virtual.ucsp.edu.pe"
+   ],
+   "hosts": [
+    {
+     "donde": "README.md",
+     "host": "modelcontextprotocol.io",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "virtual.ucsp.edu.pe",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "code.claude.com",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "git-scm.com",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "docs.astral.sh",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "astral.sh",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "uv.lock",
+     "host": "pypi.org",
+     "in_production": true
+    },
+    {
+     "donde": "uv.lock",
+     "host": "files.pythonhosted.org",
+     "in_production": true
+    },
+    {
+     "donde": "src/ucsp_mcp/cli.py",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "src/ucsp_mcp/config.py",
+     "host": "virtual.ucsp.edu.pe",
+     "in_production": true
+    },
+    {
+     "donde": "src/ucsp_mcp/server.py",
+     "host": "virtual.ucsp.edu.pe",
+     "in_production": true
+    },
+    {
+     "donde": "tests/test_cli.py",
+     "host": "virtual.ucsp.edu.pe",
+     "in_production": false
+    },
+    {
+     "donde": "tests/test_auth_and_client.py",
+     "host": "virtual.ucsp.edu.pe",
+     "in_production": false
+    },
+    {
+     "donde": "tests/test_auth_and_client.py",
+     "host": "otro-sitio.com",
+     "in_production": false
+    },
+    {
+     "donde": "tests/test_auth_and_client.py",
+     "host": "meet.google.com",
+     "in_production": false
+    },
+    {
+     "donde": "tests/test_server.py",
+     "host": "virtual.ucsp.edu.pe",
+     "in_production": false
+    },
+    {
+     "donde": "tests/test_server.py",
+     "host": "example.com",
+     "in_production": false
+    }
+   ],
+   "n_decisivos_mios": 6,
+   "n_decisivos_snapshot": 1,
+   "n_hosts_entradas": 18,
+   "n_hosts_unicos": 12,
+   "p1095_rederivado": "CAMPUS_WIRED",
+   "p1095_snapshot": "CAMPUS_WIRED",
+   "p1096_error": null,
+   "p1096_rederivado": "CAMPUS_WIRED",
+   "p1096_snapshot": "CAMPUS_WIRED",
+   "slug": "diegosucasacacohata-wq/ucsp-aula-virtual-mcp"
+  },
+  {
+   "decisivos_mios": [
+    "img.shields.io",
+    "www.gov.br",
+    "enem.dev",
+    "t.name",
+    "api.enem.dev",
+    "p.name",
+    "this.name"
+   ],
+   "decisivos_snapshot": [
+    "enem.dev",
+    "api.enem.dev"
+   ],
+   "hosts": [
+    {
+     "donde": "README.md",
+     "host": "img.shields.io",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "www.npmjs.com",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "nodejs.org",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "www.gov.br",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "enem.dev",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "registry.npmjs.org",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "opencollective.com",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "tidelift.com",
+     "in_production": true
+    },
+    {
+     "donde": "package.json",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "CHANGELOG.md",
+     "host": "enem.dev",
+     "in_production": true
+    },
+    {
+     "donde": "CONTRIBUTING.md",
+     "host": "enem.dev",
+     "in_production": true
+    },
+    {
+     "donde": "testes/imagens.test.ts",
+     "host": "enem.dev",
+     "in_production": true
+    },
+    {
+     "donde": "testes/api.test.ts",
+     "host": "enem.dev",
+     "in_production": true
+    },
+    {
+     "donde": "testes/ferramentas.test.ts",
+     "host": "enem.dev",
+     "in_production": true
+    },
+    {
+     "donde": "testes/ferramentas.test.ts",
+     "host": "t.name",
+     "in_production": true
+    },
+    {
+     "donde": "testes/apoio.ts",
+     "host": "api.enem.dev",
+     "in_production": true
+    },
+    {
+     "donde": "testes/roteiros.test.ts",
+     "host": "p.name",
+     "in_production": true
+    },
+    {
+     "donde": "testes/roteiros.test.ts",
+     "host": "t.name",
+     "in_production": true
+    },
+    {
+     "donde": "testes/sorteio.test.ts",
+     "host": "enem.dev",
+     "in_production": true
+    },
+    {
+     "donde": "src/versao.ts",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "src/versao.ts",
+     "host": "enem.dev",
+     "in_production": true
+    },
+    {
+     "donde": "src/enem/converter.ts",
+     "host": "api.enem.dev",
+     "in_production": true
+    },
+    {
+     "donde": "src/enem/api.ts",
+     "host": "api.enem.dev",
+     "in_production": true
+    },
+    {
+     "donde": "src/enem/tipos.ts",
+     "host": "this.name",
+     "in_production": true
+    },
+    {
+     "donde": ".github/ISSUE_TEMPLATE/config.yml",
+     "host": "github.com",
+     "in_production": false
+    },
+    {
+     "donde": ".github/ISSUE_TEMPLATE/3-sugestao.yml",
+     "host": "github.com",
+     "in_production": false
+    },
+    {
+     "donde": ".github/ISSUE_TEMPLATE/2-questao-com-erro.yml",
+     "host": "enem.dev",
+     "in_production": false
+    },
+    {
+     "donde": "docs/plano-de-implementacao.md",
+     "host": "github.com",
+     "in_production": false
+    },
+    {
+     "donde": "docs/plano-de-implementacao.md",
+     "host": "enem.dev",
+     "in_production": false
+    },
+    {
+     "donde": "docs/plano-de-implementacao.md",
+     "host": "api.enem.dev",
+     "in_production": false
+    },
+    {
+     "donde": "docs/plano-de-implementacao.md",
+     "host": "nodejs.org",
+     "in_production": false
+    },
+    {
+     "donde": "docs/plano-de-implementacao.md",
+     "host": "www.gov.br",
+     "in_production": false
+    },
+    {
+     "donde": "docs/plano-de-implementacao.md",
+     "host": "this.name",
+     "in_production": false
+    },
+    {
+     "donde": "docs/plano-de-implementacao.md",
+     "host": "t.name",
+     "in_production": false
+    },
+    {
+     "donde": "docs/especificacao.md",
+     "host": "enem.dev",
+     "in_production": false
+    },
+    {
+     "donde": "docs/especificacao.md",
+     "host": "api.enem.dev",
+     "in_production": false
+    },
+    {
+     "donde": "docs/especificacao.md",
+     "host": "github.com",
+     "in_production": false
+    }
+   ],
+   "n_decisivos_mios": 7,
+   "n_decisivos_snapshot": 2,
+   "n_hosts_entradas": 39,
+   "n_hosts_unicos": 13,
+   "p1095_rederivado": "CAMPUS_WIRED",
+   "p1095_snapshot": "AUTHOR_API",
+   "p1096_error": null,
+   "p1096_rederivado": "AUTHOR_API",
+   "p1096_snapshot": "AUTHOR_API",
+   "slug": "EduardoMilani8/mcp-enem"
+  },
+  {
+   "decisivos_mios": [
+    "img.shields.io",
+    "platform.deepseek.com",
+    "function.prototype.name",
+    "basenacionalcomum.mec.gov.br",
+    "item.id",
+    "resultado.ok",
+    "result.ok",
+    "habilidade.id",
+    "this.name",
+    "site-malicioso.com",
+    "entry.item.id",
+    "etapas.ei",
+    "etapas.em"
+   ],
+   "decisivos_snapshot": [
+    "basenacionalcomum.mec.gov.br"
+   ],
+   "hosts": [
+    {
+     "donde": "README.md",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "img.shields.io",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "agente-bncc.vercel.app",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "aistudio.google.com",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "platform.deepseek.com",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "registry.npmjs.org",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "opencollective.com",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "eslint.org",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "www.patreon.com",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "feross.org",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "tidelift.com",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "dotenvx.com",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "paulmillr.com",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "ko-fi.com",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "function.prototype.name",
+     "in_production": true
+    },
+    {
+     "donde": ".env.example",
+     "host": "aistudio.google.com",
+     "in_production": true
+    },
+    {
+     "donde": ".env.example",
+     "host": "platform.deepseek.com",
+     "in_production": true
+    },
+    {
+     "donde": "prisma/data/bncc-habilidades.json",
+     "host": "basenacionalcomum.mec.gov.br",
+     "in_production": true
+    },
+    {
+     "donde": "components/bncc/prova-view.tsx",
+     "host": "item.id",
+     "in_production": true
+    },
+    {
+     "donde": "components/bncc/pagina-agente.tsx",
+     "host": "aistudio.google.com",
+     "in_production": true
+    },
+    {
+     "donde": "components/bncc/editor-de-questao.tsx",
+     "host": "resultado.ok",
+     "in_production": true
+    },
+    {
+     "donde": "hooks/use-gerar-plano.ts",
+     "host": "result.ok",
+     "in_production": true
+    },
+    {
+     "donde": "scripts/seed-bncc.ts",
+     "host": "aistudio.google.com",
+     "in_production": true
+    },
+    {
+     "donde": "scripts/seed-bncc.ts",
+     "host": "habilidade.id",
+     "in_production": true
+    },
+    {
+     "donde": "scripts/seed-bncc.ts",
+     "host": "item.id",
+     "in_production": true
+    },
+    {
+     "donde": "lib/imagem.ts",
+     "host": "this.name",
+     "in_production": true
+    },
+    {
+     "donde": "lib/sessao.test.ts",
+     "host": "site-malicioso.com",
+     "in_production": true
+    },
+    {
+     "donde": "lib/ai/gemini.test.ts",
+     "host": "type.googleapis.com",
+     "in_production": true
+    },
+    {
+     "donde": "lib/ai/deepseek.ts",
+     "host": "api.deepseek.com",
+     "in_production": true
+    },
+    {
+     "donde": "lib/ai/deepseek.test.ts",
+     "host": "api.deepseek.com",
+     "in_production": true
+    },
+    {
+     "donde": "lib/ai/llm-error.ts",
+     "host": "this.name",
+     "in_production": true
+    },
+    {
+     "donde": "lib/ai/gemini.ts",
+     "host": "generativelanguage.googleapis.com",
+     "in_production": true
+    },
+    {
+     "donde": "lib/bncc/dataset.test.ts",
+     "host": "habilidade.id",
+     "in_production": true
+    },
+    {
+     "donde": "lib/bncc/agent-service.ts",
+     "host": "this.name",
+     "in_production": true
+    },
+    {
+     "donde": "lib/bncc/vetores.test.ts",
+     "host": "entry.item.id",
+     "in_production": true
+    },
+    {
+     "donde": "lib/bncc/codigos.ts",
+     "host": "etapas.ei",
+     "in_production": true
+    },
+    {
+     "donde": "lib/bncc/codigos.ts",
+     "host": "etapas.em",
+     "in_production": true
+    },
+    {
+     "donde": "lib/bncc/prompt-prova.ts",
+     "host": "this.name",
+     "in_production": true
+    },
+    {
+     "donde": "lib/bncc/prompt.ts",
+     "host": "this.name",
+     "in_production": true
+    }
+   ],
+   "n_decisivos_mios": 13,
+   "n_decisivos_snapshot": 1,
+   "n_hosts_entradas": 40,
+   "n_hosts_unicos": 28,
+   "p1095_rederivado": "CAMPUS_WIRED",
+   "p1095_snapshot": "NATIONAL_ENDPOINT",
+   "p1096_error": null,
+   "p1096_rederivado": "NATIONAL_ENDPOINT",
+   "p1096_snapshot": "NATIONAL_ENDPOINT",
+   "slug": "GuilhermeScarpini/agente-bncc-professores"
+  },
+  {
+   "decisivos_mios": [
+    "basenacionalcomum.mec.gov.br",
+    "self.df",
+    "self.ce"
+   ],
+   "decisivos_snapshot": [
+    "basenacionalcomum.mec.gov.br"
+   ],
+   "hosts": [
+    {
+     "donde": "README.md",
+     "host": "basenacionalcomum.mec.gov.br",
+     "in_production": true
+    },
+    {
+     "donde": "src/bncc_retrieval/extract.py",
+     "host": "basenacionalcomum.mec.gov.br",
+     "in_production": true
+    },
+    {
+     "donde": "src/bncc_retrieval/lexical.py",
+     "host": "self.df",
+     "in_production": true
+    },
+    {
+     "donde": "src/bncc_retrieval/evaluate.py",
+     "host": "self.ce",
+     "in_production": true
+    }
+   ],
+   "n_decisivos_mios": 3,
+   "n_decisivos_snapshot": 1,
+   "n_hosts_entradas": 4,
+   "n_hosts_unicos": 3,
+   "p1095_rederivado": "CAMPUS_WIRED",
+   "p1095_snapshot": "NATIONAL_ENDPOINT",
+   "p1096_error": null,
+   "p1096_rederivado": "NATIONAL_ENDPOINT",
+   "p1096_snapshot": "NATIONAL_ENDPOINT",
+   "slug": "dan-paiva/bncc-retrieval"
+  },
+  {
+   "decisivos_mios": [
+    "pdf.name",
+    "png.name"
+   ],
+   "decisivos_snapshot": [],
+   "hosts": [
+    {
+     "donde": "setup.sh",
+     "host": "astral.sh",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "pymupdf.readthedocs.io",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "python-pillow.org",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "docs.astral.sh",
+     "in_production": true
+    },
+    {
+     "donde": "uv.lock",
+     "host": "pypi.org",
+     "in_production": true
+    },
+    {
+     "donde": "uv.lock",
+     "host": "files.pythonhosted.org",
+     "in_production": true
+    },
+    {
+     "donde": "src/enem_extractor/catalog.py",
+     "host": "pdf.name",
+     "in_production": true
+    },
+    {
+     "donde": "tests/test_golden.py",
+     "host": "png.name",
+     "in_production": false
+    },
+    {
+     "donde": "docs/superpowers/plans/2026-08-15-refatoracao-legibilidade-extracao.md",
+     "host": "png.name",
+     "in_production": false
+    },
+    {
+     "donde": "docs/superpowers/plans/2026-08-15-setup-script-uv.md",
+     "host": "astral.sh",
+     "in_production": false
+    },
+    {
+     "donde": "docs/superpowers/plans/2026-08-15-setup-script-uv.md",
+     "host": "docs.astral.sh",
+     "in_production": false
+    },
+    {
+     "donde": "docs/superpowers/specs/2026-08-15-setup-script-uv-design.md",
+     "host": "astral.sh",
+     "in_production": false
+    }
+   ],
+   "n_decisivos_mios": 2,
+   "n_decisivos_snapshot": 0,
+   "n_hosts_entradas": 12,
+   "n_hosts_unicos": 8,
+   "p1095_rederivado": "CAMPUS_WIRED",
+   "p1095_snapshot": "VENDOR_TOOLING",
+   "p1096_error": null,
+   "p1096_rederivado": "NO_HOST",
+   "p1096_snapshot": "NO_HOST",
+   "slug": "FernandoAlmeidaPinto/enem-extractor"
+  },
+  {
+   "decisivos_mios": [
+    "bncc.dev",
+    "api.bncc.dev",
+    "downloadbncc.mec.gov.br",
+    "fsf.org",
+    "www.gnu.org",
+    "wiki.creativecommons.org",
+    "creativecommons.org"
+   ],
+   "decisivos_snapshot": [
+    "api.bncc.dev"
+   ],
+   "hosts": [
+    {
+     "donde": "ATRIBUICAO.md",
+     "host": "bncc.dev",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "bncc.dev",
+     "in_production": true
+    },
+    {
+     "donde": "scripts/extrair.py",
+     "host": "api.bncc.dev",
+     "in_production": true
+    },
+    {
+     "donde": "scripts/extrair.py",
+     "host": "bncc.dev",
+     "in_production": true
+    },
+    {
+     "donde": "dados/bruto/numeros-6-9.json",
+     "host": "downloadbncc.mec.gov.br",
+     "in_production": true
+    },
+    {
+     "donde": "dados/bruto/ma-ef-6-9.json",
+     "host": "downloadbncc.mec.gov.br",
+     "in_production": true
+    },
+    {
+     "donde": "licencas/AGPL-3.0.txt",
+     "host": "fsf.org",
+     "in_production": true
+    },
+    {
+     "donde": "licencas/AGPL-3.0.txt",
+     "host": "www.gnu.org",
+     "in_production": true
+    },
+    {
+     "donde": "licencas/CC-BY-SA-4.0.txt",
+     "host": "wiki.creativecommons.org",
+     "in_production": true
+    },
+    {
+     "donde": "licencas/CC-BY-SA-4.0.txt",
+     "host": "creativecommons.org",
+     "in_production": true
+    }
+   ],
+   "n_decisivos_mios": 7,
+   "n_decisivos_snapshot": 1,
+   "n_hosts_entradas": 10,
+   "n_hosts_unicos": 7,
+   "p1095_rederivado": "CAMPUS_WIRED",
+   "p1095_snapshot": "AUTHOR_API",
+   "p1096_error": null,
+   "p1096_rederivado": "AUTHOR_API",
+   "p1096_snapshot": "AUTHOR_API",
+   "slug": "reinaldoef-lp/grafo-bncc-matematica"
+  },
+  {
+   "decisivos_mios": [
+    "bncc.db"
+   ],
+   "decisivos_snapshot": [],
+   "hosts": [
+    {
+     "donde": "main.py",
+     "host": "bncc.db",
+     "in_production": true
+    }
+   ],
+   "n_decisivos_mios": 1,
+   "n_decisivos_snapshot": 0,
+   "n_hosts_entradas": 1,
+   "n_hosts_unicos": 1,
+   "p1095_rederivado": "CAMPUS_WIRED",
+   "p1095_snapshot": "NO_HOST",
+   "p1096_error": null,
+   "p1096_rederivado": "NO_HOST",
+   "p1096_snapshot": "NO_HOST",
+   "slug": "Juinuuuuw/OpenBNCC"
+  },
+  {
+   "decisivos_mios": [],
+   "decisivos_snapshot": [],
+   "hosts": [],
+   "n_decisivos_mios": 0,
+   "n_decisivos_snapshot": 0,
+   "n_hosts_entradas": 0,
+   "n_hosts_unicos": 0,
+   "p1095_rederivado": "NO_HOST",
+   "p1095_snapshot": "NO_HOST",
+   "p1096_error": null,
+   "p1096_rederivado": "NO_HOST",
+   "p1096_snapshot": "NO_HOST",
+   "slug": "outcast2020/bncc-arara"
+  },
+  {
+   "decisivos_mios": [
+    "img.shields.io",
+    "modelcontextprotocol.io",
+    "www.index-education.com",
+    "logging.info",
+    "lesson.subject.name",
+    "hw.subject.name",
+    "grade.subject.name",
+    "grade.period.name",
+    "avg.subject.name",
+    "period.name",
+    "child.name",
+    "p.name",
+    "p.id",
+    "current.id",
+    "current.name",
+    "f.name",
+    "lb.name",
+    "menu.name"
+   ],
+   "decisivos_snapshot": [],
+   "hosts": [
+    {
+     "donde": "config.example.json",
+     "host": "xxxx.index-education.net",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "img.shields.io",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "modelcontextprotocol.io",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "www.index-education.com",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "xxxx.index-education.net",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "pypi.org",
+     "in_production": true
+    },
+    {
+     "donde": "server.py",
+     "host": "logging.info",
+     "in_production": true
+    },
+    {
+     "donde": "server.py",
+     "host": "lesson.subject.name",
+     "in_production": true
+    },
+    {
+     "donde": "server.py",
+     "host": "hw.subject.name",
+     "in_production": true
+    },
+    {
+     "donde": "server.py",
+     "host": "grade.subject.name",
+     "in_production": true
+    },
+    {
+     "donde": "server.py",
+     "host": "grade.period.name",
+     "in_production": true
+    },
+    {
+     "donde": "server.py",
+     "host": "avg.subject.name",
+     "in_production": true
+    },
+    {
+     "donde": "server.py",
+     "host": "period.name",
+     "in_production": true
+    },
+    {
+     "donde": "server.py",
+     "host": "child.name",
+     "in_production": true
+    },
+    {
+     "donde": "server.py",
+     "host": "p.name",
+     "in_production": true
+    },
+    {
+     "donde": "server.py",
+     "host": "p.id",
+     "in_production": true
+    },
+    {
+     "donde": "server.py",
+     "host": "current.id",
+     "in_production": true
+    },
+    {
+     "donde": "server.py",
+     "host": "current.name",
+     "in_production": true
+    },
+    {
+     "donde": "server.py",
+     "host": "f.name",
+     "in_production": true
+    },
+    {
+     "donde": "server.py",
+     "host": "lb.name",
+     "in_production": true
+    },
+    {
+     "donde": "server.py",
+     "host": "menu.name",
+     "in_production": true
+    }
+   ],
+   "n_decisivos_mios": 18,
+   "n_decisivos_snapshot": 0,
+   "n_hosts_entradas": 22,
+   "n_hosts_unicos": 21,
+   "p1095_rederivado": "CAMPUS_WIRED",
+   "p1095_snapshot": "NO_HOST",
+   "p1096_error": null,
+   "p1096_rederivado": "NO_HOST",
+   "p1096_snapshot": "NO_HOST",
+   "slug": "HAL-XP/mcp-pronotes"
+  },
+  {
+   "decisivos_mios": [
+    "git-scm.com",
+    "developers.openai.com",
+    "learn.chatgpt.com",
+    "patreon.com",
+    "error.name",
+    "chrome.app",
+    "browser.name",
+    "period.name",
+    "item.id",
+    "reference.name",
+    "this.name",
+    "data.geopf.fr",
+    "attachment.id",
+    "attachment.name",
+    "range.to",
+    "assignment.id",
+    "assignment.subject.name",
+    "entry.id",
+    "entry.is",
+    "period.id",
+    "grade.id",
+    "grade.subject.name",
+    "average.subject.name",
+    "found.name",
+    "account.name",
+    "properties.name",
+    "school.name",
+    "status.app.browser.name",
+    "city.name",
+    "platform.openai.com",
+    "chatgpt.com",
+    "matrix.os",
+    "runner.os",
+    "entry.name",
+    "example.com",
+    "tool.name"
+   ],
+   "decisivos_snapshot": [
+    "data.geopf.fr"
+   ],
+   "hosts": [
+    {
+     "donde": "README.md",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "git-scm.com",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "developers.openai.com",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "learn.chatgpt.com",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "registry.npmjs.org",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "paulmillr.com",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "opencollective.com",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "www.patreon.com",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "feross.org",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "ko-fi.com",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "patreon.com",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "tidelift.com",
+     "in_production": true
+    },
+    {
+     "donde": "package.json",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "install.sh",
+     "host": "nodejs.org",
+     "in_production": true
+    },
+    {
+     "donde": "src/auth/auth-coordinator.ts",
+     "host": "error.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/auth/browser-auth-provider.ts",
+     "host": "chrome.app",
+     "in_production": true
+    },
+    {
+     "donde": "src/http/app.ts",
+     "host": "browser.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/update/checker.ts",
+     "host": "api.github.com",
+     "in_production": true
+    },
+    {
+     "donde": "src/update/checker.ts",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/fake-connector.ts",
+     "host": "period.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/fake-connector.ts",
+     "host": "item.id",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/fake-connector.ts",
+     "host": "reference.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/connector.ts",
+     "host": "this.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/real-connector.ts",
+     "host": "data.geopf.fr",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/real-connector.ts",
+     "host": "attachment.id",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/real-connector.ts",
+     "host": "attachment.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/real-connector.ts",
+     "host": "range.to",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/real-connector.ts",
+     "host": "assignment.id",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/real-connector.ts",
+     "host": "assignment.subject.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/real-connector.ts",
+     "host": "entry.id",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/real-connector.ts",
+     "host": "entry.is",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/real-connector.ts",
+     "host": "period.id",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/real-connector.ts",
+     "host": "period.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/real-connector.ts",
+     "host": "grade.id",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/real-connector.ts",
+     "host": "grade.subject.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/real-connector.ts",
+     "host": "average.subject.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/real-connector.ts",
+     "host": "reference.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/real-connector.ts",
+     "host": "found.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/real-connector.ts",
+     "host": "account.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/real-connector.ts",
+     "host": "properties.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote/real-connector.ts",
+     "host": "school.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/documents/document-reader.ts",
+     "host": "reference.name",
+     "in_production": true
+    },
+    {
+     "donde": "public/app.js",
+     "host": "status.app.browser.name",
+     "in_production": true
+    },
+    {
+     "donde": "public/app.js",
+     "host": "city.name",
+     "in_production": true
+    },
+    {
+     "donde": "public/app.js",
+     "host": "school.name",
+     "in_production": true
+    },
+    {
+     "donde": "public/index.html",
+     "host": "platform.openai.com",
+     "in_production": true
+    },
+    {
+     "donde": "public/index.html",
+     "host": "chatgpt.com",
+     "in_production": true
+    },
+    {
+     "donde": ".github/workflows/verify.yml",
+     "host": "matrix.os",
+     "in_production": false
+    },
+    {
+     "donde": ".github/workflows/verify.yml",
+     "host": "runner.os",
+     "in_production": false
+    },
+    {
+     "donde": "scripts/security-scan.ts",
+     "host": "entry.name",
+     "in_production": true
+    },
+    {
+     "donde": "tests/update.test.ts",
+     "host": "github.com",
+     "in_production": false
+    },
+    {
+     "donde": "tests/update.test.ts",
+     "host": "example.com",
+     "in_production": false
+    },
+    {
+     "donde": "tests/mcp.test.ts",
+     "host": "tool.name",
+     "in_production": false
+    },
+    {
+     "donde": "tests/tunnel.test.ts",
+     "host": "chatgpt.com",
+     "in_production": false
+    }
+   ],
+   "n_decisivos_mios": 36,
+   "n_decisivos_snapshot": 1,
+   "n_hosts_entradas": 55,
+   "n_hosts_unicos": 46,
+   "p1095_rederivado": "CAMPUS_WIRED",
+   "p1095_snapshot": "CAMPUS_WIRED",
+   "p1096_error": null,
+   "p1096_rederivado": "NATIONAL_ENDPOINT",
+   "p1096_snapshot": "NATIONAL_ENDPOINT",
+   "slug": "sairo-cyber/pronoteConnect"
+  },
+  {
+   "decisivos_mios": [
+    "monlycee.net",
+    "pronote-mcp.example.com",
+    "lesson.subject.name",
+    "hw.subject.name",
+    "f.name",
+    "grade.subject.name",
+    "avg.subject.name",
+    "logging.info",
+    "psn.monlycee.net",
+    "auth.monlycee.net",
+    "period.name"
+   ],
+   "decisivos_snapshot": [
+    "psn.monlycee.net"
+   ],
+   "hosts": [
+    {
+     "donde": "README.md",
+     "host": "xxxxx.index-education.net",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "monlycee.net",
+     "in_production": true
+    },
+    {
+     "donde": "pyproject.toml",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": ".env.example",
+     "host": "xxxxxxxx.index-education.net",
+     "in_production": true
+    },
+    {
+     "donde": ".env.example",
+     "host": "pronote-mcp.example.com",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote_mcp/formatters.py",
+     "host": "lesson.subject.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote_mcp/formatters.py",
+     "host": "hw.subject.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote_mcp/formatters.py",
+     "host": "f.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote_mcp/formatters.py",
+     "host": "grade.subject.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote_mcp/formatters.py",
+     "host": "avg.subject.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote_mcp/logging_setup.py",
+     "host": "logging.info",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote_mcp/ent.py",
+     "host": "psn.monlycee.net",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote_mcp/ent.py",
+     "host": "auth.monlycee.net",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote_mcp/tools.py",
+     "host": "period.name",
+     "in_production": true
+    },
+    {
+     "donde": "src/pronote_mcp/tools.py",
+     "host": "lesson.subject.name",
+     "in_production": true
+    }
+   ],
+   "n_decisivos_mios": 11,
+   "n_decisivos_snapshot": 1,
+   "n_hosts_entradas": 16,
+   "n_hosts_unicos": 14,
+   "p1095_rederivado": "CAMPUS_WIRED",
+   "p1095_snapshot": "CAMPUS_WIRED",
+   "p1096_error": null,
+   "p1096_rederivado": "NATIONAL_ENDPOINT",
+   "p1096_snapshot": "NATIONAL_ENDPOINT",
+   "slug": "thomasgreissler/pronote-mcp"
+  },
+  {
+   "decisivos_mios": [
+    "data.education.gouv.fr",
+    "www.data.gouv.fr",
+    "doc.data.gouv.fr",
+    "data.gouv.fr",
+    "dataset.id",
+    "dataset.page",
+    "config.name"
+   ],
+   "decisivos_snapshot": [
+    "data.education.gouv.fr",
+    "www.data.gouv.fr",
+    "doc.data.gouv.fr"
+   ],
+   "hosts": [
+    {
+     "donde": "README.md",
+     "host": "data.education.gouv.fr",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "www.data.gouv.fr",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "doc.data.gouv.fr",
+     "in_production": true
+    },
+    {
+     "donde": "README.md",
+     "host": "data.gouv.fr",
+     "in_production": true
+    },
+    {
+     "donde": "glama.json",
+     "host": "glama.ai",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "registry.npmjs.org",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "opencollective.com",
+     "in_production": true
+    },
+    {
+     "donde": "package-lock.json",
+     "host": "tidelift.com",
+     "in_production": true
+    },
+    {
+     "donde": "package.json",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "src/index.ts",
+     "host": "data.education.gouv.fr",
+     "in_production": true
+    },
+    {
+     "donde": "src/index.ts",
+     "host": "www.data.gouv.fr",
+     "in_production": true
+    },
+    {
+     "donde": "src/index.ts",
+     "host": "doc.data.gouv.fr",
+     "in_production": true
+    },
+    {
+     "donde": "src/index.ts",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "src/index.ts",
+     "host": "data.gouv.fr",
+     "in_production": true
+    },
+    {
+     "donde": "src/index.ts",
+     "host": "dataset.id",
+     "in_production": true
+    },
+    {
+     "donde": "src/index.ts",
+     "host": "dataset.page",
+     "in_production": true
+    },
+    {
+     "donde": "src/index.ts",
+     "host": "config.name",
+     "in_production": true
+    },
+    {
+     "donde": "tests/basic.test.ts",
+     "host": "data.education.gouv.fr",
+     "in_production": false
+    },
+    {
+     "donde": "tests/basic.test.ts",
+     "host": "www.data.gouv.fr",
+     "in_production": false
+    },
+    {
+     "donde": "tests/basic.test.ts",
+     "host": "doc.data.gouv.fr",
+     "in_production": false
+    },
+    {
+     "donde": "tests/basic.test.ts",
+     "host": "data.gouv.fr",
+     "in_production": false
+    }
+   ],
+   "n_decisivos_mios": 7,
+   "n_decisivos_snapshot": 3,
+   "n_hosts_entradas": 22,
+   "n_hosts_unicos": 12,
+   "p1095_rederivado": "CAMPUS_WIRED",
+   "p1095_snapshot": "NATIONAL_ENDPOINT",
+   "p1096_error": null,
+   "p1096_rederivado": "NATIONAL_ENDPOINT",
+   "p1096_snapshot": "NATIONAL_ENDPOINT",
+   "slug": "Hug0x0/mcp-french-school-map"
+  },
+  {
+   "decisivos_mios": [
+    "api-territoire.fr",
+    "mcp.api-territoire.fr"
+   ],
+   "decisivos_snapshot": [
+    "mcp.api-territoire.fr",
+    "api-territoire.fr"
+   ],
+   "hosts": [
+    {
+     "donde": "README.md",
+     "host": "api-territoire.fr",
+     "in_production": true
+    },
+    {
+     "donde": "server.json",
+     "host": "mcp.api-territoire.fr",
+     "in_production": true
+    },
+    {
+     "donde": "server.json",
+     "host": "api-territoire.fr",
+     "in_production": true
+    },
+    {
+     "donde": "package.json",
+     "host": "api-territoire.fr",
+     "in_production": true
+    },
+    {
+     "donde": "package.json",
+     "host": "github.com",
+     "in_production": true
+    },
+    {
+     "donde": "bin/cli.js",
+     "host": "mcp.api-territoire.fr",
+     "in_production": true
+    }
+   ],
+   "n_decisivos_mios": 2,
+   "n_decisivos_snapshot": 2,
+   "n_hosts_entradas": 6,
+   "n_hosts_unicos": 3,
+   "p1095_rederivado": "AUTHOR_API",
+   "p1095_snapshot": "AUTHOR_API",
+   "p1096_error": null,
+   "p1096_rederivado": "AUTHOR_API",
+   "p1096_snapshot": "AUTHOR_API",
+   "slug": "mathiasextremo/api-territoire-mcp"
+  }
+ ],
+ "obligacion_79": "PAGADA para la poblacion de las 17: se guarda el INVENTARIO COMPLETO de hosts con su bandera in_production y su fichero de origen. Ni snapshot.p1095 ni snapshot.p1096 lo guardaban, y por eso G1097-1 no era pagable sin re-clonar.",
+ "operador": "extractor_hosts.py de p1098 — NO es el de p1095 ni el de p1096 (G1097-2). Todo veredicto aqui es propiedad del par (mundo, ESTE extractor).",
+ "pase": "p1098 (pase 60)",
+ "precedencia_de_controlador_G1097_3": "LEIDA EN CODIGO de p1096/gate.py y escrita aqui por primera vez: institucion_unica > (autoridad_publica | operador_compartido) > autor_del_repo > NO_HOST. Es decir, CAMPUS_WIRED gana a NATIONAL_ENDPOINT y este gana a AUTHOR_API. Para grafo-bncc-matematica (bncc.dev=autor_del_repo + mec.gov.br=autoridad_publica) la precedencia da NATIONAL_ENDPOINT.",
+ "reproduccion": {
+  "coincidencia": "7/17",
+  "p1095_rederivado_vs_snapshot": "9/17",
+  "p1096_rederivado_vs_snapshot": "17/17"
+ }
+}

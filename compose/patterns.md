@@ -9593,3 +9593,105 @@ CÓDIGO de la plataforma, o sólo el DATO?**
 
 🔵 **La pregunta se responde en una tarde y reordena el presupuesto entero.** Es la receta más
 barata de este pase y la que más dinero mueve.
+
+## Recetas `P695`–`P698` — añadido `p1098`
+
+Las cuatro salen de lo medido en el pase 60 y **ninguna recomienda un repositorio cuya licencia no
+se haya leído**, por bytes o por `search/repositories`, en este pase o en el anterior.
+
+### `P695` — Conector de horario escolar DACH, sin tocar copyleft
+
+**Para qué:** un encargo en Alemania, Austria o Suiza que necesita leer horarios, sustituciones y
+exámenes del sistema que el centro ya usa, y que **no puede aceptar GPL/AGPL**.
+
+**Por qué así:** `T328` — las seis plataformas grandes son copyleft; lo permisivo está en el
+conector. Y `60-L6` — WebUntis es la única API pan-germánica, así que su cliente es el único que
+no hay que reescribir por *Land*.
+
+**Cómo se cablea:**
+
+1. **Base del conector:** `github.com/SchoolUtils/WebUntis` (**MIT**, 214★) si el encargo es
+   JavaScript/TypeScript; `github.com/TobiasFranek/webuntis` (**MIT**, 28★) como segunda opción en
+   el mismo lenguaje; `github.com/untisapi/untis4j` (**LGPL-3.0**, 32★) **sólo si se acepta LGPL**;
+   `github.com/IsAvaible/dart-webuntis` (**BSD-3-Clause**) si el cliente es Flutter.
+2. **Si el centro es de IServ en vez de Untis:** `github.com/Leo-Aqua/IServAPI` (**MIT**, 19★).
+   Si es de LernSax (Sajonia): `github.com/okok7711/lernsax` (**MIT**, 14★).
+3. **Superficie de entrega ya resuelta:** `github.com/JonasJoKuJonas/homeassistant-WebUntis`
+   (**MIT**, 160★) y `github.com/jot-koehler/webuntis-family-cards` (**MIT**, 23★) si el
+   destinatario es la familia; `github.com/MoFa-Development/plan-b` (**Apache-2.0**) si es un
+   tablón de sustituciones.
+4. **Puerta de licencia antes de empaquetar:** correr el detector **anclado** de
+   `compose/code/p1098-german-umlaut-fold/` sobre el árbol de cada dependencia — **no** el de la
+   API. ⚠️ **Un `grep` sin anclar por «GNU Affero» marca GPL-3.0 y MPL-2.0 como AGPL, porque las
+   dos citan a la Affero por su nombre; es el `D-propio` de este pase.**
+
+🔴 **Lo que esta receta NO resuelve:** WebUntis e IServ son **cerradas y comerciales**. El conector
+es legal; el **acceso** depende del contrato del centro con el proveedor. Esto se dice al cliente
+antes de la primera demo, no después.
+
+### `P696` — Censo de un estrato lingüístico sin mentirse con el operador
+
+**Para qué:** repetir el censo de este pase en otra lengua (italiano, polaco, turco) sin heredar
+los dos errores que `p1098` cometió y midió.
+
+**Cómo se cablea:**
+
+1. **Declara el operador ANTES de contar.** Usa `in:name,description` y **publícalo**. `T326`: el
+   operador por defecto discrepa de la unión entre `0,915×` y `1,408×`, en las dos direcciones.
+2. **Decide si la lengua tiene canal de *slug*.** Si su escritura lleva diacríticos
+   (`ä ö ü ç ñ ł ğ ş`) o no es latina, **la clase nativa tiene `in:name` = 0 por construcción**
+   (`T325`). Añade entonces la clase de plegado **y una clase de CONTROL sin diacrítico**: sin el
+   control no se puede distinguir «efecto del diacrítico» de «efecto de la lengua».
+3. **Clasifica con el defecto restrictivo** de `p1098/gate.py`: *token* que además es apellido
+   (`schueler`, `lehrer`) ⇒ `NOMBRE_PROPIO`; *token* que además es palabra común no educativa
+   (`prüfung` = «verificación») ⇒ `HOMOGRAFO_SEMANTICO`; cualquier otro sin adjudicar ⇒
+   `ESCUELA_UNICA`, **nunca reutilizable**.
+4. **Pon el aserto que caza la adjudicación MUERTA.** `B1` de `p1098/test_gate.py`: toda entrada
+   adjudicada cuyo *slug* no esté en el censo **no hace nada y no se nota**. En este pase cazó
+   **8 de 261** — todas por reconstruir *slugs* truncados en un volcado.
+
+📌 **`P696` nace con un fallo propio ya pagado:** sin el paso 4, este mismo pase habría publicado
+un marcador inflado y verde.
+
+### `P697` — Decidir la capa de ataque por la forma del ecosistema, no por la lengua
+
+**Para qué:** entrar en un país nuevo y saber **en dos horas** si el trabajo es de cliente, de
+extensión o de extractor de datos.
+
+**Cómo se cablea (es un árbol de decisión, y los cuatro casos ya están medidos):**
+
+1. **¿Hay una plataforma dominante y es cerrada y comercial?** ⇒ el estrato es de **CLIENTES**
+   y la capa permisiva existe. *Francia/Pronote (`p1095`), Alemania/WebUntis-IServ (`p1098`).*
+   **Ataca por el conector.**
+2. **¿Es cerrada y ESTATAL?** ⇒ el estrato es de **EXTENSIONES** y es pobre.
+   *Mundo árabe/Madrasati-Massar (`p1096`).* **Ataca por la extensión, y cuenta con poco.**
+3. **¿Es abierta y estatal, con el DATO cerrado?** ⇒ el estrato es de **EXTRACTORES**.
+   *India/DIKSHA-UDISE (`p1097`).* **Ataca por el dato.**
+4. **¿Hay muchas plataformas estatales, una por región?** ⇒ el ecosistema está **FRAGMENTADO**:
+   `60-L6` midió seis estratos de `0★`–`14★` frente al de `214★` de la única API compartida.
+   **No construyas seis conectores: busca el denominador común o renuncia.**
+
+⚠️ **Antes de usar este árbol, comprueba el paso 0:** que exista una plataforma dominante es una
+afirmación sobre el mundo y hay que medirla, no suponerla. El instrumento es el censo de `P696`.
+
+### `P698` — Auditar un clasificador heredado antes de confiar en su cifra
+
+**Para qué:** no volver a publicar un número que sobreviva al 88 % de su entrada.
+
+**Cómo se cablea:**
+
+1. **Exige la ENTRADA, no el veredicto.** Si el *snapshot* heredado guarda sólo veredictos
+   (`snapshot.p1096.json`: `slug`, `p1095`, `p1096`, `coincide`), **no es re-derivable y la
+   obligación 79 está impagada**, por mucho que una nota diga lo contrario.
+2. **Mide la saturación.** Re-extrae la entrada con un operador propio y **declarado**, re-deriva,
+   y mira la distribución: si una clase se lleva `≥ 80 %` de las filas, el clasificador es un
+   **umbral**, no una medida. En `p1098`: `CAMPUS_WIRED` **15/17**.
+3. **Aplica la prueba ejecutable:** `axis_is_threshold_not_count(n_antes, n_despues)` de
+   `compose/code/p1095-portability-vs-hostcount/gate.py`. Si devuelve `True`, **ninguna reparación
+   de la entrada puede mover el veredicto** y la cifra no valida nada.
+4. **Prefiere el instrumento que LEVANTA.** `p1096.clasificar(estricto=True)` cazó la basura de mi
+   extractor (`urllib.parse`, `args.mode`, `vitest.mjs`) en **15 de 17 filas**. Un extractor
+   permisivo más un clasificador permisivo **no dan ningún rojo: dan un número**.
+5. **Escribe la precedencia.** Si el desempate entre clases vive sólo en el orden de los `if`,
+   el *snapshot* no lo contiene. Y `60-L7`: **comprueba además que la entrada no esté mutilada**,
+   porque una precedencia correcta sobre una entrada incompleta da un error reproducible.

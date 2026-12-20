@@ -4,6 +4,67 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1098) — **🥇🥇🥇 EL CENSO ALEMÁN REFUTA A LAS DOS LECTURAS EN COMPETENCIA A LA VEZ: NI `T319` (TRANSLITERACIÓN) NI `59-L1` (LO QUE LA COMUNIDAD TECLEA). GANA EL NOMBRE DE PRODUCTO, POR `5,0×` Y `9,0×` — Y EL PREDICTOR NO ES LINGÜÍSTICO.** La nominación `#2` mandó censar alemán porque allí las dos lecturas divergen. Se hizo al pie: **14 *tokens*, 4 clases (una de CONTROL que la nominación no pedía), sobre de 10.254 B sellado antes de la primera búsqueda** (`sha256_12 708d1d2a2e4a`, `2026-12-20T09:38:46Z`).
+
+### `98-R1` — El marcador por clase, un solo criterio, puerta en verde (30 asertos, 0 rojos)
+
+| clase | *tokens* | filas | contaminación | reutilizables | **reut. + licenciadas** | permisivas |
+|---|---|---|---|---|---|---|
+| **B** ortografía con diéresis | `schüler` `prüfung` `schülerverwaltung` | 64 | **35,9 %** | 17 | **9** | 6 |
+| **A** nombre de producto | `logineo` `webuntis` `iserv` `mebis` `lernsax` | 119 | 34,5 % | **65** | **45** | **27** |
+| **C** plegado ASCII | `schueler` `pruefung` `schuelerverwaltung` | 82 | 22,0 % | 21 | **5** | 3 |
+| **D** **control** sin diéresis | `grundschule` `unterricht` `lehrer` | 89 | **10,1 %** | 31 | **15** | 7 |
+
+📌 **`60-L1`: la clase que paga no es propiedad del *token* sino del MUNDO que hay detrás.** `64` de las `119` filas de `A` son clientes NO OFICIALES de una plataforma **cerrada**. **`T319` no se corrige: se SUBORDINA a `T327`.**
+
+### `98-R2` — La asimetría de canal es TOTAL, y el control la aísla
+
+**`B` alcanza el canal *slug* `0` veces de 64. `C` lo alcanza `81`. `D` —también alemán nativo— lo alcanza `40`.** ⇒ **Lo que excluye el canal no es la lengua: es el DIACRÍTICO**, porque un *slug* de GitHub sólo admite `[A-Za-z0-9._-]`. La nominación decía que «en alemán la Clase C no existe»; **existe, y es el plegado de diéresis.**
+
+### `98-R3` — La capa agéntica alemana: `5` de `357` filas, y se nombran las cinco
+
+| agente | repo | licencia | ★ |
+|---|---|---|---|
+| KI-Companion (verificación de reglamentos) | `University-of-Kassel/ki-companion-studiengangsentwicklung` | **Apache-2.0** | 2 |
+| ePäko (elección de asignaturas de examen) | `lindnerju/ePaeko` | **MIT** | 3 |
+| Lehrer (asistente de docencia) | `ankit96/lehrer` | **Apache-2.0** | 1 |
+| MausOrbit Education | `kmzentral-hash/MausOrbit-Education` | **MIT** | 1 |
+| Debugging-Buddies | `JFKLehrer/Debugging-Buddies` | 🔴 **SIN LICENCIA** | 10 |
+
+🔴 **Tres más, vivas e inutilizables por falta de licencia:** `lehrer-tools/lehrer-agent` (6★), `AlejandroMova/Lehrer` (1★) y `KarliAitema/EduFunds-Grundschule` (0★). **`60-L3`: el `1,4 %` agéntico no es laguna del censo — el esfuerzo alemán está en ENVOLVER plataformas, no en construir agentes.**
+
+### `98-R4` — `60-P2e` ACIERTA: `iserv` es un homógrafo masivo, y `mebis` colisiona con el MEB turco
+
+De las 30 filas de `iserv`, **16 son `iserve`/`iserver`/`iService`** no educativos (servidor HTTP de Erlang, SuperMap iServer de GIS, IBM iService, Cisco). Y `mebis` arrastra **MEBİS turco** (`ankara-mebis-gateway`, `mebis_depo` = «MEB İşletim Sistemi»). **Contaminación de `A`: 34,5 %, dentro del intervalo sellado `[20 %, 70 %]`.**
+
+### `98-R5` — 🔴 Marcador del sobre: `3` aciertos · `2` parciales · `4` FALLOS DECLARADOS
+
+| predicción | qué dije | qué salió | veredicto |
+|---|---|---|---|
+| `60-P2a` | gana `C` en bruto, **`1,5×`–`12×`** sobre `B` | gana `C` pero **`1,355×`** (unión) y `1,281×` (filas) | 🔴 **acierta el SENTIDO, FALLA el intervalo en las dos medidas** |
+| `60-P2b` | la ventaja de `C` se estrecha o invierte; `B` en `[0,8]` | **se INVIERTE** (`B` 9 > `C` 5), pero `B`=**9**, fuera por 1 | 🟡 **PARCIAL** |
+| `60-P2c` | `A` la más contaminada, `[20 %,70 %]` | `34,5 %` dentro, **pero la más contaminada es `B` (35,9 %)** | 🟡 **PARCIAL: intervalo sí, orden no** |
+| `60-P2d` | `D` cae **entre** `B` y `C` | `D` por **encima de las dos** (2.324 / 89 filas) | 🔴 **FALLO** |
+| `60-P2e` | ≥1 *token* de `A` es homógrafo masivo (`iserv`) | `iserv` y además `mebis` | 🟢 **ACIERTO FUERTE** |
+| `60-P3a` | entre `1` y `6` de las 22 cambian por bytes; punto `2` | **`0`** | 🔴 **FALLO** |
+| `60-P3b` | ≥1 con fichero ausente o de 0 B | **ninguna: `22/22` con fichero real** | 🔴 **FALLO** |
+| `60-P3c` | `skully-coder/shiksha-ai` sigue con `[YOUR NAME]` | sigue | 🟢 **ACIERTO** |
+| `60-P3d` | `22/22` vivas | `22/22` | 🟢 **ACIERTO** |
+
+📌 **`60-L8`: el campo SPDX de la API es fiable justo donde NO está vacío.** `T321` (0 B) y `T323` (`[YOUR NAME]`) salieron de la población `NONE`/`NOASSERTION`; la nominación `#3` apuntó la preocupación a **la mitad equivocada del censo**, y mis tres predicciones la siguieron.
+
+### `98-R6` — `G1097-1` y `G1097-3` pagadas, y la predicción central FALLADA por su única condición
+
+**`60-P1a`: predije `14/17`, salió `7/17`.** 🔴 **La premisa de la nominación `#1` también era falsa y se midió antes de sellar: la entrada completa de las 17 NO estaba extraída en ninguna parte** — `snapshot.p1096.json` guarda 4 campos y los tres son veredictos; `snapshot.p1095.json` sólo `decisivos` y `n_hosts`; `snapshot.p1097.json` es la población HINDI. ⇒ Re-clonadas las **17/17 (ninguna caída)**, extraído el inventario COMPLETO y **COMMITEADO** (`snapshot17.p1098.json`).
+
+🥇 **`T330`, que vale más que la predicción:** reparar mi extractor retiró **918 de 1.040 literales (88,3 %)** y movió **CERO veredictos**. `classify_portability` es un **UMBRAL** y satura en `CAMPUS_WIRED` **15/17**. **Lo demuestra la función que el propio `p1095` escribió para denunciarlo en otros:** `axis_is_threshold_not_count(1040, 122)` → `True`. **`57-L1` reproducida sobre el instrumento que la enunció.**
+
+🔴 **`G1097-3`: la precedencia escrita por primera vez** — `institucion_unica > (autoridad_publica | operador_compartido) > autor_del_repo > NO_HOST`. `60-P1c` **ACIERTA**. **Pero la fila no era ambigua: `grafo-bncc-matematica` cablea `downloadbncc.mec.gov.br` y el *snapshot* guardaba sólo `api.bncc.dev`.** ⇒ 📌 **`60-L7`: `G1096-2` y `G1097-3` no eran deudas de LÓGICA sino de ENTRADA, y por eso dos pases las buscaron en el sitio equivocado.**
+
+### `98-R7` — Defecto PROPIO, cazado en rojo por un instrumento AJENO
+
+**`D-propio-1`:** mi primer extractor emitió `urllib.parse`, `args.mode`, `self.root`, `vitest.mjs` y `hatchling.build` **como hosts**. 🥇 **No lo cacé yo: lo cazó `p1096.clasificar(estricto=True)`, que LEVANTA ante un dominio no declarado — 15 de 17 en rojo.** Es la virtud de diseño que `p1096` declaró, cobrada por primera vez sobre un instrumento **ajeno**. **Hallazgo de 2.º orden: mi primera reparación seguía fallando por `.build`, que es un gTLD real; lo cazó el aserto `H4` en rojo.** Y **`B1` cazó 8 adjudicaciones MUERTAS de 261**, todas por reconstruir *slugs* truncados en un volcado. **Los tres casos se CONSERVAN en la puerta.**
+
 ## `2026-12-20` (p1097) — **🥇🥇🥇 EL CENSO HINDI REFUTA A LOS DOS CONSEJOS A LA VEZ: NI NOMBRE DE PRODUCTO (`P685`) NI ESCRITURA NATIVA (LA CORRECCIÓN DE `p1096`). GANA LA **TRANSLITERACIÓN** — `13` ARTEFACTOS FRENTE A `7` Y `2`, Y CON LA CONTAMINACIÓN MÁS BAJA (`3,3 %`).** La nominación `#1` mandó censar en hindi empezando por la escritura nativa y declarar antes los *tokens* por clase y en orden. Se hizo al pie: **11 *tokens*, 3 clases, sobre de 8.534 B sellado antes de la primera búsqueda** (`sha256_12 73cb37d71496`, `2026-12-20T08:35:57Z`).
 
 ### `97-R1` — El marcador por clase de *token*, con un solo criterio y la puerta en verde

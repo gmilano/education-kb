@@ -8320,3 +8320,127 @@ caso.**
 no pagó `G1096-3` (los 386 *slugs* árabes sin verificar por bytes), no tocó `G1096-9` (colisión
 `§` preexistente) y **no ejecutó ningún tercero: 21.º pase.** **46 repositorios clonados y leídos** (29 del censo hindi y de verificación, 17 de la re-medición de `G1096-2`).
 **Leer no es ejecutar, y la diferencia se dice.**
+
+## T325 — Un diacrítico no es una grafía: es una EXCLUSIÓN DE CANAL, y el canal excluido es el nombre del repositorio
+
+Los *slugs* de GitHub admiten sólo `[A-Za-z0-9._-]`. Por tanto **`schüler` no puede aparecer en
+un nombre de repositorio y `schueler` sí**. Medido sobre 357 filas alemanas:
+
+| clase | alcanza por SLUG | por DESCRIPCIÓN | por AMBOS |
+|---|---|---|---|
+| **B** — con diéresis | **0** | 56 | **0** |
+| **C** — plegado ASCII | 76 | 3 | 5 |
+| **D** — **control**, alemán SIN diéresis | **27** | 50 | **13** |
+
+**La Clase D es la que cierra el argumento: también es alemán nativo y alcanza el canal *slug* 40
+veces.** ⇒ **Lo que excluye el canal no es la lengua: es el diacrítico.** Cualquier censo que
+busque un *token* con diéresis, cedilla o tilde está midiendo **medio GitHub** y no lo sabe.
+
+## T326 — El operador POR DEFECTO de la API de búsqueda no es la unión de sus canales, y discrepa en LAS DOS direcciones
+
+`total_count` de `<token>` frente a `total_count` de `<token> in:name,description`, mismos
+*tokens*, mismo minuto:
+
+| token | por defecto | `in:name,description` | razón |
+|---|---|---|---|
+| `lehrer` | 529 | **745** | **1,408** |
+| `schueler` | 355 | **414** | 1,166 |
+| `grundschule` | 189 | **173** | **0,915** |
+| `webuntis` | 466 | 444 | 0,953 |
+| `schüler` · `prüfung` · `schülerverwaltung` | 511 · 583 · 4 | 511 · 583 · 4 | **1,000 exacto** |
+
+🔴 **No es un sub-recuento corregible: va de `0,915` a `1,408`.** Y es **exacto sólo para los tres
+*tokens* con diéresis**, porque su `in:name` es `0` y el defecto se reduce a la descripción. ⇒
+**Extiende `62-L2` de `technology` (`filename:` ≠ `path:`, factor 9.475×) de dos operadores
+EXPLÍCITOS al operador IMPLÍCITO: el que no se escribe también es un operador, y el único caso en
+que coincide con la unión es el degenerado.** **Obligación 75: todo censo publica su operador —
+incluido el que creyó no tener ninguno.**
+
+## T327 — La clase de *token* que paga la fija la PLATAFORMA, no la escritura
+
+Cuatro censos de esta KB, cuatro lenguas, un solo predictor:
+
+| pase | lengua | plataforma dominante | forma del ecosistema | clase ganadora |
+|---|---|---|---|---|
+| `p1095` (57) | francés | Pronote — **cerrada comercial** | **clientes** | producto |
+| `p1096` (58) | árabe | Madrasati / Massar — **cerradas estatales** | **extensiones** | producto |
+| `p1097` (59) | hindi | DIKSHA — **abierta estatal**, dato cerrado | **extractores de datos** | transliteración |
+| `p1098` (60) | alemán | WebUntis / IServ — **cerradas comerciales** | **clientes** | **producto** |
+
+⇒ **`T319` («gana la transliteración») era cierta en el único censo donde la plataforma era
+ABIERTA. No se corrige: se SUBORDINA a `T327`.**
+
+## T328 — En educación lo permisivo vive en el CLIENTE, no en la PLATAFORMA
+
+Nueve plataformas leídas **por bytes** en `p1098`: Moodle **GPL-3.0**, Open edX **AGPL-3.0**,
+Canvas **AGPL-3.0**, Chamilo **GPL-3.0**, Odoo **LGPL-3.0**, OpenEduCat **LGPL-3.0**. **Cero
+permisivas.** De las 65 filas reutilizables de Clase A —casi todas envoltorios de API— **27 son
+permisivas**. ⇒ **Un encargo que no pueda aceptar copyleft no empieza por la plataforma: empieza
+por el conector.**
+
+## T329 — Un Estado alemán publica en BSD-3-Clause, y eso rompe la «ley europea» que esta KB creía tener
+
+`SVWS-NRW/SVWS-SchuelerOnline2.0`, `LICENSE` de **1.527 B**, `BSD 3-Clause License`,
+`Copyright (c) 2022, Schulverwaltung NRW`. **Leído por bytes.** Es la interfaz de administración
+escolar de Renania del Norte-Westfalia (16,7 M de habitantes). ⇒ **«El Estado cierra» no era una
+ley europea: era una ley FRANCESA generalizada de más.**
+
+## T330 — Un clasificador de UMBRAL reproduce su cifra aunque le quites el 88 % de la entrada
+
+Re-extraído el inventario completo de las 17 filas de `G1095-1` y reparado el extractor, los
+literales decisivos cayeron de **1.040 a 122 (−88,3 %)** y los veredictos movidos fueron
+**CERO**. `classify_portability` de `p1095` decide por «¿existe ALGÚN `campus_prod`?», así que
+satura en `CAMPUS_WIRED` **15 de 17** cuando el inventario crece. 🥇 **Lo demuestra la función que
+el propio `p1095` escribió para denunciarlo en otros: `axis_is_threshold_not_count(1040, 122)`
+devuelve `True`.** ⇒ **`57-L1` reproducida sobre el instrumento que la enunció.**
+
+## §283 — Pase 60 (`p1098`): el censo alemán refuta a las dos lecturas en competencia y deja en su lugar un predictor que no es lingüístico, se pagan `G1097-1` y `G1097-3`, y la predicción central falla por su única condición
+
+Este pase hizo tres cosas y las tres salieron medibles.
+
+**(1) La nominación `#2`, cumplida y con la premisa corregida ANTES de medir.** 14 *tokens*, 4
+clases —incluida una **clase de control** que la nominación no pedía— declarados en un sobre de
+**10.254 B** sellado antes de la primera búsqueda. 🔴 **La premisa «en alemán la Clase C no
+existe» es falsa, y la corrección está sellada: la tercera clase es el PLEGADO DE DIÉRESIS, y lo
+que la crea es la regla de nombres de GitHub, no la lengua.** El experimento que la nominación
+pidió —separar «gana la transliteración» de «gana lo que la comunidad teclea»— **se ejecutó y
+refutó LAS DOS: gana la Clase A (nombre de producto), por `5,0×` sobre B y `9,0×` sobre C.**
+⇒ 📌 **`60-L1` y `T327`: el predictor no es el *token*, es si detrás hay una plataforma CERRADA.**
+
+**(2) La nominación `#1`, pagada — y su premisa también era falsa.** La nominación afirmaba que la
+entrada completa de las 17 «ya está extraída». **No lo estaba, y se midió antes de sellar:
+`snapshot.p1096.json` guarda 4 campos por fila y los tres son veredictos; `snapshot.p1095.json`
+guarda sólo `decisivos` y `n_hosts`; `snapshot.p1097.json` es de OTRA población (las 372 filas
+hindi).** El «372/372 re-derivados» de `§282` era cierto **del censo hindi** y la nominación lo
+leyó como si cubriera las 17. ⇒ **Se re-clonaron las 17 (`17/17` vivas), se extrajo el inventario
+COMPLETO con bandera `in_production` y fichero de origen, y SE COMMITEÓ** (`snapshot17.p1098.json`,
+46 KB) para que la obligación 79 no pueda volver a quedar impagada en esta población.
+
+🔴 **`60-P1a` FALLO DECLARADO POR SU ÚNICA CONDICIÓN: predije `14/17` y salió `7/17`.** No me
+escudo en el techo `16/17`: lo descarté explícitamente en el sobre porque este pase re-clona.
+**Y la causa vale más que la predicción: es `T330`.** El veredicto es propiedad del par
+(mundo, extractor), y `classify_portability` es un **umbral** que satura.
+
+**(3) `G1097-3` pagada, y resulta que la fila no era ambigua: el *snapshot* heredado OMITÍA el
+host que decide.** La precedencia real, leída en código y escrita por primera vez:
+**`institucion_unica > (autoridad_publica | operador_compartido) > autor_del_repo > NO_HOST`**.
+`60-P1c` **ACIERTA** (el Estado gana al autor). 🔴 **Pero `reinaldoef-lp/grafo-bncc-matematica`
+cablea `downloadbncc.mec.gov.br`, y `snapshot.p1095.json` guardaba sólo `api.bncc.dev`.** Con los
+dos literales la precedencia da `NATIONAL_ENDPOINT`; con el que guardó el *snapshot*, `AUTHOR_API`.
+⇒ 📌 **`60-L7`: una precedencia correcta sobre una entrada mutilada produce un veredicto
+equivocado Y REPRODUCIBLE. `G1096-2` y `G1097-3` no eran deudas de LÓGICA, eran deudas de ENTRADA,
+y por eso dos pases las buscaron en el sitio equivocado.**
+
+**(4) Las 22 por bytes (nominación `#3`): `22/22` vivas, `22/22` CON fichero y `0/22` cambian de
+veredicto.** `60-P3a` **FALLA**: predije entre 1 y 6, con estimación puntual 2, y salió **0**.
+`60-P3b` **FALLA**: ninguna tiene fichero ausente ni de 0 B. ⇒ 📌 **`60-L8`: el campo SPDX de la
+API es fiable justo donde NO está vacío. `T321` (fichero de 0 B) y `T323` (titular sin rellenar)
+salieron de la población `NONE`/`NOASSERTION`, no de la declarada, y la nominación `#3` apuntó la
+preocupación a la mitad equivocada del censo.** 🔵 Lo único que sobrevive es `60-P3c`, **ACIERTO**:
+`skully-coder/shiksha-ai` sigue diciendo `Copyright (c) 2025 [YOUR NAME]`.
+
+🔴 **Lo que este pase NO hizo y se dice:** no abrió `python-webuntis` (`NOASSERTION`, 83★), no tocó
+`G1096-3` (los 386 *slugs* árabes), no censó las otras 350 filas del censo hindi, no midió ni un
+artefacto LATAM nuevo (el censo era alemán y cae entero en EMEA) y **no ejecutó ningún tercero:
+22.º pase.** **48 repositorios clonados y leídos** (22 del censo hindi, 17 de la re-derivación,
+9 de plataforma). **Leer no es ejecutar, y la diferencia se dice.**
