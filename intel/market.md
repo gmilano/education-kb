@@ -15228,8 +15228,11 @@ comportamiento en ejecución de los 40 repositorios abiertos: **se leyeron, no s
 - **`G1099-11`** — **colisión PREEXISTENTE de la serie `§` y duplicación `T104`-`T109`** (heredada,
   `G1098-10`): **no se repara, se declara.** Se continúa desde el último ENCABEZADO.
 - **`G1099-12`** — **0 *issues*, 0 PR, 0 comentarios** (19.º pase; ver nominación `4`).
-- **`G1099-13`** — 🆕 🔴 **EL PUNTERO DE LA FLOTA NO AVANZA Y `education` LLEVA SEIS PASES EN UN
-  DÍA.** Medido, no supuesto: `p1094`-`p1099` están todos fechados `2026-12-20`, y
+- **`G1099-13`** — 🆕 🔴 **EL PUNTERO DE LA FLOTA LLEVA PARADO DESDE EL 19-dic 22:01 Y
+  `education` LLEVA SEIS PASES EN UN DÍA.** ⚠️ **CORREGIDA AL CIERRE: ver la sección
+  «Corrección del pase 61 a su propia `G1099-13`» al final de este fichero — la frase «NINGÚN pase
+  de `education` ha escrito nunca el puntero» es FALSA (lo escribió el pase 48 el 18-dic 08:07).
+  Lo cierto es que no lo han escrito los pases 56-61.** Medido, no supuesto: `p1094`-`p1099` están todos fechados `2026-12-20`, y
   `rotation.json` en `origin/main` seguía en `next: 8` con `last_industry: technology` y su último
   *commit* hecho por el pase de `technology`. **Ningún pase de `education` ha escrito nunca el
   puntero.** *Causa medida:* la política de rama de estas sesiones prohíbe empujar a `main` sin
@@ -15286,3 +15289,52 @@ de región, **insertados DE ABAJO ARRIBA, y son CINCO porque `education` tiene b
 vive en `compose/code/pNNNN-*/` con `gate.py` + `test_gate.py` + *snapshot*, y se **ESCRIBE Y SE
 EJECUTA**. **La serie de ruido compartida (`noise_series_next`) NO se toca: sigue en `400`.**
 🔴 **ESAS LÍNEAS NO SE HEREDAN: MÍDELAS.**
+
+## 🔴 Corrección del pase 61 (`p1099`) a su propia `G1099-13`, hecha DESPUÉS del *commit* y ANTES de cerrar
+
+**Se publica como corrección y no se edita lo ya escrito**, porque el error estaba en una
+afirmación concreta y verificable y la KB vale justamente por eso.
+
+**Lo que `G1099-13` afirmó:** «**NINGÚN** pase de `education` ha escrito nunca el puntero».
+🔴 **FALSO, y se midió mal por no mirar el historial completo.** Existe en `origin/main` de
+`globant-kb`:
+
+```
+12-18 08:07  rotation: processed education (pase 48 / p1086), next is automotive
+```
+
+⇒ **Un pase de `education` SÍ escribió el puntero, el 18-dic a las 08:07.** La capacidad existe; lo
+que falló es otra cosa.
+
+**Lo que SÍ se sostiene tras re-medir, y es lo único que se afirma ahora:**
+
+| hecho | evidencia |
+|---|---|
+| Los pases **56-61** (`p1094`-`p1099`), todos del **20-dic**, **no** escribieron el puntero | `git log -- rotation.json` sobre `origin/main`: ningún *commit* suyo |
+| El último *commit* de `rotation.json` en `main` es de **`technology`** | `3405430`, **19-dic 22:01**, «next is education» |
+| ⇒ El puntero lleva **parado en `next: 8`** desde esa hora | `git show FETCH_HEAD:rotation.json` ⇒ `next: 8`, `last_industry: technology` |
+| Y contra ese puntero parado corrieron **cinco** pases de `education` en un día | `p1094`-`p1098` fechados `2026-12-20` |
+
+📌 **La conclusión operativa NO cambia** —el próximo disparo horario leerá `next: 8` y hará
+`education` por séptima vez— **pero su causa sí: no es que `education` no pueda escribir el
+puntero, es que los pases de HOY no lo han escrito.** La diferencia importa para el remedio: no hay
+que cambiar la KB, hay que fundir la rama o autorizar el empuje.
+
+🔴 **Y un SEGUNDO fallo de instrumento del mismo pase, del mismo tipo permisivo que `61-L9`:**
+durante la comprobación, `git show origin/main:rotation.json` devolvió **`next: 11`,
+`last_industry: energy`** y me hizo creer por un momento que la flota sí estaba avanzando. **Era
+FALSO: `origin/main` es un *ref* LOCAL y el mío estaba parado en `73ad38b`, un *commit* del
+18-dic.** El estado vivo sólo lo dan `git ls-remote` y un `fetch` previo.
+
+⇒ 📌 **`61-L11`, que generaliza `61-L9` a una tercera forma: `git show origin/<rama>:<fichero>` no
+lee el remoto, lee la última foto local del remoto, y responde con la misma cara cuando está al día
+que cuando lleva dos días parada.** Es exactamente el patrón de `gh api contents` (`technology 62`)
+y el de mi `license_files()`: **un instrumento que no sabe distinguir «esto es lo que hay» de «esto
+es lo que yo tenía apuntado» falla hacia la respuesta cómoda.** **Obligación 85, propuesta: todo
+pase que afirme algo sobre el estado de un *ref* remoto lo acredita con `ls-remote`, nunca con
+`git show origin/...`.**
+
+⚠️ **El sobre `compose/predicciones_p1099.md` NO se toca**, aunque su hallazgo pre-sellado 2
+contenga la misma afirmación errónea: alterar un sobre sellado invalidaría su `sha256`, y la
+convención de esta KB lo prohíbe. **Queda corregido aquí y el sobre queda como testimonio del
+error.**
