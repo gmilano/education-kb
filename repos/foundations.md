@@ -3979,3 +3979,49 @@ durante una ejecución de este pase eso lo hizo pasar por `PLATFORM_SEEDED`. **L
 no es «¿hay una variable?», es «¿la hay para CADA *host* que habría que mover?».** Se adjudica por
 *host*, sobre su línea de definición. Ver `compose/code/p1092-readme-vs-clone/gate.py`, defecto
 `D8`.
+
+## Pase 55 (`p1093`) — El sustrato curricular nacional: la BNCC brasileña entra como estrato propio, y Hispanoamérica entra como conector a Moodle
+
+El censo en español y portugués de este pase (`G1092-1` pagada) separa el sustrato de educación
+LATAM en **dos formas distintas**, y la distinción es de arquitectura, no de geografía:
+
+1. **Brasil tiene un ARTEFACTO CURRICULAR NACIONAL consultable** — la **BNCC** (Base Nacional
+   Comum Curricular) — y a su alrededor ha crecido un estrato de datos abiertos, APIs, servidores
+   MCP y grafos de progresión. **33 de las 39 filas LATAM nuevas son brasileñas.**
+2. **Hispanoamérica no tiene equivalente único**, y su sustrato aparece **universidad por
+   universidad**, casi siempre como **conector MCP a Moodle**.
+
+Esa asimetría es de **mundo**, no de instrumento: el censo se lanzó con los mismos operadores en
+las dos lenguas y los tres controles de `P672` salieron en verde en ambas.
+
+### Estrato BNCC — el dato curricular como sustrato (Brasil)
+
+| repo | licencia | qué es | por qué está aquí |
+|---|---|---|---|
+| [`bncc-dev/bncc-dados`](https://github.com/bncc-dev/bncc-dados) | MIT | **1.721 aprendizajes** de la BNCC en JSON, SQLite y CSV | la base. Dato abierto verificado, no *scraping* |
+| [`bncc-dev/bncc-pacotes`](https://github.com/bncc-dev/bncc-pacotes) | NOASSERTION | paquetes npm/PyPI + servidor MCP sobre `bncc-dados` | el mismo dato, consumible en una línea |
+| [`bncc-dev/bncc-benchmark`](https://github.com/bncc-dev/bncc-benchmark) | NOASSERTION | **15.300 respuestas de 17 modelos**: banco de alucinación de LLM sobre la BNCC | 🥇 **medida de calidad, que es justo lo que casi ningún estrato de esta KB tiene** |
+| [`eumakerdev/bncc_api`](https://github.com/eumakerdev/bncc_api) | — | API REST abierta del currículo nacional brasileño | la vía HTTP cuando no se quiere MCP |
+| [`Juinuuuuw/OpenBNCC`](https://github.com/Juinuuuuw/OpenBNCC) | **MIT (1.090 B, bytes del clon)** | `bncc.db` local + buscador semántico + generador de sugerencias | 🟢 **`PLATFORM_PURE`: la única pieza del censo que se embarca sin tocar código** |
+| [`dan-paiva/bncc-retrieval`](https://github.com/dan-paiva/bncc-retrieval) | **MIT (1.069 B)** | recuperación BM25 + *embeddings* de habilidades para un plan de clase | la capa de recuperación, ya resuelta |
+| [`reinaldoef-lp/grafo-bncc-matematica`](https://github.com/reinaldoef-lp/grafo-bncc-matematica) | **AGPL-3.0 (34.523 B)** | grafo de **PROGRESIÓN** entre habilidades | 🥇 **resuelve lo que la norma NO define.** 🔴 copyleft fuerte: no entra en derivado cerrado |
+| [`FernandoAlmeidaPinto/enem-extractor`](https://github.com/FernandoAlmeidaPinto/enem-extractor) | **MIT (1.079 B)** | troceo de PDF de prueba del ENEM en preguntas | el puente del examen nacional al dato |
+
+🔵 **Lectura de licencia para un encargo brasileño:** la capa de **datos** y la de **recuperación**
+son MIT y entran en un derivado cerrado; la capa que más valor pedagógico añade —**la progresión
+entre habilidades**— es **AGPL-3.0** y no entra. 📌 **Es el mismo patrón invertido que el `README`
+de esta KB describe para los contenidos: el dato es permisivo y el conocimiento sobre el dato es
+copyleft.**
+
+### Estrato hispanoamericano — el conector a Moodle, repetido ocho veces
+
+**Cinco de ocho** puentean Moodle o un aula virtual montada sobre Moodle
+(`moodle-mcp-unalm` PE, `moodle-mcp-aula-usm` CL, `ucsp-aula-virtual-mcp` PE,
+`tuaulavirtual-unam-mcp` MX, `fcefyn-mcp` AR); los demás puentean un SIS propio
+(`unlam-mcp` AR sobre MIeL, `sia-unal-mcp` CO sobre SIA). ⇒ **Para Hispanoamérica el sustrato
+no es un agente, es el conector MCP a Moodle — y ya existe media docena, casi todos MIT, y
+TODOS atados a un campus concreto.** Ver `compose/patterns.md` `P675`.
+
+🔴 **Lo que este estante NO gana y se dice:** ninguna de las ocho piezas hispanoamericanas pasa de
+**6 ★**, ninguna tiene estudio de resultado de aprendizaje, y **tres de ocho no tienen fichero de
+licencia**. Es sustrato **real** y es sustrato **joven**; venderlo como maduro sería mentir.

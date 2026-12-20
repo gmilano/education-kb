@@ -2612,3 +2612,51 @@ no de este censo**: el estrato está cubierto por copyleft fuerte. **Sakai es el
 partida Apache-2.0, y sigue siendo la recomendación cuando el encargo exige licencia permisiva en
 el LMS.** Buena parte de los resultados de esa pata fueron páginas de marketing de un solo
 proveedor (`openeducat.org` en siete idiomas), lo que se declara para que no se lea como censo.
+
+## Pase 55 (`p1093`, 2026-12-20) — Moodle es la plataforma de Hispanoamérica, medido y no supuesto; y la BNCC es una plataforma aunque no lo parezca
+
+Este fichero lleva 54 pases nombrando Moodle como el LMS de referencia. **Este es el primer pase
+que lo mide sobre el sustrato de una región concreta** en vez de heredarlo del mercado global.
+
+### Moodle, contado sobre el censo LATAM
+
+De las **ocho** piezas hispanoamericanas de puente a plataforma que devolvió el censo en español,
+**cinco puentean Moodle** (UNALM · Perú, Aula USM · Chile, UCSP · Perú, Tu Aula Virtual UNAM ·
+México, FCEFyN-UNC · Argentina) y **tres un SIS propio** (MIeL de la UNLaM, SIA de la Universidad
+Nacional de Colombia, el portal de la CESMAG). ⇒ 🟢 **Moodle no es «una opción» en Hispanoamérica:
+es la plataforma sobre la que la comunidad está escribiendo sus conectores de IA, y lo está
+haciendo por MCP, no por LTI.**
+
+📌 **Consecuencia para un encargo:** la pregunta de descubrimiento en Hispanoamérica no es «¿qué
+LMS usan?» sino **«¿qué versión de Moodle y con qué servicios web habilitados?»**, porque la mitad
+del trabajo de integración ya está escrita y es MIT — sólo que apuntando al campus de otro.
+
+### La BNCC: una plataforma que no tiene servidor
+
+**La Base Nacional Comum Curricular de Brasil funciona, para efectos de ingeniería, como una
+plataforma vertical**: hay un dato canónico, hay APIs y paquetes que lo sirven, hay un banco de
+pruebas de calidad sobre él, y hay productos construidos encima. Lo que no hay es un servidor que
+administrar. Entra en este fichero por la misma razón que entra Odoo: **es un sistema que el
+cliente ya «tiene» y sobre el que se puede poner IA.**
+
+| capa | pieza | licencia | papel |
+|---|---|---|---|
+| dato canónico | [`bncc-dev/bncc-dados`](https://github.com/bncc-dev/bncc-dados) | MIT | 1.721 aprendizajes, JSON/SQLite/CSV |
+| acceso | [`eumakerdev/bncc_api`](https://github.com/eumakerdev/bncc_api) · [`bncc-dev/bncc-pacotes`](https://github.com/bncc-dev/bncc-pacotes) | — / NOASSERTION | REST y npm/PyPI + MCP |
+| control de calidad | [`bncc-dev/bncc-benchmark`](https://github.com/bncc-dev/bncc-benchmark) | NOASSERTION | 15.300 respuestas de 17 modelos sobre alucinación BNCC |
+| producto | [`Juinuuuuw/OpenBNCC`](https://github.com/Juinuuuuw/OpenBNCC) | **MIT (bytes)** | consulta local sobre SQLite, sin *host* |
+
+🔴 **Dos de las cuatro capas salen `NOASSERTION`.** `62-L4` (`technology`) dijo que `NOASSERTION`
+es señal de «ábrelo» y `p1092` encontró **CC BY-NC-SA** detrás de una. **Esta KB ya tiene la forma
+correcta desde `p939`: `NOASSERTION` es un PUNTERO, no una licencia, y no tiene signo.** Para un
+encargo brasileño **hay que abrir esos dos ficheros antes de prometer nada**, y este pase **no los
+abrió**: `G1093-3`.
+
+### La plataforma danesa que entró por la puerta de atrás
+
+[`Casperjuel/aula-mcp`](https://github.com/Casperjuel/aula-mcp) (94 ★, MIT) puentea **`Aula`, la
+plataforma escolar NACIONAL de Dinamarca** (autenticación MitID). Es **EMEA**. Aparece aquí porque
+es el único caso del censo de un conector de IA a un LMS **de país entero** en vez de **de campus**,
+y por tanto el único con una pregunta de federación a escala nacional. **Para EMEA es una
+referencia de arquitectura; para LATAM es el contraejemplo útil: así se ve un sustrato cuando la
+plataforma es nacional y no por universidad.**

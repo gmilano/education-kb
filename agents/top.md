@@ -3979,3 +3979,48 @@ no una licencia— y lo que queda refutado es cualquier intento de darle signo.*
 Creative Commons sobre una plataforma con `backend` y `rtc-service` es, además, el mismo género de
 trampa que el `ODbL-1.0` de `withmarbleapp/os-taxonomy`: correcta para una obra, equivocada para
 software.
+
+## Pase 55 (`p1093`, 2026-12-20) — Los agentes de educación que esta KB no veía porque preguntaba en el vocabulario equivocado, y el primer `VACUOUS_NO_CODE` del censo
+
+La nominación `#1` de `p1092` mandó censar LATAM en español y portugués (`G1092-1`). El resultado
+está medido en `agents/trending.md` y `repos/trending.md`; aquí van **las filas de agente** que
+salieron, con la licencia leída de los **BYTES de la raíz del clon** y el eje de federación medido
+por la puerta de `p1092` sobre ese mismo clon.
+
+🔴 **Antes de la tabla, la advertencia que la gobierna: `10` de los `12` clonados son
+`INSTITUTION`.** Ninguno de ellos se embarca a un cliente sin editar código fuente. Eso **no** los
+descalifica —son los mejores puntos de partida que existen para su campus— pero cambia la frase de
+venta: **se PORTAN, no se adoptan.**
+
+### Agentes LATAM verificados por clon
+
+| agente | licencia (BYTES del clon) | ★ | país (proxy) | qué hace | eje | ¿embarcable? |
+|---|---|---|---|---|---|---|
+| [`blasestevez/unlam-mcp`](https://github.com/blasestevez/unlam-mcp) | MIT (1.061 B) | 6 | AR | servidor MCP para MIeL e Intraconsulta de la UNLaM: materias, apuntes, cursada | `INSTITUTION` (4 *hosts*) | 🟡 tras portar |
+| [`DanfleEG/moodle-mcp-unalm`](https://github.com/DanfleEG/moodle-mcp-unalm) | MIT (1.064 B) | 0 | PE | conecta Claude y Codex con el Moodle de la UNALM | `INSTITUTION` (3) | 🟡 tras portar |
+| [`bernoulli2005/fcefyn-mcp`](https://github.com/bernoulli2005/fcefyn-mcp) | MIT (1.073 B) | 0 | AR | consulta cursos y materiales del aula virtual de FCEFyN (UNC) | `INSTITUTION` (3) | 🟡 tras portar |
+| [`muitomou/moodle-mcp-aula-usm`](https://github.com/muitomou/moodle-mcp-aula-usm) | MIT (1.082 B) | 0 | CL | servidor MCP para que Claude consulte Moodle como estudiante | `INSTITUTION` (4) | 🟡 tras portar |
+| [`GuilhermeScarpini/agente-bncc-professores`](https://github.com/GuilhermeScarpini/agente-bncc-professores) | MIT (1.074 B) | 0 | BR | planes de clase y pruebas con solucionario ancladas a habilidades de la BNCC | `INSTITUTION` (13) 🔴 **mando muerto** | 🔴 no sin auditar |
+| [`EduardoMilani8/mcp-enem`](https://github.com/EduardoMilani8/mcp-enem) | MIT (1.071 B) | 0 | BR | estudiar para el ENEM con preguntas reales y corrección | `INSTITUTION` (4) | 🟡 tras portar |
+| [`dan-paiva/bncc-retrieval`](https://github.com/dan-paiva/bncc-retrieval) | MIT (1.069 B) | 0 | BR | sugiere habilidades BNCC para una clase: BM25 + *embeddings* | `INSTITUTION` (1) | 🟡 tras portar |
+| [`FernandoAlmeidaPinto/enem-extractor`](https://github.com/FernandoAlmeidaPinto/enem-extractor) | MIT (1.079 B) | 0 | BR | extrae cada pregunta de un PDF de prueba del ENEM | `INSTITUTION` (1) | 🟡 tras portar |
+| [`Juinuuuuw/OpenBNCC`](https://github.com/Juinuuuuw/OpenBNCC) | MIT (1.090 B) | 0 | BR | consulta de la BNCC sobre SQLite local con buscador semántico y generador de sugerencias | 🟢 **`PLATFORM_PURE`** (0 *hosts*) | 🟢 **sí, tal cual** |
+| [`reinaldoef-lp/grafo-bncc-matematica`](https://github.com/reinaldoef-lp/grafo-bncc-matematica) | **AGPL-3.0 (34.523 B)** | 0 | BR | grafo de PROGRESIÓN entre habilidades de matemáticas, que la propia BNCC no define | `INSTITUTION` (1) | 🔴 **no** a derivado cerrado |
+| [`diegosucasacacohata-wq/ucsp-aula-virtual-mcp`](https://github.com/diegosucasacacohata-wq/ucsp-aula-virtual-mcp) | 🔴 **NINGUNA** (15 ficheros, raíz sin fichero de licencia) | 0 | PE | aula virtual Moodle de la UCSP desde Claude | `INSTITUTION` (3) | 🔴 no reutilizable hasta que su autor añada una |
+| [`outcast2020/bncc-arara`](https://github.com/outcast2020/bncc-arara) | CC0-1.0 (7.048 B) | 0 | BR | *(declara consulta de habilidades y competencias)* | 🔴 **`VACUOUS_NO_CODE`** | 🔴 **no hay nada que embarcar** |
+
+🔴 **`outcast2020/bncc-arara` merece su propia línea porque es una clase nueva.** Su único fichero
+es el `LICENSE`. El eje heredado de `p1091`/`p1092` lo clasificaba `PLATFORM_PURE` —cero *hosts*
+cableados— que es **literalmente cierto y completamente engañoso**: no hay *hosts* porque no hay
+código. Este pase le pone una precondición al eje (`axis_with_code_guard`, defecto `D13`) y
+**no reescribe `clone_axis`**, para que los tres pases sigan siendo comparables. 📌 **Una licencia
+permisiva sobre un repositorio vacío es la forma más barata de parecer sustrato.**
+
+### Y el agente de más estrellas del censo NO es LATAM
+
+[`Casperjuel/aula-mcp`](https://github.com/Casperjuel/aula-mcp) (**94 ★**, MIT) es un servidor MCP
+para **`Aula`, la plataforma escolar nacional de DINAMARCA**, con autenticación MitID. Salió en un
+censo lanzado en español porque `aula` es homógrafo. **Es `EMEA`, no `LATAM`**, y mi primera
+versión del clasificador lo emitía LATAM por el idioma de la consulta (defecto `D3`).
+🔵 **Vale la pena por sí mismo: es el único MCP de este censo que puentea un LMS NACIONAL en vez
+de un campus, y por tanto el único con un eje de federación interesante a escala de país.**

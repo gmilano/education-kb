@@ -9135,3 +9135,106 @@ pieza cuyos *hosts* de núcleo están clavados en el código. Pasó en `SonAIeng
 **Criterio de aceptación.** El informe dice `N/M` *hosts* clavados, no «sí/no configurable». Para
 `ku-portal-mcp` el veredicto correcto es **11/11 ⇒ `INSTITUTION`**, y el coste de la instancia
 `N+1` es una edición de código fuente.
+
+## Recetas `P675`–`P678` — añadido `p1093`
+
+### `P675` — Puente MCP a Moodle para una universidad hispanoamericana, PORTANDO lo que ya existe
+
+**Problema que resuelve.** `T302`: en Hispanoamérica ya hay media docena de conectores MCP a
+Moodle, todos MIT, y **todos cableados al campus de quien los escribió**. Escribir el séptimo desde
+cero es tirar dinero; adoptar uno sin portarlo arranca callado contra la universidad de otro.
+
+**Las piezas, con su licencia leída de los BYTES del clon y su eje medido por la puerta:**
+
+| papel | pieza | licencia (BYTES) | eje |
+|---|---|---|---|
+| base más completa | [`DanfleEG/moodle-mcp-unalm`](https://github.com/DanfleEG/moodle-mcp-unalm) | MIT (1.064 B) | `INSTITUTION` (3 *hosts*) |
+| segunda lectura | [`muitomou/moodle-mcp-aula-usm`](https://github.com/muitomou/moodle-mcp-aula-usm) | MIT (1.082 B) | `INSTITUTION` (4) |
+| caso SIS (no Moodle) | [`blasestevez/unlam-mcp`](https://github.com/blasestevez/unlam-mcp) | MIT (1.061 B) | `INSTITUTION` (4) |
+| 🔴 NO usar sin pedir licencia | [`diegosucasacacohata-wq/ucsp-aula-virtual-mcp`](https://github.com/diegosucasacacohata-wq/ucsp-aula-virtual-mcp) | **ninguna** | `INSTITUTION` (3) |
+
+**Receta:**
+
+1. **Portar antes de leer nada más.** Corre `compose/code/p1093-latam-census/run_axis.py` sobre el
+   clon. Te devuelve la lista exacta de *hosts* reales y, por cada uno, si está **clavado**
+   (la línea que lo define no lee del entorno).
+2. **Sustituye cada *host* clavado por lectura de entorno, y falla si falta.** El patrón correcto
+   lo da `blend-ed/tutor-contrib-openedxmcp` (`p1089`): `RuntimeError` si la variable no está
+   puesta. **Un `getenv(…, "https://campus-de-otro.edu")` arranca callado y es peor que no
+   arrancar.**
+3. **Corre la comprobación de MANDO MUERTO antes de prometer portabilidad** (`54-L3`, y este pase
+   la confirma en Brasil): por cada variable documentada en el `README`, `grep` contra el código.
+   Si aparece 1 vez en el `README` y 0 en el código, **el mando no existe**.
+4. **Licencia por BYTES de la raíz del clon, nunca por API.** Para repositorios fuera del ámbito de
+   la sesión, `gh api repos/{owner}/{repo}/contents/LICENSE` devuelve un cuerpo de rechazo que es
+   *truthy* y **falla permisivo** (obligación 67; reconfirmado este pase, 5 de 5 en HTTP 403).
+
+**Criterio de aceptación.** El eje medido pasa de `INSTITUTION` a `PLATFORM_PURE`, **y existe un
+test que arranca el servidor contra un *host* distinto del original.** Sin ese test es una promesa,
+no una portabilidad (`p1088`).
+
+### `P676` — Arranque curricular brasileño sobre la BNCC, con la frontera de licencia dibujada
+
+**Problema que resuelve.** Brasil es la única parte de LATAM con un artefacto curricular nacional
+consultable, y a su alrededor hay sustrato real. Pero **la capa que más valor pedagógico añade es
+AGPL-3.0** y la mayoría del resto es MIT: componerlas sin mirar contamina el derivado.
+
+| capa | pieza | licencia | ¿entra en derivado cerrado? |
+|---|---|---|---|
+| dato canónico | [`bncc-dev/bncc-dados`](https://github.com/bncc-dev/bncc-dados) | MIT | 🟢 sí |
+| consulta local | [`Juinuuuuw/OpenBNCC`](https://github.com/Juinuuuuw/OpenBNCC) | **MIT (1.090 B)** | 🟢 sí — y es `PLATFORM_PURE`, se embarca tal cual |
+| recuperación | [`dan-paiva/bncc-retrieval`](https://github.com/dan-paiva/bncc-retrieval) | **MIT (1.069 B)** | 🟢 sí |
+| examen nacional | [`FernandoAlmeidaPinto/enem-extractor`](https://github.com/FernandoAlmeidaPinto/enem-extractor) | **MIT (1.079 B)** | 🟢 sí |
+| control de alucinación | [`bncc-dev/bncc-benchmark`](https://github.com/bncc-dev/bncc-benchmark) | **NOASSERTION** | ⚠️ **ábrelo antes de decidir** (`G1093-3`) |
+| **progresión entre habilidades** | [`reinaldoef-lp/grafo-bncc-matematica`](https://github.com/reinaldoef-lp/grafo-bncc-matematica) | **AGPL-3.0 (34.523 B)** | 🔴 **NO** |
+
+**Cableado.** `bncc-dados` fija **qué** existe; `bncc-retrieval` decide **qué** habilidad toca para
+una clase; `enem-extractor` aporta los ítems reales del examen nacional; `OpenBNCC` sirve todo
+localmente sin un solo *host*. **El grafo de progresión queda FUERA del binario** y se consulta,
+si el cliente lo quiere, como **servicio separado con su propio aviso AGPL** — que es exactamente
+la frontera que el `README` de esta KB describe para LTI/MCP frente a *fork*.
+
+⚠️ **Lo que NO se afirma: ninguna de estas piezas se ha EJECUTADO desde esta sesión** (`G1093-4`,
+17.º pase). Lo verificado es licencia por bytes, existencia por clon y eje por lectura de código.
+
+### `P677` — Censar un estrato por el VOCABULARIO de su comunidad, no por la traducción de su nombre
+
+**Problema que resuelve.** `T300`. `P672` mandó censar en la lengua de la comunidad y eso fue un
+avance, pero **insuficiente**: con el idioma correcto y la palabra equivocada el censo sigue ciego.
+`educación mcp` → **4** filas; `aula mcp` → **74**; `aula virtual mcp` → **13 filas y 0 % de
+contaminación**.
+
+**Receta:**
+
+1. Toma la traducción de diccionario del dominio (`educación`) y **úsala sólo como control**, no
+   como censo.
+2. Enumera el **vocabulario institucional** del dominio en esa lengua: el nombre del sitio
+   (`aula`, `aula virtual`, `campus virtual`), del actor (`docente`, `estudiante`, `profesor`), de
+   la institución (`universidad`, `escola`, `colegio`) y del **artefacto nacional** si existe
+   (`BNCC`, `ENEM`, `PAES`, `PAU`).
+3. 🆕 **Lanza cada término en sus DOS escrituras, con y sin acento** (obligación 77). GitHub **no**
+   normaliza: `educación`→4 / `educacion`→8; `educação`→5 / `educacao`→12. **Factor hasta 2,4× y
+   los conjuntos no son uno subconjunto del otro.**
+4. 🆕 **Antes de emitir cualquier cifra regional, prueba la homografía EN OTRA REGIÓN** (`T301`):
+   lanza el token con un calificador del idioma rival. `tugas bncc` (indonesio) devolvió **46**
+   filas sobre un token que esta KB iba a contar entero como brasileño.
+5. Cierra con los **tres controles de `P672`** y publica la lista de descartes enumerada.
+
+**Criterio de aceptación.** El censo declara **operador, vocabulario, escrituras probadas y prueba
+de homografía cruza-región**. Sin las cuatro, un `total_count` es un número, no una medida.
+
+### `P678` — Comprobar que un «hueco» regional no se lo infligió la propia KB
+
+**Problema que resuelve.** `55-L4`. Este pase descubrió que **6 de los *slugs* que su primer
+instrumento declaró «ya sostenidos» estaban en `archive/2026-11-12-p787-pre-rewrite/` y NO en el
+contenido vivo**: habían sido publicados y una reescritura los borró. Un recuento de novedad que
+no distingue cajones confunde **«nunca lo vi»** con **«lo vi y lo borré»**, y sólo la segunda es
+culpa de la KB.
+
+**Receta:** antes de declarar un hueco regional, clasifica cada *slug* del censo en **cuatro**
+cubos, no dos — `CONTENT` · `DROPPED_BY_REWRITE` · `SEEN_NEVER_PUBLISHED` · `NEW` — midiendo
+contra `archive/`, `evidence/` y `scratchpad/` por separado del contenido vivo. La implementación
+está en `compose/code/p1093-latam-census/test_gate.py` (asertos `D1`, `D1b`, `D1c`).
+
+**Criterio de aceptación.** El pase publica los cuatro números. En este: **31 · 6 · 2 · 215.**
+📌 **Un hueco que resulta ser una regresión no se cierra buscando más: se cierra restaurando.**

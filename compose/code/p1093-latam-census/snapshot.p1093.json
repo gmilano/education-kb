@@ -1,0 +1,86 @@
+{
+ "pase": 55,
+ "p": "p1093",
+ "fecha": "2026-12-20",
+ "controles_P672": {
+  "conocido_falso": 0,
+  "conocido_verdadero": 1,
+  "token_ignorado": 0,
+  "referencia_educacion_mcp": 4
+ },
+ "acento_es_variable": {
+  "educación mcp": 4,
+  "educacion mcp": 8,
+  "educação mcp": 5,
+  "educacao mcp": 12
+ },
+ "homografo_bncc": {
+  "bncc": 1615,
+  "bncc habilidades": 35,
+  "bncc curricular": 40,
+  "tugas bncc": 46
+ },
+ "poblacion_sin_homografo": 192,
+ "software_educacion": 85,
+ "contaminacion_pct": 55.7,
+ "region_proxy": {
+  "NO_ATRIBUIDA": 23,
+  "EMEA": 9,
+  "LATAM": 53
+ },
+ "paises": {
+  "ES": 7,
+  "CL": 2,
+  "BR": 40,
+  "AR": 5,
+  "EC": 2,
+  "PE": 2,
+  "MX": 1,
+  "DK": 2,
+  "CO": 1
+ },
+ "novedad": {
+  "content": 21,
+  "new": 56,
+  "dropped_by_rewrite": 5,
+  "seen_never_published": 3
+ },
+ "clonados": 12,
+ "ejes": {
+  "INSTITUTION": 10,
+  "PLATFORM_PURE": 2
+ },
+ "mandos_muertos": [
+  {
+   "slug": "GuilhermeScarpini/agente-bncc-professores",
+   "var": "AGENTE_BNCC_URL"
+  }
+ ],
+ "54_L2": {
+  "marcador_slug_TRUE_y_INSTITUTION": 5,
+  "marcador_slug_TRUE_total": 5,
+  "INSTITUTION_total": 10,
+  "poblacion": 12,
+  "aciertos_regla": 7,
+  "base_clase_mayoritaria": 10,
+  "veredicto": "RETIRADA: 7/12 = 58,3 % contra una base de clase mayoritaria de 10/12 = 83,3 %"
+ },
+ "defectos_cazados": [
+  "D1 novedad: borrado por reescritura != sostenido por la KB",
+  "D2 el buscador NO normaliza acentos: hay que lanzar las dos formas",
+  "D3 lengua != region: la plataforma Aula danesa es EMEA",
+  "D4 Espana habla espanol y es EMEA, no LATAM",
+  "D5 sin marcador de pais NO se emite LATAM por defecto",
+  "D6 subcadena de institucion cruza regiones: upc es subcadena de upct",
+  "D7 un \\b de cierre tras un patron de PREFIJO impide casar educativo",
+  "D8 lexico positivo solo es/pt sobre un censo con descripciones en ingles",
+  "D9 el token bncc es HOMOGRAFO CRUZA-REGION: Brasil (curriculo) vs Indonesia (Bina Nusantara Computer Club)",
+  "D10 homografia de NOMBRE DE MODULO: tres gate.py y sys.path decide cual responde",
+  "D11 asertos anadidos despues de sys.exit(): suite insensible que emitia verde",
+  "D12 tr '/' '__' no produce doble guion bajo: el recorrido salio VACIO",
+  "D13 PLATFORM_PURE con 0 ficheros de codigo es un repo VACIO, no uno portable",
+  "D14 heredoc SIN comillas + acento grave de markdown = sustitucion de comandos silenciosa",
+  "D15 grep -h quita el nombre de fichero: el filtro -v '/archive/' no filtra nada y la auditoria inventa un incumplimiento"
+ ],
+ "asertos": "28/28"
+}

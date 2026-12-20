@@ -7925,3 +7925,63 @@ visible en la configuración y el muerto sólo leyendo el código: el operador c
 despliegue y arranca callado contra el campus de un tercero. 📌 **Para una diligencia de encargo
 esto se convierte en una comprobación de dos líneas —`grep` de cada variable documentada contra el
 código— que debe correr ANTES de prometerle portabilidad a un cliente.**
+
+## §278 — Pase 55 (`p1093`): el vocabulario, no el idioma; la homografía que mis-atribuye; y la ceguera que la propia KB se infligió
+
+## T300 — La variable de un censo no es la LENGUA del token: es el VOCABULARIO con el que publica la comunidad
+
+`T297` midió que cambiar el token de inglés a chino llevaba el rendimiento de 0 *slugs* nuevos de
+15 a 34 de 38, y concluyó que la variable era **el idioma**. Este pase la mide en una segunda
+familia lingüística y la conclusión se **refina**: con el mismo idioma, el mismo canal y el mismo
+operador, `educación mcp` devuelve **4** filas y `aula mcp` devuelve **74**. El multiplicador no
+está entre lenguas: **está entre palabras de la misma lengua.**
+
+La causa es que `教育` **es** la palabra con la que la comunidad china publica, mientras
+`educación` es la **traducción de diccionario** de un término que la comunidad hispanohablante
+no usa para nombrar su software. Lo que usa es el vocabulario **institucional**: `aula`,
+`aula virtual`, `universidad`. El término más limpio del censo entero —`aula virtual mcp`, **13
+filas, 13 útiles, 0 % de contaminación**— es precisamente el que un traductor automático nunca
+propondría.
+
+⇒ 📌 **Consecuencia operativa, y sustituye a la de `T297`: ningún censo de esta flota debe
+declararse saturado sin declarar CON QUÉ VOCABULARIO se hizo. Declarar el idioma ya no basta.**
+🔵 **Y un corolario incómodo para `technology` 62: su «0 de 100 con marcador hispano» se midió con
+un proxy de lengua. No se declara falso —no se ha re-medido— pero sí NO COMPROBADO.**
+
+## T301 — La homografía CRUZA-REGIÓN no contamina un censo: lo MIS-ATRIBUYE, y eso es peor
+
+`T298` estableció que la contaminación de un censo es propiedad de la **homografía del token**, no
+de su lengua. Este pase encuentra un caso que la extiende en la dimensión que más le importa a una
+KB regional: **el token `bncc` significa dos cosas en dos regiones distintas.** En Brasil es la
+*Base Nacional Comum Curricular*; en Indonesia es el *Bina Nusantara Computer Club*. Medido:
+`bncc` crudo da **1.615**; `bncc habilidades` da **35 filas y ninguna indonesia**; `tugas bncc`
+—«tarea BNCC» en indonesio— da **46**.
+
+La diferencia operativa con `T298` es de **visibilidad**. Una fila contaminada por homografía
+ordinaria se descarta: aparece en la lista de descartes y alguien la ve. Una fila mis-atribuida por
+homografía cruza-región **se conserva** —es software de educación real— y simplemente se guarda en
+el cubo equivocado. En este pase infló el recuento LATAM de **53 a 65** y **no habría dejado ni un
+rastro** si la puerta no hubiera preguntado por qué Brasil salía con el 75 % del continente.
+
+⇒ 📌 **`55-L2`: todo censo que emita una cifra REGIONAL debe comprobar la homografía de su token
+EN OTRA REGIÓN, no sólo en otro dominio.** Y la comprobación es barata: una consulta con un
+calificador del idioma rival.
+
+## T302 — El sustrato de educación de LATAM no es escaso: es CAMPUS-CABLEADO, y eso cambia el verbo de la venta
+
+Doce repositorios LATAM clonados y medidos con la puerta de ejes de `p1092`: **10 `INSTITUTION`,
+1 `PLATFORM_PURE` real, 1 `VACUOUS_NO_CODE`.** El **83 %** del sustrato nuevo exige **editar
+código fuente** para apuntar a otro cliente — no una variable de entorno, no un fichero de
+configuración: el fuente.
+
+Durante 54 pases esta KB describió la oportunidad LATAM como un **hueco**: pocos repositorios,
+poca gobernanza, mucho uso estudiantil. Medido con el vocabulario correcto, el hueco **no es de
+existencia**: Brasil solo aporta 33 piezas nuevas. **El hueco es de PORTABILIDAD.** Y un hueco de
+portabilidad es mejor negocio que un hueco de existencia, porque es trabajo de ingeniería
+acotado, repetible entre clientes y que el cliente no puede hacer por su cuenta: nadie publica un
+conector a Moodle genérico porque cada universidad lo escribe para la suya.
+
+⇒ 📌 **El verbo cambia: en LATAM no se ADOPTA sustrato abierto de educación, se PORTA.**
+🔴 **Y la contracara honesta:** ninguna de las ocho piezas hispanoamericanas pasa de 6 ★, ninguna
+publica estudio de resultado de aprendizaje, y tres de ocho no tienen fichero de licencia. Es
+sustrato real, y es sustrato joven.

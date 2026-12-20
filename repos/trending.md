@@ -4,6 +4,69 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1093) — **🥇🥇🥇 `G1092-1` PAGADA: EL CENSO EN ESPAÑOL Y PORTUGUÉS DEVUELVE **150 *SLUGS* NUEVOS DE 192** (78,1 %), Y **56** DE ELLOS SON SOFTWARE DE EDUCACIÓN REUTILIZABLE. PERO LA PATA QUE PAGA NO ES `educación`: ES `aula`.**
+
+**Operador declarado ANTES de contar** (obligación 75): `gh api -X GET search/repositories -f q='<término>' -f per_page=100`, **sin cualificadores** — el mismo de `p1091` y `p1092`, para que las tres medidas sean comparables. **17 términos latinos**, el homógrafo `bncc` crudo **EXCLUIDO del recuento** (ver `93-F3` en `agents/trending.md`).
+
+### El censo, de un vistazo
+
+| magnitud | valor |
+|---|---|
+| *slugs* distintos (17 términos, sin el homógrafo) | **192** |
+| software de educación reutilizable | **85** |
+| contaminación | **55,7 %** |
+| *slugs* NUEVOS para esta KB (todas las filas) | **150 / 192 = 78,1 %** |
+| *slugs* NUEVOS **y** útiles | **56 / 85 = 65,9 %** |
+| NUEVOS + útiles + **LATAM** | **39** |
+
+🔵 **Contra el censo chino de `p1092` (34 nuevos de 38 = 89,5 %): el español/portugués rinde MENOS por fila (78,1 %) y MUCHO MÁS en términos absolutos (150 contra 34).** La magnitud iba sellada **SIN SIGNO** (`55-P2`) porque la única medida previa disponible —el «0 de 100 con marcador hispano» de `technology` 62— **fue publicada allí como cero de instrumento sobre un proxy de lengua, es decir, el defecto mismo que este pase investiga.** Usarla habría sido razonar en círculo. **Acertó la magnitud y no se cobra el acierto.** 🔴 **Y de paso: ese cero de `technology` 62 queda ahora bajo sospecha fundada. No se declara falso —no se ha re-medido—, se declara NO COMPROBADO.**
+
+### Reparto regional del sustrato nuevo, por PROXY declarado
+
+🔴 **`55-P6` ACERTADA: `gh api users/{login}` responde HTTP 403 en 5 de 5** («sessions are bound to their configured repositories») ⇒ **ninguna atribución por localización del dueño es posible.** Todo lo de abajo es **PROXY** (institución nombrada, TLD, lengua de la prosa) y se publica rotulado como tal.
+
+| región | filas útiles | países (proxy) |
+|---|---|---|
+| **LATAM** | **53** | BR 40 · AR 5 · CL 2 · EC 2 · PE 2 · MX 1 · CO 1 |
+| **NO ATRIBUIDA** | **23** | — y se publica el no-atribuido en vez de repartirlo |
+| **EMEA** | **9** | ES 7 · DK 2 |
+
+🔴 **Brasil es el 75 % del LATAM medido (40 de 53), y de los 39 nuevos LATAM son 33.** No se vende como «LATAM está poblado»: **está poblado BRASIL**, y la causa inmediata es que el portugués tiene un artefacto curricular nacional con nombre propio y consultable —la **BNCC**— que el español no tiene equivalente único. **Hispanoamérica aparece por universidad suelta (UTN, UNLaM, UNALM, UCSP, CESMAG, UNAM), no por artefacto nacional.** Es una asimetría de **mundo**, no de instrumento, y por eso se publica.
+
+### El sustrato brasileño que esta KB no tenía: el estrato **BNCC**
+
+`bncc habilidades` (**35 filas, 0 indonesias**) es el censo más limpio de este pase después de `aula virtual mcp`. Licencia por **BYTES del clon**:
+
+| repo | licencia (BYTES) | ficheros | qué aporta al sustrato |
+|---|---|---|---|
+| [`bncc-dev/bncc-dados`](https://github.com/bncc-dev/bncc-dados) | MIT | — | **1.721 aprendizajes** de la BNCC en JSON, SQLite y CSV — ya sostenido por esta KB |
+| [`Juinuuuuw/OpenBNCC`](https://github.com/Juinuuuuw/OpenBNCC) | **MIT (1.090 B)** | 10 | 🟢 **la única pieza `PLATFORM_PURE` real del censo**: `bncc.db` local, generador de sugerencias y buscador semántico, **sin un solo *host*** |
+| [`dan-paiva/bncc-retrieval`](https://github.com/dan-paiva/bncc-retrieval) | **MIT (1.069 B)** | 29 | recuperación de habilidades BNCC para planes de clase: **BM25 + *embeddings*** |
+| [`GuilhermeScarpini/agente-bncc-professores`](https://github.com/GuilhermeScarpini/agente-bncc-professores) | **MIT (1.074 B)** | 96 | planes de clase y pruebas con solucionario ancladas a habilidades BNCC — 🔴 **MANDO MUERTO `AGENTE_BNCC_URL`** |
+| [`reinaldoef-lp/grafo-bncc-matematica`](https://github.com/reinaldoef-lp/grafo-bncc-matematica) | **AGPL-3.0 (34.523 B)** | 11 | 🥇 **el grafo de PROGRESIÓN entre habilidades, que la BNCC no define** — copyleft fuerte: queda fuera de derivado cerrado |
+| [`FernandoAlmeidaPinto/enem-extractor`](https://github.com/FernandoAlmeidaPinto/enem-extractor) | **MIT (1.079 B)** | 31 | extrae cada pregunta de un PDF de prueba del ENEM |
+| [`EduardoMilani8/mcp-enem`](https://github.com/EduardoMilani8/mcp-enem) | **MIT (1.071 B)** | 46 | servidor MCP de preguntas reales del ENEM con corrección — 🔴 **lo tenía esta KB y `p787` lo borró** |
+| [`outcast2020/bncc-arara`](https://github.com/outcast2020/bncc-arara) | CC0-1.0 (7.048 B) | **1** | 🔴 **el único fichero es el `LICENSE`.** Defecto `D13`: el eje decía `PLATFORM_PURE` y es **`VACUOUS_NO_CODE`** |
+
+### Hispanoamérica: el puente al LMS, universidad por universidad
+
+| repo | licencia (BYTES) | país (proxy) | plataforma puenteada |
+|---|---|---|---|
+| [`blasestevez/unlam-mcp`](https://github.com/blasestevez/unlam-mcp) | MIT (1.061 B) | AR | MIeL / Intraconsulta, UNLaM |
+| [`bernoulli2005/fcefyn-mcp`](https://github.com/bernoulli2005/fcefyn-mcp) | MIT (1.073 B) | AR | aula virtual FCEFyN, UNC |
+| [`DanfleEG/moodle-mcp-unalm`](https://github.com/DanfleEG/moodle-mcp-unalm) | MIT (1.064 B) | PE | **Moodle**, UNALM |
+| [`muitomou/moodle-mcp-aula-usm`](https://github.com/muitomou/moodle-mcp-aula-usm) | MIT (1.082 B) | CL | **Moodle**, Aula USM |
+| [`diegosucasacacohata-wq/ucsp-aula-virtual-mcp`](https://github.com/diegosucasacacohata-wq/ucsp-aula-virtual-mcp) | 🔴 **ninguna** | PE | **Moodle**, UCSP |
+| [`alanmagno1/tuaulavirtual-unam-mcp`](https://github.com/alanmagno1/tuaulavirtual-unam-mcp) | MIT *(por API, sin clonar)* | MX | **Moodle**, UNAM |
+| [`sebassg/sia-unal-mcp`](https://github.com/sebassg/sia-unal-mcp) | 🔴 ninguna *(por API)* | CO | SIA, Universidad Nacional |
+| [`ejcc2806/cesmag-deep-learning-numpy-mcp`](https://github.com/ejcc2806/cesmag-deep-learning-numpy-mcp) | 🔴 ninguna *(por API)* | CO | Universidad CESMAG |
+
+⚠️ **Las cuatro últimas filas llevan la licencia por `search/repositories`, NO por bytes del clon.** La obligación 67 **no está pagada para ellas** y se dice: `G1093-2`.
+
+🟢 **El patrón del estrato hispanoamericano es uno y se repite: Moodle.** Cinco de ocho puentean Moodle o un aula virtual sobre Moodle. **Para un encargo Globant en Hispanoamérica, el sustrato no es un agente: es el conector MCP a Moodle, y ya existe media docena, todos MIT y todos atados a un campus.**
+
+---
+
 ## `2026-12-20` (p1092) — **🥇🥇🥇 `G1091-3` PAGADA A LA CUARTA, Y REFINA `53-L3`: LA VARIABLE NO ES EL CANAL NI EL ESTRATO, ES LA **LENGUA DEL TOKEN**. `教育 mcp` DEVUELVE **34 DE 38 *SLUGS* NUEVOS** DONDE `canvas mcp` DEVOLVIÓ **0 DE 15**, CON LA MISMA API Y EL MISMO OPERADOR.**
 
 **Operador declarado ANTES de contar (obligación 75):** `gh api -X GET search/repositories -f q='<término>'`, **sin cualificadores**. Contaminación esperada sellada: **≥50 %**.

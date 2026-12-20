@@ -4,6 +4,133 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1093) — **🥇🥇🥇 EL CERO LATAM ERA DEL INSTRUMENTO, Y LA VARIABLE NO ES LA LENGUA: ES EL VOCABULARIO. `educación mcp` DEVUELVE **4** FILAS Y `aula mcp` DEVUELVE **74**, EN EL MISMO IDIOMA, EL MISMO CANAL Y EL MISMO OPERADOR.** La nominación `#1` mandó censar LATAM en español y portugués para pagar `G1092-1`. Sale que sí, que había ceguera — pero **no la que `T297` predecía**: la traducción de diccionario de «education» es justamente la palabra que la comunidad **no** usa.
+
+**Resultado contra el sobre (`8.902 B`, `sha256_12 ec1dfb9e809a`, sellado `2026-12-20T04:36:53Z`, antes de la primera búsqueda):** **8 aciertos · 2 selladas SIN SIGNO (sin adjudicar, a propósito) · 0 fallos.**
+
+### Los tres controles de `P672`, corridos en el mismo instante que el censo
+
+| control | consulta | exigido | medido |
+|---|---|---|---|
+| conocido-falso | `zzqq-control-1093-no-such-token` | `0` | **`0`** ✅ |
+| conocido-verdadero | `repo:gmilano/education-kb` | `1` | **`1`** ✅ |
+| token-ignorado | `zzqq1093xyz educación mcp` | `0` | **`0`** ✅ |
+
+🟢 **`55-P4` ACERTADA, y con ella cae el riesgo que el sobre declaró:** el buscador **no** ignora el español. El censo VALE.
+
+### 🥇🥇🥇 `93-F1` — `55-L1`: LA VARIABLE ES EL VOCABULARIO DE LA COMUNIDAD, NO LA LENGUA DEL TOKEN
+
+`T297` escribió que el censo de esta KB estaba ciego **por idioma**. Medido en español y portugués, eso es **sólo medio cierto y la otra mitad es más útil**:
+
+| token | filas | software de educación | contaminación |
+|---|---|---|---|
+| `aula mcp` | **74** | 18 | 75,7 % |
+| `bncc` (crudo) | 100 | 47 | 53,0 % |
+| `universidad mcp` | 22 | 8 | 63,6 % |
+| `aula virtual mcp` | 13 | **13** | **0,0 %** |
+| `estudiante mcp` | 12 | 9 | 25,0 % |
+| `educacao mcp` | 12 | 6 | 50,0 % |
+| `escola mcp` | 9 | 4 | 55,6 % |
+| `educacion mcp` | 8 | 3 | 62,5 % |
+| `enem mcp` | 7 | 4 | 42,9 % |
+| `educação mcp` | 5 | 1 | 80,0 % |
+| **`educación mcp`** | **4** | 3 | 25,0 % |
+| `educación ai agente` | 1 | 0 | 100,0 % |
+| `ensino mcp agente` | **0** | — | — |
+| `moodle mcp español` | **0** | — | — |
+
+⇒ 📌 **`55-L1`: `T297` acertó el mecanismo y erró la variable. El chino funcionó porque `教育` ES la palabra con la que esa comunidad publica. En español la traducción de diccionario (`educación`, 4 filas) es la que la comunidad NO usa, y la que paga es la INSTITUCIONAL: `aula` (74), `universidad` (22), `aula virtual` (13, y con contaminación CERO).** Ningún censo de esta flota debe declararse saturado sin declarar **con qué vocabulario**, no sólo en qué idioma.
+
+### 🔴🔴🔴 `93-F2` — `55-L3`: EL ACENTO ES UN OPERADOR DISTINTO, NO UNA ORTOGRAFÍA
+
+| par | con acento | sin acento | factor |
+|---|---|---|---|
+| `educación mcp` / `educacion mcp` | **4** | **8** | `2,00×` |
+| `educação mcp` / `educacao mcp` | **5** | **12** | `2,40×` |
+
+**GitHub no normaliza los acentos.** `bncc-dev/bncc-dados` (**31 ★**, MIT, el dato curricular brasileño abierto más grande del censo) **sale bajo `educacao` y NO bajo `educação`**. ⇒ 📌 **`55-L3`: dos escrituras de la MISMA palabra son DOS OPERADORES.** Extiende `62-L2` de `technology` —una restricción es propiedad del par (mundo, operador)— a su forma más sutil, porque aquí el operador parece el mismo y no lo es. **Obligación 77: todo censo en lengua acentuada lanza LAS DOS FORMAS y lo declara.**
+
+### 🔴🔴🔴 `93-F3` — `55-L2`: `bncc` ES HOMÓGRAFO **CRUZA-REGIÓN**, Y ESO NO CONTAMINA: MIS-ATRIBUYE
+
+| consulta | `total_count` | qué es |
+|---|---|---|
+| `bncc` | **1.615** | ambas cosas a la vez |
+| `bncc habilidades` | **35** | Base Nacional Comum Curricular — **Brasil**, 0 filas indonesias |
+| `bncc curricular` | 40 | ídem |
+| `tugas bncc` | **46** | **Bina Nusantara Computer Club — Indonesia (APAC)** |
+
+Con el token crudo mi censo daba **65 filas LATAM**; separado el homógrafo da **53**. ⇒ 📌 **`55-L2` extiende `T298`: cuando la homografía cruza REGIONES no ensucia, MIS-ATRIBUYE — y es estrictamente peor, porque una fila contaminada se descarta y se ve, mientras una mis-atribuida se conserva en el cubo equivocado y no se ve nunca.**
+
+### 🔴 `93-F4` — `55-L4`: PARTE DE LA CEGUERA ERA AUTOINFLIGIDA, Y SE DICE AUNQUE DEJE MAL A ESTA KB
+
+Mi primer instrumento de novedad contó **39 *slugs* «sostenidos»**. Separados los cajones (defecto `D1`): **31 en contenido · 6 BORRADOS por la reescritura de `p787` · 2 vistos en un censo y nunca publicados.**
+
+| *slug* | licencia (bytes del clon) | estado |
+|---|---|---|
+| [`EduardoMilani8/mcp-enem`](https://github.com/EduardoMilani8/mcp-enem) | MIT (1.071 B) | 🔴 estaba en `agents/top.md` y la reescritura de `p787` lo borró |
+| [`KaioBorgesDev/siga-mcp`](https://github.com/KaioBorgesDev/siga-mcp) | — | 🔴 borrado por `p787` |
+| [`bzsantos/adaptive-Llama-agente-tutor`](https://github.com/bzsantos/adaptive-Llama-agente-tutor) | CC0-1.0 | 🔴 borrado por `p787` |
+| [`andreferrazz/escoladobreno-mcp`](https://github.com/andreferrazz/escoladobreno-mcp) | — | 🔴 borrado por `p787` |
+| [`josesaid/control-escolar-spring-ai-mcp`](https://github.com/josesaid/control-escolar-spring-ai-mcp) | — | 🔴 borrado por `p787` |
+| [`muitomou/moodle-mcp-aula-usm`](https://github.com/muitomou/moodle-mcp-aula-usm) | MIT (1.082 B) | 🟡 censado y nunca publicado |
+| [`amoraschi/evus-mcp`](https://github.com/amoraschi/evus-mcp) | 🔴 ninguna | 🟡 censado en `p1085` y nunca publicado |
+
+⇒ 📌 **`55-L4`: una ceguera de censo puede ser AUTOINFLIGIDA. Un recuento de novedad que no declara contra qué cajón mide confunde «nunca lo vi» con «lo vi y lo borré», y la segunda es responsabilidad de la KB, no del instrumento.**
+
+### 🔴 `93-F5` — ESPAÑA NO ES LATAM, Y UN CENSO EN ESPAÑOL NO ES UN CENSO LATAM
+
+De las **85** filas de software de educación: **LATAM 53 · NO ATRIBUIDA 23 · EMEA 9**. Las nueve EMEA son siete universidades **españolas** (UPC, UC3M, UJI, Extremadura, Sevilla, UPCT, el observatorio RUCT) y dos la plataforma escolar **danesa `Aula`** —`Casperjuel/aula-mcp`, **94 ★**, MIT, la fila de más estrellas de todo el censo—. 🔴 **Mi primera versión las emitía LATAM por estar la consulta en español (defectos `D3` y `D4`).** Reconfirma lo que `p1050` ya midió: **la lengua no es la región**, y aquí el error habría inflado la cifra que más le importa a Globant.
+
+### 🥇🥇 `93-F6` — EL SUSTRATO LATAM ES **CAMPUS-CABLEADO**: 10 DE 12 `INSTITUTION`
+
+Doce repositorios **clonados**, licencia leída de los **BYTES de la raíz** (obligación 67; jamás por API, que para repos fuera de ámbito devuelve un cuerpo de rechazo *truthy* — reconfirmado hoy, 5 de 5 en HTTP 403).
+
+| repo | licencia (BYTES) | ficheros | eje (puerta sobre el clon) | marcador en el *slug* |
+|---|---|---|---|---|
+| [`blasestevez/unlam-mcp`](https://github.com/blasestevez/unlam-mcp) | MIT (1.061 B) | 15 | `INSTITUTION` (4 *hosts*) | sí |
+| [`DanfleEG/moodle-mcp-unalm`](https://github.com/DanfleEG/moodle-mcp-unalm) | MIT (1.064 B) | 16 | `INSTITUTION` (3) | sí |
+| [`bernoulli2005/fcefyn-mcp`](https://github.com/bernoulli2005/fcefyn-mcp) | MIT (1.073 B) | 13 | `INSTITUTION` (3) | sí |
+| [`muitomou/moodle-mcp-aula-usm`](https://github.com/muitomou/moodle-mcp-aula-usm) | MIT (1.082 B) | 27 | `INSTITUTION` (4) | sí |
+| [`diegosucasacacohata-wq/ucsp-aula-virtual-mcp`](https://github.com/diegosucasacacohata-wq/ucsp-aula-virtual-mcp) | 🔴 **ninguna** | 15 | `INSTITUTION` (3) | sí |
+| [`EduardoMilani8/mcp-enem`](https://github.com/EduardoMilani8/mcp-enem) | MIT (1.071 B) | 46 | `INSTITUTION` (4) | no |
+| [`GuilhermeScarpini/agente-bncc-professores`](https://github.com/GuilhermeScarpini/agente-bncc-professores) | MIT (1.074 B) | 96 | `INSTITUTION` (13) + **MANDO MUERTO** | no |
+| [`dan-paiva/bncc-retrieval`](https://github.com/dan-paiva/bncc-retrieval) | MIT (1.069 B) | 29 | `INSTITUTION` (1) | no |
+| [`FernandoAlmeidaPinto/enem-extractor`](https://github.com/FernandoAlmeidaPinto/enem-extractor) | MIT (1.079 B) | 31 | `INSTITUTION` (1) | no |
+| [`reinaldoef-lp/grafo-bncc-matematica`](https://github.com/reinaldoef-lp/grafo-bncc-matematica) | AGPL-3.0 (34.523 B) | 11 | `INSTITUTION` (1) | no |
+| [`Juinuuuuw/OpenBNCC`](https://github.com/Juinuuuuw/OpenBNCC) | MIT (1.090 B) | 10 | **`PLATFORM_PURE`** (0) | no |
+| [`outcast2020/bncc-arara`](https://github.com/outcast2020/bncc-arara) | CC0-1.0 (7.048 B) | **1** | 🔴 **`VACUOUS_NO_CODE`** | no |
+
+⇒ 📌 **`55-L5`: el sustrato LATAM de educación no es escaso, es CAMPUS-CABLEADO. 10 de 12 exigen editar el código fuente para apuntar a otro cliente.** Para un encargo de Globant eso cambia el verbo: **la oportunidad no es ADOPTAR, es PORTAR** — y portar es trabajo facturable que el cliente no puede hacer solo. La única pieza genuinamente embarcable tal cual es `Juinuuuuw/OpenBNCC` (MIT, SQLite local, sin *host*).
+
+🥇 **`93-F6b` — SEGUNDO MANDO MUERTO DE LA HISTORIA DE ESTA KB, Y CONFIRMA `54-L3` FUERA DE SU CASO FUNDADOR.** `GuilhermeScarpini/agente-bncc-professores` documenta `AGENTE_BNCC_URL` en el `README` (línea 195) y **`grep` sobre todo el repositorio da 1 coincidencia: ésa. Cero en código.** Otro país, otro estrato, otra lengua: la clase se sostiene.
+
+### 🔴 `93-F7` — `54-L2` **RETIRADA**, Y LA RAZÓN ES MÁS INTERESANTE QUE LA RETIRADA
+
+La nominación `#2` mandó medir en población o retirar. Medido sobre los 12 clones:
+
+- marcador de institución en el *slug* ⇒ `INSTITUTION`: **5 de 5. Precisión perfecta.**
+- pero `INSTITUTION` es **10 de 12** por sí solo, así que «di siempre `INSTITUTION`» acierta **83,3 %**…
+- …y la regla del *slug* acierta **7 de 12 = 58,3 %**, porque falla los **5** `INSTITUTION` sin marcador.
+
+⇒ 📌 **`55-L6`: un predictor con precisión 5/5 puede ser INÚTIL. `54-L2` no informa: parece perfecta sólo porque casi todo el estrato es `INSTITUTION`.** Con `n = 12` y una base del 83 %, cinco aciertos seguidos ocurren por azar el **40 %** de las veces. **`54-L2` se RETIRA, no se re-lista, y la lección que queda es que toda regla nueva se compara contra la CLASE MAYORITARIA antes de celebrarse.** (Defecto `D6` aparte: la regla ni siquiera caza `CMUCanvasMCPSErver`, el caso que la fundó, y repararla por subcadena hace que `upc` de Perú case `upct` de España — un falso positivo **cruza-región**.)
+
+### 🟢 `93-F8` — LA PUERTA CAZÓ **QUINCE** DEFECTOS, Y LOS TRES PEORES NO SON DE LÓGICA (`55-P8` acertada)
+
+`compose/code/p1093-latam-census/` con `gate.py` + `test_gate.py` + `run_axis.py`, **28/28 asertos en verde**, casos rojos CONSERVADOS, instantánea en `snapshot.p1093.json`. La tabla completa está en el `README.md` de la puerta. Los tres que valen para toda la flota y no tienen nada que ver con educación:
+
+- 🔴 **`D11` — una suite que emite verde sin ejecutar sus asertos.** Añadí los casos `D10` al final del fichero con `>>`, pero el fichero ya terminaba en `sys.exit()`: quedaron **detrás de la salida del proceso**. La suite siguió imprimiendo `23/23 en verde`. Eran **25**. Es el control insensible que esta KB ya pagó en `suite-total-control`, reaparecido por otra puerta.
+- 🔴 **`D14` — un heredoc sin comillas se comió un token entre acentos graves.** Escribí el `snapshot` con `<<PY` sin entrecomillar y `` `bncc` `` se evaluó como **sustitución de comandos**: el JSON guardó `'D9  homografo CRUZA-REGION'`, sin el token. **Esta KB escribe prosa densa en acentos graves por heredoc en cada pase.**
+- 🔴 **`D12` — `tr '/' '__'` no produce `__`.** `tr` traduce carácter a carácter. El patrón `*__*` casó **cero** directorios y el recorrido salió vacío: **habría publicado «ningún repositorio tiene *host* real», un cero de instrumento perfecto.**
+- 🔴 **`D15` — y éste lo cazó la auditoría de higiene A SÍ MISMA, ya con el contenido escrito.** Mi comprobación de vocabulario de región usaba `grep -rh ... | grep -v '^./archive'`: con `-h` **no hay nombre de fichero que filtrar**, así que la exclusión no excluía nada e informé **2 valores fuera del conjunto cerrado**. Viven en `archive/`, son **prosa en negrita**, y ninguno es *frontmatter*. **Inventó un incumplimiento, y con la misma avería habría ocultado uno real.** Vocabulario verdadero del contenido vivo: `Global` 311 · `EMEA` 9 · `North America` 6 · `LATAM` 6 · `APAC` 5 — **todo dentro del conjunto cerrado.**
+
+📌 **Los tres —`D11`, `D14`, `D15`— fallan EN SILENCIO Y PERMISIVO, y ninguno tiene que ver con educación.** Es el mismo género que la obligación 67 nombró para `gh api` y que `travel` 80 nombró para `curl -sI`: **un instrumento que responde algo siempre parece estar midiendo.**
+
+### 🔵 `93-F9` — LAS CUATRO PATAS DE PROSA INGLESA: CERO OTRA VEZ (`55-P7`, 49.º pase consecutivo)
+
+`DeepTutor`, `education-agent-skills`, `llamatutor`, `moodle-ai-skill-navigator`, `generative-ai-for-beginners`, `AI-For-Beginners`, `ChinaTextbook`, `OpenEduCat` — todo ya sostenido. El resto, listicles de propósito general (`dev.to`, `nocobase`, `libhunt`, `aiagentsdirectory`, `flowith.io`, `toolradar`). 🔴 **Y ahora el cero significa algo distinto que en `p1092`: no es que el canal web esté saturado, es que se le sigue preguntando con el vocabulario equivocado.**
+
+---
+
 ## `2026-12-20` (p1092) — **🥇🥇🥇 EL EJE DE FEDERACIÓN NO SE PUEDE LEER DEL `README`, Y EL CASO QUE LO DECIDE TIENE LA PROSA ACTIVAMENTE EQUIVOCADA: `CANVAS_BASE_URL` APARECE 1 VEZ EN EL `README` Y 0 VECES EN EL CÓDIGO.** La nominación `#1` mandó convertir `53-L1` en pronóstico para ver si el clonado de `P667` sobra. **No sobra: es lo único que cazó un `README` que promete portabilidad y cablea un campus.**
 
 **Resultado contra el sobre (`5.717 B`, `sha256_12 9a53aa8d568a`, sellado `2026-12-20T03:36:41Z`, antes de la primera búsqueda web):** `R` (sólo `README`) acierta **2 de 3** contra la puerta sobre clon.
