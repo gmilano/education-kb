@@ -3833,7 +3833,7 @@ por error contra el campus de un tercero.**
 | repo | licencia | mecanismo | fichero y línea |
 |---|---|---|---|
 | https://github.com/blend-ed/tutor-contrib-openedxmcp | AGPL-3.0 | `RuntimeError` explícito | `templates/openedxmcp/build/openedxmcp/openedxmcp/client.py:49` |
-| https://github.com/pascalhubacher/ilias-mcp | AGPL-3.0 | `os.environ[...]` → `KeyError` | `server.py:36` |
+| https://github.com/pascalhubacher/ilias-mcp | GPL-3.0 | `os.environ[...]` → `KeyError` | `server.py:36` |
 
 **`∀` CON RESPALDO** — sobreescribible, pero con defecto que arranca callado:
 
@@ -4544,3 +4544,79 @@ quite copyright no colapsa estos dos; hace falta `strip()`.**
 🥇 **`frappe/education` es el caso que explica la mitad de los `NOASSERTION` de esta base: su fichero de licencia tiene `19 BYTES` y dice literalmente `License: GNU GPL V3`.** No es el texto de la GPL — es un puntero. **Por eso ningún identificador automático lo reconoce, y por eso esta KB lleva razón en las DOS filas: `GPL-3.0` es la concesión y `NOASSERTION` es lo que sirve el canal.** 📌 **Las dos filas no se contradicen: documentan canales distintos. Mi detector las leyó como conflicto porque compara TOKENS, no CANALES.** ⇒ **`G1104-2`.**
 
 🔴 **Dos *slugs* del censo se publicaron aquí SIN que esta KB tuviera el texto, y hoy lo tiene:** `mattermost/mattermost-plugin-legal-hold` y `mayan-edms/mayan-edms` constaban ya con sus bytes de pases anteriores, así que **la deuda real era CERO**. **Lo que este pase aporta no es texto nuevo: es la REPRODUCCIÓN de seis *fixtures* contra los bytes servidos hoy, y las seis cuadran.**
+
+## Pase 67 (`p1105`) — La hipótesis del apéndice es FALSA, y aun así los dos Apache cortos SÍ son Apache canónico: la unidad era la REGIÓN, no el fichero
+
+**Esto paga la nominación `#2` de `p1104` y CIERRA la laguna `G1104-5`.** La hipótesis estaba declarada
+en el sobre con su refutador: los recuentos crudos cortos de `OpenOLAT` (**10.982 B**) y de
+`IQSS/dataverse` (**10.889 B**) se deberían al apéndice «How to apply the Apache License» ausente, y al
+normalizar **ambos colapsarían** en la clase canónica.
+
+🔴 **REFUTADA, y se publica como refutada.** Al correr el normalizador de `p1103` **sin alterarlo**
+sobre el FICHERO ENTERO salen **TRES clases distintas**, no una:
+
+| fichero | bytes crudos | `sha256₁₂` crudo | norm. fichero entero | ¿apéndice? |
+|---|---|---|---|---|
+| [`vladimir-aubrecht/StatementParser`](https://github.com/vladimir-aubrecht/StatementParser) `LICENSE` | `11.352` | `c86db2874f42` | `9.008` / `6e31c1c038c4` | 🟢 **sí** |
+| [`OpenOLAT/OpenOLAT`](https://github.com/OpenOLAT/OpenOLAT) `LICENSE` | `10.982` | `6dbc5b605ed0` | `9.648` / `2a804f304168` | 🔴 **no** |
+| [`IQSS/dataverse`](https://github.com/IQSS/dataverse) `LICENSE.md` | `10.889` | `194b865caa80` | `9.686` / `74b9132a807f` | 🔴 **no** |
+
+🥇 **Y la dirección del error delata la causa: los ficheros CORTOS normalizan MÁS LARGO que el
+canónico.** Si el apéndice fuera toda la historia, quitarlo los dejaría más cortos, no más largos.
+⇒ **Los dos cortos no es que les falte texto: es que les falta el apéndice Y ADEMÁS AÑADEN texto
+propio.** Y lo añaden **por motivos distintos**, que es exactamente la condición que el sobre declaró
+como **FALLO y no como parcial** ⇒ 🔴 **`67-P4` FALLA, declarado.**
+
+| fichero | qué añade de su cosecha | bytes añadidos |
+|---|---|---|
+| `OpenOLAT/OpenOLAT` | **DOS bloques «Additional license statement»** sobre las bases de código de `olat.org` (Universität Zürich / OLAT Zentrum) y de `openolat.org` (frentix GmbH, desde OLAT 7.1) | cola de `~1.100 B` tras los términos |
+| `IQSS/dataverse` | Una **cabecera propia** («The Dataverse software is licensed under the Apache License, Version 2.0…») **más el *boilerplate* del apéndice YA RELLENADO y subido al principio** | cabecera `45 B` + cola `590 B` |
+
+### 🥇🥇🥇 Pero la concesión SÍ es canónica, y se demuestra cambiando la unidad de medida
+
+El fichero entero es la unidad equivocada. Al recortar la **región `§1`-`§9`** —de
+`TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION` hasta el cierre de términos— y
+normalizar sólo eso, las **tres** clases colapsan en **UNA**:
+
+| fichero | región `§1`-`§9` normalizada | cómo se halló el final |
+|---|---|---|
+| `vladimir-aubrecht/StatementParser` | `8.906` / **`6fd904caa8a1`** | `END OF TERMS AND CONDITIONS` |
+| `IQSS/dataverse` | `8.906` / **`6fd904caa8a1`** | `END OF TERMS AND CONDITIONS` |
+| `OpenOLAT/OpenOLAT` | `8.906` / **`6fd904caa8a1`** | 🔴 **separador propio `*  *  *`** |
+
+⇒ 🟢 **Veredicto embarcable: `OpenOLAT/OpenOLAT` e `IQSS/dataverse` conceden Apache-2.0 CANÓNICO, con
+el cuerpo de la licencia SIN MUTAR, verificado por igualdad de huella contra un tercer fichero
+independiente.** **`8.906 B` / `6fd904caa8a1` entra como la huella de la región de términos de
+Apache-2.0 para toda la flota.**
+
+🔴 **Y el defecto del mundo que esto destapa: `OpenOLAT/OpenOLAT` NO TIENE la línea
+`END OF TERMS AND CONDITIONS`** (`grep -c` = **0**; `dataverse` y el canónico = **1**). **No hay
+frontera legible por máquina entre donde acaba la concesión Apache y donde empiezan las cláusulas
+propias del proyecto.** Lo único que separó las dos cosas fue el separador `*  *  *` del propio
+OpenOLAT. 📌 **Cualquier analizador que recorte «de A a B» FALLA ABIERTO sobre este repositorio y se
+traga las cláusulas añadidas como si fueran Apache.**
+
+⇒ 📌 **`67-L2` (corrige y extiende `65-L5`): el tamaño de un fichero de licencia no dice nada del
+alcance de la concesión, y el hash del fichero ENTERO tampoco. La unidad correcta es la REGIÓN DE
+TÉRMINOS delimitada por los marcadores de la propia concesión — y cuando un proyecto BORRA el marcador
+de cierre, el normalizador de fichero entero informa una diferencia FALSA.** **Tres ficheros, tres
+clases por fichero, UNA sola clase de concesión.**
+
+**Instrumento: `compose/code/p1105-apache-terms-region/`, `gate.py` + `test_gate.py` + `snapshot.json`,
+ESCRITO Y EJECUTADO — 34 asertos, 34 verdes, 0 rojos, 9 CONTROLES NEGATIVOS**, entre ellos `F16`, que
+muta una palabra del cuerpo (`perpetual`→`revocable`) y comprueba que el instrumento **deja de**
+declararlo canónico.
+
+🟢 **Dos *fixtures* más de esta KB reproducen BYTE A BYTE contra los bytes servidos hoy**
+(`10.982`/`6dbc5b605ed0` y `10.889`/`194b865caa80`, publicados por `p1104`), **más el de
+`ilias-mcp`** (`35.149`/`3972dc9744f6`). **Tres de tres.**
+
+⚠️ **Discrepancia DECLARADA Y NO RESUELTA (`G1105-1`):** `repos/foundations.md:3036` publica la
+normalización de OpenOLAT como **`9.645` / `8dee0d6f762a`**; con el normalizador de `p1103` este pase
+mide **`9.648` / `2a804f304168`**. **Tres bytes y un hash distinto.** No se afirma cuál está mal: se
+declara que **los dos no pueden ser el mismo normalizador** y que la cifra embarcable es la de la
+REGIÓN (`6fd904caa8a1`), que no depende de esa discrepancia.
+
+⚠️ **`HL7/fhir-ig-publisher` NO se pudo re-verificar en este pase:** `raw.githubusercontent.com`
+devolvió **404 en `master` y en `main`** para la ruta `LICENSE`. **La KB lo cita como `11.357 B` /
+`c71d239df917` y esa cifra NO se contradice — se declara NO COMPROBADA HOY** (`G1105-2`).

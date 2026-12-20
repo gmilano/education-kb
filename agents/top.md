@@ -4580,3 +4580,85 @@ candidato del pase.**
 ⇒ 🥇🥇🥇 **`66-L4`: `62-L1` de `technology` se EXTIENDE a una segunda industria y a un método mucho más blando. `AILit` tiene contenido pedagógico abundante (19 competencias, escenarios de aula, expectativas de aprendizaje) y CERO criterios de conformidad exigibles; seis meses después de publicarse, la capa de herramientas es inexistente y lo que existe son CURRÍCULOS.** 📌 **Y el matiz que `technology` no pudo ver: cuando un método sin obligado sí genera artefactos, los genera en la forma de su propio contenido —material de enseñanza bajo licencia de CONTENIDO—, no en la de un validador. `62-L1` predecía la ausencia de la capa de conformidad; `66-L4` dice además qué aparece EN SU LUGAR.**
 
 🔴 **Y la propia muestra reproduce el defecto que esta KB audita en sí misma:** `barbaraannazielonka-commits/ailiteracyframework` pone **Apache-2.0 sobre cero código** y `iwyusdaz/ai-literacy-program` pone **CC-BY-4.0 sobre un repositorio con `package.json`**. **Las dos direcciones del desajuste licencia/contenido, en cuatro repositorios.**
+
+## Pase 67 (`p1105`, 2026-12-20) — Cero agentes nuevos por cuadragésima novena vez, y el único veredicto malo de 1.673 tenía la causa escrita DENTRO de la propia licencia
+
+**Lo que entra de agentes en este pase: NADA, y se dice antes que nada.** Las cuatro patas de prosa en
+inglés del disparo devolvieron **cero** repositorios de `education` no retenidos ya: `HKUDS/DeepTutor`,
+`THU-MAIC/OpenMAIC`, `patchy631/ai-engineering-hub` y `TapXWorld/ChinaTextbook` están **los cuatro**
+censados en este árbol desde pases anteriores (comprobado con `grep -rl` sobre `agents/`, `repos/`,
+`verticals/` e `intel/`). ⇒ **`67-P8` ACIERTA y es el 49.º pase consecutivo.** 🔵 **`THU-MAIC/OpenMAIC`
+salió en la búsqueda que precedió al sello del sobre y por eso NO puntúa en ningún sentido** — queda
+como pista declarada, no como hallazgo.
+
+🥇🥇🥇 **EL HALLAZGO DEL PASE SOBRE EL CENSO AGÉNTICO: LOS «DESACUERDOS» DE LICENCIA ERAN ANOTACIONES
+DE CANAL, Y 14 DE 18 SE DISUELVEN SIN TOCAR UN SOLO BYTE.** `p1104` dejó 18 desacuerdos supervivientes
+comparando `(slug, token)`. Este pase reescribió la unidad a **`(slug, canal, veredicto)`** y los pasó
+otra vez. La premisa de la obligación 84 se pagó **antes** de gastar: **756 filas** de esta KB anotan
+canal explícito (`API` 211 · `LICENSE` 469 · `COPYING` 34 · `package.json` 12 · README 98 · insignia 7
+· *badge* 24), **muy por encima del umbral de 30** ⇒ **`67-P1` ACIERTA y la nominación `#1` ERA
+PAGADERA.**
+
+| desacuerdo de `p1104` | canal A | canal B | ¿se disuelve? |
+|---|---|---|---|
+| `frappe/education` | **BYTES** `GPL-3.0` (`license.txt` 19 B) | **API** `NOASSERTION` | 🟢 sí — las dos ciertas |
+| `OpenOLAT/OpenOLAT` | **BYTES** `Apache-2.0` | **API** `NOASSERTION` | 🟢 sí |
+| `openeducat/openeducat_erp` | **BYTES** `LGPL-3.0` | **API** `NOASSERTION` | 🟢 sí |
+| `Naereen/ParcourSup.py` | **BYTES** `MIT` | **API** `NOASSERTION` | 🟢 sí |
+| `apereo/java-cas-client` | **BYTES** `Apache-2.0` | **API** `NOASSERTION` | 🟢 sí |
+| `xFufly/fossnote` | **BYTES** `AGPL-3.0` | **API** `NOASSERTION` | 🟢 sí |
+| `GarethManning/education-agent-skills` | **BYTES** `CC-BY-SA-4.0` | **API** `NOASSERTION` | 🟢 sí |
+| `bncc-dev/bncc-pacotes` | **BYTES** `MIT` | **API** `NOASSERTION` | 🟢 sí |
+| `learning-commons-org/knowledge-graph` | **BYTES** `MIT` | **API** `NOASSERTION` | 🟢 sí |
+| `ahmetaa/zemberek-nlp` · `langfuse/langfuse` · `JoyTim-777/claude-education-skills` · `bncc-dev/bncc-benchmark` · `bncc-dev/bncc-dados` | — | — | 🟢 sí (5 más) |
+| `openfoodfacts/openfoodfacts-server` | **BYTES** `AGPL-3.0` (*server*) | **BYTES** `Apache-2.0` (*app*) | 🔴 **no** |
+| `pascalhubacher/ilias-mcp` | **BYTES** `GPL-3.0` | **sin canal** `AGPL-3.0` | 🔴 **no** |
+| `tixuz/openemis-mcp` | **BYTES** `BUSL-1.1` | **MANIFIESTO** `MIT` | 🔴 **no** |
+| `ufal/udpipe` | **BYTES** `MPL-2.0` | **sin canal** `GPL-3.0` | 🔴 **no** |
+
+**Recuento: 14 se disuelven · 4 sobreviven** ⇒ 📌 **`67-P2` ACIERTA** (predijo entre 6 y 16; pierde con
+≤ 5 o con 17-18). **Instrumento: `compose/code/p1105-channel-comparator/`, `gate.py` + `test_gate.py`,
+ESCRITO Y EJECUTADO — 28 asertos, 28 verdes, 0 rojos, de los cuales 14 son CONTROLES NEGATIVOS.**
+🔴 **El control negativo que de verdad importa es `C3`: dos filas que dicen `LICENSE` y discrepan NO
+deben disolverse. Si ese aserto se pusiera verde, el comparador estaría disolviéndolo todo y el 14
+no valdría nada.**
+
+### 🥇🥇 Y de los 4 supervivientes, 3 son defectos de INSTRUMENTO y sólo 1 era del mundo
+
+| superviviente | qué es de verdad | de quién es el defecto |
+|---|---|---|
+| `openfoodfacts/openfoodfacts-server` | **DOS ARTEFACTOS bajo un *slug***: *server* `AGPL-3.0` (34.523 B) y *app* `Apache-2.0` (11.357 B), **ambos verificados por bytes y ambos ciertos** | 🔴 **MÍO** — el eje «canal» no basta: hace falta `(slug, ARTEFACTO, canal, veredicto)` |
+| `ufal/udpipe` | La fila de `verticals/solutions.md:948` dice **«Moodle o ILIAS (GPL-3.0)»**: el `GPL-3.0` **no es de `udpipe`**, es de Moodle/ILIAS en la MISMA fila | 🔴 **de `p1104`** — y lo agrava que `ufal/udpipe` **ya estaba en su propia lista `multi`** de 31 filas multi-*slug* y aun así puntuó como desacuerdo |
+| `tixuz/openemis-mcp` | La celda **afirma `BUSL-1.1`** y *informa* que `package.json` dice `MIT`. **La KB publica lo restrictivo y documenta lo permisivo como la trampa** | 🔴 **MÍO** — mi detector no distingue «la KB AFIRMA X» de «la KB INFORMA que el canal C dice X» |
+| `pascalhubacher/ilias-mcp` | **El único error real**, y `p1104` lo halló | 🟢 **del mundo, y YA REPARADO EN ESTE PASE** |
+
+⇒ 📌 **Conflictos reales supervivientes tras adjudicación a mano: `1` de `18`.** Y 🟢 **`67-P3`
+ACIERTA: CERO celdas publican una licencia MÁS PERMISIVA que la que concede el canal autoritativo.**
+🔴 **El detector marcó `tixuz/openemis-mcp` como «peligro» y era FALSO POSITIVO — la dirección del
+fallo vuelve a ser CONSERVADORA, que es la buena.**
+
+### 🔴 El único veredicto malo de 1.673 tenía la causa escrita DENTRO de la propia licencia
+
+`p1104` midió que `pascalhubacher/ilias-mcp` se publicaba como `AGPL-3.0` donde los bytes dicen
+`GPL-3.0`, **y dejó la fila sin tocar**. Este pase la ha reparado en `repos/foundations.md:3836` y
+**ha vuelto a verificar el fichero por bytes antes de hacerlo**: `LICENSE` **35.149 B** ·
+`sha256₁₂ 3972dc9744f6` — **reproduce EXACTO el *fixture* de `p1104`** — y su línea de título es
+`GNU GENERAL PUBLIC LICENSE`, **sin `AFFERO`**.
+
+🥇 **Pero la palabra `Affero` SÍ aparece tres veces en el fichero, y las tres están en el `§13` del
+propio texto de GPL-3.0:**
+
+| línea | texto |
+|---|---|
+| `552` | `13. Use with the GNU Affero General Public License.` |
+| `556` | `under version 3 of the GNU Affero General Public License into a single` |
+| `559` | `but the special requirements of the GNU Affero General Public License,` |
+
+⇒ 📌 **`67-L1`: el único error en 1.673 veredictos no fue descuido — fue que GPL-3.0 NOMBRA A AGPL
+TRES VECES EN SU PROPIO CUERPO, así que cualquier detector de subcadena sobre el texto de la licencia
+devuelve `AGPL-3.0` para un fichero `GPL-3.0`.** **Es reproducible, es de todas las industrias de la
+flota, y la defensa es barata: leer la LÍNEA DE TÍTULO, no el cuerpo.**
+
+⚠️ **Las filas `repos/foundations.md:4513` y `:4521` siguen diciendo `AGPL-3.0` Y DEBEN SEGUIR
+DICIÉNDOLO: son el REGISTRO DE AUDITORÍA de `p1104`, que describe el defecto y cita `:3836` como su
+sitio. Reparar el registro sería borrar la prueba.**

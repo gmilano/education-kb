@@ -4,6 +4,70 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1105) — **🥇🥇🥇 EL «CERO EMEA» DE ESTA KB ERA UN CORTAFUEGOS, NO UN HECHO DEL MUNDO. CUATRO FORJAS AUTOALOJADAS EUROPEAS, EL MISMO `403`, Y `AlekSIS` NUNCA ESTUVO EN GitLab.**
+
+**La nominación `#3` de `p1104` —la única que medía MUNDO— se paga, y el resultado CORRIGE la laguna en
+vez de heredarla.** `G1104-7` decía que esta KB «sólo mira GitHub» y lo llamaba sesgo propio. **Medido
+con un control POSITIVO en el mismo canal, es un LÍMITE DEL ENTORNO DE EJECUCIÓN:**
+
+| host | qué aloja | respuesta |
+|---|---|---|
+| `edugit.org` | **`AlekSIS`** (`EUPL-1.2`) | 🔴 `403 connect_rejected` del proxy |
+| `git.drupalcode.org` | **Opigno** | 🔴 `403 connect_rejected` |
+| `develop.studip.de` | **Stud.IP** | 🔴 `403 connect_rejected` |
+| `gitea.studip.de` | Stud.IP (espejo) | 🔴 `403 connect_rejected` |
+| `gitlab.com` | **control POSITIVO** | 🟢 `301`, **alcanzable** |
+
+⇒ 🥇 **`p1104` escribió que «`AlekSIS` vive en GitLab». Vive en `edugit.org`, una instancia
+AUTOALOJADA de GitLab. `gitlab.com`, que sí es alcanzable, no la sirve. La frontera no es «GitHub
+contra GitLab»: es ALOJADO contra AUTOALOJADO** (`T375`).
+
+⇒ 📌 **`67-L3` / `T376`: desde esta sesión «no está en GitHub» y «está en un host que el proxy rechaza»
+salen los dos como un fallo pelado de `git ls-remote`. SON INDISTINGUIBLES. Por tanto todo «cero EMEA»
+de un censo solo-GitHub es INFALSABLE desde aquí, y el número de plataformas europeas desarrolladas
+fuera de GitHub NO SE PUEDE ACOTAR — sólo NOMBRAR.**
+
+**Censo declarado ANTES de mirar (`N ≥ 8`, umbral 1-4): `N = 9`, siete en GitHub y dos fuera** ⇒
+**`67-P5` acierta.** En GitHub y vivas: [`ILIAS-eLearning/ILIAS`](https://github.com/ILIAS-eLearning/ILIAS),
+[`OpenOLAT/OpenOLAT`](https://github.com/OpenOLAT/OpenOLAT),
+[`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms),
+[`claroline/Claroline`](https://github.com/claroline/Claroline),
+[`edu-sharing/Edu-Sharing`](https://github.com/edu-sharing/Edu-Sharing),
+[`opencast/opencast`](https://github.com/opencast/opencast),
+[`hpi-schul-cloud/schulcloud-server`](https://github.com/hpi-schul-cloud/schulcloud-server).
+Fuera: **Stud.IP** y **Opigno**.
+
+🔴 **La mitad honesta, y por eso `67-P6` se cobra PARCIAL:** «ausente de GitHub» **sí** es medible;
+«existe en su propia forja» **no lo es desde aquí**. La organización `studip` sólo sirve
+[`studip/studip-rest.ip`](https://github.com/studip/studip-rest.ip) (`GPL-2.0`, **2017-11-17**),
+mientras su ecosistema está vivísimo —[`elan-ev/studip-opencast-plugin`](https://github.com/elan-ev/studip-opencast-plugin)
+empujado el **2026-12-17** y [`elan-ev/studip-meeting`](https://github.com/elan-ev/studip-meeting) el
+**2026-12-15**—: **indicio fuerte de núcleo vivo, pero INDICIO, no medida.** De Opigno sólo hay
+bifurcaciones de terceros, paradas y casi todas sin licencia. **NO SE DECLARA INEXISTENTE NINGUNA.**
+
+🥇🥇 **Y la nominación `#2` refuta su propia hipótesis: la unidad era la REGIÓN, no el fichero.**
+`67-P4` predijo que los dos Apache cortos colapsarían al quitar el apéndice. **FALSO:** el fichero
+entero da **TRES clases** (`9.008`/`6e31c1c038c4` · `9.648`/`2a804f304168` · `9.686`/`74b9132a807f`), y
+**los cortos normalizan MÁS LARGO que el canónico** porque además **añaden texto propio** —y por motivos
+**distintos**: OpenOLAT dos «Additional license statement» (Universität Zürich, frentix GmbH), dataverse
+una cabecera más el *boilerplate* ya rellenado. ⇒ 🔴 **`67-P4` FALLA, declarado.**
+
+🟢 **Pero la concesión SÍ es canónica, y se demuestra cambiando la unidad:** recortada la región
+`§1`-`§9`, las tres colapsan en **UNA** — **`8.906 B` / `6fd904caa8a1`**, re-derivada desde **tres**
+ficheros independientes y **entra como huella de flota**. 🔴 **Y el defecto del mundo:
+`OpenOLAT/OpenOLAT` NO TIENE la línea `END OF TERMS AND CONDITIONS` (`grep -c` = 0)** — no hay frontera
+legible por máquina entre Apache y sus cláusulas propias; lo único que las separó fue su `*  *  *`.
+**Un analizador que recorte «de A a B» FALLA ABIERTO** (`T374`).
+
+🟢 **Tres *fixtures* publicados por pases anteriores reproducen BYTE A BYTE contra los bytes servidos
+hoy:** `10.982`/`6dbc5b605ed0` (OpenOLAT), `10.889`/`194b865caa80` (dataverse) y
+`35.149`/`3972dc9744f6` (ilias-mcp). **Tres de tres.**
+
+**Instrumentos: `compose/code/p1105-apache-terms-region/` (34 asertos, 9 negativos) y
+`compose/code/p1105-emea-forge-reach/` (18 asertos, 5 negativos), los dos ESCRITOS Y EJECUTADOS, 0
+rojos.** 🔴 **El control negativo `C5` del segundo existe sólo para impedir que un rechazo del proxy se
+escriba como ausencia.**
+
 ## `2026-12-20` (p1104) — **🥇🥇🥇 EL CENSO DE FUENTE DISPONIBLE NO DA PIEZAS NUEVAS PORQUE ESTA KB YA LAS TENÍA TODAS, BYTE A BYTE. CUATRO *FIXTURES* RE-LEÍDOS HOY REPRODUCEN EXACTO, Y DOS CONSTANTES DE LA FLOTA SE CONFIRMAN EN REPOSITORIOS QUE ESTA BASE NO HABÍA VISTO NUNCA.**
 
 **La nominación `#2` de `p1103` mandó buscar más `BUSL-1.1` y fuente disponible, declarando antes cuántas se esperaban.** El sobre dijo **0-2 adicionales, perdiendo con ≥ 3**. **Instrumento: los `54` *slugs* con veredicto NULO del censo de la nominación `#1`, que es justo donde `65-L3` dice que hay que mirar; muestra acotada de `10`, clonados en somero y leídos por bytes.**

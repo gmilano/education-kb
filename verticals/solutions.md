@@ -3051,3 +3051,89 @@ plataforma» sencillamente no existe.
 🟡 **Y la lectura comercial de `OpenEduCat`, que es el candidato real de esta capa:** `LGPL-3.0` es **copyleft débil** — permite enlazar y construir módulos propietarios encima, que es exactamente el patrón Odoo, **pero las modificaciones del propio núcleo vuelven**. ⚠️ **No es `MIT`/`Apache` y por tanto no es ancla; es sustrato desplegable.** 🔵 **La distinción importa porque la edición Enterprise existe: el *open core* está declarado por el fabricante, no escondido.**
 
 🟢 **`66-P6` cerró con `0` piezas de fuente disponible ADICIONALES, y la razón es que esta capa ya estaba censada:** `mattermost-plugin-legal-hold` (Source Available), `Arize-ai/phoenix` (ELv2), `BerriAI/litellm` (núcleo MIT + `litellm/enterprise/` comercial) y `CaviraOSS/PageLM` (comunidad, no comercial) **ya constaban aquí con sus bytes**. ⇒ 📌 **Para un encargo: la categoría «se lee como abierto en todos los canales automáticos y no lo es» tiene en esta KB al menos CINCO miembros contando `tixuz/openemis-mcp`, y los cinco se sirven con `NOASSERTION`. El filtro barato es: `NOASSERTION` ⇒ ábrelo (`65-L3`).**
+
+## Pase 67 (`p1105`, 2026-12-20) — Nueve plataformas educativas europeas, siete en GitHub y dos que esta sesión NO PUEDE VER: el «cero EMEA» era del instrumento
+
+**Esto paga la nominación `#3` de `p1104`, la única que medía MUNDO, y CORRIGE la laguna `G1104-7`
+en vez de heredarla.** El sobre declaró el tamaño del barrido (**`N ≥ 8`**) y el umbral (**entre 1 y 4
+plataformas fuera de GitHub, excluida `AlekSIS` por estar ya medida**) **antes de mirar**.
+
+**Barrido: `N = 9` plataformas educativas de origen europeo ya nombradas en esta KB.** Instrumento:
+`git ls-remote --exit-code --heads` por host candidato — **sirve refs o falla, no hay cuerpo de
+rechazo que leer como verdadero**, que fue la mina de `p1104`.
+
+| plataforma | país | forja del núcleo | veredicto |
+|---|---|---|---|
+| [`ILIAS-eLearning/ILIAS`](https://github.com/ILIAS-eLearning/ILIAS) | Alemania | GitHub | 🟢 **EN-GITHUB** |
+| [`OpenOLAT/OpenOLAT`](https://github.com/OpenOLAT/OpenOLAT) | Suiza | GitHub | 🟢 **EN-GITHUB** |
+| [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) | España/Bélgica | GitHub | 🟢 **EN-GITHUB** |
+| [`claroline/Claroline`](https://github.com/claroline/Claroline) | Bélgica | GitHub | 🟢 **EN-GITHUB** |
+| [`edu-sharing/Edu-Sharing`](https://github.com/edu-sharing/Edu-Sharing) | Alemania | GitHub | 🟢 **EN-GITHUB** |
+| [`opencast/opencast`](https://github.com/opencast/opencast) | Alemania/UE | GitHub | 🟢 **EN-GITHUB** |
+| [`hpi-schul-cloud/schulcloud-server`](https://github.com/hpi-schul-cloud/schulcloud-server) | Alemania | GitHub | 🟢 **EN-GITHUB** |
+| **Stud.IP** | Alemania | `develop.studip.de` | 🔴 **AUSENTE-DE-GITHUB + FUERA-DE-ALCANCE** |
+| **Opigno** | Bélgica/Suiza | `git.drupalcode.org` | 🔴 **AUSENTE-DE-GITHUB + FUERA-DE-ALCANCE** |
+
+⇒ 📌 **`67-P5` ACIERTA: son `2`, dentro del rango declarado de 1 a 4.**
+
+### 🥇🥇🥇 El titular, y es mucho más fuerte que lo que la nominación pedía
+
+`G1104-7` decía que esta KB «sólo mira GitHub» y lo llamaba **sesgo sistemático contra EMEA**. Medido,
+**no es una elección de esta KB: es un LÍMITE DEL ENTORNO**, y las cuatro forjas autoalojadas probadas
+dan **el mismo 403**:
+
+| host | qué aloja | respuesta |
+|---|---|---|
+| `git.drupalcode.org` | Opigno | 🔴 `403 connect_rejected` del proxy |
+| `develop.studip.de` | Stud.IP | 🔴 `403 connect_rejected` del proxy |
+| `gitea.studip.de` | Stud.IP (espejo) | 🔴 `403 connect_rejected` del proxy |
+| `edugit.org` | **`AlekSIS`** | 🔴 `403 connect_rejected` del proxy |
+| `gitlab.com` | — | 🟢 **`301`, ALCANZABLE** |
+| `github.com` | — | 🟢 alcanzable |
+
+🥇 **Y esto deshace la propia frase de `p1104`: `AlekSIS` NO «vive en GitLab».** Vive en **`edugit.org`,
+una instancia de GitLab AUTOALOJADA**, y `gitlab.com` —que sí es alcanzable— no la sirve. **La frontera
+no es «GitHub contra GitLab»: es ALOJADO contra AUTOALOJADO.**
+
+⇒ 📌 **`67-L3` (corrige `G1104-7`): desde esta sesión, «no está en GitHub» y «está en un host que el
+proxy rechaza» son INDISTINGUIBLES al nivel de `git` — los dos salen como un fallo pelado de
+`ls-remote`. Por tanto TODO «cero EMEA» publicado por un censo hecho sólo con GitHub es INFALSABLE
+desde aquí: no es evidencia de ausencia, es ausencia de instrumento.** 🔴 **El número de plataformas
+europeas desarrolladas fuera de GitHub NO SE PUEDE ACOTAR desde este entorno — sólo se pueden NOMBRAR.**
+
+🔴 **Lo que este pase NO afirma, y es la mitad honesta de la medida.** Se afirma que el **núcleo de
+Stud.IP y de Opigno NO está en GitHub**, y eso **sí** es medible desde el lado de GitHub:
+
+- **Stud.IP** — la organización `studip` existe en GitHub pero lo único que sirve es
+  [`studip/studip-rest.ip`](https://github.com/studip/studip-rest.ip) (`GPL-2.0`, último empuje
+  **2017-11-17**): un complemento REST de hace nueve años, **no el núcleo**. 🔵 **Lo que sí está vivo
+  en GitHub es su ECOSISTEMA DE COMPLEMENTOS, y está vivísimo:**
+  [`elan-ev/studip-opencast-plugin`](https://github.com/elan-ev/studip-opencast-plugin) (`GPL-2.0`,
+  empuje **2026-12-17**, hace tres días) y
+  [`elan-ev/studip-meeting`](https://github.com/elan-ev/studip-meeting) (`AGPL-3.0`, **2026-12-15**).
+  ⚠️ **Un ecosistema de complementos empujado esta misma semana es indicio FUERTE de un núcleo vivo,
+  pero es INDICIO, no medida: el núcleo está tras un 403.**
+- **Opigno** — en GitHub sólo hay **bifurcaciones y contenedores de terceros**, todas paradas y casi
+  todas **sin fichero de licencia**: `vabue/opigno-docker` (2022, sin licencia),
+  `devekko/opigno` (2015, `GPL-2.0`), `platformsh-templates/drupal8-opigno` (2023, sin licencia).
+  **Ninguna es el núcleo.**
+
+⇒ 🟡 **`67-P6` se cobra como PARCIAL, no como acierto.** La mitad «no está en GitHub» está **medida**;
+la mitad «existe fuera de GitHub» **NO es verificable desde este entorno**, porque los hosts que lo
+dirían están rechazados. 🔴 **NO SE DECLARA INEXISTENTE NINGUNA DE LAS DOS, y el instrumento tiene un
+control negativo (`C5`) cuyo único trabajo es impedir que un rechazo del proxy se escriba como
+ausencia.**
+
+**Instrumento: `compose/code/p1105-emea-forge-reach/`, `gate.py` + `test_gate.py` + `snapshot.json`,
+ESCRITO Y EJECUTADO — 18 asertos, 18 verdes, 0 rojos, 5 CONTROLES NEGATIVOS.**
+
+### La pata vertical, por séptima vez, no trae un LMS de ancla permisivo
+
+**`67-P7` ACIERTA — séptimo pase consecutivo (`T361`).** La búsqueda de plataformas devolvió
+`GegoK12` y `Academico` como los únicos candidatos MIT y `OLAT`/`Fedena` como los únicos Apache, **y
+los cinco están ya retenidos en este árbol**. Lo que sigue sin existir es un **LMS maduro con ancla
+MIT o Apache-2.0**: el campo sigue siendo `Moodle` (`GPL-3.0`), `Chamilo` (`GPL-3.0`), `ILIAS`
+(`GPL-3.0`), `OpenEduCat` (`LGPL-3.0`, sobre Odoo) y `frappe/education` (`GPL-3.0` en 19 bytes).
+🟢 **La excepción permisiva real sigue siendo `OpenOLAT` (Apache-2.0), y este pase le ha verificado la
+concesión en la región `§1`-`§9` — pero su licencia no tiene línea de cierre, así que el encargo que
+lo tome debe reproducir TAMBIÉN sus dos «Additional license statement».**

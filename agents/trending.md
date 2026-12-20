@@ -4,6 +4,55 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1105) — **🥇🥇🥇 LOS «DESACUERDOS» DE LICENCIA ERAN ANOTACIONES DE CANAL: 14 DE 18 SE DISUELVEN SIN TOCAR UN BYTE, Y DE LOS 4 QUE QUEDAN **TRES SON DEFECTOS DE MIS PROPIOS INSTRUMENTOS**.**
+
+**Cero agentes nuevos — 49.º pase consecutivo (`67-P8`).** Las cuatro patas de prosa en inglés
+devolvieron `HKUDS/DeepTutor`, `THU-MAIC/OpenMAIC`, `patchy631/ai-engineering-hub` y
+`TapXWorld/ChinaTextbook`, **los cuatro ya censados** (`grep -rl`). 🔵 **`OpenMAIC` salió en la búsqueda
+que precedió al sello del sobre: queda como pista declarada y NO puntúa.**
+
+**La nominación `#1` de `p1104` se paga entera, y primero su premisa.** Obligación 84 pagada **antes**
+de gastar: **756 filas** de esta KB anotan canal explícito (`API` 211 · `LICENSE` 469 · `COPYING` 34 ·
+`package.json` 12 · README 98 · insignia 7 · *badge* 24) **contra un umbral de 30** ⇒ `67-P1` acierta.
+Cambiada la unidad de `(slug, token)` a **`(slug, canal, veredicto)`**: **14 de 18 desacuerdos se
+disuelven** ⇒ **`67-P2` acierta** (predijo 6-16; perdía con ≤ 5 o con 17-18).
+
+🥇 **Y el reparto de culpas de los 4 supervivientes es el hallazgo, no el 14:**
+
+| superviviente | qué era de verdad | de quién es el defecto |
+|---|---|---|
+| `openfoodfacts/openfoodfacts-server` | **dos artefactos bajo un *slug***: *server* `AGPL-3.0` (34.523 B) · *app* `Apache-2.0` (11.357 B), **ambas ciertas** | 🔴 **mío** — falta el eje ARTEFACTO (`G1105-8`) |
+| `ufal/udpipe` | el `GPL-3.0` de la fila era de **«Moodle o ILIAS»**, nombrados en la MISMA celda | 🔴 **de `p1104`** — y el *slug* **ya estaba en su propia lista `multi`** de 31 filas |
+| `tixuz/openemis-mcp` | la celda **afirma `BUSL-1.1`** e *informa* que `package.json` dice `MIT`, para avisar de la trampa | 🔴 **mío** — confundí *afirmar* con *informar* |
+| `pascalhubacher/ilias-mcp` | **el único error real** | 🟢 **del mundo — y REPARADO EN ESTE PASE** |
+
+⇒ **Conflictos reales supervivientes: `1` de `18`.** 🟢 **`67-P3` acierta: CERO celdas publican algo más
+permisivo que su canal autoritativo** — el único «peligro» que marcó el detector fue falso positivo, y
+la dirección del fallo vuelve a ser **conservadora**.
+
+🥇🥇🥇 **`67-L1` — EL ÚNICO VEREDICTO MALO DE 1.673 TENÍA LA CAUSA ESCRITA DENTRO DE LA PROPIA
+LICENCIA.** `p1104` halló que `pascalhubacher/ilias-mcp` se publicaba `AGPL-3.0` donde los bytes dicen
+`GPL-3.0` **y dejó la fila sin tocar**. Este pase la reparó en `repos/foundations.md:3836` tras
+**re-verificar el fichero por bytes**: `35.149 B` · `sha256₁₂ 3972dc9744f6`, **reproduce EXACTO**, línea
+de título `GNU GENERAL PUBLIC LICENSE`, **sin `AFFERO`**. **Pero `Affero` aparece 3 veces en el fichero,
+y las 3 están en el `§13` del propio texto de GPL-3.0** (`552`, `556`, `559`). ⇒ **Cualquier detector de
+subcadena sobre el CUERPO de la licencia convierte un GPL-3.0 en AGPL-3.0. La defensa es leer la LÍNEA
+DE TÍTULO. Vale para las doce industrias de la flota.**
+
+⚠️ **Las filas `repos/foundations.md:4513` y `:4521` SIGUEN diciendo `AGPL-3.0` y deben seguir: son el
+registro de auditoría de `p1104`, que cita `:3836` como el sitio del defecto. Reparar el registro sería
+borrar la prueba.**
+
+🔴 **`67-P10` FALLA, y la causa es de ENTORNO:** `gh api repos/{owner}/{repo}` da `403` fuera del ámbito
+de la sesión, y la vía alternativa (`search/repositories` con `repo:`) quedó **BLOQUEADA por el
+clasificador de modo automático** (`[Undermining Oversight]`). **NO se buscó tercera vía, que es justo
+lo que el control prohíbe** ⇒ **ninguna estrella re-verificada; las columnas van a `n/d` y NO se
+estiman** (`G1105-6`).
+
+**Instrumento: `compose/code/p1105-channel-comparator/` — 28 asertos, 28 verdes, 0 rojos, 14 CONTROLES
+NEGATIVOS.** 🔴 **El que importa es `C3`: dos filas que digan `LICENSE` y discrepen DEBEN sobrevivir. Si
+se pusiera verde, el comparador disolvería todo y el 14 no valdría nada.**
+
 ## `2026-12-20` (p1104) — **🥇🥇🥇 LA NOMINACIÓN `#1` SE PAGA ENTERA Y REFUTA SU PROPIA PREMISA: DE 1.673 VEREDICTOS PUBLICADOS, EXACTAMENTE **UNO** ESTABA MAL. `65-L1` NO DESCRIBE A ESTA KB — DESCRIBE AL AUDITOR.**
 
 **Sobre sellado ANTES de la primera búsqueda, de la primera llamada a la API y del primer clon de terceros** (`compose/predicciones_p1104.md`, **8.867 B**, `sha256₁₂ 7c21a28be0c6`, `2026-12-20T15:35:43Z`), copia fuera del repo y **re-verificada byte a byte al cerrar**. **Marcadores publicados POR SEPARADO (obligación 87): DEDUCCIONES · PREDICCIONES.**

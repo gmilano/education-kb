@@ -1,0 +1,83 @@
+{
+ "N": 9,
+ "asserts": {
+  "green": 18,
+  "negative_controls": 5,
+  "red": 0,
+  "total": 18
+ },
+ "correction_to_G1104_7": "el sesgo no es una eleccion de esta KB sino un limite del entorno; los ceros EMEA de censos solo-GitHub son INFALSABLES desde aqui",
+ "finding": "las CUATRO forjas autoalojadas probadas dan el MISMO 403 del proxy; gitlab.com SI es alcanzable, luego el limite no es 'GitLab' sino AUTOALOJADO",
+ "measured": {
+  "Chamilo": {
+   "core_on_github": true,
+   "pais": "Espana/Belgica",
+   "url": "https://github.com/chamilo/chamilo-lms"
+  },
+  "Claroline": {
+   "core_on_github": true,
+   "pais": "Belgica",
+   "url": "https://github.com/claroline/Claroline"
+  },
+  "ILIAS": {
+   "core_on_github": true,
+   "pais": "Alemania",
+   "url": "https://github.com/ILIAS-eLearning/ILIAS"
+  },
+  "OpenOLAT": {
+   "core_on_github": true,
+   "pais": "Suiza",
+   "url": "https://github.com/OpenOLAT/OpenOLAT"
+  },
+  "Opencast": {
+   "core_on_github": true,
+   "pais": "Alemania/UE",
+   "url": "https://github.com/opencast/opencast"
+  },
+  "Opigno": {
+   "core_on_github": false,
+   "forja": "git.drupalcode.org (403 del proxy)",
+   "own_forge_refused": true,
+   "pais": "Belgica/Suiza"
+  },
+  "SchulCloud": {
+   "core_on_github": true,
+   "pais": "Alemania",
+   "url": "https://github.com/hpi-schul-cloud/schulcloud-server"
+  },
+  "Stud.IP": {
+   "core_on_github": false,
+   "forja": "develop.studip.de (403 del proxy)",
+   "own_forge_refused": true,
+   "pais": "Alemania"
+  },
+  "edu-sharing": {
+   "core_on_github": true,
+   "pais": "Alemania",
+   "url": "https://github.com/edu-sharing/Edu-Sharing"
+  }
+ },
+ "not_on_github": 2,
+ "on_github": 7,
+ "proxy_reachable_hosts": [
+  "github.com",
+  "gitlab.com"
+ ],
+ "proxy_refused_hosts": [
+  "git.drupalcode.org",
+  "develop.studip.de",
+  "gitea.studip.de",
+  "edugit.org"
+ ],
+ "verdict": {
+  "Chamilo": "EN-GITHUB",
+  "Claroline": "EN-GITHUB",
+  "ILIAS": "EN-GITHUB",
+  "OpenOLAT": "EN-GITHUB",
+  "Opencast": "EN-GITHUB",
+  "Opigno": "AUSENTE-DE-GITHUB + FUERA-DE-ALCANCE",
+  "SchulCloud": "EN-GITHUB",
+  "Stud.IP": "AUSENTE-DE-GITHUB + FUERA-DE-ALCANCE",
+  "edu-sharing": "EN-GITHUB"
+ }
+}

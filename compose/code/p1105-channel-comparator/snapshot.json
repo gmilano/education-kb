@@ -1,0 +1,318 @@
+{
+ "asserts": {
+  "green": 28,
+  "negative_controls": 14,
+  "red": 0,
+  "total": 28
+ },
+ "danger": [
+  [
+   "tixuz/openemis-mcp",
+   "BYTES=['BUSL-1.1'] pero se publica ['MIT']"
+  ]
+ ],
+ "detail": {
+  "GarethManning/education-agent-skills": {
+   "channels": {
+    "API": [
+     "CC-BY-SA-4.0",
+     "NOASSERTION"
+    ],
+    "BYTES": [
+     "CC-BY-SA-4.0"
+    ],
+    "UNSPECIFIED": [
+     "CC-BY-SA-4.0"
+    ]
+   },
+   "danger": false,
+   "danger_why": "BYTES=['CC-BY-SA-4.0']",
+   "dissolves": true,
+   "rows": 6,
+   "why": "sin conflicto intra-canal"
+  },
+  "JoyTim-777/claude-education-skills": {
+   "channels": {},
+   "danger": false,
+   "danger_why": "sin canal autoritativo",
+   "dissolves": true,
+   "rows": 2,
+   "why": "sin conflicto intra-canal"
+  },
+  "Naereen/ParcourSup.py": {
+   "channels": {
+    "API": [
+     "MIT",
+     "NOASSERTION"
+    ],
+    "BYTES": [
+     "MIT"
+    ]
+   },
+   "danger": false,
+   "danger_why": "BYTES=['MIT']",
+   "dissolves": true,
+   "rows": 2,
+   "why": "sin conflicto intra-canal"
+  },
+  "OpenOLAT/OpenOLAT": {
+   "channels": {
+    "API": [
+     "Apache-2.0",
+     "NOASSERTION"
+    ],
+    "BYTES": [
+     "Apache-2.0"
+    ],
+    "UNSPECIFIED": [
+     "Apache-2.0"
+    ]
+   },
+   "danger": false,
+   "danger_why": "BYTES=['Apache-2.0']",
+   "dissolves": true,
+   "rows": 6,
+   "why": "sin conflicto intra-canal"
+  },
+  "ahmetaa/zemberek-nlp": {
+   "channels": {
+    "API": [
+     "Apache-2.0",
+     "NOASSERTION"
+    ],
+    "UNSPECIFIED": [
+     "Apache-2.0"
+    ]
+   },
+   "danger": false,
+   "danger_why": "API=['Apache-2.0']",
+   "dissolves": true,
+   "rows": 2,
+   "why": "sin conflicto intra-canal"
+  },
+  "apereo/java-cas-client": {
+   "channels": {
+    "API": [
+     "Apache-2.0",
+     "NOASSERTION"
+    ],
+    "BYTES": [
+     "Apache-2.0"
+    ]
+   },
+   "danger": false,
+   "danger_why": "BYTES=['Apache-2.0']",
+   "dissolves": true,
+   "rows": 2,
+   "why": "sin conflicto intra-canal"
+  },
+  "bncc-dev/bncc-benchmark": {
+   "channels": {
+    "API": [
+     "NOASSERTION"
+    ],
+    "UNSPECIFIED": [
+     "MIT"
+    ]
+   },
+   "danger": false,
+   "danger_why": "sin canal autoritativo",
+   "dissolves": true,
+   "rows": 3,
+   "why": "sin conflicto intra-canal"
+  },
+  "bncc-dev/bncc-dados": {
+   "channels": {
+    "BYTES": [
+     "MIT"
+    ],
+    "UNSPECIFIED": [
+     "MIT"
+    ]
+   },
+   "danger": false,
+   "danger_why": "BYTES=['MIT']",
+   "dissolves": true,
+   "rows": 3,
+   "why": "sin conflicto intra-canal"
+  },
+  "bncc-dev/bncc-pacotes": {
+   "channels": {
+    "API": [
+     "NOASSERTION"
+    ],
+    "BYTES": [
+     "MIT"
+    ]
+   },
+   "danger": false,
+   "danger_why": "BYTES=['MIT']",
+   "dissolves": true,
+   "rows": 2,
+   "why": "sin conflicto intra-canal"
+  },
+  "frappe/education": {
+   "channels": {
+    "API": [
+     "GPL-3.0",
+     "NOASSERTION",
+     "UNRESOLVED"
+    ],
+    "BYTES": [
+     "GPL-3.0",
+     "NOASSERTION"
+    ]
+   },
+   "danger": false,
+   "danger_why": "BYTES=['GPL-3.0']",
+   "dissolves": true,
+   "rows": 8,
+   "why": "sin conflicto intra-canal"
+  },
+  "langfuse/langfuse": {
+   "channels": {
+    "API": [
+     "MIT",
+     "NOASSERTION"
+    ]
+   },
+   "danger": false,
+   "danger_why": "API=['MIT']",
+   "dissolves": true,
+   "rows": 2,
+   "why": "sin conflicto intra-canal"
+  },
+  "learning-commons-org/knowledge-graph": {
+   "channels": {
+    "API": [
+     "NOASSERTION"
+    ],
+    "BYTES": [
+     "MIT"
+    ]
+   },
+   "danger": false,
+   "danger_why": "BYTES=['MIT']",
+   "dissolves": true,
+   "rows": 2,
+   "why": "sin conflicto intra-canal"
+  },
+  "openeducat/openeducat_erp": {
+   "channels": {
+    "API": [
+     "LGPL-3.0",
+     "NOASSERTION"
+    ],
+    "BYTES": [
+     "LGPL-3.0"
+    ]
+   },
+   "danger": false,
+   "danger_why": "BYTES=['LGPL-3.0']",
+   "dissolves": true,
+   "rows": 8,
+   "why": "sin conflicto intra-canal"
+  },
+  "openfoodfacts/openfoodfacts-server": {
+   "channels": {
+    "BYTES": [
+     "AGPL-3.0",
+     "Apache-2.0"
+    ]
+   },
+   "danger": false,
+   "danger_why": "BYTES=['AGPL-3.0', 'Apache-2.0']",
+   "dissolves": false,
+   "rows": 2,
+   "why": "BYTES lleva ['AGPL-3.0', 'Apache-2.0']"
+  },
+  "pascalhubacher/ilias-mcp": {
+   "channels": {
+    "BYTES": [
+     "GPL-3.0"
+    ],
+    "UNSPECIFIED": [
+     "AGPL-3.0",
+     "GPL-3.0"
+    ]
+   },
+   "danger": false,
+   "danger_why": "BYTES=['GPL-3.0']",
+   "dissolves": false,
+   "rows": 4,
+   "why": "UNSPECIFIED afirma ['AGPL-3.0'] sin canal que lo sostenga"
+  },
+  "tixuz/openemis-mcp": {
+   "channels": {
+    "BYTES": [
+     "BUSL-1.1"
+    ],
+    "MANIFEST": [
+     "BUSL-1.1",
+     "MIT"
+    ]
+   },
+   "danger": true,
+   "danger_why": "BYTES=['BUSL-1.1'] pero se publica ['MIT']",
+   "dissolves": false,
+   "rows": 2,
+   "why": "MANIFEST lleva ['BUSL-1.1', 'MIT']"
+  },
+  "ufal/udpipe": {
+   "channels": {
+    "BYTES": [
+     "MPL-2.0"
+    ],
+    "UNSPECIFIED": [
+     "GPL-3.0"
+    ]
+   },
+   "danger": false,
+   "danger_why": "BYTES=['MPL-2.0']",
+   "dissolves": false,
+   "rows": 2,
+   "why": "UNSPECIFIED afirma ['GPL-3.0'] sin canal que lo sostenga"
+  },
+  "xFufly/fossnote": {
+   "channels": {
+    "API": [
+     "AGPL-3.0",
+     "NOASSERTION"
+    ],
+    "BYTES": [
+     "AGPL-3.0"
+    ]
+   },
+   "danger": false,
+   "danger_why": "BYTES=['AGPL-3.0']",
+   "dissolves": true,
+   "rows": 2,
+   "why": "sin conflicto intra-canal"
+  }
+ },
+ "dissolved": [
+  "GarethManning/education-agent-skills",
+  "JoyTim-777/claude-education-skills",
+  "Naereen/ParcourSup.py",
+  "OpenOLAT/OpenOLAT",
+  "ahmetaa/zemberek-nlp",
+  "apereo/java-cas-client",
+  "bncc-dev/bncc-benchmark",
+  "bncc-dev/bncc-dados",
+  "bncc-dev/bncc-pacotes",
+  "frappe/education",
+  "langfuse/langfuse",
+  "learning-commons-org/knowledge-graph",
+  "openeducat/openeducat_erp",
+  "xFufly/fossnote"
+ ],
+ "dissolved_n": 14,
+ "survived": [
+  "openfoodfacts/openfoodfacts-server",
+  "pascalhubacher/ilias-mcp",
+  "tixuz/openemis-mcp",
+  "ufal/udpipe"
+ ],
+ "survived_n": 4,
+ "targets": 18
+}

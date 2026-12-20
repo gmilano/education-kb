@@ -10170,3 +10170,113 @@ madurez digital: es de si la administración publica su código.**
 - 🟢 **La dirección del error.** `p1104`: `22` lecturas por bytes, **`0`** veredictos más permisivos que la realidad y `1` más restrictivo. **Un auditor que se equivoca hacia el lado conservador cuesta oportunidades; uno que se equivoca hacia el permisivo cuesta pleitos. No es el mismo informe.**
 - 🟢 **Los *fixtures*, con tamaño y `sha256₁₂`**, para que el cliente reproduzca sin fiarse. En `p1104`, `6` de `6` reprodujeron.
 - 🔴 **Y lo que NO se entrega: un recuento de sospechas sin adjudicar.**
+
+## Recetas `P723`–`P726` — añadido `p1105`
+
+### `P723` — Puerta de licencias por REGIÓN DE TÉRMINOS (sustituye a toda comprobación por tamaño o por hash de fichero)
+
+**Problema que resuelve:** `OpenOLAT/OpenOLAT` e `IQSS/dataverse` sirven Apache-2.0 con recuentos crudos
+de `10.982 B` y `10.889 B` contra el canónico de `11.352 B`. Una puerta que compare bytes o el hash del
+fichero entero los **rechaza por falso positivo** (tres clases distintas), y una que compare sólo el
+nombre SPDX **se traga las cláusulas añadidas**.
+
+**Cómo se monta, con lo que este árbol ya tiene escrito:**
+
+1. `git clone --depth 1 <repo>` y leer el fichero de licencia **por bytes** — **no** por
+   `gh api repos/{owner}/{repo}`, que devuelve `403` fuera del ámbito de la sesión, ni por la insignia.
+2. Recortar la región `§1`-`§9` con `compose/code/p1105-apache-terms-region/gate.py::terms_region()`,
+   que devuelve **el segmento Y EL MODO** en que halló el final:
+   `end-marker` · `fallback-sep` · `eof` · `no-start`.
+3. Normalizar con `normalise()` (el normalizador de `p1103`, reproducido sin alterar) y comparar contra
+   **`8.906 B` / `6fd904caa8a1`**, la huella canónica de Apache-2.0 re-derivada en este pase desde
+   **tres** ficheros independientes.
+4. 🔴 **La regla que hace que esto valga: si el modo NO es `end-marker`, el repositorio ha BORRADO la
+   línea de cierre y hay texto propio pegado a la concesión. NO se aprueba en automático — se escala a
+   lectura humana y se catalogan las cláusulas añadidas.** OpenOLAT sale `fallback-sep` y sus dos
+   «Additional license statement» (Universität Zürich / OLAT Zentrum y frentix GmbH) **hay que
+   reproducirlas en el entregable**.
+5. Para GPL: **leer la LÍNEA DE TÍTULO, nunca el cuerpo** (`T370`) — `Affero` aparece 3 veces dentro del
+   `§13` de GPL-3.0 y hunde a cualquier detector de subcadena.
+
+**Qué entrega al cliente:** un veredicto de licencia con **huella de la región**, **modo de hallazgo** y
+**lista de cláusulas añadidas**, en vez de un nombre SPDX copiado de una insignia.
+
+### `P724` — Comparador de veredictos por `(slug, artefacto, canal, veredicto)`
+
+**Problema que resuelve:** un censo de licencias acumulado por varias pasadas se llena de
+«contradicciones» que no lo son. De 18 desacuerdos de `p1104`, **14 eran el mismo repositorio visto por
+dos canales** (`GPL-3.0` por bytes · `NOASSERTION` por API).
+
+**Cómo se monta:** `compose/code/p1105-channel-comparator/gate.py`.
+
+1. `classify_channel(celda)` → `API` · `BYTES` · `MANIFEST` · `README` · `UNSPECIFIED`. **`UNSPECIFIED`
+   es un estado legítimo y no se adivina.**
+2. `dissolves(filas)` con las tres reglas declaradas **antes** de correr: (a) dentro de un canal, varios
+   veredictos no son conflicto si todos menos uno son **no-concesiones** (`NOASSERTION`/`UNKNOWN`/
+   `UNRESOLVED`) — la celda está narrando la corrección del canal; (b) `UNSPECIFIED` sólo crea conflicto
+   si afirma algo que **ningún** canal sostiene; (c) si un canal conserva ≥ 2 concesiones, **sobrevive**.
+3. 🔴 **Añadir el eje ARTEFACTO antes de usarlo en producción.** `openfoodfacts/openfoodfacts-server`
+   demuestra que un *slug* alberga **dos** artefactos con licencias distintas y ambas ciertas (*server*
+   `AGPL-3.0` 34.523 B · *app* `Apache-2.0` 11.357 B). **Sin ese eje, el comparador informa un conflicto
+   que no existe.**
+4. 🔴 **Marcar las filas multi-*slug* y EXCLUIRLAS del recuento.** `p1104` tenía su lista `multi` de 31
+   filas **y aun así** puntuó `ufal/udpipe` como desacuerdo, cuando el `GPL-3.0` de esa fila era de
+   «Moodle o ILIAS», nombrados en la misma celda.
+5. 🔴 **Separar «la KB AFIRMA X» de «la KB INFORMA que el canal C dice X»**, o `tixuz/openemis-mcp`
+   saldrá como fuga de permisividad cuando es justo lo contrario: la celda avisa de la trampa.
+
+**Control negativo obligatorio:** dos filas que digan `LICENSE` y discrepen **deben** sobrevivir. Si ese
+aserto se pone verde, el comparador disuelve todo y la medida no vale nada (es el aserto `C3`).
+
+### `P725` — Censo de plataformas que NO asume que GitHub sea el mundo
+
+**Problema que resuelve:** todo «cero EMEA» de esta KB salía de un censo hecho sólo con GitHub, y
+`git ls-remote` **no distingue** «no existe» de «el proxy rechaza este host».
+
+**Cómo se monta:** `compose/code/p1105-emea-forge-reach/gate.py`.
+
+1. Sondear **cada** host candidato con `git ls-remote --exit-code --heads` — sirve refs o falla, **sin
+   cuerpo de rechazo que leer como verdadero** (la mina de `p1104`).
+2. Clasificar con `classify_probe(url, vivo, proxy_status)` en tres estados que ningún instrumento de un
+   solo canal separa: **`EN-GITHUB`** · **`AUSENTE-DE-GITHUB`** · **`FUERA-DE-ALCANCE`**.
+3. 🔴 **`INEXISTENTE` no es un veredicto disponible desde esta sesión y el código no lo emite.**
+4. Para decidir si el **núcleo** está en GitHub, usar `core_on_github()` sobre los resultados de
+   `gh api -X GET search/repositories -f q='<nombre>'`: **un ecosistema de complementos vivo no es un
+   núcleo.** `elan-ev/studip-*` se empujó el **2026-12-17** y Stud.IP **no** está en GitHub.
+5. Registrar los hosts que el proxy rechazó **junto al resultado**, para que el cero se lea como lo que
+   es.
+
+**Control negativo obligatorio (`C5`):** un `dead` sobre un host rechazado **nunca** puede salir como
+`AUSENTE`. Ese aserto es lo único que impide fabricar ceros EMEA.
+
+### `P726` — Entregable de criterio de compra para un consejo escolar de EE. UU.
+
+**Por qué esta y no una de cumplimiento:** en Norteamérica la obligación es **estatal y nominal**
+(~`134` proyectos de ley en `31` estados en 2026, casi todos de transparencia y guardarraíles), y el
+hueco que los distritos declaran **no es normativo sino de COMPRA**. Lo que se paga es un criterio
+defendible ante un consejo escolar, no un certificado.
+
+**Cómo se monta:** `P723` (puerta de licencias por región) + `P724` (comparador por canal) sobre el
+inventario de herramientas que el distrito ya usa, y encima **la tabla de procedencia de fuente
+disponible de `p1104`**: `mattermost-plugin-legal-hold`, `Arize-ai/phoenix`, `BerriAI/litellm`,
+`CaviraOSS/PageLM` y `langfuse/langfuse` **se leen como abiertas en todo canal automático y no lo son**,
+y **las cinco tienen fabricante norteamericano**. ⇒ **Para un encargo de EE. UU. la puerta de licencias
+no es higiene opcional: es el camino crítico.**
+
+## Pattern 41 — «**Mide el ALCANCE de tu instrumento antes de publicar un cero, y nombra el cortafuegos que lo produjo**» — añadido `p1105`
+
+Un cero tiene dos lecturas que se escriben igual y valen lo contrario: **«lo busqué y no está»** y
+**«no podía mirar»**. Esta KB lleva pases publicando «ceros EMEA» de la primera clase cuando eran de la
+segunda, y la diferencia **no se ve en el resultado** — `git ls-remote` devuelve el mismo fallo pelado
+para un repositorio inexistente y para un host que el proxy rechaza.
+
+**La regla:** antes de publicar una ausencia, **sondea un control POSITIVO en el mismo canal**. En este
+pase el control fue `gitlab.com` (`301`, alcanzable) frente a `edugit.org`, `git.drupalcode.org`,
+`develop.studip.de` y `gitea.studip.de` (los cuatro `403 connect_rejected`). **Sin ese control, el
+cero de Opigno y el de Stud.IP habrían entrado como hechos del mundo.** Con él, se publican como lo que
+son: **ausentes de GitHub** —medible— **y fuera de alcance** —no medible desde aquí—.
+
+🔴 **Y el corolario incómodo: cuando el cortafuegos es del propio entorno de ejecución, el cero no se
+arregla buscando más. Se arregla DECLARÁNDOLO, y el que lo lea decide si paga una medición desde otra
+red.** Lo mismo se aplicó en este pase a la re-verificación de estrellas, que el clasificador de modo
+automático bloqueó: **no se buscó vía alternativa, se declaró el fallo de la predicción.**

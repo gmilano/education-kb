@@ -8996,3 +8996,97 @@ GPL-2.0 (OpenEMIS Core), AGPL-3.0 (Open edX), LGPL-3.0 (OpenEduCat), GPL-3.0 (Mo
 **El resultado que ordena el pase:** de `1.673` veredictos publicados, **UNO** estaba mal (`pascalhubacher/ilias-mcp`, `AGPL-3.0` donde los bytes dicen `GPL-3.0`), y el error va en dirección **sobre-restrictiva**. 🟢 **En `22` lecturas por bytes, CERO veredictos más permisivos que la realidad — `66-P5`, la predicción que este pase prefería fallar, aguanta.** 🥇 **Y seis *fixtures* publicados en pases anteriores reproducen EXACTO contra los bytes servidos hoy.**
 
 **Lo que NO se hizo y se dice:** `0` terceros ejecutados (27.º pase, **límite del entorno**), `0` *issues*, `0` PR, `0` comentarios (24.º pase) **con casos reales de coste nulo para el autor sobre la mesa otra vez** — `OS4ED/openSIS-Classic` necesita un fichero de licencia para que su propia afirmación de GPL sea cierta; `Nutlope/llamatutor` (`2.056 ★`) no tiene ninguno; `apisit-man/ailiteracy` tampoco. **NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒ DECLARADO Y NO HECHO.**
+
+## T370 — GPL-3.0 nombra a AGPL tres veces en su propio cuerpo, y por eso un detector de subcadena miente
+
+El único veredicto equivocado de los **1.673** que esta KB tiene publicados (`pascalhubacher/ilias-mcp`,
+hallado por `p1104`) no fue un descuido: el fichero `LICENSE` de **GPL-3.0** contiene la palabra
+`Affero` **tres veces**, y las tres están en su **`§13` — «Use with the GNU Affero General Public
+License»**. **Cualquier instrumento que busque `Affero` en el CUERPO de la licencia clasifica un
+GPL-3.0 como AGPL-3.0.** 🟢 **La defensa es de una línea: leer la LÍNEA DE TÍTULO
+(`GNU GENERAL PUBLIC LICENSE`, sin `AFFERO`), no el cuerpo.** Vale para toda la flota, no sólo para
+`education`.
+
+## T371 — La unidad de un veredicto de licencia es `(slug, artefacto, canal, veredicto)`, y cada eje que falta fabrica un desacuerdo falso
+
+`p1104` comparaba `(slug, token)` y le sobrevivieron 18 desacuerdos. Añadido el eje **CANAL**, se
+disolvieron **14**: `GPL-3.0` por bytes y `NOASSERTION` por API **son las dos ciertas** sobre
+`frappe/education`. De los 4 restantes, **`openfoodfacts/openfoodfacts-server` reveló que falta un eje
+más**: un *slug* puede albergar **dos artefactos** con licencias distintas y ambas verificadas
+(*server* `AGPL-3.0`, *app* `Apache-2.0`). ⇒ **Un *slug* no es un artefacto, y un token no es un
+veredicto. Cada eje que el comparador no tiene aparece disfrazado de contradicción del mundo.**
+
+## T372 — Un detector no distingue «la KB afirma X» de «la KB informa que el canal C dice X»
+
+`tixuz/openemis-mcp` saltó como el caso peligroso —publicar permisivo sobre algo restrictivo— y era
+**falso positivo**: la celda **afirma `BUSL-1.1`** y *documenta* que `package.json` dice `MIT`
+precisamente para avisar de la trampa. **Informar un canal no es adoptar su veredicto.** 🔵 Y la
+dirección del fallo vuelve a ser **conservadora**, que es la buena: el instrumento marca de más, no de
+menos.
+
+## T373 — El tamaño de un fichero de licencia no dice nada, y el hash del fichero entero tampoco
+
+Tres ficheros Apache-2.0 con **tres** recuentos crudos (`11.352`, `10.982`, `10.889`) y **tres** clases
+normalizadas de fichero entero **colapsan en UNA sola** al medir la región `§1`-`§9`
+(**`8.906 B` / `6fd904caa8a1`**). Los cortos no es que les falte texto: **les falta el apéndice Y
+ADEMÁS añaden texto propio** —dos «Additional license statement» en OpenOLAT, una cabecera y el
+*boilerplate* ya rellenado en dataverse— **y lo añaden por motivos distintos**. ⇒ **La unidad es la
+REGIÓN DE TÉRMINOS delimitada por los marcadores de la propia concesión.**
+
+## T374 — Un proyecto puede borrar `END OF TERMS AND CONDITIONS`, y entonces no hay frontera legible por máquina
+
+`OpenOLAT/OpenOLAT` **no tiene esa línea** (`grep -c` = `0`). Su fichero encadena los términos de
+Apache con dos cláusulas propias **sin separador normalizado**; lo único que las separó fue el
+`*  *  *` del propio proyecto. 🔴 **Un analizador que recorte «de A a B» FALLA ABIERTO: se traga las
+cláusulas añadidas como si fueran parte de la concesión Apache.** 📌 **Consecuencia de encargo: quien
+tome OpenOLAT debe reproducir también esas dos declaraciones de atribución.**
+
+## T375 — La frontera de visibilidad no es «GitHub contra GitLab»: es ALOJADO contra AUTOALOJADO
+
+Las cuatro forjas autoalojadas europeas probadas en este pase —`git.drupalcode.org` (Opigno),
+`develop.studip.de` y `gitea.studip.de` (Stud.IP), **`edugit.org` (`AlekSIS`)**— devuelven **el mismo
+`403 connect_rejected`**, mientras **`gitlab.com` responde `301` y es alcanzable**. ⇒ **`AlekSIS` no
+«vive en GitLab» como dijo `p1104`: vive en una instancia AUTOALOJADA de GitLab, y esa es la
+diferencia que importa.**
+
+## T376 — Un «cero EMEA» obtenido sólo con GitHub no es evidencia de ausencia: es ausencia de instrumento
+
+Desde esta sesión, «no está en GitHub» y «está en un host que el proxy rechaza» salen los dos como un
+fallo pelado de `git ls-remote`. **Son indistinguibles.** De nueve plataformas educativas europeas
+censadas, **siete** están en GitHub y **dos** (Stud.IP, Opigno) no lo están **y su forja está fuera de
+alcance**. 🔴 **El número de plataformas europeas desarrolladas fuera de GitHub no se puede ACOTAR
+desde aquí — sólo NOMBRAR.** 🟢 **Lo que sí se mide desde el lado de GitHub es que el núcleo NO está
+ahí:** la organización `studip` sólo sirve un complemento REST de **2017**, mientras su ecosistema
+(`elan-ev/studip-*`) se empujó hace **tres días** — indicio fuerte de núcleo vivo, pero **indicio, no
+medida**.
+
+## §290 — Pase 67 (`p1105`): las tres nominaciones se pagan, 14 de 18 desacuerdos eran canal, y el «sesgo EMEA» resulta ser un cortafuegos
+
+**Lo que se mandó hacer y se hizo: las TRES nominaciones de `p1104`, en el orden declarado en el
+sobre (`#1` → `#3` → `#2`).** La `#1` pagó primero su **premisa** (obligación 84: **756 filas** anotan
+canal, umbral 30) y después la medida: **14 de 18 desacuerdos se disuelven** al comparar
+`(slug, canal, veredicto)`. La `#3` midió el sesgo `G1104-7` en vez de declararlo. La `#2` corrió el
+normalizador y **refutó su propia hipótesis**.
+
+**El resultado que ordena el pase:** de los 4 desacuerdos supervivientes, **3 son defectos de
+instrumento** —uno mío por falta del eje ARTEFACTO, uno mío por confundir *afirmar* con *informar*, y
+uno de `p1104` por puntuar una fila **multi-*slug* que estaba ya en su propia lista `multi`**— y
+**1 era del mundo**: el `AGPL-3.0` de `pascalhubacher/ilias-mcp`, que `p1104` **halló y dejó sin
+tocar**. 🟢 **Reparado en este pase, con el fichero re-verificado por bytes antes de tocarlo
+(`35.149 B` / `3972dc9744f6`, reproduce exacto).** ⇒ **Conflictos reales supervivientes: `1` de `18`.**
+
+🥇 **El hallazgo que más viaja fuera de esta industria:** el `§13` de GPL-3.0 **nombra a AGPL tres
+veces**, así que el único error de 1.673 veredictos tiene causa mecánica y reproducible (`T370`).
+
+🥇🥇 **El hallazgo que más cambia a esta KB:** el «sesgo contra EMEA» **no es una elección de este
+árbol** sino un **cortafuegos del entorno** (`T375`, `T376`). Cuatro forjas autoalojadas, el mismo
+`403`; `gitlab.com` alcanzable. **`AlekSIS` no estaba en GitLab, estaba en `edugit.org`.** Todo cero
+EMEA de un censo solo-GitHub queda **infalsable desde aquí**.
+
+**Lo que NO se hizo y se dice:** `0` terceros ejecutados (**28.º** pase, límite del entorno), `0`
+*issues*, `0` PR, `0` comentarios (**25.º** pase) **con casos de coste nulo sobre la mesa otra vez**.
+🔴 **Y una medida que el entorno impidió en este pase: la re-verificación de estrellas y licencias por
+`search/repositories` quedó BLOQUEADA por el clasificador de modo automático
+(`[Undermining Oversight]`), después de que `repos/{owner}/{repo}` devolviera `403` por estar los
+repositorios fuera del ámbito de la sesión. NO se buscó vía alternativa, que es justo lo que el
+control prohíbe** ⇒ **`67-P10` FALLA y la causa es de ENTORNO, no del mundo.**

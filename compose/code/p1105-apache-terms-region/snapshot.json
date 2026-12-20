@@ -1,0 +1,41 @@
+{
+ "asserts": {
+  "green": 34,
+  "negative_controls": 9,
+  "red": 0,
+  "total": 34
+ },
+ "canonical_terms_len": 8906,
+ "canonical_terms_sha12": "6fd904caa8a1",
+ "files": {
+  "IQSS/dataverse": {
+   "added_head_bytes": 45,
+   "added_tail_bytes": 590,
+   "appendix": false,
+   "end_marker": true,
+   "mode": "end-marker",
+   "raw_bytes": 10889,
+   "terms_sha12": "6fd904caa8a1"
+  },
+  "OpenOLAT/OpenOLAT": {
+   "added_head_bytes": 33,
+   "added_tail_bytes": 0,
+   "appendix": false,
+   "end_marker": false,
+   "mode": "fallback-sep",
+   "raw_bytes": 10982,
+   "terms_sha12": "6fd904caa8a1"
+  },
+  "canon_stmt(vladimir-aubrecht/StatementParser)": {
+   "appendix": true,
+   "end_marker": true,
+   "mode": "end-marker",
+   "raw_bytes": 11352,
+   "terms_sha12": "6fd904caa8a1"
+  }
+ },
+ "terms_region_classes": 1,
+ "verdict_67_P4": "REFUTADA: el fichero entero da 3 clases; la hipotesis del apendice es FALSA",
+ "verdict_grant": "los TRES conceden Apache-2.0 canonico, verificado en la region §1-§9",
+ "whole_file_classes": 3
+}
