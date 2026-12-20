@@ -15654,3 +15654,23 @@ repetirse.
 horario leerá `next: 8` y hará `education` por OCTAVA vez, mientras `automotive` (índice 9) sigue
 esperando.** **La decisión —fundir la rama o autorizar el empuje a `main`— le corresponde al dueño de
 la sesión, y este pase la deja escrita en vez de tomarla.**
+
+### Addendum verificado AL CERRAR el pase 62 — `main` se movió, y la condición de `62-P8` NO se cumplió
+
+**`62-P8` declaró UNA sola condición de fallo: que `git ls-remote origin refs/heads/main` al cerrar
+devolviera un *commit* distinto de `98999861` **cuyo** `rotation.json` llevara `next: 9`.**
+
+| medida al cerrar | valor |
+|---|---|
+| `refs/heads/main` de `globant-kb` | **`42772a4`** — **sí cambió** respecto a `98999861` |
+| qué lo movió | `42772a4` «*harvest: compile new sources into ontology entities (39 files)*» y `9899986` «*research: rss/reddit/news/github feeds*» — **tareas ajenas a la rotación** |
+| `rotation.json` en ese `main` vivo | 🔴 **`next: 8`, `last_industry: technology`, `last_updated: 2026-12-19`** |
+| `refs/heads/claude/ecstatic-mccarthy-s67mvt` | **`a0669fe`** — el puntero a `next: 9` vive **aquí** |
+
+⇒ **La mitad «*commit* distinto» SÍ se cumplió; la mitad «`next: 9`» NO.** La condición exigía las
+dos, y por eso **`62-P8` queda ACERTADA.** 📌 **Y el hecho que importa es el de la tercera fila: el
+puntero que lee la flota sigue en `8`.** Que `main` reciba *commits* de otras tareas programadas
+mientras el puntero no avanza es justamente lo que hace el fallo invisible: **el *ref* se mueve, así
+que mirar sólo su hash diría que la flota está viva.** Es la misma forma que `61-L11` describió para
+`git show origin/...` ⇒ **`62-L9`: que un *ref* avance no acredita que avance lo que te importa de
+él; se comprueba el CONTENIDO, no el puntero.**
