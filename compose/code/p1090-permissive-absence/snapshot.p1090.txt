@@ -1,0 +1,35 @@
+  OK   F1 missing root fails loud   3
+  OK   F2 zero code files fails loud   4
+  OK   F3 docstring is not code   [1]
+  OK   F4 basename trailing slash   ('', 'some-repo')
+  OK   F5 TLD allowlist is permissive   (['https://ufora.ugent.be', 'https://brightspace-cc.tudelft.nl'], ['https://ufora.ugent.be
+  OK   header-as-data agents/top.md              
+  OK   empty-table    agents/top.md              
+  OK   header-as-data repos/foundations.md       
+  OK   empty-table    repos/foundations.md       
+  OK   header-as-data verticals/solutions.md     
+  OK   empty-table    verticals/solutions.md     
+  OK   header-as-data intel/market.md            
+  OK   empty-table    intel/market.md            
+  OK   header-as-data intel/trends.md            
+  OK   empty-table    intel/trends.md            
+  OK   header-as-data compose/patterns.md        
+  OK   empty-table    compose/patterns.md        
+  OK   header-as-data agents/trending.md         
+  OK   empty-table    agents/trending.md         
+  OK   header-as-data repos/trending.md          
+  OK   empty-table    repos/trending.md          
+GATE GREEN
+  OK   F1 missing root exits non-zero (v1 returned [] with exit 0)   rc=3
+  OK   F2 zero code files exits non-zero   rc=4
+  OK   F3 docstring and comment lines are not code (p1089 cited a docstring)   [1]
+  OK   F4 basename("a/b/") == "" and normpath fixes it   ('', 'some-repo')
+  OK   F5 TLD allowlist misses ufora.ugent.be / tudelft.nl; open regex catches both   (['https://ufora.ugent.be', 'https://brightspace-cc.tudelft.nl'], ['https://ufor
+  OK   G1a a REAL header-as-data row is CAUGHT   [(1, '| Nombre | Repo | Licencia |')]
+  OK   G1b a well-formed table is NOT flagged
+  OK   G1c a key/value table is NOT flagged (3 false positives in run 2)
+  OK   G1d "agente" as a legitimate CELL VALUE is NOT flagged
+  OK   G1e a bare separator row is NOT flagged (false positive in run 1)
+  OK   G2a a table with zero data rows is CAUGHT   [(1, '| a | b |')]
+  OK   G2b a table with data rows is NOT flagged
+TESTS GREEN

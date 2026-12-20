@@ -3766,3 +3766,54 @@ que no puede fallar en silencio contra una instancia ajena.**
 cableado — y es **el valor MÁS portable del fichero**, porque `lms` es el nombre del servicio
 de Docker y vale idéntico en todo despliegue de `tutor`. ⇒ 📌 **`51-L1` otra vez, en su forma
 más incómoda: hay literales de *host* que son portables PRECISAMENTE por estar cableados.**
+
+## Pase 52 (`p1090`) — la segunda pregunta, y el estrato Brightspace/Blackboard que faltaba
+
+**`G1089-1` cerrada.** `p1089` midió en las `23` capas externas si el cliente puede poner su
+*host*; este pase mide si el cliente puede **funcionar** contra él. Las dos preguntas **no son
+la misma medida**, y la tabla de `p1089` se lee mal sin esta: de las **`11`** filas con
+`∀` y variable de entorno, **6 rompen contra otra instancia, 2 sólo parcialmente y 1 es limpia**.
+Adjudicación fila a fila, con fichero y línea, en
+[`evidence/portabilidad-pregunta-dos.2026-12-20-p1090.tsv`](../evidence/portabilidad-pregunta-dos.2026-12-20-p1090.tsv);
+el razonamiento, en `agents/trending.md` `p1090`.
+
+🔴 **Antes de la tabla, la corrección:** la evidencia que `p1089` publicó para la única fila que
+ya daba por no portable (`patrickemoore/olat-mcp`, `src/olat_mcp/client/ajax.py:69`) **está
+dentro de un *docstring***. El veredicto no cambia; la línea sí: las que atan son
+`src/olat_mcp/client/safety.py:22` y `ts/src/client/safety.ts:12`, `BASE_URL = "https://lms.uzh.ch"`.
+**Es el mismo error que `p1089` acababa de corregir en `wiestju` y que `p1086` cometió con un
+comentario `#:`** — tercera aparición de la clase, y la primera vez que se arregla en el
+INSTRUMENTO y no sólo en la fila (`compose/code/p1090-permissive-absence/`, aserto `F3`).
+
+### Filas nuevas — el estrato D2L Brightspace / Blackboard Learn
+
+Esta KB llevaba 52 pases con `0` filas sobre los dos LMS propietarios más extendidos después de
+Canvas. Las de abajo están **clonadas, con licencia leída de los bytes del clon** y con la
+segunda pregunta ya medida. **Sólo la primera es embarcable; las demás se publican con su
+atadura a la vista precisamente para que nadie las ofrezca como genéricas.**
+
+| agente | repo | licencia (bytes · `sha256₁₂`) | plataforma | región | portabilidad medida |
+|---|---|---|---|---|---|
+| `brightspace-mcp` | https://github.com/NorthProt-Inc/brightspace-mcp | **MIT** (`1.071 B` · `54fccabdba00`) | D2L Brightspace | Global | 🥇🥇 **`∀` SIN RESPALDO** — `config.py:14-19` lanza `ValueError` si falta `BRIGHTSPACE_URL`; el ejemplo es `your-school`, no un campus real |
+| `my-tudelft-mcp` | https://github.com/viftode4/my-tudelft-mcp | **MIT** (`1.082 B` · `87ade0df0465`) | D2L Brightspace | EMEA (TU Delft) | 🔴 `brightspace-cc.tudelft.nl` en código; 🟢 usa `brightspace.invalid` como guarda de prueba |
+| `ufora-ai` | https://github.com/LiamVDB1/ufora-ai | **MIT** (`1.076 B` · `40e92eeac97e`) | D2L Brightspace (Ufora) | EMEA (UGent) | 🔴 `src/ufora_cli/core.py:12` `UFORA_HOST = "https://ufora.ugent.be"` |
+| `avenue-sync` | https://github.com/MattModeCode/avenue-sync | **MIT** (`1.069 B` · `b2dbfae1676e`) | D2L Brightspace (Avenue) | North America (McMaster) | 🔴 `avenue.cllmcmaster.ca` en código |
+| `bbwatch` | https://github.com/jsyzlbw/bbwatch | **MIT** (`1.064 B` · `27d3ded0a60e`) | Blackboard Learn | APAC (CUHK-Shenzhen) | 🔴 `bb.cuhk.edu.cn` y su ruta SSO |
+| `PKU-All-in-One` | https://github.com/Suiseiseki-2016/PKU-All-in-One | **MIT** (`1.084 B` · `8653e14f3f76`) | Blackboard Learn | APAC (Pekín) | 🔴 `course.pku.edu.cn/webapps/bb-sso-BBLEARN/` |
+| `itu-mcp` | https://github.com/yatuk/itu-mcp | **MIT** (`1.072 B` · `d2132b8e1002`) | académico propio İTÜ | EMEA (Turquía) | 🔴 `akademi.itu.edu.tr` + `298` selectores de *scraping* |
+| `ai-study-agent` | https://github.com/lynote-ai/ai-study-agent | **MIT** (`1.063 B` · `7a1aecaf14eb`) | agnóstico (*skill* de estudio) | Global | 🟡 sin LMS: no hay instancia a la que atarse, y tampoco datos del alumno que leer |
+
+🔴 **DOS CANDIDATOS MEDIDOS Y RECHAZADOS, publicados como rechazo y no omitidos:**
+**`voftec/blackboard-mcp`** (Blackboard Ultra, `palermo.blackboard.com`) sale `NOASSERTION` en
+GitHub y su fichero de `1.527 B` (`f1de562ad32d`) es una **«Voftec License — Version 1.0» que
+concede uso «personal, non-commercial»** ⇒ **un estudio NO puede construir sobre él**; y
+**`erchosky/classroom-mcp`** (Google Classroom, descripción en castellano) **no tiene fichero de
+licencia**, así que hoy nadie puede reutilizarlo legalmente. 🔵 **Los dos son LATAM, y es la
+primera vez que LATAM aporta filas a este plano: aporta dos, y ninguna embarcable.**
+
+📌 **`52-L1` — LA ATADURA TIENE SUJETO, Y SON TRES.** A una **INSTITUCIÓN** (Tubinga, Ghana, USP,
+UGent, McMaster, Pekín), a una **FEDERACIÓN** de identidad (SWITCH-AAI, edu-ID) o a un **TERCERO
+PRIVADO**: `iDavi/usp-mcp` es `∀` sobre su *backend* y el valor apunta a
+`heidy-backend.fly.dev`, **un servicio alojado por el propio autor**. **Para un encargo la
+tercera es la peor de las tres: la institución y la federación las sustituye el cliente; el
+servicio del autor hay que reescribirlo.**

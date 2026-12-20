@@ -3859,3 +3859,53 @@ literal `https://ilias.example.edu` que `p1086` leyó como marcador está en un 
 preguntas se separan en `patrickemoore/olat-mcp`, que es `∀` por tipo y aun así codea una
 rareza de `lms.uzh.ch` en `src/olat_mcp/client/ajax.py:69`. **Un encargo necesita las dos
 medidas, y esta KB sólo tiene la primera para las `23`** (`G1089-1`).
+
+## Pase 52 (`p1090`) — el canal de descubrimiento, y por qué este estante llevaba 51 pases sin estrato Brightspace
+
+🔴 **El hallazgo de método de este pase es sobre el INSTRUMENTO de esta KB, no sobre el mundo.**
+Las búsquedas web que manda el encargo —cuatro globales y cuatro regionales, más dos
+dirigidas— devolvieron **siete repositorios de agente de `education` y los siete ya estaban
+citados aquí** (`csmediapro/moodle-mcp-server`, `peancor/moodle-mcp-server`, `loyaniu/moodle-mcp`,
+`vishalsachdev/canvas-mcp`, `zijinz456/OpenTutor`, `Open-TutorAi/open-tutor-ai-CE`,
+`HKUDS/DeepTutor`; entre 49 y 148 ficheros de esta KB los citan). ⇒ 📌 **`52-L3`: el rendimiento
+marginal de la búsqueda web en inglés para esta industria es CERO. No es que el mundo no
+produzca: es que este canal ya entregó lo que tenía.**
+
+🟢 **El canal que rinde se había dado por muerto y no lo estaba.** `G1089-3` llevaba nueve
+pases declarando que no hay canal byte-verificable para tracción, porque `p1088` midió que
+`gh api repos/{owner}/{repo}/contents/…` **falla permisivo** fuera del ámbito de la sesión
+(devuelve el cuerpo de rechazo con `exit 0`). **`search/repositories` es otro punto final y
+DISCRIMINA**, probado con los dos controles en el mismo instante:
+
+| sonda | resultado | qué prueba |
+|---|---|---|
+| `q=zzqx-p1090-nonexistent-token-xyzzy` (conocido-falso) | `total_count: 0`, `items: 0` | 🟢 **no fabrica resultados** |
+| `q=repo:patrickemoore/olat-mcp` (conocido-verdadero) | `total_count: 1`, `Apache-2.0`, `0 ★` | 🟢 **licencia y tracción reales** |
+| `q=moodle mcp` | `total_count: 387`, licencias `MIT`/`GPL-3.0`/`None` por fila | 🟢 **sirve para censar** |
+
+⇒ 🔴 **`G1089-3` se cierra PARCIALMENTE, y la corrección importa más que el dato: la laguna
+decía «no hay canal» cuando lo medido era «este punto final falla». Nueve pases heredaron la
+generalización sin volver a probarla.** ⚠️ **Lo que sigue sin poder afirmarse: que el `★` de
+`search` coincida con el de la página — no se comprobó por un segundo canal, así que las
+estrellas se publican como lo que son, el valor que devuelve esta API.**
+
+**Sustratos nuevos del estante, licencia leída de los bytes del clon** (los ocho MIT comparten
+texto y difieren sólo en la línea de copyright, que es exactamente lo que `62-L6` de
+`technology` midió al separar la constante de palabras del normalizador):
+
+| repo | licencia | bytes · `sha256₁₂` | qué aporta al estante |
+|---|---|---|---|
+| https://github.com/NorthProt-Inc/brightspace-mcp | **MIT** | `1.071 B` · `54fccabdba00` | 🥇 el **único** sustrato Brightspace embarcable de los cinco medidos |
+| https://github.com/viftode4/my-tudelft-mcp | **MIT** | `1.082 B` · `87ade0df0465` | patrón de guarda: usa `brightspace.invalid` como *host* imposible en sus pruebas |
+| https://github.com/LiamVDB1/ufora-ai | **MIT** | `1.076 B` · `40e92eeac97e` | CLI + MCP sobre el mismo núcleo; `11` ficheros, el más pequeño del estrato |
+| https://github.com/MattModeCode/avenue-sync | **MIT** | `1.069 B` · `b2dbfae1676e` | empaquetado de escritorio (bandeja Mac/Windows) sobre un MCP |
+| https://github.com/jsyzlbw/bbwatch | **MIT** | `1.064 B` · `27d3ded0a60e` | vigilancia por sondeo de Blackboard (avisos, notas, cambios de fecha) |
+| https://github.com/Suiseiseki-2016/PKU-All-in-One | **MIT** | `1.084 B` · `8653e14f3f76` | la cadena SSO de Blackboard leída entera (`webapps/bb-sso-BBLEARN/`) |
+| https://github.com/yatuk/itu-mcp | **MIT** | `1.072 B` · `d2132b8e1002` | `298` selectores: el ejemplo más puro de capa por *scraping* del corpus |
+| https://github.com/lynote-ai/ai-study-agent | **MIT** | `1.063 B` · `7a1aecaf14eb` | *skill* de estudio con permisos por tabla, sin LMS debajo |
+
+🔴 **Lo que este estante NO gana, dicho antes de que se lea como que sí:** siete de los ocho
+están atados a un campus concreto y **no son plataformas ni comunidades** — son proyectos de
+1 a 20 ★ de estudiantes. Entran como **sustrato de lectura** (de dónde copiar la cadena de
+autenticación y el parseo de cada LMS), no como dependencia. **El único que un encargo puede
+tomar como dependencia es `NorthProt-Inc/brightspace-mcp`, y aun así es de `3 ★`.**

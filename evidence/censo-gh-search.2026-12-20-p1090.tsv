@@ -1,0 +1,149 @@
+moodle mcp	Faixiang/Moodle-MCP	MIT	211	Zero-dependency MCP server for the Moodle Web Service API — read-only course, assignment, 
+moodle mcp	loyaniu/moodle-mcp	NONE	69	A Model Context Protocol (MCP) server implementation that provides capabilities to interac
+moodle mcp	peancor/moodle-mcp-server	MIT	46	
+moodle mcp	SaadRahman01/claude-moodle-dev	MIT	46	Moodle development toolkit for AI coding assistants. Skills for XMLDB, Hooks API, PHPUnit,
+moodle mcp	G36maid/moodle-mcp	MIT	32	MCP server that lets AI agents operate Moodle: courses, assignments, forums, grades and fi
+moodle mcp	CaioCastro1/usp-mcp	MIT	30	Pergunte em português sobre a USP pelo seu assistente: cardápio dos bandejões, prazos e ma
+moodle mcp	onbirdev/moodle-webservice_mcp	GPL-3.0	24	A Moodle web service plugin that implements the MCP for seamless integration with AI assis
+moodle mcp	yatuk/itu-mcp	MIT	20	İTÜ öğrencileri için MCP sunucusu. Ödevlerini, notlarını, yoklamanı ve ders programını Cla
+moodle mcp	1alexandrer/moodle-mcp	MIT	18	MCP server template for moodle.com educational platform
+moodle mcp	ictinnovations/ictexam-mcp	MIT	17	MCP server for ICTExam — read exams, gradebooks and item analysis; parse papers with AI an
+moodle mcp	nialvape/utn-mcp	ISC	14	Servidor MCP no oficial de la UTN: conectá tu agente (Claude, ChatGPT, etc.) al aula virtu
+moodle mcp	Noam-Marom/academic-students	MIT	14	A complete study toolkit for AI assistants — Claude, Codex, Gemini CLI, Cursor, Copilot: a
+moodle mcp	zs-andy/lms-cli	MIT	13	Multi-school Canvas, Blackboard & Moodle CLI and default-read-only MCP server (with opt-in
+moodle mcp	IsaacAnwar/moodle-mcp	MIT	12	Give Claude (or any MCP agent) read-only access to your Moodle: courses, materials, deadli
+moodle mcp	SaadRahman01/moodle-mcp	MIT	11	Model Context Protocol server giving AI assistants live access to moodledev.io docs, Hooks
+moodle mcp	haanhtuandev/vgu-mcp	NONE	11	MCP server written in Go, enabling VGU students to interact with Moodle through their AI a
+moodle mcp	EdmundD28/moodle-codex	MIT	10	Local-first, read-only Moodle plugin for Codex with reproducible setup, bounded file parsi
+moodle mcp	kad-xyz/spbstu-mcp	MIT	8	MCP server for SPbPU (Polytech) students: dl.spbstu.ru Moodle, university mail and openedu
+moodle mcp	matheussilvano/moodle-mcp	MIT	7	Community MCP server connecting a student's own Moodle account to Claude Code, Codex and C
+moodle mcp	kesaruhasun/mcp-sliit-courseweb	MIT	7	A Model Context Protocol (MCP) server to automate SLIIT Courseweb (Moodle). List modules, 
+canvas lms mcp	vishalsachdev/canvas-mcp	MIT	352	Canvas LMS MCP server — up to 102 tools and 8 agent skills for students & educators. Works
+canvas lms mcp	boyuchengz/canvas-mcp	MIT	120	Read-only MCP server that connects Claude, ChatGPT and other AI assistants to Canvas LMS.
+canvas lms mcp	DMontgomery40/mcp-canvas-lms	NONE	104	Version 2.2 - 54 tools available - an MCP server for interacting with the Canvas LMS API. 
+canvas lms mcp	lucanardinocchi/canvas-mcp	NONE	29	MCP server that connects Claude to Canvas LMS - manage coursework through natural conversa
+canvas lms mcp	r1ckyIn/canvas-ed-mcp	MIT	18	MCP server for Canvas LMS and Ed Discussion integration
+canvas lms mcp	plyght/canvas-mcp	NONE	14	Canvas LMS MCP server
+canvas lms mcp	r-huijts/canvas-mcp	MIT	13	Model Context Protocol server for Canvas LMS
+canvas lms mcp	SonAIengine/ku-portal-mcp	MIT	13	MCP server for Korea University KUPID portal & Canvas LMS — notices, schedules, library se
+canvas lms mcp	zs-andy/lms-cli	MIT	13	Multi-school Canvas, Blackboard & Moodle CLI and default-read-only MCP server (with opt-in
+canvas lms mcp	kc0506/ntucool	MIT	11	NTU COOL CLI + MCP server (Rust). Canvas LMS-based study tool surface for AI agents and hu
+canvas lms mcp	bruchris/canvas-lms-mcp	MIT	10	Canvas LMS MCP server — read courses, assignments, submissions, rubrics, quizzes; grade an
+canvas lms mcp	vishalsachdev/learning-design-pillars	MIT	10	Claude Code skills for applying evidence-based learning design principles (Four Pillars fr
+canvas lms mcp	akshsgaur/CMUCanvasMCPSErver	NONE	8	MCP server integrating Canvas LMS with Claude Desktop for AI-powered academic management. 
+canvas lms mcp	ahnopologetic/canvas-lms-mcp	MIT	7	
+canvas lms mcp	jqyyy23/Canvas-LMS-MCP-	NONE	4	Read-only MCP server for Canvas LMS: deadlines, announcements, and grades in Claude. Uses 
+canvas lms mcp	admin978/canvas-mcp	MIT	4	Local-first Canvas LMS MCP server. Stdio transport, ~125 lines of Python.
+canvas lms mcp	CorCvusRamboChen/canvas-session-mcp	MIT	4	Connect Claude, Cursor, Codex & other AI assistants to Canvas LMS with your normal login —
+canvas lms mcp	jasp-nerd/courseforge	Apache-2.0	4	AI-powered Canvas LMS course creator, MCP server, agent skills, and an IMSCC/Common Cartri
+canvas lms mcp	JohannsenLum/canvas-api-mcp	MIT	3	Canvas MCP server for Canvas LMS: 16 curated student tools plus a gateway reaching all 1,1
+canvas lms mcp	tomtranjr/canvas-control	MIT	3	A CLI and MCP server for Canvas LMS — list courses, download files from multiple content s
+sakai mcp	Joeboy77/ug-sakai-mcp	MIT	3	
+sakai mcp	jtayped/sakai-mcp	MIT	2	mcp server for a student's sakai lms account: courses, assignments, files, grades, notific
+sakai mcp	sayt25606-rgb/sakai-tasks-mcp	Apache-2.0	1	Unofficial local MCP server for Sakai LMS: ask AI about assignment deadlines, quizzes, ann
+sakai mcp	pius-code/sakai-mcp	NONE	0	
+sakai mcp	BuriAhmad/sakai-mcp	NONE	0	Azure infrastructure, operations, and MCP services for a Sakai development environment
+sakai mcp	sakairahq/sakaira-marketplace	Apache-2.0	0	Plugins and skills that connect AI assistants to Sakaira, the remote MCP server for AI ima
+sakai mcp	OsmosysSoftware/osmosys-portal-generator	MIT	0	Scaffold production-ready Angular 21 portals with PrimeNG, Tailwind CSS, and sakai-ng layo
+ilias mcp	DenizAltunkapan/ilias-mcp	MIT	14	MCP server for the ILIAS platform that provides authenticated course discovery and structu
+ilias mcp	keremilgaz/ilias-mcp	MIT	2	Ask Claude about your ILIAS courses. A read-only MCP server for University of Konstanz ILI
+ilias mcp	Arudchayan/adam-mcp	GPL-3.0	2	Local-first read-only MCP server for University of Basel ADAM (ILIAS 10). SWITCH edu-ID st
+ilias mcp	smlfg/ilias-mcp	MIT	1	MCP server for ILIAS/Moodle (forked from ilias-cli) - Human-Agent-Interface
+ilias mcp	smlfg/ilias-cli	MIT	1	ILIAS CLI (später MCP) – Login-Vergleich mehrerer Modelle
+ilias mcp	pascalhubacher/ilias-mcp	GPL-3.0	0	This is a mcp server to connect to ilias and download all the files of all and save it to 
+ilias mcp	wiestju/ilias-mcp	MIT	0	CLI and MCP server for ILIAS (KIT via Shibboleth), with a pluggable login-provider archite
+ilias mcp	Lectio-Lab/ilias_portal	MIT	0	Official repo for Lectio Lab's MCP Server for ILIAS platform
+ilias mcp	Lectio-Lab/website.github.io	MIT	0	The official website of Lectio Lab, made for the MCP server of ILIAS.
+ilias mcp	NoteSupreme/claude-seo-skills-mcp	NONE	0	Free read-only MCP server serving two open-source SEO skill packs (Claude SEO by AgriciDan
+ilias mcp	studium-autopilot/app	MIT	0	Studium Autopilot: the app for Wirtschaftswissenschaft students at the University of Tübin
+ilias mcp	snowwhiteman42/snowwhiteman42	NONE	0	Profile README for Ilia Smirnov - PhD chemist pivoting to applied AI and data analysis: LL
+open edx mcp	UsamaSadiq/OSSvitals	AGPL-3.0	5	Daily dashboards for open-source organizations, built from public data on a published meth
+open edx mcp	blend-ed/openedx-mcp	AGPL-3.0	3	Open edX admin operations as an MCP facade for staff/superusers (Ulmo). Native openedx-pla
+open edx mcp	blend-ed/tutor-contrib-openedxmcp	AGPL-3.0	2	Tutor plugin: MCP server + openedx-mcp Django app for Open edX staff/superuser admin (Ulmo
+blackboard mcp	fb0sh/dsh-pentester	NOASSERTION	170	面向 DeepSeek Harness 的黑板驱动型蜂群安全插件：5 角色预设（资产探索/渗透测试/代码审计/通用/独立复核）、双图工作台、Burp 报文复核与调用前拦截网关 | 
+blackboard mcp	Jovancoding/Network-AI	MIT	92	The traffic light for AI agents — decide which agents go, wait, or stop. Shared state, gua
+blackboard mcp	claudioed/agent-blackboard	MIT	14	Multi-agent coordination system for software engineering with 9 specialized AI agents - Do
+blackboard mcp	alejooroncoy/campus-cli	ISC	14	CLI no oficial para UPC Aula Virtual (Blackboard Learn) — terminal + MCP para Claude
+blackboard mcp	zs-andy/lms-cli	MIT	13	Multi-school Canvas, Blackboard & Moodle CLI and default-read-only MCP server (with opt-in
+blackboard mcp	alanwtom/blackboard-mcp	MIT	10	Local-first, read-only Blackboard MCP server. Reads the signed-in student's own Blackboard
+blackboard mcp	jsyzlbw/bbwatch	MIT	9	港中深 Blackboard 监控 + 课件批量下载的 Claude Code 插件：自动发现新作业/改期/公告/出分，日夜任务看板，对话式下课件。
+blackboard mcp	maxLWS/agy-memory	MIT	9	Project Blackboard & Verbatim Session Archive for Antigravity
+blackboard mcp	octoryn/octopus-blackboard	Apache-2.0	8	A shared memory, attribution & governance layer for AI coding agents. Not an orchestrator 
+blackboard mcp	daveangulo/twining-mcp	MIT	7	Agent coordination MCP server — shared blackboard, decision tracking, and context assembly
+blackboard mcp	felipedias-ie/blackboard-mcp	MIT	6	MCP server for Blackboard Learn (Ultra): courses, content, files, grades and deadlines.
+blackboard mcp	gangula-karthik/ntulearn-mcp	NOASSERTION	6	MCP server for NTULearn (NTU Blackboard): read-only course/announcement/calendar/grade too
+blackboard mcp	voftec/blackboard-mcp	NOASSERTION	5	MCP server for Blackboard Ultra: courses, homework, content, messages and downloads throug
+blackboard mcp	peekwez/mcp-blackboard	MIT	5	An MCP server for managing context and memory for a multi-agent task execution based on ag
+blackboard mcp	changshenhan/bb-mcp	MIT	4	Headless Blackboard MCP server for bb.cuhk.edu.cn — courseware download, assignment inspec
+blackboard mcp	Suiseiseki-2016/PKU-All-in-One	MIT	4	PKU All in One — Peking University (北京大学) Blackboard (course.pku.edu.cn) AI workspace: loc
+blackboard mcp	raviyelna/LibraNia	NONE	4	LibraNia is a local AI knowledge workspace for Markdown notes, library search, graph navig
+blackboard mcp	nitsuah/bb-mcp	MIT	3	MCP server exposing the Blackboard Learn REST API to LLM clients via HTTP or stdio. RBAC m
+blackboard mcp	Vaskrokodile/parallax	NONE	3	Blackboard MCP server for coordinating parallel subagents across Claude Code and Codex
+blackboard mcp	MuadibUsul/veynod	Apache-2.0	3	Veynod — human-in-the-loop shared blackboard for AI agent teams (FastAPI, PostgreSQL/pgvec
+brightspace mcp	RohanMuppa/brightspace-mcp-server	MIT	75	MCP server for Brightspace (D2L). Works with any school.
+brightspace mcp	JhostinAleck/brightspace-mcp	MIT	17	MCP server for D2L Brightspace with multi-strategy authentication (TOTP, OAuth, browser, e
+brightspace mcp	joshuasoup/d2l-mcp	NONE	12	i hated checking and signing into brightspace so i built an mcp server connection to Poke[
+brightspace mcp	Evandabest/brightspace-mcp	NONE	11	
+brightspace mcp	AnonymousOnyx22/brightspace-d2l-mcp	NOASSERTION	10	Brightspace D2L MCP server for Claude, ChatGPT, Cursor and Copilot. Knows what you already
+brightspace mcp	viftode4/my-tudelft-mcp	MIT	8	Unofficial local MCP for TU Delft Brightspace courses, materials and student workflows.
+brightspace mcp	pranav-vijayananth/brightspace-mcp-server	Apache-2.0	5	Building a MCP server for Purdue students to connect their Brightspace accounts
+brightspace mcp	NorthProt-Inc/brightspace-mcp	MIT	3	MCP server for D2L Brightspace LMS — access courses, assignments, grades, and content from
+brightspace mcp	RohanMuppa/Brightspace-API	MIT	3	Get your Brightspace (D2L) info without opening Brightspace. Log in once, then pull your c
+brightspace mcp	LiamVDB1/ufora-ai	MIT	3	Unofficial read-only CLI and MCP integration for UGent Ufora
+brightspace mcp	lflowers01/academic-dashboard	NOASSERTION	2	A private, local dashboard for Purdue Brightspace on Windows: calendar, to-do list, exams,
+brightspace mcp	SpiralSky/personal-app	NONE	2	Local study assistant for D2L Brightspace: read-only MCP server, course sync, deadlines da
+brightspace mcp	MattModeCode/avenue-sync	MIT	2	Let your AI download McMaster Avenue (D2L) course files. Mac and Windows tray app with a C
+brightspace mcp	udaysinghkanwar/amicooked	MIT	2	Ask your AI if you're cooked. A local MCP server for D2L Brightspace: grades, deadlines an
+brightspace mcp	n35da/brightspace-mcp	NONE	1	Read-only MCP server for Brightspace (D2L) courses at any institution
+brightspace mcp	BoyK07/brightspace-mcp	NONE	1	
+brightspace mcp	SpiralSky/brightspace-mcp	MIT	1	Read-only Model Context Protocol (MCP) bridge for D2L Brightspace through the Campus Assis
+brightspace mcp	micho911/brightspace-mcp	MIT	1	MCP server for D2L Brightspace, written in Go
+brightspace mcp	Proscled/personal-brightspace-mcp	MIT	1	Local read-only Brightspace MCP prototype with synthetic tests and prebuilt TypeScript out
+brightspace mcp	yeuktin/d2l-mcp-assistant	NONE	1	An MCP-powered AI assistant that connects with D2L/Brightspace course content.
+google classroom mcp	kaorii-ako/Shiori-v1	MIT	49	Open-source AI study companion — Google Classroom sync, Gemini AI plans, SRS flashcards, G
+google classroom mcp	fluki3-06s/songngan-mcp	MIT	8	Self-hosted MCP server for Google Classroom. Let Claude, Cursor or any AI read your assign
+google classroom mcp	faizan45640/google-classroom-mcp-server	MIT	7	
+google classroom mcp	zainf2327/mcp-classroom	NONE	6	A stateless Model Context Protocol (MCP) server for Google Classroom. Connect AI assistant
+google classroom mcp	adriasantacreu/google-classroom-mcp	MIT	3	
+google classroom mcp	pengusto/google-classroom-mcp	NOASSERTION	1	Local Google Classroom MCP for teachers: validated tools, scheduled drafts, file attachmen
+google classroom mcp	vTanco/google-classroom-mcp	MIT	1	Extensión de Claude para docentes: prepara tareas, materiales y anuncios de Google Classro
+google classroom mcp	SalShah20/classroom_mcp	NONE	1	MCP server for Google Classroom
+google classroom mcp	AnonymousOnyx22/google-classroom-student-mcp	MIT	1	Free read only Google Classroom server for AI apps. To-do, due dates, missing work, grades
+google classroom mcp	OmarNiazi/classroom-mcp	MIT	1	Google Classroom MCP server for students: let your AI assistant see your classes, what's d
+google classroom mcp	erchosky/classroom-mcp	NONE	1	Me hice un MCP de solo lectura para preguntar por mis tareas, notas y avisos de Google Cla
+google classroom mcp	Fawzankhan-404/Classroom-Desk	Apache-2.0	1	Open-source integration that brings authorized Google Classroom course and coursework cont
+google classroom mcp	Shiv-D-Coder/google-mcp-agent	MIT	1	A unified FastMCP-powered agent that connects Gmail, Google Drive, and Google Classroom fo
+google classroom mcp	keenglomerate/classroom-scribe	NONE	1	Google Classroom integration for LLMs and AI agents (MCP). Pulls course lists, active cour
+google classroom mcp	VihangaFTW/catchup-mcp	Apache-2.0	1	An unofficial local MCP for Google Classroom.
+google classroom mcp	Allam-dev/FEE_MCP	NONE	1	Personal College Hub MCP server unifying Gmail, Google Classroom, and read-only WhatsApp i
+google classroom mcp	Kimmahone/edu-workspace-mcp	MIT	1	Google Workspace for Education MCP server for Docs, Sheets, Slides, Forms, Drive, and Clas
+google classroom mcp	himanshuuem/lab-autograder	MIT	1	Auto-grades lab assignments from Google Classroom: extracts code from PDFs, runs it in a D
+google classroom mcp	ag2-mcp-servers/google-classroom-api	NONE	0	MCP Server generated by mcp.ag2.ai
+google classroom mcp	daaminashai/google-classroom-mcp	MIT	0	google-classroom-mcp
+ai tutor agent	TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials	NOASSERTION	4040	Synapsa Commons: free, hands-on AI courses that run anywhere (Colab, Kaggle, Binder, Codes
+ai tutor agent	MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials	NONE	2961	Multi-agent systems, memory, planning, reasoning loops
+ai tutor agent	lynote-ai/ai-study-agent	MIT	483	Lynote AI Study Agent is an open-source AI Tutor skill with table-driven permissions. See 
+ai tutor agent	towardsai/ai-tutor-rag-system	NONE	243	This is a repository for the course "From Beginner to LLM Developer" by Towards AI.
+ai tutor agent	amitshekhariitbhu/ai-agents-tutorial	Apache-2.0	236	Learn AI Agents step by step, from scratch - from function calling to agent loops to multi
+ai tutor agent	abdallah-ali-abdallah/pydantic-ai-agents-tutorial	Apache-2.0	152	Learn Pydantic AI agents, step by step, using local models and ollama
+ai tutor agent	daveebbelaar/pydantic-ai-tutorial	MIT	148	Learn how to build AI agents with PydanticAI
+ai tutor agent	viktoriasemaan/data-ai-tutorials	MIT	128	🚀 Advanced Data & AI Engineering Portfolio: Real-world projects and production-ready patte
+ai tutor agent	yanhua1010/dsh-harness-tutorial	MIT	96	DeepSeek Harness Agent 的原理与实现：从零到一实现一个 AI Agent —— 一切皆插件的中文教程（VitePress 站点 + 8 个 Demo + mi
+ai tutor agent	0xfnzero/AI-Code-Tutorials	MIT	82	Bilingual AI coding tutorials for Claude Code and OpenAI Codex: setup, CLI, Codex workflow
+ai tutor agent	A-R007/Multi-Agent-Study-Assistant	NONE	72	AI-powered learning platform with 6 specialized agents for personalized education. Feature
+ai tutor agent	Celebez/tutorial-cloudflare-agents-bot	MIT	66	Tutorial lengkap: Cloudflare Workers + Pages + Bindings + AI Agent + Telegram Bot — step b
+ai tutor agent	danifuya/ai-agents-tutorials	MIT	62	
+ai tutor agent	fanchao272-dev/openclaw-ecommerce-tutorial	NONE	57	OpenClaw 跨境电商卖家专项教程 - 10 模块完整实操指南，6-Agent AI 运营团队
+ai tutor agent	rizukirr/no-vibe	MIT	55	Turn your AI coding agent into a tutor. It learns your level and adapts to you
+ai tutor agent	lowwwbank/anything-to-course	MIT	47	Universal AI agent skill that turns any material into learning-science-based self-study co
+ai tutor agent	joye61/agent-tutorial	MIT	42	写给JavaScript程序员的AI智能体快速入门教程
+ai tutor agent	zhangl1001/civil-ai	MIT	40	Local-first adaptive tutoring agent foundation reference implementation for iOS and Web, w
+ai tutor agent	pavanbelagatti/Multi-AI-Agent-Tutorial	NONE	39	
+ai tutor agent	The-Pocket/PocketFlow-Tutorial-Danganronpa-Simulator	MIT	39	Danganronpa Simulator: Play Among Us-like Game with AI Agents
+student information system mcp	yukazakiri/koakademy	AGPL-3.0	13	Open-source, self-hosted student information system for colleges and universities. Simulat
+student information system mcp	ink-waffle/sisu-mcp	NONE	3	MCP server for any Sisu (Funidata) student information system: attainments, enrolments, ti
+student information system mcp	zavora-ai/mcp-student-records	NOASSERTION	1	Student Records MCP Server — a Student Information System (students, courses, enrollment, 
+student information system mcp	Haris0059/ibu-mcp	MIT	1	MCP server for International Burch University (IBU) student information system — query gra
+student information system mcp	qxbao/qldt-hanu-mcp	GPL-2.0	1	Model Context Protocol (MCP) server for QLDT HANU — the student management system of Hanoi
+student information system mcp	barneslardo/sis-demo	NONE	1	Student Information System demo — Okta OIDC/SAML, OAuth 2.0 API, SCIM, and MCP server for 
+student information system mcp	Regestrac/EnrolSync-Enrolment-Sync-Tool	NONE	0	Preview-first CSV enrolment sync for student information systems - PHP 8.4 API/CLI/MCP cor

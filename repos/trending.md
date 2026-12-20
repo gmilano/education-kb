@@ -4,6 +4,39 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1090) — **🥇🥇🥇 LA BÚSQUEDA WEB DE ESTA KB ESTÁ SATURADA Y LA API DE GITHUB NO: 0 *slugs* NUEVOS POR WEB CONTRA ~30 POR API, Y ENTRE ELLOS UN ESTRATO ENTERO —D2L BRIGHTSPACE Y BLACKBOARD— DEL QUE ESTA KB TENÍA CERO FILAS EN 52 PASES.**
+
+🔴 **El resultado que más duele y que hay que decir primero:** las búsquedas web de este pase (las 4 globales y las 4 regionales que manda el encargo, más 2 dirigidas) devolvieron **`csmediapro/moodle-mcp-server`, `peancor/moodle-mcp-server`, `loyaniu/moodle-mcp`, `vishalsachdev/canvas-mcp`, `zijinz456/OpenTutor`, `Open-TutorAi/open-tutor-ai-CE` y `HKUDS/DeepTutor`** — y **los SIETE ya estaban citados en esta KB**, entre 49 y 148 ficheros cada uno (`grep -rFl`). ⇒ 📌 **`52-L3`: tras 51 pases el rendimiento marginal de la búsqueda web en inglés para `education` es CERO *slugs* nuevos. El canal no se agotó por el mundo, se agotó por la KB.**
+
+🟢 **Y el canal que SÍ rinde estaba declarado muerto.** `G1089-3` dejó escrito que no hay canal byte-verificable para tracción porque «`gh api` falla permisivo fuera del ámbito» (medido en `p1088` sobre `repos/{owner}/{repo}/contents/…`). **Pero `search/repositories` NO falla permisivo y DISCRIMINA**, comprobado con los dos controles en el mismo instante: conocido-falso `zzqx-p1090-nonexistent-token-xyzzy` → **`total_count: 0`**; conocido-verdadero `repo:patrickemoore/olat-mcp` → **`total_count: 1`, `Apache-2.0`, `0 ★`** (y el `0 ★` concuerda con que esta KB nunca pudo publicar su estrella). ⇒ 🔴 **`G1089-3` SE CIERRA PARCIALMENTE: la laguna no era «no hay canal», era «no se probó ESTE canal». La distinción importa porque nueve pases la arrastraron como propiedad del entorno.**
+
+### El estrato que faltaba: D2L Brightspace y Blackboard Learn
+
+Las `23` capas externas del censo cubren ILIAS, Sakai, Open edX, OpenOLAT y Moodle/USP. **Ninguna cubre Brightspace ni Blackboard**, que son dos de los tres LMS propietarios dominantes. Diez candidatos clonados y leídos; licencia byte-verificada del clon:
+
+| repo | licencia (bytes · `sha256₁₂`) | plataforma | región | grado `q1` | `q2` |
+|---|---|---|---|---|---|
+| https://github.com/NorthProt-Inc/brightspace-mcp | **MIT** (`1.071 B` · `54fccabdba00`) | D2L Brightspace | Global | 🥇🥇 **`∀` SIN RESPALDO** (`config.py:14-19` `ValueError`) | 🟢 **PORTABLE** |
+| https://github.com/viftode4/my-tudelft-mcp | **MIT** (`1.082 B` · `87ade0df0465`) | D2L Brightspace | EMEA (TU Delft, NL) | `1` | 🔴 no portable |
+| https://github.com/LiamVDB1/ufora-ai | **MIT** (`1.076 B` · `40e92eeac97e`) | D2L Brightspace (Ufora) | EMEA (UGent, BE) | `1` (`core.py:12` `UFORA_HOST`) | 🔴 no portable |
+| https://github.com/MattModeCode/avenue-sync | **MIT** (`1.069 B` · `b2dbfae1676e`) | D2L Brightspace (Avenue) | North America (McMaster, CA) | `1` | 🔴 no portable |
+| https://github.com/jsyzlbw/bbwatch | **MIT** (`1.064 B` · `27d3ded0a60e`) | Blackboard Learn | APAC (CUHK-Shenzhen, CN) | `1` (`bb.cuhk.edu.cn`) | 🔴 no portable |
+| https://github.com/Suiseiseki-2016/PKU-All-in-One | **MIT** (`1.084 B` · `8653e14f3f76`) | Blackboard Learn | APAC (Pekín, CN) | `1` (`course.pku.edu.cn/webapps/bb-sso-BBLEARN/`) | 🔴 no portable |
+| https://github.com/yatuk/itu-mcp | **MIT** (`1.072 B` · `d2132b8e1002`) | académico propio | EMEA (İTÜ, TR) | `1` (`akademi.itu.edu.tr`) | 🔴 no portable |
+| https://github.com/lynote-ai/ai-study-agent | **MIT** (`1.063 B` · `7a1aecaf14eb`) | agnóstico (*skill* de estudio) | Global | n/a | n/a |
+| https://github.com/voftec/blackboard-mcp | 🔴 **NO ES CÓDIGO ABIERTO** (`1.527 B` · `f1de562ad32d`) | Blackboard Ultra | LATAM (U. de Palermo, AR) | `1` | 🔴 no portable |
+| https://github.com/erchosky/classroom-mcp | 🔴 **SIN FICHERO DE LICENCIA** | Google Classroom | LATAM (descripción en castellano) | n/a | n/a |
+
+🔴 **`voftec/blackboard-mcp` es el hallazgo que un estudio NO debe tocar, y sale `NOASSERTION` en GitHub.** Abierto el fichero —que es lo que manda `62-L4` de `technology`— dice **«Voftec License — Version 1.0 … to download, use, and modify the Software for personal, non-commercial purposes»**. ⇒ 🥇 **Tercer punto de la serie de `NOASSERTION` y confirma `62-L4` en vez de contradecirlo: el indicador apuntó a CC0 en `Ischca`, a restrictivo en `opensourcepos`, a neutro en `LetsFG` y ahora a una licencia PROPIETARIA A MEDIDA. No tiene signo; lo único que vale es abrirlo.** 🔴 **Y aquí abrirlo evitó el error caro: por nombre y por forma parece un MCP más, y un encargo comercial no puede usarlo.**
+
+🥇🥇 **`NorthProt-Inc/brightspace-mcp` alcanza el grado MÁXIMO del criterio de `p1088`/`p1089` y es la primera fila de la KB que lo hace fuera de Open edX e ILIAS.** `src/brightspace_mcp/config.py:14-19`: `os.environ.get("BRIGHTSPACE_URL", "")` seguido de `raise ValueError("BRIGHTSPACE_URL is not set. Set it to your school's Brightspace URL, e.g. https://your-school.brightspace.com")`. **No arranca sin el *host* del cliente, y el ejemplo que da es un marcador (`your-school`), no el campus de nadie.** ⇒ **Es el único sustrato Brightspace embarcable de los cinco medidos.**
+
+📊 **REGIONES — Y ES EL PRIMER PASE EN QUE APAC Y LATAM DEJAN DE SER CEROS DE INSTRUMENTO.** `G1089-5` decía que sin censo CJK el cero de APAC era sólo cota inferior: **ahora hay dos capas APAC medidas y las dos con descripción en chino** (`jsyzlbw/bbwatch`, 港中深; `Suiseiseki-2016/PKU-All-in-One`, 北京大学), ambas **MIT y byte-verificadas**. En LATAM, contra el `0 de 100 con marcador hispano` de `p1089`, aparecen **`erchosky/classroom-mcp` (descripción en castellano) y `voftec/blackboard-mcp` (`palermo.blackboard.com`, Universidad de Palermo, Argentina)** ⇒ 🔴 **el cero de `p1089` era del OPERADOR, no del mundo: se midió sobre `topic:`/`in:name` y estas dos filas sólo aparecen por DESCRIPCIÓN. Es `62-L2` otra vez (obligación 75), ahora pagada en `education`.** ⚠️ **No se vende como abundancia: son 2 filas LATAM, una sin licencia y otra no comercial — es decir, LATAM aparece y aun así no aporta NADA embarcable.**
+
+⚠️ **CONTAMINACIÓN, DECLARADA ANTES DEL NÚMERO.** La consulta `blackboard mcp` es un **HOMÓGRAFO** y devuelve mayoritariamente el *patrón arquitectónico* «pizarra compartida» entre agentes (`claudioed/agent-blackboard`, `peekwez/mcp-blackboard`, `daveangulo/twining-mcp`, `octoryn/octopus-blackboard`, `maxLWS/agy-memory`, `Vaskrokodile/parallax`), **no el LMS de Anthology**: de 20 resultados sólo **3** son Blackboard Learn/Ultra ⇒ **85 % de contaminación**, misma enfermedad que `AGENT.md` en `technology` 62. `ai tutor agent` es peor: casi todo son **tutoriales SOBRE agentes** (`pydantic-ai-tutorial`, `agent-tutorial`, `AI-Code-Tutorials`), no tutores. **Censo completo, con su consulta de origen por fila, en [`evidence/censo-gh-search.2026-12-20-p1090.tsv`](../evidence/censo-gh-search.2026-12-20-p1090.tsv) (147 *slugs* únicos, 149 filas).**
+
+🟢 **Control de existencia, mismo canal y mismo momento: `23` de `23` filas del censo VIVAS por `git ls-remote`, control conocido-falso `gmilano/known-false-control-p1090-does-not-exist` MUERTO** ([`evidence/address-liveness.2026-12-20-p1090.tsv`](../evidence/address-liveness.2026-12-20-p1090.tsv)). **`52-P9` acierto.** Las `10` nuevas: `10` de `10` clonadas.
+
 ## `2026-12-20` (p1089) — **🥇🥇🥇 EL SUSTRATO MÁS PORTABLE DEL PLANO ES EL QUE SE NIEGA A ARRANCAR. `blend-ed/tutor-contrib-openedxmcp` no lleva *host* de respaldo: `client.py:49` lanza `RuntimeError` si `OPENEDXMCP_LMS_BASE_URL` no está puesta — y eso lo hace estrictamente MÁS seguro de embarcar que cualquier `getenv(…, "https://algo.edu")`, que arranca callado contra el campus de otro.**
 
 🥇🥇 **GRADO NUEVO QUE ESTA KB AÑADE AL CRITERIO DE `p1088`, y es reutilizable fuera de

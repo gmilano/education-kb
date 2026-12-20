@@ -6,6 +6,8 @@ updated: 2026-12-20
 
 # Current trends — education
 
+**Doscientas noventa y tres tendencias, recontadas mecánicamente en `p1090`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **293**; `T291`–`T293` añadidas en `p1090`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`293`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🟢 **CUARTO PASE CONSECUTIVO CON DERIVA CERO: decía «Doscientas noventa» y eran `290`.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`–`T109` existen DOS VECES cada una, así que `293` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T294`.** 🔵 No editar este número a mano.
+
 **Doscientas noventa tendencias, recontadas mecánicamente en `p1089`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **290**; `T289`–`T290` añadidas en `p1089`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo coincide con el recuento ⇒ sin huecos ni duplicados). 🟢 **ESTA LÍNEA LLEGÓ CORRECTA POR TERCER PASE CONSECUTIVO: decía «Doscientas ochenta y ocho» y eran `288` — DERIVA CERO. Cuéntalo igualmente: la racha no es el control, el comando lo es.**
 
 **Doscientas ochenta y ocho tendencias, recontadas mecánicamente en `p1088`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **288**; `T287`–`T288` añadidas en `p1088`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número). 🟢 **ESTA LÍNEA LLEGÓ CORRECTA POR SEGUNDO PASE CONSECUTIVO: decía «Doscientas ochenta y seis» y eran `286` — DERIVA CERO.** 🔴 **Y refuta mi propio sobre (`P1088-12`), que selló que la deriva reaparecería: la pagué en vez de predecirla.** 🔵 **Dos pases seguidos con deriva cero confirman `§258`: la inercia que esta KB trató como ley es sólo un recuento que nadie corría.** ⚠️ **El defecto heredado de numeración SIGUE VIVO y no se tapa: `T104`–`T109` existen DOS VECES cada una, así que **288 es el número de IDENTIFICADORES distintos, no de tendencias distintas**; las 6 colisiones siguen vivas desde antes de `p1066` y renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T289`.** 🔵 No editar este número a mano.
@@ -7794,3 +7796,43 @@ pase selló la DIRECCIÓN sólo donde ya había medida previa que la sostuviera 
 dejó la MAGNITUD a ciegas. **Resultado: `P1` y `P4` aciertan, y las dos que fallan
 (`P2` mitad, `P10`) no son pesimismo sino DISEÑO de la propia prueba.** ⇒ 📌 **La regla
 funciona y se recomienda mantenerla.**
+
+## §275 — Pase 52 (`p1090`): la portabilidad tiene dos preguntas, y el mercado sólo responde la primera
+
+### T291 — La capa de agente de un LMS propietario nace ATADA, y el mercado no tiene incentivo para desatarla
+
+De las **8** capas abiertas medidas este pase sobre **D2L Brightspace** y **Blackboard Learn**,
+**7 cablean el campus de su autor** y sólo `NorthProt-Inc/brightspace-mcp` exige el *host* del
+cliente. La causa es estructural, no de calidad: **las escribe un estudiante para SU
+universidad**, y generalizar no le reporta nada. Esto extiende a los LMS propietarios lo que
+`T283` midió para ILIAS: **la capa externa converge al registro federado sólo cuando alguien
+tiene razón para federarla** — un fabricante (`blend-ed` en Open edX), un consorcio
+(`pascalhubacher` sobre SWITCH-AAI) o un autor con varias instituciones (`smlfg`, `nialvape`).
+🔴 **Para un encargo: en Brightspace y Blackboard la capa hay que DARLA POR ESCRIBIR, y lo que
+se reutiliza del código abierto es la cadena de autenticación, no el producto.**
+
+### T292 — El descubrimiento por búsqueda web está saturado para `education`, y el relevo es la API
+
+Las ocho búsquedas que manda el encargo devolvieron **cero repositorios que esta KB no citara
+ya**. La misma pregunta por `search/repositories` devolvió **~30 *slugs* nuevos** y un estrato
+entero (Brightspace/Blackboard) ausente durante 51 pases. 📌 **La tendencia no es que haya más
+software: es que el ÍNDICE que los artículos resumen va por detrás del registro.** Los
+resúmenes de 2026 que sí aparecen (DeepTutor, OpenTutor, Open TutorAI, llamatutor) son los
+mismos nombres que llevan meses circulando. ⚠️ **Y la API trae su propia enfermedad: la
+consulta `blackboard mcp` es un homógrafo con 85 % de contaminación —el patrón «pizarra
+compartida» entre agentes—, y `ai tutor agent` devuelve sobre todo TUTORIALES de agentes.
+Un censo por API sin declarar su operador y su contaminación no es comparable (obligación 75).**
+
+### T293 — El dato regional de 2026 es de ADOPCIÓN, y la gobernanza va detrás en las cuatro regiones
+
+Las cuatro patas regionales coinciden en una forma: **la adopción se mide en decenas de puntos
+porcentuales y la norma institucional en ninguno.** EMEA es la única con regla vinculante —el
+artículo 4 del Reglamento de IA aplica desde febrero de 2025 y la evaluación de estudiantes
+queda clasificada de alto riesgo—, y aun así *Eurydice* describe la implantación como
+temprana. En América del Norte la regulación es **estatal y de guía**, no federal. En APAC
+convive lo prescriptivo (China, con horas obligatorias en Pekín y Cantón) con lo deliberadamente
+pasivo (Japón). En LATAM la literatura regional (UNESCO-IESALC, BID, CEPAL/ILIA) **nombra la
+brecha entre uso y gobernanza como el hallazgo principal**. 📌 **Para un estudio esto fija el
+producto vendible en las cuatro regiones: no es el modelo, es el EXPEDIENTE — trazabilidad de
+qué vio el agente, de qué dato del alumno salió y quién lo autorizó.** 🔴 **Ninguna cifra de
+esta tendencia está leída en fuente primaria: ver `G1090-4`.**

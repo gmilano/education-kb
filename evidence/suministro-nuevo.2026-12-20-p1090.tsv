@@ -1,0 +1,11 @@
+slug	head	licencia_fichero	bytes	sha256_12	spdx	plataforma	region	host_de_referencia	grado_q1	q2
+NorthProt-Inc/brightspace-mcp	09a486c	LICENSE	1071	54fccabdba00	MIT	D2L Brightspace	Global	NINGUNO	∀ SIN RESPALDO (ValueError)	PORTABLE
+yatuk/itu-mcp	1178126	LICENSE	1072	d2132b8e1002	MIT	Moodle/academico ITU	EMEA	akademi.itu.edu.tr	1	NO PORTABLE
+viftode4/my-tudelft-mcp	66d9fd0	LICENSE	1082	87ade0df0465	MIT	D2L Brightspace	EMEA	brightspace-cc.tudelft.nl	1	NO PORTABLE
+LiamVDB1/ufora-ai	ac0cf9c	LICENSE	1076	40e92eeac97e	MIT	D2L Brightspace (Ufora)	EMEA	ufora.ugent.be	1	NO PORTABLE
+jsyzlbw/bbwatch	bbb7bdd	LICENSE	1064	27d3ded0a60e	MIT	Blackboard Learn	APAC	bb.cuhk.edu.cn	1	NO PORTABLE
+Suiseiseki-2016/PKU-All-in-One	e5ffb46	LICENSE	1084	8653e14f3f76	MIT	Blackboard Learn	APAC	course.pku.edu.cn	1	NO PORTABLE
+MattModeCode/avenue-sync	6ea0ef9	LICENSE	1069	b2dbfae1676e	MIT	D2L Brightspace (Avenue)	North America	avenue.cllmcmaster.ca	1	NO PORTABLE
+voftec/blackboard-mcp	4b1df31	LICENSE	1527	f1de562ad32d	NO-OSI (Voftec License 1.0)	Blackboard Ultra	LATAM	palermo.blackboard.com	1	NO PORTABLE
+lynote-ai/ai-study-agent	b3eb53e	LICENSE	1063	7a1aecaf14eb	MIT	agnostico (skill de estudio)	Global	NINGUNO (api.openai.com)	n/a	n/a
+erchosky/classroom-mcp	78fad03	NINGUNO	-	-	SIN CONCESION	Google Classroom	LATAM (descripcion en castellano)	NINGUNO	n/a	n/a

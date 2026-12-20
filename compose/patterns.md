@@ -8900,3 +8900,75 @@ clon**, no el del remoto. En este pase devolvió un índice de industria plausib
    Dos *hashes* distintos con un mismo `sha` de commit **prueban** que uno de los dos *refs* no
    es lo que dice ser.
 5. 📌 **Aplicable a cualquier KB de la flota que lea su puntero de un fichero versionado.**
+
+### P665 — Capa de agente sobre un LMS propietario (Brightspace o Blackboard) que el cliente puede desplegar de verdad
+
+**Cuándo.** El cliente trae **D2L Brightspace** o **Blackboard Learn/Ultra** y pide un asistente
+que lea cursos, entregas, plazos y notas. **No se puede desplegar el LMS** y el fabricante no
+da API abierta, así que la capa habla por la sesión del usuario.
+
+**Punto de partida, y es uno solo.**
+`https://github.com/NorthProt-Inc/brightspace-mcp` — **MIT** (`1.071 B`, `sha256₁₂ 54fccabdba00`),
+Python, `src/brightspace_mcp/`. Es el **único** de los cinco Brightspace medidos que exige el
+*host* del cliente: `config.py:14-19` hace `os.environ.get("BRIGHTSPACE_URL", "")` y
+`raise ValueError` si está vacío. **No arranca contra el campus de nadie**, que es el grado
+`∀` SIN RESPALDO de `p1089`.
+
+**Cómo se cablea.**
+1. `BRIGHTSPACE_URL` = el *host* del cliente; `BRIGHTSPACE_USER`; sesión en
+   `BRIGHTSPACE_SESSION_DIR` (por defecto `~/.local/state/brightspace-mcp`).
+2. La autenticación es de navegador: `auth.py:67,77` compara el *hostname* de aterrizaje con
+   el de `base_url` ⇒ **el SSO del cliente funciona sin tocar código** mientras aterrice en su
+   propio dominio.
+3. Para **Blackboard** no hay pieza genérica. Se copia la cadena SSO de
+   `https://github.com/Suiseiseki-2016/PKU-All-in-One` (**MIT**, `1.084 B`, `8653e14f3f76`),
+   que tiene `webapps/bb-sso-BBLEARN/execute/authValidate/` leída entera, y el sondeo de
+   cambios de `https://github.com/jsyzlbw/bbwatch` (**MIT**, `1.064 B`, `27d3ded0a60e`).
+   **Las dos están atadas a su campus: se leen, no se dependen.**
+4. Sobre esa capa, el expediente de `P500` y la puerta de licencia de `P58`.
+
+**Postura de licencia del resultado.** Todo MIT ⇒ **el estudio puede relicenciar lo que escriba
+encima**. 🔴 **Excluido explícitamente: `voftec/blackboard-mcp`** — sale `NOASSERTION` en GitHub
+y su fichero concede sólo uso **«personal, non-commercial»**. Si entra por el filtro de la API
+contamina toda la pila.
+
+**Estimación realista.** 3–4 semanas para Brightspace (autenticación + 6–8 herramientas de
+lectura) partiendo de `NorthProt`. **8–10 semanas para Blackboard**, porque la cadena hay que
+escribirla: lo que se hereda son dos lecturas de 4 ★ y 9 ★, no una dependencia.
+
+### P666 — Puerta de intake que distingue «¿puedo poner mi host?» de «¿funcionará contra mi instancia?»
+
+**Cuándo.** Antes de prometer a un cliente que una capa externa de la KB sirve para SU campus.
+`p1089` medía la primera pregunta y `p1090` midió que **6 de 11 filas `∀` rompen igualmente**:
+el grado `∀` por sí solo **no** autoriza la promesa.
+
+**Las dos preguntas, y el orden importa.**
+1. **`q1` — ¿puedo poner mi *host*?** Se mide buscando el *override*: variable de entorno,
+   argumento o punto de extensión. Grados de `p1088`/`p1089`: `∀` SIN RESPALDO > `∀` por tipo >
+   `∀` con respaldo > delegación > promesa > cableado.
+2. **`q2` — ¿funcionará contra mi instancia?** Se mide **leyendo código ejecutable** y buscando
+   las cinco clases de `p1090`: `(a)` selector de tema, `(b)` ruta de instalación, `(c)` IdP
+   concreto, `(d)` *locale* usado como valor de control, `(e)` formato de identificador.
+
+**Instrumento, y las trampas ya pagadas.**
+`compose/code/p1090-permissive-absence/` — `scanner.py` + `gate.py` + `test_gate.py`, **escritos
+y ejecutados** (`snapshot.p1090.txt`, `GATE GREEN` / `TESTS GREEN`). Los asertos valen como
+lista de comprobación:
+
+| aserto | la trampa que cierra |
+|---|---|
+| `F1` | un escáner sobre una ruta inexistente devuelve «sin particularidades» con `exit 0` |
+| `F2` | un escáner que leyó `0` ficheros no puede afirmar una ausencia |
+| `F3` | un *docstring* no es código ejecutable — `p1089` citó uno como si lo fuera |
+| `F4` | `basename("a/b/")` es cadena vacía y blanquea la columna del censo |
+| `F5` | una lista blanca de TLD en el detector de *host* omite `ufora.ugent.be` y `tudelft.nl` |
+| `G1`/`G2` | una cabecera publicada como dato, y una tabla sin filas |
+
+🔴 **La regla que resume el pase: las SEIS fallas de instrumento de `p1090` fueron en la misma
+dirección —informar MÁS portabilidad de la que había—, así que un resultado «esta fila es
+portable» exige control positivo conocido antes de creérselo.** La prueba de humo que lo cazó
+fue correr el escáner contra `patrickemoore/olat-mcp`, **cuya respuesta correcta ya se conocía**.
+
+📌 **Y `52-L1` al decidir:** clasifica la atadura por SUJETO — institución, federación o tercero
+privado. `iDavi/usp-mcp` es `∀` y apunta a `heidy-backend.fly.dev`, **el servicio del propio
+autor**: esa es la única de las tres que el cliente no puede sustituir sin reescribir.

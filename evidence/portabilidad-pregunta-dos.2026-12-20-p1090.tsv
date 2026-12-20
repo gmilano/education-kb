@@ -1,0 +1,12 @@
+slug	head	grado_q1_p1089	q2_veredicto_p1090	clase_decisiva	evidencia_fichero_linea	rompe_contra_otra_instancia
+DenizAltunkapan/ilias-mcp	cb33010	∀ con respaldo	PARCIAL	a_SELECTOR (tema por defecto)	src/services/video_service.py:206 soup.select_one("#il_center_col")	solo si el tema no es el de serie
+keremilgaz/ilias-mcp	e23b921	∀ con respaldo	NO PORTABLE (declarado)	c_IDP	src/ilias_mcp/client.py:187; parsers.py:124,131	SI: rechaza instancias solo-Shibboleth, y lo DICE
+pascalhubacher/ilias-mcp	c8e8cd4	∀ SIN RESPALDO	NO PORTABLE	c_IDP	infrastructure/ilias_adapters.py:27 _EDU_ID_HOST="login.eduid.ch"; :104 input#wayf_submit_button	SI: solo federacion SWITCH-AAI suiza
+wiestju/ilias-mcp	f707dc0	∀ por EXTENSION	PARCIAL	a_SELECTOR (tema por defecto)	src/ilias_mcp/ilias/parsing.py:67,68 class_="il-item"/"ilContainerListItemOuter"	solo si el tema no es el de serie
+studium-autopilot/app	4914904	∀ parcial	NO PORTABLE	HOSTPIN + c_IDP + d_LOCALE	packages/uni/src/config.ts:16,17,18 (ILIAS+IDP+ALMA de Tubinga)	SI: tres origenes de una sola universidad en codigo de produccion
+Joeboy77/ug-sakai-mcp	ddf1bf6	∀ con respaldo	NO PORTABLE	HOSTPIN no sobreescribible	src/ug_sakai_mcp/discovery/report.py:4 https://www.ug.edu.gh/pad/sites/pad/files/2024-07/	SI: activo PDF de la Universidad de Ghana, sin variable
+vctrchappot/OpenOLAT-MCP	bf8e119	∀ servidor / 1 extension	NO PORTABLE	HOSTPIN en codigo	olat.bms-w.ch presente en codigo ejecutable (3 literales)	SI: p1086 lo vio solo en manifest; tambien esta en codigo
+patrickemoore/olat-mcp	b29f41c	∀ obligatorio por tipo	NO PORTABLE	HOSTPIN + a_SELECTOR + c_IDP	src/olat_mcp/client/safety.py:22; ts/src/client/safety.ts:12 BASE_URL="https://lms.uzh.ch"	SI: lista de seguridad fijada a un host
+iDavi/usp-mcp	3cb11a5	∀ sobre BACKEND	NO PORTABLE (otra atadura)	HOSTPIN a servicio del AUTOR	https://heidy-backend.fly.dev	SI: atado al backend alojado del autor, no a un campus
+CaioCastro1/usp-mcp	0775897	∀ sobre Moodle	NO PORTABLE (parcial por modulo)	HOSTPIN no sobreescribible	usp_mcp/rucard/cliente.py:68; usp_mcp/jupiter/cliente.py:40,44 URL_BASE sin override	SI: Moodle si es ∀; RUCard y Jupiter son de USP y no tienen variable
+blend-ed/tutor-contrib-openedxmcp	77fe4e4	∀ PROBADO	PORTABLE	ninguna	0 aciertos en las 5 clases, 0 HOSTPIN	NO

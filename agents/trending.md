@@ -4,6 +4,30 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1090) — **🥇🥇🥇 LA SEGUNDA PREGUNTA DE PORTABILIDAD SE PAGA EN LAS 11 FILAS, Y LA RESPUESTA ES QUE `∀` NO SIGNIFICA PORTABLE: 6 DE 11 ROMPEN CONTRA OTRA INSTANCIA. `G1089-1` CERRADA.** La nominación `#1` pedía medir «¿funcionará contra MI instancia?» donde `p1089` sólo había medido «¿puedo poner mi *host*?». Medido por clon y lectura: **6 NO PORTABLES · 2 PARCIALES · 1 PORTABLE · (y la población no era 10, era 11).**
+
+🔴 **PRIMERO, LO QUE CORRIGE A `p1089`, PORQUE ES LA MISMA ENFERMEDAD QUE `p1089` ACABABA DE CURAR EN OTRA FILA.** `p1089` publicó `src/olat_mcp/client/ajax.py:69` como la evidencia EN CÓDIGO de la particularidad de instancia de `patrickemoore/olat-mcp`. **Esa línea está DENTRO DE UN *DOCSTRING*** (`"""OLAT's AJAX commands… lms.uzh.ch answers events from outside its own page scripts with the wrapped form."""`): es prosa, no código ejecutable. 🔵 **Y `p1089` había corregido exactamente este error en `wiestju`**, cuyo literal `ilias.example.edu` resultó vivir en un comentario `#:` de documentación de atributo. ⇒ 📌 **La corrección no generalizó: se aplicó a la fila que la motivó y no al instrumento.** 🟢 **La fila sigue siendo NO PORTABLE, pero por otra línea y más dura:** `src/olat_mcp/client/safety.py:22` y `ts/src/client/safety.ts:12` declaran `BASE_URL = "https://lms.uzh.ch"` — **una lista de seguridad fijada a un host**, que es peor que un valor por defecto porque no está pensada para cambiarse.
+
+| fila | grado `q1` (`p1089`) | veredicto `q2` (`p1090`) | clase decisiva | evidencia |
+|---|---|---|---|---|
+| `blend-ed/tutor-contrib-openedxmcp` | `∀` PROBADO | 🟢 **PORTABLE** | ninguna | `0` aciertos en las 5 clases, `0` anclajes |
+| `DenizAltunkapan/ilias-mcp` | `∀` con respaldo | 🟡 PARCIAL | `a_SELECTOR` | `src/services/video_service.py:206` `select_one("#il_center_col")` |
+| `wiestju/ilias-mcp` | `∀` por EXTENSIÓN | 🟡 PARCIAL | `a_SELECTOR` | `ilias/parsing.py:67,68` `class_="il-item"` |
+| `keremilgaz/ilias-mcp` | `∀` con respaldo | 🔴 NO PORTABLE **y lo DICE** | `c_IDP` | `client.py:187` *«ILIAS only offers Shibboleth/SSO login here, which this client does not support»* |
+| `pascalhubacher/ilias-mcp` | `∀` SIN RESPALDO | 🔴 NO PORTABLE | `c_IDP` | `ilias_adapters.py:27` `_EDU_ID_HOST="login.eduid.ch"`; `:104` `input#wayf_submit_button` |
+| `Joeboy77/ug-sakai-mcp` | `∀` con respaldo | 🔴 NO PORTABLE | anclaje SIN variable | `discovery/report.py:4` `https://www.ug.edu.gh/pad/sites/pad/files/2024-07/` |
+| `CaioCastro1/usp-mcp` | `∀` sobre Moodle | 🔴 NO PORTABLE POR MÓDULO | anclaje SIN variable | `rucard/cliente.py:68`, `jupiter/cliente.py:40,44` `URL_BASE` sin `getenv` |
+| `vctrchappot/OpenOLAT-MCP` | `∀` servidor / `1` extensión | 🔴 NO PORTABLE | anclaje en CÓDIGO | `olat.bms-w.ch` en código ejecutable, no sólo en el `manifest` que vio `p1086` |
+| `patrickemoore/olat-mcp` | `∀` obligatorio por tipo | 🔴 NO PORTABLE | anclaje + selector + IdP | `safety.py:22` · `safety.ts:12` |
+| `studium-autopilot/app` | `∀` parcial | 🔴 NO PORTABLE | anclaje ×3 + IdP + *locale* | `packages/uni/src/config.ts:16,17,18` (ILIAS + IdP + ALMA de Tubinga) |
+| `iDavi/usp-mcp` | `∀` sobre BACKEND | 🔴 NO PORTABLE, **y de OTRO TIPO** | anclaje al servicio DEL AUTOR | `https://heidy-backend.fly.dev` |
+
+🥇🥇 **`iDavi` abre una categoría que esta KB no tenía y que importa más que las otras para un encargo:** su `∀` deja al cliente poner *su* **backend**, pero el valor real apunta a **`heidy-backend.fly.dev`, un servicio alojado por el AUTOR**. No está atado a un campus: está atado a **una persona**. ⇒ 📌 **`52-L1`: la atadura tiene SUJETO, y hay tres — a una INSTITUCIÓN (Tubinga, Ghana, USP), a una FEDERACIÓN (SWITCH-AAI, edu-ID) y a un TERCERO PRIVADO (`fly.dev` del autor). Para un encargo la tercera es la peor: las dos primeras las puede sustituir el cliente, la tercera exige reescribir.**
+
+🔴 **`52-P2` FALLA, Y FALLA POR LA MÉTRICA QUE YO MISMO SELLÉ.** El sobre predijo que la clase DOMINANTE sería `(a) SELECTOR` y no `(b) RUTA`, con dominancia definida como «número de filas con ≥1 acierto». Medido: **`b_RUTA` 19/23 · `a_SELECTOR` 15/23** ⇒ **predicción fallada.** 🥇 **Pero la adjudicación dice que la métrica medía lo que no era:** `goto.php`, `/direct/`, `/portal/site` y `#il_center_col` son particularidades de la **PLATAFORMA**, idénticas en toda instalación de serie, no de la **INSTANCIA**. ⇒ 📌 **`52-L2`: la frecuencia no es la dominancia cuando las clases cuelgan de sujetos distintos. Una clase atada a la plataforma aparece en casi todas las filas y no decide ninguna; la que decide (`c_IDP` y el anclaje sin variable) aparece en menos y manda. El corolario de `p1089` sobre fijar la GRANULARIDAD era necesario y NO suficiente: hay que fijar también el SUJETO al que cuelga cada clase.**
+
+🔵 **Marcador del sobre `compose/predicciones_p1090.md` (`4.514 B`, `sha256₁₂ 599729545623`, `2026-12-20T01:35:44Z`, sellado ANTES de la primera búsqueda y de la primera medida): 8 aciertos · 1 parcial · 2 fallos declarados · 1 pendiente.** `52-P1` **ACIERTO** (≥4 de 11; son 6, incluso con la lectura más estricta) ⚠️ **pero el sobre dijo «10 filas» y el predicado en código devuelve `11` — se declara, no se reescribe.** `52-P8` **FALLO**: predije **≥5** de 23 sin fichero de licencia y son **3** (`BuriAhmad/sakai-mcp`, `NicolasViruel/moodle-utn-mcp`, `pius-code/sakai-mcp`).
+
 ## `2026-12-20` (p1089) — **🥇🥇🥇 EL LITERAL DE *HOST* NO TIENE SIGNO PROPIO: TIENE EL DE SU ROL, Y HAY ROLES QUE ATAN MÁS QUE LA PROSA. `50-L1` SÓLO ACERTÓ LA MITAD.** La nominación `#1` mandó re-emitir las `12` filas de `instancias_servidas = 1` por el ROL del literal: **`7` SUBEN · `3` PARCIALES · `2` SE CONFIRMAN**, contra las `≥4` que selló el sobre. Pero el caso decisivo va al revés que `p1088`: en `Arudchayan/adam-mcp` el literal vive en una **guarda de origen** que RECHAZA cualquier otro *host*, así que **ata más fuerte que la prosa que lo declaró atado.**
 
 🥇🥇 **`G1088-1` CERRADO.** Las `12` filas re-leídas CLONANDO (`13` repositorios, `HEAD`

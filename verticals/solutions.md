@@ -2523,3 +2523,37 @@ siquiera hay variable que olvidar. **La comprobación cuesta una línea y está 
 ninguna plataforma que esta KB no tuviera ya (`12` medidas desde `p1083`); este pase re-leyó
 la capa EXTERNA, no el núcleo. **Chamilo, Claroline y RosarioSIS siguen en `0` capa de
 agentes desde `p1083`, y ese cero no se re-midió hoy** (`G1089-2`).
+
+## Pase 52 (`p1090`) — los dos LMS propietarios que este fichero nombra y nunca había medido
+
+🔵 **Este fichero habla de plataformas que un estudio puede personalizar, y por eso los LMS
+propietarios han estado bien ausentes de la tabla: Moodle, Open edX, Sakai, ILIAS, OpenOLAT y
+Chamilo se pueden desplegar; D2L Brightspace y Blackboard Learn NO.** Lo que `p1090` añade no
+es una fila de plataforma sino **el mapa de lo que se puede construir ENCIMA de ellos sin
+licencia del fabricante**, que hasta hoy esta KB tenía en blanco.
+
+🔴 **La diferencia es comercial y conviene decirla sin rodeos.** Sobre Moodle u Open edX un
+estudio controla el despliegue y puede relicenciar lo que escribe encima dentro de lo que
+permita el copyleft del anfitrión. **Sobre Brightspace y Blackboard el cliente NO controla la
+instancia**: la capa sólo puede hablar por la web de sesión del usuario o por la API que el
+fabricante conceda. Las ocho capas medidas este pase **sin excepción** entran por la primera
+vía (sesión del navegador + *scraping* o SSO), no por API oficial.
+
+| plataforma | gobierno | se puede desplegar | capa abierta medida en `p1090` | licencia de esa capa |
+|---|---|---|---|---|
+| D2L Brightspace | propietaria (D2L) | 🔴 no | `NorthProt-Inc/brightspace-mcp` (genérica), `viftode4/my-tudelft-mcp`, `LiamVDB1/ufora-ai`, `MattModeCode/avenue-sync` | **MIT** las cuatro |
+| Blackboard Learn / Ultra | propietaria (Anthology) | 🔴 no | `jsyzlbw/bbwatch`, `Suiseiseki-2016/PKU-All-in-One` | **MIT** las dos |
+| Blackboard Ultra | propietaria (Anthology) | 🔴 no | `voftec/blackboard-mcp` | 🔴 **«Voftec License 1.0», NO comercial — inservible para un encargo** |
+
+🟢 **Para un encargo esto se traduce en una regla corta:** si el cliente trae Brightspace,
+**`NorthProt-Inc/brightspace-mcp` es el punto de partida** porque exige el *host* del cliente y
+se niega a arrancar sin él (`config.py:14-19`); las otras tres son **lecturas**, no
+dependencias, porque cada una cablea su campus. Si el cliente trae Blackboard, hay **dos
+lecturas MIT y ninguna pieza genérica** — la cadena SSO está leída entera en
+`Suiseiseki-2016/PKU-All-in-One` y es el mejor punto de copia.
+
+⚠️ **Y una advertencia de intake que este fichero ya ha pagado tres veces con licencias
+aplanadas:** `voftec/blackboard-mcp` **aparece como `NOASSERTION` en GitHub, no como
+propietaria.** Quien lo filtre por el campo de licencia de la API lo verá como «sin
+determinar» y puede embarcarlo. **Sólo abrir el fichero lo distingue**, que es lo que manda
+`62-L4` de `technology` y lo que `P58` exige en su puerta de entrada.
