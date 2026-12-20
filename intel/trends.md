@@ -1,10 +1,12 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # Current trends — education
+
+**Doscientas noventa tendencias, recontadas mecánicamente en `p1089`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **290**; `T289`–`T290` añadidas en `p1089`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo coincide con el recuento ⇒ sin huecos ni duplicados). 🟢 **ESTA LÍNEA LLEGÓ CORRECTA POR TERCER PASE CONSECUTIVO: decía «Doscientas ochenta y ocho» y eran `288` — DERIVA CERO. Cuéntalo igualmente: la racha no es el control, el comando lo es.**
 
 **Doscientas ochenta y ocho tendencias, recontadas mecánicamente en `p1088`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **288**; `T287`–`T288` añadidas en `p1088`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número). 🟢 **ESTA LÍNEA LLEGÓ CORRECTA POR SEGUNDO PASE CONSECUTIVO: decía «Doscientas ochenta y seis» y eran `286` — DERIVA CERO.** 🔴 **Y refuta mi propio sobre (`P1088-12`), que selló que la deriva reaparecería: la pagué en vez de predecirla.** 🔵 **Dos pases seguidos con deriva cero confirman `§258`: la inercia que esta KB trató como ley es sólo un recuento que nadie corría.** ⚠️ **El defecto heredado de numeración SIGUE VIVO y no se tapa: `T104`–`T109` existen DOS VECES cada una, así que **288 es el número de IDENTIFICADORES distintos, no de tendencias distintas**; las 6 colisiones siguen vivas desde antes de `p1066` y renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T289`.** 🔵 No editar este número a mano.
 
@@ -7631,3 +7633,164 @@ momento (`HEAD` `80812ad` · `92b4a51` · `1c5424d` · `77fe4e4` · `b498ab2`), 
 control conocido-falso `gmilano/repo-inventado-control-1088` salió **MUERTO**. ⇒ **Las
 ausencias publicadas en esta sección (`0` promesas, `0` ficheros de prueba, `0` repositorios
 nuevos, la licencia ausente) son del MUNDO y no del instrumento.**
+
+## T289 — La gobernanza, no la adopción, es ya el cuello de botella de compra en educación
+
+**Añadida en `p1089`.** La señal de `2026` en Norteamérica no es que los distritos adopten
+menos, es que **han dejado de medir el éxito por velocidad de adopción y lo miden por
+gobernanza**. La prensa sectorial describe distritos que *«gastan miles de millones en IA y
+no consiguen averiguar qué merece la pena comprar»* (EdWeek / Stateline, agosto 2026, **fuente
+NOMBRADA, no texto verificado** — `ecs.org` y el resto no resuelven desde esta sesión), la PIE
+Network sigue **cerca de 100 proyectos de ley estatales** que tocan el uso de IA por alumnos
+en K-12, e Illinois fija **1 de julio de 2026** como fecha de orientación obligatoria a los
+distritos. 🔴 **Lo que falta no es producto: es INSTRUMENTO DE EVALUACIÓN.** El encargo que
+esto abre no es «constrúyeme un tutor», es «dame cómo decidir entre los nueve que ya me han
+vendido», y ninguna de las `23` capas externas que esta KB censa trae nada parecido.
+
+## T290 — «¿Contra qué campus arranca si falta una variable?» se convierte en pregunta de compra, y ya tiene cifra
+
+**Añadida en `p1089`, y es la primera tendencia de este fichero derivada de una medición
+propia de código y no de una fuente externa.** De las `23` capas externas de LMS que esta KB
+tiene censadas, **`8` arrancan apuntando a un campus concreto si el despliegue olvida una
+variable de entorno** (Stuttgart, Konstanz, Accra, Basilea, São Paulo, Berna, `bms-w.ch`), y
+**`2` más ni siquiera tienen variable que olvidar**. Sólo **`2` de `23` se NIEGAN a arrancar
+sin *host***: `blend-ed/tutor-contrib-openedxmcp` (`client.py:49`) y `pascalhubacher/ilias-mcp`
+(`server.py:36`). 🥇 **La consecuencia comercial es concreta y no la cubre ninguna licencia:
+el riesgo no es legal, es de despliegue**, y la comprobación cabe en una línea de verificación
+previa al embarque (receta `P662`). 📌 **Se publica como tendencia y no como hallazgo de
+repositorio porque la forma —defecto silencioso en vez de error duro— es una convención de
+toda la capa, no el descuido de un autor.**
+
+## Pase 51 (`p1089`, 2026-12-20) — el plano del ROL: la nominación `#1` se paga, `G1088-1` y `G1088-2` se cierran, y la ley del pase anterior queda corregida a la mitad
+
+⚠️ **Nota de serie, medida y declarada:** el último ENCABEZADO de este fichero era `### §268`,
+así que este pase escribe **`§269`–`§274`** como mandó `p1088`. 🔴 **Pero `§269`, `§275`,
+`§277` y `§297` YA aparecen como referencias EN LÍNEA en pases anteriores (p. ej. «NUEVA REGLA
+DE FLOTA (§269)»), sin ser encabezados.** Es una colisión **PREEXISTENTE** entre la serie de
+encabezados y la de reglas de flota: **se declara y NO se repara**, porque arreglarla exigiría
+reescribir texto de pases cerrados. **El pase 52 debe continuar desde el último ENCABEZADO,
+no desde el máximo del fichero.**
+
+### `§269` 🥇🥇🥇 `51-L1` — EL LITERAL DE *HOST* NO TIENE SIGNO PROPIO; `50-L1` ACERTÓ LA MITAD
+
+`p1088` midió `3` de `4` literales dentro de pruebas que demostraban LO CONTRARIO y concluyó
+que la presencia de un literal **infravalora sistemáticamente** la cobertura. Este pase aplica
+esa ley hacia atrás sobre las `12` filas de `instancias_servidas = 1` y la dirección se
+confirma en la mayoría —**`7` suben**— **pero no es una ley sobre la presencia, sino sobre el
+ROL, y el rol tiene los dos signos.** El contraejemplo es limpio: en `Arudchayan/adam-mcp` el
+literal está en `packages/provider-browser/src/ui-items.ts:84` y `weblink.ts:24` comparando
+`url.origin` y **descartando todo lo que no sea `https://adam.unibas.ch`**. Ahí el literal es
+una **guarda de seguridad**: ata más fuerte que la prosa que lo declaró atado, y quitarlo no
+es configurar, es **romper una invariante**. ⇒ 📌 **Una medida de cobertura que cuente
+literales está mal planteada en ambos sentidos a la vez; lo que hay que leer es el PUNTO DE
+CONSUMO.**
+
+### `§270` 🥇🥇🥇 `51-L2` — `N` ES PROPIEDAD DEL ARTEFACTO, NO DEL REPOSITORIO
+
+`vctrchappot/OpenOLAT-MCP` da **dos respuestas verdaderas y distintas**: `src/config.ts:22`
+toma `env.OLAT_BASE_URL` y sirve a cualquier OpenOLAT; `extension/manifest.json` y
+`extension/store.js` llevan `olat.bms-w.ch` dentro del **empaquetado**, y cambiarlo exige
+re-empaquetar y re-publicar la extensión. **Un repositorio, un dueño, un `HEAD`, dos
+veredictos.** ⇒ 📌 **Extiende la ley `(C)` de `p1087` —que `N` es función de la PREGUNTA— un
+nivel más abajo: también es función del ARTEFACTO. Todo recuento de instancias debe publicar
+sobre QUÉ artefacto se cuenta, igual que `technology` 62 obligó a publicar el OPERADOR.**
+
+### `§271` 🥇🥇 `51-L3` — LA PORTABILIDAD VIVE EN EL PARSEO, NO EN LA SUPERFICIE DE CONFIGURACIÓN
+
+`patrickemoore/olat-mcp` tiene `base_url: str` **obligatorio y sin defecto**
+(`src/olat_mcp/server/hosted/settings.py:21`): por superficie de configuración es la fila
+**más abierta de las `23`**, más que cualquier `getenv(…, "defecto")`. Y es de las menos
+embarcables, porque `src/olat_mcp/client/ajax.py:69` documenta y codea una conducta propia de
+`lms.uzh.ch`, y `server/app.py:40`, `server/session.py:21` y `cli/login.py:63` la dan por
+supuesta en la cara del usuario. ⇒ 📌 **Las dos preguntas —«¿puedo poner mi *host*?» y «¿va a
+funcionar contra él?»— son independientes, y esta KB sólo tiene medida la primera para las
+`23`.** Un detector que mire la configuración tiene el punto ciego **exactamente donde se
+decide el encargo**, que es la misma forma del hallazgo `(D)` de `p1086` una capa más adentro.
+
+### `§272` 🥇🥇 `51-L4` — `G1088-2` CERRADO, Y APARECE UN GRADO POR ENCIMA DE `∀`-PROBADO
+
+Cadena leída entera, no inferida: `tutor` `LMS_HOST` → `plugin.py:35` `"mcp.{{ LMS_HOST }}"` →
+`plugin.py:51` prefijo `OPENEDXMCP_` → `client.py:47` `os.environ.get("OPENEDXMCP_LMS_BASE_URL")`
+→ **`client.py:49` `RuntimeError`**. La delegación que `p1088` adjudicó por ausencia de
+pruebas queda **COMPROBADA EN EL CONSUMO**. 🥇 **Y es más fuerte de lo que se le suponía: no
+hay *host* de respaldo, así que no puede fallar en silencio contra la instancia de otro.** ⇒
+📌 **Grado nuevo: `∀` SIN RESPALDO, por encima de `∀`-PROBADO. Sólo `2` de `23` lo cumplen.**
+🥇 **Y de propina, un literal al que hay que quitarle el signo: `plugin.py:40`
+`"LMS_BASE_URL": "http://lms:8000"` es el valor MÁS PORTABLE del fichero** —`lms` es el nombre
+del servicio de Docker, idéntico en todo despliegue de `tutor`— **de modo que un detector de
+literales lo marcaría atado precisamente por estar cableado.** Es `51-L1` en su forma más
+incómoda.
+
+### `§273` 🔴🔴 `51-L5` Y `51-L6` — DOS INSTRUMENTOS FALLARON PERMISIVO EN ESTE PASE, Y LOS DOS ERAN MÍOS
+
+🔴 **`51-L5`, y es el peor porque habría publicado ausencias falsas:** construí los nombres de
+directorio de los clones con `tr '/' '__'`. **`tr` mapea CARACTERES, no cadenas**, así que el
+segundo subrayado se descarta y todos los caminos salieron con UNO. Siete repositorios a la
+vez devolvieron **vacío limpio**, y `2>/dev/null` se tragó el `No such file or directory` que
+lo habría dicho. **Si llego a publicar ese barrido, habría afirmado «no hay literal de *host*»
+de siete repositorios que lo tienen.** ⇒ 📌 **Un vacío no es una ausencia si el canal de error
+está cerrado.** Misma clase que el `curl -sI` de `travel` 80 y la API permisiva de
+`technology` 62, **pero cometida por mí, en este pase, y cazada sólo porque el cero era
+inverosímil** — no por un control. 🟢 **Se CONSERVA como aserto vivo:
+`test_gate.py::test_f2_una_ausencia_solo_vale_con_stderr_abierto`.**
+
+🔴 **`51-L6` — `origin/<rama>` NO ES EL REMOTO, Y ESTE FALLO CASI PROCESA LA INDUSTRIA
+EQUIVOCADA.** Para comprobar el puntero de rotación leí
+`git show origin/main:rotation.json` y obtuvo **`next: 11`, `last_industry: energy`,
+`2026-12-18`**: JSON bien formado, índice plausible, **industria equivocada** (`enterprise`).
+La causa es que `refs/remotes/origin/main` es una **instantánea de la hora del clon** (el
+contenedor clonó el 18) y nada la había refrescado. El valor real, por `git ls-remote` y
+`git fetch`, es `3405430` / **`next: 8`** / `technology` / `2026-12-19`. ⇒ 📌 **Un *ref* de
+seguimiento no es el remoto. Toda comprobación de puntero se paga con `ls-remote` o `fetch`,
+NUNCA con `git show origin/<rama>:fichero`.** 🟢 **Lo cazó el único control que podía cazarlo:
+comparar el `sha256` del *blob* de `HEAD` con el de `origin/main` cuando `rev-parse` decía que
+eran el mismo commit.** 🔴 **Y confirma el coste que `p1088` dejó escrito: `origin/main` sigue
+en `next: 8`, así que este disparo REPITIÓ `education`.**
+
+### `§274` 🎯 SOBRE SELLADO: `10` ACIERTOS · `1` PARCIAL CON SU MITAD REFUTADA · `1` REFUTADA LIMPIA
+
+Sobre `compose/predicciones_p1089.md`, **`5.031 B`, `sha256_12 85e3c9fb13c6`,
+`2026-12-20T00:36:02Z`**, sellado **antes del primer clon, de la primera llamada a la API y de
+la primera búsqueda**, copia fuera del repositorio.
+
+| id | predicción | resultado |
+|---|---|---|
+| `51-P1` | `≥4` de `12` suben de veredicto | 🥇 **ACIERTO — `7`** (y `3` parciales) |
+| `51-P2` | `≥5` roles y ninguno `>50 %` | ⚠️ **PARCIAL: la 2.ª mitad REFUTADA** *(ver abajo)* |
+| `51-P3` | `≥6` de `12` sobreescribibles | 🥇 **ACIERTO — `10`** |
+| `51-P4` | `≥1` atadura FALSA aún publicada | 🥇 **ACIERTO — `7`** |
+| `51-P5` | `≥2` filas con literal sólo en prosa/prueba | 🥇 **ACIERTO — `3`** (`patrickemoore`, `studium-autopilot`, `pascalhubacher`) |
+| `51-P6` | la delegación se confirma `∀` | 🥇 **ACIERTO, y más fuerte: sin respaldo** |
+| `51-P7` | `23` de `23` vivas | 🥇 **ACIERTO**, con control conocido-falso MUERTO |
+| `51-P8` | fuentes legales primarias no resuelven | 🥇 **ACIERTO — `38.º` pase**, con control positivo verde |
+| `51-P9` | nada desbanca a `canvas-mcp` (`350★`) | 🥇 **ACIERTO**: `0` filas nuevas de agente |
+| `51-P10` | LATAM vuelve a aportar en NEGATIVO | 🔴 **REFUTADA** *(ver abajo)* |
+| `51-P11` | CABLEADO + DEFECTO superan a FIXTURE | 🥇 **ACIERTO — `10` contra `0`** como rol principal |
+| `51-P12` | `origin/main` sigue en `next: 8` | 🟢 **ANCLA, verificada al sellar** |
+
+🔴 **`51-P2`, y la refutación es contra MI PROPIO SOBRE, probada en código.** El aserto `A6`
+de la puerta sale **VERDE**: `11` roles distintos y ninguno pasa del `50 %`. **Pero es verde
+POR CONSTRUCCIÓN** — `11` clases sobre `12` filas es casi una clase por fila, y una taxonomía
+así no comprime nada. El aserto `A8` colapsa los `11` roles al eje que de verdad decide
+(«¿puede el cliente poner su propio *host*?») y **una sola clase se lleva `10/12` = `83,3 %`**.
+⇒ 📌 **La segunda mitad de `51-P2` queda REFUTADA, y la lección es la de `p1086` aplicada a mi
+sobre: la casilla no estaba mal rellenada, estaba mal CONSTRUIDA.** 🥇 **Hallazgo de 2.º
+orden: la puerta me corrigió DOS veces** —conté `8` sobreescribibles a mano y son `10`, y di
+`51-P2` por acertada— **y la primera versión del test salió en ROJO al enmendar la puerta
+porque la refutación se había mudado de aserto. El caso se CONSERVA.**
+
+🔴 **`51-P10` REFUTADA, y se dice sin adornarla.** Sellé que LATAM volvería a aportar en
+negativo. **Aporta en POSITIVO y es el cambio de veredicto más limpio del pase:**
+`CaioCastro1/usp-mcp` (Brasil) pasa de «`1` institución / `2` sistemas» a **`∀` sobre
+Moodle**, porque `usp_mcp/moodle/server.py:699` lee `MOODLE_URL` y su propio `CLAUDE.md` ya
+nombra `moodle.ggte.unicamp.br` —**una segunda institución, UNICAMP, ya contemplada**—; y
+`iDavi/usp-mcp` también sube, aunque sobre un *backend* propio y no sobre un LMS. ⇒ 📌 **La
+lectura «LATAM aporta en negativo» de `p1088` era un artefacto del instrumento de `p1088`, no
+una propiedad de la región: al leer el ROL, dos de las cuatro filas latinoamericanas suben.**
+
+🟢 **Regla de sellado de la nominación `#3`, OBEDECIDA y con resultado medible:** `p1087` y
+`p1088` fallaron sus tres refutadas por sellar pesimismo barato sobre el propio corpus. Este
+pase selló la DIRECCIÓN sólo donde ya había medida previa que la sostuviera (`P1`, `P4`) y
+dejó la MAGNITUD a ciegas. **Resultado: `P1` y `P4` aciertan, y las dos que fallan
+(`P2` mitad, `P10`) no son pesimismo sino DISEÑO de la propia prueba.** ⇒ 📌 **La regla
+funciona y se recomienda mantenerla.**

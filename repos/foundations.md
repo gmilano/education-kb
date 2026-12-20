@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # Foundational repos — education
@@ -3821,3 +3821,41 @@ momento (`HEAD` `80812ad` · `92b4a51` · `1c5424d` · `77fe4e4` · `b498ab2`), 
 control conocido-falso `gmilano/repo-inventado-control-1088` salió **MUERTO**. ⇒ **Las
 ausencias publicadas en esta sección (`0` promesas, `0` ficheros de prueba, `0` repositorios
 nuevos, la licencia ausente) son del MUNDO y no del instrumento.**
+
+## El sustrato contado por el GRADO de `∀`, y no por si el *host* es parámetro — añadido `p1089`
+
+`p1088` dejó el corte en tres (`∀`-PROBADO / DELEGACIÓN / PROMESA). Este pase mide que falta
+un grado por arriba, y que **el que falta es el único que decide si un encargo puede arrancar
+por error contra el campus de un tercero.**
+
+**`∀` SIN RESPALDO** — el *host* es entrada obligatoria y su ausencia es un error duro:
+
+| repo | licencia | mecanismo | fichero y línea |
+|---|---|---|---|
+| https://github.com/blend-ed/tutor-contrib-openedxmcp | AGPL-3.0 | `RuntimeError` explícito | `templates/openedxmcp/build/openedxmcp/openedxmcp/client.py:49` |
+| https://github.com/pascalhubacher/ilias-mcp | AGPL-3.0 | `os.environ[...]` → `KeyError` | `server.py:36` |
+
+**`∀` CON RESPALDO** — sobreescribible, pero con defecto que arranca callado:
+
+| repo | variable | defecto que arranca | fichero y línea |
+|---|---|---|---|
+| https://github.com/DenizAltunkapan/ilias-mcp | `ILIAS_BASE_URL` | `ilias3.uni-stuttgart.de` | `src/core/config.py:72` |
+| https://github.com/keremilgaz/ilias-mcp | `ILIAS_BASE_URL` | `ilias.uni-konstanz.de` | `src/ilias_mcp/config.py:80,195` |
+| https://github.com/Joeboy77/ug-sakai-mcp | *(merge de `os.environ`)* | `sakai.ug.edu.gh` | `src/ug_sakai_mcp/config.py:6,26` |
+| https://github.com/CaioCastro1/usp-mcp | `MOODLE_URL` | `edisciplinas.usp.br` | `usp_mcp/moodle/server.py:48,699` |
+| https://github.com/iDavi/usp-mcp | `HEIDY_BASE_URL` | `heidy-backend.fly.dev` *(no es un LMS)* | `src/usp_mcp/client.py:18` |
+| https://github.com/vctrchappot/OpenOLAT-MCP | `OLAT_BASE_URL` | `olat.bms-w.ch` *(sólo el servidor)* | `src/config.ts:22` |
+
+**`∀` POR EXTENSIÓN** — ni variable ni defecto: un punto de extensión documentado.
+`wiestju/ilias-mcp` expone `AuthProvider` (`src/ilias_mcp/providers/base.py:10-36`) con el
+*entry-point* `ilias_mcp.providers` y dice en su propio *docstring* «Subclass this to add
+support for another institution's ILIAS instance». ⇒ 🥇 **Es el único sustrato del plano
+donde añadir una institución es escribir una clase, no editar una configuración** — y el
+literal `https://ilias.example.edu` que `p1086` leyó como marcador está en un **comentario
+`#:` de documentación de atributo**, no en código ejecutable.
+
+🔴 **Lo que este sustrato NO resuelve, dicho antes de que se lea como que sí:** el grado de
+`∀` mide **si puedes poner tu *host***, no **si el cliente va a funcionar contra él**. Las dos
+preguntas se separan en `patrickemoore/olat-mcp`, que es `∀` por tipo y aun así codea una
+rareza de `lms.uzh.ch` en `src/olat_mcp/client/ajax.py:69`. **Un encargo necesita las dos
+medidas, y esta KB sólo tiene la primera para las `23`** (`G1089-1`).

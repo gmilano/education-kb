@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # Top AI agents — education
@@ -3685,3 +3685,84 @@ momento (`HEAD` `80812ad` · `92b4a51` · `1c5424d` · `77fe4e4` · `b498ab2`), 
 control conocido-falso `gmilano/repo-inventado-control-1088` salió **MUERTO**. ⇒ **Las
 ausencias publicadas en esta sección (`0` promesas, `0` ficheros de prueba, `0` repositorios
 nuevos, la licencia ausente) son del MUNDO y no del instrumento.**
+
+## Pase 51 (`p1089`, 2026-12-20) — El ROL del literal de *host*, aplicado HACIA ATRÁS: `7` de `12` filas suben, y el literal resulta tener LOS DOS SIGNOS
+
+🥇🥇🥇 **La nominación `#1` de `p1088` se paga entera y `G1088-1` queda CERRADA.** Las `12`
+filas que `p1087` publicó con `instancias_servidas = 1` se re-leyeron **clonando y leyendo el
+punto de CONSUMO**, no la presencia de la cadena. Resultado medido por la puerta
+`compose/code/p1089-host-role-gate/` (escrita **y ejecutada**, `4/4` en verde):
+**`7` suben de veredicto · `3` cambian parcialmente · `2` se CONFIRMAN atadas.**
+
+🔴 **Y el hallazgo que corrige a `p1088`: `50-L1` sólo acertó la mitad.** `p1088` concluyó que
+un literal de *host* dentro de una prueba es evidencia de LO CONTRARIO. Este pase mide que el
+literal **no tiene un signo propio: tiene el signo de su ROL, y el rol va en ambos sentidos.**
+En `Arudchayan/adam-mcp` el literal vive en una **guarda de origen** —
+`url.origin !== "https://adam.unibas.ch"` devuelve `undefined`— y ahí el literal **ata MÁS
+fuerte que la prosa**, porque existe para RECHAZAR cualquier otro *host*. ⇒ 📌 **`51-L1`: la
+presencia de un literal no infravalora ni sobrevalora la cobertura por sistema; el sesgo lo
+fija el ROL, y hay roles que atan y roles que liberan.**
+
+### Las `12` filas de `instancias_servidas = 1`, re-emitidas POR EL ROL DEL LITERAL
+
+Censo completo en [este registro](../evidence/host-literal-role.2026-12-20-p1089.tsv). Los
+`13` repositorios de la tabla se **CLONARON** y se leyeron por bytes en este pase; ninguna
+licencia se re-afirma aquí porque ninguna se movió respecto de lo que esta KB ya publicaba.
+
+| repo | `p1087` publicó | ROL del literal | dónde se lee | `p1089` |
+|---|---|---|---|---|
+| https://github.com/DenizAltunkapan/ilias-mcp | `1` | 🟢 **DEFECTO SOBREESCRIBIBLE** | `src/core/config.py:72` — `os.getenv("ILIAS_BASE_URL", "https://ilias3.uni-stuttgart.de")`; `ILIAS_CLIENT_ID` también | 🥇 **`∀`** ⬆️ |
+| https://github.com/keremilgaz/ilias-mcp | `1` | 🟢 **DEFECTO + TABLA `ENV`→CAMPO** | `config.py:80` defecto, `:195` `"ILIAS_BASE_URL": ("base_url", str)`, `:206` lectura | 🥇 **`∀`** ⬆️ |
+| https://github.com/Arudchayan/adam-mcp | `1` | 🔴🔴 **CABLEADO EN GUARDA DE ORIGEN** | `provider-browser/src/ui-items.ts:84`, `weblink.ts:24` — compara `origin` y DESCARTA lo demás | 🔴 **`1`, y ATA MÁS** ✅ |
+| https://github.com/pascalhubacher/ilias-mcp | `1` LMS / `28` IdP | 🥇 **ENTRADA OBLIGATORIA** | `server.py:36` — `os.environ["ILIAS_URL"]`, **`KeyError` si falta**; `.env.example` es PLANTILLA | 🥇 **`∀`** ⬆️ |
+| https://github.com/wiestju/ilias-mcp | `1` | 🟢 **DEFECTO POR PROVEEDOR + PUNTO DE EXTENSIÓN** | `providers/kit.py:17` defecto de clase; `base.py:36` acepta `base_url`; *entry-point* `ilias_mcp.providers` | 🥇 **`∀` por EXTENSIÓN** ⬆️ |
+| https://github.com/studium-autopilot/app | `1` *(por lectura)* | 🟡 **FIXTURE + COMENTARIO** | `uni/gate.test.ts:18`, `mail/connect.ts:3` (comentario); existe `selfhost/mcp/` | 🟡 **`∀` parcial** ⬆️ |
+| https://github.com/Joeboy77/ug-sakai-mcp | `1` | 🟢 **DEFECTO SOBREESCRIBIBLE** | `config.py:6` `DEFAULT_BASE_URL`, `:26` `{**read_env_file(), **os.environ}` | 🥇 **`∀`** ⬆️ |
+| https://github.com/pius-code/sakai-mcp | `1` | 🔴 **CABLEADO EN CÓDIGO DE PRODUCCIÓN** | `utils/sakai_login.py:12` — literal de argumento, sin `env` en `main.py` | 🔴 **`1`** ✅ |
+| https://github.com/vctrchappot/OpenOLAT-MCP | `1` | 🟡🔴 **PARTIDO POR ARTEFACTO** | `src/config.ts:22` `env.OLAT_BASE_URL ?? …` **(`∀`)** vs `extension/manifest.json` + `store.js` **(cableado)** | 🟡 **`∀` servidor / `1` extensión** ⬆️ |
+| https://github.com/patrickemoore/olat-mcp | `1` | 🔴 **PROSA + PARTICULARIDAD DE INSTANCIA CODIFICADA** | `settings.py:21` `base_url: str` **sin defecto**; pero `client/ajax.py:69` codea una rareza de `lms.uzh.ch` | 🟡 **`∀` de config, NO portable** ⬆️ con reserva |
+| https://github.com/iDavi/usp-mcp | `1` | 🟢 **DEFECTO SOBREESCRIBIBLE DOCUMENTADO** | `client.py:18` + `server.py:44` `os.environ.get("HEIDY_BASE_URL", …)`; el *docstring* lo dice | 🟡 **`∀` sobre el BACKEND**, que no es un LMS ⬆️ |
+| https://github.com/CaioCastro1/usp-mcp | `1` inst. / `2` sist. | 🟢 **DEFECTO SOBREESCRIBIBLE** | `moodle/server.py:48` `_URL_PADRAO`, `:699` `os.environ.get("MOODLE_URL", …)`; `CLAUDE.md` ya nombra UNICAMP | 🥇 **`∀` sobre Moodle** ⬆️ |
+
+### 🥇🥇🥇 `51-L2` — `N` NO ES PROPIEDAD DEL REPOSITORIO, ES PROPIEDAD DEL ARTEFACTO
+
+`vctrchappot/OpenOLAT-MCP` responde **dos cosas distintas a la misma pregunta**: su servidor
+MCP toma `OLAT_BASE_URL` del entorno y sirve a cualquier OpenOLAT; su **extensión de
+navegador** lleva `olat.bms-w.ch` dentro de `manifest.json` y de `store.js`, y cambiarlo exige
+**re-empaquetar y re-publicar la extensión**. Un repositorio, dos veredictos, ninguno falso.
+⇒ 📌 **Extiende la ley `(C)` de `p1087` un nivel más abajo: no basta con declarar la PREGUNTA,
+hay que declarar el ARTEFACTO sobre el que se pregunta.**
+
+### 🥇🥇 `51-L3` — LA FILA MÁS PARAMETRIZADA DEL PLANO ES DE LAS MENOS PORTABLES
+
+`patrickemoore/olat-mcp` es, por superficie de configuración, **la más parametrizada de las
+`23`**: `base_url: str` es un campo **OBLIGATORIO sin defecto**, estrictamente más abierto que
+cualquier `getenv(…, "defecto")`. Y aun así es de las menos embarcables, porque
+`src/olat_mcp/client/ajax.py:69` documenta y codea una conducta propia de `lms.uzh.ch` («OLAT
+answers events from outside its own page scripts with the wrapped form»). ⇒ 📌 **La
+portabilidad no vive en la superficie de configuración: vive en el PARSEO. Un detector que
+mire la configuración tiene el punto ciego colocado justo donde se decide el encargo** — es la
+misma forma del hallazgo `(D)` de `p1086`, una capa más adentro.
+
+### 🥇🥇 `51-L4` — `G1088-2` CERRADO: LA DELEGACIÓN, VERIFICADA EN EL PUNTO DE CONSUMO
+
+La nominación `#2` pedía comprobar que `tutor` parametriza el *host* **donde el *plugin* lo
+consume**, en vez de inferirlo. Cadena leída entera en `blend-ed/tutor-contrib-openedxmcp`
+(`HEAD` `77fe4e4`):
+
+1. `tutoropenedxmcp/plugin.py:35` — `"ENDPOINT": "mcp.{{ LMS_HOST }}"`, con `LMS_HOST` del propio `tutor`.
+2. `plugin.py:51` — todos los defectos se publican prefijados `OPENEDXMCP_…`.
+3. `templates/…/openedxmcp/client.py:47` — `base_url = base_url or os.environ.get("OPENEDXMCP_LMS_BASE_URL")`.
+4. `client.py:49` — **`raise RuntimeError("OPENEDXMCP_LMS_BASE_URL is not set.")`**.
+
+🥇 **Es `∀` PROBADO y además MÁS FUERTE que un `∀` por defecto: no hay *host* al que caer.**
+Un servidor con `getenv(…, "https://algo.edu")` arranca contra el campus de otro si te olvidas
+la variable; éste **se niega a arrancar**. ⇒ 📌 **Al criterio de corte de `p1088`
+(`∀`-PROBADO / DELEGACIÓN / PROMESA) se le añade un grado: `∀` SIN RESPALDO, y es el único
+que no puede fallar en silencio contra una instancia ajena.**
+
+🥇 **Hallazgo de segundo orden, y le quita el signo a otro literal:** `plugin.py:40` lleva
+`"LMS_BASE_URL": "http://lms:8000"`. Un detector de literales lo marcaría como *host*
+cableado — y es **el valor MÁS portable del fichero**, porque `lms` es el nombre del servicio
+de Docker y vale idéntico en todo despliegue de `tutor`. ⇒ 📌 **`51-L1` otra vez, en su forma
+más incómoda: hay literales de *host* que son portables PRECISAMENTE por estar cableados.**

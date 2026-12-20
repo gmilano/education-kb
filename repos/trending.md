@@ -1,8 +1,42 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-19
+updated: 2026-12-20
 ---
+
+## `2026-12-20` (p1089) — **🥇🥇🥇 EL SUSTRATO MÁS PORTABLE DEL PLANO ES EL QUE SE NIEGA A ARRANCAR. `blend-ed/tutor-contrib-openedxmcp` no lleva *host* de respaldo: `client.py:49` lanza `RuntimeError` si `OPENEDXMCP_LMS_BASE_URL` no está puesta — y eso lo hace estrictamente MÁS seguro de embarcar que cualquier `getenv(…, "https://algo.edu")`, que arranca callado contra el campus de otro.**
+
+🥇🥇 **GRADO NUEVO QUE ESTA KB AÑADE AL CRITERIO DE `p1088`, y es reutilizable fuera de
+`education`:** por encima de `∀`-PROBADO está **`∀` SIN RESPALDO** — el *host* es entrada
+OBLIGATORIA y su ausencia es un error duro, no un defecto silencioso. Medido hoy en **`2` de
+las `23`** capas externas: `blend-ed/tutor-contrib-openedxmcp` (`client.py:47,49`) y
+`pascalhubacher/ilias-mcp` (`server.py:36`, `os.environ["ILIAS_URL"]` → `KeyError`).
+🔴 **Las otras `8` sobreescribibles SÍ tienen respaldo y por tanto pueden salir apuntando a
+Stuttgart, Konstanz, Accra, Basilea o São Paulo si el encargo se olvida una variable.**
+
+| sustrato | grado de `∀` | evidencia leída | riesgo de arranque |
+|---|---|---|---|
+| https://github.com/blend-ed/tutor-contrib-openedxmcp | 🥇🥇 **`∀` SIN RESPALDO** | `client.py:49` `RuntimeError(...)` | 🟢 **ninguno: no arranca** |
+| https://github.com/pascalhubacher/ilias-mcp | 🥇🥇 **`∀` SIN RESPALDO** | `server.py:36` `os.environ["ILIAS_URL"]` | 🟢 **ninguno: `KeyError`** |
+| https://github.com/patrickemoore/olat-mcp | 🥇 **`∀` obligatorio por tipo** | `settings.py:21` `base_url: str` sin defecto | 🟡 arranca, pero el PARSEO es de `lms.uzh.ch` |
+| https://github.com/CaioCastro1/usp-mcp | 🟢 `∀` con respaldo | `moodle/server.py:699` `MOODLE_URL` → `_URL_PADRAO` | 🔴 arranca contra `edisciplinas.usp.br` |
+| https://github.com/DenizAltunkapan/ilias-mcp | 🟢 `∀` con respaldo | `core/config.py:72` | 🔴 arranca contra `ilias3.uni-stuttgart.de` |
+| https://github.com/Joeboy77/ug-sakai-mcp | 🟢 `∀` con respaldo | `config.py:6,26` | 🔴 arranca contra `sakai.ug.edu.gh` |
+| https://github.com/wiestju/ilias-mcp | 🟢 `∀` por EXTENSIÓN | `providers/base.py:36` + *entry-point* `ilias_mcp.providers` | 🟡 depende del proveedor cargado |
+
+🔵 **Re-verificación independiente de dos hechos que esta KB ya publicaba, y los dos se
+reproducen por bytes:** `Nutlope/llamatutor` clonado hoy (`HEAD` `e29ac56`) da **`46` ficheros
+y `0` de licencia** — idéntico al censo que esta KB tenía; y `HKUDS/DeepTutor` (`HEAD`
+`1961fbe`) da `LICENSE` de **`11.408 B`**, que es exactamente la variante ya registrada aquí
+como **«Apache-2.0 CON EL CUERPO MUTADO»** frente al canónico de `11.357 B`. ⇒ 🟢 **No son
+hallazgos: son CONTROLES, y dicen que el canal de clonado de hoy mide lo mismo que el de
+`p1084`–`p1088`.**
+
+🔴 **Laguna del sustrato, declarada y no rellenada:** las ESTRELLAS de los repositorios nuevos
+**no se publican en este pase**. `p1088` midió que `gh api` sobre repositorios fuera del
+ámbito de la sesión devuelve un cuerpo de rechazo con `exit 0` (falla PERMISIVO), y no hay
+canal byte-verificable para el recuento. **Las cifras de estrellas que circulan en los
+agregadores de esta semana se dejan FUERA antes que entrar sin verificar** (`G1089-3`).
 
 ## `2026-12-19` (p1088) — **🥇🥇🥇 EL SUSTRATO `∀` MÁS PORTABLE DEL PLANO ES EL QUE TRAE SU PROPIO SIMULADOR, y eso es medible: `minchiox/studium` publica un `apps/mock-lms` con test de CONTRATO contra él, y es la única de las `23` capas externas que lo hace. Por eso su `∀` no es una promesa: se puede comprobar sin pedirle una instancia a nadie.**
 

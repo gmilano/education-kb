@@ -1,0 +1,14 @@
+repo	head	publicado_p1087	rol_del_literal	fichero_y_linea	override	veredicto_p1089	cambia
+DenizAltunkapan/ilias-mcp	cb33010	1	DEFECTO SOBREESCRIBIBLE	src/core/config.py:72	ILIAS_BASE_URL	∀	SI_ARRIBA
+keremilgaz/ilias-mcp	e23b921	1	DEFECTO + TABLA ENV->CAMPO	src/ilias_mcp/config.py:80,195,206	ILIAS_BASE_URL	∀	SI_ARRIBA
+Arudchayan/adam-mcp	8c62d69	1	CABLEADO EN GUARDA DE ORIGEN	packages/provider-browser/src/ui-items.ts:84; weblink.ts:24	NINGUNO	1	NO_ENDURECE
+pascalhubacher/ilias-mcp	c8e8cd4	1 LMS / 28 IdP	ENTRADA OBLIGATORIA (KeyError si falta)	server.py:36	ILIAS_URL	∀	SI_ARRIBA
+wiestju/ilias-mcp	f707dc0	1	DEFECTO POR PROVEEDOR + PUNTO DE EXTENSION	src/ilias_mcp/providers/kit.py:17; base.py:31-36	base_url arg + entry-point	∀ por EXTENSION	SI_ARRIBA
+studium-autopilot/app	4914904	1 por lectura	FIXTURE + COMENTARIO	apps/desktop/src/main/uni/gate.test.ts:18; mail/connect.ts:3	selfhost/mcp presente	∀ parcial	SI_PARCIAL
+Joeboy77/ug-sakai-mcp	ddf1bf6	1	DEFECTO SOBREESCRIBIBLE	src/ug_sakai_mcp/config.py:6,26	os.environ merge	∀	SI_ARRIBA
+pius-code/sakai-mcp	a10e9a5	1	CABLEADO EN CODIGO DE PRODUCCION	utils/sakai_login.py:12	NINGUNO	1	NO_CITA_CORREGIDA
+vctrchappot/OpenOLAT-MCP	bf8e119	1	PARTIDO POR ARTEFACTO	src/config.ts:22 (∀) vs extension/manifest.json (cableado)	OLAT_BASE_URL solo servidor	∀ servidor / 1 extension	SI_PARCIAL
+patrickemoore/olat-mcp	b29f41c	1	PROSA + PARTICULARIDAD DE INSTANCIA CODIFICADA	src/olat_mcp/client/ajax.py:69; server/app.py:40	base_url OBLIGATORIO sin defecto	∀ config / no portable	SI_CON_RESERVA
+iDavi/usp-mcp	3cb11a5	1	DEFECTO SOBREESCRIBIBLE DOCUMENTADO	src/usp_mcp/client.py:18; server.py:44	HEIDY_BASE_URL	∀ sobre BACKEND (no LMS)	SI_ARRIBA
+CaioCastro1/usp-mcp	0775897	1 institucion / 2 sistemas	DEFECTO SOBREESCRIBIBLE	usp_mcp/moodle/server.py:48,699	MOODLE_URL	∀ sobre Moodle	SI_ARRIBA
+blend-ed/tutor-contrib-openedxmcp	77fe4e4	∀ por DELEGACION	DELEGACION VERIFICADA EN EL CONSUMO	plugin.py:35,51 -> client.py:47,49	OPENEDXMCP_LMS_BASE_URL obligatorio	∀ PROBADO	SI_CONFIRMA

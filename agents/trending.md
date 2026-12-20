@@ -1,8 +1,52 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-19
+updated: 2026-12-20
 ---
+
+## `2026-12-20` (p1089) — **🥇🥇🥇 EL LITERAL DE *HOST* NO TIENE SIGNO PROPIO: TIENE EL DE SU ROL, Y HAY ROLES QUE ATAN MÁS QUE LA PROSA. `50-L1` SÓLO ACERTÓ LA MITAD.** La nominación `#1` mandó re-emitir las `12` filas de `instancias_servidas = 1` por el ROL del literal: **`7` SUBEN · `3` PARCIALES · `2` SE CONFIRMAN**, contra las `≥4` que selló el sobre. Pero el caso decisivo va al revés que `p1088`: en `Arudchayan/adam-mcp` el literal vive en una **guarda de origen** que RECHAZA cualquier otro *host*, así que **ata más fuerte que la prosa que lo declaró atado.**
+
+🥇🥇 **`G1088-1` CERRADO.** Las `12` filas re-leídas CLONANDO (`13` repositorios, `HEAD`
+`cb33010` · `e23b921` · `8c62d69` · `c8e8cd4` · `f707dc0` · `4914904` · `ddf1bf6` · `a10e9a5` ·
+`bf8e119` · `b29f41c` · `3cb11a5` · `0775897` · `77fe4e4`). Censo en
+[`evidence/host-literal-role.2026-12-20-p1089.tsv`](../evidence/host-literal-role.2026-12-20-p1089.tsv),
+puerta en `compose/code/p1089-host-role-gate/` **escrita Y EJECUTADA** (`4/4`).
+
+| veredicto | filas | quiénes |
+|---|---|---|
+| 🥇 sube a `∀` | **`7`** | `DenizAltunkapan`, `keremilgaz`, `pascalhubacher`, `wiestju`, `Joeboy77`, `iDavi`, `CaioCastro1` |
+| 🟡 cambia PARCIAL | **`3`** | `studium-autopilot`, `vctrchappot` *(partido por artefacto)*, `patrickemoore` *(config `∀`, parseo atado)* |
+| 🔴 se CONFIRMA atada | **`2`** | `Arudchayan` *(guarda de origen)*, `pius-code` *(cableado en producción)* |
+
+🥇🥇 **`51-L4`: `G1088-2` CERRADO Y LA DELEGACIÓN SALE MÁS FUERTE DE LO QUE SE LE SUPONÍA.**
+`tutor` → `plugin.py:35` `mcp.{{ LMS_HOST }}` → `plugin.py:51` prefijo `OPENEDXMCP_` →
+`client.py:47` lectura de entorno → **`client.py:49` `RuntimeError` si falta.** No hay *host*
+de respaldo: **se niega a arrancar** en vez de apuntar al campus de otro. 🥇 **Y de propina, el
+literal `"http://lms:8000"` de `plugin.py:40` es el valor MÁS PORTABLE del fichero** —`lms` es
+el nombre del servicio de Docker— **así que un detector de literales lo marcaría atado
+justamente por estar cableado.**
+
+🔴🔴 **LEY DE INSTRUMENTO DE ESTE PASE, Y ES MÍA, EN ESTE PASE, NO HEREDADA.** Construí los
+nombres de directorio con `tr '/' '__'`. **`tr` MAPEA CARACTERES, NO CADENAS**: el segundo
+subrayado se descarta y todos mis caminos salieron con UNO donde yo escribí DOS. Siete
+repositorios a la vez devolvieron **vacío limpio** porque `2>/dev/null` se tragó el `No such
+file`. ⇒ 📌 **`51-L5`: un vacío no es una ausencia si el canal de error está cerrado.** Misma
+clase que el `curl -sI` de `travel` 80 y la API permisiva de `technology` 62, **pero cometida
+por mí y cazada sólo porque el cero era inverosímil.** 🟢 **El caso se CONSERVA como aserto
+vivo en `test_gate.py::test_f2_una_ausencia_solo_vale_con_stderr_abierto`.**
+
+🔴 **Y LA PUERTA ME CORRIGIÓ DOS VECES A MÍ.** Conté a mano `8` filas sobreescribibles: son
+**`10`**. Y di `51-P2` por acertada: A6 sale **VERDE**, pero es verde **por construcción** —
+`11` roles sobre `12` filas no comprimen nada. Colapsado al eje que de verdad decide
+(«¿puede el cliente poner su propio *host*?»), **una sola clase se lleva `10/12` = `83,3 %`**
+⇒ **la segunda mitad de `51-P2` queda REFUTADA, y lo prueba el aserto `A8` en el código.**
+📌 Es la lección de `p1086` («la casilla no está mal rellenada: está mal CONSTRUIDA») aplicada
+**a mi propio sobre**.
+
+🟢 **CONTROL POSITIVO, en el mismo momento y por el mismo canal:** las **`23` de `23`** filas
+de la capa externa salieron **VIVAS** por `git ls-remote`, y el control conocido-falso
+`gmilano/repo-inventado-control-p1089` salió **MUERTO**. ⇒ Las ausencias de esta sección son
+del mundo, no del instrumento.
 
 ## `2026-12-19` (p1088) — **🥇🥇🥇 EL LITERAL DE *HOST* DENTRO DE UNA PRUEBA ES LA EVIDENCIA DE LO CONTRARIO A LO QUE DOS PASES LEYERON. La nominación `#1` mandó separar `∀`-PROBADO de `∀`-PROMESA en `4` piezas, y salen `3` PROBADAS · `1` DELEGACIÓN · **`0` PROMESAS** — contra las `≥3` que mi sobre selló. En `3` de `4` el *host* escrito en el test existe PARA DEMOSTRAR QUE EL *HOST* ES UN PARÁMETRO: `sakai.example.edu` es el `BASE` contra el que se RECHAZAN los demás orígenes, `lms.uni.ac.uk` es un vector de lista de sufijos públicos, `mcp.example.com` lo pone el propio test.**
 

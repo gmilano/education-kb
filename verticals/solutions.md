@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # Vertical solutions — education
@@ -2493,3 +2493,33 @@ momento (`HEAD` `80812ad` · `92b4a51` · `1c5424d` · `77fe4e4` · `b498ab2`), 
 control conocido-falso `gmilano/repo-inventado-control-1088` salió **MUERTO**. ⇒ **Las
 ausencias publicadas en esta sección (`0` promesas, `0` ficheros de prueba, `0` repositorios
 nuevos, la licencia ausente) son del MUNDO y no del instrumento.**
+
+## Pase 51 (`p1089`, 2026-12-20) — Qué plataforma deja al cliente poner su propio *host*, y cuál lo deja arrancar contra el de otro
+
+La pregunta que llega al estudio no es «¿está parametrizado?» sino **«si mi equipo se olvida
+una variable, ¿contra qué campus arranca esto?»**. Medido sobre las `23` capas externas, por
+plataforma:
+
+| Plataforma | licencia del núcleo | capa externa `∀` SIN respaldo | capa externa `∀` CON respaldo | capa ATADA |
+|---|---|---|---|---|
+| **Open edX** | AGPL-3.0 | 🥇 `1` (`tutor-contrib-openedxmcp`) | `1` (`openedx-mcp`) | `0` |
+| **ILIAS** | GPL-3.0 | 🥇 `1` (`pascalhubacher`) | `2` (`DenizAltunkapan`, `keremilgaz`) + `1` por extensión (`wiestju`) | 🔴 `1` (`Arudchayan`, guarda de origen) |
+| **Sakai** | Apache-2.0 | `0` | `1` (`Joeboy77`) | 🔴 `1` (`pius-code`, cableado) |
+| **Moodle** | GPL-3.0 | `0` | `1` (`CaioCastro1`) | 🔴 `1` (`NicolasViruel`, y **sin concesión**) |
+| **OpenOLAT** | Apache-2.0 | `0` | `1` servidor (`vctrchappot`) | 🔴 `1` extensión (el MISMO repo) |
+
+🥇🥇 **La lectura de venta, y va contra la intuición de tamaño de mercado:** la plataforma con
+mejor postura de embarque **no es la más grande, es la que tiene FABRICANTE** — Open edX es la
+única cuyas dos capas salen del mismo dueño (`blend-ed`) y la única sin una sola fila atada.
+**ILIAS, que es la que más capa tiene, es también la que contiene la atadura más dura del
+plano** (`Arudchayan/adam-mcp` compara `origin` y descarta cualquier otro *host*).
+
+🔴 **Y el aviso que un encargo necesita oír antes de firmar:** `8` de las `23` capas arrancan
+con un campus concreto si falta la variable. **Eso no es un defecto del repositorio —es su
+defecto declarado— pero sí es un riesgo de despliegue**, y en `Arudchayan` y `pius-code` ni
+siquiera hay variable que olvidar. **La comprobación cuesta una línea y está en `P662`.**
+
+🟡 **Sin pieza nueva de plataforma en este pase, declarado y no rellenado.** No se censó
+ninguna plataforma que esta KB no tuviera ya (`12` medidas desde `p1083`); este pase re-leyó
+la capa EXTERNA, no el núcleo. **Chamilo, Claroline y RosarioSIS siguen en `0` capa de
+agentes desde `p1083`, y ese cero no se re-midió hoy** (`G1089-2`).

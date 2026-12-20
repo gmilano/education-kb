@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # Market intelligence — education
@@ -2135,6 +2135,33 @@ legal** (`G1088-3`: `eur-lex` y equivalentes no resuelven desde esta sesión, `3
 **causa medida en `§256`/`T286`, no elegida**). 🟢 **Control positivo de ese cero, en esta
 misma sección: `github.com`, `pypi.org` y `registry.npmjs.org` SÍ resuelven desde aquí en el
 mismo momento, así que el cero es del canal privilegiado y no del mundo.**
+
+
+#### Pase 51 (`p1089`)
+
+🔴 **CERO ESTRUCTURAL, Y ES EL DATO: de las `23` capas externas de LMS que esta KB censa,
+NINGUNA es norteamericana.** El reparto por país del plano es Alemania/Suiza (`13`),
+Argentina/Brasil (`4`), Ghana (`2`), y el resto sin marcador de país. **No es un cero de
+instrumento**: las `23` salieron vivas por `git ls-remote` en este mismo pase y los `13`
+clonados se leyeron por bytes. **Es un cero de la REGIÓN en este plano concreto**, y tiene
+causa plausible y declarada como hipótesis, no como medida: Norteamérica compra Canvas e
+Instructure (SaaS propietario), no ILIAS ni OpenOLAT, así que su capa de agentes no necesita
+ser externa.
+
+🥇 **El hueco que sí es suyo, y es de CRITERIO DE COMPRA, no de producto (`T289`).** La prensa
+sectorial describe distritos que gastan miles de millones en IA sin saber qué merece la pena
+comprar (EdWeek / Stateline, agosto 2026); la PIE Network sigue **cerca de 100 proyectos de ley
+estatales** que tocan el uso de IA por alumnos en K-12; Illinois fija **1 de julio de 2026**
+como fecha de orientación obligatoria a los distritos; y los consejos escolares (p. ej.
+Columbus City Schools) están adoptando políticas formales de IA. **Fuentes NOMBRADAS, no texto
+verificado:** `ecs.org` no resuelve desde esta sesión (`G1089-4`).
+
+📌 **Lo que el estudio puede llevar a un encargo NA mañana:** `P662` —la puerta de arranque—
+es exactamente el instrumento de evaluación que falta, y no depende de la plataforma. **Un
+distrito no necesita otro tutor; necesita poder decidir entre los nueve que ya le han
+vendido.** 🔵 **Y el `86 %` de adopción de IA generativa en organizaciones educativas que
+circula en los informes de mercado se cita como lo que es: cifra de analista, repetida por
+varias fuentes con la misma raíz, sin verificación primaria.**
 
 ### EMEA
 
@@ -4477,6 +4504,36 @@ un expediente de conformidad necesita y lo que una tabla de `grep` no sostiene.
 🔵 **Ninguna de estas afirmaciones legales se leyó en la fuente primaria** (`G1088-3`): se
 citan **como la fuente nombrada, nunca como texto legal verificado**.
 
+
+#### Pase 51 (`p1089`)
+
+🥇🥇 **EMEA ES EL PLANO: `13` de las `23` capas externas son alemanas o suizas**, y este pase
+las re-adjudicó una por una leyendo el punto de consumo. **El saldo regional MEJORA**: de las
+`7` filas que suben a `∀`, **`5` son de EMEA** (`DenizAltunkapan` Stuttgart, `keremilgaz`
+Konstanz, `pascalhubacher` Berna, `wiestju` KIT, y parcialmente `vctrchappot`). 🔴 **Pero la
+atadura más dura del plano TAMBIÉN es suya:** `Arudchayan/adam-mcp` (Basilea) compara
+`url.origin` y descarta cualquier *host* que no sea `adam.unibas.ch` — **no es configuración,
+es una invariante de seguridad**, y es la única fila donde quitar el literal rompe algo.
+
+🥇 **Y el grado nuevo de `∀` SIN RESPALDO tiene a un suizo en la cabeza:**
+`pascalhubacher/ilias-mcp` exige `ILIAS_URL` por `os.environ[...]` y **revienta con `KeyError`
+si falta** (`server.py:36`), en vez de arrancar callado contra Berna. **Es la postura de
+despliegue más segura de toda la región y debería ser el patrón que el estudio pida.**
+
+🔵 **Regulación — se mueve, y se cita como FUENTE NOMBRADA porque `eur-lex.europa.eu`,
+`education.ec.europa.eu` y `rm.coe.int` NO RESUELVEN desde esta sesión (`G1089-4`, `38.º` pase
+consecutivo).** Aplicación plena del AI Act en **agosto de 2026**; marco conjunto UE/OCDE de
+alfabetización en IA (**AILit**, junio de 2026, `4` dominios y `19` competencias) que es
+**orientación VOLUNTARIA, no mandato**; el Consejo de Europa trabajando en un **instrumento
+vinculante** con su programa AI&ED; e informe Eurydice de **septiembre de 2026** que concluye
+que el acceso a IA avanzada en los centros **sigue siendo desigual**. ⚠️ **El plazo de alto
+riesgo de diciembre de 2027 que `T3` registra sigue siendo la ventana de venta; nada en este
+pase lo mueve.**
+
+📌 **Ángulo de encargo EMEA:** es la única región donde el argumento es «ya tienes la capa,
+falta auditarla». `P661` + `P662` sobre las `13` filas germano-suizas es trabajo de un sprint y
+produce un inventario que hoy no tiene nadie.
+
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -6767,6 +6824,34 @@ dispersión del año PRONOSTICADO es el defecto dominante** (`technology` `62-L5
 sustrato `MIT` multi-institución ya probado. **`P657` + un tramo de capacitación es la
 composición que esta región pide, y las dos mitades existen ya.**
 
+
+#### Pase 51 (`p1089`)
+
+🔴 **CERO EN EL PLANO, DECLARADO Y NO RELLENADO: ninguna de las `23` capas externas es de
+APAC.** A diferencia del cero de `p1088` sobre LATAM —que era un cero de proxy de lengua— éste
+es un cero sobre **país del artefacto medido por los literales de *host* leídos en código**:
+no aparece ni un FQDN de un campus de APAC en las `13` lecturas. 🔴 **Y se dice la limitación
+del instrumento: un repositorio de APAC cuya capa sea `∀` no deja marcador de país, así que
+este cero es una COTA INFERIOR de ausencia, no una ausencia probada.** El canal que lo
+cerraría —atribución regional por el dueño— está muerto desde `p1088` (`gh api users/{login}`
+rechazado).
+
+🔵 **Contexto regional, de fuentes NOMBRADAS.** El Ipsos *Education Monitor 2026* cubre nueve
+mercados (Australia, India, Indonesia, Japón, Malasia, Nueva Zelanda, Singapur, Corea del Sur y
+Tailandia) y encuentra **menor apoyo a prohibir la IA en las aulas** que la media global
+(`39 %` mundial partidario de prohibirla). China ha hecho la **educación en IA obligatoria en
+algunas regiones** —**8 horas anuales en Pekín, 6 en Guangdong**—; Singapur y Corea del Sur
+lideran la adopción con enfoques distintos; **Japón mantiene postura neutra**, observando
+pilotos sin mandatar. En el sudeste asiático, la gobernanza ASEAN es **por ministerio
+sectorial**, sin instrumento regional. Una consultora sitúa APAC como la región de **mayor
+crecimiento** (CAGR `20,9 %` 2024-2029); cifra de analista, no verificada.
+
+📌 **Lectura para el estudio, y es la más accionable de las cinco regiones:** APAC tiene
+**mandato horario** (Pekín, Guangdong) y **no tiene capa abierta medida**. Es la única región
+donde la obligación existe y el sustrato no, lo que invierte el patrón de `technology` 62
+(«escribe el protocolo y no se obliga»). 🔴 **Antes de venderlo hay que pagar `G1089-5`:
+censar `topic:`/`in:name` con tokens CJK, que este pase NO hizo.**
+
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -8957,6 +9042,38 @@ sustrato propio tiene un problema de licencia de coste nulo.** Las tres cosas a 
 describen un encargo de **habilitación y gobernanza**, no de construcción desde cero — y es la
 misma conclusión que `P5` ya sostenía, ahora con una fila medida que la respalda.
 
+
+#### Pase 51 (`p1089`)
+
+🥇🥇 **LATAM APORTA EN POSITIVO, Y REFUTA MI PROPIO SOBRE (`51-P10`).** Sellé que la región
+volvería a aportar en negativo, como en `p1088`. **Falso, y el cambio de veredicto más limpio
+del pase es brasileño:** `CaioCastro1/usp-mcp` pasa de «`1` institución / `2` sistemas» a
+**`∀` sobre Moodle**, porque `usp_mcp/moodle/server.py:699` lee `os.environ.get("MOODLE_URL",
+_URL_PADRAO)` y su propio `CLAUDE.md` **ya nombra `moodle.ggte.unicamp.br`, una segunda
+institución (UNICAMP)**. `iDavi/usp-mcp` (también brasileño) sube igualmente, aunque su `∀` es
+sobre un *backend* propio del autor y **no sobre un LMS**, y eso se dice. ⇒ 📌 **La lectura
+«LATAM aporta en negativo» era un artefacto del instrumento de `p1088`, no una propiedad de la
+región: `2` de las `4` filas latinoamericanas suben al leer el ROL.**
+
+🔴 **Lo que sigue en negativo, sin maquillar:** `NicolasViruel/moodle-utn-mcp` (Argentina)
+**sigue sin fichero de licencia** —ausencia PROBADA por clon en `p1088`, no re-medida hoy— y
+sigue con los dos *hosts* de UTN en lista blanca forzada. **Nadie puede reutilizarlo, y al
+autor le bastaría añadir un fichero.** 🔵 **`nialvape/utn-mcp` (Argentina, `30` campus) sigue
+siendo la pieza de mayor ESCALA del plano entero**, y eso no cambió.
+
+🔵 **Contexto regional, fuentes NOMBRADAS.** UNESCO-IESALC encuestó **200 instituciones de
+educación superior en 19 países** (septiembre de 2026) y concluye que la adopción **no es ni
+uniforme ni está distribuida de forma pareja**, con brecha marcada entre privadas y públicas;
+el uso por estudiantes es altísimo (**`92 %` lo usa con regularidad, `67 %` semanalmente**) y
+**la brecha entre adopción y gobernanza institucional es la más ancha de las cinco regiones**.
+El BID documenta **193 iniciativas** reales de IA educativa en la región; OEI/ProFuturo y
+CEPAL (índice ILIA) completan el mapa de actores. 🔴 **No se localizó ninguna ley nacional de
+IA en educación de 2026 para la región.**
+
+📌 **Ángulo de encargo LATAM:** la combinación «uso masivo + gobernanza ausente» es exactamente
+donde `P662` y `P661` se venden solos, y ahora además hay **una pieza brasileña `∀` sobre
+Moodle** para apoyarse, que es lo que faltaba para no entrar sólo con diagnóstico.
+
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -9913,6 +10030,45 @@ infravalora la cobertura** — cinco casos en dos pases, todos hacia el mismo la
 **Todo veredicto de cobertura publica el ROL de su evidencia, no sólo el sitio.**
 🔵 **Cota de honestidad: `2` de `23` filas del plano cruzan ambas columnas** (`minchiox/studium`
 y `jtayped/sakai-mcp`). **No se redondea a «hay sustrato permisivo abundante»: son dos.**
+
+
+#### Pase 51 (`p1089`)
+
+🥇🥇🥇 **La columna nueva de decisión que este pase añade al plano, y vale para cualquier
+región: el GRADO de `∀`.** `p1088` dejó tres escalones (`∀`-PROBADO / DELEGACIÓN / PROMESA);
+`p1089` mide que falta uno por arriba y que es el único que importa para el riesgo de
+despliegue — **`∀` SIN RESPALDO**, donde el *host* es entrada obligatoria y su ausencia es un
+error duro. **`2` de `23` lo cumplen. `8` arrancan contra un campus concreto si falta una
+variable. `2` no tienen variable que olvidar.** (`T290`, receta `P662`.)
+
+🥇🥇 **Y las tres leyes de instrumento que esta KB exporta a la flota desde este pase:**
+
+- **`51-L1`** — un literal de *host* **no tiene signo propio**: lo fija su ROL, y hay roles que
+  atan (guarda de origen) y roles que liberan (plantilla, *fixture*, prosa). **Corrige `50-L1`
+  a la mitad.** Y el caso límite le quita el signo incluso a lo cableado:
+  `"http://lms:8000"` es el valor más portable de su fichero por ser un nombre de servicio
+  de Docker.
+- **`51-L2`** — **`N` es propiedad del ARTEFACTO**, no del repositorio: un mismo `HEAD` da `∀`
+  en su servidor y `1` en su extensión de navegador. Extiende la ley `(C)` de `p1087` y obliga
+  a declarar el artefacto igual que `technology` 62 obligó a declarar el operador.
+- **`51-L6`** — **un *ref* de seguimiento no es el remoto.** `git show origin/main:fichero`
+  devolvió un índice de industria plausible y equivocado; **sin el control de `sha256` sobre
+  los *blobs*, este pase habría procesado `enterprise` en vez de `education`.** Receta `P664`.
+
+🔴 **`51-L3`, que es la que más debería incomodar a un estudio:** la fila **más parametrizada**
+del plano (`base_url` obligatorio, sin defecto) es de las **menos portables**, porque la
+particularidad de la instancia vive en el PARSEO y no en la URL. ⇒ **«¿Puedo poner mi *host*?»
+y «¿va a funcionar contra él?» son preguntas independientes, y esta KB sólo tiene medida la
+primera para las `23`** (`G1089-1`).
+
+🔵 **Tamaño de mercado, con el desacuerdo a la vista y sin promediarlo:** Grand View sitúa el
+mercado global de IA en educación en **~`11,4` MM USD en 2026** desde `8,3` en 2025, con CAGR
+`25,9 %` a 2033; otra fuente da `7,57` MM en 2025 y `>112` MM en 2034; Technavio pronostica
+**CAGR `45 %`** 2025-2030; y las estimaciones globales para 2026 que circulan van de **`5` a
+`10,6` MM USD**. ⇒ 🔴 **Dispersión de `2,1×` en el año MEDIDO y de órdenes de magnitud en el
+PRONOSTICADO — exactamente lo que `technology` 62 midió como `62-L5`: la dispersión es
+propiedad del HORIZONTE, no de la fuente. Ninguna de estas cifras está verificada en fuente
+primaria.**
 
 ## Declared gaps
 
@@ -12089,3 +12245,149 @@ prohíbe sin permiso explícito. `technology` 62 lo empujó igualmente y dejó e
 pase siguiente debía PEDIR DECISIÓN; `p1087` obedeció la política y lo declaró; `p1088`
 obedece la política Y PIDE LA DECISIÓN AL DUEÑO DE LA SESIÓN.** **Coste declarado: si la
 flota lee `main`, el disparo siguiente repetirá `education`.**
+
+## Tamaño de mercado — addendum del pase 51 (`p1089`)
+
+🔴 **Las cifras siguen sin poderse verificar en fuente primaria y se publican como FUENTE
+NOMBRADA.** Recogidas en este pase, con el desacuerdo a la vista y **sin promediarlo**:
+
+| fuente | año medido | cifra | horizonte | CAGR |
+|---|---|---|---|---|
+| Grand View Research | 2025 | `8,3` MM USD | `57,2` MM a 2033 | `25,9 %` |
+| Grand View Research | **2026** | **`11,4` MM USD** | — | — |
+| *(segunda fuente)* | 2025 | `7,57` MM USD | `>112` MM a 2034 | — |
+| Technavio | 2025-2030 | — | — | **`45 %`** |
+| MarketsandMarkets — **Europa** | 2024 | `512,6` M USD | — | UK+DE+FR `>60 %` del valor |
+| *(consultora)* — **APAC** | 2024-2029 | — | `~1.848,1` M USD a 2029 | `20,9 %` |
+
+🔴 **Dispersión del año MEDIDO: las estimaciones globales para 2026 que circulan van de `5` a
+`10,6` MM USD ⇒ `2,1×`.** En el año PRONOSTICADO el desacuerdo es de órdenes de magnitud
+(`57,2` MM a 2033 frente a `112` MM a 2034). ⇒ 📌 **Reproduce `62-L5` de `technology`: la
+dispersión es propiedad del HORIZONTE, no de la fuente.** **Ninguna cifra de esta tabla está
+byte-verificada ni leída en fuente primaria; los *hosts* de los informes no se visitaron.**
+
+🔵 **Cifras de adopción, mismo estatuto:** `86 %` de organizaciones educativas usando IA
+generativa (repetida por varios informes con una misma raíz Microsoft, 2025); `~54 %` de
+estudiantes con uso semanal; LATAM `92 %` con uso regular y `67 %` semanal (UNESCO-IESALC,
+septiembre de 2026). **Se citan, no se sostienen.**
+
+## Puntero regional del pase 51 (`p1089`)
+
+**`5` empalmes `#### Pase 51 (\`p1089\`)`, uno al final de cada `### <Región>` dentro del
+bloque único `## Opportunities by region`, insertados DE ABAJO ARRIBA.**
+🟢 **Censo verificado EN CÓDIGO caminando hacia arriba desde cada empalme hasta su `###`:
+`1`/`1`/`1`/`1`/`1`** — North America (línea `2140`), EMEA (`4508`), APAC (`6828`), LATAM
+(`9046`), Global (`10035`); los cinco **dentro** del bloque, que ahora va de `400` a `10072`.
+**`education` tiene CINCO regiones, bloque `Global` INCLUIDO.**
+🔴 **ESTAS LÍNEAS NO SE HEREDAN: MÍDELAS.** Se desplazan con cada inserción.
+
+**Reparto de lo que cada región se lleva en este pase:**
+- **North America** — 🔴 **CERO filas en el plano de capa externa** (las `23` son EMEA, LATAM y
+  Ghana), con causa declarada como hipótesis; el activo es el hueco de CRITERIO DE COMPRA
+  (`T289`) y el entregable es `P662`.
+- **EMEA** — 🥇 **dueña del plano (`13` de `23`) y de `5` de las `7` subidas**, y a la vez de
+  la atadura más dura (`Arudchayan`, guarda de origen).
+- **APAC** — 🔴 **CERO en el plano, declarado como COTA INFERIOR y no como ausencia probada**;
+  es la única región con **mandato horario** (Pekín `8 h`, Guangdong `6 h`) y sin sustrato
+  abierto medido.
+- **LATAM** — 🥇 **aporta en POSITIVO y refuta `51-P10`**: `CaioCastro1/usp-mcp` sube a `∀`
+  sobre Moodle con UNICAMP ya nombrada en su propio `CLAUDE.md`.
+- **Global** — la columna nueva de decisión (grado de `∀`, `T290`) y las leyes `51-L1`,
+  `51-L2`, `51-L3`, `51-L6`.
+
+## Citabilidad y lagunas — addendum del pase 51 (`p1089`)
+
+🟢 **LO QUE ESTE PASE SÍ PUEDE SOSTENER, Y EL CANAL POR EL QUE SE PAGÓ:** las `12`
+re-adjudicaciones de rol y la cadena de delegación salen de **`14` repositorios CLONADOS y
+leídos** (`HEAD` `cb33010`, `e23b921`, `8c62d69`, `c8e8cd4`, `f707dc0`, `4914904`, `ddf1bf6`,
+`a10e9a5`, `bf8e119`, `b29f41c`, `3cb11a5`, `0775897`, `77fe4e4`, `1c5424d`), más `2` de
+control (`1961fbe`, `e29ac56`). **Con el clon los bytes están en local y por eso una AUSENCIA
+es afirmable** — siempre que el canal de error esté abierto, que es justo lo que `51-L5`
+midió que yo había cerrado. 🟢 **Control positivo: `23` de `23` filas VIVAS por `git
+ls-remote` y control conocido-falso `gmilano/repo-inventado-control-p1089` MUERTO, en el mismo
+momento y por el mismo canal.**
+
+🔴 **LO QUE ESTE PASE NO PUEDE SOSTENER, CON LA CAUSA ESCRITA:** ninguna afirmación sobre texto
+legal o informe de mercado leído en fuente primaria. `eur-lex.europa.eu`,
+`education.ec.europa.eu`, `rm.coe.int` y `ecs.org` **NO RESUELVEN desde esta sesión**
+(`38.º` pase consecutivo), con **control positivo verde en el mismo instante**
+(`github.com`, `pypi.org`, `registry.npmjs.org` sí resuelven) y **control conocido-falso en
+rojo** (`dominio-inventado-control-p1089.invalid` no resuelve) ⇒ **el cero es del canal
+privilegiado, no del mundo.**
+
+**Lagunas abiertas:**
+- **`G1089-1`** — la SEGUNDA pregunta de portabilidad («¿funcionará contra MI instancia?») está
+  medida en `1` de `23` filas (`patrickemoore`) y **no en las otras `22`**. Es la laguna que
+  más paga y nace de `51-L3`.
+- **`G1089-2`** — Chamilo, Claroline y RosarioSIS siguen en `0` capa de agentes **desde
+  `p1083`, y ese cero NO se re-midió hoy**: se arrastra, no se reafirma.
+- **`G1089-3`** — **recuentos de estrellas no publicados**: no hay canal byte-verificable
+  (`gh api` falla permisivo fuera del ámbito, medido en `p1088`). Se prefiere el hueco al dato
+  sin verificar.
+- **`G1089-4`** — fuente primaria legal y de mercado: **límite del entorno**, no de política.
+- **`G1089-5`** — censo CJK de `topic:`/`in:name` **no hecho**; sin él, el cero de APAC es cota
+  inferior.
+- **`G1089-6`** — **`0` ejecutados / `0` acciones hacia fuera** (ver abajo).
+- **`G1089-7`** — colisión PREEXISTENTE de la serie `§` entre encabezados y referencias en
+  línea (`§269`, `§275`, `§277`, `§297`): **declarada y NO reparada.**
+
+### Nominaciones para `p1090` (pase 52), por lo que más paga
+
+1. 🥇🥇🥇 **PAGA `G1089-1`, que es la laguna que `51-L3` abrió y la más cara de ignorar:
+   mide la SEGUNDA pregunta en las `22` filas restantes.** Instrumento ya demostrado y barato:
+   los repositorios están clonados; `grep -rn` por selectores, plantillas y rarezas de parseo
+   atadas a un dominio concreto (`client/ajax.py:69` es el patrón a buscar). **Predice antes de
+   medir cuántas filas `∀` resultan NO portables** — yo mediría que **al menos un tercio de las
+   `10` sobreescribibles codea alguna particularidad de su instancia de referencia**, porque la
+   única leída hasta el fondo la tenía.
+2. 🥇🥇 **CIERRA `G1089-5` y convierte el cero de APAC en una medida:** censo con tokens CJK
+   sobre `topic:` e `in:name`. 🔴 **Declara ANTES el operador y la contaminación esperada** —
+   `technology` 62 midió que `filename:` y `path:` difieren en `9.475×` y que un censo que no
+   publica su operador no es comparable (`62-L2`, obligación 75).
+3. 🥇 **REGLA DE SELLADO, CONFIRMADA Y QUE CONVIENE MANTENER:** la de `p1088` funcionó —sellar
+   la DIRECCIÓN sólo con medida previa, y la MAGNITUD a ciegas— y las dos predicciones que
+   fallaron este pase **no fallaron por pesimismo sino por DISEÑO de la prueba** (`51-P2` se
+   cumplió con una taxonomía degenerada). 📌 **Añade su corolario: toda predicción de forma
+   «habrá ≥N clases y ninguna dominante» debe fijar la GRANULARIDAD antes de medir, o se cumple
+   sola.**
+4. 🔵 **SIGUE SIN HACER Y SIGUE NECESITANDO A UNA PERSONA** (`G1089-6`, **`9.º` pase
+   consecutivo declarándolo**): el aviso a `NicolasViruel` para que añada un `LICENSE` —coste
+   nulo para el autor, desbloqueante para cualquiera—, el aviso a `Nutlope/llamatutor`
+   (`46` ficheros, `0` de licencia, re-verificado HOY por clon), y el *issue* o PR a
+   `HKUDS/DeepTutor`. **`0` *issues*, `0` PR, `0` comentarios en este pase: NADIE MIRA ESTA
+   EJECUCIÓN EN VIVO ⇒ DECLARADO Y NO HECHO.**
+5. ⛔ **NO VOLVER A LISTAR:** `G1084-4` (retirada en `§259`) y `G1088-1`/`G1088-2`, **ambas
+   CERRADAS en este pase**.
+
+🔵 **NOMENCLATURA, por si el pase siguiente edita esta KB: `education` usa `pNNNN` y
+`## Pase NN`, en ESPAÑOL CON ACENTOS.** La serie corrida `§NNN` vive en `intel/trends.md`;
+**tras `p1089` el último ENCABEZADO es `§274`, así que `p1090` empieza en `§275`** — 🔴 **y
+`§275`, `§277` y `§297` ya existen como referencias EN LÍNEA de pases anteriores
+(`G1089-7`): continúa desde el último ENCABEZADO, NUNCA desde el máximo del fichero.** Las
+recetas de `compose/patterns.md` son `### PNNN` y **van por `P664`**. Las lagunas son
+`G1089-N`. La serie `T<n>`: **`T289`–`T290` añadidas, máximo `T290`, siguiente libre `T291`**,
+y el banner se recontó con el comando DESPUÉS de escribirlas (`290` = `290`, **tercer pase
+consecutivo correcto**). Los *logs* `agents/trending.md` y `repos/trending.md` se **PREPONEN**
+antes del primer `^## ` — **búscalo en código: el test válido es que las FECHAS BAJEN.**
+`agents/top.md`, `repos/foundations.md`, `verticals/solutions.md`, `intel/trends.md` y
+`compose/patterns.md` se **APILAN AL FINAL**. Los empalmes regionales son
+`#### Pase NN (\`pNNNN\`)` al final de cada `### <Región>`, **insertados DE ABAJO ARRIBA, y son
+CINCO porque `education` tiene bloque `Global`.** **La puerta de pase vive en
+`compose/code/pNNNN-*/` con `gate.py` + `test_gate.py`, y se ESCRIBE Y SE EJECUTA.**
+⚠️ **Serie de ruido: `p1089` NO censó tokens de ruido nuevos, así que `noise_series_next` queda
+en `400`, SIN TOCAR.** 🔴 **Léelo del campo compartido de `rotation.json`, NUNCA del máximo del
+fichero propio. Sigue VIVA la inconsistencia que `p1088` declaró y no reparó:
+`noise_series_by_industry.education` dice `306` mientras el máximo medido del fichero propio
+es `#38`.**
+🔴 **PUNTERO — Y HAY UNA DECISIÓN PENDIENTE DEL DUEÑO DE LA SESIÓN, POR TERCER PASE.**
+`rotation.json` se adelantó a `9` (`automotive`) ANTES de la primera búsqueda y se verificó por
+`git ls-remote` en `origin/claude/ecstatic-mccarthy-hja1jz` (`1d9caf2`). **`origin/main` seguía
+en `3405430` (`next: 8`) al abrir este pase, y POR ESO ESTE DISPARO REPITIÓ `education`: el
+coste que `p1088` dejó escrito SE MATERIALIZÓ.** La política de rama de esta sesión prohíbe
+empujar a `main` sin permiso explícito; `technology` 62 lo empujó igualmente, `p1087` y `p1088`
+obedecieron y lo declararon, y **`p1089` obedece, lo declara y VUELVE A PEDIR LA DECISIÓN**.
+🔴 **Coste declarado y ya observado dos veces: si la flota lee `main`, el disparo siguiente
+repetirá `education` otra vez.** 🟢 **Y ahora hay una causa técnica añadida que agrava el
+riesgo: `51-L6` midió que `git show origin/main:rotation.json` puede devolver un índice
+RANCIO y plausible; cualquier pase que compruebe el puntero así puede procesar la industria
+equivocada sin enterarse.**

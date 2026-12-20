@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # Compose patterns — education
@@ -8804,3 +8804,99 @@ momento (`HEAD` `80812ad` · `92b4a51` · `1c5424d` · `77fe4e4` · `b498ab2`), 
 control conocido-falso `gmilano/repo-inventado-control-1088` salió **MUERTO**. ⇒ **Las
 ausencias publicadas en esta sección (`0` promesas, `0` ficheros de prueba, `0` repositorios
 nuevos, la licencia ausente) son del MUNDO y no del instrumento.**
+
+## Recetas `P661`–`P664` — añadido `p1089`
+
+### `P661` — Censo de ROL del literal de *host* (el instrumento que `p1088` pedía y `p1089` construyó)
+
+**Problema.** Decidir si una capa externa de LMS sirve a un cliente cualquiera. Contar si
+aparece una cadena de *host* da la respuesta mal en los DOS sentidos (`51-L1`).
+
+**Piezas.** `git clone --depth 1` · `grep -rIaoE` · la puerta
+`compose/code/p1089-host-role-gate/gate.py` de esta KB.
+
+**Cableado, en este orden y sin saltarse el 0:**
+
+0. **Abre el canal de error.** Nunca `2>/dev/null` en un barrido cuyo resultado vaya a
+   publicarse como ausencia (`51-L5`). Y si construyes rutas, **`tr` mapea caracteres**: usa
+   `sed 's|/|__|'` si quieres dos subrayados.
+1. `git clone --depth 1 https://github.com/<dueño>/<repo> <dir-nuevo-y-vacío>`. **Clonar, no
+   `gh api`**: sobre repositorios fuera del ámbito de la sesión la API falla PERMISIVO
+   (`p1088`).
+2. Extrae FQDN: `grep -rIaoE 'https?://[A-Za-z0-9._-]+\.[A-Za-z]{2,}' <dir> --exclude-dir=.git`.
+3. **Clasifica cada aparición por FICHERO, que es lo que fija el rol:**
+   `.env.example` → PLANTILLA (el *host* es ENTRADA) · `tests/**`, `*.test.*`, `fixtures/**` →
+   FIXTURE · `README`/`*.md`/comentarios → PROSA · `manifest.json`/`store.js`/empaquetado →
+   **CABLEADO EN EMPAQUETADO** (el peor: exige re-publicar) · código de producción → sigue al 4.
+4. **En producción, lee el PUNTO DE CONSUMO, no la línea del literal.** Tres desenlaces:
+   `os.environ["X"]` sin defecto → **`∀` SIN RESPALDO** · `os.getenv("X", "https://…")` →
+   `∀` CON RESPALDO · comparación de `origin`/igualdad contra el literal → **GUARDA: ata, y
+   quitarlo rompe una invariante.**
+5. Vuelca a TSV y pásalo por `gate.py`. **El aserto `A8` es el que importa**: si tu taxonomía
+   tiene casi tantas clases como filas, no comprime, y pasar `A6` no significa nada.
+
+**Coste.** `14` repositorios en un pase, sin ejecutar nada de ellos. **Leer no es ejecutar.**
+
+### `P662` — Puerta de arranque antes de embarcar una capa de LMS (correr ANTES de prometer cobertura)
+
+**Problema.** `8` de `23` capas arrancan contra un campus concreto si el despliegue olvida una
+variable (`T290`). No es un fallo del repositorio —es su defecto declarado— pero sí es un
+incidente de despliegue, y en dos filas ni siquiera hay variable que olvidar.
+
+**Cableado.** Para la pieza elegida, en el entorno de integración:
+
+1. **Arranca sin NINGUNA variable de *host*.** Tres resultados y sólo uno es verde:
+   - 🟢 **falla duro** (`RuntimeError`, `KeyError`) ⇒ `∀` SIN RESPALDO, embarcable.
+     Visto en `blend-ed/tutor-contrib-openedxmcp` y `pascalhubacher/ilias-mcp`.
+   - 🔴 **arranca** ⇒ `grep` el defecto y **ponlo en el documento de riesgo del encargo**:
+     `DenizAltunkapan` → Stuttgart, `keremilgaz` → Konstanz, `Joeboy77` → Accra,
+     `CaioCastro1` → São Paulo, `iDavi` → el *backend* del autor, `vctrchappot` → `bms-w.ch`.
+   - 🔴🔴 **arranca y no hay variable** ⇒ es atadura real: `Arudchayan/adam-mcp` (guarda de
+     origen), `pius-code/sakai-mcp` (`utils/sakai_login.py:12`).
+2. **Pregunta por ARTEFACTO, no por repositorio** (`51-L2`). En `vctrchappot/OpenOLAT-MCP` el
+   servidor pasa y la extensión de navegador NO: si el entregable incluye la extensión, el
+   veredicto del servidor no vale.
+3. **Y haz la segunda pregunta, que es independiente:** `∀` de configuración no implica que
+   funcione contra tu instancia. `grep -rn '<tu-dominio-de-referencia>' src/` y busca conductas
+   codificadas: `patrickemoore/olat-mcp` es `∀` por tipo y codea una rareza de `lms.uzh.ch` en
+   `client/ajax.py:69` (`51-L3`).
+
+### `P663` — Añadir una institución a `wiestju/ilias-mcp` escribiendo una clase, no editando configuración
+
+**Por qué esta y no otra.** Es la única fila de las `23` cuyo `∀` no vive en una variable sino
+en un **punto de extensión documentado**, y eso cambia la forma del encargo: lo que se entrega
+es un paquete propio, no un *fork*.
+
+**Cableado.**
+
+1. `git clone --depth 1 https://github.com/wiestju/ilias-mcp` (MIT).
+2. Lee `src/ilias_mcp/providers/base.py:10-36`: `AuthProvider` es abstracta, acepta
+   `base_url: str | None = None` y declara `default_base_url` como `ClassVar[str]`. El
+   `https://ilias.example.edu` de la línea `31` es un **comentario `#:` de documentación**, no
+   código: no lo trates como marcador a sustituir.
+3. Copia `providers/kit.py` como plantilla **de forma, no de contenido**: fija
+   `default_base_url` a tu instancia y reimplementa el flujo de login (Shibboleth u otro).
+4. **Publícalo como paquete propio** que registre el *entry-point* `ilias_mcp.providers`.
+   El resultado es MIT sobre MIT, **sin tocar el repositorio de origen y sin herencia
+   copyleft**.
+5. 🔴 **Lo que NO te resuelve:** el proveedor cubre la autenticación, no el parseo. Si tu
+   ILIAS tiene una variante de plantilla, aparece en la extracción y no en el login —
+   corre `P662` paso 3 antes de dar fecha.
+
+### `P664` — Comprobar un puntero de rotación sin creerse un *ref* de seguimiento
+
+**Problema.** `git show origin/<rama>:<fichero>` devuelve el contenido **de la hora del
+clon**, no el del remoto. En este pase devolvió un índice de industria plausible y
+**equivocado** (`51-L6`), y sin control habría procesado `enterprise` en vez de `education`.
+
+**Cableado.**
+
+1. `git ls-remote origin refs/heads/<rama>` ⇒ el `sha` **del remoto, ahora**.
+2. `git rev-parse origin/<rama>` ⇒ el `sha` **que tu clon recuerda**. **Si difieren, tu *ref*
+   está rancio**; si coinciden, aún compara el contenido.
+3. `git fetch origin <rama>` y lee **`FETCH_HEAD:<fichero>`**, nunca `origin/<rama>:<fichero>`.
+4. **Control que lo caza aunque `rev-parse` mienta:**
+   `git show HEAD:<fichero> | sha256sum` contra `git show origin/<rama>:<fichero> | sha256sum`.
+   Dos *hashes* distintos con un mismo `sha` de commit **prueban** que uno de los dos *refs* no
+   es lo que dice ser.
+5. 📌 **Aplicable a cualquier KB de la flota que lea su puntero de un fichero versionado.**
