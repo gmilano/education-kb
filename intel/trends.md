@@ -9090,3 +9090,102 @@ EMEA de un censo solo-GitHub queda **infalsable desde aquí**.
 (`[Undermining Oversight]`), después de que `repos/{owner}/{repo}` devolviera `403` por estar los
 repositorios fuera del ámbito de la sesión. NO se buscó vía alternativa, que es justo lo que el
 control prohíbe** ⇒ **`67-P10` FALLA y la causa es de ENTORNO, no del mundo.**
+
+## T377 — Un *slug* no tiene licencia: tienen licencia sus DIRECTORIOS, y el agente suele caer del lado propietario
+
+`PrairieLearn/PrairieLearn` reparte tres concesiones por directorio y la propietaria cubre
+`apps/course-agent/`. `FlowiseAI/Flowise` hace lo mismo con `packages/server/src/enterprise`. En los
+dos casos **el trozo reservado es el que da la ventaja comercial**, y en uno de los dos ese trozo es
+literalmente el agente. ⇒ **La pregunta «¿qué licencia tiene este repo?» es inválida para el `10,7 %`
+del censo (`3` de `28` medidos); la pregunta válida es «¿qué licencia tiene la carpeta que voy a tocar?».**
+
+## T378 — Las cifras CRUDAS de licencia reproducen entre pases e industrias; las NORMALIZADAS no
+
+Tres mediciones independientes del `LICENSE` de OpenOLAT (`p1078`, `p1105`, `p1106`) dan los mismos
+`10.982 B` / `6dbc5b605ed0`. La columna `norm` del mismo fichero inmutable ha dado **cinco** valores
+(`9.008` · `9.645` · `9.648` · `9.686` · `9.752`). **La reproducibilidad no es propiedad del dato: es
+propiedad de la CANALIZACIÓN que lo produce.** Publicar el par crudo cuesta lo mismo y sobrevive.
+
+## T379 — Una cifra DEDUCIDA es indistinguible de una medida una vez publicada en la tabla
+
+`9.645` entró en el sustrato como si fuera una medición y era `10.056 − 411`. Nada en la fila decía
+«derivado». **Dos pases (`p1105`, `p1106`) y una nominación `🥇🥇` se gastaron en perseguir un
+desacuerdo de tres bytes entre un número medido y una resta.** ⇒ **Obligación 85: toda celda derivada
+se marca como derivada EN LA CELDA, no en la prosa de alrededor.**
+
+## T380 — El detector de subcadena falla SIEMPRE que la norma cita a su propia variante
+
+`grep -i affero` sobre GPL-3.0 devuelve **3** aciertos, todos en el `§13`. Cualquier clasificador que
+lea el CUERPO marca GPL-3.0 como AGPL-3.0. Medido hoy: `3` de `28` repos (`10,7 %`), entre ellos los
+dos LMS más instalados del mundo. **El clasificador válido lee el TÍTULO.** 🥇 **Esto reproduce de
+forma independiente el `T370` de `p1105` en otro instrumento y sobre otros repositorios: no era una
+anécdota, es el modo de fallo estructural de la familia.**
+
+## T381 — El contenido normativo de un método NO predice su capa de herramientas; lo que la predice es si NOMBRA UN ARTEFACTO LEGIBLE POR MÁQUINA
+
+Medido sobre tres estándares educativos clonados en este pase:
+
+| estándar | `MUST` | `SHALL` | `SHOULD` | ficheros de prosa | artefactos legibles por máquina |
+|---|---|---|---|---|---|
+| `Ed-Fi-Alliance-OSS/Ed-Fi-Data-Standard` | **0** | 0 | 0 | 9 | **383** |
+| `adlnet/xAPI-Spec` | **219** | 0 | 153 | 6 | **0** |
+| `1EdTech/openbadges-specification` | **542** | 27 | 140 | 207 | **81** |
+
+**El orden por `MUST` (542 > 219 > 0) NO es el orden por artefactos (81 · 0 · 383): el estándar con
+CERO `MUST` tiene el MÁXIMO de artefactos y el de 219 `MUST` tiene CERO.** ⚠️ **Y se dice el matiz en
+vez de venderlo: Ed-Fi tiene sólo `9` ficheros de prosa, así que su `0` refleja que su contenido
+normativo vive en los ESQUEMAS y no en frases con `MUST` — que es exactamente la tesis, no una
+objeción a ella.**
+
+## T382 — La celda «cero `MUST`» de la flota contiene a la vez el máximo y el mínimo de adopción
+
+`agentsmd/agents.md`: `0` `MUST`, **1.421.312 ficheros** (`technology` 62). `Ed-Fi`: `0` `MUST`,
+**383 artefactos**. `AILit`: `0` `MUST`, **`0` herramientas** (`p1104`). **Tres puntos en la misma
+celda, dos en el máximo y uno en el cero.** ⇒ 📌 **`68-L4` CORRIGE `62-L1`: la variable no es el
+recuento de `MUST` —no puede serlo si `0` produce los dos extremos— sino si el método NOMBRA UN
+ARTEFACTO LEGIBLE POR MÁQUINA.** `agents.md` nombra un fichero; Ed-Fi nombra esquemas; AILit nombra
+`19` competencias y ningún artefacto. **`62-L1` se extiende a su tercera industria SÓLO en esta forma
+corregida; en su forma literal (correlación negativa con `MUST`) queda REFUTADA aquí.**
+
+## T383 — Un cero de censo europeo obtenido sólo con GitHub no es falsable desde esta sesión, y ya van dos pases diciéndolo
+
+`edugit.org` (donde vive `AlekSIS`) y `git.ilias.de`: **`403` del proxy**. `gitlab.com`: **`LIVE`**.
+**El cortafuegos es del ENTORNO, no del mundo ni de una elección de esta KB** (`T375`/`T376`).
+⇒ **Cualquier afirmación «EMEA no tiene X» de esta base lleva asterisco permanente mientras el proxy
+siga así.**
+
+## §291 — Pase 68 (`p1106`): el sobre recupera su garantía, el eje ARTEFACTO se paga perdiendo la predicción, y la cifra que esta KB perseguía era una resta
+
+**La garantía que `p1105` no pudo dar, este pase SÍ la da.** El sobre `compose/predicciones_p1106.md`
+se selló **antes de la primera búsqueda web, de la primera llamada de API y del primer clon**
+(`8.558 B`, `sha256_12 9fdb6a5a096a`, `2026-12-20T17:37:23Z`, copia fuera del repositorio). Las
+convenciones se midieron EN CÓDIGO antes de escribir nada, y la medición cazó la trampa que el
+traspaso advertía: **el último ENCABEZADO de la serie `T` es `376` pero el máximo EN LÍNEA es `462`;
+el de `§` es `290` contra `297` en línea.** Se continúa desde el encabezado.
+
+**Las tres nominaciones de `p1105` se pagan.** La `#1` (eje ARTEFACTO) **pagó primero su premisa y la
+premisa NO LLEGABA AL UMBRAL de la propia nominación** (`1` fila bajo la única lectura que sostiene el
+eje, contra un umbral de `10`; las lecturas laxas daban `3.453` y `1.078` y las dos están
+contaminadas). Se pagó igualmente por el censo de *slugs* repetidos, **y la predicción se perdió
+entera y declarada: `68` de población contra `[12,40]`, `33` supervivientes contra `≤6`, `3` casos de
+eje ARTEFACTO contra el `1` predicho y el `≥3` declarado como derrota.** 🥇 **El hallazgo que compensa
+la derrota: el agente de `PrairieLearn` es propietario, y ninguna de las dos filas que esta KB tenía
+lo decía.**
+
+**La `#2` cerró `G1105-1` con un resultado peor que el enunciado:** el fichero no cambió (crudo
+idéntico por tercera vez), el normalizador versionado da un TERCER valor (`9.752`), y la cifra
+publicada **sale de `10.056 − 411`**. **`68-L2`/`68-L3`.** La `#3` **midió `MUST` y REFUTÓ la forma
+literal de `62-L1`, corrigiéndola en `68-L4`** — el único resultado del pase que mide MUNDO y no
+instrumento.
+
+🔴 **Tres defectos de mis PROPIOS instrumentos, cazados y publicados en el mismo pase:** el patrón de
+licencias sin `\b` (fabricó `6` *slugs* multi-licencia de `74`), la sonda de licencia con `5` nombres
+de fichero (fabricó `2` ausencias de `5`), y el detector de subcadena `affero` (`3` de `28`,
+`10,7 %`). 🟢 **Los tres se corrigieron y se re-ejecutaron dentro del pase; ninguno se dejó anotado
+para el siguiente.**
+
+🔴 **Y una medida que el entorno impidió, dicha sin buscar vía alternativa:** `eur-lex.europa.eu`,
+`apo.org.au` y `artificialintelligenceact.eu` **no resuelven o dan `403` desde esta sesión**, de modo
+que **el texto PRIMARIO del Reglamento de IA y del marco `AILit` no se pudo leer**. La medida de
+`MUST` se hizo sobre los estándares que SÍ son alcanzables (GitHub), **y se dice que eso cambia la
+población medida, no sólo su tamaño.**

@@ -4,6 +4,41 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1106) — **🥇🥇🥇 EL AGENTE DE `PrairieLearn` ES LA PIEZA PROPIETARIA, Y LA «DISCREPANCIA» QUE ESTA KB ARRASTRABA ERAN DOS VERDADES SOBRE DOS ARTEFACTOS.**
+
+**Quincuagésimo pase consecutivo con `0` agentes educativos NUEVOS** (`68-P5` acertada). Los cuatro
+nombres agénticos que devolvieron las búsquedas globales —`DeepTutor`, `education-agent-skills`,
+`open-tutor-ai-ce`, `llamatutor`— **ya estaban los cuatro en `agents/top.md`**, medido con `grep -ic`
+(`33` · `14` · `6` · `8` apariciones). **Lo que las búsquedas devuelven en esta industria son
+plataformas, currículos y marcos de política, no agentes, y van 50 pases así.**
+
+🔴 **PERO EL CERO NO ES EL TITULAR. El titular es que un agente YA catalogado no se puede usar.**
+`apps/course-agent/` de `PrairieLearn/PrairieLearn` está bajo la **licencia EE propietaria**
+(`2.538 B`, byte-idéntica a la de `apps/prairielearn/src/ee/`, `cmp` verde), que dice *«may only be
+used in production, if you … have … a valid PrairieLearn Enterprise Edition subscription»* y *«it is
+forbidden to copy, merge, publish, distribute, sublicense, and/or sell the Software»*. **La CE es
+AGPL-3.0; el AGENTE no.** ⇒ **Para AI Studios: tomar la plataforma sí, tomar el agente no.**
+
+📌 **`68-L1`:** una fila `(slug, licencia)` **no puede ser verdadera ni falsa** cuando el *slug*
+reparte concesión por directorio. Las dos filas de `PrairieLearn` en esta KB (`AGPL-3.0` y `MIT`)
+**son las dos ciertas y las dos incompletas**: ninguna recoge la EE. **El comparador de CANAL de
+`p1105` disolvía desacuerdos; el eje ARTEFACTO disuelve otros Y DESTAPA concesiones que ningún canal
+reportó.**
+
+🔴 **`68-P1` SE PIERDE ENTERA, y las tres mitades se publican:** población predicha `[12,40]` →
+medida **68**; supervivientes predichos `≤6` → **33**; eje ARTEFACTO predicho **exactamente 1**, con
+`≥3` declarado como derrota → **son 3** (`PrairieLearn`, `FlowiseAI/Flowise`, `chatwoot/chatwoot`;
+`3` de `28` = `10,7 %`). 🟢 **La nominación queda PAGADA por el camino que no dependía de la lectura
+fallida.**
+
+🔴 **Y LA PREMISA DE LA PROPIA NOMINACIÓN NO LLEGABA A SU UMBRAL.** La obligación 84 se pagó ANTES de
+gastar, sobre **56.798 filas**: el enunciado «≥ 10 filas nombran un SUBARTEFACTO junto a una
+licencia» da **3.453** si el *token* puede estar en cualquier parte de la fila (contaminado: marca
+`Agentic personalised tutoring`), **1.078** si está en la celda NOMBRE/REPO (contaminado: marca
+`anki-mcp-server`, repos ENTEROS), y **`1`** —única lectura que sostiene el eje— si la fila apunta a
+un subartefacto DENTRO del *slug* (`/tree/`, `/blob/`). **Umbral 10: FALLA.** 📌 **Una premisa no es
+un hecho del mundo hasta que se dice con qué operador se evalúa** (extiende `62-L2` de `technology`).
+
 ## `2026-12-20` (p1105) — **🥇🥇🥇 LOS «DESACUERDOS» DE LICENCIA ERAN ANOTACIONES DE CANAL: 14 DE 18 SE DISUELVEN SIN TOCAR UN BYTE, Y DE LOS 4 QUE QUEDAN **TRES SON DEFECTOS DE MIS PROPIOS INSTRUMENTOS**.**
 
 **Cero agentes nuevos — 49.º pase consecutivo (`67-P8`).** Las cuatro patas de prosa en inglés

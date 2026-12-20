@@ -3137,3 +3137,44 @@ MIT o Apache-2.0**: el campo sigue siendo `Moodle` (`GPL-3.0`), `Chamilo` (`GPL-
 🟢 **La excepción permisiva real sigue siendo `OpenOLAT` (Apache-2.0), y este pase le ha verificado la
 concesión en la región `§1`-`§9` — pero su licencia no tiene línea de cierre, así que el encargo que
 lo tome debe reproducir TAMBIÉN sus dos «Additional license statement».**
+
+## Plataformas verticales con licencia LEÍDA DEL FICHERO, y el reparto por artefacto que cambia qué se puede tomar — añadido `p1106`
+
+**Regla de este tramo, heredada y re-confirmada hoy: cuando el metadato de la API y el fichero
+discrepan, en derecho vale el FICHERO.** Las `11` plataformas siguientes se verificaron por bytes en
+este pase (`git ls-remote` `LIVE` en las 11; control inventado `DEAD`).
+
+| plataforma | repo | licencia (del fichero) | bytes / `sha256[0:12]` | qué es y qué permite |
+|---|---|---|---|---|
+| **Moodle** | https://github.com/moodle/moodle | **`GPL-3.0`** | `35.147` / `8ceb4b9ee5ad` | el LMS más instalado; `COPYING.txt`, no `LICENSE`. 🔴 **Un detector de subcadena lo marca AGPL: es GPL-3.0** |
+| **Open edX** | https://github.com/openedx/edx-platform | `AGPL-3.0` | `35.136` / `e12d78569742` | LMS de MIT/Harvard; AGPL obliga a publicar el servicio en red |
+| **Sakai** | https://github.com/sakaiproject/sakai | **`ECL-2.0`** | `11.120` / `0688f62d04f1` | 🔵 **NO es Apache-2.0 como repite la prensa de sector: es Educational Community License 2.0** |
+| **ILIAS** | https://github.com/ILIAS-eLearning/ILIAS | **`GPL-3.0`** | `35.147` / `8ceb4b9ee5ad` | LMS alemán; **fichero BYTE-IDÉNTICO al de Moodle** |
+| **OpenOLAT** | https://github.com/OpenOLAT/OpenOLAT | `Apache-2.0` | `10.982` / `6dbc5b605ed0` | LMS suizo; 🔴 **le falta `END OF TERMS AND CONDITIONS`** (ver `G1104-10`) |
+| **OpenEduCat** | https://github.com/openeducat/openeducat_erp | `LGPL-3.0` | `8.241` / `528f84036800` | **ERP+SIS+LMS sobre Odoo**: matrícula, cuotas, app de familias |
+| **Frappe LMS** | https://github.com/frappe/lms | `AGPL-3.0` | `33.893` / `db1a87ba81e8` | LMS sobre Frappe/ERPNext; `license.txt` en minúsculas |
+| **PrairieLearn** | https://github.com/PrairieLearn/PrairieLearn | `AGPL-3.0` **(sólo CE)** | `37.237` / `548cbfae567a` | 🔴 **`apps/course-agent/` y `ee/` son EE PROPIETARIA por suscripción** |
+| **TAO** | https://github.com/oat-sa/tao-core | `GPL-2.0` | `18.025` / `a01259a1b522` | plataforma de evaluación QTI (exámenes de alto riesgo) |
+| **Numbas** | https://github.com/numbas/Numbas | `Apache-2.0` | `11.357` / `c71d239df917` | evaluación matemática en navegador, sin servidor |
+| **Flowise** | https://github.com/FlowiseAI/Flowise | `Apache-2.0` **(parcial)** | `10.541` / `eb8cc244c81e` | 🔴 **`packages/server/src/enterprise` es Licencia Comercial** |
+
+### Lo que esto cambia para una tubería de AI Studios
+
+🔵 **La capa que se puede personalizar con IA encima SIN contaminar el producto del cliente son las
+Apache/ECL/LGPL** (`OpenOLAT`, `Sakai`, `Numbas`, `TAO` con matices de GPL-2.0, `OpenEduCat`).
+🔴 **Las AGPL (`Open edX`, `Frappe LMS`, `PrairieLearn CE`) obligan a entregar la fuente del SERVICIO
+EN RED, que es exactamente la forma en que un estudio entrega una plataforma educativa** — no las
+descarta, pero decide el modelo de contrato y hay que decirlo ANTES de la propuesta, no después.
+🔴 **Y dos de las once reparten concesión por DIRECTORIO (`PrairieLearn`, `Flowise`): en esas, «¿qué
+licencia tiene?» es una pregunta MAL PLANTEADA — hay que preguntar «¿qué licencia tiene la CARPETA
+que voy a tocar?».**
+
+### El sustrato de interoperabilidad, que es lo que hace integrable todo lo anterior
+
+| estándar | repo | licencia | artefactos legibles por máquina |
+|---|---|---|---|
+| **Ed-Fi Data Standard** | https://github.com/Ed-Fi-Alliance-OSS/Ed-Fi-Data-Standard | `Apache-2.0` (`10.173` / `a6cba85bc92e`) | **383** (`.json`, `.xsd`, `.yaml`…) |
+| **xAPI / TinCan** | https://github.com/adlnet/xAPI-Spec | `Apache-2.0` (`11.525` / `a1587287ff04`) | **0** — la norma es PROSA |
+| **Open Badges** | https://github.com/1EdTech/openbadges-specification | 🔴 **ninguna** (21 sondas, 0 `200`) | **81** |
+| **LTI 1.3 (core)** | https://github.com/oat-sa/lib-lti1p3-core | `GPL-2.0` (`18.091` / `f9c375a1be4a`) | — |
+| **earthmover (ETL a Ed-Fi)** | https://github.com/edanalytics/earthmover | `Apache-2.0` (`11.349` / `428201d4f1cd`) | — |

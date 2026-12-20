@@ -10280,3 +10280,97 @@ son: **ausentes de GitHub** —medible— **y fuera de alcance** —no medible d
 arregla buscando más. Se arregla DECLARÁNDOLO, y el que lo lea decide si paga una medición desde otra
 red.** Lo mismo se aplicó en este pase a la re-verificación de estrellas, que el clasificador de modo
 automático bloqueó: **no se buscó vía alternativa, se declaró el fallo de la predicción.**
+
+## Recetas `P727`–`P730` — añadido `p1106`
+
+### `P727` — Tutor institucional sobre LMS existente SIN contaminar el producto del cliente
+
+**Problema real de encargo:** la universidad ya tiene LMS y quiere tutoría con IA, pero no puede
+publicar la fuente de su servicio.
+
+**Piezas, todas verificadas por bytes en `p1106`:**
+
+| papel | pieza | licencia | por qué ESTA y no otra |
+|---|---|---|---|
+| LMS base | `OpenOLAT/OpenOLAT` (`10.982`/`6dbc5b605ed0`) | `Apache-2.0` | 🟢 **permisiva: no obliga a publicar el servicio** |
+| alternativa de evaluación | `numbas/Numbas` (`11.357`/`c71d239df917`) | `Apache-2.0` | corre en navegador, sin servidor que licenciar |
+| agente de tutoría | `All-Hands-AI/OpenHands` (`1.096`/`e1d1fa9f3a8d`) | `MIT` | permisiva, desplegable local |
+| telemetría de aprendizaje | `adlnet/xAPI-Spec` (`11.525`/`a1587287ff04`) | `Apache-2.0` | el contrato de datos, no una librería |
+
+**Cableado:** LTI 1.3 del LMS → `OpenHands` como herramienta externa; cada interacción del tutor emite
+una sentencia xAPI (`actor`/`verb`/`object`) al *Learning Record Store*; `openfun/ralph` (`MIT`,
+`1.094`/`08ea77291de9`) como LRS si se quiere todo permisivo.
+🔴 **LO QUE NO SE DEBE PONER AQUÍ:** `Open edX`, `Frappe LMS` o `PrairieLearn CE` — las tres `AGPL-3.0`,
+y la AGPL se dispara justo con la forma en que un estudio entrega esto (servicio en red).
+
+### `P728` — Decidir si una pieza se puede tomar, cuando el *slug* reparte concesión por directorio
+
+**Regla operativa de `68-L1`: nunca preguntes la licencia del repo; pregunta la de la CARPETA.**
+
+```bash
+# 1. ¿reparte por directorio? (marcador: la raíz asigna licencias por ruta)
+curl -sL https://raw.githubusercontent.com/$SLUG/$REF/LICENSE \
+  | grep -niE 'portions of this software are licensed|resides under the|directory of this repository'
+# 2. si hay marcador, lista las rutas reservadas y pide SU fichero
+curl -sL https://raw.githubusercontent.com/$SLUG/$REF/<ruta-reservada>/LICENSE | head -8
+```
+
+**Caso resuelto con esto en `p1106`:** `PrairieLearn/PrairieLearn` →
+`apps/prairielearn/src/ee/LICENSE` y `apps/course-agent/LICENSE`, **`2.538 B` byte-idénticos (`cmp`
+verde)**, concesión **EE por suscripción** ⇒ 🔴 **el `course-agent` NO es tomable.** Mismo marcador en
+`FlowiseAI/Flowise` (`packages/server/src/enterprise`) y `chatwoot/chatwoot`.
+**Coste: 2 peticiones. Ahorro: no construir sobre una carpeta que no se puede redistribuir.**
+
+### `P729` — Leer una licencia sin que el `§13` de GPL-3.0 te engañe
+
+🔴 **Nunca clasifiques por subcadena del CUERPO.** `grep -i affero` sobre GPL-3.0 devuelve `3`
+aciertos (todos en el `§13`) y convierte a Moodle e ILIAS en «AGPL». Medido: `3` de `28` = `10,7 %`.
+
+```python
+def licencia(texto: str) -> str:
+    cab = '\n'.join([l.strip() for l in texto.splitlines() if l.strip()][:4]).upper()
+    if 'AFFERO' in cab: return 'AGPL-3.0'
+    if 'LESSER GENERAL PUBLIC' in cab: return 'LGPL-3.0' if 'VERSION 3' in cab else 'LGPL-2.1'
+    if 'GENERAL PUBLIC LICENSE' in cab: return 'GPL-3.0' if 'VERSION 3' in cab else 'GPL-2.0'
+    if 'APACHE LICENSE' in cab: return 'Apache-2.0'
+    if 'EDUCATIONAL COMMUNITY LICENSE' in cab: return 'ECL-2.0'   # Sakai: NO es Apache
+    return 'UNDETERMINED'          # UNDETERMINED es un veredicto válido; adivinar no lo es
+```
+
+**Y pide más de un nombre de fichero:** `LICENSE`, `LICENSE.txt`, `LICENSE.md`, **`COPYING.txt`**
+(Moodle), **`license.txt`** en minúsculas (Frappe). **Con 5 nombres informé 5 ausencias y 2 eran
+falsas.**
+
+### `P730` — Elegir estándar de datos por su capa de artefactos, no por su retórica normativa
+
+**`68-L4`:** el `MUST` no predice herramientas; **nombrar un artefacto legible por máquina sí.**
+Para un encargo de integración de datos de alumnado: **`Ed-Fi-Data-Standard` (`0` `MUST`, **383**
+esquemas) da sustrato ejecutable desde el día 1**; `xAPI-Spec` (`219` `MUST`, **0** esquemas) da
+PROSA y hay que escribir el validador. **Cableado:** `edanalytics/earthmover` (`Apache-2.0`,
+`11.349`/`428201d4f1cd`) como ETL hacia Ed-Fi; los `383` esquemas como contrato de prueba.
+🔴 **Open Badges (`542` `MUST`, `81` artefactos) **no lleva fichero de licencia** (21 sondas, 0 `200`):
+sustrato técnico bueno, certeza jurídica ninguna.**
+
+## Pattern 42 — «**Mide tu premisa con el OPERADOR declarado, y publica las lecturas que la contradicen antes de usar la que te conviene**» — añadido `p1106`
+
+**De dónde sale.** La nominación `#1` de `p1105` fijó una premisa comprobable («≥ 10 filas nombran un
+subartefacto junto a una licencia») y un umbral (`10`). Al medirla salieron **TRES** números sobre el
+MISMO corpus de `56.798` filas, según cómo se lea el enunciado: **`3.453`** (*token* en cualquier
+parte: marca `Agentic personalised tutoring`), **`1.078`** (en la celda nombre/repo: marca
+`anki-mcp-server`, que es un repo ENTERO), **`1`** (fila que apunta DENTRO del *slug*, la única
+lectura que sostiene la reparación pedida). **Las dos primeras superan el umbral; la válida lo falla.**
+
+**La regla.** Una premisa no es un hecho hasta que se dice **con qué operador se evalúa**. Al publicar:
+1. escribe las lecturas plausibles del enunciado **antes** de medir,
+2. mide **todas**, no sólo la primera que pasa,
+3. **declara cuál sostiene la decisión que vas a tomar y por qué las otras no**,
+4. si la válida falla el umbral, **dilo y paga la nominación por otra vía o no la pagues** — no
+   presentes la lectura laxa como si fuera la premisa.
+
+**Extiende** `62-L2` de `technology` (una restricción de orden es propiedad del par mundo-operador)
+**de las restricciones de ORDEN a las de UMBRAL**, y se apoya en `Pattern 40` (audita tu instrumento
+antes que el material) y `Pattern 41` (mide el ALCANCE antes de publicar un cero).
+
+**Control negativo obligatorio:** en este pase, el control fue comprobar que la lectura laxa marcaba
+filas cuya licencia estaba en la PROSA de la descripción. **Marcó `DeepTutor` por la palabra
+«Agentic». El detector se descartó por esa fila, no por su número.**

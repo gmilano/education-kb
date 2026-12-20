@@ -1,0 +1,66 @@
+{
+  "pase": 68,
+  "serie": "p1106",
+  "eje_artefacto": {
+    "medidos": 28,
+    "reparten": 3,
+    "pct": 10.7,
+    "slugs": [
+      "PrairieLearn/PrairieLearn",
+      "FlowiseAI/Flowise",
+      "chatwoot/chatwoot"
+    ]
+  },
+  "censo_multilicencia": {
+    "sin_fronteras": 74,
+    "con_fronteras": 68,
+    "fabricados_por_el_grep": 6,
+    "supervivientes_tras_canal": 33
+  },
+  "premisa_subartefacto": {
+    "laxa": 3453,
+    "celda_nombre": 1078,
+    "dentro_del_slug": 1,
+    "umbral": 10,
+    "cumple": false
+  },
+  "detector_ingenuo": {
+    "errores": 3,
+    "de": 28,
+    "pct": 10.7,
+    "casos": [
+      "moodle/moodle",
+      "ILIAS-eLearning/ILIAS",
+      "PrairieLearn/PrairieLearn"
+    ]
+  },
+  "openolat": {
+    "crudo_bytes": 10982,
+    "crudo_sha12": "6dbc5b605ed0",
+    "norm_de_record": 9752,
+    "publicado": 9645,
+    "p1105": 9648,
+    "derivada": true,
+    "canon": 10056,
+    "delta": 411
+  },
+  "must_vs_artefactos": {
+    "Ed-Fi": [
+      0,
+      383
+    ],
+    "xAPI": [
+      219,
+      0
+    ],
+    "OpenBadges": [
+      542,
+      81
+    ]
+  },
+  "instrumentos_muertos": {
+    "curl -sI github.com": "403 en 28/28",
+    "edugit.org": "403",
+    "git.ilias.de": "403"
+  }
+}

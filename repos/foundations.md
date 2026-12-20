@@ -4620,3 +4620,113 @@ REGIÓN (`6fd904caa8a1`), que no depende de esa discrepancia.
 ⚠️ **`HL7/fhir-ig-publisher` NO se pudo re-verificar en este pase:** `raw.githubusercontent.com`
 devolvió **404 en `master` y en `main`** para la ruta `LICENSE`. **La KB lo cita como `11.357 B` /
 `c71d239df917` y esa cifra NO se contradice — se declara NO COMPROBADA HOY** (`G1105-2`).
+
+## `G1105-1` RESUELTA — los «tres bytes» de OpenOLAT eran el síntoma: la cifra publicada NUNCA SE MIDIÓ, SE DEDUJO — añadido `p1106`
+
+**La nominación `#2` de `p1105` pedía resolver `9.645`/`8dee0d6f762a` (publicado en
+`repos/foundations.md:3036`) contra `9.648`/`2a804f304168` (medido por `p1105`), y prohibía
+expresamente deducirlo (`65-L5`, `67-L2`). Se pagó con UNA descarga.**
+
+### Paso 1 — el mundo NO cambió, y eso se mide antes de discutir normalizadores
+
+| magnitud | valor de hoy | lo que la KB tenía publicado | veredicto |
+|---|---|---|---|
+| `LICENSE` crudo de `OpenOLAT/OpenOLAT` (`master`) | **`10.982 B`** | `10.982 B` (`:3036`) | 🟢 **idéntico** |
+| `sha256[0:12]` del crudo | **`6dbc5b605ed0`** | `6dbc5b605ed0` (`:4561`) | 🟢 **idéntico** |
+| `main/LICENSE` | **`404`** | — | la rama es `master`, no `main` |
+
+⇒ 🟢 **La hipótesis «el fichero cambió entre pases» queda REFUTADA POR MEDICIÓN DIRECTA, no por
+argumento: tres mediciones independientes (`p1078`, `p1105`, `p1106`) dan los mismos `10.982 B` y el
+mismo digest.**
+
+### Paso 2 — el normalizador DE RECORD no reproduce NINGUNA de las dos cifras
+
+Ejecutado `compose/code/p1075-licence-identity/licence_identity.py` —**el único normalizador cuyo
+código vive en este repositorio**— sobre el fichero descargado hoy:
+
+| variante ejecutada | bytes normalizados | `sha256[0:12]` |
+|---|---|---|
+| `normalise_grant` completo (BOM + apéndice + titularidad + colapso) | **`9.752`** | `0dcb6d56dc49` |
+| sin quitar apéndice | **`9.752`** | `0dcb6d56dc49` |
+| sin quitar titularidad | **`9.752`** | `0dcb6d56dc49` |
+| apéndice + titularidad, SIN colapsar espacio | `10.982` | `6dbc5b605ed0` |
+
+🔴 **`9.752` no es `9.645` ni `9.648`: es un TERCER valor.** Y las tres primeras filas coinciden
+porque **sobre este fichero `strip_appendix` y `strip_holders` no hacen NADA** (no hay línea
+`Copyright (c)` que case ni apéndice `APPENDIX:`): **el único transformador que trabaja es
+`collapse_space`, `10.982 → 9.752`.**
+
+### Paso 3 — de dónde salió `9.645`: una RESTA, y la propia KB la dejó escrita
+
+`repos/trending.md:1195` publica OpenOLAT como *«Apache-2.0 operativa SIN apéndice: **`Δ 411`
+caracteres normalizados frente al canon**»*, y el canon que esa misma línea publica es **`10.056`**.
+
+```
+10.056 (canon publicado)  −  411 (delta declarado)  =  9.645  ←  la cifra publicada, EXACTA
+```
+
+📌 **`68-L2` — LA CIFRA `9.645` NO ES UNA MEDIDA, ES UNA DEDUCCIÓN, y por eso no la reproduce ningún
+normalizador.** La regla que esta KB ya tenía escrita (`65-L5`, `67-L2`: «no vale deducirlo») estaba
+siendo INCUMPLIDA por una fila de su propio sustrato. **El «desacuerdo de tres bytes» era una
+comparación entre un número medido y un número restado.**
+
+### Paso 4 — y el canon publicado tampoco se reproduce, lo que agranda el defecto
+
+Descargado el Apache-2.0 canónico de `apache.org` (`200`) y pasado por el MISMO normalizador:
+
+| fuente del canon | crudo | normalizado con el normalizador DE RECORD | lo que la KB publica |
+|---|---|---|---|
+| `apache.org/licenses/LICENSE-2.0.txt` | `11.358 B` | **`9.124`** / `4a5e494e44b9` | **`10.056`** / `b529026153b1` |
+| tal como se sirve en repos (`numbas/Numbas`) | **`11.357 B`** / `c71d239df917` | — | `11.357` / `c71d239df917` 🟢 |
+
+🔴 **El normalizador cuyo código está en el repositorio NO produce `10.056` sobre el canon: produce
+`9.124`.** ⇒ **Toda la familia de cifras `norm` de esta KB procede de un normalizador que NO es el
+que está versionado aquí.** 🟢 **En cambio las cifras CRUDAS sí reproducen**: `11.357`/`c71d239df917`
+sale hoy, byte a byte, de `numbas/Numbas`, **un repositorio que esta KB no había leído nunca**, y es
+exactamente la cifra que `G1105-2` daba por NO COMPROBADA en `HL7/fhir-ig-publisher`.
+⇒ 🟢 **`G1105-2` se cierra en su parte comprobable: el número no estaba mal, es la constante
+canónica de Apache-2.0 tal como se sirve en GitHub, y un segundo repositorio la confirma.**
+**La diferencia `11.358` vs `11.357` es UN byte: el salto de línea final.**
+
+📌 **`68-L3` — EN ESTA KB LO CRUDO ES REPRODUCIBLE Y LO NORMALIZADO NO.** El par `(bytes, sha)` del
+fichero tal cual se sirve ha reproducido exacto en todos los casos medidos hoy; la columna `norm` ha
+dado **cinco** valores distintos para un MISMO fichero inmutable a lo largo de los pases
+(`9.008` · `9.645` · `9.648` · `9.686` · `9.752`). **El recorrido es de `744 B`, no de `3 B`: la
+laguna se llamaba «tres bytes» y era 248 veces mayor.** 🔵 **Recomendación operativa: publicar SIEMPRE
+el par crudo y tratar `norm` como derivado no citable hasta que su normalizador esté versionado.**
+
+## Constantes de licencia medidas HOY por bytes, y una que desmiente al detector ingenuo — añadido `p1106`
+
+| concesión | bytes / `sha256[0:12]` | reproducida en | nota |
+|---|---|---|---|
+| **GPL-3.0 canónica** | `35.147` / `8ceb4b9ee5ad` | `moodle/moodle` (`COPYING.txt`) **y** `ILIAS-eLearning/ILIAS` (`LICENSE`) | 🟢 **dos repos, fichero BYTE-IDÉNTICO** |
+| **Apache-2.0 servida en repos** | `11.357` / `c71d239df917` | `numbas/Numbas` | = la cifra de `G1105-2` |
+| **MIT de Microsoft** | `1.141` / `c2cfccb812fe` | `generative-ai-for-beginners` **y** `AI-For-Beginners` | byte-idéntica en dos repos |
+| **AGPL-3.0** (Open edX) | `35.136` / `e12d78569742` | `openedx/edx-platform` | `11 B` menos que GPL-3.0 canónica |
+| **AGPL-3.0** (Frappe) | `33.893` / `db1a87ba81e8` | `frappe/lms` (`license.txt`, minúsculas) | nombre de fichero NO canónico |
+| **EE propietaria de PrairieLearn** | `2.538` | `ee/` **y** `course-agent/` | byte-idéntica en ambos directorios |
+
+🔴 **EL DEFECTO QUE ESTO DESTAPA, Y ES DE MI PROPIO INSTRUMENTO.** Un detector que busca la cadena
+`GNU AFFERO` en el CUERPO del fichero clasifica **GPL-3.0 como AGPL-3.0**, porque el **`§13` de
+GPL-3.0 nombra a la AGPL tres veces** (`grep -c -i affero` = **3** en `moodle/moodle/COPYING.txt`).
+**Mi primer detector marcó `moodle`, `ILIAS` y `PrairieLearn` como AGPL: `3` de `28` = `10,7 %` de
+error.** 🟢 **Corregido en el mismo pase: el detector válido lee SÓLO las 4 primeras líneas no vacías
+(el TÍTULO) y descarta el cuerpo.** ⇒ 🟢 **`T370` de `p1105` —el único error de 1.673 veredictos—
+QUEDA REPRODUCIDO DE FORMA INDEPENDIENTE, en otro instrumento y sobre otros dos repositorios: no era
+una anécdota de `ilias-mcp`, es el modo de fallo estructural de cualquier detector de subcadena.**
+
+## Piezas de FUNDAMENTO nuevas en este fichero, verificadas por bytes — añadido `p1106`
+
+| repo | licencia (del fichero) | bytes / `sha256[0:12]` | por qué es fundamento |
+|---|---|---|---|
+| https://github.com/adlnet/xAPI-Spec | `Apache-2.0` | `11.525` / `a1587287ff04` | especificación de datos de aprendizaje (xAPI/TinCan); sustrato de analítica |
+| https://github.com/Ed-Fi-Alliance-OSS/Ed-Fi-Data-Standard | `Apache-2.0` | `10.173` / `a6cba85bc92e` | estándar de datos de SIS; **383 artefactos legibles por máquina** |
+| https://github.com/numbas/Numbas | `Apache-2.0` | `11.357` / `c71d239df917` | motor de evaluación matemática en navegador |
+| https://github.com/edanalytics/earthmover | `Apache-2.0` | `11.349` / `428201d4f1cd` | ETL de datos educativos a Ed-Fi |
+| https://github.com/mitodl/agent-kit | `BSD-3-Clause` | `1.499` / `8afd1cd502a7` | andamiaje de agentes de MIT Open Learning |
+| https://github.com/1EdTech/openbadges-specification | 🔴 **ninguna** | — | **21 sondas, 0 `200`: el estándar de credenciales NO lleva fichero de licencia** |
+
+**Los `6` dan `LIVE` por `git ls-remote`.** 🔴 **Y el último es un caso de coste nulo para su autor
+otra vez: `1EdTech` publica el estándar de Open Badges sin fichero de licencia, de modo que hoy nadie
+puede reutilizarlo con certeza jurídica.** **NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒ DECLARADO Y NO HECHO**
+(`G1104-10`, 26.º pase).

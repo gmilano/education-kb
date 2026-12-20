@@ -4662,3 +4662,65 @@ flota, y la defensa es barata: leer la LÍNEA DE TÍTULO, no el cuerpo.**
 ⚠️ **Las filas `repos/foundations.md:4513` y `:4521` siguen diciendo `AGPL-3.0` Y DEBEN SEGUIR
 DICIÉNDOLO: son el REGISTRO DE AUDITORÍA de `p1104`, que describe el defecto y cita `:3836` como su
 sitio. Reparar el registro sería borrar la prueba.**
+
+## Pase 68 (`p1106`, 2026-12-20) — 🥇🥇🥇 El agente de PrairieLearn es la pieza PROPIETARIA, y la «discrepancia» de licencia que esta KB arrastraba eran DOS VERDADES sobre DOS artefactos
+
+**Quincuagésimo pase consecutivo con `0` agentes educativos NUEVOS, y esta vez el cero NO es el
+hallazgo: el hallazgo es que uno de los que YA estaban catalogados no se puede usar.** `68-P5`
+acertó (ver sobre). Las búsquedas globales devolvieron plataformas, currículos y marcos de política;
+los únicos nombres agénticos que salieron (`DeepTutor`, `education-agent-skills`,
+`open-tutor-ai-ce`, `llamatutor`) **ya estaban los cuatro en este fichero** (`33` · `14` · `6` · `8`
+apariciones medidas con `grep -ic`).
+
+### Lo que se midió sobre el eje ARTEFACTO (nominación `#1` de `p1105`, PAGADA)
+
+**`PrairieLearn/PrairieLearn` no tiene UNA licencia: tiene TRES, y la tercera no estaba en esta KB.**
+El `LICENSE` de la raíz (`37.237 B` / `548cbfae567a`, leído por bytes hoy) reparte concesión **POR
+DIRECTORIO**:
+
+| artefacto dentro del *slug* | concesión | fichero / prueba |
+|---|---|---|
+| Community Edition (todo fuera de `ee/` y `course-agent/`) | **AGPL-3.0** | `LICENSE` raíz, línea 14 |
+| JavaScript de cliente (servido, compilado o combinado) | **AGPL-3.0** | `LICENSE` raíz, línea 11 |
+| `apps/prairielearn/src/ee/` | 🔴 **EE propietaria, por suscripción** | `ee/LICENSE`, `2.538 B` |
+| `apps/course-agent/` | 🔴 **EE propietaria, por suscripción** | `course-agent/LICENSE`, **byte-idéntico al anterior (`cmp` verde)** |
+
+🔴 **Y el directorio propietario es justamente el AGENTE.** La concesión EE dice literalmente
+*«may only be used in production, if you … have agreed to … a valid PrairieLearn Enterprise Edition
+subscription»* y *«it is forbidden to copy, merge, publish, distribute, sublicense, and/or sell the
+Software»*. ⇒ **Para AI Studios: la plataforma de evaluación se puede tomar y el `course-agent` NO.
+Decir «PrairieLearn es AGPL-3.0» es cierto de la CE y FALSO del agente.**
+
+📌 **`68-L1` — UNA FILA `(slug, licencia)` NO PUEDE SER VERDADERA NI FALSA CUANDO EL *SLUG* REPARTE
+CONCESIÓN POR DIRECTORIO.** Las dos filas que esta KB tenía para `PrairieLearn` (`AGPL-3.0` y `MIT`)
+**no se contradicen: las dos son ciertas de artefactos distintos, y las dos juntas siguen siendo
+INCOMPLETAS porque ninguna recoge la EE.** El comparador de `p1105` disolvía desacuerdos por CANAL;
+este eje disuelve otros por ARTEFACTO, **y además destapa concesiones que ningún canal reportó.**
+
+### El censo del eje, con su propia tasa de contaminación declarada
+
+De los **28** *slugs* verificados por bytes en este pase, **3** reparten concesión por
+directorio/artefacto: `PrairieLearn/PrairieLearn`, `FlowiseAI/Flowise` (`enterprise/` comercial, el
+resto Apache-2.0) y `chatwoot/chatwoot`. **`3` de `28` = `10,7 %`.**
+
+🔴 **`68-P1` SE PIERDE ENTERA Y SE DICE AQUÍ, NO EN UNA NOTA AL PIE.** Predije población
+`[12, 40]` y salieron **68**; predije `≤ 6` supervivientes tras normalizar canal y salieron **33**;
+predije que el eje ARTEFACTO explicaría **exactamente 1** y declaré que perdía con `≥ 3` — **son 3**.
+🟢 **La nominación queda PAGADA de todos modos, y por el camino que NO dependía de la lectura que
+falló: el censo de *slugs* repetidos.**
+
+### Tabla de agentes y piezas verificadas HOY por bytes (licencia leída del FICHERO, no del metadato)
+
+| pieza | repo | licencia (del fichero) | bytes / `sha256[0:12]` | para qué sirve |
+|---|---|---|---|---|
+| **DeepTutor** | https://github.com/HKUDS/DeepTutor | `Apache-2.0` | `11.408` / `cd2f54e1e506` | tutoría personalizada; ya catalogado, licencia RE-VERIFICADA hoy |
+| **open-tutor-ai-ce** | https://github.com/open-tutorai/open-tutor-ai-ce | `BSD-3-Clause` | `1.531` / `57c341d09920` | tutor desplegable; permisiva CONFIRMADA |
+| **education-agent-skills** | https://github.com/GarethManning/education-agent-skills | `CC-BY-*` | `1.230` / `f952182df4eb` | 🔴 licencia de CONTENIDO, no de código: no habilita reutilizar software |
+| **llamatutor** | https://github.com/Nutlope/llamatutor | 🔴 **ninguna** | — | **21 sondas de nombre de fichero, 0 `200`: ausencia PROBADA, no supuesta** |
+| **PrairieLearn (CE)** | https://github.com/PrairieLearn/PrairieLearn | `AGPL-3.0` | `37.237` / `548cbfae567a` | evaluación automática; **el `course-agent` queda FUERA, ver arriba** |
+| **OpenHands** | https://github.com/All-Hands-AI/OpenHands | `MIT` | `1.096` / `e1d1fa9f3a8d` | agente generalista, base para tutor de programación |
+
+**Los `6` *slugs* de esta tabla dan `LIVE` por `git ls-remote`; el control inventado
+`gmilano/repo-inventado-control-68` da `DEAD`.** ⚠️ **`curl -sI` NO se usó como prueba y la razón
+está en `repos/trending.md` de este pase: en este entorno devuelve `403` para los `28`, vivos y
+muertos por igual.**

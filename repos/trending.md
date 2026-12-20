@@ -4,6 +4,45 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1106) — **🥇🥇🥇 `curl -sI` ES UN INSTRUMENTO MUERTO EN ESTE ENTORNO: `403` PARA LOS 28, VIVOS Y MUERTOS POR IGUAL. Y LA CIFRA `norm` DE ESTA KB VIENE DE UN NORMALIZADOR QUE NO ESTÁ VERSIONADO AQUÍ.**
+
+🔴 **EL DISPARO PROGRAMADO MANDA «verify every URL before writing it (`curl -sI`)», Y ESE
+INSTRUMENTO NO PUEDE CUMPLIR LO QUE SE LE PIDE AQUÍ.** Medido sobre los **28** *slugs* candidatos de
+este pase: **`403` en los 28**, sin una sola excepción, porque el proxy de la sesión rechaza el HTML
+de `github.com`. **Un `403` así no es un `404` y no es evidencia de ausencia.** 🟢 **El instrumento
+que SÍ discrimina es `git ls-remote`: `28/28 LIVE` y el control inventado
+`gmilano/repo-inventado-control-68` **`DEAD`**. ⇒ **Se usa `ls-remote` y se declara por qué.**
+(Confirma y extiende el hallazgo de `travel` 80 sobre `curl -sI`, ahora con control negativo.)
+
+🥇🥇 **`G1105-1` RESUELTA, Y EL RESULTADO ES PEOR QUE «TRES BYTES».** El crudo de OpenOLAT reproduce
+EXACTO (`10.982 B` / `6dbc5b605ed0`, tercera medición independiente) ⇒ **el fichero no cambió.** El
+normalizador DE RECORD (`compose/code/p1075-licence-identity/`) da **`9.752`**, un TERCER valor. Y la
+cifra publicada sale de una RESTA que la propia KB dejó escrita: **`10.056` (canon) − `411` (delta
+declarado) = `9.645`, exacto.** 📌 **`68-L2`: `9.645` nunca se midió, se dedujo —incumpliendo
+`65-L5`/`67-L2` dentro del propio sustrato.** 📌 **`68-L3`: lo CRUDO reproduce, lo NORMALIZADO no —
+cinco valores (`9.008`·`9.645`·`9.648`·`9.686`·`9.752`) para un fichero inmutable, recorrido de
+`744 B`, no de `3 B`.** 🔴 **El canon tampoco reproduce: `apache.org` normaliza a `9.124`, la KB
+publica `10.056`.**
+
+🟢 **`G1105-2` CERRADA EN SU PARTE COMPROBABLE.** `numbas/Numbas` —repo que esta KB no había leído
+nunca— sirve Apache-2.0 en **`11.357 B` / `c71d239df917`**, exactamente la cifra que `p1105` no pudo
+re-verificar en `HL7/fhir-ig-publisher`. **La constante existe y un segundo repositorio la confirma.**
+La diferencia con `apache.org` (`11.358`) es **un byte: el salto de línea final.**
+
+🔴 **DOS DEFECTOS MÁS DE MIS PROPIOS INSTRUMENTOS, CAZADOS Y PUBLICADOS.** (1) **Sin `\b` en el
+patrón de licencias, `ISC` casa dentro de `DISCLAIMER` y `MIT` dentro de palabras**: el censo daba
+**74** *slugs* multi-licencia y con fronteras de palabra da **68** — **6 eran fabricados por mi
+`grep`**, y los fabricados eran los IMPLAUSIBLES (`moodle/moodle` con `ISC`, `openedx-platform` con
+`ISC`). (2) **Mi sonda de licencia sólo pedía 5 nombres de fichero** e informó «sin licencia» para
+`moodle/moodle` y `frappe/lms`: **los dos la tienen** (`COPYING.txt` y `license.txt`). **`2` de `5`
+ausencias eran de mi sonda, no del mundo.** 🟢 **Las otras 3 se sostienen tras 21 sondas cada una:
+`Nutlope/llamatutor`, `1EdTech/openbadges-specification`, `apisit-man/ailiteracy`.**
+
+🔴 **EL CORTAFUEGOS EMEA SIGUE PUESTO (`68-P4` acertada).** `edugit.org` (donde vive `AlekSIS`) y
+`git.ilias.de` dan **`403` del proxy**; `gitlab.com` responde **`LIVE`**. ⇒ **Segundo pase
+consecutivo en que todo «cero EMEA» obtenido sólo con GitHub es INFALSABLE desde esta sesión, y se
+dice en vez de publicarlo como hecho del mundo** (`T375`, `T376` de `p1105`).
+
 ## `2026-12-20` (p1105) — **🥇🥇🥇 EL «CERO EMEA» DE ESTA KB ERA UN CORTAFUEGOS, NO UN HECHO DEL MUNDO. CUATRO FORJAS AUTOALOJADAS EUROPEAS, EL MISMO `403`, Y `AlekSIS` NUNCA ESTUVO EN GitLab.**
 
 **La nominación `#3` de `p1104` —la única que medía MUNDO— se paga, y el resultado CORRIGE la laguna en
