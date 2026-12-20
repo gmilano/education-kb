@@ -2743,3 +2743,41 @@ por lectura de ficheros**. Leer no es ejecutar y la diferencia se dice.
 | **`data.education.gouv.fr`** | datos abiertos del Ministerio | centros, índice IPS, Parcoursup | 🥇 **la base más limpia para un encargo francés**: pública, estatal, sin re-apuntar; la explota [`Hug0x0/mcp-french-school-map`](https://github.com/Hug0x0/mcp-french-school-map) (**MIT**, 1.063 B, empujado 2026-12-18) |
 
 🔴 **Y el hueco de SIS permisivo que `p1094` cerró con Indonesia NO se cierra en Francia:** el único sustituto de plataforma del estrato (`fossnote`) es **AGPL-3.0**. ⇒ **Para un cliente francés que quiera producto cerrado, el estrato abierto francés no ofrece núcleo de plataforma embarcable: ofrece clientes de API.**
+
+## Pase 58 (`p1096`, 2026-12-20) — Madrasati y Massar son plataformas ESTATALES cerradas, y por eso el estrato árabe es de extensiones, no de productos
+
+`p1095` encontró que Pronote es una plataforma **cerrada** y que por eso el estrato francés era de
+*clientes*. **El canal árabe repite la forma y la agrava: aquí el dueño de la plataforma no es un
+proveedor privado, es un ministerio.**
+
+| plataforma | país | qué es | ¿código abierto? | lo que se puede construir encima |
+|---|---|---|---|---|
+| **Madrasati** (منصة مدرستي) | Arabia Saudí | LMS nacional de educación general del Ministerio de Educación | 🔴 **NO** — plataforma estatal cerrada | extensiones de navegador y automatizaciones del lado del usuario: [`iYsood/madrasati-timetable-extension`](https://github.com/iYsood/madrasati-timetable-extension) (**MIT por bytes**) |
+| **Massar / Moutamadris** (مسار) | Marruecos | SIS nacional (matrícula, notas, boletines) del Ministerio de Educación | 🔴 **NO** — plataforma estatal cerrada | clientes y generadores: [`Ayman0x03/massar-py`](https://github.com/Ayman0x03/massar-py) (**GPL-2.0 por bytes**), [`AbderrahmanL/mTT`](https://github.com/AbderrahmanL/mTT) (**Apache-2.0 por bytes**) |
+| **Alef Education** | EAU | plataforma de aprendizaje adaptativo de K-12, contratada por el ministerio | 🔴 **NO** — producto comercial | 🔴 **nada**: el *token* `alef education` devuelve **12** repos y **ninguno es la plataforma** — son pruebas técnicas de selección de personal |
+| **Egyptian Knowledge Bank (EKB)** | Egipto | banco nacional de contenidos educativos | 🔴 **NO** | 🔴 **nada medible: el *token* devuelve CERO repositorios** |
+
+🔴 **La asimetría con el estrato indonesio de `p1094` es el hallazgo de plataforma de este pase.**
+SIAKAD es una **categoría** de producto —muchas universidades, muchas implementaciones, y por eso
+`siakad` devolvió **4.698** repositorios con software real reutilizable—. **Madrasati y Massar son
+INSTANCIAS ÚNICAS operadas por un ministerio**: hay un solo Madrasati y un solo Massar, así que no
+puede existir un ecosistema de implementaciones, sólo uno de **extensiones sobre la instancia
+oficial**. ⇒ 📌 **`58-L6`: el tamaño del ecosistema reutilizable de una plataforma educativa no lo
+fija su número de usuarios sino su número de INSTANCIAS — y una plataforma nacional estatal tiene
+exactamente una.** Arabia Saudí tiene más alumnos en Madrasati que Indonesia universidades con
+SIAKAD, y aun así su estante reutilizable es de **1 fila** contra **896 *slugs* nuevos**.
+
+🔵 **Lo que esto significa para un encargo del Golfo o del Magreb, dicho sin adornos:** no hay
+plataforma que *forkear*. La vía es **(a)** integrarse contra la instancia oficial del ministerio
+—y eso es una conversación con el ministerio, no una decisión técnica—, o **(b)** desplegar una
+plataforma de las que esta KB ya tiene catalogadas (**Moodle** GPL-3.0, **OpenEduCat/Odoo**
+LGPL-3.0 con ruta a derivado cerrado, **Kolibri** MIT, **Artemis** MIT) y **localizarla al árabe**,
+que es trabajo de RTL, calendario hijri y nomenclatura ministerial. **Ninguna de las dos es
+«adoptar un repo».**
+
+🔵 **Y una pieza nueva que sí es de plataforma, aunque pequeña:**
+[`mair-community/madrasa`](https://github.com/mair-community/madrasa) — **MIT por bytes (1.082 B,
+`925d16209de5`)**, titular **«Moroccans in AI Research»**, *push* 2026-11-30. No es un LMS: es un
+**catálogo curado de programas e investigación en IA educativa**, y es el único artefacto del
+censo cuyo titular es **una comunidad regional identificable** en vez de una persona suelta. **Para
+una alianza de entrada en el Magreb, un titular colectivo vale más que diez repos de 0★.**

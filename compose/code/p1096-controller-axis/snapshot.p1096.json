@@ -1,0 +1,182 @@
+{
+ "pase": "p1096 (pase 58)",
+ "eje": "controlador del dominio registrable / numero de clientes que lo comparten",
+ "comparte_codigo_con_p1095": false,
+ "coincidencia": {
+  "n": 14,
+  "de": 17,
+  "pct": 82.4
+ },
+ "techo_estructural": {
+  "valor": "16/17",
+  "causa": "degeneracion decisivos=[] & n_hosts=1 entre enem-extractor y mcp-pronotes"
+ },
+ "campus_wired": {
+  "LATAM": {
+   "n": 5,
+   "de": 12
+  },
+  "FRANCIA": {
+   "n": 0,
+   "de": 5
+  }
+ },
+ "tabla_controladores": {
+  "unlam.edu.ar": {
+   "clase": "institucion_unica",
+   "razon": "Universidad Nacional de La Matanza (AR), una sola"
+  },
+  "unc.edu.ar": {
+   "clase": "institucion_unica",
+   "razon": "Universidad Nacional de Córdoba (AR), una sola"
+  },
+  "lamolina.edu.pe": {
+   "clase": "institucion_unica",
+   "razon": "Universidad Nacional Agraria La Molina (PE), una sola"
+  },
+  "ucsp.edu.pe": {
+   "clase": "institucion_unica",
+   "razon": "Universidad Católica San Pablo (PE), una sola"
+  },
+  "usm.cl": {
+   "clase": "institucion_unica",
+   "razon": "Universidad Técnica Federico Santa María (CL), una sola"
+  },
+  "mec.gov.br": {
+   "clase": "autoridad_publica",
+   "razon": "Ministério da Educação (BR): el mismo para todo Brasil"
+  },
+  "education.gouv.fr": {
+   "clase": "autoridad_publica",
+   "razon": "Ministère de l’Éducation nationale (FR)"
+  },
+  "data.gouv.fr": {
+   "clase": "autoridad_publica",
+   "razon": "portal de datos abiertos del Estado francés"
+  },
+  "geopf.fr": {
+   "clase": "autoridad_publica",
+   "razon": "Géoplateforme del IGN (FR): Estado, sin `.gouv.fr`"
+  },
+  "monlycee.net": {
+   "clase": "operador_compartido",
+   "razon": "ENT de toda la región Île-de-France: ~470 liceos"
+  },
+  "enem.dev": {
+   "clase": "autor_del_repo",
+   "razon": "API de terceros del autor sobre el ENEM"
+  },
+  "bncc.dev": {
+   "clase": "autor_del_repo",
+   "razon": "API de terceros del autor sobre la BNCC"
+  },
+  "api-territoire.fr": {
+   "clase": "autor_del_repo",
+   "razon": "API del propio autor"
+  }
+ },
+ "filas": [
+  {
+   "slug": "blasestevez/unlam-mcp",
+   "p1095": "CAMPUS_WIRED",
+   "p1096": "CAMPUS_WIRED",
+   "coincide": true
+  },
+  {
+   "slug": "DanfleEG/moodle-mcp-unalm",
+   "p1095": "CAMPUS_WIRED",
+   "p1096": "CAMPUS_WIRED",
+   "coincide": true
+  },
+  {
+   "slug": "bernoulli2005/fcefyn-mcp",
+   "p1095": "CAMPUS_WIRED",
+   "p1096": "CAMPUS_WIRED",
+   "coincide": true
+  },
+  {
+   "slug": "muitomou/moodle-mcp-aula-usm",
+   "p1095": "CAMPUS_WIRED",
+   "p1096": "CAMPUS_WIRED",
+   "coincide": true
+  },
+  {
+   "slug": "diegosucasacacohata-wq/ucsp-aula-virtual-mcp",
+   "p1095": "CAMPUS_WIRED",
+   "p1096": "CAMPUS_WIRED",
+   "coincide": true
+  },
+  {
+   "slug": "EduardoMilani8/mcp-enem",
+   "p1095": "AUTHOR_API",
+   "p1096": "AUTHOR_API",
+   "coincide": true
+  },
+  {
+   "slug": "GuilhermeScarpini/agente-bncc-professores",
+   "p1095": "NATIONAL_ENDPOINT",
+   "p1096": "NATIONAL_ENDPOINT",
+   "coincide": true
+  },
+  {
+   "slug": "dan-paiva/bncc-retrieval",
+   "p1095": "NATIONAL_ENDPOINT",
+   "p1096": "NATIONAL_ENDPOINT",
+   "coincide": true
+  },
+  {
+   "slug": "FernandoAlmeidaPinto/enem-extractor",
+   "p1095": "VENDOR_TOOLING",
+   "p1096": "NO_HOST",
+   "coincide": false
+  },
+  {
+   "slug": "reinaldoef-lp/grafo-bncc-matematica",
+   "p1095": "AUTHOR_API",
+   "p1096": "AUTHOR_API",
+   "coincide": true
+  },
+  {
+   "slug": "Juinuuuuw/OpenBNCC",
+   "p1095": "NO_HOST",
+   "p1096": "NO_HOST",
+   "coincide": true
+  },
+  {
+   "slug": "outcast2020/bncc-arara",
+   "p1095": "NO_HOST",
+   "p1096": "NO_HOST",
+   "coincide": true
+  },
+  {
+   "slug": "HAL-XP/mcp-pronotes",
+   "p1095": "NO_HOST",
+   "p1096": "NO_HOST",
+   "coincide": true
+  },
+  {
+   "slug": "sairo-cyber/pronoteConnect",
+   "p1095": "CAMPUS_WIRED",
+   "p1096": "NATIONAL_ENDPOINT",
+   "coincide": false
+  },
+  {
+   "slug": "thomasgreissler/pronote-mcp",
+   "p1095": "CAMPUS_WIRED",
+   "p1096": "NATIONAL_ENDPOINT",
+   "coincide": false
+  },
+  {
+   "slug": "Hug0x0/mcp-french-school-map",
+   "p1095": "NATIONAL_ENDPOINT",
+   "p1096": "NATIONAL_ENDPOINT",
+   "coincide": true
+  },
+  {
+   "slug": "mathiasextremo/api-territoire-mcp",
+   "p1095": "AUTHOR_API",
+   "p1096": "AUTHOR_API",
+   "coincide": true
+  }
+ ]
+}

@@ -4103,3 +4103,74 @@ Licencia **leída de los BYTES de la raíz del clon** (obligación 67), estrella
 🟢 **COBERTURA DE FICHERO DE LICENCIA — y es el contraste más fuerte del pase.** `p906` midió que en hindi, coreano, japonés, tailandés, vietnamita e indonesio **la norma es NO tener fichero de licencia**; `p1094` midió **88,1 % sin licencia** en el estrato indonesio. **El estrato francés de plataforma-cliente: 8 de 8 CON fichero de licencia (100 %).** La capa agéntica francesa: **3 de 5 (60 %)**. ⇒ 📌 **La ausencia de licencia no es una propiedad de «no publicar en inglés»: es una propiedad de CADA comunidad. Francia no publica en inglés y licencia como si lo hiciera.** `p906` generalizó desde siete canales que compartían algo más que el idioma.
 
 ⛔ **Hueco declarado, no rellenado:** `PapillonApp` tiene versiones posteriores a la `v5` catalogada aquí; este pase sólo verificó por bytes la que el censo devolvió. **No se afirma que `v5` sea la vigente.**
+
+## Pase 58 (`p1096`) — El sustrato árabe: volumen alto, reutilizabilidad casi nula, y la transliteración que resulta no ser árabe
+
+Censo completo y *tokens* declarados antes de probarlos en `repos/trending.md` `p1096`.
+Licencias **por BYTES del clon** (obligación 67).
+
+### `96-S1` — La cobertura de licencia del canal árabe es de 0 % a 7,5 %, y eso CIERRA `G1095-5`
+
+Sobre **412 filas** devueltas por los 12 *tokens* declarados, **46 llevan fichero de licencia
+según la API = 11,2 %** — y esa cifra está inflada por tres *tokens* contaminados. Por *token*:
+
+| *token* | filas | con licencia | % | filas a 0★ | máx ★ |
+|---|---|---|---|---|---|
+| `madrasati` | 40 | **0** | **0,0 %** | 35 | 2 |
+| `مدرستي` | 40 | 2 | 5,0 % | 35 | 1 |
+| `مدرسة` | 40 | 3 | 7,5 % | 37 | 4 |
+| `تعليم` | 40 | 3 | 7,5 % | 33 | 5 |
+| `taleem` | 40 | 3 | 7,5 % | 37 | 3 |
+| `ta3lim` | 40 | **0** | **0,0 %** | 39 | 1 |
+| `madrasa` | 40 | 4 | 10,0 % | 21 | 11 |
+| `massar` | 40 | 4 | 10,0 % | 23 | 30 |
+| `alef education` | 12 | **0** | **0,0 %** | 10 | 1 |
+| `edunet` | 40 | 9 | 22,5 % | 14 | 100 |
+| `noor` | 40 | 18 | 45,0 % | 3 | 398 |
+
+🔴 **El `madrasati` saudí —el *token* de producto más limpio del censo— tiene CERO ficheros de
+licencia en 40 filas.** Los dos *tokens* con cobertura alta (`noor` 45 %, `edunet` 22,5 %) **son
+los dos más contaminados**: sus repositorios licenciados son `tuist/Noora` (sistema de diseño para
+CLIs en Swift, 398★), `NoOrm.Net` (acceso a datos en C#, 93★), `noorjahan-qbittorrent` (un tema de
+qBittorrent, 179★) y los proyectos de prácticas de la *Edunet Foundation* india. **Ni uno es
+software educativo árabe.**
+
+⇒ 📌 **`58-L2` — `G1095-5` SE CIERRA A FAVOR DE `p906`, Y LA VARIABLE CANDIDATA ERA LA CORRECTA.**
+`p906` dijo «fuera del inglés la norma es no tener licencia» sobre siete canales asiáticos; el
+francés dio **100 %** y abrió la duda. `G1095-5` nombró la **madurez** como variable candidata y
+anotó que «nadie ha medido un canal asiático cuyo pico tenga 251★». **Medido ahora: el canal árabe
+tiene un pico de 2★ entre repos educativos genuinos y una cobertura de 0–7,5 %.** El francés, pico
+251★ y cobertura 100 %. **La madurez explica el contraste; la lengua no.**
+
+### `96-S2` — 🥇 La transliteración NO es un *token* de la lengua que translitera
+
+`madrasa`/`madrasah` es el *token* con más licencias del bloque árabe (4 de 40) — **y los cuatro
+son de Indonesia y Bangladés, no del mundo árabe**: `najmaweb/madrasah` (*Sistem Informasi
+Madrasah*), `Nukotani/Klien-absen-CLI-Elearning-Madrasah` (*«Buat absen»*),
+`NAIMULHAQUEJOY/Madrasa-Management-System` y `mair-community/madrasa` (Marruecos, la excepción).
+
+⇒ 📌 **`58-L3` — UNA LEY NUEVA, Y CORRIGE LA OBLIGACIÓN 77 EN SU PROPIO TERRENO: un *token*
+transliterado no pertenece a la lengua de origen, sino a TODAS las lenguas que tomaron prestada la
+palabra.** `madrasah` es indonesio y bengalí tanto como árabe, porque Indonesia es el mayor país
+de mayoría musulmana del mundo. **La fuga no es hacia homógrafos de lengua general —el fallo que
+`54-L4` describió con `canvas`— sino hacia OTRA REGIÓN ENTERA.** 🔴 **Y la fuga apunta a un
+estrato que esta KB YA tenía catalogado: el SIAKAD indonesio de `p1094`.** Así que la Clase C de
+mi sobre no midió el Golfo ni el Magreb: **midió APAC otra vez, con otra palabra.**
+🔵 **Consecuencia operativa: la obligación 77 debe pedir, para cada *token* transliterado, la
+LISTA DE LENGUAS PRESTATARIAS antes de atribuir sus resultados a una región.**
+
+### `96-S3` — La API dice `NONE` y los bytes lo confirman 10 de 10: el fallo de la API es de `NOASSERTION`, no de `NONE`
+
+Muestra aleatoria (`random.seed(1096)`) de **10 repositorios que la API declara sin licencia**, de
+los *tokens* árabes y de producto, **clonados y leída la raíz**: `ELFADILI-Ilyass/Syst-me-de-Gestion-Universitaire`
+(49 ficheros), `kg-boss/madrasati` (38), `hamadase-dev/-` (34), `tareq-alomari/SoftWare-Enginner-Tareq-Al-Omari`
+(474), `abodahmaj/madrasati-support` (7), `immigration-office/Satter-School` (5),
+`ilyasbiou18/Math-matiques-` (4), `aamrakan263/Hhhhhhhhhh` (2), `ali7813578yb-code/-` (1),
+`bahaatigergamer-beep/madrasati2` (1). **Coinciden 10 de 10: ningún fichero de licencia.**
+
+⇒ 📌 **`58-L5` — EL MODO DE FALLO DE LA API DE LICENCIAS ESTÁ AHORA ACOTADO POR LOS DOS LADOS.**
+`p1095` midió que `NOASSERTION` **miente** (`xFufly/fossnote` es AGPL-3.0, `sairo-cyber/pronoteConnect`
+es GPL-3.0-or-later, ambos salían `NOASSERTION`). Este pase mide que **`NONE` NO miente: 10 de 10.**
+🔵 **La obligación 67 no se relaja —seguimos leyendo bytes—, pero ahora se sabe DÓNDE paga: el
+clon es indispensable ante `NOASSERTION` y es confirmatorio ante `NONE`.** **Sobre 412 filas con
+11,2 % de cobertura, eso significa que el 88,8 % se puede descartar por API sin clonar.**

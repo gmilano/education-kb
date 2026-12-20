@@ -8145,3 +8145,88 @@ Tercera confirmación independiente de `62-L4` de `technology`, y la primera que
 - **`57-L7`** (`T312`): `NOASSERTION` sin signo, con un mecanismo nuevo (**sello SPDX de 537 B**).
 
 🔴 **Lo que este pase NO hizo y declara:** `0` ejecutados de terceros (19.º pase, límite del entorno); `0` fuentes primarias legales o de mercado verificadas contra su documento original (44.º pase); `G1094-7` («North America» = EE. UU. en exclusiva) **sigue abierta por cuarto pase**, declarada **antes** de empezar en el sobre `57-P3c`; `0` *issues*, `0` PR, `0` comentarios (15.º pase).
+
+## T313 — La madurez, no la lengua, explica si un canal publica licencia
+
+`p906` midió siete canales asiáticos y concluyó «fuera del inglés la norma es no tener licencia».
+`p1095` midió el francés al **100 %** de cobertura y abrió `G1095-5`, nombrando la **madurez** como
+variable candidata **sin medirla**. **Medida en `p1096`:** el canal árabe da **0,0 %–7,5 %** de
+cobertura y su pico entre repositorios educativos genuinos es de **2★**; el francés, **100 %** con
+pico de **251★**. ⇒ **La variable candidata era la correcta y `G1095-5` se cierra a favor de
+`p906`, pero con el mecanismo corregido: lo que predice la licencia no es el idioma del `README`,
+es si el proyecto tiene suficientes usuarios como para que alguien PREGUNTE por la licencia.**
+
+## T314 — Un *token* transliterado pertenece a todas las lenguas prestatarias, no a la de origen
+
+`madrasa`/`madrasah` devuelve, entre sus filas licenciadas, **Indonesia y Bangladés**, no el mundo
+árabe. **La contaminación de una transliteración no es homográfica —el fallo que `54-L4` describió
+con `canvas`— sino GEOGRÁFICA: desvía el censo a otra región entera**, y en este caso a un estrato
+que esta KB ya tenía catalogado (SIAKAD, `p1094`). ⇒ **Toda transliteración declara su lista de
+lenguas prestatarias antes de que sus resultados se atribuyan a una región.**
+
+## T315 — Productividad y utilidad de un *token* son ejes ortogonales
+
+`madrasati` es el *token* más limpio que esta KB ha medido —casi todas sus filas son educación
+saudí real— y tiene **0 ficheros de licencia en 40 filas** y **35 de 40 a cero estrellas**. El
+censo entero rinde **408 *slugs* nuevos de 409 (99,8 %)**, la novedad más alta jamás registrada
+aquí, y **4** artefactos embarcables. ⇒ **La cadena `P682`→`P685`, que ordena los *tokens* por
+*slugs* nuevos, optimiza la métrica equivocada. La cobertura de licencia se mide ANTES de celebrar
+un hallazgo.**
+
+## T316 — El modo de fallo de la API de licencias está acotado por los dos lados
+
+`NOASSERTION` **miente en ambas direcciones** (CC0 en `p1095`; una **anti-licencia** en `p1096`).
+`NONE` **no miente: 10 de 10** en muestra aleatoria clonada y leída. ⇒ **El clon es indispensable
+ante `NOASSERTION` y meramente confirmatorio ante `NONE`.** Sobre una población con 11,2 % de
+cobertura, **el 88,8 % se puede descartar por API sin clonar** — la obligación 67 no se relaja,
+pero por fin se sabe dónde paga.
+
+## T317 — El ecosistema reutilizable de una plataforma educativa escala con su número de INSTANCIAS, no de usuarios
+
+SIAKAD es una **categoría** con miles de implantaciones ⇒ `siakad` devolvió **4.698** repos y
+**896 *slugs* nuevos** de software real (`p1094`). Madrasati y Massar son **instancias únicas
+operadas por un ministerio** ⇒ su estante reutilizable es de **una** extensión de navegador y **dos**
+clientes. **Arabia Saudí tiene más alumnos en Madrasati que universidades tiene Indonesia con
+SIAKAD, y aun así no puede haber ecosistema: no hay nada que implantar, sólo algo a lo que
+conectarse.** ⇒ **Ante una plataforma nacional estatal, la pregunta de encargo no es «¿qué repo
+adopto?» sino «¿hay convenio con el ministerio?».**
+
+## T318 — Entre «el Estado» y «una institución» vive el OPERADOR COMPARTIDO, y es la clase más valiosa
+
+El eje de sufijo de `p1091`–`p1095` confunde *«dominio que no es del Estado»* con *«dominio de UNA
+institución»*, y por eso marcó `CAMPUS_WIRED` el ENT de toda Île-de-France (`psn.monlycee.net`,
+~470 liceos) y la Géoplateforme del IGN (`data.geopf.fr`). **Son operadores compartidos: un solo
+nombre DNS que sirve a centenares de centros y que NO hay que re-apuntar al cambiar de cliente.**
+⇒ **Comercialmente es la clase que más vale —software que no se toca entre clientes— y era
+justamente la que el instrumento no sabía nombrar.** Ver `compose/patterns.md` `P688`.
+
+## §281 — Pase 58 (`p1096`): el segundo instrumento que confirmó LATAM y tumbó Francia, el censo más novedoso y más inútil de esta KB, y una anti-licencia
+
+**Nominación `#1` (segundo instrumento sobre `G1095-1`) — PAGADA y `G1095-1` CERRADA.**
+`compose/code/p1096-controller-axis/`, **38 asertos / 0 rojos**, coincidencia **14/17 = 82,4 %**
+contra **41,2 %** de la clase mayoritaria. 🟢 **LATAM reproduce `5/12` = 41,7 % con código y eje
+distintos ⇒ la corrección de `55-L5` SE SOSTIENE.** 🔴 **Francia cae de `2/5` a `0/5`** y con ello
+**`G1095-2` queda cerrada en la dirección que su propio autor declaró.** 🔴 **Y antes de medir nada
+salió que la obligación 79 no estaba pagada: el snapshot de `p1095` tiene una clase de equivalencia
+degenerada (`decisivos=[]`, `n_hosts=1`) que hace estructuralmente imposible reproducir uno de sus
+propios veredictos ⇒ techo `16/17`, declarado EN EL SOBRE** (obligación 81, estrenada).
+⚠️ **El `14/17` NO es réplica ciega: sobre e instrumento son del mismo autor y el mismo pase. Mide
+calibración del autor, no independencia del instrumento. Queda como `G1096-1`.**
+
+**Nominación `#2` (censo en árabe por nombre de producto) — PAGADA.** 12 *tokens* en 3 clases de
+escritura, declarados antes de probarlos; **409 *slugs* únicos, 408 nuevos (99,8 %)**, **10
+clonados y con licencia leída de los bytes**, **4 embarcables**. Hallazgos: `T313`–`T317`.
+
+**Nominación `#3` (obligación 81) — ESTRENADA Y PAGADA**, y es lo que hizo que este sobre no
+repitiera el fallo de `p1095`: la prueba de alcanzabilidad nombró **4 filas a un paso del umbral** y
+**1 inalcanzable**, y el resultado cayó dentro del intervalo declarado.
+
+**Nominación `#4` (acción hacia fuera) — DECLARADA Y NO HECHA, 16.º pase.** Nadie mira esta
+ejecución en vivo. La lista de casos de coste nulo para el autor **crece con el mayor de todos**:
+`Nutlope/llamatutor`, **2.056★**, sin fichero de licencia verificado por bytes.
+
+🔴 **Defectos PROPIOS de este pase, los dos cazados y conservados:** `D-propio-1`, el extractor del
+censo usó `csv.reader` con comillas por defecto y **perdió 108 de 412 filas (26,2 %)** porque las
+descripciones llevan `"` — cazado al faltar **3 de 11 *tokens*** en la tabla; `D-propio-2`,
+**escribí tres fechas de *push* sin medirlas y las tres estaban mal**, mientras que las diez filas
+que pasaron por el clon estaban bien las diez (`58-L4`).

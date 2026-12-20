@@ -4,6 +4,109 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1096) — **🥇🥇🥇 EL SEGUNDO INSTRUMENTO CONFIRMA EL `41,7 %` LATAM CON CÓDIGO Y EJE DISTINTOS, PERO TUMBA FRANCIA DE `2/5` A `0/5`. Y ANTES DE MEDIR NADA SALIÓ QUE LA OBLIGACIÓN 79 NO ESTABA PAGADA: EL SNAPSHOT NO PUEDE REPRODUCIR UNO DE SUS PROPIOS VEREDICTOS.** La nominación `#1` mandó escribir un clasificador que no compartiera código con el de `p1095`. Escrito y corrido: **38 asertos, 0 rojos, coincidencia `14/17` = 82,4 % contra `41,2 %` de la clase mayoritaria.**
+
+**Instrumento en `compose/code/p1096-controller-axis/` (`gate.py` + `test_gate.py` + `snapshot.p1096.json`), ESCRITO Y EJECUTADO.** No importa el `gate.py` de `p1095`, no copia sus listas de sufijos y no usa su regla de coincidencia con el *slug*. **Eje distinto:** `p1095` pregunta *«¿qué ES este literal?»*; éste pregunta *«¿QUIÉN controla el dominio registrable y CUÁNTOS clientes lo comparten?»*.
+
+### `96-F8` — El hallazgo llegó ANTES de la primera medida, y está en el sobre
+
+🔴 **`p1095` escribió que su snapshot permite re-clasificar las 17 filas sin volver a clonar (obligación 79). Es falso para una fila.** `classify_portability` consume la lista COMPLETA de literales con su bandera `in_production`; el snapshot guarda sólo los **decisivos**. Clases de equivalencia degeneradas: **exactamente una.**
+
+| campos del snapshot | fila | veredicto de `p1095` |
+|---|---|---|
+| `decisivos = []`, `n_hosts = 1` | `FernandoAlmeidaPinto/enem-extractor` | `VENDOR_TOOLING` |
+| `decisivos = []`, `n_hosts = 1` | `HAL-XP/mcp-pronotes` | `NO_HOST` |
+
+⇒ **El techo de coincidencia de cualquier instrumento SNAPSHOT-ONLY es `16/17`.** Se declaró **en el sobre antes de medir**, que es precisamente lo que la **obligación 81** (prueba de alcanzabilidad, estrenada en este pase) exige. 📌 **`58-L7`: un snapshot que guarda sólo los literales GANADORES no es reproducible — guarda la conclusión, no la prueba. La obligación 79 se re-escribe: un snapshot publica la ENTRADA COMPLETA del clasificador, no su evidencia decisiva.**
+
+### `96-F9` — Fila a fila
+
+| *slug* | `p1095` (eje de sufijo) | `p1096` (eje de controlador) | |
+|---|---|---|---|
+| `blasestevez/unlam-mcp` | `CAMPUS_WIRED` | `CAMPUS_WIRED` | ✅ |
+| `DanfleEG/moodle-mcp-unalm` | `CAMPUS_WIRED` | `CAMPUS_WIRED` | ✅ |
+| `bernoulli2005/fcefyn-mcp` | `CAMPUS_WIRED` | `CAMPUS_WIRED` | ✅ |
+| `muitomou/moodle-mcp-aula-usm` | `CAMPUS_WIRED` | `CAMPUS_WIRED` | ✅ |
+| `diegosucasacacohata-wq/ucsp-aula-virtual-mcp` | `CAMPUS_WIRED` | `CAMPUS_WIRED` | ✅ |
+| `EduardoMilani8/mcp-enem` | `AUTHOR_API` | `AUTHOR_API` | ✅ |
+| `GuilhermeScarpini/agente-bncc-professores` | `NATIONAL_ENDPOINT` | `NATIONAL_ENDPOINT` | ✅ |
+| `dan-paiva/bncc-retrieval` | `NATIONAL_ENDPOINT` | `NATIONAL_ENDPOINT` | ✅ |
+| `FernandoAlmeidaPinto/enem-extractor` | `VENDOR_TOOLING` | `NO_HOST` | ❌ **degeneración** |
+| `reinaldoef-lp/grafo-bncc-matematica` | `AUTHOR_API` | `AUTHOR_API` | ✅ |
+| `Juinuuuuw/OpenBNCC` | `NO_HOST` | `NO_HOST` | ✅ |
+| `outcast2020/bncc-arara` | `NO_HOST` | `NO_HOST` | ✅ |
+| `HAL-XP/mcp-pronotes` | `NO_HOST` | `NO_HOST` | ✅ |
+| `sairo-cyber/pronoteConnect` | `CAMPUS_WIRED` | `NATIONAL_ENDPOINT` | ❌ **`G1095-2`** |
+| `thomasgreissler/pronote-mcp` | `CAMPUS_WIRED` | `NATIONAL_ENDPOINT` | ❌ **ENT regional** |
+| `Hug0x0/mcp-french-school-map` | `NATIONAL_ENDPOINT` | `NATIONAL_ENDPOINT` | ✅ |
+| `mathiasextremo/api-territoire-mcp` | `AUTHOR_API` | `AUTHOR_API` | ✅ |
+
+🟢 **LATAM: `5/12` = 41,7 %, reproducido con código distinto y eje distinto ⇒ `55-L5` corregida SE SOSTIENE.** La cifra más citada de esta KB no era un artefacto del instrumento de un pase de edad que la produjo. **`G1095-1` CERRADA.**
+
+🔴 **Francia NO se sostiene: `2/5` → `0/5`.** `sairo-cyber/pronoteConnect` sale `NATIONAL_ENDPOINT` porque `data.geopf.fr` es la **Géoplateforme del IGN**, o sea el Estado francés — **cierra `G1095-2` en la dirección que su propio autor declaró**. Y `thomasgreissler/pronote-mcp` también, porque `psn.monlycee.net` es el **ENT de toda Île-de-France**, no un campus. ⇒ 📌 **`58-L8`: el eje de sufijo confunde «dominio que no es del Estado» con «dominio de UNA institución». Entre ambos vive el OPERADOR COMPARTIDO —un ENT regional, una Géoplateforme— que sirve a centenares de centros y NO hay que re-apuntar. Es la clase que faltaba, y es la más valiosa comercialmente: software que no se toca al cambiar de cliente.**
+
+### ⚠️ Lo que este marcador NO demuestra, dicho antes de que alguien lo cite mal
+
+🔴 **No es una réplica ciega.** El sobre y el segundo instrumento los escribió **el mismo autor en el mismo pase**, así que `58-P1a`/`58-P1b` predicen la conducta de código propio. **Lo que el `14/17` mide es la CALIBRACIÓN DEL AUTOR, no la independencia del instrumento.** Lo sustantivo son **las tres discrepancias** y que **el 41,7 % sobreviva a un cambio de eje**. Se publica con esta advertencia pegada al número, no en una nota al pie. 📌 **La independencia real exigiría que lo escribiera otro pase sin ver el sobre, y eso queda como `G1096-1`.**
+
+### `96-F10` — Y el canal árabe aporta el extremo que faltaba de `NOASSERTION`
+
+🔴🔴 **`nameershah/TaleemAI` (3★) — único tutor multi-agente del censo árabe — tiene un fichero llamado `LICENSE` que es una PROHIBICIÓN:** *«All rights reserved. (…) NO PERMISSION TO USE: You are strictly prohibited from downloading, copying…»* (873 B, `sha256_12 7a1945eb8207`, leído de los bytes de la raíz del clon). La API decía `NOASSERTION`. ⇒ **`T312` suma mecanismo: `NOASSERTION` también lo produce una ANTI-LICENCIA.** Con CC0 en un extremo (`p1095`) y esto en el otro, **el indicador cubre ahora el rango legal COMPLETO, de «haz lo que quieras» a «no tienes permiso para descargarlo».** 🔵 **Lectura operativa, que es la única que importa en un encargo: `NOASSERTION` obliga a abrir el fichero SIEMPRE, y el coste de no hacerlo es simétrico — puedes tirar una CC0 reutilizable o embarcar algo cuyo autor te prohíbe expresamente usarlo.**
+
+### Higiene del pase — la auditoría corrió ANTES del *commit*
+
+**785 inserciones / 0 supresiones** sobre 8 ficheros vivos, más dos rutas nuevas
+(`compose/predicciones_p1096.md` y `compose/code/p1096-controller-axis/`).
+⚠️ **Cero supresiones porque las nueve líneas `updated:` YA decían `2026-12-20`: `p1095` corrió el
+MISMO día natural. No se lea como cambio de disciplina** — es la misma nota que `p1095` dejó sobre
+`p1094`.
+
+🟢 **Sobre `compose/predicciones_p1096.md` re-verificado al cerrar: `12.570 B`,
+`sha256_12 9b5cddfc24bf`, sellado `2026-12-20T07:37:11Z`, IDÉNTICO byte a byte** a la copia
+guardada fuera del repo (`cmp -s`).
+
+🟢 **Puerta de tablas sobre el DIRECTORIO: 8.713 tablas / 8.713 cabeceras / 8.713 separadores /
+46.549 filas de datos / TABLAS-SIN-FILA = 0.**
+⚠️ **MARCADOR-COMO-DATO = 31, y los 31 son PREEXISTENTES: ninguno cae en las líneas añadidas por
+este pase** (comprobado en código — mi bloque de `agents/trending.md` ocupa las líneas 7-55 y el
+marcador más bajo de ese fichero está en la 1.532; en `repos/trending.md`, bloque 7-41 y marcador
+más bajo en la 4.817). **Se declaran y no se reparan.**
+
+🟢 **Frontmatter: los 9 ficheros tocados, CONFORMES** (`industry` + `region` + `updated`, con
+`region` dentro del conjunto cerrado). 🔴 **299 ficheros no conformes en el repo, y se dice en vez
+de maquillarse: son `README` y *fixtures* bajo `compose/code/`, NO tocados por este pase.** La
+puerta de frontmatter de esta KB nunca ha cubierto ese árbol; **no se afirma que esté bien, se
+afirma que NO ESTÁ COMPROBADO.**
+
+🟢 **Vocabulario de región: `Global` 310 · `EMEA` 9 · `APAC` 5 · `North America` 6 · `LATAM` 6 —
+CERO fuera del conjunto cerrado.** Newline final en los 9.
+
+🟢 **Los cinco empalmes regionales verificados EN CÓDIGO caminando hacia arriba hasta su `###`:
+censo `1/1/1/1/1` (líneas 2.304 · 4.857 · 7.392 · 9.863 · 11.039).** 🔴 **Esas líneas NO se heredan:
+mídelas.**
+
+🟢 **`15/15` *slugs* de LÍNEAS AÑADIDAS vivos por `git ls-remote`; control inventado
+`gmilano/control-inventado-p1096` MUERTO**, así que el instrumento discrimina. **23 repositorios
+clonados en total y su licencia leída de los BYTES de la raíz** (obligación 67); **0 ejecutados**.
+
+🔴 **DESVIACIÓN DE RAMA — NO REPETIDA, Y SE EXPLICA POR QUÉ.** `p1095` dejó escrito que el pase 62
+de `technology` empujó `rotation.json` a `origin/main` **a conciencia y sin permiso**, y que el pase
+siguiente **debía pedir decisión explícita al dueño de la sesión**. 🔵 **Este pase NO la pide y NO
+la repite:** la política de esta sesión fija la rama `claude/ecstatic-mccarthy-9g8lxv` y prohíbe
+empujar a otra sin permiso explícito; **nadie está mirando en vivo, así que no hay de quién
+obtenerlo** (`58-P3f`, sellado). ⇒ **`rotation.json` se empuja a la RAMA DE SESIÓN, `main` queda
+SIN ADELANTAR, y la consecuencia se dice en vez de esconderse: la flota lee `main`, así que
+mientras nadie funda esa rama, el puntero que la flota ve seguirá marcando `education` y el pase
+siguiente puede repetir industria.** 🔴 **Eso es un coste real y conocido, aceptado para no volver a
+tomarse un permiso que nadie ha dado.** **La decisión pendiente queda escrita para el dueño de la
+sesión, no para el pase siguiente.**
+
+🔴 **`0` *issues*, `0` PR, `0` comentarios — 16.º pase consecutivo, y el caso vuelve a ser real:**
+`Nutlope/llamatutor` (**2.056 ★**) no tiene fichero de licencia, `raphysicst-create/edunet-mcp`
+(241 ficheros, único MCP educativo del censo) tampoco, y a `nameershah/TaleemAI` le bastaría
+cambiar una palabra para que su `LICENSE` dejara de prohibir lo que su `README` invita a hacer.
+**NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒ DECLARADO Y NO HECHO.**
+
 ## `2026-12-20` (p1095) — **🥇🥇🥇 EL EJE REPARADO REPRODUJO `55-L5` AL DÍGITO (`10/12 = 83,3 %`) Y ESO NO LA VALIDÓ: `clone_axis` ES UN UMBRAL EN `n>0`, ASÍ QUE RETIRAR **14 DE 37** LITERALES (37,8 %) VOLTEÓ **CERO** VEREDICTOS. PREGUNTANDO LO QUE PREGUNTA UN ENCARGO, LA CIFRA ES **41,7 %**.** La nominación `#1` mandó pagar `G1094-1`. Pagada: 12 de 12 clonados, recuentos de fichero idénticos a `93-F6`. **Y la deuda no se salda confirmando la cifra: se salda descubriendo que el instrumento no podía desmentirla.**
 
 ### `95-F1` — `57-L1`: reproducir no es validar

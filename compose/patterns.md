@@ -9412,3 +9412,94 @@ Enunciado ejecutable: `axis_is_threshold_not_count(n_antes, n_despues)`.
 4. ⛔ **No embarques `xFufly/fossnote` en producto cerrado:** es **AGPL-3.0** (34.651 B por bytes, pese a que la API dice `NOASSERTION`). Como **referencia de dominio** de qué hace un Pronote, es la mejor que hay.
 5. ⛔ **No tomes `thomasgreissler/pronote-mcp` ni `mathiasextremo/api-territoire-mcp`:** **sin fichero de licencia no hay concesión**, y la ausencia no se lee como permiso. Si los necesitas, **pide la licencia al autor** — es un correo, y este pase no lo ha mandado (`G1095-6`).
 6. **Antes de prometer portabilidad**, pasa cada pieza por `P683`. Medido en el estrato francés: **`CAMPUS_WIRED` 2 de 5, y uno de los dos es un residual de mi propio clasificador** (`data.geopf.fr`, la Géoplateforme estatal) ⇒ **la cifra honesta es 1 de 5.**
+
+## Recetas `P687`–`P690` — añadido `p1096`
+
+### `P687` — Censo de un canal lingüístico nuevo, con la PUERTA DE UTILIDAD que `P682`–`P686` no tenían
+
+`P682`→`P685` ordenan los *tokens* por **productividad** y `p1096` midió que eso optimiza la métrica
+equivocada: `madrasati` devolvió el material más limpio del censo con **0 % de cobertura de
+licencia**. **Quinto escalón, obligatorio:**
+
+1. **Declara los *tokens* ANTES de probarlos**, agrupados por **clase de escritura**, y di cuántos
+   son. Para una lengua con escritura propia son **tres** clases, no dos: nombre de producto en
+   latino, escritura nativa, y **transliteración**.
+2. **Declara el operador** (obligación 75):
+   `gh api -X GET search/repositories -f q='<token>' -f per_page=100`, sin cualificadores.
+3. **Para cada transliteración, enumera las LENGUAS PRESTATARIAS antes de atribuir región**
+   (`T314`). `madrasah` es indonesio y bengalí tanto como árabe; sin este paso el censo «árabe»
+   devuelve APAC.
+4. Extrae las filas con **`csv.QUOTE_NONE`** — las descripciones de GitHub llevan `"` y
+   `csv.reader` por defecto se come las filas (defecto `D-propio-1` de este pase, **108 de 412**).
+5. 🆕 **PUERTA DE UTILIDAD: antes de celebrar nada, publica por *token* la cobertura de licencia y
+   el pico de estrellas.** Si la cobertura es `<10 %` y el pico `<5★`, el canal **existe y no es
+   embarcable**, y se dice así en vez de publicar el recuento de *slugs* nuevos como si fuera un
+   hallazgo.
+
+### `P688` — Detector de OPERADOR COMPARTIDO: encontrar el software que NO se toca entre clientes
+
+Lo más valioso de un estante de conectores es la pieza que **no hay que re-apuntar** al cambiar de
+cliente. El eje de sufijo de `p1091`–`p1095` no sabe verla: marca `CAMPUS_WIRED` tanto una
+universidad concreta como el ENT de una región entera (`T318`).
+
+**Receta, ejecutable con `compose/code/p1096-controller-axis/gate.py`:**
+
+1. Clona el repositorio y extrae **todos** los literales de *host* del código **y de las pruebas**,
+   con su bandera de producción. **No del `README`** — `p1092` midió un `README` que promete
+   portabilidad sobre un código que cablea un campus.
+2. Reduce cada *host* a su **dominio registrable (eTLD+1)** con una tabla de sufijos públicos
+   **multietiqueta**: `host.split('.')[-2:]` devuelve `edu.ar` para `unlam.edu.ar`, que es un
+   sufijo público y no un dominio.
+3. Clasifica el dominio registrable por **controlador**, no por sufijo, con una tabla declarada
+   dominio a dominio **con su razón**: `institucion_unica` · `autoridad_publica` ·
+   `operador_compartido` · `autor_del_repo`.
+4. **Ante un dominio no declarado, LEVANTA.** No caigas a `NO_HOST`: un instrumento que falla en
+   silencio reproduce la cifra vieja sin validarla (`57-L1`).
+5. Veredicto por precedencia: institución ⇒ `CAMPUS_WIRED`; autoridad **o compartido** ⇒
+   `NATIONAL_ENDPOINT`; autor ⇒ `AUTHOR_API`.
+
+🔵 **Lo que paga:** `thomasgreissler/pronote-mcp` y `Hug0x0/mcp-french-school-map` no hay que
+tocarlos para servir a otro cliente francés; `blasestevez/unlam-mcp` hay que editarlo para cada
+universidad. **Los tres salían de la misma clase bajo el eje viejo.**
+
+### `P689` — Encargo del Golfo o el Magreb: no hay plataforma que *forkear*
+
+**Medido en `p1096`:** Madrasati (SA) y Massar (MA) son **instancias únicas de un ministerio**, no
+categorías de producto (`T317`), y la capa agéntica árabe son **3 filas de 412**. **No existe el
+«adopta este repo».** Las dos vías reales:
+
+- **(a) Integrarse contra la instancia oficial.** Es una conversación con el ministerio antes que
+  una decisión técnica. Lo que hay de referencia es del lado del usuario:
+  [`iYsood/madrasati-timetable-extension`](https://github.com/iYsood/madrasati-timetable-extension)
+  (**MIT por bytes**, extensión Chrome que carga el horario en Madrasati) y, para Massar,
+  [`Ayman0x03/massar-py`](https://github.com/Ayman0x03/massar-py) (**GPL-2.0 por bytes** — copyleft,
+  así que **no entra en un derivado cerrado**) más
+  [`AbderrahmanL/mTT`](https://github.com/AbderrahmanL/mTT) (**Apache-2.0 por bytes**, el que sí
+  entra).
+- **(b) Desplegar y LOCALIZAR una plataforma ya catalogada aquí.** **Moodle** (GPL-3.0, integra por
+  LTI 1.3 o MCP sin contaminar tu herramienta), **OpenEduCat/Odoo** (LGPL-3.0, **la única ruta a
+  derivado propietario** de todo el estante), **Kolibri** (MIT) o **Artemis** (MIT). El trabajo real
+  es **RTL, calendario hijri y nomenclatura ministerial**, no el LMS.
+
+⛔ **Y lo que NO se embarca, con su razón:** `nameershah/TaleemAI` (único multi-agente del canal)
+tiene un `LICENSE` que **prohíbe expresamente** descargarlo y copiarlo; `Nutlope/llamatutor`
+(**2.056★**) **no tiene fichero de licencia**; `raphysicst-create/edunet-mcp` (241 ficheros)
+tampoco. **Sin concesión no hay permiso, y la ausencia no se interpreta como permiso.**
+
+### `P690` — Triaje de `NOASSERTION`: ábrelo siempre, porque el riesgo es simétrico
+
+Esta KB ha medido `NOASSERTION` sobre **todo el rango legal**: CC0 1.0 —la concesión más permisiva
+que existe— en un extremo (`p1095`), `CC BY-NC`, una licencia propia no comercial, `AGPL-3.0` y
+`GPL-3.0-or-later` mal casadas por una línea de copyright antepuesta, y ahora una
+**ANTI-LICENCIA** que prohíbe el uso (`nameershah/TaleemAI`, `p1096`).
+
+1. **`NOASSERTION` ⇒ clona y lee el fichero. Siempre.** No es señal de riesgo ni de permiso: no
+   tiene signo.
+2. **`NONE` ⇒ la API acierta** (10 de 10 por clon en `p1096`), así que **descarta sin clonar** y
+   anota que descartas por ausencia de concesión, no por licencia restrictiva.
+3. **Nunca** leas la licencia del *badge*, del `README` ni de `search/repositories`: léela de los
+   **bytes de la raíz del clon** (obligación 67).
+4. Publica **bytes y `sha256_12`** del fichero tal y como se sirve, **sin recortar el salto de
+   línea final** (`p940`: catorce *fixtures* irreproducibles por un `$(cat …)`).
+5. **El coste de saltarse esto es de dos signos:** tiras una CC0 perfectamente reutilizable, o
+   embarcas en un entregable algo cuyo autor te prohíbe expresamente usarlo.

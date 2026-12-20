@@ -4,6 +4,41 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1096) — **🥇🥇🥇 CENSO ÁRABE: `408 DE 409 *SLUGS* NUEVOS (99,8 %)`, EL MÁS NOVEDOSO JAMÁS MEDIDO AQUÍ — Y EL MÁS INÚTIL. COBERTURA DE LICENCIA `0,0 %` EN EL *TOKEN* DE PRODUCTO MÁS LIMPIO, Y LA TRANSLITERACIÓN RESULTA DEVOLVER INDONESIA, NO EL MUNDO ÁRABE.** La nominación `#2` mandó censar en árabe aplicando `P685` («empieza por el NOMBRE DE PRODUCTO»). Se aplicó. **El consejo acierta en productividad y es irrelevante para lo que un encargo necesita.**
+
+**Operador declarado ANTES de contar (obligación 75):** `gh api -X GET search/repositories -f q='<token>' -f per_page=100`, **sin cualificadores**, idéntico al de `p1094`.
+**Obligación 77 con la vuelta de tuerca del árabe: 12 *tokens* en 3 CLASES DE ESCRITURA, declarados en el sobre ANTES de probarlos.**
+
+| clase | *token* | `total_count` | filas | con licencia | % lic | ¿educación árabe real? |
+|---|---|---|---|---|---|---|
+| **A** producto (latino) | `madrasati` | **218** | 40 | **0** | **0,0 %** | 🟢 **sí, casi todas** |
+| **A** | `massar` | **817** | 40 | 4 | 10,0 % | 🔴 muy contaminado |
+| **A** | `noor` | **21.876** | 40 | 18 | 45,0 % | 🔴 **contaminación ~100 %** |
+| **A** | `alef education` | **12** | 12 | **0** | **0,0 %** | 🔴 pruebas de selección de personal |
+| **A** | `edunet` | **5.271** | 40 | 9 | 22,5 % | 🔴 India y Rusia, no árabe |
+| **A** | `egyptian knowledge bank` | **0** | 0 | — | — | ⛔ **CERO** |
+| **B** árabe | `تعليم` | **594** | 40 | 3 | 7,5 % | 🟢 sí |
+| **B** | `مدرسة` | **517** | 40 | 3 | 7,5 % | 🟢 sí |
+| **B** | `مدرستي` | **51** | 40 | 2 | 5,0 % | 🟢 sí |
+| **C** translit. | `madrasa` | **3.032** | 40 | 4 | 10,0 % | 🔴 **Indonesia/Bangladés** |
+| **C** | `taleem` | **510** | 40 | 3 | 7,5 % | 🟢 sí (PK/AF) |
+| **C** | `ta3lim` | **67** | 40 | **0** | **0,0 %** | 🟢 sí (DZ), pero repos vacíos |
+
+**Novedad: 408 de 409 *slugs* únicos NO estaban en esta KB = 99,8 %.** El único ya poseído entró por otra vía. 🔴 **Y la novedad es la cifra que menos importa del pase**: de los 409, los que son a la vez (a) software educativo, (b) del mundo árabe y (c) con licencia reutilizable **son CUATRO** — `iYsood/madrasati-timetable-extension`, `mair-community/madrasa`, `AbderrahmanL/mTT` y `Ayman0x03/massar-py`. **Ver `agents/top.md` `96-F2` para las diez verificadas por bytes.**
+
+### `96-R1` — 🥇 La transliteración no es un *token* de la lengua que translitera
+
+Las 4 filas licenciadas de `madrasa` son **indonesias y bengalíes**, no árabes: `najmaweb/madrasah` (*Sistem Informasi Madrasah*), `Nukotani/Klien-absen-CLI-Elearning-Madrasah`, `NAIMULHAQUEJOY/Madrasa-Management-System` y, como única excepción magrebí, `mair-community/madrasa`. ⇒ 📌 **`58-L3`: un *token* transliterado pertenece a TODAS las lenguas que tomaron prestada la palabra, no a la de origen.** `madrasah` es indonesio y bengalí tanto como árabe. **La fuga no va hacia homógrafos de lengua general (`54-L4`, `canvas`) sino hacia OTRA REGIÓN ENTERA**, y encima hacia un estrato que esta KB **ya tenía catalogado** (el SIAKAD indonesio de `p1094`). **La Clase C de mi sobre no midió el Golfo ni el Magreb: midió APAC con otra palabra.**
+
+### `96-R2` — `P685` necesita un quinto escalón, y es el de la UTILIDAD
+
+`P682`→`P685` ordenan los *tokens* por **productividad** (*slugs* nuevos): acrónimo desnudo < traducción de diccionario < nombre de producto. **Medido aquí, el orden se cumple y no sirve.** `madrasati` es el *token* más limpio del censo —casi todas sus filas son educación saudí real— y tiene **0 licencias en 40 filas y 35 de 40 a cero estrellas**. ⇒ 📌 **`58-L9`: productividad y utilidad son ejes ORTOGONALES. Un *token* puede devolver el 99,8 % de material nuevo y un 0 % de material embarcable.** **`P687` añade el escalón: tras encontrar el *token* productivo, mídele la COBERTURA DE LICENCIA antes de celebrar el hallazgo.**
+
+### `96-R3` — Contaminación: la predicción del sobre acierta en `noor` y FALLA en `massar`
+
+🟢 **`58-P2b` acierta en `noor`:** 40 filas, cobertura de licencia del 45 % y **contaminación de educación ~100 %** — `tuist/Noora` (sistema de diseño para CLIs de Swift, **398★**), `NoOrm.Net` (acceso a datos C#, 93★), `noorjahan-qbittorrent` (tema de qBittorrent, 179★), `noorm` (ORM en Python), `NoorJs`. **Ni una sola es software educativo.** El mecanismo es doble: nombre propio árabe frecuente **y** homógrafo de `NoORM`.
+🔴 **`58-P2b` FALLA en `massar`: sellé «por debajo del 60 %» y la contaminación real está muy por encima** — *Massar Service* (desbloqueo FRP, 30★), `massarg` (analizador de argumentos JS/TS), `MassarProject` (app de senderismo), `Massaruk` (plataforma de inversión), `massar/massar` (el perfil de Jeroen Massar). **Las filas marroquíes reales del *token* son 4 o 5 de 40.** **Causa declarada: `massar` es apellido, es palabra común («camino», «trayecto») y es nombre de un producto de desbloqueo de móviles. Mi sobre razonó «nombre de producto estatal ⇒ limpio» y el nombre no es exclusivo del Estado.**
+
 ## `2026-12-20` (p1095) — **🥇🥇🥇 `P682` NECESITA UN CUARTO ESCALÓN: EL ACRÓNIMO DESNUDO ES EL PEOR TOKEN POSIBLE. `ENT` DEVUELVE **550.210** REPOSITORIOS Y **30 DE 30** SON CONTAMINACIÓN; EL NOMBRE DE PRODUCTO `pronote` DEVUELVE **1.032** CON **3,5 %**. NOVEDAD DEL CENSO FRANCÉS: **395 DE 400 (98,8 %)**.**
 
 La nominación `#2` mandó censar en francés aplicando `P682` («empieza por el ACRÓNIMO institucional, no por la traducción»). **Se aplicó, y midiendo salió que el consejo está medio equivocado.**

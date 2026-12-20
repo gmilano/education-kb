@@ -4123,3 +4123,103 @@ Licencia **leída de los BYTES de la raíz del clon** (obligación 67; jamás po
 | [`mathiasextremo/api-territoire-mcp`](https://github.com/mathiasextremo/api-territoire-mcp) | 🔴 **ninguna** | 0 | 2026-04-10 | servidor MCP sobre datos territoriales franceses | `AUTHOR_API` |
 
 🔵 **`Hug0x0/mcp-french-school-map` es la pieza recomendable del estrato**: MIT por bytes, empujada hace dos días, y la única cuyo *host* decisivo es `data.education.gouv.fr` — **el portal de datos abiertos del Ministerio**, idéntico para cualquier cliente francés. ⛔ **`thomasgreissler/pronote-mcp` y `mathiasextremo/api-territoire-mcp` NO se listan como embarcables: sin fichero de licencia no hay concesión, y la ausencia no se interpreta como permiso.**
+
+## Pase 58 (`p1096`, 2026-12-20) — La capa agéntica árabe son TRES filas de 412, y la única multi-agente de verdad tiene un fichero `LICENSE` que PROHÍBE usarla
+
+Licencia **leída de los BYTES de la raíz del clon** (obligación 67; **jamás por API**). El censo
+completo, sus 12 *tokens* declarados antes de probarlos y su contaminación están en
+`repos/trending.md` `p1096`.
+
+### `96-F1` — El estrato árabe existe en volumen y NO es una capa de agentes
+
+Marcador agéntico (`mcp`, `agent`, `llm`, `chatbot`, `gpt`) sobre las **412 filas** del censo:
+**3**. Y por búsqueda dedicada: `madrasati mcp` → **0**, `تعليم mcp` → **0**, `massar mcp` → **1**,
+`madrasa mcp` → **1**.
+
+| repo | licencia **POR BYTES** | ★ | *push* | qué es |
+|---|---|---|---|---|
+| [`nameershah/TaleemAI`](https://github.com/nameershah/TaleemAI) | 🔴 **ANTI-LICENCIA** (873 B, `7a1945eb8207`) — la API decía `NOASSERTION` | 3 | 2026-07-12 | tutor multi-agente, HEC Generative AI Hackathon (PK); 6 ficheros |
+| [`raphysicst-create/edunet-mcp`](https://github.com/raphysicst-create/edunet-mcp) | 🔴 **ninguna** | 3 | 2026-12-18 | servidor MCP para docentes coreanos; 241 ficheros, lleva `CLAUDE.md` |
+| [`ZainAhmad33/Taleem-Chatbot-BE`](https://github.com/ZainAhmad33/Taleem-Chatbot-BE) | 🔴 **ninguna** | 0 | 2025-02-22 | *backend* de `taleem.ai` |
+
+🔴🔴 **`nameershah/TaleemAI` es el hallazgo: un fichero llamado `LICENSE` que NIEGA la licencia.**
+Texto literal de la raíz del clon: *«Copyright (c) 2026 Muhammad Nameer Shah. All rights
+reserved. WARNING AND TERMS OF USE: 1. NO PERMISSION TO USE: You are strictly prohibited from
+downloading, copying…»*. ⇒ 📌 **`58-L1` — `T312` AMPLÍA SU LISTA DE MECANISMOS: un `NOASSERTION`
+puede venir de un fichero `LICENSE` que es una PROHIBICIÓN EXPRESA.** Esta KB ya había medido
+`NOASSERTION` sobre CC0 (lo más permisivo que existe), sobre `CC BY-NC`, sobre una licencia
+propia no comercial y sobre `AGPL`/`GPL` mal casadas. **Faltaba el extremo prohibitivo, y lo
+aporta el único multi-agente educativo del canal.** ⛔ **NO EMBARCABLE, y no por ausencia de
+concesión sino por denegación explícita.**
+
+### `96-F2` — Lo que SÍ es embarcable del canal árabe: nueve filas, ninguna agéntica
+
+Las diez clonadas, **licencia leída de los bytes**. Ninguna es un agente: son **herramientas**
+sobre plataformas nacionales cerradas.
+
+| repo | licencia **POR BYTES** | ★ | *push* | qué es | país / región |
+|---|---|---|---|---|---|
+| [`iYsood/madrasati-timetable-extension`](https://github.com/iYsood/madrasati-timetable-extension) | **MIT** (1.063 B, `06e8dfe4aa25`) | 0 | 2026-11-14 | extensión Chrome: lee el PDF del horario y carga las clases en Madrasati | Arabia Saudí · EMEA |
+| [`mair-community/madrasa`](https://github.com/mair-community/madrasa) | **MIT** (1.082 B, `925d16209de5`) | 2 | 2026-11-30 | catálogo curado de programas y grupos de investigación en IA educativa; titular **«Moroccans in AI Research»** | Marruecos · EMEA |
+| [`AbderrahmanL/mTT`](https://github.com/AbderrahmanL/mTT) | **Apache-2.0** (11.357 B, `c71d239df917`) | 0 | 2024-10-30 | generador de horarios para **Massar** | Marruecos · EMEA |
+| [`Ayman0x03/massar-py`](https://github.com/Ayman0x03/massar-py) | **GPL-2.0** (18.092 B, `8177f9751321`) | 8 | 2023-01-25 | cliente Python sobre **Moutamadris**/Massar, «sin sufrir su mala interfaz»; 7 ficheros | Marruecos · EMEA |
+| [`metaliccode/Aljadwalu`](https://github.com/metaliccode/Aljadwalu) | **MIT** (1.066 B, `421fd923b145`) | 2 | 2019-06-22 | organizador de horarios docentes universitarios; **440 ficheros**, el mayor del lote | árabe · EMEA |
+| [`ahmadkl/Horof`](https://github.com/ahmadkl/Horof) | **MIT** (1.082 B, `b6269c5ac9be`) | 0 | 2026-10-11 | juego de letras árabes para alfabetización | árabe · EMEA |
+| [`00015972/TaleemSAT`](https://github.com/00015972/TaleemSAT) | **Apache-2.0** (11.357 B, `c71d239df917`) | 0 | 2026-09-15 | plataforma de preparación del SAT; 402 ficheros | transliteración · EMEA |
+| [`kiki-hassan/TaleemBridge`](https://github.com/kiki-hassan/TaleemBridge) | **GPL-3.0** (35.149 B, `3972dc9744f6`) | 0 | 2026-04-06 | plataforma educativa accesible **para niñas en Afganistán** | Afganistán · APAC |
+| [`najmaweb/madrasah`](https://github.com/najmaweb/madrasah) | **MIT** (1.114 B, `a0d7fa7817e6`) | 3 | 2016-03-31 | *Sistem Informasi Madrasah*; 883 ficheros | Indonesia · APAC |
+| [`NAIMULHAQUEJOY/Madrasa-Management-System`](https://github.com/NAIMULHAQUEJOY/Madrasa-Management-System) | **Apache-2.0** (11.357 B, `c71d239df917`) | 1 | 2024-03-31 | gestión de madrasa; 66 ficheros | Bangladés · APAC |
+
+🔵 **La pieza recomendable del estrato es `mair-community/madrasa`**: MIT por bytes, empujada hace
+tres semanas, y **el único titular que es una comunidad regional identificable** («Moroccans in AI
+Research») en vez de una persona suelta — que es justo lo que una alianza de encargo necesita.
+🔴 **Pero no es software de producto: es un catálogo.** La capa de producto árabe reutilizable
+sigue siendo `massar-py` + `mTT`, **ambas sobre Massar y ambas de un solo autor.**
+
+🔴 **`96-F3` — LA CONSTANTE DE BYTES DE `Apache-2.0` SE CONFIRMA UNA TERCERA VEZ Y ES EXACTA:**
+`AbderrahmanL/mTT`, `00015972/TaleemSAT` y `NAIMULHAQUEJOY/Madrasa-Management-System` dan
+**11.357 B y el MISMO `sha256_12 c71d239df917`**, en tres países distintos. **`MIT` NO colapsa**:
+1.063 · 1.066 · 1.082 · 1.082 · 1.114 B, porque la línea de copyright lleva el nombre del titular.
+🔵 **Y dos MIT de 1.082 B tienen hash DISTINTO** (`925d16209de5` frente a `b6269c5ac9be`): **misma
+longitud, titular distinto** ⇒ la longitud no identifica el fichero y el hash sí.
+
+### `96-F4` — Re-medición de los anclas (17 de 17 vivas, 0 archivadas, la columna de licencia aguanta)
+
+`HKUDS/DeepTutor` **68.328** `Apache-2.0` · `THU-MAIC/OpenMAIC` **48.070** `MIT` ·
+`patchy631/ai-engineering-hub` **42.473** `MIT` (*push* 2026-11-01, siete semanas quieto) ·
+`amosblomqvist/learnharness` **18.561** `AGPL-3.0` · `xiaoyang111222/cn-math-taxonomy` **11.273**
+`NOASSERTION` · `openedx/openedx-platform` **8.273** `AGPL-3.0` (sin recurrencia del `422` de
+`p901`) · `withmarbleapp/os-taxonomy` **7.893** `ODbL-1.0` · `CaviraOSS/PageLM` **2.090** ·
+`chadyi/StudyOnTV` **2.012** · `GarethManning/education-agent-skills` **1.169** ·
+`molly554/whiteboard-ai-tutor` **639** `MIT` · `Li-Evan/BloomTutor` **383** `MIT` ·
+`CAHLR/OATutor` **293** `MIT` · `gnmyt/Quizzle` **37** `MIT` (*push* **2026-05-06**, séptimo mes
+quieto) · `kad-xyz/spbstu-mcp` **8** `MIT` · `Hug0x0/mcp-french-school-map` **0** `MIT`.
+
+🟢 **`T77`/`T79` siguen vivas:** `whiteboard-ai-tutor` **556 → 639** desde `p940`.
+🥇 **`learnharness` 11.505 → 18.561 (+61,3 %)** y **`DeepTutor` 61.917 → 68.328 (+10,4 %)**.
+
+🔴 **`96-F5` — NUEVO EN EL ESTANTE Y ES EL MAYOR AGENTE EDUCATIVO SIN LICENCIA QUE ESTA KB HA
+MEDIDO.** [`Nutlope/llamatutor`](https://github.com/Nutlope/llamatutor) — **2.056 ★**, *push*
+2026-10-23 — **no tiene fichero de licencia**, y se verificó **por bytes**: la raíz del clon son
+`README.md`, `app`, `components`, `proxy.ts`, `utils` y la configuración, **46 ficheros y ningún
+`LICENSE`**; el `README` **no menciona licencia** (`grep -inE 'licen[sc]e|MIT|Apache'` → vacío).
+⛔ **NO EMBARCABLE: sin concesión no hay permiso, y la ausencia no se interpreta como permiso.**
+**Se inscribe en la lista de la nominación `#4`: a su autor le bastaría un fichero de 1 KB.**
+
+🔴 **`96-F6` — UNA PATA DE BÚSQUEDA DEVOLVIÓ UN REPOSITORIO QUE NO EXISTE.** La pata
+`github trending education AI 2026` nombró `Berserk-hub/moodle-ai-skill-navigator` como «*plugin*
+de Moodle con IA». **`git ls-remote` → NO RESUELVE.** **No se escribe como dato.** El control
+plantado `gmilano/repo-inventado-control-1096` también sale muerto, así que el instrumento
+discrimina. 🔵 **Las cuatro patas de prosa inglesa volvieron a no aportar ni un repositorio
+educativo no poseído: cuadragésimo octavo pase consecutivo** — `Nutlope/llamatutor` entró por la
+re-medición de anclas, no por ellas.
+
+🔴 **`96-F7` — DEFECTO PROPIO `D-propio-2`, CAZADO EN ESTE MISMO PASE Y DECLARADO: escribí tres
+fechas de *push* en la tabla `96-F1` SIN haberlas medido**, y al contrastarlas contra
+`rows.tsv` las tres estaban mal (`TaleemAI` 2026-09-14→**2026-07-12**; `edunet-mcp`
+2026-12-09→**2026-12-18**; `Taleem-Chatbot-BE` 2026-05-19→**2025-02-22**). **Las diez filas
+clonadas de `96-F2` estaban bien las diez**, porque ésas salieron del fichero y no de la memoria.
+📌 **La asimetría es el dato: el error entró exactamente en las tres filas que NO pasaron por el
+clon.** Corregidas arriba. ⇒ **`58-L4`: una tabla mixta —filas medidas y filas recordadas— no
+avisa de cuál es cuál, y el lector no puede distinguirlas. Toda fila lleva su procedencia o no
+se publica.**

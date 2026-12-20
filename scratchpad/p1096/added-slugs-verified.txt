@@ -1,0 +1,15 @@
+00015972/TaleemSAT
+AbderrahmanL/mTT
+Ayman0x03/massar-py
+NAIMULHAQUEJOY/Madrasa-Management-System
+Nukotani/Klien-absen-CLI-Elearning-Madrasah
+Nutlope/llamatutor
+ZainAhmad33/Taleem-Chatbot-BE
+ahmadkl/Horof
+iYsood/madrasati-timetable-extension
+kiki-hassan/TaleemBridge
+mair-community/madrasa
+metaliccode/Aljadwalu
+najmaweb/madrasah
+nameershah/TaleemAI
+raphysicst-create/edunet-mcp
