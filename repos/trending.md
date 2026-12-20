@@ -4,6 +4,41 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1102) — **🥇🥇🥇 LA NOMINACIÓN QUE PEDÍA CENSAR EL RESTO DE CANADÁ NO ERA PAGADERA: EL INSTRUMENTO QUE MANDABA USAR NO PUEDE RESPONDER SU PROPIA PREGUNTA. TRES INSTRUMENTOS, TRES MODOS DE FALLO, CERO DISCRIMINACIÓN.**
+
+🟢 **Lo primero, porque es lo único que reproduce: los SEIS `bcgov/EDUC-*` de `p1101` siguen vivos, `6/6` por `git ls-remote --exit-code`, con control inventado MUERTO en la misma tanda.** Es la primera vez que esta KB vuelve a pasar un censo regional por el instrumento al día siguiente, y pasa limpia.
+
+🔴 **Y ahora el fallo. `p1101` nominó: «mídelo con `git ls-remote` antes de buscar repos dentro». Dos sondas bastan para enterrar el método:**
+
+| sonda | resultado |
+|---|---|
+| `bcgov/repo-inventado-control-p1102` — **org REAL**, repo inventado | **MUERTO** |
+| `org-inventado-control-p1102/x-p1102` — **org INVENTADA**, repo inventado | **MUERTO** |
+
+⇒ 📌 **`64-L3`: `git ls-remote` NO distingue «la organización no existe» de «el repositorio no existe». Prueba PRESENCIA; no puede probar AUSENCIA de una organización.** Y los otros dos instrumentos tampoco, **cada uno fallando en una dirección DISTINTA**, que es lo que lo hace una ley y no una anécdota:
+
+| instrumento | `bcgov` (real) | inventado | modo de fallo | ruido |
+|---|---|---|---|---|
+| `gh api orgs/{login}` | `exit 1`, cuerpo 415 B | `exit 1`, cuerpo **415 B IDÉNTICO** | **falso negativo universal** | `#307` |
+| `curl` sobre la página de la org | **403** | **403** | **lo bloquea el proxy, no GitHub** | `#308` |
+| `git ls-remote <org>/<repo>` | VIVO con *slug* real | MUERTO | **no separa las dos ausencias** | `#309` |
+
+🔵 **Y esto CORRIGE una ley heredada de la flota, no sólo la aplica:** `technology` `62` dejó escrito que «el cuerpo de rechazo es *truthy* y viene con `exit 0`», y por eso `p1100` falló permisivo. **Aquí el rechazo viene con `exit 1`** ⇒ **las semánticas de salida son propiedad del ENDPOINT y de la CAPA que rechaza, no de «la API»: medirlas una vez NO vale para la siguiente.** 🔴 **Un pase que hubiera heredado «la API falla permisiva» habría puesto el control en el sitio equivocado.**
+
+🟢 **Presencia SÍ probada, y amplía el mapa de Norteamérica:** **`ongov/ontario-design-system` VIVO** ⇒ **Ontario tiene organización, y su *slug* es `ongov`** — 🔴 **`ontariogov`, que es el que `p1101` nominó por nombre, NO EXISTE** (`ontariogov/ontario` MUERTO). **`cds-snc/notification-api` VIVO** ⇒ el Servicio Digital Canadiense publica. **`albertagov`, `GovAlberta`, `novascotia`, `quebecgouv`, `canada-ca`: ningún *slug* adivinado resolvió.**
+
+🔴 **De los SIETE *slugs* de educación sondeados dentro de `ongov` y `cds-snc`, los SIETE MUERTOS — y eso NO PRUEBA que Ontario no publique educación.** Adivinar nombres nunca es un censo. **`64-P6` («ninguna provincia salvo B.C. publica un SIS permisivo») queda NO ADJUDICABLE y NO SE COBRA COMO ACIERTO**, que es la diferencia entre medir y quedar bien. **`G1102-5`** y **`G1102-6`**.
+
+🥇 **SERIE DE RUIDO `#306`–`#313`: ocho piezas, y la mitad son de MI PROPIO INSTRUMENTAL.**
+**`#306`** `Berserk-hub/moodle-ai-skill-navigator` — un agregador lo describe con detalle funcional; **cinco variantes del *slug*, las cinco MUERTAS**. 🔴 **La riqueza de la descripción es justo lo que hace que se copie sin comprobar.**
+**`#307`**-**`#309`** los tres instrumentos de arriba.
+**`#310`** `OpenEduCat/openeducat_erp` y `openeducat/openeducat_erp` resuelven **los DOS**: el propietario es insensible a mayúsculas ⇒ **es UN repositorio, no dos hallazgos.** 🔵 **Trampa de inflado de censo que esta KB no había registrado.**
+**`#311`** `grep -ri 'mexic'` sobre `openeducat` da **4 líneas y las 4 son datos DEMO** (`<field name="city">Mexico City</field>` ×3 y un comentario a `base.state_mx_mor` de Odoo) ⇒ **precisión `0/4`; el número positivo lo fabrica el `grep`.**
+**`#312`** **6 de 8 candidatos agénticos YA estaban censados ⇒ 75 % de redundancia: el eje «`education` + MCP» de `p1099` está SATURADO.**
+**`#313`** bajo **`python3 -I`** la carpeta del propio script **no entra en `sys.path`**, así que el test de la puerta murió con `ModuleNotFoundError: No module named 'gate'` ⇒ **un lector descuidado lo leería como «la puerta no existe».** 🔵 **Serie LOCAL; `noise_series_next` de la flota NO se toca, sigue en `400`. Siguiente libre: `#314`.**
+
+🔴 **Dos banners de recuento de esta KB estaban RANCIOS, y el de `compose/patterns.md` resultó estar MAL CONTADO ADEMÁS DE VIEJO.** `intel/trends.md` decía **293** y son **355** (cincuenta y seis corto: `p1091`-`p1101` añadieron `T294`-`T349` y **ninguno de los once volvió a contar**, justo después de que `p1088`-`p1090` celebraran «deriva cero» — 🔵 **una racha de tres no es un control, y celebrarla fue lo que hizo que se dejara de correr el comando**). `compose/patterns.md` decía **144** y, **bajo su propio operador**, son **190** — pero con un operador que tolere la comilla invertida son **277**, porque **87 encabezados están escritos `` `PNNN` `` y el operador heredado NO LOS VE**. ⇒ 📌 **El recuento es propiedad del par (fichero, OPERADOR): es `62-L2` de `technology` aplicada al instrumento de control de esta propia KB.** 🔴 **Y la ironía se publica entera: `p1066` corrigió ese banner porque su comando era CIEGO A LA PROFUNDIDAD, y el que puso en su lugar es CIEGO AL DELIMITADOR. Se arregló un eje y se estrenó otro.**
+
 ## `2026-12-20` (p1101) — **🥇🥇🥇 EL SUSTRATO DE NORTEAMÉRICA EXISTE Y ES CANADIENSE: UNA PROVINCIA PUBLICA SU SISTEMA DE INFORMACIÓN ESCOLAR ENTERO BAJO APACHE-2.0, Y MÉXICO DA CERO.**
 
 **`G1099-8` llevaba NUEVE pases sin cerrar y éste la cierra.** `p1100` mandó aplicar a Canadá y México el método que funcionó en África —*acrónimo administrativo, no lengua*— y **predijo que México rendiría más. `63-P7` FALLÓ: México `0`, Canadá `7`.**

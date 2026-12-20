@@ -2994,3 +2994,26 @@ entrada es `EDUC-EDX-API` + `EDUC-INSTITUTE-API` (dato de institución y de inte
 *commits* de diciembre de 2026). En una cuenta mexicana **no hay punto de entrada por código**: hay
 que entrar por el dato público y por la integración con el portal, y el presupuesto de «extender la
 plataforma» sencillamente no existe.
+
+## Pase 64 (`p1102`, 2026-12-20) — La plataforma que dice hablar mexicano no lo habla, y el LMS permisivo de ancla sigue sin existir por CUARTO pase
+
+🔴 **`64-P9` ACERTADA y es el cuarto pase consecutivo que la confirma** (`p939`, `p941`, `p942`, éste). La pata vertical obligatoria —`open source platform education LMS SIS MIT Apache`, escrita para encontrar exactamente eso— **no nombró NINGÚN LMS de ancla bajo MIT o Apache-2.0**, y devolvió el mismo escalafón de siempre: **Open edX `AGPL-3.0`** (origen MIT/Harvard, hoy Axim Collaborative), **Canvas** núcleo `AGPL-3.0` con doble licencia comercial, **Moodle `GPL-3.0`**, **OpenEduCat `LGPL-3.0`** y **Sakai**, que una fuente de este pase vuelve a dar como «Apache 2.0».
+
+🔴 **Y es la CUARTA vez que esta KB caza el aplanamiento de licencia en la misma celda: Sakai es `ECL-2.0`, no Apache-2.0** — la Educational Community License es Apache-2.0 **con una cláusula de patentes orientada a educación**, y la diferencia importa justo en la cláusula que un cliente institucional pregunta. 🔵 **El error vuelve a redondear hacia lo MÁS permisivo, que es la dirección comercialmente peligrosa, y vuelve a nacer del mismo sitio: la fuente lee «consorcio de Michigan, Indiana, MIT y Stanford» y escribe licencia.** **MIT ahí es una universidad, no una concesión.** Puerta de admisión: **`P58`**.
+
+🥇🥇🥇 **El hallazgo del pase en esta capa: `OpenEduCat` anuncia localización mexicana en su web y su código no la tiene.** `G1101-13` pedía comprobarlo y costaba un clon y dos `grep`. **Medido sobre `OpenEduCat/openeducat_erp`, *commit* `b6c44d18` (2026-12-17):**
+
+| sonda sobre el árbol ENTERO del clon | resultado |
+|---|---|
+| `grep -ri 'CURP'` (identificador poblacional mexicano) | 🔴 **0 líneas** — ni código, ni vista, ni `.po`, ni README |
+| `grep -ri 'SIGED'` (sistema de información de la SEP) | 🔴 **0 líneas** |
+| `grep -ri 'mexic\|méxic'` | **4 líneas, las CUATRO datos DEMO** |
+| `es_MX` · `l10n_mx` · `SEP ` | **0 · 0 · 0** |
+
+🔴 **Las cuatro «coincidencias mexicanas» son direcciones de ejemplo**: `<field name="city">Mexico City</field>` en `openeducat_admission/demo/admission_demo.xml`, `openeducat_core/demo/student_demo.xml` y `openeducat_core/demo/faculty_demo.xml`, más un comentario que referencia `base.state_mx_mor` (Morelos), **que es un registro del módulo `base` de Odoo, no localización de `openeducat`**. ⇒ 📌 **`64-L4`: la afirmación de la web es MARKETING, y se publica así. `64-P1`, `64-P2` y `64-P3` se firmaron ANTES de medir.**
+
+🟢 **La licencia, en cambio, está limpia y confirmada por DOS canales independientes:** `LICENSE` de **8.241 B**, `sha256₁₂ 528f84036800`, **`LGPL-3.0`** declarado en su primera línea útil, **y los 14 `__manifest__.py` del árbol declaran `'license': 'LGPL-3'` sin una sola discrepancia.** **`64-P4` ACERTADA.** 🔵 **Que los dos canales CONCUERDEN aquí es exactamente lo que hace significativo que en `claude-education-skills` DISCREPEN** — el control negativo de la puerta lo exige (`C6` verde).
+
+🔴 **Defecto de higiene hallado de paso, no predicho, y de coste cero para el fabricante:** la primera línea del `LICENSE` de OpenEduCat dice *«For copyright information, please see the COPYRIGHT file»* y **`find -iname 'COPYRIGHT*'` sobre el árbol entero no devuelve NADA**. El titular de derechos de una base `LGPL-3.0` es una **referencia colgante**. 🔵 **No invalida la concesión —el texto LGPL-3.0 íntegro está ahí— pero deja sin arbitrar quién la otorga,** que es la pregunta que hace el departamento legal de un cliente.
+
+📌 **Consecuencia de entrega, sin cambios y ahora con un motivo más:** la capa de IA va **FUERA** del proceso del LMS y se integra por frontera de servicio LTI/REST, de modo que la obligación de *copyleft* se quede con la plataforma. **Para México, tras `64-L4`, OpenEduCat sigue siendo una opción de plataforma perfectamente válida — pero se vende como ERP educativo genérico que habrá que localizar, NO como producto ya localizado.** Recetas `P712` y `P713`.

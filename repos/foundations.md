@@ -4442,3 +4442,29 @@ LÍNEA EN BLANCO INICIAL** y el texto de la licencia es por lo demás idéntico.
 constante de bytes de `62-L6` (`technology`) se reproduce aquí, pero el ruido NO es la línea de
 copyright —Apache-2.0 no la lleva en el cuerpo— sino un `\n` de cabecera. Un normalizador que sólo
 quite copyright no colapsa estos dos; hace falta `strip()`.**
+
+## Pase 64 (`p1102`) — El sustrato canadiense SE REPRODUCE 6/6 un día después, y la ausencia de una organización resulta NO SER MEDIBLE
+
+🟢 **Primera re-verificación de un censo regional de esta KB al día siguiente, y pasa limpia.** Los seis repositorios que `p1101` publicó como el sustrato abierto de Norteamérica siguen vivos, **medidos uno a uno con `git ls-remote --exit-code` y con control inventado MUERTO en la misma tanda**:
+
+| repo | licencia | qué cubre | vivo hoy |
+|---|---|---|---|
+| [`bcgov/EDUC-STUDENT-ADMIN`](https://github.com/bcgov/EDUC-STUDENT-ADMIN) | Apache-2.0 | alumnado y `PEN` (identificador provincial) | 🟢 VIVO |
+| [`bcgov/EDUC-GRAD-ADMIN`](https://github.com/bcgov/EDUC-GRAD-ADMIN) | Apache-2.0 | graduación y evaluación | 🟢 VIVO |
+| [`bcgov/EDUC-INSTITUTE-API`](https://github.com/bcgov/EDUC-INSTITUTE-API) | Apache-2.0 | distritos, escuelas y autoridades | 🟢 VIVO |
+| [`bcgov/EDUC-SOAM-API`](https://github.com/bcgov/EDUC-SOAM-API) | Apache-2.0 — `LICENSE` **11.357 B**, `sha256₁₂ c71d239df917` | acceso en línea del alumnado | 🟢 VIVO |
+| [`bcgov/EDUC-EDX-API`](https://github.com/bcgov/EDUC-EDX-API) | Apache-2.0 | intercambio de datos entre centros | 🟢 VIVO |
+| [`bcgov/EDUC-CURRICWS`](https://github.com/bcgov/EDUC-CURRICWS) | Apache-2.0 | 🔴 currículo como servicio, **sin *commit* desde 2020-12-15: vivo como *ref*, PARADO como obra** | 🟢 VIVO |
+
+🔴 **Y la nominación que pedía censar «el resto de Canadá» resultó NO PAGADERA TAL COMO ESTABA ESCRITA.** Pedía probar con `git ls-remote` si existen más organizaciones provinciales. **Ese instrumento no puede responder esa pregunta:**
+
+| sonda | resultado |
+|---|---|
+| `bcgov/repo-inventado-control-p1102` — org REAL, repo inventado | **MUERTO** |
+| `org-inventado-control-p1102/x-p1102` — org INVENTADA, repo inventado | **MUERTO** |
+
+⇒ 📌 **`64-L3`: `git ls-remote` prueba PRESENCIA y no puede probar AUSENCIA de una organización — las dos ausencias responden idéntico.** 🔴 **Los otros dos instrumentos tampoco discriminan, y cada uno falla en una dirección distinta: `gh api orgs/{login}` devuelve `exit 1` con el MISMO cuerpo de 415 B para `bcgov`, para el inventado y para `ontariogov` (falso negativo universal), y `curl` sobre la página de la organización da `403` para real e inventado por igual (lo bloquea el proxy).** **Tres instrumentos, tres modos de fallo, cero discriminación ⇒ `G1102-5`.**
+
+🟢 **Lo que SÍ queda probado, y amplía el mapa: `ongov/ontario-design-system` VIVO** ⇒ **Ontario tiene organización en GitHub, y su *slug* es `ongov`, NO el `ontariogov` que `p1101` nominó** (`ontariogov/ontario` MUERTO). **`cds-snc/notification-api` VIVO** ⇒ el Servicio Digital Canadiense también publica. 🔴 **De los siete *slugs* de educación sondeados dentro de `ongov` y `cds-snc`, los siete MUERTOS — y eso NO prueba que Ontario no publique educación: adivinar nombres nunca es un censo** (`G1102-6`). **`64-P6` queda NO ADJUDICABLE y NO se cobra como acierto.**
+
+🔴 **Corrección a la huella de Apache-2.0 de `p1101`, que este estante cita:** el `11.357 B` de `EDUC-SOAM-API` **es correcto**, pero **publicarlo como constante de la licencia era un error**. `OmarAxis/meska-brain` sirve **11.340 B** del mismo Apache-2.0, y el `diff` da exactamente tres líneas: `http`→`https` en L3 y L195 (**+1 B** cada una) y el apéndice relleno en L189 (`Copyright [yyyy] [name of copyright owner]` → `Copyright 2026 Meska AI`, **−19 B**). **Neto −17 B.** ⇒ 📌 **`64-L2`: el recuento de bytes NO identifica una concesión Apache-2.0; hay que normalizar primero. La constante es RECUPERABLE y el normalizador está escrito y con control negativo** (`compose/code/p1102-licence-channel-gate/`, asertos `A3` y `B2` verdes).

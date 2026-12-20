@@ -10,6 +10,8 @@ Concrete recipes. Each names the exact repos, how they wire together, the licenc
 the result, and a realistic build estimate. Every repo referenced is verified in
 `agents/top.md`, `repos/foundations.md` or `verticals/solutions.md`.
 
+**Doscientas setenta y siete recetas, recontadas mecánicamente en `p1102` — y el número depende del OPERADOR, así que se publican LOS DOS.** `grep -ohE '^#{2,5} `?P[0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **277**; el comando LITERAL que este banner traía desde `p1066` (`'^#{2,5} P[0-9]+'`, **sin** tolerar la comilla invertida) → **190**. 🔴 **La diferencia son 87 encabezados escritos como `` `PNNN` ``, que el operador heredado NO VE.** ⇒ 📌 **El recuento es propiedad del par (fichero, OPERADOR), no del fichero — es exactamente `62-L2` de `technology` (`filename:` frente a `path:`, factor 9.475×) aplicada al propio instrumento de control de esta KB.** 🔴 **Y la ironía se dice entera: `p1066` corrigió este mismo banner porque su comando anterior (`grep -cE '^## P[0-9]+'`) era CIEGO A LA PROFUNDIDAD, y el que puso en su lugar es CIEGO AL DELIMITADOR. Se arregló un eje y se estrenó otro.** 🔴 **Además estaba RANCIO: decía «Ciento cuarenta y cuatro» y, incluso bajo su propio operador, son 190 — `p1071`-`p1101` añadieron recetas y ninguno volvió a contar.** ⚠️ **La serie NO es contigua a propósito: va `P1`-`P59` (serie local) y luego `P497`-`P714` (serie de la flota). El máximo de ENCABEZADO es `714`, no el total.** 🔵 **Serie hermana independiente en este mismo fichero: `Pattern 1`-`Pattern 38` (`Pattern 38` añadido en `p1102`). Son DOS series y no se mezclan.** 🔵 El siguiente `P` libre es `P715`. 🔵 **No editar estos números a mano, y al contarlos DECLARAR EL OPERADOR.**
+
 **Ciento cuarenta y cuatro recetas, recontadas mecánicamente en `p1070`** (`grep -ohE '^#{2,5} P[0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **144**, sin duplicados; `P578`–`P581` añadidas en `p1070`, comando ejecutado después de escribirlas y antes de escribir este número). 🔴 **ESTA LÍNEA DECÍA «Ciento veintiocho» y ESTABA DOCE CORTA: `P566`–`P577` se añadieron en `p1067`–`p1069` sin que ninguno volviera a contar.** ⚠️ **Y la serie NO es contigua a propósito: va `P1`–`P59` (serie local) y luego `P497`–`P581` (serie de la flota). El máximo es `581`, no el total.** 🔵 **Serie hermana independiente en este mismo fichero: `Pattern 1`–`Pattern 29` (`Pattern 29` añadido en `p1070`). Son DOS series y no se mezclan.** 🔵 El siguiente `P` libre es `P582`. No editar estos números a mano. *(banner anterior:* **Ciento veintiocho recetas, recontadas mecánicamente en `p1066`** (`grep -ohE '^#{2,5} P[0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **128**, sin duplicados; `P562`–`P565` añadidas en `p1066`, comando ejecutado después de escribirlas y antes de escribir este número). 🔴 **ESTA LÍNEA DECÍA «Fifty-five patterns … → 55» hasta `p1066`, y el número era RANCIO DESDE `p927` —treinta y nueve pases— porque el comando que lo producía (`grep -cE '^## P[0-9]+'`) SÓLO CUENTA PROFUNDIDAD `##`, y desde `p1061` las recetas nuevas se escriben a `###` dentro del bloque del pase. Ese comando da **95** hoy y seguiría ocultando 33 recetas. Cuenta a TODAS las profundidades o no cuentes.** ⚠️ **Y la serie NO es contigua a propósito: va `P1`–`P59` (serie local) y luego `P497`–`P565` (serie de la flota). El máximo es `565`, no el total.** (resto de la nota histórica: `P54`–`P55` added in `p927`, command run after writing them and before writing this number), **plus the new payload-address licence gate `927-G1`**, which extends `904-G1` from *probe the payload directory* to **probe the payload repository, and read the README when there is no licence file**. 🟢 **Three passes running that the re-count rule has held.** 🔵 The count is `grep -cE '^## P[0-9]+' compose/patterns.md`; **do not hand-edit it.** *(prior banner:* **Fifty-three patterns, re-counted mechanically in `p926`** (`grep -cE '^## P[0-9]+' compose/patterns.md` → **53**; `P51`–`P53` added in `p926`, command run after writing them and before writing this number). 🟢 **Two passes running that the rule has held.** 🔵 The count is `grep -cE '^## P[0-9]+' compose/patterns.md`; **do not hand-edit it.** *(prior banner:* **Fifty patterns, re-counted mechanically in `p925`** (`grep -cE '^## P[0-9]+' compose/patterns.md` → **50**; `P48`–`P50` added in `p925`, command run after writing them and before writing this number). *)* 🔴 **This line read *"Thirty-seven"* and was ten short — `P38`–`P47` were added across `p917`–`p923` and not one of those passes re-ran the command.** That is the largest drift this sentence has ever had to correct, and the fourth time it has had to. 🔵 The count is `grep -cE '^## P[0-9]+' compose/patterns.md`; **do not hand-edit it.** *(prior banner:* **Thirty-seven patterns, re-counted mechanically in `p916`** (`grep -cE '^## P[0-9]+' compose/patterns.md` → **37**; `P36`–`P37` added in `p916`, both run through the command rather than the word) (*prior banner:* **Thirty-five patterns, re-counted mechanically in `p915`** (🔴 **this line read *"Thirty-two"* and was three short — `P33` was added in `p914` and `P34`–`P35` in `p915`.** The count is `grep -cE '^## P[0-9]+' compose/patterns.md`, it is **35**, and a pass that adds one re-runs that command rather than editing the word — the same drift recurred in `intel/trends.md` this pass and is corrected there too.*)* (🔴 this line read *"Twenty-six, counted mechanically in `p907`"* and was **six short**: `P27`–`P31` were added in `p908`–`p912` and `P32` in `p913`, none of them re-counting. `p907` corrected the same line from *"twenty-three"* and wrote the rule — **a pass that adds a pattern should re-count, not increment** — and the drift resumed on the very next pass. 🔵 The count is now `grep -cE '^## P[0-9]+' compose/patterns.md`; **do not hand-edit this number**), **plus the G1 licence gate added in p897 and extended with gate `904-G1` in p904, `905-G1` in p905, `907-G1` in `p907`, `912-G1` in `p912` and `913-G1` in `p913`** (**P26 added in `p907`** — the sanctioned LMS-to-agent bridge, built from the seven per-institution user-credential bridges `intel/trends.md` **T30** measured, and the only end-to-end permissive pattern here that touches a commercial LMS) (**P22 added in `p903`** — the
 national-curriculum corpus pattern, built from the Arabic-language channel's finding that the
 curriculum exists at national scale and carries no grant; see `intel/trends.md` **T26**) (**P20 added in `p901`** — the first end-to-end permissive *synchronous* pattern in this file, unlocked by `p901`'s verification of `jitsi/jitsi-meet` at Apache-2.0) (**P19 added in `p900`** — the
@@ -10001,3 +10003,60 @@ plataforma» no es ejecutable, y conviene saberlo antes de la propuesta, no desp
 🔵 **Y la comparación que cierra la receta: el mismo encargo en Columbia Británica tiene `P707`, con
 seis repositorios Apache-2.0 y *commits* de este mes. La diferencia entre los dos países no es de
 madurez digital: es de si la administración publica su código.**
+
+## Recetas `P711`–`P714` — añadido `p1102`
+
+### `P711` — Capa de IA sobre el sustrato escolar canadiense (el único plano regional con sustrato público permisivo)
+
+**Para quién:** un encargo de ministerio o distrito en Norteamérica que quiera analítica o asistencia sobre datos de alumnado **sin construir el sistema de registro desde cero**.
+
+**Piezas, todas verificadas por bytes en este pase o en `p1101`:**
+1. **Sustrato de registro** — [`bcgov/EDUC-INSTITUTE-API`](https://github.com/bcgov/EDUC-INSTITUTE-API) (distritos, escuelas, autoridades) + [`bcgov/EDUC-STUDENT-ADMIN`](https://github.com/bcgov/EDUC-STUDENT-ADMIN) (alumnado y `PEN`) + [`bcgov/EDUC-EDX-API`](https://github.com/bcgov/EDUC-EDX-API) (intercambio entre centros). **Apache-2.0, `6/6` vivos el 2026-12-20.**
+2. **Capa agéntica** — [`OmarAxis/meska-brain`](https://github.com/OmarAxis/meska-brain) (**Apache-2.0**, 11.340 B crudos / **11.357 B normalizados**): servidor MCP + agente LangGraph sobre **modelo de pesos abiertos local**.
+3. **Frontera** — el agente habla con `EDUC-*` por **REST**, nunca contra su base de datos.
+
+**Cableado:** `EDUC-INSTITUTE-API` resuelve la jerarquía administrativa → `EDUC-STUDENT-ADMIN` resuelve identidad por `PEN` → **`meska-brain` consume sólo lo resuelto y devuelve mapa de aprendizaje CITADO**. 🔴 **El `PEN` no sale nunca del lado del sustrato: el agente recibe un identificador opaco de sesión.**
+
+**Postura de licencia:** **Apache-2.0 de extremo a extremo** — concesión de patentes en ambos lados, relicenciable, sin obligación recíproca. 🟢 **Es la ÚNICA receta de esta KB con sustrato Y agente permisivos del mismo plano regional.**
+
+**Estimación realista:** 6-9 semanas para un piloto de un distrito; el coste está en el despliegue de los `EDUC-*` (Java, infraestructura provincial), no en el agente. ⚠️ **Lo que NO se promete: ninguno de los dos se ha EJECUTADO desde esta sesión** (`G1102-8`) — se han leído.
+
+### `P712` — ERP educativo para México: OpenEduCat **sin** la localización que su web anuncia
+
+**Para quién:** un encargo mexicano que vaya a evaluar OpenEduCat tras leer su página de producto.
+
+🔴 **Lo primero de la receta es una resta:** `CURP` **0 coincidencias**, `SIGED` **0**, `es_MX` **0**, `l10n_mx` **0** sobre el clon entero (`b6c44d18`, 2026-12-17). **La localización mexicana HAY QUE CONSTRUIRLA; no viene** (`64-L4`).
+
+**Piezas:** [`OpenEduCat/openeducat_erp`](https://github.com/OpenEduCat/openeducat_erp) (**`LGPL-3.0`**, `LICENSE` 8.241 B `sha256₁₂ 528f84036800`, **14/14 manifiestos concordantes**) como ERP base; un módulo propio `l10n_mx_education` con `CURP` como campo validado; y la capa de IA **FUERA del proceso Odoo**, por REST.
+
+**Alcance del módulo que hay que escribir, dicho en campos:** `CURP` (18 caracteres, con dígito verificador), mapeo de plantel a clave de centro de trabajo, y el formato de exportación que la autoridad pida. ⚠️ **Este último NO está especificado en ninguna fuente abierta alcanzable desde esta sesión** (`G1102-1`) — **se cotiza como descubrimiento, no como implementación.**
+
+**Postura de licencia:** `LGPL-3.0` en el núcleo ⇒ **el módulo de localización es obra derivada y hereda; la capa de IA, al otro lado de la frontera REST, NO.** 🔵 **Por eso la frontera no es estética: es lo que mantiene vendible el trabajo de IA.**
+
+### `P713` — Puerta de admisión de licencia POR CANALES (entregable propio, reutilizable en cualquier industria)
+
+**El problema que resuelve, medido:** un repositorio agéntico puede declarar **`ISC` en `package.json` y `CC BY-SA 4.0` en el README sin ningún fichero que arbitre**, y el escáner de dependencias de un estudio **da luz verde** (`64-L1`).
+
+**Piezas:** `compose/code/p1102-licence-channel-gate/gate.py` (ya escrito y corrido, **19/19 verdes**), que para cada repositorio clonado lee **cuatro canales** —fichero de licencia, `package.json`, README, `registry.json`— y **marca contradicción cuando dos difieren de familia**.
+
+**Cableado en una entrega real:**
+1. `git clone --depth 1` de cada dependencia candidata.
+2. `licence_channels()` por repositorio → fila de canales.
+3. `contradiction()` → **bloqueo**, no advertencia.
+4. **Control negativo obligatorio en cada tanda**: un repositorio de canal único coherente (`openeducat`, `meska-brain`) que la puerta **NO** debe marcar. 🔴 **Sin el control negativo, una puerta que marque todo parece perfecta.**
+
+**Regla de uso:** **ausencia de canal NO es contradicción** (aserto `C7`); la ausencia se informa como **ausencia**, que es un riesgo distinto y se escala distinto.
+
+### `P714` — Normalizador de Apache-2.0 antes de comparar huellas
+
+**El problema:** `p1101` publicó `11.357 B` como huella de Apache-2.0 y `p1102` midió `11.340 B` del mismo texto. **Comparar recuentos crudos produce falsos «no es Apache-2.0».**
+
+**Piezas:** `normalise_apache()` de la misma puerta, que canoniza **sólo** las tres líneas medidas como mutables —esquema `https`→`http` (L3 y L195) y la línea de copyright del apéndice (L189)— **y nada más**.
+
+**Cableado:** normaliza **antes** de comparar o de hacer `sha256`; publica **los dos** valores, crudo y normalizado, nunca sólo uno.
+
+🔴 **Control negativo que la receta exige y que ya está escrito (`B2`): un cuerpo normativo alterado DEBE seguir diferenciándose.** **Un normalizador que colapsa todo es peor que ninguno, porque miente con cara de rigor.**
+
+## Pattern 38 — «Leer no es ejecutar», dicho en el presupuesto y no sólo en la nota al pie
+
+**Patrón de proceso, no de código.** Esta KB lleva **25 pases** sin ejecutar software de terceros, por límite del entorno, y lo declara cada vez (`G1102-8`). 🔵 **Lo que `p1102` añade es la forma de decirlo que no engaña al cliente:** toda afirmación sobre un repositorio se emite con su **canal** —*leído* (bytes del clon), *resuelto* (`git ls-remote`) o *ejecutado*— y **las recetas cotizan el salto de «leído» a «ejecutado» como trabajo**, porque lo es: `P711` promete 6-9 semanas **precisamente porque** nadie ha arrancado todavía los `EDUC-*`. 🔴 **La trampa que previene: un censo por bytes es excelente para licencia y pésimo para funcionamiento, y presentarlo como «verificado» a secas confunde las dos cosas.**

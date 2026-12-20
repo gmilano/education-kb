@@ -1,0 +1,36 @@
+{
+  "apache": {
+    "OmarAxis/meska-brain": {
+      "normalised_bytes": 11357,
+      "raw_bytes": 11340
+    },
+    "bcgov/EDUC-SOAM-API": {
+      "normalised_bytes": 11357,
+      "raw_bytes": 11357
+    },
+    "collapse": true
+  },
+  "channels": {
+    "JoyTim-777/claude-education-skills": {
+      "file": null,
+      "file_bytes": null,
+      "package_json": "ISC",
+      "readme": "CC BY-SA 4.0"
+    },
+    "OmarAxis/meska-brain": {
+      "file": "LICENSE",
+      "file_bytes": 11340,
+      "package_json": null,
+      "readme": "Apache 2.0"
+    },
+    "OpenEduCat/openeducat_erp": {
+      "file": "LICENSE",
+      "file_bytes": 8241,
+      "package_json": null,
+      "readme": "LGPL v3"
+    }
+  },
+  "contradictions": [
+    "JoyTim-777/claude-education-skills"
+  ]
+}

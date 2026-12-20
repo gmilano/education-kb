@@ -4,6 +4,31 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1102) — **🥇🥇🥇 TERCER PASE CONSECUTIVO CON LA LICENCIA DEL MEJOR CANDIDATO ROTA, Y ESTA VEZ NO ES UNA LICENCIA EQUIVOCADA: SON DOS A LA VEZ, EN DOS CANALES, Y EL QUE LEEN LAS MÁQUINAS ES EL PERMISIVO.**
+
+**Sobre sellado ANTES de la primera búsqueda y de la primera llamada a la API** (`compose/predicciones_p1102.md`, **7.645 B**, `sha256₁₂ 0edd362461e6`, `2026-12-20T13:36:08Z`), copia fuera del repo. **Marcadores publicados POR SEPARADO (obligación 87): DEDUCCIONES 2/2 · PREDICCIONES 9 aciertos / 3 parciales / 1 NO ADJUDICABLE / 2 compromisos pagados.**
+
+`p1100` midió un tutor bajo licencia de contenido; `p1101` midió *skills* con código ejecutable bajo `CC-BY-SA-4.0`. **Este pase mide el caso que obliga a cambiar el triaje: `JoyTim-777/claude-education-skills` (111 *skills*, `mcp-server/` propio, 161 ficheros) NO TRAE FICHERO DE LICENCIA, declara `ISC` en `package.json` y `CC BY-SA 4.0` en el README.**
+
+| canal | declara | quién lo lee de verdad |
+|---|---|---|
+| `LICENSE` / `COPYING` | 🔴 **no existe** | un humano, y la pestaña de GitHub |
+| `package.json` → `"license"` | **`ISC`** (permisiva) | 🔴 **`npm` y TODO escáner de dependencias y SCA** |
+| `README.md` (insignia + `## Licence`, L316) | **`CC BY-SA 4.0`** (*share-alike*) | un humano que baja al final |
+| `registry.json` | nada | el catálogo de *plugins* |
+
+⇒ 📌 **`64-L1`: la licencia de un repositorio agéntico se lee POR CANALES, y los canales pueden CONTRADECIRSE. `63-L4` («abre la licencia») es INSUFICIENTE: hay que abrir TODOS los canales y diferenciarlos, porque elegir uno es elegir la respuesta.** 🔴 **Cuarta vez que esta KB mide el fallo redondeando hacia lo permisivo, que es la dirección peligrosa: un estudio que pase esto por su escáner RECIBE LUZ VERDE sobre algo publicado *share-alike*.**
+
+🟢 **El reutilizable de verdad del pase, y es el mejor activo pedagógico que ha entrado aquí:** **`OmarAxis/meska-brain`**, **Apache-2.0** (`LICENSE` **11.340 B**, `sha256₁₂ 52f203491064`, *commit* 2026-11-16) — servidor MCP **más agente LangGraph sobre modelo de pesos abiertos LOCAL**, mapa de aprendizaje **citado**. 🥇 **Y lo que lo hace valioso no es la licencia: su documentación dice que las acciones de aprobación NO SE EXPONEN POR MCP.** ⇒ 📌 **Tercera vez que un activo independiente re-deriva la regla «citation, not decision» que esta base tiene escrita desde `p1061`, y la PRIMERA que la implementa como LÍMITE DE LA INTERFAZ en vez de advertencia en un README. Una herramienta que NO PUEDE aprobar no necesita que se confíe en que no aprobará.**
+
+🔴 **Y la huella de bytes de Apache-2.0 que `p1101` publicó como constante NO LO ES.** `bcgov/EDUC-SOAM-API` sirve **11.357 B**; `meska-brain`, **11.340 B**. `diff` → **exactamente tres líneas, dos causas ORTOGONALES**: `http`→`https` en **L3** y **L195** (**+1 B** cada una) y apéndice relleno en **L189** (`Copyright [yyyy] [name of copyright owner]` → `Copyright 2026 Meska AI`, **−19 B**). **Neto −17 B; 11.357 − 17 = 11.340 al byte.** ⇒ 📌 **`64-L2`: el recuento crudo NO identifica la concesión. Extiende `62-L6` de `technology` de la línea de copyright de MIT a las TRES líneas mutables de Apache-2.0.** 🟢 **La constante es RECUPERABLE: el normalizador colapsa los dos a 11.357 B (`A3` verde) y el control negativo `B2` exige que un cuerpo normativo alterado SIGA diferenciándose — un normalizador que colapsa todo miente con cara de rigor.**
+
+🔵 **El eje agéntico de esta industria está SATURADO y se publica para que nadie lo repita:** de los **8** candidatos que devolvió la pata, **6 ya estaban censados** (`google-classroom-mcp`, `canvas-mcp`, `learnmcp-xapi`, `edupage-mcp`, `mcp-education`, `gradescope-mcp`) ⇒ **75 % de redundancia** sobre el eje que `p1099` abrió. **Entran 2. `64-P14` ACERTADA.**
+
+🔴 **Y uno de los candidatos NO EXISTE: `Berserk-hub/moodle-ai-skill-navigator`**, que un agregador describe con detalle funcional (tutoría, cuestionarios, mapas mentales, RAG sobre materiales de curso). **CINCO variantes del *slug* sondeadas, las CINCO MUERTAS.** ⇒ **Un `404` no es un hallazgo, y la riqueza de la descripción es justo lo que hace que se copie sin comprobar. Serie de ruido `#306`.**
+
+🟢 **Puerta ESCRITA Y EJECUTADA:** `compose/code/p1102-licence-channel-gate/` (`gate.py` + `test_gate.py` + `snapshot.json`), **19 asertos, 19 verdes, 0 rojos**, de ellos **4 controles NEGATIVOS** que exigen que `meska-brain` y `openeducat` NO se marquen y que **la ausencia de canal no cuente como contradicción** (`C7`). ⚠️ **Detalle de instrumento que casi se lee al revés: bajo `python3 -I` la carpeta del propio script NO entra en `sys.path`, así que el test murió con `ModuleNotFoundError: No module named 'gate'` — que un lector descuidado leería como «la puerta no existe». Serie de ruido `#313`.**
+
 ## `2026-12-20` (p1101) — **🥇🥇🥇 SEGUNDO PASE CONSECUTIVO EN QUE EL MEJOR CANDIDATO AGÉNTICO LLEVA LICENCIA DE CONTENIDO SOBRE CÓDIGO EJECUTABLE, Y YA NO SE TRATA COMO ANÉCDOTA.**
 
 **Sobre sellado antes de la primera búsqueda y de la primera llamada a la API** (`compose/predicciones_p1101.md`, **10.494 B**, `sha256_12 3f0b9099a326`, `2026-12-20T12:38:07Z`), copia fuera del repo. **Marcadores publicados POR SEPARADO (obligación 87, estrenada): DEDUCCIONES 2/2 · RIESGOS 4 aciertos / 3 fallos / 1 no medible.**

@@ -4472,3 +4472,29 @@ TutorAI CE` trae el aviso de `62-L4` de `technology` pegado: su `LICENSE` ANTEPO
 BSD, que es EXACTAMENTE la forma que rompe el casado exacto y hace salir `NOASSERTION`. Se lee por
 bytes y es BSD-3-Clause de manual; descartarlo por el indicador habría tirado el segundo mejor
 candidato del pase.**
+
+## Pase 64 (`p1102`, 2026-12-20) — Dos agentes nuevos de verdad, y uno de ellos declara DOS licencias incompatibles en dos canales a la vez
+
+**La pata agéntica devolvió ocho candidatos y SEIS ya estaban censados** (`adriasantacreu/google-classroom-mcp`, `vishalsachdev/canvas-mcp`, `DavidLMS/learnmcp-xapi`, `oliverhruby/edupage-mcp`, `zavora-ai/mcp-education`, `Yuanpeng-Li/gradescope-mcp`). 🔵 **El `75 %` de redundancia es dato, no desperdicio: el eje «`education` + MCP» que `p1099` abrió está SATURADO, y la saturación se publica para que `p1103` no lo vuelva a recorrer.** 🟢 **`64-P14` ACERTADA: entran dos.**
+
+🔴 **Y el candidato que la pata de *GitHub trending* trajo NO EXISTE.** Un agregador (Trendshift) describe `Berserk-hub/moodle-ai-skill-navigator` como *plugin* de IA para Moodle con tutoría, cuestionarios, mapas mentales y RAG. **Sondeadas CINCO variantes del *slug* —`Berserk-hub/`, `berserk-hub/`, `Berserk-Hub/`, `-skills-navigator`, `_skill_navigator`— las CINCO MUERTAS por `git ls-remote`.** ⇒ 📌 **Un `404` no es un hallazgo, y un agregador que describe funcionalidad detallada de un repositorio inexistente es PEOR que uno que no lo menciona. Serie de ruido `#306`.**
+
+| agente | repo | licencia (POR BYTES del clon) | ★ | qué hace de verdad | veredicto de reutilización |
+|---|---|---|---|---|---|
+| meska-brain | [`OmarAxis/meska-brain`](https://github.com/OmarAxis/meska-brain) | **Apache-2.0** — `LICENSE` **11.340 B**, `sha256₁₂ 52f203491064` | n/d (`G1102-7`) | Servidor MCP **+ agente LangGraph sobre modelo de pesos abiertos LOCAL**, mapa de aprendizaje **citado**; *commit* 2026-11-16; 90 ficheros | 🟢 **REUTILIZABLE.** El mejor activo del pase |
+| claude-education-skills | [`JoyTim-777/claude-education-skills`](https://github.com/JoyTim-777/claude-education-skills) | 🔴 **CONTRADICTORIA: `ISC` en `package.json`, `CC BY-SA 4.0` en el README, y NINGÚN fichero de licencia** | n/d (`G1102-7`) | 111 *skills* de diseño curricular, planificación y evaluación + `mcp-server/` propio; *commit* 2026-04-24; 161 ficheros | 🔴 **NO REUTILIZABLE hasta que su autor arbitre.** Ver `64-L1` |
+
+🥇🥇🥇 **`meska-brain` es el hallazgo pedagógico que esta KB llevaba pidiendo, y por una razón que no es la licencia.** Su descripción dice *«The teacher decides»* y su diseño lo cumple **en la superficie de herramientas**: según su propia documentación **las acciones de aprobación NO se exponen por MCP**. ⇒ 📌 **Es la tercera vez que un activo independiente re-deriva por su cuenta la regla «citation, not decision» que esta base tiene escrita desde `p1061`, y la primera que la implementa como LÍMITE DE LA INTERFAZ en vez de como advertencia en un README.** 🟢 **Para un encargo, eso vale más que las estrellas: una herramienta que no puede aprobar no necesita que se confíe en que no apruebe.**
+
+🔴 **`claude-education-skills` es el caso que obliga a cambiar el triaje de esta industria.** `63-L4` estrenó la comprobación «abre la licencia del repositorio agéntico». **Insuficiente: aquí no hay licencia que abrir, y los dos canales que quedan DISCREPAN.**
+
+| canal | qué declara | quién lo lee de verdad |
+|---|---|---|
+| `LICENSE` / `COPYING` | 🔴 **no existe** | un humano, y la pestaña de GitHub |
+| `package.json` → `"license"` | **`ISC`** (permisiva) | 🔴 **`npm` y TODO escáner de dependencias / SCA** |
+| `README.md` (insignia + `## Licence`, línea 316) | **`CC BY-SA 4.0`** (*share-alike*, de contenido) | un humano que baja hasta el final |
+| `registry.json` | **nada** | el catálogo de *plugins* |
+
+⇒ 📌 **`64-L1`: la licencia de un repositorio agéntico se lee POR CANALES, y los canales pueden CONTRADECIRSE. Elegir uno es elegir la respuesta.** 🔴 **Y el fallo apunta a la dirección comercialmente peligrosa por CUARTA vez en esta KB: el canal automático dice permisivo y el humano dice *share-alike*.** Un estudio que pase este repositorio por su escáner **recibe luz verde** sobre algo que su autor publicó *share-alike*. 🟢 **Comprobado con puerta ejecutada: `compose/code/p1102-licence-channel-gate/`, 19 asertos, 19 verdes, 0 rojos, 4 de ellos controles NEGATIVOS que exigen que `meska-brain` y `openeducat` NO se marquen.**
+
+⚠️ **Parentesco declarado y no medido:** `GarethManning/education-agent-skills` (`p1101`, 165 *skills*, `CC-BY-SA-4.0`) y éste (111 *skills*, `CC-BY-SA-4.0` en prosa) **se parecen demasiado para no decirlo**, pero **no se afirma bifurcación: no se ha comparado el contenido de las *skills***. *(`G1102-14` implícita: medible con un `diff` de nombres de carpeta, barato, y no se hizo por presupuesto.)*

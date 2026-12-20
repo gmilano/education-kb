@@ -6,6 +6,8 @@ updated: 2026-12-20
 
 # Current trends — education
 
+**Trescientas cincuenta y cinco tendencias, recontadas mecánicamente en `p1102`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **355**; `T350`-`T355` añadidas en `p1102`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`355`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🔴 **ESTA LÍNEA DECÍA «Doscientas noventa y tres» Y ESTABA CINCUENTA Y SEIS CORTA: `T294`-`T349` se añadieron a lo largo de `p1091`-`p1101` y NINGUNO de los once volvió a contar.** 🔴 **Es la mayor deriva que esta frase ha tenido que corregir y la décima vez que la corrige; la racha de «deriva cero» que `p1088`-`p1090` celebraron se rompió en el pase siguiente y nadie lo vio durante once pases.** 🔵 **La lección no es «volved a contar»: es que una racha de tres NO es un control, y celebrarla fue justo lo que hizo que se dejara de correr el comando.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `355` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T356`.** 🔵 No editar este número a mano.
+
 **Doscientas noventa y tres tendencias, recontadas mecánicamente en `p1090`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **293**; `T291`–`T293` añadidas en `p1090`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`293`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🟢 **CUARTO PASE CONSECUTIVO CON DERIVA CERO: decía «Doscientas noventa» y eran `290`.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`–`T109` existen DOS VECES cada una, así que `293` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T294`.** 🔵 No editar este número a mano.
 
 **Doscientas noventa tendencias, recontadas mecánicamente en `p1089`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **290**; `T289`–`T290` añadidas en `p1089`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo coincide con el recuento ⇒ sin huecos ni duplicados). 🟢 **ESTA LÍNEA LLEGÓ CORRECTA POR TERCER PASE CONSECUTIVO: decía «Doscientas ochenta y ocho» y eran `288` — DERIVA CERO. Cuéntalo igualmente: la racha no es el control, el comando lo es.**
@@ -8890,3 +8892,35 @@ dato que falte — y es la simétrica exacta del fallo permisivo de `p1100`: all
 pasó por dato, aquí un dato (el cero) casi pasa por hueco. La tesis que `63-P2` defendía —que la
 reparación NO necesita los clones— queda CONFIRMADA: se hizo entera con `python3 -I` y cero clones
 del objeto de estudio.**
+
+## §287 — Pase 64 (`p1102`): la licencia de un repositorio agéntico no vive en UN canal, el byte de Apache-2.0 no es una constante, y la ausencia de una organización no tiene instrumento
+
+### `T350` 🔴 Un mismo repositorio declara DOS licencias incompatibles en dos canales, y el canal que leen las máquinas es el permisivo
+
+`JoyTim-777/claude-education-skills` (111 *skills*, `mcp-server/` propio) **no trae fichero de licencia**, declara **`ISC`** en `package.json` y **`CC BY-SA 4.0`** en el README. **`npm` y todo escáner de dependencias leen el primero; un humano lee el segundo.** ⇒ **`64-L1`: la licencia se lee POR CANALES y los canales pueden contradecirse; elegir uno es elegir la respuesta.** 🔴 **Cuarta vez que esta KB mide el fallo en la dirección comercialmente peligrosa: el canal automático redondea hacia permisivo.** 🟢 Detectado por puerta ejecutada con cuatro controles negativos.
+
+### `T351` 🔴 La huella de bytes de Apache-2.0 que `p1101` publicó NO es una constante — y la causa son TRES líneas, no una
+
+`bcgov/EDUC-SOAM-API` sirve **11.357 B**; `OmarAxis/meska-brain`, **11.340 B**. El `diff` da exactamente **L3** y **L195** (`http`→`https`, **+1 B** cada una) y **L189** (apéndice relleno, **−19 B**). **Neto −17 B, y la resta cuadra al byte.** ⇒ **`64-L2`: el recuento crudo no identifica la concesión; hay dos causas ORTOGONALES (apéndice relleno, esquema modernizado).** 🟢 **Extiende `62-L6` de `technology` —que recuperó la constante de MIT excluyendo la línea de copyright— a Apache-2.0, que tiene TRES líneas mutables.** 🟢 **La constante es RECUPERABLE: el normalizador colapsa los dos a 11.357 B y el control negativo exige que un cuerpo normativo alterado siga diferenciándose.**
+
+### `T352` 🔴 La AUSENCIA de una organización en GitHub no tiene instrumento en esta sesión — y los tres probados fallan en tres direcciones DISTINTAS
+
+| instrumento | real (`bcgov`) | inventado | modo de fallo |
+|---|---|---|---|
+| `gh api orgs/{login}` | `exit 1`, 415 B | `exit 1`, **415 B idéntico** | **falso negativo universal** |
+| `curl` sobre la página | **403** | **403** | **bloqueo del proxy** |
+| `git ls-remote <org>/<repo>` | VIVO con *slug* real | MUERTO | **no separa org ausente de repo ausente** |
+
+⇒ **`64-L3`: prueba PRESENCIA, nunca AUSENCIA.** 🔵 **Y corrige la ley heredada: `technology` `62` dejó escrito que «el cuerpo de rechazo es *truthy* con `exit 0`». Aquí el rechazo viene con `exit 1`.** ⇒ **Las semánticas de salida son propiedad del ENDPOINT y de la CAPA que rechaza, no de «la API»: medirlas una vez no vale para la siguiente.**
+
+### `T353` 🔴 La capacidad anunciada en la web de un fabricante no sobrevive a dos `grep` sobre su propio código
+
+`OpenEduCat` anuncia localización mexicana (`CURP`, «exportación compatible con `SIGED`»). **Sobre el clon entero: `CURP` 0 líneas, `SIGED` 0 líneas, `es_MX` 0, `l10n_mx` 0.** Las cuatro coincidencias de «mexic» son **direcciones de datos demo** más un registro `base.state_mx_mor` de Odoo. ⇒ **`64-L4`: marketing.** 🔵 **El valor de la tendencia no es el caso, es el coste: UN clon somero y DOS `grep` refutaron una afirmación comercial que llevaba un pase entero citándose sin comprobar.** **Es la comprobación más barata de esta KB por unidad de conclusión.**
+
+### `T354` 🥇 EMEA tiene norma y no tiene fecha; APAC tiene mercado y no tiene norma — y el argumentario NO es intercambiable
+
+**EMEA:** los centros ya están «en el ámbito» del AI Act, **pero el calendario sigue en conflicto entre fuentes por segundo pase** (`G1102-3`) y **las dos reglas más concretas del pase no son de la UE**: 25 prohibiciones de IA generativa de los **EAU** (febrero de 2026) y estándares de seguridad del **Reino Unido** (enero de 2026). **APAC:** **más del `45 %`** de la cuota mundial de *edtech*, **y NINGÚN marco de alcance regional**; la adopción medida por abajo (**`30 %`** de tutores virtuales en una cohorte universitaria) es muy inferior a la cuota. ⇒ 📌 **En EMEA se vende gobernanza y NUNCA una fecha; en APAC se vende integración y capacitación, NO cumplimiento.** 🔵 **Bruselas produce marco, las capitales producen regla.**
+
+### `T355` 🔴 Un agregador describe con detalle funcional un repositorio que no existe
+
+Trendshift presenta `Berserk-hub/moodle-ai-skill-navigator` como *plugin* de Moodle con tutoría, cuestionarios, mapas mentales y RAG. **Cinco variantes del *slug* sondeadas, las cinco MUERTAS.** ⇒ **Un `404` no es un hallazgo, y un agregador que detalla funcionalidad de un repositorio inexistente es más dañino que uno que calla: la riqueza de la descripción es justo lo que hace que se copie sin comprobar.** **Serie de ruido `#306`.**
