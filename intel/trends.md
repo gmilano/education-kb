@@ -7882,3 +7882,46 @@ que encuentra el acceso a IA avanzada **desigual** entre centros.
 QUÉ enseñar y casi ninguna sobre QUÉ COMPRAR.** Un expediente de evaluación de proveedor es, otra
 vez, el entregable que nadie publica. 🔴 **Ninguna de estas fuentes se pudo leer en origen: ver
 `G1091-4`.**
+
+## §277 — Pase 54 (`p1092`): la ceguera era de idioma, y la prosa de un repositorio puede desmentir a su propio código
+
+## T297 — La saturación de un censo puede ser un artefacto del IDIOMA del token, y se mide cambiando sólo esa variable
+
+`p1090` concluyó que el canal web estaba saturado y la API no. `p1091` lo corrigió: lo saturado o
+virgen es el **estrato**, no el canal. `p1092` mide un tercer factor que domina a los dos. Con
+**el mismo canal** (`search/repositories`), **el mismo operador** (sin cualificadores) y un estrato
+que esta KB daba por agotado (MCP educativo), el cambio del token de inglés a chino lleva el
+rendimiento de **0 *slugs* nuevos de 15** (`canvas mcp`, `p1091`) a **34 de 38** (`教育 mcp`).
+⇒ **Esta base no estaba saturada en MCP educativo: estaba buscando en un idioma.** Durante 53 pases
+las cuatro patas obligatorias fueron de prosa inglesa, y el resultado —«cero repositorios no
+sostenidos», 48 veces seguidas— es compatible con cobertura **y** con ceguera. Era ceguera.
+🔵 **Es el espejo del cero LATAM de `technology` 62**, publicado allí como «cero de INSTRUMENTO
+sobre un proxy de LENGUA»: la misma causa produjo allí un cero falso y aquí una ceguera larga.
+**Consecuencia operativa: ningún censo de repositorios de esta flota debe declararse saturado sin
+declarar en qué idioma se hizo.**
+
+## T298 — La contaminación de un censo es propiedad de la HOMOGRAFÍA DEL TOKEN, no de la lengua
+
+Sellado antes de contar: contaminación **≥50 %** para cualquier término CJK, por homografía de
+producto. Medido: **36,8 %** (14 de 38) para `教育 mcp`, contra el **85 %** que `p1091` midió en
+`canvas mcp`. ⇒ **El censo en chino salió MÁS LIMPIO que el inglés, y la causa es léxica, no
+cultural:** `canvas` colisiona con el elemento `<canvas>` de HTML5 y arrastra 28 falsos de 100;
+`教育` no colisiona con nada. La contaminación residual del censo CJK es de otro género —cláusulas
+de descargo («sólo para uso educativo») y dominios vecinos (legal, seguridad, médico)—, no
+homografía. **La predicción falló por asumir que una lengua menos frecuente en el corpus sería más
+sucia; lo que ensucia es que la palabra signifique dos cosas.**
+
+## T299 — La portabilidad declarada en un `README` no es evidencia de portabilidad, y el MANDO MUERTO es la forma más cara de equivocarse
+
+`p1089` midió que un literal de *host* tiene el signo de su rol. `p1091` midió que el eje de
+federación no sigue al número de instancias servidas. `p1092` cierra la serie por el lado de la
+prosa: **se intentó leer el eje sólo del `README` y falla precisamente en el caso donde más
+importa.** `akshsgaur/CMUCanvasMCPSErver` afirma dos veces que funciona con cualquier instancia de
+Canvas y documenta `CANVAS_BASE_URL`; esa variable aparece **1 vez en el `README` y 0 veces en el
+código**, mientras `src/canvas_api.py:15` fija `https://canvas.cmu.edu` como defecto y
+`src/canvas_server.py:31` construye el cliente sin argumentos. ⇒ **Clase nueva, el MANDO MUERTO: un
+mando documentado que nada lee.** Es **peor** que un defecto sembrado, porque el sembrado es
+visible en la configuración y el muerto sólo leyendo el código: el operador cree que reapuntó el
+despliegue y arranca callado contra el campus de un tercero. 📌 **Para una diligencia de encargo
+esto se convierte en una comprobación de dos líneas —`grep` de cada variable documentada contra el
+código— que debe correr ANTES de prometerle portabilidad a un cliente.**

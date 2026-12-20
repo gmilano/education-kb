@@ -3948,3 +3948,34 @@ producto** — por eso no sirve a otra universidad, y por eso tampoco engaña a 
 🔵 **Regla de estante que sale de aquí:** ante dos candidatos del mismo estrato, **mirar primero
 cuántos literales de *host* REALES lleva el código** (no cuántas instituciones nombra el README).
 `0` significa que el cliente pone su despliegue; `N` significa que alguien ya puso el suyo.
+
+## Pase 54 (`p1092`) — El sustrato que la KB no veía porque buscaba en inglés, y el primer MANDO MUERTO del estante
+
+`p1091` dejó este estante con tres registros federados medidos por clon. Este pase añade el
+sustrato que apareció al cambiar **la lengua del token de búsqueda**, no el canal (ver
+`repos/trending.md` `p1092`), y clasifica cada pieza por su **eje de federación** y por si su
+licencia sobrevive a la lectura de los bytes.
+
+### Sustrato nuevo, con licencia adjudicada por los BYTES del clon
+
+| repositorio | licencia (BYTES del clon) | ficheros | eje / papel en el sustrato | por qué está en un estante de FUNDAMENTOS |
+|---|---|---|---|---|
+| [`clownjee/knowledge-import-pipeline`](https://github.com/clownjee/knowledge-import-pipeline) | Apache-2.0 (11.357 B) | 197 | capa de DATOS curriculares | Convierte libros de texto de educación obligatoria en grafo de conocimiento con relaciones de PRERREQUISITO y lo sirve por MCP. Es la única pieza medida en esta KB que produce el *prerequisite graph* que una tutoría adaptativa necesita como entrada, en vez de consumirlo. |
+| [`hhh123014/tianji`](https://github.com/hhh123014/tianji) | MIT (1.066 B) | 1.087 | ARMAZÓN de plataforma | Microservicios de educación en línea (Spring Cloud Alibaba) **con** centro de agentes y enrutado de intención en LangGraph. Es armazón de producto, no demo: el estrato que esta KB sólo tenía en forma de LMS ajeno. |
+| [`GuanZhuiGuo/open-character-memory`](https://github.com/GuanZhuiGuo/open-character-memory) | Apache-2.0 (11.364 B) | 141 | capa de MEMORIA | *Runtime* de memoria rol-usuario para agentes de tutoría. Resuelve la pieza que `DeepTutor` resuelve dentro de su propio producto y que, suelta y con licencia permisiva, se puede poner bajo cualquier tutor. |
+| [`xby-skill/xby-mathematical-visualization`](https://github.com/xby-skill/xby-mathematical-visualization) | MIT (1.056 B) | 958 | capa de REPRESENTACIÓN | 13 herramientas de visualización matemática sobre JSXGraph, servidas por MCP. Es la salida gráfica que un tutor de matemáticas necesita y que ninguna fila previa de este estante aportaba. |
+| [`boyuchengz/canvas-mcp`](https://github.com/boyuchengz/canvas-mcp) | MIT (1.072 B) | 41 | **`PLATFORM_PURE`** | Segundo `PLATFORM_PURE` medido por esta KB, y el de mayor tracción (120★). `CANVAS_BASE_URL` es obligatorio y **sí se lee**; el *token* sólo viaja a ese *host* y los enlaces de paginación a cualquier otro se ignoran (`README` línea 149, verificado en el clon). Sólo expone `GET`. |
+
+### Y la pieza que este estante debe fichar **como advertencia**, no como fundamento
+
+| repositorio | licencia (BYTES) | eje | por qué NO es fundamento |
+|---|---|---|---|
+| [`akshsgaur/CMUCanvasMCPSErver`](https://github.com/akshsgaur/CMUCanvasMCPSErver) | 🔴 ninguna (14 ficheros) | **`INSTITUTION`** | **Primer MANDO MUERTO del estante (`54-L3`).** Promete dos veces «works with any Canvas instance» y documenta `CANVAS_BASE_URL`, que **ningún fichero `.py` lee**; el defecto real es `base_url="https://canvas.cmu.edu"` en `src/canvas_api.py:15`, y `src/canvas_server.py:31` construye el cliente sin argumentos. **Sin licencia y con la portabilidad desmentida por su propio código.** |
+| [`SonAIengine/ku-portal-mcp`](https://github.com/SonAIengine/ku-portal-mcp) | MIT (1.068 B) | **`INSTITUTION`** | 11 *hosts* `*.korea.ac.kr`, **11 de 11 clavados** en constantes de módulo (`PORTAL_BASE`, `SSO_BASE`, `LMS_BASE`, `MYLMS_BASE`, `REGISTRAR_BASE`, `LIBRSV_BASE`). `KU_DEPT_URLS` **existe y se lee**, pero sólo cambia tablones de avisos **dentro** de la Universidad de Corea. **Es referencia de ARQUITECTURA institucional (SSO + LMS + biblioteca + registro en una pieza), no punto de partida embarcable**: servir a una segunda universidad exige editar el código. |
+
+📌 **`54-L6` (consecuencia para este estante, y es de método): una anulación PARCIAL no mueve el
+eje.** `ku-portal-mcp` tiene una variable de entorno viva que gobierna `5` de sus `11` *hosts*, y
+durante una ejecución de este pase eso lo hizo pasar por `PLATFORM_SEEDED`. **La pregunta correcta
+no es «¿hay una variable?», es «¿la hay para CADA *host* que habría que mover?».** Se adjudica por
+*host*, sobre su línea de definición. Ver `compose/code/p1092-readme-vs-clone/gate.py`, defecto
+`D8`.

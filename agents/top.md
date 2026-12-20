@@ -3897,3 +3897,85 @@ NUEVOS para esta KB.** Los 15 ya estaban citados (de 7 a 562 ficheros cada uno) 
 MITAD y el fallo corrige a `p1090`: la API NO está «sin saturar» en general. Lo que `p1090`
 encontró virgen fue el estrato **Brightspace/Blackboard**, que faltaba de verdad; **Canvas nunca
 faltó.** La saturación es propiedad del ESTRATO, no del CANAL.**
+
+## Pase 54 (`p1092`, 2026-12-20) — El eje de federación NO se puede leer del `README`, y el caso que lo decide tiene la prosa ACTIVAMENTE equivocada
+
+La nominación `#1` de `p1091` preguntaba por el valor del propio instrumento: **si el eje
+(`PLATFORM_PURE` / `PLATFORM_SEEDED` / `INSTITUTION`) se puede leer del `README`, el paso de
+clonado de `P667` sobra.** Se selló la regla `R` en `compose/predicciones_p1092.md`
+(**5.717 B**, `sha256_12 9a53aa8d568a`, `2026-12-20T03:36:41Z`) **antes de la primera búsqueda
+web**, y luego se clonaron las tres filas y se corrió la puerta.
+
+### Veredicto: `2` de `3`, y el desacuerdo cae EXACTAMENTE donde el sobre dijo que refutaría `R`
+
+| repositorio (fila Canvas NO clonada por `p1091`) | ★ | licencia (por BYTES del clon) | eje por `R` (sólo `README`) | eje por la PUERTA (clon) | ¿coinciden? |
+|---|---|---|---|---|---|
+| [`boyuchengz/canvas-mcp`](https://github.com/boyuchengz/canvas-mcp) | 120 | MIT (1.072 B) | `PLATFORM_PURE` | `PLATFORM_PURE` (0 *hosts* reales) | ✅ |
+| [`SonAIengine/ku-portal-mcp`](https://github.com/SonAIengine/ku-portal-mcp) | 13 | MIT (1.068 B) | `INSTITUTION` | `INSTITUTION` (11 *hosts* reales, 11/11 clavados) | ✅ |
+| [`akshsgaur/CMUCanvasMCPSErver`](https://github.com/akshsgaur/CMUCanvasMCPSErver) | 8 | 🔴 **NINGUNA** *(14 ficheros, raíz sin fichero de licencia)* | `PLATFORM_PURE` | 🔴 **`INSTITUTION`** | 🔴 **NO** |
+
+🔴 **`54-P3` REFUTADA, Y ERA LA PREDICCIÓN QUE MÁS PAGABA.** El sobre selló que un desacuerdo
+sería `PURE`-contra-`SEEDED` y **«nunca un error en el eje `INSTITUTION`»**, y declaró que un
+desacuerdo en ese eje **refuta `R` por completo**. Es justo lo que pasó. ⇒ 📌 **`54-L1`: el eje
+NO se puede leer del `README`. El paso de clonado de `P667` NO sobra — es lo único que cazó un
+`README` que describe mal su propia portabilidad.** El instrumento queda demostrado por el camino
+caro: intentando sustituirlo y fallando.
+
+### El mecanismo: el **MANDO MUERTO** (`54-L3`, clase nueva y con nombre)
+
+`akshsgaur/CMUCanvasMCPSErver` dice **dos veces** que funciona con cualquier Canvas —
+`"built for Carnegie Mellon University but works with any Canvas instance"` (línea 45) y
+`"works with any Canvas installation"` (línea 191)— y documenta `CANVAS_BASE_URL` en su guía de
+instalación. **Medido sobre el clon:**
+
+- `src/canvas_api.py:15` → `def __init__(self, base_url: str = "https://canvas.cmu.edu", ...)`
+- `src/canvas_server.py:31` → `self.canvas_api = CanvasAPI()` — **sin argumentos**
+- `grep -rn 'CANVAS_BASE_URL' --include=*.py` → **CERO coincidencias**. La variable aparece
+  **1 vez en el `README` y 0 veces en el código.**
+
+⇒ 🔴 **El `README` documenta un mando que NINGUNA línea lee.** Quien lo despliegue creyendo que
+lo reapuntó **arranca callado contra el campus de Carnegie Mellon**. 📌 **`54-L3`: un MANDO MUERTO
+es estrictamente PEOR que un defecto sembrado (`PLATFORM_SEEDED`), porque el defecto sembrado se
+ve en la configuración y el mando muerto se ve sólo leyendo el código.** Extiende el patrón
+«arranca callado contra el campus de otro» de `p1089`: allí el literal era una guarda; aquí es una
+promesa incumplida. **Reapuntar exige editar `canvas_api.py:15` ⇒ `instance_table_in_code = True`
+⇒ `INSTITUTION`.**
+
+🥇 **Hallazgo de segundo orden, y se dice aunque me deje mal: MI SELLO ACERTÓ EL EJE QUE `R`
+FALLÓ, Y POR LA RAZÓN EQUIVOCADA.** Sellé `INSTITUTION` para esta fila leyendo el NOMBRE del
+repositorio (`CMUCanvasMCPSErver`), no aplicando `R`. Contra la verdad medida mi sello va **3 de
+3** y `R` va **2 de 3**. ⇒ **`54-L2` (HIPÓTESIS, no ley — `n = 3`): el NOMBRE del repositorio
+llevaba la señal de institución que la prosa del `README` NEGABA.** No se promueve a ley con tres
+casos; se deja nominada para medirse en población.
+
+### Lo que el estrato Canvas gana en filas de licencia
+
+🟢 **`54-P4` ACERTADA:** predije **≥1 de 3 sin licencia** (tasa base del estrato 6/15 = 40 % medida
+por `p1091`) y sale **1 de 3**, adjudicada **por los bytes de la raíz del clon**, no por la API
+(obligación 67). Con esto, de las 6 filas Canvas sin licencia que `p1091` dejó, **tres están ya
+confirmadas por clon** (`DMontgomery40/mcp-canvas-lms`, `plyght/canvas-mcp`, y ahora
+`akshsgaur/CMUCanvasMCPSErver`) y **tres siguen sólo por API** (`G1092-2`).
+
+### Agentes nuevos del censo CJK — `G1091-3` PAGADA (ver `repos/trending.md` `p1092`)
+
+Licencia **verificada por los BYTES del clon** en las seis filas de abajo; `★` de
+`search/repositories` el 2026-12-20.
+
+| agente | licencia (por BYTES del clon) | ★ | qué hace | ¿embarcable? |
+|---|---|---|---|---|
+| [`Ubanillx/NovaCloudEdu`](https://github.com/Ubanillx/NovaCloudEdu) | 🔴 **CC BY-NC-SA 4.0** (1.323 B) — la API decía `NOASSERTION` | 145 | plataforma AI+SaaS de educación: gestión de cursos y clases, lector de libros, seguimiento de progreso; 5.566 ficheros con `backend`, `web`, `app`, `rtc-service` | 🔴 **NO.** `NonCommercial` ⇒ un encargo de cliente es uso comercial por su propia definición; `ShareAlike` contaminaría el derivado |
+| [`GuanZhuiGuo/open-character-memory`](https://github.com/GuanZhuiGuo/open-character-memory) | Apache-2.0 (11.364 B) | 0 | *runtime* de memoria rol-usuario para agentes de rol y de TUTORÍA | ✅ sí |
+| [`hhh123014/tianji`](https://github.com/hhh123014/tianji) | MIT (1.066 B) | 0 | microservicios de educación en línea + centro de agentes: Spring Cloud Alibaba, enrutado de intención con LangGraph, orquestación multiagente | ✅ sí |
+| [`xby-skill/xby-mathematical-visualization`](https://github.com/xby-skill/xby-mathematical-visualization) | MIT (1.056 B) | 0 | servidor MCP sobre JSXGraph, 13 herramientas de visualización matemática para educación | ✅ sí |
+| [`clownjee/knowledge-import-pipeline`](https://github.com/clownjee/knowledge-import-pipeline) | Apache-2.0 (11.357 B) | 20 | extracción de conocimiento y grafo interactivo sobre libros de texto de educación obligatoria: parseo PDF, extracción de puntos, recuperación vectorial, relaciones de prerrequisito y consulta por MCP | ✅ sí |
+| [`TaoYu-ds/TutorMesh`](https://github.com/TaoYu-ds/TutorMesh) | 🔴 **NINGUNA** (143 ficheros, raíz sin fichero de licencia) | 1 | tutoría multiagente para educación en línea: triple reconocimiento de intención, enrutado agente principal/auxiliar, RAG estructurado, memoria jerárquica | 🔴 no reutilizable hasta que su autor añada una |
+
+🔵 **Tercer dato sobre `NOASSERTION`, y esta vez el signo es NEGATIVO.** `technology` 62 (`62-L4`)
+corrigió a `travel` 80 diciendo que `NOASSERTION` no es señal de riesgo sino señal de «ábrelo»:
+allí escondía **CC0**, la concesión más permisiva que existe. Aquí esconde **CC BY-NC-SA 4.0**,
+que es de las más restrictivas, **sobre código de aplicación, no sobre datos**. ⇒ **La regla
+sobrevive en la forma en que `p939` ya la tenía escrita en esta KB —`NOASSERTION` es un PUNTERO,
+no una licencia— y lo que queda refutado es cualquier intento de darle signo.** Una licencia
+Creative Commons sobre una plataforma con `backend` y `rtc-service` es, además, el mismo género de
+trampa que el `ODbL-1.0` de `withmarbleapp/os-taxonomy`: correcta para una obra, equivocada para
+software.

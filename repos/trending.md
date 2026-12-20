@@ -4,6 +4,45 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1092) — **🥇🥇🥇 `G1091-3` PAGADA A LA CUARTA, Y REFINA `53-L3`: LA VARIABLE NO ES EL CANAL NI EL ESTRATO, ES LA **LENGUA DEL TOKEN**. `教育 mcp` DEVUELVE **34 DE 38 *SLUGS* NUEVOS** DONDE `canvas mcp` DEVOLVIÓ **0 DE 15**, CON LA MISMA API Y EL MISMO OPERADOR.**
+
+**Operador declarado ANTES de contar (obligación 75):** `gh api -X GET search/repositories -f q='<término>'`, **sin cualificadores**. Contaminación esperada sellada: **≥50 %**.
+
+| consulta | `total_count` | filas devueltas | *slugs* NUEVOS para esta KB | contaminación medida |
+|---|---|---|---|---|
+| `教育 mcp` | **38** | 38 | **34** | **36,8 %** (14 de 38) |
+| `학습 mcp` | **38** | — | — | no censada por filas este pase |
+| `教育 ai agent` | 144 | — | — | no censada este pase |
+| `education mcp 日本語` | 2 | — | — | no censada este pase |
+| `canvas mcp 大学` | 0 | — | — | **cero limpio** |
+
+🟢 **CONTROL DE INSTRUMENTO, Y ERA NECESARIO: `教育 mcp` = 38 y `학습 mcp` = 38 EXACTAMENTE IGUAL olía a defecto, y NO lo es.** Si el token CJK se estuviera ignorando, ambos contarían `mcp` a secas. Medido en el mismo instante: **`mcp` solo = 613.285**, **`zzqqnonsense mcp` = 0**, **`漢字zzqq mcp` = 0** ⇒ el segundo término **sí** restringe (semántica `AND`), y por separado **`教育` = 12.287** contra **`학습` = 16.928**, que son muy distintos. ⇒ **El 38 = 38 es COINCIDENCIA GENUINA, no artefacto.** Se sospechó, se probó, se descartó — y se publica el camino, no sólo la conclusión. Conocido-falso `zzqq-control-p1092-no-such-token` ⇒ `0`; conocido-verdadero `repo:gmilano/education-kb` ⇒ `1`.
+
+🔴 **`54-P5` FALLA, Y EL FALLO ES EL HALLAZGO DEL PASE.** Sellé contaminación **≥50 %** «por homografía de producto» y sale **36,8 %** — es decir, el censo CJK es **MÁS LIMPIO que el inglés**, donde `canvas mcp` dio **85 %** (`p1091`). ⇒ 📌 **`54-L4`: la contaminación es propiedad de la HOMOGRAFÍA DEL TOKEN, no de la lengua. `canvas` colisiona con el `<canvas>` de HTML5 y arrastra 85 %; `教育` no colisiona con nada y se queda en 37 %.** Asumí que una lengua «exótica» ensuciaría más y mide lo contrario.
+
+📌 **`54-L5` — Y ESTO CORRIGE EL ALCANCE DE `53-L3`.** `p1091` escribió que «lo que `p1090` encontró virgen no fue el CANAL sino el ESTRATO». Este pase añade un tercer factor que domina a los dos: **con el MISMO canal (API), el MISMO operador y un estrato que esta KB creía saturado (MCP educativo), cambiar el token de inglés a chino pasa de `0` a `34` *slugs* nuevos.** ⇒ **Esta KB no estaba saturada: estaba buscando en un idioma.** Es el espejo exacto del cero LATAM que `technology` 62 publicó como **«cero de INSTRUMENTO sobre un proxy de LENGUA»** — allí la lengua fabricó un cero falso, aquí fabricó 53 pases de ceguera.
+
+### Las 14 filas contaminadas, enumeradas para que el 36,8 % sea comprobable
+
+`lm060719/reconbridge` (39★, ingeniería inversa de KernelSU; `教育用` es una cláusula de descargo) · `LawMotion-AI/Vibe-Lawyering` (26★) y `stuki111/Vibe-Lawyering` (3★, legal) · `oodercn/super-Agent` (20★, marco empresarial genérico) · `chu0119/edusrc-hunter` (12★, caza de vulnerabilidades en dominios `.edu`) · `YYC-Cube/YYC3-AI-Call` (2★, centro de llamadas) · `Yhyzros/mcpews-list` (1★, Minecraft) · `AchengBusiness/anti-pua` (1★) · `a65041230/tw-legal-skill` (legal) · `HerzLeben/pubmed-slr-screening` (revisión bibliográfica médica) · `xby-skill/xby-oecd-search` (OECD, educación es 1 dominio de varios) · `yflg2569096112-star/ai-pm-portfolio` (portafolio personal) · `hfguth/part_82` y `hfguth/part_96` (volcados de cursos).
+
+### Lo que el estante GANA: licencias verificadas por los BYTES del clon, no por la API
+
+| repositorio nuevo | ★ | API decía | **clon dice (BYTES)** | ficheros | ¿Globant puede construir encima? |
+|---|---|---|---|---|---|
+| [`Ubanillx/NovaCloudEdu`](https://github.com/Ubanillx/NovaCloudEdu) | 145 | `NOASSERTION` | 🔴 **CC BY-NC-SA 4.0** (1.323 B) | 5.566 | 🔴 **NO** — `NonCommercial` excluye un encargo de cliente; `ShareAlike` contaminaría el derivado |
+| [`clownjee/knowledge-import-pipeline`](https://github.com/clownjee/knowledge-import-pipeline) | 20 | `Apache-2.0` | ✅ Apache-2.0 (11.357 B) | 197 | ✅ sí |
+| [`xby-skill/xby-mathematical-visualization`](https://github.com/xby-skill/xby-mathematical-visualization) | 0 | `MIT` | ✅ MIT (1.056 B) | 958 | ✅ sí |
+| [`hhh123014/tianji`](https://github.com/hhh123014/tianji) | 0 | `MIT` | ✅ MIT (1.066 B) | 1.087 | ✅ sí |
+| [`GuanZhuiGuo/open-character-memory`](https://github.com/GuanZhuiGuo/open-character-memory) | 0 | `Apache-2.0` | ✅ Apache-2.0 (11.364 B) | 141 | ✅ sí |
+| [`TaoYu-ds/TutorMesh`](https://github.com/TaoYu-ds/TutorMesh) | 1 | `NONE` | 🔴 **ninguna** (raíz sin fichero) | 143 | 🔴 no hasta que su autor añada una |
+
+🔴 **Y el mayor hallazgo del censo es el MENOS usable.** `Ubanillx/NovaCloudEdu` es, con 145★ y 5.566 ficheros, la pieza más grande que este censo encontró, y **`CC BY-NC-SA 4.0` sobre `backend` + `web` + `app` + `rtc-service` la deja fuera de cualquier encargo comercial.** Una licencia Creative Commons sobre software de aplicación es el mismo género de trampa que el `ODbL-1.0` de `withmarbleapp/os-taxonomy` que esta KB ya tenía fichado: correcta para una obra, equivocada para código.
+
+⚠️ **SERIE DE RUIDO: `p1092` NO censó tokens de ruido nuevos, así que `noise_series_next` queda en `400`, SIN TOCAR (`54-P7` cumplida).** Leído del campo compartido de `rotation.json`, nunca del máximo del fichero propio. Sigue viva y **sin reparar** la inconsistencia que `p1088` declaró: `noise_series_by_industry.education` dice `306` mientras el máximo medido del fichero propio es `#38`.
+
+---
+
 ## `2026-12-20` (p1091) — **🔴🔴🔴 LA SATURACIÓN ES PROPIEDAD DEL ESTRATO, NO DEL CANAL: EL CENSO `canvas mcp` DEVUELVE 1.664 RESULTADOS, 15 FILAS REALES Y **CERO** *SLUGS* NUEVOS PARA ESTA KB. LA LEY QUE `p1090` ESCRIBIÓ NO GENERALIZA.**
 
 `p1090` tituló que «la búsqueda web está saturada y la API de GitHub no», y nominó explotar el canal nuevo sobre **Canvas** y **Moodle** antes de que se enfriara. Se hizo, con el **operador declarado ANTES de contar** (`GET search/repositories?q=<término>`, sin cualificadores):

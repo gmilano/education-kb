@@ -1,0 +1,107 @@
+{
+ "SonAIengine/ku-portal-mcp": {
+  "clone_axis": "INSTITUTION",
+  "dead_knob": false,
+  "instance_table_in_code": true,
+  "malformed_discarded": [],
+  "n_pinned": 11,
+  "n_plus_one_cost": "a source edit, and outside the institution a new package",
+  "n_real": 11,
+  "override_var": "KU_DEPT_URLS",
+  "pinned_per_host": {
+   "ams.korea.ac.kr": true,
+   "cs.korea.ac.kr": true,
+   "edu.korea.ac.kr": true,
+   "gscit.korea.ac.kr": true,
+   "info.korea.ac.kr": true,
+   "librsv.korea.ac.kr": true,
+   "lms.korea.ac.kr": true,
+   "mylms.korea.ac.kr": true,
+   "portal.korea.ac.kr": true,
+   "registrar.korea.ac.kr": true,
+   "sso.korea.ac.kr": true
+  },
+  "placeholders": [
+   "dept.example.com",
+   "upload.example.com"
+  ],
+  "product_discarded": [
+   "github.com",
+   "glama.ai",
+   "img.shields.io",
+   "keepachangelog.com",
+   "opensource.org",
+   "pypi.org",
+   "semver.org",
+   "upload.wikimedia.org"
+  ],
+  "real_instance_hosts": [
+   "ams.korea.ac.kr",
+   "cs.korea.ac.kr",
+   "edu.korea.ac.kr",
+   "gscit.korea.ac.kr",
+   "info.korea.ac.kr",
+   "librsv.korea.ac.kr",
+   "lms.korea.ac.kr",
+   "mylms.korea.ac.kr",
+   "portal.korea.ac.kr",
+   "registrar.korea.ac.kr",
+   "sso.korea.ac.kr"
+  ]
+ },
+ "akshsgaur/CMUCanvasMCPSErver": {
+  "clone_axis": "INSTITUTION",
+  "dead_knob": true,
+  "instance_table_in_code": true,
+  "malformed_discarded": [],
+  "n_pinned": 1,
+  "n_plus_one_cost": "a source edit, and outside the institution a new package",
+  "n_real": 1,
+  "override_var": "CANVAS_BASE_URL",
+  "pinned_per_host": {
+   "canvas.cmu.edu": true
+  },
+  "placeholders": [
+   "your-school.instructure.com"
+  ],
+  "product_discarded": [],
+  "real_instance_hosts": [
+   "canvas.cmu.edu"
+  ]
+ },
+ "boyuchengz/canvas-mcp": {
+  "clone_axis": "PLATFORM_PURE",
+  "dead_knob": false,
+  "instance_table_in_code": false,
+  "malformed_discarded": [
+   "a",
+   "canvas.",
+   "server-"
+  ],
+  "n_pinned": 0,
+  "n_plus_one_cost": "nothing (host is supplied at run time)",
+  "n_real": 0,
+  "override_var": "CANVAS_BASE_URL",
+  "pinned_per_host": {},
+  "placeholders": [
+   "127.0.0.1",
+   "canvas.example.edu",
+   "evil.example.com",
+   "files.example.com",
+   "localhost"
+  ],
+  "product_discarded": [
+   "canvas.instructure.com",
+   "gagarin.cloud",
+   "github.com",
+   "img.shields.io",
+   "keepachangelog.com",
+   "modelcontextprotocol.io",
+   "railway.com",
+   "semver.org",
+   "www.conventionalcommits.org",
+   "www.instructure.com"
+  ],
+  "real_instance_hosts": []
+ }
+}

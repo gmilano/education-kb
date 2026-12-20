@@ -9044,3 +9044,94 @@ puede diagnosticarlo.
 quedan fuera y por qué** (reCAPTCHA, desafío JS, **sólo HTTP**, certificado inválido). **Copiar esa
 tabla de exclusiones es parte de la receta:** un encargo que promete N campus y entrega N−5 sin
 avisar es peor que uno que publica los 5 desde el principio.
+
+## Recetas `P671`–`P674` — añadido `p1092`
+
+### `P671` — Compuerta del MANDO MUERTO: verificar que cada variable documentada existe de verdad (5 minutos, antes de prometer portabilidad)
+
+**Problema que resuelve.** Un `README` puede documentar una variable de reapuntado que ningún
+fichero lee (`54-L3`). Quien despliega cree que apuntó el agente a su campus y arranca contra el de
+otro. Pasó, medido, en `akshsgaur/CMUCanvasMCPSErver`.
+
+**Receta, sobre el clon y sin ejecutar nada:**
+
+1. `git clone --depth 1 <repo> /tmp/cand && cd /tmp/cand`
+2. Extraer las variables que el `README` promete:
+   `grep -oE '[A-Z][A-Z0-9_]{3,}' README.md | sort -u > /tmp/vars.txt`
+3. Para cada una, comprobar que el CÓDIGO la lee:
+   `while read v; do n=$(grep -rn "$v" --include=*.py --include=*.js --include=*.ts . | wc -l); [ "$n" -eq 0 ] && echo "🔴 MANDO MUERTO: $v"; done < /tmp/vars.txt`
+4. Localizar el defecto real que queda en su lugar:
+   `grep -rnE '(base_url|BASE_URL|baseUrl)\s*[:=]\s*["'"'"']https?://' --include=*.py --include=*.js .`
+
+**Criterio de aceptación.** Cero mandos muertos **y** cero defectos de *host* con dominio real. Un
+solo mando muerto degrada la pieza a `INSTITUTION` aunque su prosa prometa `∀`, y debe decirse al
+cliente antes de la estimación, no después.
+
+### `P672` — Censar un estrato en la lengua en la que su comunidad publica (y declarar el idioma del censo)
+
+**Problema que resuelve.** `T297`: declarar un estrato «saturado» tras censarlo sólo en inglés es
+indistinguible de no haberlo censado. Esta KB lo hizo 53 pases seguidos sobre MCP educativo.
+
+**Receta:**
+
+1. **Declara el operador y la contaminación esperada ANTES de contar** (obligación 75):
+   `gh api -X GET search/repositories -f q='<término>' --jq '.total_count'`, sin cualificadores.
+2. Lanza el MISMO término en cada lengua donde el estrato tenga comunidad. Para educación, las que
+   pagaron: `教育` (chino), `학습` (coreano), `日本語` (japonés).
+3. **Controla el instrumento en el mismo instante y en los dos sentidos**, que es lo que distingue
+   un cero real de un token ignorado:
+   - conocido-falso: `q='zzqq-control-<pase>-no-such-token'` ⇒ debe dar `0`
+   - conocido-verdadero: `q='repo:<tu/repo>'` ⇒ debe dar `1`
+   - **token-ignorado**: `q='<término-absurdo> <término-real>'` ⇒ debe dar `0`. Si da lo mismo que
+     el término real solo, **la lengua se está ignorando y el censo no vale**.
+4. Clasifica contaminación **enumerando las filas descartadas**, no con un porcentaje suelto.
+
+**Criterio de aceptación.** Los tres controles en verde y la lista de descartes publicada. Sin eso,
+un `total_count` es un número, no una medida.
+
+### `P673` — Arranque de tutoría adaptativa compuesto con piezas Apache/MIT verificadas por bytes
+
+**Problema que resuelve.** Montar tutoría adaptativa sin heredar copyleft fuerte ni una licencia de
+obra disfrazada de licencia de software.
+
+**Las piezas, con su papel y su licencia leída del clon:**
+
+| capa | pieza | licencia (BYTES) | por qué ésta |
+|---|---|---|---|
+| datos curriculares | [`clownjee/knowledge-import-pipeline`](https://github.com/clownjee/knowledge-import-pipeline) | Apache-2.0 (11.357 B) | produce el grafo de PRERREQUISITOS desde PDF de libro de texto y lo sirve por MCP |
+| memoria del alumno | [`GuanZhuiGuo/open-character-memory`](https://github.com/GuanZhuiGuo/open-character-memory) | Apache-2.0 (11.364 B) | *runtime* de memoria rol-usuario pensado para agentes de tutoría |
+| representación | [`xby-skill/xby-mathematical-visualization`](https://github.com/xby-skill/xby-mathematical-visualization) | MIT (1.056 B) | 13 herramientas JSXGraph por MCP, para que el tutor dibuje y no sólo describa |
+| acceso al LMS | [`boyuchengz/canvas-mcp`](https://github.com/boyuchengz/canvas-mcp) | MIT (1.072 B) | `PLATFORM_PURE` verificado: `CANVAS_BASE_URL` obligatorio y leído, sólo `GET`, el *token* no viaja fuera de ese *host* |
+
+**Cableado.** Los cuatro hablan MCP, así que el agente los monta como cuatro servidores en su
+configuración. El orden importa: el grafo de prerrequisitos de la capa 1 decide **qué** preguntar,
+la memoria de la capa 2 decide **si ya se preguntó**, y sólo entonces la capa 4 lee calificaciones
+reales del LMS para cerrar el lazo. ⚠️ **Lo que NO se afirma: ninguna de estas cuatro piezas se ha
+EJECUTADO desde esta sesión** (`G1092-4`); lo verificado son licencia por bytes, existencia y, en
+`canvas-mcp`, el camino del *token* leído en el clon.
+
+🔴 **Y la pieza que NO va en esta receta aunque sea la más grande:**
+[`Ubanillx/NovaCloudEdu`](https://github.com/Ubanillx/NovaCloudEdu) (145★, 5.566 ficheros) es
+**CC BY-NC-SA 4.0** — excluida de todo encargo comercial.
+
+### `P674` — Adjudicar el eje de federación por *host*, no por variable (la corrección `D8`)
+
+**Problema que resuelve.** Una sola variable de entorno viva puede hacer pasar por configurable una
+pieza cuyos *hosts* de núcleo están clavados en el código. Pasó en `SonAIengine/ku-portal-mcp`:
+`KU_DEPT_URLS` gobierna los tablones de avisos y **ninguna** variable gobierna `PORTAL_BASE`,
+`SSO_BASE`, `LMS_BASE`, `MYLMS_BASE`, `REGISTRAR_BASE` ni `LIBRSV_BASE`.
+
+**Receta:**
+
+1. Extrae los literales de *host* y **descarta** marcadores de posición, *hosts* del propio producto
+   y *hosts* de documentación/insignias — en ese orden; invertirlo destruye la detección de
+   marcadores (defecto `D7` de este pase, que era regresión propia).
+2. Para **cada** *host* superviviente, mira **su línea de definición** y pregunta si hay lectura de
+   entorno en ella: `os.environ.get` / `os.getenv` / `process.env`.
+3. **Falla seguro:** un *host* cuenta como clavado salvo que la anulación se vea en su propia línea.
+4. `instance_table_in_code = any(clavados) or hay_mando_muerto` ⇒ eje por
+   `compose/code/p1092-readme-vs-clone/gate.py`.
+
+**Criterio de aceptación.** El informe dice `N/M` *hosts* clavados, no «sí/no configurable». Para
+`ku-portal-mcp` el veredicto correcto es **11/11 ⇒ `INSTITUTION`**, y el coste de la instancia
+`N+1` es una edición de código fuente.

@@ -4,6 +4,35 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1092) — **🥇🥇🥇 EL EJE DE FEDERACIÓN NO SE PUEDE LEER DEL `README`, Y EL CASO QUE LO DECIDE TIENE LA PROSA ACTIVAMENTE EQUIVOCADA: `CANVAS_BASE_URL` APARECE 1 VEZ EN EL `README` Y 0 VECES EN EL CÓDIGO.** La nominación `#1` mandó convertir `53-L1` en pronóstico para ver si el clonado de `P667` sobra. **No sobra: es lo único que cazó un `README` que promete portabilidad y cablea un campus.**
+
+**Resultado contra el sobre (`5.717 B`, `sha256_12 9a53aa8d568a`, sellado `2026-12-20T03:36:41Z`, antes de la primera búsqueda web):** `R` (sólo `README`) acierta **2 de 3** contra la puerta sobre clon.
+
+| fila Canvas no clonada por `p1091` | `R` (sólo `README`) | PUERTA (clon) | |
+|---|---|---|---|
+| `boyuchengz/canvas-mcp` (120★, MIT) | `PLATFORM_PURE` | `PLATFORM_PURE` | ✅ |
+| `SonAIengine/ku-portal-mcp` (13★, MIT) | `INSTITUTION` | `INSTITUTION` | ✅ |
+| `akshsgaur/CMUCanvasMCPSErver` (8★, sin licencia) | `PLATFORM_PURE` | **`INSTITUTION`** | 🔴 |
+
+🔴 **`92-F1` — `54-P3` REFUTADA EN SU PROPIA CONDICIÓN DE REFUTACIÓN.** El sobre selló que un desacuerdo sería `PURE`-contra-`SEEDED` y **nunca en el eje `INSTITUTION`**, y escribió que un desacuerdo ahí **refuta `R` por completo**. Ocurrió exactamente eso. ⇒ 📌 **`54-L1`: el eje es una PROPIEDAD del código, no una CLAIM de la prosa. El clonado de `P667` se queda.**
+
+🔴 **`92-F2` — NACE EL **MANDO MUERTO** (`54-L3`).** `akshsgaur/CMUCanvasMCPSErver` dice dos veces «works with any Canvas instance» (líneas 45 y 191) y documenta `CANVAS_BASE_URL`. Medido: `src/canvas_api.py:15` lleva `base_url: str = "https://canvas.cmu.edu"` por defecto, `src/canvas_server.py:31` construye `CanvasAPI()` **sin argumentos**, y `grep -rn CANVAS_BASE_URL --include=*.py` da **0**. **1 vez en el `README`, 0 en el código.** ⇒ **Un mando muerto es PEOR que un defecto sembrado: el sembrado se ve en la configuración, el muerto sólo leyendo el código.** Quien lo despliegue creyendo que lo reapuntó arranca callado contra Carnegie Mellon.
+
+🥇 **`92-F3` — HALLAZGO DE SEGUNDO ORDEN QUE ME DEJA MAL Y SE DICE IGUAL.** Mi sello puso `INSTITUTION` en esa fila leyendo el **NOMBRE** del repositorio, no aplicando `R`. Contra la verdad medida: **mi sello 3 de 3, `R` 2 de 3.** ⇒ **`54-L2` queda como HIPÓTESIS explícita, no como ley (`n = 3`): el nombre del repositorio llevaba la señal que la prosa negaba.**
+
+🟢 **`92-F4` — LA PUERTA CAZÓ **CINCO** DEFECTOS DE MI PROPIO INSTRUMENTO ANTES DE ESCRIBIR NINGÚN FICHERO DE CONTENIDO (`54-P8` ACERTADA, y por goleada).** `compose/code/p1092-readme-vs-clone/` con `gate.py` + `test_gate.py`, **42/42 asertos en verde**, casos rojos CONSERVADOS, instantánea en `snapshot.p1092.json`:
+- **`D4` HOST TRUNCADO** — `https?://([A-Za-z0-9._-]+)` producía `canvas.` de `https://canvas.<school>.edu`, una `a` suelta y `server-`. Crudo en `boyuchengz`: **10 `REAL_INSTANCE`; genuinos 0.**
+- **`D5` HOST DE DOCUMENTACIÓN/INFRAESTRUCTURA** — `img.shields.io`, `semver.org`, `keepachangelog.com`, `pypi.org`, `glama.ai`, `upload.wikimedia.org`, `railway.com` y el sitio de marketing del fabricante (`www.instructure.com`) no atan ningún despliegue. Generaliza el `D3` de `p1091` en vez de enumerarlo repo a repo.
+- **`D6` HOST PEGADO** — `ams.korea.ac.krhttps`, dos *hosts* concatenados en un salto de línea de markdown.
+- 🔴 **`D7` ORDEN DE CAPAS, Y ES REGRESIÓN MÍA.** Instalé la reparación de `D4` **por encima** de la autoridad de `p1091` sobre marcadores de posición y la destruí en silencio: `localhost` no tiene punto y `127.0.0.1` tiene TLD numérico, así que ambos volvieron `MALFORMED` en vez de `PLACEHOLDER`. **Una reparación puesta en la capa equivocada quita una capacidad que el instrumento viejo YA TENÍA.** La cazó el test en rojo.
+- 🔴 **`D8` ANULACIÓN PARCIAL, SEGUNDA REGRESIÓN MÍA.** Usé UNA variable como proxy de «la tabla de *hosts* es configurable» y `ku-portal-mcp` salió `PLATFORM_SEEDED`: el `KU_DEPT_URLS` vivo **enmascaraba SIETE *hosts* de núcleo clavados** (`PORTAL_BASE`, `SSO_BASE`, `LMS_BASE`, `MYLMS_BASE`, `REGISTRAR_BASE`, `LIBRSV_BASE`) que ninguna variable gobierna. `KU_DEPT_URLS` cambia tablones de avisos **dentro** de una universidad; no apunta el cliente a otra. ⇒ **Una anulación que cubre PARTE del conjunto de *hosts* no mueve el eje.** Con la reparación: **11/11 clavados ⇒ `INSTITUTION`.**
+
+🟢 **`92-F5` — `54-P4` ACERTADA:** 1 de 3 sin fichero de licencia (`akshsgaur/CMUCanvasMCPSErver`, 14 ficheros), adjudicado por los bytes de la raíz del clon. Van **3 de las 6 filas Canvas sin licencia** confirmadas por clon; **3 siguen sólo por API (`G1092-2`)**.
+
+🔵 **`92-F6` — `54-P6` ACERTADA, 48.º pase consecutivo.** Las cuatro patas de prosa inglesa no devolvieron **ni un** repositorio de educación que esta KB no sostenga ya: `HKUDS/DeepTutor` (148 ficheros), `GarethManning/education-agent-skills` (85), `Nutlope/llamatutor` (27), `patchy631/ai-engineering-hub` (36), `Berserk-hub` (35), `ChinaTextbook` (27), `generative-ai-for-beginners` (31), `AI-For-Beginners` (13), `OpenEduCat` (142), Chamilo (120), ILIAS (143), Sakai (153), Open edX (203). **El resto fue listicle de propósito general** (`dev.to`, `nocobase.com`, `libhunt`, `aiagentsdirectory`, `flowith.io`).
+
+---
+
 ## `2026-12-20` (p1091) — **🥇🥇🥇 EL REGISTRO QUE SIRVE A MÁS CAMPUS ES EL MENOS PORTABLE: 50 instancias ⇒ 49 *hosts* REALES CABLEADOS, Y 0 *hosts* EN EL QUE SIRVE A CUALQUIERA. EL MODELO DEL RECUENTO QUE `p1086` Y `p1087` CONSTRUYERON QUEDA REFUTADO EN SU USO ORDINAL.** La nominación `#1` mandó pagar `G1090-1` por su mitad cara —la segunda pregunta de portabilidad en los dos registros multi-instancia— y la respuesta llega con un tercer caso que la decide: **`0` · `3` · `49` literales de *host* reales, en orden INVERSO al de instancias servidas.**
 
 **Medido por clon y lectura, `3` repositorios, `188` ficheros de código leídos (`36` + `77` + `75`), `0` ilegibles:**

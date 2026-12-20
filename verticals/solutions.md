@@ -2588,3 +2588,27 @@ Canvas que existe hoy es, en su mayoría reutilizable, **más pequeña de lo que
 pero autoalojarla es operacionalmente mucho más caro que Moodle; **las 15 filas de arriba hablan
 con la API de Canvas alojado, no con una instalación propia.** Blackboard y Brightspace siguen
 siendo propietarias y sus capas externas sólo pueden hablar por API.
+
+## Pase 54 (`p1092`, 2026-12-20) — La plataforma más grande del censo nuevo es la que NO se puede vender, y el hueco de SIS bajo licencia permisiva sigue abierto
+
+### Plataformas verticales nuevas, con la licencia leída de los bytes
+
+| plataforma | licencia (BYTES del clon) | qué es | disposición comercial para un encargo de Globant |
+|---|---|---|---|
+| [`Ubanillx/NovaCloudEdu`](https://github.com/Ubanillx/NovaCloudEdu) | 🔴 **CC BY-NC-SA 4.0** (1.323 B) | Plataforma AI+SaaS de educación completa: gestión de cursos y clases, lector de libros electrónicos, seguimiento de progreso, multi-dispositivo. **5.566 ficheros**, con `backend`, `web`, `app`, `docker`, `rtc-service`, `ppt-service`. | 🔴 **EXCLUIDA.** `NonCommercial` ⇒ un encargo de cliente es uso comercial por la definición de la propia licencia. `ShareAlike` obligaría a publicar el derivado en los mismos términos. **Y es, además, una licencia de OBRA aplicada a SOFTWARE: sin concesión de patentes y sin términos de distribución de fuente.** |
+| [`hhh123014/tianji`](https://github.com/hhh123014/tianji) | ✅ MIT (1.066 B) | Sistema de educación en línea en microservicios (Spring Cloud Alibaba) con centro de agentes, enrutado de intención por LangGraph y orquestación multiagente. **1.087 ficheros.** | ✅ **Utilizable y personalizable.** Es la alternativa permisiva al anterior y el armazón de plataforma más completo que esta KB ha medido con licencia MIT. |
+| [`zlj317/enterprise-agent-platform`](https://github.com/zlj317/enterprise-agent-platform) | 🔴 ninguna declarada (API) | Plataforma multiinquilino de agentes para **formación profesional y simulación ferroviaria**: ayudante de prácticas, diagnóstico de averías y evaluación, montados por configuración. | 🔴 sin licencia ⇒ no reutilizable. **Se ficha por el NICHO, no por el código**: es el único caso de FP/simulación industrial que esta KB ha visto, y el nicho sí es vendible. |
+
+### El hueco que este pase NO cerró, y se dice en vez de rellenarlo
+
+🔴 **La pata de prosa `open source platform education LMS SIS MIT Apache self-hosted` devolvió
+CERO SIS bajo licencia permisiva, por 48.º pase consecutivo.** Lo que devolvió, y su licencia real:
+**Sakai** (Apache-2.0, Apereo — el único que cumple el requisito Apache), **Open edX** (AGPLv3,
+origen MIT/Harvard, hoy Axim Collaborative — origen MIT, licencia NO), **Moodle** (GPLv3),
+**Canvas LMS** (AGPLv3 el núcleo, comercial el alojado), **OpenEduCat** (LGPLv3, el único que junta
+LMS **y** SIS en una pieza autoalojable), **Chamilo** (GPLv3), **ILIAS** (GPLv3).
+📌 **Para LMS + SIS combinados bajo MIT o Apache no hay candidato, y es un hueco REAL del ecosistema,
+no de este censo**: el estrato está cubierto por copyleft fuerte. **Sakai es el único punto de
+partida Apache-2.0, y sigue siendo la recomendación cuando el encargo exige licencia permisiva en
+el LMS.** Buena parte de los resultados de esa pata fueron páginas de marketing de un solo
+proveedor (`openeducat.org` en siete idiomas), lo que se declara para que no se lea como censo.
