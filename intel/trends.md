@@ -8230,3 +8230,93 @@ censo usó `csv.reader` con comillas por defecto y **perdió 108 de 412 filas (2
 descripciones llevan `"` — cazado al faltar **3 de 11 *tokens*** en la tabla; `D-propio-2`,
 **escribí tres fechas de *push* sin medirlas y las tres estaban mal**, mientras que las diez filas
 que pasaron por el clon estaban bien las diez (`58-L4`).
+
+## T319 — En una lengua que se romaniza, el *token* que paga es la TRANSLITERACIÓN, no la escritura nativa ni el nombre de producto
+
+Medido en hindi sobre 11 *tokens* y 372 filas: artefactos educativos reutilizables y licenciados
+**B (devanagari) = 2 · A (nombre de producto) = 7 · C (transliteración) = 13**, con contaminación
+**14,1 % · 41,2 % · 3,3 %**. La clase C gana en las dos cosas a la vez: **más rendimiento y menos
+ruido.** `P685` (empieza por el nombre de producto) y la corrección de `p1096` (empieza por la
+escritura nativa) son **ambas subóptimas** para este caso. El mecanismo es que `slug`,
+identificadores y nombres de paquete empujan a ASCII, así que la comunidad **teclea** la
+transliteración aunque **escriba** en devanagari.
+
+## T320 — La transliteración compra pureza de DOMINIO y vende precisión REGIONAL
+
+La misma Clase C que baja la contaminación al 3,3 % hace **imposible** atribuir la región por el
+*token*: con marcadores declarados antes de contar, **23 de 120 filas (19,2 %) son de Sri Lanka
+(8), Nepal (9) o Bangladés (6)**, porque `vidyalaya`, `shiksha` y `pathshala` son **sánscrito** y
+están prestados a toda la región. Las **97 restantes NO se afirman indias**: no llevan marcador, y
+ausencia de marcador no es evidencia de origen. ⇒ **Las dos precisiones —de dominio y de región—
+se compran con monedas distintas, y `58-L3` se confirma en una lengua nueva.**
+
+## T321 — Un fichero `LICENSE` de CERO BYTES pasa todos los detectores de nombre
+
+`me-anurag/Deep-Learning-NPTEL` sirve un fichero llamado `LICENSE` de **0 B**. La API informa
+`NOASSERTION`; un detector por nombre de fichero informa «CON licencia»; **la concesión no
+existe.** Es un modo de fallo distinto de `NOASSERTION` y de «sin fichero», y **falla
+PERMISIVO**, que es el peor sentido. ⇒ **Toda comprobación de licencia debe leer BYTES y TEXTO,
+nunca el nombre.** (Caso conservado en rojo→verde en `compose/code/p1097-hindi-script-census/`.)
+
+## T322 — `NOASSERTION` no tiene signo NI magnitud: tres filas, tres extremos distintos, un solo pase
+
+`p1096` dejó `NOASSERTION` como «señal de ábrelo» (`62-L4` de `technology`). Este pase abre tres y
+salen **los tres extremos del espectro a la vez**: `me-anurag/Deep-Learning-NPTEL` = **0 B (nada)**;
+`ada-nai/nptel-PMLTF` = **CC BY-NC-ND 4.0**, la más restrictiva (sin uso comercial y sin
+derivadas ⇒ **inutilizable por Globant**); `TheTechnicalServer/…AutoUDisePlus` = **Unlicense,
+dominio público**, la más permisiva que existe. **Y una cuarta, `VidyalayaKit/vidyalayakit`, no
+tiene fichero.** ⇒ El indicador no ordena ni por riesgo ni por permisividad: **sólo dice que el
+casador exacto falló.**
+
+## T323 — Una MIT puede no tener titular: el `LICENSE` con la PLANTILLA SIN RELLENAR
+
+`skully-coder/shiksha-ai` (9★, asistente docente para baja conectividad) sirve una MIT íntegra de
+1.069 B cuyo titular literal es **`Copyright (c) 2025 [YOUR NAME]`**. Pasa el casado exacto, pasa
+la insignia, pasa la API (`MIT`) y pasa cualquier detector de cadena. **Lo que no pasa es la
+pregunta de quién otorga.** ⇒ Clase nueva, `TITULAR_SIN_RELLENAR`, y la acción correcta no es
+descartar sino **marcar `REVISAR CON LEGAL`**: el autor es identificable y le bastaría una línea.
+
+## T324 — Donde el Estado publica el CÓDIGO no nace un ecosistema de raspadores; donde publica el DATO, sí
+
+India tiene las dos mitades y por eso lo demuestra sola. **DIKSHA/Sunbird es MIT y abierto**
+(`Sunbird-Lern/sunbird-lms-service`, 865 ficheros) ⇒ **cero cúmulo de raspadores**, porque se
+extiende. **UDISE+, SWAYAM y ePathshala son portales cerrados** ⇒ el ecosistema entero es de
+**extracción**: raspadores, descargadores y automatizadores de portal. Invierte el signo de lo que
+`p1096` midió en árabe (Madrasati/Massar, estatales y cerradas, ⇒ estrato de extensiones). ⇒ **La
+variable que fija la arquitectura de un encargo no es el país ni la lengua: es si el Estado
+publicó el código.**
+
+## §282 — Pase 59 (`p1097`): el censo hindi refuta a los dos consejos anteriores a la vez, `G1096-2` se paga y se diagnostica, y aparece una MIT sin titular
+
+Este pase hizo tres cosas y las tres salieron medibles.
+
+**(1) La nominación `#1`, cumplida al pie:** 11 *tokens* declarados por clase y en orden **antes**
+de medir, en un sobre de 8.534 B sellado antes de la primera búsqueda. **La predicción central
+`59-P1a` ACERTÓ** —el orden `B > A` del árabe **no** se repite, y no por un margen de ruido sino
+por 5 unidades— **pero acertó por la razón equivocada de puntería**: lo que gana no es la Clase A
+que yo puse por delante, sino la Clase C, que el sobre **no ordenó**. ⇒ **El sobre predijo bien
+una NEGACIÓN y no vio la alternativa.** La obligación 82 (intervalo ancho, sin estimación puntual
+en exploración) **funcionó**: B=2 cayó en `[0, 6]` y A=7 en `[2, 20]`, y los dos intervalos eran
+honestamente anchos.
+
+**(2) La nominación `#2`, pagada y además DIAGNOSTICADA.** Re-clonadas **17 de 17 (ninguna caída)**
+y extraída la **entrada completa** que `snapshot.p1096.json` no guardaba. Con ella, el
+clasificador heredado reproduce **16 de 17** de sus propios veredictos. 🔴 **La fila que no
+reproduce es `reinaldoef-lp/grafo-bncc-matematica`, y su causa tiene nombre: cablea a la vez
+`bncc.dev` (clase `autor_del_repo`) y `downloadbncc.mec.gov.br` (clase `autoridad_publica`), y la
+PRECEDENCIA entre las dos clases vive sólo en el código, no en el *snapshot*.** ⇒ 📌 **`59-L5`:
+`G1096-2` estaba mal planteada por ambos lados. No era «falta un literal» —era que falta el
+OPERADOR— y no era «una fila de 17 es irreproducible», era que NINGUNA lo era desde el fichero de
+`p1096`, que sólo guarda veredictos. Extiende `62-L2` de `technology` del orden a la
+PRECEDENCIA.** El *snapshot* de ESTE pase guarda la entrada completa y se comprobó:
+**372/372 veredictos re-derivados sin red.**
+
+**(3) Dos clases de defecto de licencia nuevas, las dos PERMISIVAS.** `T321` (fichero de 0 B) y
+`T323` (titular `[YOUR NAME]`). Las dos pasan los instrumentos de esta KB y las dos informan
+«licenciado» cuando no lo está. **La primera la cazó mi propia puerta en rojo; se conserva el
+caso.**
+
+🔴 **Lo que este pase NO hizo y se dice:** no censó alemán (se eligió hindi y la razón se selló),
+no pagó `G1096-3` (los 386 *slugs* árabes sin verificar por bytes), no tocó `G1096-9` (colisión
+`§` preexistente) y **no ejecutó ningún tercero: 21.º pase.** **46 repositorios clonados y leídos** (29 del censo hindi y de verificación, 17 de la re-medición de `G1096-2`).
+**Leer no es ejecutar, y la diferencia se dice.**

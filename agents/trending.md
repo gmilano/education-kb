@@ -4,6 +4,38 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1097) — **🥇🥇🥇 EL CENSO HINDI REFUTA A LOS DOS CONSEJOS A LA VEZ: NI NOMBRE DE PRODUCTO (`P685`) NI ESCRITURA NATIVA (LA CORRECCIÓN DE `p1096`). GANA LA **TRANSLITERACIÓN** — `13` ARTEFACTOS FRENTE A `7` Y `2`, Y CON LA CONTAMINACIÓN MÁS BAJA (`3,3 %`).** La nominación `#1` mandó censar en hindi empezando por la escritura nativa y declarar antes los *tokens* por clase y en orden. Se hizo al pie: **11 *tokens*, 3 clases, sobre de 8.534 B sellado antes de la primera búsqueda** (`sha256_12 73cb37d71496`, `2026-12-20T08:35:57Z`).
+
+### `97-R1` — El marcador por clase de *token*, con un solo criterio y la puerta en verde
+
+| clase | *tokens* | filas | contaminación | reutilizables | **reut. + licenciadas** |
+|---|---|---|---|---|---|
+| **B** escritura nativa | `शिक्षा` `विद्यालय` `छात्र` `पाठशाला` | 99 | 14,1 % | 9 | **2** |
+| **A** nombre de producto | `diksha` `swayam` `epathshala` `udise` | 153 | **41,2 %** | 36 | **7** |
+| **C** transliteración | `vidyalaya` `shiksha` `pathshala` | 120 | **3,3 %** | 58 | **13** |
+
+📌 **`59-L1`: la clase que gana es la que el árabe NO PODÍA TENER.** El árabe no se romaniza en metadatos de código, así que `p1096` sólo pudo comparar dos clases. El hindi sí, y la tercera gana en las dos dimensiones a la vez. **El *token* que paga es el que la comunidad TECLEA, no el que escribe ni el que el Estado registra.**
+
+### `97-R2` — El recuento BRUTO está anticorrelado con el rendimiento, y `59-P1b` lo paga
+
+Sellé que `diksha` sería el *token* de mayor rendimiento de A∪C, con intervalo `[50, 1500]`. 🔴 **FALLO POR LOS DOS LADOS: devuelve 3.062 (2× por encima del techo del intervalo) y produce UN artefacto real** (`DIKSHA-NCTE/NDEAR-DIKSHA-Community`, MIT… de **4 ficheros**). La causa es la de `58-P2b` con `massar`, pero más fuerte: **`Diksha` y `Swayam` son nombres de pila indios frecuentes**, así que el *token* cosecha READMEs de perfil. **`shiksha` da 3.056 —seis menos— y produce 13.** 📌 **El volumen de `search/repositories` no es una medida de nada; publicarlo como hallazgo es el error que esta KB lleva cinco pases cometiendo de formas distintas.**
+
+### `97-R3` — `59-P1a` ACIERTA la negación y NO VE la alternativa
+
+🟢 El orden `B > A` del árabe **no se repite**: `B=2 < A=7`, y por margen de 5, no de ruido (me había comprometido a no reclamar un margen de 1). 🟡 **Pero el sobre ordenó B frente a A y lo que gana es C, que no ordené.** ⇒ **El sobre es bueno negando y ciego a lo que no enumeró.** La obligación 82 funcionó: los dos intervalos (`B∈[0,6]`, `A∈[2,20]`) eran anchos y los dos contuvieron el valor.
+
+### `97-R4` — Dos defectos de licencia NUEVOS, los dos PERMISIVOS, uno cazado por mi propia puerta en rojo
+
+🔴 **`T321` — `LICENSE` de CERO BYTES.** `me-anurag/Deep-Learning-NPTEL` sirve un fichero llamado `LICENSE` de **0 B**. Mi primer bucle de verificación comprobaba PRESENCIA del fichero y declaró «CON licencia». **Falla permisivo.** El aserto `Db2` lo caza y **el caso se CONSERVA en la puerta**.
+
+🔴 **`T323` — una MIT SIN TITULAR.** `skully-coder/shiksha-ai` (9★) sirve MIT íntegra de 1.069 B que dice **`Copyright (c) 2025 [YOUR NAME]`**: plantilla sin rellenar. Pasa el casado exacto, la insignia y la API. **Acción: `REVISAR CON LEGAL`, no descartar** — al autor le bastaría una línea.
+
+🥇 **`T322` — `NOASSERTION` no tiene signo NI magnitud.** Abiertas cuatro: **0 B (nada)**, **CC BY-NC-ND** (la más restrictiva, inutilizable por Globant), **Unlicense** (dominio público, la más permisiva) y **sin fichero**. **Los tres extremos y el vacío, en un solo pase.**
+
+### Higiene del pase — la auditoría corrió ANTES del *commit*
+
+**46 repositorios clonados y leídos** (29 de censo y verificación + 17 de la re-medición), **0 ejecutados: 21.º pase.** Puerta `compose/code/p1097-hindi-script-census/` **escrita y EJECUTADA: 36 asertos, 0 rojos al cerrar**, con el rojo `B1` cazando **8 *slugs* fantasma** copiados de una tabla truncada en pantalla —uno de ellos porque **el repo de origen escribe «Pyhton»**— y el rojo se conserva como aserto. *Snapshot* `snapshot.p1097.json` (173.085 B) con la **ENTRADA COMPLETA** de las 372 filas: **372/372 veredictos re-derivados sin red.** Sobre re-verificado byte a byte al cerrar. **0 *issues*, 0 PR, 0 comentarios (17.º pase): NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒ DECLARADO Y NO HECHO**, y los casos eran reales otra vez (`tekdi/shiksha-mfe`, 4.158 ficheros, sin licencia). **`education-kb` se empuja a su `main`; `globant-kb` a la rama de sesión y NO a `main`** — 🔴 **el pase 62 de `technology` desvió a `main` y pidió permiso explícito al dueño para el siguiente; no hay nadie en vivo a quien pedírselo, así que NO SE REPITE LA DESVIACIÓN.**
+
 ## `2026-12-20` (p1096) — **🥇🥇🥇 EL SEGUNDO INSTRUMENTO CONFIRMA EL `41,7 %` LATAM CON CÓDIGO Y EJE DISTINTOS, PERO TUMBA FRANCIA DE `2/5` A `0/5`. Y ANTES DE MEDIR NADA SALIÓ QUE LA OBLIGACIÓN 79 NO ESTABA PAGADA: EL SNAPSHOT NO PUEDE REPRODUCIR UNO DE SUS PROPIOS VEREDICTOS.** La nominación `#1` mandó escribir un clasificador que no compartiera código con el de `p1095`. Escrito y corrido: **38 asertos, 0 rojos, coincidencia `14/17` = 82,4 % contra `41,2 %` de la clase mayoritaria.**
 
 **Instrumento en `compose/code/p1096-controller-axis/` (`gate.py` + `test_gate.py` + `snapshot.p1096.json`), ESCRITO Y EJECUTADO.** No importa el `gate.py` de `p1095`, no copia sus listas de sufijos y no usa su regla de coincidencia con el *slug*. **Eje distinto:** `p1095` pregunta *«¿qué ES este literal?»*; éste pregunta *«¿QUIÉN controla el dominio registrable y CUÁNTOS clientes lo comparten?»*.

@@ -4,6 +4,34 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1097) — **🥇🥇🥇 EL SUSTRATO UDISE+: EL ACRÓNIMO NACIONAL VUELVE A SER EL *TOKEN* LIMPIO (`186` REPOS, `9` PIEZAS DE DATO REALES) — Y LOS TRES REPOSITORIOS MÁS GRANDES DEL ESTRATO NO TIENEN FICHERO DE LICENCIA.** La nominación `#1` mandó censar en hindi. El cúmulo que paga para un encargo no es ninguna plataforma: es el **censo escolar nacional** y sus extractores.
+
+### `97-R5` — `59-L3`: en este estrato, TAMAÑO y LICENCIA apuntan en direcciones contrarias
+
+De los **29 repositorios clonados y leídos byte a byte** en el censo, los tres más grandes **no tienen fichero de licencia**:
+
+| repo | ficheros | licencia por BYTES |
+|---|---|---|
+| `tekdi/shiksha-mfe` | **4.158** | 🔴 **SIN FICHERO** |
+| `datameet/udise_schools` | **1.844** | 🔴 **SIN FICHERO** |
+| `shiksha-platform/frontend-modulefederation` | **1.497** | 🔴 **SIN FICHERO** |
+| `simran2104/Apni-Pathshala` | 2.035 | GPL-3.0 (35.149 B) |
+| `shiksha-platform/shiksha-community` | **2** | 🟢 MIT (1.073 B) |
+
+📌 **El MISMO grupo (`shiksha-platform`) publica 1.497 ficheros sin licencia y 2 ficheros con MIT.** ⇒ **Para un encargo, el código que resolvería el problema es justo el que hoy no se puede usar, y el que se puede usar está vacío.** **No se publica como correlación sobre 29 puntos: se nombran las cuatro esquinas y ahí están.** Censo de licencia del estrato, por bytes: **19 con fichero / 9 sin él = 32,1 % sin concesión.**
+
+### `97-R6` — El acrónimo funciona, pero la regla de `p1094`/`p1095` necesita su condición
+
+`p1094`: `siakad` (acrónimo indonesio) = el *token* más limpio jamás medido. `p1095`: `ENT` (acrónimo francés desnudo) = **550.210 repos, 30/30 contaminación**, el peor posible. **`udise` arbitra: 186 repos y el cúmulo de datos nacional casi íntegro.** 📌 **La variable no es «acrónimo sí o no»: es si el acrónimo es HOMÓGRAFO. `ENT` es palabra y prefijo en inglés; `siakad` y `udise` no significan nada fuera de su dominio, así que no pueden contaminar.** (Condición que faltaba en `P682`; ahora en `P693`.)
+
+### `97-R7` — Atribución regional: `58-L3` confirmado en una lengua nueva, y el resto NO se atribuye
+
+Marcadores declarados **antes** de contar. De las 120 filas de Clase C: **Sri Lanka 8 · Nepal 9 · Bangladés 6 = 23 (19,2 %) demostrablemente NO indias** — `vidyalaya` es el nombre estándar de centro en Sri Lanka (*Maha Vidyalaya*), `pathshala` arrastra el *bootcamp* nepalí «Digital Pathshala» y la escuela bangladesí (BRAC, Chattogram). 🔴 **Las 97 restantes NO se afirman indias: no llevan marcador, y ausencia de marcador no es evidencia de origen.** ⇒ **`T320`: la transliteración compra pureza de DOMINIO (3,3 %) y VENDE precisión REGIONAL.**
+
+### `97-R8` — `G1096-2` pagada Y diagnosticada: 17 de 17 vivas, 16 de 17 reproducidas, y la que falla tiene causa con nombre
+
+Re-clonadas **las 17** del eje heredado (`p1095`/`p1096`) y extraída la **entrada completa** que su *snapshot* no guardaba. 🔴 **`59-P2c` FALLADA: sellé «al menos 1 ya no clona» y las 17 siguen vivas. Y el fallo es doble, porque mi intervalo decía «0 o 1»: una predicción que cubre el fallo no es una predicción, que es justo contra lo que la obligación 82 avisa.** Con la entrada completa, el clasificador heredado reproduce **16/17**. 🥇 **La discrepancia es `reinaldoef-lp/grafo-bncc-matematica` y su causa es nombrable: cablea a la vez `bncc.dev` (`autor_del_repo`) y `downloadbncc.mec.gov.br` (`autoridad_publica`), y la PRECEDENCIA entre clases vive sólo en el código.** ⇒ 📌 **`59-L5`: `G1096-2` estaba mal planteada por los dos lados — no falta un literal, falta el OPERADOR; y no era «una fila de 17», era que NINGUNA era reproducible desde un fichero que sólo guarda veredictos. Extiende `62-L2` de `technology` del ORDEN a la PRECEDENCIA.**
+
 ## `2026-12-20` (p1096) — **🥇🥇🥇 CENSO ÁRABE: `408 DE 409 *SLUGS* NUEVOS (99,8 %)`, EL MÁS NOVEDOSO JAMÁS MEDIDO AQUÍ — Y EL MÁS INÚTIL. COBERTURA DE LICENCIA `0,0 %` EN EL *TOKEN* DE PRODUCTO MÁS LIMPIO, Y LA TRANSLITERACIÓN RESULTA DEVOLVER INDONESIA, NO EL MUNDO ÁRABE.** La nominación `#2` mandó censar en árabe aplicando `P685` («empieza por el NOMBRE DE PRODUCTO»). Se aplicó. **El consejo acierta en productividad y es irrelevante para lo que un encargo necesita.**
 
 **Operador declarado ANTES de contar (obligación 75):** `gh api -X GET search/repositories -f q='<token>' -f per_page=100`, **sin cualificadores**, idéntico al de `p1094`.

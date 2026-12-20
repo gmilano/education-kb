@@ -9503,3 +9503,93 @@ que existe— en un extremo (`p1095`), `CC BY-NC`, una licencia propia no comerc
    línea final** (`p940`: catorce *fixtures* irreproducibles por un `$(cat …)`).
 5. **El coste de saltarse esto es de dos signos:** tiras una CC0 perfectamente reutilizable, o
    embarcas en un entregable algo cuyo autor te prohíbe expresamente usarlo.
+
+## Recetas `P691`–`P694` — añadido `p1097`
+
+### `P691` — Copiloto docente para aula india de baja conectividad, montado sobre piezas MIT verificadas
+
+**Problema de encargo:** un ministerio o una red de escuelas pide asistente para docentes que
+funcione con conexión intermitente y en lengua local.
+
+**Piezas, todas con licencia leída del fichero servido:**
+
+1. **Núcleo agéntico** — `microsoft/Shiksha-Copilot` (**MIT**, 1.141 B, 977 ficheros). Es el único
+   del censo con fabricante detrás y volumen real de código. Da el bucle de copiloto docente.
+2. **Capa de voz** — `harshitSingh1/ShikshaSathi` (**MIT**, 151 ficheros): co-profesor por voz,
+   pensado para aulas donde el docente no teclea. Se toma la capa de interacción, no el modelo.
+3. **Rutas de aprendizaje** — `saad2134/shiksha-disha` (**MIT**, 393 ficheros) para secuenciar el
+   plan por alumno.
+4. **Contenido curricular** — DIKSHA vía `Sunbird-Lern/sunbird-lms-service` (**MIT**, 865
+   ficheros). 🔵 **Es un LMS entero, no una API de contenido: se despliega y se extiende.**
+5. **Credencial de lo aprendido** — `VC-Specs/vc-specs` (**MIT**): credenciales verificables de la
+   propia pila Sunbird.
+
+**Cableado:** Sunbird LMS como fuente de verdad del currículo → Shiksha-Copilot como orquestador
+→ ShikshaSathi como superficie de voz → shiksha-disha para la secuencia → `vc-specs` al cerrar
+módulo. **Todo el camino es MIT**, así que es la única receta de este pase sin peaje legal.
+
+🔴 **Lo que NO se enchufa y por qué:** `skully-coder/shiksha-ai` encaja funcionalmente (asistente
+para baja conectividad, exactamente el caso) **pero su MIT dice `Copyright (c) 2025 [YOUR NAME]`**
+⇒ **`REVISAR CON LEGAL` antes de tocarla** (`T323`). Y `G1r1shCodes/PathShala_AI` (577 ficheros,
+«AI for Bharat») **no tiene fichero de licencia**: hoy no es enchufable.
+
+### `P692` — Analítica de abandono escolar sobre el censo nacional, sin tocar el portal cerrado
+
+**Problema:** un gobierno estatal indio quiere predecir abandono y no da acceso de API a UDISE+.
+
+1. **Dato base ya extraído** — `gsidhu/udise-csv-data` (**Unlicense**, dominio público, 811
+   ficheros). 🔵 **Empieza por aquí y no por el raspador:** el dato ya está en CSV y la concesión
+   es la más limpia posible.
+2. **Si falta un distrito** — `gsidhu/udise-district-dump` (**MIT**, 6 ficheros) raspa el panel.
+3. **Informes de centro en PDF** — `UDISE-Plus/udise-school-report-reader` (**MIT**, *gem* de Ruby,
+   50 ficheros) los parsea.
+4. **Modelo de referencia** — `prashantjhaiiitdmj/bihar-secondary-transition-udise` (**MIT**) ya
+   trae modelos de transición de secundaria en Bihar; `Monike123/DropOut_Government_Data_Analysis`
+   (**GPL-3.0**) el análisis de abandono. ⚠️ **GPL-3.0: se estudia, no se incorpora a un producto
+   cerrado.**
+5. **Servir** — `questworthy/udise-api` (**AGPL-3.0**, BigQuery). ⚠️ **AGPL alcanza el SERVICIO en
+   red: si el entregable es SaaS, esta pieza contamina. Se usa como referencia de esquema.**
+
+🔴 **`datameet/udise_schools` (1.844 ficheros, el volcado más completo) y
+`avantifellows/India-education-data` NO tienen fichero de licencia** ⇒ fuera del cableado, aunque
+sean el mejor dato. **Ésta es `59-L3` en forma de factura.**
+
+### `P693` — Censar un estrato lingüístico nuevo sin repetir los cuatro errores ya pagados
+
+**Receta de método, derivada de cuatro pases de cicatrices** (`p1093` vocabulario, `p1094`
+instrumento monolingüe, `p1095` acrónimo desnudo, `p1096` transliteración desviada):
+
+1. **Declara las clases de *token* ANTES y en orden**, en un sobre sellado: escritura nativa (B),
+   nombre de producto o acrónimo (A), **transliteración (C)**. 🥇 **Si la lengua se romaniza,
+   `T319` dice que empieces por C.** Si no se romaniza (árabe), C no existe y la elección es B.
+2. **Enumera las LENGUAS PRESTATARIAS antes de atribuir región** (`58-L3`). Para el sánscrito:
+   nepalí, maratí, bengalí, guyaratí, cingalés, indonesio, malayo, tailandés. **Declara el
+   marcador de cada país ANTES de contar**, y publica las filas sin marcador como **no
+   atribuidas**, nunca como locales.
+3. **Descarta el *token* que sea nombre de pila.** `diksha` (3.062 repos) y `swayam` (2.130) son
+   nombres propios indios frecuentes ⇒ **41,2 % de contaminación en su clase**. El recuento bruto
+   es **anticorrelado** con el rendimiento: `diksha` da 3.062 filas y **1** artefacto real.
+4. **Busca el ACRÓNIMO del sistema nacional de datos**, no la traducción: `udise` (India) como
+   `siakad` (Indonesia). ⚠️ **Pero comprueba que no sea homógrafo**, que es donde `ENT` mató al
+   censo francés de `p1095`.
+5. **Verifica la licencia por BYTES**: clon `--depth 1` + lista de la raíz + lectura del fichero.
+   **Nunca por nombre de fichero** (`T321`: un `LICENSE` de 0 B) **ni por API** (`T322`:
+   `NOASSERTION` apunta a los tres extremos).
+
+### `P694` — Decidir la arquitectura de un encargo educativo con UNA pregunta
+
+**`T324` convertido en procedimiento.** Antes de diseñar nada, pregunta: **¿el Estado publicó el
+CÓDIGO de la plataforma, o sólo el DATO?**
+
+- **Publicó el código** (India/DIKSHA-Sunbird MIT; y ver el eje de federación de `p1091`–`p1096`
+  para LATAM) ⇒ **arquitectura de EXTENSIÓN.** Despliegas la plataforma y construyes servicios
+  dentro. No escribas raspadores: no hará falta ninguno.
+- **Publicó sólo el dato, tras un portal** (UDISE+, SWAYAM, ePathshala) ⇒ **arquitectura de
+  EXTRACCIÓN.** El trabajo real es ingesta, parseo de PDF y reconciliación. Presupuesta el
+  mantenimiento del raspador, que es donde se va el margen.
+- **No publicó nada** (Madrasati, Massar, Pronote — `p1095`, `p1096`) ⇒ **arquitectura de
+  CLIENTE NO OFICIAL**, con el riesgo de que el proveedor cierre la puerta. **Dilo en la
+  propuesta.**
+
+🔵 **La pregunta se responde en una tarde y reordena el presupuesto entero.** Es la receta más
+barata de este pase y la que más dinero mueve.

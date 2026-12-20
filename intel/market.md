@@ -2327,6 +2327,30 @@ privacidad. 🔴 **Repositorios canadienses nuevos: CERO**, como se selló. ⇒ 
 se REDUCE: «North America» ya no es EE. UU. en exclusiva en el plano regulatorio, pero sigue
 siéndolo en el plano de código.** Pasa a `G1096-4`.
 
+#### Pase 59 (`p1097`)
+
+🥇 **El hallazgo de NA en este pase NO está en NA: la capa agéntica del estrato HINDI la pone un
+fabricante norteamericano.** De los 8 agentes educativos del censo hindi, **2 son de Microsoft**
+(`microsoft/Shiksha-Copilot`, MIT, 977 ficheros; `microsoft/Agentic-Shiksha`, MIT, 1.045
+ficheros) **y son los dos más grandes con diferencia**; los otros seis son de autor individual y
+ninguno pasa de 10★. ⇒ 📌 **El patrón «el que escribe el protocolo no se obliga» de `technology`
+tiene aquí su gemelo de mercado: el que pone la capa agéntica de un sistema educativo nacional no
+es de ese país.** Para una propuesta esto es munición directa: **el hueco de integrador local está
+vacío y el componente base es MIT.**
+
+**Política (NO CITABLE — ningún documento primario verificado desde esta sesión):** la acción
+está en los Estados, no en el nivel federal. Se reportan ~100 proyectos de ley estatales en el año
+que afectan al uso de IA por el alumnado en K-12; **Illinois** obliga a su consejo de educación a
+publicar guía para distritos antes del **1 de julio de 2026**; **Virginia** (S.B. 394) ordena guía
+con formación docente; **Ohio** fija mandato para julio de 2026 y **Columbus City Schools** ya
+adoptó política propia por delante; la **NYC DoE** publicó guía preliminar. Se reporta también un
+giro de los distritos **«de velocidad de adopción a gobernanza»**. 🔴 **Cifras de adopción del
+tipo «86 % de las organizaciones educativas usan IA generativa» circulan citadas de segunda mano;
+no se verifican aquí y NO se usan en propuesta.**
+
+🔴 **`G1096-4` sigue reducida y NO cerrada por sexto pase: Canadá da política y CERO repositorios;
+México sigue sin censar.** Este pase no lo tocó y no finge haberlo hecho.
+
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -4896,6 +4920,33 @@ conectarse, y eso empieza por un convenio, no por un repositorio.** La alternati
 **localizar** (RTL, calendario hijri, nomenclatura ministerial) **Moodle**, **OpenEduCat/Odoo**
 —la única ruta a derivado propietario del estante—, **Kolibri** o **Artemis**. Receta: `P689`.
 
+#### Pase 59 (`p1097`)
+
+🔴 **EMEA es la única región que este pase NO toca con código, y el cero se declara en vez de
+rellenarse:** el censo fue hindi, y de las 372 filas **ninguna** tiene marcador europeo. **No se
+afirma que no exista estrato educativo europeo — se afirma que este instrumento no lo buscó.**
+(`G1095-4` y su sucesora: alemán sigue **sin censar**, y era la otra mitad de la nominación `#1`;
+se eligió hindi y la razón se selló en el sobre.)
+
+**Lo que sí cambia para una propuesta EMEA (NO CITABLE, dates contested):** el AI Act trata a la
+escuela como **deployer**. Se reporta que el deber de alfabetización en IA del personal
+(**art. 4**) aplica **desde el 2 de febrero de 2025** y que **no** le alcanzan los retrasos de
+alto riesgo; que el **reconocimiento de emociones está prohibido en el aula** desde febrero de
+2025; y que **admisión, acceso y evaluación de resultados** son **alto riesgo**. 🔴 **Las FECHAS
+están en disputa entre fuentes** —transparencia el **2 de agosto de 2026** y alto riesgo educativo
+el **2 de diciembre de 2027** según un Omnibus Digital de 2026, frente a «plena aplicación en
+agosto de 2026» en otra fuente, con acuerdo provisional Consejo-Parlamento el **7 de mayo de
+2026**— **y no se pudo contrastar contra el texto del Diario Oficial desde esta sesión ⇒ NO
+CITABLE, y en propuesta se escribe el rango, no una fecha.**
+
+🔵 **Material institucional utilizable como ancla de discurso:** el informe Eurydice *Digital
+education at school in Europe 2026* (acceso desigual a IA avanzada entre centros), el **marco de
+alfabetización en IA** de la Comisión para primaria y secundaria, las **guías éticas actualizadas
+para docentes** y un estudio del JRC sobre adopción temprana de IA generativa en secundaria en
+cinco países. ⇒ **A diferencia de `technology` (donde EMEA no tenía lado regulatorio), aquí el
+argumento europeo SÍ es diferenciador de venta: hay deber exigible, hay prohibición concreta y hay
+marco oficial que citar.**
+
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -7420,6 +7471,36 @@ accesible **para niñas en Afganistán**, **GPL-3.0 leída de los bytes** (35.14
 MCP **para docentes coreanos**, 241 ficheros, 3★, 🔴 **sin fichero de licencia**. **El único
 servidor MCP educativo del censo entero está en APAC y no se puede embarcar.**
 
+#### Pase 59 (`p1097`) — 🥇 LA REGIÓN DEL PASE: INDIA ENTRA CON ESTRATO DE CÓDIGO PROPIO, Y EL PRÉSTAMO SÁNSCRITO LA DESBORDA HACIA TRES PAÍSES VECINOS
+
+**El censo hindi de este pase es, en términos de mercado, un censo APAC.** 372 filas, 11 *tokens*,
+**22 artefactos educativos reutilizables y licenciados**. Lo medido:
+
+- 🟢 **India publica el CÓDIGO de su plataforma curricular y NO el dato.** DIKSHA corre sobre
+  **Sunbird**, y `Sunbird-Lern/sunbird-lms-service` es **MIT** con 865 ficheros, verificado por
+  bytes. ⇒ **arquitectura de EXTENSIÓN**, no de raspado.
+- 🔴 **India publica el DATO y no el código del censo escolar.** **UDISE+** (~1,6 M de centros) es
+  portal cerrado ⇒ **nueve repositorios de extracción** a su alrededor, el mayor
+  (`datameet/udise_schools`, 1.844 ficheros) **sin fichero de licencia**. Lo mismo **SWAYAM/NPTEL**
+  y **ePathshala**. ⇒ `T324`.
+- 🥇 **El préstamo sánscrito hace que el estrato NO sea indio del todo: 23 de 120 filas de la clase
+  transliterada (19,2 %) son de Sri Lanka (8), Nepal (9) o Bangladés (6)**, con instituciones
+  reales detrás (*Maha Vidyalaya* es el nombre estándar de centro cingalés; «Digital Pathshala» es
+  un *bootcamp* nepalí; `Geek-a-Byte/Shopner-Pathshala`, AGPL-3.0, es bangladesí). ⇒ **Un encargo
+  «India» que compre este estrato está comprando también Sri Lanka, Nepal y Bangladés, y conviene
+  decirlo en la propuesta en vez de descubrirlo en la integración.**
+
+**Política (NO CITABLE):** se reporta que el Ministerio de Educación de **China** formalizó la
+asignatura *Inteligencia Artificial y Tecnología* para el curso **2026-2027**, con mínimos
+horarios regionales (**8 h/año en Pekín, 6 h en Guangdong**); que **India** introduce **IA y
+Pensamiento Computacional desde 3.º de primaria en 2026-27** al amparo de la **NEP 2020**; y que
+**Japón** mantiene posición neutral, vigilando pilotos sin obligar. El *Ipsos Education Monitor
+2026* cubre nueve mercados APAC y sitúa en **39 %** la proporción global partidaria de prohibir la
+IA en la escuela, con apoyo **menor** a la prohibición en los mercados asiáticos. 🔴 **La
+literatura académica coincide en que el despliegue va por delante del marco regulatorio en toda la
+región, y que para China e India NO hay porcentajes nacionales fiables de uso en K-12 ⇒ ninguna
+cifra de adopción APAC entra en propuesta sin fuente primaria.**
+
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -9891,6 +9972,38 @@ autor**, no independencia del instrumento. **La réplica verdaderamente ciega qu
 `G1096-1`.** 🔵 **Lo que sí es independiente del autor es la cifra regional: `5/12` sale de dos
 ejes que no comparten una línea de código.**
 
+#### Pase 59 (`p1097`)
+
+**LATAM no se censó este pase (el censo fue hindi), pero LATAM es quien PAGA la nominación `#2`,
+porque el eje heredado de 17 repositorios es mayoritariamente latinoamericano.**
+
+🟢 **Re-clonadas las 17 y VIVAS las 17** (`unlam-mcp`, `moodle-mcp-unalm`, `fcefyn-mcp`,
+`moodle-mcp-aula-usm`, `ucsp-aula-virtual-mcp`, `mcp-enem`, `agente-bncc-professores`,
+`bncc-retrieval`, `enem-extractor`, `grafo-bncc-matematica`, `OpenBNCC`, `bncc-arara` y las cinco
+francesas). **Ninguna caída** ⇒ el sustrato LATAM que `p1093`–`p1096` catalogó **sigue en pie seis
+pases después**, y eso es un dato de estabilidad que una propuesta puede usar.
+
+🥇 **Y la re-medición da el diagnóstico que faltaba.** Con la **entrada completa** extraída de los
+clones, el clasificador heredado reproduce **16 de 17** de sus veredictos. La única discrepancia es
+**`reinaldoef-lp/grafo-bncc-matematica`**, que cablea **a la vez** `bncc.dev` (API del propio
+autor) y `downloadbncc.mec.gov.br` (**el Estado brasileño**): la **precedencia** entre «autor» y
+«autoridad pública» nunca se guardó. ⇒ 📌 **El patrón es de mercado, no sólo de instrumento: en
+Brasil conviven la API de tercero y el endpoint ministerial para la MISMA base curricular, y un
+integrador tiene que elegir. La BNCC se puede consumir del MEC o de `bncc.dev`, y la diferencia es
+quién te deja sin servicio.**
+
+🔵 **La cifra regional heredada NO se mueve:** `CAMPUS_WIRED` **LATAM 5/12**, confirmada por dos
+ejes sin código común (`G1095-1`, cerrada en `p1096`). Este pase no la recalcula y **no la
+re-reclama como hallazgo propio.**
+
+**Contexto (NO CITABLE):** se reportan el **Observatorio de IA en Educación para América Latina y
+el Caribe** de UNESCO, la convocatoria regional **«IA Presente»** del BID, el informe
+**OEI/ProFuturo** que describe la adopción como desigual y en construcción, y **PISA 2025 LAC**
+con **cuatro de cada diez estudiantes** usando IA semanalmente para tareas escolares **por delante
+de la capacidad de las escuelas para orientar ese uso**. 🔴 **La región carece de marco regulatorio
+unificado de IA en educación** — que es, dicho en términos de venta, **la diferencia exacta con
+EMEA: allí el argumento es cumplimiento, aquí es gobernanza voluntaria.**
+
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -11064,6 +11177,32 @@ copyleft del catálogo**, porque prohíbe expresamente cobrar por instalación y
 utilidad de un *token* son ortogonales.** Este pase logró la novedad más alta jamás medida aquí
 —**408 *slugs* nuevos de 409, 99,8 %**— y **cuatro** artefactos embarcables. **Publicar el recuento
 de novedades como si fuera el hallazgo habría sido exacto y engañoso.**
+
+#### Pase 59 (`p1097`)
+
+Tres resultados de este pase son independientes de la región y se declaran aquí para que ninguna
+región se los apropie.
+
+1. 🥇 **`T319`/`T320` — la CLASE DE TOKEN decide el censo, y las dos precisiones se compran por
+   separado.** En una lengua que se romaniza, la **transliteración** rinde `13` artefactos frente a
+   `7` del nombre de producto y `2` de la escritura nativa, **con la contaminación más baja
+   (3,3 %)** — y a la vez **destruye la atribución regional**, porque el préstamo arrastra países
+   vecinos. **Aplica a cualquier KB de esta flota que vaya a censar en una lengua no latina.**
+2. 🔴 **`T321`/`T323` — dos modos de fallo de licencia NUEVOS, los dos PERMISIVOS.** Un `LICENSE`
+   de **0 bytes** y una **MIT cuyo titular es `[YOUR NAME]`**. Los dos pasan la API, la insignia y
+   el casado exacto. ⇒ **Toda verificación de licencia de esta flota debe leer BYTES Y TEXTO.**
+   Con `T322` (`NOASSERTION` apuntando a los tres extremos en un solo pase), **la lección es que el
+   canal de metadatos de licencia de GitHub no es utilizable para decidir reutilización.**
+3. 🥇 **`59-L5` — una restricción de PRECEDENCIA es propiedad del par (mundo, operador).** Extiende
+   `62-L2` de `technology`, que lo había demostrado para el ORDEN. **Un *snapshot* que guarda
+   veredictos y no entradas no es reproducible, por mucha fila que tenga.**
+
+**Tamaño de mercado (NO CITABLE, 46.º pase consecutivo):** las estimaciones de IA en educación
+siguen sin converger — se reportan **8,3 MM USD (2025) → 57,2 MM USD (2033)** por una firma,
+**7,57 MM USD** de base 2025 por otra, y un **incremento de 3,37 MM USD en 2025-2030** por una
+tercera. **Dispersión del año base ≈ 1,1× y del año pronosticado mucho mayor**, en línea con
+`62-L5` de `technology` (la dispersión es propiedad del HORIZONTE, no de la fuente). ⇒ **Ninguna
+entra en propuesta.**
 
 ## Declared gaps
 
@@ -14288,3 +14427,153 @@ código: el test válido es que las FECHAS/los PASES BAJEN.** `agents/top.md`,
 `### <Región>`, **insertados DE ABAJO ARRIBA, y son CINCO porque `education` tiene bloque
 `Global`**. La puerta vive en `compose/code/pNNNN-*/` con `gate.py` + `test_gate.py`, y se
 **ESCRIBE Y SE EJECUTA**.
+
+## Tamaño de mercado — addendum del pase 59 (`p1097`)
+
+🔴 **NO CITABLE, 46.º pase consecutivo: ninguna cifra se contrastó contra documento primario desde
+esta sesión.** Lo que se reporta y su dispersión:
+
+| fuente (secundaria) | cifra reportada | año base |
+|---|---|---|
+| firma de investigación A | **8,3 MM USD** → **57,2 MM USD (2033)** | 2025 |
+| firma de investigación B | **7,57 MM USD** | 2025 |
+| firma de investigación C | **+3,37 MM USD acumulado 2025-2030** | 2025 |
+| mercado EE. UU. (una fuente) | **3.280 MUSD (2025)** → **15.250 MUSD (2031)** | 2025 |
+
+📌 **Dispersión del AÑO BASE ≈ 1,1× (8,3 frente a 7,57) — la más ESTRECHA que esta KB ha medido en
+IA educativa.** Y aun así no se usa: **el año PRONOSTICADO es donde se abre el abanico**, igual que
+`62-L5` de `technology` midió (dispersión propiedad del HORIZONTE, no de la fuente). ⇒ **En
+propuesta se escribe el rango del año base y se omite la proyección.**
+
+🔴 **Cifras de adopción descartadas explícitamente:** «86 % de las organizaciones educativas usan
+IA generativa» y «66 % de implantación institucional» circulan citadas de segunda mano sin
+documento primario accesible; una fuente agregadora reporta **4,7 MM USD de capital riesgo en
+*startups* educativas de IA en EE. UU. este año** sin fuente primaria. **Ninguna de las tres entra
+en propuesta.**
+
+## Puntero regional del pase 59 (`p1097`)
+
+| región | qué aportó ESTE pase | estado |
+|---|---|---|
+| **North America** | 🥇 **la capa agéntica del estrato hindi es de Microsoft** (2 de 8 agentes, y los 2 mayores) + política estatal, no federal | **medido en código** (el estrato), **NO CITABLE** (la política) |
+| **EMEA** | 🔴 **CERO código este pase, y se declara**: alemán sigue sin censar. El argumento regulatorio **sí** es diferenciador de venta (a diferencia de `technology`) | **hueco declarado** |
+| **APAC** | 🥇 **LA REGIÓN DEL PASE**: India con estrato de código propio (DIKSHA/Sunbird MIT + 9 extractores de UDISE+) y **desbordamiento a Sri Lanka, Nepal y Bangladés (19,2 %)** | **medido por bytes** |
+| **LATAM** | 🥇 **paga la nominación `#2`**: 17/17 vivas seis pases después, 16/17 reproducidas, y el conflicto `bncc.dev` frente a `mec.gov.br` nombrado | **re-medido** |
+| **Global** | `T319`–`T324`: clase de *token*, dos defectos permisivos de licencia nuevos, `59-L5` | **medido** |
+
+## Citabilidad y lagunas — addendum del pase 59 (`p1097`)
+
+### Marcador del sobre `compose/predicciones_p1097.md` — **8 aciertos · 3 parciales · 2 fallos declarados · 1 no adjudicada**
+
+Sobre **SELLADO antes de la primera búsqueda web y de la primera llamada a la API de GitHub**
+(**8.534 B**, `sha256_12 73cb37d71496`, `2026-12-20T08:35:57Z`), copia fuera del repo,
+**re-verificada byte a byte al cerrar**.
+
+| predicción | clase | resultado |
+|---|---|---|
+| **`59-P1a`** el orden `B > A` NO se repite; `B∈[0,6]`, `A∈[2,20]` | exploración | 🟢🟢 **ACIERTO.** `B=2`, `A=7`, los dos dentro del intervalo, y el margen es de **5**, no de 1 (me había comprometido a no reclamar un margen de 1). 🟡 **Pero el sobre ordenó B frente a A y gana C (13), que NO ordené.** |
+| **`59-P1b`** `diksha` es el *token* de mayor rendimiento de A∪C; `[50, 1500]` repos | exploración | 🔴🔴 **FALLO POR LOS DOS LADOS.** Devuelve **3.062** (2× por encima del techo) y produce **1** artefacto real. `shiksha` da 3.056 —**6 menos**— y produce **13**. **La mitad «mayor rendimiento» sólo se cumple en el recuento BRUTO, que es exactamente la medida que este pase demuestra inútil.** |
+| **`59-P1c`** ≥1 *token* de Clase C devuelve **mayoría** no india; lenguas prestatarias enumeradas antes | exploración | 🟡 **PARCIAL, y la mitad fallada se dice.** 🟢 La enumeración se hizo **antes** y acertó los países: Sri Lanka, Nepal y Bangladés **los tres presentes**, y `guru` correctamente **excluido** por préstamo indonesio. 🔴 **Ningún *token* alcanza MAYORÍA: el máximo es `pathshala` 30,0 %, `vidyalaya` 27,5 % y `shiksha` 0,0 %.** El umbral que sellé no se alcanza y **no se reinterpreta a la baja.** |
+| **`59-P1d`** ≥1 *token* devanagari devuelve `<10` | exploración | 🟢 **ACIERTO.** `पाठशाला` = **5**, publicado como cero de instrumento declarado. |
+| **`59-P1e`** cobertura de licencia **sin dirección**, `[0 %, 45 %]`, medida por BYTES | exploración | 🟢 **ACIERTO en lo que se podía acertar.** Se selló sin dirección por haber precedentes opuestos y se midió por bytes: **22,2 % (B) · 19,4 % (A) · 22,4 % (C)**, y **32,1 % de los 29 clonados sin fichero de licencia.** |
+| **`59-P2a`** la coincidencia `p1095`-vs-`p1096` reproduce **14/17** (`13`–`15`) | re-medición | ⚪ **NO ADJUDICADA, y se dice en vez de inventarse un veredicto.** **No re-derivé el lado de `p1095`**, así que la cantidad que predije no se midió. Lo que SÍ se midió es otra cosa: **16/17** de los veredictos de `p1096` reproducidos desde la entrada completa. **No se reclama ese 16/17 como acierto de `59-P2a`: es otra magnitud.** |
+| **`59-P2b`** techo `16/17` por degeneración de `enem-extractor` y `mcp-pronotes` con `decisivos=[]` y `n_hosts=1` | re-medición | 🟡 **PARCIAL.** 🟢 Los dos salen `NO_HOST` con `decisivos=[]`, confirmado. 🔴 **`n_hosts` NO es 1: es 3 y 2.** Mi extractor cuenta *hosts* distinto del de `p1096` — **que es MÁS evidencia de `G1096-2`, no menos.** |
+| **`59-P2c`** ≥1 de las 17 ya no clona (intervalo `0` o `1`) | re-medición | 🔴🔴 **FALLO DECLARADO, Y CON AGRAVANTE PROPIO.** Las **17 siguen vivas**. Y el agravante: **sellé «al menos 1» y a la vez un intervalo que incluía `0`**, así que la predicción **no podía fallar**. **Eso es precisamente lo que la obligación 82 prohíbe, y lo cometí en el mismo sobre que la estrena.** ⇒ **Nace la obligación 83.** |
+| **`59-P3a`** 0 terceros ejecutados (21.º pase) | re-medición | 🟢 **ACIERTO.** **46 repositorios clonados y leídos, 0 ejecutados.** Leer no es ejecutar. |
+| **`59-P3b`** ninguna cifra contra documento primario (46.º) | re-medición | 🟢 **ACIERTO.** Todas marcadas NO CITABLE. |
+| **`59-P3d`** 0 *issues*, 0 PR, 0 comentarios | re-medición | 🟢 **ACIERTO.** 17.º pase. Declarado y no hecho. |
+| **`59-P3e`** `education-kb` a `main`; `globant-kb` a la rama de sesión, **NO** a `main` | re-medición | 🟢 **ACIERTO.** La desviación del pase 62 de `technology` **no se repite**: nadie en vivo a quien pedir permiso. |
+| **`59-P3f`** la serie de ruido compartida no se toca | re-medición | 🟢 **ACIERTO.** `noise_series_next` sigue en **400**, 14.ª pasada consecutiva de la flota respetándolo. |
+
+📌 **Lectura del marcador, y es la contraria a la de `p1096`.** Allí el bloque de instrumento
+acertó y el de censo falló. **Aquí el bloque de CENSO acertó su predicción central (`59-P1a`) y el
+de RE-MEDICIÓN es el que se desarma**: una no adjudicada, una parcial y un fallo con agravante.
+⇒ 🔴 **La obligación 82 arregló el sellado de la exploración y dejó intacto un agujero peor en la
+re-medición: `59-P2c` demuestra que un intervalo puede ANULAR a su propia estimación puntual.**
+
+### 🆕 Obligación 83 — una predicción cuyo intervalo cubre su propia negación NO es una predicción
+
+`59-P2c` decía «**al menos 1** ya no clona» y acto seguido «intervalo: **0 o 1**». Las dos mitades
+se contradicen y entre ambas cubren todo el espacio salvo `≥2`. **Toda predicción futura declara
+UNA sola condición de fallo, y el sobre debe poder perderla.** La obligación 82 (exploración con
+intervalo ancho) **no deroga** ésta: ancho no es total.
+
+### Lagunas vivas
+
+- **`G1097-1`** — 🆕 **`59-P2a` quedó SIN MEDIR por no re-derivar el lado de `p1095`.** Cuesta poco
+  —el clasificador de `p1095` está en el repo y la entrada completa ya está extraída— y **no se
+  hizo. No se disfraza con el 16/17, que es otra magnitud.**
+- **`G1097-2`** — 🆕 **mi extractor de *hosts* NO es el de `p1096`:** cuenta 3 y 2 donde aquél contó
+  1 y 1. **La reproducción 16/17 es, por tanto, de dos instrumentos distintos que coinciden, no de
+  uno que se reproduce a sí mismo.** Es mejor que nada y **no es lo que la obligación 79 pedía.**
+- **`G1097-3`** — 🆕 **la precedencia entre clases de controlador (`autor_del_repo` frente a
+  `autoridad_publica`) no está declarada en ningún *snapshot* de esta KB**, y es lo que vuelve
+  irreproducible a `grafo-bncc-matematica`. **Repararlo es escribir la regla, no re-clonar nada.**
+- **`G1097-4`** — **`G1096-5` se estrecha y NO se cierra:** censados español/portugués (`p1093`),
+  indonesio (`p1094`), francés (`p1095`), árabe (`p1096`) e **hindi** (este pase). Siguen sin
+  censar: **alemán y ruso.** 🔵 **Y ahora con el método de `T319`: para una lengua que se romaniza,
+  empieza por la TRANSLITERACIÓN; para una que no, por la escritura nativa.**
+- **`G1097-5`** — **`G1096-4` reducida por sexto pase y no cerrada:** Canadá da política y **cero
+  repositorios**; **México sigue sin censar.**
+- **`G1097-6`** — 🆕 **de las 372 filas del censo, sólo 29 están verificadas por bytes.** Las **343
+  restantes llevan licencia por `search/repositories`** ⇒ **la obligación 67 NO está pagada para
+  ellas.** (Mitigante medido: de las 29 abiertas, **ninguna** contradijo el SPDX de la API salvo las
+  cuatro `NOASSERTION`, que por definición no afirmaban nada.)
+- **`G1097-7`** — **0 terceros ejecutados, 21.º pase** (límite del entorno, no política heredada).
+- **`G1097-8`** — **fuente primaria legal y de mercado: límite del entorno, 46.º pase.** Toda cifra
+  va marcada **NO CITABLE**. 🔴 **Y este pase añade un caso concreto: las FECHAS del AI Act para
+  educación están en disputa entre fuentes secundarias y no se pudo abrir el Diario Oficial.**
+- **`G1097-9`** — colisión PREEXISTENTE de la serie `§` y duplicación `T104`–`T109`
+  (`G1091-7`…`G1096-9`), **no reparada por séptimo pase.** Se declara y no se toca.
+- **`G1097-10`** — **0 *issues*, 0 PR, 0 comentarios** (17.º pase; ver nominación `4`).
+- **`G1097-11`** — 🆕 **`G1096-3` (los 386 *slugs* árabes sin verificar por bytes) NO se tocó**, y
+  este pase le ha añadido 343 hindis en la misma situación. **La deuda de verificación por bytes
+  CRECE más rápido de lo que se paga, y eso se dice en vez de ir tapándola repo a repo.**
+- ⛔ **NO VOLVER A LISTAR:** `G1096-1` (la réplica no ciega — **superada**: el clasificador de este
+  pase es de otro autor-pase y no comparte código), `G1096-2` (**CERRADA y diagnosticada**: ver
+  `59-L5`; queda su residuo como `G1097-2` y `G1097-3`) y `G1096-11` (`58-P2c` sin adjudicar —
+  **superada**: este pase sí escribió clasificador de artefactos, con 6 códigos educativos).
+
+### Nominaciones para `p1098` (pase 60), por lo que más paga
+
+1. 🥇🥇🥇 **CIERRA `G1097-1` Y `G1097-3`, QUE SON LA MISMA DEUDA Y CUESTAN UNA TARDE.** La entrada
+   completa de las 17 **ya está extraída** (`snapshot.p1097.json` y el extractor de este pase).
+   Falta (a) **re-derivar el lado de `p1095`** para que `59-P2a` tenga por fin un número, y
+   (b) **declarar POR ESCRITO la precedencia entre clases de controlador**, que es lo único que
+   impide reproducir `grafo-bncc-matematica`. ⚠️ **Predicción obligatoria y con UNA sola condición
+   de fallo (obligación 83): di si la coincidencia re-derivada sale `14/17` y declara el número que
+   te haría perder.**
+2. 🥇🥇 **CENSA ALEMÁN APLICANDO `T319` AL REVÉS, QUE ES DONDE LA LEY SE PUEDE ROMPER.** El alemán
+   **no se transcribe** (ya está en alfabeto latino), así que **la Clase C no existe** y `T319` no
+   puede aplicarse. ⇒ **Es el caso que distingue «la transliteración gana» de «la clase que la
+   comunidad teclea gana»**: en alemán esas dos dejan de coincidir y las predicciones divergen.
+   ⚠️ **Declara ANTES qué predice cada una de las dos lecturas y cuál quedará refutada.** 🔵 Y cubre
+   a la vez `G1097-4` y el hueco EMEA de código que este pase declaró vacío.
+3. 🥇 **PAGA UN TROZO ACOTADO DE `G1097-11` EN VEZ DE DEJARLA CRECER.** No las 729: **las 22
+   reutilizables-y-licenciadas de este censo**, clonadas y leídas por bytes. Es el subconjunto del
+   que depende cualquier recomendación que esta KB emita, y hoy **13 de 22 llevan licencia sólo por
+   API.** ⚠️ **Predice cuántas de las 22 cambian de veredicto al abrirlas; `T321`, `T322` y `T323`
+   dicen que el número NO es cero.**
+4. 🔵 **SIGUE SIN HACER Y SIGUE NECESITANDO A UNA PERSONA** (`G1097-10`, **17.º pase consecutivo**).
+   La lista de casos de coste nulo para el autor crece y ahora incluye los dos peores medidos nunca
+   aquí: **`tekdi/shiksha-mfe` (4.158 ficheros, sin fichero de licencia)** y
+   **`shiksha-platform/frontend-modulefederation` (1.497, sin licencia)** — el *front-end* completo
+   de una plataforma educativa india que **hoy nadie puede reutilizar legalmente**, cuando el mismo
+   grupo ya publica MIT en un repo de 2 ficheros. Más **`skully-coder/shiksha-ai`**, a quien le
+   bastaría sustituir `[YOUR NAME]`, y **`Nutlope/llamatutor`** (2.056★, heredado de `p1096`).
+   **0 *issues*, 0 PR, 0 comentarios en este pase: NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒ DECLARADO Y
+   NO HECHO.**
+
+🔵 **NOMENCLATURA, por si el pase siguiente edita esta KB: `education` usa `pNNNN` y `## Pase NN`,
+en ESPAÑOL CON ACENTOS.** Tras `p1097` (**pase 59**) el siguiente es `p1098` (**pase 60**). Serie
+`§` de `intel/trends.md`: **último ENCABEZADO `§282`, siguiente `§283`** — 🔴 **hay `§` mayores EN
+LÍNEA de pases anteriores (`G1097-9`): continúa desde el último ENCABEZADO, NUNCA desde el máximo
+del fichero.** Recetas de `compose/patterns.md`: **van por `P694`** (siguiente libre `P695`). Serie
+`T<n>`: **`T319`–`T324` añadidas, siguiente libre `T325`.** Lagunas `G1097-N`.
+`agents/trending.md` y `repos/trending.md` se **PREPONEN** antes del primer `^## ` — **búscalo en
+código: el test válido es que las FECHAS/los PASES BAJEN.** `agents/top.md`,
+`repos/foundations.md`, `verticals/solutions.md`, `intel/trends.md` y `compose/patterns.md` se
+**APILAN AL FINAL**. Los empalmes regionales son `#### Pase NN (\`pNNNN\`)` al final de cada
+tramo de región, **insertados DE ABAJO ARRIBA, y son CINCO porque `education` tiene bloque
+`Global`**. La puerta vive en `compose/code/pNNNN-*/` con `gate.py` + `test_gate.py` + *snapshot*,
+y se **ESCRIBE Y SE EJECUTA**. 🔴 **ESAS LÍNEAS NO SE HEREDAN: MÍDELAS.**

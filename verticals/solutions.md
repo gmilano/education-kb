@@ -2781,3 +2781,36 @@ que es trabajo de RTL, calendario hijri y nomenclatura ministerial. **Ninguna de
 **catálogo curado de programas e investigación en IA educativa**, y es el único artefacto del
 censo cuyo titular es **una comunidad regional identificable** en vez de una persona suelta. **Para
 una alianza de entrada en el Magreb, un titular colectivo vale más que diez repos de 0★.**
+
+## Pase 59 (`p1097`, 2026-12-20) — India invierte el patrón árabe: la plataforma estatal SÍ es de código abierto, y lo cerrado es el dato
+
+`p1096` midió que Madrasati y Massar son plataformas **estatales cerradas**, y por eso el estrato
+árabe resultó ser de extensiones y no de productos. **India es el caso contrario y conviene
+nombrarlo, porque cambia la forma del encargo.**
+
+| plataforma | qué es | código | licencia verificada | cómo se le pone IA encima |
+|---|---|---|---|---|
+| **DIKSHA / Sunbird** | repositorio nacional de contenido escolar (NCTE/NDEAR) | **ABIERTO** — `Sunbird-Lern/sunbird-lms-service` (865 ficheros) | **MIT**, leída del fichero servido | es un LMS entero: se extiende con servicios propios, no se raspa |
+| **Sunbird (documentación y specs)** | la pila sobre la que DIKSHA está construida | `project-sunbird/project-sunbird.github.io`, `project-sunbird/sunbird-commons`, `VC-Specs/vc-specs` | **MIT** (las tres) | `vc-specs` da credenciales verificables: base para titulación |
+| **SWAYAM / NPTEL** | MOOC nacional (educación superior) | 🔴 **CERRADO** | — | el ecosistema real son **repos de material de curso** y automatizadores (`Hackerbone/nptel-automate`) |
+| **UDISE+** | censo escolar nacional (~1,6 M de centros) | 🔴 **portal CERRADO** | — | el ecosistema son **raspadores y extractores** (ver `repos/foundations.md`) |
+| **ePathshala** | libros de texto digitales del NCERT | 🔴 **CERRADO** | — | 33 repos, **todos** clones de clase o proyectos de asignatura |
+
+📌 **`59-L4` — el eje «estatal abierto / estatal cerrado» predice la FORMA del ecosistema, y es el
+mismo eje que `p1096` midió en árabe con el signo invertido.** Donde la plataforma estatal es
+abierta (DIKSHA/Sunbird, MIT) **no hay cúmulo de raspadores**: hay un LMS que se extiende. Donde
+es cerrada (UDISE+, SWAYAM, ePathshala) **el ecosistema entero es de extracción**: raspadores,
+descargadores, automatizadores de portal. ⇒ **Para un encargo, lo que decide la arquitectura no es
+el país ni la lengua: es si el Estado publicó el código.**
+
+🔴 **Y la asimetría que importa para vender: DIKSHA publica el CÓDIGO y no el DATO; UDISE+ publica
+el DATO (en PDF, tras un portal) y no el código.** Por eso coexisten un LMS MIT con 865 ficheros
+y nueve raspadores del censo escolar. **Ninguna de las dos mitades sirve sola.**
+
+### La fila que se mide y se desacredita
+
+`udisepluslogin/udise-plus` se describe como «**Official UDISE Plus Platform** — India's largest
+education data management» y tiene **1★**. 🔴 **No se acredita como plataforma oficial y se dice
+por qué: el nombre de usuario es `udisepluslogin`, el repositorio no tiene código de plataforma y
+el portal oficial de UDISE+ no se publica en GitHub.** Clasificada `ESCUELA_UNICA` (educativa, NO
+reutilizable) en la puerta de este pase. **Una autodescripción no es una credencial.**

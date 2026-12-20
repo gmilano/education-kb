@@ -4223,3 +4223,56 @@ clonadas de `96-F2` estaban bien las diez**, porque ésas salieron del fichero y
 clon.** Corregidas arriba. ⇒ **`58-L4`: una tabla mixta —filas medidas y filas recordadas— no
 avisa de cuál es cuál, y el lector no puede distinguirlas. Toda fila lleva su procedencia o no
 se publica.**
+
+## Pase 59 (`p1097`, 2026-12-20) — La capa agéntica hindi la pone Microsoft, y el consejo `P685` queda REFUTADO por tercera clase: gana la TRANSLITERACIÓN, que no es ni la escritura nativa ni el nombre de producto
+
+La nominación `#1` de `p1096` mandó censar en hindi **empezando por la escritura nativa**, que es
+lo contrario de lo que `P685` aconseja, y declarar antes cuántos *tokens* por clase y en qué
+orden. Se hizo: **11 *tokens*, 3 clases, orden B → A → C sellado en
+`compose/predicciones_p1097.md` antes de la primera búsqueda** (8.534 B,
+`sha256_12 73cb37d71496`, `2026-12-20T08:35:57Z`).
+
+🥇 **El resultado no es el que predije y tampoco es el que `58-P2a` hacía esperar.** Artefactos
+educativos **reutilizables Y licenciados**, por clase de *token*:
+
+| clase | qué es | *tokens* | filas | contaminación | reutilizables | **reut. + licenciadas** |
+|---|---|---|---|---|---|---|
+| **B** | escritura nativa (devanagari) | `शिक्षा` `विद्यालय` `छात्र` `पाठशाला` | 99 | 14,1 % | 9 | **2** |
+| **A** | nombre de producto / acrónimo | `diksha` `swayam` `epathshala` `udise` | 153 | **41,2 %** | 36 | **7** |
+| **C** | **transliteración latina** | `vidyalaya` `shiksha` `pathshala` | 120 | **3,3 %** | 58 | **13** |
+
+📌 **`59-L1` — la clase ganadora es la que el árabe no pudo tener.** En `p1096` sólo había dos
+clases comparables porque el árabe no se romaniza en metadatos de código. El hindi **sí**, y la
+transliteración gana **por 6,5× sobre la escritura nativa y por 1,9× sobre el nombre de
+producto**, con la contaminación **más baja de las tres (3,3 %)**. ⇒ **`P685` («empieza por el
+nombre de producto») y la corrección de `p1096` («empieza por la escritura nativa») son ambas
+subóptimas para una lengua que se romaniza: el *token* que paga es el que la COMUNIDAD TECLEA.**
+
+### Los agentes de IA educativos del estrato hindi, verificados por BYTES (clon + lectura de la raíz)
+
+Ninguna fila viene de la insignia ni de `search/repositories`: las 8 están **clonadas con
+`git clone --depth 1`** y su concesión leída del fichero servido.
+
+| agente | repo | licencia (bytes leídos) | ★ | ficheros | qué hace |
+|---|---|---|---|---|---|
+| Shiksha Copilot | `microsoft/Shiksha-Copilot` | **MIT** (1.141 B, `Copyright (c) Microsoft Corporation`) | 10 | 977 | copiloto para docentes de escuela pública india |
+| Agentic Shiksha | `microsoft/Agentic-Shiksha` | **MIT** (1.146 B, `(c) 2026 Microsoft Corporation`) | 4 | 1.045 | plataforma agéntica de enseñanza y aprendizaje |
+| Shiksha AI | `skully-coder/shiksha-ai` | **MIT** 🔴 (1.069 B, `Copyright (c) 2025 [YOUR NAME]`) | 9 | 138 | asistente docente para entornos de baja conectividad |
+| Shiksha Sathi | `harshitSingh1/ShikshaSathi` | **MIT** (1.070 B, `(c) 2026 Harshit Singh`) | 2 | 151 | co-profesor por VOZ para aulas indias |
+| Shiksha Disha | `saad2134/shiksha-disha` | **MIT** (1.065 B, `(c) 2025 saad2134`) | 6 | 393 | ruta de aprendizaje personalizada con IA |
+| Vidyalaya | `VARA4u-tech/Vidyalaya` | **MIT** (1.082 B, `(c) 2026 Durga Vara Prasad Pappuri`) | 1 | 111 | convierte cualquier PDF en resúmenes y repasos |
+| PathShala AI | `G1r1shCodes/PathShala_AI` | 🔴 **SIN FICHERO DE LICENCIA** | 7 | 577 | «AI for Bharat»: copiloto para el aula india |
+| Pathshala AI | `AltimaOak/Pathshala-AI` | 🔴 **SIN FICHERO DE LICENCIA** | 2 | 86 | asistente que explica conceptos y evalúa |
+
+🔴 **`59-L2` — el primer `LICENSE` CON PLANTILLA SIN RELLENAR del censo.** `skully-coder/shiksha-ai`
+sirve una MIT cuyo titular literal es **`[YOUR NAME]`**. La API informa `MIT` y la insignia
+también. **Por bytes, el titular del derecho no está nombrado**, y una MIT sin titular es una
+concesión cuyo otorgante no consta. ⇒ **No se descarta y no se recomienda a ciegas: se marca
+`REVISAR CON LEGAL` y se dice por qué.** Es un modo de fallo que ni `NOASSERTION` ni «sin fichero»
+capturan, porque aquí el fichero existe, es MIT íntegra y pasa cualquier detector de cadena.
+
+🔵 **Dónde está la capa agéntica:** **2 de las 8 son de Microsoft**, y son las dos más grandes
+(977 y 1.045 ficheros). Las seis restantes son de autor individual y **ninguna supera los 10★**.
+⇒ **No hay ecosistema agéntico educativo hindi de comunidad: hay un fabricante y seis proyectos
+personales.** Esta afirmación es **descriptiva sobre 8 filas**, no una tasa (misma cautela que
+`G1096-6`).

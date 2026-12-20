@@ -4174,3 +4174,52 @@ es GPL-3.0-or-later, ambos salían `NOASSERTION`). Este pase mide que **`NONE` N
 🔵 **La obligación 67 no se relaja —seguimos leyendo bytes—, pero ahora se sabe DÓNDE paga: el
 clon es indispensable ante `NOASSERTION` y es confirmatorio ante `NONE`.** **Sobre 412 filas con
 11,2 % de cobertura, eso significa que el 88,8 % se puede descartar por API sin clonar.**
+
+## Pase 59 (`p1097`) — El sustrato UDISE+: el acrónimo nacional vuelve a ser el *token* limpio, y los TRES repositorios más grandes del estrato no tienen licencia
+
+`p1094` encontró que `siakad` —acrónimo de dominio indonesio— era el *token* más limpio jamás
+medido aquí, y `p1095` encontró que el acrónimo DESNUDO (`ENT`) era el peor posible. El hindi
+permite arbitrar entre las dos: **`udise` (Unified District Information System for Education, el
+censo escolar nacional indio) devuelve 186 repositorios y es el *token* de Clase A que paga.**
+
+### El cúmulo de datos UDISE+, verificado por bytes
+
+| repo | licencia (leída del fichero) | ficheros | qué aporta |
+|---|---|---|---|
+| `gsidhu/udise-csv-data` | **Unlicense** (1.211 B, dominio público) | 811 | los informes UDISE ya extraídos a CSV |
+| `gsidhu/udise-district-dump` | **MIT** (1.075 B) | 6 | raspador del panel UDISE+ por distrito |
+| `UDISE-Plus/udise-school-report-reader` | **MIT** (1.067 B, `LICENSE.txt`) | 50 | *gem* de Ruby que parsea los informes de centro |
+| `questworthy/udise-api` | **AGPL-3.0** (34.523 B) | 17 | API de consulta de centros sobre BigQuery |
+| `prashantjhaiiitdmj/bihar-secondary-transition-udise` | **MIT** (1.075 B) | 6 | modelos y visualizaciones de transición en Bihar |
+| `Monike123/DropOut_Government_Data_Analysis` | **GPL-3.0** | — | análisis de abandono escolar con datos UDISE |
+| `TheTechnicalServer/…AutoUDisePlus` | **Unlicense** (1.225 B) 🔵 | 13 | automatización del portal UDISE+ |
+| `datameet/udise_schools` | 🔴 **SIN FICHERO DE LICENCIA** | **1.844** | el volcado de centros más grande del cúmulo |
+| `avantifellows/India-education-data` | 🔴 **SIN FICHERO DE LICENCIA** | 61 | extractos legibles por máquina de datos oficiales |
+
+### Las plataformas escolares reutilizables del estrato
+
+| repo | licencia | ficheros | qué es |
+|---|---|---|---|
+| `vidyalayaone/vidyalayaone` | **MIT** (1.069 B) | 555 | sistema de gestión escolar completo, 17★ |
+| `simran2104/Apni-Pathshala` | **GPL-3.0** (35.149 B) | 2.035 | seguimiento de alumnado en Django |
+| `Geek-a-Byte/Shopner-Pathshala` | **AGPL-3.0** (34.523 B) | 260 | aprendizaje para niñez con discapacidad (**Bangladés**) |
+| `HarshNarayanJha/School-Management-Project` | **MIT** (1.074 B) | 194 | gestión de alumnado, exámenes y resultados |
+| `DIKSHA-NCTE/NDEAR-DIKSHA-Community` | **MIT** (1.068 B) | **4** | la ÚNICA fila de DIKSHA real de 3.062 — y está vacía |
+| `tekdi/shiksha-mfe` | 🔴 **SIN FICHERO DE LICENCIA** | **4.158** | el *front-end* modular de la plataforma Shiksha |
+| `shiksha-platform/frontend-modulefederation` | 🔴 **SIN FICHERO DE LICENCIA** | **1.497** | módulos y componentes configurables de Shiksha |
+| `shiksha-platform/shiksha-community` | **MIT** (1.073 B) | **2** | 🔴 el repo CON licencia del grupo tiene 2 ficheros |
+
+🔴🔴 **`59-L3` — EN ESTE ESTRATO, EL TAMAÑO Y LA LICENCIA VAN EN DIRECCIONES CONTRARIAS, Y ES
+MEDIBLE.** De los 28 repositorios clonados y leídos byte a byte, **los tres más grandes
+(`tekdi/shiksha-mfe` 4.158 ficheros, `datameet/udise_schools` 1.844,
+`shiksha-platform/frontend-modulefederation` 1.497) NO tienen fichero de licencia**, mientras que
+el repositorio del MISMO grupo que sí la tiene (`shiksha-platform/shiksha-community`, MIT)
+**contiene 2 ficheros**. ⇒ **Para un encargo, el código que resolvería el problema es
+precisamente el que hoy no se puede usar**, y el que se puede usar está vacío. **Esto NO es una
+correlación sobre 28 puntos que yo vaya a publicar como tasa: es la descripción de las cuatro
+esquinas, y las cuatro están nombradas.**
+
+🔵 **Censo de licencia del estrato, por bytes y no por API:** 28 clonados, **19 con fichero de
+licencia y 9 sin él (32,1 % sin concesión)**. La cobertura declarada por
+`search/repositories` sobre las filas reutilizables es **22,2 % (B) · 19,4 % (A) · 22,4 % (C)**
+⇒ dentro del intervalo `[0 %, 45 %]` que el sobre selló sin dirección (`59-P1e`).
