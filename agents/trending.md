@@ -90,7 +90,17 @@ cabecera) da **`0`**. **Las 43 son tablas verticales legítimas de `clave | valo
 ⇒ **`84 %`-y-pico de contaminación fabricada por mi propio detector, declarada ANTES de usar el
 número** — la misma forma que `#334` de `p1108`.
 
-**Serie de ruido LOCAL: usadas `#346`-`#351`, siguiente `#352`. La serie compartida
+🔴 **`#352` — LA CUARTA DE MI PROPIO INSTRUMENTO, Y LA ÚNICA QUE NO ERA UN BUG SINO UNA HERENCIA SIN
+COMPROBAR.** Escribí en `intel/market.md` que *«`rotation.json` dice `next: 8` y `origin/main` dice lo
+mismo»* con el rótulo **«medido al abrir»**. **Lo medido al abrir fue el FICHERO LOCAL; lo de
+`origin/main` lo heredé de `p1108` y lo presenté como medida propia.** Medido de verdad: la referencia
+del clon al abrir (`73ad38b`) decía **`next: 11` / `energy`**, y `origin/main` al cerrar (`4ee8e91`)
+dice **`next: 8` / `technology`**. ⇒ **`71-L6`: el puntero de `main` NO está congelado, SE MUEVE, y en
+el tramo medido RETROCEDIÓ de `11` a `8`.** **Corregido EN EL FICHERO antes de empujar, no en una nota
+al pie.** ⚠️ **Es la mina más cara del pase porque las otras tres eran código roto y ésta era una
+AFIRMACIÓN FALSA con sello de verificada — la clase de dato que esta KB existe para no producir.**
+
+**Serie de ruido LOCAL: usadas `#346`-`#352`, siguiente `#353`. La serie compartida
 (`noise_series_next`) NO se toca: sigue en `400`.**
 🔴 **Y `rotation.json` publica `noise_series_by_industry.education: 306`, que es FALSO: el valor
 real medido en la KB al abrir era `#345` usado.** `71-P13` **acertada**.

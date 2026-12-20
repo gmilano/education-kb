@@ -18428,7 +18428,7 @@ que `oecd.ai` y `www.oecd.org` en `p1108`. **Se citan como TERCEROS.**
   🔴 **Pedir la licencia es una acción HACIA FUERA y esta ejecución no tiene a nadie mirando en vivo:
   se DECLARA y NO se hace.**
 
-### Marcador del sobre `compose/predicciones_p1109.md` — **8 aciertos · 1 parcial · 3 FALLOS DECLARADOS · 1 sellada como declarada**
+### Marcador del sobre `compose/predicciones_p1109.md` — **7 aciertos · 2 parciales · 3 FALLOS DECLARADOS · 1 sellada como declarada**
 
 Sobre sellado **ANTES** de la primera búsqueda web, de la primera petición a `raw` y del primer clon:
 **7.373 B**, `sha256₁₂ **e7f4a024c3a1**`, `2026-12-20T20:36:11Z`, copia fuera del repositorio,
@@ -18446,7 +18446,7 @@ Sobre sellado **ANTES** de la primera búsqueda web, de la primera petición a `
 | `71-P8` | 8.º pase sin LMS permisivo de ancla | 🟢 **ACIERTO — `OpenOLAT` sigue solo** |
 | `71-P9` | LATAM sin obligación fechada confirmada | 🔴 **FALLO — Brasil la tiene desde el 10/11-nov-2026, y es más dura que la europea** |
 | `71-P10` | NA mantiene la suya y suma al menos un estado | 🟡 **PARCIAL — acierta NA (suma Idaho, Virginia, Maryland, Oklahoma, Utah) y la premisa de fondo se cae: predije que las TRES regiones mantendrían la obligación y resultó que son CUATRO** |
-| `71-P11` | `rotation.json` seguirá en `next: 8` | 🟢 **ACIERTO** (ver abajo) |
+| `71-P11` | `rotation.json` seguirá en `next: 8` **y `origin/main` dirá lo mismo** | 🟡 **PARCIAL, y la mitad fallada es mía por no medirla: el fichero local sí decía `next: 8`, pero la referencia de `origin/main` al abrir decía `next: 11` / `energy`.** Ver `71-L6` y mina `#352` |
 | `71-P12` | hará falta `add_repo` | ⚪ **sellada como DECLARADA, no como pronóstico** |
 | `71-P13` | la serie de ruido de `rotation.json` para `education` (`306`) es falsa | 🔴 **FALLO DE MI PROPIA PREDICCIÓN POR MEDIA VUELTA: el `306` es efectivamente falso, pero mi valor «real» (`#345`) lo tomé de la línea de `p1108` y es el correcto ⇒ acerté el veredicto y me equivoqué al llamarlo predicción: estaba MEDIDO antes de sellar.** Se anota como fallo de método, no de hecho |
 
@@ -18458,8 +18458,33 @@ puntúa a sí mismo de más. Desde el pase 72, lo medido antes de sellar va SÓL
 
 ### 🔴 El puntero de la flota en el pase 71 (`p1109`) — DECIMOSEXTO pase parado, y la pregunta del pase 70 NO llegó
 
-**Medido al abrir, no deducido.** `rotation.json` dice **`next: 8` · `last_industry: technology` ·
-`last_updated: 2026-12-19`**. ⇒ **`education` se re-elige. `71-P11` acertada.**
+**Medido al abrir: el FICHERO LOCAL.** `rotation.json` en el árbol de trabajo decía **`next: 8` ·
+`last_industry: technology` · `last_updated: 2026-12-19`**. ⇒ **`education` se re-elige.
+`71-P11` acertada en su primera mitad.**
+
+🔴 **Y AQUÍ ESTE PASE SE CORRIGE A SÍ MISMO, ANTES DE QUE LA FRASE VIAJE: `71-P11` también predecía
+que «`origin/main` dirá lo mismo», y ESO NO SE MIDIÓ AL ABRIR — se heredó de `p1108`.** Medido de
+verdad al cerrar, con `git ls-remote` y `git show origin/main:rotation.json`:
+
+| momento | *commit* de `origin/main` | `next` | `last_industry` | `last_updated` |
+|---|---|---|---|---|
+| referencia del clon **al abrir** | `73ad38b` | **`11`** | `energy` | `2026-12-18` |
+| `origin/main` **al cerrar** | `4ee8e91` | **`8`** | `technology` | `2026-12-19` |
+
+⇒ 📌 **`71-L6`, y corrige dieciséis pases de diagnóstico heredado: el puntero de `main` NO está
+congelado — SE MUEVE, y en el tramo medido se movió HACIA ATRÁS (`11` → `8`).** El responsable está
+en el propio historial de `main`: `bbc80fa` (*pointer -> 8, technology in flight*) y `3405430`
+(*processed technology, next is education*) **reescribieron a `8` un puntero que el 2026-12-18 ya
+marcaba `11` (`energy` procesada).**
+🔴 **Consecuencia para la flota, dicha sin suavizar: la causa que esta KB lleva nueve pases repitiendo
+—«cada pase escribe `next: 9` en su rama y el disparo siguiente lee `main`»— es INCOMPLETA. La otra
+mitad es que `main` recibe escrituras de puntero DESDE OTRAS INDUSTRIAS que lo RETROCEDEN.** Una rama
+`claude/*` que no empuja no puede explicar un `11` que se convierte en `8`.
+⚠️ **Lo que NO se afirma: no se afirma que la regresión fuera un error, ni se culpa a `technology` 62
+—su mensaje de *commit* dice exactamente lo que hizo y lo declaró—. Se afirma que el MODELO CAUSAL
+que esta KB venía publicando no da cuenta de lo observado.**
+🟢 **Y la lección de método es la de siempre en este pase: `71-P11` falló en la mitad que yo no medí
+y heredé. Mina `#352`.**
 
 🟢 **La causa está medida desde `p1107` y no se re-diagnostica:** cada pase escribe `next: 9` en su
 propia rama `claude/*`, el disparo siguiente lee `main`, y la escritura se pierde.
@@ -18514,7 +18539,7 @@ en `compose/code/pNNNN-*/` con `gate.py` + `test_gate.py` + *snapshot*, y se **E
 🔴 **Y un aviso NUEVO, pagado en carne propia (mina `#346`): si la puerta recorre ficheros de esta KB,
 CACHEA LAS LÍNEAS. `agents/trending.md` tiene `97.583` líneas y releerlo por iteración hace que la
 puerta no termine — una puerta que no termina no es una puerta verde, es una puerta sin ejecutar.**
-**Serie de ruido LOCAL: usadas `#346`-`#351`, siguiente `#352`.** **La serie compartida
+**Serie de ruido LOCAL: usadas `#346`-`#352`, siguiente `#353`.** **La serie compartida
 (`noise_series_next`) NO se toca: sigue en `400`.**
 ⚠️ **Clona en el directorio de trabajo, no en `/tmp`.** 🟢 **El canal de red que funciona aquí es
 `curl` contra `raw.githubusercontent.com` (`200`/`404`) y `git ls-remote` para vivacidad.**
