@@ -1,0 +1,395 @@
+{
+ "censo_na": {
+  "constante_apache_bytes": {
+   "11357": 4,
+   "11358": 2
+  },
+  "filas": [
+   [
+    "bcgov/EDUC-CURRICWS",
+    "CA",
+    "LICENSE",
+    11357,
+    "c71d239df917",
+    "Apache-2.0",
+    "2020-12-15",
+    true
+   ],
+   [
+    "bcgov/EDUC-SOAM-API",
+    "CA",
+    "LICENSE",
+    11357,
+    "c71d239df917",
+    "Apache-2.0",
+    "2026-11-30",
+    true
+   ],
+   [
+    "bcgov/EDUC-EDX-API",
+    "CA",
+    "LICENSE",
+    11357,
+    "c71d239df917",
+    "Apache-2.0",
+    "2026-11-30",
+    true
+   ],
+   [
+    "bcgov/EDUC-STUDENT-ADMIN",
+    "CA",
+    "LICENSE",
+    11357,
+    "c71d239df917",
+    "Apache-2.0",
+    "2026-12-16",
+    true
+   ],
+   [
+    "bcgov/EDUC-GRAD-ADMIN",
+    "CA",
+    "LICENSE",
+    11358,
+    "cfc7749b96f6",
+    "Apache-2.0",
+    "2026-12-16",
+    true
+   ],
+   [
+    "bcgov/EDUC-INSTITUTE-API",
+    "CA",
+    "LICENSE",
+    11358,
+    "cfc7749b96f6",
+    "Apache-2.0",
+    "2026-11-30",
+    true
+   ],
+   [
+    "bcgov/BC-Policy-Framework-For-GitHub",
+    "CA",
+    "LICENSE.md",
+    12826,
+    "5f4c658e6538",
+    "CC-BY-4.0",
+    "2025-05-16",
+    true
+   ]
+  ],
+  "por_pais": {
+   "CA": {
+    "no_software": 1,
+    "permisivos": 6,
+    "vivos": 7
+   }
+  }
+ },
+ "conflicto_mismo_fichero_63P3": [],
+ "control_inventado": {
+  "git_ls_remote": "MUERTO",
+  "slug": "gmilano/repo-inventado-control-p1101"
+ },
+ "detalle_reparado": {
+  "DanfleEG/moodle-mcp-unalm": {
+   "CAMPUS_WIRED": true,
+   "campus_prod": [
+    "aula.lamolina.edu.pe",
+    "claude.ai",
+    "git-scm.com"
+   ],
+   "campus_test": [
+    "img.dk",
+    "img.lt",
+    "os.name"
+   ]
+  },
+  "EduardoMilani8/mcp-enem": {
+   "CAMPUS_WIRED": true,
+   "campus_prod": [
+    "p.name",
+    "t.name",
+    "this.name"
+   ],
+   "campus_test": [
+    "t.name",
+    "this.name"
+   ]
+  },
+  "FernandoAlmeidaPinto/enem-extractor": {
+   "CAMPUS_WIRED": true,
+   "campus_prod": [
+    "pdf.name"
+   ],
+   "campus_test": [
+    "png.name"
+   ]
+  },
+  "GuilhermeScarpini/agente-bncc-professores": {
+   "CAMPUS_WIRED": true,
+   "campus_prod": [
+    "entry.item.id",
+    "etapas.ei",
+    "etapas.em",
+    "function.prototype.name",
+    "habilidade.id",
+    "item.id",
+    "platform.deepseek.com",
+    "result.ok",
+    "resultado.ok",
+    "site-malicioso.com",
+    "this.name"
+   ],
+   "campus_test": []
+  },
+  "Juinuuuuw/OpenBNCC": {
+   "CAMPUS_WIRED": true,
+   "campus_prod": [
+    "bncc.db"
+   ],
+   "campus_test": []
+  },
+  "bernoulli2005/fcefyn-mcp": {
+   "CAMPUS_WIRED": true,
+   "campus_prod": [
+    "autenticar.unc.edu.ar",
+    "fcefyn.aulavirtual.unc.edu.ar",
+    "t.name"
+   ],
+   "campus_test": [
+    "autenticar.unc.edu.ar",
+    "example.edu",
+    "fcefyn.aulavirtual.unc.edu.ar",
+    "result.serverinfo.name"
+   ]
+  },
+  "blasestevez/unlam-mcp": {
+   "CAMPUS_WIRED": true,
+   "campus_prod": [
+    "alumno2.unlam.edu.ar",
+    "archivo.name",
+    "c.id",
+    "intraconsulta.unlam.edu.ar",
+    "lobehub.com",
+    "m.id",
+    "miel.unlam.edu.ar",
+    "p.id",
+    "ruta.name",
+    "t.id"
+   ],
+   "campus_test": []
+  },
+  "dan-paiva/bncc-retrieval": {
+   "CAMPUS_WIRED": true,
+   "campus_prod": [
+    "self.ce",
+    "self.df"
+   ],
+   "campus_test": []
+  },
+  "diegosucasacacohata-wq/ucsp-aula-virtual-mcp": {
+   "CAMPUS_WIRED": true,
+   "campus_prod": [
+    "code.claude.com",
+    "git-scm.com",
+    "virtual.ucsp.edu.pe"
+   ],
+   "campus_test": [
+    "example.com",
+    "otro-sitio.com",
+    "virtual.ucsp.edu.pe"
+   ]
+  },
+  "muitomou/moodle-mcp-aula-usm": {
+   "CAMPUS_WIRED": true,
+   "campus_prod": [
+    "aula.usm.cl",
+    "keepachangelog.com",
+    "os.name",
+    "p.name",
+    "semver.org",
+    "www.conventionalcommits.org"
+   ],
+   "campus_test": [
+    "aula.usm.cl",
+    "matrix.os",
+    "os.name",
+    "otro-sitio.ejemplo.com"
+   ]
+  },
+  "outcast2020/bncc-arara": {
+   "CAMPUS_WIRED": false,
+   "campus_prod": [],
+   "campus_test": []
+  },
+  "reinaldoef-lp/grafo-bncc-matematica": {
+   "CAMPUS_WIRED": true,
+   "campus_prod": [
+    "creativecommons.org",
+    "fsf.org",
+    "wiki.creativecommons.org",
+    "www.gnu.org"
+   ],
+   "campus_test": []
+  }
+ },
+ "donde_con_dos_banderas_63P4": [],
+ "inventario": {
+  "filas_vacias": [
+   "outcast2020/bncc-arara"
+  ],
+  "literales_contradictorios": [
+   [
+    "DanfleEG/moodle-mcp-unalm",
+    "github.com"
+   ],
+   [
+    "EduardoMilani8/mcp-enem",
+    "api.enem.dev"
+   ],
+   [
+    "EduardoMilani8/mcp-enem",
+    "enem.dev"
+   ],
+   [
+    "EduardoMilani8/mcp-enem",
+    "github.com"
+   ],
+   [
+    "EduardoMilani8/mcp-enem",
+    "nodejs.org"
+   ],
+   [
+    "EduardoMilani8/mcp-enem",
+    "t.name"
+   ],
+   [
+    "EduardoMilani8/mcp-enem",
+    "this.name"
+   ],
+   [
+    "EduardoMilani8/mcp-enem",
+    "www.gov.br"
+   ],
+   [
+    "FernandoAlmeidaPinto/enem-extractor",
+    "astral.sh"
+   ],
+   [
+    "FernandoAlmeidaPinto/enem-extractor",
+    "docs.astral.sh"
+   ],
+   [
+    "Hug0x0/mcp-french-school-map",
+    "data.education.gouv.fr"
+   ],
+   [
+    "Hug0x0/mcp-french-school-map",
+    "data.gouv.fr"
+   ],
+   [
+    "Hug0x0/mcp-french-school-map",
+    "doc.data.gouv.fr"
+   ],
+   [
+    "Hug0x0/mcp-french-school-map",
+    "www.data.gouv.fr"
+   ],
+   [
+    "bernoulli2005/fcefyn-mcp",
+    "autenticar.unc.edu.ar"
+   ],
+   [
+    "bernoulli2005/fcefyn-mcp",
+    "fcefyn.aulavirtual.unc.edu.ar"
+   ],
+   [
+    "diegosucasacacohata-wq/ucsp-aula-virtual-mcp",
+    "virtual.ucsp.edu.pe"
+   ],
+   [
+    "muitomou/moodle-mcp-aula-usm",
+    "aula.usm.cl"
+   ],
+   [
+    "muitomou/moodle-mcp-aula-usm",
+    "os.name"
+   ],
+   [
+    "sairo-cyber/pronoteConnect",
+    "chatgpt.com"
+   ],
+   [
+    "sairo-cyber/pronoteConnect",
+    "github.com"
+   ]
+  ],
+  "n_literales_contradictorios": 21,
+  "redundantes": 107,
+  "registros": 329
+ },
+ "operador": "gate.py de p1101 + classify_portability de p1095 + cubo_por_defecto de p1100, cargados POR RUTA. Todo veredicto es propiedad del par (mundo, ESTE operador).",
+ "pase": "p1101 (pase 63)",
+ "politicas_sobre_campo_decisivos_snapshot_T337": {
+  "and": {
+   "CAMPUS_WIRED": 2,
+   "de": 12,
+   "reparto": {
+    "AUTHOR_API": 2,
+    "CAMPUS_WIRED": 2,
+    "NATIONAL_ENDPOINT": 2,
+    "NO_HOST": 3,
+    "TEST_ONLY": 3
+   }
+  },
+  "or": {
+   "CAMPUS_WIRED": 5,
+   "de": 12,
+   "reparto": {
+    "AUTHOR_API": 2,
+    "CAMPUS_WIRED": 5,
+    "NATIONAL_ENDPOINT": 2,
+    "NO_HOST": 3
+   }
+  },
+  "primero": {
+   "CAMPUS_WIRED": 5,
+   "de": 12,
+   "reparto": {
+    "AUTHOR_API": 2,
+    "CAMPUS_WIRED": 5,
+    "NATIONAL_ENDPOINT": 2,
+    "NO_HOST": 3
+   }
+  },
+  "ultimo": {
+   "CAMPUS_WIRED": 2,
+   "de": 12,
+   "reparto": {
+    "AUTHOR_API": 2,
+    "CAMPUS_WIRED": 2,
+    "NATIONAL_ENDPOINT": 2,
+    "NO_HOST": 3,
+    "TEST_ONLY": 3
+   }
+  }
+ },
+ "politicas_sobre_inventario_hosts_entero": {
+  "and": 11,
+  "or": 11,
+  "primero": 11,
+  "ultimo": 11
+ },
+ "reparado_63P1": {
+  "campo": "hosts (inventario entero), clave (host, donde, bandera)",
+  "n": 11,
+  "pct": 91.7,
+  "registros_tras_reparar": 329,
+  "total": 12
+ },
+ "rojos": [
+  "B1 63-P2 predijo CERO filas LATAM vacias",
+  "E2 63-P1 predijo 5/12 = 41,7 %%",
+  "F2 63-P7 predijo vivos_MX > vivos_CA"
+ ],
+ "verdes": 24
+}

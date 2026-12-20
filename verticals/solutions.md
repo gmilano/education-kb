@@ -2961,3 +2961,36 @@ Open edX (AGPL-3.0) y Canvas (AGPL-3.0); para derivar cerrado, Artemis (MIT), Ko
 Oppia (Apache-2.0), OpenOLAT (Apache-2.0) y Mentingo (MIT), **a los que este pase añade
 `Moha-abshir/SMS` (MIT) y `SomaAI` (Apache-2.0)**. El único precedente de plataforma estatal
 publicada en abierto sigue siendo **SVWS-NRW en BSD-3-Clause**.
+
+## Pase 63 (`p1101`, 2026-12-20) — Norteamérica invierte el patrón africano: la plataforma estatal canadiense SÍ es abierta y la mexicana es un PDF
+
+**Lo que un cliente de esta región ya está corriendo, medido y no supuesto:**
+
+| Plataforma | Repo / sede | Licencia (POR BYTES) | Dónde manda | Personalizable con IA encima |
+|---|---|---|---|---|
+| **MyEducation BC** (el SIS provincial) | `github.com/bcgov/EDUC-STUDENT-ADMIN` · `EDUC-INSTITUTE-API` · `EDUC-SOAM-API` · `EDUC-EDX-API` | **Apache-2.0** (11.357/11.358 B) | Los 60 distritos públicos de Columbia Británica, K-12 | 🟢 **Sí, y es el mejor caso de la región:** Apache-2.0 concede patentes, permite derivado cerrado y el estado publica el API del intercambio de datos. Un agente se cuelga de `EDUC-EDX-API` sin tocar el núcleo |
+| **SIGED** (el SIS federal mexicano) | `sigedqa.sep.gob.mx` — **sin repositorio** | 🔴 **CERRADO** | Todas las escuelas de México; la boleta y el certificado salen de aquí | 🔴 **No desde el código.** La vía es el dato publicado y la integración por la cara pública, no la extensión |
+| **OpenEduCat** | `github.com/openeducat/openeducat_erp` | 🔴 **LGPL-3.0** (8.241 B · `528f84036800`) | ERP educativo sobre **Odoo**: admisión, asistencia, aula, biblioteca, examen | 🟡 **Con cuidado.** LGPL-3.0 es *copyleft* débil: un módulo Odoo que ENLAZA puede quedarse cerrado, pero un **fork del propio ERP** no. Su web anuncia localización mexicana con `CURP` y «exportación compatible con SIGED» — 🔴 **eso es una AFIRMACIÓN DE MARKETING: no está verificada contra el código y no se cita como capacidad** |
+
+🔴 **Tres avisos de licencia que este pase paga en el triaje, y ninguno es inferido:**
+
+1. **`openeducat_erp` dice `LGPL-3.0` y lo dice a su manera:** su `LICENSE` arranca con
+   `For copyright information, please see the COPYRIGHT file.` y el cuerpo nombra
+   `LESSER GENERAL PUBLIC LICENSE` · `Version 3`. **Leído por bytes, no por insignia.** Para un
+   producto cerrado de Globant es el límite exacto: *módulos* sí, *fork* no.
+2. **`BC-Policy-Framework-For-GitHub` es `CC-BY-4.0`.** No es plataforma y no es dependencia: es el
+   **precedente de gobernanza** con el que un gobierno justifica publicar. Sirve en la conversación
+   con un ministerio, no en el `package.json`.
+3. 🥇 **La frontera `copyleft`/permisivo de esta KB se mantiene pero cambia de dueño.** Los cuatro
+   hechos del `README` dicen «las plataformas son *copyleft*; la herramienta es permisiva» (Moodle
+   GPL-3.0, Open edX y Canvas AGPL-3.0). **Columbia Británica es la EXCEPCIÓN MÁS GRANDE medida
+   hasta ahora: una plataforma de registro escolar PROVINCIAL ENTERA bajo Apache-2.0.** ⇒ **Se
+   añade al `README` como quinto hecho cuando algún pase lo edite: en Norteamérica la plataforma
+   pública puede ser permisiva, y entonces el argumento de «integra por LTI para no contagiarte» no
+   aplica — ahí se puede FORKEAR.**
+
+🔵 **Recomendación de encargo, dicha sin adornos:** en una cuenta canadiense de K-12, el punto de
+entrada es `EDUC-EDX-API` + `EDUC-INSTITUTE-API` (dato de institución y de intercambio, Apache-2.0,
+*commits* de diciembre de 2026). En una cuenta mexicana **no hay punto de entrada por código**: hay
+que entrar por el dato público y por la integración con el portal, y el presupuesto de «extender la
+plataforma» sencillamente no existe.

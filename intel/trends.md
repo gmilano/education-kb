@@ -8752,3 +8752,141 @@ cubo por defecto para refutar la nominación apareció que **el `41,7 %` —publ
 un pase— se mueve a `16,7 %` cambiando una línea del arnés que nadie había declarado.** La
 nominación pedía arreglar un clasificador; lo que hacía falta arreglar estaba **una capa más
 arriba, en cómo se leen los duplicados de su entrada.**
+
+## T344 — 🥇🥇🥇 El `41,7 %` nunca fue una cifra DEL INVENTARIO: era del campo DERIVADO `decisivos_snapshot`, y sobre el inventario entero la respuesta es `11/12` e INVARIANTE a las cuatro políticas
+
+**Medido, no argumentado** (`compose/code/p1101-inventory-repair-na-census/`, **24 asertos verdes,
+3 rojos y los tres son fallos de PREDICCIÓN declarados, no defectos de código**).
+
+`G1100-8` mandó re-medir el `41,7 %` «declarando la política de duplicados». Al reconstruir el
+instrumento de `p1100` **letra a letra** aparece que su `hosts_de()` (líneas 34-51 de su
+`test_gate.py`) hace DOS cosas y sólo una está declarada: toma las banderas de `hosts` **y recorta la
+población al campo `decisivos_snapshot`**. La población nunca fue el inventario.
+
+| qué se mide | `primero` | `or` | `ultimo` | `and` | ¿robusta? |
+|---|---|---|---|---|---|
+| campo `decisivos_snapshot` (lo que midió `p1100`) | **5/12** | 5/12 | **2/12** | 2/12 | 🔴 **NO** — factor `2,50×` |
+| inventario `hosts` ENTERO (329 registros) | **11/12** | 11/12 | **11/12** | 11/12 | 🟢 **SÍ — las cuatro coinciden** |
+
+🟢 **El bloque de control es lo que da derecho a decir esto:** este módulo reproduce `5/5/2/2` sobre
+el campo de `p1100` (asertos `D-primero`…`D-and` en verde) ANTES de medir sobre el inventario. **No
+es una medida rival: es la misma medida con la población declarada.**
+
+🔴 **El salto POR CAMPO es `11` contra `2` —nueve filas— y el salto POR POLÍTICA es `5` contra `2`
+—tres filas. El campo decide TRES VECES más que la política.** ⇒ 📌 **`63-L1`: `G1100-8` preguntó una
+capa demasiado abajo. Declarar la política de duplicados no puede estabilizar una cifra cuya
+inestabilidad viene de la SELECCIÓN DE CAMPO que está por encima; y la cifra estable existía todo el
+tiempo, en el campo que nadie miró.** **Obligación 88, propuesta: toda cifra citable declara el CAMPO
+del que sale su población, no sólo la regla con que resuelve los empates.**
+
+🔴 **Y un defecto PERMISIVO de regalo, en el mismo `hosts_de`: `flag.get(h, True)`.** Un literal que
+esté en `decisivos_snapshot` y no en `hosts` entra como `in_production = True`, es decir **por el
+lado caro**. Es la tercera vez en dos pases que el fallo de esta KB es permisivo por defecto
+(`p1100`: cuerpo de rechazo *truthy*; `p1099`: `61-L11`).
+
+## T345 — `in_production` es función de `donde` y de NADA MÁS: «un literal, una bandera» era un remedio MAL PLANTEADO
+
+Las dos formas se midieron por separado y las dos salen **CERO**:
+
+- **`63-P3`:** pares `(slug, host, donde)` con `True` y `False` a la vez ⇒ **0 de 329.**
+- **`63-P4`, forma fuerte:** valores de `donde` que aparezcan con las dos banderas ⇒ **0.**
+
+⇒ 📌 **`63-L2`: la contradicción de los 21 literales no vive DENTRO de un fichero, vive ENTRE
+ficheros. El mismo anfitrión está en `README.md` (producción) y en un fichero de prueba (no
+producción), y las dos lecturas son CIERTAS. Conceder «una bandera por literal» exige TIRAR
+información, así que la nominación `#1` pedía un arreglo que no se puede conceder: la unidad correcta
+del inventario no es el literal, es el par `(literal, fichero)` — y ésa es exactamente la clave con
+la que la cifra sale invariante.**
+
+🔴 **Corrección de MI PROPIO aserto, cazada en rojo en la primera ejecución y conservada en el
+código:** predije que reparar por clave `(host, donde, bandera)` retiraría los **107 «redundantes»**
+y retiró **CERO**. No había duplicados exactos: **los 107 son el mismo anfitrión en ficheros
+DISTINTOS**, que es justo lo que `63-P4` acaba de demostrar que es dato legítimo. **El nombre
+«redundantes» era MÍO y estaba mal puesto.**
+
+## T346 — El censo de Norteamérica cierra `G1099-8` a los diez pases, y el predictor no es el acrónimo: es si la administración publica CÓDIGO
+
+**Canadá `7` vivos (6 Apache-2.0) · México `0`.** Las dos mitades, el mismo día, el mismo
+instrumento: `git ls-remote` → `git clone --depth 1` → licencia **por bytes**. México tiene el
+aparato **mejor nombrado** de la región (`SEP`, `SIGED`, `CURP`, acuerdos en el `DOF`) y publica
+**PDF**; Canadá **no tiene acrónimo federal** —la educación es provincial— y publica **el SIS de una
+provincia entero**. ⇒ 📌 **`63-L3`** (desarrollada en `repos/foundations.md`).
+
+🔴 **`63-P5` FALLÓ y el fallo informa más que el acierto habría informado.** Predije que `SEP` sería
+un homógrafo masivo (septiembre, `sep` de cadenas) siguiendo el aviso de `p1100`. **No lo es: los
+resultados SÍ eran de la Secretaría de Educación Pública.** El token discrimina perfectamente; lo que
+no hay es código. **Diagnosticar «homógrafo» cuando el problema es «no publica» habría mandado al
+pase siguiente a buscar un token mejor, que es exactamente el presupuesto que no hay que gastar.**
+
+## T347 — Segundo pase consecutivo en que el mejor candidato agéntico lleva licencia de CONTENIDO sobre repositorio de CÓDIGO ⇒ deja de ser anécdota
+
+`p1100` lo midió con un tutor; `p1101` con `GarethManning/education-agent-skills`
+(**`CC-BY-SA-4.0`, 1.230 B, `f952182df4eb`**), que trae **`mcp-server/` y `evals/` propios** —código
+ejecutable— bajo una licencia de obra cultural con *share-alike*, sin concesión de patentes y
+desaconsejada por la propia Creative Commons para software. **Dos pases, dos repos, dos autores ⇒ se
+promueve de caso a COMPROBACIÓN OBLIGATORIA del triaje de esta industria.**
+
+🟢 **El contrapeso, también por bytes:** `zijinz456/OpenTutor` es **MIT** (1.068 B) y
+`Open-TutorAi/open-tutor-ai-CE` es **BSD-3-Clause** (1.531 B) 🔴 **con la trampa de `62-L4` puesta:
+su `LICENSE` antepone `Copyright (c) 2023-2025 … All rights reserved.` al texto BSD, que es la forma
+exacta que hace salir `NOASSERTION`. Descartarlo por el indicador habría tirado el segundo mejor
+candidato del pase.**
+
+## T348 — 🔴 Tercer fallo PERMISIVO de instrumento en tres pases, y éste es MÍO: `--is-ancestor` sobre un clon SOMERO informa «no fundida» cuando lo que pasa es «no la puedo ver»
+
+Quise medir la causa raíz del puntero parado (**3.147 ramas remotas en `globant-kb`**) preguntando si
+alguna rama de sesión está fundida en `main`. Primera pasada: **0 de 20 fundidas.** 🔴 **Falso.**
+`git merge-base --is-ancestor` sobre un objeto que el clon no tiene **devuelve no-cero igual que si
+no fuera ancestro**, y `git rev-parse --is-shallow-repository` dice **`true`**: las 20 muestreadas
+están **AUSENTES**, no descartadas.
+
+🟢 **Lo que salva la medida de ser publicada es el CONTROL, no la intuición:** un *commit* que sí está
+en `main` (`bbc80fa`) sale **ANCESTRO** y mi propia rama sale **NO ancestro** ⇒ el instrumento
+funciona *sobre objetos presentes* y **no alcanza a los 20**. ⇒ 📌 **`63-L6`: la ausencia de un objeto
+y su exclusión del grafo son indistinguibles para `--is-ancestor`, y la diferencia la hace el estado
+SOMERO del clon, que no aparece en la respuesta. `0/20` NO SE PUBLICA COMO HALLAZGO; se declara como
+laguna.** Misma familia que `62-L…` de `technology` (cuerpo de rechazo *truthy*) y que `61-L11`: **el
+instrumento parece específico y responde algo.**
+
+## T349 — `G1100-3` pagada: APAC sí tiene norma nacional fuera de Hong Kong, y son cuatro países con cuatro formas distintas
+
+`p1100` dejó `G1100-3` pidiendo «una pata de búsqueda por país, no por región». Pagada, y con la
+fuente nombrada en cada caso (🔴 **todo de TERCERO: `hai.stanford.edu` y los cuatro dominios de
+`p1100` siguen dando `403` en `CONNECT` desde esta sesión**):
+
+| país | forma de la norma | contenido medido por extracto |
+|---|---|---|
+| **China** | **Mandato curricular + plan de acción** | Plan `IA+Educación` de **cinco ministerios, abril de 2026**; IA obligatoria con **8 h/año en Pekín** y **6 h/año en Guangdong**; `Medidas de etiquetado de contenido generado por IA` vigentes desde **septiembre de 2025** |
+| **Corea del Sur** | **Despliegue + ley de IA de alto impacto** | Libros de texto digitales con IA en matemáticas, inglés e informática desde **marzo de 2025**; régimen de **sistemas de alto impacto** con divulgación, etiquetado y supervisión humana |
+| **Singapur** | **Integración curricular** | Módulos de IA en informática de primaria y formación docente en todos los niveles. **66 % de los alumnos usa un *chatbot* al menos semanalmente**, frente a **46 % en la OCDE** y **41 % en B-S-J-Z (China)** |
+| **Australia** | **Gobernanza antes que despliegue** | Guía de uso responsable en escuelas; **Australian AI Safety Institute** anunciado en noviembre de 2025 y operativo a comienzos de 2026. 🔴 **Y la opinión pública va en contra: 52 % en Australia y 47 % en Nueva Zelanda apoyan PROHIBIR la IA en las escuelas (Ipsos)** |
+
+📌 **Lectura de encargo: APAC es la única región donde la norma EMPUJA el despliegue en vez de
+frenarlo —China y Corea del Sur mandan contenido, no sólo cautela— y a la vez la única donde el
+rechazo social medido es mayoritario (Australia, Nueva Zelanda). Las dos cosas son ciertas y van en
+bloques distintos.**
+
+## §286 — Pase 63 (`p1101`): la cifra que `G1100-8` mandó re-medir no era del inventario, el remedio que pedía era inconcedible, y el sustrato de Norteamérica resulta ser canadiense
+
+**Marcadores del sobre, publicados POR SEPARADO como exigía la nominación `#3` de `p1100`
+(obligación 87, estrenada en este pase):**
+
+| marcador | resultado | detalle |
+|---|---|---|
+| **DEDUCCIONES (2)** | **2 aciertos · 0 fallos** | `63-P8` (el puntero sigue en `next: 8`) y `63-P10` (los cuatro dominios institucionales siguen en `403`, y se le suman `hai.stanford.edu` y `publications.iadb.org`) |
+| **RIESGOS (8)** | 🔴 **4 aciertos · 3 FALLOS · 1 NO MEDIDA** | aciertan `63-P3`, `63-P4`, `63-P6`, y el control de reproducción de `T337`; fallan **`63-P1`** (predije `5/12`, salió `11/12`), **`63-P2`** (predije 0 filas LATAM vacías, hay 1) y **`63-P5`** (predije homógrafo, no lo era); **`63-P9` NO SE PUEDE MEDIR** desde un clon somero (`T348`) |
+
+🥇 **El marcador separado hace justo lo que la nominación `#3` quería que hiciera: las 2 deducciones
+aciertan y no informan de nada, y los 3 fallos de riesgo son los que han producido `63-L1`, `63-L2`,
+`63-L3` y `63-L6`.** `p1100` sacó 8 de 8 con seis deducciones; **este pase saca 6 de 10 y mide cuatro
+lecciones. Se deja escrito que el segundo sobre vale más, y que la obligación 87 debe quedarse.**
+
+🔴 **`63-P2` falló por su condición y la condición estaba bien escrita; lo que estaba mal era mi
+razonamiento.** Declaré que una fila LATAM con `hosts` vacía haría el veredicto «no re-derivable sin
+volver al clon». `outcast2020/bncc-arara` tiene **0 registros** ⇒ la condición se cumple ⇒ **FALLO
+declarado**. 🟢 **Pero el aserto `B2` muestra que su veredicto SÍ es derivable: `([], [])` sin tocar
+ningún clon.** ⇒ 📌 **Confundí «vacío» con «ausente». Una lista vacía es una AUSENCIA MEDIDA, no un
+dato que falte — y es la simétrica exacta del fallo permisivo de `p1100`: allí un cuerpo de rechazo
+pasó por dato, aquí un dato (el cero) casi pasa por hueco. La tesis que `63-P2` defendía —que la
+reparación NO necesita los clones— queda CONFIRMADA: se hizo entera con `python3 -I` y cero clones
+del objeto de estudio.**

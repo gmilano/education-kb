@@ -4395,3 +4395,50 @@ Polonia que a Alemania en cobertura, pero la ausencia aquí es de FICHERO, no de
 `DavBelM/educode-rwanda` dan **`git ls-remote` fallido**. Se declara porque es el mismo patrón que
 `p1099` cazó en otro instrumento: **el buscador describe con confianza repositorios que no
 resuelven** (`G1100-4`).
+
+## Pase 63 (`p1101`) — El sustrato de Norteamérica EXISTE y es canadiense: una provincia publica su sistema de información escolar entero bajo Apache-2.0
+
+**`G1099-8` llevaba NUEVE pases sin cerrar y éste la cierra por el lado que nadie había probado.**
+`p1100` recomendó aplicar a Canadá y México el método que acababa de funcionar en África —*acrónimo
+administrativo, no lengua*— y predijo que México rendiría más. **Rindió CERO, y Canadá SIETE.**
+
+| Repo | Licencia (POR BYTES) | Bytes · `sha256_12` | Qué es | Último *commit* |
+|---|---|---|---|---|
+| `github.com/bcgov/EDUC-STUDENT-ADMIN` | **Apache-2.0** | 11.357 · `c71d239df917` | Administración de alumnos y solicitudes de **PEN** (Personal Education Number); *backend* + *frontend* | 2026-12-16 |
+| `github.com/bcgov/EDUC-GRAD-ADMIN` | **Apache-2.0** | 11.358 · `cfc7749b96f6` | «Admin UI for Graduation Records and Assessment Data (GRAD)»; trae `tests-e2e/` | 2026-12-16 |
+| `github.com/bcgov/EDUC-INSTITUTE-API` | **Apache-2.0** | 11.358 · `cfc7749b96f6` | «Service for districts, schools & authorities» — el registro institucional | 2026-11-30 |
+| `github.com/bcgov/EDUC-SOAM-API` | **Apache-2.0** | 11.357 · `c71d239df917` | «An API for the Student Online Access Module for the Ministry of Education» | 2026-11-30 |
+| `github.com/bcgov/EDUC-EDX-API` | **Apache-2.0** | 11.357 · `c71d239df917` | API del intercambio de datos educativos (**EDX**) entre distritos y ministerio | 2026-11-30 |
+| `github.com/bcgov/EDUC-CURRICWS` | **Apache-2.0** | 11.357 · `c71d239df917` | El currículo de B.C. *como servicio*. 🔴 **Último *commit* 2020-12-15: VIVO como *ref*, PARADO como obra** | 2020-12-15 |
+| `github.com/bcgov/BC-Policy-Framework-For-GitHub` | 🔴 **CC-BY-4.0** — no es software | 12.826 · `5f4c658e6538` | La política de uso de GitHub del Gobierno de B.C. Útil como PRECEDENTE de gobernanza, no como dependencia | 2025-05-16 |
+
+🥇🥇🥇 **`63-L3` — EL PREDICTOR DE UN SUSTRATO NACIONAL REUTILIZABLE NO ES EL ACRÓNIMO NI LA LENGUA:
+ES SI LA ADMINISTRACIÓN PUBLICA CÓDIGO.** Se mide en las dos mitades del mismo censo, el mismo día,
+con el mismo instrumento:
+
+- **México tiene el aparato administrativo MEJOR NOMBRADO de la región** —`SEP`, `SIGED`, `CURP`,
+  acuerdos publicados en el `DOF`— **y CERO repositorios.** Lo que publica son **PDF**: el
+  `Acuerdo SIGED`, el `DOF_200318`, guías de descarga de boleta. El `SIGED` es, en palabras de la
+  propia OCDE, un sistema de información del alumnado **que la Secretaría provee a todas las
+  escuelas** — y cuyo código no es público.
+- **Canadá no tiene acrónimo federal de currículo** —la educación es competencia provincial, que es
+  justo lo que hace fracasar la búsqueda por acrónimo nacional— **y sin embargo rinde SIETE
+  artefactos, SEIS de ellos Apache-2.0, cuatro con *commits* de este mismo mes.** No los pone el
+  Estado federal: los pone **UNA PROVINCIA**, `bcgov`.
+
+⇒ 📌 **La pregunta del censo deja de ser «¿cómo se llama el aparato?» y pasa a ser «¿tiene el aparato
+una organización en GitHub?». `SEP` no es un homógrafo —`63-P5` falló justamente por eso: los
+resultados SÍ eran de la Secretaría— es una administración que publica DOCUMENTOS.**
+
+🔵 **Y la consecuencia de encargo es inmediata: para una cuenta de Norteamérica, el sustrato abierto
+que de verdad existe es el de B.C. y está en el eje SIS/registro (alumno, institución, graduación,
+intercambio), NO en el eje pedagógico.** `EDUC-STUDENT-ADMIN` y `EDUC-INSTITUTE-API` son el esqueleto
+de datos sobre el que un agente puede razonar; `EDUC-CURRICWS` es el único que tocaba contenido
+curricular **y lleva seis años sin tocarse.**
+
+📏 **Hallazgo lateral medido y reproducible — la huella de Apache-2.0 en este censo tiene DOS tamaños
+a UN byte de distancia: 11.357 B (×4) y 11.358 B (×2).** `diff` dice `0a1 > $`: **el byte es una
+LÍNEA EN BLANCO INICIAL** y el texto de la licencia es por lo demás idéntico. ⇒ **`63-L5`: la
+constante de bytes de `62-L6` (`technology`) se reproduce aquí, pero el ruido NO es la línea de
+copyright —Apache-2.0 no la lleva en el cuerpo— sino un `\n` de cabecera. Un normalizador que sólo
+quite copyright no colapsa estos dos; hace falta `strip()`.**

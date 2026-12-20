@@ -4438,3 +4438,37 @@ pase sin ejecutar terceros, límite del entorno — `G1100-5`), ni se ha auditad
 **`Apache-2.0` NO es una constante de bytes**: 11.317 B (`oecd-mcp-server`, `p1099`) · 11.352 B
 (`SomaAI`) · 11.408 B (`DeepTutor`), **tres ficheros y tres tamaños**, frente al MIT que sí colapsa
 (ver `T342`).
+
+## Pase 63 (`p1101`, 2026-12-20) — Tres agentes más, y el que mejor pinta lleva una licencia de CONTENIDO sobre un repositorio de CÓDIGO
+
+**Instrumento, declarado antes de escribir una sola fila:** `git ls-remote` sobre cada candidato
+(**12 de 12 vivos**, control inventado `gmilano/repo-inventado-control-p1101` **MUERTO**), después
+`git clone --depth 1` y **licencia leída POR BYTES del fichero del clon**. 🔴 **Ningún `gh api`:
+`G1100-6` midió que sobre un repositorio fuera del ámbito de esta sesión devuelve un cuerpo de
+rechazo, y `p1100` ya demostró que ese cuerpo es *truthy*.** Por eso la columna `★` va `n/d` y **no
+se rellena por estimación**.
+
+| Agente | Repo | Licencia (POR BYTES) | `sha256_12` | Qué es | Último *commit* | ★ |
+|---|---|---|---|---|---|---|
+| OpenTutor | `github.com/zijinz456/OpenTutor` | **MIT** (1.068 B) | `5352b4967982` | «The first block-based adaptive learning workspace that runs locally» — espacio de trabajo por bloques que ingiere material y genera notas, cuestionarios y fichas, con tutor adaptativo. Lleva `README.zh-CN.md` | 2026-12-17 | n/d |
+| Open TutorAI CE | `github.com/Open-TutorAi/open-tutor-ai-CE` | **BSD-3-Clause** (1.531 B) | `57c341d09920` | Plataforma de aprendizaje personalizado e inmersivo con IA generativa, edición comunitaria. Tiene `ai/`, `accounts/`, `Caddyfile.localhost` y `MIGRATION.md` | 2026-06-26 | n/d |
+| education-agent-skills | `github.com/GarethManning/education-agent-skills` | 🔴 **CC-BY-SA-4.0** (1.230 B) — **NO es licencia de software** | `f952182df4eb` | Paquete de *skills* de agente para educación **con `mcp-server/` y `evals/` propios**, más `AGENTS.md`, `CLAUDE.md` y `llms.txt` | 2026-12-05 | n/d |
+
+🥇🥇 **`63-L4` — EL PATRÓN DE `p1100` SE REPITE, Y YA NO ES ANÉCDOTA: EL CANDIDATO MÁS APETECIBLE DE
+LA CAPA AGÉNTICA VUELVE A NO SER SOFTWARE LIBRE.** `p1100` lo midió con un tutor bajo licencia que
+no era de software; este pase lo mide con un paquete de *skills* que **trae servidor MCP y arnés de
+evaluación —es decir, CÓDIGO EJECUTABLE— bajo `CC-BY-SA-4.0`, una licencia de OBRA CULTURAL con
+share-alike.** ⇒ 📌 **Para Globant esto NO es adoptable como base de un producto cerrado, y el
+motivo no es el *copyleft*: es que `CC-BY-SA` no concede patentes, no habla de código objeto y la
+propia Creative Commons desaconseja usarla para software.** **Dos pases seguidos, dos repos
+distintos, dos autores distintos ⇒ se deja de tratar como caso aislado y pasa a ser una COMPROBACIÓN
+OBLIGATORIA del triaje: en esta industria la licencia del repositorio agéntico hay que ABRIRLA, no
+inferirla del hecho de que haya código dentro.**
+
+🟢 **Lo reutilizable de verdad que sale de este pase son los DOS primeros:** `OpenTutor` (**MIT**, sin
+condiciones) y `Open TutorAI CE` (**BSD-3-Clause**, con la cláusula de no-endoso). 🔴 **Y `Open
+TutorAI CE` trae el aviso de `62-L4` de `technology` pegado: su `LICENSE` ANTEPONE
+`Copyright (c) 2023-2025 Mohamed El hajji On behalf of all R2D-dev` + `All rights reserved.` al texto
+BSD, que es EXACTAMENTE la forma que rompe el casado exacto y hace salir `NOASSERTION`. Se lee por
+bytes y es BSD-3-Clause de manual; descartarlo por el indicador habría tirado el segundo mejor
+candidato del pase.**

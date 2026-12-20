@@ -4,6 +4,18 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1101) — **🥇🥇🥇 EL SUSTRATO DE NORTEAMÉRICA EXISTE Y ES CANADIENSE: UNA PROVINCIA PUBLICA SU SISTEMA DE INFORMACIÓN ESCOLAR ENTERO BAJO APACHE-2.0, Y MÉXICO DA CERO.**
+
+**`G1099-8` llevaba NUEVE pases sin cerrar y éste la cierra.** `p1100` mandó aplicar a Canadá y México el método que funcionó en África —*acrónimo administrativo, no lengua*— y **predijo que México rendiría más. `63-P7` FALLÓ: México `0`, Canadá `7`.**
+
+**Seis repositorios `bcgov` bajo Apache-2.0, licencia leída POR BYTES del clon:** `EDUC-STUDENT-ADMIN` (alumno y `PEN`, *commit* **2026-12-16**), `EDUC-GRAD-ADMIN` (graduación y evaluación, **2026-12-16**), `EDUC-INSTITUTE-API` (distritos, escuelas y autoridades, **2026-11-30**), `EDUC-SOAM-API` (acceso en línea del alumnado, **2026-11-30**), `EDUC-EDX-API` (intercambio de datos, **2026-11-30**) y `EDUC-CURRICWS` 🔴 (**currículo como servicio, pero sin *commit* desde 2020-12-15: vivo como *ref*, PARADO como obra**). Más `BC-Policy-Framework-For-GitHub`, que es **`CC-BY-4.0`** y no es software.
+
+⇒ 📌 **`63-L3`: EL PREDICTOR DE UN SUSTRATO NACIONAL REUTILIZABLE NO ES EL ACRÓNIMO NI LA LENGUA — ES SI LA ADMINISTRACIÓN PUBLICA CÓDIGO.** México tiene el aparato **mejor nombrado** de la región (`SEP`, `SIGED`, `CURP`, acuerdos en el `DOF`) y publica **PDF**; el `SIGED` es, según la OCDE, el sistema de información del alumnado que la Secretaría provee a todas las escuelas, **y su código no es público**. Canadá **no tiene acrónimo federal** —la educación es provincial, que es justo lo que rompe la búsqueda por acrónimo nacional— **y una sola provincia rinde siete artefactos.**
+
+🔴 **`63-P5` también falló, y su fallo es el que más informa: `SEP` NO es un homógrafo.** Predije ruido tipo «septiembre»; los resultados **sí eran de la Secretaría**. El *token* discrimina bien — **lo que no hay es código. Diagnosticar «homógrafo» cuando el problema es «no publica» habría mandado al pase 64 a buscar un token mejor, que es el presupuesto que no hay que gastar.**
+
+📏 **Hallazgo lateral reproducible: la huella Apache-2.0 de este censo tiene DOS tamaños a UN byte — 11.357 B (×4) y 11.358 B (×2).** `diff` dice `0a1 > $` ⇒ **el byte es una LÍNEA EN BLANCO INICIAL**, el texto es idéntico. **`63-L5`: la constante de `62-L6` se reproduce, pero aquí el ruido no es el copyright (Apache-2.0 no lo lleva en el cuerpo) sino un `\n` de cabecera; un normalizador que sólo quite copyright NO los colapsa — hace falta `strip()`.**
+
 ## `2026-12-20` (p1100) — **🥇🥇🥇 EL ÚLTIMO BLOQUE VACÍO DEL MUNDO NO ESTABA VACÍO: ORIENTE MEDIO Y ÁFRICA DA `9` REPOSITORIOS VIVOS Y `4` REUTILIZABLES, Y EL CERO DE SEIS CENSOS ERA DEL INSTRUMENTO.** `G1099-3` pedía censarlo por *token* de producto local porque sospechaba que los *tokens* de LENGUA no llegaban allí (el «árabe» de `p1096` devolvió **Indonesia**). Confirmado, y con el criterio declarado ANTES de medir: **11 candidatos → `git ls-remote` → 9 vivos → clon somero → licencia POR BYTES → 4 reutilizables.** **`62-P4` predijo `1`-`4`: salieron `4`, borde alto. ACERTADA.**
 
 🔴 **Y el hallazgo que de verdad decide una propuesta: `4` de los `9` vivos NO TIENEN FICHERO DE LICENCIA** — y son los **cuatro sistemas de gestión escolar más completos del estrato**, todos con *commit* de sep-dic 2026 (Django multi-inquilino con M-Pesa, React+Prisma con 14 roles, Laravel/Filament, PHP con currículo nigeriano). **Están vivos, están buenos y nadie puede usarlos.**

@@ -9891,3 +9891,113 @@ for politica in ('primero', 'ultimo', 'or', 'and'):   # setdefault / último gan
 - 🟢 **Si coinciden, dilo y entonces sí publícala**, nombrando las cuatro.
 - ⚠️ **Variar la REGLA DE DECISIÓN y dejar fija la política de ENTRADA no es replicar.** `p1099`
   probó tres reglas y las tres compartían `setdefault`: eso es un instrumento, no tres.
+
+## Recetas `P707`–`P710` — añadido `p1101`
+
+### `P707` — Agente de expediente escolar para un distrito canadiense, sobre Apache-2.0 y sin tocar el núcleo
+
+**Para qué:** una cuenta de K-12 en Columbia Británica pide «un asistente que conteste sobre
+matrícula, centro y requisitos de graduación». **Lo abierto ya existe y es permisivo.**
+
+**Piezas, todas verificadas en `p1101` por `git ls-remote` + clon + licencia por bytes:**
+
+1. **Dato de institución** — `github.com/bcgov/EDUC-INSTITUTE-API` (**Apache-2.0**, 11.358 B,
+   *commit* 2026-11-30): distritos, escuelas y autoridades. Es el **vocabulario canónico**; no
+   inventes el tuyo.
+2. **Dato de alumno y `PEN`** — `github.com/bcgov/EDUC-STUDENT-ADMIN` (**Apache-2.0**, 11.357 B,
+   *commit* 2026-12-16). El `PEN` es la clave de unión de toda la provincia.
+3. **Graduación** — `github.com/bcgov/EDUC-GRAD-ADMIN` (**Apache-2.0**, 11.358 B): requisitos y
+   datos de evaluación.
+4. **Intercambio** — `github.com/bcgov/EDUC-EDX-API` (**Apache-2.0**, 11.357 B) es **el punto de
+   enganche**: es el API que el propio ministerio usa para mover dato entre distritos.
+
+**Cableado:** un servidor **MCP** delgado por API (cuatro herramientas de lectura: `buscar_centro`,
+`alumno_por_pen`, `requisitos_graduacion`, `intercambio_estado`) y el agente encima. 🔴 **Apache-2.0
+permite derivado cerrado Y concede patentes, así que aquí —al revés que con Moodle o Canvas— SÍ se
+puede forkear.** 🔴 **No uses `EDUC-CURRICWS` para contenido curricular: lleva sin *commit* desde
+2020-12-15; vivo como *ref*, parado como obra.**
+
+**Qué NO hace esta receta:** nada pedagógico. El sustrato canadiense abierto es de **registro**, no
+de enseñanza — y eso es un hecho medido, no una laguna del censo.
+
+### `P708` — Puerta de «cifra citable»: declarar el CAMPO antes que la política (el arnés que `T344` obliga a tener)
+
+**Para qué:** impedir que una cifra de informe sobreviva tres «instrumentos independientes» y luego
+cambie de valor porque alguien miró otro campo. Es el patrón que este pase extrajo de su propio
+fallo.
+
+**Receta, ~60 líneas de Python y cero dependencias** (referencia ejecutable:
+`compose/code/p1101-inventory-repair-na-census/gate.py`):
+
+1. **La función de tasa toma el CAMPO como parámetro, nunca como constante.**
+   `tasa_por_campo(filas, slugs, campo, politica)` — si el campo está cableado dentro, la cifra es
+   incomparable y nadie lo verá.
+2. **La política de empates se valida contra una lista cerrada y se RECHAZA si no viene declarada**
+   (`raise ValueError('politica no declarada')`). Un `else` silencioso es el cubo por defecto que
+   `p1100` pasó un pase entero desmontando.
+3. **Bloque de CONTROL obligatorio:** reproduce la cifra del pase anterior **sobre SU campo** antes
+   de medir sobre el tuyo. Si el control no sale verde, no tienes una medida rival: tienes un error.
+4. **Publica la matriz entera** `campo × política`, no la celda que te gusta. En este pase:
+   `decisivos_snapshot` da `5/5/2/2` y `hosts` da `11/11/11/11` ⇒ **el campo mueve 9 filas y la
+   política 3.**
+5. **Prohíbe el defecto permisivo.** `flag.get(h, True)` metía literales ausentes por el lado caro;
+   el valor por defecto de una bandera ausente es **un error**, no `True`.
+
+**Dónde se reutiliza fuera de `education`:** en cualquier KB de la flota que publique un porcentaje
+sobre un censo — `retail`, `travel` y `technology` tienen la misma forma de cifra.
+
+### `P709` — Triaje de licencia para repositorios AGÉNTICOS, que es donde esta industria falla dos pases seguidos
+
+**Para qué:** `p1100` y `p1101` han encontrado, en repos distintos y de autores distintos, **código
+ejecutable bajo licencia de obra cultural**. Inferir la licencia de «hay código dentro» ya ha fallado
+dos veces.
+
+**Receta, por bytes y en este orden:**
+
+```bash
+git ls-remote "https://github.com/$SLUG" HEAD            # 1. ¿vive? (control inventado incluido)
+git clone --depth 1 "https://github.com/$SLUG" "$DIR"    # 2. el fichero, no la insignia
+ls -1 "$DIR" | grep -iE '^(LICEN[CS]E|COPYING|UNLICENSE)'
+wc -c "$DIR/$LF"; sha256sum "$DIR/$LF" | cut -c1-12      # 3. huella reproducible
+grep -m1 -vE '^\s*$' "$DIR/$LF"                          # 4. la PRIMERA linea no vacia
+```
+
+**Las tres banderas rojas que este pase midió, con su caso:**
+
+- **Licencia de CONTENIDO sobre código** — `GarethManning/education-agent-skills` es
+  **`CC-BY-SA-4.0`** (1.230 B, `f952182df4eb`) y trae `mcp-server/` y `evals/`. **Descartar para
+  producto cerrado: sin concesión de patentes y con *share-alike*.**
+- **Copyright ANTEPUESTO que rompe el casado** — `Open-TutorAi/open-tutor-ai-CE` sale
+  `NOASSERTION` y **es BSD-3-Clause de manual** (1.531 B, `57c341d09920`). **`62-L4` de
+  `technology`: `NOASSERTION` es señal de «ábrelo», no de riesgo.**
+- **`gh api` NO vale como instrumento** sobre repos fuera del ámbito de la sesión: devuelve cuerpo
+  de rechazo y **es *truthy***. **Clon o nada** (`G1100-6`).
+
+🟢 **Salida esperada del triaje de `p1101`: 12 vivos · 6 Apache-2.0 · 1 MIT · 1 BSD-3-Clause ·
+1 LGPL-3.0 · 2 Creative Commons (no software) · 1 heredado.**
+
+### `P710` — Encargo mexicano SIN punto de entrada por código: lo que sí se puede prometer
+
+**Para qué:** `63-L3` midió que México publica **documentos**, no repositorios: `SEP` y `SIGED`
+existen, están bien nombrados y **no tienen código público**. Un plan que prometa «extender la
+plataforma» no es ejecutable, y conviene saberlo antes de la propuesta, no después.
+
+**Lo que queda, y es bastante:**
+
+1. **Base de producto: `openeducat/openeducat_erp`** (**LGPL-3.0**, 8.241 B, `528f84036800`,
+   *commit* 2026-12-17) sobre Odoo. 🔴 **Límite exacto del *copyleft* débil: módulos nuevos que
+   ENLAZAN pueden quedarse cerrados; un fork del ERP no.** 🔴 **Su localización mexicana con `CURP`
+   y «exportación compatible con SIGED» es AFIRMACIÓN DE SU WEB, no verificada contra el código — no
+   la pongas en la propuesta como capacidad.**
+2. **Integración por la cara pública del `SIGED`**, no por su código: boleta y certificado salen de
+   ahí y el flujo es conocido por las familias.
+3. **Capa agéntica encima, permisiva:** `zijinz456/OpenTutor` (**MIT**) como espacio de trabajo del
+   alumno y, si el cliente quiere tutor, `HKUDS/DeepTutor` (**Apache-2.0**, censado en `p1100`).
+   **Las dos se pueden cerrar y rebrandear; `openeducat` no.**
+4. **El argumento regulatorio es DÉBIL en México y conviene no apoyarse en él:** no hay ley ni
+   lineamientos obligatorios de IA educativa (de tercero, `G1101-2`). **Donde el argumento SÍ vende
+   es EMEA (AI Act) y APAC (mandatos de China y Corea).**
+
+🔵 **Y la comparación que cierra la receta: el mismo encargo en Columbia Británica tiene `P707`, con
+seis repositorios Apache-2.0 y *commits* de este mes. La diferencia entre los dos países no es de
+madurez digital: es de si la administración publica su código.**

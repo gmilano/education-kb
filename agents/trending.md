@@ -4,6 +4,16 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1101) — **🥇🥇🥇 SEGUNDO PASE CONSECUTIVO EN QUE EL MEJOR CANDIDATO AGÉNTICO LLEVA LICENCIA DE CONTENIDO SOBRE CÓDIGO EJECUTABLE, Y YA NO SE TRATA COMO ANÉCDOTA.**
+
+**Sobre sellado antes de la primera búsqueda y de la primera llamada a la API** (`compose/predicciones_p1101.md`, **10.494 B**, `sha256_12 3f0b9099a326`, `2026-12-20T12:38:07Z`), copia fuera del repo. **Marcadores publicados POR SEPARADO (obligación 87, estrenada): DEDUCCIONES 2/2 · RIESGOS 4 aciertos / 3 fallos / 1 no medible.**
+
+`p1100` midió un tutor bajo licencia que no era de software. Este pase mide **`GarethManning/education-agent-skills`**: `LICENSE` de **1.230 B**, `sha256_12 f952182df4eb`, primera línea no vacía **`Creative Commons Attribution-ShareAlike 4.0 International`** — y el repositorio trae **`mcp-server/` y `evals/` propios**, es decir **código ejecutable**. ⇒ 📌 **`63-L4`: dos pases, dos repos, dos autores ⇒ abrir la licencia del repositorio agéntico pasa de buena práctica a COMPROBACIÓN OBLIGATORIA del triaje de esta industria. `CC-BY-SA` no concede patentes, no habla de código objeto y la propia Creative Commons la desaconseja para software.**
+
+🟢 **Los dos reutilizables de verdad, por bytes:** `zijinz456/OpenTutor` **MIT** (1.068 B, `5352b4967982`, *commit* 2026-12-17), «the first block-based adaptive learning workspace that runs locally»; y `Open-TutorAi/open-tutor-ai-CE` **BSD-3-Clause** (1.531 B, `57c341d09920`). 🔴 **El segundo trae la trampa de `62-L4` montada: su `LICENSE` antepone `Copyright (c) 2023-2025 … All rights reserved.` al texto BSD, que es la forma exacta que hace salir `NOASSERTION`. Descartarlo por el indicador habría tirado el segundo mejor candidato del pase.**
+
+🔴 **Instrumento, y por qué no es `gh api`:** `git ls-remote` (**12 de 12 vivos**, control inventado `gmilano/repo-inventado-control-p1101` **MUERTO**) → `git clone --depth 1` → licencia **leída por bytes**. `G1100-6` midió que `gh api` sobre un repo fuera del ámbito de la sesión devuelve cuerpo de rechazo, y `p1100` que ese cuerpo es ***truthy***. **Columna `★` en `n/d` y no se rellena por estimación.**
+
 ## `2026-12-20` (p1100) — **🥇🥇🥇 EL PRIMER TUTOR DE VERDAD ENTRA EN EL CENSO, Y EL CANDIDATO MÁS APETECIBLE RESULTA ESTAR BAJO UNA LICENCIA QUE NO ES DE SOFTWARE.** `61-L8` dejó escrito que la capa agéntica de esta industria era de **acceso a dato** y que la pedagógica «no está hecha». Sigue siendo cierto en volumen, **pero ya no en absoluto**: `HKUDS/DeepTutor` (**Apache-2.0**, 11.408 B) es «Lifelong Personalized Tutoring» y su último *commit* es **del mismo día de este pase**. ⇒ 📌 **`62-L7`: el hueco pedagógico se cierra POR ARRIBA —un grupo universitario con nombre— y no por la cola larga.**
 
 **Sobre sellado antes de la primera búsqueda y de la primera llamada a la API** (`compose/predicciones_p1100.md`, **8.397 B**, `sha256_12 97a0cde75778`, `2026-12-20T11:36:17Z`), copia fuera del repo y re-verificada al cerrar. **`62-P7` predijo `1`-`6` filas nuevas: `3`. ACERTADA.**
