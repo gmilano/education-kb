@@ -1,0 +1,222 @@
+{
+ "adjudication": {
+  "already_held": 18,
+  "byte_read": 22,
+  "changed_slugs": [
+   "pascalhubacher/ilias-mcp"
+  ],
+  "fixture_exact": 6,
+  "gate_artefacts": 3,
+  "rows": [
+   {
+    "published": "AGPL-3.0 in repos/foundations.md:3836 (GPL-3.0 in 5 other rows)",
+    "served": "GPL-3.0 \u00b7 LICENSE 35,149 B \u00b7 3972dc9744f6",
+    "slug": "pascalhubacher/ilias-mcp",
+    "verdict": "CHANGE_IDENTITY_OVER_RESTRICTIVE"
+   },
+   {
+    "published": "Apache-2.0 (+ a NOASSERTION notation row)",
+    "served": "Apache-2.0 \u00b7 LICENSE 10,982 B \u00b7 6dbc5b605ed0",
+    "slug": "OpenOLAT/OpenOLAT",
+    "verdict": "ALREADY_HELD"
+   },
+   {
+    "published": "GPL-3.0 (+ NOASSERTION notation)",
+    "served": "GPL-3.0 \u00b7 license.txt 19 B \u00b7 1fcecf395312 (POINTER)",
+    "slug": "frappe/education",
+    "verdict": "ALREADY_HELD"
+   },
+   {
+    "published": "LGPL-3.0 (+ NOASSERTION notation)",
+    "served": "LGPL-3.0 \u00b7 LICENSE 8,241 B \u00b7 528f84036800",
+    "slug": "openeducat/openeducat_erp",
+    "verdict": "ALREADY_HELD"
+   },
+   {
+    "published": "MIT con exclusion POR DIRECTORIO + EE comercial",
+    "served": "MIT Expat 1,646 B 9ee6ca42e813 + ee/LICENSE 2,633 B 760f5202be4f",
+    "slug": "langfuse/langfuse",
+    "verdict": "ALREADY_HELD_EXACT"
+   },
+   {
+    "published": "split: code MIT, data per-dataset, 5,789 B d849ffef4f98",
+    "served": "LICENSE.md 5,789 B \u00b7 d849ffef4f98",
+    "slug": "learning-commons-org/knowledge-graph",
+    "verdict": "ALREADY_HELD_EXACT"
+   },
+   {
+    "published": "MIT + CC-BY-4.0 (+ NOASSERTION notation)",
+    "served": "MIT(code)+CC-BY-4.0(data) \u00b7 911 B \u00b7 d19733bb7540 (pt-BR)",
+    "slug": "bncc-dev/bncc-benchmark",
+    "verdict": "ALREADY_HELD"
+   },
+   {
+    "published": "MIT + CC-BY-4.0 (+ NOASSERTION notation)",
+    "served": "MIT(code)+CC-BY-4.0(data) \u00b7 1,299 B \u00b7 86bf5f5e6306",
+    "slug": "bncc-dev/bncc-pacotes",
+    "verdict": "ALREADY_HELD"
+   },
+   {
+    "published": "NO ES CODIGO ABIERTO: Mattermost Source Available License (p1073)",
+    "served": "Mattermost Source Available License \u00b7 2,551 B \u00b7 9c48deab8f3a",
+    "slug": "mattermost/mattermost-plugin-legal-hold",
+    "verdict": "ALREADY_HELD_EXACT"
+   },
+   {
+    "published": "ELv2 - NO es open source, 3,794 B 1c5916f5112e (p1080)",
+    "served": "Elastic License 2.0 \u00b7 3,794 B \u00b7 1c5916f5112e",
+    "slug": "Arize-ai/phoenix",
+    "verdict": "ALREADY_HELD_EXACT"
+   },
+   {
+    "published": "MIT except litellm/enterprise/ (byte-verified p891)",
+    "served": "MIT 1,435 B 4a5f5d029fb0 + litellm/enterprise/LICENSE.md 2,223 B a3160d1176cb",
+    "slug": "BerriAI/litellm",
+    "verdict": "ALREADY_HELD"
+   },
+   {
+    "published": "CC BY-NC-SA 4.0",
+    "served": "CC BY-NC-SA 4.0 \u00b7 1,323 B \u00b7 9e8ff85776a4",
+    "slug": "Ubanillx/NovaCloudEdu",
+    "verdict": "ALREADY_HELD"
+   },
+   {
+    "published": "Apache-2.0 POR PUNTERO, 586 B c9acd0d51507",
+    "served": "Apache-2.0 by pointer \u00b7 586 B \u00b7 c9acd0d51507",
+    "slug": "mayan-edms/mayan-edms",
+    "verdict": "ALREADY_HELD_EXACT"
+   },
+   {
+    "published": "ECL-2.0 POR PUNTERO, COPYING 748 B 2b0d256954a7",
+    "served": "Educational Community License 2.0 \u00b7 748 B \u00b7 2b0d256954a7",
+    "slug": "archivesspace/archivesspace",
+    "verdict": "ALREADY_HELD_EXACT"
+   },
+   {
+    "published": "Apache-2.0 (+ NOASSERTION notation)",
+    "served": "Apache-2.0 \u00b7 LICENSE 682 B \u00b7 76f849a868d5",
+    "slug": "samvera/hyku",
+    "verdict": "ALREADY_HELD"
+   },
+   {
+    "published": "Apache-2.0 (+ NOASSERTION notation)",
+    "served": "Apache-2.0 \u00b7 LICENSE.md 10,889 B \u00b7 194b865caa80",
+    "slug": "IQSS/dataverse",
+    "verdict": "ALREADY_HELD"
+   },
+   {
+    "published": "GPL-3.0 (+ NOASSERTION notation)",
+    "served": "GPL-3.0-or-later by notice \u00b7 658 B \u00b7 61d7698783f4",
+    "slug": "pawtograder/platform",
+    "verdict": "ALREADY_HELD"
+   },
+   {
+    "published": "PageLM Community License, non-commercial",
+    "served": "PageLM Community License \u00b7 8,563 B \u00b7 c834209c5f33",
+    "slug": "CaviraOSS/PageLM",
+    "verdict": "ALREADY_HELD"
+   },
+   {
+    "published": "BUSL-1.1 over MIT manifest (p1103)",
+    "served": "API third channel: NOASSERTION",
+    "slug": "tixuz/openemis-mcp",
+    "verdict": "ALREADY_HELD"
+   },
+   {
+    "published": "MPL-2.0 (the 'GPL-3.0' belongs to Moodle/ILIAS, named in PROSE)",
+    "served": "MPL-2.0 16,725 B 1f256ecad192 per p922",
+    "slug": "ufal/udpipe",
+    "verdict": "C9_PROSE_PLATFORM_ARTEFACT"
+   },
+   {
+    "published": "MIT (the NOASSERTION belongs to bncc-pacotes in the same row)",
+    "served": "API: MIT",
+    "slug": "eumakerdev/bncc_api",
+    "verdict": "C8_MULTI_SLUG_ARTEFACT"
+   },
+   {
+    "published": "GPL-3.0 (the AGPL-3.0 belongs to Canvas in the same row)",
+    "served": "API: GPL-3.0",
+    "slug": "moodle/moodle",
+    "verdict": "C8_MULTI_SLUG_ARTEFACT"
+   }
+  ],
+  "verdict_changes": 1
+ },
+ "asserts": {
+  "green": 47,
+  "negative_controls": 16,
+  "red": 0,
+  "total": 47
+ },
+ "disagree_corrected": [
+  "GarethManning/education-agent-skills",
+  "JoyTim-777/claude-education-skills",
+  "Naereen/ParcourSup.py",
+  "OpenOLAT/OpenOLAT",
+  "ahmetaa/zemberek-nlp",
+  "apereo/java-cas-client",
+  "bncc-dev/bncc-benchmark",
+  "bncc-dev/bncc-dados",
+  "bncc-dev/bncc-pacotes",
+  "frappe/education",
+  "langfuse/langfuse",
+  "learning-commons-org/knowledge-graph",
+  "openeducat/openeducat_erp",
+  "openfoodfacts/openfoodfacts-server",
+  "pascalhubacher/ilias-mcp",
+  "tixuz/openemis-mcp",
+  "ufal/udpipe",
+  "xFufly/fossnote"
+ ],
+ "disagree_raw": [
+  "Ayman0x03/massar-py",
+  "GarethManning/education-agent-skills",
+  "JoyTim-777/claude-education-skills",
+  "Naereen/ParcourSup.py",
+  "OpenOLAT/OpenOLAT",
+  "ahmetaa/zemberek-nlp",
+  "apereo/java-cas-client",
+  "bncc-dev/bncc-benchmark",
+  "bncc-dev/bncc-dados",
+  "bncc-dev/bncc-pacotes",
+  "eumakerdev/bncc_api",
+  "frappe/education",
+  "langfuse/langfuse",
+  "learning-commons-org/knowledge-graph",
+  "moodle/moodle",
+  "openeducat/openeducat_erp",
+  "openfoodfacts/openfoodfacts-server",
+  "pascalhubacher/ilias-mcp",
+  "tixuz/openemis-mcp",
+  "ufal/udpipe",
+  "xFufly/fossnote"
+ ],
+ "flags": {
+  "C2_SPDX_SUFFIX_PRESENT": {
+   "rows": 12,
+   "slugs": 9
+  },
+  "C6_PERMISSIVE_MASKS_RESTRICTIVE": {
+   "rows": 12,
+   "slugs": 7
+  },
+  "C7_MENTION_NOT_GRANT": {
+   "rows": 2,
+   "slugs": 2
+  },
+  "P1104_CONTENT_AS_SOFTWARE": {
+   "rows": 39,
+   "slugs": 31
+  },
+  "P1104_NULL_VERDICT": {
+   "rows": 69,
+   "slugs": 54
+  }
+ },
+ "totals": {
+  "multi_slug_rows": 25,
+  "rows": 1673,
+  "slugs": 1197
+ }
+}

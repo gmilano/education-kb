@@ -8964,3 +8964,35 @@ GPL-2.0 (OpenEMIS Core), AGPL-3.0 (Open edX), LGPL-3.0 (OpenEduCat), GPL-3.0 (Mo
 **El resultado que ordena el pase es de método, no de mundo:** de 7 contradicciones medidas, **4 eran mías**, y **tres de mis siete defectos fallaban en dirección PERMISIVA** (`C3c` suprimía la única declaración de un README por un `"/"` dentro de un enlace; `C6` dejaba que un README equivocado tapara un fichero restrictivo; `C7` leía la MENCIÓN de la LGPL dentro de la GPL-2.0 como la concesión). 🔴 **Los tres los cazó un control negativo EN ROJO o una adjudicación a mano, ninguno una relectura del código.** ⇒ 📌 **Para esta KB: la puerta no es un adorno de higiene, es el único instrumento que ha detectado fallos de su propio instrumento, y los tres peligrosos iban en la dirección que beneficia al vendedor.**
 
 **Lo que NO se hizo y se dice:** `0` terceros ejecutados (26.º pase, **límite del entorno**), `0` *issues*, `0` PR, `0` comentarios (23.º pase) **con casos reales de coste nulo para el autor otra vez sobre la mesa** — a `JoyTim-777` le bastaría un fichero `LICENSE`; `SomaAI` tiene un README que llama MIT a un Apache-2.0; `ckz` tiene un `package.json` sin campo `license`. **NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒ DECLARADO Y NO HECHO.**
+
+## T364 — Un detector de licencias corrido sobre prosa YA CURADA mide al censador, no al censo
+
+`65-L1` dijo que un detector de canales castiga la precisión del repositorio. Aplicado a los **1.673** veredictos publicados de esta base, la tasa de confirmación fue **`4,8 %` (1 de 21)**: el `95,2 %` restante era distancia entre el vocabulario del detector y el del curador. 📌 **Corolario operativo: antes de auditar prosa curada, mide la tasa de falsos positivos de tu propio instrumento sobre una muestra adjudicada a mano. Si no la mides, publicarás el ruido como hallazgo.**
+
+## T365 — Corregir un instrumento no lo termina, y lo que falta sólo aparece caso a caso
+
+`C8` (fila multi-*slug*) fue la primera corrección de este pase y borró `3` de `21` sospechas. `C9` (plataforma nombrada en PROSA sin URL) hacía falta para una más, **y no apareció releyendo el código: apareció adjudicando `ufal/udpipe` a mano.** Tercera vez en tres pases que un defecto de instrumento lo caza la adjudicación y no la relectura (`p1103` × 2, `p1104` × 1).
+
+## T366 — Una restricción de entorno declarada por un pase anterior NO es una propiedad del entorno
+
+`G1103-5` declaró inobtenible el recuento de estrellas y `p1104` lo repitió como predicción barata (`66-P10`). **`gh api search/repositories` con calificadores `repo:` lo devuelve, con `license.spdx_id` y `pushed_at`.** 📌 **Toda laguna heredada que diga «el entorno no puede» se vuelve a probar antes de citarse. Predecir que seguirá rota es apostar contra el propio instrumento, y el coste de comprobarlo fue UNA llamada.**
+
+## T367 — Cuando un método sin obligado genera artefactos, los genera con la forma de su CONTENIDO, no la de un validador
+
+`62-L1` de `technology` predijo la ausencia de capa de conformidad en un método sin coste de incumplimiento. `AILit` (19 competencias, OCDE/CE, 18-jun-2026, adopción voluntaria) lo confirma a los seis meses: **0 herramientas, 4 repositorios, 3 de ellos CURRÍCULOS bajo licencia de CONTENIDO.** ⇒ **El vacío no queda vacío: se llena de material de enseñanza. Eso extiende `62-L1` en vez de repetirla.**
+
+## T368 — El fichero de licencia de 19 bytes, y por qué la mitad de los `NOASSERTION` de esta industria no son un defecto
+
+`frappe/education` sirve `license.txt` con **19 B**: `License: GNU GPL V3`. No es el texto de la licencia, es un puntero. Ningún identificador automático lo reconoce ⇒ `NOASSERTION`. **Las dos filas que esta KB publica (`GPL-3.0` y `NOASSERTION`) documentan CANALES distintos y las dos son ciertas.** 📌 **Un detector que compara *tokens* en vez de canales convierte una buena práctica documental en un falso conflicto.**
+
+## T369 — El canal de MÁRKETING es el único que concede, y hay que decirlo así
+
+`OS4ED/openSIS-Classic` (`355 ★`): la página del fabricante dice *«free and open source under the GNU General Public License»*, la API dice `NONE` y **la raíz del repositorio no tiene ningún fichero de licencia**. Es el SIS abierto más citado de las comparativas de 2026. 📌 **Regla de encargo: una licencia citada desde una página de producto no es una licencia. Pídase el fichero.**
+
+## §289 — Pase 66 (`p1104`): la nominación `#1` se paga entera y absuelve al corpus; el que falla es el auditor
+
+**Lo que se mandó hacer y se hizo.** La nominación `#1` de `p1103` pedía pasar los siete defectos `C1`-`C7` por los veredictos de licencia **ya publicados** en esta base, con premisa comprobable (obligación 84) y predicción con condición de pérdida. **Hecho: `1.673` filas extraídas, `1.197` *slugs* distintos, `22` repositorios abiertos por bytes, puerta escrita Y EJECUTADA (`compose/code/p1104-published-licence-audit/`, `47` asertos, `47` verdes, `0` rojos, `16` controles negativos).** La `#2` (fuente disponible) se pagó y **salió pagada de antemano**. La `#3` (`AILit`) se pagó con umbral declarado antes y **acertó en dos canales**.
+
+**El resultado que ordena el pase:** de `1.673` veredictos publicados, **UNO** estaba mal (`pascalhubacher/ilias-mcp`, `AGPL-3.0` donde los bytes dicen `GPL-3.0`), y el error va en dirección **sobre-restrictiva**. 🟢 **En `22` lecturas por bytes, CERO veredictos más permisivos que la realidad — `66-P5`, la predicción que este pase prefería fallar, aguanta.** 🥇 **Y seis *fixtures* publicados en pases anteriores reproducen EXACTO contra los bytes servidos hoy.**
+
+**Lo que NO se hizo y se dice:** `0` terceros ejecutados (27.º pase, **límite del entorno**), `0` *issues*, `0` PR, `0` comentarios (24.º pase) **con casos reales de coste nulo para el autor sobre la mesa otra vez** — `OS4ED/openSIS-Classic` necesita un fichero de licencia para que su propia afirmación de GPL sea cierta; `Nutlope/llamatutor` (`2.056 ★`) no tiene ninguno; `apisit-man/ailiteracy` tampoco. **NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒ DECLARADO Y NO HECHO.**

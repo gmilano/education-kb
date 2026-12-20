@@ -4544,3 +4544,39 @@ candidato del pase.**
 🟢 **`65-P13` ACERTADA en las dos mitades: entra ≥ 1 agente nuevo y NINGUNO de los cinco es un tutor** — son cuatro servidores de acceso a dato (SIS, plataforma, estadística, artículos) y un MCP de fabricante. **`61-L8` sigue viva: la capa agéntica de `education` es de DATO.**
 
 ⚠️ **`G1103-5`: ninguna columna `★` lleva número.** El ámbito GitHub de esta sesión son dos repositorios más los adjuntados, así que **no hay recuento de estrellas obtenible y NO se estima** (hereda `G1102-7`). 🟢 **`65-P12` ACERTADA, y es un acierto barato: era una restricción conocida del entorno.**
+
+## Pase 66 (`p1104`, 2026-12-20) — Las estrellas vuelven a ser medibles, y el censo de `AILit` son cuatro currículos y cero herramientas
+
+**Lo que este pase añade a esta tabla no es un agente nuevo: es la COLUMNA `★` de vuelta.** `G1103-5` daba el recuento de estrellas por inobtenible y `p1104` lo predijo otra vez (`66-P10`). **Falso: `gh api search/repositories` con calificadores `repo:` lo devuelve, junto con `license.spdx_id` y `pushed_at`.** La predicción queda **FALLADA y es el fallo más útil del pase.**
+
+### Anclas re-medidas el 2026-12-20 (`66-P10` fallada — estas cifras SÍ son medidas, no estimadas)
+
+| agente | repo | licencia (canal API) | ★ 2026-12-20 | ★ anterior (pase) | empujado |
+|---|---|---|---|---|---|
+| **DeepTutor** | https://github.com/HKUDS/DeepTutor | `Apache-2.0` | **68.389** | 61.917 (`p940`) · **+10,5 %** | 2026-12-20 |
+| **OpenMAIC** | https://github.com/THU-MAIC/OpenMAIC | `MIT` | **48.126** | 44.289 (`p940`) | 2026-12-20 |
+| **Open edX** | https://github.com/openedx/openedx-platform | `AGPL-3.0` | **8.273** | 8.249 (`p940`) | 2026-12-20 |
+| **PageLM** | https://github.com/CaviraOSS/PageLM | `NOASSERTION` (bytes: PageLM Community License, no comercial) | **2.090** | 2.071 (`p940`) | 2026-12-20 |
+| **whiteboard-ai-tutor** | https://github.com/molly554/whiteboard-ai-tutor | `MIT` | **639** | 556 (`p940`) · **+14,9 %** | 2026-12-18 |
+| **BloomTutor** | https://github.com/Li-Evan/BloomTutor | `MIT` | **383** | 329 (`p940`) | 2026-12-02 |
+| **OATutor** | https://github.com/CAHLR/OATutor | `MIT` | **293** | 286 (`p940`) | 2026-12-20 |
+| **openemis-mcp** | https://github.com/tixuz/openemis-mcp | `NOASSERTION` (bytes: **BUSL-1.1**, `p1103`) | **4** | 1 (`p940`, vía tercero) | 2026-06-16 |
+
+🟢 **La columna de licencia AGUANTA en las ocho, y `molly554/whiteboard-ai-tutor` sostiene `T77`/`T79` por cuarta medición consecutiva.** 🔴 **`CaviraOSS/PageLM` y `tixuz/openemis-mcp` siguen siendo el recordatorio de `65-L3`: el canal automático dice `NOASSERTION` y los bytes dicen «no comercial» y «BUSL-1.1». Las estrellas vuelven; el `spdx_id` sigue sin servir para decidir.**
+
+### `AILit` — la nominación `#3`, y la capa de conformidad NO existe
+
+**El marco `AILit` (`Empowering Learners for the Age of AI`, OCDE + Comisión Europea, presentado el 18 de junio de 2026) tiene 4 dimensiones y 19 competencias, y su adopción queda EXPRESAMENTE en manos de cada Estado miembro: no hay obligado.** El sobre declaró el umbral antes de medir: **≤ 2 artefactos de software que lo citen y sean buscables en GitHub, perdiendo con ≥ 3.**
+
+| repo | licencia (bytes) | ficheros | ficheros de CÓDIGO | ¿cita `AILit`/OCDE? | qué es en realidad |
+|---|---|---|---|---|---|
+| https://github.com/iwyusdaz/ai-literacy-program | **CC-BY-4.0** · `18.657 B` · `9ba9550ad484` | 70 | **2** (`docs/.../script.js`, `quiz.js`) | 🟢 sí — 35 × `AILit`, 14 × `OECD`, 3 × «19 competences» | **currículo** con dos *widgets* de navegador; `package.json` **sin campo `license`** |
+| https://github.com/barbaraannazielonka-commits/ailiteracyframework | **Apache-2.0** · `11.357 B` · `c71d239df917` | 5 | **0** | 🟢 sí — 5 × `AILit`, 5 × `OECD` | documento. 🔴 **Licencia DE SOFTWARE sobre un repositorio con CERO código** |
+| https://github.com/apisit-man/ailiteracy | 🔴 **ninguna** | 2 | **0** | 🟢 sí — 2 × `AILit`, 2 × `OECD` | esbozo de dos ficheros |
+| https://github.com/jeanniejoshi/ailiteracy-governance-playbook | **CC0-1.0** · `7.048 B` · `a2010f343487` | 3 | **0** | 🔴 **NO** — sólo su propio *slug* | *playbook*; **falso positivo del *token***, no es un artefacto de `AILit` |
+
+🟢 **`66-P8` ACERTADA Y EN DOS CANALES (el sobre exigía dos para no publicar un cero de instrumento):** la búsqueda web dice *«None of the results mention a GitHub repository or implementation tool»* y `search/repositories` devuelve **4** candidatos, de los cuales **3 citan el marco** y **0 son herramientas**. **Artefactos de software que lo citen: `1` si se cuentan dos `.js` incrustados en `docs/`, `0` si se pide una herramienta.** Ambas lecturas caen bajo el umbral.
+
+⇒ 🥇🥇🥇 **`66-L4`: `62-L1` de `technology` se EXTIENDE a una segunda industria y a un método mucho más blando. `AILit` tiene contenido pedagógico abundante (19 competencias, escenarios de aula, expectativas de aprendizaje) y CERO criterios de conformidad exigibles; seis meses después de publicarse, la capa de herramientas es inexistente y lo que existe son CURRÍCULOS.** 📌 **Y el matiz que `technology` no pudo ver: cuando un método sin obligado sí genera artefactos, los genera en la forma de su propio contenido —material de enseñanza bajo licencia de CONTENIDO—, no en la de un validador. `62-L1` predecía la ausencia de la capa de conformidad; `66-L4` dice además qué aparece EN SU LUGAR.**
+
+🔴 **Y la propia muestra reproduce el defecto que esta KB audita en sí misma:** `barbaraannazielonka-commits/ailiteracyframework` pone **Apache-2.0 sobre cero código** y `iwyusdaz/ai-literacy-program` pone **CC-BY-4.0 sobre un repositorio con `package.json`**. **Las dos direcciones del desajuste licencia/contenido, en cuatro repositorios.**

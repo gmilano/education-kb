@@ -10110,3 +10110,63 @@ madurez digital: es de si la administración publica su código.**
 **Por qué es un patrón de encargo y no una nota de método.** Un estudio que entrega «hemos escaneado 20 dependencias y 7 tienen problemas de licencia» entrega **un número que su propio instrumento fabricó**, y el cliente lo descubrirá cuando su abogado abra el cuarto repositorio y vea que estaba bien. ⇒ **El entregable correcto tiene tres columnas: medido en crudo · adjudicado a mano · causa nombrada de cada diferencia.**
 
 **Cómo se dice en el presupuesto.** No «escaneamos licencias» sino **«censamos por canales y adjudicamos a mano cada señal positiva, y le entregamos las dos cifras»**. 🔵 **Es más caro y se nota por qué: la línea de adjudicación manual es la que impide que el informe acuse de incumplidor a quien hizo las cosas bien.** 🔴 **Y hay una línea que NO se promete: ningún instrumento de esta KB sustituye a un abogado. `HKUDS/DeepTutor` sirve un texto que diverge del Apache-2.0 canónico en tres palabras — la KB mide la divergencia y PARA AHÍ.**
+
+## Recetas `P719`–`P722` — añadido `p1104`
+
+### `P719` — Puerta de licencias de DOS CANALES antes de cualquier despliegue educativo (reemplaza al escáner SCA solo)
+
+**Problema medido:** `5` piezas de esta KB se sirven con `NOASSERTION` en la API y **retiran** derechos en el fichero (`tixuz/openemis-mcp` → BUSL-1.1; `mattermost/mattermost-plugin-legal-hold` → Mattermost Source Available; `Arize-ai/phoenix` → ELv2; `BerriAI/litellm` → subárbol comercial; `CaviraOSS/PageLM` → no comercial). **Un escáner SCA lee el manifiesto, ve `MIT` o no ve nada, y da luz verde.**
+
+**Cableado concreto:**
+
+1. `gh api search/repositories -f q='repo:OWNER/NAME' --jq '.items[].license.spdx_id'` → **canal automático**.
+2. `git clone --depth 1` + listar la RAÍZ (no `gh api .../contents/`, que falla permisivo — `technology` `60-F4`) → **canal de fichero**.
+3. `grep -ilE 'source available|business source|non-production|may not .*(compet|hosted service)|valid .*licen[cs]e'` sobre el fichero → **marcador de fuente disponible**.
+4. Buscar subárboles: `ee/`, `enterprise/`, `litellm/enterprise/`, `*/ee/` con `LICENSE` propio → **canal de subárbol**.
+5. 🔴 **Regla de decisión: `NOASSERTION`, `UNKNOWN` o `NONE` ⇒ ÁBRELO A MANO. Nunca «no hay licencia».** (`65-L3`, confirmada `4` de `10` veces en `p1104`.)
+
+🔵 **Coste: una llamada a la API y un clon somero por repositorio. Ya ejecutado sobre `22` repositorios en `p1104`.**
+
+### `P720` — Censo de licencias sobre una base de conocimiento propia, con tasa de falsos positivos declarada
+
+**Problema medido:** `p1104` corrió `C1`-`C7` sobre `1.673` veredictos publicados y confirmó **`1` de `21`** sospechas (`4,8 %`).
+
+**Cableado:** `compose/code/p1104-published-licence-audit/` — `extract.py` (filas → `(slug, celda, tokens)`), `gate.py` (nueve clases, incluidas `C8` multi-*slug* y `C9` plataforma-en-prosa), `test_gate.py` (**47 asertos, 16 controles negativos**), `adjudication.py` (el veredicto a MANO, separado del detector), `snapshot.json`.
+
+📌 **La parte que no se puede saltar: `gate.py` FLAGA y `adjudication.py` DECIDE, y son ficheros distintos a propósito.** Un censo sin adjudicación a mano **no mide licencias, mide el vocabulario del censador** (`65-L1`, `T364`).
+
+### `P721` — Qué entregar a un cliente que pide «conformidad con `AILit`»
+
+**Medido en `p1104`:** `AILit` tiene **4 dimensiones, 19 competencias, 0 criterios de conformidad exigibles y 0 herramientas** seis meses después de su publicación (18-jun-2026). **Lo que existe son currículos bajo licencia de CONTENIDO.**
+
+**Qué se dice y qué se construye:**
+
+| el cliente pide | lo honesto | lo entregable |
+|---|---|---|
+| «certifíquenos en `AILit`» | 🔴 **no hay certificación: no hay obligado ni organismo** | mapa competencia-por-competencia contra lo que ya hace, como AUTOEVALUACIÓN declarada |
+| «una herramienta que lo valide» | 🔴 **no existe, y `62-L1`/`66-L4` explican por qué** | un cuestionario versionado en el repositorio del cliente, no un producto |
+| «material de aula» | 🟢 **ahí sí hay algo** | `iwyusdaz/ai-literacy-program` (**CC-BY-4.0**, 70 ficheros) ⚠️ **licencia de CONTENIDO: se adapta y se atribuye, no se vende como software** |
+
+⚠️ **Y lo que NO se hace: tomar `barbaraannazielonka-commits/ailiteracyframework` como base de código porque diga `Apache-2.0`. Tiene CERO ficheros de código.**
+
+### `P722` — SIS educativo abierto: el orden de comprobación antes de prometer uno
+
+**Medido:** el SIS abierto más citado de las comparativas de 2026, `OS4ED/openSIS-Classic`, **no tiene fichero de licencia en la raíz**.
+
+1. **Fichero antes que comparativa.** `git clone --depth 1` + `ls` de la raíz. Si no hay fichero, **no hay licencia**, diga lo que diga la página de producto (`T369`).
+2. **Si hay fichero, léelo por bytes** y publica tamaño + `sha256₁₂`, no la insignia.
+3. **Comprueba el modelo de negocio declarado.** `OpenEduCat` es **LGPL-3.0** con edición Enterprise: *open core* declarado, copyleft débil ⇒ **módulos propietarios encima SÍ, modificaciones del núcleo vuelven**.
+4. **Descarta por región lo que no es medible desde tu ámbito.** `AlekSIS` (`EUPL-1.2`) **no vive en GitHub**: el *fork* de GitHub tiene `0 ★` y su último empuje es de 2021. 🔴 **`git ls-remote` contra `github.com` no distingue «no existe» de «no está en GitHub», y para plataformas europeas ese sesgo es sistemático.**
+
+**Candidatos vivos con licencia verificada por bytes, en orden de desplegabilidad:** `openeducat/openeducat_erp` (LGPL-3.0, `8.241 B`/`528f84036800`, `921 ★`) › `frappe/education` (GPL-3.0 por puntero de `19 B`, `735 ★`) › `OpenEMIS/core` (GPL-2.0, `p1103`) › 🔴 `OS4ED/openSIS-Classic` **sin licencia**.
+
+## Pattern 40 — «**Audita tu propio instrumento antes que el material, y publica su tasa de error junto al hallazgo**» — añadido `p1104`
+
+`p1103` acabó encontrando que `4` de sus `7` contradicciones eran suyas. `p1104` fue a auditar **1.673** veredictos ajenos a ese instrumento y encontró que **`20` de `21`** de sus propias sospechas eran suyas. 📌 **La asimetría es la lección: cuanto más curado está el material, mayor proporción del hallazgo es ruido del instrumento, hasta que el instrumento es lo único que queda por descubrir.**
+
+**Qué se entrega a un cliente que encarga una auditoría de licencias:**
+
+- 🟢 **La tasa de confirmación del detector, medida sobre una muestra adjudicada a mano** — en `p1104`, `4,8 %`. Sin ella, un informe de «200 hallazgos» no es informe.
+- 🟢 **La dirección del error.** `p1104`: `22` lecturas por bytes, **`0`** veredictos más permisivos que la realidad y `1` más restrictivo. **Un auditor que se equivoca hacia el lado conservador cuesta oportunidades; uno que se equivoca hacia el permisivo cuesta pleitos. No es el mismo informe.**
+- 🟢 **Los *fixtures*, con tamaño y `sha256₁₂`**, para que el cliente reproduzca sin fiarse. En `p1104`, `6` de `6` reprodujeron.
+- 🔴 **Y lo que NO se entrega: un recuento de sospechas sin adjudicar.**

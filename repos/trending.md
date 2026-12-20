@@ -4,6 +4,37 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1104) — **🥇🥇🥇 EL CENSO DE FUENTE DISPONIBLE NO DA PIEZAS NUEVAS PORQUE ESTA KB YA LAS TENÍA TODAS, BYTE A BYTE. CUATRO *FIXTURES* RE-LEÍDOS HOY REPRODUCEN EXACTO, Y DOS CONSTANTES DE LA FLOTA SE CONFIRMAN EN REPOSITORIOS QUE ESTA BASE NO HABÍA VISTO NUNCA.**
+
+**La nominación `#2` de `p1103` mandó buscar más `BUSL-1.1` y fuente disponible, declarando antes cuántas se esperaban.** El sobre dijo **0-2 adicionales, perdiendo con ≥ 3**. **Instrumento: los `54` *slugs* con veredicto NULO del censo de la nominación `#1`, que es justo donde `65-L3` dice que hay que mirar; muestra acotada de `10`, clonados en somero y leídos por bytes.**
+
+🔴 **A mitad de camino parecía un `66-P6` FALLADO de calle: `4` de `10` veredictos nulos escondían una concesión NO abierta.**
+
+| *slug* | lo que sirve la API | lo que dicen los BYTES |
+|---|---|---|
+| `mattermost/mattermost-plugin-legal-hold` | `NOASSERTION` | 🔴 **Mattermost Source Available License** · `2.551 B` · `9c48deab8f3a` |
+| `Arize-ai/phoenix` | `NOASSERTION` | 🔴 **Elastic License 2.0** · `3.794 B` · `1c5916f5112e` |
+| `BerriAI/litellm` | `NOASSERTION` | 🟡 **MIT** `1.435 B` `4a5f5d029fb0` + **BerriAI Enterprise License** en `litellm/enterprise/LICENSE.md` `2.223 B` `a3160d1176cb` |
+| `Ubanillx/NovaCloudEdu` | `NOASSERTION` | 🔴 **CC BY-NC-SA 4.0** · `1.323 B` · `9e8ff85776a4` — licencia de CONTENIDO **no comercial** sobre un repositorio de software |
+
+🥇🥇🥇 **Y entonces el `grep` contra la propia KB dio la vuelta al pase: LAS CUATRO YA ESTABAN PUBLICADAS AQUÍ, CON LOS MISMOS BYTES Y EL MISMO `sha256₁₂`.** `mattermost-plugin-legal-hold` entró en `p1073` como *«NO ES CÓDIGO ABIERTO»*; `Arize-ai/phoenix` en `p1080` como *«Elastic License 2.0 — NO es open source»*; `BerriAI/litellm` se verificó por bytes en `p891`; `NovaCloudEdu` ya constaba `CC BY-NC-SA 4.0`. ⇒ **`66-P6` ACERTADA con `0` piezas adicionales — pero NO por la razón que la nominación barajaba.** 📌 **La categoría no es marginal: es que este censo ya está hecho. La nominación `#2` estaba pagada antes de nominarse, y `p1103` no lo comprobó antes de pedirla.** ⇒ 🥇 **`66-L3`: antes de nominar una búsqueda, `grep` la propia KB. La obligación 84 pide comprobar la PREMISA; esto pide comprobar que la RESPUESTA no esté ya escrita.**
+
+🟢 **`66-P7` ACERTADA, con `3` casos y no con uno:** `mattermost-plugin-legal-hold`, `Arize-ai/phoenix` y `BerriAI/litellm` **declaran en el canal automático (`NOASSERTION`) algo distinto de lo que concede su fichero**, y en los dos primeros el fichero **retira** derechos que un escáner SCA daría por concedidos. **`tixuz/openemis-mcp` quedaba excluida por el propio sobre y no se cobra.**
+
+🥇🥇 **DOS CONSTANTES DE LICENCIA DE LA FLOTA, CONFIRMADAS HOY POR REPOSITORIOS AJENOS AL CENSO.** Clonando los candidatos de `AILit` —que no tienen nada que ver con este plano— salieron:
+
+| licencia | bytes / `sha256₁₂` medidos hoy | dónde los tenía ya esta KB |
+|---|---|---|
+| **CC0-1.0** | `7.048 B` · `a2010f343487` (`jeanniejoshi/ailiteracy-governance-playbook`) | `conveyal/acr`, `outcast2020/bncc-arara`, `taishi-i/awesome-japanese-nlp-resources` y 4 filas más |
+| **CC-BY-4.0** | `18.657 B` · `9ba9550ad484` (`iwyusdaz/ai-literacy-program`) | `bilalabic/awesome-turkish-datasets` |
+| **Apache-2.0** | `11.357 B` · `c71d239df917` (`barbaraannazielonka-commits/ailiteracyframework`) | `dylanleigh/PriceAndNutritionTrackingSystem`, `traceloop/openllmetry` |
+
+📌 **Tres aciertos de reproducción sobre tres intentos, en repositorios elegidos por un criterio sin relación con la licencia. Es la comprobación más barata que tiene esta KB y la que más sostiene sus *fixtures*: el recuento de bytes de un texto canónico es una CONSTANTE, y esta base la tiene bien.**
+
+🔵 **PERO la huella Apache gana DOS recuentos crudos NUEVOS, y los dos son CORTOS.** `p1103` midió cinco (`11.317 · 11.340 · 11.344 · 11.352 · 11.408`). Hoy entran **`10.982`** (`OpenOLAT/OpenOLAT`) y **`10.889`** (`IQSS/dataverse`, `LICENSE.md`) ⇒ **siete crudos**, y los dos nuevos quedan **~400 B por debajo** del grupo canónico, lo que apunta a Apache **sin el apéndice «How to apply»** más que a ediciones del texto de concesión. 🔴 **No se afirma cuál: no se corrió el normalizador sobre ellos en este pase, y decir «es el apéndice» sin medirlo sería exactamente el error que `65-L5` nombra.** **Queda como `G1104-5`.**
+
+🔴🔴 **LA PIEZA VERTICAL DEL PASE, Y ES UNA AUSENCIA: `OS4ED/openSIS-Classic` (`355 ★`, empujado `2026-12-14`) NO TIENE NINGÚN FICHERO DE LICENCIA EN LA RAÍZ.** Lo único que se llama `LICENSE.md` en el árbol está **dentro del CKEditor empaquetado** (`assets/js/plugins/editors/ckeditor/`). La API sirve `license: NONE` y la página del fabricante dice *«Community Edition, free and open source under the GNU General Public License»*. ⇒ 📌 **Tercer canal, tercera lectura, y el único que concede algo es el de MÁRKETING. Para un encargo: `openSIS` no es desplegable como abierto hasta que alguien pida un fichero de licencia.**
+
 ## `2026-12-20` (p1103) — **🥇🥇🥇 EL SIS DE UNESCO TIENE 64.345 FICHEROS VIVOS Y EL *SLUG* QUE SE ENCUENTRA ES UNA CÁSCARA DE 11 FICHEROS DE 2020 SIN LICENCIA. EL PUENTE ERA UNA LÍNEA DE `git clone` DENTRO DE SU README.**
 
 **Por qué es *trending* y no catálogo:** `OpenEMIS/core` tiene *commit* de **`2026-12-09`** (once días antes de este pase) y `EduBase/MCP` de **`2026-12-19`** (ayer). **No es arqueología: son dos piezas que se movieron esta quincena.**

@@ -4501,3 +4501,46 @@ quite copyright no colapsa estos dos; hace falta `strip()`.**
 | [`tixuz/openemis-mcp`](https://github.com/tixuz/openemis-mcp) | ⛔ **`BUSL-1.1`** — 647 B. **NO es código abierto** | 2026-06-16 | 136 | ver `agents/top.md` pase 65 |
 
 ⚠️ **`G1103-6` — declarado y NO medido:** `TapXWorld/ChinaTextbook` salió VIVO por `git ls-remote` y su clon **no terminó dentro del presupuesto de este pase** (es un corpus de PDF, no código). **No se le atribuye licencia ni tamaño: se deja nombrado y sin medir, que es lo honesto, en vez de copiar la cifra de un agregador.**
+
+## Pase 66 (`p1104`) — El corpus publicado de esta KB aguanta la auditoría: 22 lecturas por bytes, 18 ya correctas, 6 *fixtures* exactos y UN solo veredicto que cambia
+
+**La nominación `#1` de `p1103` pedía pasar los siete defectos `C1`-`C7` por los veredictos de licencia YA PUBLICADOS aquí. Hecho, y el resultado va en contra de lo que la nominación suponía.** Censo extraído de `agents/top.md` + `repos/foundations.md` + `verticals/solutions.md`: **`1.673` filas con *slug* y licencia · `1.197` *slugs* distintos.**
+
+### La única corrección de veredicto del pase
+
+| fila | publicaba | sirve hoy (BYTES) | clase |
+|---|---|---|---|
+| `repos/foundations.md:3836` · https://github.com/pascalhubacher/ilias-mcp | 🔴 **`AGPL-3.0`** | 🟢 **`GPL-3.0`** — `LICENSE` **35.149 B** · `sha256₁₂ 3972dc9744f6` | **IDENTIDAD**, dirección **sobre-restrictiva** |
+
+🟢 **Las otras cinco filas de esta KB sobre el mismo *slug* ya decían `GPL-3.0`, y `agents/top.md:3342` publicaba el recuento correcto (`35.149 B`).** 📌 **Es un error de una celda, no del expediente: la base ya sabía la respuesta y una fila la contradecía.** ⚠️ **La celda se deja donde está y se corrige AQUÍ, por escrito, porque reescribir una línea de un pase anterior rompería su trazabilidad; quien compile esta KB debe tomar `GPL-3.0` como el veredicto vigente de `pascalhubacher/ilias-mcp`.**
+
+### Los 22 repositorios abiertos por bytes en este pase
+
+| *slug* | lo que publicaba esta KB | lo que sirve hoy | adjudicación |
+|---|---|---|---|
+| https://github.com/pascalhubacher/ilias-mcp | `AGPL-3.0` en una fila, `GPL-3.0` en cinco | `GPL-3.0` · `35.149 B` · `3972dc9744f6` | 🔴 **CAMBIA** |
+| https://github.com/OpenOLAT/OpenOLAT | `Apache-2.0` + fila con `NOASSERTION` | `Apache-2.0` · `10.982 B` · `6dbc5b605ed0` | 🟢 ya correcto |
+| https://github.com/frappe/education | `GPL-3.0` + `NOASSERTION` | `GPL-3.0` · `license.txt` **19 B** · `1fcecf395312` | 🟢 ya correcto |
+| https://github.com/openeducat/openeducat_erp | `LGPL-3.0` + `NOASSERTION` | `LGPL-3.0` · `8.241 B` · `528f84036800` | 🟢 ya correcto |
+| https://github.com/langfuse/langfuse | «MIT con exclusión POR DIRECTORIO + EE comercial» | `1.646 B` `9ee6ca42e813` + `ee/LICENSE` `2.633 B` `760f5202be4f` | 🥇 **EXACTO** |
+| https://github.com/learning-commons-org/knowledge-graph | split: código MIT, dato por conjunto, `5.789 B` `d849ffef4f98` | `LICENSE.md` `5.789 B` · `d849ffef4f98` | 🥇 **EXACTO** |
+| https://github.com/mattermost/mattermost-plugin-legal-hold | «NO ES CÓDIGO ABIERTO: Mattermost Source Available License» (`p1073`) | `2.551 B` · `9c48deab8f3a` | 🥇 **EXACTO** |
+| https://github.com/Arize-ai/phoenix | «Elastic License 2.0 — NO es open source» (`p1080`) | `3.794 B` · `1c5916f5112e` | 🥇 **EXACTO** |
+| https://github.com/mayan-edms/mayan-edms | «Apache-2.0 POR PUNTERO», `586 B` `c9acd0d51507` | `586 B` · `c9acd0d51507` | 🥇 **EXACTO** |
+| https://github.com/archivesspace/archivesspace | «Educational Community License 2.0 POR PUNTERO», `748 B` `2b0d256954a7` | `COPYING` `748 B` · `2b0d256954a7` | 🥇 **EXACTO** |
+| https://github.com/BerriAI/litellm | «MIT excepto `litellm/enterprise/`» (bytes `p891`) | `1.435 B` `4a5f5d029fb0` + `litellm/enterprise/LICENSE.md` `2.223 B` `a3160d1176cb` | 🟢 ya correcto |
+| https://github.com/Ubanillx/NovaCloudEdu | `CC BY-NC-SA 4.0` | `1.323 B` · `9e8ff85776a4` | 🟢 ya correcto |
+| https://github.com/samvera/hyku | `Apache-2.0` + `NOASSERTION` | `Apache-2.0` · `682 B` · `76f849a868d5` | 🟢 ya correcto |
+| https://github.com/IQSS/dataverse | `Apache-2.0` + `NOASSERTION` | `Apache-2.0` · `LICENSE.md` `10.889 B` · `194b865caa80` | 🟢 ya correcto |
+| https://github.com/pawtograder/platform | `GPL-3.0` + `NOASSERTION` | `GPL-3.0-or-later` por aviso · `658 B` · `61d7698783f4` | 🟢 ya correcto |
+| https://github.com/CaviraOSS/PageLM | «PageLM Community License», no comercial | `8.563 B` · `c834209c5f33` | 🟢 ya correcto |
+| https://github.com/bncc-dev/bncc-benchmark | MIT (código) + CC BY 4.0 (dato) | `911 B` · `d19733bb7540`, texto **en portugués** | 🟢 ya correcto |
+| https://github.com/bncc-dev/bncc-pacotes | MIT + CC BY 4.0 + identidad visual no licenciada | `1.299 B` · `86bf5f5e6306` | 🟢 ya correcto |
+| https://github.com/moodle/moodle | `GPL-3.0` (el `AGPL-3.0` de la fila es de Canvas) | API: `GPL-3.0` | 🔵 **`C8`, defecto MÍO** |
+| https://github.com/eumakerdev/bncc_api | `MIT` (el `NOASSERTION` de la fila es de `bncc-pacotes`) | API: `MIT` | 🔵 **`C8`, defecto MÍO** |
+| https://github.com/ufal/udpipe | `MPL-2.0` (el `GPL-3.0` de la fila es de Moodle/ILIAS, **en prosa**) | `MPL-2.0` `16.725 B` `1f256ecad192` (`p922`) | 🔵 **`C9`, defecto MÍO** |
+| https://github.com/tixuz/openemis-mcp | `BUSL-1.1` sobre manifiesto `MIT` (`p1103`) | tercer canal (API): `NOASSERTION` | 🟢 ya correcto |
+
+🥇 **`frappe/education` es el caso que explica la mitad de los `NOASSERTION` de esta base: su fichero de licencia tiene `19 BYTES` y dice literalmente `License: GNU GPL V3`.** No es el texto de la GPL — es un puntero. **Por eso ningún identificador automático lo reconoce, y por eso esta KB lleva razón en las DOS filas: `GPL-3.0` es la concesión y `NOASSERTION` es lo que sirve el canal.** 📌 **Las dos filas no se contradicen: documentan canales distintos. Mi detector las leyó como conflicto porque compara TOKENS, no CANALES.** ⇒ **`G1104-2`.**
+
+🔴 **Dos *slugs* del censo se publicaron aquí SIN que esta KB tuviera el texto, y hoy lo tiene:** `mattermost/mattermost-plugin-legal-hold` y `mayan-edms/mayan-edms` constaban ya con sus bytes de pases anteriores, así que **la deuda real era CERO**. **Lo que este pase aporta no es texto nuevo: es la REPRODUCCIÓN de seis *fixtures* contra los bytes servidos hoy, y las seis cuadran.**

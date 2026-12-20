@@ -4,6 +4,37 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1104) — **🥇🥇🥇 LA NOMINACIÓN `#1` SE PAGA ENTERA Y REFUTA SU PROPIA PREMISA: DE 1.673 VEREDICTOS PUBLICADOS, EXACTAMENTE **UNO** ESTABA MAL. `65-L1` NO DESCRIBE A ESTA KB — DESCRIBE AL AUDITOR.**
+
+**Sobre sellado ANTES de la primera búsqueda, de la primera llamada a la API y del primer clon de terceros** (`compose/predicciones_p1104.md`, **8.867 B**, `sha256₁₂ 7c21a28be0c6`, `2026-12-20T15:35:43Z`), copia fuera del repo y **re-verificada byte a byte al cerrar**. **Marcadores publicados POR SEPARADO (obligación 87): DEDUCCIONES · PREDICCIONES.**
+
+**Lo que se hizo, al pie de la nominación `#1` de `p1103`:** los **siete** defectos `C1`-`C7` de aquel pase, vueltos del revés y aplicados a los veredictos de licencia que esta KB **ya tenía publicados**. **Premisa comprobada ANTES de gastar (obligación 84) y el recorte declarado en el sobre:** el `grep` dio **1.361** filas con *slug* y licencia contra un umbral de **20** — **68× por encima**— así que la re-lectura automática fue sobre el corpus ENTERO y la adjudicación a mano sobre la cola marcada. **Censo real extraído: `1.673` filas · `1.197` *slugs* distintos.** **Puerta ejecutada: `compose/code/p1104-published-licence-audit/`, `gate.py` + `test_gate.py` + *snapshot*, `47` asertos, `47` verdes, `0` rojos, `16` de ellos controles NEGATIVOS.**
+
+🥇🥇🥇 **EL TITULAR, Y ES EL CONTRARIO DEL QUE LA NOMINACIÓN ESPERABA: `22` repositorios abiertos POR BYTES y **UN SOLO** VEREDICTO CAMBIA.** `18` estaban **ya bien publicados**, y de ésos **`6` reproducen el *fixture* EXACTO** —mismo tamaño y mismo `sha256₁₂`— contra el clon de hoy. **`3` de las sospechas eran de MI instrumento.**
+
+| lo que midió la puerta | lo que sobrevivió a la adjudicación |
+|---|---|
+| `21` desacuerdos entre filas (crudo) | **`1`** veredicto realmente mal |
+| `54` *slugs* con veredicto NULO (`NOASSERTION`/`UNKNOWN`) | **`0`** errores de concesión: la KB ya tenía el texto leído |
+| `31` *slugs* con licencia de contenido/dato | ✅ `66-P3` acertada, pero la mayoría **ya declara** que no es software |
+| tasa de confirmación del detector | 🔴 **`4,8 %` (1 de 21)** |
+
+⇒ 🥇 **`66-L1`: `65-L1` es más general de lo que `p1103` creyó, y se aplica al que audita antes que al auditado. Un detector de licencias corrido sobre PROSA YA CURADA no mide la prosa: mide la distancia entre el vocabulario del detector y el del curador. El `95,2 %` de mis sospechas eran esa distancia.** 🔵 **Y `66-P4` lo predijo con condición de pérdida (perdía si confirmaba ≥ 90 %): confirmó `4,8 %`.**
+
+🔴 **EL ÚNICO DEFECTO REAL, Y SE DICE ENTERO.** `repos/foundations.md:3836` publica `pascalhubacher/ilias-mcp` como **`AGPL-3.0`**. El fichero servido hoy es **`GPL-3.0`** — `LICENSE` **35.149 B**, `sha256₁₂ 3972dc9744f6`, *«GNU GENERAL PUBLIC LICENSE Version 3»*— y las **otras cinco** filas de esta KB ya decían `GPL-3.0` con el mismo recuento de bytes. ⇒ **Es un error de IDENTIDAD, no de concesión, y va en dirección SOBRE-RESTRICTIVA:** publica más copyleft del que el autor concede. **`66-P1` acertada en el borde BAJO del intervalo (predije 1-12 y salió 1); `66-P2` acertada con `1` de `1`, y con `n = 1` eso vale como anécdota, no como ley — se dice.**
+
+🥇🥇🥇 **`66-P5` ACERTADA Y ES LA QUE YO PREFERÍA FALLAR: en `22` lecturas por bytes, CERO veredictos más permisivos que la realidad.** Esta KB se equivoca, cuando se equivoca, **hacia el lado que protege al cliente**. 📌 **Para un encargo: los veredictos de esta base se pueden citar tal cual; el riesgo medido no es que vendan permisividad falsa, es que descarten de más.**
+
+🥇🥇 **LO QUE SÍ ES DEFECTO MÍO, Y SON DOS CLASES NUEVAS.** **`C8` — FILA MULTI-*SLUG*:** una fila que compara varias plataformas lleva varias licencias **correctamente apareadas**, y un lector por filas las mis-atribuye (`| Moodle · Canvas · Open edX | GPL-3.0 / AGPL-3.0 |` → «Moodle es AGPL»). **Escrita, probada y aplicada: borró `3` de los `21`.** 🔴 **`C9` — PLATAFORMA NOMBRADA EN PROSA SIN URL:** `verticals/solutions.md:948` dice *«**Moodle** o **ILIAS** (GPL-3.0)»* y enlaza `ufal/udpipe` (MPL-2.0); `C8` **no la ve**, porque sólo hay un *slug*. 🔴 **La cacé A MANO, no releyendo el código — igual que los tres defectos permisivos de `p1103`.** ⇒ 📌 **`66-L2`: corregir un instrumento no lo termina. `C8` fue mi primera corrección y estaba incompleta, y lo que faltaba sólo aparece adjudicando casos uno a uno.**
+
+🥇 **Y las dos clases castigan, otra vez, a las filas MÁS informativas:** las que comparan plataformas y las que citan una licencia junto a la plataforma a la que pertenece. **Tercera confirmación independiente de `65-L1`.**
+
+🔴🔴 **`66-P10` FALLADA, Y ES EL FALLO MÁS ÚTIL DEL PASE: LAS ESTRELLAS SON OBTENIBLES.** `G1103-5` daba por perdido el recuento de estrellas y yo lo repetí como predicción barata. **`gh api search/repositories` con calificadores `repo:` las devolvió para todos los *slugs* consultados, con `license.spdx_id` y `pushed_at` de regalo.** ⇒ 🟢 **`G1103-5` SE CIERRA y el tercer canal vuelve al inventario.** 📌 **Lección: una restricción de entorno declarada por un pase anterior NO es una propiedad del entorno — hay que volver a probarla, y predecir que seguirá rota es apostar contra el propio instrumento.** **Anclas re-medidas hoy: `HKUDS/DeepTutor` **68.389 ★** (`61.917` en `p940` ⇒ **+10,5 %**), `THU-MAIC/OpenMAIC` **48.126**, `openedx/openedx-platform` **8.273**, `CaviraOSS/PageLM` **2.090**, `molly554/whiteboard-ai-tutor` **639** (`556` ⇒ sigue `T77`/`T79`), `Li-Evan/BloomTutor` **383**, `CAHLR/OATutor` **293**, `tixuz/openemis-mcp` **4**.**
+
+🥇🥇 **`G1103-6` DEJA DE ESTAR SIN MEDIR A MEDIAS: `TapXWorld/ChinaTextbook` = `86.025 ★` y la API sirve `license: NONE`.** Sigue sin lectura por bytes (el clon no cabe en presupuesto), **así que la laguna se ESTRECHA y no se cierra: se sabe el tamaño y el canal automático, no el texto.**
+
+🔵 **Serie de ruido LOCAL `#317`-`#319`.** **`#317` `Berserk-hub/moodle-ai-skill-navigator`: TERCERA aparición en TRES agregadores distintos y sigue MUERTO por `git ls-remote`** — `p1102` lo mató en cinco variantes, `p1103` lo volvió a encontrar, y hoy un cuarto agregador lo describe como *plugin* de Moodle con RAG y mapas mentales. ⇒ **confirma `T362` por tercera vez: un repositorio inexistente con descripción detallada se REPRODUCE entre agregadores, y matarlo dos veces tampoco basta.** **`#318` `Nutlope/llamatutor` — `2.056 ★`, VIVO, y la API sirve `license: NONE`:** un tutor con dos mil estrellas y **sin fichero de licencia**, otra vez la forma de `G1103-9`. **`#319` instrumento: `Teckids/AlekSIS` sale MUERTO en GitHub** porque el proyecto vive en GitLab; el único `AlekSIS` de GitHub es un *fork* de `0 ★` (`deepanshumehtaa/AlekSIS-Core`, `EUPL-1.2`). 🔴 **`git ls-remote` contra `github.com` no distingue «no existe» de «no está en GitHub», y para plataformas europeas esa diferencia es sistemática.**
+
 ## `2026-12-20` (p1103) — **🥇🥇🥇 LA PEOR LICENCIA DEL CENSO ESTABA DETRÁS DE UN `UNKNOWN`, Y MI PROPIO DETECTOR DE CONTRADICCIONES CASTIGÓ A LOS CUATRO REPOSITORIOS MÁS PRECISOS DEL CORPUS.**
 
 **Sobre sellado ANTES de la primera búsqueda, de la primera llamada a la API y del primer clon de terceros** (`compose/predicciones_p1103.md`, **6.858 B**, `sha256₁₂ fee219dd150b`, `2026-12-20T14:35:44Z`), copia fuera del repo y **re-verificada byte a byte al cerrar**. **Marcadores publicados POR SEPARADO (obligación 87): DEDUCCIONES · PREDICCIONES.**
