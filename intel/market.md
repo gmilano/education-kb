@@ -19158,8 +19158,37 @@ industrias llevan sin llegar a su turno.**
 a `main` sin permiso explícito. **`technology` 62 se desvió y empujó; los pases 63-72 se negaron.
 ESTE PASE MANTIENE LA NEGATIVA y escribe el puntero SÓLO en su rama — pero esta vez EMPUJA LA RAMA al
 remoto, que es lo que ninguno de los diez anteriores llegó a hacer.** 🟢 **A partir de este pase el
-puntero `next: 9` queda PUBLICADO y verificable en `origin/claude/ecstatic-mccarthy-ddyq1g`: para
-arreglar la rotación basta fusionar esa rama en `main`, sin recalcular nada.**
+puntero `next: 9` queda PUBLICADO y verificable en `origin/claude/ecstatic-mccarthy-ddyq1g`.**
+
+#### 🔴🔴🔴 CORRECCIÓN DEL PROPIO PASE 73, ESCRITA DESPUÉS DE EMPUJAR Y ANTES DE CERRAR: MI DIAGNÓSTICO ERA FALSO Y EL DE `p1110` ESTABA MÁS CERCA
+
+🔴 **Lo que acabo de escribir doce párrafos más arriba —y lo que va en el mensaje de *commit* del
+puntero— generaliza mal un dato cierto, y la generalización es FALSA.** Es verdad que
+`origin/claude/ecstatic-mccarthy-ddyq1g` no existía: el empuje de este pase lo confirmó imprimiendo
+**`* [new branch]`**. **De ahí deduje que los pases 63-72 nunca publicaron su puntero. Eso es falso.**
+
+**La medida que lo refuta, tomada al verificar el empuje:**
+
+| control | resultado |
+|---|---|
+| `git ls-remote origin 'refs/heads/claude/*'` | 🔴 **`3.156` ramas** |
+| de ellas `claude/ecstatic-mccarthy-*` | 🔴 **`3.156` — TODAS** |
+| muestra de `6`, leyendo su `rotation.json` | 🔴 **`5` ya dicen `next: 9`, `last_industry: education`**; la sexta dice `next: 6`, `retail` |
+
+⇒ 📌 **`73-L5`, y corrige a `73-M0` de mi propio sobre SELLADO: el nombre de rama es POR SESIÓN.** Cada
+disparo horario recibe un `claude/ecstatic-mccarthy-<sufijo>` nuevo, escribe allí el puntero correcto
+—**y los pases 63-72 SÍ lo escribieron y SÍ lo publicaron**— pero en una rama **que nadie lee**.
+🔴 **Mi «corrección» a `p1110` era un artefacto de haber medido UNA rama y haber concluido sobre DIEZ.
+Es exactamente el error de muestra-de-uno que este mismo pase le reprocha a `72-L5`, cometido por mí,
+en el mismo pase, sobre el párrafo siguiente.** ⚠️ **El sobre está SELLADO y NO se altera: su `73-M0`
+queda con el error dentro, declarado aquí, porque tocarlo invalidaría su hash.**
+
+🔴 **Y la consecuencia práctica cambia de signo, que es lo que importa:** fusionar esta rama en `main`
+**arregla esta hora y sólo esta hora.** **El pase 74 recibirá otro nombre de rama y reproducirá el
+fallo íntegro.** ⇒ **El arreglo estructural NO es un *merge*: es permiso para escribir `main`, o una
+política que fusione automáticamente la rama de cada disparo.** 🟢 **Esto es lo único que hay que
+llevarle al dueño de la sesión, y por eso se eleva con el número delante: `3.156` ramas publicadas,
+`0` lecturas.**
 **Nadie autoriza en vivo: esta ejecución no tiene ninguna entrada humana, y un disparo programado no
 es un permiso. La decisión es del dueño de la sesión.**
 
@@ -19203,5 +19232,5 @@ DESPUÉS hasta la `###` que es NOMBRE DE REGIÓN — censo `1/1/1/1/1` en las l�
 `repo:` para estrellas y `spdx_id` (`6/6`).** 🔴 **Rechazados y MEDIDOS otra vez: `eur-lex.europa.eu`,
 `www.gov.br`.** 🔴 **Y el que NO funciona aunque lo parezca: `gh api repos/{owner}/{repo}` devuelve
 cuerpo de rechazo con `exit 0` — *truthy*. Ver `P745`.**
-**Serie de ruido LOCAL: usadas `#360`-`#364`, siguiente `#365`.**
+**Serie de ruido LOCAL: usadas `#360`-`#365`, siguiente `#366`.**
 **La serie compartida (`noise_series_next`) NO se toca: sigue en `400`.**

@@ -1,8 +1,8 @@
 {
- "cabeceras": 6379,
+ "cabeceras": 6380,
  "empalmes_regionales": 5,
  "fecha": "2026-12-20",
- "filas_datos": 34519,
+ "filas_datos": 34522,
  "id": "p1111",
  "marcador_como_dato": 0,
  "padres": [
@@ -39,7 +39,7 @@
    "ok": true
   },
   "E_tablas_sin_fila_cero": {
-   "detail": "6379 tablas / 6379 cabeceras / 6379 separadores / 34519 filas de datos / VACIAS=0",
+   "detail": "6380 tablas / 6380 cabeceras / 6380 separadores / 34522 filas de datos / VACIAS=0",
    "ok": true
   },
   "F_delta_excepcion_openedx": {
@@ -51,7 +51,7 @@
    "ok": true
   }
  },
- "separadores": 6379,
- "tablas": 6379,
+ "separadores": 6380,
+ "tablas": 6380,
  "tablas_vacias": 0
 }

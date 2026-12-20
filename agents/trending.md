@@ -82,7 +82,18 @@ que MIDE. Aquí ni siquiera hacía falta una red — bastó un `import`.**
 ⚠️ **Lección operativa para cualquier KB de la flota con esta convención: si la traza de tus tests no
 nombra TUS asertos, no has ejecutado tus tests.**
 
-**Serie de ruido LOCAL: usadas `#360`-`#364`, siguiente `#365`.**
+🥇🥇 **`#365` — Y LA SEGUNDA MINA DE MI PROPIO RAZONAMIENTO, EN EL MISMO PASE Y SOBRE EL MISMO PÁRRAFO
+QUE ACUSABA A OTRO DE MUESTRA-DE-UNO.** Medí que `origin/claude/ecstatic-mccarthy-ddyq1g` no existía
+(cierto: el empuje imprimió `* [new branch]`) y **concluí que los pases 63-72 nunca habían publicado su
+puntero.** 🔴 **Falso.** `git ls-remote origin 'refs/heads/claude/*'` da **`3.156` ramas**, todas
+`ecstatic-mccarthy-*`, y **`5` de una muestra de `6` ya dicen `next: 9, education`.** ⇒ **El nombre de
+rama es POR SESIÓN: cada disparo publica el puntero correcto en una rama nueva que nadie lee.**
+📌 **`73-L5`, y rehabilita el diagnóstico de `p1110` que yo había declarado corregido.** ⚠️ **Mi sobre
+sellado lleva el error dentro (`73-M0`) y NO se toca: se declara en `intel/market.md`.**
+⇒ 🔴 **Cambia el remedio: un *merge* arregla UNA hora; el pase 74 recibirá otro nombre y repetirá el
+fallo entero. Lo estructural es permiso sobre `main` o una política de fusión automática.**
+
+**Serie de ruido LOCAL: usadas `#360`-`#365`, siguiente `#366`.**
 **La serie compartida (`noise_series_next`) NO se toca: sigue en `400`.**
 
 ## `2026-12-20` (p1110) — **🥇🥇🥇 `G1109-2` PAGADA Y CERRADA EN CONTRA DE SU PROPIO MIEDO: LOS `43` DIGESTS HEREDADOS SON `43/43` `sha256` Y NINGUNO ES `gitblob` — LA VARIABLE NO ES LA ANTIGÜEDAD, ES LA PROCEDENCIA DE LA CELDA**
