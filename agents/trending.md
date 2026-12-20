@@ -4,6 +4,87 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1111) — **🥇🥇🥇 LA NOMINACIÓN PEDÍA CONFIRMAR UN SESGO LINGÜÍSTICO Y EL CENSO LO REFUTA CON SU PROPIO UMBRAL: `0` DE `26` TRADUCIDOS, Y EL PUNTO CIEGO REAL ES GLOBAL**
+
+**Nominación `#1` de `p1110`, pagada entera, con operador declarado y coste contado antes de gastar:
+`27` peticiones `git ls-remote --symref` + hasta `10` de `curl` por *slug*, CERO clones.** La
+nominación exigía un número y un umbral por adelantado, y el sobre los dio: **`≤2` traducidos excluido
+`i-diario`, con `0` ⇒ anécdota y `≥3` ⇒ regla rota.**
+
+### 🥇🥇 El resultado, y la rama del umbral que toca escribir
+
+| medida | valor | veredicto declarado de antemano |
+|---|---|---|
+| *slugs* iberófonos censados | **27** | — |
+| vivos (rama real resuelta) | **27 / 27** | 🟢 **cero muertos** |
+| con fichero de concesión | **16** | — |
+| 🔴 **sin fichero en `10` nombres** | **11** (`40,7 %`) | **causa dominante — `73-P2` acertada** |
+| 🟡 **con la concesión TRADUCIDA** | **1**, y es `portabilis/i-diario`, el caso original | ⇒ **`0` nuevos** |
+
+⇒ 📌 **`73-L1`: `72-L5` BAJA A ANÉCDOTA DE `i-diario`.** 🔴 **Esta KB pasó un pase entero creyendo que
+medía su región prioritaria con una regla rota por el idioma, sobre una muestra de UNO.** 🟢 **Se
+escribe la refutación, no se matiza: de `26` piezas iberófonas distintas del caso original, las `16`
+que sirven fichero lo sirven EN INGLÉS.**
+
+### 🥇🥇🥇 Y el punto ciego SÍ existe — pero es de la FSF, y es global
+
+`73-L2`. **GPL-3.0, mismo idioma, misma versión, `sha256` distintos:**
+`chamilo/chamilo-lms` **`35.147 B`** (`8ceb4b9ee5ad`, `http://fsf.org/`) contra
+`baladon-lucas-pardinas/NMT-Translation-gn-es` **`35.149 B`** (`3972dc9744f6`, `https://fsf.org/`).
+🟢 **Reconcilia EXACTAMENTE, no se estima:** `diff` da cuatro líneas — tres `http`→`https` (**+1 B**
+cada una) y una que además cambia `/philosophy/` por `/licenses/` en `why-not-lgpl.html` (**−1 B**).
+**`+1+1+1−1 = +2`.** ⇒ **La tabla de `P746` daba `35.147`/`35.148`; `35.149` es una TERCERA edición y
+la causa está fuera del repositorio.** 🔴 **Perseguir el eje lingüístico costó `27` peticiones y rindió
+`0`; el eje real se vio con un `diff`. Ver `P748`.**
+
+### 🔴 `73-F1` — un `NOASSERTION` de `5★` es una licencia PROPIETARIA que imita el íncipit de la MIT
+
+[`voftec/blackboard-mcp`](https://github.com/voftec/blackboard-mcp), `1.527 B`, **«Voftec License —
+Version 1.0»**. Abre literalmente con *«Permission is hereby granted, free of charge, to any person
+obtaining a copy…»* —el íncipit exacto de la MIT— y a tres renglones **prohíbe uso comercial,
+distribución de versiones modificadas y toda redistribución** sin permiso escrito. ⇒ 📌 **`73-L3`
+añade el TERCER vértice a `72-L4`: `NOASSERTION` apunta a `CC0` (lo más permisivo), a `CC BY-SA` (más
+restrictivo y de otra familia) y ahora a algo que NO ES OPEN SOURCE Y SE DISFRAZA DE MIT.**
+⚠️ **Un revisor que lea sólo la primera frase lo clasifica MIT.** Receta de descarte en `P749`.
+
+### 🔴 `73-F2` — cero agentes nuevos por quincuagésimo quinto pase, verificado CONTRA EL ÁRBOL
+
+Los siete candidatos que devolvieron las cuatro patas en prosa inglesa están **ya retenidos**, y se
+comprobó con `grep -ril` sobre esta KB en vez de de memoria: `moodle-ai-skill-navigator` **37**
+ficheros, `learning-commons-org` **94**, `knowledge-graph` **91**, `generative-ai-for-beginners`
+**32**, `AI-For-Beginners` **37**, más `DeepTutor`, `education-agent-skills` y `llamatutor`, censados
+en pases previos. 🟢 **`73-P4` acertada.**
+
+### 🔵 Minas de este pase
+
+🔴 **`#360` — el patrón multilingüe de `P746` casa con `licen[çc]a|licencia` y por tanto con el
+castellano `licencia`… que NO aparece en una MIT en inglés, pero sí aparecería en cualquier README
+hispanohablante.** Aplicarlo a otra cosa que no sean los primeros `200 B` del FICHERO DE CONCESIÓN
+daría falsos positivos a mansalva. **El ámbito es parte del instrumento.**
+🔴 **`#361` — `git ls-remote --symref` resuelve rama en repos cuya rama por defecto NO es `main` ni
+`master` en `8` de `27` casos (`30 %`)**, incluidos `beta`, `2.12` y `1.6`. **Iterar los dos nombres
+habituales habría fabricado `3` falsos «sin concesión», uno de ellos el único SIS de ancla.**
+🔴 **`#362` — mezclar un dato de EE. UU. con datos globales fabrica dispersión.** `3,28 MM USD` (Ken
+Research, sólo EE. UU.) junto a los globales habría dado `2,9x` en vez de `1,27x`. **El `2x` se habría
+«confirmado» con un denominador equivocado. Ver `T414`.**
+🟢 **`#363` — el control negativo sigue discriminando:** `gmilano/repo-inventado-control-73` da
+`MUERTO/404` por `git ls-remote` mientras los `27` reales resuelven.
+
+🥇 **`#364` — Y LA MINA DE MI PROPIO INSTRUMENTO, CAZADA EN VERDE FALSO.** `test_gate.py` hacía
+`import gate`, y `gate.py` ejecutaba sus asertos **en el cuerpo del módulo** y terminaba en
+`sys.exit(0)`. ⇒ 🔴 **El `import` corría la PUERTA y salía del proceso: los tests NUNCA llegaron a
+ejecutarse, y la salida decía `VERDE` con `exit 0`.** **Fallo PERMISIVO y de la peor clase, porque el
+verde era real — sólo que de otro programa.** 🟢 **Lo delató que la traza impresa era la de la puerta
+(`== Puerta p1111 ==`, asertos `A`-`G`) y no la de los tests (`T1`…`T7`); se corrigió moviendo el
+cuerpo a `main()` bajo `if __name__ == '__main__'` y elevando `norm()` y `MARKERS` a nivel de módulo.**
+⇒ 📌 **Reproduce la forma de `#353` en otro sustrato: un instrumento que RESPONDE no es un instrumento
+que MIDE. Aquí ni siquiera hacía falta una red — bastó un `import`.**
+⚠️ **Lección operativa para cualquier KB de la flota con esta convención: si la traza de tus tests no
+nombra TUS asertos, no has ejecutado tus tests.**
+
+**Serie de ruido LOCAL: usadas `#360`-`#364`, siguiente `#365`.**
+**La serie compartida (`noise_series_next`) NO se toca: sigue en `400`.**
+
 ## `2026-12-20` (p1110) — **🥇🥇🥇 `G1109-2` PAGADA Y CERRADA EN CONTRA DE SU PROPIO MIEDO: LOS `43` DIGESTS HEREDADOS SON `43/43` `sha256` Y NINGUNO ES `gitblob` — LA VARIABLE NO ES LA ANTIGÜEDAD, ES LA PROCEDENCIA DE LA CELDA**
 
 **Nominación `#1` de `p1109`, pagada con el operador declarado y el coste contado antes de gastar:

@@ -1,0 +1,57 @@
+{
+ "cabeceras": 6379,
+ "empalmes_regionales": 5,
+ "fecha": "2026-12-20",
+ "filas_datos": 34519,
+ "id": "p1111",
+ "marcador_como_dato": 0,
+ "padres": [
+  "North America",
+  "EMEA",
+  "APAC",
+  "LATAM",
+  "Global"
+ ],
+ "pase": 73,
+ "resultados": {
+  "A_sobre_sellado_con_frontmatter": {
+   "detail": "compose/predicciones_p1111.md existe y abre con ---",
+   "ok": true
+  },
+  "B_frontmatter_region_vocabulario_cerrado": {
+   "detail": "8 ficheros, fuera de vocabulario: ninguno",
+   "ok": true
+  },
+  "C_prepend_agents_trending.md": {
+   "detail": "primeros pases: [1111, 1110, 1109, 1108] (deben BAJAR y empezar en 1111)",
+   "ok": true
+  },
+  "C_prepend_repos_trending.md": {
+   "detail": "primeros pases: [1111, 1110, 1109, 1108] (deben BAJAR y empezar en 1111)",
+   "ok": true
+  },
+  "D_cinco_empalmes_regionales": {
+   "detail": "5 empalmes, padres=['North America', 'EMEA', 'APAC', 'LATAM', 'Global']",
+   "ok": true
+  },
+  "E2_marcador_como_dato_cero": {
+   "detail": "MARCADOR-COMO-DATO=0",
+   "ok": true
+  },
+  "E_tablas_sin_fila_cero": {
+   "detail": "6379 tablas / 6379 cabeceras / 6379 separadores / 34519 filas de datos / VACIAS=0",
+   "ok": true
+  },
+  "F_delta_excepcion_openedx": {
+   "detail": "35136-34523=613 (debe ser 613)",
+   "ok": true
+  },
+  "G_delta_gpl_reconcilia": {
+   "detail": "sum([1, 1, 1, -1])=2 == 35149-35147=2",
+   "ok": true
+  }
+ },
+ "separadores": 6379,
+ "tablas": 6379,
+ "tablas_vacias": 0
+}

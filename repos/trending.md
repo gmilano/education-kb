@@ -4,6 +4,57 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1111) — **🥇🥇🥇 LA AGPL DE OPEN edX LLEVA UNA EXCEPCIÓN DE SERVICIO EN RED ESCRITA POR EL TITULAR, Y SON LOS `613 B` QUE DESBLOQUEAN EL PATRÓN QUE ESTA KB DABA POR MUERTO**
+
+🔴 **Nueve pases diciendo «el LMS permisivo de ancla sigue sin existir». Cierto, y la pregunta estaba
+mal planteada.** Lo que decide una entrega no es si el LMS es permisivo, sino si el §13 de la AGPL
+obliga a liberar el *tier* de IA que se monta al lado. **Open edX lo responde POR ESCRITO.**
+
+| fichero | bytes | `sha256₁₂` | ¿excepción? |
+|---|---|---|---|
+| [`amosblomqvist/learnharness`](https://github.com/amosblomqvist/learnharness) (AGPL-3.0 canónica) | `34.523` | `0d96a4ff68ad` | 🔴 no |
+| [`openedx/openedx-platform`](https://github.com/openedx/openedx-platform) | **`35.136`** | `e12d78569742` | 🟢 **SÍ** |
+| [`openedx/edx-platform`](https://github.com/openedx/edx-platform) | **`35.136`** | `e12d78569742` | 🟢 **SÍ, byte-idéntico** |
+| [`moodle/moodle`](https://github.com/moodle/moodle) `COPYING.txt` (GPL-3.0) | `35.147` | `8ceb4b9ee5ad` | 🔴 no, y no le hace falta |
+
+**Delta `613 B`, aislado por `diff` en UN párrafo al final.** edX Inc. declara que **todo servicio web
+público e independiente que se comunique con su obra por cualquier forma de comunicación entre
+servicios, incluido RPC, NO es obra derivada**, y que el *Corresponding Source* **no incluye** el
+código de esos servicios.
+
+⇒ 📌 **`73-L4`: el `spdx_id` `AGPL-3.0` de Open edX es EXACTO y aun así pierde lo único que decide la
+entrega.** No es una etiqueta mal puesta —ése era el fallo de `T410`— **es una etiqueta verdadera
+sobre un fichero que dice más que ella.** **Ningún censo por `spdx_id`, familia o digest ve estos
+`613 B`.** 🟢 **Receta `P747` escrita con el cableado y con las tres cosas que la rompen.**
+⚠️ **Y los límites se publican con el hallazgo, no después: es una *clarification* del titular y no una
+excepción con número; cubre el servicio que COMUNICA, no el plugin en proceso ni el *fork*; y no
+alcanza a código AGPL de terceros en el mismo despliegue. Que lo lea un abogado antes de prometerlo.**
+
+### 🔵 El *tier* LMS reordenado por lo que de verdad importa
+
+| plataforma | ¿obliga a liberar un *tier* de IA externo por RPC/REST? |
+|---|---|
+| `openedx/openedx-platform`, `moodle/moodle`, `chamilo/chamilo-lms`, `ILIAS`, `portabilis/i-educar` | 🟢 **NO** |
+| 🔴 [`frappe/lms`](https://github.com/frappe/lms), [`portabilis/i-diario`](https://github.com/portabilis/i-diario) | 🔴 **SÍ — AGPL pelada, sin excepción conocida** |
+
+🔴 **Y son justo las dos que un equipo elegiría por modernas o por locales.**
+
+### 🟢 Nueve piezas iberófonas PERMISIVAS, con el fichero leído una por una
+
+Primera vez que esta estantería publica ese número para LATAM: **`MIT`** `CaioCastro1/usp-mcp`,
+`NILGroup/TFM2526-SimplificacionLenguajeClaro`, `SidneyBissoli/uis-mcp-server`; **`Apache-2.0`**
+`PvMDragonic/graduacoes-scraper`, `martinalmeida/antecedentes-defuncion-registraduria-colombia`;
+**`ISC`** `nialvape/utn-mcp`; **`BSD-3-Clause`** `scieloorg/opac`, `scieloorg/packtools`,
+`scieloorg/scielo-manager`. 🔵 **SciELO es el sustrato público lusófono y sus tres piezas son BSD.**
+🔴 **Contra `11` sin fichero de concesión en `10` nombres (`40,7 %` del censo) ⇒ `G1111-2`.**
+
+### 🔴 `73-P10` REFUTADA por los datos de este mismo pase
+
+El sobre predijo dispersión **`>2x`** en el año base solapado. **Medido: `1,27x`** (2025: `7,57` ·
+`8,3` · `9,58 MM USD`), la más estrecha que esta KB ha medido. 🟢 **Lo que sigue sin conciliar es el
+horizonte: `57,2 MM` a 2033 contra `>112 MM` a 2034, `≈1,96x`.** ⇒ **Corrobora `62-L5` de `technology`
+desde otra industria: la dispersión es propiedad del HORIZONTE, no de la fuente.** Ver `T414`.
+
 ## `2026-12-20` (p1110) — **🥇🥇🥇 EL DIGEST «INFALSABLE» SÍ REPRODUCE, Y LA RESPUESTA LLEVABA DOCE PASES DENTRO DE ESTA KB: `c1806a92d806` ES `md5` SOBRE EL TEXTO NORMALIZADO, NO `sha256` SOBRE EL FICHERO**
 
 🔴 **`72-P4` FALLADA, y es el mejor fallo del pase.** Yo sellé que `G1109-1` se cerraría **POR

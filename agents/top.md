@@ -4968,3 +4968,107 @@ misma licencia. ⚠️ **Un *prompt pack* no es código, pero sí es obra, y el 
 él.** 🔵 **Uso seguro: consultarla y citarla. Uso que hay que negociar con el titular: integrarla en
 un producto cerrado.** No se publica aquí como bloqueo, se publica como **condición que alguien tiene
 que leer antes de prometer.**
+
+## Pase 73 (`p1111`, 2026-12-20) — 🥇🥇🥇 Quincuagésimo quinto pase sin agentes nuevos, y el censo iberófono REFUTA la hipótesis que lo motivó: el punto ciego no es la LENGUA
+
+**Operador declarado antes de medir:** `git ls-remote --symref <url> HEAD` para la rama REAL
+(obligación de `P739`), después `curl` contra `raw.githubusercontent.com/<slug>/<rama>/<nombre>` sobre
+`10` nombres de fichero, y el patrón multilingüe de `P746` sobre los primeros `200 B`. **Una petición
+de rama y hasta diez de fichero por *slug*, CERO clones.** Censo completo en
+`evidence/censo-iberofono.2026-12-20-p1111.tsv`.
+
+### 🔴 `73-P4` CONFIRMADA — cero agentes de educación nuevos, por quincuagésimo quinto pase
+
+Las cuatro patas en prosa inglesa obligatorias devolvieron **listículos generalistas** (`dev.to`,
+`nocobase.com`, `aiagentsdirectory.com`, `flowith.io`, `libhunt.com`) y, para educación, re-nombraron
+piezas **que esta KB ya retiene**. Comprobado EN CÓDIGO contra el propio árbol, no de memoria:
+
+| pieza re-nombrada por la búsqueda | ficheros de esta KB que ya la mencionan | ¿nueva? |
+|---|---|---|
+| `HKUDS/DeepTutor` | ancla histórica de esta estantería | 🔴 no |
+| `GarethManning/education-agent-skills` | censada en el pase 72 (CC BY-SA 4.0) | 🔴 no |
+| `Nutlope/llamatutor` | censada en el pase 72 (sin concesión, `G1104-10`) | 🔴 no |
+| `moodle-ai-skill-navigator` | **37** | 🔴 no |
+| `learning-commons-org/knowledge-graph` | **94** / **91** | 🔴 no |
+| `microsoft/generative-ai-for-beginners` | **32** | 🔴 no |
+| `microsoft/AI-For-Beginners` | **37** | 🔴 no |
+
+⇒ **Siete candidatos, siete ya retenidos.** 🟢 **El cero se vuelve a acompañar del número que lo hace
+soportable (`71`): no es que no se busque, es que el canal en prosa inglesa está agotado para esta
+industria y el agotamiento está MEDIDO.**
+
+### 🥇🥇 El censo iberófono completo — `27` *slugs*, `27` VIVOS, y UN solo fichero traducido
+
+**`73-P1` ACERTADA en el número y resuelta en la rama que su propio umbral mandaba escribir.** El
+sobre predijo `≤ 2` traducidos excluyendo `i-diario` y declaró por adelantado qué haría con cada
+resultado. **El resultado es `0`.**
+
+| resultado del censo | cuenta | lectura |
+|---|---|---|
+| *slugs* vivos (rama real resuelta) | **27 de 27** | 🟢 **cero muertos — `73-P3` acierta por la otra mitad de su disyunción** |
+| con fichero de concesión servido | **16** | — |
+| 🔴 **SIN fichero de concesión en `10` nombres** | **11** | **la causa dominante, como predijo `73-P2`** |
+| 🟡 **con la concesión TRADUCIDA** | **1** (`portabilis/i-diario`) | **el caso original, y ninguno más** |
+
+⇒ 📌 **`73-L1`: `72-L5` BAJA A ANÉCDOTA DE `i-diario`, y se escribe así porque el umbral estaba
+declarado antes de mirar.** El censo por huella de licencia **no** es monolingüe en la práctica: de
+`26` piezas iberófonas distintas de `i-diario`, **`0` sirven su concesión traducida**, y las `16` que
+sirven fichero lo sirven **en inglés**. 🔴 **La KB llevaba un pase entero creyendo que medía LATAM con
+una regla rota por el idioma. No era por el idioma.**
+
+### 🥇🥇🥇 Pero el punto ciego EXISTE y es PEOR: la misma licencia tiene VARIAS ediciones en inglés
+
+**Lo que rompe el censo por digest no es la traducción, es que la FSF migró sus propias URL de
+`http://` a `https://` y dejó dos ediciones del MISMO texto circulando.** Medido byte a byte:
+
+| fichero | bytes | `sha256₁₂` | URL de la FSF |
+|---|---|---|---|
+| [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) `LICENSE` | `35.147` | `8ceb4b9ee5ad` | `http://fsf.org/` |
+| [`baladon-lucas-pardinas/NMT-Translation-gn-es`](https://github.com/baladon-lucas-pardinas/NMT-Translation-gn-es) `LICENSE` | `35.149` | `3972dc9744f6` | `https://fsf.org/` |
+
+🟢 **Y la diferencia RECONCILIA EXACTAMENTE, no se estima:** `diff` da cuatro líneas, tres de ellas
+`http`→`https` (**+1 B** cada una) y la cuarta cambia además `/philosophy/` por `/licenses/` en
+`why-not-lgpl.html` (**−1 B**). **`+1+1+1−1 = +2`, y `35.149 − 35.147 = 2`.** ⇒ 📌 **`73-L2`: dos
+ficheros con `sha256` distintos pueden ser la MISMA versión de la MISMA licencia en el MISMO idioma.
+La tabla de `P746` listaba `35.147`/`35.148` para GPL-3.0; `35.149` es una TERCERA y la causa es la
+migración de la propia FSF, no el repositorio.**
+
+🔴 **Corolario que corrige la dirección del esfuerzo de `p1110`: el eje que rompe el censo por digest
+es GLOBAL (toda pieza GPL/AGPL del planeta), no LATAM.** Perseguir el eje lingüístico costaba una
+petición por *slug* y rindió `0`; este se vio con un `diff`.
+
+### 🔴 `voftec/blackboard-mcp` — un `NOASSERTION` que esconde una licencia PROPIETARIA hecha a mano
+
+`spdx_id` **`NOASSERTION`**, `5★`, último empuje `2026-11-24`. El fichero servido (`1.527 B`) es la
+**«Voftec License — Version 1.0»**, redactada a medida. **Leída entera, no inferida del badge:**
+
+| cláusula | lo que dice literalmente |
+|---|---|
+| uso | sólo **personal y NO COMERCIAL** |
+| modificación | permitida **sólo para uso personal**; distribuir versiones modificadas **PROHIBIDO** |
+| venta / uso comercial | **PROHIBIDO** sin permiso escrito previo de Voftec |
+| redistribución | **PROHIBIDA** salvo enlazar al repositorio original |
+
+⛔ **Inservible para cualquier entrega de cliente, y la plantilla engaña:** abre con *«Permission is
+hereby granted, free of charge, to any person obtaining a copy…»*, que es el íncipit literal de la
+**MIT**, y a los tres renglones la contradice. ⇒ 📌 **`73-L3`, que añade el tercer vértice a `72-L4`:
+`NOASSERTION` ya apuntaba a lo más permisivo (`CC0`, `technology` 62) y a lo más restrictivo
+(`CC BY-SA`, pase 72); ahora apunta a algo que NO ES OPEN SOURCE EN ABSOLUTO y que además IMITA EL
+TEXTO DE LA MIT EN SU PRIMERA FRASE.** **Un revisor que lea sólo la primera línea lo clasifica MIT.**
+
+🟢 **Control negativo `gmilano/repo-inventado-control-73`: `MUERTO/404`** por `git ls-remote`.
+
+### Anclas re-medidas este pase (`gh api search/repositories`, `73-P5`)
+
+| *slug* | estrellas | `spdx_id` | último empuje |
+|---|---|---|---|
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | **68.411** | `Apache-2.0` | `2026-12-20` |
+| [`THU-MAIC/OpenMAIC`](https://github.com/THU-MAIC/OpenMAIC) | **48.168** | `MIT` | `2026-12-20` |
+| [`openedx/openedx-platform`](https://github.com/openedx/openedx-platform) | **8.273** | `AGPL-3.0` 🔴 **y la etiqueta MIENTE por omisión — ver `repos/foundations.md`** | `2026-12-20` |
+| [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) | **1.062** | `GPL-3.0` | `2026-12-20` |
+| [`portabilis/i-educar`](https://github.com/portabilis/i-educar) | **732** | 🔵 **`GPL-2.0`, no v3** (`18.092 B`) | `2026-12-16` |
+| [`voftec/blackboard-mcp`](https://github.com/voftec/blackboard-mcp) | **5** | `NOASSERTION` ⛔ propietaria | `2026-11-24` |
+
+🟢 **`73-P5` ACERTADA:** `DeepTutor` por encima de `62.000★` (**68.411**, **+6.494** sobre el pase 72)
+y `OpenMAIC` `MIT` por encima de `44.000★` (**48.168**, **+3.879**). 🟢 **`openedx/edx-platform`
+—el *slug* hermano— respondió `200`: el `422` de falsa ausencia de `p901` sigue sin reproducir.**

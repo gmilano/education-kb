@@ -3363,3 +3363,32 @@ Re-comprobadas HOY con el escalón de 13 nombres sobre la rama real:
 
 ⇒ **El inventario pasa de `8` a `10` piezas vivas e intocables.** 🔵 **Sigue necesitando a una
 persona: son correos a mantenedores, no consultas.** **Cero acciones hacia fuera en este pase.**
+
+## Pase 73 (`p1111`, 2026-12-20) — El LMS permisivo de ancla sigue sin existir por DÉCIMO pase, y por fin se dice por qué eso ha dejado de ser la pregunta
+
+🟢 **`73-P6` ACERTADA y el hallazgo la deja casi irrelevante.** Ningún LMS del nivel de
+`moodle`/`openedx` aparece bajo MIT, Apache-2.0 ni BSD: **décimo pase consecutivo.** Pero este pase
+leyó el fichero del ancla en vez de su etiqueta y encontró que **la pregunta útil no es «¿es
+permisivo?» sino «¿me obliga el §13 a liberar MI *tier* de IA?».**
+
+| plataforma | concesión LEÍDA en el fichero | ¿obliga a liberar un *tier* de IA externo que habla por RPC/REST? |
+|---|---|---|
+| [`openedx/openedx-platform`](https://github.com/openedx/openedx-platform) | `AGPL-3.0` **+ excepción de servicio en red de edX Inc.** (`35.136 B`) | 🟢 **NO, por declaración escrita del titular** |
+| [`moodle/moodle`](https://github.com/moodle/moodle) | `GPL-3.0` (`35.147 B`, `COPYING.txt`) | 🟢 **NO — la GPL-3.0 no tiene §13; el riesgo es el PLUGIN en proceso, no el servicio** |
+| [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) | `GPL-3.0` (`35.147 B`) | 🟢 **NO, mismo razonamiento** |
+| [`ILIAS-eLearning/ILIAS`](https://github.com/ILIAS-eLearning/ILIAS) (rama `release_11`) | `GPL-3.0` (histórico de esta KB) | 🟢 **NO** |
+| [`frappe/lms`](https://github.com/frappe/lms) (rama `develop`) | `AGPL-3.0` (histórico de esta KB) | 🔴 **SÍ — AGPL pelada, sin excepción conocida** |
+| [`portabilis/i-educar`](https://github.com/portabilis/i-educar) (rama `2.12`) | `GPL-2.0` (`18.092 B`) | 🟢 **NO** |
+| [`portabilis/i-diario`](https://github.com/portabilis/i-diario) (rama `1.6`) | `AGPL-3.0` en portugués (`35.326 B`) | 🔴 **SÍ — AGPL pelada** |
+
+⇒ 📌 **El *tier* queda reordenado por lo que de verdad decide una entrega.** 🟢 **Open edX, Moodle,
+Chamilo, ILIAS e i-educar admiten un *tier* de IA propietario al lado.** 🔴 **`frappe/lms` e
+`i-diario` NO, y son justo las dos que un equipo elegiría por modernas o por locales.**
+⚠️ **El SIS sigue siendo el hueco que se mueve (`G1109`): `i-educar` (`GPL-2.0`, `732★`) es el único
+SIS de ancla con concesión leída, y es copyleft.**
+
+🔴 **OpenEduCat, que la pata de verticales volvió a devolver como «ERP de educación de código
+abierto», NO se promueve a este *tier* en este pase:** la búsqueda devolvió **sólo material del propio
+vendedor** (`openeducat.org` en siete idiomas), **ninguna página declara la licencia**, y el `LGPL`
+que esta KB le atribuye por herencia de Odoo **no se ha verificado leyendo el fichero en este pase**.
+**Se declara como no verificado en vez de repetirlo: `G1111-3`.**

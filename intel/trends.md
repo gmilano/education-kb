@@ -9638,3 +9638,70 @@ su nominador esperaba.**
 📌 **Lo que este pase deja como saldo neto: dos lagunas cerradas, cinco celdas reparadas en
 `verticals/solutions.md`, un `NOASSERTION` resuelto (`OpenEduCat` = LGPL-3.0), dos piezas nuevas en el
 inventario intocable, y una corrección de vigencia sobre la única norma LATAM del material.**
+
+## T411 — El `spdx_id` correcto puede ocultar la cláusula que decide la entrega, y Open edX es la prueba
+
+`T410` retiró el `spdx_id` como **filtro** tras verlo fallar en las dos direcciones. `p1111` lo retira
+como criterio de **entrega** por una razón distinta y más incómoda: **la etiqueta de Open edX es
+EXACTA.** `AGPL-3.0` es lo que el proyecto es. Y aun así, los `613 B` que el fichero añade sobre la
+AGPL-3.0 canónica —la excepción de servicio en red de edX Inc.— **son lo único que determina si un
+*tier* de IA construido al lado hay que liberarlo o no.** 🔴 **El fallo no es de etiquetado: es que la
+etiqueta, siendo verdadera, no es la unidad de información que la decisión necesita.** ⇒ **Triaje por
+`spdx_id`; decisión por lectura del fichero. Siempre, y sin excepción para los *slugs* famosos.**
+
+## T412 — El censo por digest se rompe por la migración `http`→`https` de la propia FSF, no por el idioma
+
+**El pase 72 propuso que el punto ciego del censo por huella era la LENGUA y que castigaba a LATAM.**
+`p1111` lo midió a escala —`27` *slugs* iberófonos, una petición de rama y hasta diez de fichero cada
+uno— y encontró **`0` concesiones traducidas aparte de `i-diario`**. 🟢 **La hipótesis cae por su
+propio umbral, declarado antes de medir.** Lo que sí rompe el censo es **global**: la FSF reescribió
+`http://` como `https://` en las URL dentro del texto de sus licencias, y las dos ediciones conviven.
+GPL-3.0 mide **`35.147 B`** (`http`, `chamilo`, `moodle`) y **`35.149 B`** (`https`,
+`NMT-Translation-gn-es`), con `sha256` distintos y **la misma versión de la misma licencia en el mismo
+idioma**. 🟢 **La diferencia reconcilia byte a byte: tres `+1 B` por `https` y un `−1 B` por
+`/licenses/` en lugar de `/philosophy/`.** ⇒ **Una huella de licencia necesita una FAMILIA de digests
+por versión, no uno; y un fallo de coincidencia nunca es, por sí solo, evidencia de otra concesión.**
+
+## T413 — La adopción en educación superior de LATAM está medida, es alta, y el hueco regional es de GOBERNANZA, no de uso
+
+La pata regional de LATAM de este pase **no devolvió ni un repositorio** —`73-P7` acertada— **y
+devolvió el mejor dato de demanda que esta KB tiene para la región.** La *AI in Higher Education LATAM
+Survey 2026* del Digital Education Council, con Tecnológico de Monterrey y su Institute for the Future
+of Education, reporta **`92 %` de estudiantes y `79 %` de profesorado usando IA activamente**, sobre
+**más de `30.000` respuestas en `29` instituciones**. En paralelo, **Fundación Ceibal** y **EdTech
+Hub** anunciaron alianza en septiembre de 2026, y el diagnóstico regional de Ceibal **cubre `27`
+países y señala la GOBERNANZA de la IA como una de las carencias más urgentes**; la UNESCO, vía *Times
+Higher Education*, describe la adopción universitaria como **«ni uniforme ni distribuida de forma
+pareja»**; y el BID documenta **`193` iniciativas reales** en América Latina y el Caribe.
+🟡 **Grado de fuente: secundario para toda cifra legal o estadística de este pase, de primera mano
+sólo para licencias, digests y estrellas.** ⇒ 📌 **La venta en LATAM no es «adopten IA» —ya la
+adoptaron— es GOBIERNO, trazabilidad y evaluación. El `0` de código de la región no contradice esto:
+mide otra cosa.**
+
+## T414 — 🔴 La dispersión de la cifra de mercado BAJÓ de `2x` en el año base, y esta KB tiene que decirlo porque predijo lo contrario
+
+**`73-P10` REFUTADA, y se publica como refutada.** El sobre predijo dispersión **mayor que `2x`** en
+el año base solapado entre las fuentes alcanzables. Medido: año base **2025**, Grand View Research
+**8,3 MM USD**, Faculty Focus **7,57 MM USD**, `programs.com` **9,58 MM USD** ⇒ **dispersión
+`9,58 / 7,57 = 1,27x`**, la más ESTRECHA que esta KB ha medido sobre esta cifra. 🔴 **No se redondea a
+favor del relato de «las cifras no concilian»: en el año base, este pase, SÍ concilian dentro de
+`1,3x`.**
+🟢 **Lo que sigue sin conciliar es el HORIZONTE:** Grand View proyecta **57,2 MM USD a 2033** y Faculty
+Focus **más de 112 MM USD a 2034** — **`≈1,96x` con un solo año de diferencia en el objetivo.**
+⇒ 📌 **Corrobora `62-L5` de `technology` desde otra industria y con otro instrumento: la dispersión es
+propiedad del HORIZONTE, no de la fuente.** ⚠️ **`3,28 MM USD` (Ken Research) NO entra en el cálculo:
+es sólo EE. UU., otro denominador. Mezclarlo habría fabricado una dispersión de `2,9x` que no existe.**
+
+## §296 — Pase 73 (`p1111`): el pase que fue a confirmar un sesgo lingüístico, lo refutó con su propio umbral, y encontró el hallazgo comercial en el fichero del ancla
+
+**Lo que la nominación mandaba:** pasar `P746` a escala sobre el sustrato iberófono y decir, con
+umbral declarado, si `72-L5` era sesgo del instrumento o anécdota de `i-diario`. **Se pagó entera:
+`27` *slugs*, `27` vivos, `0` traducidos aparte del original.** ⇒ **`72-L5` es anécdota, y se escribe
+así.**
+**Lo que el pase encontró sin buscarlo** es de otro orden: 🥇🥇🥇 **la AGPL de Open edX lleva una
+excepción de servicio en red escrita por el titular**, y eso reabre con respuesta favorable el patrón
+que esta KB lleva nueve pases dando por bloqueado. 🥇 **El verdadero punto ciego del censo por digest
+es la migración `http`→`https` de la FSF**, global y barata de ver. 🔴 **Y un `NOASSERTION` de `5★`
+resultó ser una licencia propietaria que copia el íncipit de la MIT para después prohibir casi todo.**
+🔴 **Marcador honesto: `73-P10` refutada por los datos de este mismo pase, y la refutación va en
+`T414` con los tres números a la vista.**

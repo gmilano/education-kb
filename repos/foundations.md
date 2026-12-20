@@ -5011,3 +5011,73 @@ GPLv3.** Leído el fichero: **`GNU GENERAL PUBLIC LICENSE · Version 2, June 199
 ⇒ **El BID acierta, SourceForge se equivoca.** 📌 **Segunda instancia de `71-L4` en dos pases
 consecutivos: la capa de comparativas y catálogos falla en AMBAS direcciones, y la única defensa es
 leer el fichero.**
+
+## Pase 73 (`p1111`) — 🥇🥇🥇 La AGPL de Open edX lleva una EXCEPCIÓN DE SERVICIO EN RED, y son los `613 B` que cambian la disposición comercial de todo el *tier* LMS
+
+🔴 **Esta estantería lleva NUEVE pases escribiendo «el LMS permisivo de ancla sigue sin existir». La
+afirmación es cierta y la PREGUNTA estaba mal planteada.** Un estudio no necesita que el LMS sea
+permisivo: necesita saber si montar un *tier* de IA **separado**, que hable con el LMS por RPC/REST,
+obliga a liberar ese *tier*. **Eso lo decide el §13 de la AGPL, y Open edX lo tiene CARVE-OUT por
+escrito.**
+
+### La medida, de primera mano
+
+| fichero | bytes | `sha256₁₂` | ¿lleva la excepción? |
+|---|---|---|---|
+| [`amosblomqvist/learnharness`](https://github.com/amosblomqvist/learnharness) `LICENSE` (AGPL-3.0 canónica) | `34.523` | `0d96a4ff68ad` | 🔴 **no** |
+| [`openedx/openedx-platform`](https://github.com/openedx/openedx-platform) `LICENSE` | **`35.136`** | `e12d78569742` | 🟢 **SÍ** |
+| [`openedx/edx-platform`](https://github.com/openedx/edx-platform) `LICENSE` | **`35.136`** | `e12d78569742` | 🟢 **SÍ — byte-idéntico, el *slug* hermano no diverge** |
+| [`moodle/moodle`](https://github.com/moodle/moodle) `COPYING.txt` (GPL-3.0) | `35.147` | `8ceb4b9ee5ad` | 🔴 **no, y no le hace falta: la GPL-3.0 no tiene §13** |
+
+**Delta medido: `35.136 − 34.523 = 613 B`.** `diff` contra la AGPL-3.0 canónica aísla el añadido en
+**un solo párrafo al final del fichero**, transcrito aquí literal y entero porque es el activo:
+
+> *«EdX Inc. wishes to state, in clarification of the above license terms, that any public,
+> independently available web service offered over the network and communicating with edX's
+> copyrighted works by any form of inter-service communication, including but not limited to Remote
+> Procedure Call (RPC) interfaces, is not a work based on our copyrighted work within the meaning of
+> the license. "Corresponding Source" of this work, or works based on this work, as defined by the
+> terms of this license do not include source code files for programs used solely to provide those
+> public, independently available web services.»*
+
+### Lo que esto significa para una entrega, dicho sin adornar
+
+🟢 **Un servicio de IA independiente que hable con Open edX por RPC/REST NO es, por declaración del
+titular, obra derivada**, y su código fuente **no** entra en el *Corresponding Source*. ⇒ **El patrón
+«*tier* de IA gobernado sobre un LMS existente, sin bifurcar» (`P2` de esta KB) tiene respaldo
+ESCRITO en Open edX y NO lo tiene en un AGPL pelado.**
+⚠️ **Límites que hay que decir y que un estudio debe hacer leer a un abogado antes de prometer:**
+1. **Es una «clarification» del titular, no una excepción con número tipo GPL *linking exception*.**
+   Su fuerza práctica es alta —la escribe quien tiene el copyright— pero no es jurisprudencia.
+2. **Cubre el servicio que COMUNICA, no el que SE ENLAZA.** Un plugin dentro del proceso de Open edX,
+   o un *fork* del propio `edx-platform`, **sigue bajo AGPL-3.0 entera.**
+3. **No alcanza a terceros:** sólo habla de *«edX's copyrighted works»*. Código AGPL de otro autor
+   dentro del mismo despliegue no queda cubierto.
+
+⇒ 📌 **`73-L4`: el `spdx_id` `AGPL-3.0` que todos los canales publican sobre Open edX es CORRECTO y a
+la vez PIERDE LO ÚNICO QUE DECIDE LA ENTREGA.** No es un `NOASSERTION` mal puesto ni una etiqueta
+equivocada: **es una etiqueta exacta sobre un fichero que dice más que la etiqueta.** **Ningún censo
+por `spdx_id`, por familia ni por digest puede ver estos `613 B`; sólo verlos leyendo el fichero.**
+🔴 **Esto retira definitivamente el `spdx_id` como criterio de ENTREGA** (`T410` lo había retirado ya
+como criterio de FILTRO) **y lo deja como criterio de TRIAJE únicamente.**
+
+### El sustrato iberófono, clasificado por concesión (censo completo de `27`)
+
+| concesión leída en el fichero | *slugs* | nota |
+|---|---|---|
+| `MIT` | `CaioCastro1/usp-mcp`, `NILGroup/TFM2526-SimplificacionLenguajeClaro`, `SidneyBissoli/uis-mcp-server` | 🟢 **utilizable** |
+| `Apache-2.0` (`11.357 B`) | `PvMDragonic/graduacoes-scraper`, `martinalmeida/antecedentes-defuncion-registraduria-colombia` | 🟢 **utilizable** |
+| `ISC` (`748 B`) | `nialvape/utn-mcp` | 🟢 **utilizable, permisiva** |
+| `BSD-3-Clause` (`1.289`–`1.328 B`) | `scieloorg/opac`, `scieloorg/packtools`, `scieloorg/scielo-manager` | 🟢 **utilizable — SciELO es el sustrato público lusófono** |
+| `GPL-3.0` | `chamilo/chamilo-lms` (`35.147`), `baladon-lucas-pardinas/NMT-Translation-gn-es` (`35.149`) | 🟡 copyleft fuerte |
+| `GPL-2.0` (`18.092 B`) | `portabilis/i-educar` | 🟡 **v2, no v3 — no se asuma la versión** |
+| `LGPL-3.0` (`7.652 B`) | `bretttolbert/verbecc` | 🟡 enlazable |
+| `AGPL-3.0` **en portugués** (`35.326 B`) | `portabilis/i-diario` | 🔴 §13 sin excepción |
+| `CC BY-NC 4.0` (`804 B`) | `EricL1109/Nahuatl-Tlaxcalteca-Parallel-Corpus` | ⛔ **no comercial — y es un CORPUS, otra familia** |
+| ⛔ **propietaria a medida** | `voftec/blackboard-mcp` (`1.527 B`) | ⛔ **imita el íncipit de la MIT** |
+| 🔴 **SIN fichero en `10` nombres** | `HelmerH7319/…-Colombia`, `Llamacha/quechua_spanish_…`, `NicolasViruel/moodle-utn-mcp`, `ajdavidl/Portuguese-NLP`, `baladon-lucas-pardinas/SyntaxGrammar-es-gn`, `commonwealth-of-puerto-rico/CAP`, `erchosky/classroom-mcp`, `johneortega/IWSLT2026_Quechua_data`, `luvanz-code/revalida`, `nikrichard/restapi-antecedentes`, `scieloorg/Web` | ⛔ **once piezas intocables hoy ⇒ `G1111-2`** |
+
+🟢 **Nueve piezas iberófonas PERMISIVAS (MIT/Apache/ISC/BSD) quedan disponibles para un estudio**, y es
+la primera vez que esta estantería publica ese número para LATAM con el fichero leído uno por uno.
+🔴 **Y once —el `40,7 %` del censo— no tienen concesión en absoluto.** Censo en
+`evidence/censo-iberofono.2026-12-20-p1111.tsv`.

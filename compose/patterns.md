@@ -10860,3 +10860,108 @@ desde `p1077`**. **Fuerza bruta sobre un dato archivado.**
 
 ⇒ 📌 **La forma general: cuando una medición no reproduce, el orden de sospecha es ÁMBITO → OPERADOR →
 ARCHIVO PROPIO → MUNDO. Esta KB lleva tres pases entrando por el último y saliendo por los primeros.**
+
+## Recetas `P747`–`P750` — añadido `p1111`
+
+### `P747` — *Tier* de IA propietario sobre Open edX, apoyado en la excepción de red de edX Inc.
+
+**Por qué existe:** esta KB llevaba nueve pases tratando el *tier* LMS como bloqueado por la AGPL.
+`p1111` leyó el fichero y encontró la excepción. **Esta receta es la que el hallazgo habilita.**
+
+**Piezas, todas con concesión leída en el fichero, no en el badge:**
+
+| papel | pieza | concesión LEÍDA |
+|---|---|---|
+| LMS base | [`openedx/openedx-platform`](https://github.com/openedx/openedx-platform) `8.273★` | `AGPL-3.0` **+ excepción de servicio en red** (`35.136 B`, `sha256₁₂ e12d78569742`) |
+| motor de tutoría | [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) `68.411★` | `Apache-2.0` 🟢 |
+| evaluación / *learner model* | [`CAHLR/OATutor`](https://github.com/CAHLR/OATutor) | `MIT` 🟢 |
+| ingesta multimodal | [`THU-MAIC/OpenMAIC`](https://github.com/THU-MAIC/OpenMAIC) `48.168★` | `MIT` 🟢 |
+
+**Cableado — y el detalle que hace legal al conjunto:**
+
+```text
+  [Open edX]  ──REST/RPC (xAPI, Open edX REST API)──▶  [Pasarela de IA  ← TU CÓDIGO, CERRADO]
+       ▲                                                      │
+       └──────── notas/eventos de vuelta por la MISMA API ─────┤
+                                                              ├─▶ DeepTutor      (Apache-2.0)
+                                                              ├─▶ OATutor        (MIT)
+                                                              └─▶ OpenMAIC       (MIT)
+```
+
+🟢 **La pasarela se comunica SÓLO por RPC/REST y NUNCA se despliega dentro del proceso de Open edX ni
+como fork de `edx-platform`.** Esa es literalmente la condición que la excepción nombra.
+⛔ **Lo que rompe la receta:** un plugin XBlock en proceso, un *fork* del `edx-platform`, o importar
+código de `edx-platform` dentro de la pasarela. **Cualquiera de las tres devuelve el conjunto a la
+AGPL-3.0 entera.**
+⚠️ **Antes de prometerlo a un cliente: que un abogado lea el párrafo de la excepción.** Es una
+*clarification* del titular, no una excepción con número, y **no cubre código AGPL de terceros** que
+acabe en el mismo despliegue.
+
+### `P748` — Comparar una licencia por su texto cuando el digest no casa
+
+**Por qué existe:** `73-L2`. Dos ficheros GPL-3.0 en inglés, misma versión, `sha256` distintos.
+
+```bash
+# NUNCA concluyas "otra licencia" a partir de un digest que no casa. Primero normaliza las URL
+# que la FSF migró de http a https dentro del propio texto de sus licencias:
+norm() { sed -E 's|http://(fsf\.org\|www\.gnu\.org)|https://\1|g; s|/philosophy/why-not-lgpl|/licenses/why-not-lgpl|g' "$1"; }
+diff <(norm A.txt) <(norm B.txt) && echo "🟢 MISMA licencia, sólo difieren en la edición de URL"
+```
+
+| familia | ediciones en inglés MEDIDAS por esta KB | causa aislada |
+|---|---|---|
+| GPL-3.0 | `35.147` (`http`) · `35.148` · **`35.149`** (`https`) | migración `http`→`https` de la FSF |
+| AGPL-3.0 | `33.893` · `34.520` · **`34.523`** · **`35.136`** (Open edX, **+ excepción**) | URL **y** texto añadido por el titular |
+
+📌 **Regla operativa: un fallo de coincidencia de digest es una ORDEN DE ABRIR EL FICHERO, nunca un
+veredicto.** **Y publica siempre la FAMILIA de digests válidos por versión, no uno solo.**
+
+### `P749` — Detectar una licencia propietaria que imita el íncipit de la MIT
+
+**Por qué existe:** `voftec/blackboard-mcp` abre con la frase literal de la MIT y a tres renglones
+prohíbe uso comercial, redistribución y distribución de versiones modificadas.
+
+```bash
+# El primer renglón NO basta. Exige que aparezcan las dos cláusulas que hacen MIT a la MIT:
+f=LICENSE
+grep -q 'Permission is hereby granted, free of charge' "$f" \
+  && grep -qE 'without restriction, including without limitation the rights' "$f" \
+  && grep -q 'copies of the Software' "$f" \
+  && echo "🟢 compatible con MIT" \
+  || echo "🔴 ÍNCIPIT MIT SIN LAS CLÁUSULAS DE MIT: leer entera, es a medida"
+# Y el descarte directo, barato:
+grep -inE 'non-commercial|personal use|prohibited|prior written permission' "$f"
+```
+
+⛔ **Cualquier coincidencia de la segunda orden descalifica la pieza para entrega de cliente**, por
+mucho que `spdx_id` diga `NOASSERTION` y por mucho que la primera línea parezca MIT.
+
+### `P750` — Resolver la rama real antes de declarar «sin fichero de concesión» (confirmación a escala de `P739`)
+
+`p1111` ejecutó `P739` sobre `27` *slugs* y **`8` de ellos no viven en `main` ni en `master`**:
+
+| rama real | *slugs* |
+|---|---|
+| `master` | `EricL1109/…`, `NicolasViruel/moodle-utn-mcp`, `chamilo/chamilo-lms`, `commonwealth-of-puerto-rico/CAP`, `martinalmeida/…`, `scieloorg/Web`, `scieloorg/opac`, `scieloorg/packtools` |
+| 🔴 **`beta`** | `scieloorg/scielo-manager` |
+| 🔴 **`2.12`** | `portabilis/i-educar` |
+| 🔴 **`1.6`** | `portabilis/i-diario` |
+
+```bash
+rama=$(git ls-remote --symref "https://github.com/$slug" HEAD | awk '/^ref:/{print $2}' | sed 's|refs/heads/||')
+```
+
+🟢 **Una petición, da la rama real.** 🔴 **Iterar `main`+`master` habría declarado falsamente «sin
+concesión» a `scielo-manager`, `i-educar` e `i-diario` — incluido el ÚNICO SIS de ancla de esta KB.**
+
+## Pattern 47 — «**Una etiqueta puede ser exacta y aun así no ser la unidad de información que la decisión necesita; y cuando un digest no casa, el veredicto es ABRIR, nunca CONCLUIR**»
+
+Las dos mitades nacieron en el mismo pase y de hallazgos opuestos.
+**La primera:** `openedx/openedx-platform` es `AGPL-3.0`. Es verdad, lo dicen todos los canales, y
+**pierde los `613 B` que deciden si tu *tier* de IA hay que liberarlo.** El error no está en el dato,
+está en haber elegido una unidad de información más gruesa que la decisión. ⇒ **Triaje por etiqueta,
+decisión por fichero.**
+**La segunda:** esta KB pasó un pase entero convencida de que su censo fallaba por el idioma, con una
+muestra de uno. Medido a escala: **`0` de `26`.** La hipótesis cayó, y la causa real —la migración de
+URL de la FSF— **se vio con un `diff` de cuatro líneas.** ⇒ **Un fallo de coincidencia es una orden de
+abrir, y una muestra de uno no es un sesgo: es una anécdota hasta que alguien la cuenta.**
