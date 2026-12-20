@@ -1,0 +1,98 @@
+{
+  "chamilo_chamilo-lms__LICENSE": {
+    "declared": "GPL-3.0",
+    "expected_file_digest": "8ceb4b9ee5ad",
+    "file_digest": "8ceb4b9ee5ad",
+    "identity": "0366f6619935",
+    "raw_bytes": 35147,
+    "slug": "chamilo/chamilo-lms",
+    "urls": {
+      "http": 4,
+      "https": 0
+    }
+  },
+  "frappe__license.txt": {
+    "declared": "AGPL-3.0",
+    "expected_file_digest": "db1a87ba81e8",
+    "file_digest": "db1a87ba81e8",
+    "identity": "0a7e77a9ebe3",
+    "raw_bytes": 33893,
+    "slug": "frappe/lms",
+    "urls": {
+      "http": 3,
+      "https": 0
+    }
+  },
+  "instructure_canvas-lms__LICENSE": {
+    "declared": "AGPL-3.0",
+    "expected_file_digest": "57c8ff33c9c0",
+    "file_digest": "57c8ff33c9c0",
+    "identity": "0a7e77a9ebe3",
+    "raw_bytes": 34520,
+    "slug": "instructure/canvas-lms",
+    "urls": {
+      "http": 3,
+      "https": 0
+    }
+  },
+  "moodle__COPYING.txt": {
+    "declared": "GPL-3.0",
+    "expected_file_digest": "8ceb4b9ee5ad",
+    "file_digest": "8ceb4b9ee5ad",
+    "identity": "0366f6619935",
+    "raw_bytes": 35147,
+    "slug": "moodle/moodle",
+    "urls": {
+      "http": 4,
+      "https": 0
+    }
+  },
+  "oec__LICENSE": {
+    "declared": "LGPL-3.0",
+    "expected_file_digest": "528f84036800",
+    "file_digest": "528f84036800",
+    "identity": "a83b8e1ea3e5",
+    "raw_bytes": 8241,
+    "slug": "openeducat/openeducat_erp",
+    "urls": {
+      "http": 1,
+      "https": 0
+    }
+  },
+  "openedx_edx-platform__LICENSE": {
+    "declared": "AGPL-3.0+excepcion",
+    "expected_file_digest": "e12d78569742",
+    "file_digest": "e12d78569742",
+    "identity": "186d8f7758cb",
+    "raw_bytes": 35136,
+    "slug": "openedx/edx-platform",
+    "urls": {
+      "http": 3,
+      "https": 0
+    }
+  },
+  "portabilis_i-diario__LICENSE": {
+    "declared": "AGPL-3.0 (pt-BR)",
+    "expected_file_digest": "fe85f94658bf",
+    "file_digest": "fe85f94658bf",
+    "identity": "03369f3fc515",
+    "raw_bytes": 35326,
+    "slug": "portabilis/i-diario",
+    "urls": {
+      "http": 0,
+      "https": 1
+    }
+  },
+  "portabilis_i-educar__LICENSE": {
+    "declared": "GPL-2.0",
+    "expected_file_digest": "8177f9751321",
+    "file_digest": "8177f9751321",
+    "identity": "29aca396a145",
+    "raw_bytes": 18092,
+    "slug": "portabilis/i-educar",
+    "urls": {
+      "http": 0,
+      "https": 0
+    }
+  }
+}

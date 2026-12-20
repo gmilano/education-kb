@@ -4,6 +4,104 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1112) — **🥇🥇🥇 LA CAUSA QUE `73-L2` LE DIO A SUS DIGESTS DIVERGENTES NO APARECE EN NINGUNO DE LOS 8 FICHEROS DESCARGADOS: LOS EJES SON SANGRÍA, REAJUSTE DE LÍNEA E IDIOMA**
+
+**Nominación `#1` pagada, `G1111-6` cerrada, y la premisa de la nominación REFUTADA.** Pedía contar
+ediciones canónicas por versión dando por hecho que serían **dos** (`http` y `https`) más las del
+titular. 🔴 **No son dos, y la migración `http`→`https` tiene `0` ocurrencias en los `6` ficheros en
+inglés de la familia v3.**
+
+### La tabla que la nominación pedía, con las DOS columnas que hacen falta
+
+| repo | fichero · rama | bytes | `sha256₁₂` FICHERO | 🟢 `sha256₁₂` IDENTIDAD |
+|---|---|---|---|---|
+| [`frappe/lms`](https://github.com/frappe/lms) | `license.txt` · `develop` | `33.893` | `db1a87ba81e8` | **`0a7e77a9ebe3`** |
+| [`instructure/canvas-lms`](https://github.com/instructure/canvas-lms) | `LICENSE` · `master` | `34.520` | `57c8ff33c9c0` | **`0a7e77a9ebe3`** |
+| [`openedx/edx-platform`](https://github.com/openedx/edx-platform) | `LICENSE` · `master` | `35.136` | `e12d78569742` | `186d8f7758cb` |
+| [`moodle/moodle`](https://github.com/moodle/moodle) | `COPYING.txt` · `main` | `35.147` | `8ceb4b9ee5ad` | **`0366f6619935`** |
+| [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) | `LICENSE` · `master` | `35.147` | `8ceb4b9ee5ad` | **`0366f6619935`** |
+| [`portabilis/i-diario`](https://github.com/portabilis/i-diario) | `LICENSE` · `1.6` | `35.326` | `fe85f94658bf` | `03369f3fc515` |
+| [`portabilis/i-educar`](https://github.com/portabilis/i-educar) | `LICENSE` · `2.12` | `18.092` | `8177f9751321` | `29aca396a145` |
+| [`openeducat/openeducat_erp`](https://github.com/openeducat/openeducat_erp) | `LICENSE` · `20.0` | `8.241` | `528f84036800` | `a83b8e1ea3e5` |
+
+🟢 **`frappe` y `canvas-lms`: `627 B` de diferencia de FICHERO, MISMA identidad.** 🟢 **`moodle` y
+`chamilo`: byte a byte idénticos desde dos repos independientes.** 🔴 **`edx-platform` conserva
+identidad propia, que es lo correcto: lleva texto del titular.**
+
+### 🥇🥇🥇 `74-L3` — los tres ejes, y dos de ellos no cambian NI UNA PALABRA
+
+| eje | cómo se aisló | efecto |
+|---|---|---|
+| **Sangría inicial** | `frappe` sirve la AGPL-3.0 **sin la sangría canónica de la FSF**; mismas `661` líneas | `−627 B` |
+| **Reajuste de línea** | tras normalizar sangría quedan `2` líneas: `published / by the` vs `published by / the` | `0 B` netos |
+| **Idioma** | `i-diario` sirve `LICENÇA PÚBLICA GERAL AFFERO GNU`, AGPL-3.0 **traducida** | `+806 B` |
+
+📌 **La divergencia de digest en un fichero de licencia es TIPOGRÁFICA antes que jurídica.**
+🧪 **Artefacto reutilizable, con pruebas: `compose/code/p1112-license-family-normalizer/` — `22/22`
+aserciones de puerta, `16/16` pruebas del normalizador, `5` de ellas en ROJO a propósito.**
+
+### 🔴 DOS ROJOS QUE SE PUSO EL PROPIO PASE, Y LOS DOS SON DE ALCANCE
+
+**1. `B1`/`B2` cayeron en la primera ejecución de la puerta, y tenían razón.** La afirmación
+«`https:// == 0` en todo el corpus» **se midió sobre `5` ficheros y se escribió sobre `8`**.
+
+| fichero | `http://` | `https://` |
+|---|---|---|
+| los `6` en inglés de la familia v3 | `1`–`4` | **`0`** |
+| `i-diario` (portugués) | `0` | 🔴 **`1`** |
+| `i-educar` (GPL-2.0) | `0` | `0` — lleva **dirección postal**, `51 Franklin Street` |
+
+⇒ 📌 **`74-L4`: el ÚNICO fichero en edición `https` es la traducción ⇒ el eje URL y el eje idioma
+están CONFUNDIDOS en el único caso donde cualquiera aparece.** 🟢 **Y en GPL-2.0 el eje URL NO PUEDE
+existir.** **Es el error de muestra que esta KB lleva varios pases reprochando, cometido aquí.**
+
+**2. Declaré «ningún fichero de concesión» a `moodle/moodle` y `frappe/lms`. Era falso, y la causa
+era MI LISTA DE NOMBRES** (`LICENSE`, `LICENSE.txt`, `LICENSE.md`, `COPYING`):
+
+| repo | nombre real | aparece al nombre nº |
+|---|---|---|
+| `moodle/moodle` | 🔴 **`COPYING.txt`** | `5` |
+| `frappe/lms` | 🔴 **`license.txt`** (minúsculas) | `7` |
+
+⇒ 📌 **`74-L5`: «sin fichero de concesión» es una afirmación sobre el OPERADOR, no sobre el
+repositorio. Habría declarado sin licencia al LMS MÁS INSTALADO DEL MUNDO.** 🔴 **`G1111-2` (`11` de
+`27` iberófonas «sin fichero» en `10` nombres) queda RE-DECLARADA COMO NO CONCLUYENTE.**
+
+### Nominación `#2`: el barrido se hizo y el instrumento que proponía NO DISCRIMINA
+
+🔴 **`74-L7`.** El `grep` sugerido (`not a work based on` · `inter-service` · `Corresponding Source`)
+**se dispara sobre el texto ESTÁNDAR**:
+
+| repo | licencia real | aciertos del `grep` |
+|---|---|---|
+| `chamilo/chamilo-lms` | GPL-3.0, **ni siquiera AGPL** | `7` |
+| `instructure/canvas-lms` | AGPL-3.0 **de fábrica, SIN excepción** | `7` |
+| `openedx/edx-platform` | AGPL-3.0 **+ excepción** | `9` |
+
+**Un umbral sobre ese recuento habría marcado «con excepción» a dos repos que no la tienen.**
+🟢 **El instrumento que SÍ discrimina es diferenciar contra el texto canónico de la misma versión:
+`10` líneas añadidas tras el renglón `661`, legibles enteras.** 🟢 **Resultado del barrido: de los
+`3` *slugs* AGPL, sólo Open edX lleva excepción; `COPYING.LESSER`, `NOTICE`, `EXCEPTIONS` y
+`LICENSE.exceptions` dan `404` en los tres (`12/12`) ⇒ `74-P7` confirmada.**
+📌 **Corrección de dato a `p1111`: la excepción mide `616 B`, no `613 B`** (asertado en `D3`).
+⇒ 🔴 **`74-P8` ACERTADA y es la que más duele: con `0` excepciones nuevas, `73-L4` abre MUCHO MENOS
+de lo que el pase 73 insinuó — la de Open edX es un caso AISLADO, no el primero de una lista.**
+
+### Canales, medidos otra vez y no heredados
+
+| canal | resultado |
+|---|---|
+| `curl` a `raw.githubusercontent.com` | 🟢 funciona (`200`/`404`), `8/8` ficheros de concesión |
+| `git ls-remote --symref <url> HEAD` | 🟢 funciona, `13/13` *slugs*; ⚠️ **sigue redirecciones EN SILENCIO** |
+| `gh api search/repositories` con `repo:` | 🟡 `11/12` — falta `openedx/edx-platform` por 3.er pase |
+| 🔴 `www.gnu.org` | **RECHAZADO, `403` del proxy** — nuevo en la lista, se une a `eur-lex.europa.eu` y `www.gov.br` |
+
+🔴 **Consecuencia de `www.gnu.org` rechazado, declarada y no disimulada: NO se pudo descargar el
+texto CANÓNICO de la FSF.** **Toda la familia de arriba está anclada en lo que sirven los
+repositorios, no en la fuente normativa.** ⇒ **`G1112-2`: falta la edición `http` canónica de
+AGPL-3.0 sin excepción, que `G1111-6` también pedía. Se cierra la parte contable de `G1111-6` y se
+abre la parte canónica, que esta sesión NO puede pagar.**
+
 ## `2026-12-20` (p1111) — **🥇🥇🥇 LA AGPL DE OPEN edX LLEVA UNA EXCEPCIÓN DE SERVICIO EN RED ESCRITA POR EL TITULAR, Y SON LOS `613 B` QUE DESBLOQUEAN EL PATRÓN QUE ESTA KB DABA POR MUERTO**
 
 🔴 **Nueve pases diciendo «el LMS permisivo de ancla sigue sin existir». Cierto, y la pregunta estaba

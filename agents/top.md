@@ -5072,3 +5072,67 @@ TEXTO DE LA MIT EN SU PRIMERA FRASE.** **Un revisor que lea sólo la primera lí
 🟢 **`73-P5` ACERTADA:** `DeepTutor` por encima de `62.000★` (**68.411**, **+6.494** sobre el pase 72)
 y `OpenMAIC` `MIT` por encima de `44.000★` (**48.168**, **+3.879**). 🟢 **`openedx/edx-platform`
 —el *slug* hermano— respondió `200`: el `422` de falsa ausencia de `p901` sigue sin reproducir.**
+
+## Pase 74 (`p1112`, 2026-12-20) — 🥇🥇🥇 Quincuagésimo sexto pase sin agentes nuevos, y por primera vez el candidato que lo habría roto NO EXISTE
+
+**Censo agéntico de este pase: `0` agentes de educación nuevos que pasen el listón de esta KB**
+(concesión **leída en el fichero servido**, no en el *badge*). **El 55.º fue `p1111`; éste es el 56.º.**
+
+🟢 **Pero este pase sí trae el dato que a los cinco anteriores les faltaba: el nombre del candidato
+que se evaluó y por qué cayó.** La búsqueda de tendencia devolvió **`Edu-RAG`**, descrito por un
+agregador de terceros como marco ligero de RAG para asistente docente de K12. **Se intentó resolver
+bajo tres *slugs* plausibles y NINGUNO existe:**
+
+| *slug* probado | `git ls-remote --symref … HEAD` |
+|---|---|
+| `Edu-RAG/Edu-RAG` | 🔴 no resuelve |
+| `wzhouad/Edu-RAG` | 🔴 no resuelve |
+| `edu-rag/edu-rag` | 🔴 no resuelve |
+
+⇒ 🔴 **`74-L1`: un agregador de tendencias puede publicar la DESCRIPCIÓN de un repositorio sin
+publicar un *slug* resoluble, y esta KB no escribe lo que no resuelve.** **Un `404` no es un
+hallazgo, y una descripción sin `slug` tampoco.** 📌 **Se declara como `G1112-1` y no se rellena.**
+
+### El otro candidato era real y aun así NO es un agente
+
+`microsoft/generative-ai-for-beginners` — **`125.724★`, `MIT`, empujado `2026-12-20`** (medido por
+`gh api search/repositories`). 🔴 **No entra en este fichero porque es un CURRÍCULO, no un agente:
+no tiene bucle, ni herramientas, ni estado.** Va a `repos/foundations.md`, que es su sitio.
+🔎 **Mina del material secundario, declarada:** las dos fuentes de tendencia daban **`105,6k`** y
+**`118k`** estrellas. **El valor medido es `125.724`, por encima de AMBAS.** ⇒ **un recuento de
+estrellas de segunda mano no está sólo desfasado: está desfasado SIEMPRE A LA BAJA, y por un margen
+que crece con el tiempo desde la captura.** (Serie de ruido local **`#366`**.)
+
+### Re-medida del censo heredado — canal `gh api search/repositories` con `repo:`, `11/12`
+
+| repo | ★ `p1112` | `spdx_id` de la API | concesión **leída en el fichero** | empujado |
+|---|---|---|---|---|
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | `68.412` | `Apache-2.0` | `Apache-2.0` 🟢 | `2026-12-20` |
+| [`THU-MAIC/OpenMAIC`](https://github.com/THU-MAIC/OpenMAIC) | `48.173` | `MIT` | `MIT` 🟢 | `2026-12-20` |
+| [`CAHLR/OATutor`](https://github.com/CAHLR/OATutor) | `293` | `MIT` | `MIT` 🟢 | `2026-12-20` |
+| [`moodle/moodle`](https://github.com/moodle/moodle) | `7.733` | `GPL-3.0` | `GPL-3.0` (`35.147 B`) | `2026-12-15` |
+| [`instructure/canvas-lms`](https://github.com/instructure/canvas-lms) | `6.949` | `AGPL-3.0` | `AGPL-3.0` (`34.520 B`) | `2026-11-10` |
+| [`frappe/lms`](https://github.com/frappe/lms) | `3.492` | `AGPL-3.0` | `AGPL-3.0` (`33.893 B`) | `2026-12-18` |
+| [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) | `1.062` | `GPL-3.0` | `GPL-3.0` (`35.147 B`) | `2026-12-20` |
+| [`openeducat/openeducat_erp`](https://github.com/openeducat/openeducat_erp) | `921` | 🔴 `NOASSERTION` | 🟢 **`LGPL-3.0`, LEÍDA** (`8.241 B`) | `2026-12-17` |
+| [`portabilis/i-educar`](https://github.com/portabilis/i-educar) | `732` | `GPL-2.0` | 🔴 **`GPL-2.0`** (`18.092 B`) | `2026-12-16` |
+| [`portabilis/i-diario`](https://github.com/portabilis/i-diario) | `118` | 🔴 `NOASSERTION` | 🟢 **`AGPL-3.0` EN PORTUGUÉS** (`35.326 B`) | `2026-12-09` |
+| [`withmarbleapp/os-taxonomy`](https://github.com/withmarbleapp/os-taxonomy) | `7.896` | `ODbL-1.0` | `ODbL-1.0` ⚠️ licencia de BASE DE DATOS | `2026-11-30` |
+
+🔴 **`openedx/edx-platform` volvió a NO aparecer en `search/repositories`** (`11` de `12` devueltos)
+**mientras `raw.githubusercontent.com` servía su `LICENSE` con `200` en la misma pasada.** **Se
+confirma el comportamiento que esta KB ya tenía anotado, ahora en un tercer pase.**
+
+### 🥇🥇🥇 DOS `NOASSERTION` EN EL MISMO CENSO, Y NINGUNO ES SEÑAL DE RIESGO
+
+Las dos piezas que la API marca `NOASSERTION` resultaron, **al abrir el fichero**, ser una
+`LGPL-3.0` y una `AGPL-3.0`. **Causa aislada en cada caso, que es lo que convierte la anécdota en
+regla:**
+
+- `openeducat_erp` → **antepone un bloque de prosa propio** («*For copyright information, please see
+  the COPYRIGHT file*») antes del texto de la licencia ⇒ rompe el casado exacto.
+- `i-diario` → **el texto está TRADUCIDO** ⇒ ningún casador que compare contra el inglés lo reconoce.
+
+⇒ 📌 **`74-L2`, que CONFIRMA `62-L4` por tercera vez y le añade una causa nueva: `NOASSERTION` es
+una ORDEN DE ABRIR EL FICHERO. Descartar por él habría tirado el ERP vertical de ancla de esta KB
+y el único diario de clase iberófono que sirve concesión.**

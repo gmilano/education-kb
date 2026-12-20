@@ -5081,3 +5081,84 @@ como criterio de FILTRO) **y lo deja como criterio de TRIAJE únicamente.**
 la primera vez que esta estantería publica ese número para LATAM con el fichero leído uno por uno.
 🔴 **Y once —el `40,7 %` del censo— no tienen concesión en absoluto.** Censo en
 `evidence/censo-iberofono.2026-12-20-p1111.tsv`.
+
+## Pase 74 (`p1112`) — 🥇🥇🥇 El digest de un fichero de licencia NO identifica la licencia, y esta KB llevaba 74 pases publicándolo como si lo hiciera
+
+**Cierra `G1111-6` y paga la nominación `#1`. Código ejecutado:
+`compose/code/p1112-license-family-normalizer/` — `22/22` aserciones de puerta y `16/16` pruebas.**
+
+### La familia, medida por fin — y la premisa de la nominación es FALSA
+
+La nominación `#1` pedía contar ediciones por versión con la premisa de **«exactamente dos (`http` y
+`https`) más las del titular»**. 🔴 **No hay dos, y el eje `http`→`https` NO APARECE en la muestra:
+los `6` ficheros en inglés de la familia v3 tienen `https:// == 0`.**
+
+| repo | fichero servido | rama real | bytes | `sha256₁₂` del FICHERO | 🟢 `sha256₁₂` de IDENTIDAD |
+|---|---|---|---|---|---|
+| [`frappe/lms`](https://github.com/frappe/lms) | `license.txt` | `develop` | `33.893` | `db1a87ba81e8` | **`0a7e77a9ebe3`** |
+| [`instructure/canvas-lms`](https://github.com/instructure/canvas-lms) | `LICENSE` | `master` | `34.520` | `57c8ff33c9c0` | **`0a7e77a9ebe3`** |
+| [`openedx/edx-platform`](https://github.com/openedx/edx-platform) | `LICENSE` | `master` | `35.136` | `e12d78569742` | `186d8f7758cb` |
+| [`moodle/moodle`](https://github.com/moodle/moodle) | `COPYING.txt` | `main` | `35.147` | `8ceb4b9ee5ad` | **`0366f6619935`** |
+| [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) | `LICENSE` | `master` | `35.147` | `8ceb4b9ee5ad` | **`0366f6619935`** |
+| [`portabilis/i-diario`](https://github.com/portabilis/i-diario) | `LICENSE` | `1.6` | `35.326` | `fe85f94658bf` | `03369f3fc515` |
+| [`portabilis/i-educar`](https://github.com/portabilis/i-educar) | `LICENSE` | `2.12` | `18.092` | `8177f9751321` | `29aca396a145` |
+| [`openeducat/openeducat_erp`](https://github.com/openeducat/openeducat_erp) | `LICENSE` | `20.0` | `8.241` | `528f84036800` | `a83b8e1ea3e5` |
+
+🟢 **`frappe/lms` y `canvas-lms` difieren en `627 B` de fichero y son LA MISMA CONCESIÓN:
+`0a7e77a9ebe3` las dos.** 🟢 **`moodle` y `chamilo` son byte a byte idénticos desde dos repos
+independientes.** 🔴 **Y `edx-platform` conserva identidad PROPIA, que es justo lo que se quiere:
+el normalizador borra el ruido tipográfico y PRESERVA el texto del titular.**
+
+### 🥇🥇🥇 `74-L3` — LOS EJES SON TRES, Y NINGUNO ES EL QUE `73-L2` NOMBRÓ
+
+| eje | aislado cómo | bytes |
+|---|---|---|
+| **Sangría inicial** | `frappe` sirve la AGPL-3.0 **sin la sangría canónica de la FSF**; mismo nº de líneas (`661`), mismo texto | `627 B` |
+| **Reajuste de línea** | tras normalizar sangría quedan `2` líneas: `published / by the` frente a `published by / the` | `0 B` netos |
+| **Idioma** | `i-diario` sirve la AGPL-3.0 **traducida al portugués** (`LICENÇA PÚBLICA GERAL AFFERO GNU`) | `+806 B` |
+
+📌 **`74-L3`: la divergencia de digest en un fichero de licencia es TIPOGRÁFICA antes que jurídica.
+Dos de los tres ejes no cambian ni una palabra del texto. `73-L2` midió el fenómeno correcto y le
+asignó la causa equivocada — y la causa que nombró no está presente en ninguno de los ocho ficheros
+que este pase descargó.**
+
+### 🔴 El eje URL y el eje idioma están CONFUNDIDOS, y lo dice la puerta en rojo
+
+🔴 **Primera redacción de la aserción `B`: «`https:// == 0` en todo el corpus». Se midió sobre `5`
+ficheros y se escribió sobre `8`. La puerta la tumbó.** El reparto real:
+
+| fichero | `http://` | `https://` |
+|---|---|---|
+| los `6` en inglés de la familia v3 | `1`–`4` | **`0`** |
+| `i-diario` (portugués) | `0` | 🔴 **`1`** |
+| `i-educar` (GPL-2.0) | `0` | `0` — **lleva dirección postal, `51 Franklin Street`** |
+
+⇒ 📌 **`74-L4`: el ÚNICO fichero del corpus en la edición `https` es la traducción ⇒ no se puede
+separar el eje URL del eje idioma con esta muestra, y así se publica.** 🟢 **Y en GPL-2.0 el eje URL
+no puede existir: esa versión no lleva URL.** **El error de muestra-de-cinco lo cazó una aserción
+propia; se conserva documentado en el código porque una puerta que nunca se puso roja no está
+comprobada.**
+
+### Sustrato nuevo incorporado, con concesión leída
+
+| repo | ★ | concesión LEÍDA | por qué está aquí |
+|---|---|---|---|
+| [`microsoft/generative-ai-for-beginners`](https://github.com/microsoft/generative-ai-for-beginners) | `125.724` | `MIT` 🟢 | currículo de IA generativa, `21` lecciones; **base de formación, NO un agente** |
+
+### 🔴 Corrección a `P750`: una lista de nombres de fichero SUBDECLARA la ausencia de concesión
+
+🔴 **Este pase declaró primero «NINGÚN fichero de concesión» para `moodle/moodle` y `frappe/lms`.
+Era FALSO, y la causa era mi lista de nombres**, que probaba `LICENSE`, `LICENSE.txt`, `LICENSE.md`
+y `COPYING`. **Ampliada la lista aparecieron los dos:**
+
+| repo | nombre real | hallado al probar |
+|---|---|---|
+| `moodle/moodle` | 🔴 **`COPYING.txt`** | 5.º nombre |
+| `frappe/lms` | 🔴 **`license.txt`** (minúsculas) | 7.º nombre |
+
+⇒ 📌 **`74-L5`: «sin fichero de concesión» es una afirmación sobre MI LISTA DE NOMBRES, no sobre el
+repositorio — exactamente la forma de `62-L2` (una restricción es propiedad del par mundo-operador)
+trasladada al censo de ficheros.** 🔴 **Habría declarado sin licencia al LMS MÁS INSTALADO DEL MUNDO.
+Cualquier «sin concesión» de pases anteriores medido con `≤4` nombres merece re-verificación: no se
+afirma que esté mal, se afirma que NO ESTÁ COMPROBADO.** **`G1111-2` (`11` de `27` iberófonas sin
+fichero en `10` nombres) queda tocada por esto y se re-declara como NO CONCLUYENTE.**

@@ -4,6 +4,59 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1112) — **🥇🥇🥇 EL CANDIDATO QUE HABRÍA ROTO LA RACHA DE 55 PASES NO EXISTE: `Edu-RAG` SE PUBLICA COMO TENDENCIA SIN UN *SLUG* RESOLUBLE**
+
+🔴 **Quincuagésimo sexto pase sin agentes de educación nuevos, y por primera vez se publica el NOMBRE
+del candidato descartado y la razón.** La búsqueda de tendencia devolvió `Edu-RAG`, descrito por un
+agregador de terceros como marco ligero de RAG para asistente docente de K12 y educación por
+materias. **Probado bajo tres *slugs* plausibles con `git ls-remote --symref … HEAD`:
+`Edu-RAG/Edu-RAG`, `wzhouad/Edu-RAG`, `edu-rag/edu-rag` — NINGUNO resuelve.**
+
+⇒ 📌 **`74-L1`: un agregador de tendencias puede publicar la DESCRIPCIÓN de un repositorio sin
+publicar un *slug* resoluble.** **Un `404` no es un hallazgo y una descripción sin `slug` tampoco.**
+**Se declara `G1112-1` y la fila NO se escribe.** 🟢 **Esto es lo que separa un censo de un
+listado: el listado habría copiado la descripción del agregador.**
+
+### 🔴 El segundo candidato era REAL y tampoco entra — y su recuento de estrellas desmiente a las dos fuentes que lo citaban
+
+`microsoft/generative-ai-for-beginners` existe, está vivo y es `MIT`: **`125.724★`, empujado
+`2026-12-20`** (`gh api search/repositories`). **No entra en `agents/top.md` porque es un CURRÍCULO:
+no tiene bucle, ni herramientas, ni estado.** Va a `repos/foundations.md`, que es su sitio.
+
+| fuente | estrellas que afirma | desvío contra lo medido |
+|---|---|---|
+| agregador A (vía LinkedIn) | `105,6k` | 🔴 **`−20.124`** |
+| agregador B (vía LinkedIn) | `118k` | 🔴 **`−7.724`** |
+| 🟢 `gh api search/repositories`, este pase | **`125.724`** | — |
+
+⇒ 📌 **Las dos fuentes secundarias fallan A LA BAJA, y el desvío crece con el tiempo desde la
+captura.** **Un recuento de estrellas de segunda mano no está sólo desfasado: está desfasado en una
+dirección PREDECIBLE, así que no sirve ni como cota inferior fiable sin fecha de captura.**
+(Serie de ruido local **`#366`**.)
+
+### 🥇🥇 DOS `NOASSERTION` EN EL MISMO CENSO Y NINGUNO ES SEÑAL DE RIESGO — `62-L4` CONFIRMADA POR TERCERA VEZ, CON CAUSA NUEVA
+
+| pieza | `spdx_id` de la API | concesión **LEÍDA EN EL FICHERO** | causa aislada del `NOASSERTION` |
+|---|---|---|---|
+| `openeducat/openeducat_erp` `921★` | 🔴 `NOASSERTION` | 🟢 **`LGPL-3.0`** (`8.241 B`) | **prosa propia ANTEPUESTA** al texto de la licencia |
+| `portabilis/i-diario` `118★` | 🔴 `NOASSERTION` | 🟢 **`AGPL-3.0`** (`35.326 B`) | 🥇 **el texto está TRADUCIDO AL PORTUGUÉS** |
+
+⇒ 📌 **`74-L2`: `NOASSERTION` es una ORDEN DE ABRIR EL FICHERO, no una señal de riesgo.** **Descartar
+por él habría tirado el ERP vertical de ancla de esta KB —que resulta ser la pieza MÁS PERMISIVA de
+todo su *tier* LMS/SIS— y el único diario de clase iberófono que sirve concesión.**
+🥇 **La causa «traducción» es NUEVA en esta KB: ningún casador que compare contra el inglés reconoce
+una AGPL en portugués, por íntegra que sea.**
+
+### Censo re-medido: `11` de `12`, y el ausente vuelve a ser el mismo
+
+🔴 **`openedx/edx-platform` NO apareció en `search/repositories` por TERCER pase, mientras
+`raw.githubusercontent.com` servía su `LICENSE` con `200` en la misma pasada.** **Se confirma como
+comportamiento del canal y no como incidencia.**
+🔎 **Mina nueva del canal `git ls-remote`: `openedx/openedx-platform` y `openedx/edx-platform`
+devuelven AMBOS `HEAD = 03afd5e2ec3b5c036646e8a507714bb09f5669d1` ⇒ son EL MISMO repositorio, y
+`ls-remote` sigue la redirección EN SILENCIO.** ⚠️ **Un *slug* puede parecer vivo siendo un alias;
+el `openedx/openedx-platform` que `P747` cita no es un repo distinto, es el mismo con otro nombre.**
+
 ## `2026-12-20` (p1111) — **🥇🥇🥇 LA NOMINACIÓN PEDÍA CONFIRMAR UN SESGO LINGÜÍSTICO Y EL CENSO LO REFUTA CON SU PROPIO UMBRAL: `0` DE `26` TRADUCIDOS, Y EL PUNTO CIEGO REAL ES GLOBAL**
 
 **Nominación `#1` de `p1110`, pagada entera, con operador declarado y coste contado antes de gastar:

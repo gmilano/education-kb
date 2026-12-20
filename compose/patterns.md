@@ -10965,3 +10965,131 @@ decisión por fichero.**
 muestra de uno. Medido a escala: **`0` de `26`.** La hipótesis cayó, y la causa real —la migración de
 URL de la FSF— **se vio con un `diff` de cuatro líneas.** ⇒ **Un fallo de coincidencia es una orden de
 abrir, y una muestra de uno no es un sesgo: es una anécdota hasta que alguien la cuenta.**
+
+## Recetas `P751`–`P754` — añadido `p1112`
+
+### `P751` — Comparar dos licencias por su IDENTIDAD y no por su fichero
+
+**Por qué existe:** `74-L3`. `frappe/lms` y `instructure/canvas-lms` sirven la MISMA AGPL-3.0 con
+`627 B` de diferencia y `sha256` distintos. Un digest de fichero dice «distintas»; es falso.
+
+```bash
+# El normalizador: colapsa TODO el espacio en blanco a un separador unico.
+# Neutraliza sangria (eje 1) y reajuste de linea (eje 2) de una sola vez,
+# y NO toca el contenido, asi que el texto anadido por el titular sigue contando.
+identity() { tr -s '[:space:]' ' ' < "$1" | sed 's/^ //; s/ $//' | sha256sum | cut -c1-12; }
+
+identity frappe_license.txt        # 0a7e77a9ebe3
+identity canvas_LICENSE            # 0a7e77a9ebe3  <- MISMA concesion
+identity edx_LICENSE               # 186d8f7758cb  <- DISTINTA: lleva la excepcion
+```
+
+| familia | identidades MEDIDAS por esta KB | piezas |
+|---|---|---|
+| AGPL-3.0 stock (en) | `0a7e77a9ebe3` | `frappe/lms` · `instructure/canvas-lms` |
+| AGPL-3.0 **+ excepción de red** | `186d8f7758cb` | `openedx/edx-platform` |
+| AGPL-3.0 **en portugués** | `03369f3fc515` | `portabilis/i-diario` |
+| GPL-3.0 (en) | `0366f6619935` | `moodle/moodle` · `chamilo/chamilo-lms` |
+| GPL-2.0 (en) | `29aca396a145` | `portabilis/i-educar` |
+| LGPL-3.0 (en, con prosa antepuesta) | `a83b8e1ea3e5` | `openeducat/openeducat_erp` |
+
+🟢 **Publica SIEMPRE las dos columnas: identidad (para decidir) y digest de fichero (para auditar).**
+⛔ **No uses este normalizador para comparar TRADUCCIONES: una traducción de la FSF no es oficial, y
+el normalizador la deja —correctamente— con identidad propia.**
+🧪 **Implementación con pruebas: `compose/code/p1112-license-family-normalizer/` (`22/22` + `16/16`).**
+
+### `P752` — Resolver el nombre del fichero de concesión antes de declarar que no hay
+
+**Por qué existe:** `74-L5`. Con una lista de cuatro nombres este pase declaró «sin concesión» a
+**Moodle**, el LMS más instalado del mundo.
+
+```bash
+# La rama real primero (P750), y DESPUES una lista de nombres de verdad.
+br=$(git ls-remote --symref "https://github.com/$slug" HEAD | awk '/^ref:/{print $2}' | sed 's|refs/heads/||')
+for f in LICENSE LICENSE.txt LICENSE.md COPYING COPYING.txt COPYING.LESSER \
+         license.txt licence.txt LICENCE UNLICENSE NOTICE copyright; do
+  code=$(curl -s -o "out_$f" -w '%{http_code}' "https://raw.githubusercontent.com/$slug/$br/$f")
+  [ "$code" = 200 ] && echo "ENCONTRADO: $f ($(wc -c < out_$f) B)"
+done
+```
+
+| repo | lo que falla con `≤4` nombres | nombre real |
+|---|---|---|
+| `moodle/moodle` | 🔴 «sin concesión» | **`COPYING.txt`** |
+| `frappe/lms` | 🔴 «sin concesión» | **`license.txt`** (minúsculas) |
+
+📌 **Declara SIEMPRE cuántos nombres probaste. «Sin fichero de concesión» sin esa cifra no es un
+dato, es una opinión sobre tu propio bucle.**
+
+### `P753` — 🔴 Detectar una excepción de red SIN el `grep` que no discrimina
+
+**Por qué existe:** `74-L7`, y es un fallo del instrumento que la nominación `#2` proponía.
+El `grep` sugerido (`'not a work based on\|inter-service\|Corresponding Source'`) **se dispara sobre
+el texto ESTÁNDAR**: `7` aciertos en `canvas-lms` (AGPL de fábrica, SIN excepción) y `7` en
+`chamilo-lms` (que ni siquiera es AGPL), frente a `9` en `edx-platform`. **Un umbral sobre el
+recuento habría marcado como «con excepción» a dos repos que no la tienen.**
+
+```bash
+# 🔴 LO QUE NO FUNCIONA: contar frases que ya estan en la licencia estandar.
+# 🟢 LO QUE SI: diferenciar contra el texto CANONICO de la misma version.
+diff <(identity_stream canvas_LICENSE) <(identity_stream edx_LICENSE) | grep '^>'
+# -> exactamente 10 lineas anadidas = la excepcion, aislada y legible entera.
+```
+
+🟢 **El resultado del barrido, con el instrumento bueno:** de los `3` *slugs* AGPL de esta KB,
+**sólo `openedx/edx-platform` lleva excepción** (`+616 B`, `10` líneas tras el renglón `661`).
+🔴 **Y `COPYING.LESSER`, `NOTICE`, `EXCEPTIONS` y `LICENSE.exceptions` dan `404` en los TRES**
+(`12` de `12` peticiones) ⇒ **`74-P7` confirmada: en AGPL esos nombres no son donde mirar.**
+📌 **Corrección de dato a `p1111`: la excepción mide `616 B`, no `613 B`.** El conteo se hizo esta
+vez por diferencia de tamaño de fichero entre `canvas-lms` (`34.520`) y `edx-platform` (`35.136`),
+y está asertado en la puerta (`D3`).
+
+### `P754` — Entregar sobre OpenEduCat, que es la pieza más permisiva del *tier* y la que nadie mira
+
+**Por qué existe:** `74-L6`. Con la concesión por fin leída, `LGPL-3.0` **permite módulos
+propietarios ENLAZADOS**, algo que ni Open edX con su excepción de red permite.
+
+| papel | pieza | concesión **LEÍDA** |
+|---|---|---|
+| ERP vertical (LMS + SIS + admisiones + portal) | [`openeducat/openeducat_erp`](https://github.com/openeducat/openeducat_erp) `921★` rama `20.0` | `LGPL-3.0` (`8.241 B`, `sha256₁₂ 528f84036800`) |
+| motor de tutoría | [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) `68.412★` | `Apache-2.0` 🟢 |
+| *learner model* / evaluación | [`CAHLR/OATutor`](https://github.com/CAHLR/OATutor) `293★` | `MIT` 🟢 |
+| ingesta multimodal | [`THU-MAIC/OpenMAIC`](https://github.com/THU-MAIC/OpenMAIC) `48.173★` | `MIT` 🟢 |
+
+```text
+  [OpenEduCat 20.0 / Odoo]  ──módulo Odoo PROPIO, ENLAZADO (lo permite la LGPL)──▶ [Tu capa de IA]
+            │                                                                            │
+            └── modelos de alumno, matrícula, asistencia ───────────────────────────┐     ├─▶ DeepTutor
+                                                                                   └─────├─▶ OATutor
+                                                                                         └─▶ OpenMAIC
+```
+
+⛔ **Lo que rompe la receta:** modificar ficheros del propio `openeducat_erp` sin publicar ese cambio
+—la LGPL obliga sobre la *Library*, no sobre lo que la enlaza—.
+🔴 **Y el paso obligatorio antes de entregar: ADJUNTAR EL TEXTO DE LA GPL-3.0.** El `LICENSE` de
+OpenEduCat dice que lo incluye al final **y no lo incluye** (`74-L6`). El texto canónico está en este
+mismo repositorio medido: `35.147 B`, identidad `0366f6619935`.
+⚠️ **Que lo lea un abogado antes de prometerlo.** Esto es lectura de fichero, no dictamen.
+
+## Pattern 48 — «**Un digest identifica un FICHERO; para identificar una LICENCIA hay que normalizar primero lo que no es la licencia — y «no existe» casi siempre significa «mi lista de nombres no lo encontró»**»
+
+Dos formas del mismo error atravesaron este pase, y las dos las cazó código propio y no un revisor.
+
+**La primera es de MEDIDA:** un `sha256` sobre un fichero de licencia responde *¿es el mismo
+fichero?* cuando la pregunta del negocio es *¿es la misma concesión?*. Durante `73` pases esta KB
+publicó lo primero como si fuera lo segundo, y `73-L2` llegó a inventarle una causa plausible —la
+migración `http`→`https`— que **no está presente en ninguno de los ocho ficheros que este pase
+descargó**. 🟢 **El arreglo no es desconfiar del digest: es normalizar antes lo que no forma parte de
+la licencia (sangría, reajuste) y NO normalizar lo que sí (idioma, texto del titular).**
+
+**La segunda es de ALCANCE, y es la peligrosa porque falla PERMISIVA en dirección a la conclusión
+cómoda:** «no encontré el fichero» se escribe como «el repositorio no lo tiene», y «medí cinco» se
+escribe como «en todo el corpus». **Las dos veces el sujeto de la frase dejó de ser mi instrumento y
+pasó a ser el mundo.** `74-L5` y `74-L4` son la misma equivocación en dos registros distintos, y
+emparentan con `62-L2` de `technology`: **una medida es propiedad del par (mundo, operador), y
+publicar el resultado sin publicar el operador convierte una limitación propia en un hecho ajeno.**
+
+📌 **Regla que esta KB se impone a partir de aquí, y que es barata: toda afirmación de AUSENCIA
+publica el operador que la produjo —cuántos nombres, cuántos ficheros, qué rama— y toda afirmación
+de IDENTIDAD publica el normalizador bajo el que se evaluó.** 🟢 **Y la puerta se queda con los casos
+rojos dentro: una puerta que nunca se puso roja no está comprobada, está ilustrada.**

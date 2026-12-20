@@ -9705,3 +9705,82 @@ es la migración `http`→`https` de la FSF**, global y barata de ver. 🔴 **Y 
 resultó ser una licencia propietaria que copia el íncipit de la MIT para después prohibir casi todo.**
 🔴 **Marcador honesto: `73-P10` refutada por los datos de este mismo pase, y la refutación va en
 `T414` con los tres números a la vista.**
+
+## T415 — 🔴 La adopción de IA en educación superior de LATAM va por delante de su gobernanza, y por primera vez esta KB tiene la cifra de una fuente multilateral y no de un blog
+
+**UNESCO IESALC, estudio sobre `200` instituciones de educación superior en `19` países: `87 %` usa
+IA en al menos un área de su actividad y sólo `26 %` tiene una estrategia formal de IA.**
+🟢 **Es la mejor fuente regional que este plano ha alcanzado en varios pases: multilateral, con
+universo declarado (`200` instituciones, `19` países) y con las dos cifras tomadas del mismo
+instrumento, que es lo que permite restarlas.** ⇒ **Brecha de gobernanza de `61` puntos.**
+Refuerzo independiente en el tramo escolar: **Cetic.br (2026) mide `53 %` de directivos escolares
+brasileños usando IA y sólo `22 %` con directrices en su centro** — brecha de `31` puntos, mismo
+signo, instrumento distinto y país distinto.
+
+## T416 — 🥇 El alto riesgo educativo del AI Act se movió a diciembre de 2027, pero la transparencia del artículo 50 NO se movió
+
+**Las obligaciones de alto riesgo para educación pasaron del `2 de agosto de 2026` al
+`2 de diciembre de 2027`** según las fuentes secundarias más recientes, que lo atribuyen al paquete
+*Digital Omnibus* (citado como Reglamento (UE) 2026/1744). 🔴 **Pero dos cosas siguen en pie y son
+las que muerden en 2026:** las obligaciones de **transparencia del artículo 50 aplican desde el
+`2 de agosto de 2026`**, y la **prohibición del reconocimiento de emociones en centros educativos
+rige desde febrero de 2025** (art. 5(1)(f)).
+🔴 **Fuentes en conflicto declarado:** parte del material alcanzado **sigue dando agosto de 2026**
+como fecha de alto riesgo. **La fecha de diciembre de 2027 es la que aparece en el material más
+reciente, y NO se ha podido contrastar contra el Diario Oficial — ver `G1112-3`.**
+⚠️ **Consecuencia de venta, sin adornos: la ventana larga es de cumplimiento de alto riesgo; la
+ventana CORTA, ya vencida, es de transparencia. Vender «hay tiempo hasta 2027» es incorrecto.**
+
+## T417 — APAC: seis economías con instrumento de IA en vigor, y la educación nombrada explícitamente como alto riesgo en Vietnam
+
+**PECC (*State of the Region 2026-2027*) cuenta `6` economías de Asia-Pacífico que movieron
+instrumentos dedicados de IA a vigencia o adopción entre enero de 2025 y septiembre de 2026.**
+Piezas concretas del tramo: **la ley de IA de Corea del Sur en vigor desde enero de 2026** con año
+piloto de aplicación limitada; **la decisión de julio de 2026 de Vietnam, que lista la educación
+entre seis sectores de IA de alto riesgo**; y **el plan de acción «IA + educación» de China de abril
+de 2026**, sobre autoridades provinciales que ya fijaban horas mínimas anuales de instrucción en IA
+desde 2025. **Adopción medida en el tramo universitario: `59 %` de las universidades de la región usa
+corrección automatizada y sólo `30 %` tutores o *chatbots* virtuales** (informe vinculado a Huawei,
+febrero de 2026). ⚠️ **Fuente de parte interesada, y así se marca.**
+📌 **Lectura de PECC que esta KB adopta porque contradice su propio sesgo: «el reto principal ya es
+la capacidad de implantación, no la escasez de política».**
+
+## T418 — 🔴 La dispersión de la cifra de mercado es propiedad del HORIZONTE, y este plano lo confirma con sus propios números
+
+| año | fuentes alcanzadas | dispersión |
+|---|---|---|
+| **2026 (base)** | Grand View ≈ `11,4 B$` · Coherent ≈ `11,4 B$` · HolonIQ (vía secundaria) ≈ `23 B$` | **`2,0×`** |
+| **2031-2035 (pronóstico)** | CAGR `30,37 %` a 2031 (APAC) frente a `44,1 %` para 2026-2035 | **`1,45×` en la TASA**, que compuesta a diez años da **`> 3,5×` en el nivel** |
+
+⇒ 🟢 **`62-L5` de `technology` («la dispersión es propiedad del horizonte, no de la fuente») VIAJA a
+este plano: el año base discrepa `2,0×` y el nivel pronosticado discrepa más de `3,5×`.**
+🔴 **Pero se dice el límite con el que se ha medido: para el año base hay TRES cifras de nivel y para
+el pronóstico sólo hay TASAS, no niveles comparables. El `> 3,5×` es una COMPOSICIÓN hecha por esta
+KB, no una cifra publicada por nadie.** ⚠️ **Por eso `T418` se marca como CONSISTENTE CON `62-L5`,
+no como confirmación independiente.** **Y ninguna de estas fuentes es primaria: son informes de
+investigación de mercado de pago o sus notas de prensa.**
+
+## §297 — Pase 74 (`p1112`): el pase que fue a contar ediciones de una licencia y encontró que el digest no medía lo que la KB creía
+
+**La nominación `#1` mandaba contar ediciones canónicas por versión de licencia bajo la premisa de
+que serían dos, `http` y `https`. El resultado es que la premisa es falsa, el eje propuesto no
+aparece en ninguno de los ocho ficheros descargados, y los ejes reales son tres —sangría, reajuste
+de línea e idioma— de los cuales DOS no cambian ni una palabra del texto.** De ahí sale `74-L3` y,
+con él, el único artefacto reutilizable del pase: **un normalizador que convierte el digest de un
+fichero de licencia en un digest de IDENTIDAD de la licencia**, verde en `22` aserciones de puerta
+y `16` pruebas, **y que colapsa el ruido tipográfico PRESERVANDO el texto que añade el titular** —
+que es la propiedad que lo hace utilizable para decidir y no sólo para comparar.
+
+🔴 **El pase se pone dos rojos a sí mismo y los dos importan.** El primero: la aserción `B` afirmaba
+`https:// == 0` «en todo el corpus» **medido sobre cinco ficheros y escrito sobre ocho**, y la propia
+puerta la tumbó ⇒ `74-L4`, con la confesión de que es el error de muestra que esta KB lleva varios
+pases reprochando a sus predecesores. El segundo: **declaré «sin fichero de concesión» a
+`moodle/moodle` y a `frappe/lms` por una lista de cuatro nombres**; los dos sirven su licencia, en
+`COPYING.txt` y en `license.txt` ⇒ `74-L5`, **y habría declarado sin licencia al LMS más instalado
+del mundo.**
+
+🟢 **Lo que el pase deja cobrado:** `G1111-3` pagada —**OpenEduCat es `LGPL-3.0` leída, y su fichero
+promete un texto de la GPL que no contiene** (`74-L6`)—, `G1111-6` cerrada con tabla de familia, y
+`74-P7` confirmada (`COPYING.LESSER` da `404` en todos los *slugs* AGPL). 🔴 **Lo que deja sin
+cobrar y no disimula:** `G1110-1` sigue sin muestrearse por CUARTO pase, y la nominación `#2`
+—barrer excepciones de red— **se pagó con un instrumento que resultó no discriminar** (`74-L7`).

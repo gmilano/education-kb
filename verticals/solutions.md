@@ -3392,3 +3392,75 @@ abierto», NO se promueve a este *tier* en este pase:** la búsqueda devolvió *
 vendedor** (`openeducat.org` en siete idiomas), **ninguna página declara la licencia**, y el `LGPL`
 que esta KB le atribuye por herencia de Odoo **no se ha verificado leyendo el fichero en este pase**.
 **Se declara como no verificado en vez de repetirlo: `G1111-3`.**
+
+## Pase 74 (`p1112`, 2026-12-20) — Se paga `G1111-3`: OpenEduCat es `LGPL-3.0` LEÍDA, y su fichero de licencia promete algo que no contiene
+
+**El LMS permisivo de ancla sigue sin existir por UNDÉCIMO pase.** Lo que sí se mueve este pase es el
+*tier* de ERP vertical, que llevaba desde el principio citado **por herencia**.
+
+### `G1111-3` PAGADA — y hubo que resolver la rama para poder pagarla
+
+🔴 **El *slug* no es el que esta KB venía insinuando y la rama no es `main` ni `master`:**
+
+| probado | `git ls-remote --symref … HEAD` |
+|---|---|
+| `openeducat/openeducat` | 🔴 no resuelve |
+| `openeducat/OpenEduCat` | 🔴 no resuelve |
+| `openeducat/openeducat-erp` | 🔴 no resuelve |
+| 🟢 `openeducat/openeducat_erp` | **`20.0`** |
+
+🟢 **Concesión LEÍDA en `https://raw.githubusercontent.com/openeducat/openeducat_erp/20.0/LICENSE`:
+`8.241 B`, `sha256₁₂ 528f84036800`, identidad `a83b8e1ea3e5`.** Texto servido:
+
+> *OpenEduCat is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3 (LGPLv3), as
+> included below. Since the LGPL is a set of additional permissions on top of the GPL, the text of
+> the GPL is included at the bottom as well.*
+
+⇒ 🟢 **El `LGPL-3.0` que esta KB le atribuía por herencia de Odoo RESULTA CORRECTO, y a partir de hoy
+está MEDIDO.** **`74-P10` acertada. La pieza se promueve al *tier* con digest.**
+
+### 🔴🔴 PERO el fichero MIENTE sobre su propio contenido, y es un defecto jurídico real
+
+El propio texto dice que **el texto de la GPL va incluido al final**. **No va.** Medido:
+
+| control | resultado |
+|---|---|
+| tamaño total del `LICENSE` | `8.241 B` |
+| tamaño de la GPL-3.0 completa, sola | `35.147 B` (medido en `moodle` y `chamilo` este mismo pase) |
+| `grep -c '^ *GNU GENERAL PUBLIC LICENSE'` | 🔴 **`0`** |
+| `grep -c 'TERMS AND CONDITIONS'` | 🔴 **`0`** |
+| última línea del fichero | termina a mitad de la LGPL, en la cláusula de versiones futuras |
+
+⇒ 📌 **`74-L6`: la LGPL-3.0 es, por su propio texto, un conjunto de PERMISOS ADICIONALES SOBRE LA
+GPL-3.0. Un `LICENSE` que incorpora la LGPL y promete la GPL sin adjuntarla deja la concesión
+INCOMPLETA POR SU PROPIA DESCRIPCIÓN.** 🟢 **Operativamente no es un bloqueo —el texto que falta es
+público, canónico y está en este mismo repositorio (`35.147 B`, identidad `0366f6619935`)— pero
+quien entregue a cliente debe adjuntarlo él, y conviene decirlo antes y no después.**
+⚠️ **Aviso de abogado, igual que en `P747`: esto es lectura de fichero, no dictamen.**
+🔎 **Detalle menor que confirma que el fichero está editado a mano y no es texto de origen: contiene
+la errata `publishedunder` (sin espacio) en su cuarto párrafo.**
+
+### Estado del *tier* LMS/SIS/ERP tras este pase
+
+| pieza | papel | concesión **leída** | disposición comercial |
+|---|---|---|---|
+| [`openedx/edx-platform`](https://github.com/openedx/edx-platform) | LMS | `AGPL-3.0` **+ excepción de red** (`+616 B`) | 🟢 *tier* de IA por RPC viable — ver `P747` |
+| [`moodle/moodle`](https://github.com/moodle/moodle) | LMS | `GPL-3.0` (`COPYING.txt`) | 🟡 capa externa, sin enlazar |
+| [`instructure/canvas-lms`](https://github.com/instructure/canvas-lms) | LMS | `AGPL-3.0` stock, **sin excepción** | 🔴 bloqueo de red |
+| [`frappe/lms`](https://github.com/frappe/lms) | LMS | `AGPL-3.0` stock, **sin excepción** | 🔴 bloqueo de red |
+| [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) | LMS | `GPL-3.0` | 🟡 capa externa |
+| [`openeducat/openeducat_erp`](https://github.com/openeducat/openeducat_erp) | ERP vertical (LMS+SIS) | 🟢 **`LGPL-3.0` MEDIDA** | 🟢 **la más permisiva del *tier*: módulos propios enlazables** |
+| [`portabilis/i-educar`](https://github.com/portabilis/i-educar) | SIS público (BR) | 🔴 **`GPL-2.0`**, no v3 | 🟡 capa externa; **sin cláusula de red** |
+| [`portabilis/i-diario`](https://github.com/portabilis/i-diario) | diario de clase (BR) | `AGPL-3.0` **en portugués** | 🔴 bloqueo de red |
+
+🥇 **El hallazgo comercial del pase, dicho en una línea: `openeducat_erp` es, con la concesión por fin
+leída, LA PIEZA MÁS PERMISIVA DE TODO EL *TIER* — `LGPL-3.0` permite módulos propietarios enlazados,
+que es algo que ni Open edX con su excepción permite.** ⚠️ **Y lleva `921★` frente a los `7.733` de
+Moodle: es la pieza infravalorada del plano, no la popular.**
+
+### 🔴 Por qué «el LMS permisivo de ancla no existe» ha dejado de ser la pregunta útil
+
+**Décimo pase consecutivo buscándolo y undécimo sin encontrarlo.** 📌 **Este pase propone RETIRAR la
+búsqueda: `74-L6` más `P747` muestran que la pregunta accionable no es «¿hay un LMS MIT?» sino
+«¿qué permite EXACTAMENTE el fichero de ESTE LMS?» — y esa sí tiene respuesta distinta para cada una
+de las ocho piezas de la tabla de arriba.** **Se declara como propuesta, no como decisión tomada.**
