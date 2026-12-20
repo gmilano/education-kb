@@ -9370,3 +9370,132 @@ obligación fechada: Illinois y Ohio tienen mandatos con fecha de julio de 2026*
 🔵 **Lo que este pase deja medido y no repetible:** las cinco regiones siguen con reparto desigual,
 y **el argumento regulatorio europeo deja de ser diferenciador exclusivo de venta en educación** —
 que es, en términos comerciales, el hallazgo de mundo más caro del pase.
+
+## T398 — LATAM YA TIENE OBLIGACIÓN FECHADA EN EDUCACIÓN, Y ES MÁS DURA QUE LA EUROPEA
+
+**El hallazgo de mundo del pase 71, y retira de esta KB su última asimetría regional.** Brasil:
+**Parecer CNE/CP n.º 15/2026**, homologado por el MEC el **10 de noviembre de 2026**, formalizado como
+**Resolución CNE/CP n.º 1, de 11 de noviembre de 2026** — *Diretrizes para a Utilização da
+Inteligência Artificial na Educação Brasileira*. **Alcanza instituciones públicas y privadas, de
+educación infantil a educación superior, y da `12 meses` para adecuarse** (⇒ **noviembre de 2027**).
+
+**Y no es una obligación de alfabetización: trae prohibiciones sustantivas.**
+
+| lo que la norma brasileña prohíbe | por qué importa a un estudio |
+|---|---|
+| acceso directo y **no supervisado** a herramientas de IA en infantil y años iniciales | mata el producto «tutor para niños» sin capa de supervisión docente |
+| **vigilancia biométrica continua** | mata la proctorización biométrica tal como se vende hoy |
+| uso de datos educativos para **publicidad** | mata el modelo de monetización por datos |
+| **calificar redacciones y pruebas discursivas sin corrección del profesor** | 🔴 **mata la calificación automática de desarrollo como función autónoma** |
+| **sancionar a un alumno sólo por un detector de texto generado por IA** | mata la integridad académica basada en detectores |
+| formación permanente de profesionales | **obligatoria**, no recomendada |
+
+⇒ 📌 **Comparada con la UE, Brasil es MÁS exigente y LLEGA ANTES:** el alto riesgo educativo europeo
+aplica desde **2 de diciembre de 2027** (`T399`) y regula sobre todo *procedimiento*; Brasil exige
+adecuación en **noviembre de 2027** y **prohíbe funciones de producto concretas**.
+🔴 **Esto cierra `G1108-4` en su mitad que importaba: no hizo falta la Ley General de IA de México
+para que LATAM tuviera regla fechada en educación.** México sigue sin ley federal de IA (el proyecto
+sigue en el Senado), pero **la pregunta ya no decide si la región tiene obligación.**
+⚠️ **Procedencia dicha sin adornos: todo esto llegó por BUSCADOR. `curl` recibe `403` /
+`connect_rejected` de `www.gov.br`, así que el PDF de la resolución en el sitio del CNE NO se abrió
+desde esta sesión. Se cita como TERCERO.** `71-P9` **FALLADA, y el fallo es el hallazgo.**
+
+## T399 — `G1108-5` CERRADA: LA FECHA DE ALTO RIESGO EDUCATIVO ES EL 2 DE DICIEMBRE DE 2027, Y LA «DISPUTA» ERA UN APLAZAMIENTO QUE ESTA KB LEYÓ COMO CONTRADICCIÓN
+
+**Seis pases en disputa, resuelta con convergencia de fuentes.** El **2 de agosto de 2026** era la
+fecha ORIGINAL del Anexo III; el *Digital Omnibus* —citado de forma consistente como
+**Reglamento (UE) 2026/1744**— la **aplazó al 2 de diciembre de 2027** (art. 113, párrafo tercero,
+letra c)(i)). **Educación entra por el Anexo III punto 3(b): sistemas que evalúan resultados de
+aprendizaje.**
+
+| población | fecha aplicable |
+|---|---|
+| sistemas de alto riesgo del Anexo III (educación incluida) | **2 de diciembre de 2027** |
+| sistemas **heredados** ya en el mercado antes del 2-ago-2026, uso de **autoridad pública** (art. 111.2) | **hasta 2 de agosto de 2030** |
+| prohibiciones del art. 5 | **ya vigentes desde el 2 de febrero de 2025, NO aplazadas** |
+| alfabetización de personal (art. 4) | **ya vigente desde el 2 de febrero de 2025** |
+
+⇒ 📌 **`71-P5` FALLADA en la dirección, acertada en la forma.** Predije que la disputa resultaría ser
+*«dos reglas sobre dos poblaciones»* — **lo es** — pero puse el 2026 como fecha vigente y el 2027 como
+la de los sistemas heredados, y **es exactamente al revés**: 2027 para los nuevos, **2030** para los
+heredados de autoridad pública.
+🔵 **`G1108-3` mejora pero no se cierra: `Reglamento (UE) 2026/1744` ya no aparece en una sola fuente
+—convergen varias— pero `curl` recibe `403` de `eur-lex.europa.eu` (`71-P6` acertada), así que sigue
+SIN contrastar contra el Diario Oficial.** ⛔ **No usar el número de reglamento en propuesta sin abrir
+`eur-lex` primero.**
+🥇 **Y la lectura comercial que se invierte:** 16 meses más de margen no son un respiro, son **la
+ventana de venta**. Un cliente europeo que empiece a cumplir en 2027 llega tarde a un diseño que hay
+que hacer antes.
+
+## T400 — NORTH AMERICA REGULA POR ESTADOS, EN VOLUMEN, Y CONTRA LA CORRIENTE FEDERAL
+
+**`71-P10` acertada en NA: hay incorporaciones nuevas sobre Illinois y Ohio.** Los rastreadores no
+coinciden entre sí y por eso se publican los DOS con su procedencia: **MultiState, `134` proyectos de
+ley en `31` estados (marzo de 2026)**; **AAAS, `118` proyectos en `32` estados con `25` leyes
+promulgadas en `16` estados**. ⚠️ **Discrepan en recuento y fecha: son direccionales, no auditados.**
+
+| estado | qué hace | cuándo |
+|---|---|---|
+| **Illinois** | S.B. 1920: el consejo estatal debe publicar guía de IA para distritos | **1 de julio de 2026** |
+| **Idaho** | obliga a los distritos a adoptar política local de IA y fija estándares de alfabetización | 2026 |
+| **Virginia** | programa piloto de IA para escuelas | 2026 |
+| **Maryland**, **Oklahoma** | medidas de IA específicas de educación | 2026 |
+| **Utah** | permite a los distritos regular gafas con IA (seguridad, adaptación, razón médica) | 2026 |
+| **Nueva York (ciudad)** | **moratoria de un año de IA para pre-K a 8.º** | curso **2026-27** |
+
+🔴 **Y el conflicto de capas, que es lo que un estudio tiene que saber vender:** una orden ejecutiva
+federal de diciembre de 2025 busca **restringir las leyes estatales de IA que choquen con la política
+federal**, con un grupo de trabajo para impugnarlas y un marco nacional publicado en marzo de 2026.
+**Los estados siguen adelante igualmente.** ⇒ 📌 **En NA el riesgo del cliente no es «¿cumplo la
+norma?», es «¿qué norma gana?». Eso es trabajo de GOBERNANZA DE COMPRA, no de producto**, y confirma
+el encaje regional que `p1108` ya había medido.
+
+## T401 — APAC MANDA CURRÍCULO, NO PRODUCTO, Y LA BRECHA INTERNA SE ENSANCHA
+
+**China** mantiene el caso más formal: IA obligatoria con **8 h anuales en Pekín** y **6 h en
+Guangdong**. **India** entra `IA y Pensamiento Computacional` en **todas** las escuelas **desde 3.º,
+curso 2026-27**, alineado con la NEP 2020. **Japón** se mantiene neutral y vigila pilotos sin
+mandatar. **Malasia** es la excepción declarada entre los países cubiertos: no lo ha mandatado.
+**Tailandia** reporta uso **>90 % en estudiantes y 81 % en docentes** (febrero de 2026).
+🔴 **El dato incómodo de la región lo pone la propia ASEAN Foundation (*AI Ready ASEAN*): los
+sistemas educativos del sudeste asiático están en estadios **profundamente desiguales** y la brecha
+**se ensancha**; **menos de la mitad de los docentes confía en las políticas y la gobernanza de IA de
+su institución.**
+📌 **Encaje: APAC compra PRODUCTO y currículo (`p1108` ya lo midió), pero el cuello de botella medido
+es la GOBERNANZA institucional, no la herramienta.** Actores públicos con nombre: **KERIS** (datos e
+infraestructura) y **KICE** (currículo y evaluación) en Corea; Filipinas con **MIT / Day of AI** para
+un currículo nacional.
+
+## T402 — EL TAMAÑO DE MERCADO SIGUE SIN SER CITABLE, Y LA DISPERSIÓN DEL AÑO MEDIDO NO BAJA
+
+**Para 2025 tres casas distintas sobre el mismo material: `7.570 M USD`, `8.300 M USD` y
+`9.580 M USD` ⇒ dispersión del año MEDIDO `1,27×`, idéntica a la que midió `p1108`.** Para **2026**,
+**`11.400 M USD`** (Grand View) con proyección a **`57.200 M USD` en 2033** (**CAGR `25,9 %`**); otra
+casa proyecta **`>112.000 M USD` para 2034** sobre una base de 2025 MÁS BAJA.
+⇒ 📌 **`62-L5` de `technology` (la dispersión es propiedad del HORIZONTE) por fin tiene material aquí
+y lo CONFIRMA: año medido `1,27×`, año lejano `~2×` entre dos proyecciones que parten de bases
+distintas.** ⚠️ **Todas de vendedor, ninguna contra fuente primaria: `oecd.org` sigue rechazado.**
+🔵 **Cifras de adopción con la misma cautela: `86 %` de organizaciones educativas usando IA generativa
+(cifra de origen Microsoft citada por tercero) y `~54 %` de estudiantes usándola semanalmente (G2).**
+
+## §294 — Pase 71 (`p1109`): el pase que vino a cerrar una laguna de licencia y encontró que la KB medía con dos reglas distintas
+
+**Lo que se pidió y lo que salió.** La nominación `#1` mandaba cerrar o matar `70-L4` sobre
+`moodle/moodle`. **Matada, y con un sustituto que obliga a cambiar la forma de tres estanterías:** de
+los cuatro digests crudos publicados, **tres son el MISMO FICHERO DE HOY bajo tres operadores**
+(`sha256(raw)`, **`sha1` del blob de `git`**, `sha256` sin el salto final) y el historial entero del
+fichero tiene **2** contenidos en 16 años. ⇒ **`71-L1`, `71-L2`, obligación 86.**
+
+**Lo que se cerró:** `G1108-5` (alto riesgo educativo = **2-dic-2027**, `T399`) y la mitad que
+importaba de `G1108-4` (**LATAM ya tiene regla fechada**, `T398`).
+**Lo que se cerró como NO PAGADERO, que no es lo mismo que cerrado:** la nominación `#2`. El control
+que pedía se ejecutó y **la ventana hacia atrás acierta el `24,7 %`** sobre `6.931` pares con verdad
+conocida, muy por debajo del listón del `90 %` que la propia nominación fijó. ⇒ **No se aplica a los
+pares sin atribuir. `71-P4` acertada.**
+⚠️ **Y el operador se declara en vez de disfrazarse: mi cosecha da `8.092` pares y `3.256` digests, que
+NO son los `205`/`78` de `p1108`. Mi expresión de «bytes» admite cualquier número de 3-6 cifras, así
+que cuenta ★ y números de línea. El recuento absoluto está contaminado y se dice; la TASA del control
+no lo está, porque se mide sobre pares con slug conocido.**
+
+**Lo que sigue necesitando a una persona:** `G1104-10`, **29.º pase**, ahora con `EasyRoc/edu-rag`
+(`77★`) y `OS4ED/openSIS-Classic` (`355★`) sumados al inventario.

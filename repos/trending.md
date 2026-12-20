@@ -4,6 +4,61 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1109) — **🥇🥇🥇 EXISTE UN SIS PERMISIVO Y ES `MIT`: LAS FUENTES SECUNDARIAS DECÍAN `GPLv3` Y EL FICHERO DICE OTRA COSA**
+
+**Censo de concesión de este pase, por bytes, sobre `raw.githubusercontent.com` — el canal que SÍ
+discrimina aquí (`200`/`404`), no el HTML de `github.com`.** Escalón de `11` nombres × `main`+`master`.
+🆕 **Y desde este pase se publican DOS digests por fichero con su FUNCIÓN declarada (obligación 86),
+porque `71-L1` probó que esta KB los había estado mezclando en una sola columna.**
+
+| repo | ★ | rama | fichero | bytes | `sha256₁₂(raw)` | `gitblob_sha1₁₂(raw)` | concesión leída del fichero |
+|---|---|---|---|---|---|---|---|
+| [`microsoft/generative-ai-for-beginners`](https://github.com/microsoft/generative-ai-for-beginners) | **125.721** | `main` | `LICENSE` | `1.141` | `c2cfccb812fe` | `9e841e7a26e4` | 🟢 **MIT** |
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | **68.408** | `main` | `LICENSE` | `11.408` | `cd2f54e1e506` | `ae1dbfc5e74c` | 🟢 **Apache-2.0** |
+| [`microsoft/ML-For-Beginners`](https://github.com/microsoft/ML-For-Beginners) | *(no remedido)* | `main` | `LICENSE` | `1.141` | `c2cfccb812fe` | `9e841e7a26e4` | 🟢 **MIT** |
+| [`OpenOLAT/OpenOLAT`](https://github.com/OpenOLAT/OpenOLAT) | `455` | `master` | `LICENSE` | `10.982` | `6dbc5b605ed0` | `e8870c0f5f52` | 🟢 **Apache-2.0** |
+| [`parkerj/eduTrac-SIS`](https://github.com/parkerj/eduTrac-SIS) | *(API `422`)* | `main` | **`LICENSE.md`** | `1.114` | `8f8a3e4bfffc` | `8a16fbe7074a` | 🥇 **MIT** |
+| [`GibbonEdu/core`](https://github.com/GibbonEdu/core) | *(no remedido)* | `main` | `LICENSE` | `35.121` | `93178a43d6d3` | `1813df306601` | ⛔ GPL (familia) |
+| [`francoisjacquet/rosariosis`](https://github.com/francoisjacquet/rosariosis) | *(no remedido)* | `master` | `LICENSE` | `15.214` | `d954e14e5c75` | `5ea6e8eb22e9` | ⛔ GPL (familia) |
+| [`moodle/moodle`](https://github.com/moodle/moodle) | *(no remedido)* | `main` | `COPYING.txt` | `35.147` | `8ceb4b9ee5ad` | `94a9ed024d38` | ⛔ GPL-3.0 |
+| [`EasyRoc/edu-rag`](https://github.com/EasyRoc/edu-rag) | `77` | `master` | **ninguno de 11** | — | — | — | 🔴 **SIN FICHERO DE CONCESIÓN** |
+| [`OS4ED/openSIS-Classic`](https://github.com/OS4ED/openSIS-Classic) | `355` | `master` | **ninguno de 11** | — | — | — | 🔴 **SIN FICHERO DE CONCESIÓN** |
+
+🟢 **Vivacidad: `10/10` por `git ls-remote --heads`. Control negativo inventado
+`gmilano/repo-inventado-control-71`: `DEAD` por `ls-remote` y `404` por `raw`.** ✅
+
+### 🥇 El hallazgo: `parkerj/eduTrac-SIS` es MIT, y la búsqueda decía que no existía
+
+La búsqueda de este pase sobre SIS permisivos devolvió, literalmente, que **ninguno** de los
+resultados confirmaba una licencia MIT, y situaba a `eduTrac-SIS` bajo **GPLv3**.
+**Leído el fichero: `LICENSE.md`, `1.114 B`, y su primera línea es `The MIT License (MIT)`, con
+`Copyright (c) 2022 Joshua Parker`.**
+⇒ 📌 **`71-L4`: la capa de agregadores y comparativas de vendedor se equivocó en la dirección que más
+caro sale — declaró copyleft lo que es permisivo, y una comparativa de vendedor (OpenEduCat) era la
+fuente.** **Para `education` esto es material: es el PRIMER sistema de información de estudiantes de
+esta estantería con concesión permisiva verificada por bytes.**
+⚠️ **Y la cautela que lo acompaña, dicha aquí y no escondida: `eduTrac-SIS` es una pieza de un solo
+mantenedor y la API de GitHub ni siquiera lo devuelve (`422`); MIT resuelve el problema LEGAL, no el
+de soporte.** Ver `verticals/solutions.md` de este pase.
+
+### 🔴 La mina de instrumento del pase, y es MÍA
+
+Escribí que `openSIS-Classic` «no tiene ni `main` ni `master`» tras un `ls-remote | head -8`.
+**`openSIS-Classic` tiene `115` ramas y `master` es la de por defecto** — el `head` cortaba una lista
+alfabética antes de la `m`, detrás de ochenta y tantas `alert-autofix-*`.
+⇒ **`71-L3`: un `head` sobre una lista ORDENADA no es una muestra, es un sesgo con forma de muestra.**
+🟢 **Cazada por el cruce con `gh api search/repositories` (`default_branch: master`) ANTES de escribir.**
+**El censo de ausencia de openSIS SÍ se sostiene** — `11` nombres × `main`+`master` = `404` — pero
+**la afirmación sobre sus ramas era falsa y habría viajado a la estantería.**
+
+### Lo que NO se pudo medir, dicho una vez
+
+⚠️ **Las ★ de `ML-For-Beginners`, `GibbonEdu/core`, `rosariosis` y `moodle/moodle` NO se remidieron
+en este pase** y por eso la celda dice *«no remedido»* en vez de heredar una cifra vieja como si
+fuera de hoy. **Un número sin fecha de medida es el fallo que `70-P3` ya pagó.**
+⚠️ **`parkerj/eduTrac-SIS` no tiene ★ publicables: `gh api search/repositories` responde `422`
+(mina `#348`). No se inventa una cifra; se dice que el canal no la da.**
+
 ## `2026-12-20` (p1108) — **🥇🥇🥇 EL `1,8 %` DE `p1107` ERA UN ARTEFACTO DEL MUESTREO: EN MUESTRA ALEATORIA LA AUSENCIA DE LICENCIA ES `15,0 %`, OCHO VECES Y MEDIA MÁS**
 
 🔴 **`p1107` midió la tasa de «sin fichero de licencia» sobre **los 60 *slugs* MÁS CITADOS** de esta

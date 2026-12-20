@@ -1,0 +1,103 @@
+{
+ "pase": 71,
+ "id": "p1109",
+ "operador": "12-hex + tamanyo en la MISMA LINEA, 8 ficheros vivos",
+ "pares": 8092,
+ "digests_distintos": 3256,
+ "con_slug_misma_linea": 6931,
+ "sin_atribuir": 1161,
+ "control_ventana": {
+  "poblacion_con_verdad": 6931,
+  "aciertos": 1714,
+  "fallos": 5217,
+  "sin_candidato": 0,
+  "evaluables": 6931,
+  "tasa_sobre_evaluables": 24.7,
+  "tasa_sobre_poblacion": 24.7,
+  "umbral_de_la_nominacion": 90.0,
+  "ejemplos": [
+   {
+    "file": "agents/top.md",
+    "lineno": 34,
+    "verdad": "chadyi/StudyOnTV",
+    "ventana": "intel/trends.md",
+    "acierto": false
+   },
+   {
+    "file": "agents/top.md",
+    "lineno": 34,
+    "verdad": "chadyi/StudyOnTV",
+    "ventana": "intel/trends.md",
+    "acierto": false
+   },
+   {
+    "file": "agents/top.md",
+    "lineno": 34,
+    "verdad": "chadyi/StudyOnTV",
+    "ventana": "intel/trends.md",
+    "acierto": false
+   },
+   {
+    "file": "agents/top.md",
+    "lineno": 197,
+    "verdad": "awelist/awesome-ai-in-education",
+    "ventana": "awelist/awesome-ai-in-education",
+    "acierto": true
+   },
+   {
+    "file": "agents/top.md",
+    "lineno": 366,
+    "verdad": "github.com/OpenPronounce",
+    "ventana": "halleck45/openpronounce",
+    "acierto": false
+   },
+   {
+    "file": "agents/top.md",
+    "lineno": 366,
+    "verdad": "github.com/OpenPronounce",
+    "ventana": "halleck45/openpronounce",
+    "acierto": false
+   },
+   {
+    "file": "agents/top.md",
+    "lineno": 370,
+    "verdad": "github.com/brian901106",
+    "ventana": "main/LICENSE",
+    "acierto": false
+   },
+   {
+    "file": "agents/top.md",
+    "lineno": 371,
+    "verdad": "github.com/itsme-ganzu",
+    "ventana": "main/LICENSE",
+    "acierto": false
+   }
+  ]
+ },
+ "moodle_hashfn": {
+  "fichero_bytes": 35147,
+  "canales": {
+   "sha256(raw)": "8ceb4b9ee5ad",
+   "gitblob_sha1(raw)": "94a9ed024d38",
+   "sha256(sin salto final)": "c53a65c2fd56",
+   "sha1(raw)": "8624bcdae55b",
+   "md5(raw)": "d32239bcb673"
+  },
+  "publicados_crudos": [
+   "8ceb4b9ee5ad",
+   "94a9ed024d38",
+   "c53a65c2fd56",
+   "c1806a92d806"
+  ],
+  "explicados_por_UN_SOLO_fichero": {
+   "8ceb4b9ee5ad": "sha256(raw)",
+   "94a9ed024d38": "gitblob_sha1(raw)",
+   "c53a65c2fd56": "sha256(sin salto final)"
+  },
+  "no_explicados": [
+   "c1806a92d806"
+  ],
+  "n_explicados": 3,
+  "n_no_explicados": 1
+ }
+}

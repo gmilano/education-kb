@@ -10592,3 +10592,123 @@ es el desacuerdo, no un veredicto.
 
 **Lo que cuesta:** una tarde. **Lo que evita:** presentar a un cliente dos copias de la misma
 licencia como dos riesgos legales distintos — o, peor, una restricción real como «lo mismo de antes».
+
+## Recetas `P739`–`P742` — añadido `p1109`
+
+### `P739` — Verificador de concesión con FUNCIÓN declarada (sustituye al escalón de `P733`)
+
+**Por qué existe:** `P733` publicaba un digest sin decir con qué función se calculó, y `71-L1` probó
+que esta KB mezclaba `sha256(raw)` con el `sha1` del blob de `git` en la misma columna.
+
+```bash
+# Un fichero de concesión -> TRES identidades, cada una con su nombre.
+#   sha256(raw)        : identidad de CONTENIDO
+#   gitblob_sha1(raw)  : lo que git guarda -> sha1("blob <n>\0" + contenido)
+#   sha256(sin \n)     : el mismo fichero sin salto final (explica los pares 35.146/35.147)
+probe_grant() {            # $1 = owner/repo
+  for br in $(git ls-remote --heads "https://github.com/$1" | sed 's#.*refs/heads/##'); do
+    for n in LICENSE LICENSE.md LICENSE.txt LICENCE LICENCE.md COPYING COPYING.txt \
+             LICENSE-MIT LICENSE-APACHE license.txt NOTICE; do
+      u="https://raw.githubusercontent.com/$1/$br/$n"
+      [ "$(curl -s -o /tmp/g -w '%{http_code}' --max-time 20 "$u")" = 200 ] || continue
+      printf '%s|%s|%s|%s B|sha256=%s|gitblob=%s\n' "$1" "$br" "$n" "$(stat -c%s /tmp/g)" \
+        "$(sha256sum /tmp/g | cut -c1-12)" "$(git hash-object /tmp/g | cut -c1-12)"
+      return 0
+    done
+  done
+  printf '%s|SIN FICHERO DE CONCESION en 11 nombres x TODAS las ramas\n' "$1"
+}
+```
+
+🔴 **La diferencia con `P733` no es cosmética y está medida:** `P733` iteraba `main`+`master`. **Esta
+versión itera las ramas REALES**, porque `OS4ED/openSIS-Classic` tiene `115` y `EasyRoc/edu-rag` sólo
+tiene `master`. ⚠️ **Y nunca `| head -N` sobre esa lista: ordena alfabéticamente y `master` cae detrás
+de ochenta `alert-autofix-*` (`71-L3`, mina `#347`).**
+
+### `P740` — Matar una hipótesis de «serie temporal» con un clon parcial
+
+```bash
+# Coste: un clon sin arbol. Responde si un digest publicado vivio alguna vez.
+git clone --filter=blob:none --no-checkout https://github.com/moodle/moodle hist
+cd hist
+git log --follow --format='%h %ad %s' --date=short -- COPYING.txt      # 6 commits
+for c in $(git log --follow --format=%H -- COPYING.txt); do
+  b=$(git rev-parse "$c:COPYING.txt" 2>/dev/null) || continue
+  printf '%s %s %s\n' "$b" "$(git cat-file -s "$b")" \
+    "$(git cat-file -p "$b" | sha256sum | cut -c1-12)"
+done | sort -u                                                         # 2 contenidos
+```
+
+📌 **Léase el resultado contra la hipótesis ANTES de elegirla:** `6` *commits* y `2` contenidos en 16
+años **no** explican 4 digests publicados. **Si el historial no los contiene, el sospechoso es el
+OPERADOR, y `P739` lo identifica en una pasada.**
+
+### `P741` — Puerta de IA educativa para el mercado brasileño (`Resolución CNE/CP n.º 1/2026`)
+
+**La primera receta de esta KB que implementa una norma LATAM, y es de las más restrictivas del
+material.** Se encadena sobre un LMS existente SIN tocar su núcleo:
+
+| capa | pieza concreta | por qué esa |
+|---|---|---|
+| plataforma | [`OpenOLAT/OpenOLAT`](https://github.com/OpenOLAT/OpenOLAT) **Apache-2.0** | la única de ancla permisiva; si el cliente ya corre Moodle, se deja intacto y se integra |
+| registro académico | [`parkerj/eduTrac-SIS`](https://github.com/parkerj/eduTrac-SIS) **MIT** | **lo único re-licenciable del tier; el resto es copyleft** |
+| tutoría | [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) **Apache-2.0** | el único agente grande permisivo del censo |
+| compuerta | middleware propio | **aquí vive el cumplimiento, no en el modelo** |
+
+**Las cinco reglas que la compuerta tiene que hacer cumplir, tomadas de la norma, no inventadas:**
+
+1. **Infantil y años iniciales: ningún acceso directo no supervisado.** ⇒ la sesión de tutoría exige
+   identidad docente activa; sin ella, no se abre. **No es un aviso: es una condición de arranque.**
+2. **Nada de vigilancia biométrica continua.** ⇒ proctorización biométrica fuera del alcance. Si el
+   cliente la pide, se dice que no y se documenta por qué.
+3. **Datos educativos nunca a publicidad.** ⇒ sin telemetría a terceros de publicidad; el registro de
+   `OpenOLAT` se queda en la infraestructura del cliente.
+4. 🔴 **Nada de calificar redacciones ni pruebas discursivas sin corrección del profesor.** ⇒ el agente
+   produce **borrador + justificación**; la nota **no existe** hasta que un humano la firma. **La
+   firma docente es un campo obligatorio del modelo de datos, no un paso de interfaz.**
+5. **Ninguna sanción basada sólo en un detector de texto de IA.** ⇒ el detector, si se usa, es señal
+   para conversación, nunca entrada de un flujo disciplinario.
+
+⏱️ **Plazo: `12 meses` desde noviembre de 2026 ⇒ `noviembre de 2027`.** ⚠️ **Procedencia: buscador.
+`curl` recibe `403` de `www.gov.br`; el PDF del CNE NO se abrió desde esta sesión. Antes de una
+propuesta firmada, que un abogado lea la resolución.**
+
+### `P742` — Elegir fecha europea sin equivocarse de población
+
+```
+¿El sistema evalúa resultados de aprendizaje o decide acceso/admisión?
+  -> NO : no es Anexo III. Siguen aplicando art. 5 (prohibiciones, desde 2-feb-2025)
+          y art. 4 (alfabetización del personal, desde 2-feb-2025).
+  -> SI : es alto riesgo del Anexo III punto 3(b).
+          ¿Se puso en el mercado ANTES del 2-ago-2026 Y lo usa una autoridad publica?
+            -> SI : art. 111.2 -> hasta 2-ago-2030
+            -> NO : 2-dic-2027  (Reglamento (UE) 2026/1744, art. 113 p.3 c)(i))
+```
+
+⛔ **`G1108-3` sigue abierta: el número de reglamento NO se contrastó contra el Diario Oficial
+(`eur-lex` responde `403` aquí). No se escribe en una propuesta sin abrirlo.**
+
+## Pattern 45 — «**Ninguna columna de identidad sin el nombre de su función; y cuando dos identidades no cuadren, sospecha del instrumento antes que del mundo**»
+
+**De dónde sale:** `71-L1`. Esta KB publicó durante pases una columna `sha256₁₂` en la que convivían
+`sha256(raw)`, el `sha1` del blob de `git` y `sha256` sin el salto final. **Nadie mintió: cada pase
+midió bien con SU operador y lo escribió en la columna que ya existía.** El resultado agregado fue una
+hipótesis falsa sobre el mundo (`70-L4`: *«los ficheros cambian con el tiempo»*) construida enteramente
+sobre un defecto de etiquetado.
+
+**La forma general, que esta KB ya ha pagado cuatro veces con nombres distintos:**
+
+| pase | el síntoma | lo que realmente variaba |
+|---|---|---|
+| `travel` 80 / `p1106` | `curl -sI` daba `403` a todos | **el HOST**, no la herramienta |
+| `p1107` (`#338`) | `HEAD/LICENSE` daba ausencias | **el NOMBRE del fichero** |
+| `technology` 62 (`62-L2`) | una restricción de orden no se cumplía | **el OPERADOR de búsqueda** (`filename:` vs `path:`) |
+| **`p1109` (`71-L1`)** | **digests que no reproducían** | **la FUNCIÓN DE HASH** |
+
+📌 **La regla operativa, en tres líneas:**
+1. **Toda columna de identidad publica su función y su ámbito de normalización** (obligación 86).
+2. **Cuando dos identidades del mismo objeto discrepan, el primer sospechoso es el instrumento** —
+   comprobarlo cuesta un clon parcial (`P740`); creer al mundo cuesta una hipótesis falsa que viaja
+   de estantería en estantería.
+3. **Y el falsador se declara antes de medir**: *«¿qué número me haría concluir que soy yo y no el
+   mundo?»* Aquí fue **`≥3` de `4` digests reproducibles desde un solo fichero**, y salieron `3`.

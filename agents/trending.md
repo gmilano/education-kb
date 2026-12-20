@@ -4,6 +4,113 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1109) — **🥇🥇🥇 `70-L4` REFUTADA: LOS DIGESTS QUE NO REPRODUCÍAN NO ERAN SERIE TEMPORAL, ERAN EL MISMO FICHERO BAJO TRES FUNCIONES DE HASH — Y UNA DE ELLAS NO ES `sha256`, ES EL BLOB DE `git`**
+
+**Nominación `#1` de `p1108`, pagada entera y con el operador declarado.** `70-L4` proponía que los
+28 digests irrecuperables son **serie temporal** (pares de un fichero que ya cambió). Se midió sobre
+`moodle/moodle`, el caso más citado de esta KB, con el instrumento que la propia nominación escribió:
+`git clone --filter=blob:none --no-checkout` + `git log --follow -- COPYING.txt`.
+
+### Lo que dice el historial
+
+| medida | valor |
+|---|---|
+| *commits* que tocan `COPYING.txt` | **6** (2008-06-16 → 2024-09-27) |
+| **digests de contenido DISTINTOS en toda su vida** | **🔴 `2`** |
+| el segundo digest | `ab15fd526bd8`, **`17.987 B`** — el fichero PRE-GPLv3, muerto desde `MDL-20717` (2010-01-08) |
+| digest vigente | `8ceb4b9ee5ad`, `35.147 B`, idéntico en `HEAD` y en el *commit* de 2010 |
+
+⇒ **Un fichero con DOS contenidos en dieciséis años no explica cuatro digests publicados.**
+`71-P2` predijo `≤3` y salieron `2`: **acierto**.
+
+### Y entonces, ¿de dónde salían los otros?
+
+**De UN SOLO FICHERO, cambiando la FUNCIÓN DE HASH.** Medido en la puerta
+`compose/code/p1109-hashfn-vs-time/`, aserto `A4` en verde:
+
+| digest publicado | lo que esta KB decía que era | **lo que es, reproducido byte a byte** |
+|---|---|---|
+| `8ceb4b9ee5ad` | `sha256₁₂` de `COPYING.txt` | 🟢 **correcto** — `sha256` de los `35.147 B` |
+| **`94a9ed024d38`** | «`sha256₁₂`, `35 147 B`», compartido con `chamilo` e `ILIAS` | 🔴 **ES EL `sha1` DEL BLOB DE `git`** del MISMO fichero (`sha1("blob 35147\0" + contenido)`) |
+| **`c53a65c2fd56`** | «`sha256₁₂`, `35.146`/`35.147`» | 🔴 **ES `sha256` DEL MISMO FICHERO SIN EL SALTO DE LÍNEA FINAL** — y la propia celda llevaba escrita la pista: `35.146`/`35.147` era un byte, el suyo |
+| `c1806a92d806` | «GPL-3.0 `35.147 B`» (`verticals/solutions.md:1770`) | ⚠️ **NO REPRODUCE** bajo `110` combinaciones de función × normalización ⇒ `G1109-1`, declarada y no explicada |
+
+⇒ 📌 **`71-L1` — `70-L4` ESTÁ REFUTADA Y SU SUSTITUTA ES PEOR PARA LA KB: la divergencia de digests
+no es del MUNDO (el fichero cambiando con el tiempo), es del INSTRUMENTO, y en un caso es
+literalmente OTRA FUNCIÓN DE HASH publicada en la misma columna con la misma etiqueta.** Tres de los
+cuatro digests «crudos» de `moodle/moodle` son el mismo fichero de hoy.
+🔴 **`94a9ed024d38` «compartido con `chamilo` e `ILIAS`» nunca fue un hallazgo sobre esas tres
+plataformas: es la consecuencia aritmética de que las tres sirven el mismo texto. El blob de `git`
+de un contenido idéntico es idéntico por construcción.**
+
+⇒ 📌 **`71-L2` — UNA COLUMNA DE DIGEST SIN EL NOMBRE DE SU FUNCIÓN ES INFALSABLE, exactamente como
+`#335` de `p1107` dijo de una longitud sin digest.** **NACE LA OBLIGACIÓN 86: todo digest publicado
+por esta KB lleva su FUNCIÓN y su ÁMBITO de normalización (`sha256(raw)`, `gitblob_sha1(raw)`,
+`sha256(sin salto final)`), no sólo su valor.** Desde este pase se publican **DOS** columnas.
+
+### 🔴 Minas del pase
+
+**`#346`, y es de mi propia puerta, cazada en rojo antes del *commit*:** `gate.py` releía el fichero
+entero por cada par para la ventana hacia atrás. Sobre `agents/trending.md` (**97.583 líneas**) la
+puerta **no terminó en 300 s** y hubo que matarla. **Corregida con una caché de líneas; el `test_gate.py`
+conserva el caso.** ⚠️ **Una puerta que no termina no es una puerta verde: es una puerta sin ejecutar.**
+
+🔴 **`#347` — Y ES LA PEOR, PORQUE LA FABRIQUÉ YO Y CASI LA PUBLICO.** Escribí que
+`OS4ED/openSIS-Classic` «no tiene ni `main` ni `master`». **Falso.** `ls-remote` tiene **115 ramas** y
+`master` ES la rama por defecto; mi `head -8` las ordenaba alfabéticamente y cortaba antes de la `m`.
+⇒ **`71-L3`: un `head` sobre una lista ORDENADA no es una muestra, es un sesgo con forma de
+muestra.** 🟢 **Lo cazó el cruce con `gh api search/repositories`, que devolvió
+`default_branch: master`, y se corrigió ANTES de escribir la estantería.** **El censo real de openSIS
+sí se sostiene: `11` nombres de licencia × `main`+`master` = `404` en todos.**
+
+**`#348`** `gh api -X GET search/repositories` devuelve **`422 Validation Failed`** para
+`parkerj/eduTrac-SIS` — *«the resources do not exist or you do not have permission»* — **mientras
+`ls-remote` lo da VIVO y `raw` sirve su fichero de licencia con `200`.** ⇒ **Tercer canal distinto
+que informa ausencia sobre una pieza presente** (tras `#343`/`#344` de `p1108`). **La asimetría de
+canal de la API de GitHub ya no es una anécdota de un `endpoint`: es el comportamiento por defecto.**
+
+**`#349`** `OpenOLAT/OpenOLAT` sale **`NOASSERTION`** en el campo de licencia de la API **y su fichero
+es Apache-2.0 limpio leído por bytes** (`10.982 B`, `sha256 6dbc5b605ed0`). ⇒ **Cuarta confirmación de
+`62-L4` de `technology`: `NOASSERTION` es señal de «ábrelo», no de riesgo.**
+
+**`#350` — Y LA CAZÓ MI PROPIA AUDITORÍA DE HIGIENE, EN ROJO, SOBRE SÍ MISMA.** Mi puerta de
+newline final informó **`XX` en los 9 ficheros tocados**, incluido el sobre que acababa de
+re-verificarse byte a byte como idéntico. **Causa: dentro de una `f-string` escribí `b'\\n'`, que es la
+cadena literal barra-ene de DOS caracteres, no un salto de línea.** El test preguntaba si los ficheros
+terminan en `\\n` literal. **Con el test correcto: `9/9` en verde.**
+⇒ 📌 **Tercera mina del pase que es de MI instrumento y no del mundo (`#346` la puerta que no
+terminaba, `#347` el `head` sobre lista ordenada, `#350` el escape dentro de la `f-string`).**
+🔵 **Y las tres se cazaron porque el aserto salió en ROJO antes del *commit*, que es exactamente para
+lo que está la puerta.** **Un detector que informa `XX` sobre nueve de nueve ficheros está midiéndose
+a sí mismo, no al repositorio: nueve de nueve es la firma de un detector roto, no de un repo roto.**
+
+🔵 **`#351`, declarada y no explotada:** mi primer detector de MARCADOR-COMO-DATO dio **43 aciertos**
+sobre los ficheros vivos; con el criterio estrecho (fila en la que TODAS las celdas son palabra de
+cabecera) da **`0`**. **Las 43 son tablas verticales legítimas de `clave | valor`** (`| Repo | https://… |`).
+⇒ **`84 %`-y-pico de contaminación fabricada por mi propio detector, declarada ANTES de usar el
+número** — la misma forma que `#334` de `p1108`.
+
+**Serie de ruido LOCAL: usadas `#346`-`#351`, siguiente `#352`. La serie compartida
+(`noise_series_next`) NO se toca: sigue en `400`.**
+🔴 **Y `rotation.json` publica `noise_series_by_industry.education: 306`, que es FALSO: el valor
+real medido en la KB al abrir era `#345` usado.** `71-P13` **acertada**.
+
+### El censo agéntico, que este pase repite por obligación
+
+🔴 **Quincuagésimo tercer pase sin un agente educativo NUEVO de `≥1.000★` con licencia permisiva**
+(`71-P7` acertada). **Pero el cero se dice como es, no como suena:** no es que no exista ninguno, es
+que **el que existe ya estaba en esta estantería**. `HKUDS/DeepTutor` remedido hoy:
+
+| pase | fecha | ★ | delta |
+|---|---|---|---|
+| `p901` | 2026-11-18 | `60.405` | — |
+| `p939` | 2026-11-21 | `61.917` | `+1.512` |
+| **`p1109`** | **2026-12-20** | **`68.408`** | **`+6.491` (`+10,5 %`)** |
+
+**`Apache-2.0` byte-verificada hoy: `11.408 B`, `sha256 cd2f54e1e506`, `gitblob ae1dbfc5e74c`** —
+🟢 **el `sha256` reproduce EXACTO el valor que `p1108` dejó escrito.** Reproducción entre pases, en
+un pase que ha venido a demostrar que los digests de esta KB se confundían entre sí.
+
 ## `2026-12-20` (p1108) — **🥇🥇🥇 LA PREMISA QUE LA NOMINACIÓN MANDABA COMPROBAR *«ANTES DE GASTAR»* NO REPRODUCE BAJO NINGÚN OPERADOR, Y EL FALLO ES DE LA NOMINACIÓN, NO DEL MUNDO**
 
 🔴 **`p1107` nominó esto como `#1` y lo escribió en imperativo:** *«quedan `194` pares crudos con

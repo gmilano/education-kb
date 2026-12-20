@@ -3275,3 +3275,29 @@ IA va FUERA del proceso del LMS, por frontera LTI/REST** — `compose/patterns.m
 `37dd7116c393`) siguen sirviendo concesión y siguen siendo lo que hace integrable todo lo anterior.
 🔴 **Un estándar de esta capa sigue sin fichero de licencia por sexto pase** — el de Open Badges,
 con 81 artefactos dentro (`G1104-10`). **No se ha movido y no se puede mover sin una persona.**
+
+## Pase 71 (`p1109`, 2026-12-20) — El LMS permisivo de ancla sigue sin existir por OCTAVO pase, y el hueco que sí se mueve es el del SIS
+
+**`71-P8` acertada.** En la capa de plataforma vertical no hay novedad de concesión: `OpenOLAT`
+(Apache-2.0, `10.982 B`, `sha256₁₂ 6dbc5b605ed0`) sigue siendo el único LMS permisivo de ancla y los
+cinco grandes siguen en copyleft.
+
+🥇 **Donde sí se mueve el tier es en el sistema de información de estudiantes, y a favor del estudio:**
+
+| plataforma | repo | concesión (leída del fichero, obligación 86) | qué permite |
+|---|---|---|---|
+| **eduTrac SIS** | [`parkerj/eduTrac-SIS`](https://github.com/parkerj/eduTrac-SIS) | 🥇 **MIT** — `LICENSE.md`, `1.114 B`, `sha256₁₂ 8f8a3e4bfffc` / `gitblob₁₂ 8a16fbe7074a` | **SIS de educación superior personalizable y RE-LICENCIABLE: capa de IA encima sin contaminar el producto del cliente** |
+| **Gibbon** | [`GibbonEdu/core`](https://github.com/GibbonEdu/core) | ⛔ GPL (familia) — `35.121 B`, `sha256₁₂ 93178a43d6d3` | SIS escolar maduro; **personalizar sí, cerrar no** |
+| **RosarioSIS** | [`francoisjacquet/rosariosis`](https://github.com/francoisjacquet/rosariosis) | ⛔ GPL (familia) — `15.214 B`, `sha256₁₂ d954e14e5c75` | SIS escolar con despliegue real en LATAM |
+| **openSIS Classic** | [`OS4ED/openSIS-Classic`](https://github.com/OS4ED/openSIS-Classic) | 🔴 **SIN FICHERO** — `11` nombres × `main`+`master` = `404`, `355★`, `115` ramas | **vivo y hoy no vendible** ⇒ `G1104-10` |
+| **OpenOLAT** | [`OpenOLAT/OpenOLAT`](https://github.com/OpenOLAT/OpenOLAT) | 🟢 **Apache-2.0** — `10.982 B`, `sha256₁₂ 6dbc5b605ed0` | el LMS de ancla permisivo, **8.º pase como único** |
+
+📌 **La consecuencia de encargo, dicha en una línea:** hasta hoy esta KB no tenía ninguna pieza de
+**registro académico** que un cliente pudiera llevarse a un producto cerrado. **Ahora tiene una, y es
+MIT.** ⚠️ **Con la cautela de `71-L4` pegada al lado: un mantenedor, y la API de GitHub ni la
+devuelve. Para un encargo serio, el plan de soporte es parte del diseño, no una nota al pie.**
+
+🔴 **Y el aviso de método que este pase deja sobre esta propia tabla:** `openSIS-Classic` casi entra
+aquí con la frase *«ni siquiera tiene `main` ni `master`»*, que es **falsa** — tiene `115` ramas y
+`master` es la de por defecto. **El error era un `head -8` sobre una lista alfabética** (`71-L3`).
+**Lo que sí se sostiene es la ausencia de concesión, que se midió por nombre de fichero, no por rama.**

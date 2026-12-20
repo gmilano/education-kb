@@ -4857,3 +4857,47 @@ formas normalizadas **miden exactamente 1.020 caracteres**. ⇒ 📌 **Una longi
 prueba identidad, y una huella sin normalizador declarado no prueba diferencia.**
 🔵 **`ideas-edu/ideas` cae en la MISMA clase que otros diez Apache-2.0** cuyos bytes van de `11.308`
 a `11.558` — **250 B de dispersión, una sola concesión.**
+
+## Pase 71 (`p1109`, 2026-12-20) — 🥇🥇🥇 Quincuagésimo tercer pase sin agentes nuevos, y por primera vez el cero se acompaña del número que lo hace soportable
+
+**`71-P7` acertada: no entra ningún agente educativo NUEVO de `≥1.000★` con licencia permisiva.**
+🔵 **Pero el cero se publica con su matiz, porque sin él miente:** el agente permisivo grande de este
+plano **ya está en esta estantería y está creciendo rápido**, así que el cero mide *«nada nuevo»*, no
+*«nada»*.
+
+### Re-medida del ancla agéntica, con fecha
+
+| pase | fecha | `HKUDS/DeepTutor` ★ | delta |
+|---|---|---|---|
+| `p901` | 2026-11-18 | `60.405` | — |
+| `p939` | 2026-11-21 | `61.917` | `+1.512` |
+| **`p1109`** | **2026-12-20** | **`68.408`** | **`+6.491` (`+10,5 %` en 29 días)** |
+
+**Concesión releída por bytes hoy:** `LICENSE`, `11.408 B`, **`sha256₁₂(raw) cd2f54e1e506`**,
+**`gitblob_sha1₁₂(raw) ae1dbfc5e74c`**, `Apache-2.0`.
+🟢 **El `sha256` reproduce EXACTO lo que `p1108` dejó escrito** — y eso importa más de lo normal en un
+pase cuyo hallazgo central es que esta KB venía confundiendo dos funciones de hash en una columna.
+
+### 🔴 La corrección de censo que este pase debe a su propia estantería
+
+**Toda fila de `agents/top.md` que publique un digest sin decir su FUNCIÓN queda bajo sospecha de
+`71-L2`, y la sospecha no es retórica: está medida.** Sobre `moodle/moodle`, **tres** de los cuatro
+digests que esta KB publicaba como `sha256` del mismo fichero resultaron ser
+`sha256(raw)`, **`sha1` del blob de `git`** y `sha256(sin salto final)` — **el mismo fichero, tres
+operadores**. Ver `agents/trending.md` de este pase y la puerta
+`compose/code/p1109-hashfn-vs-time/` (`11/11` asertos en verde).
+📌 **OBLIGACIÓN 86, desde este pase: todo digest lleva función y ámbito, o no se publica.**
+⚠️ **No se reescriben las filas antiguas en este pase: se DECLARA el defecto y se fija la obligación.
+Reescribir 4.800 líneas de digests heredados sin re-medirlos uno a uno sería fabricar precisión.**
+
+### El plano agéntico de `education`, sin cambios de forma
+
+| pieza | repo | concesión | papel |
+|---|---|---|---|
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | `HKUDS/DeepTutor` | **Apache-2.0** ✅ | tutoría personalizada; **el único agente educativo grande y permisivo del censo** |
+| [`EasyRoc/edu-rag`](https://github.com/EasyRoc/edu-rag) | `EasyRoc/edu-rag` | 🔴 **ninguna** (`11` nombres × su única rama `master` = `404`) | RAG docente K-12, `77★`, **vivo y hoy intocable** ⇒ `G1104-10` |
+
+🔴 **`EasyRoc/edu-rag` es la pieza que un encargo de K-12 querría y no puede tomar.** Vivo por
+`ls-remote`, `README.md` de `25.309 B` servido en `master`, **y cero ficheros de concesión.**
+Se suma al inventario de `G1104-10`, que **sigue necesitando a una persona: pedir la licencia es un
+acto hacia fuera y esta ejecución no tiene a nadie mirando en vivo.**

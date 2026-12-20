@@ -4898,3 +4898,48 @@ con lo que esa clase pasa a **9 ficheros** y su dispersión se abre a **`1.060` 
 ⇒ 📌 **Una pieza que el escalón declaraba «sin licencia» resultó ser la novena copia de la concesión
 más común de la estantería. El instrumento no estaba midiendo ausencia: estaba midiendo su propia
 lista de nombres.**
+
+## Pase 71 (`p1109`) — 🥇🥇🥇 Dos digests por fichero desde hoy, porque uno solo resultó ser infalsable
+
+**`71-L1` obliga a cambiar la forma de esta estantería, no sólo a añadirle filas.** Hasta `p1108` una
+celda decía `sha256₁₂ 94a9ed024d38` y no era un `sha256`: era el `sha1` del blob de `git` del mismo
+fichero. **Desde este pase cada fichero de concesión se publica con su función declarada.**
+
+### Censo de concesión del pase 71 — por bytes, con función declarada (obligación 86)
+
+| repo | fichero | bytes | `sha256₁₂(raw)` | `gitblob_sha1₁₂(raw)` | concesión | papel en el plano |
+|---|---|---|---|---|---|---|
+| [`microsoft/generative-ai-for-beginners`](https://github.com/microsoft/generative-ai-for-beginners) | `LICENSE` | `1.141` | `c2cfccb812fe` | `9e841e7a26e4` | 🟢 **MIT** | currículo de IA generativa, `125.721★` — **sustrato de FORMACIÓN, no de producto** |
+| [`microsoft/ML-For-Beginners`](https://github.com/microsoft/ML-For-Beginners) | `LICENSE` | `1.141` | `c2cfccb812fe` | `9e841e7a26e4` | 🟢 **MIT** | ídem para ML clásico; **byte-idéntico al anterior** |
+| [`parkerj/eduTrac-SIS`](https://github.com/parkerj/eduTrac-SIS) | **`LICENSE.md`** | `1.114` | `8f8a3e4bfffc` | `8a16fbe7074a` | 🥇 **MIT** | **el PRIMER SIS permisivo verificado de esta estantería** |
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | `LICENSE` | `11.408` | `cd2f54e1e506` | `ae1dbfc5e74c` | 🟢 **Apache-2.0** | ancla agéntica, re-medida |
+| [`OpenOLAT/OpenOLAT`](https://github.com/OpenOLAT/OpenOLAT) | `LICENSE` | `10.982` | `6dbc5b605ed0` | `e8870c0f5f52` | 🟢 **Apache-2.0** | **el único LMS permisivo de ancla, octavo pase consecutivo** |
+| [`GibbonEdu/core`](https://github.com/GibbonEdu/core) | `LICENSE` | `35.121` | `93178a43d6d3` | `1813df306601` | ⛔ GPL (familia) | SIS escolar; sustrato, no base de producto cerrado |
+| [`francoisjacquet/rosariosis`](https://github.com/francoisjacquet/rosariosis) | `LICENSE` | `15.214` | `d954e14e5c75` | `5ea6e8eb22e9` | ⛔ GPL (familia) | SIS escolar con despliegue real en LATAM |
+| [`moodle/moodle`](https://github.com/moodle/moodle) | `COPYING.txt` | `35.147` | `8ceb4b9ee5ad` | `94a9ed024d38` | ⛔ GPL-3.0 | el LMS más desplegado; **las dos columnas de esta fila son el hallazgo del pase** |
+
+🟢 **`10/10` vivos por `git ls-remote --heads`; control negativo `gmilano/repo-inventado-control-71`
+`DEAD`/`404`.** ✅ **Dos piezas SIN fichero de concesión:** `EasyRoc/edu-rag` (`77★`) y
+`OS4ED/openSIS-Classic` (`355★`), las dos vivas, las dos intocables hoy ⇒ `G1104-10`.
+
+### 🔴 `71-P8` acertada: octavo pase sin un LMS permisivo de ancla
+
+**`OpenOLAT` (Apache-2.0, `455★`) sigue siendo el único**, y los cinco grandes siguen todos en
+copyleft: `moodle/moodle` (GPL-3.0), `instructure/canvas-lms` (AGPL-3.0),
+`ILIAS-eLearning/ILIAS` (GPL), `chamilo/chamilo-lms` (GPL-3.0), `openedx/edx-platform` (AGPL-3.0).
+📌 **La lectura de negocio no ha cambiado en ocho pases y por eso se repite sin adornarla: en
+`education` el sustrato de plataforma es copyleft y el valor permisivo está en la CAPA de encima
+(`OpenOLAT` aparte). Quien prometa a un cliente un fork cerrado de un LMS grande está prometiendo
+algo que la licencia no concede.**
+
+### 🥇 Pieza NUEVA de fundamento, y corrige a las fuentes secundarias
+
+[`parkerj/eduTrac-SIS`](https://github.com/parkerj/eduTrac-SIS) — sistema de información de
+estudiantes de educación superior. **La búsqueda de este pase lo situaba bajo `GPLv3` y afirmaba que
+ningún SIS de los resultados confirmaba MIT. Leído el fichero: `LICENSE.md`, `1.114 B`, primera línea
+`The MIT License (MIT)`, `Copyright (c) 2022 Joshua Parker`.**
+⇒ 📌 **`71-L4`: la capa de comparativas de vendedor falló en la dirección cara — declaró copyleft lo
+permisivo.** La fuente del error era una comparativa de un competidor del propio sector.
+⚠️ **Lo que MIT no arregla: es una pieza de un mantenedor, y `gh api search/repositories` devuelve
+`422` sobre ella (mina `#348`), así que esta KB no publica sus ★.** **Permisivo no es lo mismo que
+mantenido, y un estudio que confunda las dos cosas entrega deuda.**
