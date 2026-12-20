@@ -4797,3 +4797,63 @@ creyendo que no había dato. **La celda vacía era peor que un dato malo: no inv
 
 ⚠️ **`69-P5` NO cambia de veredicto: la pieza seguía catalogada y sigue sin haber agentes nuevos
 (51.º pase). Lo que cambia es la confianza en su instrumento, y eso se dice aquí y no en el marcador.**
+
+## Pase 70 (`p1108`, 2026-12-20) — 🥇🥇🥇 Quincuagésimo segundo pase sin agentes nuevos, y esta vez el cero se midió con el canal que SÍ discrimina
+
+🔴 **Las cuatro patas obligadas en prosa inglesa devolvieron CUATRO candidatos, y los cuatro ya
+estaban en esta KB.** Medido por recuento de menciones antes de gastar una sola petición:
+
+| candidato que devolvió la búsqueda | ★ medidas hoy | licencia (API) | ¿nuevo? |
+|---|---|---|---|
+| [`THU-MAIC/OpenMAIC`](https://github.com/THU-MAIC/OpenMAIC) | **48.161** | `MIT` | ❌ **ya en esta tabla desde `p901`** |
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | **68.407** | `Apache-2.0` | ❌ 1.406 menciones en la KB |
+| [`GarethManning/education-agent-skills`](https://github.com/GarethManning/education-agent-skills) | **1.170** | `NOASSERTION` | ❌ 221 menciones |
+| [`SirhanMacx/Claw-ED`](https://github.com/SirhanMacx/Claw-ED) | **76** | `MIT` | ❌ 155 menciones |
+
+🟢 **`70-P8` ACERTADA**, y con el falsador que se selló: *«un solo agente con ancla ≥ 1.000 ★ y
+licencia permisiva que esta KB no tenga»*. **Cero.** ⇒ **quincuagésimo segundo pase consecutivo.**
+
+🔵 **Pero el cero de este pase vale más que los 51 anteriores, por el instrumento.** 🔴 **`gh api
+repos/{owner}/{repo}` devolvió RECHAZO DE ÁMBITO para las 18 anclas** — un pase que midiera por ahí
+publicaría 18 ancas muertas, que es el mismo modo de fallo PERMISIVO que `p1107` documentó en su
+titular 4. 🟢 **`gh api -X GET search/repositories` las devuelve enteras.** ⇒ **mina `#343`: el
+ámbito de la sesión restringe el *endpoint* de repositorio y NO el de búsqueda.**
+
+### 🔴 La excepción, y es reincidente
+
+**`openedx/edx-platform` no vuelve por NINGUNO de los dos canales** — ni por `repos/{slug}` (ámbito)
+ni por `search/repositories` (ausencia). **Es la ausencia falsa intermitente que esta KB documenta
+desde `p901` sobre el ancla `AGPL` de toda la capa LMS, vista ahora por TERCERA vez.**
+🟢 **Su concesión sí se leyó por bytes este pase** (`35.136` / `grant_id2 0649ae4c33c0`), que es la
+razón por la que el canal de bytes es el que decide y la API sólo corrobora.
+
+### 🥇 Lo que sí cambió en la tabla: nada de licencia, mucho de masa
+
+**`amosblomqvist/learnharness` `11.505 → 18.629 ★`, `+61,9 %` en 29 días.** Es la mayor subida
+medida sobre un ancla propia de esta KB, **y es `AGPL-3.0`**. ⇒ 📌 **El artefacto que más crece en
+educación es el que un estudio NO puede empotrar sin liberar su propio código.** La consecuencia de
+entrega no cambia y ahora tiene un tercer apoyo: **la capa de IA va FUERA del proceso, integrada por
+frontera de servicio LTI/REST** — `compose/patterns.md` **`P497`** etapa 3.
+
+### 🟢 Concesiones de esta tabla re-leídas por bytes y CLASIFICADAS, no sólo fijadas
+
+Las filas de esta tabla que entraron en la cosecha de `p1108` quedan con clase de concesión además
+de par crudo. **La clase es lo que decide si dos filas conceden lo mismo; el par crudo sólo decide
+si son el mismo FICHERO.**
+
+| repo | fichero | bytes | `sha256₁₂` crudo | `grant_id2` (clase) | concesión |
+|---|---|---|---|---|---|
+| [`All-Hands-AI/OpenHands`](https://github.com/All-Hands-AI/OpenHands) | `LICENSE` | `1.096` | — | **`fe2a9817987f`** | MIT ✅ |
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | `LICENSE` | `11.408` | — | `5f729d21a8d9` | Apache-2.0 ✅ |
+| [`plastic-labs/tutor-gpt`](https://github.com/plastic-labs/tutor-gpt) | `LICENSE` | `35.149` | — | **`59602efb3508`** | ⛔ GPL-3.0 |
+| [`HugeCatLab/ChatTutor`](https://github.com/HugeCatLab/ChatTutor) | `LICENSE` | `34.522` | — | **`425193beb817`** | ⛔ AGPL-3.0 |
+| [`CAHLR/OATutor`](https://github.com/CAHLR/OATutor) | — | — | — | — | MIT ✅ (API, sin re-lectura este pase) |
+| [`ideas-edu/ideas`](https://github.com/ideas-edu/ideas) | `LICENSE.txt` | `11.558` | — | **`04679f751831`** | Apache-2.0 ✅ |
+
+🔵 **`All-Hands-AI/OpenHands` es la fila que justifica el pase entero:** su `LICENSE` medía una clase
+PROPIA bajo `p1075` y **es MIT corriente**. Lo único que lo separaba de los otros siete MIT eran
+**el título (`The MIT License (MIT)`) y las comillas tipográficas de `“Software”`** — y sus dos
+formas normalizadas **miden exactamente 1.020 caracteres**. ⇒ 📌 **Una longitud que coincide no
+prueba identidad, y una huella sin normalizador declarado no prueba diferencia.**
+🔵 **`ideas-edu/ideas` cae en la MISMA clase que otros diez Apache-2.0** cuyos bytes van de `11.308`
+a `11.558` — **250 B de dispersión, una sola concesión.**

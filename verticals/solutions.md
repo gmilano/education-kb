@@ -3226,3 +3226,52 @@ construya sobre él sin pedirle a `1EdTech` que publique la concesión.** **`G11
 Standard` (Apache-2.0, **383** artefactos) y `adlnet/xAPI-Spec` (Apache-2.0, **0** — la norma es
 PROSA) se mantienen; **`numbas/Numbas`** entra como confirmación de la constante Apache servida
 (`11.357 B` / `c71d239df917`) y es, además, una pieza de evaluación matemática tomable.
+
+## Pase 70 (`p1108`, 2026-12-20) — El LMS permisivo de ancla sigue sin existir por SÉPTIMO pase, y ahora el tier está clasificado por CONCESIÓN, no por etiqueta
+
+🟢 **`70-P9` ACERTADA.** La pata vertical obligada (`open source platform education LMS SIS ERP MIT
+Apache 2026`) volvió a ir a buscar exactamente un LMS MIT o Apache **y no nombró ninguno a escala de
+ancla.** Medido hoy por API y, donde el fichero existe, **por bytes y por clase de concesión**:
+
+| plataforma | ★ (p1108) | licencia (API) | `grant_id2` medida | bytes | qué obliga a un estudio |
+|---|---|---|---|---|---|
+| [`moodle/moodle`](https://github.com/moodle/moodle) | **7.732** | `GPL-3.0` | **`59602efb3508`** | `35.147` (`COPYING.txt`) | ⛔ copyleft fuerte |
+| [`openedx/edx-platform`](https://github.com/openedx/edx-platform) | — (ausencia falsa, 3.ª vez) | `AGPL-3.0` | **`0649ae4c33c0`** | `35.136` | ⛔ copyleft de red **+ añadido de edX** |
+| [`sakaiproject/sakai`](https://github.com/sakaiproject/sakai) | **1.249** | **`ECL-2.0`** | `a34377fc71aa` | `11.120` | ⚠️ Apache-2.0 **con cláusula de patente educativa** |
+| [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) | **1.062** | `GPL-3.0` | **`59602efb3508`** + `eaf101f60aa8` | `35.147` **y** `1.816` | ⛔ copyleft, **y sirve DOS ficheros** |
+| [`openeducat/openeducat_erp`](https://github.com/openeducat/openeducat_erp) | **921** | `NOASSERTION` | `c3e1fd8fc807` | `8.241` | ⚠️ LGPL-3.0 por lectura, no por API |
+| [`ILIAS-eLearning/ILIAS`](https://github.com/ILIAS-eLearning/ILIAS) | **519** | `GPL-3.0` | **`59602efb3508`** | `35.147` | ⛔ copyleft fuerte |
+| [`OpenOLAT/OpenOLAT`](https://github.com/OpenOLAT/OpenOLAT) | — | `Apache-2.0` | `96c2748d9b3d` + `c382c732e930` | `10.982` + `14.412` | ✅ permisiva, **con `NOTICE` obligatorio** |
+
+🔴 **Siete plataformas, y la única permisiva de verdad mide tres órdenes de magnitud menos de
+comunidad que la copyleft más pequeña de la lista.** El tier no ha cambiado: **lo que cambia es que
+ahora `moodle`, `chamilo` e `ILIAS` se publican como la MISMA clase de concesión (`59602efb3508`),
+medida, en vez de como tres filas que *dicen* «GPL-3.0».**
+
+### 🥇 El hallazgo del tier: `chamilo/chamilo-lms` sirve DOS ficheros de concesión con contenido distinto
+
+**`LICENSE` (`35.147 B`, GPL-3.0 canónica, clase `59602efb3508`) y `license.txt` (`1.816 B`, clase
+`eaf101f60aa8`) conviven en la raíz.** Esta KB sólo tenía fijado uno.
+⚠️ **Para una entrega esto importa:** cuál de los dos gobierna no lo decide un recuento de bytes, y
+**ninguno de los dos canales automáticos de esta KB lo señalaba** — el de API devuelve una etiqueta
+única y el crudo devuelve dos pares sin decir que son del mismo repositorio.
+⇒ **Se declara como laguna `G1108-2`, no se resuelve: hace falta leer los dos textos y decidir, y
+eso es trabajo de abogado, no de `grep`.**
+
+### 🔴 Y el añadido de Open edX deja de ser una curiosidad y pasa a ser la razón de la etapa 3 de `P497`
+
+`grant_id2` **mantiene a `openedx/edx-platform` SEPARADO del AGPL-3.0 limpio** porque su fichero
+trae *«EdX Inc. wishes to state, in clarification of the above license terms…»*.
+🟢 **Es la única separación de este pase que el normalizador conserva a propósito**, y conservarla
+es lo correcto: **un estudio que tratara Open edX como «AGPL genérica» se saltaría la aclaración que
+el propio titular quiso poner.** Consecuencia de entrega sin cambios y con tercer apoyo: **la capa de
+IA va FUERA del proceso del LMS, por frontera LTI/REST** — `compose/patterns.md` **`P497`** etapa 3.
+
+### 🟢 El sustrato de interoperabilidad, re-medido
+
+[`adlnet/xAPI-Spec`](https://github.com/adlnet/xAPI-Spec) y
+[`adlnet/xAPIWrapper`](https://github.com/adlnet/xAPIWrapper) (`10.273 B`, clase `0bed67f063c8`) y
+[`IQSS/dataverse`](https://github.com/IQSS/dataverse) (`10.889 B`, `LICENSE.md`, clase
+`37dd7116c393`) siguen sirviendo concesión y siguen siendo lo que hace integrable todo lo anterior.
+🔴 **Un estándar de esta capa sigue sin fichero de licencia por sexto pase** — el de Open Badges,
+con 81 artefactos dentro (`G1104-10`). **No se ha movido y no se puede mover sin una persona.**

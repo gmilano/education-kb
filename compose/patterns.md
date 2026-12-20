@@ -10475,3 +10475,120 @@ instrumento** (`gmilano/repo-inventado-control-69` debía dar `404`; dio `404`).
 🔴 **Y el patrón se aplica también a quien lo escribe: mi propia predicción del eje ARTEFACTO
 (`69-P3`) cayó por debajo del suelo que yo mismo había declarado, y eso va en el titular del pase, no
 en una nota al pie.**
+
+## Recetas `P735`–`P738` — añadido `p1108`
+
+### `P735` — Decidir si dos filas de un censo conceden lo mismo, con el eje de presentación cerrado
+
+**El problema que resuelve:** `P731` daba el par crudo y la clase de `p1075`, y `p1075` **todavía
+separa siete clases de diferencia puramente tipográfica**. Un estudio que compare dos repositorios
+por su huella concluirá «licencias distintas» donde hay una sola.
+
+```bash
+# 1. baja por el host que responde (el HTML de github.com da 403)
+curl -s -o LIC -w '%{http_code}\n' https://raw.githubusercontent.com/$SLUG/HEAD/LICENSE
+# 2. clasifica con las DOS capas y publica las dos
+python3 -I - <<'PY'
+import sys
+sys.path.insert(0, "compose/code/p1075-licence-identity")
+sys.path.insert(0, "compose/code/p1108-grant-class")
+import licence_identity as L, grant_id2 as G2
+d = open("LIC", "rb").read(); t = d.decode("utf-8", errors="replace")
+print("mismo FICHERO  ", len(d), L.raw_id(d))   # el par CITABLE
+print("misma CONCESION", G2.grant_id2(t))       # la IDENTIDAD, 7 ejes cerrados
+print("titular        ", L.holder(t))           # QUIEN concede
+PY
+```
+
+**Los siete ejes que `grant_id2` cierra y `p1075` no**, cada uno con el par real que lo descubrió:
+título (`The MIT License (MIT)`), **ruta** de URL (`/philosophy/` vs `/licenses/`),
+markdown-ificación (`## Preamble` + 88 entidades HTML), comillas tipográficas (`“Software”`),
+marcado en línea (`* **a)**`), comilla grave de GNU (`` `Program' ``) y autoenlace **hasta punto
+fijo** (la GPL ya trae ángulos y el `.md` los envuelve otra vez).
+🔴 **Lo que NO fusiona, a propósito:** un añadido que concede. El rider de `openedx/edx-platform`
+sigue separando su clase. **Un normalizador que lo fusiona todo no sirve de nada.**
+**Coste: 1 petición + CPU. Lo que compra: `39` → `17` sobre el mismo material.**
+
+### `P736` — Censar presencia de licencia sin fabricar ausencias falsas
+
+```bash
+for name in LICENSE LICENSE.md LICENSE.txt COPYING COPYING.txt LICENCE LICENCE.md \
+            license.txt docs/License.txt LICENSE-MIT LICENSE-APACHE LICENSE.rst MIT-LICENSE; do
+  code=$(curl -s -o out -w '%{http_code}' "https://raw.githubusercontent.com/$SLUG/HEAD/$name")
+  [ "$code" = "200" ] && { echo "$SLUG -> $name"; break; }
+done
+```
+
+🔴 **`LICENCE.md` es nuevo en el escalón y entró por un fallo real:** `h5p/h5p-audio-recorder` sirve
+ahí su MIT y el escalón de 8 de `P733` lo declaraba «sin licencia». **Era una ausencia falsa, y al
+clasificar el fichero resultó ser la novena copia de la concesión más común de la estantería.**
+🔴 **Decide por el CÓDIGO HTTP, nunca por el cuerpo** (el cuerpo de rechazo `404` mide `14 B` y es
+*truthy*). **Control negativo obligatorio: un *slug* inventado debe dar `404`** — medido este pase
+sobre `gmilano/repo-inventado-control-70`: `404`. ✅
+📊 **Reparto medido sobre 50 repositorios que sí resolvieron:** `LICENSE` **42**, `LICENSE.txt` **3**,
+`LICENSE.md` **3**, `license.txt` **1**, `LICENCE` **1** ⇒ **una sonda de un solo nombre fabrica
+8 ausencias falsas de 50.**
+
+### `P737` — Medir una tasa sin que el muestreo la fabrique
+
+**Caso real:** `p1107` publicó `1,8 %` de ausencia de licencia; la misma medida sobre muestra
+aleatoria de la misma población da **`15,0 %`**.
+
+```bash
+# poblacion: los slugs de los ESTANTES CURADOS, no los de la KB entera
+grep -ohE 'github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+' \
+     agents/top.md repos/foundations.md verticals/solutions.md \
+  | sed 's|github\.com/||' | sort -u > poblacion.txt     # 1.419
+# muestra con semilla DECLARADA, para que otro la reproduzca
+shuf --random-source=<(yes p1108) -n 60 poblacion.txt > muestra.txt
+```
+
+⚠️ **Declara el umbral ANTES de mirar** («si da por encima del 4 %, el sesgo iba hacia abajo») y
+**declara la población**: sobre los *slugs* de la KB entera serían `6.961`, **5× contaminados por
+prosa** (mina `#337` de `p1107`). **Lo que compra: saber si un porcentaje describe el mundo o
+describe tu lista de la compra.**
+
+### `P738` — Saber si tienes acceso a un repositorio, cuando la respuesta depende del *endpoint*
+
+```bash
+gh api "repos/$SLUG" --jq '.stargazers_count'                       # puede dar RECHAZO DE AMBITO
+gh api -X GET search/repositories -f q="${SLUG##*/}" -f per_page=20 \
+  --jq ".items[] | select(.full_name==\"$SLUG\")"                   # suele responder igual
+curl -s -o /dev/null -w '%{http_code}' \
+  "https://raw.githubusercontent.com/$SLUG/HEAD/LICENSE"            # tercer canal, independiente
+```
+
+🔴 **Medido en esta sesión: `repos/{slug}` rechaza por ámbito los 18 *slugs* ancla de esta KB y
+`search/repositories` los devuelve enteros.** Un censo de supervivencia por el primer canal
+publicaría **18 ausencias falsas**, y el fallo es **permisivo** porque el rechazo llega con
+`exit 0` y cuerpo *truthy* (obligación 67 de `p1107`).
+📌 **Pregunta siempre por DOS canales y publica cuál respondió.** Si discrepan, gana el que trae
+bytes. ⚠️ **`openedx/edx-platform` no vuelve por ninguno de los dos** — ausencia falsa intermitente
+documentada desde `p901`, **tercera aparición**: con tres canales en desacuerdo, lo que se publica
+es el desacuerdo, no un veredicto.
+
+## Pattern 44 — «**Mide el eje, no el síntoma; y cuando el arreglo no mueva el número, el eje estaba mal nombrado**»
+
+**Cuándo aplicarlo.** Siempre que se vaya a corregir un instrumento de esta KB o de un cliente.
+
+**El procedimiento, tal como se pagó en `p1108`:**
+
+1. **Encuentra el primer punto de divergencia, no el primero que te llame la atención.**
+   `difflib.SequenceMatcher` sobre las dos formas normalizadas, no una lectura a ojo.
+2. **Nombra el eje y escribe el aserto ANTES de arreglarlo.** El aserto es lo que te dirá si el
+   arreglo sirvió.
+3. 🔴 **Si el arreglo no mueve el número, el eje estaba mal nombrado.** En `p1108` el eje 3 se
+   nombró «subrayado setext» desde un síntoma de 30 B; cerrarlo fusionó **cero** clases. Medido de
+   verdad, el eje eran cuatro sub-ejes y el dominante eran **88 entidades HTML**.
+4. **Itera hasta punto fijo, y sospecha de los residuos pequeños.** El último defecto en pie pesaba
+   **cuatro caracteres** y era estructural: el texto canónico de la GPL **ya trae** la URL entre
+   ángulos y el `.md` **la envuelve otra vez**, así que una sola pasada deja exactamente una capa.
+5. **Conserva en la puerta los casos que estuvieron en ROJO.** Son los que demuestran que
+   discrimina; los que nacieron verdes no demuestran nada.
+6. 🟢 **Comprueba también que NO fusiona de más.** La mitad de `test_gate.py` de este pase son
+   asertos de no-fusión (`MIT` vs `AGPL`, `GPL-3.0` vs `AGPL-3.0`, rider de edX, restricción de
+   nombre de `mbulat/plutus`). **Un normalizador sin pruebas de no-fusión es un borrador de
+   resultados.**
+
+**Lo que cuesta:** una tarde. **Lo que evita:** presentar a un cliente dos copias de la misma
+licencia como dos riesgos legales distintos — o, peor, una restricción real como «lo mismo de antes».

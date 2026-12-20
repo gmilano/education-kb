@@ -4,6 +4,78 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1108) — **🥇🥇🥇 EL `1,8 %` DE `p1107` ERA UN ARTEFACTO DEL MUESTREO: EN MUESTRA ALEATORIA LA AUSENCIA DE LICENCIA ES `15,0 %`, OCHO VECES Y MEDIA MÁS**
+
+🔴 **`p1107` midió la tasa de «sin fichero de licencia» sobre **los 60 *slugs* MÁS CITADOS** de esta
+KB, dio `1,8 %`, y declaró el sesgo sin corregirlo (`G1107-1`).** La nominación `#2` pedía repetirlo
+con `shuf` y **exigía declarar el umbral ANTES**: *«si una muestra aleatoria de 60 da por encima del
+`4 %`, el sesgo era hacia ABAJO»*. **El umbral se selló en el sobre antes de la primera búsqueda.**
+
+**Medido. Población: los `1.419` *slugs* distintos de los tres estantes curados
+(`agents/top.md`, `repos/foundations.md`, `verticals/solutions.md`). Muestra: `60` por
+`shuf --random-source=<(yes p1108)`, semilla DECLARADA y reproducible.**
+
+| medida | los 60 MÁS CITADOS (`p1107`) | los 60 ALEATORIOS (`p1108`) | factor |
+|---|---|---|---|
+| sin concesión en el escalón de 8 de `P733` | — | **10 / 60 = `16,7 %`** | — |
+| **sin fichero de licencia en NINGÚN nombre (13 probados)** | **`1,8 %`** | **9 / 60 = `15,0 %`** | **`8,3×`** |
+
+🔴 **`70-P4` REFUTADA, y por el lado que la nominación dijo que importaba.** Predije `< 4 %` y
+«`T388` confirmada sobre población no sesgada». Son `15,0 %`.
+⇒ 📌 **`70-L5`: la frecuencia de CITA y la presencia de licencia son la misma variable, no dos.
+Esta KB cita lo que puede usar, así que muestrear por citación mide la política de la KB, no el
+estado del ecosistema. `69-L6` no necesita «un matiz»: necesita decir que su población era la lista
+de la compra.** 🔴 **Y `T388` queda SIN confirmar sobre población no sesgada — se marca así, no se
+retira: lo que cae es la generalización, no la observación.**
+
+🟢 **`70-P5` ACERTADA — hay una ausencia FALSA fuera del escalón de 8 de `P733`:**
+**`h5p/h5p-audio-recorder` sirve su concesión en `LICENCE.md`**, y el escalón de `P733` lleva
+`LICENCE` pero **no** `LICENCE.md`. ⇒ **`P733` se amplía a 13 nombres en `P736`.** El reparto
+medido de los 50 que sí resolvieron: `LICENSE` **42**, `LICENSE.txt` **3**, `LICENSE.md` **3**,
+`license.txt` **1**, `LICENCE` **1** — **el escalón de un solo nombre habría fabricado 8 ausencias
+falsas de 50.**
+
+### 🔴 Los nueve sin concesión localizable, nombrados, porque un cero agregado no sirve a nadie
+
+`justinhunt/moodle-mod_readaloud` · `taku629/school-notice-decoder` · `apisit-man/ailiteracy` ·
+`Scipio94/LEA-Transportation-Milage-Project` · `luvanz-code/revalida` · `MosasoM/Aizen` ·
+`tonyvellaGH/sprich-mit-mir` · `18rberry/Operationalizing-Equity-Tiebreaker-in-SF` ·
+`RafalW3bCraft/GhostAudit-Orchestrate-2026`
+
+⚠️ **Ninguno es reutilizable por un estudio hoy**, y **`justinhunt/moodle-mod_readaloud` es el caso
+caro**: es un módulo de Moodle de lectura en voz alta, exactamente la pieza que una entrega de
+alfabetización necesitaría. **Sin fichero de licencia no se puede tocar.**
+
+### 🟢 Anclas re-medidas HOY, y el canal que lo permitió no es el que parece
+
+🔴 **`gh api repos/{owner}/{repo}` devuelve RECHAZO DE ÁMBITO para las 18 anclas de esta KB**; quien
+midiera por ahí publicaría 18 repositorios muertos. 🟢 **El que responde es `gh api -X GET
+search/repositories`.** Medido así, **14 de 15 vivas, ninguna archivada, la columna de licencia
+aguanta**:
+
+| repo | ★ (p1108) | ★ anterior en esta KB | licencia (API) | último empuje |
+|---|---|---|---|---|
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | **68.407** | 61.917 (`p939`) | `Apache-2.0` | 2026-12-20 |
+| [`THU-MAIC/OpenMAIC`](https://github.com/THU-MAIC/OpenMAIC) | **48.161** | 44.289 (`p939`) | `MIT` | 2026-12-20 |
+| [`amosblomqvist/learnharness`](https://github.com/amosblomqvist/learnharness) | **18.629** | 11.505 (`p939`) | `AGPL-3.0` | 2026-12-20 |
+| [`moodle/moodle`](https://github.com/moodle/moodle) | **7.732** | 7.708 | `GPL-3.0` | 2026-12-15 |
+| [`CaviraOSS/PageLM`](https://github.com/CaviraOSS/PageLM) | **2.090** | 2.071 | `NOASSERTION` | 2026-12-20 |
+| [`sakaiproject/sakai`](https://github.com/sakaiproject/sakai) | **1.249** | — | **`ECL-2.0`** | 2026-12-19 |
+| [`GarethManning/education-agent-skills`](https://github.com/GarethManning/education-agent-skills) | **1.170** | 1.016 (`p939`) | `NOASSERTION` | 2026-12-05 |
+| [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) | **1.062** | — | `GPL-3.0` | 2026-12-20 |
+| [`openeducat/openeducat_erp`](https://github.com/openeducat/openeducat_erp) | **921** | — | `NOASSERTION` | 2026-12-17 |
+| [`molly554/whiteboard-ai-tutor`](https://github.com/molly554/whiteboard-ai-tutor) | **640** | 556 (`p939`) | `MIT` | 2026-12-18 |
+| [`ILIAS-eLearning/ILIAS`](https://github.com/ILIAS-eLearning/ILIAS) | **519** | — | `GPL-3.0` | 2026-12-18 |
+| [`Li-Evan/BloomTutor`](https://github.com/Li-Evan/BloomTutor) | **383** | 329 (`p939`) | `MIT` | 2026-12-02 |
+| [`CAHLR/OATutor`](https://github.com/CAHLR/OATutor) | **293** | 286 (`p939`) | `MIT` | 2026-12-20 |
+| [`SirhanMacx/Claw-ED`](https://github.com/SirhanMacx/Claw-ED) | **76** | — | `MIT` | 2026-09-19 |
+
+🥇 **`amosblomqvist/learnharness`: `11.505 → 18.629`, `+61,9 %` en 29 días** — la mayor subida que
+esta KB ha medido sobre un ancla propia, **y es `AGPL-3.0`**, es decir, la pieza que más crece en
+educación es la que un estudio NO puede empotrar sin liberar.
+🔵 **`sakaiproject/sakai` mide `ECL-2.0` por API, confirmando por tercera vez la corrección que
+`p941` hizo a los agregadores que lo llaman «Apache 2.0».**
+
 ## `2026-12-20` (p1107) — **🥇🥇🥇 `curl` NO ESTABA MUERTO: ESTABA MUERTO UN HOST. Y LA PROPIA RECETA `P728` DE `p1106` YA USABA EL HOST BUENO MIENTRAS SU `repos/trending.md` FIRMABA EL CERTIFICADO DE DEFUNCIÓN.**
 
 🔴 **`p1106` escribió, en este mismo fichero, que «`curl -sI` ES UN INSTRUMENTO MUERTO EN ESTE

@@ -4817,3 +4817,84 @@ Censo de **60** *slugs* de los tres estantes curados, **56** con fichero de lice
 están en `LICENSE`**, `2` en `license.txt`, `1` en `LICENSE.md`, `1` en `COPYING.txt` y **`1` en
 `docs/License.txt`**. 🔴 **Una sonda de UN solo nombre habría fabricado 5 ausencias falsas**, que es
 exactamente la mina `#330` de `p1106` reproducida con otro instrumento.
+
+## Pase 70 (`p1108`) — 🥇🥇🥇 El sustrato de concesión de esta estantería, clasificado por fin: `38` slugs, `43` ficheros, **`17` concesiones**
+
+**La nominación `#1` de `p1107` pedía terminar la sustitución de la columna `norm` por `grant_id`
+sobre el sustrato crudo entero. Hecho, con el operador declarado y el coste contado antes de gastar.**
+
+### El censo, por los tres canales
+
+| canal | qué mide | clases distintas sobre los mismos 43 ficheros |
+|---|---|---|
+| crudo `(bytes, sha256₁₂)` | **si es el mismo FICHERO** | **39** |
+| `grant_id` (`p1075`) | identidad de concesión, 2 ejes cerrados | **21** |
+| `grant_id2` (`p1108`) | identidad de concesión, 7 ejes cerrados | **17** |
+
+📌 **El canal crudo sobre-cuenta concesiones `2,29×`; el normalizador vigente todavía `1,24×`.**
+🔴 **Y la cifra que esta estantería publicaba — `194` pares / `81` digests, heredada de la
+nominación — NO REPRODUCE bajo ninguno de los tres operadores que se probaron (`205`/`78`,
+`265`/`105`, `2.898`). La nominación exigía comprobar su premisa y no publicó el operador con que
+la midió.** Ver `agents/trending.md` `p1108`, `70-L1`.
+
+### Las clases que fusionan varios ficheros — el valor está aquí
+
+| `grant_id2` | ficheros | dispersión de bytes | concesión | ejemplo |
+|---|---|---|---|---|
+| **`04679f751831`** | **11** | `11.308` – `11.558` (**250 B**) | Apache-2.0 ✅ | [`greedo/python-xbrl`](https://github.com/greedo/python-xbrl) |
+| **`fe2a9817987f`** | **8** | `1.068` – `1.100` | MIT ✅ | [`bex-co/beancount-io`](https://github.com/bex-co/beancount-io) |
+| **`59602efb3508`** | **6** | `35.147` – `35.178` | ⛔ GPL-3.0 | [`moodle/moodle`](https://github.com/moodle/moodle) |
+| **`425193beb817`** | **4** | `33.893` – `34.522` (**629 B**) | ⛔ AGPL-3.0 | [`instructure/canvas-lms`](https://github.com/instructure/canvas-lms) |
+| **`0649ae4c33c0`** | **2** | `35.119` – `35.136` | ⛔ AGPL-3.0 **+ añadido de edX** | [`openedx/edx-platform`](https://github.com/openedx/edx-platform) |
+
+🔵 **Léase la columna de dispersión: 11 ficheros Apache-2.0 con OCHO longitudes distintas son UNA
+concesión.** Cualquier fila de esta KB que presentara dos de ellos como licencias distintas estaba
+contando maquetación.
+🟢 **Y la fila `0649ae4c33c0` es la que prueba que el normalizador no fusiona de más:** el añadido
+*«EdX Inc. wishes to state, in clarification of the above license terms…»* **mantiene a Open edX
+separado del AGPL-3.0 limpio, que es lo correcto** — un estudio que lo tratara como AGPL genérico
+se perdería la aclaración que el propio titular quiso poner.
+
+### 🔴 La corrección a `p1075`, dicha contra el normalizador que esta KB adoptó hace un pase
+
+**`p1075` normaliza el ESQUEMA de la URL (`http`→`https`) y deja la RUTA abierta.** Por eso
+`moodle/moodle` (`35.147`) y `arrobalytics/django-ledger` (`35.148`) salían como concesiones
+distintas: **la única diferencia es `/philosophy/why-not-lgpl.html` frente a
+`/licenses/why-not-lgpl.html`**, dos rutas al MISMO ensayo, ninguna de ellas una cláusula.
+⇒ 📌 **`70-L2`: se cerró el eje de la URL que se vio y se estrenó el que no. Mismo patrón que
+`p1066` con el operador de su propio banner.**
+
+### 🔴 El reparto de concesión por FICHERO: una concesión no basta para saber qué te llevas
+
+| repo | ficheros de concesión servidos | qué significa |
+|---|---|---|
+| [`hupe1980/doubleentry`](https://github.com/hupe1980/doubleentry) | `LICENSE-MIT` **y** `LICENSE-APACHE` | **doble concesión: se ELIGE** |
+| [`OpenOLAT/OpenOLAT`](https://github.com/OpenOLAT/OpenOLAT) | `LICENSE` (`10.982`) + `NOTICE.TXT` (`14.412`) | Apache-2.0 con atribución obligatoria |
+| [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) | `LICENSE` (`35.147`) + `license.txt` (`1.816`) | **DOS ficheros con contenido distinto** |
+| [`open-metadata/OpenMetadata`](https://github.com/open-metadata/OpenMetadata) | `LICENSE` + `NOTICE` (`7.007`) | Apache-2.0 con atribución obligatoria |
+| [`seanmcww/uk-english-lesson-planning`](https://github.com/seanmcww/uk-english-lesson-planning) | `LICENSE` + `NOTICE` (`1.623`) | ídem, en una pieza de 1 ★ |
+
+⚠️ **`chamilo/chamilo-lms` es el caso que un estudio debe mirar dos veces:** sirve un `LICENSE` de
+`35.147 B` (GPL-3.0 canónica) **y** un `license.txt` de `1.816 B` con contenido diferente. **Los dos
+están vivos en la raíz y esta KB sólo tenía fijado uno.**
+
+### 🔴 Una pieza del censo no tiene concesión y es la que más cuesta
+
+**`justinhunt/moodle-mod_readaloud`** — módulo de Moodle de **lectura en voz alta**, salido en la
+muestra aleatoria de `p1108`: **`404` en los 13 nombres de fichero de licencia probados.** Es
+exactamente la pieza que una entrega de alfabetización necesitaría y **hoy no se puede tocar**.
+Se suma al inventario de `G1104-10`, que sigue necesitando a una persona.
+
+### 🟢 Pieza NUEVA en esta estantería, verificada por bytes
+
+| repo | ★ | fichero | bytes / `sha256₁₂` crudo | `grant_id2` | concesión | titular | papel en el plano |
+|---|---|---|---|---|---|---|---|
+| [`h5p/h5p-audio-recorder`](https://github.com/h5p/h5p-audio-recorder) | **36** | **`LICENCE.md`** | `1.060` / `79b49fbfe9d9` | **`fe2a9817987f`** | **MIT** ✅ | `H5P` | Grabación de audio en H5P: la pieza de práctica oral que `moodle-mod_readaloud` no puede ceder |
+
+🔵 **Entra por el hallazgo de instrumento, no por la búsqueda:** su concesión vive en **`LICENCE.md`**,
+que **NO** está en el escalón de 8 nombres de `P733`. **Era una ausencia falsa.** Ver `P736`.
+🥇 **Y al clasificarla cae en `fe2a9817987f`, la MISMA clase que los otros ocho MIT de este pase** —
+con lo que esa clase pasa a **9 ficheros** y su dispersión se abre a **`1.060` – `1.100 B`**.
+⇒ 📌 **Una pieza que el escalón declaraba «sin licencia» resultó ser la novena copia de la concesión
+más común de la estantería. El instrumento no estaba midiendo ausencia: estaba midiendo su propia
+lista de nombres.**

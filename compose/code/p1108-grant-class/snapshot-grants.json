@@ -1,0 +1,432 @@
+[
+ {
+  "slug": "All-Hands-AI/OpenHands",
+  "path": "LICENSE",
+  "bytes": 1096,
+  "raw_id": "e1d1fa9f3a8d",
+  "grant_id": "9f5cbba2b725",
+  "holder": "OpenHands contributors",
+  "rider": false,
+  "grant_id2": "fe2a9817987f"
+ },
+ {
+  "slug": "HKUDS/DeepTutor",
+  "path": "LICENSE",
+  "bytes": 11408,
+  "raw_id": "cd2f54e1e506",
+  "grant_id": "cdc698327115",
+  "holder": "Data Intelligence Lab, The University of Hong Kong",
+  "rider": false,
+  "grant_id2": "5f729d21a8d9"
+ },
+ {
+  "slug": "HugeCatLab/ChatTutor",
+  "path": "LICENSE",
+  "bytes": 34522,
+  "raw_id": "20b067f86de3",
+  "grant_id": "130e20d9ab5a",
+  "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+  "rider": false,
+  "grant_id2": "425193beb817"
+ },
+ {
+  "slug": "ILIAS-eLearning/ILIAS",
+  "path": "LICENSE",
+  "bytes": 35147,
+  "raw_id": "8ceb4b9ee5ad",
+  "grant_id": "8b8ffb60659d",
+  "holder": "Free Software Foundation, Inc. <http://fsf.org/>",
+  "rider": false,
+  "grant_id2": "59602efb3508"
+ },
+ {
+  "slug": "IQSS/dataverse",
+  "path": "LICENSE.md",
+  "bytes": 10889,
+  "raw_id": "194b865caa80",
+  "grant_id": "cf66ca716bd6",
+  "holder": "Dataverse Project",
+  "rider": false,
+  "grant_id2": "37dd7116c393"
+ },
+ {
+  "slug": "Mereithhh/guandan-lab",
+  "path": "LICENSE",
+  "bytes": 11358,
+  "raw_id": "cfc7749b96f6",
+  "grant_id": "4a5e494e44b9",
+  "holder": null,
+  "rider": false,
+  "grant_id2": "04679f751831"
+ },
+ {
+  "slug": "OpenOLAT/OpenOLAT",
+  "path": "LICENSE",
+  "bytes": 10982,
+  "raw_id": "6dbc5b605ed0",
+  "grant_id": "0dcb6d56dc49",
+  "holder": null,
+  "rider": false,
+  "grant_id2": "96c2748d9b3d"
+ },
+ {
+  "slug": "OpenOLAT/OpenOLAT",
+  "path": "NOTICE.TXT",
+  "bytes": 14412,
+  "raw_id": "050762f27bb3",
+  "grant_id": "631d08c28fcb",
+  "holder": "openolat.org codebase since 2011:",
+  "rider": false,
+  "grant_id2": "c382c732e930"
+ },
+ {
+  "slug": "adlnet/xAPI-Spec",
+  "path": "LICENSE",
+  "bytes": 11525,
+  "raw_id": "a1587287ff04",
+  "grant_id": "4a5e494e44b9",
+  "holder": null,
+  "rider": false,
+  "grant_id2": "04679f751831"
+ },
+ {
+  "slug": "adlnet/xAPIWrapper",
+  "path": "LICENSE",
+  "bytes": 10273,
+  "raw_id": "73ba74dfaa52",
+  "grant_id": "25e27a410c34",
+  "holder": null,
+  "rider": true,
+  "grant_id2": "0bed67f063c8"
+ },
+ {
+  "slug": "arrobalytics/django-ledger",
+  "path": "LICENSE",
+  "bytes": 35148,
+  "raw_id": "8b1ba204bb69",
+  "grant_id": "b419706f2d6b",
+  "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+  "rider": false,
+  "grant_id2": "59602efb3508"
+ },
+ {
+  "slug": "artefactual/archivematica",
+  "path": "LICENSE",
+  "bytes": 34519,
+  "raw_id": "91b65277959e",
+  "grant_id": "130e20d9ab5a",
+  "holder": "Free Software Foundation, Inc. <http://fsf.org/>",
+  "rider": false,
+  "grant_id2": "425193beb817"
+ },
+ {
+  "slug": "atulchhoda2019/generic-rules-engine",
+  "path": "LICENSE",
+  "bytes": 1068,
+  "raw_id": "2e7b5bcac3e6",
+  "grant_id": "7c9b48b52dec",
+  "holder": "Atul Chhoda",
+  "rider": false,
+  "grant_id2": "fe2a9817987f"
+ },
+ {
+  "slug": "bex-co/beancount-io",
+  "path": "LICENSE",
+  "bytes": 1078,
+  "raw_id": "539a813086bc",
+  "grant_id": "eeaddfde63ee",
+  "holder": "Beancount.io",
+  "rider": false,
+  "grant_id2": "fe2a9817987f"
+ },
+ {
+  "slug": "chamilo/chamilo-lms",
+  "path": "LICENSE",
+  "bytes": 35147,
+  "raw_id": "8ceb4b9ee5ad",
+  "grant_id": "8b8ffb60659d",
+  "holder": "Free Software Foundation, Inc. <http://fsf.org/>",
+  "rider": false,
+  "grant_id2": "59602efb3508"
+ },
+ {
+  "slug": "chamilo/chamilo-lms",
+  "path": "license.txt",
+  "bytes": 1816,
+  "raw_id": "25ecbae7c778",
+  "grant_id": "73fbd07dbabc",
+  "holder": "BeezNest Belgium SRL, Belgium",
+  "rider": false,
+  "grant_id2": "eaf101f60aa8"
+ },
+ {
+  "slug": "dgunning/edgartools",
+  "path": "LICENSE.txt",
+  "bytes": 1100,
+  "raw_id": "249fb5021f07",
+  "grant_id": "7c9b48b52dec",
+  "holder": "-present Dwight Gunning <dgunning@gmail.com>",
+  "rider": false,
+  "grant_id2": "fe2a9817987f"
+ },
+ {
+  "slug": "ethyca/fidesops",
+  "path": "LICENSE",
+  "bytes": 11356,
+  "raw_id": "43070e2d4e53",
+  "grant_id": "4a5e494e44b9",
+  "holder": null,
+  "rider": false,
+  "grant_id2": "04679f751831"
+ },
+ {
+  "slug": "frappe/lms",
+  "path": "license.txt",
+  "bytes": 33893,
+  "raw_id": "db1a87ba81e8",
+  "grant_id": "130e20d9ab5a",
+  "holder": "Free Software Foundation, Inc. <http://fsf.org/>",
+  "rider": true,
+  "grant_id2": "425193beb817"
+ },
+ {
+  "slug": "greedo/python-xbrl",
+  "path": "LICENSE",
+  "bytes": 11308,
+  "raw_id": "0dfd9db00386",
+  "grant_id": "4a5e494e44b9",
+  "holder": "Joe Cabrera",
+  "rider": false,
+  "grant_id2": "04679f751831"
+ },
+ {
+  "slug": "hupe1980/doubleentry",
+  "path": "LICENSE-MIT",
+  "bytes": 1069,
+  "raw_id": "4c4675e2e656",
+  "grant_id": "7c9b48b52dec",
+  "holder": "Frank Hübner",
+  "rider": false,
+  "grant_id2": "fe2a9817987f"
+ },
+ {
+  "slug": "hupe1980/doubleentry",
+  "path": "LICENSE-APACHE",
+  "bytes": 11343,
+  "raw_id": "17639e28e922",
+  "grant_id": "4a5e494e44b9",
+  "holder": "Frank Hübner",
+  "rider": false,
+  "grant_id2": "04679f751831"
+ },
+ {
+  "slug": "ideas-edu/ideas",
+  "path": "LICENSE.txt",
+  "bytes": 11558,
+  "raw_id": "49bbe9114e49",
+  "grant_id": "4a5e494e44b9",
+  "holder": null,
+  "rider": false,
+  "grant_id2": "04679f751831"
+ },
+ {
+  "slug": "instructure/canvas-lms",
+  "path": "LICENSE",
+  "bytes": 34520,
+  "raw_id": "57c8ff33c9c0",
+  "grant_id": "130e20d9ab5a",
+  "holder": "Free Software Foundation, Inc. <http://fsf.org/>",
+  "rider": false,
+  "grant_id2": "425193beb817"
+ },
+ {
+  "slug": "learningequality/kolibri",
+  "path": "LICENSE",
+  "bytes": 1097,
+  "raw_id": "3c056b34a476",
+  "grant_id": "7c9b48b52dec",
+  "holder": "Learning Equality and other contributors",
+  "rider": false,
+  "grant_id2": "fe2a9817987f"
+ },
+ {
+  "slug": "mbulat/plutus",
+  "path": "LICENSE",
+  "bytes": 1281,
+  "raw_id": "a5ccbcd162df",
+  "grant_id": "73cdf1b9f5f2",
+  "holder": "Michael Bulat",
+  "rider": false,
+  "grant_id2": "73cdf1b9f5f2"
+ },
+ {
+  "slug": "moodle/moodle",
+  "path": "COPYING.txt",
+  "bytes": 35147,
+  "raw_id": "8ceb4b9ee5ad",
+  "grant_id": "8b8ffb60659d",
+  "holder": "Free Software Foundation, Inc. <http://fsf.org/>",
+  "rider": false,
+  "grant_id2": "59602efb3508"
+ },
+ {
+  "slug": "numbas/Numbas",
+  "path": "LICENSE",
+  "bytes": 11357,
+  "raw_id": "c71d239df917",
+  "grant_id": "4a5e494e44b9",
+  "holder": null,
+  "rider": false,
+  "grant_id2": "04679f751831"
+ },
+ {
+  "slug": "open-metadata/OpenMetadata",
+  "path": "LICENSE",
+  "bytes": 11356,
+  "raw_id": "43070e2d4e53",
+  "grant_id": "4a5e494e44b9",
+  "holder": null,
+  "rider": false,
+  "grant_id2": "04679f751831"
+ },
+ {
+  "slug": "open-metadata/OpenMetadata",
+  "path": "NOTICE",
+  "bytes": 7007,
+  "raw_id": "dff6b8182339",
+  "grant_id": "6885be613a2c",
+  "holder": "2021",
+  "rider": false,
+  "grant_id2": "63693c572197"
+ },
+ {
+  "slug": "openeducat/openeducat_erp",
+  "path": "LICENSE",
+  "bytes": 8241,
+  "raw_id": "528f84036800",
+  "grant_id": "5ea8f8405873",
+  "holder": "Free Software Foundation, Inc. <http://fsf.org/>",
+  "rider": false,
+  "grant_id2": "c3e1fd8fc807"
+ },
+ {
+  "slug": "openedx/edx-platform",
+  "path": "LICENSE",
+  "bytes": 35136,
+  "raw_id": "e12d78569742",
+  "grant_id": "9e495d6e7e43",
+  "holder": "Free Software Foundation, Inc. <http://fsf.org/>",
+  "rider": true,
+  "grant_id2": "0649ae4c33c0"
+ },
+ {
+  "slug": "openedx/tubular",
+  "path": "LICENSE.txt",
+  "bytes": 35119,
+  "raw_id": "a28ed4f09e68",
+  "grant_id": "9e495d6e7e43",
+  "holder": "Free Software Foundation, Inc. <http://fsf.org/>",
+  "rider": true,
+  "grant_id2": "0649ae4c33c0"
+ },
+ {
+  "slug": "orcwg/cra.orcwg.org",
+  "path": "LICENSE",
+  "bytes": 11358,
+  "raw_id": "cfc7749b96f6",
+  "grant_id": "4a5e494e44b9",
+  "holder": null,
+  "rider": false,
+  "grant_id2": "04679f751831"
+ },
+ {
+  "slug": "piyushgupta344/fin-ratios",
+  "path": "LICENSE",
+  "bytes": 1080,
+  "raw_id": "96906ee2a4be",
+  "grant_id": "7c9b48b52dec",
+  "holder": "fin-ratios contributors",
+  "rider": false,
+  "grant_id2": "fe2a9817987f"
+ },
+ {
+  "slug": "plastic-labs/tutor-gpt",
+  "path": "LICENSE",
+  "bytes": 35149,
+  "raw_id": "3972dc9744f6",
+  "grant_id": "b419706f2d6b",
+  "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+  "rider": false,
+  "grant_id2": "59602efb3508"
+ },
+ {
+  "slug": "ponlawat-w/moodle-local_accessibility",
+  "path": "LICENSE.md",
+  "bytes": 35178,
+  "raw_id": "ccb349b4132e",
+  "grant_id": "115d14f9b21a",
+  "holder": "&copy; 2007 Free Software Foundation, Inc. &lt;<http://fsf.org/>&gt",
+  "rider": true,
+  "grant_id2": "59602efb3508"
+ },
+ {
+  "slug": "ruby-journal/cricos_scrape.rb",
+  "path": "LICENSE.md",
+  "bytes": 1070,
+  "raw_id": "3badaeaa2890",
+  "grant_id": "7c9b48b52dec",
+  "holder": "Trung Lê",
+  "rider": false,
+  "grant_id2": "fe2a9817987f"
+ },
+ {
+  "slug": "sakaiproject/sakai",
+  "path": "LICENSE",
+  "bytes": 11120,
+  "raw_id": "0688f62d04f1",
+  "grant_id": "a34377fc71aa",
+  "holder": "[yyyy] [name of copyright owner] Licensed under the Educational",
+  "rider": true,
+  "grant_id2": "a34377fc71aa"
+ },
+ {
+  "slug": "seanmcww/uk-english-lesson-planning",
+  "path": "LICENSE",
+  "bytes": 11357,
+  "raw_id": "58d1e17ffe51",
+  "grant_id": "4a5e494e44b9",
+  "holder": null,
+  "rider": false,
+  "grant_id2": "04679f751831"
+ },
+ {
+  "slug": "seanmcww/uk-english-lesson-planning",
+  "path": "NOTICE",
+  "bytes": 1623,
+  "raw_id": "6d3f5af835b2",
+  "grant_id": "0a0862da050e",
+  "holder": "Sean McWeeney",
+  "rider": false,
+  "grant_id2": "8fd9cbb5f6d4"
+ },
+ {
+  "slug": "sec-gov/python-for-dera-financial-datasets",
+  "path": "LICENSE",
+  "bytes": 6669,
+  "raw_id": "084bc2aebf95",
+  "grant_id": "39945895d555",
+  "holder": null,
+  "rider": false,
+  "grant_id2": "342804201aa3"
+ },
+ {
+  "slug": "vladimir-aubrecht/StatementParser",
+  "path": "LICENSE",
+  "bytes": 11352,
+  "raw_id": "c86db2874f42",
+  "grant_id": "4a5e494e44b9",
+  "holder": null,
+  "rider": false,
+  "grant_id2": "04679f751831"
+ }
+]

@@ -4,6 +4,127 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1108) — **🥇🥇🥇 LA PREMISA QUE LA NOMINACIÓN MANDABA COMPROBAR *«ANTES DE GASTAR»* NO REPRODUCE BAJO NINGÚN OPERADOR, Y EL FALLO ES DE LA NOMINACIÓN, NO DEL MUNDO**
+
+🔴 **`p1107` nominó esto como `#1` y lo escribió en imperativo:** *«quedan `194` pares crudos con
+`81` digests distintos (…) son `81` ficheros distintos, no 194 — **cuéntalos tú y confirma antes de
+gastar**»*. **Contado antes de gastar, exactamente como pedía, y con el operador DECLARADO
+(obligación 75):**
+
+| operador | ámbito | pares | digests distintos |
+|---|---|---|---|
+| A | los 8 ficheros vivos | **205** | **78** |
+| B | `**/*.md` del árbol entero | **265** | **105** |
+| C | cualquier `` `12 hex` `` en los vivos, sin exigir par | **2.898** | — |
+
+🔴 **Ninguno da `194`/`81`.** La nominación exigía verificar su premisa y **no publicó el operador
+con el que la midió**, así que su propia cifra es irreproducible.
+⇒ 📌 **`70-L1`: la obligación 84 («comprueba la premisa antes de gastar») es inservible sin la
+obligación 75 («declara el operador»). Una premisa sin operador no se puede comprobar: sólo se
+puede creer.** Y la ironía se dice entera — **`p1107` acuñó la obligación 84 y la incumplió en la
+misma frase en que la invocaba.**
+
+🟢 **Se gastó igualmente, y la nominación valía la pena.** Población atribuible con slug en la
+MISMA LÍNEA (izquierda o derecha): **115 de 205 = `56,1 %`**, **`56` digests**, **`39` slugs**.
+Los 90 restantes **no se adivinan**: una ventana de 6 líneas hacia atrás resolvería 40 más, pero es
+una heurística sin control y se publica como descartada, no como medida.
+
+### 🥇🥇🥇 El hallazgo: **el canal crudo sobre-cuenta concesiones `2,29×`, y el normalizador que esta KB adoptó en `p1107` todavía sobre-cuenta `1,24×`**
+
+**Cosechados `43` ficheros de concesión de `38` slugs reales por `raw.githubusercontent.com`,
+escalón completo de 13 nombres, decidiendo por CÓDIGO HTTP (`P733`):**
+
+| canal | clases de concesión distintas | sobre-cuenta |
+|---|---|---|
+| crudo `(bytes, sha256₁₂)` | **39** | **2,29×** |
+| `grant_id` de `p1075` | **21** | **1,24×** |
+| `grant_id2` de `p1108` (7 ejes) | **17** | — (referencia) |
+
+🟢 **`70-P1` ACERTADA: predije «entre 12 y 22» y son `17`** — con el matiz dicho: el intervalo se
+selló sobre los `56` digests publicados y sólo **28 se recuperan hoy**, así que se paga sobre
+población mitad. 🔴 **`70-P3` acertó el signo y falló la magnitud por un orden: predije «al menos
+3 irrecuperables» y son `28` de `56` (`50 %`).** No se maquilla: una cota inferior de 3 sobre una
+población donde la mitad no vuelve es una predicción que no arriesgaba nada.
+
+### 🥇🥇 Los SIETE ejes de división ESPURIA, cada uno con el par real que lo descubrió
+
+Ninguno es una diferencia de concesión. Todos hacían que dos ficheros que **conceden lo mismo**
+salieran como concesiones distintas:
+
+| eje | par medido | lo que diferían |
+|---|---|---|
+| 1 · título | `All-Hands-AI/OpenHands` vs `atulchhoda2019/generic-rules-engine` | `The MIT License (MIT)` vs `MIT License` |
+| 2 · **ruta** de URL | `moodle/moodle` vs `arrobalytics/django-ledger` | `/philosophy/why-not-lgpl.html` vs `/licenses/why-not-lgpl.html` |
+| 3 · markdown-ificación | `ponlawat-w/moodle-local_accessibility` vs `moodle/moodle` | `## Preamble`, `&ldquo;`×41, `&rdquo;`×41, `&lt;`, `&gt;`, `&copy;` |
+| 4 · comillas tipográficas | `All-Hands-AI/OpenHands` | `(the “Software”)` vs `(the "Software")` |
+| 5 · marcado en línea | el mismo `LICENSE.md` | `* **a)**` vs `a)` |
+| 6 · comilla grave de GNU | el mismo par GPL | `` `Program' `` vs `'Program'` |
+| 7 · autoenlace de Markdown | el mismo par GPL | `&lt;<//gnu.org/licenses/>&gt;` vs `<//gnu.org/licenses/>` |
+
+🔴 **El eje 2 es el que acusa a `p1075`: ese normalizador YA normaliza el ESQUEMA de la URL
+(`http`→`https`, su hallazgo estrella) y deja la RUTA abierta.** ⇒ 📌 **`70-L2`: se cerró un eje de
+la URL y se estrenó otro, que es literalmente el patrón que esta KB se encontró en `p1066` con el
+operador de recuento de su propio banner. La clase no es «un bug»: es «arreglar el eje que se vio».**
+
+### 🔴 Y la corrección más honesta del pase es a MI PROPIO ARREGLO
+
+**El eje 3 lo nombré primero «subrayado setext» a partir de un síntoma de 30 B, lo cerré, y NO
+FUSIONÓ NADA.** Medido de verdad, el eje tenía cuatro sub-ejes y el dominante eran **88 entidades
+HTML**, no el subrayado — que pesaba **30 B de 679 de divergencia**.
+⇒ 📌 **`70-L3`: un eje nombrado desde un solo síntoma se arregla como síntoma. El subrayado era
+real y era IRRELEVANTE.**
+🔴 **Y el último defecto en pie pesaba CUATRO CARACTERES:** el texto canónico de la GPL-3.0 ya trae
+la URL entre ángulos, y la versión Markdown **la envuelve otra vez**; una sola pasada deja
+exactamente una capa. **Hizo falta punto fijo.** El caso **se conserva en `test_gate.py` porque
+estuvo en rojo.**
+
+### 🟢 Lo que `grant_id2` NO fusiona, que es la otra mitad de la prueba
+
+**El añadido de `openedx/edx-platform`** (*«EdX Inc. wishes to state, in clarification of the above
+license terms…»*) **sigue separando su clase, y debe.** `MIT` vs `AGPL-3.0`, `GPL-3.0` vs
+`AGPL-3.0`, y la **restricción de uso del NOMBRE de `mbulat/plutus`** tampoco colapsan.
+**Puerta: `11/11` asertos en verde. Pruebas: `14/14`.** Viven en
+`compose/code/p1108-grant-class/` (`gate.py`, `test_gate.py`, `grant_id2.py`, dos *snapshots*).
+
+### 🔴 `70-P2` REFUTADA, y la causa real es mejor que la que predije
+
+Predije que **≥ 4 de los 5** *slugs* con ≥ 4 digests publicados resultarían **multi-FICHERO**
+(`LICENSE` + `NOTICE`). **Medido: sólo `1 de 5`** (`OpenOLAT/OpenOLAT`, con `LICENSE` +
+`NOTICE.TXT`). `moodle/moodle`, `ethyca/fidesops`, `orcwg/cra.orcwg.org` y `openedx/edx-platform`
+sirven **UN** fichero cada uno y aun así tienen 5-6 digests publicados.
+⇒ 📌 **`70-L4`: los digests múltiples de un mismo fichero son SERIE TEMPORAL, no inventario —
+cada pase re-mide y publica un par nuevo cuando el fichero de arriba cambió. La KB lleva meses
+publicando un historial sin llamarlo historial, y por eso `70-P3` falló: la mitad de los digests
+no son irrecuperables, son PASADOS.**
+
+### 🔎 Minas
+
+**`#342`, y es de mi propio instrumento, cazada por mi propia puerta EN ROJO antes del *commit*:**
+el patrón `owner/repo` casa también el nombre *frankenstyle* de un ajuste de Moodle.
+**`logstore_standard/loglifetime` es un AJUSTE** citado en `repos/foundations.md:3156`, no un
+repositorio: `git ls-remote` no lo resuelve y los 11 nombres del escalón dan `404`.
+**Contaminación `1/39 = 2,6 %`, DECLARADA**, y el caso se conserva en `test_gate.py`.
+**`#343` — asimetría de canal de la API, y contradice lo que yo iba a escribir:** `gh api
+repos/{owner}/{repo}` devuelve **rechazo de ámbito para los 18 anclas**, mientras `gh api -X GET
+search/repositories` **las devuelve enteras, con estrellas y licencia**. ⇒ **el ámbito de la sesión
+restringe el *endpoint* de repositorio y NO el de búsqueda; un pase que midiera «está muerto»
+por el primero publicaría 18 ausencias falsas.**
+**`#344`** `openedx/edx-platform` **no vuelve** ni por `search/repositories` — la ausencia falsa
+intermitente que esta KB ya tiene documentada desde `p901`, **vista por tercera vez**.
+🔴 **`#345`, Y ES LA PEOR DEL PASE PORQUE REPITE UN FALLO QUE ESTA KB YA TENÍA ESCRITO.** Mi puerta
+de vivacidad sobre los 33 *slugs* de líneas añadidas sondeó **`HEAD/README.md`** y declaró **2
+muertos**: `greedo/python-xbrl` y `openedx/edx-platform`. **Los dos están VIVOS y los dos sirven
+`LICENSE` con `200`** — lo que no tienen es ese nombre de fichero: **ambos usan `README.rst`**.
+⇒ **2 muertes falsas de 33 = `6,1 %`, fabricadas por mi instrumento.**
+📌 **Es EXACTAMENTE la mina `#338` de `p1107`** (`HEAD/LICENSE` da `404` en `moodle/moodle`, que sí
+tiene licencia) **aplicada al otro nombre de fichero. La KB tenía la lección escrita hace un pase y
+la volví a pagar: una sonda de UN SOLO NOMBRE no mide existencia, mide convención de nombres.**
+🟢 **Cazada por contraste con el canal de concesión ANTES del *commit*, y corregida: censo real
+`33/33 VIVOS`, control inventado `gmilano/repo-inventado-control-70` `404`.** ⇒ **La vivacidad se
+decide por `README.{md,rst}` **y** `LICENSE`, nunca por uno.**
+**Serie de ruido LOCAL: usadas `#342`-`#345`, siguiente `#346`. La serie compartida
+(`noise_series_next`) sigue en `400` y NO se toca.**
+
 ## `2026-12-20` (p1107) — **🥇🥇🥇 `G1106-5` SE CIERRA EN UN PASE PORQUE EL «SUSTRATO ENTERO» ERAN DIEZ CELDAS, Y EL NORMALIZADOR QUE ESTA KB BUSCABA NO HAY QUE RECUPERARLO: HAY QUE TIRARLO.**
 
 🔴 **La laguna que bloqueaba este sustrato se declaró inabordable sin contarla.** `G1106-5` decía que

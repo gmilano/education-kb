@@ -9297,3 +9297,76 @@ licencias, ahora en política pública.**
 
 🟢 **PUERTA ESCRITA Y EJECUTADA:** `compose/code/p1107-norm-vs-crudo/` — `17/17` verdes, `exit 0`,
 sin red, con los umbrales del sobre como constantes del código.
+
+## T391 — Una premisa sin operador declarado no se puede comprobar, sólo creer
+
+`p1107` acuñó la obligación 84 («comprueba la premisa antes de gastar») y en la misma frase publicó
+una premisa (`194` pares / `81` digests) **sin decir con qué operador la midió**. Tres operadores
+razonables dan `205`/`78`, `265`/`105` y `2.898`. **Ninguno da la cifra heredada.**
+📌 La obligación 84 es inservible sin la 75. **Las dos obligaciones no son independientes: la
+segunda es precondición de la primera.**
+
+## T392 — El canal que dice «mismo fichero» no dice «misma concesión», y la diferencia es un factor 2,3
+
+Sobre 43 ficheros de concesión de 38 repositorios: el par crudo `(bytes, sha256₁₂)` distingue **39**
+cosas, la identidad de concesión distingue **17**. **El canal crudo sobre-cuenta `2,29×`.** Once
+ficheros Apache-2.0 con **ocho longitudes distintas** son una sola concesión; cuatro AGPL-3.0 con
+**629 B de dispersión** son una sola.
+
+## T393 — Se arregla el eje que se ve, y se estrena el que no
+
+`p1075` normalizó el **esquema** de la URL (`http`→`https`) y dejó la **ruta** abierta; por eso dos
+GPL-3.0 que sólo difieren en `/philosophy/` frente a `/licenses/why-not-lgpl.html` salían como
+concesiones distintas. Es el mismo patrón que `p1066` tuvo con el operador de su propio banner
+(ciego a la profundidad → ciego al delimitador) y que `62-L2` de `technology` midió como factor
+9.475×. **Tercera aparición de la clase en esta KB.**
+
+## T394 — Un eje nombrado desde un solo síntoma se arregla como síntoma
+
+El eje de markdown-ificación se nombró «subrayado setext» por un síntoma de **30 B**; cerrarlo no
+fusionó nada. Medido, el eje tenía cuatro sub-ejes y el dominante eran **88 entidades HTML**.
+📌 El subrayado era real y era **irrelevante**: pesaba 30 B de 679 de divergencia.
+
+## T395 — Una longitud que coincide no prueba identidad; una huella que difiere no prueba diferencia
+
+`All-Hands-AI/OpenHands` y el MIT canónico normalizan a **exactamente 1.020 caracteres** y tenían
+huellas distintas: lo único que los separaba eran el título y las comillas tipográficas de
+`“Software”`. **Corolario operativo: publica el par `(bytes, sha256₁₂)` para «mismo fichero» y la
+clase de concesión para «misma concesión», y nunca uno en lugar del otro.**
+
+## T396 — Muestrear por frecuencia de cita mide la política del censista, no el estado del ecosistema
+
+`p1107` midió `1,8 %` de ausencia de licencia sobre los 60 *slugs* **más citados** de esta KB. Una
+muestra **aleatoria** de 60 sobre los mismos 1.419 da **`15,0 %`** — **`8,3×` más**. La frecuencia de
+cita y la presencia de licencia no son dos variables: esta KB cita lo que puede usar.
+📌 Un porcentaje sin su marco de muestreo es una impresión con decimales.
+
+## T397 — El alcance de una credencial de API no es uniforme entre *endpoints*
+
+En esta sesión `gh api repos/{owner}/{repo}` devuelve **rechazo de ámbito** para los 18 repositorios
+ancla, mientras `gh api -X GET search/repositories` **los devuelve enteros, con estrellas y
+licencia**. Un censo de supervivencia hecho con el primero publicaría **18 ausencias falsas**.
+📌 «¿Tengo acceso?» no tiene respuesta de repositorio: tiene respuesta de **par (repositorio,
+endpoint)**, y hay que medir los dos.
+
+## §293 — Pase 70 (`p1108`): la premisa que mandaban comprobar no reproducía, y el normalizador que la iba a arreglar necesitaba siete arreglos
+
+**Lo que este pase midió y lo que le costó.** La nominación `#1` pedía clasificar el sustrato crudo
+y verificar antes su premisa; la premisa **no reproduce bajo ningún operador** (`70-L1`). Se gastó
+igual: **43 ficheros de concesión de 38 *slugs* reales, cosechados por `raw.githubusercontent.com`,
+`39` clases en crudo → `21` con `p1075` → `17` con `grant_id2`.** Los **siete ejes de división
+espuria** están tabulados en `agents/trending.md` y codificados, con prueba por eje, en
+`compose/code/p1108-grant-class/`. **Puerta `11/11`, pruebas `14/14`, y el aserto que salió EN ROJO
+corrigió una cifra mía antes del *commit*** (`38` *slugs*, no `39`: uno era el nombre *frankenstyle*
+de un ajuste de Moodle que mi propio regex fabricó).
+
+**Marcador del sobre `compose/predicciones_p1108.md`** (sellado `6.745 B`, `sha256₁₂ 30983bd21c61`,
+`2026-12-20T19:36:13Z`, copia fuera del repositorio, re-verificada al cerrar):
+**7 aciertos · 2 parciales · 3 FALLOS DECLARADOS · 1 sellada como declarada.**
+🔴 **Los tres fallos se dicen enteros:** `70-P2` (la causa de los digests múltiples **no** es
+multi-fichero — es **serie temporal**, y es mejor explicación que la mía), `70-P4` (el sesgo iba
+hacia ABAJO, `15,0 %` frente al `4 %` de umbral) y `70-P11` (**EMEA no es la única región con
+obligación fechada: Illinois y Ohio tienen mandatos con fecha de julio de 2026**).
+🔵 **Lo que este pase deja medido y no repetible:** las cinco regiones siguen con reparto desigual,
+y **el argumento regulatorio europeo deja de ser diferenciador exclusivo de venta en educación** —
+que es, en términos comerciales, el hallazgo de mundo más caro del pase.
