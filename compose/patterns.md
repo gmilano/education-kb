@@ -9343,3 +9343,72 @@ contagiar la GPL; y la capa agentica se expone por MCP imitando la topología de
 6. **Cuenta la licencia por API sólo para la cifra agregada, y clona para publicar
    filas.** Aquí: 88,1 % sin licencia por API, y al clonar 14 aparecieron tres cosas
    que la API no muestra.
+
+## Recetas `P683`–`P686` — añadido `p1095`
+
+### `P683` — Clasificar un repositorio por COSTE DE PORTACIÓN, no por recuento de *hosts*
+
+**Para qué:** decidir, antes de prometerle nada a un cliente, si una pieza del censo hay que **portarla** (facturable), **adoptarla** tal cual, o **reimplementarle el backend**. Sustituye al eje de federación de `P667` cuando la pregunta es comercial y no taxonómica.
+
+**Por qué hace falta:** el eje de `p1091`–`p1094` emite `INSTITUTION` en cuanto existe **un** literal de *host*. Medido en el pase 57 sobre 12 repositorios LATAM, eso confunde cuatro situaciones que para un encargo no se parecen en nada, y se equivoca en **7 de 12**.
+
+**Cómo:**
+
+1. Clona el repositorio (`git clone --depth 1`). **No uses la API**: `gh api` sobre repos fuera de ámbito devuelve un cuerpo de rechazo *truthy* (obligación 67).
+2. Extrae cada literal `https?://([A-Za-z0-9._-]+)` de los ficheros de código, **excluyendo** *lockfiles* (`R2` de `p1094`) y directorios de terceros (`R5`).
+3. Marca cada literal con `in_production` = «aparece fuera de `tests?/`, `spec/`, `e2e/`, `fixtures/`». Un literal que **sólo** vive en una prueba es evidencia de lo **contrario** (`p1088`).
+4. Pasa la lista a `classify_portability(hosts, slug=...)` de `compose/code/p1095-portability-vs-hostcount/gate.py`.
+5. Lee el resultado como presupuesto:
+
+| clase | qué cuesta | qué le dices al cliente |
+|---|---|---|
+| `CAMPUS_WIRED` | **alto** — editar el código por cliente | «hay que portarlo; es trabajo que no puedes hacer solo» |
+| `NATIONAL_ENDPOINT` | **cero** dentro de esa jurisdicción | «se adopta tal cual; el endpoint es estatal y público» |
+| `AUTHOR_API` | **medio** — sustituir el backend del autor | «la lógica sirve, el servicio hay que rehacerlo» |
+| `VENDOR_TOOLING` | **cero** | «no está cableado a nada; el eje mentía» |
+| `TEST_ONLY` / `NO_HOST` | **cero** | «embarcable tal cual» |
+
+⚠️ **Declara la clase de calibración antes de aplicarlo** (obligación 78): esta puerta se calibró sobre conectores MCP de **LATAM y Francia**. Sobre una aplicación web empaquetada **satura** (`axis_applicable()` de `p1094` sigue siendo el guardián: `>25` literales o `>400` ficheros ⇒ fuera de dominio).
+
+### `P684` — Comprobar que una reparación PUEDE alcanzar la cifra que vas a re-medir
+
+**Para qué:** no gastar un pase entero reproduciendo un número que el instrumento no podía desmentir.
+
+**Por qué hace falta:** el pase 57 clonó 12 repositorios, retiró el **37,8 %** de los literales y obtuvo **exactamente** la cifra anterior — porque `clone_axis` es un umbral en `n > 0` y las reparaciones son monótonas.
+
+**Cómo, antes de clonar nada:**
+
+1. Escribe la función de veredicto y pregunta: **¿es un umbral o un recuento?** Si `f(n)` sólo cambia al cruzar un valor, es un umbral.
+2. Pregunta la dirección de la reparación: ¿puede **añadir** evidencia o sólo **retirarla**? Si es monótona decreciente, sólo mueve el veredicto de las filas que quedan en **cero**.
+3. Cuenta cuántas filas están a **un literal** del umbral. **Ése, y sólo ése, es el denominador real del experimento.** En el pase 57 eran 4 de 12, y ninguna de las cuatro perdió su último literal.
+4. Si el denominador real es 0, **la re-medida no es un experimento**: cambia de instrumento antes de gastar el presupuesto de clonado.
+
+Enunciado ejecutable: `axis_is_threshold_not_count(n_antes, n_despues)`.
+
+### `P685` — Censar un país nuevo: los CUATRO escalones, en orden de rendimiento medido
+
+**Para qué:** encontrar el sustrato educativo de una jurisdicción sin quemar el presupuesto de consultas. **Corrige `P682`**, que ordenaba *traducción → acrónimo*.
+
+**Orden medido (Francia, pase 57):**
+
+1. 🥇 **NOMBRE DE PRODUCTO DOMINANTE.** `pronote` → **1.032** repos, **≈3 %** de contaminación. Es el mejor token que existe: un nombre de producto es casi un identificador único. Encuéntralo preguntando *«¿qué software usan de verdad los centros de ese país?»* — en Francia Pronote, en Indonesia SIAKAD, en Brasil el diario de clase del MEC.
+2. **NOMBRE DE PLATAFORMA ESTATAL.** `parcoursup` → **317**. Mismo mecanismo, y además te da la clase `NATIONAL_ENDPOINT` de `P683` gratis.
+3. **ACRÓNIMO CALIFICADO.** `ENT éducation` → **152**. Útil, pero sólo con el calificador.
+4. ⛔ **ACRÓNIMO DESNUDO: NO.** `ENT` → **550.210** repos y **30 de 30 son contaminación** (*entity*, *enterprise*, *entropy*, *entrevista*). **Factor 3.620× de ruido.** Un acrónimo de tres letras es un prefijo de miles de palabras inglesas, no un token.
+
+🔴 **Y aplica la obligación 77 en cada escalón:** `éducation mcp` = **241** y `education mcp` = **999**. **Las dos escrituras son dos poblaciones, con un factor 4,1× entre ellas.**
+
+### `P686` — Encargo Francia: capa agéntica sobre datos abiertos estatales, esquivando la plataforma cerrada
+
+**Situación:** un cliente francés (grupo de centros, *collectivité* o editor) quiere una capa de IA sobre su información escolar.
+
+**Lo primero que hay que decirle, y es una restricción, no un detalle:** 🔴 **Pronote, la plataforma dominante, es PROPIETARIA de Index-Éducation. Todo el código abierto del estrato son clientes NO OFICIALES de su API, que el proveedor puede cortar.** A diferencia de Indonesia (SIAKAD abierto) o Hispanoamérica (Moodle abierto), **en Francia no se construye SOBRE la plataforma.**
+
+**Receta, en orden de riesgo creciente:**
+
+1. 🟢 **Empieza por los datos abiertos del Estado, que no tienen dueño privado.** Monta [`Hug0x0/mcp-french-school-map`](https://github.com/Hug0x0/mcp-french-school-map) (**MIT**, 1.063 B por bytes, empujado 2026-12-18) sobre `data.education.gouv.fr`: centros, índice IPS y Parcoursup. Clase `NATIONAL_ENDPOINT` ⇒ **cero coste de portación por cliente.**
+2. 🟢 **Para el algoritmo de admisión**, [`Naereen/ParcourSup.py`](https://github.com/Naereen/ParcourSup.py) (**MIT** por bytes, 1.169 B — **la API dice `NOASSERTION`: ábrelo, no lo descartes**). Es didáctico y antiguo (*push* 2020), así que úsalo como **especificación legible**, no como dependencia.
+3. 🟡 **Si el cliente exige integración con Pronote**, la única base madura es [`bain3/pronotepy`](https://github.com/bain3/pronotepy) (**MIT**, 1.062 B, **251★**, *push* 2026-09-03). Escribe TU capa MCP encima: los cinco servidores MCP franceses que existen están entre **0★ y 5★**, y dos no tienen fichero de licencia.
+4. ⛔ **No embarques `xFufly/fossnote` en producto cerrado:** es **AGPL-3.0** (34.651 B por bytes, pese a que la API dice `NOASSERTION`). Como **referencia de dominio** de qué hace un Pronote, es la mejor que hay.
+5. ⛔ **No tomes `thomasgreissler/pronote-mcp` ni `mathiasextremo/api-territoire-mcp`:** **sin fichero de licencia no hay concesión**, y la ausencia no se lee como permiso. Si los necesitas, **pide la licencia al autor** — es un correo, y este pase no lo ha mandado (`G1095-6`).
+6. **Antes de prometer portabilidad**, pasa cada pieza por `P683`. Medido en el estrato francés: **`CAMPUS_WIRED` 2 de 5, y uno de los dos es un residual de mi propio clasificador** (`data.geopf.fr`, la Géoplateforme estatal) ⇒ **la cifra honesta es 1 de 5.**

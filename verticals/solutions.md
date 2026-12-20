@@ -2718,3 +2718,28 @@ agentica está vacía**.
 entorno). Lo verificado es **licencia por bytes del clon, existencia por clon y pila
 por lectura de ficheros**. Leer no es ejecutar y la diferencia se dice.
 🔴 El **eje de federación no es aplicable** a cinco de ellas por tamaño: ver `56-L2`.
+
+## Pase 57 (`p1095`, 2026-12-20) — Pronote es una plataforma CERRADA, y por eso el estrato francés es de clientes; más la clase de plataforma que el eje de federación nunca supo nombrar
+
+🔴 **El hallazgo de plataforma del pase no es un producto nuevo: es una CLASE que faltaba.** Esta KB lleva 57 pases clasificando software por «¿apunta a un campus o es portable?». Medido este pase, esa pregunta tiene **cuatro** respuestas, no dos, y dos de ellas son clases de PLATAFORMA distintas:
+
+| clase | qué es el *host* | ejemplo medido | ¿se re-apunta por cliente? | qué vende Globant |
+|---|---|---|---|---|
+| **`CAMPUS_WIRED`** | una institución concreta | `aula.lamolina.edu.pe` (UNALM, Perú) | **sí, siempre** | **portación** — trabajo facturable |
+| **`NATIONAL_ENDPOINT`** | un servicio del Estado, idéntico para todo el país | `basenacionalcomum.mec.gov.br` (MEC, Brasil) · `data.education.gouv.fr` (Francia) | **NO** | **adopción + capa encima**; el dato es público y estable |
+| **`AUTHOR_API`** | el servicio que publica el propio autor | `api.enem.dev` · `api-territoire.fr` | **NO — se SUSTITUYE** | **re-implementación del backend** |
+| **`VENDOR_TOOLING`** | cadena de herramientas o proveedor de modelo | `astral.sh` · `generativelanguage.googleapis.com` | **NO — no se toca** | nada: no es un eje de portabilidad |
+
+📌 **`NATIONAL_ENDPOINT` es la clase comercialmente decisiva y esta KB no la tenía.** Un repositorio cableado al MEC brasileño o al portal de datos del Ministerio francés **no es un problema de portabilidad: es una ventaja**, porque el endpoint es público, estatal y el mismo para cualquier cliente de esa jurisdicción. El eje de `p1091`–`p1094` lo contaba como `INSTITUTION`, es decir, **exactamente igual que un campus que sí hay que re-apuntar.**
+
+### Plataformas francesas — y la frontera de licencia dibujada
+
+| plataforma | licencia | modelo | qué significa para un encargo |
+|---|---|---|---|
+| **Pronote** (Index-Éducation) | 🔴 **propietaria** | producto cerrado, dominante en los centros franceses | **no se puede construir SOBRE ella**: todo el código abierto del estrato son clientes de su API, que el proveedor puede cortar |
+| [`xFufly/fossnote`](https://github.com/xFufly/fossnote) | 🔴 **AGPL-3.0** (34.651 B por bytes) | **sustituto** libre y auto-alojable de Pronote | el único que ataca la plataforma en vez de consultarla; **AGPL ⇒ no embarcable en producto cerrado de cliente** |
+| **ENT regionales** (`monlycee.net`, Île-de-France) | variable por región | portal público por región educativa | 🔵 **`psn.monlycee.net` es el único *host* de campus real medido en el estrato**, vía [`thomasgreissler/pronote-mcp`](https://github.com/thomasgreissler/pronote-mcp) — que **no tiene fichero de licencia** |
+| **Parcoursup** (Ministerio) | plataforma estatal; el clon [`Naereen/ParcourSup.py`](https://github.com/Naereen/ParcourSup.py) es **MIT** (1.169 B) | admisión universitaria nacional | `NATIONAL_ENDPOINT`: un solo integrador sirve a todos los centros |
+| **`data.education.gouv.fr`** | datos abiertos del Ministerio | centros, índice IPS, Parcoursup | 🥇 **la base más limpia para un encargo francés**: pública, estatal, sin re-apuntar; la explota [`Hug0x0/mcp-french-school-map`](https://github.com/Hug0x0/mcp-french-school-map) (**MIT**, 1.063 B, empujado 2026-12-18) |
+
+🔴 **Y el hueco de SIS permisivo que `p1094` cerró con Indonesia NO se cierra en Francia:** el único sustituto de plataforma del estrato (`fossnote`) es **AGPL-3.0**. ⇒ **Para un cliente francés que quiera producto cerrado, el estrato abierto francés no ofrece núcleo de plataforma embarcable: ofrece clientes de API.**

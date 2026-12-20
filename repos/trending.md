@@ -4,6 +4,36 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1095) — **🥇🥇🥇 `P682` NECESITA UN CUARTO ESCALÓN: EL ACRÓNIMO DESNUDO ES EL PEOR TOKEN POSIBLE. `ENT` DEVUELVE **550.210** REPOSITORIOS Y **30 DE 30** SON CONTAMINACIÓN; EL NOMBRE DE PRODUCTO `pronote` DEVUELVE **1.032** CON **3,5 %**. NOVEDAD DEL CENSO FRANCÉS: **395 DE 400 (98,8 %)**.**
+
+La nominación `#2` mandó censar en francés aplicando `P682` («empieza por el ACRÓNIMO institucional, no por la traducción»). **Se aplicó, y midiendo salió que el consejo está medio equivocado.**
+
+### `95-F8` — los TRES escalones del vocabulario francés, medidos
+
+| token | repos | contaminación medida | veredicto |
+|---|---|---|---|
+| `ENT` (acrónimo **desnudo**) | **550.210** | 🔴 **100 % (30 de 30)** | **inservible** |
+| `ENT éducation` (acrónimo **calificado**) | 152 | no muestreado | utilizable |
+| `pronote` (**nombre de producto**) | **1.032** | 🟢 **3,5 %** | 🥇 **el mejor** |
+| `parcoursup` (**nombre de producto estatal**) | 317 | 🟢 incluido en el 3,5 % | 🥇 |
+| `éducation mcp` (traducción) | 241 | no muestreado | pobre |
+
+🔴 **La muestra del `ENT` desnudo no contiene ni UN Espace Numérique de Travail:** `ente/ente` (31.192★, nube cifrada), `FizzBuzzEnterpriseEdition` (23.969★), `ent/ent` (17.258★, ORM de Go), `skypjack/entt` (13.333★, ECS de C++), `Entitas`, `entropix`, `FiniteStateEntropy`, `named_entity_recognition`, y en español `guia-entrevistas-de-programacion` y `preguntas-entrevista-react`. **Homografía con *entity*, *enterprise*, *entropy* y *entrevista*.**
+⇒ 📌 **`57-L5`: la escala del daño es de 3.620×** (`ENT` 550.210 → `ENT éducation` 152). **Un acrónimo de tres letras no es un token de censo; el NOMBRE DE PRODUCTO sí.** `P682` ordenaba *traducción → acrónimo*; la medida ordena **nombre de producto → acrónimo calificado → traducción → acrónimo desnudo**.
+
+### `95-F9` — novedad `98,8 %`: el estrato francés era prácticamente invisible para esta KB
+
+De los **400** *slugs* censados (`pronote` + `parcoursup`, 100 por token y página, ordenados por estrellas), **sólo 5 ya estaban en esta KB** ⇒ **395 nuevos (98,8 %)**, la tasa de novedad más alta medida después de la indonesia (98,5 %, `p1094`).
+🔴 **Y mi propio detector de contaminación sobre-informó:** marcó `UniceApps/UniceNotes` («*Ton ENT. Dans ta poche.*»), `TGA25dev/Pronotif` y `juju35/ha-family-day-card` como contaminación **siendo las tres software educativo francés real**. ⇒ **contaminación verdadera ≈ 11 de 395 = 2,8 %**, y la cifra que publico arriba (3,5 %) es **mi cota superior, no la medida.** Los homógrafos reales son apps de notas: `lennet/proNotes` (iPad), `ItzNikk/ProNotes`, `vy007vikas/ProNote`, `advocate-mahbub/pronotes` — *«pro notes»*, no *«Pronote»*.
+
+### `95-F10` — obligación 77 reconfirmada, y con factor
+
+**`éducation mcp` = 241 · `education mcp` = 999.** 🔴 **Factor `4,1×` entre las DOS ESCRITURAS de la misma palabra**, en el mismo canal y el mismo operador. La obligación 77 (`éducation` y `education` son dos escrituras) no es una formalidad ortográfica: **es un factor 4 en el tamaño de la población.**
+
+### `95-F11` — lo que el censo francés NO tiene
+
+🔴 **Ni un solo repositorio francés de grado agente por encima de 5★.** La capa agéntica entera son **5 filas de 0 a 5 estrellas** (`95-F4` en `agents/top.md`). Compárese con el pico de plataforma-cliente, `bain3/pronotepy`, **251★**. ⇒ **En Francia el ecosistema de integración está maduro y la capa agéntica no ha empezado.** Es una oportunidad de encargo, y se publica como medida, no como promesa: **`pronote mcp` devuelve 5 repositorios en total.**
+
 ## `2026-12-20` (p1094) — **🥇🥇🥇 `siakad` DEVUELVE **4.698** REPOSITORIOS Y ESTA KB TENÍA **CERO** FILAS DE TODOS ELLOS. EL CENSO DA **896 *SLUGS* NUEVOS DE 910 (98,5 %)** CON **15,3 % DE CONTAMINACIÓN** — EL CENSO MÁS LIMPIO Y MÁS PRODUCTIVO DE LOS DOS ÚLTIMOS PASES.**
 
 La nominación `#2` mandó censar en indonesio porque `p1093` había demostrado que el estrato existía (`tugas bncc` → 46 filas) y no lo había censado. Existe, y es **mucho más grande de lo que esa pista sugería** — pero la pata que paga **no es ninguna de las cuatro palabras que el sobre nombró**.

@@ -4,6 +4,60 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1095) — **🥇🥇🥇 EL EJE REPARADO REPRODUJO `55-L5` AL DÍGITO (`10/12 = 83,3 %`) Y ESO NO LA VALIDÓ: `clone_axis` ES UN UMBRAL EN `n>0`, ASÍ QUE RETIRAR **14 DE 37** LITERALES (37,8 %) VOLTEÓ **CERO** VEREDICTOS. PREGUNTANDO LO QUE PREGUNTA UN ENCARGO, LA CIFRA ES **41,7 %**.** La nominación `#1` mandó pagar `G1094-1`. Pagada: 12 de 12 clonados, recuentos de fichero idénticos a `93-F6`. **Y la deuda no se salda confirmando la cifra: se salda descubriendo que el instrumento no podía desmentirla.**
+
+### `95-F1` — `57-L1`: reproducir no es validar
+
+`clone_axis(n, itc)` emite `PLATFORM_PURE` **sólo** en `n == 0`. Es un **UMBRAL**, no un recuento. Las cinco reparaciones de `p1094` son **monótonas**: sólo retiran literales. ⇒ **bajar de `13 → 5` o de `3 → 1` es estructuralmente invisible para el veredicto.**
+
+| repo | literales heredados | reparados | retirados por | ¿voltea? |
+|---|---|---|---|---|
+| `GuilhermeScarpini/agente-bncc-professores` | 13 | 5 | **8, todos `R2`** (`tidelift`, `opencollective`, `ko-fi`, `patreon`, `feross`, `eslint`, `dotenvx`, `paulmillr`) | **no** |
+| `bernoulli2005/fcefyn-mcp` | 3 | 1 | `R1` (`evil.example`) + 🔴 **`R3` sobre un campus REAL** | **no** |
+| `DanfleEG/moodle-mcp-unalm` | 3 | 1 | 2, `R1` (`moodle.example`, `other.example`) | **no** |
+| `EduardoMilani8/mcp-enem` | 4 | 2 | 2, `R2` (`tidelift`, `opencollective`) | **no** |
+| las otras 8 filas | — | sin cambio | — | **no** |
+
+⇒ **`37 → 23` literales, `0` de 12 veredictos movidos.** 📌 **Un instrumento cuyo sesgo no puede alcanzar el veredicto reproduce la cifra vieja exactamente, y la reproduce SIN VALIDARLA.** `p1094` midió el sesgo correctamente y nominó la medida que no podía desmentir nada.
+
+### `95-F2` — 🥇🥇🥇 `57-L2`: la cifra honesta es `41,7 %`, y la corrección cuesta horas facturables
+
+Clasificador nuevo (`compose/code/p1095-portability-vs-hostcount/gate.py`, **55 asertos verdes**), que no cuenta literales sino que pregunta **qué es cada uno**: `CAMPUS_WIRED` · `NATIONAL_ENDPOINT` · `AUTHOR_API` · `VENDOR_TOOLING` · `TEST_ONLY` · `NO_HOST`.
+
+**LATAM: `CAMPUS_WIRED` 5 · `AUTHOR_API` 2 · `NATIONAL_ENDPOINT` 2 · `NO_HOST` 2 · `VENDOR_TOOLING` 1.** ⇒ **5/12 = 41,7 %** frente al **83,3 %** publicado: **41,6 puntos porcentuales de diferencia.**
+
+🔴 **La fila que lo resume: `FernandoAlmeidaPinto/enem-extractor` salía `INSTITUTION` y su ÚNICO literal es `astral.sh`** — el instalador de `uv`, en `setup.sh:18` (`curl -LsSf https://astral.sh/uv/install.sh | sh`). Inventario completo de *hosts*: `astral.sh`, `docs.astral.sh`, `pymupdf.readthedocs.io`, `python-pillow.org`. **Cuatro URL de herramientas, cero campus.** `R2` de `p1094` no lo caza porque no vive en un *lockfile*.
+🔵 **Y dos filas más no son portación sino adopción:** `basenacionalcomum.mec.gov.br` es el **MEC brasileño**, idéntico para cualquier colegio de Brasil. El eje lo contaba igual que `miel.unlam.edu.ar`, que es **una** universidad.
+
+### `95-F3` — 🔴🔴 `57-L3`: `R3` de `p1094` falla **RESTRICTIVO**, no permisivo, y mata el mejor dato de la población
+
+`p1094` escribió: *«las tres fallan PERMISIVO»*. **`R3` descarta `fcefyn.aulavirtual.unc.edu.ar`**, que es el aula virtual **real** de la FCEFyN de la Universidad Nacional de Córdoba y está cableado como valor por defecto de `MOODLE_URL` en **`src/fcefyn_mcp/client.py:36`**. Causa medida: `aulavirtual` está en `_DOC_STEM` y `.edu.ar` en `_ACADEMIC_TLD`, y `doc_host()` exige justo esas dos cosas.
+
+📌 **`57-L3`: un detector de marcadores de documentación escrito en la LENGUA LOCAL sobre-descarta los *hosts* de campus REALES de esa misma región** — `aula`, `aulavirtual`, `escuela`, `universidad` son las palabras que los campus hispanoamericanos ponen en su propio *hostname*. **`p1094` reparó la ceguera monolingüe y recreó la contraria.**
+🥇 **Hallazgo de 2.º orden: el daño quedó CAMUFLADO.** `fcefyn-mcp` sigue leyendo `INSTITUTION`, pero su único literal superviviente es `autenticar.unc.edu.ar`, marcado **`solo_en_pruebas`** — y `p1088` fijó que **un literal dentro de una prueba es evidencia de lo CONTRARIO**. ⇒ **Veredicto correcto, evidencia equivocada, los dos errores cancelados.** Sin la auditoría fila a fila no se ve.
+
+### `95-F5` — 🔴 `57-L4`: `56-L2` REPRODUCIDA SOBRE MI PROPIO INSTRUMENTO, UN PASE DESPUÉS DE ENUNCIARLA PARA LOS AJENOS
+
+La **primera** versión de `gate.py` se calibró sobre la población LATAM. Aplicada **sin cambios** al estrato francés de este mismo pase emitió **`CAMPUS_WIRED` para 4 de 5 filas**, y los literales decisivos eran `nodejs.org`, `127.0.0.1`, `api.github.com`, `demo.example` y **`XXXX.index-education.net`** — una **plantilla sin rellenar**. **Ninguno es un campus.**
+
+📌 **La clase de calibración no era «conector MCP»: era «conector MCP LATAM», porque las listas de descarte se poblaron LEYENDO LATAM.** Reparado con `D5` (`local_host`, `template_host`, `author_api_by_slug`) y **conservado en los asertos `H1`–`H19`**.
+🔴 **`D-propio-3`, cazado por el aserto `H15` EN ROJO:** mi regla «el *host* del autor se llama como el repo» es correcta para `api-territoire.fr` y **ruinosa** para `fcefyn.aulavirtual.unc.edu.ar` — **un conector se llama casi siempre como la institución a la que conecta**, así que el nombre coincide SIEMPRE en el caso que más importa. La regla **cede ante un marcador académico**.
+🔴 **`D-propio-1`:** el primer arranque dio «36 verdes» y uno de ellos era `_raises(...) if False else True` — **un aserto que no podía fallar**, y que además llamaba a `_raises` 60 líneas antes de definirla. **Falla permisivo**, la misma clase que esta KB lleva cuatro pases cazando fuera.
+
+### `95-F6` — `57-L7`: `NOASSERTION` no tiene signo, y este pase da TRES mecanismos distintos en un solo censo
+
+| repo | API | **bytes** | mecanismo | disposición comercial |
+|---|---|---|---|---|
+| [`xFufly/fossnote`](https://github.com/xFufly/fossnote) | `NOASSERTION` | **AGPL-3.0** (34.651 B) | cabecera de *copyright* de empresa antepuesta (`LittleGlory`, SIRET 109 055 707 00011) | 🔴 **no embarcable** |
+| [`sairo-cyber/pronoteConnect`](https://github.com/sairo-cyber/pronoteConnect) | `NOASSERTION` | **GPL-3.0-or-later** (537 B) | 🆕 **sello SPDX de 537 B SIN texto de licencia** | 🔴 **no embarcable** |
+| [`Naereen/ParcourSup.py`](https://github.com/Naereen/ParcourSup.py) | `NOASSERTION` | **MIT** (1.169 B) | título variante `The MIT License (MIT)` | 🟢 **permisiva** |
+
+⇒ **Dos extremos opuestos bajo el MISMO campo de API, en el MISMO censo, con el MISMO operador** — tercera confirmación independiente de `62-L4` de `technology`, y la primera con un mecanismo nuevo: **un sello SPDX es demasiado corto para el casador de GitHub.**
+
+### `95-F7` — 🔴 Residual DECLARADO y no escondido
+
+`sairo-cyber/pronoteConnect` sale `CAMPUS_WIRED` en la primera pasada por `data.geopf.fr` (`src/pronote/real-connector.ts:514`), que es la **Géoplateforme del Estado francés**, no un campus. Con ese literal reclasificado el estrato francés queda en **1 de 5 = 20 %** campus-cableado, no 2 de 5 = 40 %. 🔴 **Se publican las DOS cifras y se nombra el literal: mi lista `_STATE_HOST` cubre `.gouv.fr` y no cubre `geopf.fr`, y perseguir cada dominio estatal de cada país es un trabajo que este pase NO ha hecho.**
+
 ## `2026-12-20` (p1094) — **🥇🥇🥇 TODO INSTRUMENTO DE ESTA FLOTA QUE CASA TEXTO ES MONOLINGÜE, Y SU CEGUERA TIENE SIGNO REGIONAL. `p1093` REPARÓ LA CONSULTA; LOS INSTRUMENTOS TIENEN LA MISMA ENFERMEDAD, Y ES PEOR.** La nominación `#1` mandó restaurar cuatro filas LATAM antes de buscar. Al medirlas salió que el clasificador con el que esta KB lleva seis pases adjudicando el eje de federación **descarta `school.edu` y no descarta `instituicao.edu`** — la misma palabra en portugués. **Un veredicto volteado de cuatro, y el sesgo apunta exactamente hacia el titular que `p1093` publicó.**
 
 **Resultado contra el sobre (`8.441 B`, `sha256_12 ae31fb5c06f0`, sellado `2026-12-20T05:35:21Z`, antes de la primera búsqueda):** **10 aciertos · 4 fallos declarados · 0 sin adjudicar.**

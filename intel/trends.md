@@ -8066,3 +8066,82 @@ primero.**
 🔵 **Esto refina `T298` por su lado útil: la contaminación es propiedad de la
 homografía del token, y la jerga es justamente la clase de token que no tiene
 homógrafos.**
+
+## T306 — Reproducir una cifra con un instrumento reparado NO la valida si el instrumento es un UMBRAL
+
+El eje de federación de `p1091`–`p1094` emite `PLATFORM_PURE` **sólo** cuando el recuento de literales de *host* es exactamente `0`. Es un **umbral**, no un recuento. Las cinco reparaciones de `p1094` son **monótonas** (sólo retiran literales). ⇒ **Cualquier reparación que baje el recuento sin llegar a cero es estructuralmente invisible para el veredicto.**
+
+Medido en el pase 57 sobre los 12 repositorios LATAM de `p1093`: **37 → 23 literales (−37,8 %) y `0` de 12 veredictos movidos.** La cifra `10/12 = 83,3 %` de `55-L5` se reprodujo **al dígito**.
+
+📌 **La lección no es que la cifra fuera buena: es que el experimento no podía desmentirla.** `p1094` midió correctamente que su instrumento estaba sesgado, y nominó como prueba la medida sobre la que el sesgo no puede actuar. **Antes de re-medir una cifra con un instrumento reparado hay que comprobar que la reparación PUEDE alcanzar la cifra.** Enunciado ejecutable: `axis_is_threshold_not_count()` en `compose/code/p1095-portability-vs-hostcount/gate.py`.
+
+## T307 — Un recuento de literales no responde una pregunta sobre lo que los literales SIGNIFICAN
+
+El eje pregunta *«¿hay un host?»*. Un encargo pregunta *«¿tengo que cambiarlo para apuntar a un cliente nuevo?»*. Para **7 de 12** filas LATAM no es la misma pregunta.
+
+Clasificando por **coste de portación** en vez de por recuento: `CAMPUS_WIRED` 5 · `NATIONAL_ENDPOINT` 2 · `AUTHOR_API` 2 · `NO_HOST` 2 · `VENDOR_TOOLING` 1 ⇒ **41,7 %**, frente al **83,3 %** publicado. **41,6 puntos porcentuales.**
+
+🔴 **El caso límite es el que decide:** `FernandoAlmeidaPinto/enem-extractor` salía `INSTITUTION` y su único literal es `astral.sh`, el instalador de `uv`, invocado en `setup.sh:18`. Su inventario completo de *hosts* son cuatro URL de herramientas de desarrollo y **cero** campus.
+
+📌 **`NATIONAL_ENDPOINT` es la clase que faltaba y la que más vale:** un repositorio cableado al MEC brasileño o a `data.education.gouv.fr` **no tiene problema de portabilidad** — el endpoint es estatal, público y el mismo para cualquier cliente de esa jurisdicción. Confundirla con `CAMPUS_WIRED` convierte una ventaja en un coste.
+
+## T308 — Una lista de marcadores escrita en la lengua local sobre-descarta los hosts REALES de esa misma región
+
+`R3` de `p1094` añadió raíces de documentación en español y portugués (`aula`, `aulavirtual`, `escuela`, `universidad`, `escola`, `instituicao`) para reparar una ceguera monolingüe. Efecto medido en el pase 57: **descarta `fcefyn.aulavirtual.unc.edu.ar`**, el aula virtual real de la FCEFyN de la Universidad Nacional de Córdoba, cableada como valor por defecto de `MOODLE_URL` en `src/fcefyn_mcp/client.py:36`.
+
+📌 **Causa estructural: `aula`, `escuela` y `universidad` son exactamente las palabras que los campus hispanoamericanos ponen en su propio *hostname*.** Un marcador de «esto es un ejemplo de documentación» y un marcador de «esto es un campus real» son **la misma cadena** en esa región. ⇒ **`p1094` declaró que sus tres reparaciones «fallan PERMISIVO»; `R3` falla RESTRICTIVO, y sobre el mejor dato de la población.**
+
+🥇 **Corolario — el daño se camufla.** La fila siguió leyendo `INSTITUTION` porque sobrevivió otro literal, `autenticar.unc.edu.ar`, marcado `solo_en_pruebas`; y `p1088` fijó que un literal dentro de una prueba es evidencia de lo **contrario**. **Veredicto correcto, evidencia equivocada, errores cancelados.** Sólo la auditoría fila a fila lo ve.
+
+## T309 — `56-L2` se aplica al instrumento PROPIO, y el pase que la enuncia es el que más riesgo corre de incumplirla
+
+El clasificador de portabilidad del pase 57 se calibró sobre la población LATAM. Aplicado **sin cambios** al estrato francés del **mismo pase**, emitió `CAMPUS_WIRED` para **4 de 5** filas, sobre literales que eran `nodejs.org`, `127.0.0.1`, `api.github.com`, `demo.example` y `XXXX.index-education.net` — **una plantilla sin rellenar**.
+
+📌 **La clase de calibración no era «conector MCP»: era «conector MCP LATAM», porque las listas de descarte se poblaron leyendo LATAM.** Una lista de exclusión hereda la región del corpus en que se escribió, igual que un detector de marcadores hereda su idioma (`T303`). ⇒ **Declarar la clase de calibración (obligación 78) no basta si la clase se nombra por el TIPO de artefacto y se pobla con la REGIÓN de la muestra.**
+
+🔴 **Y el defecto de 2.º orden lo cazó un aserto en rojo, no la lectura:** la regla «el *host* del autor se llama como el repositorio» es correcta para `api-territoire.fr` y ruinosa para `fcefyn.aulavirtual.unc.edu.ar`, porque **un conector se llama casi siempre como la institución a la que conecta**. La regla debe **ceder ante un marcador académico**.
+
+## T310 — El nombre de PRODUCTO gana al acrónimo, y el acrónimo desnudo es el peor token de censo posible
+
+`P682` (de `p1094`) ordenaba censar un país nuevo empezando por el **acrónimo institucional** en vez de por la traducción. Medido en francés, el orden correcto tiene **cuatro** escalones, no dos:
+
+| escalón | ejemplo | repos | contaminación |
+|---|---|---|---|
+| **nombre de producto** | `pronote` · `parcoursup` | 1.032 · 317 | 🟢 **≈2,8–3,5 %** |
+| acrónimo **calificado** | `ENT éducation` | 152 | no muestreado |
+| traducción | `éducation mcp` | 241 | no muestreado |
+| **acrónimo desnudo** | `ENT` | **550.210** | 🔴 **100 % (30 de 30)** |
+
+📌 **Factor 3.620× entre `ENT` y `ENT éducation`, y ni un solo Espace Numérique de Travail en la muestra del acrónimo desnudo**: `ente/ente` (nube cifrada), `ent/ent` (ORM de Go), `entt` (ECS de C++), `FizzBuzzEnterpriseEdition`, `entropix`, `named_entity_recognition`, y en español `guia-entrevistas-de-programacion`. **Homografía con *entity*, *enterprise*, *entropy* y *entrevista*.** ⇒ **Un acrónimo de tres letras no es un token: es un prefijo de miles de palabras inglesas.**
+
+## T311 — La ausencia de fichero de licencia es propiedad de CADA comunidad, no de «no publicar en inglés»
+
+`p906` midió siete canales vernáculos (hindi, coreano, japonés, tailandés, vietnamita, indonesio, mandarín) y concluyó que fuera del inglés **la norma es no tener fichero de licencia**; `p1094` midió **88,1 % sin licencia** en el estrato indonesio.
+
+Medido en francés en el pase 57: **estrato de plataforma-cliente, 8 de 8 CON fichero de licencia (100 %)**; capa agéntica, **3 de 5 (60 %)**.
+
+📌 **Francia no publica en inglés y licencia como si lo hiciera.** ⇒ **`p906` generalizó desde siete canales que compartían algo más que «no ser inglés», y ese algo no está identificado.** La variable candidata no es el idioma: es la madurez del ecosistema (el pico francés, `bain3/pronotepy`, tiene **251★** y nueve años de vida; el indonesio, 113★).
+
+## T312 — `NOASSERTION` no tiene signo, y hay al menos TRES mecanismos distintos que lo producen
+
+Tercera confirmación independiente de `62-L4` de `technology`, y la primera que exhibe los tres mecanismos dentro de **un solo censo**:
+
+| repo | bytes dicen | mecanismo que rompe el casador de GitHub | disposición |
+|---|---|---|---|
+| `xFufly/fossnote` | **AGPL-3.0** (34.651 B) | cabecera de *copyright* de empresa **antepuesta** al texto estándar | 🔴 restrictiva |
+| `sairo-cyber/pronoteConnect` | **GPL-3.0-or-later** (537 B) | 🆕 **sello SPDX sin texto de licencia** — demasiado corto para casar | 🔴 restrictiva |
+| `Naereen/ParcourSup.py` | **MIT** (1.169 B) | título variante: `The MIT License (MIT)` en vez de `MIT License` | 🟢 permisiva |
+
+📌 **El mismo campo de API apunta a los dos extremos comerciales dentro del mismo estrato.** ⇒ **`NOASSERTION` sigue significando «ábrelo», nunca «descártalo»** — y el mecanismo nuevo (sello SPDX de 537 B) enseña que **la brevedad también rompe el casado**, no sólo la edición del texto.
+
+## §280 — Pase 57 (`p1095`): el umbral que no podía desmentirse, la clase de plataforma que faltaba, y el instrumento propio que repitió el error ajeno
+
+- **`57-L1`** (`T306`): reproducir no es validar cuando el instrumento es un umbral. **37 → 23 literales, 0 veredictos.**
+- **`57-L2`** (`T307`): la cifra honesta de campus-cableado LATAM es **41,7 %**, no 83,3 %. **`55-L5` refutada**, y en la dirección que resta horas facturables.
+- **`57-L3`** (`T308`): `R3` de `p1094` falla **restrictivo**; una lista de marcadores en lengua local mata los *hosts* reales de su propia región.
+- **`57-L4`** (`T309`): `56-L2` reproducida **sobre el instrumento propio**, un pase después de enunciarla para los ajenos.
+- **`57-L5`** (`T310`): nombre de producto > acrónimo calificado > traducción > **acrónimo desnudo (100 % contaminación)**.
+- **`57-L6`** (`T311`): la ausencia de licencia es de cada comunidad, no del idioma. Francia **100 %** frente a Indonesia **11,9 %**.
+- **`57-L7`** (`T312`): `NOASSERTION` sin signo, con un mecanismo nuevo (**sello SPDX de 537 B**).
+
+🔴 **Lo que este pase NO hizo y declara:** `0` ejecutados de terceros (19.º pase, límite del entorno); `0` fuentes primarias legales o de mercado verificadas contra su documento original (44.º pase); `G1094-7` («North America» = EE. UU. en exclusiva) **sigue abierta por cuarto pase**, declarada **antes** de empezar en el sobre `57-P3c`; `0` *issues*, `0` PR, `0` comentarios (15.º pase).

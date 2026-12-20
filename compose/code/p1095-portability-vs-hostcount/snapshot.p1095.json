@@ -1,0 +1,157 @@
+{
+ "LATAM": {
+  "recuento": {
+   "CAMPUS_WIRED": 5,
+   "AUTHOR_API": 2,
+   "NATIONAL_ENDPOINT": 2,
+   "VENDOR_TOOLING": 1,
+   "NO_HOST": 2
+  },
+  "filas": [
+   {
+    "slug": "blasestevez/unlam-mcp",
+    "portabilidad": "CAMPUS_WIRED",
+    "decisivos": [
+     "miel.unlam.edu.ar",
+     "intraconsulta.unlam.edu.ar",
+     "alumno2.unlam.edu.ar"
+    ],
+    "n_hosts": 7
+   },
+   {
+    "slug": "DanfleEG/moodle-mcp-unalm",
+    "portabilidad": "CAMPUS_WIRED",
+    "decisivos": [
+     "aula.lamolina.edu.pe"
+    ],
+    "n_hosts": 4
+   },
+   {
+    "slug": "bernoulli2005/fcefyn-mcp",
+    "portabilidad": "CAMPUS_WIRED",
+    "decisivos": [
+     "fcefyn.aulavirtual.unc.edu.ar"
+    ],
+    "n_hosts": 5
+   },
+   {
+    "slug": "muitomou/moodle-mcp-aula-usm",
+    "portabilidad": "CAMPUS_WIRED",
+    "decisivos": [
+     "aula.usm.cl"
+    ],
+    "n_hosts": 6
+   },
+   {
+    "slug": "diegosucasacacohata-wq/ucsp-aula-virtual-mcp",
+    "portabilidad": "CAMPUS_WIRED",
+    "decisivos": [
+     "virtual.ucsp.edu.pe"
+    ],
+    "n_hosts": 5
+   },
+   {
+    "slug": "EduardoMilani8/mcp-enem",
+    "portabilidad": "AUTHOR_API",
+    "decisivos": [
+     "enem.dev",
+     "api.enem.dev"
+    ],
+    "n_hosts": 3
+   },
+   {
+    "slug": "GuilhermeScarpini/agente-bncc-professores",
+    "portabilidad": "NATIONAL_ENDPOINT",
+    "decisivos": [
+     "basenacionalcomum.mec.gov.br"
+    ],
+    "n_hosts": 5
+   },
+   {
+    "slug": "dan-paiva/bncc-retrieval",
+    "portabilidad": "NATIONAL_ENDPOINT",
+    "decisivos": [
+     "basenacionalcomum.mec.gov.br"
+    ],
+    "n_hosts": 1
+   },
+   {
+    "slug": "FernandoAlmeidaPinto/enem-extractor",
+    "portabilidad": "VENDOR_TOOLING",
+    "decisivos": [],
+    "n_hosts": 1
+   },
+   {
+    "slug": "reinaldoef-lp/grafo-bncc-matematica",
+    "portabilidad": "AUTHOR_API",
+    "decisivos": [
+     "api.bncc.dev"
+    ],
+    "n_hosts": 1
+   },
+   {
+    "slug": "Juinuuuuw/OpenBNCC",
+    "portabilidad": "NO_HOST",
+    "decisivos": [],
+    "n_hosts": 0
+   },
+   {
+    "slug": "outcast2020/bncc-arara",
+    "portabilidad": "NO_HOST",
+    "decisivos": [],
+    "n_hosts": 0
+   }
+  ]
+ },
+ "FRANCIA": {
+  "recuento": {
+   "NO_HOST": 1,
+   "CAMPUS_WIRED": 2,
+   "NATIONAL_ENDPOINT": 1,
+   "AUTHOR_API": 1
+  },
+  "filas": [
+   {
+    "slug": "HAL-XP/mcp-pronotes",
+    "portabilidad": "NO_HOST",
+    "decisivos": [],
+    "n_hosts": 1
+   },
+   {
+    "slug": "sairo-cyber/pronoteConnect",
+    "portabilidad": "CAMPUS_WIRED",
+    "decisivos": [
+     "data.geopf.fr"
+    ],
+    "n_hosts": 11
+   },
+   {
+    "slug": "thomasgreissler/pronote-mcp",
+    "portabilidad": "CAMPUS_WIRED",
+    "decisivos": [
+     "psn.monlycee.net"
+    ],
+    "n_hosts": 3
+   },
+   {
+    "slug": "Hug0x0/mcp-french-school-map",
+    "portabilidad": "NATIONAL_ENDPOINT",
+    "decisivos": [
+     "data.education.gouv.fr",
+     "www.data.gouv.fr",
+     "doc.data.gouv.fr"
+    ],
+    "n_hosts": 5
+   },
+   {
+    "slug": "mathiasextremo/api-territoire-mcp",
+    "portabilidad": "AUTHOR_API",
+    "decisivos": [
+     "mcp.api-territoire.fr",
+     "api-territoire.fr"
+    ],
+    "n_hosts": 3
+   }
+  ]
+ }
+}

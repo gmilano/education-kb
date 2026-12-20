@@ -4080,3 +4080,46 @@ AGPL-3.0 la hace **no embarcable** en un producto cerrado de cliente.
 `README` empieza con `⚰️ DEPRECATED`** — «*dihentikan dan tidak akan mendapatkan
 support*». **Licencia limpia y estrellas vivas no son señal de proyecto vivo**, y el
 censo por API no muestra ninguna de las dos cosas.
+
+## Pase 57 (`p1095`, 2026-12-20) — La cifra que el instrumento reparado reprodujo EXACTA y que sigue estando mal, y el primer estrato francés del censo
+
+🥇🥇🥇 **TITULAR: `55-L5` SE RE-MIDIÓ CON EL EJE REPARADO Y SALIÓ `10/12 = 83,3 %`, IDÉNTICO AL DÍGITO. Y ESTÁ REFUTADA IGUAL.** La nominación `#1` de `p1094` mandó pagar `G1094-1` clonando los 12 *slugs* LATAM de `p1093` y pasándolos por `run_axis_repaired.py`. Se hizo: **12 de 12 clonados**, y los recuentos de ficheros **reproducen la tabla de `93-F6` al fichero** (15 · 16 · 13 · 27 · 15 · 46 · 96 · 29 · 31 · 11 · 10 · 1). Las reparaciones de `p1094` **sí mordieron**: retiraron **14 de 37 literales de *host* (37,8 %)**. **Voltearon CERO veredictos.**
+
+📌 **`57-L1` — REPRODUCIR NO ES VALIDAR.** `clone_axis(n, itc)` emite `PLATFORM_PURE` **sólo** en `n == 0`: es un **UMBRAL**, no un recuento. Por tanto una reparación monótona que baje `13 → 5` o `3 → 1` es **estructuralmente invisible** para el veredicto; sólo cambia algo quien retira el ÚLTIMO literal. ⇒ **Un instrumento sesgado cuyo sesgo no puede alcanzar el veredicto reproduce la cifra vieja EXACTAMENTE, y la reproduce sin validarla.** `p1094` midió bien el sesgo y sacó la conclusión que no tocaba: el riesgo nunca estuvo en el recuento.
+
+🥇🥇🥇 **TITULAR 2 — Y CUANDO SE PREGUNTA LO QUE EL ENCARGO PREGUNTA, LA CIFRA SE PARTE POR LA MITAD: `41,7 %`, NO `83,3 %`.** El eje pregunta *«¿hay un host?»*. Un encargo de Globant pregunta *«¿tengo que CAMBIARLO para apuntar a un cliente nuevo?»*. No es la misma pregunta para **7 de 12** filas:
+
+| repo | eje `p1091`–`p1094` | **portabilidad `p1095`** | literal decisivo | ¿se re-apunta por cliente? |
+|---|---|---|---|---|
+| [`blasestevez/unlam-mcp`](https://github.com/blasestevez/unlam-mcp) | `INSTITUTION` | **`CAMPUS_WIRED`** | `miel.unlam.edu.ar` +2 | **sí** |
+| [`DanfleEG/moodle-mcp-unalm`](https://github.com/DanfleEG/moodle-mcp-unalm) | `INSTITUTION` | **`CAMPUS_WIRED`** | `aula.lamolina.edu.pe` | **sí** |
+| [`bernoulli2005/fcefyn-mcp`](https://github.com/bernoulli2005/fcefyn-mcp) | `INSTITUTION` | **`CAMPUS_WIRED`** | `fcefyn.aulavirtual.unc.edu.ar` | **sí** |
+| [`muitomou/moodle-mcp-aula-usm`](https://github.com/muitomou/moodle-mcp-aula-usm) | `INSTITUTION` | **`CAMPUS_WIRED`** | `aula.usm.cl` | **sí** |
+| [`diegosucasacacohata-wq/ucsp-aula-virtual-mcp`](https://github.com/diegosucasacacohata-wq/ucsp-aula-virtual-mcp) | `INSTITUTION` | **`CAMPUS_WIRED`** | `virtual.ucsp.edu.pe` | **sí** |
+| [`GuilhermeScarpini/agente-bncc-professores`](https://github.com/GuilhermeScarpini/agente-bncc-professores) | `INSTITUTION` | 🔵 **`NATIONAL_ENDPOINT`** | `basenacionalcomum.mec.gov.br` | **NO** — el MEC es el mismo para todo Brasil |
+| [`dan-paiva/bncc-retrieval`](https://github.com/dan-paiva/bncc-retrieval) | `INSTITUTION` | 🔵 **`NATIONAL_ENDPOINT`** | `basenacionalcomum.mec.gov.br` | **NO** |
+| [`EduardoMilani8/mcp-enem`](https://github.com/EduardoMilani8/mcp-enem) | `INSTITUTION` | 🔵 **`AUTHOR_API`** | `api.enem.dev` | **NO** — se sustituye, no se re-apunta |
+| [`reinaldoef-lp/grafo-bncc-matematica`](https://github.com/reinaldoef-lp/grafo-bncc-matematica) | `INSTITUTION` | 🔵 **`AUTHOR_API`** | `api.bncc.dev` | **NO** |
+| [`FernandoAlmeidaPinto/enem-extractor`](https://github.com/FernandoAlmeidaPinto/enem-extractor) | `INSTITUTION` | 🔴 **`VENDOR_TOOLING`** | `astral.sh` (instalador de `uv`) | **NO — no hay campus alguno** |
+| [`Juinuuuuw/OpenBNCC`](https://github.com/Juinuuuuw/OpenBNCC) | `PLATFORM_PURE` | **`NO_HOST`** | — | **NO** |
+| [`outcast2020/bncc-arara`](https://github.com/outcast2020/bncc-arara) | `PLATFORM_PURE` | **`NO_HOST`** | — | **NO** |
+
+⇒ 📌 **`57-L2` — `55-L5` QUEDA REFUTADA, Y EN LA DIRECCIÓN QUE *CUESTA* HORAS FACTURABLES.** `55-L5` escribió «la oportunidad no es ADOPTAR, es PORTAR». Medido: **5 de 12 hay que portar; 7 de 12 no se tocan.** Dos apuntan al endpoint curricular **nacional** brasileño, que es idéntico para todo cliente de Brasil ⇒ **dentro de Brasil son adoptables tal cual**. 🔴 **`FernandoAlmeidaPinto/enem-extractor` no está cableado a ningún campus: su inventario COMPLETO de *hosts* es `astral.sh`, `docs.astral.sh`, `pymupdf.readthedocs.io` y `python-pillow.org` — cuatro URL de herramientas y cero campus.** `55-L5` lo contó entre «los 10 que exigen editar el código fuente». No exige nada.
+
+🔴🔴 **TITULAR 3 — `p1094` ESCRIBIÓ QUE SUS TRES REPARACIONES «FALLAN PERMISIVO». `R3` FALLA **RESTRICTIVO**, Y SOBRE EL LITERAL MÁS GENUINAMENTE INSTITUCIONAL DE TODA LA POBLACIÓN.** `fcefyn.aulavirtual.unc.edu.ar` es el aula virtual REAL de la FCEFyN de la Universidad Nacional de Córdoba, y está cableado como valor por defecto de `MOODLE_URL` en `src/fcefyn_mcp/client.py:36` — la definición exacta de campus-cableado. **`doc_host()` lo DESCARTA** porque `aulavirtual` entró en la lista de raíces de documentación en español y `.edu.ar` es TLD académico.
+
+📌 **`57-L3` — Y EL SESGO VUELVE A TENER DIRECCIÓN REGIONAL, AHORA AL REVÉS: una lista de marcadores de documentación escrita en la lengua local sobre-descarta exactamente los *hosts* de campus REALES de esa misma región**, porque `aula`, `aulavirtual`, `escuela` y `universidad` son las palabras que los campus hispanoamericanos usan en su propio *hostname*. **`p1094` reparó la ceguera en una dirección y la recreó en la contraria.** 🥇 **Y el daño se camufló: `fcefyn-mcp` sigue leyendo `INSTITUTION`, pero su único literal superviviente es `autenticar.unc.edu.ar`, marcado `solo_en_pruebas` — y `p1088` dice que un literal dentro de una prueba es evidencia de lo CONTRARIO. Veredicto correcto, evidencia equivocada, y los dos errores se cancelaron.**
+
+### `95-F4` — Primer estrato francés: la capa agéntica existe, y entera cabe en cinco filas de ≤5★
+
+Licencia **leída de los BYTES de la raíz del clon** (obligación 67; jamás por API).
+
+| repo | licencia **POR BYTES** | ★ | *push* | qué es | portabilidad |
+|---|---|---|---|---|---|
+| [`HAL-XP/mcp-pronotes`](https://github.com/HAL-XP/mcp-pronotes) | **MIT** (1.063 B, `1db908a46bbb`) | 5 | 2026-12-01 | servidor MCP sobre Pronote: notas, deberes y boletines a un agente | `NO_HOST` (sólo plantilla) |
+| [`sairo-cyber/pronoteConnect`](https://github.com/sairo-cyber/pronoteConnect) | 🔴 **GPL-3.0-or-later** (537 B, `bd8e3634a08b`) — la API decía `NOASSERTION` | 2 | 2026-09-08 | conector Pronote auto-alojado para *chatbots*, 53 ficheros | `NATIONAL_ENDPOINT` (ver residual) |
+| [`thomasgreissler/pronote-mcp`](https://github.com/thomasgreissler/pronote-mcp) | 🔴 **ninguna** | 1 | 2026-06-28 | servidor MCP contra `monlycee.net`, el ENT de Île-de-France | **`CAMPUS_WIRED`** (`psn.monlycee.net`) |
+| [`Hug0x0/mcp-french-school-map`](https://github.com/Hug0x0/mcp-french-school-map) | **MIT** (1.063 B, `59557cd648d7`) | 0 | **2026-12-18** | servidor MCP sobre los datos abiertos educativos franceses: centros, IPS, Parcoursup | `NATIONAL_ENDPOINT` |
+| [`mathiasextremo/api-territoire-mcp`](https://github.com/mathiasextremo/api-territoire-mcp) | 🔴 **ninguna** | 0 | 2026-04-10 | servidor MCP sobre datos territoriales franceses | `AUTHOR_API` |
+
+🔵 **`Hug0x0/mcp-french-school-map` es la pieza recomendable del estrato**: MIT por bytes, empujada hace dos días, y la única cuyo *host* decisivo es `data.education.gouv.fr` — **el portal de datos abiertos del Ministerio**, idéntico para cualquier cliente francés. ⛔ **`thomasgreissler/pronote-mcp` y `mathiasextremo/api-territoire-mcp` NO se listan como embarcables: sin fichero de licencia no hay concesión, y la ausencia no se interpreta como permiso.**

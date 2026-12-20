@@ -4082,3 +4082,24 @@ fichero.
 casilla queda vacía en vez de rellenada: aplicar un instrumento fuera de su clase de
 calibración produce un veredicto con la misma pinta que uno bueno (`56-L2`).
 🔴 **Las cuatro filas marcadas «por API, no clonado» NO pagan la obligación 67.**
+
+## Pase 57 (`p1095`) — El estrato francés: una plataforma CERRADA con un ecosistema de clientes no oficiales, y la cobertura de licencia más alta medida fuera del inglés
+
+🔴 **Francia no se parece a nada que esta KB haya catalogado, y la diferencia es ARQUITECTÓNICA, no de tamaño.** Indonesia (`p1094`) es SIAKAD: plataformas de campus **abiertas** con conectores encima. Hispanoamérica (`p1093`) es Moodle: una plataforma **abierta** con conectores encima. **Francia es Pronote — un producto PROPIETARIO de Index-Éducation — y todo el código abierto a su alrededor son CLIENTES NO OFICIALES de su API.** ⇒ 📌 **En un encargo francés no se construye SOBRE la plataforma: se construye CONTRA una API que el proveedor puede cortar.** Es un riesgo de dependencia que ni LATAM ni Indonesia presentan.
+
+Licencia **leída de los BYTES de la raíz del clon** (obligación 67), estrellas y *push* por `search/repositories`, existencia por `git ls-remote` (control inventado `gmilano/repo-inventado-control-1095` **MUERTO**, luego el instrumento discrimina).
+
+| repo | licencia **POR BYTES** | ★ | *push* | qué es |
+|---|---|---|---|---|
+| [`bain3/pronotepy`](https://github.com/bain3/pronotepy) | **MIT** (1.062 B, `4f074ab7dccb`) | **251** | 2026-09-03 | 🥇 **el cliente canónico de Pronote en Python**, y la fila de más estrellas de todo el estrato francés |
+| [`delphiki/hass-pronote`](https://github.com/delphiki/hass-pronote) | **MIT** (1.065 B, `275d0cbb563c`) | 117 | **2026-12-05** | integración Pronote para Home Assistant; la más viva del estrato |
+| [`Naereen/ParcourSup.py`](https://github.com/Naereen/ParcourSup.py) | **MIT** (1.169 B, `80660aac7010`) — la API decía `NOASSERTION` | 17 | 2020-02-08 | clon didáctico en Python 3 del algoritmo de **Parcoursup**, la plataforma estatal de admisión universitaria |
+| [`LelouBil/PronoteLib`](https://github.com/LelouBil/PronoteLib) | **MIT** (1.071 B, `6ab2226ff492`) | 16 | 2023-08-17 | librería Java contra instancias Pronote |
+| [`xFufly/fossnote`](https://github.com/xFufly/fossnote) | 🔴 **AGPL-3.0** (34.651 B, `9ab059917ca5`) — la API decía `NOASSERTION` | 16 | 2026-09-26 | **Pronote libre y auto-alojable**: el único intento de sustituir la plataforma en vez de consultarla |
+| [`EduWireApps/pronote-notifications-api`](https://github.com/EduWireApps/pronote-notifications-api) | **MIT** (1.067 B, `f0f22e5a791b`) | 15 | 2021-09-05 | API de notificaciones sobre Pronote |
+| [`PapillonApp/papillon-v5`](https://github.com/PapillonApp/papillon-v5) | 🔴 **GPL-3.0** (35.148 B, `8b1ba204bb69`) | 13 | 2023-09-03 | cliente alternativo **multi-plataforma**: Pronote + EcoleDirecte + Skolengo tras una sola interfaz |
+| [`Litarvan/pronote-api-client-java`](https://github.com/Litarvan/pronote-api-client-java) | 🔴 **GPL-3.0** (35.156 B, `ed6df5443dc3`) | 11 | 2019-12-15 | cliente Java; **siete años sin empujar** |
+
+🟢 **COBERTURA DE FICHERO DE LICENCIA — y es el contraste más fuerte del pase.** `p906` midió que en hindi, coreano, japonés, tailandés, vietnamita e indonesio **la norma es NO tener fichero de licencia**; `p1094` midió **88,1 % sin licencia** en el estrato indonesio. **El estrato francés de plataforma-cliente: 8 de 8 CON fichero de licencia (100 %).** La capa agéntica francesa: **3 de 5 (60 %)**. ⇒ 📌 **La ausencia de licencia no es una propiedad de «no publicar en inglés»: es una propiedad de CADA comunidad. Francia no publica en inglés y licencia como si lo hiciera.** `p906` generalizó desde siete canales que compartían algo más que el idioma.
+
+⛔ **Hueco declarado, no rellenado:** `PapillonApp` tiene versiones posteriores a la `v5` catalogada aquí; este pase sólo verificó por bytes la que el censo devolvió. **No se afirma que `v5` sea la vigente.**
