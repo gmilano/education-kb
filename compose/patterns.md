@@ -9238,3 +9238,108 @@ está en `compose/code/p1093-latam-census/test_gate.py` (asertos `D1`, `D1b`, `D
 
 **Criterio de aceptación.** El pase publica los cuatro números. En este: **31 · 6 · 2 · 215.**
 📌 **Un hueco que resulta ser una regresión no se cierra buscando más: se cierra restaurando.**
+
+## Recetas `P679`–`P682` — añadido `p1094`
+
+### `P679` — Puerta de licencia MULTILINGÜE (sustituye al *pre-flight* `G1` cuando el repo no publica en inglés)
+
+**Problema que resuelve, medido en este pase:** `G1` y todo casador SPDX son
+monolingües. Sobre 14 repositorios indonesios clonados fallaron **tres veces**:
+`NOASSERTION` sobre una prohibición comercial expresa, `LICENSE`/`LISENSI` duplicados
+con la MIT traducida, y la constante de bytes de `technology` 62 fuera de rango.
+
+**Receta, en orden y sin saltarse pasos:**
+
+1. `git clone --depth 1` — **nunca `gh api .../contents/`**: fuera de ámbito devuelve
+   cuerpo de rechazo con `exit 0` (obligación 67).
+2. Listar la raíz y recoger **todo** fichero que case
+   `^(LICEN[SC]E|LICEN[CÇ]A|LISENSI|LIZENZ|COPYING|UNLICENSE)` **sin anclar al
+   inglés**. Si hay **más de uno**, leerlos **todos**: pueden no ser traducciones
+   fieles.
+3. Clasificar por **ENCABEZADO** (primeros 400 B), no por el cuerpo. 🔴 **El §13 de la
+   GPL-3.0 menciona la Affero**: un `grep -i affero` sobre el fichero entero marca
+   GPL-3.0 como AGPL. Lo demostró `D-propio-3` de este pase.
+4. Contrastar con la **constante de bytes** (MIT ≈ 1.056–1.076 B · Apache-2.0 ≈ 11.358 B
+   · AGPL-3.0 ≈ 34.524 B · GPL-3.0 ≈ 35.122–35.149 B · CC0-1.0 ≈ 7.048 B). **Si el
+   encabezado y los bytes discrepan, gana la lectura humana y se declara la
+   discrepancia** — así se cazó `D-propio-3`.
+5. Si no casa ninguna familia conocida ⇒ **`NON_COMMERCIAL_BESPOKE` hasta prueba en
+   contrario**, y **traducir la cláusula de uso comercial antes de cotizar**.
+
+**Puerta ejecutable:** `compose/code/p1094-host-census-repair/gate.py` + `test_gate.py`
+(48/48). **Caso de prueba obligatorio:** `sira313/rapkumer` debe salir PROHIBIDO.
+
+---
+
+### `P680` — Medir portabilidad SIN mentirse: el eje con declaración de dominio
+
+**Problema:** el eje de federación de `p1091`–`p1093` da `INSTITUTION` con 164
+literales de *host* que son `api.jquery.com`. Aplicado fuera de su clase de
+calibración produce cifras con la misma pinta que las buenas.
+
+**Receta:**
+
+1. **Declarar la clase de artefacto ANTES de medir.** El eje está calibrado sobre
+   `MCP_CONNECTOR`. Una aplicación web empaquetada **no** lo es.
+2. Excluir del recorrido: `vendor/`, `node_modules/`, `assets/`, `public/`, `dist/`,
+   `bower_components/`, `*.min.js` (`R5`), **y los ficheros de bloqueo de
+   dependencias** (`package-lock.json`, `pnpm-lock.yaml`, `go.sum`…, `R2`) — sus
+   campos `funding` salían `REAL_INSTANCE`.
+3. Descartar TLD reservados por RFC 2606 (`.example`, `.test`, `.invalid`) — `R1`.
+4. Descartar hosts de documentación **en el idioma del repositorio** — `R3`.
+5. Correr `axis_applicable(n_ficheros, n_hosts)`. **Si devuelve `False`, NO publicar
+   eje.** Un hueco declarado es un dato; un veredicto fuera de dominio es ruido con
+   formato de dato.
+6. 🔴 **No usar DNS como discriminador** (`R4`): en este entorno no resuelve ni
+   `siga.cps.sp.gov.br`, que es un campus real.
+
+**Wiring:** `run_axis_repaired.py <base> <manifiesto>`, manifiesto **explícito**
+`directorio|owner/repo` verificado contra `remote.origin.url` (`D12` de `p1093`).
+
+---
+
+### `P681` — Encargo Indonesia: SIAKAD + SDK estatal + capa agentica
+
+**La única configuración del catálogo de esta KB donde la obligación legal, la
+integración abierta y el hueco agentico coinciden.**
+
+| capa | pieza concreta | licencia (bytes) | por qué ésa |
+|---|---|---|---|
+| plataforma SIS | [`ryandaaa/siakad`](https://github.com/ryandaaa/siakad) | MIT (1.063 B) | pila moderna (Laravel 12), **MIT**, y el eje **sí** es aplicable |
+| alternativa de mayor tracción | [`adhiariyadi/…-Laravel`](https://github.com/adhiariyadi/Sistem-Informasi-Akademik-Sekolah-Laravel) | MIT (1.069 B) | 529★, pero **1.039 ficheros**: evaluar coste de mantenimiento |
+| dato nacional de centros | [`dapodix/dapodik`](https://github.com/dapodix/dapodik) | MIT (1.069 B) | SDK Python en PyPI contra **Dapodik** |
+| reporte obligatorio superior | [`virbo/yii2-wsfeeder`](https://github.com/virbo/yii2-wsfeeder) | GPL-3.0 (35.122 B) | **PDDIKTI Feeder**. 🔵 copyleft: aislar en proceso aparte y hablarle por HTTP, no enlazar |
+| documento académico para agentes | [`FRCHN-GSTN/MenulisCep4t`](https://github.com/FRCHN-GSTN/MenulisCep4t) | MIT (1.056 B) | trae `.mcp.json`, `SKILL.md` y `evals/`; genera PDF/DOCX con ortografía EYD V |
+| referencia de arquitectura | [`MuaraAI/Mira`](https://github.com/MuaraAI/Mira) | AGPL-3.0 | 🔴 **leer, no embarcar.** Es el mejor ejemplo medido de MCP de campus entero (7 servicios) |
+
+**Cómo se enchufa:** el SIS queda como sistema de registro; `dapodik` sincroniza el
+censo de centros; el *feeder* PDDIKTI corre **como servicio separado** para no
+contagiar la GPL; y la capa agentica se expone por MCP imitando la topología de
+`Mira` —un servidor, varios servicios de campus detrás— **sin reutilizar su código**.
+
+⛔ **No usar `putradimas/dapodik-sdk` (DEPRECADO por su autor) ni `sira313/rapkumer`
+(prohibición comercial).**
+
+---
+
+### `P682` — Censar un país nuevo: el orden de los tres escalones
+
+**Derivado de `56-L3`, y es la receta más barata de las cuatro.**
+
+1. **No empieces por la traducción de diccionario.** `pendidikan ai` = 146,
+   `educación mcp` = 4. Es el escalón que un traductor automático propone y el que la
+   comunidad no usa.
+2. **Pregunta por la JERGA institucional antes que por la palabra común.** El mejor
+   término suele ser un **acrónimo**: `siakad` (4.698), `dapodik` (250), `pddikti`
+   (164), `bncc`, `enem`. **No son palabras y por eso no tienen homógrafos.**
+3. **Corre los tres controles de `P672`** (conocido-falso, conocido-verdadero,
+   token-ignorado) **antes** del censo. Este pase: `0 · 1 · 0`.
+4. **Paga la homografía cruza-región (`55-L2`) aunque creas que no aplica.** Aquí
+   `sekolah`/`kampus` se comparten con el malayo; medido, la contaminación malasia es
+   **1 de 100**. **El control salió limpio, y un control que puede salir limpio es el
+   único que informa.**
+5. **Declara el OPERADOR** (obligación 75) y **lanza las dos escrituras** si la lengua
+   lleva acentos (obligación 77).
+6. **Cuenta la licencia por API sólo para la cifra agregada, y clona para publicar
+   filas.** Aquí: 88,1 % sin licencia por API, y al clonar 14 aparecieron tres cosas
+   que la API no muestra.

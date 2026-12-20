@@ -7985,3 +7985,84 @@ conector a Moodle genérico porque cada universidad lo escribe para la suya.
 🔴 **Y la contracara honesta:** ninguna de las ocho piezas hispanoamericanas pasa de 6 ★, ninguna
 publica estudio de resultado de aprendizaje, y tres de ocho no tienen fichero de licencia. Es
 sustrato real, y es sustrato joven.
+
+## §279 — Pase 56 (`p1094`): el instrumento monolingüe, el dominio de validez de una medida, y la jerga que gana a la lengua
+
+## T303 — Todo instrumento que casa TEXTO es monolingüe por defecto, y su ceguera es REGIONAL
+
+`T300` estableció que la variable de un censo es el **vocabulario** con el que publica
+la comunidad, y reparó la **consulta**. Este pase mide que **los instrumentos que leen
+el resultado tienen la misma enfermedad**, con cuatro confirmaciones independientes y
+en dos idiomas distintos:
+
+1. El **detector de *host* de documentación** de `p1091` descarta `school.edu` y
+   **acepta `instituicao.edu`** — la misma palabra en portugués. Resultado medido:
+   `bzsantos/adaptive-Llama-agente-tutor` salía `INSTITUTION` (campus-cableado) por un
+   *host* **inventado**. **Volteó un veredicto de cuatro.**
+2. El **clasificador SPDX de GitHub** devuelve `NOASSERTION` sobre
+   `sira313/rapkumer`, cuyo fichero es una licencia a medida **en indonesio** que
+   prohíbe el uso comercial.
+3. El **casador por nombre de fichero** encuentra `LICENSE` y no mira `LISENSI`, que
+   en `dapodix/dapodik` es **la MIT traducida al indonesio** (1.238 B).
+4. La **constante de bytes** que `technology` 62 declaró «recuperable» (MIT ≈
+   1.056–1.076 B) **no cubre esa MIT traducida**, que mide 1.238 B.
+
+La diferencia con `T300` es la que hace esto peor: **la ceguera de una consulta es
+VISIBLE —devuelve cero filas y alguien lo nota— y la de un instrumento es un VALOR
+EQUIVOCADO con la misma pinta que uno bueno.** `p1093` tardó un pase en ver que
+`educación` no devolvía nada. Un `INSTITUTION` falso puede sobrevivir indefinidamente.
+
+⇒ 📌 **`56-L1`: un censo que cruza idiomas debe re-validar sus CASADORES, no sólo sus
+CONSULTAS. Y el sesgo no es aleatorio: un casador escrito en inglés falla exactamente
+sobre los repositorios que no publican en inglés — LATAM y APAC.**
+🔴 **Consecuencia sobre esta misma KB: el `83 %` campus-cableado de `55-L5` se midió
+con el instrumento sin reparar, y el sesgo apunta en la dirección de esa conclusión.
+No se declara falso: se declara NO COMPROBADO, y la re-medida cuesta 12 clones.**
+
+## T304 — Una medida no hereda su validez de haber funcionado antes, sino de la CLASE DE ARTEFACTO en que se calibró
+
+El eje de federación (`p1091`–`p1093`) se calibró sobre **conectores MCP**: repos de 1
+a 50 ficheros donde un literal de *host* significa «a qué campus apunta esto». Aplicado
+sin preguntar a las 14 aplicaciones web indonesias de este pase, **satura**:
+
+| repo | literales «REAL» | qué eran de verdad |
+|---|---|---|
+| `adhiariyadi/…-Laravel` | **164** | `api.jquery.com`, `bugs.webkit.org`, `24ways.org`, `blog.stevenlevithan.com` |
+| `nitinegoro/siakad-terpadu` | **226** | 1.888 de sus 2.488 ficheros viven en directorios de terceros |
+
+Ninguno es un campus: son los comentarios de documentación de las librerías JS
+empaquetadas. El eje emitió `INSTITUTION` para **11 de 14** y ese veredicto **no
+significa nada**. Con exclusión de terceros y una **declaración explícita de dominio
+de validez**, el eje resulta **no aplicable en 5 de 14**, y donde aplica da **6
+`INSTITUTION` · 3 `PLATFORM_PURE`**.
+
+⇒ 📌 **`56-L2`: todo instrumento de esta flota publica la CLASE DE ARTEFACTO sobre la
+que se calibró, y se niega a emitir veredicto fuera de ella.** Negarse a medir es un
+resultado; medir fuera de dominio produce una cifra indistinguible de una buena.
+**Obligación 78.**
+
+## T305 — Los tres escalones del vocabulario de censo ordenan rendimiento Y limpieza en la misma dirección
+
+`T300` midió dos escalones (traducción de diccionario < vocabulario de la comunidad) y
+sólo midió **rendimiento**. Este pase mide **tres** escalones y **dos** magnitudes, en
+una familia lingüística nueva (austronesia):
+
+| escalón | ejemplo | filas | contaminación del censo que lidera |
+|---|---|---|---|
+| traducción de diccionario | `pendidikan ai` | 146 | — |
+| vocabulario general | `sekolah ai` · `kampus ai` | 245 · 187 | **55,7 %** (`p1093`, liderado por `aula`) |
+| **jerga institucional del dominio** | **`siakad`** · `dapodik` · `pddikti` | **4.698** · 250 · 164 | **15,3 %** (este pase) |
+
+La causa es la misma que explica las dos columnas a la vez: **`siakad` es un acrónimo
+de dominio y no tiene significado en lengua general**, así que no puede ser homógrafo
+de nada. Un término de vocabulario general (`aula`, `sekolah`, `kampus`) es productivo
+**porque** la comunidad lo usa, y contaminado **por la misma razón**.
+
+⇒ 📌 **`56-L3`: busca la JERGA, no la traducción ni la palabra común. Y su corolario
+operativo: el mejor término de censo de un dominio suele no ser una palabra, sino un
+acrónimo institucional —`siakad`, `dapodik`, `pddikti`, `bncc`, `enem`— que un
+traductor automático jamás propondría y un hablante nativo del dominio nombra el
+primero.**
+🔵 **Esto refina `T298` por su lado útil: la contaminación es propiedad de la
+homografía del token, y la jerga es justamente la clase de token que no tiene
+homógrafos.**

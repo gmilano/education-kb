@@ -2660,3 +2660,61 @@ es el único caso del censo de un conector de IA a un LMS **de país entero** en
 y por tanto el único con una pregunta de federación a escala nacional. **Para EMEA es una
 referencia de arquitectura; para LATAM es el contraejemplo útil: así se ve un sustrato cuando la
 plataforma es nacional y no por universidad.**
+
+## Pase 56 (`p1094`, 2026-12-20) — SIAKAD es una categoría de plataforma, no un producto; y la licencia que no se ve por API
+
+Este fichero existe para nombrar **sistemas reales que se pueden personalizar con IA
+encima** —Moodle, Open edX, OpenEduCat— y lleva dos pases declarando abierto el hueco
+de **SIS bajo licencia permisiva**. El censo indonesio de este pase lo llena.
+
+### SIAKAD — la categoría que faltaba
+
+**`siakad`** (*Sistem Informasi Akademik*) no es un producto: es **la categoría
+indonesia de SIS**, con 4.698 repositorios y una docena de implementaciones con
+tracción real. A diferencia de Moodle o de Open edX **no hay un proyecto canónico**:
+hay un patrón de aplicación —Laravel o CodeIgniter, PostgreSQL o MySQL, matrícula +
+horarios + asistencia + notas + boletines— reimplementado una y otra vez por centro.
+
+| plataforma | licencia (bytes del clon) | ★ | pila | ¿personalizable con IA encima? |
+|---|---|---|---|---|
+| [`adhiariyadi/Sistem-Informasi-Akademik-Sekolah-Laravel`](https://github.com/adhiariyadi/Sistem-Informasi-Akademik-Sekolah-Laravel) | **MIT** (1.069 B) | 529 | PHP / Laravel | sí — **MIT, la más permisiva del estrato** |
+| [`ryandaaa/siakad`](https://github.com/ryandaaa/siakad) | **MIT** (1.063 B) | 138 | Laravel 12 + Tailwind + Alpine | sí — la pila más moderna |
+| [`nitinegoro/siakad-terpadu`](https://github.com/nitinegoro/siakad-terpadu) | **Apache-2.0** (11.358 B) | 36 | PHP | sí — **única Apache-2.0 del estrato** |
+| [`lacsapadnan/Sistem-Informasi-Sekolah`](https://github.com/lacsapadnan/Sistem-Informasi-Sekolah) | **MIT** (1.069 B) | 60 | Laravel | sí |
+| [`gludugbanyu/cbt-eschool`](https://github.com/gludugbanyu/cbt-eschool) | **MIT** (1.063 B) | 33 | PHP 8 / MySQL | sí — evaluación (CBT/AKM) |
+| [`ikhsan3adi/absensi-sekolah-qr-code`](https://github.com/ikhsan3adi/absensi-sekolah-qr-code) | **GPL-3.0** (35.149 B) | 504 | web multi-rol | 🔵 copyleft: sólo si el derivado se publica |
+| [`MuaraAI/Mira`](https://github.com/MuaraAI/Mira) | **AGPL-3.0** (34.524 B) | 12 | PWA + REST + **MCP** | 🔴 AGPL: **no embarcable en producto cerrado** |
+| [`sira313/rapkumer`](https://github.com/sira313/rapkumer) | 🔴 **a medida, NO COMERCIAL** (3.140 B) | 19 | SvelteKit | ⛔ **NO. Prohíbe cobrar por instalación o soporte** |
+
+### 🔴 La plataforma que parece disponible y no lo está
+
+[`sira313/rapkumer`](https://github.com/sira313/rapkumer) aparece en GitHub como
+`NOASSERTION`. Su fichero de licencia es una **licencia a medida escrita en
+indonesio** cuya §3 (`LARANGAN PENGGUNAAN KOMERSIAL`) prohíbe el uso comercial en
+cualquier forma — **incluida explícitamente la de ofrecer servicios de instalación,
+configuración o soporte teniéndola como producto principal**, que es literalmente el
+modelo de negocio de una consultora.
+
+📌 **Es la primera entrada de este fichero que hay que marcar como PROHIBIDA en vez de
+como restrictiva**, y la ficha de GitHub no lo dice. Clase nueva:
+**`NON_COMMERCIAL_BESPOKE`**.
+
+### La capa estatal: Dapodik y PDDIKTI
+
+Lo que no tiene equivalente en ninguna otra región catalogada por esta KB: **dos
+sistemas de Estado con los que todo centro indonesio está obligado a hablar, y SDK
+abiertos para hacerlo** — `dapodix/dapodik` (MIT, Python, en PyPI) para **Dapodik**
+(censo nacional de centros) y `virbo/yii2-wsfeeder` (GPL-3.0) para **PDDIKTI Feeder**
+(reporte obligatorio de universidades).
+
+⇒ **Una plataforma SIAKAD + el SDK de Dapodik + una capa de IA encima es, hoy, un
+producto completo que nadie ha empaquetado.** Es el hueco mejor delimitado de este
+fichero: la obligación legal existe, la integración abierta existe y **la capa
+agentica está vacía**.
+
+### Lo que NO se afirma
+
+🔴 Ninguna de estas plataformas se **ejecutó** (`56-P12`, 18.º pase: límite del
+entorno). Lo verificado es **licencia por bytes del clon, existencia por clon y pila
+por lectura de ficheros**. Leer no es ejecutar y la diferencia se dice.
+🔴 El **eje de federación no es aplicable** a cinco de ellas por tamaño: ver `56-L2`.

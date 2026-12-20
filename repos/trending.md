@@ -4,6 +4,56 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1094) — **🥇🥇🥇 `siakad` DEVUELVE **4.698** REPOSITORIOS Y ESTA KB TENÍA **CERO** FILAS DE TODOS ELLOS. EL CENSO DA **896 *SLUGS* NUEVOS DE 910 (98,5 %)** CON **15,3 % DE CONTAMINACIÓN** — EL CENSO MÁS LIMPIO Y MÁS PRODUCTIVO DE LOS DOS ÚLTIMOS PASES.**
+
+La nominación `#2` mandó censar en indonesio porque `p1093` había demostrado que el estrato existía (`tugas bncc` → 46 filas) y no lo había censado. Existe, y es **mucho más grande de lo que esa pista sugería** — pero la pata que paga **no es ninguna de las cuatro palabras que el sobre nombró**.
+
+### El censo, por escalón de vocabulario (`56-L3`)
+
+| escalón | término | filas |
+|---|---|---|
+| traducción de diccionario | `pendidikan ai` · `pendidikan mcp` | **146** · **2** |
+| vocabulario general | `sekolah ai` · `kampus ai` · `mahasiswa ai` · `pembelajaran ai` · `ujian sekolah` | 245 · 187 · 361 · 536 · 448 |
+| vocabulario general + `mcp` | `sekolah mcp` · `kampus mcp` · `mahasiswa mcp` · `kuliah mcp` | 2 · 11 · 4 · 2 |
+| 🥇 **jerga institucional** | **`siakad`** · `e-raport` · `kurikulum merdeka` · `dapodik` · `pddikti` | **4.698** · 479 · 320 · 250 · 164 |
+
+📌 **El sobre apostó por `sekolah`/`kampus`/`mahasiswa`/`kuliah` — el escalón de en medio. Acertó la dirección (`56-P5`) y falló el término: el que paga es `siakad`, que ni siquiera es una palabra, es un ACRÓNIMO de dominio.** Y por eso mismo es el más limpio: **no tiene significado en lengua general, así que no puede contaminar.**
+
+### La cifra del censo
+
+| magnitud | valor | referencia `p1093` (LATAM) |
+|---|---|---|
+| población deduplicada | **910** | 192 |
+| *slugs* nuevos para la KB | **896 (98,5 %)** | 150 de 192 (78,1 %) |
+| software de educación útil | **771** | 85 |
+| material de curso descartado | 53 (5,8 %) | — |
+| **contaminación** | **15,3 %** | **55,7 %** |
+| 🔴 **sin licencia declarada** | **802 de 910 (88,1 %)** | 3 de 12 (25 %) |
+
+🔴 **El `88,1 %` es la cifra que importa para un encargo: el estrato es grande, real y en su enorme mayoría legalmente inutilizable tal cual.** Licencias declaradas: MIT **76**, `NOASSERTION` 10, Apache-2.0 9, GPL-3.0 8, AGPL-3.0 3, GPL-2.0 1, EPL-2.0 1.
+
+### 🔴 La advertencia de método que acompaña a toda esta tabla
+
+**Las licencias de la tabla anterior vienen de `search/repositories`, que es el instrumento PERMISIVO.** Sólo las **14 clonadas** pagan la obligación 67, y al clonarlas aparecieron **dos discrepancias y una clase nueva**: `putradimas/dapodik-sdk` sale MIT y está **deprecado**; `dapodix/dapodik` trae **dos** ficheros de licencia (`LICENSE` en inglés y **`LISENSI`, la MIT traducida al indonesio, 1.238 B**); y `sira313/rapkumer` sale `NOASSERTION` y esconde una **prohibición comercial expresa**. **Ninguna de las tres se ve por API.**
+
+### 🥇🥇 El eje de federación, y por qué este pase NO publica un porcentaje de campus-cableado
+
+Las 14 clonadas son aplicaciones web Laravel/CodeIgniter, no conectores MCP. El eje **satura**: `adhiariyadi/…-Laravel` dio **164 literales de *host* «REALES»** que al mirarlos son `api.jquery.com` y `bugs.webkit.org`. Con las reparaciones `R1`–`R5` el censo de *hosts* pasa de **701 a 213 — el 69,6 % era artefacto** — y el eje resulta **NO APLICABLE en 5 de 14**.
+
+⇒ **Donde sí aplica: `6` `INSTITUTION` · `3` `PLATFORM_PURE`.** 🔴 **Y por eso NO se escribe «el N % del estrato indonesio es campus-cableado»: sería exactamente el tipo de cifra que `55-L5` publicó para LATAM con el instrumento sin reparar.** Ver `56-L2`.
+
+### Las tres piezas `PLATFORM_PURE`, que son las que se pueden embarcar
+
+| repo | licencia (bytes) | ★ | por qué es portable |
+|---|---|---|---|
+| [`ikhsan-rfl/api-sekolah`](https://github.com/ikhsan-rfl/api-sekolah) | MIT (1.076 B) | 16 | 🔵 portable porque **casi no tiene código**: es documentación Jekyll de una API alojada en `sekolah.devapi.id`. **Se dice en vez de contarlo como victoria.** |
+| [`putradimas/dapodik-sdk`](https://github.com/putradimas/dapodik-sdk) | MIT (1.060 B) | 5 | ⛔ **DEPRECADO por su autor** |
+| [`virbo/yii2-wsfeeder`](https://github.com/virbo/yii2-wsfeeder) | GPL-3.0 (35.122 B) | 6 | librería contra el *webservice* estatal PDDIKTI; sin *host* de cliente cableado |
+
+📌 **Las tres «portables» del estrato son una fachada de documentación, un proyecto muerto y una librería GPL. El estrato indonesio no tiene todavía una pieza permisiva, viva y portable — y decirlo vale más que las 56 filas que se podrían haber listado sin mirar.**
+
+---
+
 ## `2026-12-20` (p1093) — **🥇🥇🥇 `G1092-1` PAGADA: EL CENSO EN ESPAÑOL Y PORTUGUÉS DEVUELVE **150 *SLUGS* NUEVOS DE 192** (78,1 %), Y **56** DE ELLOS SON SOFTWARE DE EDUCACIÓN REUTILIZABLE. PERO LA PATA QUE PAGA NO ES `educación`: ES `aula`.**
 
 **Operador declarado ANTES de contar** (obligación 75): `gh api -X GET search/repositories -f q='<término>' -f per_page=100`, **sin cualificadores** — el mismo de `p1091` y `p1092`, para que las tres medidas sean comparables. **17 términos latinos**, el homógrafo `bncc` crudo **EXCLUIDO del recuento** (ver `93-F3` en `agents/trending.md`).

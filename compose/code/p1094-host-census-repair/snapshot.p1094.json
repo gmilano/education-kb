@@ -1,0 +1,65 @@
+{
+  "pase": 56,
+  "p": "p1094",
+  "fecha": "2026-12-20",
+  "sobre": {"bytes": 8441, "sha256_12": "ae31fb5c06f0", "sellado": "2026-12-20T05:35:21Z"},
+  "controles_P672": {"conocido_falso": 0, "conocido_verdadero": 1, "token_ignorado": 0},
+  "tarea_A_restauracion": {
+    "poblacion": 4,
+    "clonadas": 4,
+    "sin_fichero_de_licencia": 3,
+    "licencia_por_bytes": {"bzsantos/adaptive-Llama-agente-tutor": "CC0-1.0 (7048 B)"},
+    "eje_heredado": {"INSTITUTION": 3, "PLATFORM_PURE": 1},
+    "eje_reparado": {"INSTITUTION": 2, "PLATFORM_PURE": 2},
+    "veredictos_volteados": 1,
+    "literales_host_heredado": 10,
+    "literales_host_reparado": 3
+  },
+  "tarea_B_censo_indonesio": {
+    "terminos_jerga": {"siakad": 4698, "dapodik": 250, "pddikti": 164, "e-raport": 479, "kurikulum merdeka": 320},
+    "terminos_generales": {"sekolah": 25756, "kampus": 11242, "sekolah ai": 245, "kampus ai": 187, "mahasiswa ai": 361, "pembelajaran ai": 536, "ujian sekolah": 448},
+    "traduccion_diccionario": {"pendidikan ai": 146, "pendidikan mcp": 2},
+    "con_mcp": {"sekolah mcp": 2, "kampus mcp": 11, "mahasiswa mcp": 4, "kuliah mcp": 2},
+    "poblacion_dedup": 910,
+    "slugs_nuevos": 896,
+    "novedad_pct": 98.5,
+    "software_educacion": 771,
+    "material_de_curso": 53,
+    "contaminacion_pct": 15.3,
+    "referencia_LATAM_p1093_contaminacion_pct": 55.7,
+    "licencias_por_API": {"NONE": 802, "MIT": 76, "NOASSERTION": 10, "Apache-2.0": 9, "GPL-3.0": 8, "AGPL-3.0": 3, "GPL-2.0": 1, "EPL-2.0": 1},
+    "sin_licencia_pct": 88.1,
+    "clonados_y_verificados_por_bytes": 14,
+    "eje_aplicable": 9,
+    "eje_no_aplicable": 5,
+    "ejes_donde_aplicable": {"INSTITUTION": 6, "PLATFORM_PURE": 3},
+    "literales_host_heredado": 701,
+    "literales_host_con_R1_R5": 213,
+    "artefacto_de_instrumento_pct": 69.6
+  },
+  "homografia_cruza_region": {
+    "lengua_compartida": "indonesio / malayo",
+    "sekolah kssm": 2,
+    "kampus malaysia": 3,
+    "sekolah brunei": 0,
+    "malasias_en_100_primeras_de_sekolah": 1,
+    "veredicto": "NEGATIVO: la obligacion 55-L2 se paga y sale LIMPIA"
+  },
+  "reparaciones": {
+    "R1": "TLD reservados RFC 2606 (.example/.test/.invalid/.localhost) — el detector heredado solo cazaba example.com",
+    "R2": "ficheros de bloqueo de dependencias (package-lock.json y 10 mas) — los campos funding de npm salian REAL_INSTANCE",
+    "R3": "host de documentacion MULTILINGUE — school.edu se cazaba, instituicao.edu no",
+    "R4": "el resolutor DNS NO es instrumento valido aqui: no resuelve NI SIQUIERA los campus reales",
+    "R5": "directorios de terceros empaquetados y ficheros minificados + DECLARACION DE DOMINIO DE VALIDEZ del eje"
+  },
+  "defectos_propios_cazados": [
+    "D-propio-1: ESPERADOS=34 contra 37 asertos reales — el control de recuento D11 de p1093 funciono",
+    "D-propio-2: D7 reaparecido — pase g91 como prior y perdi la comprobacion wellformed de g92; el literal backend (sin punto) salio REAL_INSTANCE",
+    "D-propio-3: mi grep de familia de licencia marcaba GPL-3.0 como AGPL porque el §13 de la GPL MENCIONA la Affero; lo caza la constante de bytes, no el grep",
+    "D-propio-4: el resolutor DNS como discriminador — habria clasificado TODO campus real como inventado (R4)",
+    "D-propio-5: el eje aplicado fuera de su clase de calibracion dio 164 literales REALES que eran documentacion de jQuery"
+  ],
+  "asertos": "48/48 en verde",
+  "ejecutados_de_terceros": 0,
+  "acciones_hacia_fuera": {"issues": 0, "pr": 0, "comentarios": 0}
+}

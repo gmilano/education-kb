@@ -4,6 +4,99 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1094) — **🥇🥇🥇 TODO INSTRUMENTO DE ESTA FLOTA QUE CASA TEXTO ES MONOLINGÜE, Y SU CEGUERA TIENE SIGNO REGIONAL. `p1093` REPARÓ LA CONSULTA; LOS INSTRUMENTOS TIENEN LA MISMA ENFERMEDAD, Y ES PEOR.** La nominación `#1` mandó restaurar cuatro filas LATAM antes de buscar. Al medirlas salió que el clasificador con el que esta KB lleva seis pases adjudicando el eje de federación **descarta `school.edu` y no descarta `instituicao.edu`** — la misma palabra en portugués. **Un veredicto volteado de cuatro, y el sesgo apunta exactamente hacia el titular que `p1093` publicó.**
+
+**Resultado contra el sobre (`8.441 B`, `sha256_12 ae31fb5c06f0`, sellado `2026-12-20T05:35:21Z`, antes de la primera búsqueda):** **10 aciertos · 4 fallos declarados · 0 sin adjudicar.**
+
+### Los tres controles de `P672`, corridos antes del censo
+
+| control | consulta | exigido | medido |
+|---|---|---|---|
+| conocido-falso | `zzqq-control-1094-no-such-token` | `0` | **`0`** ✅ |
+| conocido-verdadero | `repo:gmilano/education-kb` | `1` | **`1`** ✅ |
+| token-ignorado | `zzqq1094xyz sekolah mcp` | `0` | **`0`** ✅ |
+
+🟢 **`56-P6` ACERTADA.** El censo vale.
+
+### 🥇🥇🥇 `94-F1` — `56-L1`: LA CEGUERA MONOLINGÜE NO ESTÁ EN LA CONSULTA, ESTÁ EN EL INSTRUMENTO — **CUATRO CONFIRMACIONES INDEPENDIENTES**
+
+`55-L1` demostró que la **consulta** fallaba por vocabulario (`educación mcp` = 4 contra `aula mcp` = 74) y lo reparó. Este pase mide que **los instrumentos que leen el resultado fallan igual**, y con una diferencia que los hace peores: **la ceguera de la consulta es VISIBLE —salen cero filas— y la del instrumento es un VALOR EQUIVOCADO que nadie mira dos veces.**
+
+| # | instrumento | caso | qué hace en inglés | qué hace fuera del inglés |
+|---|---|---|---|---|
+| 1 | detector de *host* de documentación (`p1091`) | `bzsantos/adaptive-Llama-agente-tutor` | descarta `school.edu` | 🔴 **acepta `instituicao.edu` ⇒ `INSTITUTION`. VOLTEÓ UN VEREDICTO** |
+| 2 | clasificador SPDX de GitHub | `sira313/rapkumer` | reconoce MIT/Apache/GPL | 🔴 **`NOASSERTION` sobre una licencia a medida en indonesio que PROHÍBE EL USO COMERCIAL** |
+| 3 | casador por NOMBRE de fichero | `dapodix/dapodik` | encuentra `LICENSE` | 🔴 **no mira `LISENSI`, que es la MIT TRADUCIDA (1.238 B)** |
+| 4 | constante de BYTES de `technology` 62 | `dapodix/dapodik` | MIT ≈ 1.056–1.076 B ✅ | 🔴 **la MIT traducida mide 1.238 B y cae fuera de la constante** |
+
+⇒ 📌 **`56-L1`: todo instrumento de esta flota que case TEXTO es monolingüe por defecto, y su ceguera es REGIONAL, no aleatoria. Un censo que cruza idiomas debe re-validar sus CASADORES, no sólo sus CONSULTAS.** 🔴 **Y la constante de bytes que `technology` 62 celebró como «recuperable» lo es sólo dentro del inglés: la cuarta fila la refuta sin tocar su aritmética.**
+
+### 🔴🔴🔴 `94-F2` — EL `NOASSERTION` QUE ESCONDE UNA PROHIBICIÓN COMERCIAL EXPRESA, ESCRITA EN INDONESIO
+
+`62-L4` enseñó que `NOASSERTION` es un **puntero**, no una licencia, y `62-L5` lo vio apuntar a **CC0, la concesión más permisiva que existe**. Este pase lo ve apuntar al **extremo contrario**. [`sira313/rapkumer`](https://github.com/sira313/rapkumer) (19★, aplicación de boletines del *Kurikulum Merdeka*) trae un `LICENSE` de **3.140 B** titulado `RAPKUMER LICENSE`, y su **§3 `LARANGAN PENGGUNAAN KOMERSIAL`** prohíbe el uso comercial *en cualquier forma*, con lista explícita: vender el software, vender versiones modificadas, vender derivados, **cobrar por instalación, configuración o soporte teniéndolo como producto principal**, e **incorporarlo a un producto o servicio comercial sin permiso escrito**.
+
+⇒ 🔴 **PARA UN ENCARGO DE GLOBANT ES UNA PARADA EN SECO, y es la clase de parada que no se ve venir:** la ficha de GitHub dice `NOASSERTION`, que `62-L5` acababa de enseñarnos a leer como «ábrelo, puede ser CC0». **Aquí abrirlo es lo que salva el encargo, no lo que lo mejora.**
+📌 **Nace la clase `NON_COMMERCIAL_BESPOKE`: licencia a medida, en lengua no inglesa, invisible a SPDX, y más restrictiva que cualquier copyleft del catálogo.**
+
+### 🥇🥇 `94-F3` — `56-L2`: UNA MEDIDA NO HEREDA SU VALIDEZ DE HABER FUNCIONADO ANTES, LA HEREDA DE LA **CLASE DE ARTEFACTO** EN QUE SE CALIBRÓ
+
+El eje de federación se calibró en `p1091`–`p1093` sobre **conectores MCP**: repos de 1 a 50 ficheros donde un literal de *host* sí significa «a qué campus apunta esto». Aplicado a las 14 indonesias —aplicaciones web Laravel y CodeIgniter— **satura**:
+
+- `adhiariyadi/Sistem-Informasi-Akademik-Sekolah-Laravel` dio **164 literales «REALES»**. La muestra: `api.jquery.com`, `bugs.webkit.org`, `24ways.org`, `blog.stevenlevithan.com`. **Ninguno es un campus: son los comentarios de las librerías JS empaquetadas.**
+- `nitinegoro/siakad-terpadu` dio **226**, con **1.888 de sus 2.488 ficheros de código** dentro de directorios de terceros.
+- El eje emitió `INSTITUTION` para **11 de 14**, y ese veredicto **no significa nada**.
+
+⇒ 📌 **`56-L2`: el eje sólo es válido sobre la clase en que se calibró. Se le añade una DECLARACIÓN DE DOMINIO DE VALIDEZ (`axis_applicable`) y resulta NO APLICABLE en `5` de `14`.** Donde sí aplica: **6 `INSTITUTION` · 3 `PLATFORM_PURE`**.
+🔴 **Esto también desautoriza la comparación fácil: el `83 %` campus-cableado de `55-L5` se midió SIN ninguna de estas reparaciones. No se declara falso — se declara NO COMPROBADO.**
+
+### `94-F4` — el censo de *hosts* era **artefacto en un 69,6 %**
+
+| población | literales «REAL» heredado | con `R1`–`R5` | artefacto |
+|---|---|---|---|
+| 4 filas LATAM restauradas | `10` | **`3`** | 70,0 % |
+| 14 indonesias clonadas | `701` | **`213`** | **69,6 %** |
+
+Las cinco reparaciones, cada una con el caso que la encontró, están en `compose/code/p1094-host-census-repair/README.md`. **`R2`**: `4` de los `5` literales «reales» de `siga-mcp` eran campos `funding` de npm leídos de `package-lock.json`. **`R1`**: `client.example` y `x.example` son TLD reservado por RFC 2606 y viven en `test/` — justo lo que `p1088` declaró evidencia de lo CONTRARIO.
+
+### 🥇🥇 `94-F5` — `56-L3`: LA JERGA DEL DOMINIO GANA A LA LENGUA, Y GANA DOS VECES
+
+`55-L1` midió dos escalones (traducción de diccionario < vocabulario de la comunidad). Este pase mide **tres**, y en una familia lingüística nueva (austronesia):
+
+| escalón | término | filas | contaminación del censo |
+|---|---|---|---|
+| traducción de diccionario | `pendidikan ai` | **146** | — |
+| vocabulario general | `sekolah ai` · `kampus ai` | **245** · **187** | — |
+| **jerga institucional del dominio** | **`siakad`** · `e-raport` · `dapodik` · `pddikti` | **4.698** · 479 · 250 · 164 | — |
+| censo liderado por jerga (este pase) | — | 910 población | **15,3 %** |
+| censo liderado por vocabulario general (`p1093`, LATAM) | — | 192 población | **55,7 %** |
+
+⇒ 📌 **`56-L3`: los tres escalones ordenan el RENDIMIENTO y la LIMPIEZA en la misma dirección. `siakad` no tiene significado en lengua general, y por eso es a la vez el término más productivo y el menos contaminado de los dos últimos pases.** 🟢 **`56-P5` ACERTADA: `55-L1` generaliza a una tercera familia lingüística.**
+
+### `94-F6` — `56-P4` ACERTADA POR UN MARGEN ENORME, y la cifra incómoda que la acompaña
+
+**896 *slugs* nuevos de 910 (98,5 %)**, contra los `≥20` que selló el sobre. Pero **802 de 910 (88,1 %) no declaran licencia ninguna** — contra el `25 %` medido en LATAM en `p1093`. 🔴 **El estrato indonesio de educación es grande, es real y es, en su enorme mayoría, legalmente inutilizable tal cual.**
+
+### 🟢 `94-F7` — LA OBLIGACIÓN `55-L2` SE PAGA Y SALE **LIMPIA** (`56-P7` FALLADA)
+
+Sellé «≥1 término indonesio resultará homógrafo que MIS-ATRIBUYE». Medido: `sekolah` y `kampus` se comparten con el **malayo**, así que la sospecha era razonable — pero `sekolah kssm` = **2**, `kampus malaysia` = **3**, `sekolah brunei` = **0**, y **1 de las 100 primeras de `sekolah`** lleva marcador malasio. ⇒ **Predicción FALLADA y control en verde.** 📌 **Un control que puede salir limpio es un control que informa; `55-L2` sigue siendo obligatoria precisamente por eso.**
+
+### 🟢 `94-F8` — LA PUERTA CAZÓ **CINCO** DEFECTOS MÍOS, Y EL PRIMERO LO CAZÓ UN CONTROL DE `p1093`
+
+`compose/code/p1094-host-census-repair/` con `gate.py` + `test_gate.py` + `run_axis_repaired.py`, **48/48 asertos en verde**, casos rojos CONSERVADOS, instantánea en `snapshot.p1094.json`. **`56-P11` ACERTADA.**
+
+- 🟢 **`D-propio-1`** — declaré `ESPERADOS = 34` y la suite ejecutaba `37`. **El control de recuento que `p1093` instauró contra `D11` funcionó al primer intento, en otro pase y en otra puerta.** Es la primera vez que una reparación de esta KB caza algo sin que nadie la invoque.
+- 🔴 **`D-propio-2`** — **`D7` reaparecido en mi propia puerta.** Pasé `g91` como `prior` y perdí la comprobación `wellformed()` que `p1092` había añadido: el literal `backend` (sin punto, de un `docker-compose`) salió `REAL_INSTANCE`. **Una reparación instalada en la capa equivocada RETIRA una capacidad que el instrumento viejo ya tenía.**
+- 🔴 **`D-propio-3`** — mi `grep` de familia marcaba **GPL-3.0 como AGPL**, porque el **§13 de la GPL-3.0 menciona la Affero**. 📌 **Lo cazó la CONSTANTE DE BYTES al discrepar del `grep`, no un aserto: dos instrumentos independientes sobre el mismo objeto valen más que uno bueno.**
+- 🔴 **`D-propio-4`** — pensé resolver DNS para separar *host* inventado de real. Medido en este entorno: **`siga.cps.sp.gov.br` NO RESUELVE**, y es el campus más real de las cuatro filas. **El resolutor dice NO A TODO**: habría clasificado todo campus real como inventado — un cero de instrumento con el signo contrario al de `R1`–`R3`. **Se deja escrito en `R4` para que ningún pase lo reintente.**
+- 🔴 **`D-propio-5`** — el eje aplicado fuera de su clase de calibración (`94-F3`).
+
+### 🔵 `94-F9` — LAS CUATRO PATAS DE PROSA INGLESA: CERO OTRA VEZ (`56-P9`, 50.º pase consecutivo)
+
+`DeepTutor`, `education-agent-skills`, `llamatutor`, `moodle-ai-skill-navigator`, `generative-ai-for-beginners`, `AI-For-Beginners`, `ChinaTextbook`, `OpenEduCat`, `Flowise`, `OpenHands` — todo ya sostenido o fuera de dominio. **Medio centenar de pases es suficiente evidencia: la pata web en inglés de esta KB está AGOTADA como canal de descubrimiento de repositorios**, y lo que sigue aportando es contexto de mercado y regulación, no *slugs*.
+🔴 **`56-P10` FALLADA**: sellé que **≥1 región volvería vacía** y **las cuatro volvieron con material regulatorio real**. El canal está agotado para repos y **no** para regulación — que es una distinción que el sobre no supo hacer.
+
+---
+
 ## `2026-12-20` (p1093) — **🥇🥇🥇 EL CERO LATAM ERA DEL INSTRUMENTO, Y LA VARIABLE NO ES LA LENGUA: ES EL VOCABULARIO. `educación mcp` DEVUELVE **4** FILAS Y `aula mcp` DEVUELVE **74**, EN EL MISMO IDIOMA, EL MISMO CANAL Y EL MISMO OPERADOR.** La nominación `#1` mandó censar LATAM en español y portugués para pagar `G1092-1`. Sale que sí, que había ceguera — pero **no la que `T297` predecía**: la traducción de diccionario de «education» es justamente la palabra que la comunidad **no** usa.
 
 **Resultado contra el sobre (`8.902 B`, `sha256_12 ec1dfb9e809a`, sellado `2026-12-20T04:36:53Z`, antes de la primera búsqueda):** **8 aciertos · 2 selladas SIN SIGNO (sin adjudicar, a propósito) · 0 fallos.**

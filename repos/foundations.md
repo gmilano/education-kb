@@ -4025,3 +4025,60 @@ TODOS atados a un campus concreto.** Ver `compose/patterns.md` `P675`.
 🔴 **Lo que este estante NO gana y se dice:** ninguna de las ocho piezas hispanoamericanas pasa de
 **6 ★**, ninguna tiene estudio de resultado de aprendizaje, y **tres de ocho no tienen fichero de
 licencia**. Es sustrato **real** y es sustrato **joven**; venderlo como maduro sería mentir.
+
+## Pase 56 (`p1094`) — El estrato SIAKAD: el hueco de SIS con licencia permisiva se CIERRA, y lo cierra Indonesia
+
+`p1092` dejó escrito que **«el hueco de SIS bajo licencia permisiva sigue abierto»** y
+`p1093` lo repitió. Este pase lo cierra, y no con una pieza: con **un estrato entero**
+que esta KB no veía porque nunca preguntó por él en su propia jerga.
+
+**`siakad`** — *Sistem Informasi Akademik*, el término indonesio para un SIS —
+devuelve **4.698 repositorios**. Esta KB tenía **cero filas** de todos ellos.
+
+### El estante, verificado por CLON y con licencia leída de los BYTES de la raíz
+
+| repo | licencia (bytes del clon) | ★ | qué es | eje | ¿eje aplicable? |
+|---|---|---|---|---|---|
+| [`adhiariyadi/Sistem-Informasi-Akademik-Sekolah-Laravel`](https://github.com/adhiariyadi/Sistem-Informasi-Akademik-Sekolah-Laravel) | **MIT** (1.069 B) | 529 | SIAKAD de centro escolar sobre Laravel; la pieza con más estrellas del estrato | `INSTITUTION` | 🔴 **no** (1.039 ficheros, 849 de terceros) |
+| [`ikhsan3adi/absensi-sekolah-qr-code`](https://github.com/ikhsan3adi/absensi-sekolah-qr-code) | **GPL-3.0** (35.149 B) | 504 | asistencia por código QR multi-rol | `INSTITUTION` | sí |
+| [`ryandaaa/siakad`](https://github.com/ryandaaa/siakad) | **MIT** (1.063 B) | 138 | SIAKAD moderno: Laravel 12 + TailwindCSS + Alpine | `INSTITUTION` | sí |
+| [`MuhammadDicky/SIAKAD-PT`](https://github.com/MuhammadDicky/SIAKAD-PT) | GPL-3.0 *(por API, **no** clonado)* | 110 | SIAKAD de educación superior sobre CodeIgniter | — | no medido |
+| [`lacsapadnan/Sistem-Informasi-Sekolah`](https://github.com/lacsapadnan/Sistem-Informasi-Sekolah) | **MIT** (1.069 B) | 60 | sistema de información escolar sobre Laravel | `INSTITUTION` | sí |
+| [`mjaya69703/siakad-pt.internal-dev.id`](https://github.com/mjaya69703/siakad-pt.internal-dev.id) | **MIT** (1.076 B) | 47 | «Neco Siakad», sistema académico de educación superior | `INSTITUTION` | 🔴 no (530 ficheros) |
+| [`nitinegoro/siakad-terpadu`](https://github.com/nitinegoro/siakad-terpadu) | **Apache-2.0** (11.358 B) | 36 | SIAKAD integrado | `INSTITUTION` | 🔴 no (2.488 ficheros, 1.888 de terceros) |
+| [`gludugbanyu/cbt-eschool`](https://github.com/gludugbanyu/cbt-eschool) | **MIT** (1.063 B) | 33 | examen por ordenador (CBT) para las pruebas AKM | `INSTITUTION` | 🔴 no (803 ficheros) |
+| [`sira313/rapkumer`](https://github.com/sira313/rapkumer) | 🔴 **a medida, NO COMERCIAL** (3.140 B) | 19 | boletines del *Kurikulum Merdeka* | `INSTITUTION` | sí |
+| [`ikhsan-rfl/api-sekolah`](https://github.com/ikhsan-rfl/api-sekolah) | **MIT** (1.076 B) | 16 | API de datos de centros de toda Indonesia | `PLATFORM_PURE` | sí |
+
+🔴 **`sira313/rapkumer` NO ES EMBARCABLE** — ver `agents/trending.md` `94-F2`: su
+licencia a medida prohíbe expresamente cobrar por instalación o soporte. GitHub la
+publica como `NOASSERTION`.
+
+### La capa de DATO NACIONAL, que es lo que no tiene equivalente en otras regiones
+
+Indonesia opera dos sistemas estatales con los que todo centro y toda universidad
+está obligada a hablar, y **ambos tienen SDK abiertos**:
+
+| repo | licencia (bytes) | ★ | sistema estatal |
+|---|---|---|---|
+| [`dapodix/dapodik`](https://github.com/dapodix/dapodik) | **MIT** (1.069 B) | 5 | **Dapodik** — base de datos nacional de centros. SDK Python en PyPI |
+| [`virbo/yii2-wsfeeder`](https://github.com/virbo/yii2-wsfeeder) | **GPL-3.0** (35.122 B) | 6 | **PDDIKTI Feeder** — reporte obligatorio de universidades al ministerio |
+| [`novay/dapodik-api`](https://github.com/novay/dapodik-api) | MIT *(por API, **no** clonado)* | 6 | Dapodik, API no oficial |
+| [`adereksisusanto/dapodik-api-php`](https://github.com/adereksisusanto/dapodik-api-php) | MIT *(por API, **no** clonado)* | 5 | Dapodik para PHP |
+
+⛔ **`putradimas/dapodik-sdk` (MIT, 5★) existe y está DEPRECADO por su autor** — se
+nombra para que ningún pase lo redescubra como novedad.
+
+📌 **Lectura para un encargo:** este es el único estrato del censo de esta KB donde
+existe una **obligación legal de reporte** (`PDDIKTI`) con **librería abierta para
+cumplirla**. `technology` 62 midió que «el obligado que paga» no genera capa
+agentica; **aquí el obligado existe, la capa de integración también, y la capa
+agentica sobre ella está vacía.** Es el hueco mejor delimitado que ha producido este
+fichero.
+
+### Lo que este estante NO dice
+
+🔴 **El eje de federación NO es aplicable a 5 de las 14 piezas clonadas** y por eso su
+casilla queda vacía en vez de rellenada: aplicar un instrumento fuera de su clase de
+calibración produce un veredicto con la misma pinta que uno bueno (`56-L2`).
+🔴 **Las cuatro filas marcadas «por API, no clonado» NO pagan la obligación 67.**

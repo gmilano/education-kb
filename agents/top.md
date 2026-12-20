@@ -4024,3 +4024,59 @@ censo lanzado en español porque `aula` es homógrafo. **Es `EMEA`, no `LATAM`**
 versión del clasificador lo emitía LATAM por el idioma de la consulta (defecto `D3`).
 🔵 **Vale la pena por sí mismo: es el único MCP de este censo que puentea un LMS NACIONAL en vez
 de un campus, y por tanto el único con un eje de federación interesante a escala de país.**
+
+## Pase 56 (`p1094`, 2026-12-20) — Las cuatro filas que esta KB se borró a sí misma, y el primer estrato indonesio del censo
+
+**Sobre sellado antes de la primera búsqueda:** `8.441 B`, `sha256_12 ae31fb5c06f0`,
+`2026-12-20T05:35:21Z`. **Marcador: 10 aciertos · 4 fallos declarados.**
+
+### `94-F1` — `G1093-6` PAGADA: las cuatro se clonan, y **tres de cuatro no tienen fichero de licencia**
+
+La nominación `#1` mandó restaurar antes de buscar. Hecho, y **medido por BYTES de la
+raíz del clon, no por `gh api`** — porque este pase volvió a comprobar que
+`gh api repos/{owner}/{repo}` sobre un repo fuera de ámbito **devuelve cuerpo de
+rechazo con `exit 0`** (obligación 67, `technology` 62).
+
+| repo | licencia **por bytes del clon** | ★ | eje heredado | **eje reparado** | último *push* |
+|---|---|---|---|---|---|
+| [`KaioBorgesDev/siga-mcp`](https://github.com/KaioBorgesDev/siga-mcp) | 🔴 **sin fichero** | 0 | `INSTITUTION` | `INSTITUTION` | 2026-04-27 |
+| [`bzsantos/adaptive-Llama-agente-tutor`](https://github.com/bzsantos/adaptive-Llama-agente-tutor) | **CC0-1.0** (7.048 B) | 0 | `INSTITUTION` | 🔴 **`PLATFORM_PURE`** | 2026-09-13 |
+| [`andreferrazz/escoladobreno-mcp`](https://github.com/andreferrazz/escoladobreno-mcp) | 🔴 **sin fichero** | 0 | `INSTITUTION` | `INSTITUTION` | 2026-10-09 |
+| [`josesaid/control-escolar-spring-ai-mcp`](https://github.com/josesaid/control-escolar-spring-ai-mcp) | 🔴 **sin fichero** | 0 | `PLATFORM_PURE` | `PLATFORM_PURE` | 2026-11-06 |
+
+🟢 **`56-P1` ACERTADA** (sellé «≥2 sin licencia»; son 3).
+🔴 **`56-P3` FALLADA** — sellé «≥1 no se podrá clonar» y se clonaron **las cuatro**.
+Estaba sellada **SIN SIGNO a propósito** por no tener medida previa: el fallo es el
+precio de no comprar un signo, y se paga.
+
+### 🥇🥇🥇 `94-F2` — **UN VEREDICTO SE VOLTEA, Y LO VOLTEA UNA PALABRA EN PORTUGUÉS**
+
+`bzsantos/adaptive-Llama-agente-tutor` cablea `https://api.tutor.instituicao.edu`.
+El clasificador heredado de `p1091` reconoce `school.edu` como **host de
+documentación** y lo descarta. No reconoce `instituicao.edu`, que es **la misma
+palabra en portugués**. ⇒ el literal salía `REAL_INSTANCE` y el repo salía
+`INSTITUTION` (campus-cableado) cuando el *host* **está inventado**.
+
+📌 **Y el sesgo tiene DIRECCIÓN: un detector de marcadores de documentación escrito
+sólo en inglés sobre-informa `INSTITUTION` exactamente en los repositorios que NO
+publican en inglés.** Es decir, en LATAM y APAC — las dos regiones sobre las que esta
+KB publicó su titular de `p1093`.
+
+### `94-F3` — primer estrato indonesio: `4` filas de grado agente
+
+| repo | licencia **por bytes** | ★ | qué es | eje |
+|---|---|---|---|---|
+| [`FRCHN-GSTN/MenulisCep4t`](https://github.com/FRCHN-GSTN/MenulisCep4t) | **MIT** (1.056 B) | 113 | motor de documento académico **para agentes**: trae `.mcp.json`, `SKILL.md`, `.claude-plugin`, `evals/` y `KONTRAK.md`; Markdown → PDF/DOCX con reglas ortográficas EYD V y CSL APA | `INSTITUTION` |
+| [`MuaraAI/Mira`](https://github.com/MuaraAI/Mira) | **AGPL-3.0** (34.524 B) | 12 | **servidor MCP de campus entero** (UBSI): SIAKAD, exámenes en línea, biblioteca, repositorio y *e-journal* tras una sola puerta. Trae `AGENTS.md` y `skills/` | `INSTITUTION` |
+| [`dapodix/dapodik`](https://github.com/dapodix/dapodik) | **MIT** (1.069 B) | 5 | SDK Python publicado en PyPI contra **Dapodik**, la base de datos nacional de centros educativos de Indonesia | `INSTITUTION` |
+| [`virbo/yii2-wsfeeder`](https://github.com/virbo/yii2-wsfeeder) | **GPL-3.0** (35.122 B) | 6 | librería para el *webservice* **PDDIKTI Feeder** — el reporte obligatorio de las universidades indonesias al ministerio | `PLATFORM_PURE` |
+
+🔵 **`MuaraAI/Mira` es la pieza arquitectónicamente más interesante del estrato**: es
+el equivalente indonesio de los conectores Canvas/Moodle que esta KB lleva 20 pases
+catalogando, pero **puentea siete servicios de campus a la vez en vez de uno**. Su
+AGPL-3.0 la hace **no embarcable** en un producto cerrado de cliente.
+
+⛔ **`putradimas/dapodik-sdk` (MIT, 1.060 B, 5★) NO se lista como recomendable: su
+`README` empieza con `⚰️ DEPRECATED`** — «*dihentikan dan tidak akan mendapatkan
+support*». **Licencia limpia y estrellas vivas no son señal de proyecto vivo**, y el
+censo por API no muestra ninguna de las dos cosas.
