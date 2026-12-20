@@ -8972,3 +8972,75 @@ fue correr el escáner contra `patrickemoore/olat-mcp`, **cuya respuesta correct
 📌 **Y `52-L1` al decidir:** clasifica la atadura por SUJETO — institución, federación o tercero
 privado. `iDavi/usp-mcp` es `∀` y apunta a `heidy-backend.fly.dev`, **el servicio del propio
 autor**: esa es la única de las tres que el cliente no puede sustituir sin reescribir.
+
+## Recetas `P667`–`P670` — añadido `p1091`
+
+### `P667` — Elegir capa externa de LMS por EJE, no por recuento (compuerta de 10 minutos)
+
+**Problema:** dos candidatos del mismo estrato, uno «sirve a 30 campus» y otro «es genérico». El
+README no dice cuál es embarcable, y `p1091` midió que el intuitivo es el equivocado.
+
+**Receta, ejecutable tal cual:**
+1. `git clone --depth 1 https://github.com/<owner>/<repo> /ruta/aislada` — **no** la API: `gh api
+   repos/...` sobre repos fuera de ámbito devuelve cuerpo de rechazo, no datos (obligación 67).
+2. `python3 -I compose/code/p1090-permissive-absence/scanner.py /ruta/aislada > scan.json`
+3. Clasificar cada `HOSTPIN` con `compose/code/p1091-federation-axis/gate.py`:
+   `classify_hostpin(host) → PLACEHOLDER | PRODUCT | REAL_INSTANCE`.
+4. `federation_axis(n_reales, tabla_en_codigo)` → `PLATFORM_PURE` / `PLATFORM_SEEDED` /
+   `INSTITUTION`, y `n_plus_one_cost(eje)` da el coste de la instancia siguiente.
+
+**Criterio de decisión:** `0` *hosts* reales ⇒ el cliente pone su despliegue. `N` reales **en
+configuración** ⇒ una línea de TOML. `N` reales **en código** ⇒ hay que liberar versión, y fuera
+de esa institución no sirve. 🔴 **No saltarse el paso 3: sin él, `school.edu` y `*.invalid` cuentan
+como pines reales y el veredicto se invierte (`D1`, 17 de 19 en `zs-andy/lms-cli`).**
+
+### `P668` — Arranque Canvas embarcable: `lms-cli` como base multi-plataforma
+
+**Piezas:** [`zs-andy/lms-cli`](https://github.com/zs-andy/lms-cli) (MIT) como sustrato —CLI y MCP
+de **sólo lectura por defecto** sobre Canvas + Blackboard + Moodle— más
+[`vishalsachdev/canvas-mcp`](https://github.com/vishalsachdev/canvas-mcp) (MIT, 352★, 102
+herramientas) cuando el encargo es **sólo Canvas** y necesita superficie amplia.
+
+**Cableado:** el *host* del campus entra por configuración de ejecución; `lms-cli` lo descubre
+contra `canvas.instructure.com/api/v1/accounts/search`, que es del producto. **No se hereda
+ningún `getenv(…, "https://algo.edu")`**, que es el defecto que `p1089` midió y `p1090` confirmó.
+**Sólo lectura por defecto** es la postura correcta de primer despliegue en un cliente educativo:
+el expediente de permisos se abre después, no antes.
+
+🔴 **Antes de embarcar, filtrar por licencia:** de las 15 filas Canvas, **6 no declaran ninguna**
+(`DMontgomery40/mcp-canvas-lms` y `plyght/canvas-mcp` confirmadas por clon). Sin fichero de
+licencia **no se reutiliza sin pedir permiso al autor**, por muchas estrellas que tenga.
+
+### `P669` — Patrón «tabla de instancias en configuración» para un cliente multi-campus
+
+**Cuándo:** el cliente es una universidad con varios campus o una red de centros, y quiere un
+despliegue por campus sin un paquete por campus.
+
+**Modelo a copiar:** `smlfg/ilias-cli`, `src/ilias_core/config.py`. Un `InstanceProfile`
+(`name`, `base_url`, `client_id`, `auth`, `username_label`, `lms`), un diccionario de perfiles
+semilla, y resolución **`--instance` > `config.toml` > defecto**. El mensaje de error enseña al
+usuario a crear el suyo: *«Eigene Instanzen in {config_file} unter [instances.{selected}] anlegen»*.
+
+**Lo que hay que copiar y lo que NO:** copiar la indirección y el `username_label` por instancia
+(cada campus pide la credencial con otro nombre). **No copiar el `DEFAULT_INSTANCE` apuntando a un
+campus real**: es el único pin de instancia que le queda a `ilias-cli`, y arranca callado contra
+Heilbronn si nadie configura nada. **Que el defecto sea un error, como hace
+`blend-ed/tutor-contrib-openedxmcp` lanzando `RuntimeError`** (`p1089`).
+
+### `P670` — Compuerta de identificador por instancia (la particularidad que la federación no absorbe)
+
+**Hallazgo que la motiva:** `p1091` midió que el *host* se parametriza fácil y **el IDENTIFICADOR
+no**. `nialvape/utn-mcp` lleva tres formatos de legajo distintos para tres regionales de la **misma**
+universidad: `"Legajo sin el 23-"`, `"Legajo sin el 30, 4 caracteres"`,
+`"Legajo sin facultad ni dígito: 12-4141-2 → 4141"`.
+
+**Receta:** en el modelo de instancia, junto a `base_url`, declarar **`id_hint`** (texto para el
+usuario) y **`id_transform`** (la regla que convierte lo que teclea en lo que el sistema espera),
+**por instancia y no por institución**. Validar en el cliente antes de enviar: un legajo mal
+normalizado es un fallo de autenticación indistinguible de una credencial mala, y el usuario no
+puede diagnosticarlo.
+
+🔵 **Y la lección de higiene que viene con ella:** `utn-mcp` también documenta **qué regionales
+quedan fuera y por qué** (reCAPTCHA, desafío JS, **sólo HTTP**, certificado inválido). **Copiar esa
+tabla de exclusiones es parte de la receta:** un encargo que promete N campus y entrega N−5 sin
+avisar es peor que uno que publica los 5 desde el principio.

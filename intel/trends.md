@@ -7836,3 +7836,49 @@ brecha entre uso y gobernanza como el hallazgo principal**. 📌 **Para un estud
 producto vendible en las cuatro regiones: no es el modelo, es el EXPEDIENTE — trazabilidad de
 qué vio el agente, de qué dato del alumno salió y quién lo autorizó.** 🔴 **Ninguna cifra de
 esta tendencia está leída en fuente primaria: ver `G1090-4`.**
+
+## §276 — Pase 53 (`p1091`): el eje de federación, y la saturación como propiedad del estrato
+
+Este pase cierra `G1090-1` por su mitad cara y, al hacerlo, **refuta el uso ordinal del modelo
+del recuento** que `p1086` y `p1087` construyeron, **corrige la regla de sellado que `p1090` dejó
+escrita** y **limita la ley de canal que `p1090` tituló**. Las tres correcciones salen de medida,
+no de argumento.
+
+## T294 — El eje de federación predice la portabilidad; el número de instancias servidas no
+
+Tres registros multi-instancia, mismo instrumento, `188` ficheros de código leídos: **`0` · `3` ·
+`49` literales de *host* reales** para **∀ · 3 · 50** instancias servidas. **La relación es
+inversa.** `zs-andy/lms-cli` sirve a cualquier Canvas, Blackboard o Moodle y no cablea ni un
+*host*; `nialvape/utn-mcp` sirve a 50 despliegues de la UTN y cablea 49.
+
+📌 **Para compra:** la pregunta que discrimina no es «¿a cuántas instituciones llega?» sino
+**«¿cuánto cuesta la instancia `N+1`?»** — nada, una línea de configuración, o un paquete nuevo.
+🔴 **Y la respuesta no está en el README: está en si la tabla de instancias vive en configuración
+o en código.**
+
+## T295 — La saturación es propiedad del estrato, no del canal
+
+`p1090` midió `0` *slugs* nuevos por web contra ~30 por API y tituló que la API «no está
+saturada». Este pase censa `canvas mcp` con el mismo operador: **1.664 resultados, 15 filas
+reales, 85 % de contaminación y `0` *slugs* nuevos**. ⇒ **Lo que estaba virgen era el estrato
+Brightspace/Blackboard —cero filas en 52 pases—, no el canal.** Un censo nuevo sobre un estrato
+ya cosechado devuelve volumen y no devuelve información.
+
+📌 **Consecuencia operativa para esta KB:** antes de gastar un pase en un canal, **medir primero
+si el ESTRATO está cosechado** (`grep` del *slug* contra los ficheros vivos cuesta segundos);
+el `total_count` alto no distingue estrato virgen de estrato repetido.
+
+## T296 — La gobernanza de compra ya desplazó a la adopción como cuello, y ahora tiene dos cifras regionales
+
+**North America:** cerca de **100 proyectos de ley estatales** tocando el uso de IA por alumnos
+en K-12 este año, con **Illinois** obligando a su consejo educativo a publicar guía para distritos
+**antes del 1 de julio de 2026** y **Virginia** (`S.B. 394`) mandando guía con formación docente;
+y, en paralelo, cobertura de que el Departamento de Educación federal **apenas ha dado guía de
+COMPRA** a los distritos. **EMEA:** marco **AILit** de la Comisión Europea y la OCDE (junio de
+2026, cuatro dominios) y el informe **Eurydice «Digital education at school in Europe 2026»**,
+que encuentra el acceso a IA avanzada **desigual** entre centros.
+
+⇒ 📌 **El patrón es el mismo en las dos regiones y es de VENTA, no de tecnología: hay guía sobre
+QUÉ enseñar y casi ninguna sobre QUÉ COMPRAR.** Un expediente de evaluación de proveedor es, otra
+vez, el entregable que nadie publica. 🔴 **Ninguna de estas fuentes se pudo leer en origen: ver
+`G1091-4`.**

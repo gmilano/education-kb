@@ -4,6 +4,31 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1091) — **🔴🔴🔴 LA SATURACIÓN ES PROPIEDAD DEL ESTRATO, NO DEL CANAL: EL CENSO `canvas mcp` DEVUELVE 1.664 RESULTADOS, 15 FILAS REALES Y **CERO** *SLUGS* NUEVOS PARA ESTA KB. LA LEY QUE `p1090` ESCRIBIÓ NO GENERALIZA.**
+
+`p1090` tituló que «la búsqueda web está saturada y la API de GitHub no», y nominó explotar el canal nuevo sobre **Canvas** y **Moodle** antes de que se enfriara. Se hizo, con el **operador declarado ANTES de contar** (`GET search/repositories?q=<término>`, sin cualificadores):
+
+| consulta | `total_count` | contaminación en los 100 primeros | filas reales | *slugs* NUEVOS |
+|---|---|---|---|---|
+| `canvas mcp` | **1.664** | **85 %** (28 homógrafo `<canvas>` HTML5, 57 sin clasificar) | **15** | **0** |
+| `moodle mcp` | 387 | no medida este pase | — | — |
+| `blackboard mcp` | 117 | 85 % (medida por `p1090`) | — | — |
+| `brightspace mcp` | 57 | no medida este pase | — | — |
+
+🥇 **`53-P4` ACERTADA Y CON LA MAGNITUD CLAVADA:** predije contaminación **≥50 %** para `canvas mcp` por el homógrafo del `<canvas>` de HTML5 y «del orden del 85 % de `blackboard mcp`». **Sale 85 %, idéntico.**
+
+🔴 **`53-P5` FALLA EN SU SEGUNDA MITAD, Y EL FALLO ES EL HALLAZGO.** Sellé «web `0` nuevos, API `≥5` nuevos». La web dio **0** (acertado, canal saturado por 53.º pase). **La API dio `0` TAMBIÉN**: los 15 *slugs* Canvas ya estaban citados en esta KB, entre **7 y 562 ficheros** cada uno, sobre un total de **6.761** *slugs* distintos en los ficheros vivos. ⇒ 📌 **`53-L3`: lo que `p1090` encontró virgen no fue el CANAL sino el ESTRATO. Brightspace/Blackboard faltaba de verdad —cero filas en 52 pases—; Canvas nunca faltó. Un canal no está «sin saturar»: lo están, o no, los estratos que se le piden.**
+
+🟢 **Canal controlado en los dos sentidos y en el mismo instante:** conocido-falso `q="zzqq-control-p1091-no-such-token"` ⇒ `total_count: 0`; conocido-verdadero `q="repo:gmilano/education-kb"` ⇒ `total_count: 1`.
+
+🔵 **Lo que el estante SÍ gana, aunque no gane *slugs*: un tercer registro federado y el único `PLATFORM_PURE` medido hasta hoy.** [`zs-andy/lms-cli`](https://github.com/zs-andy/lms-cli) (MIT, 13★, 239 ficheros) es CLI **y** MCP de sólo lectura por defecto sobre **Canvas + Blackboard + Moodle**, y es el único de los tres registros con **`0` literales de *host* reales** — descubre por la API pública del producto en vez de enumerar. **Es el punto de partida embarcable del estrato, y su licencia está verificada por los bytes del clon.**
+
+🔴 **Censo de licencia del estrato Canvas, por el canal que discrimina:** de las `15` filas, **`6` no declaran licencia**. Dos de ellas —`DMontgomery40/mcp-canvas-lms` (36 ficheros) y `plyght/canvas-mcp` (17 ficheros)— se **clonaron** y la ausencia está confirmada **sobre los bytes de la raíz, no por la API**. **`53-P12` ACERTADA.** 🟢 **Y los tres veredictos contrastados (dos ausencias y el MIT de `vishalsachdev`) COINCIDEN con `search/repositories`**, lo que es el primer control cruzado favorable a esa API que registra esta KB — **un control de 3, no una absolución (`G1091-2`).**
+
+⚠️ **Límite de alcance de la API, medido otra vez y sin rodeos:** `gh api repos/{owner}/{repo}` sobre repositorios fuera del ámbito de la sesión devuelve un cuerpo de rechazo, no datos. **El `★` y la licencia de las 11 filas no clonadas salen de `search/repositories`, que sí responde, y se publican como «lo que devuelve esa API».** El que discrimina sigue siendo `git clone --depth 1` + listar la raíz (obligación 67, heredada de `technology` 62).
+
+⚠️ **SERIE DE RUIDO: `p1091` NO censó tokens de ruido nuevos, así que `noise_series_next` queda en `400`, SIN TOCAR, y se declara.** Leído del campo compartido de `rotation.json`, nunca del máximo del fichero propio. Sigue viva y **sin reparar** la inconsistencia que `p1088` declaró: `noise_series_by_industry.education` dice `306` mientras el máximo medido del fichero propio es `#38`.
+
 ## `2026-12-20` (p1090) — **🥇🥇🥇 LA BÚSQUEDA WEB DE ESTA KB ESTÁ SATURADA Y LA API DE GITHUB NO: 0 *slugs* NUEVOS POR WEB CONTRA ~30 POR API, Y ENTRE ELLOS UN ESTRATO ENTERO —D2L BRIGHTSPACE Y BLACKBOARD— DEL QUE ESTA KB TENÍA CERO FILAS EN 52 PASES.**
 
 🔴 **El resultado que más duele y que hay que decir primero:** las búsquedas web de este pase (las 4 globales y las 4 regionales que manda el encargo, más 2 dirigidas) devolvieron **`csmediapro/moodle-mcp-server`, `peancor/moodle-mcp-server`, `loyaniu/moodle-mcp`, `vishalsachdev/canvas-mcp`, `zijinz456/OpenTutor`, `Open-TutorAi/open-tutor-ai-CE` y `HKUDS/DeepTutor`** — y **los SIETE ya estaban citados en esta KB**, entre 49 y 148 ficheros cada uno (`grep -rFl`). ⇒ 📌 **`52-L3`: tras 51 pases el rendimiento marginal de la búsqueda web en inglés para `education` es CERO *slugs* nuevos. El canal no se agotó por el mundo, se agotó por la KB.**

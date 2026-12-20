@@ -3909,3 +3909,42 @@ están atados a un campus concreto y **no son plataformas ni comunidades** — s
 1 a 20 ★ de estudiantes. Entran como **sustrato de lectura** (de dónde copiar la cadena de
 autenticación y el parseo de cada LMS), no como dependencia. **El único que un encargo puede
 tomar como dependencia es `NorthProt-Inc/brightspace-mcp`, y aun así es de `3 ★`.**
+
+## Pase 53 (`p1091`) — El sustrato contado por su EJE DE FEDERACIÓN, y el primer `PLATFORM_PURE` del estante
+
+Los pases 48–52 ordenaron este estante por **recuento de instancias servidas**
+(`instancias_servidas: N`, modelo de `p1086`/`p1087`). Este pase mide tres registros con el mismo
+instrumento y **el orden sale invertido**: el que sirve a más campus es el que más *hosts* reales
+cablea. El eje, y no el recuento, es lo que hay que leer antes de elegir punto de partida.
+
+| repositorio | licencia | ficheros de código leídos | *hosts* reales | eje | para qué sirve en un encargo |
+|---|---|---|---|---|---|
+| [`zs-andy/lms-cli`](https://github.com/zs-andy/lms-cli) | **MIT** (verificada por clon) | 75 | **0** | `PLATFORM_PURE` | 🟢 **punto de partida embarcable del estrato Canvas**: tres plataformas, sólo lectura por defecto, *host* en ejecución |
+| [`smlfg/ilias-cli`](https://github.com/smlfg/ilias-cli) | **MIT** (verificada por clon) | 36 | 3 | `PLATFORM_SEEDED` | 🟢 patrón de **perfiles de instancia en configuración**: `[instances.X]` en `config.toml`, cuarta institución sin tocar código |
+| [`nialvape/utn-mcp`](https://github.com/nialvape/utn-mcp) | **ISC** (verificada por clon) | 77 | **49** | `INSTITUTION` | 🔵 patrón de **enumeración honesta**: no es reutilizable fuera de la UTN, pero su tabla documenta las rarezas una por una |
+
+### Lo que hace `PLATFORM_PURE` a `lms-cli`, en código
+
+- `src/platforms/canvas/discovery.ts:4` descubre contra `https://canvas.instructure.com/api/v1/accounts/search`
+  — **el *host* del producto, idéntico para todo cliente**, así que no ata ningún despliegue.
+- Los otros 17 literales de *host* del repositorio son **marcadores de posición**: `https://school.edu/`
+  (`src/setup.ts:198`, `src/url.ts:98`, `src/cli/shared.ts:83`, `src/platforms/moodle/index.ts:122`),
+  `https://placeholder.invalid` (`src/platforms/canvas/index.ts:9`) y la familia `*.example.invalid`
+  de los guiones `verify-*.mjs`.
+- 🔴 **Ese reparto es justamente el que el instrumento de `p1090` NO sabía ver:** su
+  `_PLACEHOLDER` no conocía el TLD `.invalid` de la RFC 2606 ni `school.edu`, y leía **17 de 19**
+  como pines reales. **La puerta de este pase lo arregla y conserva los casos en rojo.**
+
+### Lo que hace `INSTITUTION` a `utn-mcp`, en código
+
+`packages/sysacad-asp/src/regionals.ts` es una tabla de **20 regionales en TypeScript**, y su
+comentario de cabecera es la mejor documentación de deuda de despliegue que ha leído esta KB:
+quedan fuera **FRA** (reCAPTCHA v2), **FRRo** (desafío JS «Verificando tu navegador»), **FRRa** y
+**FRSC** (sólo HTTP: *«la clave viajaría en claro»*) y **FRTL** (certificado HTTPS inválido);
+`frbb` lleva `passwordMaxLength: 11` porque *«el formulario dice 12 pero hay regionales que truncan
+sin avisar»*. 📌 **La federación por institución no abstrae: enumera. Y la enumeración ES el
+producto** — por eso no sirve a otra universidad, y por eso tampoco engaña a nadie.
+
+🔵 **Regla de estante que sale de aquí:** ante dos candidatos del mismo estrato, **mirar primero
+cuántos literales de *host* REALES lleva el código** (no cuántas instituciones nombra el README).
+`0` significa que el cliente pone su despliegue; `N` significa que alguien ya puso el suyo.

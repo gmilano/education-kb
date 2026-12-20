@@ -1,0 +1,35 @@
+{
+ "nialvape/utn-mcp": {
+  "axis": "INSTITUTION",
+  "files_read": 77,
+  "hostpin_raw": 50,
+  "n_plus_one": "a source edit, and outside the institution a new package",
+  "placeholder": 0,
+  "product": 1,
+  "real_instance": 49,
+  "selector_genuine": 0,
+  "selector_raw": 0
+ },
+ "smlfg/ilias-cli": {
+  "axis": "PLATFORM_SEEDED",
+  "files_read": 36,
+  "hostpin_raw": 3,
+  "n_plus_one": "one config entry, 0 lines of code",
+  "placeholder": 0,
+  "product": 0,
+  "real_instance": 3,
+  "selector_genuine": 2,
+  "selector_raw": 37
+ },
+ "zs-andy/lms-cli": {
+  "axis": "PLATFORM_PURE",
+  "files_read": 75,
+  "hostpin_raw": 19,
+  "n_plus_one": "nothing (host is supplied at run time)",
+  "placeholder": 17,
+  "product": 2,
+  "real_instance": 0,
+  "selector_genuine": 0,
+  "selector_raw": 44
+ }
+}

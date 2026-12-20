@@ -4,6 +4,37 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1091) — **🥇🥇🥇 EL REGISTRO QUE SIRVE A MÁS CAMPUS ES EL MENOS PORTABLE: 50 instancias ⇒ 49 *hosts* REALES CABLEADOS, Y 0 *hosts* EN EL QUE SIRVE A CUALQUIERA. EL MODELO DEL RECUENTO QUE `p1086` Y `p1087` CONSTRUYERON QUEDA REFUTADO EN SU USO ORDINAL.** La nominación `#1` mandó pagar `G1090-1` por su mitad cara —la segunda pregunta de portabilidad en los dos registros multi-instancia— y la respuesta llega con un tercer caso que la decide: **`0` · `3` · `49` literales de *host* reales, en orden INVERSO al de instancias servidas.**
+
+**Medido por clon y lectura, `3` repositorios, `188` ficheros de código leídos (`36` + `77` + `75`), `0` ilegibles:**
+
+| repositorio | instancias | *hosts* reales | eje | `N+1` |
+|---|---|---|---|---|
+| `zs-andy/lms-cli` (MIT) | **∀** | **0** de 19 | `PLATFORM_PURE` | nada |
+| `smlfg/ilias-cli` (MIT) | 3 + ∀ | **3** de 3 | `PLATFORM_SEEDED` | 1 línea de `config.toml` |
+| `nialvape/utn-mcp` (ISC) | **50** | **49** de 50 | `INSTITUTION` | editar código; fuera de la UTN, paquete nuevo |
+
+📌 **`53-L1`: la portabilidad de un registro federado la predice su EJE de federación —plataforma o institución—, NO el número de instancias que sirve.** La federación **no elimina** la particularidad de instancia: la **REUBICA** de una constante a una tabla. Lo que protege al cliente es **dónde vive la tabla**: en configuración (`ilias-cli`, `[instances.X]` del `config.toml`) o en código (`utn-mcp`, `packages/sysacad-asp/src/regionals.ts`).
+
+🔴 **Y la particularidad superviviente no está en el *host*: está en el IDENTIFICADOR.** `regionals.ts` lleva **tres formatos de legajo distintos para tres regionales de la MISMA institución**: `"Legajo sin el 23-"`, `"Legajo sin el 30, 4 caracteres"`, `"Legajo sin facultad ni dígito: 12-4141-2 → 4141"`. ⇒ **`52-L1` no se refuta: se extiende.**
+
+🥇🥇 **HALLAZGO DE SEGUNDO ORDEN, Y CORRIGE LA REGLA QUE ESTE MISMO SOBRE ESTABA OBEDECIENDO.** La nominación `#3` de `p1090` exigió declarar, **para cada clase, el SUJETO al que se atribuye**, y este sobre lo hizo en una tabla de cinco filas. **Las dos filas que la medida tocó salieron MAL, y en direcciones OPUESTAS:**
+
+- Sellé **(a) SELECTOR → INSTANCIA**. Los `2` selectores genuinos de `ilias-cli` son `.il_ContainerItemTitle` y `.il_ItemAlertProperty`: **el prefijo `il_` es marcado del NÚCLEO de ILIAS**, lo pone el producto ⇒ sujeto **PLATAFORMA**, y por eso sobreviven al cambio de campus.
+- Sellé **(e) IDENTIFICADOR → INSTITUCIÓN**. Los formatos de legajo **varían regional a regional dentro de la UTN** ⇒ sujeto **INSTANCIA**.
+
+⇒ 📌 **`53-L2`: el SUJETO no es propiedad de la CLASE, es propiedad del ACIERTO. La regla de `p1090` está bien orientada pero mal cuantificada: hay que fijar el sujeto por par `(clase, acierto)`, no por clase.** **NACE LA OBLIGACIÓN 76: toda tabla de sujetos declara que el sujeto se adjudica POR ACIERTO, o no es comprobable.**
+
+🔴 **TRES DEFECTOS DE MI PROPIO INSTRUMENTO, CAZADOS POR LA PUERTA ANTES DE ESCRIBIR NINGÚN FICHERO (`53-P8` ACERTADA):**
+
+- **`D1` — `_PLACEHOLDER` de `p1090` excluía `example.(com|org|net|edu)` pero NO el TLD `.invalid` (RFC 2606) ni el *host* de documentación `school.edu`.** Sobre `zs-andy/lms-cli` eso convirtió **17 de 19** marcadores de posición en «pines reales»: **tasa de falso positivo del 89 % en ese repositorio, y del 100 % si se cuenta `D3`.**
+- **`D2` — `a_SELECTOR` casaba `from bs4 import BeautifulSoup` y todo `find_all`**, es decir el ACTO de parsear HTML y no un selector atado a un tema. Crudo `44` y `37`; **genuinos `0` y `2`** ⇒ **sobre-reporte del 100 % y del 95 %.**
+- **`D3` — el *host* del propio PRODUCTO no es un pin de instancia:** `canvas.instructure.com/api/v1/accounts/search` es idéntico para todo cliente, así que **no puede atar ningún despliegue a nadie.** Es, de hecho, el mecanismo que hace `lms-cli` portable.
+
+🟢 **Puerta `compose/code/p1091-federation-axis/` ESCRITA Y EJECUTADA: `17/17` asertos en verde**, con los casos rojos **CONSERVADOS** porque los tres dispararon de verdad sobre repositorios de este pase. Instantánea en `snapshot.p1091.json`.
+
+⚠️ **Mina de mi propio guion, declarada:** `import gate` resolvió al `gate.py` de `p1090` en vez de al mío por orden de `sys.path`; se corrigió cargando cada módulo por ruta explícita con `importlib`. **El primer resultado que imprimí era de otro instrumento y por eso no se publica ninguna cifra de esa ejecución.**
+
 ## `2026-12-20` (p1090) — **🥇🥇🥇 LA SEGUNDA PREGUNTA DE PORTABILIDAD SE PAGA EN LAS 11 FILAS, Y LA RESPUESTA ES QUE `∀` NO SIGNIFICA PORTABLE: 6 DE 11 ROMPEN CONTRA OTRA INSTANCIA. `G1089-1` CERRADA.** La nominación `#1` pedía medir «¿funcionará contra MI instancia?» donde `p1089` sólo había medido «¿puedo poner mi *host*?». Medido por clon y lectura: **6 NO PORTABLES · 2 PARCIALES · 1 PORTABLE · (y la población no era 10, era 11).**
 
 🔴 **PRIMERO, LO QUE CORRIGE A `p1089`, PORQUE ES LA MISMA ENFERMEDAD QUE `p1089` ACABABA DE CURAR EN OTRA FILA.** `p1089` publicó `src/olat_mcp/client/ajax.py:69` como la evidencia EN CÓDIGO de la particularidad de instancia de `patrickemoore/olat-mcp`. **Esa línea está DENTRO DE UN *DOCSTRING*** (`"""OLAT's AJAX commands… lms.uzh.ch answers events from outside its own page scripts with the wrapped form."""`): es prosa, no código ejecutable. 🔵 **Y `p1089` había corregido exactamente este error en `wiestju`**, cuyo literal `ilias.example.edu` resultó vivir en un comentario `#:` de documentación de atributo. ⇒ 📌 **La corrección no generalizó: se aplicó a la fila que la motivó y no al instrumento.** 🟢 **La fila sigue siendo NO PORTABLE, pero por otra línea y más dura:** `src/olat_mcp/client/safety.py:22` y `ts/src/client/safety.ts:12` declaran `BASE_URL = "https://lms.uzh.ch"` — **una lista de seguridad fijada a un host**, que es peor que un valor por defecto porque no está pensada para cambiarse.

@@ -2557,3 +2557,34 @@ aplanadas:** `voftec/blackboard-mcp` **aparece como `NOASSERTION` en GitHub, no 
 propietaria.** Quien lo filtre por el campo de licencia de la API lo verá como «sin
 determinar» y puede embarcarlo. **Sólo abrir el fichero lo distingue**, que es lo que manda
 `62-L4` de `technology` y lo que `P58` exige en su puerta de entrada.
+
+## Pase 53 (`p1091`, 2026-12-20) — Canvas entra en este fichero con cifra propia, y el eje de federación reordena qué plataforma deja embarcar
+
+Los pases 49–52 contaron la capa externa **por plataforma** y **por despliegues servidos**. Este
+pase añade el estrato que faltaba por medir con operador declarado —**Canvas LMS**— y corrige el
+criterio de orden: lo que decide la embarcabilidad no es a cuántos despliegues llega una capa,
+sino **sobre qué eje federa**.
+
+| plataforma | licencia de la plataforma | capa externa medida este pase | contaminación del censo | lo embarcable |
+|---|---|---|---|---|
+| **Canvas** (Instructure) | AGPL-3.0 (edición abierta) | **15** filas reales de **1.664** resultados | **85 %** | `zs-andy/lms-cli` (MIT) y `vishalsachdev/canvas-mcp` (MIT, 352★) |
+| **Moodle** | GPL-3.0 | `387` resultados, no desglosados este pase | no medida | `smlfg/ilias-cli` cubre Moodle **y** ILIAS |
+| **ILIAS** | GPL-3.0 | `smlfg/ilias-cli` (MIT) | — | 🟢 perfiles de instancia en `config.toml` |
+| **Blackboard** | propietaria | `117` resultados (`p1090`: 85 % homógrafo) | 85 % | `zs-andy/lms-cli` la cubre también |
+| **Brightspace** (D2L) | propietaria | `57` resultados (`p1090`) | — | `NorthProt-Inc/brightspace-mcp` |
+
+🥇 **El hallazgo que cambia la recomendación de plataforma:** la única capa externa que cubre
+**tres plataformas a la vez** (`zs-andy/lms-cli`: Canvas, Blackboard, Moodle) es también la única
+con **cero literales de *host* reales** — y lo consigue **descubriendo** por la API pública del
+producto en vez de enumerar instituciones. 📌 **Para un encargo multi-plataforma eso es más
+valioso que cualquier recuento de estrellas: el cliente pone su despliegue y no hereda el de
+nadie.**
+
+🔴 **La cara fea del estrato Canvas, dicha con número:** **`6` de `15`** filas **no declaran
+licencia** —dos confirmadas por clon, no por API— así que la mayor concentración de agentes
+Canvas que existe hoy es, en su mayoría reutilizable, **más pequeña de lo que el censo aparenta**.
+
+🔵 **Nota de plataforma propietaria, para no inflar:** Canvas tiene edición abierta (AGPL-3.0),
+pero autoalojarla es operacionalmente mucho más caro que Moodle; **las 15 filas de arriba hablan
+con la API de Canvas alojado, no con una instalación propia.** Blackboard y Brightspace siguen
+siendo propietarias y sus capas externas sólo pueden hablar por API.

@@ -3817,3 +3817,83 @@ PRIVADO**: `iDavi/usp-mcp` es `∀` sobre su *backend* y el valor apunta a
 `heidy-backend.fly.dev`, **un servicio alojado por el propio autor**. **Para un encargo la
 tercera es la peor de las tres: la institución y la federación las sustituye el cliente; el
 servicio del autor hay que reescribirlo.**
+
+## Pase 53 (`p1091`, 2026-12-20) — El eje de federación, y por qué el registro que sirve a MÁS campus es el MENOS portable
+
+🥇🥇🥇 **HALLAZGO CENTRAL: la portabilidad de un registro federado la predice su EJE de
+federación, no el NÚMERO de instancias que sirve.** `p1086` y `p1087` construyeron el modelo
+del RECUENTO (`instancias_servidas: N`) y lo usaron para ordenar la embarcabilidad. Este pase
+mide tres registros con el mismo instrumento y el orden sale **INVERTIDO respecto del recuento**:
+
+| repositorio | licencia (por BYTES del clon) | instancias que sirve | literales de *host* REALES | eje | coste de la instancia `N+1` |
+|---|---|---|---|---|---|
+| [`zs-andy/lms-cli`](https://github.com/zs-andy/lms-cli) | MIT | **∀** (Canvas + Blackboard + Moodle) | **0** de 19 | `PLATFORM_PURE` | **nada**: el *host* se da en ejecución |
+| [`smlfg/ilias-cli`](https://github.com/smlfg/ilias-cli) | MIT | **3** nombradas + ∀ por configuración | **3** de 3 | `PLATFORM_SEEDED` | **una entrada de `config.toml`, 0 líneas de código** |
+| [`nialvape/utn-mcp`](https://github.com/nialvape/utn-mcp) | ISC | **50** (30 campus + 20 autogestiones) | **49** de 50 | `INSTITUTION` | **editar el código fuente**; fuera de la UTN, **un paquete nuevo** |
+
+📌 **El que sirve a 50 instancias tiene 49 *hosts* reales cableados; el que sirve a cualquiera
+tiene 0.** La relación entre «instancias servidas» y «portabilidad» no es débil: es **inversa**.
+
+🔵 **La causa, leída en código y no inferida:** `lms-cli` no cablea nada porque **descubre** —
+`src/platforms/canvas/discovery.ts:4` consulta `https://canvas.instructure.com/api/v1/accounts/search`,
+que es el *host* del PRODUCTO y es el mismo para todo cliente. `ilias-cli` trae tres perfiles
+semilla (`BUILTIN_INSTANCES` en `src/ilias_core/config.py:77-97`) y resuelve
+`--instance` > `config.toml` > `hhn`; su propio mensaje de error dice al usuario
+«*Eigene Instanzen in {config_file} unter [instances.{selected}] anlegen*», es decir **la cuarta
+institución se añade sin tocar código**. `utn-mcp` enumera: `packages/sysacad-asp/src/regionals.ts`
+es una tabla de 20 regionales **en TypeScript**, y su comentario documenta las rarezas una por una
+(FRA con reCAPTCHA v2, FRRo con desafío JS, FRRa y FRSC **sólo HTTP — la clave viajaría en claro**,
+FRTL con certificado HTTPS inválido, `frbb` con `passwordMaxLength: 11` «porque el formulario dice
+12 pero hay regionales que truncan sin avisar»).
+
+🔴 **Y la particularidad que la federación NO absorbió está en el IDENTIFICADOR, no en el *host*:**
+`regionals.ts` lleva tres formatos de legajo DISTINTOS para tres regionales de la MISMA
+institución — `"Legajo sin el 23-"` (FRD), `"Legajo sin el 30, 4 caracteres"` (FRGP) y
+`"Legajo sin facultad ni dígito: 12-4141-2 → 4141"`. ⇒ **`52-L1` no queda refutada: queda
+EXTENDIDA. La federación no elimina la particularidad de instancia; la REUBICA de una constante
+a una TABLA, y lo que protege al cliente es dónde vive esa tabla — en CONFIGURACIÓN o en CÓDIGO.**
+
+### Censo `canvas mcp` — el estrato Canvas, con el OPERADOR declarado ANTES de contar
+
+🔬 **Operador: `GET search/repositories?q="canvas mcp"`, sin cualificadores, el mismo de
+`p1090`.** `total_count` = **1.664** (4,3× los **387** de `moodle mcp`). **Contaminación medida
+sobre los 100 primeros: 85 %** — sólo **15** filas son Canvas LMS, 28 son el homógrafo del
+`<canvas>` de HTML5 y 57 no clasifican. 🥇 **`53-P4` ACERTADA y además clava la magnitud: el
+85 % es IDÉNTICO al de `blackboard mcp` que midió `p1090`.**
+
+| agente | licencia (API) | ★ | qué hace |
+|---|---|---|---|
+| [`vishalsachdev/canvas-mcp`](https://github.com/vishalsachdev/canvas-mcp) | MIT ✅ *verificada por clon* | 352 | servidor MCP de Canvas LMS: hasta 102 herramientas y 8 *skills* de agente |
+| [`boyuchengz/canvas-mcp`](https://github.com/boyuchengz/canvas-mcp) | MIT | 120 | servidor MCP de **sólo lectura** que conecta Claude y ChatGPT a Canvas |
+| [`DMontgomery40/mcp-canvas-lms`](https://github.com/DMontgomery40/mcp-canvas-lms) | **NINGUNA** 🔴 *confirmado por clon (36 ficheros, 0 de licencia)* | 104 | v2.2, 54 herramientas sobre la API de Canvas |
+| [`lucanardinocchi/canvas-mcp`](https://github.com/lucanardinocchi/canvas-mcp) | **NINGUNA** 🔴 | 29 | gestión de trabajos de curso desde Claude |
+| [`r1ckyIn/canvas-ed-mcp`](https://github.com/r1ckyIn/canvas-ed-mcp) | MIT | 18 | Canvas LMS + Ed Discussion |
+| [`plyght/canvas-mcp`](https://github.com/plyght/canvas-mcp) | **NINGUNA** 🔴 *confirmado por clon (17 ficheros)* | 14 | servidor MCP de Canvas LMS |
+| [`r-huijts/canvas-mcp`](https://github.com/r-huijts/canvas-mcp) | MIT | 13 | servidor MCP para Canvas LMS |
+| [`SonAIengine/ku-portal-mcp`](https://github.com/SonAIengine/ku-portal-mcp) | MIT | 13 | portal KUPID de la **Universidad de Corea** + Canvas LMS — **la única fila APAC del estrato** |
+| [`zs-andy/lms-cli`](https://github.com/zs-andy/lms-cli) | MIT | 13 | CLI y MCP **multi-escuela** Canvas + Blackboard + Moodle, por defecto de sólo lectura |
+| [`aryankeluskar/canvas-mcp`](https://github.com/aryankeluskar/canvas-mcp) | ISC | 12 | consulta de cursos, recursos y entregas próximas |
+| [`mbcrosiersamuel/canvas-mcp`](https://github.com/mbcrosiersamuel/canvas-mcp) | **NINGUNA** 🔴 | 12 | detalle de tareas de Canvas / Instructure |
+| [`bruchris/canvas-lms-mcp`](https://github.com/bruchris/canvas-lms-mcp) | MIT | 10 | cursos, tareas, entregas y rúbricas |
+| [`akshsgaur/CMUCanvasMCPSErver`](https://github.com/akshsgaur/CMUCanvasMCPSErver) | **NINGUNA** 🔴 | 8 | Canvas LMS + Claude Desktop (Carnegie Mellon) |
+| [`NoahWeiss123/CanvasMCP-Poke`](https://github.com/NoahWeiss123/CanvasMCP-Poke) | **NINGUNA** 🔴 | 6 | servidor local de sólo lectura |
+| [`JohannsenLum/canvas-api-mcp`](https://github.com/JohannsenLum/canvas-api-mcp) | MIT | 3 | 16 herramientas curadas de estudiante más una compuerta |
+
+**Son 15 filas reales y se dicen 15.** `17/17` *slugs* de este pase **VIVOS** por `git ls-remote`
+en el mismo instante; conocido-falso `gmilano/known-false-control-p1091-does-not-exist` **MUERTO**.
+🔴 **`★` y licencia de las filas no clonadas salen de `search/repositories`: se publican como
+«lo que devuelve esa API», no como tracción ni como concesión verificada (`G1090-2`, sigue abierta
+como `G1091-2`).** 🟢 **Las cuatro que sí se clonaron (`vishalsachdev`, `DMontgomery40`, `plyght`
+más los tres registros) llevan el veredicto calculado sobre los BYTES del clon, y los tres
+veredictos coinciden con la API.**
+
+🔴 **`6` de `15` filas Canvas no tienen fichero de licencia** — y dos de ellas lo tienen
+confirmado por clon, no por API. **Para un encargo son inservibles tal cual: nadie puede
+reutilizarlas sin pedir permiso al autor.**
+
+⚠️ **LO QUE ESTE CENSO NO APORTA, Y SE DICE EN VEZ DE VENDERLO: `0` de los `15` *slugs* son
+NUEVOS para esta KB.** Los 15 ya estaban citados (de 7 a 562 ficheros cada uno) sobre un total de
+**6.761** *slugs* distintos ya citados en los ficheros vivos. ⇒ 🔴 **`53-P5` FALLA EN SU SEGUNDA
+MITAD y el fallo corrige a `p1090`: la API NO está «sin saturar» en general. Lo que `p1090`
+encontró virgen fue el estrato **Brightspace/Blackboard**, que faltaba de verdad; **Canvas nunca
+faltó.** La saturación es propiedad del ESTRATO, no del CANAL.**
