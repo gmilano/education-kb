@@ -10712,3 +10712,151 @@ sobre un defecto de etiquetado.
    de estantería en estantería.
 3. **Y el falsador se declara antes de medir**: *«¿qué número me haría concluir que soy yo y no el
    mundo?»* Aquí fue **`≥3` de `4` digests reproducibles desde un solo fichero**, y salieron `3`.
+
+## Recetas `P743`–`P746` — añadido `p1110`
+
+### `P743` — Corrección de redacción del ENEM que SOBREVIVE a la `Resolución CNE/CP n.º 1/2026`
+
+**Por qué existe:** `p1110` encontró la primera pieza brasileña permisiva de corrección automática
+(`matheussilvano/mooose`, **Apache-2.0**) **y a la vez midió que la norma que la gobierna YA ESTÁ EN
+VIGOR** (publicada en el DOU el 12-nov-2026), no en noviembre de 2027 como `P741` había escrito.
+⇒ **La receta no es «añada IA a la corrección»: es «haga que la corrección automática no produzca
+nunca una nota».**
+
+| capa | pieza concreta | concesión LEÍDA por bytes | por qué ésa |
+|---|---|---|---|
+| entrega y flujo de corrección | [`Submitty/Submitty`](https://github.com/Submitty/Submitty) | **BSD-3-Clause** · `1.542 B` · `sha256₁₂ c123708cb4ef` | **permisiva y ya trae corrección automatizada + flujo de TA**: el sitio natural de la firma docente |
+| corrector de redacción | [`matheussilvano/mooose`](https://github.com/matheussilvano/mooose) | **Apache-2.0** · `11.358 B` · `sha256₁₂ cfc7749b96f6` | la única pieza ENEM-específica permisiva medida |
+| currículo / competencias | [`eumakerdev/bncc_api`](https://github.com/eumakerdev/bncc_api) | **MIT** · `1.081 B` · `sha256₁₂ 2eaaa245404c` | **alinea la rúbrica con la BNCC sin teclearla a mano** |
+| registro académico | [`portabilis/i-educar`](https://github.com/portabilis/i-educar) | ⛔ **GPL-2.0** · `18.092 B` | **se INTEGRA, no se forka**: es el gestor escolar real de los municipios brasileños |
+| compuerta | *middleware* propio | — | **aquí vive el cumplimiento** |
+
+**El cableado, en el orden que importa:**
+
+```
+redaccion -> Submitty (entrega)
+          -> mooose (borrador de correccion)  ------------------+
+          -> bncc_api (competencias de la rubrica) -------------+
+                                                                |
+                                      +-------------------------v--------------+
+                                      | BORRADOR + JUSTIFICACION, estado=SIN_NOTA|
+                                      +-------------------------+--------------+
+                                                                |
+                              firma docente (campo OBLIGATORIO del modelo de datos)
+                                                                |
+                                                                v
+                                              nota -> i-educar (via API, sin fork)
+```
+
+🔴 **Las tres invariantes que la compuerta tiene que imponer, tomadas de la norma y no inventadas:**
+
+1. **`estado=SIN_NOTA` es el valor por DEFECTO y no hay transición automática a `NOTA`.** La firma
+   docente es **columna obligatoria del modelo de datos**, no un paso de interfaz que se pueda saltar.
+2. **Ninguna sanción disciplinaria puede tomar como entrada un detector de IA.** El detector, si se
+   usa, **emite señal para conversación y queda fuera del flujo disciplinario por construcción** —
+   es decir, el servicio disciplinario **no tiene permiso de lectura** sobre ese campo.
+3. **Regencia humana con mediación pedagógica activa** (art. 4.º): la sesión de corrección **exige
+   identidad docente activa**; sin ella no abre.
+
+⚠️ **Procedencia y límite, dichos aquí y no en una nota al pie: `www.gov.br` responde `403` desde esta
+sesión; el texto oficial NO se ha abierto. La vigencia inmediata viene de prensa sectorial. ANTES de
+una propuesta firmada, que un abogado lea la resolución en el DOU.** ⚠️ **Y no se confunda con la
+`Resolución CNE/CES n.º 1` de 13-nov-2026, que es de la Cámara de Educación Superior.**
+
+### `P744` — Publicar un digest que alguien pueda reproducir dentro de un año (obligación 86 completa)
+
+**Por qué existe:** `G1109-1` costó un pase entero y `110` combinaciones de fuerza bruta **porque la
+celda publicaba el digest pegado al tamaño CRUDO cuando el digest era del texto NORMALIZADO.**
+
+```python
+# Un digest publicable lleva TRES cosas, no una. La funcion NO basta.
+def celda_de_digest(raw: bytes, normalizador=None):
+    import hashlib, re
+    if normalizador is None:
+        return f"sha256_12(crudo, {len(raw)} B) = {hashlib.sha256(raw).hexdigest()[:12]}"
+    norm = normalizador(raw)
+    return (f"md5_12(normalizado, {len(norm)} B) = {hashlib.md5(norm).hexdigest()[:12]}"
+            f"  [crudo: {len(raw)} B]")
+
+def normalizador_p1077(raw: bytes) -> bytes:        # el heredado, sin cambios
+    txt = raw.decode("utf-8", "replace")
+    keep = [l for l in txt.splitlines() if not re.match(r"^\s*[Cc]opyright", l)]
+    return re.sub(r"\s+", " ", " ".join(keep)).strip().encode("utf-8")
+```
+
+**La forma correcta de la celda:** `GPL-3.0 · crudo 35.147 B · md5₁₂(normalizado, 34.041 B) = c1806a92d806`
+**La forma que costó un pase:** `GPL-3.0 35.147 B/c1806a92d806`
+
+🟢 **Y el escalón de 1 llamada que `p1109` no dio — OBLIGACIÓN 87:**
+
+```bash
+grep -rn "$DIGEST" compose/code/    # donde esta KB guarda sus constantes ancladas
+```
+
+### `P745` — Leer metadatos de un repositorio FUERA del ámbito de la sesión
+
+**Por qué existe:** `gh api repos/{owner}/{repo}` **no falla: devuelve un cuerpo de rechazo con
+`exit 0`**, y `[ -n "$x" ]` sobre él es verdadero ⇒ **informa presencia de lo que sea que se le pida.**
+
+```bash
+# 🔴 LO QUE FALLA PERMISIVO (technology 62, reproducido en education p1110)
+gh api repos/HKUDS/DeepTutor            # {"message":"GitHub access ... not enabled"}  exit 0
+
+# 🟢 LO QUE DISCRIMINA
+estrellas_y_concesion() {   # $1 = owner/repo
+  gh api -X GET search/repositories -f q="repo:$1" -f per_page=1 | python3 -I -c '
+import json,sys
+it=(json.load(sys.stdin).get("items") or [])
+if not it: print("INVISIBLE al canal de busqueda"); raise SystemExit
+r=it[0]; print(r["stargazers_count"], r["pushed_at"][:10], (r.get("license") or {}).get("spdx_id"))'
+}
+```
+
+⚠️ **`spdx_id` sirve para DECIDIR SI ABRIR el fichero, nunca para clasificar.** Tres `NOASSERTION` de
+este pase dieron Apache-2.0, CC BY-SA 4.0 y una plantilla vacía. **La concesión se lee con `P739`.**
+⚠️ **Y la invisibilidad es POR REPOSITORIO, no por canal** (`parkerj/eduTrac-SIS` no sale ni así):
+**un `total_count` vacío no es ausencia del mundo.**
+
+### `P746` — Censar licencias cuando el sustrato NO está en inglés
+
+**Por qué existe:** `portabilis/i-diario` sirve **AGPL-3.0 en portugués** (`35.326 B`) y **ninguna
+huella de la familia AGPL de esta KB casa con él.** El censo por digest es monolingüe y su punto ciego
+cae sobre LATAM.
+
+```bash
+# Antes de escribir "no reproduce" o "NOASSERTION" sobre una pieza no anglofona:
+head -c 200 "$FICHERO" | grep -iE \
+  'licen[cs][ae]|licença|licencia|lizenz|общественная|公共授权|ライセンス' \
+  && echo "⚠️ posible licencia TRADUCIDA: clasificar por TEXTO, no por digest"
+```
+
+| familia | crudo anglófono | crudo medido en portugués | ¿casa el digest? |
+|---|---|---|---|
+| AGPL-3.0 | `34.520` / `33.893` | **`35.326`** (`i-diario`) | 🔴 **no** |
+| GPL-3.0 | `35.147` | `35.148` (`edn-web-frontend`, en inglés) | 🟢 sí |
+
+📌 **Regla operativa: la ausencia de coincidencia de digest sobre una pieza lusófona o hispanohablante
+NO es evidencia de concesión distinta hasta que alguien haya leído la primera línea.**
+
+## Pattern 46 — «**Un identificador sin su ÁMBITO es tan inútil como sin su función; y antes de llamar irreproducible a un dato, búscalo en tu propia casa**»
+
+**El patrón, destilado de `72-L2` y de su agravante:**
+
+`71-L1` enseñó a esta KB que una columna de identidad necesita el nombre de su FUNCIÓN. **Era media
+lección.** `p1110` midió la otra media: **`md5` sobre el fichero crudo y `md5` sobre el texto
+normalizado son la MISMA función y dan respuestas distintas** (aserto `T5d`, en verde). Un digest
+necesita **función Y ámbito**, y el ámbito es el que se olvida porque parece implícito.
+
+🔴 **Y el corolario que duele más que la lección:** `G1109-1` se declaró «infalsable bajo `110`
+combinaciones» cuando la respuesta estaba publicada **en el propio repositorio, en dos ficheros,
+desde `p1077`**. **Fuerza bruta sobre un dato archivado.**
+
+| síntoma | diagnóstico equivocado | diagnóstico correcto | coste de distinguirlos |
+|---|---|---|---|
+| un digest no reproduce | «el dato está podrido / el mundo cambió» | **el ÁMBITO publicado no es el ámbito medido** | `grep -rn $DIGEST compose/code/` |
+| dos identidades no cuadran | «el mundo tiene dos verdades» | **el instrumento tiene dos operadores** (`71-L1`, `80-L4`) | declarar el operador |
+| una pieza sale `NOASSERTION` | «licencia dudosa, descártese» | **ábrela: puede ser CC0, Apache-2.0, CC BY-SA o nada** | una petición a `raw` |
+| una licencia no casa con ninguna huella | «concesión desconocida» | **puede estar TRADUCIDA** (`72-L5`) | `head -c 200` |
+
+⇒ 📌 **La forma general: cuando una medición no reproduce, el orden de sospecha es ÁMBITO → OPERADOR →
+ARCHIVO PROPIO → MUNDO. Esta KB lleva tres pases entrando por el último y saliendo por los primeros.**

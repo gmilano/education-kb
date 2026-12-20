@@ -4,6 +4,88 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1110) — **🥇🥇🥇 `G1109-2` PAGADA Y CERRADA EN CONTRA DE SU PROPIO MIEDO: LOS `43` DIGESTS HEREDADOS SON `43/43` `sha256` Y NINGUNO ES `gitblob` — LA VARIABLE NO ES LA ANTIGÜEDAD, ES LA PROCEDENCIA DE LA CELDA**
+
+**Nominación `#1` de `p1109`, pagada con el operador declarado y el coste contado antes de gastar:
+`43` peticiones a `raw.githubusercontent.com`, cero clones.** La nominación pedía un número y un
+umbral; aquí están los dos.
+
+### El censo, con la función declarada (obligación 86)
+
+| función que reproduce el `raw_id` heredado | filas | sobre `43` |
+|---|---|---|
+| **`sha256(raw)`** | **`43`** | **`100,0 %`** |
+| `gitblob_sha1(raw)` | **`0`** | `0,0 %` |
+| `sha256(raw sin salto final)` | `0` | `0,0 %` |
+| **NINGUNA** | **`0`** | `0,0 %` |
+
+🟢 **`43/43` sirvieron `200`; `0` desaparecidos** ⇒ **`72-P3` acertada y más fuerte de lo predicho**
+(predije `≥40`, salieron `43`).
+🟢 **`72-P1` ACERTADA en su número exacto: `0`.** El umbral que yo mismo sellé era **`≥3` ⇒ defecto
+sistémico**; `1`–`2` ⇒ ruido de copia manual; **`0` ⇒ `71-L1` fue un caso aislado.** Es `0`.
+
+### 🥇🥇🥇 `72-L1` — El eje correcto es la PROCEDENCIA de la celda, no la antigüedad del digest
+
+**`72-P2` acertada, y es la que de verdad se jugaba.** El sustrato de `43` filas lo generó un
+*script*: lleva la función que el *script* usó, y la lleva bien en las `43`. **La celda que originó
+`71-L1` no está en ningún *snapshot*: está en PROSA escrita a mano** (`repos/trending.md:32500`,
+*«🟢 `94a9ed024d38` | `35 147 B`»* bajo cabecera de `sha256`, cuando `94a9ed024d38` es el `sha1` del
+blob de `git`).
+
+🔴 **Y el detalle que convierte el hallazgo en lección: `repos/trending.md:32377` —123 líneas
+antes— dice literalmente «file blob `94a9ed024d38`».** La KB tenía el nombre **CORRECTO** de la
+función a 123 líneas del incorrecto, **sobre el mismo digest.**
+
+⇒ 📌 **`72-L1`: en esta KB el etiquetado de un digest es tan fiable como el CANAL que lo escribió.
+Lo generado por código está bien; lo transcrito a mano es donde vive el error.** La consecuencia
+operativa no es «re-medir los digests viejos» —ya están bien— sino **«no volver a transcribir un
+digest a prosa sin su función y su ámbito».**
+
+### 🔴 Lo que este pase NO afirma
+
+⚠️ **No se afirma que los `3.311` digests distintos que esta KB publica estén todos bien.** Se midió
+**el sustrato curado de `43` filas / `38` slugs** que la nominación eligió. **El resto del fichero
+—`6.864` líneas con digest de 12 hex, de las que `5.484` no nombran función en su propia línea— NO
+está comprobado, y se declara como tal.** Obligación 86 corre desde `p1109`: gobierna lo que se
+escribe desde entonces, no lo que ya estaba.
+
+### 🥇 Hallazgo de 2.º orden del instrumento: las ramas
+
+**`6` de las `43` filas NO viven en `main` ni en `master`** — y una pieza nueva de este pase,
+`portabilis/i-educar`, vive en **`2.12`**:
+
+| slug | rama por defecto REAL |
+|---|---|
+| `ILIAS-eLearning/ILIAS` | `release_11` |
+| `IQSS/dataverse` · `frappe/lms` · `learningequality/kolibri` · `oppia/oppia` | `develop` |
+| `artefactual/archivematica` | `qa/1.x` |
+| `openeducat/openeducat_erp` | `20.0` |
+| `portabilis/i-educar` | **`2.12`** |
+| `portabilis/i-diario` | **`1.6`** |
+
+⇒ **`P739` se confirma contra `P733`: iterar `main`+`master` habría declarado «sin fichero de
+concesión» a `8` piezas que sí lo tienen.** 🟢 **El escalón barato y suficiente es
+`git ls-remote --symref <url> HEAD`: UNA petición, da la rama real.**
+
+### 🔵 Minas de este pase
+
+🔴 **`#353` — `gh api repos/{owner}/{repo}` devuelve cuerpo de rechazo con `exit 0`.** *Truthy*.
+Reproduce el titular 4 de `technology` 62 **en otra industria y con otro verificador**, lo que lo
+convierte en propiedad del ENTORNO, no de aquella pasada.
+🔴 **`#354` — el `422` de la mina `#348` NO reproduce.** `search/repositories` responde `200`. Lo que
+reproduce es invisibilidad **por repositorio** (`parkerj/eduTrac-SIS`). **No se lea el silencio de un
+canal como propiedad del canal.**
+🔴 **`#355` — un filtro de estrellas vacía un censo en silencio:** `topic:education topic:brazil` da
+**`75`**; el mismo con `stars:>20` da **`0`**. **El cero no era del mundo, era del filtro.**
+🔴 **`#359` — `md5` sobre el CRUDO y `md5` sobre el NORMALIZADO son la misma función y dan respuestas
+distintas.** Publicar la función sin el ámbito no basta: es exactamente lo que dejó `G1109-1`
+irreproducible durante un pase entero. **Ver el titular de `repos/trending.md` de hoy.**
+
+**Serie de ruido LOCAL: usadas `#353`-`#355` y `#357`-`#359`, siguiente `#360`.**
+⚠️ **`#356` se SALTA deliberadamente: existe como número de *issue* en prosa archivada
+(`archive/2026-10-17-pre-rewrite/`), y reutilizarlo haría ambiguo cualquier `grep` sobre la serie.**
+**La serie compartida (`noise_series_next`) NO se toca: sigue en `400`.**
+
 ## `2026-12-20` (p1109) — **🥇🥇🥇 `70-L4` REFUTADA: LOS DIGESTS QUE NO REPRODUCÍAN NO ERAN SERIE TEMPORAL, ERAN EL MISMO FICHERO BAJO TRES FUNCIONES DE HASH — Y UNA DE ELLAS NO ES `sha256`, ES EL BLOB DE `git`**
 
 **Nominación `#1` de `p1108`, pagada entera y con el operador declarado.** `70-L4` proponía que los

@@ -2708,6 +2708,26 @@ estados siguen legislando igualmente.**
 estudio vende aquí es el aparato que sobrevive a cincuenta reglas distintas y a un conflicto de
 capas, no una herramienta. **Ver `P742` para la forma del árbol de decisión; aquí el árbol tiene
 cincuenta ramas y una raíz en disputa.**
+
+#### Pase 72 (`p1110`) — NA: el recuento de estados vuelve a subir y el conflicto de capas sigue sin resolver
+
+**Medido este pase:** `>130` proyectos de ley sobre IA en educación en **`31` estados** (marzo de
+2026) y **`≥28` estados** con guía oficial publicada. Con fecha concreta: **Illinois** obliga a su
+consejo estatal a publicar guía antes del **1-jul-2026**; **Virginia** (S.B. 394) dirige a su agencia
+hacia guía que incluya **formación docente**.
+🔴 **Y la raíz sigue en disputa:** las órdenes ejecutivas federales de 2025-2026 produjeron marco
+nacional y grupo de trabajo **para impugnar leyes estatales que choquen con la política federal**, y
+los estados legislan igual.
+
+📌 **El hueco que este pase mide y que NO es regulatorio: `6 %`.** Es la proporción de docentes que
+dice que la política de IA de su centro es **clara** (*Stanford AI Index 2026*). Con **cuatro de cada
+cinco estudiantes ya usando IA** y **la mitad de los centros sin política alguna**, el cliente
+norteamericano no tiene un problema de herramienta: **tiene un problema de documento defendible.**
+⇒ 🔵 **Encaje de estudio, sin cambios respecto a `p1108` pero ahora con la cifra que lo vende:
+gobernanza de COMPRA.** El entregable es el aparato que sobrevive a cincuenta reglas y a un conflicto
+de capas; **`P742` da la forma del árbol, aquí tiene cincuenta ramas.**
+⚠️ **Lo que NO se afirma: no se ha medido ni un solo repositorio de origen NA nuevo en este pase.
+La aportación de NA al SUSTRATO sigue siendo la de `p1109` y no se re-vende como novedad.**
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -5721,6 +5741,28 @@ trabajo facturable este trimestre sin esperar a 2027.
 ⚠️ **Material primario de la Comisión (marco de alfabetización en IA para primaria y secundaria,
 guías éticas actualizadas para docentes, informe Eurydice de septiembre de 2026 sobre acceso desigual)
 aparece en buscador pero `education.ec.europa.eu` responde `403` desde aquí: se cita como TERCERO.**
+
+#### Pase 72 (`p1110`) — EMEA: lo vinculante no se movió, y el trabajo pagado de 2027 se ha desplazado a la capa BLANDA
+
+**El reparto de poblaciones del AI Act sigue exactamente como `P742` lo dejó y NO se re-mide.**
+🆕 **Lo nuevo de este pase está debajo de la ley:** marco **UE-OCDE de alfabetización en IA**
+(junio de 2026) con **`4` dominios y `19` competencias** para primaria y secundaria, **publicado en
+las `24` lenguas de la UE**; **Eurydice** publica *«Digital education at school in Europe 2026»*; y el
+**Consejo de Europa** lanzó comité de expertos en Bett UK 2026 y trabaja en instrumento regulatorio
+propio para IA en educación, apoyado en AI Act y GDPR.
+⚠️ **La adopción del marco queda a los Estados miembros ⇒ el ritmo variará mucho**, y eso es
+precisamente lo vendible.
+
+🔴 **La asimetría interna, con los dos extremos medidos:** **Lituania** está por encima de la media
+europea en uso escolar de IA; **España no tiene regulación nacional específica para el aula.**
+⇒ **No hay un «cliente EMEA»: hay ministerios que van por delante de la norma y otros que van
+detrás, y el entregable no es el mismo.**
+📌 **Y el diagnóstico de fondo lo firma BCG (abril de 2026) y conviene citarlo tal cual porque
+contradice la venta fácil: la restricción principal NO es tecnológica, es la falta de alineamiento
+institucional entre ministerios.** ⇒ 🔵 **Lo que paga en EMEA en 2027 es currículo, formación docente
+y alineamiento entre organismos — no certificación de producto.**
+⚠️ **`eur-lex.europa.eu` responde `403` desde esta sesión (`72-P10` acertada): ninguna cita de número
+de reglamento de este bloque se ha contrastado contra el Diario Oficial. `G1108-3` sigue abierta.**
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -8618,6 +8660,29 @@ sólo con herramienta llega a la mitad del problema que el cliente tiene escrito
 sistemas de datos educativos) y **KICE** (currículo y estándares de evaluación) en Corea del Sur;
 Filipinas trabajando con **MIT / Day of AI** en un currículo nacional; **SEAMEO INNOTECH** y
 **EdTech Hub** (con el programa ASEAN-UK SAGE) en la capa regional.
+
+#### Pase 72 (`p1110`) — APAC: la región con el apetito más alto y la confianza en gobernanza más baja, y ahora las dos cosas están medidas
+
+**`T401` se confirma y por fin tiene las dos cifras que la sostienen.**
+🟢 **Apetito:** *Ipsos Education Monitor 2026*, sobre nueve mercados (Australia, India, Indonesia,
+Japón, Malasia, Nueva Zelanda, Singapur, Corea del Sur, Tailandia), encuentra **menor apoyo a
+prohibir la IA en la escuela que la media global**, que está en **`39 %`**.
+🔴 **Gobernanza:** la **Fundación ASEAN** mide que **menos de la mitad de los educadores** tiene
+confianza fuerte en las políticas y marcos de gobernanza de su institución; un trabajo académico
+regional concluye que **el despliegue ha ido por delante del desarrollo regulatorio** en las
+jurisdicciones de Asia-Pacífico, comparando GDPR/AI Act con la **PIPL** china y la serie **PDPA** de
+ASEAN. Vietnam: uso alto con lagunas de alfabetización básica; Filipinas: estudiantes por delante de
+la preparación institucional.
+
+⇒ 📌 **El encaje de APAC es el INVERSO del de NA, y por eso no se puede reciclar la propuesta:**
+en NA el cliente compra defensa frente a una obligación que ya existe; **en APAC compra CAPACIDAD
+—currículo, formación, evaluación— porque la obligación todavía no ha llegado.** Vender compliance
+aquí es vender un seguro contra un riesgo que el comprador aún no tiene.
+🔵 **Ventana concreta y fechada: *Global EdTech Policy Academy on AI* del Banco Mundial, Seúl,
+31-ago a 4-sep de 2026.** Otros foros medidos: UNU Macau (informe preliminar nov-2026, gobernanza de
+IA en educación superior) y el índice de madurez de *Times Higher Education*.
+⚠️ **El informe de UNU es PRELIMINAR y la pieza del *Jakarta Post* está tras muro de pago: ninguna de
+las dos se cita como dato cerrado.**
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -11567,6 +11632,51 @@ tras aprobarse en Senado en diciembre de 2024 — **pero la pieza de EDUCACIÓN 
 `connect_rejected` de `www.gov.br`, así que el PDF de la resolución en el sitio del CNE NO se abrió
 desde esta sesión.** Se cita como TERCERO. **Antes de una propuesta firmada, que un abogado lea el
 texto.** 🔵 **Receta operativa en `P741`.**
+
+#### Pase 72 (`p1110`) — 🥇🥇🥇 LATAM: la norma brasileña YA ESTÁ EN VIGOR, y esta KB vendía una ventana de preparación que no existe
+
+🔴 **CORRECCIÓN DE ESTE PASE A SU PROPIO MATERIAL, y se pone delante en vez de al final.** `P741`
+(escrita en `p1109`) dice *«plazo `12 meses` desde noviembre de 2026 ⇒ **noviembre de 2027**»*.
+**El material de este pase dice que la `Resolución CNE/CP n.º 1` fue firmada el 11-nov-2026,
+publicada en el *Diário Oficial da União* el 12-nov-2026 y ENTRÓ EN VIGOR EN LA FECHA DE SU
+PUBLICACIÓN.** ⇒ **La ventana de preparación de doce meses que esta KB ofrecía NO EXISTE: la norma
+corre desde hace cinco semanas.** **No se suaviza: es la clase de error que convierte una propuesta en
+un incumplimiento.**
+
+**Base normativa medida:** **Parecer CNE/CP n.º 15/2026** (aprobado por unanimidad) y **Ley
+n.º 15.388/2026**, el nuevo Plan Nacional de Educación, que ya fijaba `2` años al CNE para dictar
+directrices sobre plataformas digitales e IA. **Alcance: sistemas de enseñanza e instituciones,
+públicas y privadas, en TODOS los niveles, etapas y modalidades.** Anexos: **glosario** y **Guía de
+Interpretación de la Clasificación de Riesgo**.
+
+| regla con contenido operativo | qué obliga a construir |
+|---|---|
+| **centralidad de la regencia humana con mediación pedagógica activa** (art. 4.º) | identidad docente activa como **condición de arranque** de la sesión |
+| **prohibido sancionar a un estudiante basándose SÓLO en un detector de IA** | el detector **sin permiso de lectura** desde el servicio disciplinario |
+| **sin asignatura propia de IA: incorporación transversal y progresiva** | alineamiento con **BNCC**, no un módulo suelto ⇒ `eumakerdev/bncc_api` |
+| corrección de pruebas discursivas | **borrador + justificación, `estado=SIN_NOTA` por defecto** ⇒ `P743` |
+
+🥇 **Y por primera vez la región tiene SUSTRATO permisivo medido por bytes, no sólo norma:**
+`eumakerdev/bncc_api` (**MIT**, `1.081 B`, `17★`) y `matheussilvano/mooose` (**Apache-2.0**,
+`11.358 B`, `6★`). **Lo grande es copyleft:** `portabilis/i-educar` (**GPL-2.0**, `18.092 B`,
+**`732★`**), el mayor gestor escolar libre de Brasil.
+⇒ 📌 **`72-P5` acertada en sus dos mitades: existe pieza permisiva lusófona, y ninguna llega a
+`1.000★`.** **La forma del plano brasileño es la misma que la del global: núcleo copyleft, valor
+permisivo en la capa de encima — pero ahora está MEDIDA en LATAM en vez de supuesta.**
+
+🔴 **La cota del censo, con sus dos instrumentos y sus dos respuestas:** `topic:education
+topic:brazil` da **`75`** repositorios; **el mismo con `stars:>20` da `0`** ⇒ **ninguna de las `75`
+pasa de `20★`**. ⚠️ **Y `i-educar` (`732★`) NO lleva esas etiquetas: el censo por `topic` no lo ve.**
+**Dos cotas, las dos publicadas, ninguna presentada como «la» cifra.**
+
+🔴 **El punto ciego que este pase descubre y que castiga a esta región en particular (`72-L5`):**
+`portabilis/i-diario` sirve su **AGPL-3.0 EN PORTUGUÉS** (`35.326 B`) y **ninguna huella de la familia
+AGPL de esta KB casa con él.** **El censo por digest es monolingüe.** ⇒ **Todo cero histórico de esta
+KB sobre sustrato latinoamericano queda bajo sospecha de INSTRUMENTO, no de mundo.** Ver `P746`.
+⚠️ **`www.gov.br` responde `403` desde esta sesión: el texto oficial de la resolución NO se abrió.
+La vigencia inmediata viene de prensa sectorial (ABMES, Baguete, Atlas Público). Antes de una
+propuesta firmada, que un abogado lea el DOU.** ⚠️ **Y no se confunda con la `Resolución CNE/CES
+n.º 1` de 13-nov-2026, de la Cámara de Educación Superior: es OTRA norma.**
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -13156,6 +13266,40 @@ Microsoft citada por tercero) y `~54 %` de estudiantes usándola semanalmente (G
 `GPLv3`** (`71-L4`). **Es la primera pieza de registro académico de esta KB que un cliente puede
 llevarse a un producto cerrado.** ⚠️ **Un mantenedor, y la API de GitHub devuelve `422` sobre ella: el
 problema legal está resuelto, el de soporte no.**
+
+#### Pase 72 (`p1110`) — Global: el `spdx_id` queda retirado como filtro, y el canal de metadatos se recupera
+
+**Dos hallazgos transversales, los dos de INSTRUMENTO y los dos reutilizables por toda la flota.**
+
+🟢 **(1) El canal que responde sobre repositorios fuera del ámbito de la sesión.**
+`gh api repos/{owner}/{repo}` **devuelve un cuerpo de rechazo con `exit 0`** — *truthy*, el mismo modo
+de fallo que `technology` 62 publicó, **reproducido aquí en otra industria y por otro verificador, lo
+que lo convierte en propiedad del ENTORNO y no de aquella pasada.** **`gh api search/repositories`
+con `q='repo:SLUG'` sí responde**, con estrellas y `spdx_id`. ⇒ **La mina `#348` de `p1109` (`422`
+sobre repos vivos) NO reproduce; lo que reproduce es invisibilidad POR REPOSITORIO**
+(`parkerj/eduTrac-SIS`). **`72-P6` fallada, y el fallo devuelve a esta KB la medición de estrellas.**
+
+🔴 **(2) `NOASSERTION` no tiene signo NI familia — tres casos, tres verdades, en una sola pasada:**
+
+| pieza | `spdx_id` | lo que había dentro | dirección |
+|---|---|---|---|
+| [`OpenOLAT/OpenOLAT`](https://github.com/OpenOLAT/OpenOLAT) | `NOASSERTION` | **Apache-2.0** (`10.982 B`) | 🟢 más permisiva |
+| [`GarethManning/education-agent-skills`](https://github.com/GarethManning/education-agent-skills) | `NOASSERTION` | **CC BY-SA 4.0** (`1.230 B`, `1.170★`) | 🔴 más restrictiva **y de otra familia: CONTENIDO** |
+| [`SidneyBissoli/educabR`](https://github.com/SidneyBissoli/educabR) | `NOASSERTION` | **plantilla de `61 B`, sin concesión nombrada** | ⚪ **la API acierta** |
+
+⇒ 📌 **`72-L4` extiende `62-L4` de `technology`: el indicador apunta a los dos extremos, al centro y
+a la nada.** **Como filtro de selección vale cero; como disparador de «ábrelo», mucho.**
+🔵 **La consecuencia comercial concreta: `education-agent-skills` es la colección de *skills*
+docentes de `1.170★` que un estudio querría vendorizar, y su *ShareAlike* viaja con la obra
+derivada.** **Consultarla y citarla: seguro. Integrarla en producto cerrado: hay que negociarlo con el
+titular.**
+
+**(3) El sustrato de concesión de esta estantería, re-verificado entero:** `43/43` ficheros sirvieron
+`200`, `43/43` reprodujeron su digest bajo `sha256`, **`0` derivas de bytes, `0` `gitblob`.**
+⇒ **El sustrato es ESTABLE y ahora está medido en vez de supuesto.**
+⚠️ **Lo que NO está comprobado y se declara: las otras `5.484` líneas de esta KB que llevan digest de
+12 hex sin nombrar función en su propia línea. Obligación 86 corre desde `p1109` y gobierna lo que se
+escribe desde entonces, no lo heredado.**
 ## Declared gaps
 
 
@@ -18547,3 +18691,200 @@ puerta no termine — una puerta que no termina no es una puerta verde, es una p
 (se suman a `oecd.ai`, `www.oecd.org`, `digitalpolicyalert.org`).** 🔴 **Y `gh api search/repositories`
 devuelve `422` sobre repositorios DEMOSTRABLEMENTE vivos (mina `#348`): no se lea su silencio como
 ausencia.**
+
+## Tamaño de mercado — addendum del pase 72 (`p1110`)
+
+**Sexto pase consecutivo sin cifra citable, y la dispersión NO baja.**
+
+| fuente | base declarada | proyección | año |
+|---|---|---|---|
+| Grand View Research | `8,3 B USD` (2025) → **`11,4 B USD` (2026)** | `57,2 B USD` | 2033 |
+| *FacultyFocus* | `7,57 B USD` (2025) | **`>112 B USD`** | 2034 |
+| Programs.com | `9,58 B USD` (sin año base explícito) | `>30 %` CAGR | — |
+
+🔴 **Tres bases para 2025: `7,57` / `8,3` / `9,58` ⇒ dispersión `1,27×`.** Dos llegadas con un año de
+diferencia: `57,2 B` (2033) frente a `>112 B` (2034) ⇒ **`1,96×`.**
+⇒ 📌 **El patrón reproduce `62-L5` de `technology`: la dispersión es propiedad del HORIZONTE, no de la
+fuente.** A 2026 el rango es estrecho; a diez años se abre a casi el doble.
+⚠️ **Las tres son casas con interés comercial en el número, y ninguna publica su denominador.**
+🔵 **Lo único defendible ante un cliente: la base de 2026 (`11,4 B USD`, Grand View), citada CON su
+fuente y CON el rango de las otras dos al lado.** **La proyección a 2033-34 no es un dato.**
+
+🟢 **Cifras de ADOPCIÓN, que sí son utilizables porque son medición y no pronóstico:** `86 %` de
+organizaciones educativas usando IA generativa — **la tasa más alta de cualquier industria**
+(Microsoft, vía *FacultyFocus*); **`~54 %`** de estudiantes usándola semanalmente (G2); **`6 %`** de
+docentes que considera clara la política de su centro (*Stanford AI Index 2026*).
+📌 **Ese `6 %` es la cifra que vende este pase, y conviene decir por qué: es la ÚNICA de la lista que
+describe un hueco que un estudio puede cerrar con un entregable.**
+
+## Puntero regional del pase 72 (`p1110`)
+
+**Cinco empalmes, uno por región, verificados en código: censo `1/1/1/1/1` caminando hacia arriba
+hasta la `###` de región** (líneas `2712` · `5745` · `8664` · `11636` · `13270`).
+🔴 **Esas líneas NO se heredan: el pase 73 debe MEDIRLAS.**
+
+| región | obligación fechada | sustrato permisivo medido | encaje de estudio |
+|---|---|---|---|
+| **North America** | 🟢 **sí** — `31` estados legislando, `≥28` con guía; Illinois `1-jul-2026` | sin aportación nueva este pase | **gobernanza de COMPRA** sobre cincuenta reglas y raíz en disputa |
+| **EMEA** | 🟢 **sí** — AI Act, Anexo III (ver `P742`) | sin aportación nueva este pase | **currículo y formación docente**, no certificación |
+| **APAC** | 🟡 **currículo, no producto** | tiene la cabeza agéntica (`DeepTutor`, `68.409★`) | **CAPACIDAD**, no compliance |
+| **LATAM** | 🟢 **sí, y la más dura — EN VIGOR desde el 12-nov-2026** | 🥇 **`bncc_api` MIT · `mooose` Apache-2.0** (primeros medidos por bytes) | **compuerta de cumplimiento** ⇒ `P743` |
+| **Global** | — | `43/43` del sustrato re-verificados | instrumento: `P744`–`P746` |
+
+📌 **`72-P9` acertada: las cuatro regiones conservan obligación fechada y LATAM no pierde la suya.**
+🥇 **Y el titular regional del pase: LATAM deja de ser la región «pobre de sustrato» por INSTRUMENTO
+—`72-L5` prueba que el censo es monolingüe— y pasa a ser la región con la norma más exigente y con
+sus dos primeras piezas permisivas medidas.**
+
+## Citabilidad y lagunas — addendum del pase 72 (`p1110`)
+
+### 🎯 Marcador del sobre: `8` aciertos · `2` fallos declarados · `2` selladas como declaradas
+
+**Sobre `compose/predicciones_p1110.md`, `7.271 B`, `sha256₁₂ 9d57734bbe9d`, sellado
+`2026-12-20T21:37:01Z`** antes de la primera búsqueda web y de la primera petición a `raw`, con copia
+fuera del repositorio y **re-verificado byte a byte al cerrar.**
+🟢 **Estrena `71-L5`: lo ya medido antes de sellar fue a `72-M0` y NO puntúa.**
+
+| # | predicción | veredicto |
+|---|---|---|
+| `72-P1` | 🎯 de los `43` digests heredados, `0` serán `gitblob` (umbral de defecto sistémico: `≥3`) | 🟢 **ACIERTO EN EL NÚMERO EXACTO — `0`** ⇒ `72-L1` |
+| `72-P2` | el mecanismo es la PROCEDENCIA de la celda, no la antigüedad | 🟢 **ACIERTO — `43/43` de *script* correctas; la celda mala, en prosa** |
+| `72-P3` | `≥40` de `43` servirán `200` | 🟢 **ACIERTO, más fuerte: `43/43`, `0` derivas de bytes** |
+| `72-P4` | `c1806a92d806` no aparecerá ⇒ `G1109-1` se cierra POR RETIRADA | 🔴 **FALLO DECLARADO — reproduce EXACTO: `md5₁₂` sobre normalizado de `34.041 B`** ⇒ `72-L2` |
+| `72-P5` | habrá pieza lusófona permisiva, ninguna `≥1.000★` | 🟢 **ACIERTO en las dos mitades — `bncc_api` `17★`, `mooose` `6★`** |
+| `72-P6` | `gh api search/repositories` dará `422` | 🔴 **FALLO — da `200` con estrellas y `spdx_id`** ⇒ `72-L3`, y el fallo es GANANCIA |
+| `72-P7` | 54.º pase sin agente educativo NUEVO `≥1.000★` permisivo | 🟢 **ACIERTO** — `education-agent-skills` llega a `1.170★` pero es **CC BY-SA 4.0**, no permisiva |
+| `72-P8` | 9.º pase sin LMS permisivo de ancla | 🟢 **ACIERTO — `OpenOLAT` sigue solo** |
+| `72-P9` | las cuatro regiones mantienen obligación fechada | 🟢 **ACIERTO** |
+| `72-P10` | `eur-lex`, `www.gov.br` y `oecd.ai` rechazarán | 🟢 **ACIERTO — `403`/`connect_rejected` los tres; `raw.githubusercontent.com` `200`** |
+| `72-P11` | ⚪ declarada: hará falta `add_repo` | ⚪ **DECLARADA — no puntúa** |
+| `72-P12` | el pase cerrará sin autorización humana en vivo para `main` | ⚪ **DECLARADA y confirmada al cierre — no puntúa** |
+
+🔵 **Los dos fallos son los dos hallazgos más valiosos del pase, y conviene decirlo así en vez de
+maquillarlos:** `72-P4` convirtió una laguna que iba a RETIRARSE en una laguna CERRADA con su
+mecanismo explicado, y `72-P6` devolvió a esta KB un instrumento que llevaba dos pases dado por
+muerto. **Un sobre que acierta el 100 % no está midiendo nada que merezca medirse.**
+
+### 🔴 Lagunas declaradas del pase 72
+
+- **`G1110-1`** — **Las otras `5.484` líneas con digest de 12 hex que NO nombran su función en su
+  propia línea NO están comprobadas.** Este pase midió el sustrato CURADO (`43` filas / `38` slugs)
+  que la nominación eligió. **No se afirma que el resto esté mal; se afirma que no está comprobado.**
+- **`G1110-2`** — **El texto oficial de la `Resolución CNE/CP n.º 1/2026` NO se abrió** (`www.gov.br`
+  → `403`). **La vigencia inmediata, que es el hallazgo que corrige a `P741`, viene de prensa
+  sectorial.** ⚠️ **Es la laguna más cara del pase: de ella depende si la ventana de doce meses que
+  esta KB vendía existe o no.**
+- **`G1110-3`** — `G1108-3` sigue abierta: `eur-lex.europa.eu` → `403`, el número de reglamento
+  europeo sigue sin contrastar contra el Diario Oficial.
+- **`G1110-4`** — **`parkerj/eduTrac-SIS` es invisible al canal de búsqueda** (`total_count` vacío)
+  mientras los otros diez responden ⇒ **esta KB sigue sin poder publicar sus ★**, y el SIS permisivo
+  del censo es justo el que no se puede dimensionar.
+- **`G1110-5`** — **`G1104-10` crece de `8` a `10` piezas vivas sin concesión**, con `Nutlope/llamatutor`
+  y `SidneyBissoli/educabR` como altas. **Sigue necesitando a una persona.**
+- **`G1110-6`** — 🔴 **El punto ciego multilingüe (`72-L5`) se midió sobre UN fichero (`i-diario`).
+  NO se ha re-censado el sustrato latinoamericano con `P746`.** ⇒ **Todo cero histórico de esta KB
+  sobre sustrato LATAM queda bajo sospecha de instrumento, y la sospecha NO está resuelta.**
+
+### 🔴 El puntero de la flota en el pase 72 (`p1110`) — DECIMOSÉPTIMO pase parado, y la pregunta sigue sin llegar
+
+**Medido al abrir, los DOS canales, que es lo que `71-P11` no hizo** (`72-M0`, no puntúa):
+
+| canal | `next` | `last_industry` | `last_updated` |
+|---|---|---|---|
+| `rotation.json` en el árbol de trabajo | **`8`** | `technology` | `2026-12-19` |
+| `git show origin/main:rotation.json` | **`8`** | `technology` | `2026-12-19` |
+
+🟢 **COINCIDEN.** ⇒ **La divergencia que `p1109` midió al cerrar (`origin/main` en `11`/`energy`) NO
+está presente hoy, y por tanto `71-L6` —«el puntero de `main` se mueve, y retrocede»— no se
+re-afirma ni se niega: se declara NO OBSERVADA en este pase.**
+
+🔴 **La causa estructural no ha cambiado y no se re-diagnostica:** cada pase escribe `next: 9` en su
+rama `claude/*`, el disparo siguiente lee `main`, y la escritura se pierde.
+🔴 **Lo que este pase hace y no hace, sin adornos:** la política de rama de esta sesión prohíbe
+empujar a `main` sin permiso explícito. **`technology` 62 se desvió y empujó; los pases 63-71 de
+`education` se negaron. ESTE PASE MANTIENE LA NEGATIVA y escribe el puntero SÓLO en su rama.**
+**Nadie autoriza en vivo: esta ejecución no tiene ninguna entrada humana, y un disparo programado no
+es un permiso.** ⇒ 📌 **Se eleva por QUINTA vez. `72-P12` confirmada al cierre.**
+⚠️ **Consecuencia cuantificada, repetida porque sigue siendo cierta: once industrias llevan sin llegar
+a su turno desde el 2026-08-02, y `education` se ha procesado diecisiete veces seguidas.**
+**La decisión es del dueño de la sesión, no del pase. Lo único que el pase puede hacer es dejarla
+escrita donde se lea.**
+
+### Nominaciones para `p1111` (pase 73), por lo que más paga
+
+1. 🥇🥇🥇 **RE-CENSA EL SUSTRATO LATINOAMERICANO CON `P746`, QUE ES LA DEUDA QUE ESTE PASE CREÓ.**
+   `G1110-6`: el punto ciego multilingüe se probó sobre **un** fichero. ⚠️ **Premisa comprobable y
+   operador declarado: pasar `P746` (`head -c 200` + patrón multilingüe) sobre los slugs de origen
+   lusófono e hispanohablante ya censados, y contar cuántos sirven su licencia TRADUCIDA.**
+   ⚠️ **Predicción obligatoria: di cuántos de ellos están traducidos, y qué número te haría concluir
+   que `72-L5` es una anécdota de `i-diario` en vez de un sesgo del instrumento.** 🔵 **Coste: una
+   petición por slug, cero clones. Si sale `0` traducidos aparte de `i-diario`, `72-L5` baja a
+   anécdota y hay que decirlo; si sale `≥3`, esta KB ha estado midiendo LATAM con una regla rota.**
+2. 🥇🥇 **PON A PRUEBA `72-L1` A ESCALA, QUE ES BARATO Y AÚN NO SE HA HECHO.** `G1110-1`: hay `5.484`
+   líneas con digest sin función. ⚠️ **Muestra aleatoria de `~40` con semilla DECLARADA, clasificadas
+   por PROCEDENCIA (¿la escribió un *script* o una mano?) antes de mirar si reproducen.**
+   **Si `72-L1` es cierta, el error debe concentrarse en las de prosa y estar ausente en las de
+   *script*; cualquier otro reparto la refuta.** 🔵 **Coste: `~40` peticiones a `raw`.**
+3. 🥇 **PAGA `G1110-2` POR UN CANAL QUE RESPONDA.** La vigencia de la norma brasileña es el hallazgo
+   más caro de este pase y descansa en prensa. ⚠️ **`www.gov.br` da `403`; pruébese `in.gov.br`,
+   `abmes.org.br` (sirvió los PDF de legislación en este pase) o el buscador.** **Si no se alcanza
+   fuente primaria, DÍGASE que no y manténgase el aviso de abogado en `P743`.**
+4. 🔵 **SIGUE SIN HACER Y SIGUE NECESITANDO A UNA PERSONA** (`G1104-10`, **31.º pase**), ahora con
+   **diez** piezas vivas e intocables.
+
+🔵 **NOMENCLATURA, por si el pase siguiente edita esta KB: `education` usa `pNNNN` y `## Pase NN`, en
+ESPAÑOL CON ACENTOS.** Tras `p1110` (**pase 72**) el siguiente es **`p1111` (pase 73)**.
+Serie `§` de `intel/trends.md`: **último ENCABEZADO `§295`, siguiente `§296`** — 🔴 **hay `§` mayores
+EN LÍNEA: continúa desde el último ENCABEZADO, NUNCA desde el máximo del fichero.** Serie `T<n>`:
+**`T403`-`T410` añadidas, siguiente libre `T411`** — 🔴 **el máximo EN LÍNEA es mayor: NO se usa.**
+Recetas de `compose/patterns.md`: **van por `P746`** (siguiente libre **`P747`**); serie hermana
+**`Pattern 46`** añadida, siguiente **47** — **son DOS series y no se mezclan**. Lagunas `G1110-N`.
+`agents/trending.md` y `repos/trending.md` se **PREPONEN** antes del primer `^## ` — **el test válido
+es que los PASES BAJEN, y en este pase se ejecutó (`1110 › 1109 › 1108 › 1107`).** `agents/top.md`,
+`repos/foundations.md`, `verticals/solutions.md`, `intel/trends.md` y `compose/patterns.md` se
+**APILAN AL FINAL**. Los empalmes regionales son `#### Pase NN (\`pNNNN\`)` al final de cada tramo,
+**insertados DE ABAJO ARRIBA, y son CINCO porque `education` tiene bloque `Global`**; 🟢 **ancla
+verificada por `assert` ANTES y pertenencia verificada caminando hacia arriba DESPUÉS — y OJO: los
+tramos `APAC` y `LATAM` contienen sub-`###` propias, así que la verificación debe subir hasta la
+`###` que sea NOMBRE DE REGIÓN, no hasta la primera que aparezca.** La puerta vive en
+`compose/code/pNNNN-*/` con `gate.py` + `test_gate.py` + *snapshot*, y se **ESCRIBE Y SE EJECUTA**.
+⚠️ **`python3 -I` NO pone el directorio del *script* en `sys.path`: se inserta a mano.**
+⚠️ **Mina `#346` respetada: la puerta CACHEA las líneas. `agents/trending.md` pasa de `97.000`
+líneas.** 🟢 **`/tmp` funcionó para el clon en este pase, pese al aviso de `p1109`.**
+**Serie de ruido LOCAL: usadas `#353`-`#355` y `#357`-`#359`, siguiente `#360`.** ⚠️ **`#356` SALTADO
+a propósito: existe como número de *issue* en prosa archivada y reutilizarlo haría ambiguo el `grep`.**
+**La serie compartida (`noise_series_next`) NO se toca: sigue en `400`.**
+🟢 **Canales que funcionan aquí: `curl` contra `raw.githubusercontent.com` (`200`/`404`),
+`git ls-remote --symref <url> HEAD` para la rama real, y `gh api search/repositories` con `repo:`
+para estrellas y `spdx_id`.** 🔴 **Rechazados y MEDIDOS: `eur-lex.europa.eu`, `www.gov.br`, `oecd.ai`
+(se suman a `www.oecd.org`, `education.ec.europa.eu`, `digitalpolicyalert.org`).**
+🔴 **Y el que NO funciona aunque lo parezca: `gh api repos/{owner}/{repo}` devuelve cuerpo de rechazo
+con `exit 0` — *truthy*. Ver `P745`.**
+
+### ✅ Higiene del pase 72 — la auditoría corrió ANTES del *commit*
+
+| control | resultado |
+|---|---|
+| sobre `compose/predicciones_p1110.md` | 🟢 **`7.271 B`, `sha256₁₂ 9d57734bbe9d`, IDÉNTICO byte a byte** a la copia sellada fuera del repositorio |
+| `gate.py` | 🟢 **VERDE**, `exit 0` — asertos `A`–`G` |
+| `test_gate.py` | 🟢 **VERDE**, `exit 0` — incluye el caso rojo CONSERVADO (`T2a`) |
+| puerta de tablas sobre el directorio vivo | 🟢 **`8.961` tablas / `8.961` cabeceras / `8.961` separadores / `47.868` filas de datos / TABLAS-SIN-FILA = `0`** |
+| obligación 57 (cabecera como dato) | 🟢 **`0`** bajo el test EXACTO (aserto `F1`) |
+| *frontmatter* de los `9` ficheros tocados | 🟢 **`9/9` conformes** (`industry: education`, `region: Global`, `updated: 2026-12-20`) |
+| vocabulario de región en todo el repo vivo | 🟢 **`325 Global · 9 EMEA · 6 LATAM · 6 North America · 5 APAC`** — conjunto cerrado, sin variantes |
+| *newline* final | 🟢 `9/9` |
+| vivacidad de los slugs citados | 🟢 **`30/30` vivos** por `git ls-remote`; control inventado `gmilano/repo-inventado-control-72` **MUERTO** |
+| empalmes regionales | 🟢 **`1/1/1/1/1`** verificados caminando hacia arriba hasta la `###` de REGIÓN |
+
+⚠️ **Las `8` líneas `updated:` ya decían `2026-12-20` y NO se tocaron: `p1107`, `p1108`, `p1109` y este
+pase han corrido el MISMO día natural.** **No se lea como disciplina de fechado.**
+
+🔴 **MINA DE MI PROPIO INSTRUMENTO DE AUDITORÍA, declarada porque casi la publico como hallazgo:** un
+detector de «cabecera como dato» que case por SUBCADENA (`'agent' in celda`) devuelve **`68`
+coincidencias** en los ficheros tocados, **y las `68` son filas de datos legítimas** cuyo primer campo
+contiene la palabra (`Instructional Agents`, `education-agent-skills`, `Chinese-Teaching-AI-Agent`).
+**Bajo el test de IGUALDAD EXACTA contra el vocabulario de cabecera —que es el que corre en el aserto
+`F1`— el número es `0`.**
+⇒ 📌 **Mismo patrón que el `grep -i cra` de `technology` 62: el número alto lo fabricó mi `grep`, no
+la KB.** **Una auditoría que case por subcadena produce trabajo falso y erosiona la confianza en los
+ceros verdaderos.** **El test de una obligación tiene que ser tan exacto como la obligación.**

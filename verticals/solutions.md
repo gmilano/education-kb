@@ -1767,13 +1767,13 @@ Censo del tier «la plataforma que el cliente YA CORRE», con la licencia **leí
 
 | Plataforma | Repo | Licencia leída | ★ | `push` |
 |---|---|---|---|---|
-| Moodle | https://github.com/moodle/moodle | GPL-3.0 `35.147 B`/`c1806a92d806` | 7.701 | 2026-12-08 |
-| Canvas LMS | https://github.com/instructure/canvas-lms | **AGPL-3.0** `34.520 B`/`4ad9e6f3b0d3` | 6.945 | 2026-11-10 |
-| Frappe LMS | https://github.com/frappe/lms | **AGPL-3.0** `33.893 B`/`4ad9e6f3b0d3` | 3.472 | 2026-12-09 |
-| Chamilo | https://github.com/chamilo/chamilo-lms | GPL-3.0 `35.147 B`/`c1806a92d806` | 1.052 | 2026-12-09 |
+| Moodle | https://github.com/moodle/moodle | GPL-3.0 · crudo `35.147 B` · **`md5₁₂(normalizado, 34.041 B)` = `c1806a92d806`** | 7.701 | 2026-12-08 |
+| Canvas LMS | https://github.com/instructure/canvas-lms | **AGPL-3.0** · crudo `34.520 B` · **`md5₁₂(normalizado, 33.447 B)` = `4ad9e6f3b0d3`** | 6.945 | 2026-11-10 |
+| Frappe LMS | https://github.com/frappe/lms | **AGPL-3.0** · crudo `33.893 B` · **`md5₁₂(normalizado, 33.447 B)` = `4ad9e6f3b0d3`** | 3.472 | 2026-12-09 |
+| Chamilo | https://github.com/chamilo/chamilo-lms | GPL-3.0 · crudo `35.147 B` · **`md5₁₂(normalizado, 34.041 B)` = `c1806a92d806`** | 1.052 | 2026-12-09 |
 | Gibbon | https://github.com/GibbonEdu/core | GPL-3.0 | 648 | 2026-12-09 |
-| ILIAS | https://github.com/ILIAS-eLearning/ILIAS | GPL-3.0 `35.147 B`/`c1806a92d806` | 514 | 2026-12-09 |
-| OpenEduCat | https://github.com/openeducat/openeducat_erp | 🔴 **NOASSERTION** (no leída) | 919 | 2026-11-25 |
+| ILIAS | https://github.com/ILIAS-eLearning/ILIAS | GPL-3.0 · crudo `35.147 B` · **`md5₁₂(normalizado, 34.041 B)` = `c1806a92d806`** | 514 | 2026-12-09 |
+| OpenEduCat | https://github.com/openeducat/openeducat_erp | 🟢 **LGPL-3.0** · LEÍDA en `p1110` · `8.241 B` · `sha256₁₂ 528f84036800` | 919 | 2026-11-25 |
 | openSIS Classic | https://github.com/OS4ED/openSIS-Classic | 🔴 **NINGUNA** | 355 | 2026-10-26 |
 
 ### 🥇🥇🥇 El hallazgo: **el disparador de la obligación, no la fuerza del copyleft**
@@ -3301,3 +3301,65 @@ devuelve. Para un encargo serio, el plan de soporte es parte del diseño, no una
 aquí con la frase *«ni siquiera tiene `main` ni `master`»*, que es **falsa** — tiene `115` ramas y
 `master` es la de por defecto. **El error era un `head -8` sobre una lista alfabética** (`71-L3`).
 **Lo que sí se sostiene es la ausencia de concesión, que se midió por nombre de fichero, no por rama.**
+
+## Pase 72 (`p1110`, 2026-12-20) — El LMS permisivo de ancla sigue sin existir por NOVENO pase, y se cierra el último `NOASSERTION` sin leer de este tier
+
+**`72-P8` acertada.** `OpenOLAT` (Apache-2.0) sigue siendo el único LMS permisivo de ancla y los
+cinco grandes siguen todos en copyleft. **Lo que sí cambia en este tier es que ya no queda ninguna
+fila con la licencia sin leer.**
+
+### 🟢 `OpenEduCat` resuelto por bytes — llevaba `NOASSERTION` desde que entró
+
+| repo | fichero | bytes | `sha256₁₂(crudo)` | concesión LEÍDA | consecuencia |
+|---|---|---|---|---|---|
+| [`openeducat/openeducat_erp`](https://github.com/openeducat/openeducat_erp) | `LICENSE` (rama **`20.0`**) | `8.241` | `528f84036800` | 🟢 **LGPL-3.0** | **copyleft DÉBIL: se puede enlazar desde módulo propietario, no forkar cerrado** |
+
+**Primera línea del fichero:** *«OpenEduCat is published under the GNU LESSER GENERAL PUBLIC LICENSE,
+Version 3 (LGPLv3), as included below.»*
+📌 **La diferencia con el resto del tier importa y es comercial:** `moodle` (GPL-3.0),
+`canvas-lms` / `frappe/lms` (AGPL-3.0) y `chamilo` / `ILIAS` (GPL-3.0) son copyleft **FUERTE**;
+`openeducat_erp` es **LGPL-3.0**, y eso permite el patrón «módulo propietario que enlaza» que las
+otras cinco no permiten. ⚠️ **Lo que NO permite: cerrar el propio `openeducat_erp`.**
+🔴 **Y su rama por defecto es `20.0`** — un escalón que sólo mirase `main`/`master` lo habría dado por
+«sin fichero de concesión» por tercera vez.
+
+### El tier de plataforma, por lo que la concesión DEJA hacer
+
+| plataforma | concesión leída | ¿fork cerrado? | ¿módulo propietario enlazado? | ¿capa de IA encima sin tocar el núcleo? |
+|---|---|---|---|---|
+| [`OpenOLAT/OpenOLAT`](https://github.com/OpenOLAT/OpenOLAT) | **Apache-2.0** | 🟢 **sí** | 🟢 sí | 🟢 sí |
+| [`openeducat/openeducat_erp`](https://github.com/openeducat/openeducat_erp) | **LGPL-3.0** | 🔴 no | 🟢 **sí** | 🟢 sí |
+| [`moodle/moodle`](https://github.com/moodle/moodle) · [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) · [`ILIAS-eLearning/ILIAS`](https://github.com/ILIAS-eLearning/ILIAS) | **GPL-3.0** | 🔴 no | 🔴 no | 🟢 **sí, y es el patrón que se vende** |
+| [`instructure/canvas-lms`](https://github.com/instructure/canvas-lms) · [`frappe/lms`](https://github.com/frappe/lms) | **AGPL-3.0** | 🔴 no | 🔴 no | 🟡 **sí, pero servir ya dispara la obligación** |
+| [`portabilis/i-educar`](https://github.com/portabilis/i-educar) | **GPL-2.0** | 🔴 no | 🔴 no | 🟢 sí |
+
+🔵 **Léase la última columna: en las cinco filas de copyleft la respuesta es la misma, y es la que
+esta KB lleva nueve pases repitiendo.** El valor que un estudio puede licenciar como quiera está en
+la **CAPA** de IA que se acopla por API, no en el núcleo. **`P741` y `P743` son esa capa.**
+
+### El tier de EVALUACIÓN, que es donde el plano brasileño muerde
+
+| pieza | concesión | por qué importa AHORA |
+|---|---|---|
+| [`Submitty/Submitty`](https://github.com/Submitty/Submitty) | 🟢 **BSD-3-Clause** (`1.542 B`) | **entrega de tareas + corrección automatizada, permisiva.** La pieza sobre la que se puede construir la firma docente que exige la norma brasileña |
+| [`matheussilvano/mooose`](https://github.com/matheussilvano/mooose) | 🥇 **Apache-2.0** (`11.358 B`) | **corrector de redacción del ENEM** — y por eso mismo cae DE LLENO bajo la regla 4 de la `Resolución CNE/CP n.º 1/2026` |
+| [`numbas/Numbas`](https://github.com/numbas/Numbas) | Apache-2.0 (`11.357 B`) | evaluación matemática, ya censada |
+
+🔴 **El aviso que acompaña a `mooose` y que un estudio NO puede omitir:** corregir redacción es
+exactamente lo que la norma brasileña prohíbe hacer sin corrección docente. **La pieza es permisiva y
+usable; lo que NO es usable es su salida como NOTA.** Ver `P743`.
+
+### 🔴 Las piezas que siguen sin concesión — `G1104-10`, trigésimo primer pase
+
+Re-comprobadas HOY con el escalón de 13 nombres sobre la rama real:
+
+| pieza | ★ | veredicto |
+|---|---|---|
+| [`OS4ED/openSIS-Classic`](https://github.com/OS4ED/openSIS-Classic) | `355` | 🔴 **sin fichero de concesión** (rama `master`) |
+| [`EasyRoc/edu-rag`](https://github.com/EasyRoc/edu-rag) | `77` | 🔴 **sin fichero de concesión** (rama `master`) |
+| [`justinhunt/moodle-mod_readaloud`](https://github.com/justinhunt/moodle-mod_readaloud) | — | 🔴 **sin fichero de concesión** (rama `master`) |
+| [`Nutlope/llamatutor`](https://github.com/Nutlope/llamatutor) | — | 🔴 **sin fichero de concesión** — **NUEVA en el inventario** |
+| [`SidneyBissoli/educabR`](https://github.com/SidneyBissoli/educabR) | `19` | 🔴 **plantilla de `61 B`, sin concesión nombrada** — **NUEVA** |
+
+⇒ **El inventario pasa de `8` a `10` piezas vivas e intocables.** 🔵 **Sigue necesitando a una
+persona: son correos a mantenedores, no consultas.** **Cero acciones hacia fuera en este pase.**

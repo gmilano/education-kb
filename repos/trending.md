@@ -4,6 +4,102 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1110) — **🥇🥇🥇 EL DIGEST «INFALSABLE» SÍ REPRODUCE, Y LA RESPUESTA LLEVABA DOCE PASES DENTRO DE ESTA KB: `c1806a92d806` ES `md5` SOBRE EL TEXTO NORMALIZADO, NO `sha256` SOBRE EL FICHERO**
+
+🔴 **`72-P4` FALLADA, y es el mejor fallo del pase.** Yo sellé que `G1109-1` se cerraría **POR
+RETIRADA** de la celda —*«un digest que nadie puede reproducir es peor que ninguno»*—. **Se cierra
+por REPRODUCCIÓN EXACTA.**
+
+### La reproducción, sobre los tres slugs, verificada en la puerta
+
+| slug | fichero | crudo | **normalizado** | `md5₁₂(normalizado)` | `sha256₁₂(normalizado)` |
+|---|---|---|---|---|---|
+| [`moodle/moodle`](https://github.com/moodle/moodle) | `COPYING.txt` | `35.147 B` | **`34.041 B`** | 🟢 **`c1806a92d806`** | `d5936fd47ff4` |
+| [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) | `LICENSE` | `35.147 B` | **`34.041 B`** | 🟢 **`c1806a92d806`** | `d5936fd47ff4` |
+| [`ILIAS-eLearning/ILIAS`](https://github.com/ILIAS-eLearning/ILIAS) | `LICENSE` | `35.147 B` | **`34.041 B`** | 🟢 **`c1806a92d806`** | `d5936fd47ff4` |
+
+**Normalizador (el heredado de `p1077`, sin cambios):** borrar las líneas `^\s*[Cc]opyright`,
+colapsar todo el espacio en blanco, `md5`, prefijo de `12`.
+
+### 🥇🥇🥇 Por qué `p1109` barrió `110` combinaciones y no lo encontró
+
+`verticals/solutions.md:1770` publica la celda así:
+
+```
+| Moodle | https://github.com/moodle/moodle | GPL-3.0 `35.147 B`/`c1806a92d806` | 7.701 | 2026-12-08 |
+```
+
+**El digest va pegado al tamaño CRUDO.** Cualquiera que lo lea —y `p1109` lo leyó así— buscará un
+digest **de FICHERO**. Es un digest **de NORMALIZADOR**, y su longitud propia es `34.041`, no
+`35.147`. **Las `110` combinaciones barrieron la FUNCIÓN sobre el ÁMBITO equivocado.**
+
+⇒ 📌 **`72-L2`: obligación 86 pide «función Y ámbito», y esta KB había interiorizado la primera
+mitad.** `71-L1` arregló la columna de FUNCIÓN y la dio por completa. **El ámbito es la otra mitad y
+es la que mató este caso: `md5` sobre el crudo tampoco da el digest** (aserto `T5d`, en verde).
+**Una función sin su ámbito no identifica nada.**
+
+### 🔴 Y el agravante, que es de método y no de medida
+
+**La respuesta estaba publicada DENTRO de esta misma KB, en dos ficheros, desde `p1077`:**
+
+| dónde | qué dice |
+|---|---|
+| `compose/code/p1077-copyleft-trigger/README.md:59` | `GPL-3.0 \| 34.041 \| c1806a92d806 \| DISTRIBUIR \| 3` |
+| `compose/code/p1077-copyleft-trigger/constants.tsv` | la constante anclada, con el normalizador descrito |
+| `repos/foundations.md:2981` | `GPL-3.0 \| 34.041 \| c1806a92d806 \| 3 (Moodle, Chamilo, ILIAS)` |
+
+⇒ 🔴 **`G1109-1` no era una laguna de MEDIDA: era una laguna de REFERENCIA CRUZADA.** Un pase gastó
+`110` combinaciones de fuerza bruta contra un dato que un `grep -rn c1806a92d806` sobre su propio
+repositorio devolvía en un segundo. **Se dice sin suavizarlo porque el coste es real y repetible.**
+📌 **NACE LA OBLIGACIÓN 87: antes de declarar un digest irreproducible, `grep` del digest sobre
+`compose/code/` — el directorio donde esta KB guarda sus constantes ancladas.** Coste: una llamada.
+
+### 🥇 El SIS permisivo de `p1109` sigue de pie, y el sustrato se re-verifica entero
+
+🟢 **`43/43` ficheros de concesión del sustrato heredado sirvieron `200` y `43/43` reprodujeron su
+digest bajo `sha256`.** Ni un byte de deriva: **las `43` filas dan hoy los MISMOS bytes publicados.**
+⇒ **El sustrato de concesión de esta estantería es estable, y ahora está medido en vez de supuesto.**
+
+### 🔴 Piezas nuevas medidas por bytes en este pase
+
+| repo | ★ | fichero | bytes · `sha256₁₂` | concesión LEÍDA | nota |
+|---|---|---|---|---|---|
+| [`eumakerdev/bncc_api`](https://github.com/eumakerdev/bncc_api) | `17` | `LICENSE` | `1.081` · `2eaaa245404c` | 🥇 **MIT** | **API REST de la BNCC, el currículo nacional brasileño.** `Copyright (c) 2026 Fábio Santana (EuMaker)` |
+| [`matheussilvano/mooose`](https://github.com/matheussilvano/mooose) | `6` | `LICENSE` | `11.358` · `cfc7749b96f6` | 🥇 **Apache-2.0** | **Corrector de redacción del ENEM.** Byte-idéntico al Apache-2.0 de `oppia/oppia` |
+| [`Submitty/Submitty`](https://github.com/Submitty/Submitty) | `825` | `LICENSE.md` | `1.542` · `c123708cb4ef` | 🟢 **BSD-3-Clause** | Entrega de tareas + corrección automatizada; ya censado, re-verificado |
+| [`portabilis/i-educar`](https://github.com/portabilis/i-educar) | `732` | `LICENSE` | `18.092` · `8177f9751321` | ⛔ **GPL-2.0** | **el mayor gestor escolar libre de Brasil**; rama por defecto `2.12` |
+| [`portabilis/i-diario`](https://github.com/portabilis/i-diario) | — | `LICENSE` | `35.326` · `fe85f94658bf` | ⛔ **AGPL-3.0 EN PORTUGUÉS** | ver mina `#358` |
+| [`SidneyBissoli/educabR`](https://github.com/SidneyBissoli/educabR) | `19` | `LICENSE` | **`61`** · `06bcdced8686` | 🔴 **NO ES UNA CONCESIÓN** | ver mina `#357` |
+| [`escoladanuvem/edn-web-frontend`](https://github.com/escoladanuvem/edn-web-frontend) | `6` | `LICENSE` | `35.148` · `0ae0485a5bd3` | ⛔ GPL-3.0 | Escola da Nuvem, plataforma web |
+
+### 🔴 Mina `#357` — un fichero de concesión de `61 BYTES` no es una concesión
+
+`SidneyBissoli/educabR` sirve un `LICENSE` de **`61 B`** cuyo contenido íntegro es:
+
+```
+YEAR: 2026
+COPYRIGHT HOLDER: Sidney da Silva Pereira Bissoli
+```
+
+**Es la PLANTILLA de licencia de un paquete de R rellenada a medias: nombra al titular y NO nombra la
+concesión.** Por eso la API dice `NOASSERTION`, y por una vez **la API tiene razón.**
+⇒ 📌 **Un escalón de nombres de fichero que sólo compruebe EXISTENCIA habría informado «licencia
+presente».** El escalón tiene que leer el contenido. 🔵 **Operativamente: la concesión real de un
+paquete de R vive en `DESCRIPTION`, no en `LICENSE`** — pero eso es una pieza que **hoy no se puede
+reutilizar sin preguntar**, y se suma a `G1104-10`.
+
+### 🔴 Mina `#358` — una licencia TRADUCIDA derrota a cualquier censo por digest
+
+`portabilis/i-diario` sirve **`LICENÇA PÚBLICA GERAL AFFERO GNU · Versão 3, 19 de novembro de 2007`**:
+AGPL-3.0 **en portugués**, `35.326 B`. **Ningún digest de la familia AGPL-3.0 de esta KB
+(`34.520` / `33.893` crudos, `33.447` normalizado) casa con él, y la razón no es que sea otra
+concesión: es que está en otro IDIOMA.**
+⇒ 📌 **`72-L5`: el censo por huella de licencia es monolingüe, y su punto ciego cae justo sobre
+LATAM** — la única región cuyo sustrato suele publicar la licencia traducida. **Un `NOASSERTION` o un
+«no reproduce» sobre una pieza brasileña debe sospechar del IDIOMA antes que del titular.**
+⚠️ **Lo que NO se afirma: no se afirma que una traducción no sea válida jurídicamente. Se afirma que
+el INSTRUMENTO de esta KB no la reconoce, y por eso la cuenta como ausencia cuando no lo es.**
+
 ## `2026-12-20` (p1109) — **🥇🥇🥇 EXISTE UN SIS PERMISIVO Y ES `MIT`: LAS FUENTES SECUNDARIAS DECÍAN `GPLv3` Y EL FICHERO DICE OTRA COSA**
 
 **Censo de concesión de este pase, por bytes, sobre `raw.githubusercontent.com` — el canal que SÍ

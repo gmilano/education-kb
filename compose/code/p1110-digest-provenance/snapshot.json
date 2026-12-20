@@ -1,0 +1,70 @@
+{
+ "pase": 72,
+ "id": "p1110",
+ "industria": "education",
+ "fecha": "2026-12-20",
+ "operador": "rama por defecto via git ls-remote --symref HEAD + escalon main/master; canal raw.githubusercontent.com",
+ "sustrato": {
+  "filas": 43,
+  "slugs": 38,
+  "fuente": "compose/code/p1108-grant-class/snapshot-grants.json"
+ },
+ "reparto_por_funcion": {
+  "sha256": 43,
+  "gitblob": 0,
+  "sha256_sin_nl": 0,
+  "NINGUNA": 0
+ },
+ "respondieron_200": 43,
+ "missing": 0,
+ "gpl3_reproducido": {
+  "digest": "c1806a92d806",
+  "funcion": "md5",
+  "prefijo": 12,
+  "ambito": "texto NORMALIZADO por el normalizador heredado de p1077 (borrar ^\\s*[Cc]opyright, colapsar espacio)",
+  "bytes_crudo": 35147,
+  "bytes_normalizado": 34041,
+  "sha256_12_del_mismo_normalizado": "d5936fd47ff4",
+  "slugs": [
+   [
+    "moodle/moodle",
+    "COPYING.txt"
+   ],
+   [
+    "chamilo/chamilo-lms",
+    "LICENSE"
+   ],
+   [
+    "ILIAS-eLearning/ILIAS",
+    "LICENSE"
+   ]
+  ]
+ },
+ "ramas_no_main_master": {
+  "ILIAS-eLearning/ILIAS": "release_11",
+  "IQSS/dataverse": "develop",
+  "artefactual/archivematica": "qa/1.x",
+  "frappe/lms": "develop",
+  "learningequality/kolibri": "develop",
+  "openeducat/openeducat_erp": "20.0",
+  "portabilis/i-educar": "2.12",
+  "portabilis/i-diario": "1.6",
+  "oppia/oppia": "develop"
+ },
+ "control_negativo": {
+  "slug": "gmilano/repo-inventado-control-72",
+  "veredicto": "MUERTO/404"
+ },
+ "serie_ruido_local": {
+  "usadas": [
+   "#353",
+   "#354",
+   "#355",
+   "#357",
+   "#358",
+   "#359"
+  ],
+  "siguiente": "#360",
+  "nota": "#356 NO se usa: es numero de issue en prosa (archive/2026-10-17-pre-rewrite)"
+ }
+}

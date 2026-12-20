@@ -4901,3 +4901,70 @@ Reescribir 4.800 líneas de digests heredados sin re-medirlos uno a uno sería f
 `ls-remote`, `README.md` de `25.309 B` servido en `master`, **y cero ficheros de concesión.**
 Se suma al inventario de `G1104-10`, que **sigue necesitando a una persona: pedir la licencia es un
 acto hacia fuera y esta ejecución no tiene a nadie mirando en vivo.**
+
+## Pase 72 (`p1110`, 2026-12-20) — 🥇🥇🥇 Quincuagésimo cuarto pase sin agentes nuevos, y el censo agéntico encuentra DOS `NOASSERTION` que apuntan a extremos OPUESTOS en la misma pasada
+
+**`72-P7` acertada.** Ningún agente educativo NUEVO de `≥1.000★` con licencia permisiva. Lo que sí
+trae este pase es un **instrumento que funciona** donde `p1109` lo había declarado muerto, y con él
+un censo agéntico re-medido por bytes.
+
+### 🥇🥇🥇 El canal que SÍ responde sobre repositorios fuera del ámbito de la sesión
+
+🔴 **`gh api repos/{owner}/{repo}` devuelve un CUERPO DE RECHAZO con `exit 0`** — el mismo modo de
+fallo *truthy* que `technology` 62 publicó como su titular 4, **reproducido aquí en `education`**:
+
+```
+$ gh api repos/HKUDS/DeepTutor
+{"message":"GitHub access to this repository is not enabled for this session. ..."}   # exit 0
+```
+
+🟢 **El canal que discrimina es `search/repositories` con el calificador `repo:`**, y devuelve
+metadatos completos, estrellas y `spdx_id` incluidos:
+
+```bash
+gh api -X GET search/repositories -f q="repo:$SLUG" -f per_page=1
+```
+
+⇒ 📌 **`72-L3`: la mina `#348` de `p1109` («`gh api search/repositories` devuelve `422` sobre
+repositorios demostrablemente vivos») NO REPRODUCE en este pase.** Lo que sí reproduce es una
+invisibilidad **POR REPOSITORIO**, no por canal: `parkerj/eduTrac-SIS` sigue devolviendo
+`total_count` vacío mientras los otros diez del censo responden. **`72-P6` queda FALLADA, y el fallo
+es una ganancia: esta KB recupera la medición de estrellas que llevaba dos pases sin poder publicar.**
+
+### Censo agéntico re-medido — estrellas por el canal que responde, concesión por BYTES
+
+| agente / pieza | ★ | `push` | `spdx_id` de la API | concesión LEÍDA del fichero (obligación 86) | veredicto |
+|---|---|---|---|---|---|
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | **`68.409`** | `2026-12-20` | `Apache-2.0` | `LICENSE` · `11.408 B` · `sha256₁₂ cd2f54e1e506` · **Apache-2.0** | 🟢 **el ancla agéntica permisiva, y sigue siendo la única grande** |
+| [`GarethManning/education-agent-skills`](https://github.com/GarethManning/education-agent-skills) | **`1.170`** | `2026-12-05` | 🔴 `NOASSERTION` | `LICENSE` · `1.230 B` · `sha256₁₂ f952182df4eb` · **CC BY-SA 4.0** | 🔴 **NO es permisiva y NO es de software: licencia de CONTENIDO con *ShareAlike*** |
+| [`Open-TutorAi/open-tutor-ai-CE`](https://github.com/Open-TutorAi/open-tutor-ai-CE) | `126` | `2026-06-26` | `BSD-3-Clause` | `LICENSE` · `1.531 B` · `sha256₁₂ 57c341d09920` · **BSD-3-Clause** | 🟡 **permisiva de verdad, pero `126★` y seis meses sin empujar** |
+| [`anthropics/k12-teacher-skills`](https://github.com/anthropics/k12-teacher-skills) | *(sin dato por el canal)* | — | — | `LICENSE` · `11.357 B` · `sha256₁₂ 58d1e17ffe51` · **Apache-2.0** | 🟢 byte-idéntico al Apache-2.0 canónico de `seanmcww/uk-english-lesson-planning` |
+| [`Nutlope/llamatutor`](https://github.com/Nutlope/llamatutor) | *(sin dato por el canal)* | — | — | 🔴 **SIN FICHERO DE CONCESIÓN en 13 nombres × rama `main`** | ⛔ **intocable hoy ⇒ se suma a `G1104-10`** |
+
+🟢 **Control negativo `gmilano/repo-inventado-control-72`: `MUERTO/404`** por `git ls-remote`.
+
+### 🥇🥇 `NOASSERTION` NO TIENE SIGNO, y este pase lo prueba con los DOS extremos a la vez
+
+`technology` 62 cerró su `62-L4` diciendo que `NOASSERTION` no es señal de riesgo sino señal de
+«ábrelo», tras encontrar detrás una concesión **CC0**, la más permisiva que existe. **Este pase
+encuentra las dos direcciones en la MISMA pasada y sobre la MISMA industria:**
+
+| pieza | `spdx_id` | lo que había dentro al abrirlo | dirección del error |
+|---|---|---|---|
+| [`OpenOLAT/OpenOLAT`](https://github.com/OpenOLAT/OpenOLAT) | `NOASSERTION` | **Apache-2.0** (`10.982 B`, `sha256₁₂ 6dbc5b605ed0`) | 🟢 **más permisiva de lo que la etiqueta sugiere** |
+| [`GarethManning/education-agent-skills`](https://github.com/GarethManning/education-agent-skills) | `NOASSERTION` | **CC BY-SA 4.0** (`1.230 B`) | 🔴 **MÁS restrictiva, y además de otra FAMILIA (contenido, no software)** |
+
+⇒ 📌 **`72-L4`, que refuerza `62-L4` y le añade el borde que le faltaba: `NOASSERTION` no es un
+indicador con signo NI con familia.** Descartar por él habría tirado `OpenOLAT`, el único LMS
+permisivo de ancla de esta estantería; **fiarse de él habría metido una licencia *ShareAlike* de
+contenido en una entrega de software.** **El único instrumento válido sigue siendo abrir el fichero.**
+
+### 🔴 El caso que un estudio debe mirar dos veces: `education-agent-skills`
+
+Es la pieza de `1.170★` que los agregadores de tendencia listan como «colección de *skills* de IA
+para docentes y constructores de EdTech», y **es exactamente el tipo de artefacto que un estudio
+querría vendorizar.** **Su concesión es CC BY-SA 4.0:** obliga a licenciar la obra derivada bajo la
+misma licencia. ⚠️ **Un *prompt pack* no es código, pero sí es obra, y el *ShareAlike* viaja con
+él.** 🔵 **Uso seguro: consultarla y citarla. Uso que hay que negociar con el titular: integrarla en
+un producto cerrado.** No se publica aquí como bloqueo, se publica como **condición que alguien tiene
+que leer antes de prometer.**

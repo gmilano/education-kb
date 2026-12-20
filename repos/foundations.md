@@ -4943,3 +4943,71 @@ permisivo.** La fuente del error era una comparativa de un competidor del propio
 ⚠️ **Lo que MIT no arregla: es una pieza de un mantenedor, y `gh api search/repositories` devuelve
 `422` sobre ella (mina `#348`), así que esta KB no publica sus ★.** **Permisivo no es lo mismo que
 mantenido, y un estudio que confunda las dos cosas entrega deuda.**
+
+## Pase 72 (`p1110`) — 🥇🥇🥇 El sustrato heredado re-verificado entero: `43/43` reproducen, y la columna que faltaba no era la función sino el ÁMBITO
+
+**`G1109-2` pagada.** Las `43` filas del sustrato de concesión de esta estantería —`38` slugs— se
+re-midieron una por una contra el fichero servido hoy. **Ni una sola deriva de bytes, ni un solo
+digest huérfano.**
+
+### Censo de concesión del pase 72 — con FUNCIÓN y ÁMBITO declarados (obligación 86 completa)
+
+**Operador declarado (obligación 75):** rama por defecto real vía `git ls-remote --symref <url> HEAD`,
+con escalón de respaldo `main`/`master`; canal `raw.githubusercontent.com`; `sha256` sobre los bytes
+servidos, prefijo `12`.
+
+| función | ámbito | filas que reproduce | sobre `43` |
+|---|---|---|---|
+| **`sha256`** | **fichero CRUDO servido** | **`43`** | **`100,0 %`** |
+| `gitblob_sha1` | fichero crudo | `0` | `0,0 %` |
+| `sha256` | crudo sin salto final | `0` | `0,0 %` |
+| — | — (ninguna reproduce) | `0` | `0,0 %` |
+
+🟢 **`43/43` sirvieron `200`. `0` desaparecidos. `0` bytes de deriva frente a lo publicado por
+`p1108`.**
+
+### 🥇 Las piezas de ancla, re-leídas por bytes en este pase
+
+| repo | fichero | bytes | `sha256₁₂(crudo)` | concesión | papel en el plano |
+|---|---|---|---|---|---|
+| [`OpenOLAT/OpenOLAT`](https://github.com/OpenOLAT/OpenOLAT) | `LICENSE` | `10.982` | `6dbc5b605ed0` | 🟢 **Apache-2.0** | **el único LMS permisivo de ancla, NOVENO pase consecutivo** — y su `spdx_id` dice `NOASSERTION` |
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | `LICENSE` | `11.408` | `cd2f54e1e506` | 🟢 **Apache-2.0** | ancla agéntica, **`68.409★`**, `push` de HOY |
+| [`parkerj/eduTrac-SIS`](https://github.com/parkerj/eduTrac-SIS) | `LICENSE.md` | `1.114` | `8f8a3e4bfffc` | 🥇 **MIT** | el SIS permisivo de `p1109`, en pie; **invisible al canal de búsqueda (mina `#354`)** |
+| [`learningequality/kolibri`](https://github.com/learningequality/kolibri) | `LICENSE` | `1.097` | `3c056b34a476` | 🟢 **MIT** | aprendizaje sin conexión; rama `develop` |
+| [`oppia/oppia`](https://github.com/oppia/oppia) | `LICENSE` | `11.358` | `cfc7749b96f6` | 🟢 **Apache-2.0** | lecciones interactivas; rama `develop` |
+| [`Submitty/Submitty`](https://github.com/Submitty/Submitty) | `LICENSE.md` | `1.542` | `c123708cb4ef` | 🟢 **BSD-3-Clause** | **entrega de tareas y corrección automatizada — la pieza permisiva de EVALUACIÓN** |
+| [`academico-sis/academico`](https://github.com/academico-sis/academico) | `LICENSE` | `1.094` | `6051a15f4d44` | 🟢 **MIT** | gestión escolar en Laravel + Filament, `417★` |
+| [`safytech/ulearn`](https://github.com/safytech/ulearn) | `LICENSE` | `1.066` | `e16aa92b6211` | 🟢 **MIT** | LMS en Laravel + React, `701★`; ⚠️ `push 2026-03-10`, nueve meses parado |
+
+### 🥇🥇 El sustrato LUSÓFONO, medido por fin — nominación `#3` de `p1109`
+
+**`72-P5` acertada en las dos mitades.** Existe pieza permisiva lusófona verificada por bytes, **y
+ninguna llega a `1.000★`:**
+
+| repo | ★ | concesión LEÍDA | bytes · `sha256₁₂` | qué es |
+|---|---|---|---|---|
+| [`eumakerdev/bncc_api`](https://github.com/eumakerdev/bncc_api) | `17` | 🥇 **MIT** | `1.081` · `2eaaa245404c` | **API REST libre de la BNCC**, el currículo nacional brasileño |
+| [`matheussilvano/mooose`](https://github.com/matheussilvano/mooose) | `6` | 🥇 **Apache-2.0** | `11.358` · `cfc7749b96f6` | **corrector de redacción del ENEM**, de código abierto |
+| [`AWS-EDU/aws-edu-question-reader`](https://github.com/AWS-EDU/aws-edu-question-reader) | `8` | 🟢 **MIT** | `1.064` · `fed09440165f` | lectura de enunciados con IA/ML sobre AWS |
+| [`portabilis/i-educar`](https://github.com/portabilis/i-educar) | **`732`** | ⛔ **GPL-2.0** | `18.092` · `8177f9751321` | **el mayor gestor escolar libre de Brasil**, desplegado en municipios |
+| [`portabilis/i-diario`](https://github.com/portabilis/i-diario) | — | ⛔ **AGPL-3.0 (en portugués)** | `35.326` · `fe85f94658bf` | diario de clase del mismo fabricante |
+| [`escoladanuvem/edn-web-frontend`](https://github.com/escoladanuvem/edn-web-frontend) | `6` | ⛔ GPL-3.0 | `35.148` · `0ae0485a5bd3` | plataforma web de Escola da Nuvem |
+| [`SidneyBissoli/educabR`](https://github.com/SidneyBissoli/educabR) | `19` | 🔴 **sin concesión legible** (`61 B`) | — · `06bcdced8686` | datos educativos brasileños en R |
+
+📌 **La forma del plano brasileño, dicha sin adornos: lo GRANDE es copyleft (`i-educar`, `732★`,
+GPL-2.0) y lo PERMISIVO es diminuto (`17★`, `6★`).** Es el mismo reparto que esta KB mide en el plano
+global desde hace nueve pases —sustrato copyleft, valor permisivo en la capa de encima—, **y ahora
+está medido en LATAM en vez de supuesto.**
+
+🔴 **La cota del censo, con su operador:** `gh api search/repositories` con
+`q='topic:education topic:brazil'` da **`75` repositorios**; **el mismo con `stars:>20` da `0`.**
+⇒ **Ninguna de las `75` piezas con esas etiquetas pasa de `20★`.** ⚠️ **`i-educar` (`732★`) NO lleva
+esas etiquetas: el censo por `topic` no lo ve.** **Dos instrumentos, dos cotas, y las dos se publican.**
+
+### 🔴 La corrección a las fuentes secundarias, otra vez en dirección contraria
+
+**`i-educar`: el catálogo del BID y `kandi` lo dan como GPL-2.0; un espejo de SourceForge lo da como
+GPLv3.** Leído el fichero: **`GNU GENERAL PUBLIC LICENSE · Version 2, June 1991`, `18.092 B`.**
+⇒ **El BID acierta, SourceForge se equivoca.** 📌 **Segunda instancia de `71-L4` en dos pases
+consecutivos: la capa de comparativas y catálogos falla en AMBAS direcciones, y la única defensa es
+leer el fichero.**

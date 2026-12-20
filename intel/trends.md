@@ -9499,3 +9499,142 @@ no lo está, porque se mide sobre pares con slug conocido.**
 
 **Lo que sigue necesitando a una persona:** `G1104-10`, **29.º pase**, ahora con `EasyRoc/edu-rag`
 (`77★`) y `OS4ED/openSIS-Classic` (`355★`) sumados al inventario.
+
+## T403 — La adopción docente ya no es la restricción; la restricción es la POLÍTICA, y el hueco se mide
+
+El dato que ordena el resto: **Microsoft midió `86 %` de organizaciones educativas usando IA
+generativa, la tasa más alta de cualquier industria** (vía *FacultyFocus*), y **G2 da `~54 %` de
+estudiantes usándola cada semana**. Frente a eso, **sólo `6 %` de los docentes dice que la política de
+IA de su centro es clara** (*Stanford AI Index 2026*, vía *TheNextWeb*), y en NA **cuatro de cada
+cinco estudiantes ya la usan mientras la mitad de sus centros no tiene política alguna**.
+⇒ 📌 **La venta de 2027 no es «adopte IA»: es «gobierne la IA que su gente ya usa».** El cliente no
+necesita que le enseñen la herramienta; necesita el aparato que le permita responder a un inspector,
+a un padre o a un claustro. **Esto es consultoría de GOBERNANZA con software debajo, no al revés.**
+
+## T404 — El tamaño de mercado sigue sin ser citable, y la dispersión NO baja — sexto pase consecutivo
+
+| fuente | base | proyección | año de llegada |
+|---|---|---|---|
+| Grand View Research | `8,3 B USD` (2025) → **`11,4 B USD` (2026)** | `57,2 B USD` | 2033 |
+| *FacultyFocus* | `7,57 B USD` (2025) | **`>112 B USD`** | 2034 |
+| Programs.com | `9,58 B USD` | `>30 %` CAGR | — |
+
+🔴 **Tres bases para el MISMO año 2025: `7,57` / `8,3` / `9,58` ⇒ dispersión `1,27×`.** Y las
+llegadas no son comparables: **`57,2 B` en 2033 frente a `>112 B` en 2034 ⇒ `1,96×` con un año de
+diferencia.** ⚠️ **Todas son casas con interés comercial en el número.**
+⇒ 📌 **Se mantiene el veredicto de `T402` y se refuerza con el hallazgo de `technology` (`62-L5`): la
+dispersión es propiedad del HORIZONTE, no de la fuente.** A 2026 el rango es estrecho (`1,27×`); a
+2033-34 se abre a `1,96×`. **Cítese la base de 2026 si hay que citar algo; la proyección a diez años
+no es un dato, es una postura.**
+
+## T405 — NA: cincuenta reglas y una raíz en disputa, y el número de estados vuelve a subir
+
+**`>130` proyectos de ley sobre IA en educación en `31` estados (marzo de 2026)** y **`≥28` estados
+con guía oficial publicada**. Casos con fecha: **Illinois** obliga a su consejo estatal a publicar
+guía antes del **1 de julio de 2026**; **Virginia** (S.B. 394) dirige a su agencia hacia guía que
+incluya formación docente. Encima, **órdenes ejecutivas federales de 2025-2026 han producido un marco
+nacional y un grupo de trabajo** que busca restringir las leyes estatales que choquen con la política
+federal — **y los estados siguen legislando igual.**
+⇒ 📌 **El encaje de NA no se mueve y por eso se repite: gobernanza de COMPRA.** Lo vendible es el
+aparato que sobrevive a cincuenta reglas distintas **y a un conflicto de capas federal-estatal**, no
+una herramienta. **Y el riesgo del cliente no es incumplir: es no saber qué norma gana.**
+
+## T406 — EMEA: la fecha del Anexo III no se movió, pero la capa BLANDA es la que ya obliga a trabajar
+
+Lo vinculante sigue siendo el AI Act y su reparto de poblaciones (`P742`, sin cambios). **Lo nuevo de
+este pase es la capa de abajo:** un **marco de alfabetización en IA UE-OCDE (junio de 2026) con `4`
+dominios y `19` competencias para primaria y secundaria, publicado en las `24` lenguas de la UE**;
+**Eurydice** publica *«Digital education at school in Europe 2026»*; y el **Consejo de Europa** ha
+lanzado comité de expertos y trabaja en un instrumento regulatorio propio para IA en educación.
+⚠️ **La adopción del marco de alfabetización queda a los Estados miembros ⇒ el ritmo variará mucho.**
+🔴 **Y la asimetría interna que importa para una venta:** **Lituania** ya está por encima de la media
+europea en uso escolar de IA mientras **España no tiene regulación nacional específica para el aula**.
+⇒ 📌 **En EMEA el argumento regulatorio sigue siendo diferenciador —al contrario que en el plano de
+`technology`—, pero el trabajo PAGADO de 2027 es currículo y formación docente, no certificación.**
+**BCG lo dice sin rodeos: la restricción principal no es tecnológica, es la falta de alineamiento
+institucional entre ministerios.**
+
+## T407 — APAC: la región manda CURRÍCULO y la brecha de GOBERNANZA es la más ancha medida
+
+**Ipsos Education Monitor 2026** sobre nueve mercados APAC (Australia, India, Indonesia, Japón,
+Malasia, Nueva Zelanda, Singapur, Corea del Sur, Tailandia) encuentra **menor apoyo a prohibir la IA
+en la escuela que la media global** (globalmente `39 %` la prohibiría).
+🔴 **Y el contrapeso: la Fundación ASEAN mide que MENOS DE LA MITAD de los educadores tiene confianza
+fuerte en las políticas y marcos de gobernanza de su institución**, y un trabajo académico de la
+región concluye que **el despliegue de IA en educación ha ido por delante del desarrollo regulatorio
+en las jurisdicciones de Asia-Pacífico**, comparando GDPR/AI Act con la **PIPL** china y la serie
+**PDPA** de ASEAN. Vietnam: uso alto con lagunas de alfabetización básica.
+⇒ 📌 **Se confirma `T401` y se le pone el mecanismo: APAC compra CAPACIDAD (currículo, formación,
+evaluación) y no COMPLIANCE, porque la obligación aún no ha llegado.** **Ventana concreta: el
+*Global EdTech Policy Academy on AI* del Banco Mundial, Seúl, 31-ago a 4-sep de 2026.**
+
+## T408 — LATAM: la región pasa de «sin obligación» a tener la norma MÁS DURA del material, y en vigor
+
+**`Resolución CNE/CP n.º 1`, firmada el 11 de noviembre de 2026 y publicada en el *Diário Oficial da
+União* el 12 de noviembre, EN VIGOR DESDE LA FECHA DE PUBLICACIÓN.** Se apoya en el **Parecer
+CNE/CP n.º 15/2026** (aprobado por unanimidad) y en la **Ley n.º 15.388/2026**, el nuevo Plan Nacional
+de Educación. **Alcance: sistemas de enseñanza e instituciones, públicas y privadas, en TODOS los
+niveles, etapas y modalidades.**
+
+🔴 **CORRECCIÓN A `P741`, dicha sin suavizarla:** `p1109` escribió *«plazo 12 meses desde noviembre de
+2026 ⇒ noviembre de 2027»*. **El material de este pase dice que entró en vigor EN LA FECHA DE
+PUBLICACIÓN.** ⇒ **La ventana de preparación que esta KB vendía NO EXISTE: la norma ya corre.**
+⚠️ **Procedencia: resúmenes de prensa y de asociaciones del sector (ABMES, Baguete, Atlas Público).
+`curl` recibe `403` de `www.gov.br` ⇒ el texto oficial NO se abrió desde esta sesión, y la fecha de
+vigencia debe confirmarla un abogado contra el DOU antes de cualquier propuesta firmada.**
+⚠️ **Y una trampa de homónimos medida: existe además una `Resolución CNE/CES n.º 1` de 13-nov-2026
+(Cámara de Educación Superior), que NO es ésta (Consejo Pleno). No se confundan.**
+
+Reglas con contenido operativo confirmadas: **centralidad de la regencia humana con mediación
+pedagógica activa** (art. 4.º); **prohibido sancionar a un estudiante basándose SÓLO en un detector de
+IA**; **sin asignatura propia de IA — incorporación transversal y progresiva al currículo**; la norma
+trae **glosario y Guía de Interpretación de la Clasificación de Riesgo** como anexos.
+⇒ 📌 **`72-P9` acertada: las cuatro regiones mantienen obligación fechada y LATAM no pierde la suya.**
+
+## T409 — El sustrato permisivo de LATAM existe, es diminuto, y el instrumento que lo cuenta es monolingüe
+
+**Primera medición por bytes de código educativo lusófono en esta KB:** `eumakerdev/bncc_api`
+(**MIT**, `17★`) y `matheussilvano/mooose` (**Apache-2.0**, `6★`) son permisivos y reales; lo grande
+de la región es copyleft (`portabilis/i-educar`, **GPL-2.0**, `732★`).
+🔴 **Pero el hallazgo que más vale es del INSTRUMENTO: `portabilis/i-diario` sirve su AGPL-3.0 EN
+PORTUGUÉS (`35.326 B`), y ninguna huella de la familia AGPL de esta KB casa con él.** El censo por
+digest de licencia **es monolingüe**, y su punto ciego cae justo sobre la región que más traduce.
+⇒ 📌 **Un «no reproduce» o un `NOASSERTION` sobre una pieza latinoamericana debe sospechar del IDIOMA
+antes que del titular.** **Sin esta corrección, la región se mide artificialmente pobre.**
+
+## T410 — El `spdx_id` de la API no sirve como filtro, y ahora está probado en las DOS direcciones
+
+En una sola pasada: **`OpenOLAT` sale `NOASSERTION` y es Apache-2.0** (permisiva), **y
+`GarethManning/education-agent-skills` (`1.170★`) sale `NOASSERTION` y es CC BY-SA 4.0** — *ShareAlike*
+y de otra FAMILIA (contenido, no software). Súmese **`SidneyBissoli/educabR`**, donde `NOASSERTION` es
+CORRECTO porque el fichero es una plantilla de `61 B`.
+⇒ 📌 **Tres `NOASSERTION`, tres verdades distintas: más permisiva, más restrictiva, y ninguna.**
+**Como filtro de selección vale cero; como disparador de «ábrelo» vale mucho.** Confirma y extiende
+`62-L4` de `technology`.
+
+## §295 — Pase 72 (`p1110`): el pase que fue a pagar una deuda de etiquetado y encontró que la deuda estaba cobrada y la respuesta archivada
+
+**Las dos nominaciones principales de `p1109` se cierran en el mismo pase, y ninguna de las dos como
+su nominador esperaba.**
+
+- **`G1109-2` (obligación 86 sobre el estante curado) — CERRADA, y en contra de su propio miedo.**
+  `43/43` digests heredados reproducen bajo `sha256`; **`0` son `gitblob`.** El umbral que el sobre
+  fijó para «defecto sistémico» era `≥3`. ⇒ **`71-L1` fue un caso aislado de celda transcrita a
+  mano, y la variable es la PROCEDENCIA del canal que escribió la celda, no la antigüedad del dato.**
+- **`G1109-1` (el digest infalsable) — CERRADA POR REPRODUCCIÓN, no por retirada, y `72-P4` falla.**
+  `c1806a92d806` es `md5₁₂` sobre el texto NORMALIZADO (`34.041 B`), no `sha256` sobre el fichero
+  (`35.147 B`). ⇒ **`72-L2`: obligación 86 pide «función Y ámbito» y esta KB sólo había interiorizado
+  la función.**
+- 🔴 **El agravante, que es de método: la respuesta llevaba desde `p1077` publicada en
+  `compose/code/p1077-copyleft-trigger/constants.tsv` y en `repos/foundations.md:2981`.** Un pase
+  gastó `110` combinaciones de fuerza bruta contra un dato que un `grep` sobre su propio repositorio
+  devolvía en un segundo. ⇒ **OBLIGACIÓN 87: antes de declarar un digest irreproducible, `grep` del
+  digest sobre `compose/code/`.**
+- 🟢 **Y el instrumento se recupera: `gh api search/repositories` responde `200`** y devuelve
+  estrellas y `spdx_id`, mientras **`gh api repos/{owner}/{repo}` devuelve cuerpo de rechazo con
+  `exit 0`** (*truthy*, el modo de fallo de `technology` 62 reproducido aquí). **`72-P6` falla y el
+  fallo es una ganancia.**
+
+📌 **Lo que este pase deja como saldo neto: dos lagunas cerradas, cinco celdas reparadas en
+`verticals/solutions.md`, un `NOASSERTION` resuelto (`OpenEduCat` = LGPL-3.0), dos piezas nuevas en el
+inventario intocable, y una corrección de vigencia sobre la única norma LATAM del material.**
