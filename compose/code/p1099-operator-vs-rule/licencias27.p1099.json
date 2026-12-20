@@ -1,0 +1,253 @@
+{
+ "pase": "p1099 (pase 61)",
+ "poblacion": "27 permisivas de clase A del censo alemán de p1098",
+ "instrumento": "git clone --depth 1 + listar raíz + leer bytes",
+ "n": 27,
+ "coinciden": 27,
+ "cambios_de_veredicto": 0,
+ "filas": [
+  {
+   "slug": "SchoolUtils/WebUntis",
+   "lic_api": "MIT",
+   "stars": 214,
+   "spdx_bytes": "MIT",
+   "fichero": "License",
+   "bytes": 1070,
+   "coincide": true
+  },
+  {
+   "slug": "JonasJoKuJonas/homeassistant-WebUntis",
+   "lic_api": "MIT",
+   "stars": 160,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1062,
+   "coincide": true
+  },
+  {
+   "slug": "ninocss/UntisPlus",
+   "lic_api": "MIT",
+   "stars": 48,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1064,
+   "coincide": true
+  },
+  {
+   "slug": "TobiasFranek/webuntis",
+   "lic_api": "MIT",
+   "stars": 28,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1070,
+   "coincide": true
+  },
+  {
+   "slug": "jot-koehler/webuntis-family-cards",
+   "lic_api": "MIT",
+   "stars": 23,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1073,
+   "coincide": true
+  },
+  {
+   "slug": "mrousavy/WebUntisSharp",
+   "lic_api": "MIT",
+   "stars": 14,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1069,
+   "coincide": true
+  },
+  {
+   "slug": "iraizo/webuntis-alarm",
+   "lic_api": "MIT",
+   "stars": 12,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1070,
+   "coincide": true
+  },
+  {
+   "slug": "HeikoGr/MMM-Webuntis",
+   "lic_api": "MIT",
+   "stars": 10,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1116,
+   "coincide": true
+  },
+  {
+   "slug": "luleyleo/untis-rs",
+   "lic_api": "MIT",
+   "stars": 9,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE.md",
+   "bytes": 1079,
+   "coincide": true
+  },
+  {
+   "slug": "Newan/ioBroker.webuntis",
+   "lic_api": "MIT",
+   "stars": 7,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1078,
+   "coincide": true
+  },
+  {
+   "slug": "MoFa-Development/plan-b",
+   "lic_api": "Apache-2.0",
+   "stars": 7,
+   "spdx_bytes": "Apache-2.0",
+   "fichero": "LICENSE.txt",
+   "bytes": 11357,
+   "coincide": true
+  },
+  {
+   "slug": "Airdevelopments/WebUntisAPI-Java",
+   "lic_api": "MIT",
+   "stars": 7,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1075,
+   "coincide": true
+  },
+  {
+   "slug": "thyed/MMM-Webuntis",
+   "lic_api": "MIT",
+   "stars": 6,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1062,
+   "coincide": true
+  },
+  {
+   "slug": "Keule0010/WebUntisAPI",
+   "lic_api": "MIT",
+   "stars": 6,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1064,
+   "coincide": true
+  },
+  {
+   "slug": "dev-ewann/WebUntisClient",
+   "lic_api": "MIT",
+   "stars": 6,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1065,
+   "coincide": true
+  },
+  {
+   "slug": "bedchem/POKYH",
+   "lic_api": "MIT",
+   "stars": 6,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1062,
+   "coincide": true
+  },
+  {
+   "slug": "IsAvaible/dart-webuntis",
+   "lic_api": "BSD-3-Clause",
+   "stars": 5,
+   "spdx_bytes": "BSD-3-Clause",
+   "fichero": "LICENSE",
+   "bytes": 1517,
+   "coincide": true
+  },
+  {
+   "slug": "Leo-Aqua/IServAPI",
+   "lic_api": "MIT",
+   "stars": 19,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1055,
+   "coincide": true
+  },
+  {
+   "slug": "githuber110/ranzenpost",
+   "lic_api": "MIT",
+   "stars": 9,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1068,
+   "coincide": true
+  },
+  {
+   "slug": "jjoswig/haiserv",
+   "lic_api": "MIT",
+   "stars": 4,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1064,
+   "coincide": true
+  },
+  {
+   "slug": "Leon-hk/iserv.py",
+   "lic_api": "MIT",
+   "stars": 4,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1072,
+   "coincide": true
+  },
+  {
+   "slug": "aimok04/iserv_exercise_discord_webhook",
+   "lic_api": "MIT",
+   "stars": 4,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1064,
+   "coincide": true
+  },
+  {
+   "slug": "MaximilianHausen/better-mebis",
+   "lic_api": "MIT",
+   "stars": 2,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1073,
+   "coincide": true
+  },
+  {
+   "slug": "sh-wsnes/mebis-kursbau",
+   "lic_api": "MIT",
+   "stars": 2,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1065,
+   "coincide": true
+  },
+  {
+   "slug": "okok7711/lernsax",
+   "lic_api": "MIT",
+   "stars": 14,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1065,
+   "coincide": true
+  },
+  {
+   "slug": "AloneArcticBear/LernsaxWikiDownloader",
+   "lic_api": "MIT",
+   "stars": 0,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1072,
+   "coincide": true
+  },
+  {
+   "slug": "alex-LE/ha-lernsax-mailbox",
+   "lic_api": "MIT",
+   "stars": 0,
+   "spdx_bytes": "MIT",
+   "fichero": "LICENSE",
+   "bytes": 1056,
+   "coincide": true
+  }
+ ]
+}

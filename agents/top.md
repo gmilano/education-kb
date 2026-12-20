@@ -4355,3 +4355,46 @@ de LATAM son las **12 filas LATAM de las 17** re-derivadas (ver `98-R6`), y ahí
 INSERVIBLE fuera del ámbito de la sesión: devuelve el cuerpo de rechazo para los 9 repositorios de
 plataforma. `search/repositories` SÍ funciona, y de ahí —y sólo de ahí— salen las licencias
 marcadas «API de búsqueda».**
+
+## Pase 61 (`p1099`, 2026-12-20) — Trece agentes abiertos POR BYTES y la capa agéntica que por fin existe: son servidores MCP de DATO PÚBLICO, no tutores
+
+🔴 **Este pase FALLA su propia predicción `61-P7`, que decía que `agents/top.md` no ganaría ninguna
+fila nueva verificable por bytes.** Ganó **trece**, y el fallo es informativo: los cuatro censos
+anteriores (árabe, hindi, alemán, LATAM) buscaron la capa agéntica **dentro del estrato de una
+lengua** y encontraron capas de clientes. Buscada por **función** (`education mcp server`,
+`pushed:>2026-09-20`) aparece de golpe, y tiene una forma que ningún censo por lengua podía ver:
+**no son tutores, son servidores MCP sobre DATO PÚBLICO de educación.**
+
+**Instrumento, declarado:** `git clone --depth 1` + listar la raíz + **leer el fichero de licencia
+por bytes** (`compose/code/p1099-operator-vs-rule/gate.py`). No se usó `gh api .../contents/`,
+que `technology 62` midió que devuelve cuerpo de rechazo con `exit 0`. **13/13 clonados,
+13/13 vivos por `git ls-remote`, control inventado `gmilano/repo-inventado-control-61` MUERTO.**
+
+| agente | repo | licencia (POR BYTES) | ★ | región | qué hace |
+|---|---|---|---|---|---|
+| `librus-mcp` | https://github.com/krzysztofbury/librus-mcp | **MIT** (1.071 B) | 19 | EMEA (Polonia) | Servidor MCP para Librus Synergia: notas, mensajes, asistencia |
+| `Skolverket-MCP` | https://github.com/isakskogstad/Skolverket-MCP | **MIT** (1.093 B) | 14 | EMEA (Suecia) | Servidor MCP sobre el dato abierto de la agencia nacional sueca |
+| `oecd-mcp-server` | https://github.com/cyanheads/oecd-mcp-server | **Apache-2.0** (11.317 B) | 5 | Global | Consulta de 1.500+ conjuntos estadísticos de la OCDE |
+| `blockhand-mcp` | https://github.com/gjlmotea/blockhand-mcp | **MIT** (1.065 B) | 6 | Global | MCP para Minecraft Education por el `/connect` oficial |
+| `Dzienniczek-CLI` | https://github.com/MatissowyMati/Dzienniczek-CLI | **MIT** (1.135 B) | 4 | EMEA (Polonia) | CLI pensada para agentes sobre VULCAN, eduVULCAN y Librus |
+| `eric-mcp-server` | https://github.com/SMABoundless/eric-mcp-server | **MIT** (1.069 B) | 2 | North America | Busca en ERIC (2 M+ registros de investigación educativa), sin clave |
+| `pddikti` | https://github.com/andikadevs/pddikti | 🔴 **AGPL-3.0** (34.523 B) | 2 | APAC (Indonesia) | API y MCP no oficiales del censo universitario PDDikti |
+| `global-education-mcp` | https://github.com/malkreide/global-education-mcp | **MIT** (1.069 B) | 1 | Global | UNESCO UIS: 4.000+ indicadores internacionales |
+| `uis-mcp-server` | https://github.com/SidneyBissoli/uis-mcp-server | **MIT** (1.088 B) | 1 | Global | UNESCO UIS con *provenance* por delante |
+| `hk-education-mcp-server` | https://github.com/hkopenai/hk-education-mcp-server | **MIT** (1.070 B) | 1 | APAC (Hong Kong) | Dato gubernamental de educación de Hong Kong |
+| `edu-workspace-mcp` | https://github.com/Kimmahone/edu-workspace-mcp | **MIT** (1.087 B) | 1 | Global | Google Workspace for Education: Docs, Sheets, Slides, Forms |
+| `xiaobao-mcp` | https://github.com/cyberElar/xiaobao-mcp | **MIT** (1.066 B) | 1 | APAC | Xiaobao Schoolis sobre Teams para educación, autoalojado |
+| `mobi-mcp` | https://github.com/alwoodm/mobi-mcp | **MIT** (1.071 B) | 0 | EMEA (Polonia) | *Scraper* + MCP de Mobidziennik (WizjaNet) |
+
+📌 **`61-L8`: la capa agéntica de `education` NO es de tutores — es de ACCESO A DATO.** Doce de las
+trece exponen un **registro, un censo o una estadística** (Skolverket, OCDE, ERIC, UNESCO UIS,
+PDDikti, dato de Hong Kong) o **el expediente del alumno en una plataforma cerrada** (Librus,
+VULCAN, Mobidziennik). **Ninguna de las trece es un tutor.** ⇒ Para un encargo esto cambia el
+verbo: lo que la comunidad ya resolvió es **LEER el sistema de registro**; lo que no hay hecho es
+la capa pedagógica encima. Eso es exactamente lo que vende un estudio.
+
+⚠️ **Lo que estas trece filas NO acreditan:** no se ha ejecutado ninguna (22.º pase sin ejecutar
+terceros, límite del entorno — `G1099-7`), no se ha auditado su código, y **el número de estrellas
+es bajísimo en diez de las trece** (≤6 ★). Son puntos de partida verificados en licencia y
+existencia, **no piezas probadas en producción.** La fila `pddikti` es **AGPL-3.0** y por tanto
+**no sirve para un derivado cerrado**: se integra por proceso separado o no se integra.

@@ -8444,3 +8444,143 @@ preocupación a la mitad equivocada del censo.** 🔵 Lo único que sobrevive es
 artefacto LATAM nuevo (el censo era alemán y cae entero en EMEA) y **no ejecutó ningún tercero:
 22.º pase.** **48 repositorios clonados y leídos** (22 del censo hindi, 17 de la re-derivación,
 9 de plataforma). **Leer no es ejecutar, y la diferencia se dice.**
+
+## T331 — El `41,7 %` LATAM sobrevive a un TERCER instrumento, y la deuda que lo amenazaba estaba mal planteada
+
+`G1098-2` abrió deuda contra la cifra más citada de esta KB: el **`41,7 %` de sustrato LATAM
+campus-cableado** (`57-L2`), porque `T330` había mostrado que `classify_portability` es un
+**umbral** que satura. El remedio que pedía era «un clasificador que CUENTE en vez de umbralizar».
+
+**Medido antes de ejecutar nada, y DEMOSTRADO en código** (`compose/code/p1099-operator-vs-rule/`,
+asertos `B1`-`B4`, `C1`-`C2`): sobre un conjunto de talla `≤1`, «¿existe algún `campus_prod`?» y
+«¿qué FRACCIÓN son `campus_prod`?» son **la misma función**. Bajo el operador que produjo el
+`41,7 %` (los `decisivos` de `p1095`), **las 12 filas LATAM son inalcanzables por la regla**: 3
+tienen `0` decisivos, 7 tienen `1`, y las 2 restantes están clavadas por su contenido
+(`blasestevez/unlam-mcp` da `3/3` de campus ⇒ razón `1,00`; `EduardoMilani8/mcp-enem` da `0/2`).
+
+⇒ **El clasificador que cuenta devuelve `5/12` = `41,7 %` EXACTO para los NUEVE umbrales probados
+en `(0,1]`.** Y el tercer instrumento, independiente de los dos anteriores —filtrar `campus_prod`
+exigiendo **marcador académico** sobre el inventario COMPLETO de `p1098`— devuelve **también
+`5/12`** (aserto `E1`).
+
+📌 **`61-L1`: el `41,7 %` queda CONFIRMADO por tres instrumentos con código y operadores distintos,
+y `G1098-2` se cierra POR MAL PLANTEADA.** La cifra no estaba sostenida por un umbral: estaba
+sostenida por el mundo.
+
+## T332 — 🔴 El cubo POR DEFECTO del clasificador es el veredicto MÁS CARO, y eso explica la saturación que `T330` vio
+
+`classify_portability` reparte cada literal en cubos y **lo que no reconoce cae en `campus_prod`**:
+es la rama `else` final. Medido sobre las 12 filas LATAM con el operador de inventario completo de
+`p1098` (aserto `E2`): **`47` literales en `campus_prod`, de los que sólo `8` llevan marcador
+académico ⇒ `39` son ruido (`83,0 %`).** Entre ese ruido hay cosas que **ni siquiera son
+anfitriones**: `c.id`, `p.id`, `t.id`, `m.id`, `archivo.name`, `ruta.name` — expresiones de código
+que el extractor confundió con dominios (asertos `D1`-`D3`).
+
+⇒ 📌 **`61-L2`: `T330` no midió un clasificador saturado por exceso de señal, sino un clasificador
+cuyo cubo por defecto absorbe el ruido del extractor Y LO ENVÍA AL VEREDICTO MÁS CARO.** Un
+instrumento sesgado hacia «caro» infla las horas facturables que la KB deduce, que es la dirección
+peligrosa. 🟢 **Y el ruido es SEPARABLE**: `academic_host('c.id')` es falso (aserto `D4`), así que
+el filtro estricto lo quita sin tocar la señal — y cuando se quita, sale el `41,7 %` otra vez.
+
+## T333 — «Umbral *vs* recuento» no es propiedad de la REGLA, es propiedad del OPERADOR
+
+Las cuatro combinaciones, medidas sobre la MISMA población de 12 filas:
+
+| operador | regla existencial | regla que cuenta (`u = 0,5`) | filas inalcanzables por la regla |
+|---|---|---|---|
+| `decisivos` de `p1095` | **5/12** (`41,7 %`) | **5/12** (`41,7 %`) | **12 de 12** |
+| inventario completo de `p1098` | **11/12** (`91,7 %`) | **9/12** (`75,0 %`) | **2 de 12** |
+
+Bajo el primer operador la regla **no puede** cambiar nada; bajo el segundo sí, y además el
+recuento se desploma al subir el umbral (`91,7 %` en `u=0,01` → `8,3 %` en `u=1,0`).
+
+📌 **`61-L3`, que extiende `62-L2` de `technology` a una tercera forma de instrumento:** igual que
+una restricción de ORDEN es propiedad del par (mundo, operador), **una regla de decisión sólo tiene
+poder discriminante si el operador le entrega más de un literal.** Discutir reglas sin declarar el
+operador es discutir nada. **La deuda `G1098-2` se re-abre, por tanto, contra el EXTRACTOR
+(`G1099-1`), que es donde estaba el problema desde el principio.**
+
+## T334 — La constante MIT es REAL, vale `162` palabras, y el normalizador que `technology` propuso la DESTRUYE
+
+Medido sobre **25 ficheros `LICENSE` MIT abiertos por bytes** en este pase, de 25 autores sin
+relación entre sí (aserto `M2`):
+
+| normalizador | valores distintos sobre 25 ficheros |
+|---|---|
+| crudo | **7** (165 · 167 · 168 · 169 · 170 · 171 · 174) |
+| el de `62-L6` (fuera TODA línea que contenga `copyright`) | **4** (66 · 70 · 139 · 141) |
+| sólo la línea de atribución `Copyright <año>` | **3** (162 · 164 · 166) |
+| **atribución + CABECERA opcional** | 🟢 **1** (`162`, los 25) |
+
+**Causa, medida y no supuesta:** el texto MIT contiene «copyright» **tres** veces —la atribución,
+la cláusula «The above copyright notice and this permission notice shall be included…» y
+«COPYRIGHT HOLDERS» del descargo de garantía—, así que un normalizador de LÍNEA borra cláusulas
+sustantivas, **y cuánto borra depende del ANCHO DE PLEGADO del fichero**: `luleyleo/untis-rs`, sin
+plegar, cae a 70 palabras; `okok7711/lernsax`, plegado a 80 columnas, conserva 139. La variación
+que quedaba después es **exactamente la cabecera**: sin cabecera `162`, con `MIT License` `164`,
+con `The MIT License (MIT)` `166`.
+
+📌 **`61-L4` CORRIGE `62-L6` de `technology`:** aquél midió `168·169` sobre **6** ficheros y
+concluyó que «la línea de copyright era TODA la diferencia». Con `n = 25` eso es falso en los dos
+sentidos —el crudo da 7 valores, no 2, y su normalizador da 4, no 1—. **La constante existe, pero
+es propiedad del par (licencia, normalizador) y el normalizador bueno opera sobre la ATRIBUCIÓN y
+la CABECERA, nunca sobre «toda línea que diga copyright».**
+
+## T335 — La capa agéntica de `education` existe y no es de tutores: es de ACCESO A DATO
+
+Cinco censos por LENGUA (árabe `p1096`, hindi `p1097`, alemán `p1098`, LATAM, francés) concluyeron
+«capa agéntica ≈ 0». Cambiando el eje de **lengua** a **función** (`education mcp server`,
+`pushed:>2026-09-20`) aparecen **13 piezas vivas, 12 permisivas, abiertas POR BYTES con 0 cambios
+de veredicto** y `13/13` vivas por `git ls-remote` con control inventado muerto.
+
+**Doce de las trece exponen un registro, un censo o una estadística** —Skolverket (Suecia), OCDE,
+ERIC, UNESCO UIS ×2, PDDikti (Indonesia), dato de Hong Kong, Google Workspace for Education— **o
+el expediente del alumno en una plataforma cerrada** —Librus ×2, VULCAN, Mobidziennik—.
+**Ninguna de las trece es un tutor.**
+
+📌 **`61-L8`: lo que la comunidad abierta ya ha resuelto en educación es LEER EL SISTEMA DE
+REGISTRO; la capa pedagógica encima no está hecha.** Para un estudio esto define el reparto: el
+conector se adopta, el tutor se construye. ⚠️ Diez de las trece tienen `≤6 ★` y **ninguna se ha
+ejecutado**: son puntos de partida verificados en licencia y existencia, no piezas probadas.
+
+## T336 — El diario electrónico es una categoría de plataforma propia, y Polonia tiene DOS
+
+Polonia, medida en este pase: **Librus Synergia `54,4 %` + VULCAN UONET+ `43,0 %` = `97,4 %`** de
+las 158 filas educativas. Con Alemania (WebUntis/IServ/LernSax/mebis) y Francia (Pronote) ya
+medidas, son **cuatro países y la misma forma**: producto de registro **cerrado** + capa de
+clientes **no oficiales** encima. No es un LMS —no sirve contenido—: es el expediente.
+
+🟢 **Y la higiene regional no es uniforme: `61-L7` mide `2,1×`.** Permisivas sobre educativas:
+**Polonia `74/158` = `46,8 %`** frente a **clase A alemana `27/119` = `22,7 %`**, con el mismo
+operador en los dos censos. 🔴 **Pero el patrón feo también se repite: la pieza MÁS GRANDE del
+estrato polaco (`Mati365/librus-api`, 216 ★) no tiene fichero de licencia**, cuarta región
+consecutiva en que el mayor del estrato es inutilizable.
+
+## §284 — Pase 61 (`p1099`): se cierra `G1098-2` en la dirección contraria a la que temía, el cubo por defecto resulta ser el culpable, y DOS de las tres nominaciones heredadas descansaban en una premisa sin medir
+
+**Sobre sellado** antes de la primera búsqueda y de la primera llamada a la API
+(`compose/predicciones_p1099.md`, **9.878 B**, `sha256_12 5fadcf297820`,
+`2026-12-20T10:38:40Z`), copia fuera del repo, **re-verificada al cerrar**.
+**Puerta escrita y EJECUTADA: 25 asertos, 0 en rojo** (uno, `E2`, salió **en rojo primero** y
+corrigió un recuento mío a mano: `57/9` → **`47/8`**, porque yo asumía `in_production=True` donde
+el inventario lleva la bandera medida).
+
+**Marcador del sobre: 4 aciertos · 1 parcial · 2 FALLOS DECLARADOS.**
+
+| predicción | resultado |
+|---|---|
+| **`61-P1`** el `41,7 %` sobrevive para TODO `u ∈ (0,1]` | 🟢 **ACIERTO FUERTE.** `5/12` en los 9 umbrales, y la puerta demuestra `12/12` filas inalcanzables |
+| **`61-P2`** `≤2` de 12 con `u=0,5` bajo el operador de `p1098` | 🔴 **FALLO.** Salieron **`9`**. Predije que el ruido DILUIRÍA la cuota; **la INFLA**, porque el ruido cae en `campus_prod` |
+| **`61-P3`** el operador es la variable, no la regla | 🟢 **ACIERTO** por su condición declarada (`5` vs `11`, distintos) — ⚠️ **con la premisa rota**: la enuncié como «si `P1` y `P2` aciertan ambas», y `P2` falló |
+| **`61-P4`** `0` cambios de veredicto donde el SPDX no está vacío | 🟢 **ACIERTO sobre DOS poblaciones**: `27/27` alemanas **+** `13/13` agentes = `40/40` |
+| **`61-P5`** ningún cúmulo de un producto `>30 %` del estrato | 🔴 **FALLO.** Librus es el **`45,7 %`**. Pero la premisa de la nominación también era falsa: **Polonia sí tiene plataforma dominante, y dos** |
+| **`61-P6`** cifras de tercero incompatibles, sin fuente primaria | 🟢 **ACIERTO.** Dispersión año en curso `1,27×`, horizonte largo `1,96×`; **cero** fuentes primarias verificables |
+| **`61-P7`** `agents/top.md` no gana ninguna fila | 🔴 **FALLO, y el más útil.** Ganó **13** |
+
+🔴 **El patrón que este pase deja escrito para el siguiente: `2` de las `3` nominaciones técnicas
+de `p1098` apoyaban en una premisa que nadie había medido.** La `#1` daba por hecho que el `41,7 %`
+se había medido con un instrumento saturado (se midió con otro operador, donde la regla no alcanza)
+y la `#3` daba por hecho que Polonia no tenía plataforma dominante (tiene dos). **Ninguna de las
+dos premisas costaba más de diez minutos de comprobación.** ⇒ 📌 **Obligación 84, propuesta: toda
+nominación declara su premisa como PROPOSICIÓN COMPROBABLE y el pase que la recoge la comprueba
+ANTES de gastar el presupuesto en el remedio.**

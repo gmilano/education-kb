@@ -4,6 +4,36 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1099) — **🥇🥇🥇 LA CAPA AGÉNTICA DE `education` EXISTÍA Y LOS CINCO CENSOS ANTERIORES NO PODÍAN VERLA: NO SE BUSCA POR LENGUA, SE BUSCA POR FUNCIÓN. TRECE AGENTES ABIERTOS POR BYTES, Y NINGUNO ES UN TUTOR.** Los pases 56-60 censaron árabe, hindi, alemán y LATAM y concluyeron «capa agéntica ≈ 0». Este pase cambió el EJE —`education mcp server`, `pushed:>2026-09-20`— y salieron **13 piezas vivas, 12 permisivas, abiertas POR BYTES con 0 cambios de veredicto.** 🔴 **Mi predicción `61-P7` decía que no entraría NINGUNA: FALLADA, y es el fallo más útil del pase.**
+
+**Sobre sellado antes de la primera búsqueda y de la primera llamada a la API** (`compose/predicciones_p1099.md`, **9.878 B**, `sha256_12 5fadcf297820`, `2026-12-20T10:38:40Z`), copia fuera del repo y re-verificada al cerrar.
+
+📌 **`61-L8` — el hallazgo que reordena el censo: la capa agéntica de esta industria es de ACCESO A DATO, no de pedagogía.** Doce de las trece exponen un registro público (Skolverket sueco, OCDE, ERIC, UNESCO UIS, PDDikti indonesio, dato de Hong Kong) o el expediente del alumno en una plataforma cerrada (Librus, VULCAN, Mobidziennik). **Cero tutores.** ⇒ Lo que la comunidad ya resolvió es **leer el sistema de registro**; la capa pedagógica encima **no está hecha**, y ése es el hueco vendible.
+
+| agente | licencia POR BYTES | ★ | región |
+|---|---|---|---|
+| [`krzysztofbury/librus-mcp`](https://github.com/krzysztofbury/librus-mcp) | **MIT** (1.071 B) | 19 | EMEA (Polonia) |
+| [`isakskogstad/Skolverket-MCP`](https://github.com/isakskogstad/Skolverket-MCP) | **MIT** (1.093 B) | 14 | EMEA (Suecia) |
+| [`gjlmotea/blockhand-mcp`](https://github.com/gjlmotea/blockhand-mcp) | **MIT** (1.065 B) | 6 | Global |
+| [`cyanheads/oecd-mcp-server`](https://github.com/cyanheads/oecd-mcp-server) | **Apache-2.0** (11.317 B) | 5 | Global |
+| [`MatissowyMati/Dzienniczek-CLI`](https://github.com/MatissowyMati/Dzienniczek-CLI) | **MIT** (1.135 B) | 4 | EMEA (Polonia) |
+| [`SMABoundless/eric-mcp-server`](https://github.com/SMABoundless/eric-mcp-server) | **MIT** (1.069 B) | 2 | North America |
+| [`andikadevs/pddikti`](https://github.com/andikadevs/pddikti) | 🔴 **AGPL-3.0** (34.523 B) | 2 | APAC (Indonesia) |
+| [`malkreide/global-education-mcp`](https://github.com/malkreide/global-education-mcp) | **MIT** (1.069 B) | 1 | Global |
+| [`SidneyBissoli/uis-mcp-server`](https://github.com/SidneyBissoli/uis-mcp-server) | **MIT** (1.088 B) | 1 | Global |
+| [`hkopenai/hk-education-mcp-server`](https://github.com/hkopenai/hk-education-mcp-server) | **MIT** (1.070 B) | 1 | APAC (Hong Kong) |
+| [`Kimmahone/edu-workspace-mcp`](https://github.com/Kimmahone/edu-workspace-mcp) | **MIT** (1.087 B) | 1 | Global |
+| [`cyberElar/xiaobao-mcp`](https://github.com/cyberElar/xiaobao-mcp) | **MIT** (1.066 B) | 1 | APAC |
+| [`alwoodm/mobi-mcp`](https://github.com/alwoodm/mobi-mcp) | **MIT** (1.071 B) | 0 | EMEA (Polonia) |
+
+🔴 **Y la advertencia que va pegada a la tabla: diez de las trece tienen `≤6 ★`.** Verificadas en licencia y existencia, **no en producción**; **0 terceros ejecutados** (límite del entorno, `G1099-7`).
+
+🥇🥇 **SEGUNDO TITULAR — `61-P4` ACERTADA SOBRE DOS POBLACIONES INDEPENDIENTES: el campo SPDX de la API es EXACTO donde no está vacío.** `27/27` permisivas alemanas de clase A (nominación `#2`) **+** `13/13` de estos agentes = **40/40 coincidencias, 0 cambios de veredicto**. La razón se declaró ANTES de medir: el campo de `search/repositories` es la salida de `licensee` sobre EL FICHERO, y **la lengua del repo no entra en esa detección** — por eso el alemán no podía salir distinto del hindi, y no salió.
+
+🔴 **TERCER TITULAR — MI PROPIO INSTRUMENTO FALLÓ PERMISIVO Y LO CAZÓ UN ASERTO.** La primera corrida de la verificación por bytes dio **`NO_FILE` en 27 de 27**, y era FALSO: el guión de clonado usó `tr '/' '__'` —que mapea UN carácter a UN carácter— y escribió `Owner_repo` donde el verificador buscaba `Owner__repo`. **`license_files()` devolvía `[]` para un directorio INEXISTENTE, de modo que «no hay licencia» y «he mirado donde no era» salían con la misma cara.** Es el mismo fallo permisivo que `technology 62` cazó en `gh api contents`, cometido por mí 👉 **ahora `license_files()` lanza `CloneAusente` y el caso se CONSERVA en la puerta (aserto `L7`)**. 📌 **`61-L9`: un censo de AUSENCIA sólo vale si su instrumento sabe distinguir ausencia de mala puntería.**
+
+**Puerta:** `compose/code/p1099-operator-vs-rule/` (`gate.py` + `test_gate.py` + `adjudicacion.py` + `verifica_licencias.py` + `censo_pl.py` + 3 *snapshots*), **ESCRITA Y EJECUTADA: 25 asertos, 0 en rojo** — y uno de ellos (`E2`) salió **en rojo primero** y corrigió un recuento mío a mano (57/9 → **47/8**, porque yo asumía `in_production=True` y el inventario lleva la bandera medida).
+
 ## `2026-12-20` (p1098) — **🥇🥇🥇 EL CENSO ALEMÁN REFUTA A LAS DOS LECTURAS EN COMPETENCIA A LA VEZ: NI `T319` (TRANSLITERACIÓN) NI `59-L1` (LO QUE LA COMUNIDAD TECLEA). GANA EL NOMBRE DE PRODUCTO, POR `5,0×` Y `9,0×` — Y EL PREDICTOR NO ES LINGÜÍSTICO.** La nominación `#2` mandó censar alemán porque allí las dos lecturas divergen. Se hizo al pie: **14 *tokens*, 4 clases (una de CONTROL que la nominación no pedía), sobre de 10.254 B sellado antes de la primera búsqueda** (`sha256_12 708d1d2a2e4a`, `2026-12-20T09:38:46Z`).
 
 ### `98-R1` — El marcador por clase, un solo criterio, puerta en verde (30 asertos, 0 rojos)

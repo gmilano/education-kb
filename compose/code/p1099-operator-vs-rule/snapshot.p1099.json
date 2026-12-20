@@ -1,0 +1,548 @@
+{
+ "pase": "p1099 (pase 61)",
+ "poblacion": "12 filas LATAM de snapshot17.p1098.json",
+ "operadores": {
+  "p1095_decisivos": {
+   "filas": [
+    {
+     "slug": "blasestevez/unlam-mcp",
+     "n_entrada": 3,
+     "n_clasificables": 3,
+     "n_campus_prod": 3,
+     "share": 1.0,
+     "existencial": "CAMPUS_WIRED",
+     "inalcanzable_por_la_regla": true,
+     "contando": {
+      "0.0100": "CAMPUS_WIRED",
+      "0.1000": "CAMPUS_WIRED",
+      "0.2500": "CAMPUS_WIRED",
+      "0.3333": "CAMPUS_WIRED",
+      "0.5000": "CAMPUS_WIRED",
+      "0.6000": "CAMPUS_WIRED",
+      "0.7500": "CAMPUS_WIRED",
+      "0.9000": "CAMPUS_WIRED",
+      "1.0000": "CAMPUS_WIRED"
+     }
+    },
+    {
+     "slug": "DanfleEG/moodle-mcp-unalm",
+     "n_entrada": 1,
+     "n_clasificables": 1,
+     "n_campus_prod": 1,
+     "share": 1.0,
+     "existencial": "CAMPUS_WIRED",
+     "inalcanzable_por_la_regla": true,
+     "contando": {
+      "0.0100": "CAMPUS_WIRED",
+      "0.1000": "CAMPUS_WIRED",
+      "0.2500": "CAMPUS_WIRED",
+      "0.3333": "CAMPUS_WIRED",
+      "0.5000": "CAMPUS_WIRED",
+      "0.6000": "CAMPUS_WIRED",
+      "0.7500": "CAMPUS_WIRED",
+      "0.9000": "CAMPUS_WIRED",
+      "1.0000": "CAMPUS_WIRED"
+     }
+    },
+    {
+     "slug": "bernoulli2005/fcefyn-mcp",
+     "n_entrada": 1,
+     "n_clasificables": 1,
+     "n_campus_prod": 1,
+     "share": 1.0,
+     "existencial": "CAMPUS_WIRED",
+     "inalcanzable_por_la_regla": true,
+     "contando": {
+      "0.0100": "CAMPUS_WIRED",
+      "0.1000": "CAMPUS_WIRED",
+      "0.2500": "CAMPUS_WIRED",
+      "0.3333": "CAMPUS_WIRED",
+      "0.5000": "CAMPUS_WIRED",
+      "0.6000": "CAMPUS_WIRED",
+      "0.7500": "CAMPUS_WIRED",
+      "0.9000": "CAMPUS_WIRED",
+      "1.0000": "CAMPUS_WIRED"
+     }
+    },
+    {
+     "slug": "muitomou/moodle-mcp-aula-usm",
+     "n_entrada": 1,
+     "n_clasificables": 1,
+     "n_campus_prod": 1,
+     "share": 1.0,
+     "existencial": "CAMPUS_WIRED",
+     "inalcanzable_por_la_regla": true,
+     "contando": {
+      "0.0100": "CAMPUS_WIRED",
+      "0.1000": "CAMPUS_WIRED",
+      "0.2500": "CAMPUS_WIRED",
+      "0.3333": "CAMPUS_WIRED",
+      "0.5000": "CAMPUS_WIRED",
+      "0.6000": "CAMPUS_WIRED",
+      "0.7500": "CAMPUS_WIRED",
+      "0.9000": "CAMPUS_WIRED",
+      "1.0000": "CAMPUS_WIRED"
+     }
+    },
+    {
+     "slug": "diegosucasacacohata-wq/ucsp-aula-virtual-mcp",
+     "n_entrada": 1,
+     "n_clasificables": 1,
+     "n_campus_prod": 1,
+     "share": 1.0,
+     "existencial": "CAMPUS_WIRED",
+     "inalcanzable_por_la_regla": true,
+     "contando": {
+      "0.0100": "CAMPUS_WIRED",
+      "0.1000": "CAMPUS_WIRED",
+      "0.2500": "CAMPUS_WIRED",
+      "0.3333": "CAMPUS_WIRED",
+      "0.5000": "CAMPUS_WIRED",
+      "0.6000": "CAMPUS_WIRED",
+      "0.7500": "CAMPUS_WIRED",
+      "0.9000": "CAMPUS_WIRED",
+      "1.0000": "CAMPUS_WIRED"
+     }
+    },
+    {
+     "slug": "EduardoMilani8/mcp-enem",
+     "n_entrada": 2,
+     "n_clasificables": 2,
+     "n_campus_prod": 0,
+     "share": 0.0,
+     "existencial": "AUTHOR_API",
+     "inalcanzable_por_la_regla": true,
+     "contando": {
+      "0.0100": "AUTHOR_API",
+      "0.1000": "AUTHOR_API",
+      "0.2500": "AUTHOR_API",
+      "0.3333": "AUTHOR_API",
+      "0.5000": "AUTHOR_API",
+      "0.6000": "AUTHOR_API",
+      "0.7500": "AUTHOR_API",
+      "0.9000": "AUTHOR_API",
+      "1.0000": "AUTHOR_API"
+     }
+    },
+    {
+     "slug": "GuilhermeScarpini/agente-bncc-professores",
+     "n_entrada": 1,
+     "n_clasificables": 1,
+     "n_campus_prod": 0,
+     "share": 0.0,
+     "existencial": "NATIONAL_ENDPOINT",
+     "inalcanzable_por_la_regla": true,
+     "contando": {
+      "0.0100": "NATIONAL_ENDPOINT",
+      "0.1000": "NATIONAL_ENDPOINT",
+      "0.2500": "NATIONAL_ENDPOINT",
+      "0.3333": "NATIONAL_ENDPOINT",
+      "0.5000": "NATIONAL_ENDPOINT",
+      "0.6000": "NATIONAL_ENDPOINT",
+      "0.7500": "NATIONAL_ENDPOINT",
+      "0.9000": "NATIONAL_ENDPOINT",
+      "1.0000": "NATIONAL_ENDPOINT"
+     }
+    },
+    {
+     "slug": "dan-paiva/bncc-retrieval",
+     "n_entrada": 1,
+     "n_clasificables": 1,
+     "n_campus_prod": 0,
+     "share": 0.0,
+     "existencial": "NATIONAL_ENDPOINT",
+     "inalcanzable_por_la_regla": true,
+     "contando": {
+      "0.0100": "NATIONAL_ENDPOINT",
+      "0.1000": "NATIONAL_ENDPOINT",
+      "0.2500": "NATIONAL_ENDPOINT",
+      "0.3333": "NATIONAL_ENDPOINT",
+      "0.5000": "NATIONAL_ENDPOINT",
+      "0.6000": "NATIONAL_ENDPOINT",
+      "0.7500": "NATIONAL_ENDPOINT",
+      "0.9000": "NATIONAL_ENDPOINT",
+      "1.0000": "NATIONAL_ENDPOINT"
+     }
+    },
+    {
+     "slug": "FernandoAlmeidaPinto/enem-extractor",
+     "n_entrada": 0,
+     "n_clasificables": 0,
+     "n_campus_prod": 0,
+     "share": null,
+     "existencial": "NO_HOST",
+     "inalcanzable_por_la_regla": true,
+     "contando": {
+      "0.0100": "NO_HOST",
+      "0.1000": "NO_HOST",
+      "0.2500": "NO_HOST",
+      "0.3333": "NO_HOST",
+      "0.5000": "NO_HOST",
+      "0.6000": "NO_HOST",
+      "0.7500": "NO_HOST",
+      "0.9000": "NO_HOST",
+      "1.0000": "NO_HOST"
+     }
+    },
+    {
+     "slug": "reinaldoef-lp/grafo-bncc-matematica",
+     "n_entrada": 1,
+     "n_clasificables": 1,
+     "n_campus_prod": 0,
+     "share": 0.0,
+     "existencial": "AUTHOR_API",
+     "inalcanzable_por_la_regla": true,
+     "contando": {
+      "0.0100": "AUTHOR_API",
+      "0.1000": "AUTHOR_API",
+      "0.2500": "AUTHOR_API",
+      "0.3333": "AUTHOR_API",
+      "0.5000": "AUTHOR_API",
+      "0.6000": "AUTHOR_API",
+      "0.7500": "AUTHOR_API",
+      "0.9000": "AUTHOR_API",
+      "1.0000": "AUTHOR_API"
+     }
+    },
+    {
+     "slug": "Juinuuuuw/OpenBNCC",
+     "n_entrada": 0,
+     "n_clasificables": 0,
+     "n_campus_prod": 0,
+     "share": null,
+     "existencial": "NO_HOST",
+     "inalcanzable_por_la_regla": true,
+     "contando": {
+      "0.0100": "NO_HOST",
+      "0.1000": "NO_HOST",
+      "0.2500": "NO_HOST",
+      "0.3333": "NO_HOST",
+      "0.5000": "NO_HOST",
+      "0.6000": "NO_HOST",
+      "0.7500": "NO_HOST",
+      "0.9000": "NO_HOST",
+      "1.0000": "NO_HOST"
+     }
+    },
+    {
+     "slug": "outcast2020/bncc-arara",
+     "n_entrada": 0,
+     "n_clasificables": 0,
+     "n_campus_prod": 0,
+     "share": null,
+     "existencial": "NO_HOST",
+     "inalcanzable_por_la_regla": true,
+     "contando": {
+      "0.0100": "NO_HOST",
+      "0.1000": "NO_HOST",
+      "0.2500": "NO_HOST",
+      "0.3333": "NO_HOST",
+      "0.5000": "NO_HOST",
+      "0.6000": "NO_HOST",
+      "0.7500": "NO_HOST",
+      "0.9000": "NO_HOST",
+      "1.0000": "NO_HOST"
+     }
+    }
+   ],
+   "campus_wired_existencial": 5,
+   "pct_existencial": 41.7,
+   "campus_wired_contando_por_umbral": {
+    "0.0100": 5,
+    "0.1000": 5,
+    "0.2500": 5,
+    "0.3333": 5,
+    "0.5000": 5,
+    "0.6000": 5,
+    "0.7500": 5,
+    "0.9000": 5,
+    "1.0000": 5
+   },
+   "pct_contando_por_umbral": {
+    "0.0100": 41.7,
+    "0.1000": 41.7,
+    "0.2500": 41.7,
+    "0.3333": 41.7,
+    "0.5000": 41.7,
+    "0.6000": 41.7,
+    "0.7500": 41.7,
+    "0.9000": 41.7,
+    "1.0000": 41.7
+   },
+   "filas_inalcanzables_por_la_regla": 12
+  },
+  "p1098_inventario": {
+   "filas": [
+    {
+     "slug": "blasestevez/unlam-mcp",
+     "n_entrada": 11,
+     "n_clasificables": 11,
+     "n_campus_prod": 10,
+     "share": 0.9090909090909091,
+     "existencial": "CAMPUS_WIRED",
+     "inalcanzable_por_la_regla": false,
+     "contando": {
+      "0.0100": "CAMPUS_WIRED",
+      "0.1000": "CAMPUS_WIRED",
+      "0.2500": "CAMPUS_WIRED",
+      "0.3333": "CAMPUS_WIRED",
+      "0.5000": "CAMPUS_WIRED",
+      "0.6000": "CAMPUS_WIRED",
+      "0.7500": "CAMPUS_WIRED",
+      "0.9000": "CAMPUS_WIRED",
+      "1.0000": "AUTHOR_API"
+     }
+    },
+    {
+     "slug": "DanfleEG/moodle-mcp-unalm",
+     "n_entrada": 6,
+     "n_clasificables": 6,
+     "n_campus_prod": 3,
+     "share": 0.5,
+     "existencial": "CAMPUS_WIRED",
+     "inalcanzable_por_la_regla": false,
+     "contando": {
+      "0.0100": "CAMPUS_WIRED",
+      "0.1000": "CAMPUS_WIRED",
+      "0.2500": "CAMPUS_WIRED",
+      "0.3333": "CAMPUS_WIRED",
+      "0.5000": "CAMPUS_WIRED",
+      "0.6000": "TEST_ONLY",
+      "0.7500": "TEST_ONLY",
+      "0.9000": "TEST_ONLY",
+      "1.0000": "TEST_ONLY"
+     }
+    },
+    {
+     "slug": "bernoulli2005/fcefyn-mcp",
+     "n_entrada": 6,
+     "n_clasificables": 6,
+     "n_campus_prod": 3,
+     "share": 0.5,
+     "existencial": "CAMPUS_WIRED",
+     "inalcanzable_por_la_regla": false,
+     "contando": {
+      "0.0100": "CAMPUS_WIRED",
+      "0.1000": "CAMPUS_WIRED",
+      "0.2500": "CAMPUS_WIRED",
+      "0.3333": "CAMPUS_WIRED",
+      "0.5000": "CAMPUS_WIRED",
+      "0.6000": "AUTHOR_API",
+      "0.7500": "AUTHOR_API",
+      "0.9000": "AUTHOR_API",
+      "1.0000": "AUTHOR_API"
+     }
+    },
+    {
+     "slug": "muitomou/moodle-mcp-aula-usm",
+     "n_entrada": 13,
+     "n_clasificables": 13,
+     "n_campus_prod": 6,
+     "share": 0.46153846153846156,
+     "existencial": "CAMPUS_WIRED",
+     "inalcanzable_por_la_regla": false,
+     "contando": {
+      "0.0100": "CAMPUS_WIRED",
+      "0.1000": "CAMPUS_WIRED",
+      "0.2500": "CAMPUS_WIRED",
+      "0.3333": "CAMPUS_WIRED",
+      "0.5000": "AUTHOR_API",
+      "0.6000": "AUTHOR_API",
+      "0.7500": "AUTHOR_API",
+      "0.9000": "AUTHOR_API",
+      "1.0000": "AUTHOR_API"
+     }
+    },
+    {
+     "slug": "diegosucasacacohata-wq/ucsp-aula-virtual-mcp",
+     "n_entrada": 6,
+     "n_clasificables": 6,
+     "n_campus_prod": 3,
+     "share": 0.5,
+     "existencial": "CAMPUS_WIRED",
+     "inalcanzable_por_la_regla": false,
+     "contando": {
+      "0.0100": "CAMPUS_WIRED",
+      "0.1000": "CAMPUS_WIRED",
+      "0.2500": "CAMPUS_WIRED",
+      "0.3333": "CAMPUS_WIRED",
+      "0.5000": "CAMPUS_WIRED",
+      "0.6000": "AUTHOR_API",
+      "0.7500": "AUTHOR_API",
+      "0.9000": "AUTHOR_API",
+      "1.0000": "AUTHOR_API"
+     }
+    },
+    {
+     "slug": "EduardoMilani8/mcp-enem",
+     "n_entrada": 7,
+     "n_clasificables": 7,
+     "n_campus_prod": 3,
+     "share": 0.42857142857142855,
+     "existencial": "CAMPUS_WIRED",
+     "inalcanzable_por_la_regla": false,
+     "contando": {
+      "0.0100": "CAMPUS_WIRED",
+      "0.1000": "CAMPUS_WIRED",
+      "0.2500": "CAMPUS_WIRED",
+      "0.3333": "CAMPUS_WIRED",
+      "0.5000": "NATIONAL_ENDPOINT",
+      "0.6000": "NATIONAL_ENDPOINT",
+      "0.7500": "NATIONAL_ENDPOINT",
+      "0.9000": "NATIONAL_ENDPOINT",
+      "1.0000": "NATIONAL_ENDPOINT"
+     }
+    },
+    {
+     "slug": "GuilhermeScarpini/agente-bncc-professores",
+     "n_entrada": 13,
+     "n_clasificables": 13,
+     "n_campus_prod": 11,
+     "share": 0.8461538461538461,
+     "existencial": "CAMPUS_WIRED",
+     "inalcanzable_por_la_regla": false,
+     "contando": {
+      "0.0100": "CAMPUS_WIRED",
+      "0.1000": "CAMPUS_WIRED",
+      "0.2500": "CAMPUS_WIRED",
+      "0.3333": "CAMPUS_WIRED",
+      "0.5000": "CAMPUS_WIRED",
+      "0.6000": "CAMPUS_WIRED",
+      "0.7500": "CAMPUS_WIRED",
+      "0.9000": "NATIONAL_ENDPOINT",
+      "1.0000": "NATIONAL_ENDPOINT"
+     }
+    },
+    {
+     "slug": "dan-paiva/bncc-retrieval",
+     "n_entrada": 3,
+     "n_clasificables": 3,
+     "n_campus_prod": 2,
+     "share": 0.6666666666666666,
+     "existencial": "CAMPUS_WIRED",
+     "inalcanzable_por_la_regla": false,
+     "contando": {
+      "0.0100": "CAMPUS_WIRED",
+      "0.1000": "CAMPUS_WIRED",
+      "0.2500": "CAMPUS_WIRED",
+      "0.3333": "CAMPUS_WIRED",
+      "0.5000": "CAMPUS_WIRED",
+      "0.6000": "CAMPUS_WIRED",
+      "0.7500": "NATIONAL_ENDPOINT",
+      "0.9000": "NATIONAL_ENDPOINT",
+      "1.0000": "NATIONAL_ENDPOINT"
+     }
+    },
+    {
+     "slug": "FernandoAlmeidaPinto/enem-extractor",
+     "n_entrada": 2,
+     "n_clasificables": 2,
+     "n_campus_prod": 1,
+     "share": 0.5,
+     "existencial": "CAMPUS_WIRED",
+     "inalcanzable_por_la_regla": false,
+     "contando": {
+      "0.0100": "CAMPUS_WIRED",
+      "0.1000": "CAMPUS_WIRED",
+      "0.2500": "CAMPUS_WIRED",
+      "0.3333": "CAMPUS_WIRED",
+      "0.5000": "CAMPUS_WIRED",
+      "0.6000": "TEST_ONLY",
+      "0.7500": "TEST_ONLY",
+      "0.9000": "TEST_ONLY",
+      "1.0000": "TEST_ONLY"
+     }
+    },
+    {
+     "slug": "reinaldoef-lp/grafo-bncc-matematica",
+     "n_entrada": 7,
+     "n_clasificables": 7,
+     "n_campus_prod": 4,
+     "share": 0.5714285714285714,
+     "existencial": "CAMPUS_WIRED",
+     "inalcanzable_por_la_regla": false,
+     "contando": {
+      "0.0100": "CAMPUS_WIRED",
+      "0.1000": "CAMPUS_WIRED",
+      "0.2500": "CAMPUS_WIRED",
+      "0.3333": "CAMPUS_WIRED",
+      "0.5000": "CAMPUS_WIRED",
+      "0.6000": "NATIONAL_ENDPOINT",
+      "0.7500": "NATIONAL_ENDPOINT",
+      "0.9000": "NATIONAL_ENDPOINT",
+      "1.0000": "NATIONAL_ENDPOINT"
+     }
+    },
+    {
+     "slug": "Juinuuuuw/OpenBNCC",
+     "n_entrada": 1,
+     "n_clasificables": 1,
+     "n_campus_prod": 1,
+     "share": 1.0,
+     "existencial": "CAMPUS_WIRED",
+     "inalcanzable_por_la_regla": true,
+     "contando": {
+      "0.0100": "CAMPUS_WIRED",
+      "0.1000": "CAMPUS_WIRED",
+      "0.2500": "CAMPUS_WIRED",
+      "0.3333": "CAMPUS_WIRED",
+      "0.5000": "CAMPUS_WIRED",
+      "0.6000": "CAMPUS_WIRED",
+      "0.7500": "CAMPUS_WIRED",
+      "0.9000": "CAMPUS_WIRED",
+      "1.0000": "CAMPUS_WIRED"
+     }
+    },
+    {
+     "slug": "outcast2020/bncc-arara",
+     "n_entrada": 0,
+     "n_clasificables": 0,
+     "n_campus_prod": 0,
+     "share": null,
+     "existencial": "NO_HOST",
+     "inalcanzable_por_la_regla": true,
+     "contando": {
+      "0.0100": "NO_HOST",
+      "0.1000": "NO_HOST",
+      "0.2500": "NO_HOST",
+      "0.3333": "NO_HOST",
+      "0.5000": "NO_HOST",
+      "0.6000": "NO_HOST",
+      "0.7500": "NO_HOST",
+      "0.9000": "NO_HOST",
+      "1.0000": "NO_HOST"
+     }
+    }
+   ],
+   "campus_wired_existencial": 11,
+   "pct_existencial": 91.7,
+   "campus_wired_contando_por_umbral": {
+    "0.0100": 11,
+    "0.1000": 11,
+    "0.2500": 11,
+    "0.3333": 11,
+    "0.5000": 9,
+    "0.6000": 4,
+    "0.7500": 3,
+    "0.9000": 2,
+    "1.0000": 1
+   },
+   "pct_contando_por_umbral": {
+    "0.0100": 91.7,
+    "0.1000": 91.7,
+    "0.2500": 91.7,
+    "0.3333": 91.7,
+    "0.5000": 75.0,
+    "0.6000": 33.3,
+    "0.7500": 25.0,
+    "0.9000": 16.7,
+    "1.0000": 8.3
+   },
+   "filas_inalcanzables_por_la_regla": 2
+  }
+ },
+ "asumidos_in_production": {
+  "p1095_decisivos": [],
+  "p1098_inventario": []
+ }
+}

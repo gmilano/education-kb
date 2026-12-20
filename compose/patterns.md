@@ -9695,3 +9695,114 @@ afirmación sobre el mundo y hay que medirla, no suponerla. El instrumento es el
 5. **Escribe la precedencia.** Si el desempate entre clases vive sólo en el orden de los `if`,
    el *snapshot* no lo contiene. Y `60-L7`: **comprueba además que la entrada no esté mutilada**,
    porque una precedencia correcta sobre una entrada incompleta da un error reproducible.
+
+## Recetas `P699`–`P702` — añadido `p1099`
+
+Las cuatro salen de lo medido en este pase y **nombran repos abiertos POR BYTES**. Ninguna se ha
+ejecutado (`G1099-7`, 22.º pase sin ejecutar terceros: límite del entorno, no política).
+
+### `P699` — Agente sobre el diario electrónico, sin tocar el diario (PL · DE · FR)
+
+**Cuándo:** el cliente —ministerio, red de colegios, proveedor de familias— quiere IA sobre notas,
+asistencia o mensajería, y el registro es **Librus, VULCAN, WebUntis, IServ o Pronote**, todos
+**cerrados** (`T336`).
+
+**Por qué así:** no hay plataforma que bifurcar. Lo que existe es la capa de clientes no oficiales,
+y desde este pase incluye servidores MCP. La bifurcación no es una opción; el conector sí.
+
+```
+  [ Librus Synergia / VULCAN UONET+ ]   ← producto CERRADO, no se toca
+                 │  HTTP no oficial
+    ┌────────────┴─────────────┐
+    │  krzysztofbury/librus-mcp │  MIT, 1.071 B por bytes, 19★   (Librus)
+    │  kapi2289/vulcan-api      │  MIT, 81★                      (VULCAN)
+    │  alwoodm/mobi-mcp         │  MIT, 1.071 B por bytes        (Mobidziennik)
+    │  MatissowyMati/Dzienniczek-CLI │ MIT, 1.135 B, CLI para agentes
+    └────────────┬─────────────┘
+                 │  MCP (stdio o HTTP)
+         [ tu agente / tu producto ]   ← aquí va TU código, y es obra separada
+```
+
+- **Paso 1 — triaje de licencia POR ARTEFACTO, no por proyecto.** `librus-mcp` y `vulcan-api` son
+  MIT; pero [`RustySnek/librus-apix`](https://github.com/RustySnek/librus-apix) es **GPL-3.0** y
+  [`SimonB50/librusek`](https://github.com/SimonB50/librusek) es **AGPL-3.0**: elegir el envoltorio
+  equivocado te mete el copyleft en el producto. **Corre `G1` antes de escribir una línea.**
+- **Paso 2 — asume que el contrato se rompe.** Ninguna de estas APIs es oficial (`G1099-6`). Aísla
+  el cliente tras un interfaz propio y ten pruebas de contrato contra respuestas grabadas.
+- **Paso 3 — el agente NO lee el registro directamente.** Expón sólo las herramientas MCP que la
+  tarea necesita (notas de UN alumno, no el centro entero) — la minimización de datos no es
+  opcional aquí (RGPD, y el alumnado es menor de edad).
+- 🔴 **Lo que NO hace esta receta:** no da expediente de calificación oficial ni acreditación. Para
+  eso el registro de verdad sigue siendo el producto cerrado.
+
+### `P700` — Capa de dato público bajo un agente educativo (coste cero de licencia)
+
+**Cuándo:** hace falta fundamentar respuestas en estadística o investigación reales —propuesta,
+*benchmark* de país, cuadro de mando de ministerio— y no se quiere ni pagar dato ni inventarlo.
+
+**Las piezas, todas abiertas por bytes en este pase:**
+
+| pieza | licencia | qué expone |
+|---|---|---|
+| [`cyanheads/oecd-mcp-server`](https://github.com/cyanheads/oecd-mcp-server) | **Apache-2.0** | 1.500+ conjuntos estadísticos de la OCDE |
+| [`malkreide/global-education-mcp`](https://github.com/malkreide/global-education-mcp) | **MIT** | UNESCO UIS, 4.000+ indicadores |
+| [`SidneyBissoli/uis-mcp-server`](https://github.com/SidneyBissoli/uis-mcp-server) | **MIT** | UNESCO UIS con *provenance* por delante |
+| [`SMABoundless/eric-mcp-server`](https://github.com/SMABoundless/eric-mcp-server) | **MIT** | ERIC: 2 M+ registros de investigación educativa, sin clave |
+| [`isakskogstad/Skolverket-MCP`](https://github.com/isakskogstad/Skolverket-MCP) | **MIT** | Dato abierto de la agencia nacional sueca |
+| [`hkopenai/hk-education-mcp-server`](https://github.com/hkopenai/hk-education-mcp-server) | **MIT** | Dato gubernamental de educación de Hong Kong |
+
+**Cómo se monta:** los seis son servidores MCP ⇒ se montan **en paralelo** en el mismo cliente y el
+agente elige herramienta. **Prefiere `uis-mcp-server` a `global-education-mcp` cuando la respuesta
+vaya a una propuesta**, porque lleva la procedencia por delante y esta KB exige citar
+(`G1099-4`: toda cifra de mercado de este pase es de tercero y NO es citable).
+
+🔴 **No metas `andikadevs/pddikti` en este montaje si el producto va a ser cerrado: es AGPL-3.0.**
+Úsalo como **proceso separado** tras una frontera de red, o no lo uses.
+
+### `P701` — Puerta de licencia que no se deja engañar por la API *ni* por su propio sistema de ficheros
+
+**Cuándo:** antes de meter CUALQUIER repo de tercero en un entregable. Sustituye a la versión que
+preguntaba a `gh api .../contents/`.
+
+```bash
+# 1. clonar: es el ÚNICO instrumento que discrimina
+git clone --depth 1 "https://github.com/$SLUG" "$DIR" || exit 1   # falla ⇒ FALLA, no "sin licencia"
+# 2. listar la RAÍZ y leer el fichero POR BYTES, nunca adivinar por el nombre
+python3 -I gate.py "$DIR"     # detect_license_bytes(): firma textual, no heurística
+```
+
+**Los dos fallos permisivos que esta receta evita, los dos MEDIDOS y los dos del mismo tipo:**
+
+1. **`gh api repos/{owner}/{repo}/contents/{nombre}`** devuelve el cuerpo de rechazo con `exit 0`
+   fuera del ámbito de la sesión ⇒ informa **presencia de todo nombre que le preguntes**
+   (`technology 62`).
+2. 🔴 **`license_files()` devolviendo `[]` para un directorio INEXISTENTE** ⇒ informó `NO_FILE` en
+   **27 de 27** repos que sí tenían `LICENSE`, porque el guión de clonado escribió `Owner_repo`
+   (`tr` mapea un carácter a un carácter) y el verificador buscaba `Owner__repo`. **Lo cometí en
+   este pase.** Hoy lanza `CloneAusente` y el caso vive en `test_gate.py` (aserto `L7`).
+
+📌 **La regla que generaliza las dos: un instrumento de AUSENCIA que no sabe distinguir «no está»
+de «he mirado donde no era» informa ausencia con la misma cara en los dos casos, y falla hacia el
+lado cómodo** (`61-L9`).
+
+### `P702` — Comparar dos ficheros de licencia sin que te engañe el plegado de línea
+
+**Cuándo:** auditar si N repos llevan el MISMO texto de licencia (diligencia de M&A, auditoría de
+proveedor, o decidir si un `NOASSERTION` es una desviación real).
+
+```python
+def mit_body_words(text):
+    ls = [l for l in text.splitlines()
+          if not re.match(r'\s*copyright\s*(\(c\)|©)?\s*\d{4}', l, re.I)]   # atribución
+    ls = [l for l in ls
+          if not re.match(r'\s*(the\s+)?mit\s+license(\s*\(mit\))?\s*$', l, re.I)]  # cabecera
+    return len(' '.join(ls).split())      # MIT canónico ⇒ 162, medido en 25 ficheros
+```
+
+- 🟢 **`162` es la constante del cuerpo MIT**, comprobada en 25 ficheros de 25 autores distintos.
+- 🔴 **NO uses «fuera toda línea que contenga `copyright`»**: el texto MIT la contiene **tres**
+  veces y ese normalizador da **4** valores distintos sobre los mismos 25 ficheros, porque borra
+  cláusulas enteras en los ficheros **sin plegar** (`T334`).
+- **Desviación real ⇒ `162 ± 0` tras normalizar.** Si sale otro número, es texto modificado y hay
+  que leerlo entero: ahí es donde aparecen las cláusulas de pie de página inmodificable
+  (`retail 62`) y los `[YOUR NAME]` sin sustituir (`T323`).

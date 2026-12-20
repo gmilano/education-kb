@@ -1,0 +1,1531 @@
+{
+ "pase": "p1099 (pase 61)",
+ "pais": "Polonia",
+ "operador": "gh api search/repositories -f q='<token> in:name,description' -f per_page=100 -f sort=stars",
+ "tokens": [
+  "librus",
+  "mobidziennik",
+  "uonet"
+ ],
+ "n_filas_unicas": 188,
+ "reparto": {
+  "HOMOGRAFO": 8,
+  "CLIENTE_LIBRUS": 86,
+  "MULTI_PRODUCTO": 4,
+  "INDETERMINADO": 22,
+  "CLIENTE_VULCAN": 68
+ },
+ "n_educativas": 158,
+ "pct_contaminacion": 16.0,
+ "cuota_librus_sobre_educativas": 54.4,
+ "cuota_vulcan_sobre_educativas": 43.0,
+ "cuota_librus_sobre_estrato": 45.7,
+ "permisivas_educativas": 74,
+ "sin_licencia_educativas": 59,
+ "filas": [
+  {
+   "token": "librus",
+   "slug": "zcash/librustzcash",
+   "stars": 418,
+   "lic": "NOASSERTION",
+   "desc": "Rust-language assets for Zcash",
+   "codigo": "HOMOGRAFO"
+  },
+  {
+   "token": "librus",
+   "slug": "Mati365/librus-api",
+   "stars": 216,
+   "lic": "NONE",
+   "desc": "📚🇵🇱 A free, open-source utility for scraping data from the Synergia Librus (http://synergi",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "procaktomasz/LibrusSynergiaHA",
+   "stars": 53,
+   "lic": "MIT",
+   "desc": "Home Assistant integration for Librus Synergia - monitor grades, messages and attendance f",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "dani3l0/librusik",
+   "stars": 52,
+   "lic": "MIT",
+   "desc": "Fancy, self-hosted Librus Synergia web client with many cool features. Those include indep",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "MichalZaniewicz/ha-librus-synergia",
+   "stars": 49,
+   "lic": "MIT",
+   "desc": "Unofficial Home Assistant integration for Librus Synergia (Polish school e-register)",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "RustySnek/librus-apix",
+   "stars": 47,
+   "lic": "GPL-3.0",
+   "desc": "Web scraper for Librus Synergia",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "kasrow12/LibrusPro",
+   "stars": 44,
+   "lic": "MIT",
+   "desc": "Rozszerzenie dla przeglądarek do Librusa - najpopularniejszego e-dziennika w Polsce - wpro",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "kayru/librush",
+   "stars": 39,
+   "lic": "MIT",
+   "desc": "Graphics prototyping framework",
+   "codigo": "HOMOGRAFO"
+  },
+  {
+   "token": "librus",
+   "slug": "LukMaverick/LibrusSynergiaHA",
+   "stars": 37,
+   "lic": "MIT",
+   "desc": "Home Assistant integration for Librus Synergia - monitor grades, messages and attendance f",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "larin/librusec",
+   "stars": 37,
+   "lic": "GPL-2.0",
+   "desc": "librusec module of the library",
+   "codigo": "HOMOGRAFO"
+  },
+  {
+   "token": "librus",
+   "slug": "MichalZaniewicz/ha-librus-synergia-cards",
+   "stars": 23,
+   "lic": "MIT",
+   "desc": "Custom Lovelace cards for the librus_synergia Home Assistant integration",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "szwsck/librus-client-kotlin",
+   "stars": 21,
+   "lic": "GPL-3.0",
+   "desc": "Android client for Librus/ Librus Synergia using Rest API and Kotlin",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "krzysztofbury/librus-mcp",
+   "stars": 19,
+   "lic": "MIT",
+   "desc": "MCP server for Librus Synergia — access grades, messages, attendance, homework, timetables",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "xdk78/schools",
+   "stars": 17,
+   "lic": "MIT",
+   "desc": "Schools - Multi dziennik Librus & Vulcan",
+   "codigo": "MULTI_PRODUCTO"
+  },
+  {
+   "token": "librus",
+   "slug": "obrotowy/librus-synchro",
+   "stars": 17,
+   "lic": "NONE",
+   "desc": "Skrypt umożliwiający sychnronizację e-dziennika librus z kalendarzem google.",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "SimonB50/librusek",
+   "stars": 16,
+   "lic": "AGPL-3.0",
+   "desc": "Custom mobile app for Librus Synergia",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "andrewkoltsov/librus-sdk",
+   "stars": 16,
+   "lic": "MIT",
+   "desc": "Unofficial TypeScript SDK and CLI for Librus Synergia.",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "lomber1/py-librus-api",
+   "stars": 14,
+   "lic": "MIT",
+   "desc": "This is a Librus e-register API made in python.",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "shymmq/librus-client",
+   "stars": 14,
+   "lic": "GPL-3.0",
+   "desc": "Klient restowego API librusa na androida",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "shymmq/school-api",
+   "stars": 13,
+   "lic": "MIT",
+   "desc": "Kotlin Librus/Vulcan API wrapper",
+   "codigo": "MULTI_PRODUCTO"
+  },
+  {
+   "token": "librus",
+   "slug": "findepi/librus-api-python",
+   "stars": 12,
+   "lic": "Apache-2.0",
+   "desc": "Python bindings (screen-scraping) for https://synergia.librus.pl/",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "MichalZaniewicz/librus-synergia",
+   "stars": 11,
+   "lic": "MIT",
+   "desc": "Unofficial async, typed Python client for Librus Synergia (Polish school e-gradebook) + un",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "barpec12/Librus-Tricks",
+   "stars": 10,
+   "lic": "MIT",
+   "desc": "Full sized Librus Synergia API wrapper written in python",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "czlonkowski/n8n-nodes-librus",
+   "stars": 8,
+   "lic": "MIT",
+   "desc": "Nieoficjalny węzeł społecznościowy n8n do odczytywania wiadomości z Librus Synergia.",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "Wassasin/librusql",
+   "stars": 8,
+   "lic": "NOASSERTION",
+   "desc": "A fault-tolerant MySQLCppConn C++11-wrapper",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "piotr-ginal/librus-scraper",
+   "stars": 8,
+   "lic": "NONE",
+   "desc": "Web Scraper do serwisu Librus Synergia",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "Xxsource98/V-Librus",
+   "stars": 8,
+   "lic": "GPL-3.0",
+   "desc": "V-Librus is an application which fetch your all Librus and display the most important data",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "kobigurk/cpsnarks-librustzcash",
+   "stars": 8,
+   "lic": "Apache-2.0",
+   "desc": "",
+   "codigo": "HOMOGRAFO"
+  },
+  {
+   "token": "librus",
+   "slug": "fm-elpac/librush",
+   "stars": 7,
+   "lic": "GPL-3.0",
+   "desc": "艾刷 (libRush = lib + IBus + Rust + h): 用 rust 编写的 ibus 模块, 不用 GObject (ibus module written ",
+   "codigo": "HOMOGRAFO"
+  },
+  {
+   "token": "librus",
+   "slug": "DawidStankiewicz/LibPLUS",
+   "stars": 7,
+   "lic": "MIT",
+   "desc": "[Browser Extension] LibPLUS to rozszerzenie do przeglądarki pozwalające wyświetlić średnią",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "librus",
+   "slug": "gozdal/pylibrus",
+   "stars": 6,
+   "lic": "NONE",
+   "desc": "Message forwarder for Librus Synergia",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "GrapheneOS-Archive/platform_system_librustutils",
+   "stars": 6,
+   "lic": "NONE",
+   "desc": "",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "kbaraniak/librus-api-rewrited",
+   "stars": 6,
+   "lic": "MIT",
+   "desc": "Rewrited Librus API for Node.js",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "RegiZz/LibrusAPI",
+   "stars": 6,
+   "lic": "NONE",
+   "desc": "This is Librus Rest API coded in Java for usage in mobile and web aplications",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "pinyin-tools/librustpinyin",
+   "stars": 6,
+   "lic": "NONE",
+   "desc": "C-compatible rust library to parse pinyin and output chinese (for IME etc.) ",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "yilabs/librust_interop",
+   "stars": 6,
+   "lic": "BSL-1.0",
+   "desc": "Rust interop with other programming languages",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "krzys-h/librus-patch",
+   "stars": 6,
+   "lic": "NONE",
+   "desc": "Modyfikacja starej aplikacji Librusa umożliwiająca korzystanie z niej mimo jej wyłączenia",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "jotaroxyz/olsztyn-librus-cli",
+   "stars": 6,
+   "lic": "MIT",
+   "desc": "Nieoficjalne CLI do Librusa dla wariantu olsztyńskiego.",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "prokulski/librus2mail",
+   "stars": 5,
+   "lic": "NONE",
+   "desc": "Powiadomienia o wiadomościach z Librusa na mail",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "kcpru/awesome-librus",
+   "stars": 5,
+   "lic": "MIT",
+   "desc": "Librus on steroids",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "mRokita/Botek-Librus",
+   "stars": 5,
+   "lic": "GPL-3.0",
+   "desc": "Skrypt przesyłający ogłszeniaz librusa na grupę FB",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "kbaraniak/librusCLI",
+   "stars": 5,
+   "lic": "NONE",
+   "desc": "Console Interface for Librus",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "emsi/librus_pyapi",
+   "stars": 5,
+   "lic": "AGPL-3.0",
+   "desc": "Unofficial Librus API client. Nieoficjalny klient API Librusa.",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "RouNNdeL/librus-average",
+   "stars": 5,
+   "lic": "MIT",
+   "desc": "This extension shows grade averages hidden by Librus Synergia | To rozszerzenie liczy śred",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "kayru/librush-examples",
+   "stars": 5,
+   "lic": "MIT",
+   "desc": "Example, test and demo code for librush",
+   "codigo": "HOMOGRAFO"
+  },
+  {
+   "token": "librus",
+   "slug": "xdk78/librus-client-desktop",
+   "stars": 4,
+   "lic": "MIT",
+   "desc": "[DEPRECATED] Dziennik librus na komputer",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "Dadik11/LibrusArt",
+   "stars": 4,
+   "lic": "NONE",
+   "desc": "Pixel arty zrobione z ocen w systemie Librus Synergia",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "MatissowyMati/Dzienniczek-CLI",
+   "stars": 4,
+   "lic": "MIT",
+   "desc": "Standalone agent-friendly CLI for VULCAN, eduVULCAN and Librus",
+   "codigo": "MULTI_PRODUCTO"
+  },
+  {
+   "token": "librus",
+   "slug": "ravensiris/librusapi",
+   "stars": 4,
+   "lic": "MIT",
+   "desc": "",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "almazazaza/librium",
+   "stars": 4,
+   "lic": "NONE",
+   "desc": "An application that parses HTTP requests from the Librus Synergia service and displays the",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "orivej/cl-librusec",
+   "stars": 4,
+   "lic": "NONE",
+   "desc": "Локальная индексация и поиск в архивах lib.rus.ec'а",
+   "codigo": "HOMOGRAFO"
+  },
+  {
+   "token": "librus",
+   "slug": "Haomari/Ligmus",
+   "stars": 4,
+   "lic": "MIT",
+   "desc": "Ligmus — fast, dark-mode mobile client for Librus Synergia on Android (APK) and iOS (IPA),",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "krzysztofbury/librus-python-api",
+   "stars": 3,
+   "lic": "MIT",
+   "desc": "Librus Synergia Polish based gradebook, custom API written in Python.",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "Doorsz12/librus-api-rewrited-twice",
+   "stars": 3,
+   "lic": "MIT",
+   "desc": "Updated librus-api-rewrited for SSR (https://github.com/Doorsz12/librus-api-rewrited-twice",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "SebastianCelejewski/librus-email-notifications",
+   "stars": 3,
+   "lic": "NONE",
+   "desc": "Provides access to Librus messages via email",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "Hubix9/Lajbrus",
+   "stars": 3,
+   "lic": "NOASSERTION",
+   "desc": "Web app for Librus Synergia with improved support for mobile devices",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "docentYT/Librus-srednia",
+   "stars": 3,
+   "lic": "NONE",
+   "desc": "Wtyczka do przeglądarek wyświetlająca średnią ocen, mimo że administrator szkoły wyłączył ",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "jemy80/CheatPack",
+   "stars": 2,
+   "lic": "AGPL-3.0",
+   "desc": "Simple CheatPack for Testportal, Quizizz, Brainly and Librus Synergia.",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "RustySnek/Libre-us",
+   "stars": 2,
+   "lic": "NONE",
+   "desc": "Alternative to Librus Synergia application using librus-restx",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "dejwi/LibrusApp",
+   "stars": 2,
+   "lic": "NONE",
+   "desc": "React Native Librus app",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "kbaraniak/librus-api",
+   "stars": 2,
+   "lic": "NONE",
+   "desc": "Librus API for Rust",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "zyla/librus-api",
+   "stars": 2,
+   "lic": "WTFPL",
+   "desc": "Java library for Librus (http://dziennik.librus.pl).",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "RutsuKun/synergia-grades-manager",
+   "stars": 2,
+   "lic": "NONE",
+   "desc": "Grades Manager for Librus Synergia",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "us259er/Vulka-Android",
+   "stars": 2,
+   "lic": "GPL-3.0",
+   "desc": "Yet another UONET+ Vulcan and Librus Synergia client",
+   "codigo": "MULTI_PRODUCTO"
+  },
+  {
+   "token": "librus",
+   "slug": "adamski234/better-synergia",
+   "stars": 2,
+   "lic": "LGPL-3.0",
+   "desc": "TamperMonkey script for improving the looks of librus synergia",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "semkishow/LibrusCalendar",
+   "stars": 2,
+   "lic": "MIT",
+   "desc": "An application for automatically adding upcoming tests from Librus to Google Calendar",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "goferwplynie/librusApi",
+   "stars": 2,
+   "lic": "NONE",
+   "desc": "",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "chimekkoo/pylibrus",
+   "stars": 2,
+   "lic": "MIT",
+   "desc": "Librus (polish school e-register) unofficial API client written in Python.",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "Epickitrolaz/LibreSynergia",
+   "stars": 2,
+   "lic": "GPL-3.0",
+   "desc": "A modern, open-source Android and iOS client for Librus Synergia",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "krucz3ek/Better-Synergia",
+   "stars": 2,
+   "lic": "NONE",
+   "desc": "It's a better version of librus synergia a Polish student record.",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "skica-dev/librus_todoist",
+   "stars": 2,
+   "lic": "GPL-3.0",
+   "desc": "Script that allows to sync Librus (biggest polish online gradebook) messages to Todoist's ",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "ReeceLangerock/libru",
+   "stars": 2,
+   "lic": "NONE",
+   "desc": "Libru - The Chingu Resource Library",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "librus",
+   "slug": "MiloszChetnicki/MultiLibrus",
+   "stars": 2,
+   "lic": "MIT",
+   "desc": "MultiLibrus jest to darmowe oprogramowanie dla wszystkich systemów operacyjnych i służy to",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "jaysonsantos/librusty-platter",
+   "stars": 2,
+   "lic": "MIT",
+   "desc": "Fuse* encrypted folders on remote systems like Dropbox and others",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "shymmq/librus-mock",
+   "stars": 2,
+   "lic": "NONE",
+   "desc": "Mock api.librus.pl server built on Kotlin/Springboot",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "asdfMaciej/pyLibrus",
+   "stars": 2,
+   "lic": "GPL-3.0",
+   "desc": "A work in progress Librus client for Python 3. Project abandoned due to lack of motivation",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "AXTART/Librus-Bot",
+   "stars": 2,
+   "lic": "NONE",
+   "desc": "Discordowy bot mogący wysłać ogłoszenia, wydarzenia i szczęśliwy numerek.",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "doromiert/libruslop-message-crawler",
+   "stars": 2,
+   "lic": "NONE",
+   "desc": "",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "smarthomewithme/librus-home-assistant",
+   "stars": 2,
+   "lic": "MIT",
+   "desc": "Home Assistant integration for Librus Synergia by Smart Home With Me — grades, messages, t",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "budding-romance/librus-anti-logout",
+   "stars": 2,
+   "lic": "NONE",
+   "desc": "",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "stanislawsztrajt/optiflow",
+   "stars": 2,
+   "lic": "NONE",
+   "desc": "This is an application with features such as selling and buying books, publishing and view",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "librus",
+   "slug": "p0358/concierge-librus",
+   "stars": 1,
+   "lic": "AGPL-3.0",
+   "desc": "Librus module for Concierge chat bot",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "sergioSHKLR/librus",
+   "stars": 1,
+   "lic": "NONE",
+   "desc": "Published site host for librus (dist deploy target)",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "mdrame/Librus",
+   "stars": 1,
+   "lic": "NONE",
+   "desc": "Librus is  mobile app that displays near by library, base on user current location or ente",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "MagullOff/Librus",
+   "stars": 1,
+   "lic": "NONE",
+   "desc": "program automatycznie logujący się do portalu librus i odczytujący zaległe wiadomości",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "p0358/librus_enhancer_extension",
+   "stars": 1,
+   "lic": "GPL-3.0",
+   "desc": "WebExtension for Librus",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "Druidman/LibrusWrapped",
+   "stars": 1,
+   "lic": "NONE",
+   "desc": "Like spotify wrapped but for librus",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "krzysztof-cislo/librus-home-assistant",
+   "stars": 1,
+   "lic": "NONE",
+   "desc": "Home Assistant integration for Librus",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "PrzemoPle/librus-plus",
+   "stars": 1,
+   "lic": "NOASSERTION",
+   "desc": "Rodzinny klient iOS dla Librus Synergia z przełącznikiem dzieci (fork WebMasterPL/librus-P",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "RustySnek/librus-restx",
+   "stars": 1,
+   "lic": "MIT",
+   "desc": "Librus Synergia Rest Api",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "WojtekWidomski/librus_export",
+   "stars": 1,
+   "lic": "GPL-3.0",
+   "desc": "Export messages from LIBRUS Synergia",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "BartoszLitwa/LibrusBot",
+   "stars": 1,
+   "lic": "NONE",
+   "desc": "Discord bot mainly for librus info",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "mimi89999/staszic-librus",
+   "stars": 1,
+   "lic": "MIT",
+   "desc": "Librus to Facebook announcement copying script",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "ravensiris/librelibrus",
+   "stars": 1,
+   "lic": "NONE",
+   "desc": "Open source frontend for Librus Synergia",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "bajtix/Karate",
+   "stars": 1,
+   "lic": "NONE",
+   "desc": "The open source mobile Librus Client",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "micorix/thunder",
+   "stars": 1,
+   "lic": "NONE",
+   "desc": "Unofficial client for Librus Synergia",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "0xsch1zo/volumen",
+   "stars": 1,
+   "lic": "GPL-3.0",
+   "desc": "An unofficial TUI client for Librus",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "rtomasik/librus_plan",
+   "stars": 1,
+   "lic": "MIT",
+   "desc": "Integracja Librus Plan Lekcji dla Home Assistant.",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "WebMasterPL/librus-PP",
+   "stars": 1,
+   "lic": "NOASSERTION",
+   "desc": "Mój Librus — nieoficjalny klient iOS (SwiftUI) dla Librus Synergia. Do użytku własnego, bu",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "librus",
+   "slug": "matikucharski/libr-us-webapp",
+   "stars": 1,
+   "lic": "NONE",
+   "desc": "App for connecting to Librus api on mobile",
+   "codigo": "CLIENTE_LIBRUS"
+  },
+  {
+   "token": "uonet",
+   "slug": "kapi2289/vulcan-api",
+   "stars": 81,
+   "lic": "MIT",
+   "desc": "Unofficial UONET+ e-register API",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "zsem-ns/vulcan-api-js",
+   "stars": 28,
+   "lic": "MIT",
+   "desc": "Unoffical Vulcan UONET+ SDK for JavaScript / TypeScript",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "wulkanowy/wulkanowy",
+   "stars": 16,
+   "lic": "Apache-2.0",
+   "desc": "🌋 Nieoficjalny androidowy klient dziennika VULCAN UONET+ dla ucznia i rodzica",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "DarkLotus/UOnet",
+   "stars": 12,
+   "lic": "NONE",
+   "desc": ".Net wrapper for Cheffe's UO.dll",
+   "codigo": "HOMOGRAFO"
+  },
+  {
+   "token": "uonet",
+   "slug": "sentialx/uonet",
+   "stars": 9,
+   "lic": "MIT",
+   "desc": "Nieoficjalne SDK do e-dziennika UONET+",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "dzienniczkowy/sdk-node",
+   "stars": 9,
+   "lic": "MIT",
+   "desc": "VULCAN UONET+ JavaScript SDK",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "rrroyal/vulcan",
+   "stars": 7,
+   "lic": "GPL-3.0",
+   "desc": "Open-source UONET+ app for Apple devices.",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "VLO-GDA/uonet-sdk",
+   "stars": 6,
+   "lic": "LGPL-3.0",
+   "desc": "Unofficial UONET+ java SDK",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "hypedevss/vulcanjs",
+   "stars": 5,
+   "lic": "NONE",
+   "desc": "UONET+ in a terminal",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "Luncenok/vulcan-o-bot",
+   "stars": 4,
+   "lic": "MIT",
+   "desc": "Discord bot client for vulcan uonet+ register",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "wezuwiusz/neowulkanowy-sdk",
+   "stars": 2,
+   "lic": "Apache-2.0",
+   "desc": "Kotlin SDK for Vulcan UONET+",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "drobotk/vulcan-sdk-py",
+   "stars": 2,
+   "lic": "Apache-2.0",
+   "desc": "Python SDK for VULCAN UONET+",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "aporvv/zaloguj-vulcana",
+   "stars": 2,
+   "lic": "GPL-3.0",
+   "desc": "extension to automatically log you into UONET+",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "v0idzz/DziennikPlus",
+   "stars": 2,
+   "lic": "MIT",
+   "desc": "A Vulcan Uonet+ client for Polish students.",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "fossabot/wulkanowy",
+   "stars": 1,
+   "lic": "Apache-2.0",
+   "desc": "🌋 Androidowy klient dziennika VULCAN UONET+",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "wulkanowy/sdk",
+   "stars": 1,
+   "lic": "Apache-2.0",
+   "desc": "Kotlin SDK for VULCAN UONET+",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "Running-Chen/uonet",
+   "stars": 1,
+   "lic": "NONE",
+   "desc": "Upright",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "Kubas1234/wulkanowy-ios",
+   "stars": 1,
+   "lic": "Apache-2.0",
+   "desc": "🌋 iOSowy klient dziennika VULCAN UONET+ dla ucznia i rodzica",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "n3oney/uonetplan",
+   "stars": 1,
+   "lic": "NONE",
+   "desc": "",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "wulkanowy/qr",
+   "stars": 1,
+   "lic": "MIT",
+   "desc": "UONET+ QR Code converter",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "Vulcanova/Vulcanova.Uonet",
+   "stars": 1,
+   "lic": "Apache-2.0",
+   "desc": "Fork of unofficial Vulcan UONET+ .NET mobile API client",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "noisersup/uonet-go",
+   "stars": 1,
+   "lic": "NONE",
+   "desc": "Unofficial VULCAN  UONET+ API for go language",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "Remlas/UONET-REST-STUDENTINFO",
+   "stars": 1,
+   "lic": "AGPL-3.0",
+   "desc": "Using unofficial Python Vulcan UONET+ API to retrieve some basic informations about studen",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "Milesq/should-i-go-to-school",
+   "stars": 1,
+   "lic": "NONE",
+   "desc": "Puppeter app, download frequency data from uonet",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "Zaptyp/wulkanowy-web",
+   "stars": 1,
+   "lic": "Apache-2.0",
+   "desc": "🌋 Przeglądarkowy klient dzienniczka VULCAN UONET+ dla ucznia i rodzica",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "dolczykk/Optivulcan",
+   "stars": 1,
+   "lic": "MIT",
+   "desc": "A simple timetable parser for Optivum UONET+ written in C#",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "dolczykk/Vulder",
+   "stars": 1,
+   "lic": "NOASSERTION",
+   "desc": "A basic timetable reader from your school site (Vulcan UONET+)",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "paul-kapela/vulcan-exams-google-calendar-sync",
+   "stars": 1,
+   "lic": "MIT",
+   "desc": "A script made for synchronising exams from the UONET+ Vulcan online grade book with Google",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "Majroch/vulcan-plan",
+   "stars": 1,
+   "lic": "NONE",
+   "desc": "Plan lekcji w kalendarzu z synchronizacją z Vulcan'em UONET",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "Wafelowski/AsystentLekcyjnyPy",
+   "stars": 1,
+   "lic": "MIT",
+   "desc": "Wirtualny Asystent Lekcyjny w Pythonie, czyli bot na platformie Discord. Wykorzystuje API ",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "uonet",
+   "slug": "dolczykk/Vulcanova",
+   "stars": 0,
+   "lic": "Apache-2.0",
+   "desc": "Unofficial Vulcan UONET+ Xamarin.Forms mobile client",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "dominik-korsa/sdk",
+   "stars": 0,
+   "lic": "Apache-2.0",
+   "desc": "Kotlin SDK for VULCAN UONET+",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "selfisekai/uonet-request-signer",
+   "stars": 0,
+   "lic": "MIT",
+   "desc": "UONET+ Request Signer multiple implementations",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "erupcja/qr",
+   "stars": 0,
+   "lic": "MIT",
+   "desc": "UONET+ QR Code converter",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "pdobosz-playground/vulcan-sdk",
+   "stars": 0,
+   "lic": "Apache-2.0",
+   "desc": "Kotlin SDK for VULCAN UONET+",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "Vulcanova/Vulcanova",
+   "stars": 0,
+   "lic": "Apache-2.0",
+   "desc": "Unofficial Vulcan UONET+ Xamarin.Forms mobile client",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "NolanRudolph/UONetflowSnabb",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "Flow to Packet Generator w/ Snabb Framework",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "VLO-GDA/uonet2fb",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "A simple script to publish exams and timetable changes to facebook group.",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "DimaPyliavets/UONetLoginerCrossPlatform.App",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "wulkanowy/uonet-request-signer",
+   "stars": 0,
+   "lic": "MIT",
+   "desc": "UONET+ Request Signer",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "kmusielak56-pixel/Https-uonetplus.vulcan.net.pl-Cieszyn",
+   "stars": 0,
+   "lic": "MIT",
+   "desc": "Dziennik UONET+",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "Szymon3eK/srednia-uonet",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "Wtyczka do obliczania średniej do dziennika vulcan",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "krycha509/https-uonetplus.vulcan.net.pl",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "DZIENNIK UONET+ VULCAN",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "zixark/uonetr",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "NolanRudolph/UONetflow",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "uonetechnologies/uonetechnologies_website",
+   "stars": 0,
+   "lic": "MIT",
+   "desc": "",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "Guru18650/Discord-Uonet-Bot",
+   "stars": 0,
+   "lic": "MIT",
+   "desc": "",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "naveen4yalla/uonetwrok",
+   "stars": 0,
+   "lic": "MIT",
+   "desc": "",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "xybl3/uonetplus_api",
+   "stars": 0,
+   "lic": "Apache-2.0",
+   "desc": "Unofficial VULCAN UONET+ API (SCRAPPER)",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "dolczykk/Vulcanova.Uonet",
+   "stars": 0,
+   "lic": "Apache-2.0",
+   "desc": "Unofficial Vulcan UONET+ .NET mobile API client",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "wezuwiusz/uonet-request-signer",
+   "stars": 0,
+   "lic": "MIT",
+   "desc": "Signs requests for the UONET+ API",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "meloos/uonet-api",
+   "stars": 0,
+   "lic": "Apache-2.0",
+   "desc": "Simple api for reading uonet messages using playwright to login and reuse browser session ",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "buzek77/LogowanieUonet",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "testy NUnit",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "VulderApp/fake-school",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "Fake UONET Optivum school timetable",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "dominik-korsa/api",
+   "stars": 0,
+   "lic": "Apache-2.0",
+   "desc": "Scraping API for VULCAN UONET+",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "wulkanowy-recode/uonet-request-signer",
+   "stars": 0,
+   "lic": "MIT",
+   "desc": "UONET+ Request Signer for Wulkanowy ReCode",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "jsebold666/ClassicUONetCore8",
+   "stars": 0,
+   "lic": "NOASSERTION",
+   "desc": "",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "Zaptyp/sdk-python",
+   "stars": 0,
+   "lic": "MIT",
+   "desc": "Unofficial Python SDK for Vulcan UONET+",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "kmusielak56-pixel/https-twojnick.github.io-uonetplus-demo-",
+   "stars": 0,
+   "lic": "MIT",
+   "desc": "Dziennik elektroniczny dla administratora  UONET+  DEMO",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "Ogaku/Oshi-Extension-Vulcan",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "Official eduVULCAN / UONET+ register extension for Oshi",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "wezuwiusz/fake-log",
+   "stars": 0,
+   "lic": "MIT",
+   "desc": "UONET Fake Log for the Scrapper SDK",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "KariminK/sredniak",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "Rozszerzenie liczące średnią końcoworoczną w dzienniku uonet+",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "hakq666/vulcan-api",
+   "stars": 0,
+   "lic": "MIT",
+   "desc": "Vulcan UONET+  API bindings written in Rust",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "BartlomiejRasztabiga/vulcan-srednia",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "Chrome Extension for displaying average grade at Dziennik UONET+",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "kuba2k2/vulcan-api-insomnia-helper",
+   "stars": 0,
+   "lic": "WTFPL",
+   "desc": "A simple project to simplify Vulcan UONET+ API (hebe) usage in Insomnia.",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "Vulcanova/Vulcanova.Exporter",
+   "stars": 0,
+   "lic": "Apache-2.0",
+   "desc": "A utility to export data from the Vulcan UONET+ register into JSON files",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "kabuspl/libvulcan",
+   "stars": 0,
+   "lic": "MIT",
+   "desc": "Defunct library used to scrape data from Vulcan UONET+ e-register. **DOES NOT WORK**",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "StillTree/magma-register",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "An alternative to UONET+ Vulcan. Development is paused, because Vulcan replaced the mobile",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "Anav0/uo-auto-logger",
+   "stars": 0,
+   "lic": "GPL-3.0",
+   "desc": "Web extention that automatically sign you in to UONET with saved credentials given via ext",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "uonet",
+   "slug": "aqualx/eduvulcan-ha",
+   "stars": 0,
+   "lic": "MIT",
+   "desc": "Home Assistant custom integration (HACS) for eduVULCAN (UONET+) — grades, timetable with s",
+   "codigo": "CLIENTE_VULCAN"
+  },
+  {
+   "token": "mobidziennik",
+   "slug": "Norbiros/MobidziennikSDK",
+   "stars": 5,
+   "lic": "GPL-3.0",
+   "desc": "TypeScript web scraping SDK for Polish e-gradebook MobiDziennik.",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "mobidziennik",
+   "slug": "pilar4/eGradebook-AI-tutor",
+   "stars": 2,
+   "lic": "GPL-3.0",
+   "desc": "A web scraper combined with AI to automatically generate study notes for assigned tests. B",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "mobidziennik",
+   "slug": "SzymonPawlus/Mobi-Dark-Theme",
+   "stars": 1,
+   "lic": "MIT",
+   "desc": "Dark Theme for MobiDziennik",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "mobidziennik",
+   "slug": "JakubKoralewski/mobidziennik-do-kalendarza",
+   "stars": 1,
+   "lic": "MIT",
+   "desc": "[PL] Dodaje twój osobisty kalendarz z platformy mobidziennik i zapisuje go w formacie .ics",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "mobidziennik",
+   "slug": "rszczotka/MobiDziennikHelper",
+   "stars": 1,
+   "lic": "NONE",
+   "desc": "",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "mobidziennik",
+   "slug": "dontru/mobidziennik",
+   "stars": 0,
+   "lic": "MIT",
+   "desc": "Chrome extension that changes marks in electronic register",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "mobidziennik",
+   "slug": "bobby6robert/mobiDziennik",
+   "stars": 0,
+   "lic": "MIT",
+   "desc": "Integracja Home Assistant dla dziennika elektronicznego mobiDziennik (oceny, plan lekcji, ",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "mobidziennik",
+   "slug": "gramymisiuuu/mobidziennik",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "mobidziennik",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "mobidziennik",
+   "slug": "wetser132/mobidziennik-plus",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "Rozszerzenie do Chrome dodające kalkulator średniej ważonej, symulator ocen, analizę frekw",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "mobidziennik",
+   "slug": "formiification/ha-mobidziennik",
+   "stars": 0,
+   "lic": "MIT",
+   "desc": "Unofficial Home Assistant integration for the mobiDziennik school e-register (timetable, g",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "mobidziennik",
+   "slug": "gramymisiuuu/mobidziennik.sp9bb.pl",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "mobidziennik.sp9bb.pl bielsko biała",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "mobidziennik",
+   "slug": "dawueee/MobiDziennikCiemnyMotyw",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "Dodatek do przeglądarek bazowanych na Chromium dodający ciemny motyw dla strony mobidzienn",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "mobidziennik",
+   "slug": "matidht22-png/szkolny-android-mobidziennik-fix",
+   "stars": 0,
+   "lic": "GPL-3.0",
+   "desc": "Szkolny.eu with mobiDziennik fixes for the /api/* endpoint removal (login, first-login, gr",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "mobidziennik",
+   "slug": "amanacrnale/mobidziennik.github.io",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "mobidziennik",
+   "slug": "zslpoznanmobidziennikpl/zslpoznan.mobidziennik.pl",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "mobidziennik",
+   "slug": "alwoodm/mobi-mcp",
+   "stars": 0,
+   "lic": "MIT",
+   "desc": "WizjaNet - Mobidziennik - web scrapper + mcp server",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "mobidziennik",
+   "slug": "MyNameIsArko/Mobi-Marks",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "Wyświetla oceny roczne z aplikacji MobiDziennik dla liceów.",
+   "codigo": "INDETERMINADO"
+  },
+  {
+   "token": "mobidziennik",
+   "slug": "PrezesUnkonwn/Projekt_dla_nauczyciela",
+   "stars": 0,
+   "lic": "NONE",
+   "desc": "Są tu pliki z nasza grą. Plik był za duży aby wysłać go przez mobidziennik.",
+   "codigo": "INDETERMINADO"
+  }
+ ]
+}

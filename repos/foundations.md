@@ -4293,3 +4293,59 @@ del titular en el fichero (`Copyright (c) 2022, Schulverwaltung NRW`).**
 `git ls-tree -r --name-only HEAD | grep -iE 'licen[cs]e|copying'` ⇒ **vacío**. Un tutor de IA
 citado por media prensa del sector que **hoy nadie puede reutilizar legalmente**, y a cuyo autor le
 bastaría con añadir un fichero.
+
+## Pase 61 (`p1099`) — El sustrato polaco: DOS plataformas cerradas, no ninguna, y la pieza más grande del estrato vuelve a no tener licencia
+
+La nominación `#3` de `p1098` mandó probar `T327` «donde puede romperse: un país SIN plataforma
+dominante», y declaró Polonia como candidato. **Se midió, y lo primero que cayó fue la premisa de
+la nominación: Polonia NO es un país sin plataforma dominante — tiene DOS.**
+
+**Operador declarado:** `gh api search/repositories -f q='<token> in:name,description'
+-f per_page=100 -f sort=stars`, *tokens* declarados por clase **antes** de contar
+(`compose/code/p1099-operator-vs-rule/censo_pl.py`). **188 filas únicas, 158 educativas polacas,
+contaminación 16,0 %.**
+
+| producto | filas | cuota sobre educativas | qué es |
+|---|---|---|---|
+| **Librus Synergia** | 86 | **54,4 %** | Diario electrónico cerrado, el más extendido en Polonia |
+| **VULCAN UONET+** | 68 | **43,0 %** | El otro diario electrónico cerrado (`eduVULCAN`) |
+| multi-producto | 4 | 2,5 % | Envoltorios que hablan con los dos a la vez |
+
+⇒ 📌 **`61-L6`: `T327` NO queda refutada — el caso que la refutaría no se ha medido todavía.**
+Polonia reproduce exactamente la forma que `T327` predice para una plataforma cerrada (una capa de
+clientes NO oficiales), sólo que **duplicada**. Librus solo es el **45,7 % del estrato**, muy por
+encima del umbral del 30 % con el que `61-P5` se jugaba la predicción ⇒ **`61-P5` FALLADA**.
+
+### Las piezas reutilizables del estrato polaco
+
+🟢 **Licencia tomada del campo SPDX de la API, que este mismo pase calibró en `40/40` contra
+lectura por bytes (`61-P4`) y que por tanto es citable DONDE NO ESTÁ VACÍO.** Las `NONE` y
+`NOASSERTION` **no** se afirman: se marcan como no verificadas.
+
+| repo | licencia | ★ | plataforma | qué aporta |
+|---|---|---|---|---|
+| https://github.com/kapi2289/vulcan-api | **MIT** | 81 | VULCAN | API no oficial de UONET+ en Python — el cimiento del lado VULCAN |
+| https://github.com/procaktomasz/LibrusSynergiaHA | **MIT** | 53 | Librus | Integración Home Assistant: notas y asistencia |
+| https://github.com/dani3l0/librusik | **MIT** | 52 | Librus | Cliente web autoalojado de Librus Synergia |
+| https://github.com/MichalZaniewicz/ha-librus-synergia | **MIT** | 49 | Librus | Integración Home Assistant no oficial |
+| https://github.com/kasrow12/LibrusPro | **MIT** | 44 | Librus | Extensión de navegador para Librus |
+| https://github.com/zsem-ns/vulcan-api-js | **MIT** | 28 | VULCAN | SDK no oficial de UONET+ en JS/TS |
+| https://github.com/krzysztofbury/librus-mcp | **MIT** (por BYTES, 1.071 B) | 19 | Librus | **Servidor MCP** — la pieza agéntica del estrato |
+| https://github.com/xdk78/schools | **MIT** | 17 | ambas | Cliente multi-diario: Librus **y** VULCAN |
+| https://github.com/andrewkoltsov/librus-sdk | **MIT** | 16 | Librus | SDK y CLI en TypeScript |
+| https://github.com/wulkanowy/wulkanowy | **Apache-2.0** | 16 | VULCAN | Cliente Android no oficial de VULCAN UONET+ |
+| https://github.com/lomber1/py-librus-api | **MIT** | 14 | Librus | API de Librus en Python |
+| https://github.com/shymmq/school-api | **MIT** | 13 | ambas | Envoltorio Kotlin Librus/VULCAN |
+
+🔴 **Y el patrón que se repite por CUARTA vez: la pieza MÁS GRANDE del estrato no tiene fichero de
+licencia.** [`Mati365/librus-api`](https://github.com/Mati365/librus-api) lleva **216 ★** —más del
+doble que la mayor licenciada— y sale **`NONE`**. Le acompañan `obrotowy/librus-synchro` (17 ★),
+`piotr-ginal/librus-scraper` (8 ★) y `gozdal/pylibrus` (6 ★). **59 de las 158 educativas (37,3 %)
+no son reutilizables por falta de licencia.** Es el mismo cuadro que `Nutlope/llamatutor` (2.056 ★,
+North America), los tres mayores del estrato UDISE+ hindi y los 230 `NONE` alemanes.
+
+🟢 **Pero la higiene polaca es MEJOR que la alemana, y por un factor medible:** **74 de 158
+educativas (46,8 %) son permisivas**, frente a las **27 de 119 de la clase A alemana (22,7 %)**
+⇒ **`61-L7`: 2,1× más sustrato reutilizable en Polonia que en Alemania sobre poblaciones
+construidas con el MISMO operador.** Para un encargo de EMEA del este esto invierte el orden de
+preferencia que esta KB tenía implícito.

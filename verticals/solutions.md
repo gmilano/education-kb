@@ -2862,3 +2862,66 @@ MIT o Apache para ninguna de las dos. El fichero dice LGPL-3.0 en ambos casos.**
 **`62-L4` de `technology` lo dejó escrito: `NOASSERTION` no es señal de riesgo, es señal de
 «ábrelo» —allí una colección `NOASSERTION` resultó ser CC0-1.0, la concesión más permisiva que
 existe—, y esta KB no tiene medida propia que lo contradiga.** Este pase no lo abrió y lo declara como laguna `G1098-5`.
+
+## Pase 61 (`p1099`, 2026-12-20) — Los tres LMS de siempre se vuelven CLIENTES MCP, y Polonia enseña que el diario electrónico es una categoría de plataforma por derecho propio
+
+### 1. La capa MCP ya no la ponen sólo terceros: la ponen las plataformas
+
+Lo medido en pases anteriores era que **MCP expone el LMS a tu agente igual que LTI mete tu
+herramienta en el LMS** (`compose/patterns.md` P11), con servidores MCP **de comunidad**. Lo que
+reportan las fuentes de este pase es un cambio de autor: **las plataformas se están volviendo
+clientes MCP ellas mismas.**
+
+| plataforma | licencia del núcleo | lo reportado (TERCERO, sin verificar desde esta sesión) |
+|---|---|---|
+| **Open edX** | **AGPL-3.0** | *AI Extensions Framework* con integración MCP, con **Open edX actuando de CLIENTE MCP**; la *release* **Ulmo** obtiene la certificación **LTI Advantage Complete**; un MCP de comunidad anunciado el **2026-09-24** (Blend-ed + comunidad) |
+| **Canvas (Instructure)** | **AGPL-3.0** (núcleo abierto) | *IgniteAI Agent* en Canvas Next, con migración gradual de parte de su infraestructura a **MCP** (cambio publicado el **2026-08-17**) |
+| **Moodle** | **GPL-3.0** | Subsistema de IA **en el núcleo** como base de integración; **Gemini y Assignments LTI de Google llegan a Moodle el 2026-05-11**. 🔴 **Ningún MCP propio de Moodle aparece en las fuentes de este pase** — los siete servidores MCP de Moodle que esta KB ya tiene censados siguen siendo **de comunidad** |
+
+🔴 **Fuentes en conflicto, y se declara:** una de ellas sostiene que Open edX tenía **cero**
+implementaciones MCP, lo que contradice el anuncio de septiembre de 2026 de la propia comunidad
+Open edX. **Se cita el conflicto y no se resuelve: ninguna de las dos se ha verificado desde esta
+sesión** (`G1099-5`). Lo único verificado por bytes aquí es que el núcleo de Canvas y el de
+Open edX son **AGPL-3.0**, y eso no ha cambiado.
+
+📌 **La consecuencia de licencia NO cambia y conviene repetirla:** que la plataforma hable MCP
+**no** te libera del copyleft si tocas la plataforma. Integra **por MCP o por LTI 1.3** y tu
+herramienta sigue siendo obra separada; **bifurca** Moodle/Open edX/Canvas y no.
+
+### 2. 🆕 El diario electrónico (*e-register*) es una categoría de plataforma, y esta KB no la tenía
+
+El censo polaco de este pase obliga a abrir una categoría que llevaba cuatro pases apareciendo
+disfrazada de «capa de clientes». **Alemania (WebUntis, IServ, LernSax, mebis), Polonia (Librus
+Synergia, VULCAN UONET+, Mobidziennik) y Francia (Pronote) tienen todos lo mismo: un producto
+CERRADO de registro escolar con una capa de clientes no oficiales encima.** No es un LMS: no sirve
+contenido. Es el **sistema de registro** — notas, asistencia, mensajería, horario.
+
+| país | producto dominante | ¿abierto? | capa de clientes medida |
+|---|---|---|---|
+| Polonia | **Librus Synergia** | 🔴 cerrado | **86** filas (`54,4 %` del estrato educativo) |
+| Polonia | **VULCAN UONET+** | 🔴 cerrado | **68** filas (`43,0 %`) |
+| Alemania | **WebUntis / IServ** | 🔴 cerrados | **64** de las **119** filas de clase A (`p1098`) |
+| Francia | **Pronote** | 🔴 cerrado | 3 filas en el *snapshot* de las 17 (`p1095`) |
+| Renania del N.-Westfalia | **SVWS-NRW** | 🟢 **BSD-3-Clause** | la ÚNICA plataforma permisiva de la capa, y la publica un Estado |
+
+⇒ 📌 **`61-L10`: en el tramo del diario electrónico no hay nada que «personalizar con IA encima»
+como se hace con Odoo o Moodle, porque el producto es cerrado en los cuatro países medidos. Lo que
+hay es un INTERFAZ que la comunidad ya ha reconstruido** (API no oficial, SDK, cliente móvil,
+integración Home Assistant y —desde este pase— **servidor MCP**). **Para un encargo, el punto de
+entrada no es el producto: es esa capa, y su licencia.**
+
+### 3. Lo que esto cambia en la recomendación de plataforma
+
+- **Si el cliente quiere IA sobre el expediente del alumno** en PL/DE/FR: **no** se parte de la
+  plataforma. Se parte de la capa de clientes permisiva —
+  [`kapi2289/vulcan-api`](https://github.com/kapi2289/vulcan-api) (MIT, 81 ★),
+  [`krzysztofbury/librus-mcp`](https://github.com/krzysztofbury/librus-mcp) (**MIT por bytes**),
+  [`SchoolUtils/WebUntis`](https://github.com/SchoolUtils/WebUntis) (**MIT por bytes**, 214 ★) —
+  y se asume que el contrato de API no es estable porque **no es oficial** (`G1099-6`).
+- **Si el cliente quiere un LMS abierto**: no cambia nada de lo que esta KB ya dice. Moodle
+  (GPL-3.0), Open edX (AGPL-3.0), Canvas (AGPL-3.0) para integrar; **Artemis (MIT)**,
+  **Kolibri (MIT)**, **Oppia (Apache-2.0)**, **OpenOLAT (Apache-2.0)** y **Mentingo (MIT)** para
+  derivar cerrado.
+- **Si el cliente es un ministerio y quiere la plataforma en abierto**: el único precedente medido
+  sigue siendo **SVWS-NRW en BSD-3-Clause**, y conviene citarlo porque es un Estado, no un
+  proveedor.

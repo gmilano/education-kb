@@ -4,6 +4,37 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1099) — **🥇🥇🥇 EL CENSO POLACO TUMBA LA PREMISA DE LA NOMINACIÓN QUE LO PIDIÓ: POLONIA NO ES UN PAÍS SIN PLATAFORMA DOMINANTE, TIENE **DOS** (LIBRUS `54,4 %` + VULCAN `43,0 %` = `97,4 %`) — Y POR ESO `T327` SIGUE EN PIE SIN HABER SIDO PROBADA.** El cúmulo que paga para un encargo polaco es, otra vez, la **capa de clientes NO OFICIALES**: `188` filas únicas, `158` educativas, contaminación `16,0 %`.
+
+🟢 **Y la buena noticia regional: Polonia tiene `2,1×` más sustrato reutilizable que Alemania.** `74` de `158` educativas son **permisivas** (`46,8 %`) frente a `27` de `119` de la clase A alemana (`22,7 %`), con el **mismo operador** en los dos censos ⇒ `61-L7`.
+
+| token | clase | `total_count` | educativas tras limpiar |
+|---|---|---|---|
+| `librus` | A | 579 | 86 (`CLIENTE_LIBRUS`) |
+| `uonet` | A | 71 | 68 (`CLIENTE_VULCAN`) |
+| `synergia librus` | A | 108 | — (solapa con `librus`) |
+| `mobidziennik` | A | 18 | incluido en el estrato |
+| `dziennik elektroniczny` | B | 105 | — |
+| `edziennik` | B | 69 | — |
+| `matura` | C | 2.855 | 🔴 **homógrafo masivo, NO se suma** |
+| `sprawdzian` | C | 1.011 | 🔴 **homógrafo, NO se suma** |
+| `szkola uczen` | D (control) | **0** | el control sale a cero, como debe |
+
+🔴 **LA MINA DEL PASE, DECLARADA ANTES DE MEDIR Y CONFIRMADA:** `matura` (2.855) y `sprawdzian` (1.011) **no son adopción polaca**. `matura` es palabra corriente en varias lenguas y `sprawdzian` arrastra cualquier «test». **Sumarlos habría dado un estrato de ~4.600 filas y habría sido basura.** El estrato real es `188`.
+
+🔴 **Y el patrón que ya va por su CUARTA región: la pieza MÁS GRANDE del estrato no tiene licencia.** [`Mati365/librus-api`](https://github.com/Mati365/librus-api) lleva **216 ★** —más del doble que la mayor licenciada ([`kapi2289/vulcan-api`](https://github.com/kapi2289/vulcan-api), MIT, 81 ★)— y sale `NONE`. **`59` de `158` educativas (`37,3 %`) no son reutilizables por esto.**
+
+🥇🥇 **SEGUNDO TITULAR — LA CONSTANTE MIT EXISTE, VALE `162` PALABRAS, Y EL NORMALIZADOR DE `technology 62-L6` LA DESTRUYE.** Sobre los **25 ficheros MIT abiertos por bytes en este pase** (25 autores distintos, ninguno relacionado):
+
+| normalizador | valores distintos | ¿constante? |
+|---|---|---|
+| ninguno (crudo) | **7** (165·167·168·169·170·171·174) | 🔴 no |
+| de `technology 62-L6` (fuera TODA línea con `copyright`) | **4** (66·70·139·141) | 🔴 no |
+| de atribución (fuera sólo `Copyright <año>`) | **3** (162·164·166) | 🔴 no |
+| **de atribución + CABECERA opcional** | **1** (`162`) | 🟢 **sí, en los 25** |
+
+📌 **`61-L4` CORRIGE `62-L6` de `technology`:** aquél midió `168·169` sobre **6** ficheros y dedujo que «la línea de copyright era TODA la diferencia». **No lo es, y su normalizador es el peor de los tres**, porque el texto MIT dice «copyright» **tres** veces —la atribución, la cláusula «The above copyright notice…» y «COPYRIGHT HOLDERS» del descargo— así que borrar toda línea que la contenga **se lleva cláusulas enteras, y cuánto se lleva depende del ANCHO DE LÍNEA del fichero** (`luleyleo/untis-rs`, sin plegar, cae a 70 palabras; `okok7711/lernsax`, plegado a 80 columnas, se queda en 139). **La variación restante es EXACTAMENTE la cabecera opcional: 0, 2 o 4 palabras** (`sin cabecera` → 162 · `MIT License` → 164 · `The MIT License (MIT)` → 166). ⇒ **La constante es REAL y es `162`; lo que no era real es el normalizador.**
+
 ## `2026-12-20` (p1098) — **🥇🥇🥇 EL SUSTRATO ALEMÁN ES UNA CAPA DE CLIENTES SOBRE PLATAFORMAS CERRADAS, Y LA CAPA DE PLATAFORMA NO TIENE NI UNA LICENCIA PERMISIVA — SALVO LA QUE PUBLICA UN ESTADO ALEMÁN EN BSD-3-CLAUSE.** El cúmulo que paga para un encargo en Alemania no es ninguna plataforma: son los **clientes NO OFICIALES de WebUntis e IServ**, `64` de las `119` filas de Clase A.
 
 ### `98-R8` — Las nueve plataformas, leídas POR BYTES y no por la columna de la API
