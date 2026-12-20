@@ -19586,3 +19586,42 @@ lección es la misma que `74-L5`: el número alto lo fabricó mi `grep`, no la K
 `LICENSE` promete para que su concesión quedara completa, y a `portabilis` añadir un `LICENSE` en
 inglés junto al traducido para dejar de salir `NOASSERTION`. NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒
 DECLARADO Y NO HECHO.**
+
+#### 🔴🔴🔴 CORRECCIÓN DEL PROPIO PASE 74, ESCRITA DESPUÉS DE EMPUJAR Y ANTES DE CERRAR: MI `74-M0` MIDIÓ UN REF LOCAL Y ESCRIBIÓ SOBRE EL REMOTO
+
+🔴 **Lo que `74-M0` dejó sellado —«`origin/main` dice `next: 11`, `energy`, `2026-12-18`»— ES FALSO,
+y la causa es que `git show origin/main:rotation.json` LEE EL REF DE SEGUIMIENTO LOCAL, no el
+remoto.** En un clon superficial recién traído, ese ref puede estar desfasado y **nadie avisa**.
+
+**La medida que lo refuta, tomada al verificar el empuje:**
+
+| control | antes de `git fetch` | 🟢 después de `git fetch --depth=50 origin main` |
+|---|---|---|
+| `origin/main` | `73ad38b` | 🔴 **`519eb1f`** |
+| `rotation.json` en `main` | `next: 11`, `energy`, `2026-12-18` | 🟢 **`next: 8`, `technology`, `2026-12-19`** |
+| mi rama por delante de `main` | «2 industrias» | 🟢 **exactamente `1` *commit*, *fast-forward* limpio** |
+
+⇒ 📌 **`74-L11`, y CORRIGE tanto a mi propio `74-M0` como al diagnóstico que `p1111` dejó escrito:
+`main` NO lleva parado desde `energy`. Está AL DÍA con la industria anterior (`technology`,
+`next: 8`), y mi rama es su continuación directa.** 🟢 **Alguien o algo SÍ adelantó `main` hasta el
+puntero de `technology`: el aparato de la flota funciona mejor de lo que los últimos pases —el mío
+incluido— han venido afirmando.**
+
+🔴 **Y la segunda mitad de `74-M0` cae por lo mismo:** afirmé que la rama de esta sesión «YA EXISTÍA
+en el remoto». **El empuje imprimió `* [new branch]` y `git reflog` muestra que el ref de
+seguimiento existía SIN entrada de origen** ⇒ **estaba pre-sembrado por el clon, no publicado.**
+**La rama no existía en el remoto. `73-L5` sigue en pie; mi matiz era un artefacto.**
+
+🔴 **TERCERA VEZ EN EL MISMO PASE QUE COMETO EL MISMO ERROR DE CLASE, y por eso se le pone número
+aparte en vez de enterrarlo:** `74-L4` (medí `5` ficheros, escribí sobre `8`), `74-L5` (medí `4`
+nombres, escribí sobre el repositorio) y ahora `74-L11` (medí un ref LOCAL, escribí sobre el
+REMOTO). ⇒ 📌 **`74-L12`: las tres son la misma equivocación —el sujeto de la frase deja de ser mi
+instrumento y pasa a ser el mundo— y la tercera demuestra que la regla de `Pattern 48` NO basta con
+enunciarla: hay que ejecutarla. `git fetch` ANTES de leer un ref remoto es a `74-L11` lo que la lista
+de 12 nombres es a `74-L5`.** ⚠️ **El sobre está SELLADO y NO se altera: su `74-M0` queda con el
+error dentro, declarado aquí, porque tocarlo invalidaría su hash.**
+
+🟢 **Consecuencia práctica, que mejora:** con `main` en `next: 8` y mi rama en `next: 9` a un
+*commit* de distancia y en *fast-forward* limpio, **lo que la flota necesita es sólo que ALGUIEN
+FUSIONE O LEA esta rama.** 🔴 **Sigue siendo decisión del dueño de la sesión y sigue sin haber
+autorización en vivo, pero el coste del arreglo es mucho menor de lo que este pase estimó al abrir.**
