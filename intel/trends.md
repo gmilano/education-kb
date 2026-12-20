@@ -8924,3 +8924,43 @@ del objeto de estudio.**
 ### `T355` 🔴 Un agregador describe con detalle funcional un repositorio que no existe
 
 Trendshift presenta `Berserk-hub/moodle-ai-skill-navigator` como *plugin* de Moodle con tutoría, cuestionarios, mapas mentales y RAG. **Cinco variantes del *slug* sondeadas, las cinco MUERTAS.** ⇒ **Un `404` no es un hallazgo, y un agregador que detalla funcionalidad de un repositorio inexistente es más dañino que uno que calla: la riqueza de la descripción es justo lo que hace que se copie sin comprobar.** **Serie de ruido `#306`.**
+
+## T356 — Un detector de licencias por canales castiga a los repositorios MÁS precisos, no a los descuidados
+
+Medido en `p1103` sobre los 20 repositorios agénticos del censo: la primera versión de la puerta marcó **7 contradicciones**; adjudicadas a mano, **4 eran defectos del instrumento** y **las 4 cayeron sobre los repositorios que estaban siendo más precisos que la media** — el que escapa bien su insignia shields.io (`--` es un `-` literal), el que usa la forma SPDX exacta `-or-later`, el que distingue licencia de CÓDIGO de licencia de DATO, y el que declara que su subárbol heredado sigue bajo GPL. 📌 **Un censo de licencias sin adjudicación a mano no mide licencias: mide el vocabulario del censador.** 🔵 Y el daño es cuantificable: el número crudo (7) habría REFUTADO la predicción que el corregido (3) acierta.
+
+## T357 — La contradicción de canal típica es un error de IDENTIDAD, no de CONCESIÓN
+
+De las 3 contradicciones reales del censo, **solo 1 (33 %) apunta en dirección permisiva**; las otras dos discrepan sobre **cuál** licencia permisiva, no sobre **cuánta** libertad se concede (BSD-3-Clause frente a MIT; Apache-2.0 frente a MIT). 🔴 **Refuta la predicción `65-P5` de este mismo pase, que esperaba mayoría permisiva.** ⚠️ **Y no por eso es inocuo: BSD-3-Clause lleva cláusula de no-respaldo y Apache-2.0 obliga a fichero `NOTICE`, deberes que no se cumplen si el integrador cree que tiene un MIT.**
+
+## T358 — La fuente disponible se lee como abierta en todos los canales automáticos
+
+`tixuz/openemis-mcp` sirve una **Business Source License 1.1** (647 B) y declara **`MIT`** en `package.json`. La BSL concede *«non-production evaluation and internal testing only»* y prohíbe por nombre el servicio alojado comercial y el embebido en producto comercial, con conversión a MIT el `2029-01-01`. 📌 **El eje de riesgo deja de ser «permisiva ↔ copyleft»: la categoría peligrosa es FUENTE DISPONIBLE, porque un escáner SCA lee el manifiesto y da luz verde.** 🔴 Es el primer caso de esta KB en que el canal automático concede **todo** y el fichero concede **nada** para uso comercial.
+
+## T359 — El valor NULO de un clasificador de licencias es el que más hay que abrir
+
+La BSL-1.1 anterior apareció como **`UNKNOWN`** en el identificador, no como «sin licencia». 📌 **`UNKNOWN` significa «ábrelo a mano», y en este pase ese `UNKNOWN` era la licencia más consecuente de los 25 repositorios medidos.** 🔵 **Extiende el `62-L4` de `technology`** —que halló `NOASSERTION` apuntando a los dos extremos— **a una forma más fuerte: el valor nulo no es señal de riesgo ni de seguridad, es señal de que el instrumento no sabe y de que la decisión sigue sin tomarse.**
+
+## T360 — Un texto de licencia HABLA de otras licencias, y por eso no se identifica por subcadena global
+
+El `LICENSE` de `OpenEMIS/core` (GPL-2.0, 15.518 B) fue clasificado **`LGPL-3.0`** porque la GPL-2.0 termina recomendando *«use the GNU Lesser General Public License instead of this License»* para bibliotecas. 🔴 **Fallo en dirección permisiva: LGPL-3.0 concede más que GPL-2.0.** 🟢 Corregido anclando la identificación al **bloque de título**, donde una licencia se nombra a sí misma. 📌 **Generaliza: cualquier detector que busque el nombre de una licencia en todo el documento leerá sus CITAS como su CONCESIÓN.**
+
+## T361 — El estrato de PLATAFORMA de esta industria es copyleft, y van cinco pases midiéndolo
+
+GPL-2.0 (OpenEMIS Core), AGPL-3.0 (Open edX), LGPL-3.0 (OpenEduCat), GPL-3.0 (Moodle). 🔴 **Quinto pase consecutivo sin un LMS o SIS de ancla MIT/Apache-2.0.** 📌 **Cinco medidas iguales son estructura, no racha: lo permisivo de esta industria vive en la capa de CLIENTES y de servidores MCP, no en el núcleo.** 🔵 Consecuencia de venta: no se promete ancla permisiva; se vende capa `sidecar` permisiva sobre núcleo copyleft, que es otro patrón y otro precio.
+
+## T362 — Un repositorio inexistente no se corrige solo: se REPRODUCE entre agregadores
+
+`Berserk-hub/moodle-ai-skill-navigator` fue declarado muerto en `p1102` tras sondear **cinco** variantes de *slug*. En `p1103` **reapareció en un agregador distinto**, con la misma descripción funcional detallada (tutoría, cuestionarios, mapas mentales, RAG sobre Moodle). 📌 **Matar un *slug* una vez no basta: la descripción sobrevive al repositorio y migra.** 🔵 Por eso la serie de ruido de esta KB guarda los muertos con nombre — es lo único que impide volver a pagar por el mismo fantasma. Esta vez se le suma `Claw-ED` (dos variantes, las dos muertas).
+
+## T363 — `git ls-remote` no discrimina mayúsculas, así que dos «hallazgos» pueden ser un repositorio
+
+`tixuz/openemis-mcp` y `tixuz/OpenEMIS-MCP` responden **ambos VIVOS** porque los *slugs* de GitHub no distinguen caso. 📌 **Un censo que cuente variantes de capitalización como piezas distintas se infla sin que ningún instrumento avise.** 🔵 Barato de evitar: normalizar a minúsculas antes de deduplicar, y decirlo.
+
+## §288 — Pase 65 (`p1103`): la nominación `#1` se paga entera, el instrumento falla permisivo tres veces, y la peor licencia del censo estaba detrás de un `UNKNOWN`
+
+**Lo que se mandó hacer y se hizo.** La nominación `#1` de `p1102` pedía pasar el censo agéntico ENTERO por la puerta de canales de `64-L1`, con premisa comprobable (obligación 84) y predicción con condición de pérdida. **Hecho: 20 repositorios clonados en somero, 20 vivos, 3 canales por repositorio, puerta escrita Y EJECUTADA (`compose/code/p1103-channel-census/`, 44 asertos, 44 verdes, 0 rojos, 14 controles negativos).** La nominación `#2` (huella Apache bajo normalizador) se pagó en su **versión barata**, sobre los clones ya hechos, y **acertó en las dos mitades**. La `#3` (Japón) se pagó y **cambia de estado** — ver `intel/market.md`.
+
+**El resultado que ordena el pase es de método, no de mundo:** de 7 contradicciones medidas, **4 eran mías**, y **tres de mis siete defectos fallaban en dirección PERMISIVA** (`C3c` suprimía la única declaración de un README por un `"/"` dentro de un enlace; `C6` dejaba que un README equivocado tapara un fichero restrictivo; `C7` leía la MENCIÓN de la LGPL dentro de la GPL-2.0 como la concesión). 🔴 **Los tres los cazó un control negativo EN ROJO o una adjudicación a mano, ninguno una relectura del código.** ⇒ 📌 **Para esta KB: la puerta no es un adorno de higiene, es el único instrumento que ha detectado fallos de su propio instrumento, y los tres peligrosos iban en la dirección que beneficia al vendedor.**
+
+**Lo que NO se hizo y se dice:** `0` terceros ejecutados (26.º pase, **límite del entorno**), `0` *issues*, `0` PR, `0` comentarios (23.º pase) **con casos reales de coste nulo para el autor otra vez sobre la mesa** — a `JoyTim-777` le bastaría un fichero `LICENSE`; `SomaAI` tiene un README que llama MIT a un Apache-2.0; `ckz` tiene un `package.json` sin campo `license`. **NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒ DECLARADO Y NO HECHO.**

@@ -4,6 +4,29 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1103) — **🥇🥇🥇 EL SIS DE UNESCO TIENE 64.345 FICHEROS VIVOS Y EL *SLUG* QUE SE ENCUENTRA ES UNA CÁSCARA DE 11 FICHEROS DE 2020 SIN LICENCIA. EL PUENTE ERA UNA LÍNEA DE `git clone` DENTRO DE SU README.**
+
+**Por qué es *trending* y no catálogo:** `OpenEMIS/core` tiene *commit* de **`2026-12-09`** (once días antes de este pase) y `EduBase/MCP` de **`2026-12-19`** (ayer). **No es arqueología: son dos piezas que se movieron esta quincena.**
+
+🔴 **El camino, que es el hallazgo.** La pata agéntica trajo un MCP sobre **OpenEMIS** (el SIS de **UNESCO + KORDIT**). Se fue a por la plataforma y el *slug* evidente —`OpenEMIS/OpenEMIS-Core`— resultó ser **11 ficheros, `2020-10-07`, sin fichero de licencia**: un `Dockerfile` y un `docker-compose.yaml`. **Cinco hermanos adivinados, los cinco MUERTOS.** 🟢 **La fuente real estaba escrita en el README de la cáscara:** `OpenEMIS/core`, **64.345 ficheros**, **GPL-2.0 por bytes** (`LICENSE` 15.518 B, `sha256₁₂ b6f03c6715ee`), **vivo**. ⇒ 📌 **`65-L4`: la pieza grande puede vivir detrás del *slug* que NO se parece al nombre del producto. Cuando un *slug* evidente sale parado y sin licencia, LÉELE EL README antes de declarar la ausencia.**
+
+🥇🥇 **Y en ese mismo fichero cayó el SÉPTIMO defecto de instrumento del pase, el peor de los siete.** Mi identificador dijo **`LGPL-3.0`**; es **`GPL-2.0`**. La GPL-2.0 termina recomendando *«use the GNU Lesser General Public License instead of this License»* para bibliotecas, y **el casado de subcadenas sobre el documento entero leyó esa MENCIÓN como la concesión**. 🔴 **Tercer fallo PERMISIVO del pase: LGPL-3.0 concede más que GPL-2.0.** 🟢 **`C7`: identificación anclada al BLOQUE DE TÍTULO —donde una licencia se nombra a sí misma—, con `GPL-2.0` y `LGPL-2.1` añadidas y 5 asertos nuevos, 3 de ellos controles negativos.** ⇒ 📌 **`65-L5`: un texto de licencia HABLA de otras licencias; identificarlo por subcadena global es confundir sus citas con su concesión.**
+
+🔵 **Lo que NO se vende de `OpenEMIS/core`, dicho antes de que lo pregunte un cliente:** es **GPL-2.0**, así que para un entregable es **`sidecar`, no `fork` embebido** —la obligación se dispara al **distribuir**, no al **servir**, al revés que la AGPL de `blend-ed/openedx-mcp` y `andikadevs/pddikti`—. ⚠️ **Y su `api/composer.json`, ruta de PRIMERA PARTE, dice `MIT`** (el valor por defecto del esqueleto CakePHP, nunca cambiado) **mientras el `composer.json` raíz dice `GPL-2.0`**: el defecto de canal de `64-L1`, otra vez, ahora en un árbol de 64.345 ficheros. 🟢 **El `vendor/` NO cuenta: CakePHP es MIT y `korditpteltd/*` es GPL-2.0, y eso es licenciamiento transitivo normal.**
+
+| repo | licencia POR BYTES | *commit* | ficheros |
+|---|---|---|---|
+| [`OpenEMIS/core`](https://github.com/OpenEMIS/core) | **GPL-2.0** 15.518 B | 2026-12-09 | 64.345 |
+| [`EduBase/MCP`](https://github.com/EduBase/MCP) | **MIT** 1.064 B | 2026-12-19 | 76 |
+| [`blazickjp/arxiv-mcp-server`](https://github.com/blazickjp/arxiv-mcp-server) | **Apache-2.0** 11.344 B | 2026-12-11 | 115 |
+| [`blend-ed/openedx-mcp`](https://github.com/blend-ed/openedx-mcp) | **AGPL-3.0** 34.524 B | 2026-10-22 | 64 |
+| [`ckz/edu_data_mcp_server`](https://github.com/ckz/edu_data_mcp_server) | **MIT** 1.060 B | 🔴 2025-03-22 | 8 |
+| [`tixuz/openemis-mcp`](https://github.com/tixuz/openemis-mcp) | ⛔ **`BUSL-1.1`** 647 B — **no abierta** | 2026-06-16 | 136 |
+
+🥇 **La huella de bytes se vuelve a medir y la constante de `64-L2` queda RECUPERADA.** **MIT: 14 ficheros, 10 recuentos crudos distintos ⇒ UNA clase normalizada (`89b846adb1df`).** **Apache-2.0: `5` recuentos crudos (11.317 · 11.340 · 11.344 · 11.352 · 11.408) ⇒ `2` clases, y la minoritaria tiene UN miembro: `HKUDS/DeepTutor`, cuyo texto diverge del canónico en TRES ediciones de palabra** (ver `agents/trending.md` de este pase). 🟢 **`65-P7` ACERTADA en sus dos mitades.**
+
+⚠️ **`G1103-6`:** `TapXWorld/ChinaTextbook` salió vivo y **su clon no terminó dentro del presupuesto**. **Queda nombrado y SIN medir** — no se le copia la licencia a un agregador.
+
 ## `2026-12-20` (p1102) — **🥇🥇🥇 LA NOMINACIÓN QUE PEDÍA CENSAR EL RESTO DE CANADÁ NO ERA PAGADERA: EL INSTRUMENTO QUE MANDABA USAR NO PUEDE RESPONDER SU PROPIA PREGUNTA. TRES INSTRUMENTOS, TRES MODOS DE FALLO, CERO DISCRIMINACIÓN.**
 
 🟢 **Lo primero, porque es lo único que reproduce: los SEIS `bcgov/EDUC-*` de `p1101` siguen vivos, `6/6` por `git ls-remote --exit-code`, con control inventado MUERTO en la misma tanda.** Es la primera vez que esta KB vuelve a pasar un censo regional por el instrumento al día siguiente, y pasa limpia.

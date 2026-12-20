@@ -1,0 +1,702 @@
+{
+ "GarethManning/education-agent-skills": {
+  "channels_present": [
+   "FILE",
+   "MANIFEST",
+   "README"
+  ],
+  "contradiction": true,
+  "direction": "RESTRICTIVE",
+  "distinct_licences": [
+   "CC-BY-4.0",
+   "CC-BY-SA-4.0"
+  ],
+  "file_channel": {
+   "bytes": 1230,
+   "filename": "LICENSE",
+   "norm_bytes": 1157,
+   "norm_sha12": "341a41463d72",
+   "present": true,
+   "sha12": "f952182df4eb",
+   "spdx": "CC-BY-SA-4.0"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "CC-BY-SA-4.0",
+    "file": "package.json",
+    "spdx": "CC-BY-SA-4.0"
+   }
+  ],
+  "no_file_but_declared": false,
+  "readme_channel": {
+   "claims": [
+    "CC-BY-4.0"
+   ],
+   "file": "README.md"
+  }
+ },
+ "HKUDS/DeepTutor": {
+  "channels_present": [
+   "FILE",
+   "MANIFEST",
+   "README"
+  ],
+  "contradiction": false,
+  "direction": null,
+  "distinct_licences": [
+   "Apache-2.0"
+  ],
+  "file_channel": {
+   "bytes": 11408,
+   "filename": "LICENSE",
+   "norm_bytes": 9014,
+   "norm_sha12": "1df5ac973659",
+   "present": true,
+   "sha12": "cd2f54e1e506",
+   "spdx": "Apache-2.0"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "Apache-2.0",
+    "file": "pyproject.toml",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "no_file_but_declared": false,
+  "readme_channel": {
+   "claims": [
+    "Apache-2.0"
+   ],
+   "file": "README.md"
+  }
+ },
+ "JoyTim-777/claude-education-skills": {
+  "channels_present": [
+   "MANIFEST",
+   "README"
+  ],
+  "contradiction": true,
+  "direction": "PERMISSIVE",
+  "distinct_licences": [
+   "CC-BY-4.0",
+   "CC-BY-SA-4.0",
+   "ISC"
+  ],
+  "file_channel": {
+   "bytes": 0,
+   "filename": null,
+   "norm_bytes": 0,
+   "norm_sha12": null,
+   "present": false,
+   "sha12": null,
+   "spdx": "NONE"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "ISC",
+    "file": "package.json",
+    "spdx": "ISC"
+   }
+  ],
+  "no_file_but_declared": true,
+  "readme_channel": {
+   "claims": [
+    "CC-BY-4.0",
+    "CC-BY-SA-4.0"
+   ],
+   "file": "README.md"
+  }
+ },
+ "Kimmahone/edu-workspace-mcp": {
+  "channels_present": [
+   "FILE",
+   "MANIFEST"
+  ],
+  "contradiction": false,
+  "direction": null,
+  "distinct_licences": [
+   "MIT"
+  ],
+  "file_channel": {
+   "bytes": 1087,
+   "filename": "LICENSE",
+   "norm_bytes": 1032,
+   "norm_sha12": "89b846adb1df",
+   "present": true,
+   "sha12": "be6d245fea38",
+   "spdx": "MIT"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "MIT",
+    "file": "package.json",
+    "spdx": "MIT"
+   }
+  ],
+  "no_file_but_declared": false,
+  "readme_channel": {
+   "claims": [],
+   "file": "README.md"
+  }
+ },
+ "MatissowyMati/Dzienniczek-CLI": {
+  "channels_present": [
+   "FILE"
+  ],
+  "contradiction": false,
+  "direction": null,
+  "distinct_licences": [
+   "MIT"
+  ],
+  "file_channel": {
+   "bytes": 1135,
+   "filename": "LICENSE",
+   "norm_bytes": 1032,
+   "norm_sha12": "89b846adb1df",
+   "present": true,
+   "sha12": "7e003a712aa5",
+   "spdx": "MIT"
+  },
+  "has_manifest": false,
+  "manifest_channel": [],
+  "no_file_but_declared": false,
+  "readme_channel": {
+   "claims": [],
+   "file": "README.md"
+  }
+ },
+ "OmarAxis/meska-brain": {
+  "channels_present": [
+   "FILE",
+   "MANIFEST",
+   "README"
+  ],
+  "contradiction": false,
+  "direction": null,
+  "distinct_licences": [
+   "Apache-2.0"
+  ],
+  "file_channel": {
+   "bytes": 11340,
+   "filename": "LICENSE",
+   "norm_bytes": 9008,
+   "norm_sha12": "6e31c1c038c4",
+   "present": true,
+   "sha12": "52f203491064",
+   "spdx": "Apache-2.0"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "Apache-2.0",
+    "file": "pyproject.toml",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "no_file_but_declared": false,
+  "readme_channel": {
+   "claims": [
+    "Apache-2.0"
+   ],
+   "file": "README.md"
+  }
+ },
+ "Open-TutorAi/open-tutor-ai-CE": {
+  "channels_present": [
+   "FILE",
+   "MANIFEST"
+  ],
+  "contradiction": true,
+  "direction": "RESTRICTIVE",
+  "distinct_licences": [
+   "BSD-3-Clause",
+   "UNKNOWN"
+  ],
+  "file_channel": {
+   "bytes": 1531,
+   "filename": "LICENSE",
+   "norm_bytes": 1423,
+   "norm_sha12": "fbbdc247e53c",
+   "present": true,
+   "sha12": "57c341d09920",
+   "spdx": "BSD-3-Clause"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "MIT License",
+    "file": "pyproject.toml",
+    "spdx": "UNKNOWN"
+   }
+  ],
+  "no_file_but_declared": false,
+  "readme_channel": {
+   "claims": [],
+   "file": "README.md"
+  }
+ },
+ "Rwanda-AI-Network/SomaAI": {
+  "channels_present": [
+   "FILE",
+   "MANIFEST",
+   "README"
+  ],
+  "contradiction": true,
+  "direction": "LEVEL",
+  "distinct_licences": [
+   "Apache-2.0",
+   "MIT"
+  ],
+  "file_channel": {
+   "bytes": 11352,
+   "filename": "LICENSE",
+   "norm_bytes": 9008,
+   "norm_sha12": "6e31c1c038c4",
+   "present": true,
+   "sha12": "c3fdc7ac1022",
+   "spdx": "Apache-2.0"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "Apache-2.0",
+    "file": "pyproject.toml",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "no_file_but_declared": false,
+  "readme_channel": {
+   "claims": [
+    "MIT"
+   ],
+   "file": "README.md"
+  }
+ },
+ "SMABoundless/eric-mcp-server": {
+  "channels_present": [
+   "FILE",
+   "README"
+  ],
+  "contradiction": false,
+  "direction": null,
+  "distinct_licences": [
+   "MIT"
+  ],
+  "file_channel": {
+   "bytes": 1069,
+   "filename": "LICENSE",
+   "norm_bytes": 1032,
+   "norm_sha12": "89b846adb1df",
+   "present": true,
+   "sha12": "d1332fe998f4",
+   "spdx": "MIT"
+  },
+  "has_manifest": false,
+  "manifest_channel": [],
+  "no_file_but_declared": false,
+  "readme_channel": {
+   "claims": [
+    "MIT"
+   ],
+   "file": "README.md"
+  }
+ },
+ "SidneyBissoli/uis-mcp-server": {
+  "channels_present": [
+   "FILE",
+   "MANIFEST",
+   "README"
+  ],
+  "contradiction": true,
+  "direction": "LEVEL",
+  "distinct_licences": [
+   "CC-BY-SA-4.0",
+   "MIT"
+  ],
+  "file_channel": {
+   "bytes": 1088,
+   "filename": "LICENSE.md",
+   "norm_bytes": 1032,
+   "norm_sha12": "89b846adb1df",
+   "present": true,
+   "sha12": "2b1c57f64dac",
+   "spdx": "MIT"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "MIT",
+    "file": "package.json",
+    "spdx": "MIT"
+   }
+  ],
+  "no_file_but_declared": false,
+  "readme_channel": {
+   "claims": [
+    "MIT",
+    "CC-BY-SA-4.0"
+   ],
+   "file": "README.md"
+  }
+ },
+ "alwoodm/mobi-mcp": {
+  "channels_present": [
+   "FILE",
+   "MANIFEST"
+  ],
+  "contradiction": false,
+  "direction": null,
+  "distinct_licences": [
+   "MIT"
+  ],
+  "file_channel": {
+   "bytes": 1071,
+   "filename": "LICENSE",
+   "norm_bytes": 1032,
+   "norm_sha12": "89b846adb1df",
+   "present": true,
+   "sha12": "af5f2393b909",
+   "spdx": "MIT"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "MIT",
+    "file": "pyproject.toml",
+    "spdx": "MIT"
+   }
+  ],
+  "no_file_but_declared": false,
+  "readme_channel": {
+   "claims": [],
+   "file": "readme.md"
+  }
+ },
+ "andikadevs/pddikti": {
+  "channels_present": [
+   "FILE",
+   "MANIFEST"
+  ],
+  "contradiction": true,
+  "direction": "RESTRICTIVE",
+  "distinct_licences": [
+   "AGPL-3.0",
+   "UNKNOWN"
+  ],
+  "file_channel": {
+   "bytes": 34523,
+   "filename": "LICENSE",
+   "norm_bytes": 33449,
+   "norm_sha12": "a9905841fee0",
+   "present": true,
+   "sha12": "0d96a4ff68ad",
+   "spdx": "AGPL-3.0"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "AGPL-3.0-or-later",
+    "file": "package.json",
+    "spdx": "UNKNOWN"
+   }
+  ],
+  "no_file_but_declared": false,
+  "readme_channel": {
+   "claims": [],
+   "file": "README.md"
+  }
+ },
+ "cyanheads/oecd-mcp-server": {
+  "channels_present": [
+   "FILE",
+   "MANIFEST",
+   "README"
+  ],
+  "contradiction": false,
+  "direction": null,
+  "distinct_licences": [
+   "Apache-2.0"
+  ],
+  "file_channel": {
+   "bytes": 11317,
+   "filename": "LICENSE",
+   "norm_bytes": 9008,
+   "norm_sha12": "6e31c1c038c4",
+   "present": true,
+   "sha12": "7915fc5b0477",
+   "spdx": "Apache-2.0"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "Apache-2.0",
+    "file": "package.json",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "no_file_but_declared": false,
+  "readme_channel": {
+   "claims": [
+    "Apache-2.0"
+   ],
+   "file": "README.md"
+  }
+ },
+ "cyberElar/xiaobao-mcp": {
+  "channels_present": [
+   "FILE",
+   "MANIFEST",
+   "README"
+  ],
+  "contradiction": false,
+  "direction": null,
+  "distinct_licences": [
+   "MIT"
+  ],
+  "file_channel": {
+   "bytes": 1066,
+   "filename": "LICENSE",
+   "norm_bytes": 1032,
+   "norm_sha12": "89b846adb1df",
+   "present": true,
+   "sha12": "f6a883c9921b",
+   "spdx": "MIT"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "MIT",
+    "file": "package.json",
+    "spdx": "MIT"
+   }
+  ],
+  "no_file_but_declared": false,
+  "readme_channel": {
+   "claims": [
+    "MIT"
+   ],
+   "file": "README.md"
+  }
+ },
+ "gjlmotea/blockhand-mcp": {
+  "channels_present": [
+   "FILE",
+   "MANIFEST",
+   "README"
+  ],
+  "contradiction": false,
+  "direction": null,
+  "distinct_licences": [
+   "MIT"
+  ],
+  "file_channel": {
+   "bytes": 1065,
+   "filename": "LICENSE",
+   "norm_bytes": 1032,
+   "norm_sha12": "89b846adb1df",
+   "present": true,
+   "sha12": "5f4050e121aa",
+   "spdx": "MIT"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "MIT",
+    "file": "package.json",
+    "spdx": "MIT"
+   }
+  ],
+  "no_file_but_declared": false,
+  "readme_channel": {
+   "claims": [
+    "MIT"
+   ],
+   "file": "README.md"
+  }
+ },
+ "hkopenai/hk-education-mcp-server": {
+  "channels_present": [
+   "FILE",
+   "MANIFEST",
+   "README"
+  ],
+  "contradiction": false,
+  "direction": null,
+  "distinct_licences": [
+   "MIT"
+  ],
+  "file_channel": {
+   "bytes": 1070,
+   "filename": "LICENSE",
+   "norm_bytes": 1032,
+   "norm_sha12": "89b846adb1df",
+   "present": true,
+   "sha12": "473af2606a25",
+   "spdx": "MIT"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "MIT",
+    "file": "pyproject.toml",
+    "spdx": "MIT"
+   }
+  ],
+  "no_file_but_declared": false,
+  "readme_channel": {
+   "claims": [
+    "MIT"
+   ],
+   "file": "README.md"
+  }
+ },
+ "isakskogstad/Skolverket-MCP": {
+  "channels_present": [
+   "FILE",
+   "MANIFEST",
+   "README"
+  ],
+  "contradiction": false,
+  "direction": null,
+  "distinct_licences": [
+   "MIT"
+  ],
+  "file_channel": {
+   "bytes": 1093,
+   "filename": "LICENSE",
+   "norm_bytes": 1032,
+   "norm_sha12": "89b846adb1df",
+   "present": true,
+   "sha12": "7935973493aa",
+   "spdx": "MIT"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "MIT",
+    "file": "package.json",
+    "spdx": "MIT"
+   }
+  ],
+  "no_file_but_declared": false,
+  "readme_channel": {
+   "claims": [
+    "MIT"
+   ],
+   "file": "README.md"
+  }
+ },
+ "krzysztofbury/librus-mcp": {
+  "channels_present": [
+   "FILE",
+   "MANIFEST",
+   "README"
+  ],
+  "contradiction": true,
+  "direction": "LEVEL",
+  "distinct_licences": [
+   "GPL-3.0",
+   "MIT"
+  ],
+  "file_channel": {
+   "bytes": 1071,
+   "filename": "LICENSE",
+   "norm_bytes": 1032,
+   "norm_sha12": "89b846adb1df",
+   "present": true,
+   "sha12": "22e7ab2dbddc",
+   "spdx": "MIT"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "MIT",
+    "file": "pyproject.toml",
+    "spdx": "MIT"
+   }
+  ],
+  "no_file_but_declared": false,
+  "readme_channel": {
+   "claims": [
+    "MIT",
+    "GPL-3.0"
+   ],
+   "file": "README.md"
+  }
+ },
+ "malkreide/global-education-mcp": {
+  "channels_present": [
+   "FILE",
+   "MANIFEST",
+   "README"
+  ],
+  "contradiction": false,
+  "direction": null,
+  "distinct_licences": [
+   "MIT"
+  ],
+  "file_channel": {
+   "bytes": 1069,
+   "filename": "LICENSE",
+   "norm_bytes": 1032,
+   "norm_sha12": "89b846adb1df",
+   "present": true,
+   "sha12": "ac1fc40e61a6",
+   "spdx": "MIT"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "MIT",
+    "file": "pyproject.toml",
+    "spdx": "MIT"
+   }
+  ],
+  "no_file_but_declared": false,
+  "readme_channel": {
+   "claims": [
+    "MIT"
+   ],
+   "file": "README.md"
+  }
+ },
+ "zijinz456/OpenTutor": {
+  "channels_present": [
+   "FILE",
+   "README"
+  ],
+  "contradiction": false,
+  "direction": null,
+  "distinct_licences": [
+   "MIT"
+  ],
+  "file_channel": {
+   "bytes": 1068,
+   "filename": "LICENSE",
+   "norm_bytes": 1032,
+   "norm_sha12": "89b846adb1df",
+   "present": true,
+   "sha12": "5352b4967982",
+   "spdx": "MIT"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": null,
+    "file": "package.json",
+    "spdx": "NONE"
+   }
+  ],
+  "no_file_but_declared": false,
+  "readme_channel": {
+   "claims": [
+    "MIT"
+   ],
+   "file": "README.md"
+  }
+ }
+}

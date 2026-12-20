@@ -10060,3 +10060,53 @@ madurez digital: es de si la administración publica su código.**
 ## Pattern 38 — «Leer no es ejecutar», dicho en el presupuesto y no sólo en la nota al pie
 
 **Patrón de proceso, no de código.** Esta KB lleva **25 pases** sin ejecutar software de terceros, por límite del entorno, y lo declara cada vez (`G1102-8`). 🔵 **Lo que `p1102` añade es la forma de decirlo que no engaña al cliente:** toda afirmación sobre un repositorio se emite con su **canal** —*leído* (bytes del clon), *resuelto* (`git ls-remote`) o *ejecutado*— y **las recetas cotizan el salto de «leído» a «ejecutado» como trabajo**, porque lo es: `P711` promete 6-9 semanas **precisamente porque** nadie ha arrancado todavía los `EDUC-*`. 🔴 **La trampa que previene: un censo por bytes es excelente para licencia y pésimo para funcionamiento, y presentarlo como «verificado» a secas confunde las dos cosas.**
+
+
+## Recetas `P715`–`P718` — añadido `p1103`
+
+### P715 — La puerta de canales de licencia como ENTREGABLE de pre-encargo, no como higiene interna
+
+**Qué resuelve.** `64-L1` y `65-L3` demuestran que un repositorio puede declarar hasta tres licencias distintas en tres canales, y que **el canal que leen las máquinas puede conceder todo mientras el fichero no concede nada** (`tixuz/openemis-mcp`: `BUSL-1.1` en `LICENSE.md`, `MIT` en `package.json`). Un escáner SCA de cliente da **luz verde** a eso.
+
+**Las piezas, con nombre y licencia.**
+- `compose/code/p1103-channel-census/gate.py` + `gate2.py` + `test_gate.py` (esta KB) — 44 asertos, 14 controles negativos.
+- `git clone --depth 1` por repositorio: el único canal que sirve **bytes** y no insignias.
+- Opcional, para el inventario del cliente: cualquier SBOM que ya tenga, **usado como ENTRADA a comparar, nunca como verdad**.
+
+**El montaje, en orden.**
+1. **Clona en somero** cada dependencia candidata. No se lee la pestaña de GitHub, no se lee un agregador.
+2. **Lee los tres canales**: `LICENSE`/`COPYING`/`LICENCE`/`UNLICENSE` en la raíz · `package.json`→`license`, `pyproject.toml`→`license` y **clasificadores trove** por separado · insignia y sección `## Licence` del README.
+3. **Identifica por el BLOQUE DE TÍTULO del texto servido** (`C7`), nunca por subcadena global: la GPL-2.0 **menciona** la LGPL y un detector ingenuo la lee como LGPL.
+4. **Clasifica el eje correcto**: `abierta ↔ FUENTE DISPONIBLE ↔ cerrada`, **no** `permisiva ↔ copyleft`. `BUSL-1.1` ocupa rango 0 y bandera `not_open_source` **separada del rango**.
+5. **Adjudica a mano toda señal positiva** antes de informarla. `65-L1`: el detector castiga a los repositorios más precisos.
+6. **Entrega dos números**: el crudo y el adjudicado, **con las causas de la diferencia nombradas**.
+
+🔵 **Por qué se cobra:** el cliente no compra una lista de licencias, compra **la frase «esto se puede embeber en tu producto comercial» firmada por alguien que abrió los bytes**. 🔴 **Y la contraria tiene precio conocido: `krzysztofbury/librus-mcp` tuvo que relicenciar su raíz de MIT a GPL-3.0-only porque la licencia distribuida de una dependencia contradecía los metadatos MIT de su paquete. El defecto se PROPAGA aguas abajo.**
+
+### P716 — `sidecar` obligatorio sobre núcleo copyleft, que es el único montaje honesto en esta industria
+
+**Qué resuelve.** `T361` / `65-P9`: **cinco pases consecutivos sin un LMS o SIS de ancla MIT/Apache-2.0.** El estrato de plataforma es **GPL-2.0** (`OpenEMIS/core`), **AGPL-3.0** (Open edX), **LGPL-3.0** (OpenEduCat), **GPL-3.0** (Moodle). Prometer un ancla permisiva es mentir.
+
+**Las piezas.** Núcleo del cliente **sin tocar** · capa propia permisiva **fuera del árbol del núcleo** · un servidor MCP por sistema: [`blend-ed/openedx-mcp`](https://github.com/blend-ed/openedx-mcp) (AGPL-3.0) para Open edX, [`EduBase/MCP`](https://github.com/EduBase/MCP) (MIT) para EduBase, y para OpenEMIS **se construye**, porque el único existente es `BUSL-1.1`.
+
+**El montaje.** La frontera no es de arquitectura, es **de obligación**: **GPL-2.0 se dispara al DISTRIBUIR** (un entregable instalado en casa del cliente la activa; un servicio alojado no) y **AGPL-3.0 se dispara al SERVIR** (justo al revés). ⇒ 📌 **El selector `fork`/`sidecar` de `p1077` necesita una tercera pregunta ANTES que las dos que ya tiene: ¿el núcleo es GPL o AGPL? Porque el mismo montaje es seguro con una y activa la otra.**
+
+### P717 — Descubrir la plataforma real cuando el *slug* evidente está muerto
+
+**Qué resuelve.** `65-L4`: el *slug* que parece el producto (`OpenEMIS/OpenEMIS-Core`) era **11 ficheros, 2020, sin licencia**; el real (`OpenEMIS/core`) tiene **64.345 ficheros, GPL-2.0, *commit* de 2026-12-09**. Cinco hermanos adivinados: **los cinco muertos**.
+
+**El montaje, barato y en este orden.** 1) `git ls-remote` al *slug* evidente. 2) Si está vivo pero **parado y sin licencia**, `git clone --depth 1` y **LEER SU README**: el puente suele ser una línea de `git clone` dentro. 3) Solo entonces, y declarándolo, sondear hermanos. 🔴 **Adivinar nombres NO es un censo (`G1102-6`), y la ausencia de una organización no es medible desde esta sesión (`G1102-5`).** ⚠️ **Y normaliza a minúsculas antes de deduplicar: `git ls-remote` no discrimina mayúsculas (`T363`), así que dos «hallazgos» pueden ser un repositorio.**
+
+### P718 — Vender la brecha adopción-gobernanza de LATAM con la cifra de 2026, no con la de 2024
+
+**Qué resuelve.** La receta `P5` se construyó sobre **53 / 22**. Las fuentes de 2026 la miden **más ancha**: **92 % del estudiantado usa IA con regularidad, 67 % semanalmente, y solo el 30 % de las universidades ha publicado políticas de uso.**
+
+**El montaje.** El entregable sigue siendo el de `P5` —marco de gobernanza + capacitación docente + registro de decisiones— pero **la apertura comercial cambia de número y de dirección**: no se vende «hay poca adopción», se vende **«su estudiantado ya la adoptó y su institución aún no ha publicado la política, y ese desfase es el riesgo»**. 🔵 **Refuerzo medido, de dos lados: OEI/ProFuturo califica la adopción de los SISTEMAS de «muy limitada» mientras la encuesta mide 92 % en el ESTUDIANTADO. No es contradicción: es la brecha vista desde arriba y desde abajo, y las dos citas juntas valen más que cualquiera sola.** ⚠️ **Y se declara lo que no hay: ninguna fuente de este pase identifica ley de IA en educación promulgada en 2026 en la región (`G1103-1`), así que el argumento NO es de cumplimiento, es de riesgo institucional.**
+
+## Pattern 39 — «**El número que publicas no es el que midió tu instrumento, y la diferencia se entrega al cliente como parte del producto**» — añadido `p1103`
+
+**De dónde sale.** Este pase midió **7** contradicciones de licencia y publicó **3**. Las cuatro restantes eran defectos del instrumento, y **las cuatro cayeron sobre los repositorios más precisos del corpus** (`65-L1`). Además, **tres de los siete defectos propios fallaban en dirección PERMISIVA** — la dirección que beneficia a quien vende.
+
+**Por qué es un patrón de encargo y no una nota de método.** Un estudio que entrega «hemos escaneado 20 dependencias y 7 tienen problemas de licencia» entrega **un número que su propio instrumento fabricó**, y el cliente lo descubrirá cuando su abogado abra el cuarto repositorio y vea que estaba bien. ⇒ **El entregable correcto tiene tres columnas: medido en crudo · adjudicado a mano · causa nombrada de cada diferencia.**
+
+**Cómo se dice en el presupuesto.** No «escaneamos licencias» sino **«censamos por canales y adjudicamos a mano cada señal positiva, y le entregamos las dos cifras»**. 🔵 **Es más caro y se nota por qué: la línea de adjudicación manual es la que impide que el informe acuse de incumplidor a quien hizo las cosas bien.** 🔴 **Y hay una línea que NO se promete: ningún instrumento de esta KB sustituye a un abogado. `HKUDS/DeepTutor` sirve un texto que diverge del Apache-2.0 canónico en tres palabras — la KB mide la divergencia y PARA AHÍ.**

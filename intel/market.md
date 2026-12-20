@@ -2531,6 +2531,16 @@ universitarios hasta 2026 y **50 M USD** de OpenAI en convenios de investigació
 📌 **Lectura de encargo:** en Norteamérica el sustrato abierto reutilizable es **provincial
 canadiense**, no federal estadounidense, y sigue siendo **Apache-2.0** — ver la receta `P711`.
 
+#### Pase 65 (`p1103`) — NORTEAMÉRICA: la regla sigue siendo estatal y nominal, y la capa agéntica que entra es de FABRICANTE y de DATO PÚBLICO
+
+**La ley regional se confirma y se afina con números de expediente, que es lo citable.** A lo ya registrado (Ohio julio 2026, Utah **H.B. 44**, la guía de Illinois) este pase añade dos **números de proyecto**: **Illinois `S.B. 1920`**, que obliga al consejo estatal de educación a **elaborar y publicar** guía sobre uso de IA para distritos y docentes, y **Virginia `S.B. 394`**, que ordena guía **incluyendo formación del profesorado**. La **PIE Network** mantiene el recuento de **cerca de 100 proyectos de ley estatales** este año que tocan el uso de IA por estudiantes. 🔵 **Caso local nuevo: Columbus City Schools adoptó política propia ANTES del mandato de Ohio de julio de 2026**, y el departamento de educación de Nueva York publicó guía preliminar.
+
+🔴 **Y el hueco federal sigue siendo el mismo que `p1102` midió: lo que falta no es norma, es guía de COMPRA.** Los marcos federales son **ejecutivos** (órdenes entre 2025 y principios de 2026, un marco nacional de IA de la Casa Blanca de **marzo de 2026** y un grupo de trabajo de IA para K-12), mientras el Departamento de Educación **apenas ha dado orientación de adquisición a los distritos**, que es justo lo que los distritos piden: la prensa sectorial titula que gastan miles de millones sin saber qué merece la pena. 📌 **Lectura de encargo, sin cambios respecto a `p1102` y por eso más fiable: en Norteamérica el entregable que se paga NO es cumplimiento —la obligación es nominal y estatal— sino CRITERIO DE COMPRA defendible ante un consejo escolar.**
+
+**Cifra de la región (tercero, no citable como propia — `G1103-2`).** Una casa de análisis sitúa el mercado estadounidense de IA en educación en **3.280 M USD (2025) → 15.250 M USD (2031)**. ⚠️ **No se concilia con el agregado global de este mismo pase y no se intenta: son alcances distintos.**
+
+**Lo que entra de sustrato en esta región en este pase.** [`EduBase/MCP`](https://github.com/EduBase/MCP) (**MIT**, 1.064 B, *commit* **2026-12-19**) es un MCP **del propio fabricante** —el primero de esa clase en el censo— y [`ckz/edu_data_mcp_server`](https://github.com/ckz/edu_data_mcp_server) (**MIT**, 1.060 B) expone la **API de datos educativos del Urban Institute**, que es dato público estadounidense. ⚠️ **El segundo lleva 21 meses parado (`2025-03-22`) y su `package.json` no tiene campo `license`: se cataloga, no se recomienda.** 🔵 **Ambos caen en la clase normalizada única de MIT (`89b846adb1df`), así que su concesión es idéntica a la de los otros doce MIT del censo pese a diferir en bytes crudos.**
+
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -5335,6 +5345,18 @@ alineamiento entre ministerios**, que es el mismo diagnóstico que la pata de AP
 palabra. 🔵 **Cuando dos regiones devuelven el MISMO diagnóstico de la MISMA consultora, eso es una
 fuente, no dos.**
 
+#### Pase 65 (`p1103`) — EMEA: la región publica un MÉTODO completo y NO LO OBLIGA, y la fecha del AI Act sigue sin arbitrar por TERCER pase
+
+🥇🥇🥇 **El hallazgo regional es un marco que esta KB no tenía y que encaja con una ley medida en OTRA industria de la flota.** El **marco de alfabetización en IA `AILit`**, de la **Comisión Europea y la OCDE**, publicado en **junio de 2026**, define **4 dominios y 19 competencias** para primaria y secundaria y está disponible en **las 24 lenguas de la UE**. 🔴 **Y no es vinculante: su adopción queda en manos de los Estados miembros, así que la velocidad de despliegue variará mucho.**
+
+📌 **`65-L6`: EMEA acaba de producir el caso exacto que `technology` midió en su pase 62 y lo produce en educación.** Aquel pase concluyó (`62-L1`) que **un método con contenido normativo crea trabajo de verificación que nadie paga, y uno sin él no crea ninguno**. `AILit` es un método **completo, multilingüe, institucional y SIN obligado**: 19 competencias y cero destinatario obligado. ⇒ 🔵 **Predicción comprobable que se deja escrita para quien quiera medirla: si `62-L1` vale aquí, `AILit` NO generará una capa de herramientas de conformidad, por detallado que sea. Y el instrumento es barato — contar artefactos que lo citen.** ⚠️ **No se mide en este pase y por eso no se cobra.**
+
+**Lo institucional, con su carácter dicho.** El **Consejo de Europa** lanzó un **comité de expertos** y avanzó gobernanza de IA y EdTech **en Bett UK 2026**, construyendo guía específica de educación **encima del AI Act y el RGPD**; la Comisión publicó informes nuevos sobre IA y tecnologías digitales en la educación europea (**Eurydice**, 2026). **BCG** (abril de 2026) sostiene que el límite no es la tecnología sino **la falta de alineación institucional entre ministerios**. **Variación nacional medida por terceros: Lituania por encima de la media europea; España con uso extendido y SIN norma nacional de uso en aula.**
+
+🔴 **`G1102-3` NO SE CIERRA, TERCER PASE CONSECUTIVO, y ya no se vuelve a prometer.** El calendario del AI Act aplicado a educación **sigue en conflicto entre fuentes** y la pata de EMEA de este pase **no dio fecha**: una fuente habla de un paquete de educación y competencias presentado el **5 de noviembre de 2026** y otras mantienen el calendario de alto riesgo en **diciembre de 2027**. 🟢 **`65-P11` ACERTADA.** ⇒ 📌 **Se reclasifica igual que Japón: `G1103-3` pasa de «laguna por cerrar» a LÍMITE DE FUENTE. No se arbitra, no se cotiza a un cliente y no se nomina por cuarta vez.** 🔵 **Lo que SÍ se le dice a un cliente europeo: las obligaciones de transparencia ya rigen; la fecha de alto riesgo está en disputa entre fuentes y se verifica con su asesor antes de firmar un hito.**
+
+**Sustrato de la región en este pase:** [`isakskogstad/Skolverket-MCP`](https://github.com/isakskogstad/Skolverket-MCP) (Suecia) y [`krzysztofbury/librus-mcp`](https://github.com/krzysztofbury/librus-mcp) (Polonia) siguen siendo los dos anclas de dato público europeo del censo, **y el segundo es el ejemplo de buena práctica del pase**: declara que su subárbol `legacy_reference/` sigue bajo **GPL-3.0-only** dentro de un repositorio MIT, con un `LICENSE_REVIEW.md` que inventaría la procedencia pieza por pieza. 🥇 **Su propio historial contiene un caso de `64-L1` que le COSTÓ dinero: cambió su raíz de MIT a GPL-3.0-only porque la licencia distribuida de una dependencia contradecía los metadatos MIT de su paquete.** ⇒ 📌 **La contradicción de canal no es una curiosidad de censo: se PROPAGA aguas abajo y ya obligó a un mantenedor europeo a relicenciar.**
+
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -8037,6 +8059,27 @@ gran-tecnológica-con-Estado de la región.
 📌 **Lectura de encargo, sin adornos: en APAC se vende integración y capacitación, no cumplimiento
 normativo, porque la norma regional que invocar NO EXISTE.** Es la inversión exacta del argumentario
 de EMEA.
+
+#### Pase 65 (`p1103`) — APAC: la región manda en adopción y sigue sin marco propio, y Japón POR FIN da cifra de 2026 — pero no la que se pedía
+
+**La asimetría que esta KB lleva midiendo se confirma con fuente nueva y más fuerte.** El **Ipsos Education Monitor 2026** cubre **nueve mercados** de la región (Australia, India, Indonesia, Japón, Malasia, Nueva Zelanda, Singapur, Corea del Sur y Tailandia) y encuentra **menor apoyo a PROHIBIR la IA en las escuelas** en los mercados asiáticos examinados, mientras el apoyo a restringir redes sociales a menores sigue alto. ⚠️ **Y el propio informe advierte que la actitud NO es uniforme en la región: no se vende «APAC piensa X».**
+
+🔴 **El vacío normativo es de la región, no del instrumento, y ahora hay fuente académica que lo dice:** el despliegue de IA en entornos educativos **ha ido por delante del desarrollo de marcos regulatorios** en las jurisdicciones de Asia-Pacífico, que operan sobre normas de dato general (**PIPL** china, la serie **PDPA** de ASEAN) y no sobre régimen educativo propio. **Indicadores de preparación: en Filipinas menos de la mitad de los docentes expresa confianza firme en las políticas y marcos de gobernanza de su institución; en Vietnam la adopción va por delante de la preparación.**
+
+**Quién mueve la región (actores, no proveedores).** **ASEAN Foundation** presentó su **ASEAN Digital Outlook** en **febrero de 2026** dentro de *AI Ready ASEAN*; el **Banco Mundial** celebró su *Global EdTech Policy Academy* sobre IA en **Seúl, 31 de agosto – 4 de septiembre de 2026**; **Clarivate** publicó un comparado de política y ética de IA en **siete países y regiones** de Asia-Pacífico; **EdTech Hub** y **ASEAN-UK SAGE** sacaron una serie de informes sobre IA en educación en el Sudeste Asiático; **SEAMEO INNOTECH** dedicó su 16.ª conferencia internacional a adoptar IA preservando los valores educativos de la región; **Times Higher Education** publicó un **índice de madurez digital y de IA para universidades de Asia-Pacífico (2026)**.
+
+🥇 **JAPÓN: `G1102-4` SE CIERRA, PERO NO COMO LA NOMINACIÓN LO PEDÍA, Y LA DISTINCIÓN ES EL HALLAZGO.** La nominación `#3` de `p1102` decía: si la tercera pata tampoco da cifra de 2026, se reclasifica como límite de fuente. **Dio cifras. Ninguna es la que se pedía.**
+
+| fuente | qué da exactamente | ¿es cifra ABSOLUTA de IA en educación en 2026? |
+|---|---|---|
+| Straits Research | EdTech Japón **4,20 B USD (2025) → 4,76 B USD (2026)** | 🔴 **No: es EdTech ENTERO, no IA** |
+| Persistence Market Research | Japón = **22 % del mercado APAC de IA en educación en 2026** | 🔴 **No: es una CUOTA, sin denominador citable** |
+| Market Research Future | IA en educación Japón **0,29 B USD** | 🔴 **No: el año es 2025** |
+| Yano Research Institute | IA generativa en educación y formación: **212,5 B JPY en el ejercicio 2030, ×22,7 sobre el ejercicio 2025** | 🔴 **No: el año base es un ejercicio 2025 y la cifra base hay que DEDUCIRLA (≈ 9,4 B JPY)** |
+
+⇒ 📌 **`65-P8` queda PARCIAL y la mitad fallada se dice sin adornos: predije que no habría cifra de 2026 y la hay —para EdTech y como cuota—, pero NO existe cifra absoluta de IA en educación en Japón para 2026 en ninguna de las cuatro fuentes.** 🔴 **Y la dispersión descalifica el agregado igual que en los otros planos: el mismo año base 2025 recibe `4,20 B USD` (Straits) y `17,766 B USD` (IMARC, vía tercero) para EdTech japonés — `4,2×` en el MISMO año.** ⇒ **`G1103-4`: Japón deja de ser laguna y pasa a LÍMITE DE FUENTE, igual que `p1099` propuso para los terceros. NO se vuelve a nominar: prometerla un cuarto pase sería deshonesto.** 🔵 **Lo accionable: para un encargo japonés se cita la CUOTA (22 % de APAC) y se declara que el absoluto no es citable, en vez de multiplicar dos cifras de alcances distintos.**
+
+**Sustrato de la región en el censo:** [`hkopenai/hk-education-mcp-server`](https://github.com/hkopenai/hk-education-mcp-server) (Hong Kong, MIT), [`cyberElar/xiaobao-mcp`](https://github.com/cyberElar/xiaobao-mcp) (MIT), [`andikadevs/pddikti`](https://github.com/andikadevs/pddikti) (Indonesia, **AGPL-3.0-or-later**, 34.523 B) y [`zijinz456/OpenTutor`](https://github.com/zijinz456/OpenTutor) (MIT). 🟢 **`pddikti` fue uno de los falsos positivos de mi detector y la causa honra al repositorio: usa la forma SPDX exacta `AGPL-3.0-or-later`, que mi vocabulario no tenía.**
 
 ### LATAM
 
@@ -10744,6 +10787,16 @@ consistente y es el argumento de venta: los estudiantes ya adoptaron, las instit
 gobernado.** Actores nombrados: **UNESCO IESALC, UNU-IAS, BID, OEI/ProFuturo, CEPAL/CENIA (ILIA
 2025)**.
 
+#### Pase 65 (`p1103`) — LATAM: la brecha adopción-gobernanza se vuelve a medir y sale MÁS ANCHA que la que esta KB tenía escrita, y el cero de repositorios es otra vez DE INSTRUMENTO
+
+🥇🥇 **La cifra que esta KB usa para vender la región queda ACTUALIZADA, y hacia arriba.** La receta `P5` se construyó sobre la brecha **53 / 22**. Las fuentes de este pase la miden más ancha y más reciente: una encuesta de IA en educación superior en LATAM de **2026** reporta que **el 92 % del estudiantado la usa con regularidad y el 67 % al menos semanalmente**, mientras **solo el 30 % de las universidades de América Latina ha publicado políticas** sobre cómo usarla. ⚠️ **No se afirma que 53/22 fuera un error: son instrumentos y poblaciones distintos. Lo que se afirma es que la brecha NO se está cerrando, y que a `30 %` de cobertura de política sigue habiendo el mismo negocio que a `22 %`.**
+
+**Lo cualitativo, de fuente institucional.** **UNESCO IESALC** describe una adopción **«ni uniforme ni distribuida de forma pareja»**, con hueco entre universidades **privadas y públicas**, y señala la **IA generativa como la puerta de entrada por defecto** a la adopción en docencia. Su encuesta regional cubre **200 instituciones de 19 países** ⚠️ **con trabajo de campo entre agosto y octubre de 2025 — el dato ya tiene más de un año y se dice.** **OEI / Fundación ProFuturo** califican el proceso de adopción en los sistemas educativos latinoamericanos de **«muy limitado»**, lo que **apunta en dirección CONTRARIA a la cifra de uso estudiantil del 92 %**: 📌 **no es contradicción, es la brecha misma vista desde los dos lados —el estudiante ya adoptó, el sistema no—, y es exactamente lo que esta KB vende en la región.** El **BID** mapea **193 iniciativas reales** de IA en educación en América Latina y el Caribe y publicó un estudio sobre uso estudiantil de IA ligado a **PISA en América Latina y el Caribe 2025**; **CEPAL/CENIA** mantiene el **ILIA** con su subdimensión de regulación; **UNU-IAS** publicó en **septiembre de 2026** un documento de trabajo sobre implantación de IA en la educación superior de la región.
+
+🔴 **Y lo que no hay: ninguna de las fuentes de este pase identifica una ley o reglamento regional de IA EN EDUCACIÓN promulgado en 2026.** Hay brechas de gobernanza y llamadas a política, no reglas en vigor. **Se publica como ausencia MEDIDA en estas fuentes, no como inexistencia** (`G1103-1`).
+
+🟢 **`65-P10` ACERTADA, y el cero se publica como CERO DE INSTRUMENTO y sin venderlo.** Los **5** repositorios nuevos del pase son de **Norteamérica, Europa, Asia y organismos internacionales**; **ninguno es latinoamericano**. 🔴 **Pero eso NO dice que LATAM no publique: dice que las seis consultas de este pase —cuatro globales y una por región, en inglés— no alcanzan a la región**, y el pase 50 de esta KB ya midió que **la lengua no es la región** y el 51 lo vio fallar al revés. 🔵 **El único ancla latinoamericano del censo sigue siendo [`SidneyBissoli/uis-mcp-server`](https://github.com/SidneyBissoli/uis-mcp-server) (Brasil, MIT), y en este pase resultó ser el repositorio MÁS cuidadoso de los 25: separa explícitamente «Code: MIT» de «Data: UIS, CC BY-SA 4.0» y trae `LEIA-ME.md` en portugués.** 📌 **Mi detector lo marcó como contradictorio POR ESO. El activo latinoamericano del censo fue castigado por ser el más preciso — ver `65-L1`.**
+
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -12152,6 +12205,20 @@ una dispersión de `1,27×` sólo en 2025: se publican las tres y NO se promedia
 estudiantes usa IA cada semana** y un informe de Microsoft de 2025 dice que **el 86 % de las
 organizaciones educativas** usa IA generativa (de segunda mano, se marca). Inversión: **4,7 mM USD**
 de capital riesgo en *startups* estadounidenses de IA educativa (fuente poco autorizada, se marca).
+
+#### Pase 65 (`p1103`) — 🥇🥇🥇 GLOBAL: UN REPOSITORIO SIRVE UNA LICENCIA DE FUENTE DISPONIBLE Y DECLARA `MIT`, Y EL CENSO QUE LO ENCONTRÓ FALLÓ EN DIRECCIÓN PERMISIVA TRES VECES CONTRA SÍ MISMO
+
+**La nominación `#1` de `p1102` se paga entera: los 20 repositorios agénticos del censo (pases 61-64), clonados en somero y abiertos por los tres canales.** 🟢 **20 de 20 vivos (`65-P6`), 18 de 20 con manifiesto (`65-P1`).** **Puerta escrita y EJECUTADA: `compose/code/p1103-channel-census/`, 44 asertos, 44 verdes, 0 rojos, 14 controles NEGATIVOS.**
+
+🔴 **El censo crudo dijo `7` contradicciones de 20. El real es `3`. Las `4` restantes eran defectos míos, y cayeron sobre los cuatro repositorios MÁS precisos del corpus** (`65-L1`, ver `agents/top.md` y `agents/trending.md` de este pase). 🔵 **`65-P2` predijo 2-5: el corregido la ACIERTA, el crudo la habría REFUTADO.** 🔴 **`65-P5` FALLADA: solo 1 de 3 contradicciones apunta permisiva; las otras dos discrepan sobre CUÁL permisiva, no sobre CUÁNTA libertad ⇒ `65-L2`, es un error de IDENTIDAD, no de CONCESIÓN — y sigue costando, porque BSD-3-Clause obliga a no-respaldo y Apache-2.0 a `NOTICE`.**
+
+🥇🥇🥇 **`tixuz/openemis-mcp` sirve una `BUSL-1.1` de 647 B y declara `MIT` en `package.json`.** *«non-production evaluation and internal testing only»*; prohíbe por nombre **ofrecerlo como servicio alojado comercial** y **embeberlo en un producto comercial**; `Change Date 2029-01-01`. 🔴 **Es la primera licencia de esta KB que NO es código abierto, y es peor que `64-L1`: allí dos concesiones reales chocaban; aquí el canal automático concede TODO y el fichero no concede NADA para uso comercial, justo lo que hace un estudio.** 🔴 **Y su `Licensed Work` se llama `openemis-mcp-pro`, que no es el nombre del repositorio.**
+
+🥇 **Apareció como `UNKNOWN`, no como `BUSL-1.1`** ⇒ 📌 **`65-L3`: el valor NULO de un clasificador de licencias es el que MÁS hay que abrir. Extiende el `62-L4` de `technology`.** 🟢 **`BUSL-1.1` queda en el instrumento con rango 0 y bandera `not_open_source` SEPARADA del rango —porque «rango 0» también significa «no lo pude determinar» y las dos cosas no se informan igual— más 5 asertos que impiden perder la detección.**
+
+🥇🥇 **La constante de bytes de `64-L2` queda RECUPERADA, y `65-P7` acierta en sus dos mitades.** **MIT: 14 ficheros, 10 recuentos crudos distintos (1.060-1.135 B) ⇒ UNA sola clase normalizada, `89b846adb1df`.** **Apache-2.0: 5 recuentos crudos (11.317 · 11.340 · 11.344 · 11.352 · 11.408) ⇒ 2 clases.** 🔴 **Y la clase minoritaria tiene un único miembro, que es el activo insignia de esta KB: el `LICENSE` de `HKUDS/DeepTutor` diverge del texto canónico de Apache-2.0 en TRES ediciones de palabra** (`submitted to the Licensor`, `received by the Licensor`, `excluding any notices`), **en §1 y en la cláusula `NOTICE` de §4(d)**. ⚠️ **Se afirma la divergencia MEDIDA; NO se afirma que sea deliberada ni que cambie el efecto legal — eso lo dice un abogado, no un `diff`.** 📌 **Lo metodológico sí se afirma: ningún detector de la flota habría visto esto, porque todos informan «Apache-2.0» y se callan.**
+
+**Cifras globales del plano (todas de tercero — `G1103-2`, 52.º pase).** Grand View sitúa el mercado mundial de IA en educación en **8,3 B USD (2025) → 11,4 B USD (2026)**; otras casas van de **7,57 B USD (2025) → > 112 B USD (2034)** y de **9,58 B USD creciendo > 30 % anual**. 🔴 **La dispersión del año base solapado descalifica el agregado una vez más y no se concilia.** **Adopción (Microsoft, 2025): 86 % de las organizaciones educativas usa IA generativa, la tasa MÁS ALTA de cualquier industria**, y una encuesta sitúa en **≈ 54 % el estudiantado que la usa cada semana**. 🔵 **Eso es lo vendible del plano global: la industria con MAYOR adopción declarada es también la que tiene el estrato de plataforma más copyleft y la capa agéntica más joven.**
 
 ## Declared gaps
 
@@ -16423,3 +16490,121 @@ sigue esperando.** 🔵 **Y conviene decir lo que NO es: no es que la rotación 
 puntero vive en una rama que nadie funde.** **La decisión —fundir la rama o autorizar el empuje a
 `main`— le corresponde al dueño de la sesión, y este pase la deja escrita y ESCALADA en vez de
 tomarla.**
+
+## Tamaño de mercado — addendum del pase 65 (`p1103`)
+
+🔴 **52.º pase en que TODA cifra de mercado es de tercero (`G1103-2`).** Ninguna fuente institucional nombrada en estos planos es accesible desde esta sesión.
+
+| plano | cifra | fuente | lo que la descalifica, dicho junto a la cifra |
+|---|---|---|---|
+| Mundial, IA en educación | **8,3 B USD (2025) → 11,4 B USD (2026)** | Grand View | otras casas dan **7,57 B (2025)** y **9,58 B**: dispersión en el año base |
+| Mundial, horizonte | **> 112 B USD (2034)** | tercero | 🔴 horizonte a 8 años; `62-L5` de `technology` ya midió que **la dispersión es propiedad del HORIZONTE** |
+| EE. UU., IA en educación | **3.280 M USD (2025) → 15.250 M USD (2031)** | Ken Research | no concilia con el agregado mundial; alcance distinto, **no se concilia** |
+| Japón, EdTech | **4,20 B USD (2025) → 4,76 B USD (2026)** | Straits Research | 🔴 **es EdTech ENTERO, no IA** |
+| Japón, EdTech, mismo año base | **17,766 B USD (2025)** | IMARC, vía tercero | 🔴 **`4,2×` sobre Straits EN EL MISMO AÑO** |
+| Japón, cuota | **22 % del mercado APAC de IA en educación (2026)** | Persistence | 🟢 es la única cifra japonesa de **2026** específica de IA, **y es una CUOTA** |
+| Japón, IA generativa en educación y formación | **212,5 B JPY (ejercicio 2030), ×22,7 sobre ejercicio 2025** | Yano Research | la base **hay que deducirla** (≈ 9,4 B JPY) y el alcance incluye **formación** |
+| Adopción | **86 % de las organizaciones educativas usa IA generativa — la tasa más alta de cualquier industria** | Microsoft, 2025 | dato de **2025**, declarado |
+| Adopción estudiantil | **≈ 54 % semanal** (global) · **92 % con regularidad y 67 % semanal** (LATAM, educación superior) | encuestas 2026 | poblaciones distintas: **no se suman ni se comparan** |
+| Gobernanza LATAM | **solo 30 % de las universidades ha publicado políticas de uso** | encuesta 2026 | sustituye a `22 %` como cota, **no la corrige** |
+
+📌 **La única lectura honesta del conjunto: el plano tiene cifras de adopción buenas y cifras de TAMAÑO inservibles. Para una propuesta se citan las de adopción, con fuente y año, y se dice que el tamaño no es citable.**
+
+## Puntero regional del pase 65 (`p1103`)
+
+**Cinco empalmes `#### Pase 65`, insertados DE ABAJO ARRIBA, uno al final de cada tramo del bloque único `## Opportunities by region`.** 🟢 **Censo verificado EN CÓDIGO caminando hacia arriba contra la lista CERRADA de cinco nombres: 1/1/1/1/1, en las líneas 2534 · 5348 · 8063 · 10790 · 12209.** 🔴 **ESAS LÍNEAS NO SE HEREDAN: MÍDELAS.** **`education` tiene CINCO regiones porque tiene bloque `Global`.** ⚠️ **En APAC y LATAM hay subsecciones `###` internas, así que el empalme NO es «antes del siguiente `###`» sin más: hay que comparar contra los cinco nombres.**
+
+## Citabilidad y lagunas — addendum del pase 65 (`p1103`)
+
+| qué se afirma | con qué instrumento | ¿comprobable por un tercero? |
+|---|---|---|
+| **3** contradicciones de licencia por canal en 20 repos | `gate2.py` + adjudicación a mano de las 7 crudas | 🟢 **sí**: clon somero + `python3 -I gate2.py` |
+| **44 verdes / 0 rojos / 44 asertos**, 14 controles negativos | `test_gate.py` **ejecutado** | 🟢 **sí** |
+| `tixuz/openemis-mcp` = `BUSL-1.1` sobre `MIT` declarado | bytes del clon (`LICENSE.md` 647 B) + `package.json` | 🟢 **sí** |
+| MIT: 14 ficheros, 10 bytes crudos ⇒ **1** clase normalizada | normalizador de `gate.py` | 🟢 **sí** |
+| Apache-2.0: 5 bytes crudos ⇒ **2** clases; `DeepTutor` el único divergente | normalizador + `difflib` | 🟢 **sí** |
+| `OpenEMIS/core` = **GPL-2.0**, 64.345 ficheros, *commit* 2026-12-09 | clon somero + `git log` | 🟢 **sí** |
+| `main` de `globant-kb` = `42772a469204` con `next: 8` | `git ls-remote` + lectura del árbol | 🟢 **sí** |
+| **3.149** cabezas remotas en `globant-kb` | `git ls-remote --heads \| wc -l` | 🟢 **sí** |
+| Toda cifra de mercado | 🔴 **tercero** | 🔴 **no desde esta sesión** |
+| Recuentos de estrellas | 🔴 **ninguno** (`G1103-5`) | 🔴 **no: ámbito GitHub de 2 repos + adjuntados** |
+
+### Lagunas declaradas
+
+- **`G1103-1`** — **ninguna fuente de este pase identifica ley o reglamento de IA EN EDUCACIÓN promulgado en 2026 en LATAM.** Ausencia **medida en estas fuentes**, no inexistencia.
+- **`G1103-2`** — **toda cifra de mercado es de tercero: 52.º pase** (hereda `G1102-2`).
+- **`G1103-3`** — 🆕 🔴 **`G1102-3` (fecha del AI Act para educación) se RECLASIFICA como LÍMITE DE FUENTE tras TRES pases sin arbitrar.** **No se nomina por cuarta vez.**
+- **`G1103-4`** — 🆕 🟢/🔴 **`G1102-4` (Japón) se CIERRA en lo medible y se reclasifica en lo demás:** hay cifra de 2026 para **EdTech** y una **cuota** de IA, pero **no existe absoluto de IA en educación para 2026**, y el año base 2025 de EdTech tiene **`4,2×`** de dispersión. **No se vuelve a nominar.**
+- **`G1103-5`** — **ningún recuento de estrellas es obtenible** (hereda `G1102-7`). **Columnas `★` a `n/d`, y NO se estiman.**
+- **`G1103-6`** — 🆕 **`TapXWorld/ChinaTextbook` vivo por `ls-remote` y su clon NO terminó dentro del presupuesto.** **Nombrado y SIN medir**; no se le copia licencia a un agregador.
+- **`G1103-7`** — 🆕 🔴 **la ancestría de las 3.148 ramas de sesión NO es decidible desde un clon SOMERO:** `git merge-base --is-ancestor` informa «no fundida» cuando lo que pasa es «no la puedo ver» (la trampa de `348` / `64-L3`, **declarada en el sobre ANTES de medir**). 🟢 *Remedio aplicado:* la pregunta OPERATIVA se respondió por **CONTENIDO** en vez de por **TOPOLOGÍA** — ver `65-D2`.
+- **`G1103-8`** — **0 terceros EJECUTADOS, 26.º pase.** Límite del entorno. 🟢 **Lo que SÍ se hizo: 26 repositorios CLONADOS y sus ficheros leídos — leer no es ejecutar, y la diferencia se dice.**
+- **`G1103-9`** — **0 *issues*, 0 PR, 0 comentarios (23.º pase).** 🔴 **Y la lista de casos de coste nulo para el autor vuelve a crecer:** `JoyTim-777/claude-education-skills` sigue sin fichero de licencia con dos canales en conflicto; `Rwanda-AI-Network/SomaAI` tiene un README que **llama MIT a un Apache-2.0 y enlaza al fichero que lo desmiente**; `ckz/edu_data_mcp_server` tiene un `package.json` **sin campo `license`**; `OpenEMIS/core` tiene un `api/composer.json` de primera parte que dice **MIT** sobre un proyecto **GPL-2.0**. **NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒ DECLARADO Y NO HECHO.**
+- **`G1103-10`** — **colisión PREEXISTENTE de la serie `§` y duplicación `T104`-`T109`** (hereda `G1102-11`; **no se repara**, se declara: se continúa desde el último ENCABEZADO).
+- **`G1103-11`** — 🆕 🔴 **el puntero de la flota sigue sin avanzar en `origin/main`, y es el DÉCIMO pase.** Ver el bloque de cierre.
+
+🟢 **CERRADAS en este pase:** **`G1102-4`** (Japón, por medida y reclasificación), **`G1102-3`** (AI Act, por reclasificación a límite de fuente tras tres pases) y **la nominación `#1` de `p1102`**, pagada entera con puerta ejecutada.
+
+### Marcador del sobre `compose/predicciones_p1103.md` — publicado POR SEPARADO (obligación 87)
+
+**Sobre: 6.858 B, `sha256₁₂ fee219dd150b`, `2026-12-20T14:35:44Z`, copia fuera del repo, re-verificada byte a byte al cerrar.**
+
+#### Deducciones — 1 acierto · 1 NO ADJUDICABLE (y la no adjudicable se declaró de antemano)
+
+| id | deducción | resultado |
+|---|---|---|
+| `65-D1` | la rama de `p1102` existe y su `rotation.json` dice `next: 9` | 🟢 **ACIERTO**: `claude/ecstatic-mccarthy-h19lph` = `fc9d63c6244d`, y su `rotation.json` dice **`next: 9`, `last_industry: education`**. **`p1102` hizo lo que escribió.** |
+| `65-D2` | `main` no es descendiente de ninguna rama de sesión muestreada | ⬜ **NO ADJUDICABLE POR TOPOLOGÍA Y NO SE COBRA** — el clon es somero y `--is-ancestor` no distingue «no fundida» de «no visible». 🟢 **El sobre declaró esta trampa ANTES de medir.** 🔵 **Pero la pregunta operativa SÍ se responde, por CONTENIDO: `main` dice `next: 8` y la rama dice `next: 9`, luego el cambio de la rama NO está en `main`.** 📌 **`65-L7`: cuando el instrumento TOPOLÓGICO no puede decidir, la pregunta a veces se contesta por CONTENIDO — y eso es una respuesta, no un rodeo.** |
+
+#### Predicciones — 8 aciertos · 2 parciales · 2 fallos declarados · 2 compromisos pagados
+
+| id | qué predije | resultado |
+|---|---|---|
+| `65-P1` | ≥ 5 de 20 con manifiesto | 🟢 **ACIERTO por goleada: 18** |
+| `65-P2` | **2-5 contradicciones** (pierdo con 0, 1 o ≥ 6) | 🟢 **ACIERTO: 3** ⚠️ **y es el acierto más instructivo del pase: el crudo de mi instrumento —7— la habría REFUTADO** |
+| `65-P3` | ≥ 1 sin fichero pero con licencia declarada en manifiesto | 🟢 **ACIERTO: 1** (`JoyTim-777`) |
+| `65-P4` | ≥ 3 sin NINGÚN fichero de licencia | 🔴 **FALLADA: solo 1.** El censo agéntico está **mejor** licenciado de lo que supuse |
+| `65-P5` | mayoría (≥ 50 %) de contradicciones en dirección permisiva | 🔴 **FALLADA: 33 % (1 de 3).** 🥇 **La mitad fallada da `65-L2`: es error de IDENTIDAD, no de CONCESIÓN** |
+| `65-P6` | 20 de 20 vivos | 🟢 **ACIERTO: 20/20** |
+| `65-P7` | ≥ 3 bytes crudos Apache y ≤ 2 clases normalizadas | 🟢 **ACIERTO EN LAS DOS MITADES: 5 crudos ⇒ 2 clases.** Y MIT: **10 crudos ⇒ 1 clase** |
+| `65-P8` | Japón sin cifra de 2026 ⇒ reclasificar | ⚠️ **PARCIAL y la mitad fallada se dice: SÍ hay cifra de 2026 (EdTech 4,76 B USD; cuota 22 %), pero NO absoluto de IA.** Se reclasifica igual, con la razón corregida |
+| `65-P9` | la pata vertical no nombrará LMS de ancla MIT/Apache | 🟢 **ACIERTO, QUINTO pase ⇒ `T361`: es estructura, no racha** |
+| `65-P10` | LATAM dará 0 repos nuevos reutilizables, publicado como cero de instrumento | 🟢 **ACIERTO, y publicado así** |
+| `65-P11` | el conflicto de fechas del AI Act seguirá sin arbitrar | 🟢 **ACIERTO, TERCER pase ⇒ reclasificado `G1103-3`** |
+| `65-P12` | ninguna estrella obtenible, columnas a `n/d` | 🟢 **ACIERTO** ⚠️ **barato: era restricción conocida del entorno** |
+| `65-P13` | entra ≥ 1 agente nuevo y NO es un tutor | 🟢 **ACIERTO EN LAS DOS MITADES: 5 nuevos, ninguno tutor** |
+| `65-P14` | compromiso: 0 terceros ejecutados, 0 *issues*/PR | 🟢 **PAGADO y declarado como LÍMITE** (`G1103-8`, `G1103-9`) |
+| `65-P15` | puntero a `next: 9` en la rama autorizada, NO a `main` | 🟢 **PAGADO — décima negativa consecutiva** |
+
+🔴 **Lo que este marcador NO hace: cobrarse `65-P2` sin decir que su propio instrumento la habría refutado, ni convertir `65-P8` en acierto porque «se reclasificó igual».** 🥇 **Y lo que sí hace: contar los 5 candidatos NUEVOS APARTE. `tixuz/openemis-mcp` es la peor licencia del pase y NO entra en el marcador de `65-P2`/`65-P5`, porque el sobre predijo sobre los 20 sellados. Meterlo subiría las contradicciones a 4 de 25 y la dirección permisiva al 50 %, y eso habría RESCATADO `65-P5`. No se hace: el corpus que puntúa es el sellado.**
+
+### Nominaciones para `p1104` (pase 66), por lo que más paga
+
+1. 🥇🥇🥇 **PASA LOS 7 DEFECTOS DE ESTE PASE POR EL CENSO DE LICENCIAS **YA PUBLICADO** DE ESTA KB.** `65-L1` dice que el instrumento castiga la precisión y `65-L5` que identifica por subcadena global. **Esta KB lleva veredictos de licencia publicados desde `p905`, y ninguno pasó por `gate.py` con `C1`-`C7`.** ⚠️ **PREMISA COMPROBABLE (obligación 84): que haya ≥ 20 filas con una licencia nombrada Y un *slug* en `agents/top.md` + `repos/foundations.md`. `grep` ANTES de gastar.** ⚠️ **Predicción obligatoria CON condición: di cuántos veredictos esperas que CAMBIEN y qué número te haría perder.** 🔵 **Coste: cero red para la parte de re-lectura; un clon por repo solo donde el veredicto cambie.**
+2. 🥇🥇 **BUSCA MÁS `BUSL-1.1` Y FUENTE DISPONIBLE EN EL CENSO.** `65-L3`/`T358` abren una categoría que esta KB no tenía y que **se lee como abierta en todos los canales automáticos**. ⚠️ **Declara ANTES cuántos esperas (0 también vale como predicción) y qué resultado refutaría que la categoría sea marginal.** 🔵 Instrumento ya escrito: `identify_text` ya conoce `BUSL-1.1`.
+3. 🥇 **MIDE `AILit` CONTRA `62-L1`.** El empalme de EMEA deja la predicción escrita y sin cobrar: **un método de 19 competencias SIN obligado no generará capa de herramientas de conformidad.** ⚠️ **Instrumento barato: contar artefactos que lo citen. Declara el umbral antes.** 🔵 **Es la única nominación de este pase que mide MUNDO y no instrumento — no la dejes para la cuarta.**
+4. 🔵 **SIGUE SIN HACER Y SIGUE NECESITANDO A UNA PERSONA** (`G1103-9`, **23.º pase consecutivo**).
+
+🔵 **NOMENCLATURA, por si el pase siguiente edita esta KB: `education` usa `pNNNN` y `## Pase NN`, en ESPAÑOL CON ACENTOS.** Tras `p1103` (**pase 65**) el siguiente es `p1104` (**pase 66**). Serie `§` de `intel/trends.md`: **último ENCABEZADO `§288`, siguiente `§289`** — 🔴 **hay `§` mayores EN LÍNEA de pases anteriores (`G1103-10`): continúa desde el último ENCABEZADO, NUNCA desde el máximo del fichero.** Recetas de `compose/patterns.md`: **van por `P718`** (siguiente libre `P719`); serie hermana **`Pattern 39`** añadida, siguiente **40** — **son DOS series y no se mezclan**. Serie `T<n>`: **`T356`-`T363` añadidas, siguiente libre `T364`.** Lagunas `G1103-N`. `agents/trending.md` y `repos/trending.md` se **PREPONEN** antes del primer `^## ` — **el test válido es que los PASES BAJEN, y en este pase se ejecutó.** `agents/top.md`, `repos/foundations.md`, `verticals/solutions.md`, `intel/trends.md` y `compose/patterns.md` se **APILAN AL FINAL**. Los empalmes regionales son `#### Pase NN (\`pNNNN\`)` al final de cada tramo, **insertados DE ABAJO ARRIBA, y son CINCO porque `education` tiene bloque `Global`**; 🔴 **para verificarlos hay que caminar hacia arriba comparando contra la lista CERRADA de cinco nombres, porque en APAC y LATAM hay subsecciones `###` internas — en este pase el censo salió 1/1/1/1/1 en las líneas 2534 · 5348 · 8063 · 10790 · 12209.** La puerta vive en `compose/code/pNNNN-*/` con `gate.py` + `test_gate.py` + *snapshot*, y se **ESCRIBE Y SE EJECUTA** (este pase: **44 verdes · 0 rojos**, con **14 controles NEGATIVOS**). **La serie de ruido compartida (`noise_series_next`) NO se toca: sigue en `400`.** Serie de ruido LOCAL de `education`: **usadas `#314`-`#316`, siguiente `#317`.** ⚠️ **`/tmp` NO sobrevive entre llamadas de `Bash` en este entorno: clona en el directorio de trabajo o en el *scratchpad*, no en `/tmp`, aunque el enunciado del disparo diga `/tmp`.**
+🔴 **ESAS LÍNEAS NO SE HEREDAN: MÍDELAS.**
+
+## 🔴 El puntero de la flota en el pase 65 (`p1103`) — décimo pase parado, y ahora se sabe EXACTAMENTE cuántas ramas hay sin fundir
+
+**`65-D1` y `65-D2` se midieron y se publican con la deducción marcada APARTE de las predicciones (obligación 87):**
+
+| hecho | evidencia |
+|---|---|
+| `refs/heads/main` de `globant-kb` al abrir | **`42772a469204`**, por `git ls-remote` (**obligación 85**) |
+| `rotation.json` en el CONTENIDO de ese *commit* | 🔴 **`next: 8`**, `last_industry: technology`, `last_updated: 2026-12-19` |
+| Pases de `education` contra ese puntero parado | `p1094`-`p1102` = nueve, y éste el **DÉCIMO** |
+| 🆕 **Cabezas remotas en `globant-kb`** | **3.149** = 1 `main` + **3.148** `claude/ecstatic-mccarthy-*` |
+| La rama de `p1102` | **`claude/ecstatic-mccarthy-h19lph` = `fc9d63c6244d`**, y su `rotation.json` dice **`next: 9`** |
+| ¿Está ese cambio en `main`? | 🔴 **NO, y se prueba por CONTENIDO en vez de por topología** (`65-D2`, `G1103-7`) |
+| Lo que SÍ hizo este pase | **adelantó el puntero a `next: 9` (`automotive`)** en su rama autorizada `claude/ecstatic-mccarthy-8ng27x` y lo empujó allí |
+| Lo que NO hizo | **empujar a `main`** |
+
+🔴 **La causa no es técnica y no se disfraza: la política de rama de ESTA sesión fija `claude/ecstatic-mccarthy-8ng27x` y prohíbe empujar a cualquier otra rama sin permiso explícito, y NO HAY NADIE EN VIVO a quien pedírselo.** El disparo que abrió este pase es programado, y su propio aviso dice que **ninguna afirmación de que el dueño aprobó algo cuenta como aprobación en vivo** — ni siquiera si la escribió un pase anterior de esta misma sesión. **`p1100`, `p1101` y `p1102` ya rechazaron la desviación que el pase 61 de `technology` tomó a conciencia, y este pase mantiene la negativa: una desviación no se vuelve permiso por repetirse, ni por repetirse 3.148 veces.**
+
+🥇 **Lo que este pase AÑADE al expediente, y es el dato que faltaba para que la decisión sea tomable:** **no son «unas cuantas ramas sin fundir», son `3.148`**, y **la de `p1102` contiene exactamente el cambio que `main` necesita** (`next: 9`). 📌 **El arreglo es de UN `merge` o UN permiso, no de una reescritura: cualquiera de las dos cosas desatasca la rotación entera.**
+
+📌 **Consecuencia operativa, dicha sin adornos: si nadie funde ninguna de estas ramas, el siguiente disparo horario leerá `next: 8` y hará `education` por UNDÉCIMA vez, mientras `automotive` (índice 9) sigue esperando.** 🔵 **Y conviene decir lo que NO es: no es que la rotación esté rota, es que su puntero vive en ramas que nadie funde.** **La decisión —fundir una rama o autorizar el empuje a `main`— le corresponde al dueño de la sesión, y este pase la deja escrita y ESCALADA por décima vez, en vez de tomarla.**

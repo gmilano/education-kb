@@ -4,6 +4,43 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1103) — **🥇🥇🥇 LA PEOR LICENCIA DEL CENSO ESTABA DETRÁS DE UN `UNKNOWN`, Y MI PROPIO DETECTOR DE CONTRADICCIONES CASTIGÓ A LOS CUATRO REPOSITORIOS MÁS PRECISOS DEL CORPUS.**
+
+**Sobre sellado ANTES de la primera búsqueda, de la primera llamada a la API y del primer clon de terceros** (`compose/predicciones_p1103.md`, **6.858 B**, `sha256₁₂ fee219dd150b`, `2026-12-20T14:35:44Z`), copia fuera del repo y **re-verificada byte a byte al cerrar**. **Marcadores publicados POR SEPARADO (obligación 87): DEDUCCIONES · PREDICCIONES.**
+
+**Lo que se hizo, al pie de la nominación `#1` de `p1102`:** los **20** repositorios agénticos heredados de los pases 61-64, clonados en somero y abiertos por los **tres canales** (fichero · manifiesto · README). **Premisa comprobada ANTES de gastar (obligación 84).** Más una pata de **5 candidatos nuevos**, mismo instrumento. **Puerta ejecutada: `compose/code/p1103-channel-census/`, 39 asertos, 39 verdes, 0 rojos, 9 de ellos controles NEGATIVOS.**
+
+🔴 **EL TITULAR DE INSTRUMENTO: la puerta marcó `7` contradicciones de 20 y el censo real es `3`.** Las `4` restantes eran defectos míos, y **las cuatro cayeron sobre repositorios que estaban siendo MÁS precisos que la media**:
+
+| causa | qué hacía bien el repositorio castigado |
+|---|---|
+| `C1` el `--` de shields.io es un `-` literal | `GarethManning` **escapaba bien su insignia** |
+| `C2` `-or-later` / `-only` son ids SPDX exactos | `andikadevs` usaba **la forma precisa** |
+| `C3` «Code: MIT. **Data:** CC BY-SA 4.0» | `SidneyBissoli` **distingue código de dato** |
+| `C3b` una ruta lleva `_`, `\blegacy\b` no casa `legacy_reference/` | `krzysztofbury` **declara su subárbol GPL** |
+
+⇒ 🥇 **`65-L1`: un detector de canales de licencia castiga la PRECISIÓN. Un censo sin adjudicación a mano no mide licencias, mide el vocabulario del censador.** 🔵 **Y se puede poner número al daño: `65-P2` predijo 2-5 contradicciones y el censo corregido —3— la ACIERTA, mientras que el crudo —7— la habría REFUTADO. El instrumento sin corregir habría escrito una ley falsa en esta KB.**
+
+🔴 **Y dos de mis seis defectos fallaban PERMISIVO, que es el modo de fallo que la puerta existe para cazar.** `C3c`: usar `"/"` como marca de ruta casaba el destino de un enlace Markdown y **suprimía la única declaración de licencia del README** (`blockhand-mcp`). `C6`: tomar `max()` sobre FICHERO y README dejaba que **un README equivocado TAPARA un fichero restrictivo**. 🟢 **Los dos los cazó un control negativo EN ROJO, no una relectura del código, y por eso los dos casos se CONSERVAN en la puerta.**
+
+🥇🥇🥇 **EL HALLAZGO QUE NO ESTABA EN EL SOBRE: `tixuz/openemis-mcp` SIRVE UNA `BUSL-1.1` DE 647 B Y DECLARA `MIT` EN `package.json`.** *«non-production evaluation and internal testing only»*, *«you may not offer the Licensed Work as a commercial hosted service or embed it in a commercial product»*, `Change Date 2029-01-01`. 🔴 **No es copyleft mal elegido: NO ES CÓDIGO ABIERTO, y prohíbe por nombre las dos cosas que hace un estudio.** Un escáner SCA lee el manifiesto, ve `MIT` y **da luz verde**. 🔴 **Y el `Licensed Work` se llama `openemis-mcp-pro`: hay un producto comercial detrás del mismo árbol.**
+
+🥇 **Cómo apareció es la lección: mi identificador devolvió `UNKNOWN`, no `BUSL-1.1`.** ⇒ 📌 **`65-L3`: `UNKNOWN` de un identificador de texto significa «ÁBRELO A MANO», nunca «no hay licencia».** 🔵 **Extiende el `62-L4` de `technology` a una forma más fuerte: el valor NULO de un clasificador de licencias es el que MÁS hay que abrir.**
+
+🥇🥇 **`65-P7` ACERTADA EN LAS DOS MITADES Y LA CONSTANTE DE `64-L2` QUEDA RECUPERADA.** **MIT: `12` ficheros, `10` recuentos CRUDOS distintos (1.065-1.135 B) ⇒ UNA sola clase normalizada (`89b846adb1df`)**, y los dos MIT de la pata nueva caen en **esa misma clase ⇒ 14 de 14.** **Apache-2.0: `5` recuentos crudos distintos (11.317 · 11.340 · 11.344 · 11.352 · 11.408) ⇒ `2` clases.**
+
+🥇🥇🥇 **Y la clase Apache minoritaria tiene UN solo miembro, que es el activo insignia de esta KB: `HKUDS/DeepTutor` NO SIRVE EL TEXTO CANÓNICO DE APACHE-2.0.** Tras excluir copyright, apéndice, blancos y la modernización `http`→`https`, **sobreviven TRES ediciones de palabra en el texto de la concesión**:
+
+| canónico (3 de 4 ficheros) | `DeepTutor` | dónde |
+|---|---|---|
+| «submitted to Licensor for inclusion» | «submitted to **the** Licensor» | §1, definición de *Contribution* |
+| «received by Licensor and» | «received by **the** Licensor» | §1, definición de *Contributor* |
+| «excluding **those** notices that do not» | «excluding **any** notices that do not» | §4(d), cláusula `NOTICE` |
+
+⚠️ **Lo que se afirma y lo que NO:** se afirma que **el texto DIVERGE del canónico en tres puntos, medido**. **NO se afirma que la divergencia sea deliberada, ni que cambie el efecto legal** — eso lo dice un abogado, no un `diff`. 📌 **Lo que sí se afirma es metodológico: ningún detector de los que usa la flota habría visto esto, porque todos informan «Apache-2.0» y se callan. El normalizador lo ve PRECISAMENTE porque solo quita lo que no puede importar: lo que sobrevive al filtro es lenguaje de concesión.**
+
+🔵 **Serie de ruido LOCAL `#314`-`#316`.** **`#314` `Claw-ED`**: un agregador lo describe como sistema RAG de tutoría y preparación de exámenes; **dos variantes de *slug* sondeadas, las dos MUERTAS por `git ls-remote`.** **`#315` `Berserk-hub/moodle-ai-skill-navigator`**: 🔴 **SEGUNDA aparición en dos pases, en un agregador DISTINTO, y sigue sin existir — `p1102` ya lo mató en cinco variantes.** ⇒ 📌 **un repositorio inexistente con descripción detallada no se corrige solo: se REPRODUCE entre agregadores, así que matarlo una vez no basta y la KB tiene que recordarlo.** **`#316` instrumento: `tixuz/openemis-mcp` y `tixuz/OpenEMIS-MCP` dan AMBAS vivas** porque los *slugs* de GitHub **no distinguen mayúsculas** ⇒ **`git ls-remote` no discrimina caso, y dos «hallazgos» pueden ser un repositorio.**
+
 ## `2026-12-20` (p1102) — **🥇🥇🥇 TERCER PASE CONSECUTIVO CON LA LICENCIA DEL MEJOR CANDIDATO ROTA, Y ESTA VEZ NO ES UNA LICENCIA EQUIVOCADA: SON DOS A LA VEZ, EN DOS CANALES, Y EL QUE LEEN LAS MÁQUINAS ES EL PERMISIVO.**
 
 **Sobre sellado ANTES de la primera búsqueda y de la primera llamada a la API** (`compose/predicciones_p1102.md`, **7.645 B**, `sha256₁₂ 0edd362461e6`, `2026-12-20T13:36:08Z`), copia fuera del repo. **Marcadores publicados POR SEPARADO (obligación 87): DEDUCCIONES 2/2 · PREDICCIONES 9 aciertos / 3 parciales / 1 NO ADJUDICABLE / 2 compromisos pagados.**

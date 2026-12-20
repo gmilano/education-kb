@@ -1,0 +1,201 @@
+{
+ "EduBase/MCP": {
+  "channels_present": [
+   "FILE",
+   "MANIFEST"
+  ],
+  "contradiction": false,
+  "direction": null,
+  "distinct_licences": [
+   "MIT"
+  ],
+  "file_channel": {
+   "bytes": 1064,
+   "filename": "LICENSE",
+   "norm_bytes": 1032,
+   "norm_sha12": "89b846adb1df",
+   "present": true,
+   "sha12": "f5bcc2420b01",
+   "spdx": "MIT"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "MIT",
+    "file": "package.json",
+    "kind": "VALUE",
+    "spdx": "MIT"
+   }
+  ],
+  "no_file_but_declared": false,
+  "not_open_source": false,
+  "operative_grant": "MIT",
+  "readme_channel": {
+   "claims": [],
+   "file": "README.md",
+   "scoped_claims": []
+  },
+  "readme_misnames_the_file": false,
+  "scoped_second_licence": false
+ },
+ "blazickjp/arxiv-mcp-server": {
+  "channels_present": [
+   "FILE",
+   "MANIFEST",
+   "README"
+  ],
+  "contradiction": false,
+  "direction": null,
+  "distinct_licences": [
+   "Apache-2.0"
+  ],
+  "file_channel": {
+   "bytes": 11344,
+   "filename": "LICENSE",
+   "norm_bytes": 9008,
+   "norm_sha12": "6e31c1c038c4",
+   "present": true,
+   "sha12": "c0cfc8f0c446",
+   "spdx": "Apache-2.0"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "Apache-2.0",
+    "file": "pyproject.toml",
+    "kind": "VALUE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "no_file_but_declared": false,
+  "not_open_source": false,
+  "operative_grant": "Apache-2.0",
+  "readme_channel": {
+   "claims": [
+    "Apache-2.0"
+   ],
+   "file": "README.md",
+   "scoped_claims": []
+  },
+  "readme_misnames_the_file": false,
+  "scoped_second_licence": false
+ },
+ "blend-ed/openedx-mcp": {
+  "channels_present": [
+   "FILE",
+   "README"
+  ],
+  "contradiction": false,
+  "direction": null,
+  "distinct_licences": [
+   "AGPL-3.0"
+  ],
+  "file_channel": {
+   "bytes": 34524,
+   "filename": "LICENSE",
+   "norm_bytes": 33449,
+   "norm_sha12": "cb76a0f99f8e",
+   "present": true,
+   "sha12": "8d56b405468a",
+   "spdx": "AGPL-3.0"
+  },
+  "has_manifest": false,
+  "manifest_channel": [],
+  "no_file_but_declared": false,
+  "not_open_source": false,
+  "operative_grant": "AGPL-3.0",
+  "readme_channel": {
+   "claims": [
+    "AGPL-3.0"
+   ],
+   "file": "README.md",
+   "scoped_claims": []
+  },
+  "readme_misnames_the_file": false,
+  "scoped_second_licence": false
+ },
+ "ckz/edu_data_mcp_server": {
+  "channels_present": [
+   "FILE",
+   "README"
+  ],
+  "contradiction": false,
+  "direction": null,
+  "distinct_licences": [
+   "MIT"
+  ],
+  "file_channel": {
+   "bytes": 1060,
+   "filename": "LICENSE",
+   "norm_bytes": 1032,
+   "norm_sha12": "89b846adb1df",
+   "present": true,
+   "sha12": "a21e3d63806c",
+   "spdx": "MIT"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": null,
+    "file": "package.json",
+    "kind": "VALUE",
+    "spdx": "NONE"
+   }
+  ],
+  "no_file_but_declared": false,
+  "not_open_source": false,
+  "operative_grant": "MIT",
+  "readme_channel": {
+   "claims": [
+    "MIT"
+   ],
+   "file": "README.md",
+   "scoped_claims": []
+  },
+  "readme_misnames_the_file": false,
+  "scoped_second_licence": false
+ },
+ "tixuz/openemis-mcp": {
+  "channels_present": [
+   "FILE",
+   "MANIFEST",
+   "README"
+  ],
+  "contradiction": true,
+  "direction": "PERMISSIVE",
+  "distinct_licences": [
+   "BUSL-1.1",
+   "MIT"
+  ],
+  "file_channel": {
+   "bytes": 647,
+   "filename": "LICENSE.md",
+   "norm_bytes": 640,
+   "norm_sha12": "fe5721b8d1c0",
+   "present": true,
+   "sha12": "4dead97d8aaf",
+   "spdx": "BUSL-1.1"
+  },
+  "has_manifest": true,
+  "manifest_channel": [
+   {
+    "declared": "MIT",
+    "file": "package.json",
+    "kind": "VALUE",
+    "spdx": "MIT"
+   }
+  ],
+  "no_file_but_declared": false,
+  "not_open_source": true,
+  "operative_grant": "BUSL-1.1",
+  "readme_channel": {
+   "claims": [
+    "MIT"
+   ],
+   "file": "README.md",
+   "scoped_claims": []
+  },
+  "readme_misnames_the_file": true,
+  "scoped_second_licence": false
+ }
+}

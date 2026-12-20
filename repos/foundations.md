@@ -4468,3 +4468,36 @@ quite copyright no colapsa estos dos; hace falta `strip()`.**
 🟢 **Lo que SÍ queda probado, y amplía el mapa: `ongov/ontario-design-system` VIVO** ⇒ **Ontario tiene organización en GitHub, y su *slug* es `ongov`, NO el `ontariogov` que `p1101` nominó** (`ontariogov/ontario` MUERTO). **`cds-snc/notification-api` VIVO** ⇒ el Servicio Digital Canadiense también publica. 🔴 **De los siete *slugs* de educación sondeados dentro de `ongov` y `cds-snc`, los siete MUERTOS — y eso NO prueba que Ontario no publique educación: adivinar nombres nunca es un censo** (`G1102-6`). **`64-P6` queda NO ADJUDICABLE y NO se cobra como acierto.**
 
 🔴 **Corrección a la huella de Apache-2.0 de `p1101`, que este estante cita:** el `11.357 B` de `EDUC-SOAM-API` **es correcto**, pero **publicarlo como constante de la licencia era un error**. `OmarAxis/meska-brain` sirve **11.340 B** del mismo Apache-2.0, y el `diff` da exactamente tres líneas: `http`→`https` en L3 y L195 (**+1 B** cada una) y el apéndice relleno en L189 (`Copyright [yyyy] [name of copyright owner]` → `Copyright 2026 Meska AI`, **−19 B**). **Neto −17 B.** ⇒ 📌 **`64-L2`: el recuento de bytes NO identifica una concesión Apache-2.0; hay que normalizar primero. La constante es RECUPERABLE y el normalizador está escrito y con control negativo** (`compose/code/p1102-licence-channel-gate/`, asertos `A3` y `B2` verdes).
+
+## Pase 65 (`p1103`) — El SIS que respalda UNESCO SÍ tiene código y está vivo, pero el *slug* que se encuentra es un callejón sin salida de hace seis años
+
+**Cómo se llegó aquí, porque el camino ES el hallazgo.** La pata agéntica trajo `tixuz/openemis-mcp`, un servidor MCP sobre **OpenEMIS**, el sistema de información escolar de **UNESCO + KORDIT**. Esta KB lleva 65 pases buscando sustrato de SIS reutilizable, así que se fue a por la plataforma. 🔴 **El *slug* que cualquiera encontraría —`OpenEMIS/OpenEMIS-Core`— es una CÁSCARA: 11 ficheros, último *commit* `2020-10-07`, Dockerfile y `docker-compose.yaml`, y NINGÚN fichero de licencia.** Cinco *slugs* hermanos sondeados (`OpenEMIS-SIS`, `OpenEMIS`, `OpenEMIS-Classroom`, `openemis-core-src`, `OpenEMIS-Core-Source`): **los cinco MUERTOS.**
+
+🟢 **La fuente real estaba escrita en el README de la cáscara, en una línea de `git clone`:** `OpenEMIS/core`.
+
+| repo | licencia POR BYTES del clon | *commit* | ficheros | qué es |
+|---|---|---|---|---|
+| [`OpenEMIS/core`](https://github.com/OpenEMIS/core) | **GPL-2.0** — `LICENSE` **15.518 B**, `sha256₁₂ b6f03c6715ee` | 🟢 **2026-12-09** | **64.345** | 🟢 **El SIS escolar completo: `api/` CakePHP + interfaz. VIVO.** |
+| [`OpenEMIS/OpenEMIS-Core`](https://github.com/OpenEMIS/OpenEMIS-Core) | 🔴 **ningún fichero de licencia** | 🔴 2020-10-07 | 11 | la cáscara Docker que apunta a la anterior |
+
+📌 **`65-L4`: en esta industria la pieza grande y viva puede estar detrás del *slug* que NO se parece al nombre del producto, y el puente es una línea de `git clone` dentro del README del *slug* muerto.** 🔵 **Consecuencia de método, barata y repetible: cuando un *slug* evidente sale paralizado y sin licencia, LEER SU README antes de declarar la ausencia.** 🔴 **Y lo contrario también se dice: los cinco hermanos adivinados salieron muertos, así que adivinar nombres sigue sin ser un censo (`G1102-6` en pie).**
+
+### Lo que un encargo tiene que saber de `OpenEMIS/core` antes de tocarlo
+
+- **Es GPL-2.0, no permisiva.** Para un entregable de cliente eso es **`sidecar`, no `fork` embebido**: la obligación se dispara al **distribuir**, no al servir (a diferencia de la AGPL de `blend-ed/openedx-mcp` y de `andikadevs/pddikti`).
+- 🔴 **Su propio árbol declara DOS licencias en el canal de manifiesto, y una está en ruta de PRIMERA PARTE.** El `composer.json` raíz dice **`GPL-2.0`** (coherente con el fichero); **`api/composer.json` dice `MIT`** — el valor por defecto del esqueleto de CakePHP, nunca cambiado. ⚠️ **No es contradicción de concesión del proyecto, pero sí es el mismo defecto de canal de `64-L1` en un repositorio de 64.345 ficheros: quien lea `api/composer.json` concluirá MIT.**
+- 🟢 **El árbol `vendor/` NO es una contradicción:** CakePHP es MIT y los paquetes `korditpteltd/*` son GPL-2.0. **Eso es licenciamiento transitivo normal y se declara para que nadie lo cuente como hallazgo.**
+
+🥇🥇 **Y aquí este pase encontró su SÉPTIMO defecto de instrumento, en el repositorio que más importaba.** `identify_text` clasificó este `LICENSE` como **`LGPL-3.0`**. Es **GPL-2.0**. Causa: el texto de la GPL-2.0 termina diciendo *«use the GNU Lesser General Public License instead of this License»* para bibliotecas, y mi casado de subcadenas sobre el DOCUMENTO ENTERO leyó esa **MENCIÓN** como la licencia misma. 🔴 **Y falló PERMISIVO por TERCERA vez en el pase: LGPL-3.0 (rango 2) concede más que GPL-2.0 (rango 1).** 🟢 **Corregido (`C7`): la identificación se ancla al BLOQUE DE TÍTULO, donde una licencia se nombra A SÍ MISMA, y solo cae al documento entero si el título no resuelve. Añadidas `GPL-2.0` y `LGPL-2.1`, que la tabla no tenía. 5 asertos nuevos, 3 de ellos controles negativos.** ⇒ 📌 **`65-L5`: un texto de licencia es un documento que HABLA de otras licencias; identificarlo por subcadena global es leer sus citas como si fueran su concesión.**
+
+### Los demás repositorios abiertos de este pase, por bytes
+
+| repo | licencia POR BYTES | *commit* | ficheros | nota |
+|---|---|---|---|---|
+| [`blend-ed/openedx-mcp`](https://github.com/blend-ed/openedx-mcp) | **AGPL-3.0** — 34.524 B, `sha256₁₂ 8d56b405468a` | 2026-10-22 | 64 | administración y autoría de Open edX (*release* Ulmo) |
+| [`EduBase/MCP`](https://github.com/EduBase/MCP) | **MIT** — 1.064 B, norma **`89b846adb1df`** | **2026-12-19** | 76 | 🟢 MCP **de fabricante**, empujado ayer |
+| [`blazickjp/arxiv-mcp-server`](https://github.com/blazickjp/arxiv-mcp-server) | **Apache-2.0** — 11.344 B, norma **canónica** | 2026-12-11 | 115 | adyacente: investigación, no aula |
+| [`ckz/edu_data_mcp_server`](https://github.com/ckz/edu_data_mcp_server) | **MIT** — 1.060 B, norma `89b846adb1df` | 🔴 2025-03-22 | 8 | API del Urban Institute; **parado 21 meses**, y su `package.json` **no lleva campo `license`** |
+| [`tixuz/openemis-mcp`](https://github.com/tixuz/openemis-mcp) | ⛔ **`BUSL-1.1`** — 647 B. **NO es código abierto** | 2026-06-16 | 136 | ver `agents/top.md` pase 65 |
+
+⚠️ **`G1103-6` — declarado y NO medido:** `TapXWorld/ChinaTextbook` salió VIVO por `git ls-remote` y su clon **no terminó dentro del presupuesto de este pase** (es un corpus de PDF, no código). **No se le atribuye licencia ni tamaño: se deja nombrado y sin medir, que es lo honesto, en vez de copiar la cifra de un agregador.**

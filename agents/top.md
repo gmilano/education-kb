@@ -4498,3 +4498,49 @@ candidato del pase.**
 ⇒ 📌 **`64-L1`: la licencia de un repositorio agéntico se lee POR CANALES, y los canales pueden CONTRADECIRSE. Elegir uno es elegir la respuesta.** 🔴 **Y el fallo apunta a la dirección comercialmente peligrosa por CUARTA vez en esta KB: el canal automático dice permisivo y el humano dice *share-alike*.** Un estudio que pase este repositorio por su escáner **recibe luz verde** sobre algo que su autor publicó *share-alike*. 🟢 **Comprobado con puerta ejecutada: `compose/code/p1102-licence-channel-gate/`, 19 asertos, 19 verdes, 0 rojos, 4 de ellos controles NEGATIVOS que exigen que `meska-brain` y `openeducat` NO se marquen.**
 
 ⚠️ **Parentesco declarado y no medido:** `GarethManning/education-agent-skills` (`p1101`, 165 *skills*, `CC-BY-SA-4.0`) y éste (111 *skills*, `CC-BY-SA-4.0` en prosa) **se parecen demasiado para no decirlo**, pero **no se afirma bifurcación: no se ha comparado el contenido de las *skills***. *(`G1102-14` implícita: medible con un `diff` de nombres de carpeta, barato, y no se hizo por presupuesto.)*
+
+## Pase 65 (`p1103`, 2026-12-20) — El censo agéntico entero pasa por la puerta de canales, y la peor licencia de la KB estaba escondida detrás de un `UNKNOWN`
+
+**La nominación `#1` de `p1102` se paga ENTERA y con premisa comprobada antes de gastar (obligación 84):** los 20 repositorios agénticos heredados de los pases 61-64 se clonaron en somero y se abrieron por los **tres canales** —fichero `LICENSE`/`COPYING`, manifiesto (`package.json` / `pyproject.toml`) y README—. 🟢 **`65-P6` ACERTADA: 20 de 20 vivos.** 🟢 **`65-P1` ACERTADA y por goleada: 18 de 20 traen manifiesto, no 5.**
+
+🔴 **PERO EL NÚMERO QUE PUBLICA ESTE PASE NO ES EL QUE MIDIÓ SU INSTRUMENTO.** La primera versión de la puerta marcó **7 contradicciones de 20**. Adjudicadas **a mano, una por una**, **4 de las 7 eran defectos MÍOS**. El censo real es **3**.
+
+| repo | fichero | manifiesto | README | veredicto |
+|---|---|---|---|---|
+| [`JoyTim-777/claude-education-skills`](https://github.com/JoyTim-777/claude-education-skills) | 🔴 **no existe** | **`ISC`** | **`CC BY-SA 4.0`** | 🔴 **CONTRADICCIÓN REAL, dirección PERMISIVA** |
+| [`Open-TutorAi/open-tutor-ai-CE`](https://github.com/Open-TutorAi/open-tutor-ai-CE) | **BSD-3-Clause** 1.531 B | `license={file="LICENSE"}` (**puntero**) + clasificador **`MIT`** | n/d | 🔴 **CONTRADICCIÓN REAL, mismo rango, licencia distinta** |
+| [`Rwanda-AI-Network/SomaAI`](https://github.com/Rwanda-AI-Network/SomaAI) | **Apache-2.0** 11.352 B | **`Apache-2.0`** | 🔴 **`MIT`**, y enlaza al fichero que NO es MIT | 🔴 **CONTRADICCIÓN REAL, mismo rango, licencia distinta** |
+| [`GarethManning/education-agent-skills`](https://github.com/GarethManning/education-agent-skills) | CC-BY-SA-4.0 | `CC-BY-SA-4.0` | insignia `CC%20BY--SA%204.0` | 🟢 **FALSO POSITIVO MÍO (`C1`)** — los tres canales coinciden |
+| [`andikadevs/pddikti`](https://github.com/andikadevs/pddikti) | AGPL-3.0 34.523 B | `AGPL-3.0-or-later` | AGPL-3.0-or-later | 🟢 **FALSO POSITIVO MÍO (`C2`)** |
+| [`SidneyBissoli/uis-mcp-server`](https://github.com/SidneyBissoli/uis-mcp-server) | MIT 1.088 B | `MIT` | «**Code:** MIT. **Data:** UIS, CC BY-SA 4.0» | 🟢 **FALSO POSITIVO MÍO (`C3`)** — y es EJEMPLAR |
+| [`krzysztofbury/librus-mcp`](https://github.com/krzysztofbury/librus-mcp) | MIT 1.071 B | `MIT` | MIT + «`legacy_reference/` sigue GPL-3.0-only» | 🟢 **FALSO POSITIVO MÍO (`C3b`)** — declaración CORRECTA de subárbol |
+
+🥇🥇🥇 **`65-L1`: UN DETECTOR DE CANALES DE LICENCIA CASTIGA LA PRECISIÓN.** Los cuatro falsos positivos no cayeron sobre repositorios descuidados: cayeron **exactamente sobre los cuatro que estaban siendo MÁS precisos que la media** —el que escapa bien su insignia, el que usa la forma SPDX exacta `-or-later`, el que distingue licencia de CÓDIGO de licencia de DATO, y el que declara que su subárbol heredado sigue bajo GPL—. 📌 **Un censo de licencias sin adjudicación a mano no mide licencias: mide el vocabulario del censador.** 🔵 **Y el marcador lo demuestra: `65-P2` predijo 2-5 contradicciones y acertó con 3, pero el número CRUDO de mi propio instrumento —7— la habría REFUTADO.**
+
+🔴 **`65-P5` FALLADA, y la mitad fallada es la útil.** Predije que **la mayoría** de las contradicciones apuntaría en dirección permisiva. **Solo 1 de 3 (33 %) lo hace.** Las otras dos discrepan sobre **CUÁL** licencia permisiva, no sobre **CUÁNTA** libertad se concede. ⇒ 📌 **`65-L2`: la contradicción de canal típica es un error de IDENTIDAD, no de CONCESIÓN — y sigue importando, porque BSD-3-Clause lleva cláusula de no-respaldo y Apache-2.0 obliga a `NOTICE`, deberes que no se cumplen si el integrador cree que tiene un MIT.**
+
+### El hallazgo que no estaba en el sobre: `BUSL-1.1` detrás de un `MIT`
+
+**La pata de candidatos nuevos trajo 5 repositorios vivos, y uno rompe la escala.**
+
+| agente | repo | licencia POR BYTES del clon | *commit* | ★ | qué hace | veredicto |
+|---|---|---|---|---|---|---|
+| openemis-mcp | [`tixuz/openemis-mcp`](https://github.com/tixuz/openemis-mcp) | 🔴🔴 **`BUSL-1.1` — `LICENSE.md` 647 B, `sha256₁₂ 4dead97d8aaf`. NO ES CÓDIGO ABIERTO.** `package.json` dice **`MIT`** | 2026-06-16 | n/d (`G1103-5`) | MCP sobre **OpenEMIS**, el SIS escolar de UNESCO/KORDIT; 136 ficheros | ⛔ **PROHIBIDO PARA ENCARGO. Ver abajo** |
+| EduBase MCP | [`EduBase/MCP`](https://github.com/EduBase/MCP) | **MIT** — 1.064 B, `sha256₁₂ f5bcc2420b01`, **norma `89b846adb1df`** | **2026-12-19** (ayer) | n/d | MCP del fabricante EduBase: cuestionarios, cursos, usuarios; 76 ficheros | 🟢 **REUTILIZABLE**, y es de FABRICANTE |
+| openedx-mcp | [`blend-ed/openedx-mcp`](https://github.com/blend-ed/openedx-mcp) | **AGPL-3.0** — 34.524 B, `sha256₁₂ 8d56b405468a` | 2026-10-22 | n/d | MCP de administración y autoría para Open edX (versión Ulmo); 64 ficheros | ⚠️ **AGPL: `sidecar`, nunca `fork` embebido** |
+| arxiv-mcp-server | [`blazickjp/arxiv-mcp-server`](https://github.com/blazickjp/arxiv-mcp-server) | **Apache-2.0** — 11.344 B, **norma `6e31c1c038c4` = CANÓNICA** | 2026-12-11 | n/d | Búsqueda y lectura de artículos de arXiv; 115 ficheros | 🟢 **REUTILIZABLE** (adyacente: investigación, no aula) |
+| edu_data_mcp_server | [`ckz/edu_data_mcp_server`](https://github.com/ckz/edu_data_mcp_server) | **MIT** — 1.060 B, **norma `89b846adb1df`** | 🔴 **2025-03-22 (21 meses)** | n/d | API de datos educativos del Urban Institute; **8 ficheros** | ⚠️ **VIVO PERO PARADO**, y `package.json` **no lleva campo `license`** |
+
+🥇🥇🥇 **`tixuz/openemis-mcp` ES EL PEOR CASO QUE ESTA KB HA MEDIDO, Y ES PEOR QUE `64-L1` POR TRES RAZONES SIMULTÁNEAS.** Su `LICENSE.md` es una **Business Source License 1.1**: *«You may use the Licensed Work for **non-production evaluation and internal testing only**»*, *«you may not offer the Licensed Work as a commercial hosted service or embed it in a commercial product without a separate commercial licence»*, `Change Date: 2029-01-01`, `Change License: MIT`. Y su `package.json` declara **`MIT`**.
+
+1. 🔴 **No es copyleft mal elegido: NO ES CÓDIGO ABIERTO EN ABSOLUTO.** `64-L1` encontró `ISC` frente a `CC BY-SA` —dos concesiones reales en conflicto—. Aquí el canal automático concede **todo** y el fichero concede **nada** para uso comercial.
+2. 🔴 **Prohíbe EXACTAMENTE lo que un estudio hace.** Embeber en un producto comercial de cliente y ofrecerlo como servicio alojado son las dos cosas vetadas por nombre. **Un escáner SCA lee `package.json`, ve `MIT` y da luz verde.**
+3. 🔴 **El `Licensed Work` se llama `openemis-mcp-pro`, que NO es el nombre del repositorio** — hay un producto comercial detrás del mismo árbol.
+
+⛔ **Para un encargo: este repositorio NO se integra, NO se forkea y NO se cita como opción abierta antes del 2029-01-01.** 🔵 **Lo que SÍ vale: leerlo para entender la superficie de OpenEMIS, que es lo que una licencia de fuente disponible permite.**
+
+🥇 **Y el modo en que apareció es la lección de instrumento:** mi identificador devolvió **`UNKNOWN`**, no `BUSL-1.1`, porque la BSL no estaba en su tabla. ⇒ 📌 **`65-L3`: `UNKNOWN` de un identificador de texto significa «ÁBRELO A MANO», nunca «no hay licencia» — y en este pase ese `UNKNOWN` era la licencia más consecuente de los 25 repositorios.** 🔵 **Esto EXTIENDE el `62-L4` de `technology` (`NOASSERTION` apuntaba a los dos extremos) a una conclusión más fuerte: el valor nulo de un clasificador de licencias es el que MÁS hay que abrir, no el que menos.** 🟢 **`BUSL-1.1` queda añadida a `gate.py` con rango 0 y bandera `not_open_source` separada del rango, y con 5 asertos que impiden perder la detección.**
+
+🟢 **`65-P13` ACERTADA en las dos mitades: entra ≥ 1 agente nuevo y NINGUNO de los cinco es un tutor** — son cuatro servidores de acceso a dato (SIS, plataforma, estadística, artículos) y un MCP de fabricante. **`61-L8` sigue viva: la capa agéntica de `education` es de DATO.**
+
+⚠️ **`G1103-5`: ninguna columna `★` lleva número.** El ámbito GitHub de esta sesión son dos repositorios más los adjuntados, así que **no hay recuento de estrellas obtenible y NO se estima** (hereda `G1102-7`). 🟢 **`65-P12` ACERTADA, y es un acierto barato: era una restricción conocida del entorno.**
