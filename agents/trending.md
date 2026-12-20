@@ -4,6 +4,21 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1100) — **🥇🥇🥇 EL PRIMER TUTOR DE VERDAD ENTRA EN EL CENSO, Y EL CANDIDATO MÁS APETECIBLE RESULTA ESTAR BAJO UNA LICENCIA QUE NO ES DE SOFTWARE.** `61-L8` dejó escrito que la capa agéntica de esta industria era de **acceso a dato** y que la pedagógica «no está hecha». Sigue siendo cierto en volumen, **pero ya no en absoluto**: `HKUDS/DeepTutor` (**Apache-2.0**, 11.408 B) es «Lifelong Personalized Tutoring» y su último *commit* es **del mismo día de este pase**. ⇒ 📌 **`62-L7`: el hueco pedagógico se cierra POR ARRIBA —un grupo universitario con nombre— y no por la cola larga.**
+
+**Sobre sellado antes de la primera búsqueda y de la primera llamada a la API** (`compose/predicciones_p1100.md`, **8.397 B**, `sha256_12 97a0cde75778`, `2026-12-20T11:36:17Z`), copia fuera del repo y re-verificada al cerrar. **`62-P7` predijo `1`-`6` filas nuevas: `3`. ACERTADA.**
+
+| agente | licencia POR BYTES | ★ | región |
+|---|---|---|---|
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | **Apache-2.0** (11.408 B) | n/d | APAC (Hong Kong) |
+| [`Rwanda-AI-Network/SomaAI`](https://github.com/Rwanda-AI-Network/SomaAI) | **Apache-2.0** (11.352 B) | n/d | EMEA (Ruanda) |
+| [`GarethManning/education-agent-skills`](https://github.com/GarethManning/education-agent-skills) | 🔴 **CC BY-SA 4.0** (1.230 B) | n/d | Global |
+
+🔴 **`education-agent-skills` es la trampa del pase y por eso encabeza el aviso.** 165 *skills* para docentes, con `evals/`, `AGENTS.md` y `llms.txt` — el mejor contenido del censo. Su fichero, leído por bytes, es **Creative Commons Attribution-ShareAlike 4.0**: «*you must distribute your contributions under the same licence*». **Se cita y se enlaza; NO se absorbe en un derivado cerrado.** Y su recuento crudo (**168 palabras con `wc -w`**) cae **dentro de la banda cruda del MIT** (168-169) ⇒ ver `T342`: **la huella cruda no identifica una licencia.**
+
+⚠️ **La columna `★` va `n/d` en las tres y el hueco se DECLARA en vez de rellenarse:** las estrellas sólo las da la API de GitHub y esta sesión tiene ámbito de dos repositorios; pedirla sobre un tercero devuelve cuerpo de rechazo (`G1100-6`). **Ninguna de las tres ejecutada** (23.º pase, límite del entorno).
+
+
 ## `2026-12-20` (p1099) — **🥇🥇🥇 LA CAPA AGÉNTICA DE `education` EXISTÍA Y LOS CINCO CENSOS ANTERIORES NO PODÍAN VERLA: NO SE BUSCA POR LENGUA, SE BUSCA POR FUNCIÓN. TRECE AGENTES ABIERTOS POR BYTES, Y NINGUNO ES UN TUTOR.** Los pases 56-60 censaron árabe, hindi, alemán y LATAM y concluyeron «capa agéntica ≈ 0». Este pase cambió el EJE —`education mcp server`, `pushed:>2026-09-20`— y salieron **13 piezas vivas, 12 permisivas, abiertas POR BYTES con 0 cambios de veredicto.** 🔴 **Mi predicción `61-P7` decía que no entraría NINGUNA: FALLADA, y es el fallo más útil del pase.**
 
 **Sobre sellado antes de la primera búsqueda y de la primera llamada a la API** (`compose/predicciones_p1099.md`, **9.878 B**, `sha256_12 5fadcf297820`, `2026-12-20T10:38:40Z`), copia fuera del repo y re-verificada al cerrar.

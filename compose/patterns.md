@@ -9806,3 +9806,88 @@ def mit_body_words(text):
 - **Desviación real ⇒ `162 ± 0` tras normalizar.** Si sale otro número, es texto modificado y hay
   que leerlo entero: ahí es donde aparecen las cláusulas de pie de página inmodificable
   (`retail 62`) y los `[YOUR NAME]` sin sustituir (`T323`).
+
+## Recetas `P703`–`P706` — añadido `p1100`
+
+### `P703` — Asistente curricular para un ministerio africano, con el sistema de registro debajo
+
+**Qué se compone, con nombre y licencia leída por bytes:**
+
+1. **Base de registro:** `Moha-abshir/SMS` (**MIT**, https://github.com/Moha-abshir/SMS) — gestión
+   multi-rol ya alineada al **CBC keniano**, con SMS por Africa's Talking. Se bifurca y se
+   re-etiqueta: MIT lo permite sin ceder nada.
+2. **Capa de IA, que NO se escribe:** `Rwanda-AI-Network/SomaAI` (**Apache-2.0**) — RAG sobre PDF
+   curriculares con citas. Se toma su *pipeline* (FastAPI + Qdrant 384d + PostgreSQL 16) y se le
+   cambia el corpus: de REB/NESA ruandés al currículo del país del encargo.
+3. **Capa de agente:** `HKUDS/DeepTutor` (**Apache-2.0**) para la parte de tutoría personalizada, o
+   `cyanheads/oecd-mcp-server` (**MIT**, `p1099`) si lo que se quiere es dato comparado OCDE.
+4. **Cableado:** `SomaAI` expone la recuperación; `DeepTutor` consume como herramienta; `SMS` da
+   identidad, matrícula y calificaciones por su API. Los tres son permisivos ⇒ **el derivado puede
+   ser cerrado.**
+
+🔴 **Lo que NO se hace en esta receta y hay que decírselo al cliente:** no se parte de `ElimuCore`
+ni de `infojktechcode/School-Management-System`, que son **más completos** (multi-inquilino, M-Pesa,
+14 roles) **pero no tienen fichero de licencia** (`T340`). Si el cliente los quiere, el primer
+*ticket* del proyecto es conseguir una licencia por escrito del autor, no código.
+
+### `P704` — Puerta de verificación de licencia que no se traga ninguno de los cuatro estados de `NOASSERTION`
+
+Receta de proceso, para meter en el arranque de cualquier encargo. **No se fía de `gh api` ni del
+campo SPDX.**
+
+```sh
+# 1. ¿EXISTE? -- git ls-remote discrimina; `curl -sI` y `gh api contents` NO (T343)
+git ls-remote --exit-code "https://github.com/$SLUG" HEAD >/dev/null || exit 1
+# 2. ¿HAY FICHERO? -- clon somero + listar la RAÍZ, no pedir el fichero por API
+git clone --depth 1 --quiet "https://github.com/$SLUG" "$DIR"
+ls -A "$DIR" | grep -iE '^(LICEN[CS]E|COPYING|UNLICENSE)' || echo "SIN FICHERO -> inutilizable"
+# 3. ¿CONCEDE? -- la pregunta de verdad. Se LEE. (T341)
+grep -iE 'rights .*assigned|all rights reserved|ShareAlike|assigned to' "$DIR/LICENSE"
+```
+
+**Los cuatro estados que esta puerta separa y que el campo SPDX confunde:**
+
+| estado | caso medido | veredicto |
+|---|---|---|
+| concede permisivo | `Moha-abshir/SMS` — MIT, 162 normalizado | 🟢 úsalo |
+| concede con reciprocidad | `GarethManning/education-agent-skills` — **CC BY-SA 4.0** | ⚠️ cita y enlaza, **no absorbas** |
+| **CEDE derechos a un tercero** | `manthedan26/Edudata-Rwanda` — «*rights... assigned to NISR*» | 🔴 **NO lo toques** |
+| **nombra sin conceder** | `frappe/education` — `license.txt` de 19 B | ⚠️ trátalo como la licencia nombrada (GPL-3.0), **proceso separado** |
+
+🔴 **El paso 3 es el que ningún pase anterior tenía, y es el barato.** Un `grep` de cuatro patrones
+habría cazado el caso ruandés, que tiene fichero, es legible y **desautoriza**.
+
+### `P705` — Censar un bloque geográfico que los censos por lengua declararon vacío
+
+**Aplicable tal cual a los huecos que quedan** (Canadá, México, `G1100-3`). Lo que `p1100` demostró
+en Oriente Medio y África:
+
+1. 🔴 **NO busques por lengua.** Seis censos por *token* de lengua dieron `0`; el «árabe» de `p1096`
+   devolvió **Indonesia**. La lengua no es la región (`p1050`) y en los dos sentidos (`p1051`).
+2. 🟢 **Busca por *token* de PRODUCTO, CURRÍCULO o EXAMEN NACIONAL.** `CBC` y `8-4-4` (Kenia),
+   `WAEC`/`NECO` (Nigeria), `REB`/`NESA` (Ruanda), `matura` (Polonia), `UDISE+` (India),
+   `SIAKAD` (Indonesia). **Son acrónimos administrativos: no tienen homógrafos de software.**
+3. ⚠️ **Declara el homógrafo ANTES de contar.** `matura` dio 2.855 y es basura (`p1099`);
+   `school`/`learn` arrastran *deep-learning* (`911-G*`). **Si el *token* es una palabra común del
+   inglés, el censo ya está contaminado antes de empezar.**
+4. 🟢 **Cierra con el control inventado.** `gmilano/repo-inventado-control-p1100` tiene que salir
+   **MUERTO**; si sale vivo, el instrumento aprueba cualquier cosa y el censo entero se tira.
+5. 📌 **Declara ANTES qué resultado te haría concluir que el cero es DEL MUNDO.** `62-P4` lo hizo y
+   por eso su conclusión («era del instrumento») es una medición y no una excusa.
+
+### `P706` — Antes de publicar un porcentaje como CITABLE, muévele la política de duplicados
+
+La receta que `T337` obliga a escribir, en cinco líneas, y que habría ahorrado un pase entero:
+
+```python
+for politica in ('primero', 'ultimo', 'or', 'and'):   # setdefault / último gana / any / all
+    flag = resolver_duplicados(inventario, politica)
+    print(politica, clasificar(flag))
+```
+
+- 🔴 **Si las cuatro no coinciden, la cifra NO es citable: es una propiedad de tu arnés.** El
+  `41,7 %` de esta KB da **`41,7 %` con `primero`/`or` y `16,7 %` con `ultimo`/`and`** — factor
+  `2,50×`.
+- 🟢 **Si coinciden, dilo y entonces sí publícala**, nombrando las cuatro.
+- ⚠️ **Variar la REGLA DE DECISIÓN y dejar fija la política de ENTRADA no es replicar.** `p1099`
+  probó tres reglas y las tres compartían `setdefault`: eso es un instrumento, no tres.

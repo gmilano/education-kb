@@ -2925,3 +2925,39 @@ entrada no es el producto: es esa capa, y su licencia.**
 - **Si el cliente es un ministerio y quiere la plataforma en abierto**: el único precedente medido
   sigue siendo **SVWS-NRW en BSD-3-Clause**, y conviene citarlo porque es un Estado, no un
   proveedor.
+
+## Pase 62 (`p1100`, 2026-12-20) — África tiene una capa de PLATAFORMA propia (no de clientes), y la frontera de reutilización no la marca la licencia sino la AUSENCIA de fichero
+
+Los pases 57-61 dejaron una regla implícita: donde hay plataforma cerrada dominante (Pronote en
+Francia, Madrasati/Massar en el mundo árabe, WebUntis/IServ en Alemania, Librus/VULCAN en Polonia)
+el estrato abierto es de **clientes y extensiones**. **Oriente Medio y África rompe el patrón: no
+hay plataforma dominante que orbitar, y lo que aparece son PLATAFORMAS COMPLETAS, escritas desde
+cero contra el currículo nacional.**
+
+| plataforma | qué es | licencia POR BYTES | personalizable con IA encima |
+|---|---|---|---|
+| [Moha-abshir/SMS](https://github.com/Moha-abshir/SMS) | Gestión escolar multi-rol para el **Competency-Based Curriculum keniano**; SMS por Africa's Talking | **MIT** | 🟢 **sí, y es el mejor punto de partida del bloque** |
+| [SamuelEusabius/radicore](https://github.com/SamuelEusabius/radicore) (ElimuCore) | Django **multi-inquilino**: admisiones, internado, finanzas, M-Pesa, 40+ plantillas PDF | 🔴 **sin fichero** | 🔴 no, hasta que su autor publique uno |
+| [infojktechcode/School-Management-System](https://github.com/infojktechcode/School-Management-System) | React + Express + Prisma, multi-inquilino, **CBC y 8-4-4**, 14 roles, pago de tasas M-Pesa | 🔴 **sin fichero** | 🔴 no |
+| [mwangaza12/school-management-system](https://github.com/mwangaza12/school-management-system) | Laravel/Filament para secundaria keniana | 🔴 **sin fichero** | 🔴 no |
+| [easamuel/sms](https://github.com/easamuel/sms) (ES-Schools) | PHP para infantil/primaria/secundaria de **Nigeria y África** | 🔴 **sin fichero** | 🔴 no |
+| [Rwanda-AI-Network/SomaAI](https://github.com/Rwanda-AI-Network/SomaAI) | RAG sobre el **currículo ruandés** (FastAPI · Qdrant · PostgreSQL · Groq) | **Apache-2.0** | 🟢 **sí — ya ES la capa de IA, no hace falta ponerla** |
+| [frappe/education](https://github.com/frappe/education) | Gestión escolar sobre Frappe/ERPNext, no regional | 🔴 **GPL-3.0** declarado en 19 B (ver `T341`) | ⚠️ sólo por proceso separado |
+
+📌 **`62-L8` — la capa de IA africana ya existe y está por ENCIMA de la capa de plataforma, al
+revés que en Europa.** En Alemania y Polonia lo abierto son clientes que leen una plataforma
+cerrada **sin IA**; en Ruanda, `SomaAI` **nace siendo RAG sobre currículo** y la plataforma de
+gestión es lo que falta. ⇒ **Para un encargo africano la pregunta no es «¿qué LMS adaptamos?» sino
+«¿quién pone el sistema de registro bajo el asistente que ya funciona?».**
+
+🔴 **Y la recomendación operativa, que es incómoda y hay que darla igual: de las cuatro plataformas
+de gestión más completas del bloque, NINGUNA es reutilizable hoy.** Las cuatro están vivas, son
+recientes (sep-dic 2026) y no tienen fichero de licencia. **Para una propuesta eso significa: o se
+parte de `Moha-abshir/SMS` (MIT, menos completo), o se le escribe al autor de `ElimuCore`.** Lo
+segundo cuesta un *issue* y esta sesión **no lo ha hecho** (ver `G1100-7`).
+
+**Lo que NO cambia de los pases anteriores:** para integrar sigue valiendo Moodle (GPL-3.0),
+Open edX (AGPL-3.0) y Canvas (AGPL-3.0); para derivar cerrado, Artemis (MIT), Kolibri (MIT),
+Oppia (Apache-2.0), OpenOLAT (Apache-2.0) y Mentingo (MIT), **a los que este pase añade
+`Moha-abshir/SMS` (MIT) y `SomaAI` (Apache-2.0)**. El único precedente de plataforma estatal
+publicada en abierto sigue siendo **SVWS-NRW en BSD-3-Clause**.

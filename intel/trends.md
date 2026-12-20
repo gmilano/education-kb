@@ -8584,3 +8584,171 @@ y la `#3` daba por hecho que Polonia no tenía plataforma dominante (tiene dos).
 dos premisas costaba más de diez minutos de comprobación.** ⇒ 📌 **Obligación 84, propuesta: toda
 nominación declara su premisa como PROPOSICIÓN COMPROBABLE y el pase que la recoge la comprueba
 ANTES de gastar el presupuesto en el remedio.**
+
+## T337 — 🥇🥇🥇 El `41,7 %` que `p1099` publicó como CITABLE «por tres instrumentos independientes» vale `16,7 %` si se cambia la POLÍTICA DE DUPLICADOS, que ningún pase declaró nunca
+
+**Medido, no argumentado** (`compose/code/p1100-default-bucket-tld/`, 21 asertos, 0 en rojo). El
+inventario `snapshot17.p1098.json` registra el **mismo literal más de una vez con banderas
+`in_production` CONTRADICTORIAS**: **15 literales decisivos distintos, en 20 ocurrencias.** Quién
+gana lo decide una línea del arnés, no el mundo:
+
+| política de deduplicación | `CAMPUS_WIRED` sobre las 12 LATAM | cifra |
+|---|---|---|
+| `primero` (`setdefault`, la de `p1099`) | **5 / 12** | **41,7 %** |
+| `or` (basta un `True`) | 5 / 12 | 41,7 % |
+| `ultimo` (la última gana) | **2 / 12** | **16,7 %** |
+| `and` (hace falta todo `True`) | 2 / 12 | 16,7 % |
+
+🔴 **Factor `2,50×` entre dos políticas igual de defendibles, y las 20 ocurrencias van SIEMPRE
+`True` primero y `False` después ⇒ `setdefault` se queda SISTEMÁTICAMENTE con el lado caro.** Los
+literales que lo deciden son justo los que importan: `aula.usm.cl`, `virtual.ucsp.edu.pe`,
+`fcefyn.aulavirtual.unc.edu.ar`, `autenticar.unc.edu.ar`.
+
+📌 **`62-L1` — «TRES INSTRUMENTOS INDEPENDIENTES» NO ERAN INDEPENDIENTES EN LA DIMENSIÓN QUE
+DECIDE.** `p1099` cerró `G1098-2` porque el `41,7 %` sobrevivió a tres reglas de decisión distintas
+(existencial, por umbral, por recuento). **Las tres leían el inventario con el MISMO
+`setdefault`.** Variar la regla y dejar fija la política de entrada no es replicar: es repetir.
+⇒ **Obligación 86, propuesta: toda cifra que se publique como CITABLE declara la política con la
+que resolvió los duplicados de su entrada, y se re-mide bajo al menos dos.**
+
+## T338 — El remedio que pedía la nominación `#1` retira `7` de `47` literales, y NINGUNO de los seis que la propia laguna nombra
+
+`G1099-1` pide «que el extractor valide TLD contra una lista real antes de emitir». Se hizo, con
+lista real y por bytes: clon de `publicsuffix/list` (**`12c041c`**, `public_suffix_list.dat`,
+`sha256_12 4354ae7182c0`), sección ICANN, **1.285 TLD de una etiqueta**. 🔴 **`data.iana.org` está
+bloqueada por la política de red de esta sesión (`CONNECT` ⇒ `403`, medido), y por eso el
+instrumento es la PSL y se dice.**
+
+**Resultado: sobreviven `40` de `47` (85,1 %); el filtro retira el `14,9 %`.** Y los 7 que retira
+son `bncc.db`, `etapas.ei`, `etapas.em`, `result.ok`, `resultado.ok`, `self.ce`, `self.df` —
+atributos de código, sí, **pero no los que la laguna nombra**:
+
+| literal que `G1099-1` llama «no anfitrión» | TLD | veredicto del filtro |
+|---|---|---|
+| `c.id` · `p.id` · `t.id` · `m.id` | `.id` (Indonesia) | 🔴 **SOBREVIVE** |
+| `archivo.name` · `ruta.name` | `.name` (genérico) | 🔴 **SOBREVIVE** |
+
+El ruido que el remedio debía quitar **sigue entero**: `39` de `47` sin marcador académico
+(**83,0 %**, idéntico al de partida). ⇒ 📌 **`62-L2`: el defecto de `classify_portability` no es
+que admita TLD inventados; es que su rama `else` es un CUBO DE RESIDUO con el veredicto MÁS CARO
+pegado. Un filtro de TLD mide otra cosa, y `.id`/`.name` son delegaciones de verdad.**
+
+## T339 — La otra mitad de la nominación `#1` no tenía contenido empírico, y se sabía leyendo el programa
+
+`G1099-1` pedía además decir «si el `41,7 %` aguanta con la rama `else` puesta en `INDETERMINADO`».
+**Medido antes de sellar el sobre, leyendo `gate.py` de `p1095` letra a letra: `campus_prod` se
+puebla en UNA SOLA línea, la 207, que es esa misma rama `else`.** Por tanto ponerla en
+`INDETERMINADO` no mueve el porcentaje: **hace `CAMPUS_WIRED` INALCANZABLE.** Medido: **5/12 ⇒
+0/12 = `0,0 %`**, y `0` también sobre las 17.
+
+📌 **Tercer pase consecutivo en que una nominación descansa en una premisa sin medir** (`p1098` dos
+de tres, `p1099` una de dos). **La obligación 84 —que `p1099` propuso y este pase ESTRENA— se paga
+sola: comprobar la premisa costó leer 40 líneas de Python antes de gastar un céntimo de búsqueda.**
+
+## T340 — El cero de Oriente Medio y África era DEL INSTRUMENTO, y el *token* que lo rompe es el de PRODUCTO, no el de lengua
+
+Seis censos por *token* de lengua ⇒ `0` artefactos. Un censo por *token* de producto y currículo
+local (`CBC`, gestión escolar Kenia, plataforma educativa Ruanda) ⇒ **11 candidatos, 9 vivos,
+4 reutilizables por bytes.** Detalle en `repos/foundations.md`, pase 62.
+
+🔴 **Y la cara fea, que es la vendible: `4` de los `9` vivos NO tienen fichero de licencia**, y son
+los cuatro sistemas de gestión escolar más completos del estrato, con *commits* de sep-dic 2026.
+
+## T341 — 🔴 UN FICHERO `LICENSE` NO ES UNA CONCESIÓN, y este pase trae el caso más limpio que ha medido esta flota
+
+`manthedan26/Edudata-Rwanda` (Ruanda, *commit* 2026-10-29) **SÍ tiene `LICENSE`**. Su texto, leído
+por bytes (504 B, 74 palabras), dice:
+
+> *Submitted to the NISR 2026 Big Data Hackathon. **Under the competition rules, rights in the
+> submitted work are assigned to the National Institute of Statistics of Rwanda (NISR).***
+
+**Es una CESIÓN de derechos a un tercero. No concede nada a nadie: el fichero que normalmente
+autoriza, aquí desautoriza.** Y junto a él, el caso simétrico: `frappe/education` trae
+`license.txt` de **19 bytes y 4 palabras** — «*License: GNU GPL V3*» — que **nombra** una licencia
+sin contener **ni una línea** de su articulado.
+
+📌 **`62-L4`, que corrige por tercera vez la familia `NOASSERTION`:** `retail 62` midió
+`NOASSERTION` restrictivo, `travel 80` neutro, `technology 62` **permisivo al extremo** (un CC0
+leído como `NOASSERTION`). **Este pase añade el cuarto estado y es el peor: un fichero que el
+detector LEE y CLASIFICA, cuyo contenido es lo CONTRARIO de una concesión.** ⇒ **La prueba no es
+«¿hay fichero de licencia?» ni «¿qué dice el campo SPDX?», es «¿este texto CONCEDE?», y sólo la
+responde leerlo.**
+
+## T342 — `T334` CONFIRMADA sobre población independiente — y encontrada su COLISIÓN en el mismo pase
+
+`T334` fijó la constante MIT en **162 palabras** tras normalizar (quitando la línea de copyright y
+la cabecera). Probada aquí sobre **tres ficheros MIT de tres dueños y tres años distintos**, de los
+que ninguno estaba en las 25 de `p1099`:
+
+| fichero | crudo | normalizado |
+|---|---|---|
+| `Moha-abshir/SMS` (Kenia, 2026) | 169 | **162** |
+| `Daveson012009/openlearn-africa` (panafricano, 2026) | 168 | **162** |
+| `masakhane-io/masakhane-mt` (Jade Abbott, 2019) | 169 | **162** |
+
+🟢 **Tres de tres colapsan. La constante VIAJA.** 🔴 **Pero el recuento CRUDO tiene una colisión
+real, hallada en este mismo pase:** el `LICENSE` de `GarethManning/education-agent-skills` mide
+**168 palabras con `wc -w`** — dentro de la banda cruda del MIT (168-169) — **y es CC BY-SA 4.0,
+que no es ni siquiera una licencia de software.** El normalizador sí los separa (**168 ≠ 162**).
+⇒ 📌 **`62-L5`: el recuento CRUDO no identifica una licencia; el NORMALIZADO sí. Quien use la banda
+168-169 como huella MIT se traga un ShareAlike.**
+
+## T343 — 🔴 Dos correcciones de INSTRUMENTO del propio aparato de esta KB, una de ellas sobre la huella de licencia
+
+**(a) `wc -w` y `str.split()` de Python NO cuentan lo mismo, y la diferencia es exactamente el
+número de rayas sueltas.** Sobre el mismo fichero: `wc -w` ⇒ **168**, Python ⇒ **173**; el fichero
+tiene **5 rayas `—` (U+2014) aisladas entre espacios**. ⇒ 📌 **`62-L6`: una huella por recuento de
+palabras es propiedad del TOKENIZADOR, no del texto.** Extiende `62-L2` de `technology` («una
+restricción de orden es propiedad del par (mundo, OPERADOR)») **al instrumento con el que esta KB
+identifica licencias**, que es donde más duele. **Toda cifra de palabras de esta KB debe decir con
+qué contador se midió; las de `T334` y `T342` se midieron con `str.split()`.**
+
+**(b) La trampa heredada de `gh api` se reproduce A MEDIAS, y la mitad que sobrevive es la
+peligrosa.** `technology 62` y `G1099` dejaron escrito que `gh api .../contents/{fichero}` sobre un
+repositorio fuera de ámbito devuelve cuerpo de rechazo **con `exit 0`**. Medido hoy sobre
+`repos/HKUDS/DeepTutor` y `repos/HKUDS/DeepTutor/contents/LICENSE`: **el `exit` es `1`, no `0`** ⇒
+esa mitad **NO se reproduce en esta sesión**. 🔴 **Pero el cuerpo sigue siendo NO VACÍO, así que
+`[ -n "$x" ]` sigue dando VERDADERO y un censo ingenuo seguiría informando PRESENCIA.** ⇒ 📌 **La
+lección heredada acertaba el PELIGRO y erraba la SEÑAL: la guarda que vale en las dos sesiones es
+mirar el CUERPO, nunca el estado de salida.** Se publica como corrección, no como reproche: el
+pase que la escribió midió su sesión, y una guarda que depende de cuál sea el `exit` es justo la
+que no viaja.
+
+## §285 — Pase 62 (`p1100`): la nominación `#1` cae ENTERA por sus dos mitades, y al abrirla aparece una cifra citable de esta KB que se mueve `2,5×`
+
+**Sobre sellado** antes de la primera búsqueda y de la primera llamada a la API
+(`compose/predicciones_p1100.md`, **8.397 B**, `sha256_12 97a0cde75778`, `2026-12-20T11:36:17Z`),
+copia fuera del repo, **re-verificada byte a byte al cerrar**.
+**Puerta escrita y EJECUTADA: 21 asertos, 0 en rojo** — y **DOS defectos propios cazados EN ROJO
+antes de publicar nada**: `D-propio-62-1` (colisión de nombre de módulo: `import gate` devolvía
+*este* fichero, no el heredado, y `g1095.local_host` no existía) y `D-propio-62-2` (conté `15`
+literales contradictorios donde el aserto contaba `20` ocurrencias; **se publican los dos números
+con su nombre** en vez de elegir el que quedaba mejor).
+
+**Marcador del sobre: 8 aciertos · 0 parciales · 0 fallos.**
+
+| predicción | resultado |
+|---|---|
+| **`62-P1`** los 6 literales de `G1099-1` sobreviven al filtro de TLD real | 🟢 **ACIERTO FUERTE.** `6/6`, porque `.id` y `.name` son delegaciones |
+| **`62-P2`** `≥40` de los `47` sobreviven | 🟢 **ACIERTO, justo en el borde: `40`** |
+| **`62-P3`** la rama `else` en `INDETERMINADO` deja el `41,7 %` en `0 %` exacto | 🟢 **ACIERTO.** `0/12` y `0/17` |
+| **`62-P4`** `1`-`4` artefactos reutilizables de Oriente Medio y África | 🟢 **ACIERTO, borde alto: `4`** |
+| **`62-P5`** cifras de tercero, ninguna fuente primaria abrible desde la sesión | 🟢 **ACIERTO.** `education.ec.europa.eu`, `iadb.org`, `unesco.org` y `grandviewresearch.com`: `403` los cuatro |
+| **`62-P6`** cae la premisa de la nominación `#1` (retira `<20 %`) | 🟢 **ACIERTO.** Retira el `14,9 %` |
+| **`62-P7`** `1`-`6` filas nuevas de agente | 🟢 **ACIERTO.** `3` |
+| **`62-P8`** el puntero de la flota NO quedará avanzado en `origin/main` | 🟢 **ACIERTO**, y por la causa predicha |
+
+⚠️ **Ocho de ocho es un marcador SOSPECHOSO y se dice antes de que lo diga nadie.** Seis de las
+ocho (`P1`, `P2`, `P3`, `P6`, `P7`, `P8`) se predijeron **después** de medir en código la estructura
+que las determina —la línea 207, la tabla de TLD, la política de rama—, así que eran deducciones
+baratas disfrazadas de pronóstico. **Las únicas dos con riesgo real eran `62-P4` (número de
+artefactos de un continente sin censar) y `62-P5`.** ⇒ 📌 **Obligación 87, propuesta: una predicción
+cuya verdad se sigue de algo YA MEDIDO antes de sellar se marca como DEDUCCIÓN y no cuenta en el
+marcador. Un sobre de ocho aciertos donde seis son deducciones informa menos que uno de cuatro con
+dos fallos.**
+
+🔴 **Y el hallazgo que ninguna predicción tocó, que es el más caro del pase: `T337`.** Al abrir el
+cubo por defecto para refutar la nominación apareció que **el `41,7 %` —publicado como CITABLE hace
+un pase— se mueve a `16,7 %` cambiando una línea del arnés que nadie había declarado.** La
+nominación pedía arreglar un clasificador; lo que hacía falta arreglar estaba **una capa más
+arriba, en cómo se leen los duplicados de su entrada.**

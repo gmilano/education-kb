@@ -4349,3 +4349,49 @@ educativas (46,8 %) son permisivas**, frente a las **27 de 119 de la clase A ale
 ⇒ **`61-L7`: 2,1× más sustrato reutilizable en Polonia que en Alemania sobre poblaciones
 construidas con el MISMO operador.** Para un encargo de EMEA del este esto invierte el orden de
 preferencia que esta KB tenía implícito.
+
+## Pase 62 (`p1100`) — El sustrato de Oriente Medio y África existe, el cero era del INSTRUMENTO, y lo encuentra el *token* de PRODUCTO LOCAL, no el de lengua
+
+`G1099-3` dejó escrito que Oriente Medio y África era **el único bloque del mundo con cero
+artefactos en esta KB tras seis censos**, y que el cero probablemente era de instrumento porque
+«los *tokens* de lengua no llegan allí» (el «árabe» de `p1096` devolvió **Indonesia**). **`62-P4`
+predijo `1`-`4` artefactos reutilizables y declaró ANTES el criterio para decidir de quién era el
+cero. Salieron `4`: ACERTADA, en el borde alto de la banda.**
+
+**Instrumento:** búsqueda por *token* de **producto y currículo local** (`CBC`, *school management
+Kenya*, *Rwanda education platform*) en vez de por lengua ⇒ **11 candidatos**, `git ls-remote` ⇒
+**9 vivos, 2 muertos**, `git clone --depth 1` ⇒ **9 clonados**, licencia **leída por bytes** en la
+raíz. **Control inventado `gmilano/repo-inventado-control-p1100` MUERTO** ⇒ el instrumento
+discrimina.
+
+| repo | licencia POR BYTES | último *commit* | país | sirve para derivado cerrado |
+|---|---|---|---|---|
+| https://github.com/Moha-abshir/SMS | **MIT** (1.071 B · 162 normalizado) | 2026-12-16 | Kenia | 🟢 **sí** |
+| https://github.com/Daveson012009/openlearn-africa | **MIT** (1.070 B · 162 normalizado) | 2026-12-02 | panafricano | 🟢 **sí** |
+| https://github.com/masakhane-io/masakhane-mt | **MIT** (1.068 B · 162 normalizado) | 2022-06-14 | panafricano | 🟢 sí, pero **parado hace 4 años** |
+| https://github.com/Rwanda-AI-Network/SomaAI | **Apache-2.0** (11.352 B) | 2026-03-08 | Ruanda | 🟢 **sí** |
+| https://github.com/manthedan26/Edudata-Rwanda | 🔴 **cesión de derechos al NISR** (504 B) — ver `T341` | 2026-10-29 | Ruanda | 🔴 **NO** |
+| https://github.com/SamuelEusabius/radicore | 🔴 **NINGÚN fichero de licencia** | 2026-11-26 | Kenia | 🔴 no |
+| https://github.com/infojktechcode/School-Management-System | 🔴 **NINGÚN fichero de licencia** | 2026-11-30 | Kenia | 🔴 no |
+| https://github.com/mwangaza12/school-management-system | 🔴 **NINGÚN fichero de licencia** | 2026-12-11 | Kenia | 🔴 no |
+| https://github.com/easamuel/sms | 🔴 **NINGÚN fichero de licencia** | 2026-09-25 | Nigeria | 🔴 no |
+
+📌 **`62-L3` — EL CERO DE ORIENTE MEDIO Y ÁFRICA ERA DEL INSTRUMENTO, y queda demostrado por el
+criterio que `62-P4` declaró antes de medir.** Seis censos por *token* de LENGUA devolvieron `0`;
+un censo por *token* de PRODUCTO devolvió **9 repositorios vivos y 4 reutilizables**, cuatro de
+ellos con *commit* de los últimos tres meses. **El bloque no estaba vacío: estaba fuera del alcance
+del aparato de medida.** ⇒ Extiende `61-L*` y la ley de `travel 80`: *una ausencia medida con un
+instrumento que no alcanza la población no es una ausencia, es un silencio del instrumento.*
+
+🔴 **La higiene es MALA y es el hallazgo regional de verdad: `4` de `9` repositorios VIVOS y
+RECIENTES no tienen fichero de licencia alguno** (44,4 %), y los cuatro son precisamente los
+sistemas de gestión escolar más completos del estrato (Django multi-inquilino con M-Pesa, React +
+Prisma con 14 roles, Laravel/Filament, PHP con currículo nigeriano). **Nadie puede reutilizarlos
+hoy, y a sus autores les costaría un fichero.** Compárese: permisivas `4/9` = **44,4 %**, frente al
+**46,8 %** polaco (`p1099`) y al **22,7 %** alemán de clase A (`p1098`) ⇒ **África se parece más a
+Polonia que a Alemania en cobertura, pero la ausencia aquí es de FICHERO, no de permiso.**
+
+⚠️ **Dos candidatos que la búsqueda nombró NO EXISTEN:** `3LChapoh/school` y
+`DavBelM/educode-rwanda` dan **`git ls-remote` fallido**. Se declara porque es el mismo patrón que
+`p1099` cazó en otro instrumento: **el buscador describe con confianza repositorios que no
+resuelven** (`G1100-4`).

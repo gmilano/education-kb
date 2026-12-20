@@ -1,0 +1,254 @@
+{
+ "cubo_por_defecto": {
+  "and": {
+   "academicos": 4,
+   "campus_prod": 40,
+   "pct_retirado": 17.5,
+   "pct_ruido": 90.0,
+   "rechazados_tld": [
+    "bncc.db",
+    "etapas.ei",
+    "etapas.em",
+    "result.ok",
+    "resultado.ok",
+    "self.ce",
+    "self.df"
+   ],
+   "ruido": 36,
+   "sobreviven_tld": 33
+  },
+  "or": {
+   "academicos": 8,
+   "campus_prod": 47,
+   "pct_retirado": 14.9,
+   "pct_ruido": 83.0,
+   "rechazados_tld": [
+    "bncc.db",
+    "etapas.ei",
+    "etapas.em",
+    "result.ok",
+    "resultado.ok",
+    "self.ce",
+    "self.df"
+   ],
+   "ruido": 39,
+   "sobreviven_tld": 40
+  },
+  "primero": {
+   "academicos": 8,
+   "campus_prod": 47,
+   "pct_retirado": 14.9,
+   "pct_ruido": 83.0,
+   "rechazados_tld": [
+    "bncc.db",
+    "etapas.ei",
+    "etapas.em",
+    "result.ok",
+    "resultado.ok",
+    "self.ce",
+    "self.df"
+   ],
+   "ruido": 39,
+   "sobreviven_tld": 40
+  },
+  "ultimo": {
+   "academicos": 4,
+   "campus_prod": 40,
+   "pct_retirado": 17.5,
+   "pct_ruido": 90.0,
+   "rechazados_tld": [
+    "bncc.db",
+    "etapas.ei",
+    "etapas.em",
+    "result.ok",
+    "resultado.ok",
+    "self.ce",
+    "self.df"
+   ],
+   "ruido": 36,
+   "sobreviven_tld": 33
+  }
+ },
+ "else_indeterminado": {
+  "CAMPUS_WIRED_antes": 5,
+  "CAMPUS_WIRED_despues": 0,
+  "nota": "campus_prod se poblaba en UNA sola linea (la 207, la rama else) ⇒ CAMPUS_WIRED queda INALCANZABLE, no reducido"
+ },
+ "instrumento_tld": {
+  "fuente": "clon --depth 1 de github.com/publicsuffix/list, fichero public_suffix_list.dat, seccion ICANN",
+  "n_tld_una_etiqueta": 1285,
+  "por_que_no_iana": "data.iana.org:443 -> CONNECT rechazado, HTTP 403 por la politica de red de esta sesion (medido en este pase)"
+ },
+ "literales_contradictorios": [
+  {
+   "despues": false,
+   "host": "fcefyn.aulavirtual.unc.edu.ar",
+   "primero": true,
+   "slug": "bernoulli2005/fcefyn-mcp"
+  },
+  {
+   "despues": false,
+   "host": "autenticar.unc.edu.ar",
+   "primero": true,
+   "slug": "bernoulli2005/fcefyn-mcp"
+  },
+  {
+   "despues": false,
+   "host": "aula.usm.cl",
+   "primero": true,
+   "slug": "muitomou/moodle-mcp-aula-usm"
+  },
+  {
+   "despues": false,
+   "host": "os.name",
+   "primero": true,
+   "slug": "muitomou/moodle-mcp-aula-usm"
+  },
+  {
+   "despues": false,
+   "host": "virtual.ucsp.edu.pe",
+   "primero": true,
+   "slug": "diegosucasacacohata-wq/ucsp-aula-virtual-mcp"
+  },
+  {
+   "despues": false,
+   "host": "virtual.ucsp.edu.pe",
+   "primero": true,
+   "slug": "diegosucasacacohata-wq/ucsp-aula-virtual-mcp"
+  },
+  {
+   "despues": false,
+   "host": "virtual.ucsp.edu.pe",
+   "primero": true,
+   "slug": "diegosucasacacohata-wq/ucsp-aula-virtual-mcp"
+  },
+  {
+   "despues": false,
+   "host": "enem.dev",
+   "primero": true,
+   "slug": "EduardoMilani8/mcp-enem"
+  },
+  {
+   "despues": false,
+   "host": "enem.dev",
+   "primero": true,
+   "slug": "EduardoMilani8/mcp-enem"
+  },
+  {
+   "despues": false,
+   "host": "api.enem.dev",
+   "primero": true,
+   "slug": "EduardoMilani8/mcp-enem"
+  },
+  {
+   "despues": false,
+   "host": "www.gov.br",
+   "primero": true,
+   "slug": "EduardoMilani8/mcp-enem"
+  },
+  {
+   "despues": false,
+   "host": "this.name",
+   "primero": true,
+   "slug": "EduardoMilani8/mcp-enem"
+  },
+  {
+   "despues": false,
+   "host": "t.name",
+   "primero": true,
+   "slug": "EduardoMilani8/mcp-enem"
+  },
+  {
+   "despues": false,
+   "host": "enem.dev",
+   "primero": true,
+   "slug": "EduardoMilani8/mcp-enem"
+  },
+  {
+   "despues": false,
+   "host": "api.enem.dev",
+   "primero": true,
+   "slug": "EduardoMilani8/mcp-enem"
+  },
+  {
+   "despues": false,
+   "host": "chatgpt.com",
+   "primero": true,
+   "slug": "sairo-cyber/pronoteConnect"
+  },
+  {
+   "despues": false,
+   "host": "data.education.gouv.fr",
+   "primero": true,
+   "slug": "Hug0x0/mcp-french-school-map"
+  },
+  {
+   "despues": false,
+   "host": "www.data.gouv.fr",
+   "primero": true,
+   "slug": "Hug0x0/mcp-french-school-map"
+  },
+  {
+   "despues": false,
+   "host": "doc.data.gouv.fr",
+   "primero": true,
+   "slug": "Hug0x0/mcp-french-school-map"
+  },
+  {
+   "despues": false,
+   "host": "data.gouv.fr",
+   "primero": true,
+   "slug": "Hug0x0/mcp-french-school-map"
+  }
+ ],
+ "pase": "p1100 (pase 62)",
+ "poblacion": "las 12 filas LATAM de snapshot17.p1098.json (corte heredado de p1099, ACREDITADO reproduciendo su 47/8)",
+ "politica_de_duplicados": {
+  "and": {
+   "CAMPUS_WIRED": 2,
+   "de": 12,
+   "pct": 16.7,
+   "reparto": {
+    "AUTHOR_API": 2,
+    "CAMPUS_WIRED": 2,
+    "NATIONAL_ENDPOINT": 2,
+    "NO_HOST": 3,
+    "TEST_ONLY": 3
+   }
+  },
+  "or": {
+   "CAMPUS_WIRED": 5,
+   "de": 12,
+   "pct": 41.7,
+   "reparto": {
+    "AUTHOR_API": 2,
+    "CAMPUS_WIRED": 5,
+    "NATIONAL_ENDPOINT": 2,
+    "NO_HOST": 3
+   }
+  },
+  "primero": {
+   "CAMPUS_WIRED": 5,
+   "de": 12,
+   "pct": 41.7,
+   "reparto": {
+    "AUTHOR_API": 2,
+    "CAMPUS_WIRED": 5,
+    "NATIONAL_ENDPOINT": 2,
+    "NO_HOST": 3
+   }
+  },
+  "ultimo": {
+   "CAMPUS_WIRED": 2,
+   "de": 12,
+   "pct": 16.7,
+   "reparto": {
+    "AUTHOR_API": 2,
+    "CAMPUS_WIRED": 2,
+    "NATIONAL_ENDPOINT": 2,
+    "NO_HOST": 3,
+    "TEST_ONLY": 3
+   }
+  }
+ }
+}

@@ -4,6 +4,27 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1100) — **🥇🥇🥇 EL ÚLTIMO BLOQUE VACÍO DEL MUNDO NO ESTABA VACÍO: ORIENTE MEDIO Y ÁFRICA DA `9` REPOSITORIOS VIVOS Y `4` REUTILIZABLES, Y EL CERO DE SEIS CENSOS ERA DEL INSTRUMENTO.** `G1099-3` pedía censarlo por *token* de producto local porque sospechaba que los *tokens* de LENGUA no llegaban allí (el «árabe» de `p1096` devolvió **Indonesia**). Confirmado, y con el criterio declarado ANTES de medir: **11 candidatos → `git ls-remote` → 9 vivos → clon somero → licencia POR BYTES → 4 reutilizables.** **`62-P4` predijo `1`-`4`: salieron `4`, borde alto. ACERTADA.**
+
+🔴 **Y el hallazgo que de verdad decide una propuesta: `4` de los `9` vivos NO TIENEN FICHERO DE LICENCIA** — y son los **cuatro sistemas de gestión escolar más completos del estrato**, todos con *commit* de sep-dic 2026 (Django multi-inquilino con M-Pesa, React+Prisma con 14 roles, Laravel/Filament, PHP con currículo nigeriano). **Están vivos, están buenos y nadie puede usarlos.**
+
+| repo | licencia POR BYTES | último *commit* | país |
+|---|---|---|---|
+| [`Moha-abshir/SMS`](https://github.com/Moha-abshir/SMS) | **MIT** (1.071 B · 162 norm.) | 2026-12-16 | Kenia |
+| [`Daveson012009/openlearn-africa`](https://github.com/Daveson012009/openlearn-africa) | **MIT** (1.070 B · 162 norm.) | 2026-12-02 | panafricano |
+| [`Rwanda-AI-Network/SomaAI`](https://github.com/Rwanda-AI-Network/SomaAI) | **Apache-2.0** (11.352 B) | 2026-03-08 | Ruanda |
+| [`masakhane-io/masakhane-mt`](https://github.com/masakhane-io/masakhane-mt) | **MIT** (1.068 B · 162 norm.) | 2022-06-14 | panafricano |
+| [`manthedan26/Edudata-Rwanda`](https://github.com/manthedan26/Edudata-Rwanda) | 🔴 **cesión al NISR** (504 B) | 2026-10-29 | Ruanda |
+| [`SamuelEusabius/radicore`](https://github.com/SamuelEusabius/radicore) | 🔴 **sin fichero** | 2026-11-26 | Kenia |
+| [`infojktechcode/School-Management-System`](https://github.com/infojktechcode/School-Management-System) | 🔴 **sin fichero** | 2026-11-30 | Kenia |
+| [`mwangaza12/school-management-system`](https://github.com/mwangaza12/school-management-system) | 🔴 **sin fichero** | 2026-12-11 | Kenia |
+| [`easamuel/sms`](https://github.com/easamuel/sms) | 🔴 **sin fichero** | 2026-09-25 | Nigeria |
+
+🟢 **Cobertura permisiva `4/9` = `44,4 %`**, frente al `46,8 %` polaco (`p1099`) y al `22,7 %` alemán de clase A (`p1098`): **África se parece a Polonia, no a Alemania — pero aquí lo que falta es el FICHERO, no el permiso.**
+
+⚠️ **Dos candidatos que el buscador describió con confianza NO EXISTEN:** `3LChapoh/school` y `DavBelM/educode-rwanda` fallan `git ls-remote` (`G1100-4`). **Control inventado `gmilano/repo-inventado-control-p1100`: MUERTO** ⇒ el instrumento discrimina.
+
+
 ## `2026-12-20` (p1099) — **🥇🥇🥇 EL CENSO POLACO TUMBA LA PREMISA DE LA NOMINACIÓN QUE LO PIDIÓ: POLONIA NO ES UN PAÍS SIN PLATAFORMA DOMINANTE, TIENE **DOS** (LIBRUS `54,4 %` + VULCAN `43,0 %` = `97,4 %`) — Y POR ESO `T327` SIGUE EN PIE SIN HABER SIDO PROBADA.** El cúmulo que paga para un encargo polaco es, otra vez, la **capa de clientes NO OFICIALES**: `188` filas únicas, `158` educativas, contaminación `16,0 %`.
 
 🟢 **Y la buena noticia regional: Polonia tiene `2,1×` más sustrato reutilizable que Alemania.** `74` de `158` educativas son **permisivas** (`46,8 %`) frente a `27` de `119` de la clase A alemana (`22,7 %`), con el **mismo operador** en los dos censos ⇒ `61-L7`.

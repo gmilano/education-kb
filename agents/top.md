@@ -4398,3 +4398,43 @@ terceros, límite del entorno — `G1099-7`), no se ha auditado su código, y **
 es bajísimo en diez de las trece** (≤6 ★). Son puntos de partida verificados en licencia y
 existencia, **no piezas probadas en producción.** La fila `pddikti` es **AGPL-3.0** y por tanto
 **no sirve para un derivado cerrado**: se integra por proceso separado o no se integra.
+
+## Pase 62 (`p1100`, 2026-12-20) — Tres agentes más, y el que parecía el mejor candidato resulta estar bajo una licencia que NO es de software
+
+**Sobre sellado** antes de la primera búsqueda web y de la primera llamada a la API
+(`compose/predicciones_p1100.md`, **8.397 B**, `sha256_12 97a0cde75778`, `2026-12-20T11:36:17Z`),
+copia fuera del repo. **`62-P7` predijo `1`-`6` filas nuevas: salieron `3` ⇒ ACERTADA.**
+
+**Instrumento, declarado y sin cambios respecto a `p1099`:** `git ls-remote` para existencia +
+`git clone --depth 1` + listar la raíz + **leer el fichero de licencia POR BYTES**. 🔴 **No se usa
+`gh api`: medido en ESTE pase sobre `repos/HKUDS/DeepTutor` y sobre
+`repos/HKUDS/DeepTutor/contents/LICENSE`, devuelve cuerpo de rechazo ("GitHub access to this
+repository is not enabled for this session") — ver la corrección de instrumento en `T343`.**
+
+| agente | repo | licencia (POR BYTES) | ★ | región | qué hace |
+|---|---|---|---|---|---|
+| `DeepTutor` | https://github.com/HKUDS/DeepTutor | **Apache-2.0** (11.408 B · 1.592 palabras) | n/d | APAC (Hong Kong) | «Lifelong Personalized Tutoring» de HKUDS; **último *commit* 2026-12-20, el mismo día de este pase** |
+| `SomaAI` | https://github.com/Rwanda-AI-Network/SomaAI | **Apache-2.0** (11.352 B · 1.578 palabras) | n/d | EMEA (Ruanda) | Asistente RAG sobre el currículo ruandés: convierte PDF curriculares en respuestas citadas (FastAPI · Qdrant · Groq) |
+| `education-agent-skills` | https://github.com/GarethManning/education-agent-skills | 🔴 **CC BY-SA 4.0** (1.230 B · 173 palabras) — **NO es licencia de software y es ShareAlike** | n/d | Global | 165 *skills* para docentes y constructores de EdTech; trae `AGENTS.md`, `evals/` y `llms.txt` |
+
+🟢 **`DeepTutor` es la primera fila de esta KB que sí es un TUTOR.** `61-L8` dejó escrito que la
+capa agéntica de `education` era de **acceso a dato** y que «la capa pedagógica encima no está
+hecha». Sigue siendo cierto en volumen, pero **ya no es cierto en absoluto**: HKUDS publica un
+tutor bajo Apache-2.0 y lo empujó el mismo día. ⇒ 📌 **`62-L7`: el hueco pedagógico de `61-L8` se
+está cerrando POR ARRIBA (un grupo universitario con nombre), no por la cola larga.**
+
+🔴 **Y el aviso que importa para una propuesta: `education-agent-skills` NO se puede meter en un
+derivado cerrado.** Es el candidato más apetecible del censo por contenido (165 *skills* con
+*evals*), y su fichero dice **Creative Commons Attribution-ShareAlike 4.0**, leído por bytes:
+«*ShareAlike — If you remix, transform, or build upon the material, you must distribute your
+contributions under the same licence as the original*». **Para Globant eso significa: se cita y se
+enlaza, no se absorbe.** Es material de consulta, no sustrato.
+
+⚠️ **Lo que estas tres filas NO acreditan.** La columna `★` va **`n/d` en las tres, y el hueco se
+declara en vez de rellenarse**: el recuento de estrellas sólo lo da la API de GitHub y esta sesión
+tiene ámbito de dos repositorios (`gmilano/globant-kb`, `gmilano/education-kb`); pedirla sobre un
+tercero devuelve un cuerpo de rechazo (`G1100-6`). **Ninguna de las tres se ha ejecutado** (23.º
+pase sin ejecutar terceros, límite del entorno — `G1100-5`), ni se ha auditado su código. Y
+**`Apache-2.0` NO es una constante de bytes**: 11.317 B (`oecd-mcp-server`, `p1099`) · 11.352 B
+(`SomaAI`) · 11.408 B (`DeepTutor`), **tres ficheros y tres tamaños**, frente al MIT que sí colapsa
+(ver `T342`).
