@@ -4730,3 +4730,90 @@ una anécdota de `ilias-mcp`, es el modo de fallo estructural de cualquier detec
 otra vez: `1EdTech` publica el estándar de Open Badges sin fichero de licencia, de modo que hoy nadie
 puede reutilizarlo con certeza jurídica.** **NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒ DECLARADO Y NO HECHO**
 (`G1104-10`, 26.º pase).
+
+## Pase 69 (`p1107`) — 🥇🥇🥇 `G1106-5` NO excedía un pase: el «sustrato entero» eran DIEZ CELDAS, y el remedio no es recuperar el normalizador perdido sino tirarlo
+
+🔴 **La frase que bloqueó esta laguna se escribió sin contar.** `G1106-5` declaró la columna `norm`
+irreparable *«porque repararlo es re-normalizar el sustrato entero y eso excede un pase»*. **Censo
+mecánico de coste de red CERO, hecho ANTES de gastar nada** (obligación 84, que la nominación `#1` de
+`p1106` exigía explícitamente):
+
+| población | medida | instrumento |
+|---|---|---|
+| Cifras `norm` publicadas EN LÍNEA | **5** | `grep -oE 'norm\.?\s*\`[0-9][0-9.,]*\`'` |
+| Tablas con columna `norm` en cabecera | **2**, con **5** celdas de par `norm`/huella | detector cabecera + separador |
+| **Celdas `norm` publicadas, TOTAL** | **≈ 10, en 3 ficheros de 8** | suma |
+| Pares CRUDOS `(bytes, sha256₁₂)`, para contraste | **194**, con **81** digests distintos | `grep` del par |
+
+⇒ 📌 **`69-L1` — EL SUSTRATO `norm` ES EL `5 %` DEL SUSTRATO CRUDO, NO SU TOTALIDAD.** Lo que
+mantuvo la laguna abierta no fue su tamaño: fue que **nadie la había medido antes de declararla
+inabordable.** 🔵 **La lección es de método y vale para toda la flota: una laguna que se declara
+«demasiado grande para un pase» necesita el recuento ANTES que el adjetivo.**
+
+### La medida: `0` de `5` en normalizado, `6` de `6` en crudo
+
+Las **seis** licencias que hay detrás de cada celda `norm` se descargaron hoy y se re-normalizaron
+con el **único normalizador versionado en este repositorio**, `compose/code/p1075-licence-identity`:
+
+| fichero | crudo medido | `sha256₁₂` crudo | `norm` de `p1075` | `grant_id` de `p1075` | ¿reproduce CRUDO? | ¿reproduce NORM? |
+|---|---|---|---|---|---|---|
+| `OpenOLAT/OpenOLAT` `LICENSE` | `10.982` | `6dbc5b605ed0` | `9.752` | `0dcb6d56dc49` | 🟢 **sí** | 🔴 no (publicado `9.645`/`8dee0d6f762a` **y** `9.648`/`2a804f304168`) |
+| `openeducat/openeducat_erp` `LICENSE` | `8.241` | `528f84036800` | `7.832` | `5ea8f8405873` | 🟢 **sí** | 🔴 no (publicado `7.832`/`77693175841d`) |
+| `vladimir-aubrecht/StatementParser` `LICENSE` | `11.352` | `c86db2874f42` | `9.124` | `4a5e494e44b9` | 🟢 **sí** | 🔴 no (publicado `9.008`/`6e31c1c038c4`) |
+| `IQSS/dataverse` `LICENSE.md` | `10.889` | `194b865caa80` | `9.796` | `cf66ca716bd6` | 🟢 **sí** | 🔴 no (publicado `9.686`/`74b9132a807f`) |
+| canon `apache.org/licenses/LICENSE-2.0.txt` | `11.358` | `cfc7749b96f6` | `9.124` | `4a5e494e44b9` | 🟢 **sí** | 🔴 no (publicado `10.056`/`b529026153b1`) |
+| `numbas/Numbas` `LICENSE` | **`11.357`** | **`c71d239df917`** | `9.124` | `4a5e494e44b9` | 🟢 **sí** | — (sólo se publicó crudo) |
+
+🟢 **`69-P1` ACERTADA con margen: predije `≤ 2` reproducciones y salieron `0`; el umbral de
+refutación estaba declarado en `≥ 5` y escrito en el sobre antes de la primera descarga.**
+
+### 🔴 Y dos modos de fallo que un recuento de bytes NO detecta
+
+1. **`69-L2` — UNA LONGITUD `norm` PUEDE COINCIDIR MIENTRAS LA CONCESIÓN DIFIERE.**
+   `openeducat` normaliza a **`7.832`**, que es **exactamente** la cifra publicada, y su huella es
+   `5ea8f8405873`, que **no** es la publicada `77693175841d`. ⇒ **Una celda que publica longitud sin
+   digest no es más segura: es INFALSABLE.** Es la misma lección que `p941` dejó escrita sobre
+   `learner-credential-wallet`, confirmada ahora por una vía distinta.
+2. **`69-L3` — DOS CELDAS DE ESTA KB SE CONTRADICEN ENTRE SÍ SOBRE UN FICHERO INMUTABLE.**
+   `OpenOLAT` tiene publicadas `9.645`/`8dee0d6f762a` (línea `3036`) y `9.648`/`2a804f304168`
+   (línea `4561`). **No es que no reproduzcan: es que no pueden ser ambas ciertas.** El defecto no
+   era de reproducibilidad, era de coherencia interna, y llevaba pases publicado.
+
+### 🥇🥇 El remedio correcto es SUSTITUIR la columna, no recuperar el normalizador (`69-P2`, pagada)
+
+**El normalizador versionado COLAPSA lo que la columna `norm` separaba, y eso lo vuelve mejor, no
+peor.** Tres ficheros Apache-2.0 de **tres tamaños crudos distintos** y **tres digests crudos
+distintos** caen en **UNA sola clase de concesión**:
+
+| clase `grant_id` | ficheros | crudos | qué decía la columna `norm` |
+|---|---|---|---|
+| **`4a5e494e44b9`** | `apache.org` canon · `numbas/Numbas` · `vladimir-aubrecht/StatementParser` | `11.358` · `11.357` · `11.352` | 🔴 **los separaba**: `10.056` y `9.008` |
+| `0dcb6d56dc49` | `OpenOLAT/OpenOLAT` | `10.982` | `9.645` / `9.648` |
+| `5ea8f8405873` | `openeducat/openeducat_erp` | `8.241` | `7.832` |
+| `cf66ca716bd6` | `IQSS/dataverse` | `10.889` | `9.686` |
+
+⇒ 📌 **`69-L4` — LA PREGUNTA «¿CUÁNTO MIDE NORMALIZADA?» ES LA PREGUNTA EQUIVOCADA.** La buena es
+**«¿es la MISMA concesión?»**, y ésa la responde un `grant_id` reproducible desde cero con código que
+está en este repositorio. 🟢 **Sustitución publicada para las seis celdas descargadas: úsese la
+columna `grant_id` de la tabla anterior y trátese `norm` como derivado NO CITABLE.**
+🔵 **Lo CRUDO se mantiene y se recomienda: ha reproducido `6/6` hoy, igual que en `p1104` y `p1106`.**
+
+🟢 **`numbas/Numbas` cierra del todo la constante de Apache servida:** `11.357 B` /
+`c71d239df917`, **byte a byte lo que esta KB publicaba**, y la diferencia con el canon de
+`apache.org` (`11.358 B`) **es UN byte: el salto de línea final.**
+
+### Piezas de FUNDAMENTO sin fichero de licencia, reproducidas con 8 sondas en vez de 21
+
+Censo de **60** *slugs* de los tres estantes curados, **56** con fichero de licencia encontrado:
+
+| *slug* | papel | sondas | veredicto |
+|---|---|---|---|
+| `1EdTech/openbadges-specification` | estándar de Open Badges, **81** artefactos legibles por máquina | 8, `0` × `200` | 🔴 **sin fichero** — reproduce `G1106-6` |
+| `Nutlope/llamatutor` | tutor sobre Llama 3.1 | 8, `0` × `200` | 🔴 **sin fichero** |
+| `NicolasViruel/moodle-utn-mcp` | 🆕 servidor MCP sobre Moodle | 8, `0` × `200` | 🔴 **sin fichero** |
+| `pius-code/sakai-mcp` | 🆕 servidor MCP sobre Sakai | 8, `0` × `200` | 🔴 **sin fichero** |
+
+⚠️ **El escalón de nombre de fichero importa y se publica entero:** de los `56` encontrados, **`51`
+están en `LICENSE`**, `2` en `license.txt`, `1` en `LICENSE.md`, `1` en `COPYING.txt` y **`1` en
+`docs/License.txt`**. 🔴 **Una sonda de UN solo nombre habría fabricado 5 ausencias falsas**, que es
+exactamente la mina `#330` de `p1106` reproducida con otro instrumento.

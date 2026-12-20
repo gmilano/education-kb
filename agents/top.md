@@ -4724,3 +4724,76 @@ falló: el censo de *slugs* repetidos.**
 `gmilano/repo-inventado-control-68` da `DEAD`.** ⚠️ **`curl -sI` NO se usó como prueba y la razón
 está en `repos/trending.md` de este pase: en este entorno devuelve `403` para los `28`, vivos y
 muertos por igual.**
+
+## Pase 69 (`p1107`, 2026-12-20) — 🥇🥇🥇 Quincuagésimo primer pase sin agentes nuevos, y el censo agéntico se re-verifica con un instrumento que `p1106` había dado por muerto entero
+
+🟢 **`69-P5` ACERTADA, y esta vez el cero se midió ANTES de escribirlo.** Las búsquedas globales de
+este pase devolvieron **cinco** nombres agénticos —`DeepTutor`, `education-agent-skills`,
+`llamatutor`, `open-tutor-ai-ce` y `moodle-ai-skill-navigator`— y **los cinco ya estaban en este
+fichero**, medido con `grep -ic`: **`50` · `18` · `7` · `5` · `4`** apariciones respectivamente.
+⚠️ **El que más podría parecer nuevo, `Berserk-hub/moodle-ai-skill-navigator`, lleva `4` apariciones
+aquí y `93` en la KB entera: no es un hallazgo, es un recordatorio de que este estante ya lo tenía.**
+
+🔴 **Lo que sigue sin existir es la capa, no la pieza.** Cincuenta y un pases consecutivos sin un
+agente educativo nuevo no es un fallo del censo: es la medida. Lo que las búsquedas devuelven en esta
+industria son **cursos, currículos y colecciones de *prompts***, no agentes desplegables.
+
+### La tabla, re-verificada HOY por bytes con `raw.githubusercontent.com`
+
+🔵 **Cambio de instrumento, y es el hallazgo lateral del pase.** `p1106` escribió que `curl -sI` es
+«un instrumento muerto en este entorno» tras recibir `403` para los 28 *slugs* que probó.
+🟢 **Lo que estaba muerto era UN HOST, no la herramienta.** Medido en este pase:
+
+| canal | repositorio que existe | control inventado | ¿discrimina? |
+|---|---|---|---|
+| HTML de `github.com` | `403` | `403` | 🔴 **no** |
+| `raw.githubusercontent.com` | **`200`** | **`404`** (`gmilano/repo-inventado-control-69`) | 🟢 **sí** |
+
+⚠️ **Y la mina que trae consigo: el cuerpo de rechazo de `raw` mide `14 B` y es *truthy*.** Quien
+decida por el cuerpo y no por el código HTTP informará presencia donde hay ausencia — es la misma
+clase que `technology` midió con `gh api` y que aquí reaparece en otro instrumento.
+
+| pieza | repo | licencia (del fichero) | estado en este pase | para qué sirve |
+|---|---|---|---|---|
+| **DeepTutor** | https://github.com/HKUDS/DeepTutor | `Apache-2.0` | 🟢 `LIVE`, fichero servido `200` | tutoría personalizada; ya catalogado |
+| **open-tutor-ai-ce** | https://github.com/open-tutorai/open-tutor-ai-ce | `BSD-3-Clause` | 🟢 `LIVE` | tutor desplegable; permisiva |
+| **education-agent-skills** | https://github.com/GarethManning/education-agent-skills | `CC-BY-*` | 🟢 `LIVE` | 🔴 licencia de CONTENIDO: no habilita reutilizar software |
+| **llamatutor** | https://github.com/Nutlope/llamatutor | 🔴 **ninguna** | 🔴 **8 sondas de nombre de fichero, 0 `200`** — ausencia REPRODUCIDA con instrumento más barato que las 21 sondas de `p1106` | tutor sobre Llama; **no tomable** |
+| **PrairieLearn (CE)** | https://github.com/PrairieLearn/PrairieLearn | `AGPL-3.0` | 🟢 `LIVE`; **único del censo con reparto por directorio** | evaluación automática; el `course-agent` sigue FUERA |
+| **OpenHands** | https://github.com/All-Hands-AI/OpenHands | `MIT` | 🟢 `LIVE` | agente generalista, base para tutor de programación |
+| **moodle-ai-skill-navigator** | https://github.com/Berserk-hub150/moodle-ai-skill-navigator | 🔴 `GPL-3.0` (`35.153 B` / `ebdc0e5b7005`, `grant_id b419706f2d6b`) | 🟢 `LIVE` **con el dueño CORRECTO** | *plugin* de Moodle; **ya catalogado y NO permisivo** — ver la corrección de abajo |
+
+🔴 **Dos *slugs* agénticos del estante NO tienen fichero de licencia, y el censo de este pase lo
+reproduce con 8 sondas por *slug*:** `NicolasViruel/moodle-utn-mcp` y `pius-code/sakai-mcp`.
+**Con `Nutlope/llamatutor`, son TRES piezas agénticas sin certeza jurídica ninguna.**
+
+### 🔴 Corrección hecha DENTRO del pase: escribí un *slug* que NO EXISTE, y lo cazó mi propia auditoría de vivacidad ANTES del *commit*
+
+**Lo que pasó, sin suavizarlo.** La búsqueda `github trending education AI 2026` devolvió el *plugin*
+de Moodle bajo el dueño **`Berserk-hub`**. Lo escribí en la tabla de arriba con un **🟢 `LIVE`** que
+**nunca medí**: lo di por vivo porque el nombre tenía `4` apariciones en este fichero.
+🔴 **`git ls-remote` dice `DEAD`, `raw` dice `404`, y las tres variantes de caja también.**
+
+🥇 **Y el agravante es que esta KB YA LO SABÍA.** `agents/top.md` tiene escrito, de un pase anterior:
+*«el candidato que la pata de GitHub trending trajo NO EXISTE. Un agregador (Trendshift) describe
+`Berserk-hub/moodle-ai-skill-navigator`…»*. **El dueño real lleva un sufijo numérico:
+`Berserk-hub150`.** ⇒ **Reproduje el error del agregador que esta base ya había diagnosticado, y mi
+`grep` por NOMBRE me dio la confianza para hacerlo.**
+
+⇒ 📌 **`69-L7` — `grep -ic` DE UN NOMBRE DICE QUE LA PIEZA ESTÁ CATALOGADA; NO DICE QUE EL *SLUG* SEA
+EL CORRECTO.** Las `4` apariciones que conté estaban **bajo otro dueño**, y una de ellas era
+precisamente el acta de que ese dueño no existe. **El instrumento de `69-P5` (contar nombres)
+responde a «¿es nuevo?» y NO responde a «¿la dirección es buena?» — son dos preguntas y hacían falta
+dos instrumentos.** 🔵 **Regla operativa: todo *slug* que se escribe se resuelve, aunque el nombre ya
+estuviera en el fichero. Un nombre conocido es justo el caso en el que uno se salta la comprobación.**
+
+🟢 **El *slug* correcto, verificado HOY en dos canales y por bytes:**
+`Berserk-hub150/moodle-ai-skill-navigator` → `LIVE` por `ls-remote`, `200` por `raw`, licencia
+**`GPL-3.0`** de **`35.153 B` / `ebdc0e5b7005`** — **byte a byte lo que esta KB ya publicaba**, con
+clase de concesión versionada **`b419706f2d6b`**.
+🔴 **Y la consecuencia comercial que la fila mala escondía: es GPL-3.0, no permisiva.** Un estudio que
+la hubiera tomado de mi tabla original —sin columna de licencia— habría construido sobre copyleft
+creyendo que no había dato. **La celda vacía era peor que un dato malo: no invitaba a preguntar.**
+
+⚠️ **`69-P5` NO cambia de veredicto: la pieza seguía catalogada y sigue sin haber agentes nuevos
+(51.º pase). Lo que cambia es la confianza en su instrumento, y eso se dice aquí y no en el marcador.**

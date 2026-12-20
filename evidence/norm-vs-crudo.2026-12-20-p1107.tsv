@@ -1,0 +1,8 @@
+slug	path	raw_bytes	raw_sha256_12	norm_bytes_p1075	grant_id_p1075	norm_published	fingerprint_published	reproduce_raw	reproduce_norm
+OpenOLAT/OpenOLAT	HEAD/LICENSE	10982	6dbc5b605ed0	9752	0dcb6d56dc49	9.645|9.648	8dee0d6f762a|2a804f304168	yes	no
+openeducat/openeducat_erp	HEAD/LICENSE	8241	528f84036800	7832	5ea8f8405873	7.832	77693175841d	yes	no
+vladimir-aubrecht/StatementParser	HEAD/LICENSE	11352	c86db2874f42	9124	4a5e494e44b9	9.008	6e31c1c038c4	yes	no
+IQSS/dataverse	HEAD/LICENSE.md	10889	194b865caa80	9796	cf66ca716bd6	9.686	74b9132a807f	yes	no
+apache.org/licenses	LICENSE-2.0.txt	11358	cfc7749b96f6	9124	4a5e494e44b9	10.056	b529026153b1	yes	no
+numbas/Numbas	HEAD/LICENSE	11357	c71d239df917	9124	4a5e494e44b9	-	-	yes	n/a
+Berserk-hub150/moodle-ai-skill-navigator	HEAD/LICENSE	35153	ebdc0e5b7005	34158	b419706f2d6b	-	-	yes	n/a

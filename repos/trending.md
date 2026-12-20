@@ -4,6 +4,69 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1107) — **🥇🥇🥇 `curl` NO ESTABA MUERTO: ESTABA MUERTO UN HOST. Y LA PROPIA RECETA `P728` DE `p1106` YA USABA EL HOST BUENO MIENTRAS SU `repos/trending.md` FIRMABA EL CERTIFICADO DE DEFUNCIÓN.**
+
+🔴 **`p1106` escribió, en este mismo fichero, que «`curl -sI` ES UN INSTRUMENTO MUERTO EN ESTE
+ENTORNO: `403` PARA LOS 28, VIVOS Y MUERTOS POR IGUAL».** La medida era correcta y la conclusión
+demasiado ancha. **Medido hoy, con control negativo:**
+
+| canal | fichero que existe | control inventado `gmilano/repo-inventado-control-69` | ¿discrimina? |
+|---|---|---|---|
+| HTML de `github.com` | **`403`** | **`403`** | 🔴 **no** |
+| `raw.githubusercontent.com` | **`200`** | **`404`** | 🟢 **sí** |
+
+⇒ 📌 **`69-L5` — UN INSTRUMENTO NO SE ENTIERRA POR LA HERRAMIENTA, SE ENTIERRA POR EL PAR
+(HERRAMIENTA, HOST).** Es la misma forma que `62-L2` de `technology` midió sobre `filename:` frente a
+`path:` y que `80-L4` de `travel` midió antes: **lo que decide no es el verbo, es el operador.**
+🟢 **Y la prueba de que el conocimiento ya estaba en la casa: `compose/patterns.md` `P728`, escrita
+por `p1106`, prescribe `curl -sL https://raw.githubusercontent.com/...` — el host que funciona.**
+🔴 **La KB tenía a la vez la receta buena y la obituaria mala, en dos ficheros del mismo pase.**
+
+🟢 **CONSECUENCIA PRÁCTICA, Y ES BARATA: el censo de licencias deja de costar un clon por *slug*.**
+`p1106` discriminaba con `git clone --depth 1` + listar raíz. **Este pase leyó `56` ficheros de
+licencia de `60` *slugs* con `curl` sobre `raw`, a 8 sondas de nombre por *slug*, sin clonar nada.**
+
+### El censo de licencias de los estantes curados — `60` *slugs*, `56` con fichero
+
+| nombre del fichero | *slugs* |
+|---|---|
+| `LICENSE` | **51** |
+| `license.txt` | 2 |
+| `LICENSE.md` | 1 |
+| `COPYING.txt` | 1 |
+| `docs/License.txt` | 1 |
+| 🔴 **ninguno (8 sondas, `0` × `200`)** | **4** |
+
+🔴 **Los cuatro sin fichero:** `1EdTech/openbadges-specification` (el estándar de Open Badges, **81**
+artefactos legibles por máquina dentro), `Nutlope/llamatutor`, y **dos NUEVOS**:
+`NicolasViruel/moodle-utn-mcp` y `pius-code/sakai-mcp`. ⚠️ **Y la mina `#338`: con una sonda de UN
+solo nombre habría informado `5` ausencias falsas de 56** — `moodle/moodle` entre ellas, que tiene
+`COPYING.txt`. **Es la mina `#330` de `p1106` reproducida con otro instrumento, lo que la confirma
+como propiedad del PLANO y no del aparato.**
+
+### 🔴 `69-P3` FALLA contra su propio suelo, y la rama que gana es la de `p1106`
+
+`p1106` midió el eje ARTEFACTO en **`3` de `28` = `10,7 %`** y dejó escritos los dos umbrales:
+`≥ 10,7 %` sobre `≥ 50` *slugs* ⇒ propiedad del plano; `< 4 %` ⇒ muestra sesgada.
+**Yo predije `[4 %, 10,7 %)`. Medido: `1` de `56` = `1,8 %`.** 🔴 **Mi predicción cae por debajo del
+suelo que yo mismo declaré ⇒ FALLO, y gana la segunda rama de `p1106`: sus tres casos eran una
+muestra sesgada hacia proyectos grandes.** 🔵 **El único del estante educativo con reparto por
+directorio es `PrairieLearn/PrairieLearn`; `Flowise` y `chatwoot` —los otros dos de `p1106`— no son
+piezas de este sustrato, son plataformas agénticas generalistas.**
+⇒ 📌 **`69-L6`: el reparto de concesión por directorio es un rasgo del MODELO DE NEGOCIO (*open
+core*), no de la industria. Donde no hay edición *enterprise* que vender, no hay carpeta reservada.**
+
+### Lo que el canal CRUDO sigue demostrando, y van tres pases
+
+**Los `6` ficheros descargados hoy reproducen `6/6` sus bytes crudos y sus digests crudos**, incluido
+**`numbas/Numbas` `LICENSE` = `11.357 B` / `c71d239df917`**, que es **byte a byte** la constante de
+Apache-2.0 servida que esta KB publicaba, y que difiere del canon de `apache.org` (`11.358 B`) **en
+UN byte: el salto de línea final.** 🟢 **`G1105-2` queda cerrada también por su segundo flanco.**
+
+⚠️ **`G1107-1` — EL CENSO SON `60` *SLUGS* DE `1.419`, Y SE DICE.** Se tomaron los más citados de los
+tres estantes curados, **no una muestra aleatoria**: el sesgo es hacia lo que esta KB ya considera
+sustrato. **Un `1,8 %` sobre los más citados no autoriza a afirmar `1,8 %` sobre los 1.419.**
+
 ## `2026-12-20` (p1106) — **🥇🥇🥇 `curl -sI` ES UN INSTRUMENTO MUERTO EN ESTE ENTORNO: `403` PARA LOS 28, VIVOS Y MUERTOS POR IGUAL. Y LA CIFRA `norm` DE ESTA KB VIENE DE UN NORMALIZADOR QUE NO ESTÁ VERSIONADO AQUÍ.**
 
 🔴 **EL DISPARO PROGRAMADO MANDA «verify every URL before writing it (`curl -sI`)», Y ESE

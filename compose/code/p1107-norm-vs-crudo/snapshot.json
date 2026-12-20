@@ -1,0 +1,135 @@
+{
+ "pass": "p1107",
+ "pase": 69,
+ "measured_utc": "2026-12-20T18:40:00Z",
+ "normalizer": "compose/code/p1075-licence-identity/licence_identity.py",
+ "licence_fixtures": [
+  {
+   "file": "openolat.LICENSE",
+   "slug": "OpenOLAT/OpenOLAT",
+   "path": "HEAD/LICENSE",
+   "raw_bytes": 10982,
+   "raw_sha12": "6dbc5b605ed0",
+   "raw_bytes_published": 10982,
+   "raw_sha12_published": "6dbc5b605ed0",
+   "norm_bytes_p1075": 9752,
+   "grant_id_p1075": "0dcb6d56dc49",
+   "norm_bytes_published": [
+    9645,
+    9648,
+    9752
+   ],
+   "norm_fingerprint_published": [
+    "8dee0d6f762a",
+    "2a804f304168"
+   ]
+  },
+  {
+   "file": "openeducat.LICENSE",
+   "slug": "openeducat/openeducat_erp",
+   "path": "HEAD/LICENSE",
+   "raw_bytes": 8241,
+   "raw_sha12": "528f84036800",
+   "raw_bytes_published": 8241,
+   "raw_sha12_published": null,
+   "norm_bytes_p1075": 7832,
+   "grant_id_p1075": "5ea8f8405873",
+   "norm_bytes_published": [
+    7832
+   ],
+   "norm_fingerprint_published": [
+    "77693175841d"
+   ]
+  },
+  {
+   "file": "statementparser.LICENSE",
+   "slug": "vladimir-aubrecht/StatementParser",
+   "path": "HEAD/LICENSE",
+   "raw_bytes": 11352,
+   "raw_sha12": "c86db2874f42",
+   "raw_bytes_published": 11352,
+   "raw_sha12_published": "c86db2874f42",
+   "norm_bytes_p1075": 9124,
+   "grant_id_p1075": "4a5e494e44b9",
+   "norm_bytes_published": [
+    9008
+   ],
+   "norm_fingerprint_published": [
+    "6e31c1c038c4"
+   ]
+  },
+  {
+   "file": "dataverse.LICENSE.md",
+   "slug": "IQSS/dataverse",
+   "path": "HEAD/LICENSE.md",
+   "raw_bytes": 10889,
+   "raw_sha12": "194b865caa80",
+   "raw_bytes_published": 10889,
+   "raw_sha12_published": "194b865caa80",
+   "norm_bytes_p1075": 9796,
+   "grant_id_p1075": "cf66ca716bd6",
+   "norm_bytes_published": [
+    9686
+   ],
+   "norm_fingerprint_published": [
+    "74b9132a807f"
+   ]
+  },
+  {
+   "file": "apache-canon.txt",
+   "slug": "apache.org/licenses",
+   "path": "LICENSE-2.0.txt",
+   "raw_bytes": 11358,
+   "raw_sha12": "cfc7749b96f6",
+   "raw_bytes_published": 11358,
+   "raw_sha12_published": null,
+   "norm_bytes_p1075": 9124,
+   "grant_id_p1075": "4a5e494e44b9",
+   "norm_bytes_published": [
+    10056
+   ],
+   "norm_fingerprint_published": [
+    "b529026153b1"
+   ]
+  },
+  {
+   "file": "numbas.LICENSE",
+   "slug": "numbas/Numbas",
+   "path": "HEAD/LICENSE",
+   "raw_bytes": 11357,
+   "raw_sha12": "c71d239df917",
+   "raw_bytes_published": 11357,
+   "raw_sha12_published": "c71d239df917",
+   "norm_bytes_p1075": 9124,
+   "grant_id_p1075": "4a5e494e44b9",
+   "norm_bytes_published": [],
+   "norm_fingerprint_published": []
+  }
+ ],
+ "probe_http": {
+  "github_com_html": 403,
+  "raw_githubusercontent_existing": 200,
+  "raw_githubusercontent_invented": 404,
+  "invented_control_slug": "gmilano/repo-inventado-control-69",
+  "reject_body_bytes": 14
+ },
+ "artefacto_census": {
+  "slugs_probed": 60,
+  "with_licence_file": 56,
+  "without_licence_file": [
+   "Nutlope/llamatutor",
+   "NicolasViruel/moodle-utn-mcp",
+   "1EdTech/openbadges-specification",
+   "pius-code/sakai-mcp"
+  ],
+  "directory_split_strict": [
+   "PrairieLearn/PrairieLearn"
+  ],
+  "p1106_rate": {
+   "hits": 3,
+   "population": 28
+  },
+  "declared_floor_pct": 4.0,
+  "declared_prior_pct": 10.7
+ }
+}

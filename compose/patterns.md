@@ -10374,3 +10374,104 @@ antes que el material) y `Pattern 41` (mide el ALCANCE antes de publicar un cero
 **Control negativo obligatorio:** en este pase, el control fue comprobar que la lectura laxa marcaba
 filas cuya licencia estaba en la PROSA de la descripción. **Marcó `DeepTutor` por la palabra
 «Agentic». El detector se descartó por esa fila, no por su número.**
+
+## Recetas `P731`–`P734` — añadido `p1107`
+
+### `P731` — Decidir si una licencia es la MISMA concesión, sin inventarse un normalizador
+
+**El problema que resuelve:** esta KB publicaba una columna `norm` cuyo normalizador no está
+versionado en ninguna parte, y que **separaba tres ficheros Apache-2.0 que son la misma concesión.**
+
+```bash
+# 1. baja el fichero por el host que SÍ responde (el HTML de github.com da 403)
+curl -s -o LIC -w '%{http_code}\n' https://raw.githubusercontent.com/$SLUG/HEAD/LICENSE
+# 2. clasifica con el normalizador VERSIONADO de esta KB
+python3 -I - <<'PY'
+import sys; sys.path.insert(0, "compose/code/p1075-licence-identity")
+import licence_identity as L
+d = open("LIC","rb").read(); t = d.decode("utf-8", errors="replace")
+print("crudo    ", len(d), L.raw_id(d))      # el par CITABLE
+print("concesion", L.grant_id(t))            # la IDENTIDAD
+PY
+```
+
+**Publica `(bytes_crudos, sha256₁₂, grant_id)`. NO publiques la longitud normalizada:** dos
+normalizadores distintos pueden coincidir en el tamaño y divergir en el contenido (`openeducat`:
+`7.832` en ambos, huellas distintas). **Coste: 1 petición + CPU. Lo que compra: un veredicto que
+cualquiera reproduce desde cero con código que está en el repositorio.**
+
+### `P732` — Dimensionar una laguna ANTES de declararla inabordable
+
+**Caso real:** `G1106-5` se dejó sin reparar durante un pase entero porque *«excede un pase»*.
+El recuento, que no toca la red, dio **≈10 celdas en 3 ficheros de 8**.
+
+```bash
+grep -rhoE 'norm\.?\s*`[0-9][0-9.,]*`' --include=*.md .  | wc -l   # cifras en linea
+grep -rn '| norm' --include=*.md . | wc -l                          # cabeceras de tabla
+grep -rhoE '`[0-9][0-9.,]{2,}` ?/ ?`[0-9a-f]{12}`' --include=*.md . | wc -l  # poblacion de contraste
+```
+
+⚠️ **Y declara la contaminación del propio `grep` antes de usar su número:** aquí `norm` casó **31**
+veces y sólo **5** eran cifras publicadas — `norma`, `normalizador` y `normative` fabricaron el
+**84 %**. **Un recuento sin tasa de contaminación declarada no es una medida, es una impresión.**
+
+### `P733` — Censar licencias de 50+ *slugs* sin clonar nada
+
+```bash
+for name in LICENSE LICENSE.md LICENSE.txt COPYING COPYING.txt LICENCE license.txt docs/License.txt; do
+  code=$(curl -s -o out -w '%{http_code}' "https://raw.githubusercontent.com/$SLUG/HEAD/$name")
+  [ "$code" = "200" ] && { echo "$SLUG -> $name"; break; }
+done
+```
+
+🔴 **Decide por el CÓDIGO HTTP, nunca por el cuerpo:** el cuerpo de rechazo `404` mide **`14 B` y es
+*truthy*** — `[ -s out ]` informaría presencia donde hay ausencia.
+🔴 **Y usa el escalón COMPLETO de nombres:** de 56 ficheros encontrados, `51` estaban en `LICENSE`
+pero `5` no, y una sonda de un solo nombre habría fabricado **5 ausencias falsas** (`moodle/moodle`
+tiene `COPYING.txt`; `OS4ED/openSIS-Classic`, `docs/License.txt`).
+**Control negativo obligatorio: un *slug* inventado debe dar `404`.**
+
+### `P734` — Saber si una fuente de política es CITABLE como primaria, antes de citarla
+
+**No preguntes «¿responde?», pregunta «¿responde a QUÉ OPERADOR?».**
+
+```bash
+curl -sI -o /dev/null -w '%{http_code}\n' --max-time 25 https://oecd.ai/        # 000: connect_rejected
+# y sin embargo WebSearch devuelve el contenido de esa misma pagina
+```
+
+| resultado | qué se puede escribir |
+|---|---|
+| `curl` alcanza el texto | 🟢 **cita primaria**, con bytes si hace falta |
+| sólo el buscador lo resume | 🟡 **cita de TERCERO**, y se dice que es de tercero |
+| ninguno de los dos | 🔴 **laguna de ENTORNO**, y no se afirma ausencia en el mundo |
+
+**Caso resuelto con esto en `p1107`:** `oecd.ai`, `digitalpolicyalert.org`, `eur-lex.europa.eu` y
+`apo.org.au` dan `connect_rejected` a `curl`; los dos primeros sí llegan por buscador ⇒ **lo de
+México y Chile se publica como cita de tercero, no como lectura del texto primario.**
+
+## Pattern 43 — «**Cuenta la laguna antes de ponerle adjetivo, y cuando no reproduzca, pregunta si la MÉTRICA era la correcta en vez de buscar el aparato perdido**» — añadido `p1107`
+
+**El patrón tiene dos tiempos y los dos se pagaron en este pase.**
+
+**Tiempo 1 — el adjetivo.** `G1106-5` declaró un defecto *«demasiado grande para un pase»*. Nadie lo
+había contado. Contarlo costó cero red y dio el `5 %` de lo que se temía. 🔵 **Cualquier frase de la
+forma «esto excede un pase» es una hipótesis sobre un tamaño, y un tamaño se mide.**
+
+**Tiempo 2 — la métrica.** Una vez medido que `0` de `5` celdas reproducen, la reacción natural es
+**buscar el normalizador que las produjo**. **Es la reacción equivocada.** El normalizador versionado
+de la casa **colapsa tres ficheros Apache-2.0 que la columna `norm` separaba**, y por tanto es
+**mejor** que el perdido. ⇒ 🥇 **Cuando una cifra no reproduce, la primera pregunta no es «¿qué
+aparato la hizo?» sino «¿medía lo que hacía falta medir?». Aquí no: hacía falta IDENTIDAD DE
+CONCESIÓN, y se estaba publicando LONGITUD.**
+
+**Se apoya en** `Pattern 40` (audita tu instrumento antes que el material) y `Pattern 41` (mide el
+ALCANCE antes de publicar un cero), **y corrige el reflejo que ninguno de los dos cubría: reparar un
+número en vez de preguntarse si el número servía.**
+
+**Control negativo obligatorio:** en este pase el control fue el **umbral declarado en el sobre antes
+de la primera descarga** (`≥ 5` reproducciones habrían refutado la tesis) **y un control de
+instrumento** (`gmilano/repo-inventado-control-69` debía dar `404`; dio `404`).
+🔴 **Y el patrón se aplica también a quien lo escribe: mi propia predicción del eje ARTEFACTO
+(`69-P3`) cayó por debajo del suelo que yo mismo había declarado, y eso va en el titular del pase, no
+en una nota al pie.**

@@ -3178,3 +3178,51 @@ que voy a tocar?».**
 | **Open Badges** | https://github.com/1EdTech/openbadges-specification | 🔴 **ninguna** (21 sondas, 0 `200`) | **81** |
 | **LTI 1.3 (core)** | https://github.com/oat-sa/lib-lti1p3-core | `GPL-2.0` (`18.091` / `f9c375a1be4a`) | — |
 | **earthmover (ETL a Ed-Fi)** | https://github.com/edanalytics/earthmover | `Apache-2.0` (`11.349` / `428201d4f1cd`) | — |
+
+## Pase 69 (`p1107`, 2026-12-20) — El LMS permisivo de ancla sigue sin existir por SEXTO pase, y la capa vertical confirma que el reparto por carpeta es de *open core*, no de la industria
+
+🔵 **Nada entra en la tabla de plataformas este pase, y se dice por qué.** Las búsquedas de
+plataforma devolvieron los mismos siete nombres que esta KB ya cataloga —**Moodle** (GPL-3.0),
+**Open edX** (AGPL-3.0), **Canvas LMS** (AGPL-3.0 + SaaS comercial), **Sakai** (**ECL-2.0**, no
+«Apache 2.0» como repiten los agregadores), **Chamilo** (GPL-3.0), **OpenEduCat** (LGPL-3.0) y
+**RosarioSIS**— y **ninguna fuente nueva aporta una plataforma institucional permisiva.**
+🔴 **SEXTO pase consecutivo sin LMS de ancla MIT/Apache/BSD, y la única excepción sigue siendo
+`OpenOLAT/OpenOLAT` (Apache-2.0 por fichero, `10.982 B` / `6dbc5b605ed0`, re-leído HOY por bytes).**
+
+⚠️ **Y el aplanamiento de licencia vuelve a aparecer en la misma dirección peligrosa.** Las fuentes
+de este pase presentan **Sakai como «la opción Apache 2.0»**: es **ECL-2.0**, Apache-2.0 con cláusula
+de patentes orientada a la educación. **Cuarta observación de la clase, y siempre redondea hacia lo
+MÁS permisivo**, que es el sentido comercialmente peligroso. 🟢 **La puerta de admisión de `P58` lo
+caza; el intake sigue siendo obligatorio.**
+
+### El eje ARTEFACTO, medido sobre la capa vertical y no sólo sobre lo que se descargó
+
+`p1106` abrió el eje con `3` de `28` (`10,7 %`) y recomendó preguntar siempre *«¿qué licencia tiene la
+CARPETA que voy a tocar?»*. **Este pase lo midió sobre `56` ficheros de licencia de los estantes
+curados: `1` solo reparte concesión por directorio, `PrairieLearn/PrairieLearn` ⇒ `1,8 %`.**
+
+| capa | ¿reparte por carpeta? | caso |
+|---|---|---|
+| Plataformas LMS/SIS de esta tabla | 🟢 **ninguna** | la concesión es del repositorio entero |
+| Piezas y *plugins* del estante | 🟢 **ninguna** | — |
+| Evaluación con edición *enterprise* | 🔴 **sí** | `PrairieLearn`: `apps/prairielearn/src/ee/` y `apps/course-agent/` bajo suscripción |
+| Plataformas agénticas generalistas (fuera de esta capa) | 🔴 **sí** | `FlowiseAI/Flowise`, `chatwoot/chatwoot` — medidas por `p1106` |
+
+⇒ 📌 **`69-L6` — EL REPARTO POR CARPETA ES RASGO DEL MODELO DE NEGOCIO (*open core*), NO DE LA
+INDUSTRIA.** Donde no hay edición *enterprise* que vender, no hay carpeta reservada.
+🔵 **Consecuencia de venta, y es buena noticia para un estudio: en la capa de plataforma educativa el
+riesgo no es la carpeta escondida, es el COPYLEFT del repositorio entero.** `P728` sigue siendo la
+receta correcta, pero se aplica a la capa agéntica y a la de evaluación, **no a la de LMS**.
+
+### 🔴 Un estándar de esta capa sigue sin fichero de licencia, y ahora cuesta 8 sondas comprobarlo
+
+**`1EdTech/openbadges-specification`** — **`81` artefactos legibles por máquina** (el sustrato de
+credenciales de toda esta capa) y **`0` × `200` en 8 sondas de nombre de fichero.**
+🟢 **Reproduce `G1106-6` con un instrumento tres veces más barato que sus 21 sondas.**
+🔴 **Sustrato técnico bueno, certeza jurídica ninguna: no se puede recomendar a un cliente que
+construya sobre él sin pedirle a `1EdTech` que publique la concesión.** **`G1104-10`, 27.º pase.**
+
+**El sustrato de interoperabilidad de esta capa, re-leído hoy en su parte medible:** `Ed-Fi Data
+Standard` (Apache-2.0, **383** artefactos) y `adlnet/xAPI-Spec` (Apache-2.0, **0** — la norma es
+PROSA) se mantienen; **`numbas/Numbas`** entra como confirmación de la constante Apache servida
+(`11.357 B` / `c71d239df917`) y es, además, una pieza de evaluación matemática tomable.

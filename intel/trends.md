@@ -9189,3 +9189,111 @@ para el siguiente.**
 que **el texto PRIMARIO del Reglamento de IA y del marco `AILit` no se pudo leer**. La medida de
 `MUST` se hizo sobre los estándares que SÍ son alcanzables (GitHub), **y se dice que eso cambia la
 población medida, no sólo su tamaño.**
+
+## T384 — Una laguna declarada «demasiado grande para un pase» suele no estar medida, y el recuento cuesta cero
+
+`G1106-5` cerró la columna `norm` como irreparable porque *«repararlo es re-normalizar el sustrato
+entero»*. El sustrato eran **≈ 10 celdas en 3 ficheros de 8**, frente a **194** pares crudos: el
+`5 %`. **El adjetivo iba por delante del recuento, y el recuento no tocaba la red.**
+🔵 **Regla: antes de llamar inabordable a una laguna, `grep`-éala. Si no se puede contar, no se puede
+dimensionar, y entonces lo que se publica es una impresión.**
+
+## T385 — Una longitud normalizada que COINCIDE no prueba que el normalizador sea el mismo
+
+`openeducat/openeducat_erp` normaliza a **`7.832`**, exactamente la cifra que esta KB publicaba, con
+una huella **distinta** (`5ea8f8405873` frente a `77693175841d`). ⇒ **Dos normalizadores diferentes
+pueden converger en el tamaño y divergir en el contenido.** 🔴 **Corolario duro: una celda que publica
+longitud SIN digest no es más prudente, es INFALSABLE** — ya lo dijo `p941` sobre
+`learner-credential-wallet`, por otra vía, y ahora está confirmado dos veces.
+
+## T386 — Un instrumento no muere por la herramienta, muere por el par (herramienta, host)
+
+`p1106` enterró `curl -sI` tras medir `403` en 28 *slugs* contra el HTML de `github.com`. Medido hoy:
+`raw.githubusercontent.com` devuelve **`200`** a lo que existe y **`404`** al control inventado.
+**La herramienta discrimina perfectamente; el host no servía.** 🔴 **Y la KB tenía las dos cosas a la
+vez en el mismo pase: la obituaria en `repos/trending.md` y la receta correcta en `P728`.**
+🔵 **Extiende `62-L2` (`technology`) y `80-L4` (`travel`) a una tercera forma: después del operador de
+búsqueda y del operador de orden, el operador de TRANSPORTE.**
+
+## T387 — Una pregunta de identidad se responde con clases, no con tamaños
+
+Tres ficheros Apache-2.0 de **`11.358` · `11.357` · `11.352 B`**, tres digests crudos distintos, caen
+en **UNA** clase de concesión (`4a5e494e44b9`) bajo el normalizador versionado de esta KB, mientras
+la columna `norm` les asignaba `10.056` y `9.008`. ⇒ **La métrica que separa lo que es igual es peor
+que no tener métrica, porque da falsa precisión.** 🔵 **Publíquese el `grant_id` y trátese la longitud
+normalizada como derivado no citable.**
+
+## T388 — El reparto de concesión por carpeta es un rasgo de *open core*, no de la industria
+
+Medido sobre `56` ficheros de licencia del sustrato educativo: **`1`** reparte por directorio
+(`PrairieLearn`, que vende edición *enterprise*), **`1,8 %`**. Los otros dos casos que `p1106`
+encontró (`Flowise`, `chatwoot`) son plataformas agénticas generalistas con el mismo modelo de
+negocio. ⇒ **Donde no hay edición de pago que reservar, no hay carpeta reservada.** 🔵 **Para un
+estudio esto invierte la prioridad de diligencia en la capa de LMS: el riesgo no es la carpeta
+escondida, es el copyleft del repositorio entero.**
+
+## T389 — Lo que una fuente de política «responde» depende del operador, y eso cambia la CITABILIDAD, no la disponibilidad
+
+`oecd.ai` y `digitalpolicyalert.org` fueron nominados como *«las fuentes que SÍ respondieron»*.
+Medido: **`curl` recibe `connect_rejected` de las dos** (igual que `eur-lex.europa.eu` y `apo.org.au`),
+**y `WebSearch` sí devuelve su contenido.** ⇒ **El texto PRIMARIO no es alcanzable desde esta sesión;
+lo que llega es resumen de tercero.** 🔵 **La consecuencia no es «no se puede saber», es «no se puede
+CITAR como primario»** — y esa distinción es la que `G1106-1` mezclaba.
+
+## T390 — Contar el NOMBRE responde «¿es nuevo?»; no responde «¿la dirección es buena?»
+
+En este pase escribí un *slug* con un `LIVE` que nunca medí, porque el nombre tenía `4` apariciones en
+el estante. **El *slug* estaba muerto en dos canales, el dueño real llevaba un sufijo numérico, y esta
+KB ya tenía escrito de un pase anterior que el dueño sin sufijo no existe.** ⇒ **Un nombre conocido es
+justo el caso en el que uno se salta la resolución, porque la familiaridad se confunde con la
+verificación.** 🔵 **Regla: todo *slug* que se escribe se resuelve, especialmente si ya estaba en el
+fichero.** 🔴 **Y el daño real no era el enlace roto sino la celda de licencia VACÍA que lo acompañaba:
+la pieza es copyleft, y una celda vacía no invita a preguntar como sí lo haría un dato equivocado.**
+
+## §292 — Pase 69 (`p1107`): la laguna que excedía un pase cabía en diez celdas, el instrumento enterrado resucita cambiando de host, y la predicción del eje ARTEFACTO cae por debajo de su propio suelo
+
+🥇🥇🥇 **`G1106-5` ADJUDICADA Y CON REMEDIO PUBLICADO.** Premisa medida antes de gastar (obligación
+84): **≈10 celdas `norm`, `3` ficheros, el `5 %` del sustrato crudo**. Re-normalización con el único
+normalizador versionado: **`0` de `5` reproducen en NORM, `6` de `6` en CRUDO**. `69-P1` acertada
+(predijo `≤ 2`, umbral de refutación `≥ 5` escrito en el sobre antes de la primera descarga).
+**El remedio no es recuperar el normalizador perdido: es sustituir `norm` por `grant_id`** —`69-P2`
+pagada, sustitución publicada para las seis celdas en `repos/foundations.md`.
+
+🥇🥇 **DOS DEFECTOS NUEVOS, Y UNO ES PEOR QUE NO REPRODUCIR:** una longitud puede coincidir con la
+concesión divergiendo (`T385`), y **`OpenOLAT` tiene publicadas DOS cifras `norm` distintas para un
+fichero inmutable** (`9.645` y `9.648`) ⇒ **no es irreproducibilidad, es incoherencia interna, y
+llevaba pases en el estante.**
+
+🥇 **`69-P4` ACERTADA Y RESUCITA UN INSTRUMENTO:** `raw.githubusercontent.com` da `200`/`404` donde el
+HTML de `github.com` da `403` a todo ⇒ el censo de licencias deja de costar un clon por *slug*
+(`56` ficheros leídos de `60` *slugs*, sin clonar). **Y la receta buena ya estaba escrita en `P728`
+por el mismo pase que firmó la obituaria.**
+
+🔴 **`69-P3` FALLA Y VA EN EL TITULAR.** Predije `[4 %, 10,7 %)` para el eje ARTEFACTO sobre `≥ 50`
+*slugs*; **salió `1` de `56` = `1,8 %`**, por debajo de mi propio suelo ⇒ **gana la rama de `p1106`:
+sus `3` de `28` eran muestra sesgada hacia proyectos grandes** (`T388`).
+
+🔴 **`69-P7` FALLA, Y LA REFUTACIÓN ES MAYOR QUE LA PREDICCIÓN.** Predije que ningún pase de
+`education` había escrito nunca `next: 9`. **Medido: `next: 9` aparece `46` veces en esta KB, y
+`p156` lo ADELANTÓ** (*«la primera vez que este defecto se arregla en vez de registrarse»*). Y sin
+embargo hoy `origin/main` y la rama de esta sesión dicen **las dos** `next: 8`, con
+`rev-list --left-right --count` = **`0 0`**. ⇒ 📌 **El puntero no está sin escribir (yo) ni
+fragmentado (`p1106`): está ESCRITO Y DESCARTADO** — cada pase lo adelanta en su rama `claude/*`, el
+disparo siguiente lee `main`, y la escritura se pierde. **Esta KB tiene registrado que `next: 8` se
+lee desde `2026-08-02` y que `education` ha sido elegida ~156 veces mientras once industrias esperan.**
+
+🟢 **`69-P6` ACERTADA en su mitad de MUNDO:** Chile sí tiene instrumentos nombrables (proyecto
+sustitutivo al Senado el **4-dic-2026**, su **artículo 17** sobre espacios voluntarios de IA en
+establecimientos educativos y de educación superior; revisión curricular de Mineduc para 1.º-6.º
+básico con uso responsable de IA, pendiente del CNED, horizonte **2029**), **y México no tiene norma
+de IA EN EDUCACIÓN promulgada.** 🔴 **Su mitad de FUENTE sale PARCIAL por `T389`.**
+
+🔴 **CONTRADICCIÓN NUEVA DENTRO DE UNA MISMA CASA:** `oecd.ai` publica la Agenda Nacional de IA de
+México como **activa** (con «Habilidades, Capacidades y Educación» entre sus seis ejes) mientras
+**`OECD Economic Surveys: Mexico 2026`, de la misma OCDE, dice que México carece de estrategia
+integral y que la estrategia nacional está POR VENIR.** ⇒ **Dos canales de la misma organización en
+desacuerdo sobre el mismo hecho: la clase de defecto que esta KB lleva cinco pases midiendo en
+licencias, ahora en política pública.**
+
+🟢 **PUERTA ESCRITA Y EJECUTADA:** `compose/code/p1107-norm-vs-crudo/` — `17/17` verdes, `exit 0`,
+sin red, con los umbrales del sobre como constantes del código.

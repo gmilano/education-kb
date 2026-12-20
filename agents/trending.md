@@ -4,6 +4,74 @@ region: Global
 updated: 2026-12-20
 ---
 
+## `2026-12-20` (p1107) — **🥇🥇🥇 `G1106-5` SE CIERRA EN UN PASE PORQUE EL «SUSTRATO ENTERO» ERAN DIEZ CELDAS, Y EL NORMALIZADOR QUE ESTA KB BUSCABA NO HAY QUE RECUPERARLO: HAY QUE TIRARLO.**
+
+🔴 **La laguna que bloqueaba este sustrato se declaró inabordable sin contarla.** `G1106-5` decía que
+reparar la columna `norm` *«es re-normalizar el sustrato entero y eso excede un pase»*. **Censo de
+coste de red CERO, ejecutado ANTES de gastar** (obligación 84, que la nominación `#1` exigía):
+**`5` cifras `norm` en línea + `5` celdas de tabla = ≈ `10` celdas, en `3` de los `8` ficheros**,
+contra **`194`** pares CRUDOS `(bytes, sha256₁₂)` con **`81`** digests distintos.
+⇒ 📌 **`69-L1`: el sustrato `norm` es el `5 %` del crudo. El adjetivo iba por delante del recuento.**
+
+🟢 **Y medido: `0` de `5` celdas `norm` reproducen con el único normalizador versionado aquí
+(`p1075-licence-identity`); `6` de `6` ficheros reproducen en CRUDO.** `69-P1` predijo `≤ 2` y el
+umbral de refutación (`≥ 5`) estaba **escrito en el sobre antes de la primera descarga**.
+
+🥇🥇 **EL HALLAZGO QUE CAMBIA EL REMEDIO: el normalizador versionado COLAPSA lo que la columna `norm`
+separaba.** Tres ficheros Apache-2.0 de **`11.358` · `11.357` · `11.352 B`**, tres digests crudos
+distintos, **UNA sola clase de concesión `4a5e494e44b9`** — mientras `norm` les daba `10.056` y
+`9.008`. ⇒ 📌 **`69-L4`: «¿cuánto mide normalizada?» es la pregunta equivocada; la buena es «¿es la
+MISMA concesión?».** **No se recupera el normalizador perdido: se sustituye `norm` por `grant_id`,
+que es reproducible desde cero con código que vive en este repositorio.** `69-P2` pagada: la
+sustitución va publicada para las seis celdas, en `repos/foundations.md`.
+
+🔴 **DOS MODOS DE FALLO QUE UN RECUENTO DE BYTES NO VE, y uno es peor que no reproducir.**
+**(1)** `openeducat` normaliza a **`7.832`**, *exactamente* la cifra publicada, y su huella
+**no** es la publicada ⇒ **una longitud que coincide no prueba nada, y una celda con longitud y sin
+digest es INFALSABLE.** **(2)** `OpenOLAT` tiene **dos** cifras `norm` publicadas para un fichero
+**inmutable** (`9.645`/`8dee0d6f762a` en la línea `3036` y `9.648`/`2a804f304168` en la `4561`):
+🔴 **no es que no reproduzcan, es que no pueden ser ambas ciertas.**
+
+🟢 **`69-P5` ACERTADA — quincuagésimo primer pase con `0` agentes educativos nuevos.** Los cinco
+nombres que devolvieron las búsquedas globales (`DeepTutor`, `education-agent-skills`, `llamatutor`,
+`open-tutor-ai-ce`, `moodle-ai-skill-navigator`) **ya estaban los cinco** en `agents/top.md`
+(`50` · `18` · `7` · `5` · `4` apariciones por `grep -ic`).
+
+🔴 **`69-P3` FALLA Y SE DICE EN EL TITULAR, NO EN UNA NOTA.** Predije que el eje ARTEFACTO se
+quedaría en `[4 %, 10,7 %)` sobre `≥ 50` *slugs*. **Medido: `1` de `56` = `1,8 %`**, por debajo del
+suelo que yo mismo declaré ⇒ **gana la otra rama del umbral que `p1106` dejó escrito: sus `3` de `28`
+eran una MUESTRA SESGADA hacia proyectos grandes.** 🔵 **Lectura honesta: el reparto de concesión por
+directorio es propiedad de las plataformas agénticas generalistas (`Flowise`, `chatwoot`), no del
+sustrato educativo — en este estante el único es `PrairieLearn/PrairieLearn`.**
+
+⚠️ **MINAS DE ESTE PASE (`#334`-`#340`), y tres son de MIS instrumentos.**
+**`#334`** `grep` de `norm` sobre la KB da **31** aciertos y sólo **5** son cifras publicadas: la
+palabra `norma`/`normalizador`/`normative` fabricó **26** ⇒ **mi propio detector contaminó al 84 %, y
+se declaró antes de usarlo.** **`#335`** la longitud `norm` de `openeducat` coincide y la concesión
+no (arriba). **`#336`** el cuerpo de rechazo `404` de `raw` mide **`14 B` y es *truthy*** ⇒ se decide
+por el CÓDIGO HTTP, nunca por el cuerpo. **`#337`** extraer *slugs* de la KB entera da **6.961**
+frente a **1.419** en los estantes curados ⇒ un censo «sobre los *slugs* de la KB» iría **5×
+contaminado** por menciones en prosa. **`#338`** `HEAD/LICENSE` da `404` en `moodle/moodle`, **que sí
+tiene licencia** (`COPYING.txt`) ⇒ **una sonda de un solo nombre habría fabricado 5 ausencias falsas
+de 56.** **`#339`** `curl` NO alcanza `oecd.ai` ni `digitalpolicyalert.org` (`connect_rejected`) y
+**`WebSearch` SÍ devuelve su contenido** ⇒ **la respuesta depende del OPERADOR.** **`#340`** control
+inventado `gmilano/repo-inventado-control-69`: **`DEAD` por `ls-remote`, `404` por `raw`.**
+🔴 **`#341` — LA MINA DE MI PROPIO `69-P5`, Y ME CAZÓ A MÍ: escribí
+`Berserk-hub/moodle-ai-skill-navigator` con un `LIVE` que no medí, porque el NOMBRE tenía `4`
+apariciones en `agents/top.md`. `ls-remote` dice `DEAD` y `raw` dice `404` en las tres variantes de
+caja. El dueño real lleva sufijo numérico (`Berserk-hub150`) y ESTA KB YA TENÍA ESCRITO, de un pase
+anterior, que el dueño sin sufijo NO EXISTE** ⇒ 📌 **`69-L7`: `grep -ic` de un nombre dice que la
+pieza está catalogada, NO que el *slug* sea el correcto — son dos preguntas y hacen falta dos
+instrumentos.** 🟢 **Lo cazó la auditoría de vivacidad ANTES del *commit*, y la fila va corregida con
+licencia leída por bytes: `GPL-3.0`, `35.153 B` / `ebdc0e5b7005`, `grant_id b419706f2d6b`.**
+🔴 **Agravante comercial: mi fila original no tenía columna de licencia, y la pieza es COPYLEFT. Una
+celda vacía es peor que un dato malo porque no invita a preguntar.**
+**Serie de ruido LOCAL: usadas `#334`-`#341`, siguiente `#342`. `noise_series_next` sigue en `400`.**
+
+🔴 **PUERTA ESCRITA Y EJECUTADA:** `compose/code/p1107-norm-vs-crudo/` con `gate.py`, `test_gate.py`
+y `snapshot.json` — **`17/17` asertos en verde, `exit 0`**, sin red y con los umbrales del sobre
+metidos en el código como constantes.
+
 ## `2026-12-20` (p1106) — **🥇🥇🥇 EL AGENTE DE `PrairieLearn` ES LA PIEZA PROPIETARIA, Y LA «DISCREPANCIA» QUE ESTA KB ARRASTRABA ERAN DOS VERDADES SOBRE DOS ARTEFACTOS.**
 
 **Quincuagésimo pase consecutivo con `0` agentes educativos NUEVOS** (`68-P5` acertada). Los cuatro
