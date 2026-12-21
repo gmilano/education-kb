@@ -3532,3 +3532,90 @@ por capacidad. **Con la frontera arriba explícita, `Open edX` (AGPL) es la PEOR
 cliente quiere SaaS cerrado, y `Sakai` (Apache-2.0) es la que nadie estaba mirando.**
 🔵 **`G1114-7`: la concesión de `Sakai` y `Open edX` NO se releyó en bytes en este pase.** Se marcan
 como heredadas, y **releerlas es trabajo barato para el `p1115`** — `curl` a dos ficheros.
+
+## Pase 77 (`p1115`, 2026-12-21) — El LMS permisivo de ancla NO EXISTE, y esta vez no es por décimosegunda vez: es porque el que creíamos permisivo nunca lo fue
+
+🔴 **Se paga `G1114-7` y el resultado DESTRUYE la recomendación que esta estantería venía haciendo.**
+El `p1114` cerró pidiendo releer en bytes la concesión de `Sakai` y `Open edX` — «trabajo barato para
+el `p1115`, `curl` a dos ficheros». Se hizo, costó dos peticiones, y **las dos respuestas cambian la
+tabla**.
+
+| Plataforma | Repo | SPDX LEÍDO | Bytes | Digest norm. | Veredicto de arquitectura |
+|---|---|---|---|---|---|
+| **Moodle** | https://github.com/moodle/moodle | `GPL-3.0` | `35.147` | `fa13086d743e` | capa de REGISTRO, desplegada aparte |
+| **ILIAS** | https://github.com/ILIAS-eLearning/ILIAS | `GPL-3.0` | `35.147` | `fa13086d743e` | capa de REGISTRO, perfil europeo |
+| **Open edX** | https://github.com/openedx/edx-platform | `AGPL-3.0` **+ `615 B`** | `35.136` | `e6d9b0aae75f` ⚠️ | 🥇 **REVALORIZADA: lleva carve-out RPC explícito** |
+| **Sakai** | https://github.com/sakaiproject/sakai | 🔴 **`ECL-2.0`** | `11.120` | `39cd7a8d5001` | 🔴 **NO es `Apache-2.0`. Nunca lo fue.** |
+| **OpenEduCat** | https://github.com/OpenEduCat/openeducat_erp | `LGPL-3.0` | heredada `p1112` | — | LMS + SIS + cuotas sobre Odoo |
+| **H5P** | https://github.com/Lumieducation/H5P-Nodejs-library | `GPL-3.0` | `35.146` | `fa13086d743e` | contenido interactivo embebible |
+| **Gibbon** | https://github.com/GibbonEdu/core | `GPL-3.0` | `35.121` | `fa13086d743e` | SIS escolar ligero |
+| **Companion-Space** | https://github.com/Johnson-Durui/Companion-Space | `Apache-2.0` | `11.357` | `09ae9bf1886f` | 🔴 **capa agentica permisiva — PERO ver profundidad** |
+
+🟢 **`8` filas, `8` repos reales. `6` concesiones leídas en bytes HOY; `1` heredada marcada como tal;
+`1` (`OpenEduCat`) sin releer y declarada.**
+
+### 🔴🔴🔴 `Sakai`: once pases recomendando una licencia que su proveedor de datos nunca afirmó
+
+El fichero empieza, literalmente, por: **`Educational Community License, Version 2.0 (ECL-2.0)`**, y
+su línea 9 dice que **«la `ECL` consiste en la licencia `Apache` 2.0 … »** con el párrafo de patentes
+REESCRITO para contribuciones hechas por personal de **una institución u organización** (líneas
+96–99). **Y `gh api` de GitHub devuelve `license.spdx_id = "ECL-2.0"` — correcto.**
+
+⇒ 📌 **`77-L1`, y es incómoda: el defecto NO fue de GitHub. Fue de esta KB, que escribió
+`Apache-2.0 | 🔵 heredada` y lo arrastró sin re-medir mientras lo ascendía a «el único LMS de peso con
+licencia PERMISIVA — candidato preferente si el entregable es cerrado».** El `p1114` generalizó que
+«la etiqueta SPDX de GitHub no es citable para una decisión de reutilización»; **en el caso de más
+consecuencia de toda la estantería, la etiqueta de GitHub era la única fuente CORRECTA, y la nuestra
+la equivocada.**
+
+🔵 **¿Qué cambia en la práctica? Menos de lo que asusta, y conviene decirlo sin dramatizar.** `ECL-2.0`
+es permisiva, aprobada por OSI y compatible con entregable cerrado: **`Sakai` sigue siendo usable.**
+Lo que cambia es que **hay que nombrarla bien en el expediente de cumplimiento del cliente**, porque
+su cláusula de patentes no es la de `Apache-2.0` y un auditor que busque «Apache» no la encontrará.
+
+### 🔴🔴 `Companion-Space`: la capa agentica que esta KB recomendó, auditada en PROFUNDIDAD por fin (`G1114-6`)
+
+`git clone --depth 1` + `ls-tree -r`: **`2.410` ficheros, `8` ficheros de licencia** — y el `NOTICE`
+de la raíz remite a un registro de activos que dice, con todas las letras:
+
+> *«This directory is **outside the source-code Apache-2.0 license grant**.»*
+
+**`assets/avatars/LICENSES.md` mide `310.083 B` y cataloga `1.058` activos:**
+
+| Régimen | Filas | ¿Redistribuible? |
+|---|---|---|
+| `Apache-2.0` | **571** | 🟢 `allow_redistribution: true` |
+| `Google AI Terms` | **308** | 🔴 `allow_redistribution: false` |
+| `MiniMax H3 Community License` | **124** | 🔴 mayoritariamente `false` |
+| `See pack manifest` | **52** | ⚠️ indeterminado sin abrir el manifiesto |
+| `Microsoft Azure/Edge TTS Terms` | **3** | 🔴 `false` |
+
+🔴 **Censo exacto del flag: `487` × `allow_redistribution: false` frente a `571` × `true`. El
+`46,0 %` de los activos de la pieza agentica estrella NO puede redistribuirse.**
+
+⇒ 📌 **`77-L8`: `77-P8` predijo que `Companion-Space` no tendría un segundo fichero de licencia.
+FALLÓ, y falló en la dirección peligrosa — tiene ocho, uno de ellos un registro de 310 KB que excluye
+explícitamente un directorio entero del permiso Apache.** 🟢 **Lo honroso del repo: lo DOCUMENTA él
+mismo, campo por campo, con generador y procedencia. No esconde nada; éramos nosotros los que no
+miramos.**
+
+### 📌 La receta vertical corregida, y las DOS fronteras que ahora hay que dibujar
+
+El `p1114` dejó una sola frontera (registro copyleft ↔ agentico permisivo). **Son dos, y la segunda
+es la que muerde:**
+
+1. **Frontera de CÓDIGO — sin cambios de fondo.** `Moodle`/`ILIAS` (`GPL-3.0`) o `Open edX`
+   (`AGPL-3.0`) como sistema de registro **desplegado aparte**; la capa agentica permisiva
+   (`Companion-Space`, `ai-shifu`, `teacher-to-skills`, los tres `Apache-2.0` **canónicos
+   verificados**) hablándole por API/LTI.
+   🥇 **NOVEDAD: con el carve-out RPC leído, `Open edX` deja de ser la peor opción para SaaS cerrado y
+   pasa a ser la ÚNICA de las tres cuyo titular ha escrito por qué el RPC no contamina.**
+2. 🔴 **Frontera de ACTIVOS — nueva, y no estaba en ningún pase anterior.** Iconos, avatares, clips,
+   fuentes y voces **no viajan con la licencia del código**. `Companion-Space` tiene `487` activos no
+   redistribuibles; `DeepTutor` tiene un directorio `CC BY-NC 4.0`. **Regla operativa: el entregable
+   se arma con el código de estos repos y con activos PROPIOS o de licencia verificada, nunca con los
+   del repo por defecto.**
+
+🔵 **Coste real de aplicar la regla 2: bajo.** Son iconos y avatares sustituibles. **El coste de NO
+aplicarla es una cláusula no comercial dentro de un entregable facturado**, y eso no se arregla en la
+auditoría.

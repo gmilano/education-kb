@@ -9965,3 +9965,97 @@ prometerse.**
 instrumento**, incluida una —`#376`— en la que un detector de «columna de ruta» informó `786`
 encabezados porque en una KB de EDUCACIÓN `path` es homógrafo de *learning path*. **El censo honesto da
 `8.943` encabezados reales y `73` con columna de concesión, lo que REFUTA `76-P12` sin matices.**
+
+## §300 — Pase 77 (`p1115`): el pase que fue a auditar la canonicidad de una licencia y volvió demostrando que su propia constante de tres pases era el tamaño de un fichero
+
+**Método:** `20` ficheros de licencia leídos en bytes desde `raw.githubusercontent.com`, normalizados
+con un normalizador NUEVO y wrap-inmune, más `2` clones con auditoría de árbol completo, más
+`8` búsquedas web (`4` globales + `4` regionales) y `11` consultas a `search/repositories`.
+**Umbral declarado ANTES de medir en `compose/predicciones_p1115.md` (`9.049 B`, `sha256_12
+16e41828224d`, sellado `02:35:46Z`).**
+
+## T427 — 🥇🥇🥇 Un recuento de bytes no identifica una licencia: el invariante es el digest normalizado, y la KB llevaba tres pases midiendo el eje equivocado
+
+**`GPL-3.0` sobre `5` repositorios sin relación (`moodle`, `ILIAS`, `H5P`, `Gibbon`, `tutor-gpt`):
+bytes crudos `35.121`–`35.149`, dispersión `28 B`, y digest normalizado IDÉNTICO `fa13086d743e`.**
+La «constante `35.147 B`» que el `p1113` fijó y el `p1114` heredó **era el tamaño crudo del fichero de
+`ILIAS`**, coincidente con `Moodle` porque sus líneas de copyright miden casi lo mismo.
+🔴 **Dos repositorios de acuerdo no son una ley; son dos repositorios de acuerdo.** El `p1113` tuvo
+`n=2` y publicó una constante. ⇒ 📌 **Regla que esta KB adopta: ninguna constante se declara con menos
+de `3` fuentes independientes, y se declara sobre el eje NORMALIZADO.** Confirmado en las tres
+familias: `MIT` `7c9b48b52dec` (`10/10`), `Apache-2.0` `09ae9bf1886f` (`3` dueños), `GPL-3.0`
+`fa13086d743e` (`5` repos).
+
+## T428 — 🔴 El veredicto del `p1114` sobre la etiqueta SPDX de GitHub queda REFUTADO en su caso más caro, y el culpable éramos nosotros
+
+El `p1114` cerró con: *«la etiqueta de licencia de GitHub no es citable para una decisión de
+reutilización»*. **Medido: `sakaiproject/sakai` sirve `Educational Community License 2.0` y
+`gh api` devuelve `license.spdx_id = "ECL-2.0"` — CORRECTO.** La celda que decía `Apache-2.0` era la
+de esta KB, marcada `🔵 heredada`, arrastrada **once pases** mientras se la ascendía a «el único LMS de
+peso con licencia PERMISIVA, candidato preferente si el entregable es cerrado».
+⇒ 📌 **`77-L1`: una celda marcada «heredada» no es un dato: es una afirmación sin verificar con
+aspecto de dato. El riesgo de la KB no estaba en la fuente externa, estaba en su propia columna de
+procedencia.**
+
+## T429 — 🥇🥇 Las licencias copyleft del sector llevan excepciones escritas por sus titulares, y la KB las contaba sin leerlas
+
+`openedx/edx-platform` añade **`615 B` / `97` palabras después de `END OF TERMS AND CONDITIONS`**:
+comunicación **RPC** con la obra de edX **no es obra derivada**, y la fuente de ese servicio **no entra
+en el *Corresponding Source***. El `p1113` midió los bytes (`613 B`, casi exacto) y los archivó como
+«excepción de servicio en red»; **el `p1114` dedujo de esa etiqueta el signo CONTRARIO al real** y
+escribió que `Open edX` era la peor opción para SaaS cerrado.
+⇒ 📌 **`77-L6`: una excepción no tiene signo hasta que se lee. Contar sus bytes no es leerla.**
+🔵 Y el corolario operativo: **en educación, `AGPL` no implica «descartar» — implica «leer el añadido»**,
+porque los tres `AGPL` medidos este pase difieren exactamente en eso.
+
+## T430 — 🔴🔴 La licencia de la RAÍZ no gobierna el árbol, y ahora hay una cláusula NO COMERCIAL con nombre, ruta y bytes
+
+`HKUDS/DeepTutor` (`68.437★`, raíz `Apache-2.0`): **`47` ficheros de licencia** — `34` × `MIT No
+Attribution`, `11` × `MIT License`, y **`1` × `Attribution-NonCommercial 4.0 International`
+(`19.346 B`) en `web/public/provider-icons/LICENSE.llama-brand`**, cubriendo `73` iconos.
+`Johnson-Durui/Companion-Space` (raíz `Apache-2.0`): **`8` ficheros de licencia** y un registro de
+activos de **`310.083 B`** que declara *«This directory is outside the source-code Apache-2.0 license
+grant»*, con **`487` de `1.058` activos marcados `allow_redistribution: false` (`46,0 %`)**.
+⇒ 📌 **`77-L4`: `75-L2` deja de ser deuda teórica. Y nace una distinción que esta KB no tenía: la
+FRONTERA DE ACTIVOS (iconos, avatares, clips, fuentes, voces) es independiente de la frontera de
+CÓDIGO, y es la que produce cláusulas no comerciales dentro de repos permisivos.**
+
+## T431 — 🥇 La adopción en IA educativa dejó de ser la variable escasa en las cuatro regiones, y la gobernanza sigue siéndolo — con una cifra que lo clava
+
+Stanford AI Index 2026, vía reporte secundario: **sólo el `6 %` del profesorado dice que la política de
+IA de su centro es CLARA**. En North America, **más de `4` de cada `5` adolescentes ha usado
+herramientas de IA y más de dos tercios las usa con regularidad**, mientras **la mitad de sus centros
+no tiene política alguna**. En LATAM, una encuesta de educación superior de 2026 da **`92 %` de
+estudiantes usándola con regularidad** frente a *«ausencia de políticas formales de uso de IA en las
+universidades»*.
+⇒ 📌 **El `T423` del `p1113` y el `T426` del `p1114` se confirman por tercer pase: el cuello de botella
+NO es el modelo ni la adopción, es el marco de uso. Y es el producto que Globant puede entregar sin
+depender de ningún proveedor de modelo.**
+
+## T432 — 🔴 La cifra de mercado concilia en el AÑO BASE y se abre `7,3×` en el HORIZONTE, por cuarto pase — pero esta vez la incoherencia es ARITMÉTICA y se demuestra, no se cita
+
+**Año base `2026`, mismo alcance:** Grand View `11,4` B USD · Coherent Market Insights `11,4` B ·
+The Business Research Company `10,6` B ⇒ **dispersión `1,08×`**, muy por debajo de `2×`.
+**Horizonte `2030`:** MarketsandMarkets `5,82` B · Mordor `41,01` B · TBRC `42,48` B ⇒ **`7,30×`**.
+🥇 **Y el hallazgo nuevo, COMPUTADO en la puerta de este pase, no citado:** Coherent publica los MISMOS
+extremos que Grand View (`11,4` → `57,25` B, 2026→2033) pero con **`CAGR 16,8 %`**, que implica
+**`33,8` B**, no `57,25`; y su propio blog dice **`38,0 %`**, que implica **`108,7` B`**. **Grand View
+con `25,9 %` reproduce `57,2` B EXACTAMENTE.**
+⇒ 📌 **`77-L9`: un par de extremos más un CAGR es un sistema SOBREDETERMINADO, así que la coherencia
+interna de una cifra de mercado es COMPROBABLE sin fuentes adicionales. Dos de las tres cifras de
+Coherent son aritméticamente imposibles con sus propios extremos.** Asertos `D1`–`D3`,
+`compose/code/pass1115-license-normalization/gate_test.py`. 🔵 **El «consenso» de ~`57` B en 2033 no es
+convergencia: es UNA cifra de Grand View reproducida por un tercero que no rehízo la aritmética.**
+
+## T433 — 🥇 APAC pone el CÓDIGO, North America la REGLA SUBNACIONAL, EMEA la única obligación supranacional y LATAM el DESPLIEGUE: `T426` aguanta `4/4` por segundo pase
+
+**APAC**: `5` de los `6` agentes nuevos del pase y las `3` piezas `Apache-2.0` canónicas.
+**North America**: **`130+` proyectos de ley en `31` estados** (marzo 2026) y **`28` estados** con guía
+publicada; Illinois con **mandato vinculante a 1-jul-2026**.
+**EMEA**: marco **AILit** UE–OCDE (junio 2026, `4` dominios, `19` competencias, `24` lenguas) sobre el
+**AI Act (Reg. 2024/1689)**, más comité de expertos del Consejo de Europa lanzado en Bett UK 2026.
+**LATAM**: Brasil (guía MEC–UNESCO para educación básica + directrices del CNE), Chile (Directiva de
+Compras `44/2026`).
+🔴 **Matiz medido que corrige la atribución de una fuente: las `25` prohibiciones de IA generativa del
+Ministerio de Educación de EAU (feb-2026) aparecen en un informe de enfoque APAC, pero EAU es
+`EMEA` en el vocabulario cerrado de esta KB.** Se coloca donde corresponde y se dice por qué.

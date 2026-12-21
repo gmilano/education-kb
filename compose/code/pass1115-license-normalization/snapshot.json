@@ -1,0 +1,138 @@
+{
+  "pass": "p1115",
+  "pase": 77,
+  "measured_utc": "2026-12-21",
+  "method": "curl raw.githubusercontent.com -> byte count + sha256; normalized per gate.normalize()",
+  "families": {
+    "MIT": {
+      "files": 10,
+      "digest": "7c9b48b52dec",
+      "norm_bytes": 1032,
+      "raw_min": 1063,
+      "raw_max": 1105,
+      "raw_spread_bytes": 42,
+      "repos": [
+        "Miaotofu01/Study-Mate",
+        "ZeKaiNie/universal-examprep-skill",
+        "molly554/whiteboard-ai-tutor",
+        "ankimcp/anki-mcp-server",
+        "lynote-ai/ai-study-agent",
+        "nichochar/ari",
+        "Li-Evan/BloomTutor",
+        "CAHLR/OATutor",
+        "kruthvik/sage",
+        "AkshitIreddy/AI-Powered-Video-Tutorial-Generator"
+      ]
+    },
+    "Apache-2.0-canonical": {
+      "files": 3,
+      "digest": "09ae9bf1886f",
+      "norm_bytes": 9101,
+      "raw_min": 11342,
+      "raw_max": 11358,
+      "raw_spread_bytes": 16,
+      "repos": [
+        "Johnson-Durui/Companion-Space",
+        "JuneYaooo/teacher-to-skills",
+        "ai-shifu/ai-shifu"
+      ]
+    },
+    "GPL-3.0": {
+      "files": 5,
+      "digest": "fa13086d743e",
+      "norm_bytes": 31619,
+      "raw_min": 35121,
+      "raw_max": 35149,
+      "raw_spread_bytes": 28,
+      "repos": [
+        "moodle/moodle",
+        "ILIAS-eLearning/ILIAS",
+        "Lumieducation/H5P-Nodejs-library",
+        "GibbonEdu/core",
+        "plastic-labs/tutor-gpt"
+      ]
+    },
+    "AGPL-3.0": {
+      "files": 3,
+      "digest_terms_only": "e6d9b0aae75f",
+      "caveat": "digest match is an ARTIFACT of terms_only truncation; openedx appends 615 B after END OF TERMS AND CONDITIONS",
+      "repos": [
+        "HugeCatLab/ChatTutor",
+        "sitor-ai/frametell",
+        "openedx/edx-platform"
+      ]
+    }
+  },
+  "outliers": {
+    "HKUDS/DeepTutor": {
+      "declared": "Apache-2.0",
+      "raw_bytes": 11408,
+      "digest": "5f7cd6cdb8a4",
+      "word_changes": 3,
+      "changes": [
+        "submitted to [the] Licensor",
+        "received by [the] Licensor",
+        "excluding those -> any notices"
+      ],
+      "assessment": "2 of 3 are grammatical articles; only 'those->any' in the NOTICE clause touches meaning",
+      "stars": 68437
+    },
+    "sakaiproject/sakai": {
+      "declared_in_kb": "Apache-2.0",
+      "actual_license": "ECL-2.0",
+      "actual_name": "Educational Community License, Version 2.0",
+      "raw_bytes": 11120,
+      "digest": "39cd7a8d5001",
+      "github_api_spdx_id": "ECL-2.0",
+      "kb_cell_said": "Apache-2.0 (marked 'heredada', never re-measured)",
+      "who_was_wrong": "the KB, not GitHub",
+      "stars": 1249,
+      "note": "this REFUTES the p1114 generalization that GitHub's SPDX is not citable: here GitHub was correct and the KB's inherited cell was wrong"
+    },
+    "artcc/freelingo": {
+      "declared": "AGPL-3.0",
+      "raw_bytes": 34514,
+      "digest": "7273f0e9634f",
+      "defects": [
+        "perpetity (sic) for perpetuity",
+        "missing the word 'patent' in applicable patent law"
+      ]
+    },
+    "JushBJJ/Mr.-Ranedeer-AI-Tutor": {
+      "stars": 29515,
+      "license": "NULL",
+      "probed_paths": 10,
+      "result": "no license file found on main or master",
+      "assessment": "largest education-AI repo by stars measured this pass and NOT reusable"
+    }
+  },
+  "depth_findings": {
+    "HKUDS/DeepTutor": {
+      "license_files_in_tree": 47,
+      "root_declares": "Apache-2.0 (altered)",
+      "mit_no_attribution": 34,
+      "mit_standard": 11,
+      "non_commercial": 1,
+      "non_commercial_path": "web/public/provider-icons/LICENSE.llama-brand",
+      "non_commercial_license": "CC BY-NC 4.0",
+      "non_commercial_bytes": 19346,
+      "root_apache_blank_first_line": 1,
+      "census_method": "first line of each of the 47 license files, sorted and counted"
+    },
+    "Johnson-Durui/Companion-Space": {
+      "license_files_in_tree": 8,
+      "asset_register_bytes": 310083,
+      "asset_rows": 1058,
+      "allow_redistribution_false": 487,
+      "allow_redistribution_true": 571,
+      "regimes": {
+        "Apache-2.0": 571,
+        "Google AI Terms": 308,
+        "MiniMax H3 Community License": 124,
+        "See pack manifest": 52,
+        "Microsoft Azure/Edge TTS Terms": 3
+      },
+      "register_states": "This directory is outside the source-code Apache-2.0 license grant"
+    }
+  }
+}

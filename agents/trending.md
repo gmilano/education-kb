@@ -4,6 +4,58 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1115) — **🥇🥇🥇 EL FALLO NO ERA DE GITHUB: `Sakai` NUNCA FUE `Apache-2.0` Y LA CELDA EQUIVOCADA ERA LA NUESTRA, MARCADA «HEREDADA» ONCE PASES**
+
+🔴 **Lo nuevo de esta semana no es un agente: es que la tesis del pase anterior se cae en su propio
+caso central.** El `p1114` cerró afirmando que «la etiqueta de licencia de GitHub no es citable para
+una decisión de reutilización». Este pase fue a comprobarlo sobre **`20` ficheros de licencia leídos
+en bytes** y encontró lo contrario donde más importa: **`sakaiproject/sakai` (`1.249★`) sirve la
+`Educational Community License 2.0`, y `gh api` devuelve `license.spdx_id = "ECL-2.0"`,
+CORRECTAMENTE.** La celda que decía `Apache-2.0` era la de esta KB, marcada `🔵 heredada` y nunca
+re-medida, mientras la estantería la ascendía a «el único LMS de peso con licencia PERMISIVA».
+
+🟢 **SE ROMPE LA SEQUÍA POR SEGUNDA SEMANA CONSECUTIVA: `6` agentes NUEVOS que no estaban en el censo.**
+El `p1114` rompió una racha de 57 pases; **`77-P9` predijo `0` agentes nuevos ≥ `300★` y FALLÓ**, lo
+cual es la clase de fallo que se celebra:
+
+| Agente | Repo | ★ | SPDX | Digest norm. | Último push |
+|---|---|---|---|---|---|
+| **ChatTutor** | https://github.com/HugeCatLab/ChatTutor | **1.334** | `AGPL-3.0` | 🟢 `e6d9b0aae75f` | 2026-01-09 |
+| **tutor-gpt** | https://github.com/plastic-labs/tutor-gpt | **938** | `GPL-3.0` | 🟢 `fa13086d743e` | 2026-02-20 |
+| **frametell** | https://github.com/sitor-ai/frametell | **583** | `AGPL-3.0` | 🟢 `e6d9b0aae75f` | 2026-12-19 |
+| 🥇 **ai-shifu** | https://github.com/ai-shifu/ai-shifu | **333** | `Apache-2.0` | 🟢 **`09ae9bf1886f` canónica** | 2026-12-20 |
+| **AI-Powered-Video-Tutorial-Generator** | https://github.com/AkshitIreddy/AI-Powered-Video-Tutorial-Generator | 324 | `MIT` | 🟢 `7c9b48b52dec` | 2026-09-21 |
+| 🔴 **Mr.-Ranedeer-AI-Tutor** | https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor | **29.515** | 🔴 `NULL` | — | 2025-09-30 |
+
+🥇 **El hallazgo comercial de la tanda es `ai-shifu`**: `Apache-2.0` **canónica verificada en bytes**
+(`11.342 B`, mismo digest que `Companion-Space` y `teacher-to-skills`, **tres dueños sin relación**),
+empujado **ayer**, y es la tercera pieza agentica permisiva de la KB.
+🔴 **Y el contrapunto que no se endulza: `Mr.-Ranedeer-AI-Tutor` es, con `29.515★`, el repo de IA
+educativa más estrellado que este censo ha medido, y NO TIENE FICHERO DE LICENCIA** — `10` rutas
+probadas (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`, `LICENSE-2.0.txt` × `main`/`master`),
+todas sin resultado. **No es reutilizable, lleva `15` meses sin empujar, y se publica como AUSENCIA
+MEDIDA, no como hueco.**
+
+🔴🔴 **`DeepTutor` (`68.437★`): el ancla tiene `47` FICHEROS DE LICENCIA, y uno es NO COMERCIAL.**
+`34` × `MIT No Attribution`, `11` × `MIT License`, la raíz `Apache-2.0` alterada, y
+**`web/public/provider-icons/LICENSE.llama-brand` = `Attribution-NonCommercial 4.0 International`
+(`19.346 B`)** sobre un directorio de `73` iconos. **Primera cláusula NO COMERCIAL que esta KB
+encuentra dentro de un repo de raíz permisiva.** 🔵 El código sigue siendo usable; **los iconos no
+pueden viajar en un entregable facturado**, y se sustituyen — pero hay que saberlo en la semana 1.
+
+🥇 **Los `3` cambios de `DeepTutor`, NOMBRADOS, y son menos graves de lo que el `p1114` sugirió:**
+`submitted to [the] Licensor` y `received by [the] Licensor` son **artículos gramaticales**; sólo
+`excluding those → any notices` (§4, fichero `NOTICE`) **toca el significado**. ⇒ **`1` cambio
+sustantivo, no `3` líneas normativas.**
+
+🔴 **MINA DE MI PROPIO INSTRUMENTO, cazada a mitad de pase y conservada en la puerta
+(`#378`).** Mi primer normalizador (`grep -iv copyright`) borra **LÍNEAS** enteras, así que en un
+fichero con wrap ancho se lleva por delante texto normativo que comparte línea con el aviso. **Me hizo
+informar que `ankimcp/anki-mcp-server` había perdido «copies or substantial» — y es FALSO: el fichero
+está íntegro.** Con el normalizador correcto, **`10` de `10` ficheros `MIT` colapsan al mismo digest
+`7c9b48b52dec`.** El aserto `B2` de `compose/code/pass1115-license-normalization/gate_test.py`
+conserva el caso en rojo.
+
 ## `2026-12-21` (p1114) — **🥇🥇🥇 LA RACHA DE 57 PASES SIN AGENTES NUEVOS SE ROMPE, Y LA ROMPE UN APACHE-2.0 LEÍDO EN BYTES DESDE APAC**
 
 🥇 **`Johnson-Durui/Companion-Space`, `1.028★`, `Apache-2.0` (`11.357 B`, `200`, `main/LICENSE`),

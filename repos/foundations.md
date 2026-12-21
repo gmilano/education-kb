@@ -5242,3 +5242,84 @@ bytes, y debe confirmarla asesoría antes de firmar.**
   completo, es un aviso de cabecera. **Su concesión real NO queda establecida aquí.**
 - 🔴 **`G1114-6`: ninguno de estos árboles se auditó en profundidad.** Las seis filas hablan de la
   RAÍZ. **`75-L2` sigue sin pagarse sobre esta estantería.**
+
+## Pase 77 (`p1115`, 2026-12-21) — 🥇🥇🥇 La constante de `GPL-3.0` que esta KB publicó tres pases era el tamaño de `ILIAS`, no la de la licencia
+
+### La estantería fundacional, con el digest NORMALIZADO como identidad
+
+🟢 **Operador y su control:** `curl` a `raw.githubusercontent.com` (`2` ramas × `5` nombres) →
+bytes + `sha256` → normalizado con `compose/code/pass1115-license-normalization/gate.py`
+(**`13` asertos en verde, incluido un control NEGATIVO que reproduce el fallo del normalizador
+anterior**).
+
+| Repo | Pieza | Fichero | Bytes CRUDOS | Digest NORMALIZADO | Lectura |
+|---|---|---|---|---|---|
+| https://github.com/moodle/moodle | LMS de referencia mundial | `main/COPYING.txt` | `35.147` | `fa13086d743e` | 🟢 LEÍDA |
+| https://github.com/ILIAS-eLearning/ILIAS | LMS europeo con cumplimiento | `master/LICENSE` | `35.147` | `fa13086d743e` | 🟢 LEÍDA |
+| https://github.com/Lumieducation/H5P-Nodejs-library | contenido interactivo embebible | `master/LICENSE` | `35.146` | `fa13086d743e` | 🟢 LEÍDA |
+| https://github.com/GibbonEdu/core | SIS escolar ligero | `main/LICENSE` | `35.121` | `fa13086d743e` | 🟢 LEÍDA |
+| https://github.com/plastic-labs/tutor-gpt | tutor con razonamiento de teoría de la mente | `main/LICENSE` | `35.149` | `fa13086d743e` | 🟢 LEÍDA |
+| https://github.com/openedx/edx-platform | plataforma MOOC de referencia | `master/LICENSE` | `35.136` | `e6d9b0aae75f` ⚠️ | 🟢 LEÍDA — **`AGPL-3.0`, y lleva añadido** |
+| https://github.com/sakaiproject/sakai | LMS universitario | `master/LICENSE` | `11.120` | `39cd7a8d5001` | 🔴 **`ECL-2.0`, NO `Apache-2.0`** |
+| https://github.com/HugeCatLab/ChatTutor | tutor visual e interactivo | `main/LICENSE` | `34.522` | `e6d9b0aae75f` | 🟢 LEÍDA |
+
+🟢 **`8` filas, `8` repos reales, `8` concesiones LEÍDAS EN BYTES HOY, `0` heredadas, `0` inferidas,
+`0` filas de ejemplo.**
+
+### 🥇 La constante, por fin medida sobre el eje correcto
+
+**`CINCO` repositorios sin relación entre sí** (`moodle`, `ILIAS`, `H5P`, `Gibbon`, `tutor-gpt`;
+el último ni siquiera es un LMS) sirven `GPL-3.0` con **bytes crudos `35.121`–`35.149`, dispersión
+`28 B`**, y **TODOS dan `fa13086d743e` / `31.619 B` normalizado.**
+
+⇒ 📌 **`77-L2`: el `35.147 B` que esta KB llamó «la constante canónica de `GPL-3.0`» durante los pases
+75, 76 y parte del 74 era simplemente el tamaño crudo del fichero de `ILIAS`. Coincidía con `Moodle`
+por casualidad estadística de dos titulares de longitud parecida, y el `p1113` leyó esa coincidencia
+como una ley.** 🔵 **El patrón de comparación barato SIGUE existiendo — pero es el digest, no el
+tamaño: `if sha256(normalize(texto)) != fa13086d743e: algo la ha tocado`.**
+
+### 🔴 `Open edX` NO es una `AGPL-3.0` cualquiera, y el añadido es FAVORABLE — lo contrario de lo que el pase 76 dedujo
+
+El fichero mide `35.136 B` y **tras `END OF TERMS AND CONDITIONS` añade `615 B` / `97` palabras**
+firmados por `EdX Inc.`:
+
+> *«any public, independently available web service offered over the network and communicating with
+> edX's copyrighted works by any form of inter-service communication, including but not limited to
+> Remote Procedure Call (RPC) interfaces, **is not a work based on our copyrighted work** within the
+> meaning of the license. "Corresponding Source" … **do not include source code files for programs
+> used solely to provide those public, independently available web services**.»*
+
+🔴 **El `p1114` escribió que «`Open edX` (AGPL) es la PEOR opción cuando el cliente quiere SaaS
+cerrado». Con la cláusula leída, es casi la contraria: edX declara explícitamente que un servicio web
+independiente que habla por RPC NO es obra derivada, y que su fuente NO entra en el *Corresponding
+Source*.** ⇒ 📌 **`77-L6`: el `p1113` midió bien los `613 B` (son `615 B`) pero los archivó como
+«excepción de servicio en red» sin leer en qué DIRECCIÓN cortaba; el `p1114` dedujo el signo
+equivocado de esa etiqueta. Una excepción no tiene signo hasta que se lee.**
+🔵 **Esto no es asesoría legal: es la lectura directa del texto que acabamos de descargar, y debe
+confirmarla asesoría antes de firmar.**
+
+### 🔴 El defecto de instrumento que casi me hace publicar que los tres `AGPL` son idénticos
+
+`ChatTutor`, `frametell` y `edx-platform` dan **el mismo digest `e6d9b0aae75f`** — y es **FALSO como
+prueba de identidad**: el normalizador trunca en `END OF TERMS AND CONDITIONS`, así que **los `615 B`
+de edX quedan fuera del digest.** ⇒ 📌 **`77-L7`: un normalizador que trunca en el final de los
+términos es CIEGO precisamente donde viven las excepciones del mundo real. El aserto `C1`/`C2` de la
+puerta lo fija como caso permanente, en rojo y en verde.**
+
+### 🔴 `artcc/freelingo` sirve una `AGPL-3.0` con DOS erratas normativas
+
+Contra los otros dos `AGPL` del pase: **`perpetity`** donde debe decir `perpetuity`, y **falta la
+palabra `patent`** en «under applicable **patent** law» (§11). `34.514 B`, digest `7273f0e9634f`.
+🔵 **Ninguna de las dos cambia el efecto práctico, y se dice: son erratas de transcripción, no una
+licencia distinta. Pero demuestran que el texto se copió a mano en algún punto.**
+
+### Lagunas de esta estantería, declaradas
+
+- 🔴 **`G1115-2`: `moodle/moodle` NO tiene `LICENSE` ni `COPYING`: su fichero es `COPYING.txt`.** Mi
+  primer censo lo dio por `NOTFOUND` **por no probar esa extensión** — mina de mi propio instrumento,
+  no del repo. **Todo censo de licencias debe probar `COPYING.txt`.** (Es, con toda probabilidad, la
+  misma causa del `404` de `Koha` que el `p1114` archivó como «cambió el nombre o la rama».)
+- 🔴 **`G1115-3`: de estos ocho árboles sólo se auditaron en PROFUNDIDAD dos** (`DeepTutor`, `47`
+  ficheros; `Companion-Space`, `8`). **Los otros seis hablan de la RAÍZ y se dice.**
+- 🔵 **`G1115-4`: `chamilo/chamilo-lms` y `Koha` siguen sin concesión establecida** desde el `p1114`.
+  No se re-intentaron en este pase; **no se promete por tercera vez, se deja apuntado.**

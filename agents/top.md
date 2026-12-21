@@ -5266,3 +5266,96 @@ pase citado.
 
 🟢 **Anclas re-medidas sin que se muevan:** `HKUDS/DeepTutor` **`68.423★`** (`≥68.414` del `p1113`),
 `CAHLR/OATutor` **`293★`** `MIT`. **`76-P5` acierta en el SPDX y falla en lo que no predijo: el texto.**
+
+## Pase 77 (`p1115`, 2026-12-21) — 🥇🥇🥇 EL ERROR NO ERA DE GITHUB, ERA NUESTRO: `Sakai` NUNCA FUE `Apache-2.0`, Y LA CELDA LO DECÍA «HEREDADA» DESDE HACE ONCE PASES
+
+🔴 **TITULAR, Y VA CONTRA LA TESIS DEL PASE ANTERIOR.** El `p1114` concluyó que «la etiqueta de
+licencia de GitHub no es citable». Este pase fue a medirlo sobre toda la estantería permisiva y
+encontró lo contrario en el caso que más duele: **`sakaiproject/sakai` sirve la `Educational Community
+License, Version 2.0 (ECL-2.0)`, NO `Apache-2.0`** — y **`gh api` de GitHub dice `ECL-2.0`,
+correctamente, desde siempre.** La celda equivocada era **la de esta KB**, marcada `🔵 heredada` y
+jamás re-medida. ⇒ 📌 **`77-L1`: una celda marcada «heredada» no es un dato, es una afirmación sin
+verificar; y esta KB recomendó durante once pases «el único LMS de peso con licencia PERMISIVA»
+nombrando una licencia que su propio proveedor de datos nunca afirmó.**
+
+### Las `20` concesiones LEÍDAS EN BYTES en este pase
+
+🟢 **Operador:** `curl` a `raw.githubusercontent.com`, `2` ramas × `5` nombres de fichero, byte count
++ `sha256`, y después normalizado con `compose/code/pass1115-license-normalization/gate.py`.
+**`20` de `21` ficheros a `200`; el que falta no existe y se dice cuál.**
+
+| Agente | Repo | ★ | SPDX declarado | Bytes CRUDOS | Digest NORMALIZADO | Veredicto | Región |
+|---|---|---|---|---|---|---|---|
+| **DeepTutor** | https://github.com/HKUDS/DeepTutor | **68.437** | `Apache-2.0` | `11.408` | `5f7cd6cdb8a4` | 🔴 **NO canónica: `3` palabras** | APAC |
+| **ChatTutor** | https://github.com/HugeCatLab/ChatTutor | **1.334** | `AGPL-3.0` | `34.522` | `e6d9b0aae75f` | 🟢 canónica | APAC |
+| **Companion-Space** | https://github.com/Johnson-Durui/Companion-Space | **1.028** | `Apache-2.0` | `11.357` | `09ae9bf1886f` | 🟢 **canónica** | APAC |
+| **tutor-gpt** | https://github.com/plastic-labs/tutor-gpt | **938** | `GPL-3.0` | `35.149` | `fa13086d743e` | 🟢 canónica | North America |
+| **universal-examprep-skill** | https://github.com/ZeKaiNie/universal-examprep-skill | 699 | `MIT` | `1.065` | `7c9b48b52dec` | 🟢 canónica | APAC |
+| **whiteboard-ai-tutor** | https://github.com/molly554/whiteboard-ai-tutor | 641 | `MIT` | `1.089` | `7c9b48b52dec` | 🟢 canónica | APAC |
+| **frametell** | https://github.com/sitor-ai/frametell | **583** | `AGPL-3.0` | `34.523` | `e6d9b0aae75f` | 🟢 canónica | Global |
+| **anki-mcp-server** | https://github.com/ankimcp/anki-mcp-server | 620 | `MIT` | `1.074` | `7c9b48b52dec` | 🟢 canónica | Global |
+| **ai-study-agent** (Lynote) | https://github.com/lynote-ai/ai-study-agent | 514 | `MIT` | `1.063` | `7c9b48b52dec` | 🟢 canónica | APAC |
+| **teacher-to-skills** | https://github.com/JuneYaooo/teacher-to-skills | 503 | `Apache-2.0` | `11.358` | `09ae9bf1886f` | 🟢 **canónica** | APAC |
+| **ari** | https://github.com/nichochar/ari | 431 | `MIT` | `1.073` | `7c9b48b52dec` | 🟢 canónica | North America |
+| **freelingo** | https://github.com/artcc/freelingo | 387 | `AGPL-3.0` | `34.514` | `7273f0e9634f` | 🔴 **NO canónica: `2` erratas** | EMEA |
+| **BloomTutor** | https://github.com/Li-Evan/BloomTutor | 383 | `MIT` | `1.069` | `7c9b48b52dec` | 🟢 canónica | APAC |
+| **ai-shifu** | https://github.com/ai-shifu/ai-shifu | **333** | `Apache-2.0` | `11.342` | `09ae9bf1886f` | 🟢 **canónica** | APAC |
+| **AI-Powered-Video-Tutorial-Generator** | https://github.com/AkshitIreddy/AI-Powered-Video-Tutorial-Generator | 324 | `MIT` | `1.070` | `7c9b48b52dec` | 🟢 canónica | APAC |
+| **Study-Mate** | https://github.com/Miaotofu01/Study-Mate | 1.693 | `MIT` | `1.064` | `7c9b48b52dec` | 🟢 canónica | APAC |
+| **OATutor** | https://github.com/CAHLR/OATutor | 293 | `MIT` | `1.105` | `7c9b48b52dec` | 🟢 canónica | North America |
+| **sage** | https://github.com/kruthvik/sage | 6 | `MIT` | `1.074` | `7c9b48b52dec` | 🟢 canónica | North America |
+| **Mr.-Ranedeer-AI-Tutor** | https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor | **29.515** | 🔴 `NULL` | — | — | 🔴 **SIN fichero: `10` rutas probadas** | Global |
+| **education-agent-skills** | https://github.com/GarethManning/education-agent-skills | 1.170 | `NOASSERTION` → `CC-BY-SA-4.0` | heredado `p1113` | — | 🔵 licencia de CONTENIDO | EMEA |
+
+🟢 **`20` filas, `20` repos reales, `0` filas de ejemplo, `0` cabeceras como dato.** `18` concesiones
+leídas en bytes HOY, `1` heredada con su pase citado, `1` que **no existe y se publica como ausencia
+medida, no como hueco**.
+
+### 🥇🥇🥇 El hallazgo que reordena la tabla: `UN RECUENTO DE BYTES NO IDENTIFICA UNA LICENCIA`
+
+**La KB llevaba tres pases publicando «`GPL-3.0` canónica = `35.147 B`».** Medido este pase sobre
+**CINCO repositorios sin relación entre sí**: `35.121` · `35.146` · `35.147` · `35.149` y
+`35.147` — **dispersión de `28 B`** — y sin embargo **los cinco dan el MISMO digest normalizado
+`fa13086d743e` (`31.619 B`).** ⇒ 📌 **`77-L2`: `35.147 B` nunca fue la constante de `GPL-3.0`; era el
+tamaño crudo de `ILIAS`. El invariante es el DIGEST NORMALIZADO, y se confirma igual en las tres
+familias: `MIT` = `7c9b48b52dec` (`1.032 B`, **`10` de `10`**), `Apache-2.0` = `09ae9bf1886f`
+(`9.101 B`, **`3` dueños distintos**), `GPL-3.0` = `fa13086d743e` (**`5` repos**).**
+
+🔴 **Y la dispersión cruda de `MIT` (`1.063`–`1.105 B`, `42 B`) es ENTERAMENTE la línea de copyright:
+`CAHLR/OATutor` es el fichero MÁS LARGO en crudo y colapsa al mismo digest que el más corto.**
+
+### 🔴 Los `3` cambios de `DeepTutor`, por fin NOMBRADOS uno a uno — y son menos graves de lo que el `p1114` dio a entender
+
+| # | canónico | `DeepTutor` | ¿toca el significado? |
+|---|---|---|---|
+| 1 | `submitted to Licensor` | `submitted to **the** Licensor` | 🟢 **No**: artículo |
+| 2 | `received by Licensor` | `received by **the** Licensor` | 🟢 **No**: artículo |
+| 3 | `excluding **those** notices` | `excluding **any** notices` | 🔴 **Sí**: amplía qué avisos puede excluir quien redistribuye del fichero `NOTICE` (§4) |
+
+⇒ 📌 **`77-L3` CORRIGE AL `p1114`: «`3` líneas normativas alteradas» era una exageración del
+instrumento. Son `3` palabras, `2` de ellas gramaticalmente inertes, y **una sola** con efecto legal.
+La diferencia entre «`3` cambios» y «`1` cambio sustantivo» es exactamente la diferencia entre
+descartar el repo y negociar una cláusula.**
+
+### 🔴🔴 LA LAGUNA QUE NINGUNA FILA DE ARRIBA CONFIESA: `DeepTutor` TIENE `47` FICHEROS DE LICENCIA
+
+Clon `--depth 50` + `git ls-tree -r`: **`47` ficheros de licencia en el árbol**, no uno.
+**`34` × `MIT No Attribution` (MIT-0, MÁS permisiva que MIT)**, **`11` × `MIT License`**, la raíz
+`Apache-2.0` alterada… y **`1` × `Attribution-NonCommercial 4.0 International` (`CC BY-NC 4.0`,
+`19.346 B`) en `web/public/provider-icons/LICENSE.llama-brand`.**
+
+🔴 **`NonCommercial`. En el repo de `68.437★` que esta KB puso de ancla.** Cubre un directorio de
+`73` ficheros de iconos de proveedor. ⇒ 📌 **`77-L4`: es la PRIMERA cláusula NO COMERCIAL que esta KB
+encuentra dentro de un repositorio cuya raíz es permisiva, y no se habría visto nunca sin bajar al
+árbol. `75-L2` deja de ser una deuda teórica: tiene un caso con nombre, ruta y bytes.**
+🔵 **Consecuencia práctica, y es acotada, no catastrófica: el código es utilizable; lo que NO puede
+viajar en un entregable comercial son esos iconos. Se sustituyen y el problema desaparece — pero hay
+que SABERLO antes de la semana 1, no en la auditoría.**
+
+🔴 **`G1115-1`: NO se pudo determinar si la alteración de `Apache-2.0` entró en el commit inicial.**
+Se intentó: `git log --follow -- LICENSE` sobre el clon somero devolvió **`10` commits cuyos mensajes
+no tocan `LICENSE`**, y el control lo cazó — el clon tiene **`10` commits de frontera (`.git/shallow`)**
+y en esa frontera git da por «añadido» todo fichero. **Sin `--follow` sale `1` commit, y también es de
+frontera. ⇒ La pregunta NO es contestable con un clon somero, y se declara sin contestar en vez de
+contestarla mal.** 📌 **`77-L5`: `--follow` sobre un clon somero fabrica historial; úsese sólo con
+`--depth` suficiente para contener el commit inicial, o no se use.**

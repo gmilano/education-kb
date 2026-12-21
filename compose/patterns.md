@@ -11303,3 +11303,122 @@ la segunda cuesta `2ⁿ` ejecuciones de un normalizador que ya está escrito.**
 
 🟢 **Corolario de reutilización que este pase sí cumplió:** el normalizador del `p1112` **se usó, no se
 reescribió**. Lo que faltaba nunca fue la herramienta — era saber qué dos ejes alimentarle.
+
+## Recetas `P763`–`P766` — añadido `p1115`
+
+### `P763` — Identificar una licencia por DIGEST NORMALIZADO, nunca por tamaño
+
+🔴 **Problema que resuelve:** esta KB publicó tres pases que «`GPL-3.0` canónica = `35.147 B`».
+Medido sobre `5` repos sin relación, el crudo va de `35.121` a `35.149` y **el digest normalizado es
+el mismo en los cinco**. Un umbral de bytes produce falsos positivos (`Gibbon`, `-26 B`, es canónica) y
+falsos negativos.
+
+```bash
+# 1) Traer el fichero: probar DOS ramas y CINCO nombres. COPYING.txt es obligatorio:
+#    moodle/moodle no tiene LICENSE ni COPYING, y por eso un censo ingenuo lo da por ausente.
+for br in main master; do for nm in LICENSE LICENSE.md LICENSE.txt COPYING COPYING.txt; do
+  curl -fsS "https://raw.githubusercontent.com/$REPO/$br/$nm" -o lic.txt && break 2
+done; done
+
+# 2) Normalizar y comparar contra las constantes MEDIDAS en p1115
+python3 -I - <<'PY'
+import re, hashlib
+t = open('lic.txt', encoding='utf-8', errors='replace').read()
+# OJO: substring, NUNCA la línea entera (ver P764)
+t = re.sub(r'Copyright\s*(\(c\)|©|\(C\))?\s*\[?\d{4}\]?[^\n]*', ' ', t, flags=re.I)
+t = re.sub(r'All rights reserved\.?', ' ', t, flags=re.I)
+n = re.sub(r'\s+', ' ', t).strip()
+KNOWN = {'7c9b48b52dec':'MIT','09ae9bf1886f':'Apache-2.0','fa13086d743e':'GPL-3.0'}
+d = hashlib.sha256(n.encode()).hexdigest()[:12]
+print(d, '->', KNOWN.get(d, 'NO CANÓNICA o familia no catalogada: diff palabra a palabra'))
+PY
+```
+
+🟢 **Constantes normalizadas medidas en `p1115`** (reutilizables tal cual):
+`MIT` = **`7c9b48b52dec`** (`1.032 B`) · `Apache-2.0` = **`09ae9bf1886f`** (`9.101 B`, cuerpo) ·
+`GPL-3.0` = **`fa13086d743e`** (`31.619 B`, cuerpo).
+
+### `P764` — No normalizar borrando LÍNEAS: el wrap decide cuánto texto normativo te llevas por delante
+
+🔴 **Defecto real, cazado a mitad del `p1115`.** `grep -iv copyright` borra la línea entera. En un
+fichero envuelto a `~105` columnas, el aviso de copyright comparte línea con *«included in all copies or
+substantial»*, así que **el normalizador borra texto normativo** y declara «alterado» un fichero
+íntegro. Me hizo informar que `ankimcp/anki-mcp-server` había perdido palabras. **Es canónico.**
+
+```python
+# ❌ dependiente del wrap: borra lo que comparta línea con el aviso
+norm = '\n'.join(l for l in text.split('\n') if 'copyright' not in l.lower())
+
+# ✅ inmune al wrap: borra SÓLO el aviso, como subcadena
+norm = re.sub(r'Copyright\s*(\(c\)|©)?\s*\[?\d{4}\]?[^\n]*', ' ', text, flags=re.I)
+```
+
+🔵 **Control que lo demuestra en `2` líneas:** toma el mismo MIT envuelto a `80` y a `105` columnas con
+titulares de distinta longitud. **El normalizador correcto da UN digest; el de líneas da dos.**
+Asertos `A1`/`B1`/`B2` de `compose/code/pass1115-license-normalization/gate_test.py`.
+
+### `P765` — Auditar la FRONTERA DE ACTIVOS, que es distinta de la frontera de código y es la que produce cláusulas no comerciales
+
+🔴 **Por qué existe esta receta:** los dos repos permisivos que esta KB más recomienda esconden
+restricciones en los ACTIVOS, no en el código. `DeepTutor` tiene un directorio **`CC BY-NC 4.0`**;
+`Companion-Space` marca **`487` de `1.058` activos como `allow_redistribution: false`**.
+
+```bash
+git clone --depth 1 https://github.com/$REPO /ruta/aislada   # SIN --filter: el p1114 midió que
+                                                             # --filter=blob:none bajó 38 GB
+cd /ruta/aislada
+# 1) Todo fichero de licencia del ÁRBOL, no sólo la raíz
+git ls-tree -r --name-only HEAD | grep -iE '(^|/)(licen[cs]e|copying|notice)'
+# 2) La pregunta que decide si puedes facturar el entregable
+grep -rliE 'noncommercial|non-commercial|noderivative' $(git ls-tree -r --name-only HEAD \
+  | grep -iE '(^|/)(licen[cs]e|copying|notice)')
+# 3) Registros de activos con flags propios
+grep -c 'allow_redistribution: false' assets/**/LICENSES.md 2>/dev/null
+```
+
+🟢 **Regla de entrega que sale de aquí:** el entregable se arma con el **código** de estos repos y con
+activos **propios o de licencia verificada** — nunca con los activos por defecto del repo. **Coste:
+bajo (iconos y avatares son sustituibles). Coste de omitirlo: una cláusula no comercial dentro de algo
+facturado.**
+
+### `P766` — Comprobar una cifra de mercado contra sí misma antes de citarla
+
+🔴 **Un par de extremos más un CAGR está SOBREDETERMINADO**, así que la coherencia es comprobable sin
+buscar una sola fuente más.
+
+```python
+def cagr_coherente(inicio, fin, cagr_pct, anios, tol=0.10):
+    implicado = inicio * (1 + cagr_pct/100) ** anios
+    return abs(implicado - fin) / fin <= tol, implicado
+
+cagr_coherente(11.4, 57.2 , 25.9, 7)   # Grand View  -> (True,  57.2)  🟢
+cagr_coherente(11.4, 57.25, 16.8, 7)   # Coherent    -> (False, 33.8)  🔴
+cagr_coherente(11.4, 57.25, 38.0, 7)   # su blog     -> (False, 108.7) 🔴
+```
+
+🔵 **Y la lectura comercial:** el «consenso» de ~`57` B USD para 2033 **no es convergencia de tres
+casas** — es **una** cifra de Grand View reproducida por un tercero que no rehízo la aritmética. **Cita
+el año base (`1,08×` de dispersión en 2026) y no el horizonte (`7,30×` en 2030).**
+
+## Pattern 51 — «**Una celda marcada “heredada” no es un dato: es una afirmación sin verificar con aspecto de dato — y el eje sobre el que mides una identidad importa más que la precisión con que lo mides**»
+
+**Las dos mitades salen del mismo pase y se refuerzan.**
+
+🔴 **Mitad A — la procedencia.** `Sakai` figuró once pases como `Apache-2.0 | 🔵 heredada` mientras la
+estantería lo ascendía a «el único LMS de peso con licencia PERMISIVA». Sirve **`ECL-2.0`**, y
+**`gh api` lo decía correctamente desde siempre**. El `p1114` concluyó que la fuente externa no era
+citable; **la fuente externa acertó y la columna propia falló.** ⇒ **Toda celda «heredada» es una deuda
+con fecha, no un dato; y cuando una KB y su proveedor discrepan, lo primero que se audita es la KB.**
+
+🔴 **Mitad B — el eje.** Durante tres pases la identidad de una licencia se midió en **bytes crudos**,
+con precisión de `1 B`, y era el eje equivocado: `5` `GPL-3.0` idénticas difieren en `28 B` y `10` MIT
+idénticas en `42 B`, **enteramente por la línea de copyright**. ⇒ **Medir con más precisión sobre el eje
+equivocado no acerca a la verdad: la disfraza de rigor.** `n=2` produjo una «constante»; `n=5` la
+disolvió.
+
+📌 **La obligación que esta KB adopta desde el `p1115`:**
+1. **Ninguna constante se declara con `n < 3` fuentes independientes.**
+2. **Toda identidad se publica sobre el eje NORMALIZADO, y el normalizador se publica con ella** —
+   porque `77-L7` demuestra que un normalizador que trunca en `END OF TERMS AND CONDITIONS` es ciego
+   justo donde viven las excepciones (`Open edX`, `615 B`).
+3. **Toda celda «heredada» lleva el pase que la midió; si no lo lleva, no se cita en una recomendación.**

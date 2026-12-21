@@ -4,6 +4,63 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1115) — **🥇🥇🥇 LA «CONSTANTE GPL-3.0 = 35.147 B» QUE ESTA KB PUBLICÓ TRES PASES ERA EL TAMAÑO DE `ILIAS`, Y CINCO REPOS SIN RELACIÓN LO DEMUESTRAN**
+
+🔴 **El titular es una autocorrección, y es la más cara que ha hecho esta estantería.** El `p1113`
+midió `GPL-3.0` en dos repositorios (`ILIAS` y `Moodle`), le salió `35.147 B` en ambos, y declaró:
+*«la constante queda fijada… si una `GPL-3.0` no mide `35.147 B`, algo la ha tocado»*. El `p1114` la
+heredó y la usó como patrón de comparación. **Este pase la midió sobre CINCO repositorios sin relación
+entre sí y la constante NO EXISTE:**
+
+| Repo | Fichero | Bytes CRUDOS | Digest NORMALIZADO |
+|---|---|---|---|
+| https://github.com/moodle/moodle | `main/COPYING.txt` | `35.147` | `fa13086d743e` |
+| https://github.com/ILIAS-eLearning/ILIAS | `master/LICENSE` | `35.147` | `fa13086d743e` |
+| https://github.com/Lumieducation/H5P-Nodejs-library | `master/LICENSE` | `35.146` | `fa13086d743e` |
+| https://github.com/GibbonEdu/core | `main/LICENSE` | `35.121` | `fa13086d743e` |
+| https://github.com/plastic-labs/tutor-gpt | `main/LICENSE` | `35.149` | `fa13086d743e` |
+
+**Dispersión cruda `28 B`. Digest normalizado IDÉNTICO en los cinco.** ⇒ 📌 **`77-L2`: `35.147 B` era
+el tamaño del fichero de `ILIAS`; coincidió con `Moodle` porque sus dos líneas de copyright miden casi
+lo mismo, y el `p1113` leyó esa coincidencia como ley. El invariante de una licencia es el DIGEST del
+texto normalizado, NUNCA el recuento de bytes.** Confirmado en las tres familias del pase:
+**`MIT` = `7c9b48b52dec` (`1.032 B`, `10/10`)**, **`Apache-2.0` = `09ae9bf1886f` (`9.101 B`, `3`
+dueños distintos)**, **`GPL-3.0` = `fa13086d743e` (`31.619 B`, `5` repos)**.
+
+🥇🥇 **`Open edX` LLEVA UN CARVE-OUT RPC, Y CORTA EN LA DIRECCIÓN CONTRARIA A LA QUE EL `p1114` SUPUSO.**
+`openedx/edx-platform` mide `35.136 B` y **tras `END OF TERMS AND CONDITIONS` añade `615 B` / `97`
+palabras** de `EdX Inc.`: un servicio web independiente que se comunica por **RPC** con la obra de edX
+**no es obra derivada**, y su fuente **no entra en el *Corresponding Source***. **El `p1114` escribió
+que `Open edX` era «la PEOR opción cuando el cliente quiere SaaS cerrado»; con la cláusula leída es la
+única de las tres plataformas de registro cuyo titular ha escrito por qué el RPC no contamina.**
+⇒ 📌 **`77-L6`: una excepción no tiene signo hasta que se lee. El `p1113` contó sus bytes y no su
+dirección.**
+
+🔴 **Y el defecto de instrumento que casi publica una falsedad (`#379`):** `ChatTutor`, `frametell` y
+`edx-platform` dan **el mismo digest** — pero **sólo porque el normalizador trunca en `END OF TERMS AND
+CONDITIONS` y deja los `615 B` de edX FUERA del hash.** ⇒ **`77-L7`: un normalizador que trunca ahí es
+ciego justo donde viven las excepciones reales.** Asertos `C1` (invisible) y `C2` (visible) de la
+puerta lo fijan en ambos sentidos.
+
+🔴 **MINA PROPIA, y explica un `404` que el `p1114` archivó mal (`#380`): `moodle/moodle` NO tiene
+`LICENSE` ni `COPYING` — tiene `COPYING.txt`.** Mi primer censo lo dio por `NOTFOUND` **por no probar
+esa extensión**. El `p1114` había escrito que el `COPYING` de `Koha` dio `404` porque «el nombre o la
+rama cambiaron»; **la causa más probable es la misma extensión que a mí se me escapó.** ⇒ **Todo censo
+de licencias prueba `COPYING.txt`.**
+
+🔴 **`artcc/freelingo` sirve `AGPL-3.0` con DOS erratas normativas** (`34.514 B`, `7273f0e9634f`):
+**`perpetity`** por `perpetuity`, y **falta `patent`** en «under applicable **patent** law» (§11).
+🔵 **No cambian el efecto práctico y se dice: son erratas de transcripción, no otra licencia. Pero
+prueban que el texto se copió a mano.**
+
+🟢 **Canales del pase:** `curl` a `raw.githubusercontent.com` **`21` intentos → `20` × `200`**;
+`gh api search/repositories` con `repo:` y consultas de estrellas **`11/11`**;
+`git clone --depth 50` sin filtro (`DeepTutor`, `87 MB` de `.git`) y `--depth 1` (`Companion-Space`,
+`2.410` ficheros) **`2/2`**.
+🔴 **`gh api repos/{o}/{r}/contents/` sobre repo FUERA DE ÁMBITO: rechazado con `HTTP 403` — `62-L4`
+reconfirmado — y OJO, `gh` terminó con `exit 0` pese al `403`.** Es la misma trampa permisiva que el
+`p1114` documentó: **el código de salida no sirve de control; hay que mirar el cuerpo.**
+
 ## `2026-12-21` (p1114) — **🥇🥇🥇 `G1113-4` PAGADA: LA GPL-3.0 CANÓNICA MIDE `35.147 B` Y SE SIRVE IDÉNTICA DESDE DOS PROYECTOS QUE NO TIENEN NADA QUE VER**
 
 🥇 **La nominación `#3` del `p1113` pedía una GPL-3.0 de `35.147` o `35.148 B`. Aparecieron DOS, y son
