@@ -11459,3 +11459,82 @@ frontera, ni se corrió `curl -sI`, ni se reabrieron los *topics* saturados.
 los dos fallos produjeron los dos mejores hallazgos del pase (`T517` y `T520`), mientras el acierto más
 limpio (`90-P2`) sólo confirmó lo que el `p1127` ya sospechaba.** **Un sobre que sólo acierta está mal
 calibrado; éste no lo estaba.**
+
+## Pase 91 (`p1129`, 2026-12-21) — tendencias `T524`–`T531`
+
+🔵 **Recuento mecánico ANTES de escribir este número y DESPUÉS de escribir las tendencias:**
+`grep -hoE '^#{2,5} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` ⇒ se mide al
+cerrar y se publica abajo. 🔴 **El banner de la cabecera de este fichero decía «siguiente libre `T507`» y
+estaba `17` CORTO: el máximo real al abrir era `T523`** (`T517`–`T523` los añadieron los pases `89`–`90`
+sin recontar). **Decimotercera corrección de esa frase, y la deriva vuelve a ser de pases que escribieron
+sin correr el comando que la propia línea les ordena.** ⚠️ **El defecto heredado sigue vivo:
+`T104`–`T109` existen DOS veces cada una, así que el recuento es de IDENTIFICADORES, no de tendencias.**
+
+### `T524` — el mercado de IA en educación: tres cifras para 2025 que no se pueden promediar
+
+Grand View Research da **`8.300 M$` en 2025** y proyecta **`11.400 M$` en 2026** y `57.200 M$` en 2033
+(CAGR `25,9 %`). Faculty Focus cita **`7.570 M$` en 2025** con `>112.000 M$` en 2034. Programs.com cita
+**`9.580 M$`** creciendo `>30 %` anual. ⇒ **Dispersión de `7,57` a `9,58` mil millones para el MISMO año:
+`1,27×`.** 🔵 **Se publican las tres y no se promedian** (obligación heredada). 🔴 **Y se repite la
+lección de `62-L5` de `technology`: la dispersión del año MEDIDO es pequeña; la del año PRONOSTICADO
+(`57.200 M$` en 2033 frente a `112.000 M$` en 2034) es de `~2×` sobre horizontes contiguos. La dispersión
+es propiedad del HORIZONTE.**
+
+### `T525` — la adopción institucional declarada es del `86 %`, y es una cifra de 2025 citada como de 2026
+
+Microsoft reporta que **el `86 %` de las organizaciones educativas usa IA generativa, la tasa más alta de
+cualquier industria**. 🔴 **Es un dato de 2025 que varias fuentes de 2026 citan sin fecharlo.** ⇒ **Se
+publica con la fecha delante.** Contra eso, el mismo plano dice que los distritos *«gastan miles de
+millones y no saben qué merece la pena comprar»* y que la adopción *«sigue fragmentada»*. 📌 **Adopción
+declarada alta + criterio de compra ausente es la firma de un plano donde el entregable que paga es el
+CRITERIO, no la herramienta.**
+
+### `T526` — la tutoría con IA pasa de promesa a producto, y hay un número que lo sostiene
+
+*«Durante años la tutoría con IA fue más promesa que producto; 2026 puede cambiarlo»* (EdTech Insiders).
+🟢 **El dato duro que esta KB puede poner debajo: `HKUDS/DeepTutor` pasó de `60.684★` a `68.585★` en `32`
+días (`+13,0 %`), con empuje de hoy.** 🔵 **Es la única ancla de esta KB que crece**, y es Apache-2.0.
+
+### `T527` — el plano agéntico educativo no tiene tier medio: factor `133×` entre el primero y el segundo
+
+Medido sobre las `16` filas del estante de este pase: `DeepTutor` `68.585★`, el siguiente
+(`lynote-ai/ai-study-agent`) `514★`, y **`9` de `16` por debajo de `40★`.** ⇒ 📌 **No hay ecosistema: hay
+un ancla y una cola de proyectos de una persona.** **Consecuencia de entrega: un estudio compone sobre
+`DeepTutor` o construye; no hay una capa intermedia que integrar.**
+
+### `T528` — el vocabulario no era la frontera, y esta tendencia CORRIGE a `T517`
+
+`90-L1` sostuvo que el cero agéntico era del vocabulario inglés. **Medido: de los `20` repositorios que
+las piernas CJK e ibérica devolvieron, `19` YA ESTABAN en esta KB.** El único nuevo
+(`datawhalechina/Agent-Learning-Hub`, `10.232★`, MIT) **enseña a construir agentes; no es un agente
+educativo.** ⇒ 📌 **`91-L1`: la frontera no era de lengua. Lo que el canal no inglés añade pertenece a la
+categoría «material que ENSEÑA agentes», y confundir las dos es el error que `#456` ya castigó.**
+
+### `T529` — `学习` mide cuadernos de apuntes, no tecnología educativa, y la hipótesis del homógrafo de *machine learning* está REFUTADA
+
+`学习 in:name,description` ⇒ **`369.819`**. La hipótesis natural era contaminación por `机器学习`
+(*machine learning*). **Medido: `机器学习` ⇒ `16.305`, el `4,4 %`.** ⇒ **La contaminación NO es de
+aprendizaje automático: `学习` es una palabra corriente («estudiar») que titula cuadernos de apuntes y
+rutas de estudio.** 🔵 En el canal ibérico la proporción sí es mayor: `aprendizaje automático` es el
+**`10,4 %`** de `aprendizaje` (`4.277` de `41.119`). 📌 **La contaminación de un término no inglés hay que
+MEDIRLA por idioma; suponerla simétrica es inventarla.**
+
+### `T530` — la norma vinculante vive en lo SUBNACIONAL en NA y en lo SUPRANACIONAL en EMEA, y en APAC no vive
+
+Medido en las cuatro piernas regionales de este pase: **NA** legisla por estado y distrito (Illinois
+exige guía del consejo estatal **antes del 1 de julio de 2026**; Virginia **S.B. 394**; mandato de Ohio de
+**julio de 2026**; Columbus City Schools aprueba política propia). **EMEA** legisla por encima del estado
+(AI Act, GDPR, marco **AILit** OCDE-UE con `4` dominios y `19` competencias en `24` lenguas, informe
+Eurydice de **22-09-2026**, comité de expertos del Consejo de Europa). **APAC** 🔴 **cero norma
+vinculante.** **LATAM** uso masivo sin reglamento. ⇒ 📌 **Cuatro combinaciones, cuatro entregables
+distintos — ver `P814` del `p1128`, que este pase confirma con datos nuevos y NO reescribe.**
+
+### `T531` — `92 %` de estudiantes usando IA frente a cero política formal: la brecha de LATAM es de GOBERNANZA, no de adopción
+
+Una encuesta de 2026 da **`92 %` de estudiantes latinoamericanos usando IA con regularidad y `67 %` al
+menos semanalmente**; la encuesta regional de UNESCO-IESALC sobre **`200` instituciones de `19` países**
+concluye que *«la brecha entre adopción y gobernanza institucional es especialmente pronunciada en la
+región»*; el BID cataloga **`193` soluciones** de IA educativa en América Latina y el Caribe. 🔴 **Y no
+hay reglamento nacional vinculante en ninguna de las fuentes de la pierna.** ⇒ 📌 **El entregable LATAM
+no es una herramienta ni un mapa normativo: es una POLÍTICA INSTITUCIONAL comprable, porque la demanda ya
+existe y la regla no.**

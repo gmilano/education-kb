@@ -4,6 +4,74 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1129) — **🥇🥇🥇 LOS `4` PARES DUPLICADOS POR `HEAD` SALIERON EXACTOS; Y EL CENSO DE *SLUGS* QUE LA NOMINACIÓN ORDENÓ (`713`) NO ES REPRODUCIBLE BAJO NINGÚN OPERADOR: SON `6.058`, `6.673` O `1.390` SEGÚN CUÁL ESCRIBAS**
+
+🔵 Sobre `compose/predicciones_p1129.md` (`9.987 B`, `sha256₁₂ e403c78fbd14`) sellado antes de la primera
+búsqueda y de la primera llamada a la API. Identidad por `git ls-remote <url> HEAD`; rama por defecto por
+`git ls-remote --symref`; `★`/licencia/`pushed_at` por `gh api -X GET search/repositories` con `repo:`;
+concesiones byte-leídas de `raw.githubusercontent.com`. Salida en `compose/code/p1129-head-dedupe/` y
+`compose/code/p1129-grant-bytes/`.
+
+### 🔴 `91-G1` — EL NÚMERO QUE LA NOMINACIÓN MANDÓ CENSAR NO EXISTE, Y ESTO SE DECLARÓ ANTES DE SELLAR
+
+La nominación `1` del `p1128` ordenó correr `ls-remote` sobre *«los `713` *slugs* distintos que esta KB
+publica»*. **`713` no sale por ningún operador que yo sepa escribir:**
+
+| Operador (declarado) | *Slugs* distintos |
+|---|---|
+| `O1` — forma de enlace Markdown `](https://github.com/o/r)`, dos segmentos, reglas de nombre de GitHub, plegado a minúsculas | **`6.058`** |
+| `O2` — cualquier aparición de `github.com/o/r` en los `8` ficheros vivos | **`6.673`** |
+| `O3` — **sólo filas de tabla** de los tres estantes (`agents/top.md` `678` + `repos/foundations.md` `788` + `verticals/solutions.md` `299`) | **`1.390`** |
+
+⇒ 📌 **`91-L5`: una nominación que ordena un censo sin publicar su OPERADOR ordena un número que nadie
+puede reproducir — ni siquiera el pase que lo escribió.** Extiende `62-L2` de `technology` («todo censo de
+fichero publica su operador») **de los ficheros a las NOMINACIONES**, y `88-L3` ya avisaba de lo mismo en
+las celdas. 🔵 **La Etapa B corrió sobre `O3` porque es la población cuyo inflado importa: es la que esta
+KB llama «repos retenidos».** 🔴 **`O1` y `O2` incluyen `6.058`–`6.673` direcciones que son
+MENCIONES de censo, no estante: inflarlas a «lo que la KB publica» es el error que `#456` ya castigó.**
+
+### 🔴 `#464` — MI PRIMER OPERADOR DE AGRUPACIÓN CASABA POR SUBCADENA, Y SE PUBLICA
+
+Etapa A agrupa `O3` por el segundo segmento. Mi primera versión usaba `grep -Ff nombres.txt`, que casa
+**subcadenas**: el nombre `lms` arrastraba `canvas-lms`, `canvas-lms-app`, `canvas-lms-docker`,
+`lms-cli`, `lms-front`… ⇒ **`147` *slugs* y `27` «grupos» de los que muchos tenían UN solo miembro, que es
+la firma del defecto.** Corregido a casado **exacto de campo** con `awk` ⇒ **`68` *slugs* en `27` grupos
+reales.** 📌 **Un grupo de duplicados con un solo miembro es imposible por construcción: cuando tu
+agrupador los produce, el agrupador está roto, no el mundo.**
+
+### Los `27` grupos reales, y por qué `23` de ellos NO son duplicados
+
+Los racimos por nombre de LMS atacado — **`canvas-mcp` (`7` dueños), `ilias-mcp` (`5`), `moodle-mcp` (`5`),
+`sakai-mcp` (`3`), `paperguard` (`4`)** — dan **`0` pares** por `HEAD`. ⇒ 🟢 **Son `24` proyectos
+independientes que comparten el nombre del sistema al que se conectan, no copias unos de otros.** 📌 **El
+sobre lo predijo y es la mitad del valor del acierto: un censo por nombre habría contado `24`
+«duplicados» donde hay `24` proyectos.**
+
+### 🟢 `91-G2` — `G1128-3` PAGADA: la rama `20.0` de `openeducat_erp` está byte-leída
+
+El `p1128` dejó abierta la laguna de que `openeducat/openeducat_erp` sirve su rama por defecto en **`20.0`**
+sin ninguna lectura de bytes contra ella. **Leídas `6` ramas de versión (`10.0`–`15.0`): la concesión es
+`8.241 B` · `sha₁₂ 528f84036800` en LAS SEIS, byte a byte idéntica.** ⇒ 🟢 **`G1128-3` se cierra con el
+resultado ABURRIDO, que es el que más valía: en este repositorio la rama NO mueve la concesión, y por eso
+no sirve de segundo testigo de `88-L3`.**
+
+### 🔵 Lo único nuevo del censo de identidad de este pase
+
+| *Slug* | ★ | Licencia (BYTES) | Bytes · `sha₁₂` | Rama leída | Qué es | Región |
+|---|---|---|---|---|---|---|
+| [`datawhalechina/Agent-Learning-Hub`](https://github.com/datawhalechina/Agent-Learning-Hub) | `10.232` | **MIT** | `1.064 B` · `d452c451d60a` | `main` | ruta de aprendizaje y biblioteca de recursos sobre agentes de IA | **APAC** (Datawhale, comunidad china de código abierto educativo) |
+
+⚠️ **Honestidad de catálogo, por tercer pase seguido: NO es un agente educativo.** Es material que
+**enseña** a construir agentes. Se publica con esa etiqueta en `repos/foundations.md` y **no** entra en
+`agents/top.md`, porque esta KB ya ha pagado dos veces por llamar agente a lo que no lo era.
+
+### 🔴 `91-G3` — laguna NUEVA con objeto y ruta de pago conocidos
+
+La Etapa A es ciega a los renombrados que cambian **dueño y nombre**, y `2` de los `4` pares de hoy son de
+ese tipo (entraron a mano desde el `p1128`). **Ruta de pago: correr `--symref` sobre los `1.390` de `O3`
+y casar por `HEAD` sin agrupar antes por nombre.** Coste estimado: `1.390` llamadas de git, ~`35` min.
+**No se promete para el `p1130`: se deja dimensionada.**
+
 ## `2026-12-21` (p1128) — **🥇🥇🥇 `18` *SLUGS* SON `15` REPOSITORIOS: UN CENSO QUE INDEXA POR NOMBRE CUENTA DE MÁS, Y EL CASO QUE LO DESTAPA ES UNA FILA QUE EL `p1127` PUBLICÓ DOS VECES SIN SABERLO**
 
 🔵 Sobre `compose/predicciones_p1128.md` (`7.139 B`, `sha256₁₂ 1bc4f69762be`) sellado antes de la

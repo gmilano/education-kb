@@ -4350,3 +4350,54 @@ repositorio que esta KB mide (`parkerj/eduTrac-SIS` ≡ `nomadicjosh/etsis`) sir
 `GPL-3.0` en `master`**. ⇒ **El agregador publica UNA licencia donde el repositorio sirve DOS, y
 acierta la restrictiva** — la dirección contraria al sesgo que `p941` midió en los agregadores de
 `ECL-2.0`. **Se publica la contradicción sin adjudicarla** (`G1128-4`).
+
+## Pase 91 (`p1129`, 2026-12-21) — la pierna de plataforma vuelve a dar el MISMO proveedor, y es el séptimo pase consecutivo
+
+La pierna obligada por el disparador
+(`open source platform education ERP CRM MIT Apache student information system`) devolvió **otra vez un
+único proveedor con sitio propio: `OpenEduCat`**, y 🔴 **otra vez la fuente dominante es el comparativo
+del propio proveedor, que se compara consigo mismo — SÉPTIMO pase consecutivo con esa misma
+limitación.** 📌 **Ya no se publica como hallazgo: se publica como propiedad estable del plano.** La
+pierna dice que OpenEduCat Community Edition es *«fully open source»* y cubre SIS, asistencia y finanzas
+en un sistema integrado, **pero ninguna fuente de la pierna nombra su licencia**; esta KB la tiene
+medida como **`LGPL-3.0`** y la pierna no la contradice ni la confirma.
+
+### 🔴 `G1128-4` sigue SIN ADJUDICAR, y ahora con TRES ramas medidas en vez de dos
+
+La contradicción del `p1128` se reproduce exacta y se amplía:
+
+| Fuente / rama | Licencia que declara | Bytes · `sha256₁₂` |
+|---|---|---|
+| SourceForge (agregador), para `eduTrac SIS` | **`GPLv3`** | — (página, no bytes) |
+| `nomadicjosh/etsis` rama `develop` | **GPL-3.0** por bytes | `35.146 B` · `c53a65c2fd56` |
+| `nomadicjosh/etsis` rama `master` | **GPL-3.0** por bytes | `35.146 B` · `c53a65c2fd56` |
+| `nomadicjosh/etsis` rama `main` (la **por defecto**) | **MIT** por bytes, en `LICENSE.md` | `1.114 B` · `8f8a3e4bfffc` |
+
+⇒ **El agregador publica UNA licencia donde el repositorio sirve DOS, y acierta la restrictiva.** 🔵 **Lo
+nuevo de este pase es que el fichero cambia de NOMBRE además de contenido (`LICENSE` → `LICENSE.md`), así
+que una puerta que sólo pruebe `LICENSE` sobre la rama por defecto ve `404` y concluye «sin licencia» en
+un repositorio que sirve dos concesiones distintas.** 🔴 **Se sigue publicando sin adjudicar: decidir cuál
+rige es una pregunta para un abogado, no para un censo. Lo que el censo puede decir es que un cliente que
+instale desde `master` y uno que instale desde `main` NO reciben la misma concesión.**
+
+### 🟢 La plataforma que SÍ cambia de estado este pase
+
+| Plataforma | Repo | ★ | Licencia | Rama por defecto | Último empuje | Nota de entrega |
+|---|---|---|---|---|---|---|
+| Moodle | [`moodle/moodle`](https://github.com/moodle/moodle) | `7.735` | `GPL-3.0` | `main` | 2026-12-15 | copyleft: la capa de IA va FUERA del proceso, vía LTI/REST (`P497` etapa 3) |
+| Frappe Education | [`frappe/education`](https://github.com/frappe/education) | `738` | `NOASSERTION` | 🔴 **`develop`** | **hoy** | 🔴 su fichero de licencia de `19 B` sigue sin resolver la pregunta |
+| Opencast | [`opencast/opencast`](https://github.com/opencast/opencast) | `514` | `ECL-2.0` | 🔴 **`develop`** | **hoy** | `ECL-2.0` = Apache-2.0 con cláusula de patente educativa; **no es Apache-2.0** |
+| OpenEduCat ERP | [`openeducat/openeducat_erp`](https://github.com/openeducat/openeducat_erp) | — | `LGPL-3.0` | 🔴 **`20.0`** | — | 🟢 concesión byte-idéntica en `6` ramas de versión (`G1128-3` cerrada) |
+
+🔴 **Tres de cuatro no sirven su rama por defecto en `main`, y una la sirve en un NÚMERO DE VERSIÓN.**
+La puerta `P812` no es una precaución teórica en este plano: es la diferencia entre leer la concesión y
+leer un `404`.
+
+### 🔴 La escasez permisiva de plataforma SIGUE INTACTA tras `23` pases
+
+Ninguna pierna de este pase nombró un LMS ni un SIS de escala de ancla bajo **MIT, Apache-2.0 o BSD**.
+🔵 **Lo que este pase añade al diagnóstico no es otra búsqueda, es un número: de las `16` filas del
+estante agéntico, `9` están por debajo de `40★` y el ancla está `133×` por encima de la segunda.** ⇒
+📌 **La escasez no es de licencia: es de TIER MEDIO. No falta un LMS permisivo, falta cualquier cosa
+permisiva de tamaño institucional entre `514★` y `68.585★`** — y eso es lo que un estudio tiene que
+construir, no buscar.

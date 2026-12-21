@@ -1,0 +1,12 @@
+HKUDS/DeepTutor
+microsoft/generative-ai-for-beginners
+datawhalechina/Agent-Learning-Hub
+GitHubDaily/AI-Course-Generator
+XueHua-s/ouchn-learn
+Nutlope/llamatutor
+TapXWorld/ChinaTextbook
+EduAgentX-Remake/EduAgentX-BackEnd
+OrlandContreras/rag-agent-crew
+LabSirius/TutorIA
+jmatias2411/Taller-AgenteIA
+programadores-obreros/Agente-editor-inet

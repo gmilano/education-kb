@@ -6235,3 +6235,61 @@ etiqueta y no como «agente», porque esta KB ya ha pagado dos veces por llamar 
 `openeducat/openeducat_erp` sirve su rama por defecto en **`20.0`**. Esta KB no tiene registrada ni una
 sola lectura de bytes contra esa rama. **Laguna con objeto conocido y ruta de pago conocida:** re-leer
 la concesión de esa fila contra `20.0` y publicar la rama en la celda, como exige `88-L3`.
+
+## Pase 91 (`p1129`, 2026-12-21) — el sustrato, y la constante de MIT medida sobre `11` concesiones de `4` regiones
+
+**Todo byte-leído hoy de `raw.githubusercontent.com` contra la rama por defecto REAL** (`--symref`, puerta
+`P812` del `p1128`), nunca contra `main` por suposición. Salida reproducible en
+`compose/code/p1129-grant-bytes/grants.tsv` y `grants2.tsv`.
+
+| Repo | ★ | Licencia (BYTES) | Bytes · `sha256₁₂` | Rama leída | Qué es | Región |
+|---|---|---|---|---|---|---|
+| [`microsoft/generative-ai-for-beginners`](https://github.com/microsoft/generative-ai-for-beginners) | `125.776` | **MIT** | `1.141 B` · `c2cfccb812fe` | `main` | `21` lecciones para construir con IA generativa; currículo completo reutilizable | **Global** |
+| [`TapXWorld/ChinaTextbook`](https://github.com/TapXWorld/ChinaTextbook) | `86.071` | 🔴 **SIN FICHERO DE LICENCIA** (`404` en `5` rutas, rama `master`) | — | `master` | todos los libros de texto de primaria, secundaria y universidad de China en PDF | **APAC** |
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | `68.585` | **Apache-2.0** | `11.408 B` · `cd2f54e1e506` | `main` | base agéntica de tutoría personalizada; el único ancla de esta KB que crece | **APAC** |
+| [`datawhalechina/Agent-Learning-Hub`](https://github.com/datawhalechina/Agent-Learning-Hub) | `10.232` | **MIT** | `1.064 B` · `d452c451d60a` | `main` | ruta de aprendizaje y biblioteca de recursos **sobre** agentes de IA | **APAC** |
+| [`cxbxmxcx/Nexus`](https://github.com/cxbxmxcx/Nexus) | `112` | **Apache-2.0** | `11.357 B` · `c71d239df917` | `main` | plataforma abierta para desarrollar agentes, usada como andamio docente | **Global** |
+| [`Nutlope/llamatutor`](https://github.com/Nutlope/llamatutor) | `2.056` | 🔴 **SIN FICHERO DE LICENCIA** (`404` en `5` rutas) | — | `main` | tutor personal de IA construido sobre Llama 3.1 | **Global** |
+
+**`6` filas, `4` con concesión byte-leída y `2` sin fichero de licencia.** ⚠️ **`ChinaTextbook` tiene
+`86.071★` y NINGÚN fichero de licencia en `5` rutas probadas: es material docente nacional que **no** se
+puede redistribuir ni derivar sin permiso, y a `86.071★` es exactamente el repositorio que alguien
+asumiría reutilizable. Se publica la ausencia, no se infiere una concesión.**
+
+### 🥇🥇 `91-L2` — la constante de MIT es de PALABRAS, y su valor en esta casa es `164`, no el de `technology`
+
+`11` concesiones MIT, `11` titulares distintos, `4` regiones, bytes en crudo de **`1.063` a `1.146`**.
+**Normalizador declarado: se excluyen las líneas que empiezan por `copyright` y las que contienen
+`all rights reserved`.** Instrumento: `compose/code/p1129-grant-bytes/mit_constant.sh`.
+
+| Magnitud normalizada | Valores distintos medidos | Veredicto |
+|---|---|---|
+| **Palabras** | **`164` en `10` de `11`**; `166` sólo en `nomadicjosh/etsis` (`LICENSE.md`, markdown) | 🟢 **INVARIANTE** |
+| Caracteres | `1.037` (×`8`) · `1.038` · `1.047` · **`1.100`** | 🔴 **NO invariante** |
+| Bytes en crudo | `1.063` · `1.064` · `1.066` · `1.068` (×`3`) · `1.069` · `1.077` · `1.084` · `1.105` · `1.141` · `1.146` | 🔴 **NO invariante** |
+
+🔵 **El `1.100` de caracteres es `microsoft/generative-ai-for-beginners`: `164` palabras y `63`
+caracteres de más ⇒ el MISMO texto con otro ajuste de línea.** ⇒ 📌 **Contar caracteres cuenta saltos de
+línea; contar palabras cuenta la concesión.** 🔴 **Y el número no viaja: `technology` `62-L6` midió
+`168·169` con un normalizador de la misma familia y aquí salen `164`.** ⇒ **Una constante de licencia es
+citable SÓLO junto a su normalizador y su variante de texto. Publicar el número a secas es lo que hizo
+que los pases `61` y `80` de la flota pareciesen discrepar sobre el mundo cuando medían pares distintos.**
+
+### 🟢 `G1128-3` CERRADA, y con el resultado aburrido
+
+`openeducat/openeducat_erp` sirve su rama por defecto en **`20.0`** y esta KB no tenía ni una lectura de
+bytes contra una rama de versión. **Leídas `6` ramas (`10.0`–`15.0`): `8.241 B` · `sha₁₂ 528f84036800` en
+LAS SEIS, byte a byte idéntica.** ⇒ **En este repositorio la rama NO mueve la concesión.** 🔵 **Por eso
+no sirve como segundo testigo de `88-L3`, y por eso valía la pena correrlo: una laguna se cierra con el
+resultado que salga, no con el que haga falta.**
+
+### 🔴 `88-L3` REBAJADA DE LEY A «OBSERVADA UNA VEZ»
+
+El barrido de `10` *slugs* × hasta `6` ramas × `4` rutas buscaba el segundo testigo que `G1128-5` pedía.
+**`CAHLR/OATutor` parecía serlo** (`1.105 B` `5baaaf977a28` en casi todas las ramas frente a `1.074 B`
+`06d18181851b` en `algebra-content-only`) **y NO lo es: el `diff` es UNA línea, la del titular**
+(`… (@zpardos) - CAHL research lab` frente a `Zachary A. Pardos`), **y el texto operativo es idéntico —
+`164` palabras en las dos.** ⇒ **Cumpliendo la condición de fallo que el sobre de este pase escribió,
+`88-L3` deja de ser ley.** Su único testigo sigue siendo `nomadicjosh/etsis`, ahora medido en **tres**
+ramas y con el nombre del fichero cambiando también (`LICENSE` en `develop`/`master` con `35.146 B`
+GPL-3.0, `LICENSE.md` en `main` con `1.114 B` MIT).

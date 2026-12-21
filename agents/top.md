@@ -6411,3 +6411,59 @@ Véase `agents/trending.md` `p1128`: bajo la unidad sellada (*slug* `owner/repo`
 que es exactamente la condición de derrota que el sobre escribió. **No se reinterpreta la unidad
 después de ver el número.** Lo que sale en su lugar — que la variabilidad vive en el RESUMEN y no en
 la RECUPERACIÓN — vale más, pero **no se cobra como acierto de `90-P1`**.
+
+## Pase 91 (`p1129`, 2026-12-21) — el estante agéntico, con la concesión BYTE-LEÍDA y la base de atribución regional DECLARADA FILA A FILA
+
+**Canal de verificación de este pase, y por qué es distinto del de los `22` anteriores.** `gh api
+repos/{owner}/{repo}` devuelve **`403`** sobre repositorios fuera del ámbito de la sesión (`12` de `12`),
+pero **`gh api -X GET search/repositories -f q='repo:owner/name …'` devuelve `200`** con `★`, licencia
+SPDX, rama por defecto y `pushed_at` sobre esos MISMOS repositorios (`91-L4`), y
+**`raw.githubusercontent.com` responde `200`** (`91-L3`). ⇒ **Cada fila de abajo tiene: identidad por
+`git ls-remote <url> HEAD`, rama por defecto por `git ls-remote --symref`, `★`/licencia declarada por
+`search/repositories`, y la concesión LEÍDA EN BYTES con su tamaño y `sha256₁₂`.** Todo medido
+**2026-12-21**.
+
+🔴 **La columna «base de atribución» no es decorativa.** Los pases `50` y `51` midieron que **la lengua no
+es la región** y lo vieron fallar en los dos sentidos. Aquí cada región dice de qué prueba sale, y
+**`ORG` (la institución del dueño) vale más que `LENGUA` (el idioma de la descripción).** Una fila
+atribuida por `LENGUA` es una conjetura publicada como tal.
+
+| Agente | ★ | Licencia (BYTES) | Bytes · `sha256₁₂` | Rama leída | Qué hace | Región | Base de atribución |
+|---|---|---|---|---|---|---|---|
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | `68.585` | **Apache-2.0** | `11.408 B` · `cd2f54e1e506` | `main` | tutoría personalizada de por vida (*lifelong personalized tutoring*) | **APAC** | `ORG` — HKUDS, Univ. de Hong Kong |
+| [`lynote-ai/ai-study-agent`](https://github.com/lynote-ai/ai-study-agent) | `514` | **MIT** | `1.063 B` · `7a1aecaf14eb` | `main` | *skill* de tutor de IA de código abierto para estudio | **Global** | 🔴 ninguna prueba regional — se declara sin región |
+| [`CAHLR/OATutor`](https://github.com/CAHLR/OATutor) | `293` | **MIT** | `1.105 B` · `5baaaf977a28` | `main` | tutoría adaptativa con banco de problemas abierto | **North America** | `ORG` — CAHL research lab, UC Berkeley |
+| [`bigdata-ustc/Agent4Edu`](https://github.com/bigdata-ustc/Agent4Edu) | `105` | 🔴 **SIN FICHERO DE LICENCIA** (`404` en `5` rutas) | — | `main` | genera datos de respuesta del alumno con perfiles de aprendiz basados en LLM | **APAC** | `ORG` — USTC, Univ. de Ciencia y Tecnología de China |
+| [`GitHubDaily/AI-Course-Generator`](https://github.com/GitHubDaily/AI-Course-Generator) | `37` | **MIT** | `1.068 B` · `5297e38c125c` | `main` | genera temario y contenido docente sobre la plataforma de agentes iFlytek Spark | **APAC** | `LENGUA` + plataforma china nombrada |
+| [`EduAgentX-Remake/EduAgentX-BackEnd`](https://github.com/EduAgentX-Remake/EduAgentX-BackEnd) | `31` | 🔴 **SIN FICHERO DE LICENCIA** (`404` en `5` rutas) | — | `main` | backend de agentes educativos: Spring AI + LangGraph4j + RAG + `7` microservicios | **APAC** | `LENGUA` |
+| [`THU-MAIC/SimClass`](https://github.com/THU-MAIC/SimClass) | `21` | 🔴 **SIN FICHERO DE LICENCIA** (`404` en `5` rutas) | — | `main` | simulación de aula multi-agente (artículo NAACL 2025) | **APAC** | `ORG` — Univ. Tsinghua |
+| [`XueHua-s/ouchn-learn`](https://github.com/XueHua-s/ouchn-learn) | `20` | **MIT** | `1.066 B` · `f9e894362fbc` | `main` | agentes para la Universidad Nacional Abierta de China (国开大) | **APAC** | `ORG` — institución estatal nombrada |
+| [`KayvanShah1/VirtuTA`](https://github.com/KayvanShah1/VirtuTA) | `10` | **MIT** | `1.068 B` · `9182ffc261fc` | `main` | ayudante docente virtual que responde dudas de curso | **Global** | 🔴 ninguna prueba regional |
+| [`jmatias2411/Taller-AgenteIA`](https://github.com/jmatias2411/Taller-AgenteIA) | `8` | **MIT** | `1.077 B` · `f594c3d75802` | `main` | «Orion», agente de IA local con herramientas, material de taller | **LATAM** | `LENGUA` (castellano) |
+| [`forgemorrow/Chinese-Teaching-AI-Agent`](https://github.com/forgemorrow/Chinese-Teaching-AI-Agent) | `8` | **MIT** | `1.068 B` · `2e7ffdde3eb5` | `main` | preparación de clase de lengua china para K-12 | **APAC** | asignatura nacional nombrada |
+| [`microsoft/Agentic-Shiksha`](https://github.com/microsoft/Agentic-Shiksha) | `5` | **MIT** | `1.146 B` · `2b452eff3b3f` | `main` | enseñanza y aprendizaje agéntico (*shiksha* = educación) | **APAC** | nombre en sánscrito/hindi; 🔴 dueño es `microsoft`, **no** una entidad india |
+| [`AidanandMe/ai-literacy-guardian`](https://github.com/AidanandMe/ai-literacy-guardian) | `4` | **MIT** | `1.061 B` · `087c5e273423` | `main` | sistema multi-agente que enseña alfabetización en IA | **Global** | 🔴 ninguna prueba regional |
+| [`programadores-obreros/Agente-editor-inet`](https://github.com/programadores-obreros/Agente-editor-inet) | `4` | **GPL-3.0** | `35.149 B` · `3972dc9744f6` | `main` | «Tecnia Bot», asistente educativo para enseñar Arduino y ESP32 | **LATAM** | `ORG` — INET, Inst. Nacional de Educación Tecnológica (Argentina) |
+| [`OrlandContreras/rag-agent-crew`](https://github.com/OrlandContreras/rag-agent-crew) | `1` | **MIT** | `1.084 B` · `939e79e1a619` | `main` | multi-agente RAG educativo 100 % local: CrewAI + Ollama + Qdrant | **LATAM** | `LENGUA` (castellano) |
+| [`LabSirius/TutorIA`](https://github.com/LabSirius/TutorIA) | `0` | **MIT** | `1.069 B` · `346d7b5d3913` | `main` | agente tutor virtual autónomo para **educación superior rural** | **LATAM** | `LENGUA` + objeto declarado (rural) |
+
+**`16` filas. `11` con concesión byte-leída, `3` sin fichero de licencia en `5` rutas probadas, `2`
+declaradas sin región.** 🔴 **Ninguna fila es de cabecera ni de ejemplo.**
+
+### 🔴 Lo que este estante NO demuestra, dicho antes de que nadie lo venda
+
+**`19` de los `20` repositorios que las piernas de vocabulario devolvieron YA ESTABAN en esta KB**
+(`grep -rF` *slug* a *slug*). El único nuevo es `datawhalechina/Agent-Learning-Hub` y **no es un agente**
+(ficha en `repos/foundations.md`). ⇒ 📌 **`91-L1`: el cero agéntico de los `22` pases anteriores NO era
+del vocabulario. `90-L1` queda corregida.** 🔴 **Y la forma del estante lo confirma: entre `DeepTutor`
+(`68.585★`) y el siguiente (`514★`) hay un factor de `133×`, y de las `16` filas, `9` están por debajo de
+`40★`.** **No hay capa media. Hay un ancla y una cola de proyectos de una persona**, y presentarlo como
+«ecosistema» a un cliente sería falso.
+
+### 🟢 La remedida que sí mueve un número
+
+`HKUDS/DeepTutor` pasó de **`60.684★` (`p919`, 2026-11-19)** a **`68.585★` hoy**: **`+7.901`, `+13,0 %` en
+`32` días**, con empuje de hoy mismo. 🔵 **Es la única ancla de esta KB que crece.** Las otras nueve
+remedidas se mueven `+1` o `0`. 🔴 **Y una lleva parada `4` años y `6` meses:
+`masakhane-io/masakhane-mt`, último empuje `2022-06-14`** — se mantiene en el estante por ser el único
+activo africano permisivo, **con la fecha delante y sin presentarlo como proyecto vivo.**

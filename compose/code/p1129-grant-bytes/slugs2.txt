@@ -1,0 +1,8 @@
+lynote-ai/ai-study-agent
+bigdata-ustc/Agent4Edu
+microsoft/Agentic-Shiksha
+forgemorrow/Chinese-Teaching-AI-Agent
+KayvanShah1/VirtuTA
+AidanandMe/ai-literacy-guardian
+cxbxmxcx/Nexus
+THU-MAIC/SimClass

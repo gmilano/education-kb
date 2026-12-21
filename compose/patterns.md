@@ -12726,3 +12726,87 @@ no lo cambies por otra unidad que sí dé número. 🔴 **(d) Si el canal no emi
   compra), marco voluntario con competencias contables (**EMEA** ⇒ mapeo demostrable), uso sin
   reglamento (**LATAM** ⇒ política institucional), producto sin mapa normativo (**APAC** ⇒
   integración). 🔵 **La matriz sale de dos preguntas medibles, no de un juicio de mercado.**
+
+## Pase 91 (`p1129`, 2026-12-21) — recetas `P815`–`P818` y `Pattern 67`
+
+🔴 **Los banners de la cabecera de este fichero estaban RANCIOS otra vez y se midieron en vez de
+heredarse:** decía «siguiente `P` libre es `P810`» y el máximo real al abrir era **`P814`** — y vive en
+**VIÑETA**, no en encabezado, así que el operador del banner (`grep -ohE '^#{2,5} `?P[0-9]+'`) **no lo
+ve**. Decía «siguiente `Pattern` libre es `Pattern 63`» y el máximo real era **`Pattern 66`**. ⇒ 📌 **Se
+confirma `88-L7` («un control por fichero no es un control de la KB») y se le añade una arista: un
+control que sólo mira ENCABEZADOS no es un control del FICHERO. Al contar, DECLARA EL OPERADOR y cuenta
+también las viñetas.**
+
+### `P815` — Tutor institucional sobre `DeepTutor`, con el LMS copyleft fuera del proceso
+
+**Para qué:** una universidad que quiere tutoría personalizada sin tocar la licencia de su LMS.
+**Piezas, todas verificadas en este pase:** [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor)
+(`68.585★`, **Apache-2.0**, `11.408 B` · `cd2f54e1e506`) como motor de tutoría; el LMS existente
+(`moodle/moodle` `GPL-3.0` u `opencast/opencast` `ECL-2.0`) **sin modificar**;
+[`oat-sa/lib-lti1p3-core`](https://github.com/oat-sa/lib-lti1p3-core) como frontera LTI 1.3.
+**Cableado:** `DeepTutor` corre como servicio propio; el LMS lo lanza como herramienta LTI y le pasa
+`sub`, `roles` y `context_id`; las notas vuelven por Assignment and Grade Services. **Nada del motor se
+enlaza dentro del proceso del LMS.** **Postura de licencia:** Apache-2.0 en lo que el estudio escribe,
+copyleft confinado al LMS, **porque el límite del proceso es el límite de la obligación** (`P497`
+etapa 3, tercera reconfirmación). **Estimación:** `6`–`9` semanas para un piloto de una facultad.
+🔴 **Lo que esta receta NO resuelve: `DeepTutor` es el ÚNICO componente de escala del plano (`T527`,
+factor `133×` sobre el segundo). Es una dependencia única y hay que decirlo en la propuesta.**
+
+### `P816` — Puerta de concesión por RAMA **y por NOMBRE DE FICHERO**, que es lo que `P812` no cubría
+
+**Para qué:** no publicar «sin licencia» sobre un repositorio que sirve dos concesiones distintas.
+**El caso que la obliga:** `nomadicjosh/etsis` sirve **GPL-3.0** en `develop` y `master` (`LICENSE`,
+`35.146 B`) y **MIT** en `main` (`LICENSE.md`, `1.114 B`). Una puerta que pruebe sólo `LICENSE` sobre la
+rama por defecto recibe **`404`** y concluye «sin licencia» en un repositorio que tiene dos.
+**Receta, `3` pasos ejecutables:**
+1. `git ls-remote --symref <url> HEAD` ⇒ la rama por defecto REAL (en el censo de hoy fue `master`,
+   `develop`, `main` y hasta `20.0`, un número de versión).
+2. Probar **`5` rutas** en esa rama: `LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`, `LICENCE`.
+   **`3` de los `20` repositorios de hoy dieron `404` en las cinco: eso es ausencia MEDIDA, no supuesta.**
+3. Si el repositorio tiene varias ramas, repetir en hasta `6` y **comparar `sha256`**. Si difieren,
+   **hacer el `diff` antes de concluir**: en `CAHLR/OATutor` difieren `31 B` y es **sólo la línea del
+   titular**, no la concesión.
+**Implementación ya escrita y corrida:** `compose/code/p1129-grant-bytes/read_grants.sh` y
+`branch_grants.sh`.
+
+### `P817` — Normalizador de concesión: cuenta PALABRAS, nunca bytes ni caracteres
+
+**Para qué:** decidir si dos concesiones son la misma sin leer las dos a mano.
+**Regla medida sobre `11` MIT de `4` regiones:** excluye las líneas que empiezan por `copyright` y las
+que contienen `all rights reserved`, y **cuenta palabras**. MIT ⇒ **`164`** en `10` de `11`.
+🔴 **No cuentes caracteres:** `microsoft/generative-ai-for-beginners` da `1.100` frente a `1.037` con
+**las mismas `164` palabras** — son `63` saltos de línea de diferencia por otro ajuste de línea.
+🔴 **Y no transportes el número entre KB: `technology` `62-L6` midió `168·169` con un normalizador de la
+misma familia. Publica SIEMPRE el par (normalizador, número).**
+**Snippet:** `grep -viE '^[[:space:]]*copyright|all rights reserved' LICENCIA | wc -w`.
+
+### `P818` — Deduplicar un catálogo por `HEAD` en dos etapas, con la cota declarada
+
+**Para qué:** saber cuántos «repos retenidos» de un catálogo son el mismo repositorio.
+**Etapa A (offline, barata):** agrupa por el segundo segmento del *slug*, plegado a minúsculas, con
+**casado EXACTO de campo** (`awk`, nunca `grep -Ff`, que casa subcadenas y produce grupos de un solo
+miembro — ver `#464`). Hoy: `1.390` *slugs* ⇒ `27` nombres compartidos ⇒ `68` candidatos.
+**Etapa B (red, acotada):** `git ls-remote <url> HEAD` sobre los candidatos **+ un control de no
+candidatos + un control inventado**. Agrupa por `sha`. Hoy: **`4` pares**, control de no candidatos
+**`0`**, control inventado **muerto**.
+🔴 **DECLARA LA COTA ANTES DE PUBLICAR: la Etapa A es ciega a los renombrados que cambian dueño Y nombre,
+y `2` de los `4` pares de hoy eran de ese tipo** (entraron a mano). **El resultado es una cota inferior.**
+🟢 **Y el valor que no se ve: los racimos `canvas-mcp` (`7`), `ilias-mcp` (`5`), `moodle-mcp` (`5`),
+`sakai-mcp` (`3`) y `paperguard` (`4`) dan `0` pares — son `24` proyectos independientes que comparten el
+nombre del sistema al que se conectan. Un censo por nombre habría declarado `24` duplicados inexistentes.**
+
+### `Pattern 67` — Entregable regional derivado de DOS preguntas medibles, instanciado con los datos de hoy
+
+`P814` del `p1128` fijó la matriz: medir **(a)** si existe norma vinculante y **(b)** si existe guía de
+compra. Este pase la instancia con medidas nuevas y **no la reescribe**:
+
+| Región | ¿Norma vinculante? | ¿Guía de compra? | Entregable que paga |
+|---|---|---|---|
+| **North America** | 🟢 sí, **subnacional** (Illinois 1-jul-2026; Virginia S.B. 394; Ohio jul-2026) | 🔴 no (*«gastan miles de millones y no saben qué comprar»*) | **criterio de compra auditable**, por estado |
+| **EMEA** | 🟢 sí, **supranacional** (AI Act, GDPR) + marco **AILit** (`4` dominios, `19` competencias, `24` lenguas) | 🟡 marco voluntario con competencias contables | **mapeo demostrable** competencia ↔ evidencia |
+| **APAC** | 🔴 **cero** (el único instrumento que devolvió la pierna, los EAU, es EMEA — ver `#466`) | 🔴 no | **integración**: producto sin mapa normativo |
+| **LATAM** | 🔴 cero, con `92 %` de estudiantes usando IA y `200` instituciones de `19` países medidas | 🔴 no | **política institucional comprable** |
+
+🔵 **Las dos preguntas son medibles y la matriz sale de ellas, no de un juicio de mercado.** 🔴 **Y la
+celda APAC sólo se sostiene porque la atribución se hizo a mano: la pierna de APAC devolvió una norma
+vinculante de los EAU y los EAU son EMEA.**

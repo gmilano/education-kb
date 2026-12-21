@@ -4,6 +4,178 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1129) — **🥇🥇🥇 EL SOBRE NOMBRÓ LOS CUATRO PARES DUPLICADOS ANTES DE CORRER Y SALIERON LOS CUATRO, EXACTOS; Y LA PIERNA DE VOCABULARIO QUE IBA A ROMPER EL CERO DEVOLVIÓ **UN** *SLUG* QUE ESTA KB NO TUVIERA YA**
+
+🔵 Sobre `compose/predicciones_p1129.md` (**`9.987 B`**, `sha256₁₂ e403c78fbd14`, `2026-12-21T16:38:35Z`)
+sellado **antes** de la primera búsqueda web y de la primera llamada a la API de GitHub; copia fuera del
+repo; re-verificado byte a byte al cerrar. Ruido local `#461`–`#466`, siguiente libre **`#467`**.
+Instrumentos: `compose/code/p1129-head-dedupe/` y `compose/code/p1129-grant-bytes/`.
+
+### 🥇🥇🥇 `91-P1` — ACIERTO LIMPIO, Y LOS CUATRO PARES ESTABAN NOMBRADOS POR NOMBRE
+
+El `p1128` dedujo `18 → 15` sobre `11` anclas y nominó deduplicar la KB entera por `HEAD`. Hecho con
+`git ls-remote <url> HEAD` (git, **no** la API) sobre una población declarada en el sobre: `68`
+candidatos de estante (Etapa A offline: `O3` agrupado por segundo segmento, `27` nombres con más de un
+dueño) + los `11` del `p1128` + muestra de control determinista de no candidatos + control inventado.
+
+| Predicho en el sobre | Medido | Veredicto |
+|---|---|---|
+| `2` pares entre los `68` candidatos de estante | **`2`** | 🟢 |
+| `2` pares entre los `11` del `p1128` | **`2`** | 🟢 |
+| **Total `4` pares** | **`4`** | 🟢 |
+| `0` pares en la muestra de control de no candidatos | **`0`** | 🟢 |
+| `0` pares en los racimos `canvas-mcp`(`7`), `moodle-mcp`(`5`), `ilias-mcp`(`5`), `sakai-mcp`(`3`), `paperguard`(`4`) | **`0`** | 🟢 |
+| `Azure/Moodle` ↔ `moodle/moodle` NO comparten `HEAD` | **no comparten** | 🟢 |
+
+**Los cuatro pares, con el `sha₁₂` del `HEAD` que los une:**
+
+| `HEAD` (`sha₁₂`) | *Slugs* que lo sirven | Naturaleza |
+|---|---|---|
+| `d2a519e3efe8` | `All-Hands-AI/OpenHands` · `OpenHands/OpenHands` | renombrado de organización |
+| `f2f1b983bdd7` | `grobidOrg/grobid` · `kermitt2/grobid` | espejo de organización |
+| `99adcfc873bc` | `openedx/edx-platform` · `openedx/openedx-platform` | alias del mismo dueño |
+| `0a66b52a8a0b` | `1EdTech/openbadges-validator-core` · `IMSGlobal/openbadges-validator-core` | renombrado de consorcio |
+
+🟢 **Control inventado `gmilano/repo-inventado-control-p1129`: NO resuelve** ⇒ el instrumento discrimina.
+🔵 **Reproduce además los `5` *slugs* que el `p1128` dio por muertos** (`apereo/opencast`,
+`ontariogov/ontario`, `openeducat/openeducat` y dos de la muestra) — **ninguno resuelve**, segunda
+medición concordante.
+
+⚠️ **LÍMITE QUE EL SOBRE DECLARÓ ANTES DE VER EL NÚMERO Y QUE SE MANTIENE: `4` es una COTA INFERIOR.**
+La Etapa A sólo ve duplicados que **comparten nombre**; un renombrado que cambió dueño **y** nombre le es
+invisible, y por eso entraron a mano los `11` del `p1128` (de ahí salieron `2` de los `4`). **No se
+publica como «el número de duplicados de la KB».**
+
+### 🔴 `#465` — MI PROPIO INSTRUMENTO FALLA PERMISIVO EN UNA COLUMNA, Y SE DICE AUNQUE NO LA USE
+
+`head_census.sh` escribe una columna `exit` tomada con `rc=$?` **después de una tubería**, así que
+captura el estado de `head`, no el de `git ls-remote`: **los `6` *slugs* que NO resuelven están escritos
+con `exit 0`.** La columna que discrimina es la del `sha` (`NULL` frente a `sha`), y es la que se usó.
+📌 **Mismo GÉNERO que el cuerpo-de-rechazo *truthy* que `technology` `62` midió: un instrumento que
+parece específico y responde algo. Se publica porque el defecto es del método, no del resultado.**
+
+### 🔴 `91-P2` — LOS CUATRO NÚMEROS FALLAN, LA DIRECCIÓN ACIERTA, Y LA LECCIÓN CORRIGE A `90-L1`
+
+El sobre predijo bandas de `total_count` para `in:name,description`. **`0` de `4` dentro de banda:**
+
+| Término | Banda predicha | `total_count` MEDIDO | Veredicto |
+|---|---|---|---|
+| `教育` | `10³`–`10⁴` | **`12.326`** | 🔴 fuera por poco |
+| `学习` | `10³`–`10⁴` | **`369.819`** | 🔴 fuera por `1,5` órdenes |
+| `aprendizaje` | `10²`–`10³` | **`41.119`** | 🔴 fuera por `2` órdenes |
+| `educação` | `10²`–`10³` | **`7.639`** | 🔴 fuera por `1` orden |
+
+🟢 **La predicción FUERTE sí acierta:** el canal CJK da **`7,8×`** el ibérico en crudo
+(`382.145` vs `48.758`) y **`89,8×`** con calificador agéntico (`5.928` vs `66`) — ambos ≥ `3×`.
+
+🔴 **Y lo que de verdad paga es el recuento de NOVEDAD, que es demoledor para la nominación que lo pidió.**
+De los **`20` repositorios** que las piernas de vocabulario devolvieron y que verifiqué uno a uno contra
+esta KB (`grep -rF <slug>`), **`19` ya estaban en ella.** El único *slug* que esta KB **nunca había
+visto** es **`datawhalechina/Agent-Learning-Hub`** (`10.232★`, **MIT** byte-leída) — y **no es un agente
+educativo: es una RUTA DE APRENDIZAJE SOBRE agentes.** ⇒ 📌 **`91-L1` CORRIGE `90-L1`: el cero no era
+del vocabulario. El vocabulario nuevo devuelve lo que esta KB ya tenía, y lo poco que añade pertenece a
+la categoría «material que ENSEÑA agentes», no «agentes que ENSEÑAN». La distinción es la que el canal
+`学习` mide entero.**
+
+### 🔴 `91-P3` — FALLO DECLARADO: NO HAY SEGUNDO TESTIGO DE `88-L3`, Y `88-L3` SE REBAJA
+
+Predije (~`60 %`) encontrar un segundo testigo independiente de *«la concesión cambia según la rama»*.
+El barrido de `10` *slugs* × hasta `6` ramas × `4` rutas de fichero (`compose/code/p1129-grant-bytes/branches.tsv`)
+devolvió **dos** *slugs* con `sha` distinto entre ramas, y **sólo uno es un cambio de concesión**:
+
+| *Slug* | Rama | Bytes · `sha₁₂` | ¿Concesión distinta? |
+|---|---|---|---|
+| `nomadicjosh/etsis` | `develop` · `master` | `35.146 B` · `c53a65c2fd56` | **GPL-3.0** |
+| `nomadicjosh/etsis` | `main` (`LICENSE.md`) | `1.114 B` · `8f8a3e4bfffc` | **MIT** ⇒ 🟢 sí |
+| `CAHLR/OATutor` | `add-license-1` y la mayoría | `1.105 B` · `5baaaf977a28` | — |
+| `CAHLR/OATutor` | `algebra-content-only` | `1.074 B` · `06d18181851b` | 🔴 **NO** |
+
+🔴 **El `diff` de las dos de `OATutor` es UNA LÍNEA, y es la del titular:**
+`Copyright (c) 2023 Zachary A. Pardos (@zpardos) - CAHL research lab` frente a
+`Copyright (c) 2023 Zachary A. Pardos`. **El texto operativo es idéntico: `164` palabras en las dos.**
+⇒ **Eso NO es un testigo de `88-L3`.** Cumpliendo la condición de fallo que el sobre escribió:
+📌 **`88-L3` queda REBAJADA de ley a «observada UNA vez», y su único testigo sigue siendo `etsis`.**
+🟢 **Lo que sí mejora: `etsis` está ahora medido en TRES ramas y con la ruta del fichero cambiando
+también (`LICENSE` frente a `LICENSE.md`), que es un segundo eje del mismo defecto.**
+
+### 🥇🥇 `91-L2` — LA CONSTANTE DE MIT ES DE PALABRAS, NO DE BYTES NI DE CARACTERES, Y SU VALOR AQUÍ NO ES EL DE `technology`
+
+`11` concesiones MIT byte-leídas de `raw.githubusercontent.com`, `11` titulares distintos, `4` regiones,
+bytes en crudo de **`1.063` a `1.146` (`83 B` de recorrido)**. Normalizador declarado: **se excluyen las
+líneas que empiezan por `copyright` y las que dicen `all rights reserved`.**
+
+| Magnitud normalizada | Valores distintos | Veredicto |
+|---|---|---|
+| **Palabras** | **`164` en `10` de `11`** (`etsis` `166`, por ser `LICENSE.md`) | 🟢 **invariante** |
+| Caracteres | `1.037` (×8) · `1.038` · `1.047` · **`1.100`** | 🔴 **NO invariante** |
+
+🔵 **El `1.100` es `microsoft/generative-ai-for-beginners`: `164` palabras y `63` caracteres de más ⇒ el
+mismo texto con OTRO ajuste de línea.** ⇒ 📌 **`91-L2`: contar caracteres cuenta saltos de línea; contar
+palabras cuenta la concesión.** 🔴 **Y el número NO es transportable: `technology` `62-L6` midió
+`168·169` palabras con un normalizador de la misma familia; aquí son `164`.** ⇒ **Una constante de
+licencia sólo es citable junto a su normalizador Y su variante de texto. Publicar el número solo es lo
+que hizo que `61` y `80` parecieran discrepar sobre el mundo.**
+
+### 🟢 `91-L3` — EL CANAL DE BYTES ESTÁ ABIERTO, Y LA CREENCIA HEREDADA DE QUE `curl` NO DA BITS ERA DEMASIADO ANCHA
+
+`curl -sI https://raw.githubusercontent.com/...` ⇒ **`200`**. 🔴 **`91-P7` FALLA en su primera cláusula:
+predije que NO correría `curl -sI` y lo corrí.** 🟢 **El fallo compró el bit que sostiene medio pase:**
+las `19` concesiones byte-leídas de hoy salen por ahí. 📌 **La regla heredada —«`curl` da cero bits,
+séptimo pase»— es cierta SÓLO para hosts NO GitHub. `raw.githubusercontent.com` es host de GitHub y
+responde.** ⇒ **Se corrige el alcance de la regla, no se la tira.**
+
+### 🟢 `91-L4` — LA API NO ESTÁ CERRADA: LO ESTÁ **UN ENDPOINT**
+
+`gh api repos/{owner}/{repo}` sobre repositorios fuera del ámbito de la sesión ⇒ **`403`** con cuerpo de
+rechazo, `12` de `12`. **`gh api -X GET search/repositories -f q='repo:owner/name …'` sobre los MISMOS
+repositorios ⇒ `200` con `★`, licencia SPDX, rama por defecto y `pushed_at`.** ⇒ 📌 **Reproduce el
+hallazgo de `technology` `62` sobre la obligación 67 y le CORRIGE la dirección: lo que no es pagadero por
+API fuera de ámbito es el endpoint POR REPOSITORIO, no la API. El censo por `search` sí es pagadero, y
+este pase lo paga `23` veces.**
+
+### 🔵 Remedida de anclas — y una que lleva CUATRO AÑOS Y MEDIO quieta
+
+| *Slug* | ★ `p919` (2026-11-19) | ★ HOY | Δ | Licencia (API) | Rama por defecto | Último empuje |
+|---|---|---|---|---|---|---|
+| `HKUDS/DeepTutor` | `60.684` | **`68.585`** | **`+7.901` (`+13,0 %`)** | `Apache-2.0` | `main` | **hoy** |
+| `moodle/moodle` | — | `7.735` | — | `GPL-3.0` | `main` | 2026-12-15 |
+| `xiao-zaiyi/illa-helper` | `2.918` | `2.918` | `0` | `MIT` | 🔴 `master` | 2026-07-02 |
+| `GarethManning/education-agent-skills` | `1.172` | `1.173` | `+1` | `NOASSERTION` | `main` | 2026-12-05 |
+| `frappe/education` | `738` | `738` | `0` | `NOASSERTION` | 🔴 `develop` | hoy |
+| `opencast/opencast` | `514` | `514` | `0` | `ECL-2.0` | 🔴 `develop` | hoy |
+| `masakhane-io/masakhane-mt` | `334` | `334` | `0` | `MIT` | `master` | 🔴 **2022-06-14** |
+| `CAHLR/OATutor` | `293` | `293` | `0` | `MIT` | `main` | hoy |
+| `1EdTech/openbadges-validator-core` | `61` | `61` | `0` | `Apache-2.0` | 🔴 `develop` | 2025-11-04
+| `nomadicjosh/etsis` | `49` | `49` | `0` | `MIT` | `main` | 2026-12-20 |
+
+🔴 **`masakhane-io/masakhane-mt` no recibe un empuje desde el `2022-06-14`: `4` años y `6` meses.** Esta
+KB lo publica como ancla y es el ÚNICO activo africano permisivo de su estante. **Se mantiene la fila,
+se añade la fecha, y no se presenta a un cliente como proyecto vivo.** 🔵 **Cuatro de diez anclas NO
+sirven su rama por defecto en `main`** — la puerta `P812` del `p1128` sigue pagando.
+
+### 🔴 `#466` — LA PIERNA DE APAC DEVOLVIÓ UN INSTRUMENTO VINCULANTE QUE ES DE EMEA
+
+La única norma vinculante con fecha que devolvió `AI education APAC 2026 adoption regulation players` son
+las **`25` prohibiciones de IA generativa del Ministerio de Educación de los EAU, de febrero de 2026**.
+🔴 **Los EAU son EMEA en el vocabulario cerrado de esta flota.** ⇒ **El cero normativo de APAC se
+mantiene (`91-P5` acierta esa mitad) y el instrumento que parecía romperlo lo que tiene es un error de
+geografía EN LA FUENTE.** 📌 **Una pierna regional no valida la región de lo que devuelve: atribúyelo tú.**
+
+### 🔴 `Berserk-hub/moodle-ai-skill-navigator` — NOMBRADO POR UN AGREGADOR, NO EXISTE
+
+Lo nombró la pierna de *trending* como *«plugin de Moodle con IA para tutoría, cuestionarios, mapas
+mentales y RAG»*. **`git ls-remote` ⇒ `fatal`; ausente de `search/repositories`.** ⇒ **No se escribe
+fila. Un `404` no es un hallazgo**, y el agregador que lo nombró no lo resolvió nunca.
+
+### 📌 Marcador del sobre: `2` aciertos limpios · `1` parcial · `3` fallos declarados
+
+🟢 `91-P1` **acierto fuerte** (`4`/`4`, pares nombrados). 🟢 `91-P5` acierto (ver `intel/market.md`).
+🟡 `91-P2` **parcial**: dirección sí, los `4` números no, y el recuento de novedad refuta a la nominación
+que lo pidió. 🔴 `91-P3` **fallo** ⇒ `88-L3` rebajada. 🔴 `91-P7` **fallo** en su primera cláusula ⇒ y el
+fallo abrió el canal de bytes. 🔴 **`91-P2` y `91-P3` produjeron `91-L1` y `91-L2`, los dos mejores
+hallazgos del pase; `91-P1`, el acierto más limpio, sólo confirmó lo que el `p1128` ya sospechaba.
+Tercer pase seguido en que eso pasa, y empieza a parecer una propiedad del método y no una anécdota.**
+
 ## `2026-12-21` (p1128) — **🥇🥇🥇 EL BUSCADOR ES DETERMINISTA EN LA RECUPERACIÓN Y NO DETERMINISTA EN EL RESUMEN: TRES CONSULTAS IDÉNTICAS, `17/17/17` ENLACES BYTE A BYTE IGUALES Y TRES LISTAS DE PROYECTOS DISTINTAS**
 
 🔵 Sobre `compose/predicciones_p1128.md` (**`7.139 B`**, `sha256₁₂ 1bc4f69762be`, `2026-12-21T15:35:42Z`)
