@@ -6746,3 +6746,98 @@ repositorio.** 🟢 **La conclusión NO cambia (todos siguen presentes), pero el
 `AI tutor education` ⇒ `1.851`; `education artificial intelligence teachers` ⇒ `25`. **Cuatro palabras de
 contenido en el mismo idioma hunden el censo dos órdenes de magnitud.** ⚠️ **Se declara ANTES de usar
 ninguna de las dos como base de una afirmación regional.**
+
+## Pase 97 (`p1135`, 2026-12-21) — 🥇🥇🥇 EL CENSO CJK QUE LLEVABA CINCO PASES «CERRADO POR CANAL» DA `31` FILAS SOBRE `100`★, Y DOS DE SUS TRES PIERNAS SON LA MISMA PIERNA
+
+🟢 **`G1134-3` PAGADO Y CERRADO, que era la nominación `1` del `p1134`.** `911-G3` llevaba **cinco pases**
+declarada inalcanzable «por la API de GitHub»; el `96-L4` demostró que el *endpoint* `/search/repositories`
+estaba abierto, y este pase lo usa. **Instrumento escrito y ejecutado: `compose/code/p1135-cjk/censo.sh`
++ `extraer.sh`.** Las tres consultas respondieron **`rc=0`, ningún `403`** ⇒ 🟢 **`97-P1` ACIERTO, tercera
+confirmación de `96-L4`.**
+
+| Pierna | Consulta | `total_count` | Filas ≥ `100`★ en página | Veredicto |
+|---|---|---|---|---|
+| **Japonés** | `教育 AI` | **`1.353`** | **`21`** | 🔴 **NO es una pierna japonesa — ver abajo** |
+| **Chino** | `教育 人工智能` | **`133`** | **`10`** | 🟢 Pierna real |
+| **Coreano** | `교육 인공지능` | **`47`** | **`0`** | 🟢 Pierna real, y da CERO |
+
+🔴 **PRIMER HALLAZGO, Y DESCALIFICA UN TERCIO DEL ENCARGO: `教育` ES LA MISMA CADENA EN JAPONÉS Y EN
+CHINO.** Medido con `comm -12` sobre los `100` primeros de cada pierna: **`16` *slugs* compartidos**, y la
+cabeza ≥ `100`★ es **la misma** (`fighting41love/funNLP` `85.173`★, `Dujltqzv/Some-Many-Books` `27.589`★,
+`cirosantilli/china-dictatorship` `3.418`★, `gege-circle/.github` `2.171`★). 🟢 **Control que lo prueba:
+`comm -12` entre coreano y chino da `0`** — el *hangul* sí separa. ⇒ 📌 **Las «tres piernas CJK» de
+`911-G3` son DOS: una ideográfica (ja+zh confundidas) y una coreana. Un plano escrito en caracteres Han no
+se puede dividir por país con una consulta de texto.**
+
+### 🔵 Filas NUEVAS que el censo aporta — `6`, todas con *slug* vivo y licencia servida verificada
+
+**Canal `A`: `git ls-remote --heads` ⇒ VIVO. Canal `B`: `curl -sf` sobre `raw.githubusercontent.com`,
+`5` nombres de fichero × `2` ramas. Instrumento: `compose/code/p1135-anclas/verificar.sh`.**
+
+| Repo | ★ | Licencia | `LICENSE` servido | Palabras norm. | Qué es |
+|---|---|---|---|---|---|
+| [`nicejade/gpt-wordbook`](https://github.com/nicejade/gpt-wordbook) | `216` | **MIT** | `200`, `1.076` B | **`165`** | Vocabulario de inglés generado por LLM; análisis léxico profundo por palabra |
+| [`liangdabiao/AI-generated-English-podcast-videos`](https://github.com/liangdabiao/AI-generated-English-podcast-videos) | `197` | **MIT** | `200`, `1.061` B | **`165`** | Genera vídeo educativo corto de inglés: diálogo a dos voces, locución e imágenes |
+| [`Haleshot/Deep-ML`](https://github.com/Haleshot/Deep-ML) | `104` | **MIT** | `200`, `1.065` B | **`165`** | Plataforma de retos de *deep learning* y educación en IA |
+| [`yanlin-cheng/skill-thesis-writer`](https://github.com/yanlin-cheng/skill-thesis-writer) | `239` | ⚠️ **MulanPSL-2.0** | `200`, `9.247` B | — | Habilidad de redacción de TFG/TFM; cubre explícitamente pedagogía |
+| [`philippwulff/TUM_RCI`](https://github.com/philippwulff/TUM_RCI) | `149` | **Apache-2.0** | `200`, `11.357` B | **`1.416`** | Apuntes de *Robotics, Cognition, Intelligence* (TUM) — CONTENIDO, no herramienta |
+| [`wanjunshe/Python-Tensorflow-`](https://github.com/wanjunshe/Python-Tensorflow-) | `116` | 🔴 `NOASSERTION` | — | — | Temario de «ingeniero full-stack de IA» y preparación del examen nacional chino de nivel 2 |
+
+🔴 **`yanlin-cheng/skill-thesis-writer` NO entra en el estante reutilizable: `MulanPSL-2.0` es una concesión
+china permisiva pero FUERA del trío (MIT / Apache-2.0 / BSD) que esta casa declara apto, y su texto va en
+chino.** 🔵 **Se publica la fila porque es un hallazgo real y porque el cliente debe saber que existe, no
+porque se pueda componer sin consultar.**
+
+### 🔴 MINA DE CABECERA — las filas ≥ `100`★ de `教育 AI` son MAYORITARIAMENTE PROPAGANDA, NO EDUCACIÓN
+
+De las `21` filas japonesas sobre `100`★, **`6` son réplicas de propaganda política**
+(`cirosantilli/china-dictatorship` y tres copias de seguridad suyas, `zpc1314521/PCL2`,
+`panbinibn/OpenPacketFix_`), más `szkane/ClashRuleSet` (reglas de proxy), `uyoufu/UZonMail` (envío masivo
+de correo) y `FlyingIceyyds/BW16-Tools` (herramienta de seguridad inalámbrica). **El token `教育` aparece
+dentro de sus descripciones largas.** ⇒ 🔴 **Contaminación concentrada EN LA CABEZA, que es justo donde un
+censo por ★ mira. Se declara antes de dar ninguna proporción.**
+
+### 🎯 Marcador del experimento central del sobre — `H97`, celda a celda
+
+| Id | Marco | Objeto | Predicho | Medido | Error | Signo que exigía `H97` | Veredicto |
+|---|---|---|---|---|---|---|---|
+| **`97-PA`** | A LO SUMO | MUNDO | `3` | **`4`** | **`−1`** | por DEFECTO | 🟢 **CUMPLE `H97`** |
+| **`97-PB`** | AL MENOS | MUNDO | `1` | **`0`** | **`+1`** | por EXCESO | 🟢 **CUMPLE `H97`** |
+| **`97-PC`** | A LO SUMO | CORPUS PROPIO | `12` | **`6`** | **`+6`** | por DEFECTO | 🔴 **LO VIOLA** |
+| **`97-PD`** | AL MENOS | CORPUS PROPIO | `30` | **`24`** | **`+6`** | por EXCESO | 🟢 **CUMPLE `H97`** |
+
+🟢 **`H97` CUMPLE EN `3` DE `4` CELDAS, y la única que la viola es `A LO SUMO × CORPUS PROPIO`.**
+🔴 **Pero el reparto NO es el que `H97` describe, y decirlo así sería quedarse con la mitad cómoda: las
+dos celdas del CORPUS PROPIO fallan las DOS por EXCESO (`+6` y `+6`), con marcos opuestos.** ⇒ **Sobre el
+corpus propio el marco es IRRELEVANTE; sobre el mundo, el marco parte el signo exactamente (`−1` frente
+a `+1`).**
+
+⇒ 📌 **`97-L5`, y se formula con su acotación puesta: el MARCO gobierna el signo cuando el objeto es
+EXTERNO; cuando el objeto soy yo mismo, el marco no interviene y las dos predicciones salen sobrestimadas.**
+
+⚠️ **RESERVA DE INSTRUMENTO SOBRE `97-PD`, declarada porque cambia la cifra: es una medición
+AUTORREFERENTE.** Cuenta las tablas que este pase añade, y **escribir el resultado añade tablas**: la
+primera ejecución dio `22`, y tras redactar el diagnóstico de `97-L9` y el cuadro de higiene dio **`24`**.
+🟢 **Se publica el valor de la ÚLTIMA auditoría anterior al commit, que es el único con significado
+("lo que el pase dejó escrito"), y se dice que la cifra se movió.** 🔴 **Una predicción sobre el propio
+diff no tiene punto fijo, y quien la vuelva a pre-registrar debe fijar el momento de medida en el sobre.**
+
+🔴 **LO QUE ESTO *NO* AUTORIZA A DECIR, y se declara porque la tentación es evidente: «me sobrestimo
+siempre».** El `p1134` midió DOS predicciones sobre su propio corpus y le salieron de signos OPUESTOS
+(`96-P1` `+396` por DEFECTO, `96-P3` `−194` por EXCESO). **Sumadas a las dos de hoy son `4`
+observaciones del corpus propio: `3` por exceso y `1` por defecto.** ⇒ **Con `n = 4` no hay ley, hay
+tendencia.** 🟢 **`96-L1` (el objeto no fija el signo) SIGUE EN PIE y no se toca; `H97` queda apoyada
+débilmente y sólo del lado de fuera. Ninguna de las dos se declara refutada, y ninguna confirmada.**
+
+⚠️ **`97-PA` — CRITERIO DECLARADO, porque de él depende el signo.** «Educativo y nuevo» = la descripción
+propia del repo nombra enseñanza, aprendizaje, alumnado, examen o materia, **Y** `grep -oF '<slug>'` sobre
+los `8` ficheros vivos da `0`. Los cuatro: `skill-thesis-writer`, `gpt-wordbook`,
+`AI-generated-English-podcast-videos`, `Python-Tensorflow-`.
+⚠️ **`97-PB` — SE PUBLICAN LAS DOS LECTURAS, para que nadie pueda decir que el signo se eligió después.**
+**Alcance ESTRICTO** (las `4` consultas web del *prompt*, que es lo que el sobre dijo): **`0`** — cada
+nombre que devolvieron ya estaba en la KB (`OpenHands` `307`, `OpenClaw` `254`, `HKUDS/DeepTutor` `991`,
+`education-agent-skills` `445`, `openeducat` `1.521`, `openSIS` `458`, `browser-use` `133`,
+`generative-ai-for-beginners` `154`, `AI-For-Beginners` `203`, `Dify` `136`, `langflow` `47`). **Alcance
+AMPLIO** (sumando las piernas inglesas de `search/repositories`): **`1`** (`Haleshot/Deep-ML`, MIT, `104`★)
+⇒ **acierto exacto, error `0`.** 🟢 **Bajo NINGUNA de las dos lecturas falla por defecto, de modo que el
+veredicto de la celda no depende del alcance.**

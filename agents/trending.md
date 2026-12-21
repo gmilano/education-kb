@@ -4,6 +4,195 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1135) — **🥇🥇🥇 LA CONSTANTE DE PALABRAS DE ESTA CASA ES UN RESUMEN CON COLISIONES, Y UNA COLISIONÓ AL PRIMER INTENTO: DOS `Apache-2.0` CON CLÁUSULAS OPERATIVAS DISTINTAS DAN EL MISMO `1.416`**
+
+🟢 **La nominación `1` del `p1134` mandaba pagar `G1134-3` y se paga y se cierra** (ver `agents/top.md`
+`Pase 97`). 🟢 **La nominación `2` mandaba barrer `G1134-1` con las dos coordenadas y se barre.** 🥇 **Pero
+el hallazgo que manda en este pase no estaba nominado: salió de comprobar, por curiosidad, si la constante
+de `Apache-2.0` que esta casa publica desde el `p1133` se reproducía en ficheros que no había visto.**
+
+### 🥇🥇🥇 TITULAR — `97-L1`: UN `1.416` QUE CUADRA **NO** DEMUESTRA QUE LA LICENCIA ESTÉ ÍNTEGRA
+
+Se descargaron **cuatro** ficheros que GitHub etiqueta `Apache-2.0`, de cuatro repositorios distintos, y se
+midieron con el **normalizador del `p1134` copiado LITERAL** de `compose/code/p1134-anclas/puerta.sh`
+(instrumento: `compose/code/p1135-constante/adjudicar.sh` y `cruce.sh`).
+
+| Fichero servido | Bytes | Palabras norm. (predicado LETRA) | Predicado NUMÉRICO | Δ |
+|---|---|---|---|---|
+| `philippwulff/TUM_RCI` | `11.357` | **`1.416`** | `1.431` | `15` |
+| `liangxiao777/TeachMeCoding` | `11.358` | **`1.416`** | `1.431` | `15` |
+| `SimonsTang/feifei-companion` | `10.227` | **`1.416`** | `1.433` | `17` |
+| `finch04/online-mooc` | `9.110` | `1.404` | `1.423` | `19` |
+
+🟢 **PRIMERO, LO QUE SALE BIEN Y HAY QUE DECIRLO: el `1.413`/`1.431` del `p1134` SE REPRODUCE EXACTAMENTE**
+sobre dos ficheros que aquel pase nunca tocó. **Su constante no era de su fichero: es real.**
+
+🔴 **SEGUNDO, LO QUE LA ROMPE. `TUM_RCI` y `feifei-companion` dan los dos `1.416` y sus textos NO son el
+mismo texto.** `cmp -s` sobre los normalizados ⇒ **DIFIEREN**. El `diff` palabra a palabra dice
+exactamente dónde:
+
+| Cambio en `feifei-companion` | Palabras |
+|---|---|
+| Borra «`an example is provided in the Appendix below`» de la definición de *Derivative Works* | **`−8`** |
+| Añade «`the`» dos veces (*submitted to **the** Licensor*, *received by **the** Licensor*) | **`+2`** |
+| Cambia «`excluding those notices`» por «`excluding any notices`» en la salvedad del fichero `NOTICE` | **`±0`** |
+| Arrastra un fragmento final («`Licensed under the Apache License Version`») porque, al no tener apéndice, el borrado `/APPENDIX: How to apply/,$d` nunca dispara | **`+6`** |
+
+**`−8 + 2 + 0 + 6 = 0`.** ⇒ 📌 **`97-L1`: la constante de palabras es un RESUMEN (*checksum*) de la
+licencia, y como todo resumen tiene colisiones. Una colisión apareció en la PRIMERA pareja examinada.**
+🔴 **Consecuencia que barre hacia atrás: cada vez que esta KB dijo «`1.416` ⇒ es la Apache-2.0 íntegra»
+afirmaba MENOS de lo que sonaba.** 🟢 **Lo que `1.416` sí sostiene: que el fichero NO está truncado
+(`online-mooc`, `1.404`, sí lo está — le faltan el apéndice y los marcadores de lista `a`/`b`/`c`/`d`).**
+
+🔵 **Y es una colisión con consecuencia comercial, no una curiosidad:** `feifei-companion` es un repositorio
+**de `118`★ ya censado por esta KB `42` veces**, su etiqueta SPDX dice `Apache-2.0`, y sin embargo **le han
+reescrito la definición de obra derivada y la salvedad del `NOTICE`**. ⇒ **Un cliente que reutilice ese
+código bajo «es Apache-2.0» estaría aceptando un texto que no es la Apache-2.0.**
+
+### 🔴 `97-L2` — ANTES DE DECLARAR UN HUECO DE IDENTIFICADOR, SE GREPEA LA PROPIA KB. `G1134-5`, CERRADO Y CON VERGÜENZA
+
+`G1134-5` decía: «`AITutor-EvalKit` sale en el canal de búsqueda y sus **dos** *slugs* plausibles dan
+MUERTO; remedio: el *slug* real». **El *slug* real es `kaushal0494/AITutor-EvalKit`, está VIVO, y
+`grep -oF` sobre los `8` ficheros vivos lo encuentra `43` veces — escrito en `agents/trending.md` desde el
+`p801`, con su identificador de arXiv (`2512.03688`, MBZUAI, `EACL 2026`).**
+
+⇒ 📌 **El `p1134` adivinó dos dueños y no grepeó su propio fichero. El hueco nunca existió: existía la
+laguna de no mirar adentro.** 🔴 **Un pase y una nominación gastados en buscar fuera lo que ya estaba
+dentro.** 🟢 **Lo que sí añade este pase, y es dato nuevo: `kaushal0494/AITutor-EvalKit` NO TIENE FICHERO
+DE LICENCIA** — `curl -sf` sobre `5` nombres × `2` ramas da `404` en los diez, y `search/repositories`
+dice `NOASSERTION`. ⇒ **La afirmación «MIT» que el `p801` ya refutó queda refutada por TERCER canal, y el
+repositorio sigue sin ser reutilizable** (`4`★).
+
+### 🥇 `97-L4` — EL CERO DE LATAM SOBREVIVE A UN CONTROL DE POBLACIÓN PAREADA, Y LA RETIRADA QUE ORDENÓ `96-L3` ERA PREMATURA
+
+El `96-L3` retiró los ceros de LATAM como evidencia regional porque una consulta inglesa *de la misma
+forma* también daba cero. 🔴 **Ese control parea la FORMA. El control que hacía falta parea la POBLACIÓN,
+y hoy había uno a mano sin buscarlo:**
+
+| Pierna | `total_count` | ≥ `100`★ | Observación |
+|---|---|---|---|
+| **Chino** `教育 人工智能` | **`133`** | **`10`** | — |
+| **Castellano** `educacion inteligencia artificial` | **`130`** | **`0`** | 🔴 **Poblaciones pareadas al `1,02×`** |
+| **Portugués** `educacao inteligencia artificial` | `168` | **`0`** | Máximo de la pierna: `4`★ |
+| **Coreano** `교육 인공지능` | `47` | **`0`** | — |
+| Inglés, misma forma | `2.043` | `15` | — |
+| Inglés, corta e idiomática | `1.852` | `13` | **`13` de `13` ya en la KB** |
+
+⇒ 📌 **`97-L4`: con la población IGUALADA (`133` frente a `130`, un `1,02×`), el chino da `10` por encima
+de `100`★ y el castellano da `0`. El umbral y la forma quedan controlados, y el cero NO se disuelve.**
+🟢 **`96-L3` se corrige: el cero hispano/luso vuelve a ser evidencia — pero de otra cosa de la que esta
+casa creía.**
+🔴 **Y la honestidad obliga a la segunda mitad: el COREANO también da `0` sobre `47`.** ⇒ **Lo que el cero
+mide no es «LATAM» sino la AUSENCIA DE UN ANCLA COMUNITARIA CONSOLIDADA en lenguas que no son el inglés ni
+el chino.** 🔵 **Frase defendible ante un cliente LATAM, y es la única: «no hay repositorio educativo de
+referencia en castellano ni en portugués, igual que no lo hay en coreano; el chino sí lo tiene. No es una
+carencia de la región: es una concentración del inglés y el chino».**
+
+### 🔴 DECLARACIÓN DE DEFECTO PROPIO — MI PRIMER INSTRUMENTO ESTABA MAL Y EL DEL `p1134` ESTABA BIEN
+
+🔴 **(1) Mi normalizador borraba texto OPERATIVO.** Escribí `grep -viE '^[[:space:]]*copyright'`, que en
+`Apache-2.0` elimina **`2` líneas del cuerpo** («`copyright notice that is included in or attached to the
+work`»). El `p1134` sólo borra `copyright (c)` y `copyright <dígito>`, y por eso acierta. **Lo cazó el
+cruce `compose/code/p1135-constante/cruce.sh`, que corre los DOS normalizadores sobre los MISMOS bytes:
+la diferencia es `19` · `19` · `27` · `5` palabras** ⇒ 🔴 **no es un desfase constante que se pueda
+corregir restando: interactúa con el texto.** **Mis cifras `1.394`/`1.397` se RETIRAN y no se publican
+como constantes.**
+
+🔴 **(2) `curl -s` sin `-f` escribe el cuerpo del `404` en el fichero de salida.** Un «`404: Not Found`» de
+**`14` B** entró en mi puerta de constantes y salió informado como licencia de **familia `OTRA`, `2`
+palabras**. **Mismo fallo PERMISIVO que el `p1134` catalogó para `gh api` (`96`, cuerpo de rechazo
+*truthy*), con otro instrumento.** 🟢 **Parche aplicado y en el repositorio: la puerta RECHAZA en voz alta
+todo fichero < `200` B en vez de contar sus palabras.** 🟢 **Y el control inventado
+`gmilano/repo-inventado-control-97` da `MUERTO` + `404` en los dos canales ⇒ el instrumento parcheado
+discrimina.**
+
+### 🔎 Minas de este pase — serie LOCAL `#512`–`#520`, siguiente libre **`#521`**
+
+- **`#512`** 🔴 **El canal de búsqueda vuelve a archivar EAU (`25` prohibiciones, feb-2026) DENTRO de la respuesta de APAC. SEGUNDO pase consecutivo: la mina `#507` no era un accidente, es el comportamiento del canal.** EAU es EMEA.
+- **`#513`** 🥇 `教育 AI` **no es una consulta japonesa**: `教育` es un compuesto Han común al japonés y al chino ⇒ `16/100` *slugs* compartidos y **cabeza ≥`100`★ idéntica**. El coreano sí separa (`comm -12` con el chino = `0`).
+- **`#514`** `curl -s` sin `-f` deja el cuerpo del `404` en el fichero; `14` B informados como licencia.
+- **`#515`** Un normalizador que borra por `^copyright` se come cláusulas operativas de `Apache-2.0`; desfase `19`/`19`/`27`/`5`, **no constante**.
+- **`#516`** 🥇 **El *slug* «desconocido» de `G1134-5` estaba en mi propio fichero `43` veces desde el `p801`.**
+- **`#517`** `grep -ohiF` por NOMBRE corto de producto no es censo de *slug*: `openSIS` da `458` y `EduSec` `0`; `Unifiedtransform` `6` y `Gosfem` `2`. **La cifra alta la fabrica la subcadena.**
+- **`#518`** 🔴 De las `21` filas ≥`100`★ de `教育 AI`, **`6` son réplicas de propaganda política** y otras `3` son proxy, correo masivo y seguridad inalámbrica. **La contaminación se concentra EN LA CABEZA, que es donde mira un censo por ★.**
+- **`#519`** 🥇 **El clasificador de licencias de GitHub etiqueta `Apache-2.0` un texto con las cláusulas operativas reescritas** (`feifei-companion`). **La etiqueta SPDX DISCRIMINA DE MENOS; los bytes, DE MÁS.**
+- **`#520`** 🥇🥇 **El regex de separador de tabla de esta casa, `^\|[ :-]+\|`, lleva un ESPACIO en la clase y por eso casa con filas de datos de primera celda vacía: `238` de `6.947` (`3,4 %`). Los `434` «separadores sin cabecera» caen a `0` al corregirlo.**
+
+### 🎯 Marcador del sobre `p1135` — `12` predicciones de pase + el `2×2`
+
+| Id | Predicción | Medido | Veredicto |
+|---|---|---|---|
+| `97-P1` | `3` consultas CJK responden, `0` × `403` | `rc=0` en las tres | 🟢 **ACIERTO** |
+| `97-P2` | Control inglés del MISMO orden que el CJK (< `10×`) | `1,51×` (ja) · **`15,4×` (zh)** · **`43,5×` (ko)** | 🔴 **FALLO en `2` de `3`** |
+| `97-P3` | `0` agentes educativos nuevos por la consulta saturada | `0` (14.ª medición) | 🟢 **ACIERTO** |
+| `97-P4` | `0` repos nuevos por `github trending education AI 2026` | `0`: `DeepTutor`, `education-agent-skills`, `llamatutor`, `generative-ai-for-beginners` ya censados | 🟢 **ACIERTO** |
+| `97-P5` | `0` plataformas LMS/SIS permisivas (13.º pase) | `0` — y dos medidas nuevas, ver `verticals/solutions.md` | 🟢 **ACIERTO** |
+| `97-P6` | `0` cifras de mercado citables (19.º pase) | `3` cifras para 2025, `0` contrastables | 🟢 **ACIERTO** |
+| `97-P7` | Forma de la obligación sin cambio × `4` regiones | `4` de `4` sin cambio | 🟢 **ACIERTO** |
+| `97-P8` | `AITutor-EvalKit` sigue sin *slug* vivo | 🔴 **VIVO, y ya estaba en la KB `43` veces** | 🔴 **FALLO** |
+| `97-P9` | `G1134-2`: los indecidibles no bajan del `25 %` | 🔴 **NO MEDIDO — ver abajo** | ⚪ **NO EJECUTADA** |
+| `97-P10` | `0` terceros ejecutados, `0` acciones hacia fuera | `0` y `0` | 🟢 **ACIERTO** |
+| `97-P11` | `rotation.json` a la rama de sesión, no a `main` | así se hizo | 🟢 **ACIERTO** |
+| `97-P12` | LATAM `0` ≥`100`★ **y** el control lo deja sin valor regional | `0` ✅ · 🔴 **pero el control pareado por POBLACIÓN lo VALIDA** | 🟡 **PARCIAL: acierta el número, falla la lectura** |
+
+⚪ **`97-P9` NO SE EJECUTÓ, y se dice en vez de rellenarla.** La nominación `3` del `p1134` mandaba fijar la
+población y variar sólo el clasificador de los `1.043`/`1.097` indecidibles. **Este pase prefirió gastar el
+tiempo en `G1134-3` (nominación `1`, la de mayor valor declarado) y en la colisión de `97-L1`, que no
+estaba nominada.** 🔴 **`G1134-2` sigue ABIERTO con la misma deuda y sin un pase de avance. No se
+reescribe la predicción: se declara no medida.**
+
+🔴 **CUATRO fallos y una no ejecutada, publicados con su número.** 🟢 **Y el fallo de `97-P8` es el que más
+paga: sin él, `97-L2` no existiría.**
+
+### 🥇🥇🥇 TERCER HALLAZGO DE INSTRUMENTO, Y CORRIGE UN NÚMERO QUE PUBLICA TODA LA FLOTA: NO HAY SEPARADORES HUÉRFANOS, HAY UN REGEX QUE SE COME EL ESPACIO
+
+La puerta de higiene de este pase salió **ROJA** con «`1` tabla sin fila». **Se escribió un segundo
+detector para localizarla y dio `7`, no `1`.** 🔴 **Dos puertas mías discrepando sobre el mismo corpus —el
+mismo defecto de segundo orden que el `p1134` se halló a sí mismo—, y esta vez las DOS estaban mal por la
+MISMA causa.**
+
+**Causa, medida y no deducida:** el regex de separador que esta casa usa, **`^\|[ :-]+\|`**, tiene un
+ESPACIO dentro de la clase de caracteres. ⇒ **Casa también con una fila de datos cuya primera celda está
+vacía**, del tipo `| | **168** | **128** |` (filas de total y de continuación, que esta KB usa a montones).
+
+| Magnitud sobre los `9` ficheros | Regex viejo `^\|[ :-]+\|` | Regex corregido (exige `---`) |
+|---|---|---|
+| Líneas que casan | **`6.947`** | **`6.709`** |
+| De ellas, NO son separadores | **`238`** (`3,4 %`) | `0` |
+| Cabeceras detectadas | `6.513` | **`6.709`** |
+| 🆕 **Separadores sin cabecera** | **`434`** | 🟢 **`0`** |
+| 🆕 **Tablas sin fila** | `1` (y `7` con el otro detector) | 🟢 **`0`** |
+
+⇒ 📌 **`97-L9`: los «separadores sin cabecera» que esta KB lleva pases declarando PREEXISTENTES —`44` en
+el `p1134`— NO EXISTEN. Eran filas de datos con la primera celda vacía, contadas como separadores por un
+regex cuya clase `[ :-]` incluye el espacio.** 🟢 **Con el regex corregido, separadores reales y cabeceras
+coinciden EXACTAMENTE: `6.709 = 6.709`, y las tablas sin fila son `0`.**
+
+🔴 **Y barre hacia atrás más allá de esta KB:** el mismo recuento con la misma forma aparece en los
+informes de higiene de otras industrias de la flota (`technology` `62` publicó `935` tablas / `935`
+cabeceras / `0` tablas sin fila con este estilo de puerta). **No se afirma que aquellos números estén mal
+—no se han re-medido—, se afirma que el instrumento que los produjo cuenta de más y que son
+RE-VERIFICABLES por una línea de `grep`.** 🔵 **Remedio y coste: `grep -cE '^\|[-: |]*-{3,}[-: |]*\|'`
+en lugar del viejo. Un carácter de diferencia en el guion, cero en el resultado.**
+🟢 **El parche está aplicado y commiteado en `compose/code/p1135-higiene/auditoria.sh`, y la puerta
+re-ejecutada sale VERDE sin tocar un solo fichero de datos.**
+
+### ✅ HIGIENE — LA AUDITORÍA CORRIÓ ANTES DEL COMMIT
+
+**Ver el bloque de higiene completo al final de `intel/market.md`.** 🟢 **Sobre re-verificado al cerrar
+contra la copia de fuera del repositorio: `cmp -s` ⇒ IDÉNTICO, `10.880` B, `sha256_12 727957d27193`,
+sellado a las `22:36:40Z` — antes de la primera búsqueda web y de la primera llamada a
+`search/repositories`.**
+
+⚠️ **ENTORNO:** `gmilano/education-kb` **NO estaba en el conjunto autorizado y necesitó `add_repo`
+(`access: push`). Decimocuarta industria consecutiva.** 🟢 **Dato nuevo: `git ls-remote` sobre
+`education-kb` da `2` ramas (`main`, `master`) ⇒ este repositorio NO sufre el atasco de `3.179` ramas que
+el `p1134` midió en `globant-kb`.**
+🔴 **CERO acciones hacia fuera: `0` *issues*, `0` PR, `0` comentarios, 43.ª pasada consecutiva — y hoy
+había DOS casos reales (`G1134-4`, el titular vacío de Lichen, y el nuevo `G1135-1`, la `Apache-2.0`
+reescrita de `feifei-companion` que su propio autor casi con seguridad no sabe que difiere). NADIE MIRA
+ESTA EJECUCIÓN EN VIVO ⇒ DECLARADO Y NO HECHO.**
+
 ## `2026-12-21` (p1134) — **🥇🥇🥇 EL SOBRE PRE-REGISTRÓ DOS PREDICCIONES DE OBJETO DISTINTO PARA FALSAR UNA LEY DE LA CASA, Y LA LEY CAE: EL OBJETO NO DETERMINA EL SIGNO DEL SESGO**
 
 **Sobre `compose/predicciones_p1134.md` SELLADO antes de la primera búsqueda web y de la primera llamada a

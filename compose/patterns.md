@@ -13239,3 +13239,102 @@ en castellano y portugués; ninguno supera `100`★, de modo que no hay un ancla
 lengua local — pero tampoco la hay en inglés bajo una consulta de la misma forma, así que esto describe el
 umbral, no la región.»* 🟢 **Y el dato que sí es regional viene de tercero: `92 %` de estudiantes LATAM usa
 IA con regularidad y `67 %` semanalmente, POR ENCIMA del `≈54 %` semanal global.**
+
+## Pase 97 (`p1135`, 2026-12-21) — recetas `P838`–`P841` y `Pattern 73`
+
+### `Pattern 73` — Verifica la licencia por DIFF, no por número: el número no distingue manipulado de íntegro (`97-L1`)
+
+**Medido en una sola pasada sobre cuatro ficheros `Apache-2.0` servidos:** `1.416` · `1.416` · `1.416` ·
+`1.404`, y **dos de los tres `1.416` son textos distintos** (`cmp -s` ⇒ DIFIEREN; `diff` palabra a palabra:
+`−8` en *Derivative Works*, `+2` en *Contribution*, `+6` de arrastre final, suma `0`).
+
+🔵 **Procedimiento de entrega, en tres pasos y por orden de coste:**
+1. **Número (barato, `~1` s):** cuenta palabras normalizadas. **Sirve para una sola cosa: detectar
+   TRUNCAMIENTO.** `1.404` sobre `Apache-2.0` ⇒ le faltan el apéndice y los marcadores de lista.
+2. **`diff` contra el canónico (barato también, y es el que decide):**
+   `diff <(curl -sf https://www.apache.org/licenses/LICENSE-2.0.txt) LICENSE`.
+   🔴 **Este paso NO es opcional en un entregable con cesión de responsabilidad: es el único que detecta
+   que a tu dependencia le reescribieron la definición de obra derivada.**
+3. **Ausencia (el peor caso y el más frecuente en este estante):** si `curl -sf` sobre `LICENSE`,
+   `LICENSE.md`, `LICENSE.txt`, `LICENCE` y `COPYING` en `main` **y** `master` da `404` en los diez,
+   **no hay concesión** y el repositorio NO entra en ninguna receta, tenga las ★ que tenga.
+
+🔴 **Frase que NO debe ir a una propuesta:** «verificamos que la licencia es la Apache-2.0 íntegra porque
+el recuento cuadra».
+🟢 **Frase que SÍ:** «verificamos la licencia por diferencia contra el texto canónico de la Apache
+Software Foundation; el recuento sólo nos dice si está completa».
+
+### `P838` — Tutor de vocabulario inglés desplegable sobre LMS copyleft, con las tres piezas MIT verificadas hoy
+
+**Piezas** (las tres con `LICENSE` servido `200`, `165` palabras normalizadas, `git ls-remote` VIVO):
+`https://github.com/nicejade/gpt-wordbook` (**MIT**, `216`★, análisis léxico profundo por palabra) ·
+`https://github.com/liangdabiao/AI-generated-English-podcast-videos` (**MIT**, `197`★, vídeo corto con
+diálogo a dos voces y locución) · `https://github.com/Haleshot/Deep-ML` (**MIT**, `104`★, banco de retos
+con evaluación automática) · el LMS del cliente **por API**.
+
+**Cableado:** el LMS exporta la lista de vocabulario de la unidad → `gpt-wordbook` genera la ficha léxica
+profunda de cada término → `AI-generated-English-podcast-videos` convierte las fichas en un vídeo de
+`60`–`90` s con diálogo y apoyo visual → `Deep-ML` aporta el patrón de reto autoevaluado para la
+comprobación → las notas vuelven al LMS por su API.
+🟢 **Las tres concesiones son MIT y permiten producto cerrado encima.**
+🔴 **El LMS NO se deriva** (`Pattern 72`): Moodle es **GPL-3.0** (`35.147` B, `COPYING.txt`, **no**
+`LICENSE`) y Open edX es **AGPL-3.0** (`35.136` B). **La integración es por API y los tres agentes corren
+en proceso propio.**
+⚠️ **Los tres repos son de autoría china y su documentación principal va en chino: presupuesta la
+traducción del README, no del código.**
+
+### `P839` — Puerta de licencia de TRES canales, escrita y ejecutada en este pase
+
+**Instrumentos en el repositorio, no prometidos:** `compose/code/p1135-anclas/verificar.sh` (canal `A`
+`git ls-remote` + canal `B` `curl -sf` sobre `5` nombres × `2` ramas) ·
+`compose/code/p1135-constante/adjudicar.sh` (normalizador de la casa × dos predicados) ·
+`compose/code/p1135-constante/cruce.sh` (dos normalizadores sobre los mismos bytes).
+
+| Canal | Qué responde | Defecto conocido y medido |
+|---|---|---|
+| `git ls-remote` | ¿el *slug* existe? | Ninguno detectado; **control inventado `gmilano/repo-inventado-control-97` ⇒ MUERTO** |
+| `curl -sf` sobre `raw` | ¿hay texto de concesión? | 🔴 **Sin `-f` escribe el cuerpo del `404` como fichero. Parche: RECHAZAR < `200` B** |
+| Recuento normalizado | ¿está completo el texto? | 🔴 **Colisiona: no distingue manipulado de íntegro (`97-L1`)** |
+
+🔵 **Uso comercial:** es la puerta que permite entregar un inventario de dependencias con un veredicto por
+fila y la causa escrita al lado, en vez de una lista de etiquetas SPDX copiadas de GitHub —**que hoy se ha
+medido que mienten por omisión** (mina `#519`).
+🔴 **Y lleva su propio aviso: la PRIMERA ejecución de este pase informó una licencia de `14` B y familia
+`OTRA`, que era un cuerpo de rechazo. Se cuenta porque callarlo sería fabricar un verde.**
+
+### `P840` — Censo de suministro por región cuando la región no es un campo de GitHub (`97-L3` + `97-L4`)
+
+**Instrumento:** `compose/code/p1135-cjk/censo.sh` + `extraer.sh`. **Procedimiento, obligatorio antes de
+afirmar nada sobre el suministro de una región:**
+
+1. **Consulta en lengua local** y anota `total_count` **y** las filas ≥ umbral.
+2. 🔴 **Control pareado por POBLACIÓN, no por forma.** Busca una pierna de OTRA lengua cuyo `total_count`
+   se parezca al tuyo (hoy: chino `133` frente a castellano `130`, `1,02×`) y compara las filas ≥ umbral.
+   **Si las poblaciones son iguales y los resultados no, el cero es del mundo.** **Si sólo pareas la FORMA,
+   confundes el cero del instrumento con el cero del mundo, que es lo que hizo `96-L3`.**
+3. 🔴 **Comprueba que tus piernas son independientes.** `comm -12` entre cada par. **`16/100` compartidos y
+   cabeza idéntica ⇒ una sola pierna disfrazada de dos** (japonés y chino comparten `教育`).
+4. **Declara la contaminación de la CABEZA antes de dar cualquier proporción** (hoy `9` de `21` filas
+   japonesas ≥`100`★ no son educación).
+
+🔵 **Lo que se le puede decir a un cliente LATAM, y es verdad medida:** *«no hay repositorio educativo de
+referencia en castellano ni en portugués —`130` y `168` proyectos, ninguno por encima de `100`★, máximos de
+`2`★ y `4`★—, y tampoco lo hay en coreano; el chino y el inglés sí lo tienen. No es una carencia de la
+región: es una concentración en dos lenguas.»* 🟢 **Y el dato de uso apunta al revés: `92 %` del
+estudiantado LATAM usa IA con regularidad y `67 %` semanalmente, por encima del `≈54 %` global.**
+
+### `P841` — Antes de salir a buscar un identificador, grepea tu propia base (`97-L2`)
+
+**Coste: una orden. Rendimiento medido hoy: un hueco entero y una nominación.**
+
+```
+grep -noF 'NombreDelProyecto' agents/*.md repos/*.md verticals/*.md intel/*.md compose/*.md
+```
+
+🔴 **Caso real de este pase:** `G1134-5` mandaba encontrar «el *slug* real» de `AITutor-EvalKit`. El
+`p1134` probó **dos dueños inventados**, los dos dieron `MUERTO`, y declaró el hueco. **El *slug* correcto,
+`kaushal0494/AITutor-EvalKit`, llevaba `43` apariciones en `agents/trending.md` desde el `p801`, con su
+identificador de arXiv al lado.**
+⚠️ **Con la reserva de la mina `#517`: `grep` por NOMBRE CORTO de producto no es censo de *slug*
+(`openSIS` da `458` apariciones y nadie había mirado su licencia — que resulta no existir). El `grep`
+localiza; no acredita.**

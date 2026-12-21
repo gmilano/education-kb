@@ -4,6 +4,56 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1135) — **🥇🥇🥇 EL CENSO CJK SE ABRE Y DA `31` FILAS SOBRE `100`★, PERO DOS DE SUS TRES PIERNAS MIDEN LA MISMA POBLACIÓN: `教育` ES LA MISMA CADENA EN JAPONÉS Y EN CHINO**
+
+🟢 **`G1134-3` CERRADO.** `911-G3` llevaba **cinco pases** declarada inalcanzable. **Siete consultas a
+`gh api -X GET search/repositories`, `rc=0` en las siete, `0` × `403`** — tercera confirmación de `96-L4`.
+Instrumento en el repositorio: `compose/code/p1135-cjk/censo.sh`.
+
+| Pierna | Consulta | `total_count` | ≥ `100`★ | Máximo ★ |
+|---|---|---|---|---|
+| Japonés | `教育 AI` | `1.353` | **`21`** | `85.173` |
+| Chino | `教育 人工智能` | `133` | **`10`** | `85.173` |
+| Coreano | `교육 인공지능` | `47` | **`0`** | `41` |
+| Inglés, misma forma | `education artificial-intelligence` | `2.043` | `15` | `847` |
+| Inglés, corta e idiomática | `AI tutor education` | `1.852` | `13` | `29.515` |
+| Castellano | `educacion inteligencia artificial` | `130` | **`0`** | `2` |
+| Portugués | `educacao inteligencia artificial` | `168` | **`0`** | `4` |
+
+🔴 **La pierna japonesa NO es japonesa.** `comm -12` sobre los `100` primeros: **`16` *slugs* compartidos
+con la china, y la cabeza ≥`100`★ es idéntica**. Control que cierra el diagnóstico: **`comm -12` entre
+coreano y chino = `0`.** ⇒ 📌 **Las «tres piernas CJK» son DOS. Un plano escrito en Han no se divide por
+país con texto libre.**
+
+🔴 **Y la cabeza está contaminada donde más duele.** De las `21` filas japonesas ≥`100`★, **`6` son réplicas
+de propaganda política** (`cirosantilli/china-dictatorship` + `3` copias de seguridad, `zpc1314521/PCL2`,
+`panbinibn/OpenPacketFix_`), más `szkane/ClashRuleSet`, `uyoufu/UZonMail` y `FlyingIceyyds/BW16-Tools`.
+**El token `教育` vive dentro de sus descripciones largas.** ⇒ **`9` de `21` no son educación: `43 %` de
+contaminación EN LA CABEZA, declarado antes de dar ninguna otra proporción.**
+
+### 🟢 Lo que el censo sí entrega — `6` repositorios nuevos, los `3` MIT verificados en dos canales
+
+| Repo | ★ | Licencia | Canal `A` (`ls-remote`) | Canal `B` (`raw`) | Palabras |
+|---|---|---|---|---|---|
+| [`nicejade/gpt-wordbook`](https://github.com/nicejade/gpt-wordbook) | `216` | MIT | VIVO | `200`, `1.076` B | `165` |
+| [`yanlin-cheng/skill-thesis-writer`](https://github.com/yanlin-cheng/skill-thesis-writer) | `239` | MulanPSL-2.0 | VIVO | `200`, `9.247` B | — |
+| [`liangdabiao/AI-generated-English-podcast-videos`](https://github.com/liangdabiao/AI-generated-English-podcast-videos) | `197` | MIT | VIVO | `200`, `1.061` B | `165` |
+| [`philippwulff/TUM_RCI`](https://github.com/philippwulff/TUM_RCI) | `149` | Apache-2.0 | VIVO | `200`, `11.357` B | `1.416` |
+| [`wanjunshe/Python-Tensorflow-`](https://github.com/wanjunshe/Python-Tensorflow-) | `116` | 🔴 `NOASSERTION` | VIVO | — | — |
+| [`Haleshot/Deep-ML`](https://github.com/Haleshot/Deep-ML) | `104` | MIT | VIVO | `200`, `1.065` B | `165` |
+
+🔴 **`philippwulff/TUM_RCI` tiene su `LICENSE` en `master`, NO en `main`** — el primer intento del pase
+(`main/LICENSE`) dio `404` en los tres nombres probados. **Un censo de licencia que fija la rama por
+convención pierde ficheros que existen.**
+
+### 🔴 `97-P2` FALLA EN `2` DE `3`, Y SE PUBLICA CON SU NÚMERO
+
+El sobre predijo que el control inglés daría un recuento del **mismo orden de magnitud** que cada pierna
+CJK (factor < `10×`). **Medido: `1,51×` contra el japonés (✅), `15,4×` contra el chino (🔴) y `43,5×`
+contra el coreano (🔴).** ⇒ **La predicción era de una sola cifra para tres poblaciones de tamaños
+radicalmente distintos, y por eso no podía acertar.** 🟢 **El fallo tiene rendimiento: es lo que obliga a
+pasar del control pareado por FORMA al control pareado por POBLACIÓN, que es de donde sale `97-L4`.**
+
 ## `2026-12-21` (p1134) — **🥇🥇🥇 `gh api search/repositories` NO DA `403`: UN HUECO DECLARADO CONTRA «LA API DE GITHUB» LLEVABA PASES CERRANDO UN CANAL QUE ESTABA ABIERTO**
 
 **Operador declarado (obligación `75`):** `gh api -X GET search/repositories -f q='…' -f per_page=100`,

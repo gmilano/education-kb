@@ -6605,3 +6605,72 @@ por EXCESO.** **Decimotercera medición de la pierna de agentes con `0` nuevos.*
 🟢 `Submitty/Lichen` **VIVO** · 🟢 `Jasig/SSP` **VIVO como repositorio, MUERTO como proyecto** (la
 distinción importa: `ls-remote` mide que el *ref* existe, **no** que alguien lo toque) ·
 🔴 control inventado `gmilano/repo-inventado-control-96` **MUERTO** ⇒ el instrumento discrimina.
+
+## Pase 97 (`p1135`, 2026-12-21) — 🥇🥇🥇 `GPL-3.0` RECIBE SU PRIMERA CONSTANTE EN ESTA CASA, Y EL CANAL DE BYTES QUEDA DESCALIFICADO COMO JUEZ DE IDENTIDAD DE TEXTO
+
+El `p1133` dejó escrito que «`GPL-3.0` no es un texto sino al menos DOS, y el control de byte idéntico sólo
+probaba que dos ficheros salieron del mismo emisor». **Este pase lo adjudica con dos ficheros servidos de
+proyectos fundacionales del estante educativo, y el veredicto corrige a los dos lados.**
+
+| Fichero servido | Bytes | Familia | Palabras norm. (LETRA) | Predicado NUMÉRICO | Δ |
+|---|---|---|---|---|---|
+| `moodle/moodle` · `main/COPYING.txt` | **`35.147`** | GPL-3.0 | **`5.641`** | `5.700` | `59` |
+| `changeweb/Unifiedtransform` · `master/LICENSE` | **`35.148`** | GPL-3.0 | **`5.641`** | `5.700` | `59` |
+| `openedx/edx-platform` · `master/LICENSE` | `35.136` | **AGPL-3.0** | **`5.618`** | `5.679` | `61` |
+
+🥇 **`97-L6`: DOS ficheros `GPL-3.0` separados por UN byte dan la MISMA palabra en las cinco coordenadas.**
+⇒ **El byte que los separa no es una palabra** (espaciado o salto final). 🔴 **Luego el canal de bytes
+DISCRIMINA DE MÁS: dice «dos textos» donde hay uno.** 🟢 **Y la constante de palabras sí separa lo que hay
+que separar: `AGPL-3.0` da `5.618` frente a `5.641`, de modo que distingue las dos familias que más se
+confunden en una propuesta** — `edx-platform` es **AGPL**, no GPL, y la diferencia tiene consecuencia de red
+para un cliente.
+
+⇒ 📌 **Junto con `97-L1` (ver `agents/trending.md`) queda el cuadro completo de los TRES canales de
+identidad de una licencia, y cada uno falla de una manera distinta:**
+
+| Canal | Sobre los `4` ficheros `Apache-2.0` de hoy dice | Defecto |
+|---|---|---|
+| **Bytes** | `4` textos (`9.110` · `10.227` · `11.357` · `11.358`) | 🔴 **DE MÁS**: `11.357` y `11.358` son el mismo texto |
+| **Etiqueta SPDX de GitHub** | `1` texto (los cuatro, `Apache-2.0`) | 🔴 **DE MENOS**: uno tiene las cláusulas operativas reescritas |
+| **Constante de palabras** | `2` valores (`1.416` × `3`, `1.404` × `1`) | 🟡 **COLISIONA**: dos de los tres `1.416` no son el mismo texto |
+
+🔵 **Regla práctica que sale de aquí y se puede dar a un equipo de entrega:** **las palabras normalizadas
+detectan TRUNCAMIENTO con fiabilidad** (`online-mooc`, `1.404`, al que le faltan el apéndice y los
+marcadores `a`/`b`/`c`/`d`) **y NO detectan MANIPULACIÓN** (`feifei-companion`, `1.416`, con la definición
+de obra derivada recortada). **Para manipulación hace falta `diff` contra el texto canónico, y no hay
+atajo numérico.**
+
+### 🔵 Repos nuevos del censo CJK — ya verificados, aquí por su valor de base
+
+| Repo | ★ | Licencia | Byte del `LICENSE` | Palabras | Por qué es base y no agente |
+|---|---|---|---|---|---|
+| [`Haleshot/Deep-ML`](https://github.com/Haleshot/Deep-ML) | `104` | **MIT** | `1.065` | `165` | Plataforma de retos: aporta el BANCO DE EJERCICIOS, no el tutor |
+| [`philippwulff/TUM_RCI`](https://github.com/philippwulff/TUM_RCI) | `149` | **Apache-2.0** | `11.357` | `1.416` | Corpus docente universitario reutilizable (robótica y cognición) |
+| [`nnrg/opennero`](https://github.com/nnrg/opennero) | `207` | 🔴 **sin fichero de licencia** | `404` × `10` | — | Plataforma de juego para investigación y docencia en IA — **NO reutilizable** |
+
+🔴 **`nnrg/opennero` se publica con el veredicto pegado, no como hallazgo aprovechable:** `git ls-remote`
+dice **VIVO**, pero `curl -sf` sobre `LICENSE`, `LICENSE.md`, `LICENSE.txt`, `LICENCE` y `COPYING` en
+`main` y en `master` da **`404` en los diez** y `search/repositories` dice `NOASSERTION`. ⇒ **Sin concesión
+expresa no hay permiso: no entra en ninguna receta.** 🟢 **Y el `NOASSERTION` aquí SÍ coincide con la
+ausencia real, lo que NO contradice a `62-L4` de `technology` («`NOASSERTION` es señal de ábrelo»): se
+abrió, y esta vez no había nada dentro.**
+
+### 🟢 La constante MIT, reproducida en tres ficheros que esta casa nunca había visto
+
+| Fichero | Bytes | LETRA | NUMÉRICO | Δ |
+|---|---|---|---|---|
+| `nicejade/gpt-wordbook` | `1.076` | **`165`** | `165` | **`0`** |
+| `Haleshot/Deep-ML` | `1.065` | **`165`** | `165` | **`0`** |
+| `liangdabiao/AI-generated-English-podcast-videos` | `1.061` | **`165`** | `165` | **`0`** |
+
+🥇 **`97-L7` — Y ESTO ACOTA `96-L2`, QUE ERA LA LEY CENTRAL DEL PASE ANTERIOR.** El `96-L2` dijo que una
+cifra de palabras necesita TRES coordenadas, la tercera siendo el *predicado de aceptación*
+(exige-letra vs acepta-numérico). 🔴 **Sobre MIT ese predicado vale CERO: `165 == 165` en los tres
+ficheros, porque el texto MIT no contiene ni un solo *token* puramente numérico tras normalizar.** Y sobre
+las demás familias sí pesa, con magnitudes muy distintas: **`Apache-2.0` `15`–`19`, `GPL-3.0` `59`,
+`AGPL-3.0` `61`.** ⇒ 📌 **La tercera coordenada no es una propiedad del MÉTODO de contar: es una propiedad
+de la FAMILIA contada. `96-L2` se sostiene pero deja de ser universal — en MIT se puede omitir sin
+consecuencia, y en GPL omitirla cuesta `59` palabras.**
+🟢 **Los tres bytes difieren (`1.061` · `1.065` · `1.076`, `15` B de variación de titular) y las palabras
+NO** ⇒ **tercera confirmación independiente de que el normalizador de la casa neutraliza el titular, que es
+justo para lo que se escribió.**

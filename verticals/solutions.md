@@ -4591,3 +4591,52 @@ pases no era una laguna del censo: era la mitad barata de una regla de arquitect
 
 🟢 **Y el suministro permisivo de la capa de agente está VERIFICADO**, no citado: `LICENSE` ⇒ `200` por
 `raw` en `Li-Evan/BloomTutor`, `liangxiao777/TeachMeCoding` y `zjmdong/studypal`.
+
+## Pase 97 (`p1135`, 2026-12-21) — 🔴 DECIMOTERCER PASE DE LA PIERNA DE PLATAFORMA, DECIMOTERCER CERO PERMISIVO — Y HOY EL CERO TRAE DOS MEDICIONES NUEVAS, UNA DE ELLAS UN CANDIDATO QUE PARECÍA MIT
+
+🟢 **`97-P5` ACIERTO.** La pregunta es la de siempre y la respuesta no se hereda: se volvió a medir en código
+(`compose/code/p1135-anclas/verificar.sh`, dos canales: `git ls-remote` y `curl -sf` sobre `raw`, con `5`
+nombres de fichero × `2` ramas).
+
+| Plataforma | `ls-remote` | Fichero de licencia servido | Bytes | Familia |
+|---|---|---|---|---|
+| [`moodle/moodle`](https://github.com/moodle/moodle) | VIVO | 🆕 **`main/COPYING.txt`** (NO `LICENSE`) | `35.147` | **GPL-3.0** |
+| [`openedx/edx-platform`](https://github.com/openedx/edx-platform) | VIVO | `master/LICENSE` | `35.136` | **AGPL-3.0** |
+| [`OpenEduCat/openeducat_erp`](https://github.com/OpenEduCat/openeducat_erp) | VIVO | `master/LICENSE` | `8.241` | **LGPL-3.0** |
+| [`odoo/odoo`](https://github.com/odoo/odoo) | VIVO | `master/LICENSE` | `43.529` | **LGPL-3.0** |
+| 🆕 [`changeweb/Unifiedtransform`](https://github.com/changeweb/Unifiedtransform) | VIVO | `master/LICENSE` | **`35.148`** | 🔴 **GPL-3.0** |
+| 🆕 [`OS4ED/openSIS-Classic`](https://github.com/OS4ED/openSIS-Classic) | VIVO | 🔴 **ninguno: `404` × `10`** | — | 🔴 **sin concesión servida** |
+
+🔴 **PRIMERA MEDICIÓN NUEVA, Y ES UNA CORRECCIÓN DE EXPECTATIVA: `changeweb/Unifiedtransform` es
+`GPL-3.0`.** El canal de búsqueda lo presentó como proyecto de gestión escolar «construido con PHP, MySQL y
+herramientas de código abierto», sin licencia declarada, y era el candidato con mejor pinta para romper el
+cero. **Su `LICENSE` servido son `35.148` B de GPL-3.0 íntegra** (`5.641` palabras normalizadas,
+idénticas a las de Moodle). ⇒ **No rompe nada: el cero aguanta por decimotercera vez.**
+
+🔴 **SEGUNDA MEDICIÓN NUEVA, Y ES PEOR QUE UNA LICENCIA RESTRICTIVA: `OS4ED/openSIS-Classic` está VIVO y
+NO SIRVE NINGÚN FICHERO DE LICENCIA.** Probados `LICENSE`, `LICENSE.md`, `LICENSE.txt`, `LICENCE`,
+`COPYING`, `LICENSE.TXT` y `license.txt` en `main` y en `master`: **`404` en todos.** El canal de búsqueda
+lo describe como «la edición oficial de openSIS mantenida por Open Solutions for Education, Inc.».
+⚠️ **El nombre `openSIS` aparece `458` veces en esta KB, pero eso es `grep` por NOMBRE CORTO
+(mina `#517`): no es un censo de *slug* y no acredita que nadie haya mirado su concesión.**
+🔵 **Consecuencia para una propuesta: openSIS NO puede ofrecerse como base reutilizable mientras su
+concesión no aparezca en el repositorio, por mucho que su web diga «open source».**
+
+### 📌 `97-L8` — EL CERO PERMISIVO DE PLATAFORMA DEJA DE SER UN ORDINAL Y PASA A TENER DOS CAUSAS MEDIDAS
+
+Trece pases diciendo «cero» era una cuenta. Hoy hay un reparto:
+
+| Causa | Plataformas | Qué significa para el cliente |
+|---|---|---|
+| **Copyleft expreso** | Moodle (GPL-3.0) · Open edX (AGPL-3.0) · OpenEduCat y Odoo (LGPL-3.0) · UnifiedTransform (GPL-3.0) | 🟢 **Se puede trabajar: la obligación es conocida y `Pattern 72` la resuelve integrando por API** |
+| 🔴 **Ausencia de concesión** | openSIS-Classic · (y fuera de plataforma, `nnrg/opennero`, `wanjunshe/Python-Tensorflow-`) | 🔴 **NO se puede trabajar: sin texto no hay permiso, y el riesgo no se mitiga con arquitectura** |
+
+🔵 **Y esto cambia la frase de venta, que llevaba doce pases siendo defensiva:** el problema del estante de
+plataforma **no es que sea copyleft** —eso es gobernable y `Pattern 72` lo gobierna— **sino que una parte
+del estante no ha concedido nada.** 🟢 **La due diligence de licencia deja de ser un trámite y pasa a ser
+el primer entregable de cualquier compromiso sobre SIS/LMS abierto.**
+
+🔴 **`Pattern 72` SE MANTIENE SIN CAMBIO y se ha vuelto a comprobar, no a copiar:** ninguna de las seis
+plataformas es permisiva, de modo que la regla sigue siendo **hablar con el LMS/SIS por su API documentada
+y dejar los agentes permisivos fuera del árbol copyleft.** 🆕 **Se le añade un paso cero: comprobar que la
+plataforma CONCEDE algo, antes de razonar sobre qué concede.**

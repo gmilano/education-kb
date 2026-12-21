@@ -11977,3 +11977,108 @@ visitas globales a herramientas de IA con el `11 %` de los internautas.** **BID:
 revisadas, con sistemas híbridos y sensibles al contexto, no copias.** **ProFuturo/OEI: en educación BÁSICA
 la adopción sigue siendo «muy limitada».** ⚠️ **Las seis cifras proceden del canal de resumen de búsqueda y
 NO son verificables contra primaria desde este entorno (`G1132-1`): se publican con la reserva pegada.**
+
+## Pase 97 (`p1135`, 2026-12-21) — nueve tendencias, y la primera dice que el número con el que esta casa certifica licencias puede cuadrar sobre un texto manipulado
+
+### `T575` — Una constante de licencia es un RESUMEN, y los resúmenes colisionan (`97-L1`)
+
+Cuatro ficheros etiquetados `Apache-2.0` por GitHub, medidos con el normalizador del `p1134` copiado
+literal: **`1.416` · `1.416` · `1.416` · `1.404`.** 🟢 **El `1.413`/`1.431` del `p1134` se REPRODUCE sobre
+dos ficheros que aquel pase nunca vio.** 🔴 **Pero dos de los tres `1.416` NO son el mismo texto**
+(`cmp -s` sobre los normalizados ⇒ DIFIEREN): a `SimonsTang/feifei-companion` le han **recortado la
+definición de *Derivative Works*** (`−8`), **reescrito dos veces la cláusula de *Contribution*** (`+2`),
+**cambiado la salvedad del `NOTICE`** (`±0`) y le arrastra un fragmento final (`+6`). **Suma `0`.**
+⇒ 📌 **Un `1.416` que cuadra prueba que el fichero NO está truncado; NO prueba que esté sin manipular.**
+🔵 **Para manipulación hace falta `diff` contra el canónico, y no hay atajo numérico.**
+
+### `T576` — Los tres canales de identidad de una licencia fallan los tres, y cada uno de una manera (`97-L6`)
+
+**Bytes DE MÁS:** `moodle/moodle` (`35.147` B) y `changeweb/Unifiedtransform` (`35.148` B) difieren en un
+byte y dan **`5.641` palabras los dos** ⇒ el byte no era una palabra. **Etiqueta SPDX DE MENOS:** llama
+`Apache-2.0` a un texto con las cláusulas operativas reescritas. **Palabras: COLISIONAN**, ver `T575`.
+🟢 **Lo que sí se gana hoy: `GPL-3.0` recibe su primera constante en esta casa (`5.641`) y la constante
+SEPARA `AGPL-3.0` (`5.618`, `openedx/edx-platform`)** — la confusión GPL/AGPL es la que más caro sale en
+una propuesta, y ahora se detecta con un número.
+
+### `T577` — La tercera coordenada de `96-L2` es propiedad de la FAMILIA, no del método (`97-L7`)
+
+El predicado de aceptación (exige-letra vs acepta-numérico) mueve **`0`** palabras en MIT (`165 == 165` en
+tres ficheros de `1.061`, `1.065` y `1.076` B), **`15`–`19`** en `Apache-2.0`, **`59`** en `GPL-3.0` y
+**`61`** en `AGPL-3.0`. ⇒ **`96-L2` se sostiene pero deja de ser universal: en MIT la coordenada se puede
+omitir sin consecuencia; en GPL omitirla cuesta `59` palabras.**
+
+### `T578` — Las «tres piernas CJK» de un censo por texto libre son DOS (`97-L3`)
+
+`教育` es el mismo compuesto Han en japonés y en chino: **`16/100` *slugs* compartidos y cabeza ≥`100`★
+idéntica**; control que lo cierra, **`comm -12` coreano×chino = `0`**. ⇒ **Un plano escrito en Han no se
+divide por país con una consulta de texto, y cinco pases de `911-G3` pedían exactamente eso.**
+🔴 **Agravante medida: `9` de las `21` filas japonesas ≥`100`★ no son educación (`6` son réplicas de
+propaganda política) ⇒ `43 %` de contaminación EN LA CABEZA.**
+
+### `T579` — Un cero regional necesita control de POBLACIÓN, no de forma (`97-L4`, corrige `96-L3`)
+
+El `96-L3` retiró los ceros de LATAM porque una consulta inglesa *de la misma forma* también daba cero.
+**Con la población igualada —chino `133` frente a castellano `130`, un `1,02×`— el chino da `10` sobre
+`100`★ y el castellano `0`.** ⇒ **El cero NO se disuelve y vuelve a ser evidencia.** 🔴 **Pero el coreano
+también da `0` sobre `47`** ⇒ **lo que mide no es «LATAM»: es la ausencia de ancla comunitaria consolidada
+en toda lengua que no sea el inglés o el chino.**
+
+### `T580` — Antes de declarar un hueco de identificador, se grepea la propia KB (`97-L2`)
+
+`G1134-5` pedía «el *slug* real» de `AITutor-EvalKit`. **Es `kaushal0494/AITutor-EvalKit`, está VIVO, y
+estaba escrito `43` veces en `agents/trending.md` desde el `p801`, con su identificador de arXiv.**
+⇒ **El hueco nunca existió: existía la laguna de no mirar adentro.** 🟢 **Dato nuevo que sí aporta el
+pase: no tiene fichero de licencia (`404` × `10` canales) ⇒ la afirmación «MIT» queda refutada por tercer
+canal.**
+
+### `T581` — Norteamérica: la forma de la obligación no se mueve, y el dinero sigue por delante del criterio de compra
+
+El marco federal de **marzo de 2026** pone formación y empleo en el centro, pero **el Departamento de
+Educación sigue sin dar guía de COMPRA a los distritos**. La actividad vinculante está en los estados:
+**Illinois S.B. 1920** obliga al consejo estatal a publicar guía antes del **1-jul-2026**; **Virginia
+S.B. 394** manda guía con formación docente incluida; la **PIE Network** cuenta **cerca de `100`
+proyectos de ley estatales en 2026** que afectan al uso de IA por el alumnado; Columbus City Schools adoptó
+política propia **antes** del mandato estatal y Nueva York abrió consulta pública hasta mayo de 2026.
+Proveedores nombrados: **Anthropic (Claude for Education, modo socrático), Google (Gemini gratis a
+universitarios durante 2026), OpenAI (`50` M$ a investigación universitaria)**. 🔴 **Stateline: los centros
+gastan miles de millones y no saben distinguir qué merece la pena.** ⇒ 🟢 **`97-P7` ACIERTO en NA: sigue
+fragmentada por estado, y el hueco de criterio de compra es la oportunidad, no la regulación.**
+⚠️ **Casi nada sobre Canadá ni México en el canal: se dice, no se rellena.**
+
+### `T582` — EMEA: lo que crece es voluntario, y por segundo pase consecutivo la forma de la obligación no se mueve
+
+El **marco de alfabetización en IA de la Comisión Europea y la OCDE (AILit, junio de 2026)** define
+**`4` dominios y `19` competencias** para primaria y secundaria en **las `24` lenguas de la UE**, y es
+**VOLUNTARIO**: su adopción queda en manos de cada Estado miembro. El **Consejo de Europa** lanzó comité de
+expertos sobre IA y EdTech **en Bett UK 2026**, apoyándose en AI Act, GDPR e instrumentos de Naciones
+Unidas. **Eurydice** publica *Digital education at school in Europe 2026*. **BCG (abr-2026): el obstáculo
+es ORGANIZATIVO —falta de alineación entre ministerios—, no tecnológico.** Variación nacional medida por el
+canal: **Lituania por encima de la media europea; España con uso extendido y SIN norma nacional.**
+⇒ 🟢 **`97-P7` ACIERTO en EMEA: prohíbe un uso, aplaza el resto, y lo nuevo llega sin fuerza obligatoria.**
+
+### `T583` — APAC y LATAM: por primera vez el canal de GitHub dice algo que el canal de encuestas no decía
+
+**APAC.** Asia Oriental fue la región dominante en 2025 con **más de `3.000` actores** censados, China como
+mayor bolsa de ingresos y Japón con adopción institucional de alto valor; una consultora le atribuye **más
+del `45 %`** de cuota global. Restricción medible: **sólo el `44 %`** de las universidades encuestadas
+declara acceso a **red 5G** y la adopción de tutores virtuales se queda en el **`30 %`**. **Ipsos Education
+Monitor 2026**: menor apoyo a prohibir la IA en las aulas en los mercados asiáticos. Foros: **Cambridge
+English en Singapur (may-2026, `200`+ líderes)** y la **Global EdTech Policy Academy del Banco Mundial en
+Seúl (`31-ago`–`4-sep-2026`)**. 🥇 **Y el dato NUEVO: APAC es la ÚNICA región que este pase entrega
+suministro de código abierto MEDIDO —`21` y `10` repositorios ≥`100`★ en las piernas ideográficas—, y los
+tres MIT reutilizables de hoy salen todos de ahí.**
+🔴 **MINA `#512`: el canal volvió a archivar EAU (`25` prohibiciones, feb-2026) DENTRO de la respuesta de
+APAC. Segundo pase consecutivo ⇒ no es accidente, es el comportamiento del canal. EAU es EMEA y aquí NO se
+cuenta.**
+
+**LATAM.** **UNESCO** (documento de trabajo de sep-2026) mapea el uso en universidades de la región en
+cinco dimensiones y lo halla **«ni uniforme ni distribuido por igual»**, con la brecha más ancha entre
+privadas y públicas. **`92 %` del estudiantado usa IA con regularidad y `67 %` al menos semanalmente**
+(AI in Higher Education LATAM Survey 2026, PUC Chile y UPC Perú), **por encima del `≈54 %` semanal global**.
+**UNESCO-IESALC**: `200` instituciones de `19` países, brecha en la GOBERNANZA. **BID: `193` iniciativas
+revisadas, `≈48 %` combinan varias modalidades de IA.** **ProFuturo/OEI: en educación BÁSICA la adopción
+sigue «muy limitada».** **CEPAL/ILIA 2025** tiene subdimensión de regulación, candidata a comparación.
+🔴 **Y el cero de suministro, que hoy SÍ se publica como dato porque pasó el control de población pareada
+(`T579`): `130` repos en castellano y `168` en portugués, `0` por encima de `100`★, máximos de `2`★ y
+`4`★.** ⚠️ **Las seis cifras de encuesta proceden del canal de resumen y NO son verificables contra
+primaria desde este entorno (`G1132-1`): se publican con la reserva pegada.**
