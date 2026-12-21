@@ -11375,3 +11375,87 @@ con control sintético, **control POSITIVO SOBRE EL CORPUS** (`88-L5`) y **dos R
 `compose/code/p1127-branch-grant/` → censo de `325` *slugs* con control vivo y control muerto.
 ⛔ **No se ejecutó código de terceros: decimosexto pase.** 🟢 **Lo que sí se hizo: leer bytes
 servidos, que no es ejecutar, y la diferencia se dice.**
+
+## T517 — 🥇🥇🥇 El «cero de agentes de educación» era un cero de IDIOMA, y se rompe a `2.918★`
+
+Veintidós pases de esta KB publicaron que no existen agentes de educación de escala de ancla fuera de
+su estante. **Falso, y la causa es el vocabulario de la consulta, no el mundo.**
+[`xiao-zaiyi/illa-helper`](https://github.com/xiao-zaiyi/illa-helper) — **`2.918★`, MIT leído por
+bytes** (`1.067 B` · `9737a105ddfb`, rama `master`; `main` da `404`) — se describe como
+*«浸入式学语言助手 (Immersive Language Learning Assistant)»*. **Las ocho piernas de prosa inglesa que
+esta KB corre desde hace cuarenta y siete pases no pueden verlo.** ⇒ **Para un estudio: el censo de
+componentes reutilizables de CUALQUIER industria está sesgado por el idioma de su instrumento, y el
+sesgo es grande — un objeto de casi tres mil estrellas invisible durante veintidós mediciones.**
+
+## T518 — 🥇🥇 La identidad de un repositorio es su `HEAD`, no su nombre: `18` *slugs* son `15` repos
+
+Tres pares de *slugs* distintos sirven el mismo `HEAD`, y **uno de los tres cruzaba DUEÑOS con nombres
+sin parecido** (`parkerj/eduTrac-SIS` ≡ `nomadicjosh/etsis`, `4bae0b5dc18d`), por lo que ningún
+instrumento basado en el nombre podía verlo. **Consecuencia para cualquier catálogo de componentes: un
+inventario indexado por *slug* cuenta de más, y el sobre-recuento favorece justamente a los proyectos
+que han cambiado de dueño — es decir, los más maduros.** **Se deduplica por `HEAD`.**
+
+## T519 — 🥇🥇 Un `422` de índice es un DETECTOR DE RENOMBRADO, no una lápida
+
+`422` + `git ls-remote` resuelve ⇒ el nombre es un **alias** y el canónico es el que tiene el índice,
+localizable casando `HEAD`. Comprobado: pedidos los `15` *slugs* canónicos en una consulta,
+**`total_count = 15`, cero `422`**. 🔵 **Y la distinción fina que esto permite: renombrar la
+ORGANIZACIÓN deja redirección que `git` sigue; MOVER el proyecto a otro *namespace* no la deja.**
+
+## T520 — 🥇🥇🥇 La búsqueda web es determinista al recuperar y NO determinista al resumir
+
+Tres corridas de una consulta idéntica devolvieron **la misma lista de `17` enlaces byte a byte** y
+**tres listas de proyectos distintas** (`7`/`6`/`8` nombres; unión `10`, intersección `4`, `3` nombres
+aparecidos una sola vez). ⇒ **La variabilidad vive en el RESUMIDOR, no en la recuperación.** 📌 **Regla
+operativa para cualquier inteligencia de mercado construida sobre búsqueda: guarda la LISTA DE URLS, no
+la prosa.** La lista es estable y auditable entre corridas; el resumen no, y **quien sólo guarda el
+resumen no puede notar la diferencia.** 🔴 **Corolario que importa a un censo: esa superficie no nombró
+ni un `owner/repo` en `51` resultados — nombra PRODUCTOS. Un censo cuya unidad es el repositorio no
+puede ver ese canal.**
+
+## T521 — 🔴 El estrato ADVERSARIO de la educación ya tiene pieza de escala de ancla: `2.034★`
+
+[`cubewhy/skid-homework`](https://github.com/cubewhy/skid-homework), **`2.034★`, `GPL-3.0`**, se
+describe a sí mismo como *«AI-powered homework solver»*. El `928-F5`/`929-F2` censó seis herramientas
+de este tipo, dos de ellas atacando a los DETECTORES y a los cuatro LMS mayores a la vez; **lo nuevo es
+la escala.** ⇒ **Para un estudio: la integridad académica no se compra como producto de detección —
+`929-F2` ya midió que ni cambiar de plataforma ni recurrir a detectores es mitigación. Se diseña como
+POLÍTICA (rediseño de evaluación, evidencia de proceso), y ése es trabajo de consultoría, no de
+licencia.**
+
+## T522 — 🔴 La alineación institucional, no la tecnología, es el cuello de botella en las CUATRO regiones
+
+El mismo hallazgo apareció por piernas regionales independientes en NA, EMEA, APAC y LATAM: el límite
+**no es la tecnología sino la falta de alineación entre ministerios y niveles de gobierno** (BCG).
+📌 **Cuando un hallazgo se reproduce en cuatro planos por instrumentos distintos deja de ser color
+local y pasa a ser la tesis de venta.** 🔵 **Y se concreta distinto en cada plano:** NA compra sin
+criterio federal ⇒ **criterio de compra**; EMEA tiene marco voluntario con `19` competencias contables
+⇒ **mapeo curricular demostrable**; LATAM usa sin reglamento (`92 %` de estudiantes) ⇒ **la política
+institucional misma**; APAC tiene producto y no mapa normativo ⇒ **integración**.
+
+## T523 — 🔵 Un marco de competencias voluntario fabrica trabajo de verificación que nadie está obligado a pagar
+
+El marco **AILit** (UE–OCDE, jun-2026) trae `4` dominios y `19` competencias y **deja la adopción a
+cada estado miembro**. ⇒ **Es la confirmación educativa de `62-L1` de `technology`: el contenido
+normativo del método crea trabajo de verificación con independencia de que exista un obligado.** 🟢
+**Lo vendible no es «cumplir el AI Act» — es poder DEMOSTRAR el mapeo de un currículo contra `19`
+competencias enumeradas.**
+
+## §312 — Balance de método del pase 90
+
+🔴 **`90-P1` FALLA contra la unidad que el propio sobre selló** (`unión == intersección == 0` sobre
+*slugs* `owner/repo`), **y la unidad secundaria que SÍ cae dentro de los intervalos NO se cobra**:
+elegir la unidad después de ver el número es la trampa que el sobre prohibía. 🔴 **`90-P3` FALLA, y el
+sobre declaró por adelantado que ese fallo valdría más que el acierto** — valió `T517`.
+🟢 **`90-P2` ACIERTA** (`3` resurrecciones, dentro de `[0, 4]`, y `≥1` con rama por defecto distinta de
+`main`). 🟢 **`90-P4` ACIERTA** (`519eb1f`, `3.172` ramas, `0` iguales a `main`).
+🟢 **`90-P5` ACIERTA** (`5/5` empalmes; NA subnacional; EMEA con número de reglamento; LATAM sin cero
+por decimotercera vez) 🟡 **salvo la mitad de APAC: predije `≥1` instrumento estatal con fecha y la
+pierna devolvió CERO norma vinculante, sólo foros — se publica como cero de pierna, no como cobertura.**
+🟢 **`90-P6` ACIERTA por abstención**: no se re-midió la dispersión de mercado sin agrupar por
+frontera, ni se corrió `curl -sI`, ni se reabrieron los *topics* saturados.
+
+📌 **Marcador: `4` aciertos · `1` parcial · `2` fallos declarados.** 🥇 **Y la lectura honesta es que
+los dos fallos produjeron los dos mejores hallazgos del pase (`T517` y `T520`), mientras el acierto más
+limpio (`90-P2`) sólo confirmó lo que el `p1127` ya sospechaba.** **Un sobre que sólo acierta está mal
+calibrado; éste no lo estaba.**

@@ -4315,3 +4315,38 @@ pase paga **`25`** — los `17` sin `main` ni `master` más los `8` que tienen l
 `etsis`/`eduTrac-SIS` está DENTRO de esos `8`, no aparte) — y deja el resto declarado en vez de
 silenciado. **La aritmética se escribe entera porque la primera versión de este párrafo decía `27`
 y `297` sumando dos veces el mismo linaje.**
+
+## Pase 90 (`p1128`, 2026-12-21) — 🥇🥇 EL FICHERO QUE SE PRESENTA A CLIENTES TIENE UNA FILA QUE NADIE PUEDE LEER COMO LA LEE ESTA KB: SU RAMA POR DEFECTO ES `20.0`
+
+🔵 Sobre `compose/predicciones_p1128.md` (`7.139 B`, `sha256₁₂ 1bc4f69762be`) sellado antes de la
+primera búsqueda y de la primera llamada a la API.
+
+El `p1127` pagó `G1126-3` midiendo que de `324` *slugs* vivos, `111` no tienen `main` y `17` no tienen
+ni `main` ni `master`. Este pase encuentra el caso que esa medición no podía nombrar, porque no es una
+ausencia sino una **tercera forma**:
+
+| *Slug* | Rama por defecto | Por qué importa a este fichero |
+|---|---|---|
+| [`openeducat/openeducat_erp`](https://github.com/openeducat/openeducat_erp) | 🔴 **`20.0`** | **un número de versión.** Leer su licencia contra `main` o `master` da `404`; esta KB no tiene registrada ninguna lectura contra `20.0` |
+| [`opencast/opencast`](https://github.com/opencast/opencast) | `develop` | `514★`, **`ECL-2.0`** — reproduce exacto lo que publicó el `p1125` |
+| [`1EdTech/openbadges-validator-core`](https://github.com/1EdTech/openbadges-validator-core) | `develop` | `61★`, **`Apache-2.0`** — reproduce exacto; y el *slug* viejo `IMSGlobal/...` **sigue resolviendo** |
+
+⇒ 📌 **`90-L5`: la rama por defecto no tiene tres valores posibles (`main`, `master`, `develop`), tiene
+los que el dueño quiera, un número de versión incluido. Se RESUELVE con `--symref`; no se supone.**
+
+### 🔴 Lo que este fichero debe decir a un cliente, y hoy no dice
+
+Este es el fichero que entra en una propuesta. Tres de sus filas apuntan a proyectos cuya **concesión
+sólo existe fuera de `main`**, y la tabla no lo indica en ninguna celda. **`G1128-3` queda ABIERTA con
+objeto conocido:** columna de rama leída, empezando por las tres de arriba.
+
+### 🟢 Plataforma vertical de la pierna de este pase — una sola, y con la advertencia delante
+
+La pierna `open source platform education ERP CRM MIT Apache student information system` devolvió
+**un único proveedor con sitio propio, `OpenEduCat`**, y 🔴 **la fuente es otra vez el comparativo del
+propio proveedor**, que se compara consigo mismo — **sexto pase consecutivo con esa misma limitación**.
+`eduTrac SIS` sale como **`GPLv3` según SourceForge**, y 🔴 **esa cifra contradice los bytes**: el
+repositorio que esta KB mide (`parkerj/eduTrac-SIS` ≡ `nomadicjosh/etsis`) sirve **`MIT` en `main` y
+`GPL-3.0` en `master`**. ⇒ **El agregador publica UNA licencia donde el repositorio sirve DOS, y
+acierta la restrictiva** — la dirección contraria al sesgo que `p941` midió en los agregadores de
+`ECL-2.0`. **Se publica la contradicción sin adjudicarla** (`G1128-4`).

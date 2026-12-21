@@ -6188,3 +6188,50 @@ dependiente del fichero**, y una sola comprobación no lo habría separado de un
 ⇒ **`89-L4`: toda cifra de bytes de esta KB medida por sustitución de comandos está sesgada a la
 baja en `0` o `1 B` según el fichero.** El `35.147 B` de `moodle/moodle` (`main/COPYING.txt`, GPL-3.0)
 frente al `35.146 B` de `etsis master` es **el mismo texto con y sin salto final**, no dos versiones.
+
+## Pase 90 (`p1128`, 2026-12-21) — 🥇🥇🥇 `G1127-1` PAGADA CON INSTRUMENTO: DE LOS *SLUGS* QUE LOS PASES `83`–`87` DIERON POR MUERTOS O RANCIOS, TRES ESTÁN VIVOS — Y UNO DE ELLOS ERA OTRA FILA DE ESTA MISMA KB
+
+🔵 Sobre `compose/predicciones_p1128.md` (`7.139 B`, `sha256₁₂ 1bc4f69762be`) sellado antes de la
+primera búsqueda y de la primera llamada a la API. Operador: `git ls-remote --symref <url> HEAD`
+(**sin API ⇒ válido fuera del ámbito de sesión**), reutilizando el guion que el `p1127` dejó escrito
+en `compose/code/p1127-branch-grant/default_branch.sh`. Salida completa en
+`compose/code/p1128-symref-resurrect/symref.tsv`.
+
+### El censo, con el control inventado por delante
+
+| *Slug* (como lo publicó esta KB) | Pase que lo condenó | `exit` | Rama por defecto | Veredicto de HOY |
+|---|---|---|---|---|
+| `IMSGlobal/openbadges-validator-core` | `87` (`p1125`) — «rancio» | `0` | `develop` | 🟢 **RESUCITA** — `HEAD 0a66b52a8a0b`, idéntico a `1EdTech/...` |
+| `openedx/edx-platform` | `85` (`p1123`) — «no existe»; `87` — «no resuelto» | `0` | `master` | 🟢 **RESUCITA** — `HEAD 99adcfc873bc` |
+| `parkerj/eduTrac-SIS` | `89` (`p1127`) — `422`, «no indexado» | `0` | `main` | 🟢 **RESUCITA** — y es `nomadicjosh/etsis` |
+| `openeducat/openeducat` | `85` (`p1123`) — «no existe» | `128` | `NULL` | 🔴 **confirmado NO RESOLUBLE** (*slug* mal escrito; el bueno es `openeducat/openeducat_erp`) |
+| `apereo/opencast` | `87` (`p1125`) — «rancio» | `128` | `NULL` | 🔴 **confirmado NO RESOLUBLE** — y `opencast/opencast` SÍ vive |
+| `ontariogov/ontario` | pase anterior — «muerto» | `128` | `NULL` | 🔴 **confirmado NO RESOLUBLE** |
+| 🧪 `gmilano/repo-inventado-control-p1128` | — *(control inventado)* | `128` | `NULL` | 🟢 **el instrumento DISCRIMINA** |
+
+**`3` resurrecciones de `6` condenados.** 🔵 El sobre predijo **entre `0` y `4`** ⇒ **`90-P2` ACIERTA**,
+y también su segunda mitad: **`≥1` de los vivos sirve una rama por defecto distinta de `main`** — son
+**dos** (`develop` y `master`), más `openeducat/openeducat_erp` en **`20.0`**, un **número de versión**.
+
+### 🔴 Lo que esto le cuesta a este estante, dicho sin suavizar
+
+**Tres filas de esta KB llevaban entre uno y cinco pases publicadas como muertas o rancias estando
+vivas y sirviendo bytes.** La causa es única y ya tiene nombre: **se dedujo la muerte de un `422` del
+índice**, y el `422` no distingue «no existe» de «no puedes verlo» de «tu nombre es un alias».
+🟢 **La parte buena: el mismo operador confirma que `3` de los `6` condenados lo estaban bien**, así
+que la purga previa no fue indiscriminada — fue **permisiva en una dirección concreta y medible**.
+
+### 🟢 Promoción a este estante — `1` fila, y sólo porque pasa las cuatro comprobaciones
+
+| Repo | ★ | Licencia (BYTES) | Bytes · `sha256₁₂` | Rama leída | Qué es | Región |
+|---|---|---|---|---|---|---|
+| [`xiao-zaiyi/illa-helper`](https://github.com/xiao-zaiyi/illa-helper) | `2.918` | **MIT** | `1.067 B` · `9737a105ddfb` | 🔴 `master` (`main` da `404`) | asistente inmersivo de aprendizaje de idiomas, extensión de navegador | **APAC** (descripción en chino) |
+
+⚠️ **Honestidad de catálogo: es una EXTENSIÓN DE NAVEGADOR, no un agente autónomo.** Se publica con esa
+etiqueta y no como «agente», porque esta KB ya ha pagado dos veces por llamar agente a lo que no lo era.
+
+### 🔴 `G1128-3` — una fila de `verticals/solutions.md` se lee contra una rama que no existe
+
+`openeducat/openeducat_erp` sirve su rama por defecto en **`20.0`**. Esta KB no tiene registrada ni una
+sola lectura de bytes contra esa rama. **Laguna con objeto conocido y ruta de pago conocida:** re-leer
+la concesión de esa fila contra `20.0` y publicar la rama en la celda, como exige `88-L3`.

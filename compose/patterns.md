@@ -12660,3 +12660,69 @@ Para una incorporación de estudio, en este orden y con estos repos concretos:
 5. **Control de regresión del propio estante:** corre `compose/code/p1127-branch-grant/census.sh`
    sobre los *slugs* del entregable antes de cada entrega. **Un tercio de los repos de esta KB no
    tiene `main`, y cinco tienen por defecto un número de versión que cambiará.**
+
+## Pattern 65 — «**Un censo se deduplica por `HEAD`, nunca por nombre — y el nombre engaña justo en los proyectos más maduros**»
+
+**Problema.** Un inventario de componentes indexado por `owner/repo` cuenta de más: GitHub mantiene
+redirecciones tras un renombrado, así que **dos nombres distintos, de dueños distintos, pueden servir
+el mismo repositorio**, y la API de índice sólo conoce el canónico. Medido en este pase: **`18`
+*slugs* = `15` repositorios**, con el caso peor cruzando dueños sin parecido léxico
+(`parkerj/eduTrac-SIS` ≡ `nomadicjosh/etsis`).
+
+**Receta, `4` órdenes y ninguna dependencia:**
+
+```bash
+# 1. identidad real de cada slug (NO usa la API -> vale fuera del ambito de sesion)
+while read -r s; do
+  h=$(timeout 25 git ls-remote "https://github.com/$s" HEAD 2>/dev/null | cut -c1-12)
+  printf '%s\t%s\n' "${h:-NO-RESUELVE}" "$s"
+done < slugs.txt | sort > heads.tsv
+
+# 2. los duplicados son los HEAD con mas de un slug
+awk -F'\t' '$1!="NO-RESUELVE"{a[$1]=a[$1]" "$2; n[$1]++} END{for(h in n) if(n[h]>1) print h": "a[h]}' heads.tsv
+
+# 3. rama POR DEFECTO real (puede ser develop, master o un NUMERO DE VERSION)
+git ls-remote --symref "https://github.com/$slug" HEAD | awk '/^ref:/{sub("refs/heads/","",$2); print $2}'
+
+# 4. licencia por BYTES de ESA rama, nunca de una supuesta
+curl -s "https://raw.githubusercontent.com/$slug/$default_branch/LICENSE" | sha256sum
+```
+
+🔴 **Control obligatorio:** mete un *slug* inventado en `slugs.txt`. Si no da `NO-RESUELVE`, el
+instrumento no discrimina y la medición entera se tira. 🔵 **Y la regla de interpretación:
+`exit 128` sostiene «no resuelve anónimamente», NO «no existe»** (`64-L3`).
+
+## Pattern 66 — «**Guarda la lista de URLs, no el resumen: la recuperación es determinista y la prosa no**»
+
+**Problema.** Dos pases que corren la misma consulta reciben **los mismos documentos** y pueden escribir
+**censos distintos**, y el que sólo archiva la prosa no puede detectarlo. Medido: `3` corridas
+idénticas → `17/17/17` enlaces byte a byte iguales, `7`/`6`/`8` proyectos nombrados, unión `10`,
+intersección `4`.
+
+**Receta.** Para cualquier inteligencia de mercado construida sobre búsqueda web: **(a)** archiva la
+lista ordenada de URLs como el artefacto primario y el resumen como derivado; **(b)** declara la unidad
+de conteo **antes** de correr —*slug*, URL o nombre de producto son tres censos distintos y no
+intercambiables—; **(c)** si la unidad declarada da cero, **publica el cero y di que es del operador**,
+no lo cambies por otra unidad que sí dé número. 🔴 **(d) Si el canal no emite la unidad que necesitas
+—esa superficie no nombró ni un `owner/repo` en `51` resultados— cambia de CANAL, no de unidad.**
+
+## Recetas `P811`–`P814` — añadido `p1128`
+
+- **`P811` — censo multilingüe de componentes.** Antes de declarar que una industria «no tiene» cierto
+  componente, corre `gh api -X GET search/repositories -f q='<término> in:name,description stars:>=500'`
+  con términos en **chino, español y portugués**, no sólo en inglés. **Coste: una llamada por término.
+  Rendimiento medido en este pase: un MIT de `2.918★` invisible durante veintidós mediciones.**
+  Encadena con `Pattern 65` para deduplicar y con la lectura de bytes para la concesión.
+- **`P812` — puerta de rama antes de leer una licencia.** `git ls-remote --symref … HEAD` →
+  `raw.githubusercontent.com/<slug>/<esa rama>/LICENSE`. **Nunca `main` por defecto:** en el censo de
+  este pase la rama por defecto fue `master`, `develop` y hasta **`20.0`**, un número de versión.
+  Sin esta puerta, `illa-helper` se habría publicado como «sin licencia» siendo **MIT**.
+- **`P813` — el `422` como detector de alias.** Si `search/repositories` da `422` y `git ls-remote`
+  resuelve, **no lo entierres**: casa su `HEAD` contra los *slugs* que sí indexa y habrás encontrado el
+  nombre canónico. Convierte un falso negativo en una corrección de catálogo.
+- **`P814` — entregable regional derivado del instrumento, no del tópico.** Mide primero **si existe
+  norma vinculante** y **si existe guía de compra**; las cuatro combinaciones dan cuatro entregables
+  distintos, y este pase las encontró las cuatro: norma sin guía de compra (**NA** ⇒ criterio de
+  compra), marco voluntario con competencias contables (**EMEA** ⇒ mapeo demostrable), uso sin
+  reglamento (**LATAM** ⇒ política institucional), producto sin mapa normativo (**APAC** ⇒
+  integración). 🔵 **La matriz sale de dos preguntas medibles, no de un juicio de mercado.**

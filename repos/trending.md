@@ -4,6 +4,69 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1128) — **🥇🥇🥇 `18` *SLUGS* SON `15` REPOSITORIOS: UN CENSO QUE INDEXA POR NOMBRE CUENTA DE MÁS, Y EL CASO QUE LO DESTAPA ES UNA FILA QUE EL `p1127` PUBLICÓ DOS VECES SIN SABERLO**
+
+🔵 Sobre `compose/predicciones_p1128.md` (`7.139 B`, `sha256₁₂ 1bc4f69762be`) sellado antes de la
+primera búsqueda y de la primera llamada a la API. Identidad por `git ls-remote <url> HEAD`;
+rama por defecto por `git ls-remote --symref <url> HEAD`; `★` y licencia declarada por
+`gh api -X GET search/repositories`. Salida en `compose/code/p1128-symref-resurrect/`.
+
+### El censo de identidad, que es lo nuevo de este pase
+
+| `HEAD` (`sha₁₂`) | *Slugs* que lo sirven | Rama por defecto | ¿Lo sabía esta KB? |
+|---|---|---|---|
+| `99adcfc873bc` | `openedx/edx-platform` · `openedx/openedx-platform` | `master` | 🟢 sí (`89-L2`) |
+| `0a66b52a8a0b` | `IMSGlobal/openbadges-validator-core` · `1EdTech/openbadges-validator-core` | `develop` | 🟢 sí (`p1125`) |
+| `4bae0b5dc18d` | `parkerj/eduTrac-SIS` · `nomadicjosh/etsis` | `main` | 🔴 **NO** |
+| `f94200ee7bf4` | `opencast/opencast` *(y `apereo/opencast` NO resuelve)* | `develop` | 🟡 a medias |
+| `b6c44d182ff8` | `openeducat/openeducat_erp` | 🔴 **`20.0`** | 🔴 **NO** |
+
+**`18` *slugs* probados · `18` resuelven · `15` repositorios DISTINTOS por `HEAD`.**
+
+### 🔴 Por qué la tercera fila es cara y no es una curiosidad de catálogo
+
+El `p1127` publicó `parkerj/eduTrac-SIS` y `nomadicjosh/etsis` como **dos filas de la misma tabla**,
+con **bytes y `sha256₁₂` idénticos** (`1.114 B · 8f8a3e4bfffc`), **la misma advertencia de licencia por
+rama** (`MIT` en `main`, `GPL-3.0` en `master`) y veredictos opuestos de liveness (`49★` contra
+`422`). 🔴 **Son el mismo repositorio.** ⇒ **El titular `88-L3` del `p1126` — «una licencia es
+propiedad del par (repo, rama)» — tiene UN testigo, no dos.** No se declara falso; se declara **con la
+mitad del respaldo que esta KB le atribuía**, y eso es información que un pase futuro necesita antes
+de construir encima.
+
+### 🟢 `G1127-1` PAGADA — y el `422` cambia de signo
+
+Pedidos los `15` *slugs* **canónicos** en una sola consulta: **`total_count = 15`, cero `422`**.
+⇒ 📌 **`90-L3`: `422` + `git ls-remote` resuelve ⇒ el nombre es un ALIAS y el canónico es el del
+índice**, localizable casando `HEAD`. **El `422` pasa de «aviso sin contenido» a DETECTOR DE
+RENOMBRADO**, que es la primera lectura útil que esta KB le saca en siete pases.
+
+### 🥇 Y la distinción que el `p1125` no podía ver
+
+| Caso | `exit` | Qué pasó de verdad |
+|---|---|---|
+| `IMSGlobal/…` → `1EdTech/…` | `0` | **la ORGANIZACIÓN se renombró** ⇒ GitHub deja redirección y `git` la sigue |
+| `apereo/opencast` → `opencast/opencast` | `128` | **el PROYECTO salió a otro *namespace*** ⇒ **no hay redirección que seguir** |
+
+El `p1125` llamó a los dos «rancio por renombrado de organización». ⚠️ **Y el límite se declara: por
+`64-L3`, `exit 128` sostiene «no resuelve anónimamente», no «no existe» — la causa de
+`apereo/opencast` queda SIN ADJUDICAR (`G1128-2`).**
+
+### 🟢 Repos de GitHub de la pierna de tendencias, re-resueltos
+
+La pierna `github trending education AI 2026` devolvió `DeepTutor` (ya en el estante, **`68.575★`**,
+`+7` en seis horas), `microsoft/generative-ai-for-beginners`, `microsoft/AI-For-Beginners`,
+`education-agent-skills` (`1.172★`, **Creative Commons por bytes**, ya corregido por el `p1127`),
+`llamatutor` (`2.056★`, **sin fichero de licencia**) y `ChinaTextbook`. 🔴 **Cero repositorios no
+retenidos a escala de ancla por esta pierna** — el canal de prosa sigue devolviendo el estante.
+
+### 🔴 El hallazgo NO retenido de este pase, que no entra al estante y sí a la inteligencia
+
+[`cubewhy/skid-homework`](https://github.com/cubewhy/skid-homework) — **`2.034★`**, **`GPL-3.0`**,
+empujado `2026-09-14`, descripción propia: *«Ergonomically designed, AI-powered homework solver»*.
+**No está en ningún fichero de esta KB.** 🔴 **No se promueve**: es copyleft y además pertenece al
+estrato ADVERSARIO (el *auto-solver* que `928-F5` y `929-F2` censaron en seis herramientas). 📌 **Pero
+el dato es que ese estrato ya tiene una pieza de escala de ancla**, y eso va a `intel/trends.md`
+**`T521`**, no a un estante de componentes reutilizables.
 ## `2026-12-21` (p1127) — **🥇🥇🥇 EL `422` NO DICE «NO EXISTE»: DICE «NO ESTÁ EN EL ÍNDICE», Y UN RENOMBRADO BASTA — DOS DE DIECISÉIS ANCLAS DAN `422` ESTANDO VIVAS Y SIRVIENDO BYTES**
 
 Rama por defecto resuelta por **`git ls-remote --symref <url> HEAD`** (operador nuevo: **sin API, y

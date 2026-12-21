@@ -6309,3 +6309,105 @@ sobre `verticals/solutions.md`: de `324` slugs vivos, `111` (`34,3 %`) NO TIENEN
 `master`; y `17` (`5,2 %`) no tienen ninguna de las dos.** ⇒ **Una herramienta que adivine `main`
 falla en `1` de cada `3` filas de esta KB.** Detalle y censo en
 `compose/code/p1127-branch-grant/branch_census.tsv`.
+
+## Pase 90 (`p1128`, 2026-12-21) — 🥇🥇🥇 EL CERO AGÉNTICO SE ROMPE EN EL PASE VEINTITRÉS, Y NO LO ROMPE EL MUNDO: LO ROMPE UNA CONSULTA CON VOCABULARIO QUE NADIE HABÍA PEDIDO
+
+🔵 Sobre `compose/predicciones_p1128.md` (**`7.139 B`**, `sha256₁₂ 1bc4f69762be`, `2026-12-21T15:35:42Z`)
+sellado **antes** de la primera búsqueda web y de la primera llamada a la API, copia fuera del repo,
+re-verificado byte a byte al cerrar. Ruido local `#456`–`#460`, siguiente libre **`#461`**.
+
+### 🔴 `90-P3` FALLA, Y EL FALLO ERA EL PREMIO: el sobre decía *«ese fallo valdría más que el acierto»*
+
+Veintidós pases consecutivos publicaron **`0` agentes de educación de escala de ancla ausentes de esta
+KB**. Este pase encuentra **uno**, y resiste las cuatro comprobaciones que esta KB exige:
+
+| Repo | ★ | Rama por defecto | Concesión por BYTES | Bytes · `sha256₁₂` | API dice | Empujado |
+|---|---|---|---|---|---|---|
+| [`xiao-zaiyi/illa-helper`](https://github.com/xiao-zaiyi/illa-helper) | `2.918` | 🔴 `master` | **MIT** | `1.067 B` · `9737a105ddfb` | `MIT` | `2026-07-02T09:03:20Z` |
+
+Descripción, literal y **en chino**: *«浸入式学语言助手 (Immersive Language Learning Assistant)»*.
+🔴 **`main` da `404`; la licencia sólo existe en `master`**, que es su rama por defecto — si esta KB lo
+hubiera leído contra `main`, como hace con la mayoría de sus filas, habría publicado «sin fichero de
+licencia» sobre un **MIT** limpio.
+
+⇒ 📌 **`90-L1`: los veintidós ceros no eran una propiedad del MUNDO, eran una propiedad del
+VOCABULARIO.** Salió con `learning assistant in:name,description stars:>=500` — dos palabras que
+ningún pase de esta KB había pedido nunca. **`926-R1` («un canal se agota sólo contra el vocabulario
+con que se le preguntó») queda confirmada a escala de ancla y casi doscientos pases después de
+escribirse.** 🔴 **Y la segunda mitad es más incómoda: el objeto estaba descrito en chino, y las ocho
+piernas de prosa inglesa que esta KB corre desde hace cuarenta y siete pases no pueden verlo.**
+
+### 🥇🥇 `90-L2` — UN CENSO QUE INDEXA POR *SLUG* CUENTA REPOSITORIOS DE MÁS: `18` *SLUGS* SON `15` REPOSITORIOS
+
+Deduplicado por `git ls-remote <url> HEAD`, que es la única identidad que no depende del nombre:
+
+| `HEAD` | *Slugs* que lo sirven | ¿Lo sabía esta KB? |
+|---|---|---|
+| `99adcfc873bc` | `openedx/edx-platform` · `openedx/openedx-platform` | 🟢 sí — `89-L2` |
+| `0a66b52a8a0b` | `IMSGlobal/openbadges-validator-core` · `1EdTech/openbadges-validator-core` | 🟢 sí — `p1125` |
+| `4bae0b5dc18d` | `parkerj/eduTrac-SIS` · `nomadicjosh/etsis` | 🔴 **NO** |
+
+🔴 **El `p1127` publicó esas dos como FILAS SEPARADAS de la misma tabla** — una viva (`49★`) y otra
+«`422` / no indexado» — **con bytes y `sha256₁₂` idénticos (`1.114 B · 8f8a3e4bfffc`) y la misma
+rareza de licencia por rama, y no lo diagnosticó.** 🔴 **Y la consecuencia muerde el titular del
+`p1126`: la «licencia dependiente del par (repo, rama)» que `88-L3` elevó a ley está medida sobre UN
+repositorio contado DOS veces.** No se afirma que `88-L3` sea falsa — se afirma que **su único
+testigo es la mitad de los casos que creía tener.**
+
+⇒ 📌 **`90-L2`: todo censo de esta KB se deduplica por `HEAD`, no por *slug*. Dos nombres distintos,
+de dueños distintos, pueden ser el mismo repositorio, y el índice de GitHub sólo conoce uno.**
+
+### 🥇🥇 `90-L3` — EL `422` SÍ DICE ALGO, Y POR FIN ES ALGO POSITIVO: ES UN **DETECTOR DE RENOMBRADO**
+
+El `p1127` dejó `422` caracterizado en negativo («no es una lápida»). Medido aquí: pedidos los `15`
+*slugs* **canónicos** a `search/repositories` en una sola consulta, **`total_count = 15`, cero `422`**.
+⇒ 🔵 **Un `422` sobre un *slug* que `git ls-remote` SÍ resuelve no es ruido: significa «este nombre es
+un ALIAS, y el canónico es el que tiene el índice», y el canónico se encuentra casando `HEAD`.**
+**`G1127-1` queda PAGADA con instrumento y con regla, no sólo con una lista.**
+
+### 🥇 `90-L4` — RENOMBRAR LA ORGANIZACIÓN DEJA REDIRECCIÓN; MOVER EL PROYECTO A OTRO *NAMESPACE*, NO
+
+El `p1125` metió dos casos en la misma clase («rancio por renombrado de organización»). El operador
+los **separa**:
+
+| *Slug* publicado | `exit` | Rama por defecto | Veredicto |
+|---|---|---|---|
+| `IMSGlobal/openbadges-validator-core` | `0` | `develop` | 🟢 **VIVO** — `HEAD` idéntico a `1EdTech/...` ⇒ la organización se renombró y `git` sigue la redirección |
+| `apereo/opencast` | `128` | `NULL` | 🔴 **NO RESUELVE**, mientras `opencast/opencast` vive (`f94200ee7bf4`) ⇒ el proyecto salió a otro *namespace* y **no quedó redirección** |
+
+⚠️ **Y el límite se dice: por `64-L3`, `exit 128` sostiene «no resuelve anónimamente», NO «no existe».**
+La causa de `apereo/opencast` queda **sin adjudicar** por este operador (`G1128-2`).
+
+### 🥇 `90-L5` — UNA RAMA POR DEFECTO PUEDE SER UN NÚMERO DE VERSIÓN
+
+`openeducat/openeducat_erp` → rama por defecto **`20.0`**. Ni `main`, ni `master`, ni `develop`.
+🔴 **Toda lectura de licencia por bytes contra `main` o `master` sobre ese repositorio da `404`**, y
+esta KB lo tiene en `verticals/solutions.md`. ⇒ **La rama por defecto se RESUELVE, nunca se supone.**
+
+### 🟡 Una fila MEDIDA Y RECHAZADA, con la razón por delante
+
+[`huytieu/COG-second-brain`](https://github.com/huytieu/COG-second-brain) — `1.605★`, **MIT por bytes**
+(`1.065 B` · `9ebc8ed3df90`), empujado `2026-12-16` — **pasa todos los filtros mecánicos y NO entra.**
+Su propia descripción lo define como *«self-evolving second brain with 35 AI skills, 10 agents, and
+people CRM … works with Claude Code, Cursor, Kiro, Gemini CLI, Codex»*: es un **arnés de agentes de
+propósito general**, no software de educación. **Misma clase que `MLShukai/pamiq-core`, que el `p926`
+rechazó por lo mismo.** Se registra para que ningún pase lo vuelva a proponer.
+
+### 🟢 Anclas re-medidas — `15` repositorios distintos, `15` vivos, `0` archivados, la columna de licencia AGUANTA
+
+`HKUDS/DeepTutor` **68.575** `Apache-2.0` (**+7** sobre el `p1127`), `THU-MAIC/OpenMAIC` **48.425**
+`MIT` (**+16**), `openedx/openedx-platform` **8.272** `AGPL-3.0` (plano), `moodle/moodle` **7.735**
+`GPL-3.0`, `oppia/oppia` **7.069** `Apache-2.0` (**+1**, rama `develop`), `Nutlope/llamatutor`
+**2.056** `NULL`, `sakaiproject/sakai` **1.249** `ECL-2.0`, `learningequality/kolibri` **1.217** `MIT`,
+`GarethManning/education-agent-skills` **1.172** `NOASSERTION`, `frappe/education` **738**
+`NOASSERTION`, `opencast/opencast` **514** `ECL-2.0`, `masakhane-io/masakhane-mt` **334** `MIT`,
+`CAHLR/OATutor` **293** `MIT`, `1EdTech/openbadges-validator-core` **61** `Apache-2.0`,
+`nomadicjosh/etsis` **49** `MIT`. 🟢 **Las dos correcciones de *slug* del `p1125` reproducen exactas**
+(`opencast/opencast` `514` `ECL-2.0`; `1EdTech/...` `61` `Apache-2.0`).
+
+### 🔴 `90-P1` — FALLO DECLARADO, CONTADO CONTRA LA UNIDAD QUE YO MISMO SELLÉ
+
+Véase `agents/trending.md` `p1128`: bajo la unidad sellada (*slug* `owner/repo`) **unión = intersección = `0`**,
+que es exactamente la condición de derrota que el sobre escribió. **No se reinterpreta la unidad
+después de ver el número.** Lo que sale en su lugar — que la variabilidad vive en el RESUMEN y no en
+la RECUPERACIÓN — vale más, pero **no se cobra como acierto de `90-P1`**.

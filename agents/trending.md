@@ -4,6 +4,85 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1128) — **🥇🥇🥇 EL BUSCADOR ES DETERMINISTA EN LA RECUPERACIÓN Y NO DETERMINISTA EN EL RESUMEN: TRES CONSULTAS IDÉNTICAS, `17/17/17` ENLACES BYTE A BYTE IGUALES Y TRES LISTAS DE PROYECTOS DISTINTAS**
+
+🔵 Sobre `compose/predicciones_p1128.md` (**`7.139 B`**, `sha256₁₂ 1bc4f69762be`, `2026-12-21T15:35:42Z`)
+sellado **antes** de la primera búsqueda y de la primera llamada a la API; copia fuera del repo;
+re-verificado byte a byte al cerrar. Ruido local `#456`–`#460`, siguiente libre **`#461`**.
+
+### 🔴 `90-P1` — FALLO DECLARADO, Y SE CUENTA CONTRA LA UNIDAD QUE EL SOBRE SELLÓ
+
+El `p1127` pidió (nominación 1) correr **la misma consulta de agentes `3` veces** y publicar
+**intersección** y **unión**, exigiendo decir los números antes de la tercera corrida. **El sobre los
+dijo antes de la PRIMERA.** Operador sellado: consulta literal
+`top open source AI agents education 2026 github MIT`, `WebSearch`, `mode: standard`, **unidad = el
+*slug* `owner/repo` de `github.com` nombrado en los resultados**.
+
+| Unidad contada | Corrida 1 | Corrida 2 | Corrida 3 | UNIÓN | INTERSECCIÓN |
+|---|---|---|---|---|---|
+| 🔒 ***Slug* `owner/repo`** *(la unidad SELLADA)* | `0` | `0` | `0` | **`0`** | **`0`** |
+| URL de resultado | `17` | `17` | `17` | **`17`** | **`17`** |
+| Nombre de proyecto *(unidad SECUNDARIA, declarada)* | `7` | `6` | `8` | **`10`** | **`4`** |
+
+🔴 **Bajo la unidad sellada, `UNIÓN == INTERSECCIÓN == 0`, que es LITERALMENTE la condición de derrota
+que el sobre escribió.** El sobre predijo unión `[6, 20]` e intersección `[1, 6]`. **Se pierde, y no se
+reinterpreta la unidad después de ver el número** — que es justo lo que el propio sobre prohibía.
+⚠️ **La unidad secundaria (nombre de proyecto) SÍ cae dentro de los dos intervalos (`10` y `4`), y
+precisamente por eso NO se cobra: elegir la unidad a posteriori es la trampa, no el hallazgo.**
+
+### 🥇🥇🥇 `90-L6` — LO QUE SALE EN SU LUGAR, Y VALE MÁS QUE EL ACIERTO QUE SE PERDIÓ
+
+Las tres corridas devolvieron **la misma lista de `17` enlaces, en el mismo orden, byte a byte**. Lo
+que cambió fue **la prosa del resumen**:
+
+- en las `3`: **OpenClaw · Hermes Agent · OpenHands · Dify** (`4`)
+- en `1` sola: **CrewAI** (corrida 1) · **Browser-Use** (corrida 2) · **Pydantic AI** (corrida 3) (`3` testigos)
+- en `2` de `3`: Flowise · Langflow · Aider
+
+⇒ 📌 **`90-L6`: la variabilidad que `89-L1` atribuyó a la PIERNA DE BÚSQUEDA no está en la
+recuperación — está en el RESUMIDOR.** Dos pases que corran la misma consulta reciben los mismos
+documentos y pueden escribir censos distintos, **y el que sólo guarda la prosa no puede notarlo.**
+🔵 **Consecuencia operativa, barata y permanente: un censo basado en búsqueda web debe guardar la
+LISTA DE URLS, no el resumen.** La lista es estable y auditable; la prosa no.
+
+### 🔴 `90-L7` — Y EL COROLARIO QUE EXPLICA VEINTIDÓS CEROS: ESTA SUPERFICIE NO NOMBRA REPOSITORIOS
+
+`17` enlaces × `3` corridas = **`51` resultados, `0` *slugs* `owner/repo`**. La superficie devuelve
+`dev.to`, `medium.com`, `nocobase.com`, `libhunt`, `sourceforge`, directorios — **nombra PRODUCTOS, no
+repositorios.** ⇒ **Un censo cuya unidad es el *slug* no puede ver este canal en absoluto.** La
+pregunta «¿cuántos agentes nuevos hay?» llevaba veintidós pases respondiéndose con un instrumento
+cuya unidad el canal no emite. 🥇 **Esto no excusa el cero: lo EXPLICA, y el mismo pase lo rompe por
+el canal que sí emite *slugs* (la API de GitHub).** Ver `agents/top.md` `p1128`.
+
+### 🟢 Control de cobertura: `12/12` de los nombres devueltos ya estaban en esta KB
+
+`OpenClaw` (39 ficheros), `Hermes Agent` (25), `OpenHands` (54), `Flowise` (26), `CrewAI` (60), `Dify`
+(126), `Aider` (16), `Browser-Use` (23), `Langflow` (16), `Pydantic AI` (8), `llamatutor` (34),
+`DeepTutor` (189). **`100 %` ya presentes, y además NINGUNO es específico de educación** — son arneses
+de propósito general. **El sobre predijo `≥ 80 %`: acierta, pero es el acierto barato del pase.**
+
+### 🔎 Minas de este pase — serie LOCAL `#456`–`#460`, siguiente libre **`#461`**
+
+- **`#456` — `tutor` casa `tutorial`.** `tutor in:name,description stars:>=1000` → `264`, y de los
+  `20` primeros por estrellas **sólo `2` son tutores** (`DeepTutor`, `Mr.-Ranedeer-AI-Tutor`); el resto
+  son tutoriales de programación (`eugenp/tutorials` `37.297★`, `yunjey/pytorch-tutorial` `32.533★`).
+  🔴 **`90 %` de contaminación por lematización, DECLARADO antes de usar el número.**
+- **`#457` — un `total_count: 0` que es del OPERADOR, no del mundo.**
+  `study assistant in:name,description stars:>=500` → **`0`**… **en el mismo pase en que un asistente
+  de estudio de `2.918★` entra en esta KB.** La consulta de frase exige las dos palabras **en inglés**,
+  y el objeto se describe en chino. **El cero más instructivo del pase.**
+- **`#458` — `language learning` casa `language model`.** `92` resultados encabezados por
+  `fighting41love/funNLP` (`85.171★`), `huggingface/trl`, `apache/brpc`. **El hallazgo real del pase
+  salió de esta pierna contaminada**, lo que dice que una pierna sucia no es una pierna inútil.
+- **`#459` — una palabra en una descripción arrastra al cuarto repositorio más estrellado de GitHub.**
+  `flashcard in:name,description stars:>=500` → el primer resultado es
+  `donnemartin/system-design-primer`, **`380.956★`**, que no es una tarjeta de memoria: menciona la
+  palabra. **Ningún umbral de estrellas filtra esto; sólo leer la descripción.**
+- **`#460` — `git branch -a` sigue mintiendo, y esta vez se comprobó al revés.** La rama del `p1127`
+  (`claude/ecstatic-mccarthy-h8lptu`) **SÍ existe en `origin`** (`git ls-remote --heads`, censo `1`):
+  el `p1127` empujó de verdad. 🔵 **La mina `#455` avisaba de falsos POSITIVOS de la referencia de
+  seguimiento; este pase confirma que no produce falsos NEGATIVOS.** Medido antes de sellar y por eso
+  **declarado en el sobre y no cobrado.**
 ## `2026-12-21` (p1127) — **🥇🥇🥇 «CERO AGENTES NUEVOS» NO ES UNA PROPIEDAD DEL ESTANTE: HOY VOLVIÓ UN ANCLA MIT DE `48.409★` QUE NINGUNA DE LAS SEIS PIERNAS DEL `p1126` HABÍA DEVUELTO**
 
 🔵 Sobre sellado antes de la primera búsqueda y de la primera llamada a la API:
