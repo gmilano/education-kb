@@ -6467,3 +6467,92 @@ del vocabulario. `90-L1` queda corregida.** 🔴 **Y la forma del estante lo con
 remedidas se mueven `+1` o `0`. 🔴 **Y una lleva parada `4` años y `6` meses:
 `masakhane-io/masakhane-mt`, último empuje `2022-06-14`** — se mantiene en el estante por ser el único
 activo africano permisivo, **con la fecha delante y sin presentarlo como proyecto vivo.**
+
+## Pase 92 (`p1130`, 2026-12-21) — 🥇🥇🥇 TRES INSTRUMENTOS INDEPENDIENTES DICEN «SIN LICENCIA» SOBRE UN REPOSITORIO QUE CONCEDE MIT EN TEXTO COMPLETO, Y EL QUE LO DESTAPA ES LA CONSTANTE DE `164` PALABRAS DEL `p1129`
+
+🔵 Sobre `compose/predicciones_p1130.md` (**`11.310 B`**, `sha256₁₂ 968a1e079209`, `2026-12-21T17:38:59Z`)
+sellado **antes** de la primera búsqueda web y de la primera llamada a la API de GitHub; copia fuera del
+repo. Ruido local `#467`–`#472`, siguiente libre **`#473`**. Instrumento:
+`compose/code/p1130-license-outside/` (cinco etapas, las cinco conservadas) y
+`compose/code/p1130-apache-constant/`.
+
+**La nominación `1` del `p1129` pedía una pregunta medible y barata: de los `24` del estante, cuántos
+declaran licencia FUERA del fichero de licencia. El sobre dijo `5`. Son `15`.** El recuento se falló por
+`10`; **lo que importa no es el recuento, es UNA de las filas.**
+
+### 🥇🥇🥇 `92-L1` — LA AUSENCIA DE FICHERO DE LICENCIA NO ES AUSENCIA DE CONCESIÓN, Y TRES CANALES SE EQUIVOCAN A LA VEZ
+
+`EduAgentX-Remake/EduAgentX-BackEnd` (`31★`) está publicado en esta KB desde el `p1129` como
+🔴 **«SIN FICHERO DE LICENCIA (`404` en `5` rutas)»**. Hoy, en su `README.md` de **`33.991 B`**, línea
+`1138`, hay una sección `## 许可证` y dentro, entre vallas de código, **el texto ÍNTEGRO de la licencia
+MIT** con su titular (`Copyright (c) 2025 LuciusWan`).
+
+**La prueba de que es una CONCESIÓN y no una MENCIÓN es el instrumento que el `p1129` creó para otra
+cosa:** el normalizador de `P817` sobre ese bloque en línea da **`164` palabras**, el valor exacto que el
+`p1129` midió en `10` de `11` ficheros MIT de cuatro regiones. 📌 **`91-L2` deja de ser una descripción y
+pasa a ser un DETECTOR: un bloque de texto que normaliza a `164` palabras ES la concesión MIT, esté donde
+esté.**
+
+**Y los tres canales que fallan son independientes entre sí:**
+
+| Canal | Qué dice de `EduAgentX-BackEnd` | Por qué falla |
+|---|---|---|
+| La puerta de `5` rutas de `P816` (`LICENSE`, `.md`, `.txt`, `COPYING`, `LICENCE`) | `404` en las `5` ⇒ «sin licencia» | sólo mira nombres de fichero de licencia |
+| `gh api search/repositories` (el canal que `91-L4` abrió) | `license.spdx_id` = **`null`** | la API lee el FICHERO, no el `README` |
+| Esta KB, desde el `p1129` | «SIN FICHERO DE LICENCIA» | heredó la conclusión del primero |
+
+🔴 **Nótese la trampa: los tres coinciden, y la coincidencia parece corroboración. No lo es — los tres
+leen la misma cosa.** ⇒ 📌 **`92-L1`: cuando varios instrumentos comparten el mismo predicado, su acuerdo
+no añade evidencia. `P816` necesita un SEXTO paso, y está escrito en `P819`.**
+
+### 🥇🥇 `92-L2` — UNA FILA DE ESTE ESTANTE TIENE DOS CONCESIONES POR TIPO DE FICHERO, Y ESTA KB PUBLICA SÓLO LA MITAD QUE NO SIRVE
+
+`programadores-obreros/Agente-editor-inet` (`4★`, LATAM, INET Argentina) está publicado como
+**`GPL-3.0`**, leído de su `LICENSE`. Su `README` declara, en su propia sección de licencia, **licencia
+doble por tipo de fichero**: **código** (`opencode/tool/*.ts`, `install/*.{sh,ps1}`) → **GPLv3**;
+🟢 **contenido educativo (skills, agente, comandos, docs `.md`) → `CC BY-SA 4.0`, en un fichero
+`LICENSE-CONTENT` que la puerta de `5` rutas NO prueba.**
+
+🔴 **La mitad que esta KB publicaba es la que menos sirve a un estudio.** Lo reutilizable de un material
+docente es el CONTENIDO, y ese lado es `CC BY-SA 4.0`. 🔵 **Ambas son copyleft, así que el riesgo no
+cambia de signo; lo que cambia es QUÉ obliga a qué, y eso es lo que se pone en una propuesta.**
+
+### 🔴 `92-L3` — UNA FILA SE CONTRADICE A SÍ MISMA ENTRE CANALES, Y NO SE ADJUDICA: SE PUBLICA LA CONTRADICCIÓN
+
+`CAHLR/OATutor` (`293★`, UC Berkeley): su fichero de licencia dice **MIT** (`1.105 B`, byte-leído en el
+`p1129`); su `README`, línea `59`, dice literalmente que *«this repository is made available under the
+Creative Commons Attribution 4.0 International (CC BY 4.0) license»*. ⚠️ **Dos concesiones distintas
+sobre el mismo repositorio y en la misma rama `main`.** 🔵 **No se elige una. Se publican las dos con su
+localización exacta y se dice que quien reutilice debe preguntar al autor** — que es lo que un estudio
+tiene que hacer de todos modos.
+
+### Las filas del estante que CAMBIAN por lo medido hoy
+
+| Agente | ★ (hoy) | Lo que esta KB decía | Lo que hoy está MEDIDO | Dónde vive la concesión |
+|---|---|---|---|---|
+| [`EduAgentX-Remake/EduAgentX-BackEnd`](https://github.com/EduAgentX-Remake/EduAgentX-BackEnd) | `31` | 🔴 sin fichero de licencia | 🟢 **MIT concedida** (`164` palabras normalizadas) | `README.md` línea `1138`, sección `## 许可证` |
+| [`programadores-obreros/Agente-editor-inet`](https://github.com/programadores-obreros/Agente-editor-inet) | `4` | `GPL-3.0` | 🟢 **doble: `GPL-3.0` (código) + `CC BY-SA 4.0` (contenido)** | `LICENSE` + **`LICENSE-CONTENT`** |
+| [`CAHLR/OATutor`](https://github.com/CAHLR/OATutor) | `293` | `MIT` | ⚠️ **`MIT` en el fichero y `CC BY 4.0` en el `README`** | `LICENSE` vs `README.md` línea `59` |
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | **`68.587`** | `Apache-2.0` (`11.408 B`) | ⚠️ **Apache-2.0 NO canónica: `2` palabras añadidas** | `LICENSE`, `1.396` palabras frente a `1.394` |
+
+**`4` filas cambian. Ninguna fila es de cabecera ni de ejemplo.** 🔵 **Las `12` restantes del estante del
+`p1129` se mantienen tal cual y no se reescriben.**
+
+### 🔴 El cero agéntico cumple VEINTICUATRO pases, y hoy se mide con dos piernas de prosa
+
+Las dos consultas que el disparador obliga (`top open source AI agents education 2026 github MIT` y
+`github trending education AI 2026`) devolvieron **`0` agentes educativos nuevos**. Lo que devolvieron:
+`OpenHands`, `Hermes`, `OpenClaw`, `Browser-Use`, `Aider` — **agentes genéricos, ninguno educativo**
+(novena medición de la primera consulta, y el resultado no se mueve). Los dos *slugs* con pinta de
+nuevos **ya estaban en esta KB**: `GarethManning/education-agent-skills` en **`89` ficheros** y
+`Berserk-hub/moodle-ai-skill-navigator` en **`7`**. ⇒ 📌 **La nominación `5` del `p1129` tenía razón y el
+disparador ordena una pierna agotada; se paga una vez y se dice.**
+
+### 🔴 `92-L4` — ESTA KB PUBLICA EN `7` FICHEROS UN *SLUG* QUE NO EXISTE, Y UNA BÚSQUEDA DE HOY LO SIGUE RECOMENDANDO
+
+`Berserk-hub/moodle-ai-skill-navigator`: `git ls-remote … HEAD` ⇒ **`rc=128`, `sha` vacío** — **la misma
+firma exacta que el control inventado `gmilano/repo-inventado-control-p1130`**, mientras
+`GarethManning/education-agent-skills` da `rc=0` y `sha 17b648edd3ae` ⇒ el instrumento discrimina.
+🔴 **Y el canal que lo trajo lo trajo HOY: la búsqueda de prosa lo describe como *«AI-powered Moodle
+plugin for tutoring, quizzes, mind maps, RAG»* en presente.** ⇒ 📌 **Un buscador describe en presente
+repositorios que ya no resuelven; la prosa no tiene instrumento de vida y `git` sí.**

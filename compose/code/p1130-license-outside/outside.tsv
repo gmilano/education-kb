@@ -1,0 +1,97 @@
+grupo	slug	rama	fichero	http	veredicto	evidencia
+A	bigdata-ustc/Agent4Edu	main	README.md	200	README-SIN-NOMBRE	
+A	bigdata-ustc/Agent4Edu	main	package.json	404	-	-
+A	bigdata-ustc/Agent4Edu	main	pyproject.toml	404	-	-
+A	bigdata-ustc/Agent4Edu	main	setup.py	404	-	-
+A	THU-MAIC/SimClass	main	README.md	200	README-SIN-NOMBRE	
+A	THU-MAIC/SimClass	main	package.json	404	-	-
+A	THU-MAIC/SimClass	main	pyproject.toml	404	-	-
+A	THU-MAIC/SimClass	main	setup.py	404	-	-
+A	EduAgentX-Remake/EduAgentX-BackEnd	main	README.md	200	DECLARA-README	MIT
+A	EduAgentX-Remake/EduAgentX-BackEnd	main	package.json	404	-	-
+A	EduAgentX-Remake/EduAgentX-BackEnd	main	pyproject.toml	404	-	-
+A	EduAgentX-Remake/EduAgentX-BackEnd	main	setup.py	404	-	-
+A	TapXWorld/ChinaTextbook	master	README.md	200	README-SIN-NOMBRE	
+A	TapXWorld/ChinaTextbook	master	package.json	404	-	-
+A	TapXWorld/ChinaTextbook	master	pyproject.toml	404	-	-
+A	TapXWorld/ChinaTextbook	master	setup.py	404	-	-
+A	Nutlope/llamatutor	main	README.md	200	README-SOLO-GENERICO	
+A	Nutlope/llamatutor	main	package.json	200	MANIFIESTO-SIN-CAMPO	
+A	Nutlope/llamatutor	main	pyproject.toml	404	-	-
+A	Nutlope/llamatutor	main	setup.py	404	-	-
+B	HKUDS/DeepTutor	main	README.md	200	README-SOLO-GENERICO	
+B	HKUDS/DeepTutor	main	package.json	404	-	-
+B	HKUDS/DeepTutor	main	pyproject.toml	200	DECLARA-MANIFIESTO	license = {text = 
+B	HKUDS/DeepTutor	main	setup.py	200	MANIFIESTO-SIN-CAMPO	
+B	lynote-ai/ai-study-agent	main	README.md	200	DECLARA-README	MIT
+B	lynote-ai/ai-study-agent	main	package.json	404	-	-
+B	lynote-ai/ai-study-agent	main	pyproject.toml	404	-	-
+B	lynote-ai/ai-study-agent	main	setup.py	404	-	-
+B	CAHLR/OATutor	main	README.md	200	DECLARA-README	CC BY
+B	CAHLR/OATutor	main	package.json	200	MANIFIESTO-SIN-CAMPO	
+B	CAHLR/OATutor	main	pyproject.toml	404	-	-
+B	CAHLR/OATutor	main	setup.py	404	-	-
+B	GitHubDaily/AI-Course-Generator	main	README.md	200	DECLARA-README	MIT
+B	GitHubDaily/AI-Course-Generator	main	package.json	404	-	-
+B	GitHubDaily/AI-Course-Generator	main	pyproject.toml	404	-	-
+B	GitHubDaily/AI-Course-Generator	main	setup.py	404	-	-
+B	XueHua-s/ouchn-learn	main	README.md	200	DECLARA-README	MIT
+B	XueHua-s/ouchn-learn	main	package.json	200	DECLARA-MANIFIESTO	"license": "MIT"
+B	XueHua-s/ouchn-learn	main	pyproject.toml	404	-	-
+B	XueHua-s/ouchn-learn	main	setup.py	404	-	-
+B	KayvanShah1/VirtuTA	main	README.md	200	DECLARA-README	MIT
+B	KayvanShah1/VirtuTA	main	package.json	404	-	-
+B	KayvanShah1/VirtuTA	main	pyproject.toml	404	-	-
+B	KayvanShah1/VirtuTA	main	setup.py	404	-	-
+B	jmatias2411/Taller-AgenteIA	main	README.md	200	README-SOLO-GENERICO	
+B	jmatias2411/Taller-AgenteIA	main	package.json	404	-	-
+B	jmatias2411/Taller-AgenteIA	main	pyproject.toml	404	-	-
+B	jmatias2411/Taller-AgenteIA	main	setup.py	404	-	-
+B	forgemorrow/Chinese-Teaching-AI-Agent	main	README.md	200	DECLARA-README	MIT
+B	forgemorrow/Chinese-Teaching-AI-Agent	main	package.json	404	-	-
+B	forgemorrow/Chinese-Teaching-AI-Agent	main	pyproject.toml	404	-	-
+B	forgemorrow/Chinese-Teaching-AI-Agent	main	setup.py	404	-	-
+B	microsoft/Agentic-Shiksha	main	README.md	200	DECLARA-README	MIT
+B	microsoft/Agentic-Shiksha	main	package.json	404	-	-
+B	microsoft/Agentic-Shiksha	main	pyproject.toml	404	-	-
+B	microsoft/Agentic-Shiksha	main	setup.py	404	-	-
+B	AidanandMe/ai-literacy-guardian	main	README.md	200	DECLARA-README	MIT
+B	AidanandMe/ai-literacy-guardian	main	package.json	404	-	-
+B	AidanandMe/ai-literacy-guardian	main	pyproject.toml	404	-	-
+B	AidanandMe/ai-literacy-guardian	main	setup.py	404	-	-
+B	programadores-obreros/Agente-editor-inet	main	README.md	200	DECLARA-README	Apache-2.0,CC BY-SA,GPLv3,MIT
+B	programadores-obreros/Agente-editor-inet	main	package.json	200	DECLARA-MANIFIESTO	"license": "GPL-3.0-or-later"
+B	programadores-obreros/Agente-editor-inet	main	pyproject.toml	404	-	-
+B	programadores-obreros/Agente-editor-inet	main	setup.py	404	-	-
+B	OrlandContreras/rag-agent-crew	main	README.md	200	DECLARA-README	MIT
+B	OrlandContreras/rag-agent-crew	main	package.json	404	-	-
+B	OrlandContreras/rag-agent-crew	main	pyproject.toml	200	DECLARA-MANIFIESTO	license = { text = 
+B	OrlandContreras/rag-agent-crew	main	setup.py	404	-	-
+B	LabSirius/TutorIA	main	README.md	200	DECLARA-README	MIT
+B	LabSirius/TutorIA	main	package.json	404	-	-
+B	LabSirius/TutorIA	main	pyproject.toml	404	-	-
+B	LabSirius/TutorIA	main	setup.py	404	-	-
+B	microsoft/generative-ai-for-beginners	main	README.md	200	README-SOLO-GENERICO	
+B	microsoft/generative-ai-for-beginners	main	package.json	200	DECLARA-MANIFIESTO	"license": "MIT"
+B	microsoft/generative-ai-for-beginners	main	pyproject.toml	200	DECLARA-MANIFIESTO	license = {text = 
+B	microsoft/generative-ai-for-beginners	main	setup.py	404	-	-
+B	datawhalechina/Agent-Learning-Hub	main	README.md	200	README-SOLO-GENERICO	
+B	datawhalechina/Agent-Learning-Hub	main	package.json	404	-	-
+B	datawhalechina/Agent-Learning-Hub	main	pyproject.toml	404	-	-
+B	datawhalechina/Agent-Learning-Hub	main	setup.py	404	-	-
+B	cxbxmxcx/Nexus	main	README.md	200	README-SOLO-GENERICO	
+B	cxbxmxcx/Nexus	main	package.json	404	-	-
+B	cxbxmxcx/Nexus	main	pyproject.toml	200	MANIFIESTO-SIN-CAMPO	
+B	cxbxmxcx/Nexus	main	setup.py	404	-	-
+B	1EdTech/openbadges-validator-core	develop	README.md	200	README-SOLO-GENERICO	
+B	1EdTech/openbadges-validator-core	develop	package.json	404	-	-
+B	1EdTech/openbadges-validator-core	develop	pyproject.toml	404	-	-
+B	1EdTech/openbadges-validator-core	develop	setup.py	200	MANIFIESTO-SIN-CAMPO	
+B	opencast/opencast	develop	README.md	200	README-SOLO-GENERICO	
+B	opencast/opencast	develop	package.json	404	-	-
+B	opencast/opencast	develop	pyproject.toml	404	-	-
+B	opencast/opencast	develop	setup.py	404	-	-
+B	oppia/oppia	develop	README.md	404	-	-
+B	oppia/oppia	develop	package.json	200	DECLARA-MANIFIESTO	"license": "Apache-2.0"
+B	oppia/oppia	develop	pyproject.toml	200	MANIFIESTO-SIN-CAMPO	
+B	oppia/oppia	develop	setup.py	200	MANIFIESTO-SIN-CAMPO	

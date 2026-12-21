@@ -4,6 +4,65 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1130) — **🥇🥇🥇 LA CONSTANTE DE `Apache-2.0` ES `1.394` PALABRAS Y SE SOSTIENE EN `5` DE `8` — PERO EL VALOR ESTÁ EN LOS `3` QUE NO COLAPSAN, PORQUE CADA UNO DELATA UNA COSA DISTINTA**
+
+🔵 Mismo sobre (`11.310 B`, `sha256₁₂ 968a1e079209`); instrumento `compose/code/p1130-apache-constant/`.
+**La nominación `3` del `p1129` pedía el número antes de contarlo: dije «modal entre `1.400` y `1.700`,
+compartido por `6` de `8`, y NO invariante».**
+
+| Predicho | Medido | Veredicto |
+|---|---|---|
+| Modal en `[1.400, 1.700]` | **`1.556`** con `P817` tal cual | 🟢 |
+| Lo comparten `6` de `8` | **`4`** (`5` al excluir el apéndice) | 🔴 |
+| `Apache-2.0` NO es invariante | **`5` valores distintos** | 🟢 |
+| Causa: el apéndice «How to apply» | **explica `1` de los `3` desvíos** | 🟡 |
+
+🟢 **Con `P817` MÁS una cláusula de apéndice, `5` de `8` colapsan en `1.394` palabras exactas** — cinco
+dueños distintos, cuatro regiones, bytes crudos de `11.352` a `13.185` (`cxbxmxcx/Nexus`, `oppia/oppia`,
+`Rwanda-AI-Network/SomaAI`, `IBMa/equal-access`, `1EdTech/openbadges-validator-core`).
+**`91-L2` se GENERALIZA fuera de MIT.**
+
+**Los tres que no colapsan, con su causa medida:**
+
+| Repo | Palabras | Qué delata el número |
+|---|---|---|
+| [`opencast/opencast`](https://github.com/opencast/opencast) | `1.701` | 🔴 **no es `Apache-2.0`: es `ECL-2.0`** (*Educational Community License*), derivada con otra cláusula de patentes |
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | `1.396` | ⚠️ **`Apache-2.0` EDITADA: dos `the` añadidos** (*«submitted to the Licensor»*, *«received by the Licensor»*) |
+| [`OpenOLAT/OpenOLAT`](https://github.com/OpenOLAT/OpenOLAT) | `1.493` | 🔴 **sin apéndice** (`grep -c APPENDIX` ⇒ `0`) y con **declaración adicional propia** (*frentix GmbH*, OLAT 7.1) |
+
+⇒ 📌 **`92-L5`: un normalizador de concesión no es un medidor, es un CLASIFICADOR, y sus salidas NO
+modales son el resultado útil.** 🔴 **El error de clasificación de la población era MÍO: mi `grep` metió
+`opencast` en el grupo Apache porque su ficha nombra Apache al lado** (ruido `#468`) — **y lo cazó el
+propio recuento.**
+
+### 🥇🥇 `92-L6` — TRES DIRECCIONES DE FALLO SOBRE LA MISMA PREGUNTA, Y LA TERCERA ES NUEVA EN ESTA FLOTA
+
+Misma pregunta («¿declara este `README` su propia licencia?»), tres implementaciones, tres fallos:
+**(v2) PERMISIVO** — contó las licencias de las **dependencias** de `Agente-editor-inet` (`4` nombres)
+como propias. **(v3) RESTRICTIVO** — no ve `#### LICENSE` en mayúsculas ni `## 📄 Licencia` con emoji
+(`2` repositorios perdidos). 🔴 **(v4) NO-OP SILENCIOSO** — «corregido» con `BEGIN{IGNORECASE=1}`, que
+**`mawk` —el `awk` de este entorno— ignora sin error**: el recuento bajó de `9` a `4` **sin un solo aviso
+y con `exit 0`**. **(v5)** portable con `tolower()`, excluyendo filas de tabla ⇒ `12`.
+🔵 **Prueba del intérprete, que es lo que había que correr ANTES:**
+`awk 'BEGIN{IGNORECASE=1; if ("A" ~ /a/) print "gawk"; else print "mawk"}'`.
+🟢 **Las cinco etapas quedan en el repositorio, las fallidas incluidas: la secuencia ES el hallazgo**
+(`P821`).
+
+### 🟢 `G1129-3` CERRADA CON DECISIÓN, Y LA PREMISA QUE LA SOSTENÍA ERA FALSA
+
+`masakhane-io/masakhane-mt`: **`334★`, MIT, `master`, `pushed_at 2022-06-14T18:49:35Z`, `archived:
+false`** ⇒ `4` años y `6` meses parado, **como predijo el sobre**. 🔴 **Pero el argumento del aplazamiento
+—«único activo africano permisivo»— es falso: `Rwanda-AI-Network/SomaAI` (Ruanda, Apache-2.0, `pushed_at`
+`2026-11-17`) ya estaba en `9` ficheros de esta KB y su concesión se byte-leyó hoy.**
+⇒ 🟢 **`masakhane-mt` BAJA a HISTÓRICO tras `23` pases de aplazamiento**, con la fecha delante; la
+referencia africana activa pasa a `SomaAI`, 🔴 **con su cota sin adornos: `3★`.**
+🔴 **El sobre falló aquí y se dice: predije que no habría sustituto activo.**
+
+### 🔵 Censo de ramas por defecto de este pase (paso `1` de `P819`, nunca supuesto)
+
+De `24` repositorios: **`main` `20` · `develop` `3` · `master` `1`**; y en la población `Apache-2.0`,
+🔴 **un valor que esta KB no había visto: `IBMa/equal-access` sirve su rama por defecto en `main-4.x`** —
+nombre con número de versión, como el `20.0` del `p1128`. **`24`/`24` resuelven por `git ls-remote`.**
 ## `2026-12-21` (p1129) — **🥇🥇🥇 LOS `4` PARES DUPLICADOS POR `HEAD` SALIERON EXACTOS; Y EL CENSO DE *SLUGS* QUE LA NOMINACIÓN ORDENÓ (`713`) NO ES REPRODUCIBLE BAJO NINGÚN OPERADOR: SON `6.058`, `6.673` O `1.390` SEGÚN CUÁL ESCRIBAS**
 
 🔵 Sobre `compose/predicciones_p1129.md` (`9.987 B`, `sha256₁₂ e403c78fbd14`) sellado antes de la primera

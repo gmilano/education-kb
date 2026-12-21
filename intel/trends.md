@@ -11538,3 +11538,91 @@ región»*; el BID cataloga **`193` soluciones** de IA educativa en América Lat
 hay reglamento nacional vinculante en ninguna de las fuentes de la pierna.** ⇒ 📌 **El entregable LATAM
 no es una herramienta ni un mapa normativo: es una POLÍTICA INSTITUCIONAL comprable, porque la demanda ya
 existe y la regla no.**
+
+## Pase 92 (`p1130`, 2026-12-21) — tendencias `T532`–`T539`
+
+🔵 **Recuento mecánico, con OPERADOR declarado, corrido ANTES de escribir este número y DESPUÉS de
+escribir las tendencias:** `grep -hoE '^#{2,5} \`?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l`.
+🟢 **Por primera vez en `14` pases el banner de la cabecera NO estaba rancio:** el máximo real al abrir
+era **`T531`** y el `p1129` lo dejó dicho. ⚠️ **El defecto heredado sigue vivo: `T104`–`T109` existen DOS
+veces cada una, así que el recuento es de IDENTIFICADORES, no de tendencias.**
+
+### `T532` — 🥇🥇🥇 La ausencia de fichero de licencia NO es ausencia de concesión, y la medida es `1` de `5`
+
+De los `5` repositorios que esta KB publica como «sin fichero de licencia en `5` rutas», **uno concede
+MIT en texto íntegro dentro de su `README`** (`EduAgentX-Remake/EduAgentX-BackEnd`, sección `## 许可证`,
+`164` palabras normalizadas). Los otros cuatro **confirman la ausencia**: `bigdata-ustc/Agent4Edu`,
+`THU-MAIC/SimClass` y `TapXWorld/ChinaTextbook` no nombran licencia alguna en su `README`, y
+`Nutlope/llamatutor` sólo dice *«an open source AI personal tutor»* con un `package.json` **sin campo
+`license`**. ⇒ 📌 **`1` de `5` es poco para alarmar y suficiente para cambiar el método: una marca de
+ausencia que no ha leído el `README` no es una medida, es una suposición con formato de medida.**
+
+### `T533` — 🥇🥇 Declarar la licencia FUERA del fichero es la NORMA, no la excepción: `15` de `24`
+
+Medido sobre los `24` del estante: **`15` declaran licencia fuera del fichero de licencia** — `12` en el
+`README` (sección propia o insignia) y `6` en manifiesto (`package.json`/`pyproject.toml`), con solape.
+🔴 **El sobre predijo `5` y falló por `10`.** ⇒ 📌 **Consecuencia de método, que es lo que vale: la
+redundancia es lo habitual, así que las DISCREPANCIAS entre canales (y no las ausencias) son la señal a
+buscar. Este pase encontró tres, y las tres tocan filas que esta KB ya publicaba.**
+
+### `T534` — 🥇🥇🥇 Dos instrumentos sobre la MISMA pregunta fallaron en direcciones OPUESTAS, y el tercero falló en silencio
+
+Mismo objeto —«¿declara este `README` su propia licencia?»— y tres implementaciones:
+**(v2)** buscar nombres de licencia en todo el fichero ⇒ **falla PERMISIVO**: contó `MIT`, `Apache-2.0`
+y `CC BY-SA` de las DEPENDENCIAS de `Agente-editor-inet` como si fueran suyas.
+**(v3)** exigir que el nombre esté bajo un encabezado de licencia ⇒ **falla RESTRICTIVO**: se le escapan
+`#### LICENSE` (mayúsculas) y `## 📄 Licencia` (emoji delante), `2` repositorios perdidos.
+🔴 **(v4)** «corregido» con `BEGIN{IGNORECASE=1}` ⇒ **falla EN SILENCIO: el `awk` de este entorno es
+`mawk`, que NO implementa `IGNORECASE`, lo ignora sin aviso y sale con `exit 0`. El recuento bajó de `9`
+a `4` y el guion no dijo nada.**
+⇒ 📌 **`92-L6`: la tercera dirección de fallo no es permisiva ni restrictiva — es el NO-OP SILENCIOSO de
+una extensión supuesta. Se caza comprobando el intérprete, no el resultado:**
+`awk 'BEGIN{IGNORECASE=1; if ("A" ~ /a/) print "gawk"; else print "mawk"}'`. **Las cinco etapas quedan en
+el repositorio, las fallidas incluidas, porque la secuencia es el hallazgo.**
+
+### `T535` — 🥇🥇 La constante de `Apache-2.0` vale `1.394` palabras, y el recuento sirve para CLASIFICAR, no para medir
+
+`5` de `8` concesiones `Apache-2.0` de `5` dueños y `4` regiones colapsan en **`1.394` palabras** con el
+normalizador de `P817` más una cláusula de apéndice. **Las tres que no colapsan delatan tres cosas
+distintas:** `opencast` **no es Apache-2.0** sino **ECL-2.0** (`1.701`); `DeepTutor` sirve un
+**Apache-2.0 editado** (`1.396`: dos `the` de más); `OpenOLAT` lleva una **declaración adicional propia**
+(`1.493`). ⇒ **`91-L2` se generaliza fuera de MIT, y `P817` queda ampliada con la cláusula de apéndice.**
+
+### `T536` — 🔴 APAC SÍ TIENE NORMA VINCULANTE, Y ESTO REFUTA LA LEY REGIONAL QUE ESTA KB PUBLICÓ DOS PASES SEGUIDOS
+
+Los pases `90` y `91` publicaron **«APAC: cero norma vinculante»**. **Medido en la pierna de este pase:**
+**China** exige horas lectivas de IA por normativa local — **`8` horas anuales en Pekín y `6` en la
+provincia de Cantón**; **Malasia** mete IA y pensamiento computacional **en todas las escuelas desde
+`3.º` curso, a partir del año académico `2026`–`27`**. ⇒ 📌 **El cero era del INSTRUMENTO, no del mundo:
+las piernas anteriores preguntaron por «regulación» y la norma de esta región viene como MANDATO
+CURRICULAR, que es otra palabra.** 🔵 **El sobre `92-P4` predijo cero por tercera vez y FALLA; se publica
+como fallo, y la celda APAC de `Pattern 67` queda CORREGIDA.** 🟢 **Y la contaminación que el `p1129`
+registró como mina `#466` —instrumentos de Oriente Medio colándose en APAC— NO se repitió.**
+
+### `T537` — El plano APAC es el más prescriptivo y el más desigual a la vez
+
+Ipsos *Education Monitor 2026* cubre **`9` mercados** (Australia, India, Indonesia, Japón, Malasia, Nueva
+Zelanda, Singapur, Corea del Sur, Tailandia): **`39 %`** globalmente a favor de prohibir la IA en las
+escuelas, **y el apoyo a prohibirla es MENOR en la región que en el mundo**. **Tailandia** declara
+**`>90 %` de uso entre estudiantes y `81 %` entre docentes**; **Japón** no manda nada y sólo observa
+pilotos; MarketsandMarkets da a APAC el **CAGR más alto, `20,9 %` (2024-2029)**. 🔴 **Y un estudio de la
+ASEAN Foundation concluye que la brecha ENTRE países se está ensanchando.** 📌 **Entregable: en APAC el
+riesgo de una propuesta no es normativo, es de HETEROGENEIDAD — el mismo producto necesita mandato
+curricular en China y Malasia, y argumento de eficacia en Japón.**
+
+### `T538` — La cifra de mercado gana una cuarta fuente, y la lección es que NO se puede sumar: cambia la FRONTERA
+
+A las tres cifras de 2025 del `p1129` (`8,30` · `7,57` · `9,58` mil M USD, dispersión `1,27×`) se añade
+hoy una **de EE. UU. solo**: **`3,3` mil M USD en 2025 → `15,25` mil M en 2031** (Ken Research).
+🔵 **No entra en la dispersión y se dice por qué: las otras tres son MUNDIALES y ésta es NACIONAL.
+Compararlas produciría un `2,5×` inventado por el operador, no por el mundo.** 📌 **Regla que esta KB ya
+tenía y hoy se paga por cuarta vez: una cifra de mercado se agrupa por FRONTERA antes de compararse, y
+las tres mundiales se siguen publicando sin promediar.**
+
+### `T539` — 🔴 El canal de prosa recomienda en presente repositorios que ya no resuelven
+
+La pierna de *trending* devolvió `Berserk-hub/moodle-ai-skill-navigator` descrito en presente como
+*plugin* de Moodle con tutoría, cuestionarios y RAG. **`git ls-remote` ⇒ `rc=128`, `sha` vacío: la misma
+firma que un repositorio inventado.** Y esta KB **lo publica en `7` ficheros**. ⇒ 📌 **Ninguna pierna de
+prosa es un censo de existencia. El único instrumento de vida barato y discriminante sigue siendo `git`,
+y hay que correrlo sobre lo que la prosa trae ANTES de ficharlo.**

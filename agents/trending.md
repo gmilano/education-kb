@@ -4,6 +4,68 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1130) — **🥇🥇🥇 TRES CANALES INDEPENDIENTES DIJERON «SIN LICENCIA» SOBRE UN REPOSITORIO QUE CONCEDE MIT ENTERA, Y EL QUE LO DESTAPA ES LA CONSTANTE DE `164` PALABRAS QUE EL `p1129` MIDIÓ PARA OTRA COSA**
+
+🔵 Sobre `compose/predicciones_p1130.md` (**`11.310 B`**, `sha256₁₂ 968a1e079209`, `2026-12-21T17:38:59Z`)
+sellado **antes** de la primera búsqueda web y de la primera llamada a la API de GitHub; copia fuera del
+repo. Ruido local `#467`–`#472`, siguiente libre **`#473`**. Instrumentos:
+`compose/code/p1130-license-outside/` (cinco etapas, **las fallidas conservadas**) y
+`compose/code/p1130-apache-constant/`.
+
+### 🥇🥇🥇 `92-P1` — EL RECUENTO FALLA POR `10` Y UNA SOLA FILA VALE MÁS QUE EL RECUENTO
+
+La nominación `1` del `p1129` ordenaba decir, antes de mirar, cuántos de los `24` del estante declaran
+licencia **fuera** del fichero de licencia. **El sobre dijo `5`. Son `15`.**
+
+| Predicho en el sobre | Medido | Veredicto |
+|---|---|---|
+| Grupo A (los `5` sin fichero de licencia) | **`1`** | 🟢 exacto |
+| Grupo B (`19` del estante con concesión byte-leída) | **`14`** | 🔴 predije `4` |
+| Total sobre `24` | **`15`** | 🔴 predije `5` |
+| ≥`1` manifiesto sin campo `license` | **sí** (`Nutlope/llamatutor`) | 🟢 |
+| ≥`1` «open source» genérico sin nombrar licencia | **sí** (`Nutlope/llamatutor`) | 🟢 |
+
+**Y la fila que importa:** `EduAgentX-Remake/EduAgentX-BackEnd` (`31★`), publicado desde el `p1129` como
+«SIN FICHERO DE LICENCIA (`404` en `5` rutas)», **tiene la licencia MIT ÍNTEGRA en su `README.md`**
+(`33.991 B`, línea `1138`, sección `## 许可证`, titular `Copyright (c) 2025 LuciusWan`).
+🟢 **La prueba de que es concesión y no mención: el normalizador de `P817` da `164` palabras exactas, el
+mismo valor que el `p1129` midió en `10` de `11` ficheros MIT.**
+
+🔴 **Los tres canales que se equivocaron, y por qué su acuerdo no era corroboración:** la puerta de `5`
+rutas (`404`), `gh api search/repositories` (**`license.spdx_id: null`**) y esta propia KB. **Los tres
+leen el FICHERO.** ⇒ 📌 **`92-L1` + `P819`: la puerta de concesión pasa de `3` a `6` pasos.**
+
+### 🥇🥇 Las otras dos filas que cambian, y las dos tocan a clientes
+
+🟢 **`programadores-obreros/Agente-editor-inet` (LATAM, INET Argentina) tiene licencia DOBLE por tipo de
+fichero:** código → `GPLv3` (`LICENSE`); **contenido educativo → `CC BY-SA 4.0` en `LICENSE-CONTENT`**,
+fichero que la puerta de `5` rutas nunca probó. 🔴 **Esta KB publicaba sólo `GPL-3.0`, que es la mitad
+que menos sirve: lo reutilizable de un material docente es el CONTENIDO.**
+⚠️ **`CAHLR/OATutor` (`293★`, UC Berkeley) se contradice entre canales:** `MIT` en el fichero,
+**`CC BY 4.0` en el `README` línea `59`**, misma rama `main`. **No se adjudica: se publica la
+contradicción con su localización** (`G1130-1`).
+
+### 🔴 El cero agéntico cumple `24` pases, medido con las dos piernas que el disparador obliga
+
+`top open source AI agents education 2026 github MIT` ⇒ **`0` agentes educativos** (novena medición;
+devuelve `OpenHands`, `Hermes`, `OpenClaw`, `Browser-Use`, `Aider`, **todos genéricos**).
+`github trending education AI 2026` ⇒ **`0` nuevos**: los dos candidatos con pinta de nuevos ya estaban
+en casa — `GarethManning/education-agent-skills` en **`89` ficheros** y
+`Berserk-hub/moodle-ai-skill-navigator` en **`7`**.
+
+🔴 **Y el segundo NO RESUELVE: `rc=128`, `sha` vacío — la misma firma exacta que el control inventado
+`gmilano/repo-inventado-control-p1130`**, mientras `education-agent-skills` da `rc=0` y `sha
+17b648edd3ae` ⇒ el instrumento discrimina. **Esta KB publica en `7` ficheros un repositorio que no
+existe, y una búsqueda de HOY lo sigue describiendo en presente** (`92-L4`, `G1130-3`, receta `P822`).
+
+### 🟢 La remedida que mueve un número, y mide la ventana entre dos pases
+
+`HKUDS/DeepTutor`: **`68.585★` en el `p1129` (16:57Z) → `68.587★` hoy (17:4xZ)**, `pushed_at`
+**`2026-12-21T16:53:31Z`**. 🔵 **`+2★` en `35` minutos: es la única ancla de esta KB que crece, y hoy se
+ha podido medir su crecimiento a resolución de minutos porque dos pases corrieron la misma hora.**
+⚠️ **Y lo que la remedida añade en contra: su `LICENSE` NO es el `Apache-2.0` canónico** — `1.396`
+palabras normalizadas frente a `1.394`, **dos `the` añadidos** en las definiciones de *Contribution* y
+*Contributor* (`G1130-4`).
 ## `2026-12-21` (p1129) — **🥇🥇🥇 EL SOBRE NOMBRÓ LOS CUATRO PARES DUPLICADOS ANTES DE CORRER Y SALIERON LOS CUATRO, EXACTOS; Y LA PIERNA DE VOCABULARIO QUE IBA A ROMPER EL CERO DEVOLVIÓ **UN** *SLUG* QUE ESTA KB NO TUVIERA YA**
 
 🔵 Sobre `compose/predicciones_p1129.md` (**`9.987 B`**, `sha256₁₂ e403c78fbd14`, `2026-12-21T16:38:35Z`)

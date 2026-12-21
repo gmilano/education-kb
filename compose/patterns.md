@@ -12810,3 +12810,99 @@ compra. Este pase la instancia con medidas nuevas y **no la reescribe**:
 🔵 **Las dos preguntas son medibles y la matriz sale de ellas, no de un juicio de mercado.** 🔴 **Y la
 celda APAC sólo se sostiene porque la atribución se hizo a mano: la pierna de APAC devolvió una norma
 vinculante de los EAU y los EAU son EMEA.**
+
+## Pase 92 (`p1130`, 2026-12-21) — recetas `P819`–`P822` y `Pattern 68`
+
+🔴 **El contador de recetas no tiene UN máximo, tiene DOS, y la diferencia no es de profundidad ni de
+viñeta: es de PROPIEDAD.** Con el operador de encabezado-a-cualquier-profundidad el máximo es **`P818`**.
+Con *«cualquier token `` `PNNN` `` en cualquier `.md` de esta KB»* el máximo es **`P1065`**, porque
+`P983` y `P1057`–`P1065` **existen como REFERENCIAS a recetas de otros planos de la flota**
+(`` `P1065` (pass 254) ``), no como recetas de este fichero. ⇒ 📌 **Añade una arista a `88-L7`: un
+contador tiene que declarar no sólo su operador sino el ÁMBITO DE PROPIEDAD de lo que cuenta. Este pase
+continúa la serie PROPIA en `P819`.** 🔵 Siguiente `P` libre de la serie propia: **`P823`**; siguiente
+`Pattern`: **`Pattern 69`**. **Medidos, no heredados.**
+
+### `P819` — Puerta de concesión de **SEIS** pasos: la ausencia de fichero obliga a leer el `README`
+
+**Para qué:** no volver a publicar «sin licencia» sobre un repositorio que sí concede.
+**El caso que la obliga:** `EduAgentX-Remake/EduAgentX-BackEnd` da `404` en las `5` rutas **y**
+`license.spdx_id: null` en la API **y** concede **MIT íntegra** en su `README` (`164` palabras
+normalizadas). **Tres canales de acuerdo y los tres equivocados, porque los tres leen el fichero.**
+**Receta, `6` pasos ejecutables:**
+1. `git ls-remote --symref <url> HEAD` ⇒ rama por defecto REAL. **Censo de hoy: `main` `20`, `develop`
+   `3`, `master` `1`, y en otra población `main-4.x`.** Nunca supongas `main`.
+2. Probar `5` rutas en esa rama: `LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`, `LICENCE`.
+3. Si hay varias ramas, repetir en hasta `6` y comparar `sha256`; si difieren, **`diff` antes de
+   concluir** (`P816`, el caso `nomadicjosh/etsis`).
+4. 🆕 **Si las `5` rutas dan `404`: leer `README.md` y buscar (a) una sección de licencia, (b) una
+   insignia, (c) un bloque de texto de concesión. Normalizar ese bloque: `164` palabras ⇒ es MIT;
+   `1.394` ⇒ es `Apache-2.0`.** **Un texto que normaliza a la constante ES la concesión.**
+5. 🆕 **Buscar ficheros de licencia de SEGUNDO orden antes de dar por única la que encontraste:**
+   `LICENSE-CONTENT`, `LICENSE-<dependencia>`, `COPYING.LESSER`. **El caso: `Agente-editor-inet` concede
+   `GPL-3.0` al código y `CC BY-SA 4.0` al contenido educativo en `LICENSE-CONTENT`, y lo reutilizable
+   para un estudio es el segundo.**
+6. 🆕 **Contrastar fichero contra `README` y DECLARAR la discrepancia sin adjudicarla.** El caso:
+   `CAHLR/OATutor`, `MIT` en el fichero y `CC BY 4.0` en el `README`, misma rama.
+**Implementación escrita y corrida:** `compose/code/p1130-license-outside/` (`symref.sh`,
+`read_outside.sh`, `license_gate_v5.sh`, `tally.sh`).
+
+### `P820` — Usa el recuento normalizado como CLASIFICADOR de concesión, no como medida
+
+**Para qué:** saber en segundos si un fichero de licencia es el texto canónico, uno editado, u otra
+licencia disfrazada por el nombre.
+**Normalizador (declarado entero, porque el número sin él no significa nada):** excluir líneas que
+empiecen por `copyright`; excluir las que contengan `all rights reserved`; **excluir desde
+`APPENDIX: How to apply the Apache License` hasta el final**; contar **palabras**.
+**Constantes medidas en esta casa:** **MIT = `164`** (`11` ficheros, `p1129`) · **`Apache-2.0` = `1.394`**
+(`5` ficheros de `5` dueños y `4` regiones, este pase).
+**Cómo se lee una salida NO modal — que es el resultado útil:**
+- `+2` palabras ⇒ **texto editado**. `DeepTutor`: `1.396`, dos `the` añadidos.
+- `+100`/`+300` ⇒ **declaración adicional** (`OpenOLAT`, `1.493`) o **apéndice no recortado**.
+- `1.701` ⇒ **no es Apache-2.0**: `opencast` sirve **ECL-2.0**, derivada con otra cláusula de patentes.
+🔴 **No cuentes caracteres ni bytes: `p1129` midió `11` valores de bytes distintos para las MISMAS `164`
+palabras.** 🔵 **Y publica siempre el par (normalizador, número): `technology` `62-L6` dio `168·169` para
+MIT con otra variante del mismo normalizador.**
+
+### `P821` — Autoprueba de un instrumento en las TRES direcciones de fallo, antes de creerle un número
+
+**Para qué:** un censo es tan bueno como la dirección en la que su detector se equivoca.
+**Las tres direcciones, medidas en este pase sobre la MISMA pregunta:**
+1. **PERMISIVO** — el detector cuenta de más. *Prueba:* mete en la población un caso que nombre licencias
+   de **dependencias** (`Agente-editor-inet` nombra `4`). Si el detector las cuenta, falla permisivo.
+2. **RESTRICTIVO** — cuenta de menos. *Prueba:* mete un encabezado en **mayúsculas** (`#### LICENSE`) y
+   otro con **emoji** delante (`## 📄 Licencia`). Si no los ve, falla restrictivo.
+3. 🆕 **NO-OP SILENCIOSO** — la corrección no hace nada y el guion sale con `exit 0`. *Prueba:* antes de
+   usar una extensión, **comprueba el intérprete**:
+   `awk 'BEGIN{IGNORECASE=1; if ("A" ~ /a/) print "gawk"; else print "mawk"}'`. **En este entorno sale
+   `mawk` y `IGNORECASE` no existe.**
+**Regla de cierre:** **conserva las versiones fallidas en el repositorio.** La secuencia `v2 → v3 → v4 →
+v5` es el hallazgo; sólo la `v5` sería una afirmación sin pruebas.
+
+### `P822` — Todo *slug* que llegue por prosa pasa por `git` antes de entrar al estante
+
+**Para qué:** no publicar repositorios que no existen.
+**El caso:** una búsqueda de *trending* de HOY recomendó en presente
+`Berserk-hub/moodle-ai-skill-navigator`; `git ls-remote <url> HEAD` ⇒ **`rc=128` y `sha` vacío, la misma
+firma que `gmilano/repo-inventado-control-p1130`**. Esta KB **ya lo publicaba en `7` ficheros**.
+**Receta, `3` pasos:** (1) extraer el *slug*; (2) `out=$(git ls-remote "https://github.com/$slug" HEAD)`
+y **capturar `rc` SIN tubería de por medio** (la mina `#465` del `p1129`: `rc=$?` tras una tubería mide el
+último comando, no el que importa); (3) exigir un `sha` de `40` hexadecimales — **la columna que
+discrimina es el `sha`, nunca el código de salida solo**. **Control obligatorio en cada corrida: un
+*slug* inventado, que debe salir muerto.**
+
+### `Pattern 68` — La matriz regional, CORREGIDA: APAC sale de la celda «cero norma»
+
+`P814` fijó la matriz y `Pattern 67` la instanció. **Este pase la corrige en una celda con medida nueva,
+y la corrección es el valor — no se reescribe el resto.**
+
+| Región | ¿Norma vinculante? | ¿Guía de compra? | Entregable que paga |
+|---|---|---|---|
+| **North America** | 🟢 sí, **subnacional** — `>1.000` proyectos de ley en 2025, **`136` convertidos en ley**; Illinois 1-jul-2026; Virginia `S.B. 394` | 🔴 no: el Departamento de Educación *«apenas ha dado guía sobre compra»* | **criterio de compra auditable**, por estado |
+| **EMEA** | 🟢 sí, **supranacional** (AI Act, GDPR) + **AILit** (jun-2026, `4` dominios, `19` competencias, `24` lenguas, voluntario) | 🟡 marco voluntario con competencias contables | **mapeo demostrable** competencia ↔ evidencia |
+| **APAC** | 🟢 **SÍ, y CORRIGE a `Pattern 67`: mandato CURRICULAR** — Pekín `8` h/año, Cantón `6` h/año, Malasia desde `3.º` curso en `2026`–`27` | 🔴 no, y la heterogeneidad entre países **se ensancha** | **currículo conforme + prueba de horas**, por jurisdicción |
+| **LATAM** | 🔴 cero, con `92 %` de estudiantes usando IA y **sólo `30 %` de universidades con política publicada** | 🔴 no | **política institucional comprable** |
+
+🔴 **La celda APAC estuvo mal DOS pases y el error era del instrumento: se preguntó por «regulación» y la
+norma de esa región llega como MANDATO CURRICULAR.** ⇒ 📌 **Al medir si existe norma vinculante, pregunta
+también por currículo obligatorio, horas lectivas y calendario de implantación. Son norma, y no aparecen
+bajo la palabra «regulation».**

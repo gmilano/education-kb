@@ -4401,3 +4401,46 @@ estante agéntico, `9` están por debajo de `40★` y el ancla está `133×` por
 📌 **La escasez no es de licencia: es de TIER MEDIO. No falta un LMS permisivo, falta cualquier cosa
 permisiva de tamaño institucional entre `514★` y `68.585★`** — y eso es lo que un estudio tiene que
 construir, no buscar.
+
+## Pase 92 (`p1130`, 2026-12-21) — 🔴 EL FICHERO QUE SE PRESENTA A CLIENTES PUBLICA UNA LICENCIA QUE ES LA MITAD DE LA VERDAD, Y LA MITAD QUE FALTA ES JUSTO LA REUTILIZABLE
+
+**Esto es un hallazgo de ESTE fichero, no de los estantes técnicos: aquí es donde un cliente lee «esta
+pieza es GPL-3.0» y decide.**
+
+### 🔴 La corrección que un estudio tiene que leer antes de proponer nada
+
+`programadores-obreros/Agente-editor-inet` (INET, Argentina) se publica en esta casa como **`GPL-3.0`**.
+**Medido hoy en su propio `README`:** licencia **doble por tipo de fichero** — **código** → `GPLv3`
+(`LICENSE`); **contenido educativo** (*skills*, agente, comandos, documentación `.md`) → **`CC BY-SA
+4.0`**, en un fichero **`LICENSE-CONTENT`** que la puerta de `5` rutas de `P816` **no prueba y nunca
+probó**. 🔵 **Las dos son copyleft, así que la postura de riesgo no cambia de signo; lo que cambia es que
+el material docente —lo que un estudio adapta para un cliente— está bajo una licencia de CONTENIDO, no
+de código, y las obligaciones de atribución y de compartir-igual son distintas.**
+
+### ⚠️ La fila que se contradice consigo misma, publicada sin adjudicar
+
+`CAHLR/OATutor` (UC Berkeley, `293★`): **`MIT` en el fichero de licencia** y **`CC BY 4.0` declarado en
+el `README`** para *«this repository»*, en la misma rama. **Para una propuesta: el banco de problemas y
+el código pueden no estar bajo la misma concesión, y aquí nadie puede decir cuál manda.** 🔵 **La acción
+recomendada es preguntar al autor, y se escribe así en vez de elegir una por conveniencia.**
+
+### La pierna de plataforma del disparador — OCTAVO pase con el MISMO proveedor y el mismo cero
+
+Consulta obligada `open source platform education ERP CRM MIT Apache student information system`.
+**Devuelve, un pase más:** [OpenEduCat](https://openeducat.org/open-source-education-erp/) (ERP+CRM+SIS
+de escuelas y universidades, **LGPL-3**, sobre Odoo), **eduTrac SIS** (**GPL-3.0**), **openSIS Community
+Edition**, y **Gosfem**/**Unifiedtransform** sin licencia declarada en la fuente.
+🔴 **CERO ERP/SIS educativo bajo MIT o Apache-2.0, por octavo pase consecutivo.** 🔵 **Y el buscador lo
+dice él mismo esta vez:** *«the search didn't turn up any education ERP/CRM/SIS project under MIT or
+Apache licensing»*. ⇒ 📌 **No es una laguna del censo: es la forma del plano. Quien quiera un SIS
+permisivo no lo compra, lo construye — y por eso el valor del estudio está en la capa de IA ENCIMA del
+SIS copyleft, con la frontera de proceso fuera (ver `P815`, `P819`).**
+
+### 🔵 Lo que este pase añade a la puerta `P816`, paso `1`, con censo nuevo
+
+De los `24` repositorios de la población de hoy, la rama por defecto REAL fue **`main` en `20`**,
+**`develop` en `3`** (`1EdTech/openbadges-validator-core`, `opencast/opencast`, `oppia/oppia`) y
+**`master` en `1`** (`TapXWorld/ChinaTextbook`). 🔴 **Y en la población de `Apache-2.0` apareció un valor
+que esta KB no había visto nunca: `IBMa/equal-access` sirve su rama por defecto en
+`main-4.x`** — un nombre con número de versión, como el `20.0` que el `p1128` encontró. ⇒ **Quien pruebe
+`main` a ciegas recibe `404` y publica «sin licencia» sobre un repositorio que concede Apache-2.0.**

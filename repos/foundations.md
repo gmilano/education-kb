@@ -6293,3 +6293,67 @@ El barrido de `10` *slugs* × hasta `6` ramas × `4` rutas buscaba el segundo te
 `88-L3` deja de ser ley.** Su único testigo sigue siendo `nomadicjosh/etsis`, ahora medido en **tres**
 ramas y con el nombre del fichero cambiando también (`LICENSE` en `develop`/`master` con `35.146 B`
 GPL-3.0, `LICENSE.md` en `main` con `1.114 B` MIT).
+
+## Pase 92 (`p1130`, 2026-12-21) — 🥇🥇🥇 LA CONSTANTE DE `Apache-2.0` EXISTE Y VALE `1.394` PALABRAS, PERO SÓLO DESPUÉS DE QUE EL PROPIO RECUENTO DELATE TRES FICHEROS QUE NO SON CANÓNICOS
+
+**La nominación `3` del `p1129` pedía reproducir `91-L2` en otra licencia y decir el número antes.** El
+sobre dijo *«modal entre `1.400` y `1.700`, compartido por `6` de `8`, y NO invariante»*. **Medido sobre
+`8` concesiones `Apache-2.0` de `8` dueños distintos, leídas en bytes por
+`raw.githubusercontent.com` sobre la rama por defecto REAL de cada uno.**
+
+| Repo | Rama (REAL) | Bytes | `sha256₁₂` | Palabras `P817` | Palabras sin apéndice |
+|---|---|---|---|---|---|
+| [`cxbxmxcx/Nexus`](https://github.com/cxbxmxcx/Nexus) | `main` | `11.357` | `c71d239df917` | `1.556` | **`1.394`** |
+| [`oppia/oppia`](https://github.com/oppia/oppia) | `develop` | `11.358` | `cfc7749b96f6` | `1.556` | **`1.394`** |
+| [`Rwanda-AI-Network/SomaAI`](https://github.com/Rwanda-AI-Network/SomaAI) | `main` | `11.352` | `c3fdc7ac1022` | `1.556` | **`1.394`** |
+| [`IBMa/equal-access`](https://github.com/IBMa/equal-access) | **`main-4.x`** | `11.362` | `9da592e47301` | `1.556` | **`1.394`** |
+| [`1EdTech/openbadges-validator-core`](https://github.com/1EdTech/openbadges-validator-core) | `develop` | `13.185` | `ba1f153bdba3` | `1.761` | **`1.394`** |
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | `main` | `11.408` | `cd2f54e1e506` | `1.563` | ⚠️ `1.396` |
+| [`OpenOLAT/OpenOLAT`](https://github.com/OpenOLAT/OpenOLAT) | `master` | `10.982` | `6dbc5b605ed0` | `1.493` | 🔴 `1.493` |
+| [`opencast/opencast`](https://github.com/opencast/opencast) | `develop` | `11.340` | `76a975068930` | `1.701` | 🔴 `1.701` |
+
+**`8` filas, `8` ficheros leídos en bytes, `0` sin concesión. Ninguna fila es de cabecera ni de ejemplo.**
+
+### 🥇🥇🥇 `92-L5` — EL NÚMERO NO SÓLO MIDE: DELATA. LOS TRES QUE NO COLAPSAN TIENEN TRES CAUSAS DISTINTAS, Y NINGUNA ES LA QUE PREDIJO EL SOBRE
+
+🟢 **Con el normalizador de `P817` MÁS una cláusula de apéndice, `5` de `8` colapsan en `1.394` palabras
+exactas** — cinco dueños distintos, cuatro regiones, bytes crudos de `11.352` a `13.185`. **La constante
+de `Apache-2.0` es RECUPERABLE y `91-L2` se GENERALIZA más allá de MIT.** Los tres que no colapsan:
+
+1. 🔴 **`opencast/opencast` NO ES `Apache-2.0`.** Su fichero empieza por *«Educational Community License,
+   Version 2.0 (ECL-2.0)»* — una licencia **derivada** de Apache-2.0, con la cláusula de patentes
+   cambiada. **Da `1.701` por las dos vías y el recuento la separa sin leerla.**
+   🔴 **El error de clasificación era MÍO: mi `grep` de población la metió en el grupo `Apache-2.0`
+   porque su ficha la nombraba junto a Apache. El instrumento cazó a su propio operador** (ruido `#468`).
+2. ⚠️ **`DeepTutor` sirve un `Apache-2.0` NO CANÓNICO: `1.396` frente a `1.394`, y las dos palabras
+   son dos `the`.** `diff` contra el modal: dice *«submitted to **the** Licensor»* y *«received by **the**
+   Licensor»* donde el texto canónico dice *«to Licensor»* y *«by Licensor»*. 🔵 **Es casi seguro
+   inocuo — pero el ancla de `68.587★` de esta KB sirve un texto de licencia editado, y eso se dice en
+   vez de suponerlo.**
+3. 🔴 **`OpenOLAT` no tiene apéndice que quitar** (`grep -c APPENDIX` ⇒ `0`): en su lugar lleva una
+   **«Additional license statement for the openolat.org code base»** que nombra a *frentix GmbH* y a la
+   release *OLAT 7.1*. **`1.493` por las dos vías.**
+
+⇒ 📌 **`92-L5`: el apéndice explica UNO de los tres desvíos, no los tres. El sobre (`92-P2d`) acertó el
+mecanismo y falló la cobertura.** **Un normalizador de concesión no es un medidor: es un CLASIFICADOR, y
+sus salidas no-modales son el resultado útil.** 🔵 **Par (normalizador, número) de este pase, publicado
+entero para que sea reproducible:** excluir líneas que empiecen por `copyright`, excluir las que
+contengan `all rights reserved`, **excluir desde `APPENDIX: How to apply the Apache License` hasta el
+final**, contar palabras ⇒ `Apache-2.0` = **`1.394`**; MIT = **`164`** (`p1129`); `technology` `62-L6`
+midió MIT en `168·169` con otra variante.
+
+### 🟢 `G1129-3` CERRADA CON DECISIÓN, Y LA DECISIÓN SE APOYA EN QUE LA PREMISA ERA FALSA
+
+`masakhane-io/masakhane-mt` remedido hoy: **`334★`, MIT, rama `master`, `pushed_at`
+`2022-06-14T18:49:35Z`, `archived: false`** ⇒ **`4` años y `6` meses parado, exactamente como predijo el
+sobre.** 🔴 **Pero la premisa que sostenía el aplazamiento —«es el único activo africano permisivo»— es
+FALSA, y lo prueba esta misma KB:** `Rwanda-AI-Network/SomaAI` (Ruanda, **Apache-2.0**, `pushed_at`
+**`2026-11-17`**, `34` días) **ya estaba publicado en `9` ficheros** y su concesión se byte-leyó arriba.
+
+⇒ 🟢 **DECISIÓN TOMADA, tras `23` pases de aplazamiento: `masakhane-mt` BAJA de «ancla» a
+«HISTÓRICO»** — se conserva en el estante por valor documental, **con `2022-06-14` delante y sin
+presentarse como proyecto vivo**, y **deja de citarse como la referencia africana permisiva**. La
+referencia africana activa pasa a ser `SomaAI`, 🔴 **con su cota dicha sin adornos: `3★`. Es un proyecto
+diminuto, no un ecosistema, y presentarlo de otro modo sería falso.**
+🔴 **El sobre falló aquí (`92-P3`, segunda mitad): predije que NO aparecería sustituto activo. Apareció,
+y llevaba `9` ficheros dentro de casa.**
