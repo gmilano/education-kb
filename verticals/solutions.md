@@ -4485,3 +4485,48 @@ de servicio de un fabricante, NO ecosistemas, y esta sesión no puede medir su a
 (`gh api` → `HTTP 403`). Nadie debe presentarlos a un cliente como «el Odoo de la educación».**
 📌 **Lo que sí se puede decir con los bytes delante: se pueden copiar, modificar y RE-LICENCIAR, y ningún
 LMS de la tabla de arriba lo permite.**
+
+## Pase 94 (`p1132`, 2026-12-21) — DÉCIMO PASE DE LA PIERNA DE PLATAFORMA Y DÉCIMO CERO PERMISIVO, PERO EL CERO YA TIENE CAUSA ESTRUCTURAL Y NO SÓLO ORDINAL
+
+🔵 Sobre `compose/predicciones_p1132.md` (`9.597 B`, `sha256₁₂ ce70a8779229`, `2026-12-21T19:36:54Z`).
+
+### La consulta del encargo, corrida y fechada
+
+`open source platform education ERP CRM MIT Apache` → **décima medición, `0` plataformas nuevas bajo
+MIT/Apache**. Lo que devuelve es, por décima vez, **material de marketing de un solo proveedor**:
+`OpenEduCat`, ERP educativo construido **sobre Odoo**. 📌 **`94-P7` ACERTADA también aquí.**
+
+### 🔵 Lo que sí se midió, porque el proveedor ya estaba en casa y la pregunta era la LICENCIA
+
+| Plataforma | Repo | Rama por defecto | Fichero de concesión (BYTES LEÍDOS) | Veredicto para un encargo |
+|---|---|---|---|---|
+| OpenEduCat (ERP educativo) | [`openeducat/openeducat_erp`](https://github.com/openeducat/openeducat_erp) | 🔴 **`20.0`**, no `main` | `LICENSE` · **`8.241 B`** · `sha256₁₂ 528f84036800` · *«For copyright information, please see the COPYRIGHT file.»* | ⚠️ **NO permisiva.** Edición Community sobre pila Odoo ⇒ **extensible con IA encima, NO absorbible** |
+| Odoo (el marco sobre el que se apoya) | [`odoo/odoo`](https://github.com/odoo/odoo) | 🔴 **`20.0`**, no `main` | `LICENSE` · **`43.529 B`** · `sha256₁₂ abc09dad5f84` | ⚠️ **copyleft de red/biblioteca; el techo legal de OpenEduCat lo pone ODOO, no OpenEduCat** |
+
+🔴 **Lectura comercial directa, y es la que un encargo necesita antes que cualquier estrella:** el ERP
+educativo de código abierto más visible del mercado **hereda su techo legal del marco**, así que la
+pregunta «¿puedo absorber OpenEduCat en un producto de cliente?» **no se responde leyendo OpenEduCat**.
+📌 Reproduce y generaliza `93-F1` (la concesión DOBLE de `Agente-editor-inet`): **la licencia de un módulo no es la licencia de
+la pila.**
+
+### 🥇 `94-M7` — una mina de censo que esta pierna destapó sola, y afecta a TODO recuento por propietario
+
+`git ls-remote` resuelve **`openeducat/openeducat_erp` Y `OpenEduCat/openeducat_erp`** y sirve
+**el fichero IDÉNTICO** (`8.241 B`, `sha256₁₂ 528f84036800`): **los nombres de propietario de GitHub son
+INSENSIBLES A MAYÚSCULAS.** ⇒ 🔴 **Un censo que cuente propietarios por cadena literal cuenta DOS donde
+hay UNO**, y esta KB tiene tablas con ambas grafías. 🟢 **El arreglo ya está escrito en casa y no hace
+falta inventarlo: `Pattern 65` —deduplicar por `HEAD`, nunca por nombre—; lo que aporta este pase es
+que el defecto NO necesita dos repositorios distintos para morder: basta una mayúscula.**
+
+### 🔴 La ausencia que esta pierna lleva diez pases publicando, dicha con su forma y no sólo con su número
+
+Diez pases consultando el canal de plataformas devuelven **`0` LMS/SIS bajo MIT o Apache-2.0**: Moodle
+(`GPL`), Chamilo (`GPL`), Sakai (`ECL`), OpenOLAT (declaración propia), Odoo/OpenEduCat (copyleft).
+⇒ 📌 **La ausencia NO es de suministro, es de MODELO DE NEGOCIO: quien construye una plataforma
+educativa completa la licencia para proteger el servicio, y quien publica permisivo publica una PIEZA,
+no una plataforma.** 🟢 **Y eso ya no es sólo teoría en esta KB: las dos anclas MIT que el `p1132`
+encontró por FUNCIÓN** (`automatic-grading-using-llm`, `rag_sql_quiz_generation`)
+**son exactamente PIEZAS — corrección e ítems —, no plataformas.**
+🔵 **Consecuencia de arquitectura para el estudio, y es la recomendación que se lleva un cliente:
+la plataforma se EXTIENDE (plugin, módulo, servicio lateral) y la capacidad de IA se ABSORBE.
+Invertir los dos verbos es lo que convierte un encargo en una auditoría de licencias.**

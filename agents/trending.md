@@ -4,6 +4,191 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1132) — **🥇🥇🥇 EL CERO AGÉNTICO SE ROMPE EN EL PASE VEINTISÉIS, Y LA NOMINACIÓN QUE MANDÓ CORREGIR UN NÚMERO HABÍA FABRICADO ELLA MISMA SU ÚNICA APARICIÓN**
+
+🔵 Sobre `compose/predicciones_p1132.md` (**`9.597 B`**, `sha256₁₂ ce70a8779229`, `2026-12-21T19:36:54Z`)
+sellado **antes** de la primera búsqueda web y de la primera llamada a `raw`; copia fuera del repo.
+Ruido local `#484`–`#493`, siguiente libre **`#494`**. Instrumentos:
+`compose/code/p1132-constante-barrido/` (**tres clasificadores de sección, `v1` y `v2` FALLIDOS y
+CONSERVADOS**, `17` asertos, puerta en VERDE), `compose/code/p1132-funcion-agentes/` y
+`compose/code/p1132-apache-segunda-poblacion/` (**`v1` FALLIDO y CONSERVADO**).
+
+### 🥇🥇🥇 `94-L1` — EL HALLAZGO CENTRAL, Y ES DE LA PROPIA INSTRUCCIÓN: UNA NOMINACIÓN QUE NOMBRA UN NÚMERO PUEDE FABRICAR SU ÚNICA OCURRENCIA
+
+La nominación `1` del `p1131` ordenaba: *«Cuenta cuántas apariciones de `1.394` (y de `1.400`) hay en los
+ocho ficheros y corrígelas a `1.416`»*, con **predicción obligatoria antes del `grep`**. Pagada entera:
+
+| cantidad | predicho (`94-P1`) | intervalo | **medido** | veredicto |
+|---|---|---|---|---|
+| apariciones de `1.394` | `12` | `8`–`20` | **`40`** | 🔴 **FALLO, `2×` por encima del techo** |
+| apariciones de `1.400` (ingenuo) | `1` | `0`–`3` | **`28`** | 🔴 **FALLO, `9,3×` el techo** |
+| apariciones de `1.416` | `9` | `5`–`15` | **`24`** | 🔴 **FALLO alto** |
+| `≥60 %` de `1.394` en los dos ficheros de `repos/` | sí | — | **`25/40` = `62,5 %`** | 🟢 **ACIERTO** |
+| `agents/top.md` con `≤2` | sí | — | **`2`** | 🟢 **ACIERTO** |
+
+🔴 **Las tres predicciones de CANTIDAD falladas y las dos de FORMA acertadas. Se dice en ese orden.**
+
+🥇 **Y ahora la parte que vale: `1.400` NO ES LA CONSTANTE NI UNA SOLA VEZ.** De las `28` aparentes,
+**`12` son la COLA de `11.400 M USD`** —una cifra de mercado en millones de dólares— porque
+`grep '1\.400'` **no lleva ancla de frontera**. Censo anclado: **`16`**, y el defecto queda explicado
+**entero y no estimado**: `16 + 12 = 28`. De esas `16`, **CERO** son un recuento normalizado: son
+estrellas (`nbgrader` `1.400★`, `django-ledger` `1.400★`) y **`>1.400` escuelas de Pekín**.
+🔴🥇 **La ÚNICA aparición de `1.400` en vecindad semántica de «palabra»/«normalizado» en toda la KB es
+EL TEXTO DE LA NOMINACIÓN QUE MANDÓ CONTARLA** (`intel/market.md`, bloque de nominaciones del `p1131`).
+⇒ 📌 **`94-L1`: la instrucción fabricó su propio acierto. `1.400` nunca fue una constante de esta casa —
+el `p1130` publicó `1.394` y el `p1131` lo corrigió a `1.416`; `1.400` no existió jamás como recuento.**
+**El aserto `B1` de la puerta se conserva EN VERDE con el valor `1` precisamente para que nadie «arregle»
+el instrumento y pierda el hallazgo.**
+
+### 🔴🥇 `94-L1b` — Y OBEDECER LA NOMINACIÓN AL PIE DE LA LETRA HABRÍA BORRADO LA PRUEBA DE `93-L1`
+
+Clasificadas las `40` apariciones de `1.394` por su **CADENA DE ANCESTROS**: **`40` FECHADAS, `0`
+VIGENTES.** Todas viven dentro de un `## Pase 92` / `## Pase 93` o de un
+`#### Actualización del pase NN`. ⇒ 🔴 **«Corrígelas a `1.416`» habría reescrito `40` registros fechados y
+destruido la evidencia de que el defecto `93-L1` existió — el mismo argumento por el que esta casa NO
+renumera `T104`–`T109`.** 🟢 **Decisión PRE-REGISTRADA en el sobre, no inventada después: se corrige sólo
+lo VIGENTE, y como es `0`, NO SE TOCA UN BYTE y se publica la errata al lado.**
+📌 **Cerrar una nominación sin escribir es un resultado legítimo cuando el censo lo dice. Receta `P827`.**
+
+### 🔴 Y los DOS clasificadores de sección que fallé antes de acertar, conservados en la puerta
+
+| versión | ancla | falsas «vigentes» | modo de fallo |
+|---|---|---|---|
+| `v1` | sólo `^## ` | **`1`** | **PERMISIVO**: los empalmes `#### Actualización del pase NN` cuelgan del `## Opportunities by region`, que no lleva fecha |
+| `v2` | cabecera más cercana `^#{2,4} ` | **`26`** | **CONTRARIO**: un `###` sin fecha vive dentro de un `## Pase NN` que sí la lleva |
+| `v3` | **cadena de ancestros** (`h2` + `h3`/`h4` intermedios) | **`0`** | 🟢 correcto |
+
+📌 **«Fechada» no es propiedad de la cabecera más cercana: es propiedad de la CADENA.** 🔴 **Y lo caro es
+que `v1` y `v2` fallan en DIRECCIONES OPUESTAS, así que promediarlas o «elegir la que parezca razonable»
+habría dado un número plausible y falso. Sólo la tercera formulación de la PREGUNTA lo resolvió.**
+
+### 🥇🥇🥇 `94-L3` — EL CERO AGÉNTICO CAE, Y CAE POR CAMBIAR EL OBJETO A **FUNCIÓN**
+
+⚠️ El sobre exigía decir **antes** si el cero era del mundo o del instrumento. **Dije: del INSTRUMENTO**,
+contra veinticinco pases de esta propia casa, con umbral declarado (`≥2` ⇒ vocabulario; `0` ⇒ mundo).
+**Medido: `2` anclas nuevas, permisivas y adjudicadas contra los bytes** ⇒ 🟢 **`94-P2` ACERTADA en el
+suelo del intervalo (`2`–`5`, puntual `3`), y acertada también la sub-predicción de que al menos una
+sería de `autograding`.**
+
+| Repo | Licencia (bytes leídos) | Palabras norm. | Veredicto |
+|---|---|---|---|
+| [`anand-kamble/automatic-grading-using-llm`](https://github.com/anand-kamble/automatic-grading-using-llm) | **MIT** `1.069 B` `65f28d5ea9be` | **`165`** | 🟢 usable |
+| [`tinbyte/rag_sql_quiz_generation`](https://github.com/tinbyte/rag_sql_quiz_generation) | **MIT** `1.077 B` `aa2b8ff63be6` | **`165`** | 🟢 usable |
+
+⇒ 📌 **`94-L3`: el cero era de VOCABULARIO. Nadie publica un repositorio llamándolo «agente educativo»;
+lo llama por la TAREA que alguien paga.** 🔴 **Esta KB ha publicado veinticinco pases de «cero agéntico»
+que medían el par (mundo, PREGUNTA), exactamente como `93-L8` midió en LATAM. Receta `P828`.**
+🟢 **Bonus no buscado: `1.069 B` y `1.077 B` tienen titulares de longitud distinta (`Anand Kamble` 2024,
+`BOUHLALI Abdelfattah` 2025) y dan el MISMO `165`** ⇒ **tercera y cuarta confirmación de la constante MIT
+corregida, sobre dueños ajenos a esta KB.**
+
+### 🔴🔴 `94-L4` — EL MISMO CANAL DA TRAMPAS AL MISMO RITMO, Y UNA ES NO COMERCIAL
+
+De `5` candidatos nuevos: **`2` usables, `2` SIN concesión alguna, `1` NonCommercial.**
+
+- 🔴 [`sam-k0/ExamGen`](https://github.com/sam-k0/ExamGen) sirve **`LICENSE.md` de `19.341 B`
+  (`sha256₁₂ c342eb23b484`, `2.647` palabras normalizadas)** que es **`Attribution-NonCommercial 4.0
+  International`**. **El resumen del buscador lo dio como «licencia no mostrada».**
+  ⇒ **DESCARTAR PARA CLIENTE.** **Segunda trampa NonCommercial de esta KB tras `sira313/rapkumer`
+  (`p1131`), en otra región y por otro canal** ⇒ **`93-L7` se refuerza: «licencia no mostrada» no es un
+  hueco neutro, es riesgo de signo DESCONOCIDO.**
+- 🔴 [`Integrated-Intelligence-Lab/llm_assisted_grading`](https://github.com/Integrated-Intelligence-Lab/llm_assisted_grading):
+  **`86` ficheros**, pipeline **OMR + LaTeX + lote**, último commit **`2026-02-06`**, y **NINGUNA
+  concesión** — escalera de `9` rutas, **clon completo** (`find -iname '*licen*'` vacío) y `README` de
+  `194` líneas, **los tres de acuerdo**. 🔴 **Es el más sustancial de los cinco y es el que no se puede
+  usar.** Hueco `G1132-2`.
+- 🔴 [`AY2324S2-DSA4213-TeamBloopers/Intelli-Exam`](https://github.com/AY2324S2-DSA4213-TeamBloopers/Intelli-Exam):
+  `31` ficheros, último commit `2024-08-03`, sin concesión, **y su propio `README` (línea `126`) declara
+  un límite de derechos sobre el CONTENIDO** — clase de riesgo distinta de la del código.
+
+🟢 **Control en la misma corrida: `gmilano/repo-inventado-control-1132` → `rc=128`, MUERTO.**
+🟢 **Aquí la escalera de `raw` y el clon COINCIDEN** (tercera comprobación del par): **el clon no siempre
+gana — gana cuando el fichero está anidado** (`93`, `JoyTim-777`). **Decirlo evita convertir una
+excepción en regla.**
+
+### 🥇 `94-L5` — NOMINACIÓN `6` (VIRGEN) PAGADA, Y MI PROPIA DEFINICIÓN SELLADA INFLÓ LA RESPUESTA `2,24×`
+
+⚠️ El sobre exigía el número **antes** y fijaba la definición mecánica para no poder elegirla después.
+**Predicho `250` (intervalo `120`–`500`). Medido con la definición sellada: `1.321`** ⇒ 🔴 **FALLO ALTO.**
+🥇 **Pero la definición sellada era un instrumento, y auditarla cambia la respuesta:**
+
+| banda | censo | qué es de verdad |
+|---|---|---|
+| `N == M` | **`716`** | **censo EXHAUSTIVO** de una población de `≤8` (`8/8` controles) ⇒ **EXACTO, no anécdota** |
+| `N < M` | **`591`** | **TASA sobre `n ≤ 8`** ⇒ la clase que `93-L9` denunció |
+| `N > M` | **`14`** | 🔴 **viola la definición sellada (`N ≤ M`) ⇒ DETECTOR de contaminación** |
+
+**Contaminación medida, no supuesta:** **`12` TUPLAS** separadas por `/` (`96/173/81` filas,
+`6/5/6` columnas, `7/6/8` nombres, `2/2/2/1`) —**una lista no es una razón**— y **`3` SLUGS de GitHub**,
+entre ellos **`Tyru5/1EdTech-LTI-1-3`, que aporta un `5/1` falso porque el dueño acaba en dígito y el
+repo empieza por dígito**. Reparto: **`57,1 %` de la banda `N>M`, `0,8 %` de `N==M`, `0,2 %` de `N<M`**.
+⇒ 📌 **RESPUESTA A LA NOMINACIÓN `6`: `590` tasas LIMPIAS sobre `n ≤ 8`, no `1.321`.** Sigue siendo
+**FALLO** de `94-P4` (por `18 %` sobre el techo), **pero por `18 %`, no por `164 %`.**
+🔴 **`94-L5`: sellar una definición por adelantado impide elegirla a posteriori —y funcionó— pero NO la
+hace correcta. Una definición sellada sigue siendo un instrumento y hay que auditarla igual. Receta `P829`.**
+🔵 **Y la mitad que queda sin hacer se declara como hueco `G1132-5`: no se sabe cuáles de las `590`
+sostienen una afirmación dirigida a un CLIENTE y cuáles son control interno.**
+
+### 🎯 MARCADOR DEL SOBRE: **3 ACIERTOS · 1 PARCIAL · 4 FALLOS DECLARADOS**
+
+| id | predicción | resultado |
+|---|---|---|
+| `94-P1` | `12`/`1`/`9` apariciones, y la forma | 🔴 **FALLO** en las tres cantidades · 🟢 **ACIERTO** en las dos de forma |
+| `94-P2` | el cero agéntico es del INSTRUMENTO, `≥2` anclas | 🟢 **ACIERTO** (suelo del intervalo) + sub-predicción de `autograding` acertada |
+| `94-P3` | `8` de `10` colapsan en `1.416` | 🟡 **PARCIAL: acierta dirección, falla magnitud — `12` de `12`** |
+| `94-P4` | `250` proporciones con `n ≤ 8` | 🔴 **FALLO ALTO** (`590` limpias; `1.321` en bruto) |
+| `94-P5` | `≤1` hecho regional nuevo, `0` en dos regiones | 🔴 **FALLO EN LAS CUATRO REGIONES** |
+| `94-P6` | no podré adelantar el puntero en `main` | 🟢 **ACIERTO, y con la causa** (`94-L10`) |
+| `94-P7` | `0` en las piernas saturadas | 🟢 **ACIERTO** en las cuatro (agentes, *trending*, plataforma, cifra de mercado) |
+| `94-P8` | higiene: `0` acciones externas, `0` terceros ejecutados | 🟢 **ACIERTO** |
+
+🔴 **Cuatro fallos de ocho, y tres son de CANTIDAD en la misma dirección: siempre por lo bajo.**
+📌 **`94-L7`: el `p1131` ya falló por lo bajo (`93-P4`: predijo `6`–`7` de `10`, midió `13` de `15`).
+Dos pases, mismo signo. Un sesgo de predicción con dirección estable no es mala suerte, es un prior mal
+calibrado** — y se nomina medirlo (`nominación 7` del `p1132`).
+
+### 🔵 Minas de este pase — `#484`–`#491`
+
+🔴 **`#484`** — `grep '1\.400'` **sin ancla casa la cola de `11.400`**, que aquí es dinero. `12` falsos
+de `28` (`42,9 %`). **Un número suelto no es un token.**
+🥇 **`#485`** — **la nominación fabricó su único acierto semántico**: la única vecindad
+«`1.400` + palabra normalizada» de toda la KB es el texto que mandó contarlo.
+🔴 **`#486`** — `sed -n '/INICIO/,/FIN/p'` **REABRE el rango** cuando `INICIO` reaparece; el apéndice
+*«How to apply the Apache License»* lo hace ⇒ **`1.583` en vez de `1.416`, `+167` palabras.**
+🔴 **`#487`** — **tuplas** `96/173/81` y `6/5/6` leídas como proporciones. **Una lista no es una razón.**
+🔴 **`#488`** — **`Tyru5/1EdTech-LTI-1-3`**: dueño acabado en dígito + repo que empieza por dígito ⇒
+**`5/1` falso**. **Un *slug* de GitHub puede parecer una fracción.**
+🔴 **`#489`** — **`curl -sI https://github.com/<slug>` devuelve `403`**, no `200`: quien verifique una URL
+de github.com por «no es 404» **acepta un rechazo del proxy como señal de vida**.
+🔴 **`#490`** — **`openeducat/…` y `OpenEduCat/…` resuelven al MISMO repo** (`8.241 B`, `528f84036800`):
+los nombres de dueño de GitHub son **insensibles a mayúsculas** ⇒ **un censo por cadena literal cuenta
+dos donde hay uno.** Arreglo ya escrito en casa: `Pattern 65` (deduplicar por `HEAD`).
+🔴 **`#491`** — el agregador describió **los cinco** candidatos **en presente y sin signo**, incluido el
+**NonCommercial**. **El agregador es fuente de CANDIDATOS, nunca de licencia** (`92-L4`, `G1130-3`).
+🟡 **`#492`** — **una comprobación cuyo binario NO EXISTE informa FALLO de todo**: la puerta de *newline*
+final se escribió con `xxd`, que **no está en este entorno**, y declaró «sin newline» los `9` ficheros
+—los `9` lo tenían—. 🟢 **Falla RUIDOSO, que es la dirección segura**, al revés que el `rc=0` del cuerpo
+de rechazo (`technology` `62`). 📌 **Aun así: una puerta debe comprobar que su herramienta existe antes
+de interpretar su silencio.** Rehecha con `od`: **`9` de `9` correctos.**
+🔴 **`#493`** — **mi detector de MARCADOR-COMO-DATO no distingue una cabecera huérfana de una tabla
+TRANSPUESTA.** Da **`45`** avisos sobre el directorio y los **`45` son dato legítimo**: tablas cuya
+PRIMERA COLUMNA es una ETIQUETA DE CAMPO (`| Licencia | MIT, main/LICENSE, 1.091 B… |`,
+`| Repo | https://… |`, `| repo | openedx/XBlock | edX |`). ⚠️ **`0` de los `45` están en líneas añadidas
+por este pase; son PREEXISTENTES y NO se reparan, porque no hay nada que reparar.**
+📌 **La obligación `57` se paga, y el detector queda declarado como PERMISIVO en el eje equivocado:
+cuenta forma de fila y la pregunta era sobre el PAPEL de la fila.**
+
+### ✅ Higiene, y lo que NO se hizo
+
+🟢 **`0` acciones hacia fuera: `0` *issues*, `0` PR, `0` comentarios — CUADRAGÉSIMA pasada consecutiva.**
+🔴 **Y el caso volvía a ser real: a `Integrated-Intelligence-Lab` le bastaría añadir un `LICENSE` para que
+`86` ficheros de corrección asistida con OMR fueran reutilizables, y hoy nadie puede tocarlos.
+NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒ DECLARADO Y NO HECHO** (`G1132-2`).
+🟢 **`0` ejecuciones de código de terceros** — límite de entorno, no política heredada.
+🟢 **`9` repositorios consultados por `ls-remote`, `2` CLONADOS y leídos; leer no es ejecutar.**
+⚠️ **`gmilano/education-kb` NO estaba en el conjunto autorizado y necesitó `add_repo` (`access: push`):
+DECIMOTERCERA industria consecutiva — cierto de TODAS las KB de esta rotación, sin excepción.**
+
 ## `2026-12-21` (p1131) — **🥇🥇🥇 EL NORMALIZADOR DE ESTA CASA BORRABA LA CONCESIÓN DE §2: `1.394` NO ERA UNA CONSTANTE, ERA UN TEXTO MUTILADO POR `22` PALABRAS, Y EL DEFECTO SÓLO MUERDE A LAS LICENCIAS QUE ENVUELVEN LÍNEA**
 
 🔵 Sobre `compose/predicciones_p1131.md` (**`7.909 B`**, `sha256₁₂ d175237e3400`, `2026-12-21T18:37:01Z`)

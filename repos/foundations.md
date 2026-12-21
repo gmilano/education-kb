@@ -6415,3 +6415,71 @@ de licencia de `>40 KB` no se cuenta: se lee.**
 🔴 **Reserva publicada con la fila:** *self-hostable* es afirmación **del fabricante**, y esta sesión
 **no puede medir estrellas ni forks** (`gh api` → `HTTP 403`, fuera de ámbito). **Se publica lo leído en
 bytes; NO se publica adopción.** **Trátense como código vivo de un fabricante, no como ecosistema.**
+
+## Pase 94 (`p1132`, 2026-12-21) — 🥇🥇🥇 `1.416` DEJA DE SER PROPIEDAD DE ESTE ESTANTE: `12` DE `12` CONCESIONES `Apache-2.0` AJENAS AL DOMINIO EDUCATIVO COLAPSAN EN EL MISMO NÚMERO
+
+🔵 Sobre `compose/predicciones_p1132.md` (`9.597 B`, `sha256₁₂ ce70a8779229`, `2026-12-21T19:36:54Z`).
+Instrumento: `compose/code/p1132-apache-segunda-poblacion/` — **`v1` FALLIDO y CONSERVADO**.
+
+### 🎯 `G1131-7` CERRADA — la nominación `3` del `p1131` pedía una SEGUNDA POBLACIÓN, y la da entera
+
+Elección declarada **antes** de medir: **`12` proyectos de INFRAESTRUCTURA bajo `Apache-2.0`, de `12`
+propietarios distintos, ninguno educativo y ninguno tomado de las tablas de esta KB.** Si `1.416` fuese
+una propiedad de este estante, no tenían por qué colapsar.
+
+| Repo | Rama | Bytes | `sha256₁₂` | Palabras norm. |
+|---|---|---|---|---|
+| [`kubernetes/kubernetes`](https://github.com/kubernetes/kubernetes) | `master` | `11.358` | `cfc7749b96f6` | **`1.416`** |
+| [`apache/kafka`](https://github.com/apache/kafka) | `trunk` | `11.358` | `cfc7749b96f6` | **`1.416`** |
+| [`envoyproxy/envoy`](https://github.com/envoyproxy/envoy) | `main` | `11.358` | `cfc7749b96f6` | **`1.416`** |
+| [`prometheus/prometheus`](https://github.com/prometheus/prometheus) | `main` | `11.357` | `c71d239df917` | **`1.416`** |
+| [`vllm-project/vllm`](https://github.com/vllm-project/vllm) | `main` | `11.357` | `c71d239df917` | **`1.416`** |
+| [`etcd-io/etcd`](https://github.com/etcd-io/etcd) | `main` | `11.347` | `43ca1b4bbf46` | **`1.416`** |
+| [`huggingface/transformers`](https://github.com/huggingface/transformers) | `main` | `11.418` | `77fd4710def9` | **`1.416`** |
+| [`apache/airflow`](https://github.com/apache/airflow) | `main` | `11.752` | `cb0d37346e79` | **`1.416`** |
+| [`containerd/containerd`](https://github.com/containerd/containerd) | `main` | `10.765` | `4bbe3b885e8c` | **`1.416`** |
+| [`moby/moby`](https://github.com/moby/moby) | `master` | `10.765` | `7c87873291f2` | **`1.416`** |
+| [`tensorflow/tensorflow`](https://github.com/tensorflow/tensorflow) | `master` | `13.575` | `71c6915d0426` | **`1.416`** |
+| [`apache/spark`](https://github.com/apache/spark) | `master` | `13.788` | `cc84449419d4` | **`1.416`** |
+
+⇒ 📌 **`94-L2`: `1.416` es propiedad del TEXTO de `Apache-2.0`, no de este estante.** **`12/12`**, bytes
+crudos de **`10.765` a `13.788`** (**`1,28×` de dispersión**), `12` dueños, `4` ramas por defecto
+distintas (`main`, `master`, `trunk`) y **ninguna** relación con educación.
+
+### 🥇 Tres corroboraciones de segundo orden que la tabla regala sin pedirlas
+
+1. 🟢 **Los DOS *hashes* canónicos que el `p1130` midió en el estante educativo REAPARECEN fuera de él.**
+   `cfc7749b96f6` (`11.358 B`) era `oppia/oppia`; aquí es `kubernetes`, `kafka` y `envoy`.
+   `c71d239df917` (`11.357 B`) era `cxbxmxcx/Nexus`; aquí es `prometheus` y `vllm`.
+   ⇒ **Las dos ediciones canónicas de `Apache-2.0` son globales. `91-L2` y `92-L5` medían el mundo, no la muestra.**
+2. 🟢 **`containerd` y `moby` comparten TAMAÑO (`10.765 B`) y difieren en `sha256`** (`4bbe3b885e8c`
+   frente a `7c87873291f2`) **y aun así dan el mismo `1.416`** ⇒ **quinta prueba de que la línea del
+   titular es toda la diferencia** (`62-L6`, corregido por `93-L1`).
+3. 🔴 **El byte NO es el discriminador y esta tabla lo prueba sola:** `10.765` y `13.788` son el mismo
+   texto operativo. **Clasificar concesiones por tamaño de fichero es clasificar por tipografía.**
+
+### 🔴🔴 `94-L6` — Y EL NÚMERO SALIÓ MAL LA PRIMERA VEZ: `1.583`, POR UN ANCLA DE RANGO QUE SE REABRE
+
+La primera corrida dio **`1.583` en `8` de `12`**, no `1.416`. **No era el mundo: era mi recorte.**
+El paso `4` de `P823` dice recortar de `Apache License` a `END OF TERMS AND CONDITIONS`, y yo lo
+implementé con `sed -n '/Apache License/,/END OF TERMS AND CONDITIONS/p'`.
+🔴 **Defecto: el APÉNDICE *«How to apply the Apache License to your work»* contiene OTRA VEZ la cadena
+`Apache License`, así que `sed` ABRE UN SEGUNDO RANGO que ya no encuentra cierre e imprime el apéndice
+entero.** Coste medido del defecto: **`+167` palabras**, exactamente las del apéndice que el paso `4`
+pretendía excluir.
+🟢 **Corrección (`norm_v2.sh`): `awk '/Apache License/{on=1} on{print} /END OF TERMS AND CONDITIONS/{exit}'`**
+— bandera que se apaga PARA SIEMPRE en el primer cierre. **`12/12` a `1.416` acto seguido.**
+⇒ 📌 **Tercera instancia de la MISMA familia de defecto en tres pases consecutivos: `62-L6` (palabra
+«copyright» suelta), `93-L1` (la misma, mordiendo la concesión de §2) y ahora `94-L6` (un rango que se
+reabre). 🔴 La familia es «UN ANCLA QUE CASA MÁS DE LO QUE PRETENDE», y esta casa ya la ha pagado tres
+veces: merece ser lo PRIMERO que se audite en cualquier instrumento de texto, no lo último.**
+
+### 🟡 `94-P3`, el veredicto del sobre — acierto de dirección y **segundo** fallo consecutivo por LO BAJO
+
+Predije **`8` de `10`** (intervalo `7`–`10`) y **desviados por tipografía**. Medido: **`12` de `12`**,
+`100 %` frente al `80 %` predicho, **sin un solo desviado**.
+🔴 **Y la parte que importa no es el acierto, es el patrón del error: el `p1131` ya falló en la MISMA
+dirección** (`93-P4` predijo `6`–`7` de `10` y midió `13` de `15`). ⇒ 📌 **`94-L7`: esta KB subestima la
+fuerza de la constante DOS pases seguidos y siempre hacia abajo. Un sesgo de predicción con dirección
+estable no es mala suerte: es un prior mal calibrado, y queda registrado para que el `p1133` lo corrija
+al alza en vez de volver a descubrirlo.**

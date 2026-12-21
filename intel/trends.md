@@ -6,7 +6,7 @@ updated: 2026-12-21
 
 # Current trends — education
 
-**Quinientas cuarenta y siete tendencias, recontadas mecánicamente en `p1131`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **547**; `T540`-`T547` añadidas en `p1131`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`547`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🟢 **DERIVA CERO por TERCER pase consecutivo: el `p1130` no tocó este fichero y el `p1129` dejó `539`, que es lo que había al abrir.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `547` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T548`.** 🔵 No editar este número a mano.
+**Quinientas cincuenta y seis tendencias, recontadas mecánicamente en `p1132`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **556**; `T548`-`T556` añadidas en `p1132`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`556`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🟢 **DERIVA CERO por CUARTO pase consecutivo: al abrir había `547`, que es exactamente lo que el `p1131` dejó escrito.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `556` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T557`.** 🔵 No editar este número a mano.
 
 **Quinientas seis tendencias, recontadas mecánicamente en `p1126`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **506**; `T499`-`T506` añadidas en `p1126`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`506`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🟢 **DERIVA CERO, y por primera vez el pase anterior también la tuvo: el `p1125` dejó `498` y `498` había.** 🔴 **No se celebra, y la razón está medida en este mismo pase: el `p1125` corrigió ESTA frase y dejó RANCIO `23` pases el banner equivalente de `compose/patterns.md` (decía «siguiente `P715`» con el máximo real en `P806`) — o sea que arreglar la frase no arregló el HÁBITO, sólo este fichero.** 📌 **La lección del `p1102` («una racha de tres no es un control») y la del `p1123` («un control es algo que CORRE») se cumplen aquí y se incumplían en el fichero de al lado: un control por fichero no es un control de la KB.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `506` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T507`.** 🔵 No editar este número a mano.
 
@@ -11711,3 +11711,96 @@ Medido hoy en esta KB: **«`CC BY-SA 4.0`» cubre cuatro artefactos** que van de
 **«`Apache-2.0`» cubre desde `9.425 B` reflujado hasta `50.909 B` con dependencias empotradas**.
 ⇒ 📌 **`93-L5`: la etiqueta nombra una FAMILIA, no un texto. Toda decisión de reutilización se toma sobre
 BYTES LEÍDOS, nunca sobre la columna «Licencia» de una tabla — ni de ésta.**
+
+## Pase 94 (`p1132`, 2026-12-21) — nueve tendencias, y la primera tumba mi propia predicción de que las piernas genéricas estaban agotadas
+
+### `T548` — 🥇🥇🥇 LA PIERNA REGIONAL GENÉRICA **NO** ESTABA AGOTADA, Y LO QUE ESTABA AGOTADO ERA OTRA COSA
+
+El sobre `94-P5` predijo **`≤1` hecho nuevo por región y `0` en al menos dos de las cuatro**, razonando
+desde `93-L8` que la pierna genérica es estéril frente a la reformulación del objeto.
+🔴 **Medido: `≥2` hechos nuevos en `4` de `4` regiones. FALLO EN LAS CUATRO.**
+⇒ 📌 **`94-L8`, y corrige mi lectura de `93-L8` en vez de defenderla: la pierna genérica está agotada
+para el SUMINISTRO (repositorios, licencias, anclas) y sigue siendo PRODUCTIVA para la DEMANDA (política,
+adopción, presupuesto, calendario).** El `p1131` midió esterilidad en el eje de suministro y yo la
+extendí al de demanda sin medirla. **Son dos canales distintos que comparten redacción de consulta.**
+
+### `T549` — El hueco entre matrícula y uso, cuantificado, y es la cifra más vendible del pase
+
+Un programa de alfabetización de **Carolina del Norte** registró al **`98,5 %`** de los alumnos elegibles
+en una herramienta de IA generativa y **sólo el `28 %` la usó**.
+⇒ 📌 **La métrica que un comprador público cree estar comprando (despliegue) y la que determina el
+resultado (uso) difieren por un factor de `3,5×` en el mismo programa.** 🔵 **Entregable que se deduce
+solo: instrumentación de uso real, no de altas.** ⚠️ Cifra de canal de resumen, **no verificada contra
+la fuente primaria** (ver `94-L9`).
+
+### `T550` — La política estatal estadounidense pasa de «anécdota con fecha» a VOLUMEN
+
+**`>130` proyectos de ley de IA en educación vivos en `31` estados** y **`≥28` estados con guía oficial
+publicada** (marzo de 2026); marco federal de política de IA de la Casa Blanca en **marzo de 2026**;
+**Illinois** obliga a su consejo estatal a publicar guía para distritos **antes del `1-jul-2026`**.
+⇒ 🟢 **La matriz regional de `Pattern 69` sigue siendo correcta en FORMA para NA (obliga a TENER
+política), y este pase le añade ESCALA: ya no son cuatro estados nombrados, son `31` legislando.**
+
+### `T551` — 🔴 EMEA: la primera laguna NACIONAL nombrada dentro de la región que esta KB vendía como la más regulada
+
+**España no tiene regulación nacional específica sobre el uso de IA en el aula.**
+⇒ 📌 **Dentro del bloque que esta KB presenta como «el que ya está obligado», hay estados miembros sin
+norma propia de aula.** 🔵 **Consecuencia de venta, y conviene decirla sin adornos: el argumento
+«cúmplelo ya» no sólo se ablandó en el calendario (`93`, Anexo III a `dic-2027`) — además NO ES UNIFORME
+POR PAÍS.** 🟢 Lo que SÍ hay de nuevo y con fecha: **Paquete de Educación y Competencias de la Comisión
+presentado el `5-nov-2026`**, informe **Eurydice *Digital education at school in Europe 2026***, y un
+**nuevo comité de expertos del Consejo de Europa** sobre gobernanza de IA y EdTech.
+
+### `T552` — APAC: por primera vez la región aporta una cifra de ACTITUD, no de currículo
+
+**Ipsos Education Monitor 2026**, nueve mercados APAC (Australia, India, Indonesia, Japón, Malasia,
+Nueva Zelanda, Singapur, Corea del Sur, Tailandia): **el apoyo a PROHIBIR la IA en las escuelas es MENOR
+que la cifra global del `39 %`**. **Fundación ASEAN: menos de la mitad de los docentes confía en las
+políticas y marcos de gobernanza de su institución.**
+⇒ 📌 **La región que `Pattern 69` describe como «obliga a enseñar currículo» tiene a la vez el permiso
+social más alto y la confianza institucional más baja.** 🔵 **Eso es exactamente un encargo de
+GOBERNANZA, no de contenido** — y cierra parcialmente la asimetría que `Gap 254` abrió.
+
+### `T553` — LATAM: aparece por fin una cifra de mercado regional… y NO sirve para lo que esta KB necesita
+
+El **tercer Índice Latinoamericano de IA (ILIA 2025, CEPAL/CENIA)** estima que **LATAM supone
+aproximadamente el `15`–`20 %` del mercado global de aplicaciones de IA**.
+🔴 **NO cierra la laguna de cifra de mercado de IA EDUCATIVA, y decirlo importa más que tener el número:
+el denominador es «aplicaciones de IA», no «IA en educación».** ⇒ 📌 **Usarla como proxy sería
+exactamente el aplanamiento de objeto que `93-L8` acaba de enseñar a no hacer.**
+🔵 Lo demás de la región, **con su atribución y su reserva**: UNESCO IESALC encuesta **`200`
+instituciones en `19` países** (campo 2025, publicada **may-2026**) y halla brecha entre adopción y
+gobernanza; el **BID revisa `193` iniciativas reales** de IA en escuelas.
+⚠️ **`92 %` de estudiantes usándola con regularidad frente a `30 %` de universidades con política
+publicada: se publica CON la reserva de que la segunda cifra procede de la crónica de una conferencia
+atribuida a un ponente, no de la encuesta original.**
+
+### `T554` — Decimosexto pase sin cifra citable de mercado de IA educativa, y la dispersión NO mejora
+
+**Grand View**: `8.300 M USD` (2025) → `57.200 M USD` (2033), **CAGR `25,9 %`** (2026-2033).
+**Otra estimación**: `7.570 M USD` (2025) → **`>112.000 M USD` (2034)**.
+⇒ **Dos editores, años base casi solapados, y los horizontes difieren por casi `2×` en destino.**
+📌 **`62-L5` vuelve a cumplirse: la dispersión es propiedad del HORIZONTE, no de la fuente.**
+🔴 **La cifra sigue NO CITABLE y esta KB no la citará; publica el rango y el motivo.**
+
+### `T555` — 🔴 Lo que esta casa cree medir del mundo y mide de sí misma, por tercer pase seguido
+
+Tres pases consecutivos (`92`, `93`, `94`) han tenido como TITULAR un defecto del propio instrumento,
+no un hecho del mundo: la constante mutilada (`93-L1`), el normalizador que borraba §2, y ahora un
+rango que se reabre (`94-L6`) más una definición sellada que conflaciona censo con tasa (`94-L5`).
+⇒ 📌 **Tendencia de MÉTODO, y es incómoda: cuando una KB madura, el error deja de estar en el mundo y
+pasa a estar en la regla con la que lo lee. 🟢 Eso no es motivo para medir menos; es motivo para que
+cada instrumento publique su versión FALLIDA al lado de la buena — que es justo lo que las tres
+carpetas `compose/code/p1132-*` hacen.**
+
+### `T556` — 🔴 La verificación de URL que el encargo ordena es INEJECUTABLE aquí, y ahora se sabe POR QUÉ
+
+Re-medido en este pase, no heredado: `curl -sI` contra `ecs.org`, `education.ec.europa.eu`, `ipsos.com`
+e `iadb.org` devuelve **`000`**, y el proxy del entorno declara el motivo literal:
+**`connect_rejected, HTTP 403 (this session's network settings don't allow this host)`**.
+**`WebFetch` sobre el mismo primer host falla con `ENOTFOUND`** ⇒ **dos canales independientes, misma
+clausura.** ⇒ 📌 **`94-L9`: la regla heredada «`curl` da cero bits para hosts no GitHub» describía el
+SÍNTOMA; la causa es la LISTA BLANCA del proxy, que admite `raw.githubusercontent.com` y el transporte
+`git` y rechaza el resto EN LA CONEXIÓN.** 🔴 **Y el corolario que muerde hacia atrás: `curl -sI
+https://github.com/<slug>` devuelve `403`, no `200` — así que cualquier pase que haya «verificado» una
+URL de github.com aceptando «no es 404» estaba aceptando un RECHAZO DEL PROXY como señal de vida.**

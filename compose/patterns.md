@@ -12992,3 +12992,100 @@ por la FORMA de la obligación, no por el país.**
 🔴 **Y la advertencia de método, que es la lección cara de este pase: LATAM salió del cero en UNA consulta
 en cuanto se preguntó por el objeto correcto. Antes de publicar el cero de una región, PRUÉBESE al menos
 una reformulación del objeto.**
+
+## Pase 94 (`p1132`, 2026-12-21) — recetas `P826`–`P829` y `Pattern 70`
+
+### `P826` — El recorte de un texto legal se cierra con BANDERA, nunca con rango de `sed`
+
+🔴 **Motivo de la receta: el mismo paso `4` de `P823`, implementado con `sed`, dio `1.583` donde debía
+dar `1.416` — y el error era del `+11,8 %`, grande pero no absurdo, que es justo el tamaño que NO salta a
+la vista.**
+
+**Cómo se cablea (código ejecutado en `compose/code/p1132-apache-segunda-poblacion/norm_v2.sh`):**
+
+1. 🔴 **NO:** `sed -n '/INICIO/,/FIN/p'`. Un rango de `sed` **se REABRE** cada vez que vuelve a casar el
+   patrón de inicio. En `Apache-2.0` el apéndice *«How to apply the Apache License to your work»*
+   repite la cadena `Apache License`, así que el rango abre por segunda vez y, al no hallar otro `FIN`,
+   **imprime hasta el final del fichero**.
+2. 🟢 **SÍ:** `awk '/INICIO/{on=1} on{print} /FIN/{exit}'`. `exit` termina el programa: la bandera no
+   puede volver a encenderse. **Es la diferencia entre «entre marcas» y «desde la primera marca hasta la
+   primera marca de cierre».**
+3. **Verificar con la constante conocida, no con el ojo**: `12` concesiones canónicas deben dar `1.416`.
+   Si dan `1.583`, el recorte está abierto; **la diferencia (`167`) es el tamaño del apéndice y sirve de
+   firma del defecto**.
+4. **Conservar la versión fallida** (`poblacion2_v1_FALLIDO_rango_reabre.sh`), porque el modo de fallo es
+   reutilizable: **cualquier licencia cuyo apéndice se autocite tiene esta trampa** (`GPL` la tiene
+   también, con *«How to Apply These Terms to Your New Programs»*).
+
+### `P827` — Antes de corregir un número publicado, averigua si alguna de sus apariciones es VIGENTE
+
+🔴 **Motivo: la nominación `1` del `p1131` ordenaba corregir `1.394` → `1.416` en los ocho ficheros.
+Obedecerla al pie de la letra habría reescrito `40` registros FECHADOS y borrado la prueba de que el
+defecto `93-L1` existió.**
+
+**Cómo se cablea (`compose/code/p1132-constante-barrido/`, `17` asertos en verde):**
+
+1. **Censar con ANCLA DE FRONTERA**, nunca con el número suelto:
+   `grep -ohE '(^|[^0-9.])1\.400([^0-9]|$)'`. 🔴 **Sin ancla, `1\.400` casa con la cola de `11.400`,
+   que en esta KB es una CIFRA DE MERCADO en millones de dólares: `28` aparentes → `16` reales,
+   y las `12` que sobran quedan explicadas ENTERAS, no estimadas (`16 + 12 = 28`).**
+2. **Clasificar cada aparición por su CADENA DE ANCESTROS**, no por la cabecera más cercana.
+   🔴 Anclar sólo en `^## ` da **`1`** falsa vigente (los empalmes `#### Actualización del pase NN` cuelgan
+   del `## Opportunities by region`); anclar en la cabecera más cercana de cualquier nivel da **`26`**
+   falsas (un `###` sin fecha vive dentro de un `## Pase NN` que sí la lleva). **Las dos versiones se
+   conservan**: `seccion_v1_FALLIDO_solo_h2.sh` y el aserto `D2`.
+3. **Corregir SÓLO lo vigente.** Aquí: **`0` de `40`** ⇒ **no se toca un byte y se publica una ERRATA al
+   lado**. 🟢 **Cerrar una nominación sin escribir es un resultado legítimo cuando el censo lo dice.**
+4. **Y comprobar si la propia instrucción fabricó su dato**: la ÚNICA aparición de `1.400` en vecindad
+   semántica de la constante es **el texto de la nominación que mandó contarla**.
+
+### `P828` — Pregunta por FUNCIÓN, no por rol, cuando un canal lleva pases dando cero
+
+🟢 **Motivo: rompió un cero de veinticinco pases a la primera.**
+
+1. **Reescribe el objeto en términos de la TAREA que alguien paga**: no «agente educativo» sino
+   `automated grading`, `exam question generation`, `dropout prediction`.
+   📌 **Nadie nombra su repositorio por el rol; lo nombra por la función.**
+2. **Declara el umbral ANTES** (`≥2` anclas nuevas y permisivas ⇒ el cero era de vocabulario; `0` ⇒ era
+   del mundo). **Sin umbral previo, cualquier resultado se lee como confirmación.**
+3. **Adjudica cada candidato contra los BYTES**, con `ls-remote` como único oráculo de existencia y un
+   control inventado en la misma corrida (`gmilano/repo-inventado-control-1132` → `rc=128`).
+4. 🔴 **Cuenta las TRAMPAS igual que los aciertos.** Rendimiento real de esta pierna: **`2` usables de
+   `5`** — `2` sin concesión alguna y **`1` NonCommercial que el buscador dio como «licencia no
+   mostrada»**. **Publicar `5` candidatos como «hallazgos» sería inflar el canal por `2,5×`.**
+
+### `P829` — Una definición sellada por adelantado sigue siendo un instrumento, y hay que auditarla igual
+
+🔴 **Motivo: mi propia definición pre-registrada infló la respuesta `2,24×` y yo la había sellado
+precisamente para no poder elegirla a posteriori.**
+
+1. **Sella la definición mecánica antes de medir** (aquí: `N de M` / `N of M` / `N/M` con `M ≤ 8`).
+   🟢 **Eso funcionó: no pude moverla cuando el número salió incómodo.**
+2. 🔴 **Pero audítala después igual que auditarías la de otro.** La mía **conflaciona dos objetos**:
+   un **censo exhaustivo** de una población de `≤8` (`8/8` controles — **EXACTO**) y una **tasa** sobre
+   `n ≤ 8` (`3/8` — la anécdota que `93-L9` denunció). **`716` frente a `591`.**
+3. **Haz que el regex IMPONGA la definición.** La mía decía `N ≤ M` y no lo imponía: las **`14`**
+   violaciones `N > M` resultaron ser **el detector de contaminación del propio instrumento**
+   (`12` TUPLAS separadas por `/` —`96/173/81`, `6/5/6`, `2/2/2/1`— y `3` SLUGS de GitHub, entre ellos
+   `Tyru5/1EdTech-LTI-1-3`, que aporta un `5/1` falso).
+4. **Publica el número con su definición al lado.** La respuesta a la nominación `6` es **`590` tasas
+   limpias sobre `n ≤ 8`**, no `1.321`; y el `1.321` sólo significa algo acompañado de su partición.
+
+### `Pattern 70` — «**Un ancla que casa más de lo que pretende: la familia de defectos que esta casa ya ha pagado TRES veces**»
+
+| Pase | Ancla | Lo que creía casar | Lo que casaba de verdad | Coste medido |
+|---|---|---|---|---|
+| `technology` `62` → `62-L6` | `^\s*(copyright\|all rights reserved)` | la línea del TITULAR | **cualquier** línea que empiece por «copyright» | constante `MIT`/`Apache` sesgada |
+| `93` → `93-L1` | la misma, ya heredada | ídem | **la concesión de §2** y la cola de «Work» (§1) | **`22` palabras**, `3` pases, una constante falsa (`1.394`) |
+| `94` → `94-L6` | `sed -n '/Apache License/,/END OF TERMS…/p'` | el texto operativo | **+ el apéndice entero**, porque el rango SE REABRE | **`167` palabras** (`1.583` en vez de `1.416`) |
+| `94` → `94-M4` | `1\.400` | la constante publicada | **la cola de `11.400 M USD`** | `12` falsos de `28` |
+| `94` → `94-M8` | `([0-8])/([1-8])` | una proporción | **tuplas y *slugs* de GitHub** | `15` falsos |
+
+📌 **Lectura del patrón, que es la receta: los cinco defectos tienen la MISMA forma — un ancla definida
+por CONTENIDO (una palabra, un número, un separador) donde hacía falta un ancla definida por POSICIÓN o
+por FORMA (principio de línea + tipografía del titular; frontera de token; bandera que no reabre).**
+🔴 **Regla operativa que esta casa adopta desde el `p1132`: todo instrumento de texto declara, junto a su
+patrón, QUÉ MÁS podría casar — y si no se sabe responder, el instrumento no está listo.**
+🟢 **Y la prueba barata que los habría cazado los cinco: correr el instrumento contra un caso cuyo
+resultado se conoce de antemano** (`12` licencias canónicas ⇒ `1.416`; un repo inventado ⇒ `rc=128`).
+**Un control conocido cuesta una línea y vale tres pases.**

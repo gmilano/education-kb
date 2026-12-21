@@ -4,6 +4,84 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1132) — **🥇🥇🥇 `1.416` DEJA DE SER DE ESTE ESTANTE: `12` DE `12` CONCESIONES `Apache-2.0` DE INFRAESTRUCTURA COLAPSAN EN EL MISMO NÚMERO — PERO LA PRIMERA MEDICIÓN DIO `1.583` POR UN ANCLA DE RANGO QUE SE REABRE**
+
+🔵 Sobre `compose/predicciones_p1132.md` (**`9.597 B`**, `sha256₁₂ ce70a8779229`, `2026-12-21T19:36:54Z`)
+sellado **antes** de la primera búsqueda web y de la primera llamada a `raw`; copia fuera del repo.
+Ruido local `#484`–`#493`, siguiente libre **`#494`**.
+Instrumento: `compose/code/p1132-apache-segunda-poblacion/` — **`poblacion2_v1_FALLIDO_rango_reabre.sh`
+CONSERVADO** junto a `norm_v2.sh`.
+
+### 🎯 `G1131-7` CERRADA — la nominación `3` pedía una segunda población y la da entera
+
+**`12` proyectos `Apache-2.0` de infraestructura, `12` propietarios, ninguno educativo, ninguno tomado de
+las tablas de esta KB.** Elección declarada ANTES de medir. **Resultado: `12/12` en `1.416`.**
+
+| Repo | Rama | Bytes | `sha256₁₂` | norm. |
+|---|---|---|---|---|
+| [`kubernetes/kubernetes`](https://github.com/kubernetes/kubernetes) | `master` | `11.358` | `cfc7749b96f6` | `1.416` |
+| [`apache/kafka`](https://github.com/apache/kafka) | `trunk` | `11.358` | `cfc7749b96f6` | `1.416` |
+| [`envoyproxy/envoy`](https://github.com/envoyproxy/envoy) | `main` | `11.358` | `cfc7749b96f6` | `1.416` |
+| [`prometheus/prometheus`](https://github.com/prometheus/prometheus) | `main` | `11.357` | `c71d239df917` | `1.416` |
+| [`vllm-project/vllm`](https://github.com/vllm-project/vllm) | `main` | `11.357` | `c71d239df917` | `1.416` |
+| [`etcd-io/etcd`](https://github.com/etcd-io/etcd) | `main` | `11.347` | `43ca1b4bbf46` | `1.416` |
+| [`huggingface/transformers`](https://github.com/huggingface/transformers) | `main` | `11.418` | `77fd4710def9` | `1.416` |
+| [`apache/airflow`](https://github.com/apache/airflow) | `main` | `11.752` | `cb0d37346e79` | `1.416` |
+| [`containerd/containerd`](https://github.com/containerd/containerd) | `main` | `10.765` | `4bbe3b885e8c` | `1.416` |
+| [`moby/moby`](https://github.com/moby/moby) | `master` | `10.765` | `7c87873291f2` | `1.416` |
+| [`tensorflow/tensorflow`](https://github.com/tensorflow/tensorflow) | `master` | `13.575` | `71c6915d0426` | `1.416` |
+| [`apache/spark`](https://github.com/apache/spark) | `master` | `13.788` | `cc84449419d4` | `1.416` |
+
+⇒ 📌 **`94-L2`: la constante es propiedad del TEXTO de `Apache-2.0`, no de este estante.**
+**Bytes de `10.765` a `13.788` (`1,28×`), `3` ramas por defecto distintas (`main`, `master`, `trunk`).**
+
+### 🥇 `94-R1` — los DOS *hashes* canónicos del estante educativo REAPARECEN en infraestructura
+
+`cfc7749b96f6` (`11.358 B`) era **`oppia/oppia`** en la tabla del `p1130`; aquí es **`kubernetes`,
+`kafka` y `envoy`**. `c71d239df917` (`11.357 B`) era **`cxbxmxcx/Nexus`**; aquí es **`prometheus` y
+`vllm`**. ⇒ 🟢 **`91-L2` y `92-L5` medían el mundo, no la muestra. Las dos ediciones canónicas de
+`Apache-2.0` son globales y están repartidas por dominios que no se hablan entre sí.**
+
+### 🥇 `94-R2` — `containerd` y `moby`: MISMO tamaño, `sha256` DISTINTO, MISMO recuento
+
+`10.765 B` los dos; `4bbe3b885e8c` frente a `7c87873291f2`; **`1.416` los dos.**
+⇒ 🟢 **Quinta prueba de que la línea del titular es toda la diferencia** (`62-L6`, corregido por `93-L1`).
+🔴 **Y el corolario operativo: el BYTE no es el discriminador. Clasificar concesiones por tamaño de
+fichero es clasificar por TIPOGRAFÍA — `10.765` y `13.788` son el mismo texto operativo.**
+
+### 🔴🔴 `94-L6` — LA PRIMERA MEDICIÓN DIO `1.583`, Y NO ERA EL MUNDO: ERA MI RECORTE
+
+**`8` de `12` dieron `1.583`** en la primera corrida. Causa medida, no supuesta:
+`sed -n '/Apache License/,/END OF TERMS AND CONDITIONS/p'` **reabre el rango** cada vez que `Apache
+License` vuelve a casar, y el apéndice **«How to apply the Apache License to your work»** la repite ⇒
+**el rango abre por segunda vez, no halla cierre e imprime hasta el final del fichero.**
+**Coste exacto: `+167` palabras, que son las del apéndice que el paso `4` de `P823` pretendía excluir.**
+🟢 **Corrección:** `awk '/Apache License/{on=1} on{print} /END OF TERMS AND CONDITIONS/{exit}'` — bandera
+que **no puede reencenderse**. **`12/12` a `1.416` acto seguido.**
+⇒ 📌 **TERCERA instancia de la misma familia en tres pases: `62-L6`, `93-L1` y `94-L6`. La familia es
+«UN ANCLA QUE CASA MÁS DE LO QUE PRETENDE», y queda formalizada en `Pattern 70` con sus cinco casos.**
+🟢 **La prueba que la habría cazado cuesta una línea: correr el instrumento contra `12` licencias de
+resultado conocido ANTES de creerse datos nuevos.** 🔴 **Y la trampa está también en `GPL`, cuyo apéndice
+se autocita igual («How to Apply These Terms to Your New Programs»): quien reutilice el recorte de esta
+casa sobre `GPL` hereda el defecto.**
+
+### 🟡 `94-P3` — acierto de dirección, **segundo** fallo consecutivo de magnitud, y siempre por lo bajo
+
+Predicho **`8` de `10`** (`7`–`10`) con desviados por tipografía. Medido **`12` de `12`**, sin desviados.
+🔴 **El `p1131` falló igual (`93-P4`: `6`–`7` de `10` previstos, `13` de `15` medidos).**
+⇒ 📌 **`94-L7`: dos pases, mismo signo. No es mala suerte, es un prior mal calibrado, y se nomina
+medirlo sobre los últimos `10` sobres en vez de volver a descubrirlo en el `p1133`.**
+
+### 🔵 La pierna de GitHub *trending*, con su ordinal
+
+`github trending education AI 2026` → **`0` repositorios nuevos**, y se nombra el denominador:
+`DeepTutor`, `education-agent-skills`, `moodle-ai-skill-navigator`, `llamatutor`,
+`generative-ai-for-beginners`, `AI-For-Beginners` **ya están todos censados en esta KB**.
+🔴 **No se pudo consultar `github.com/trending` en vivo: los resultados son instantáneas de agregadores
+terceros, y `curl -sI` contra `github.com` devuelve `403` del proxy (`#489`), así que ni siquiera la
+existencia de esas páginas se verificó.** 🟢 **Lo que SÍ se verificó fueron los repositorios, por
+`ls-remote` y `raw`, que es el único canal que este entorno admite.**
+
 ## `2026-12-21` (p1131) — **🥇🥇🥇 APARECE SUMINISTRO PERMISIVO DE VERDAD: DOS REPOSITORIOS `MIT`, VIVOS, DE `326` Y `301` FICHEROS, QUE HACEN LO QUE NINGÚN LMS DE ESTE ESTANTE PERMITE — Y LLEGARON POR LA PIERNA QUE LLEVABA OCHO PASES DANDO CERO**
 
 🔵 Mismo sobre (`7.909 B`, `sha256₁₂ d175237e3400`); instrumentos `compose/code/p1131-puerta-slugs/` y

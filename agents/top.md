@@ -6605,3 +6605,60 @@ el signo era el peligroso (§3 `LARANGAN PENGGUNAAN KOMERSIAL`, prohibición exp
 `sha256₁₂ 3972dc9744f6`) y **`CC BY-SA 4.0`** para el contenido (`LICENSE-CONTENT`, `20.138 B`,
 `sha256₁₂ 28a9529c7d0b`, **`2.218`** palabras operativas). ⇒ **`G1130-2` CERRADA.** **Quien lo tratara como
 «el repo CC BY-SA» estaría ignorando que el código es copyleft fuerte.**
+
+## Pase 94 (`p1132`, 2026-12-21) — 🥇🥇🥇 EL CERO AGÉNTICO SE ROMPE EN EL PASE VEINTISÉIS, Y LO ROMPE CAMBIAR EL OBJETO DE LA PREGUNTA DE «AGENTE» A «FUNCIÓN»
+
+🔵 Sobre `compose/predicciones_p1132.md` (**`9.597 B`**, `sha256₁₂ ce70a8779229`, `2026-12-21T19:36:54Z`),
+sellado antes de la primera búsqueda web y de la primera llamada a `raw`; copia fuera del repo.
+Detalle completo en `agents/trending.md` `p1132` y `repos/trending.md` `p1132`.
+Instrumentos: `compose/code/p1132-constante-barrido/` (**tres clasificadores de sección, `v1` y `v2`
+FALLIDOS y conservados**, `17` asertos en verde), `compose/code/p1132-funcion-agentes/` y
+`compose/code/p1132-apache-segunda-poblacion/` (**`v1` FALLIDO y conservado**).
+
+### 🔴 Las consultas que el encargo manda, con su ORDINAL — un cero repetido con denominador es información
+
+`top open source AI agents education 2026 github MIT` → **undécima** medición, **`0`** anclas educativas
+nuevas. Devuelve agentes **generales** (`OpenHands` MIT `86.9k★`, `Flowise` MIT `51k★`, `Pydantic AI`,
+`Ollama`, `Langflow`) y directorios que no publican licencia por fila; `Dify` **no es MIT** (licencia
+propia basada en Apache-2.0 con condiciones añadidas). `github trending education AI 2026` → **`0`**
+nuevos: `DeepTutor`, `education-agent-skills`, `moodle-ai-skill-navigator`, `llamatutor`,
+`generative-ai-for-beginners`, `AI-For-Beginners` **ya están todos en casa**.
+📌 **`94-P7` ACERTADA en las tres piernas saturadas.**
+
+### 🥇🥇🥇 `94-L3` — Y SIN EMBARGO EL CERO CAE, PORQUE LA PREGUNTA ERA EL PROBLEMA
+
+Aplicada la lección `93-L8` (cambiar el OBJETO, no el método), se preguntó por **FUNCIÓN** y no por
+«agente educativo»: `automated grading`, `exam question generation`, `dropout prediction`.
+**Nadie publica un repositorio llamándolo «agente educativo»: lo llama por la TAREA.**
+Umbral declarado en el sobre: `≥2` ⇒ el cero era de vocabulario. **Medido: `2`.**
+
+| Agente / función | Repo | Licencia (BYTES LEÍDOS) | Palabras norm. | Vivo | Para un encargo |
+|---|---|---|---|---|---|
+| Corrección automática de tareas con LLM | [`anand-kamble/automatic-grading-using-llm`](https://github.com/anand-kamble/automatic-grading-using-llm) | **MIT** · `1.069 B` · `sha256₁₂ 65f28d5ea9be` | **`165`** ✅ | 🟢 `main` | 🟢 **usable y re-licenciable**; proyecto de máster, `0★`, **empuje rancio** ⇒ sirve de ARRANQUE, no de base |
+| Generación de ítems de examen sobre RAG | [`tinbyte/rag_sql_quiz_generation`](https://github.com/tinbyte/rag_sql_quiz_generation) | **MIT** · `1.077 B` · `sha256₁₂ aa2b8ff63be6` | **`165`** ✅ | 🟢 `main` | 🟢 **usable y re-licenciable**; opción múltiple + abierta con dificultad parametrizable |
+| Corrección asistida con humano en el bucle (OMR + LaTeX) | [`Integrated-Intelligence-Lab/llm_assisted_grading`](https://github.com/Integrated-Intelligence-Lab/llm_assisted_grading) | 🔴 **NINGUNA** — escalera de `9` rutas Y **clon completo** Y `README` de `194` líneas | — | 🟢 `main`, **`86` ficheros, último commit `2026-02-06`** | 🔴 **NO usable: sin concesión, todos los derechos reservados por defecto** — y es el más sustancial de los cinco |
+| Generación de contenido y preguntas (NUS) | [`AY2324S2-DSA4213-TeamBloopers/Intelli-Exam`](https://github.com/AY2324S2-DSA4213-TeamBloopers/Intelli-Exam) | 🔴 **NINGUNA** (clon, `31` ficheros) | — | 🟢 `main`, último commit `2024-08-03` | 🔴 **NO usable**, y además su propio `README` (línea `126`) declara un límite de **derechos sobre el CONTENIDO** |
+| Generación de exámenes desde PDF/diapositivas | [`sam-k0/ExamGen`](https://github.com/sam-k0/ExamGen) | 🔴 **CC BY-NC 4.0** · `LICENSE.md` `19.341 B` · `sha256₁₂ c342eb23b484` | `2.647` | 🟢 `master` | 🔴🔴 **DESCARTAR PARA CLIENTE: NonCommercial. Y el buscador lo dio como «licencia no mostrada».** |
+
+🟢 **Control de instrumento en la misma corrida:** `gmilano/repo-inventado-control-1132` → `rc=128`,
+**MUERTO**. El oráculo discrimina, así que los cinco `rc=0` son existencia, no cortesía.
+🔴 **Método, y es el de esta casa, no uno nuevo: `git ls-remote --symref` como ÚNICO oráculo de
+existencia (`Gap 253`), `rc` capturado SIN tubería (`93-L6`), bytes por `raw` con el CÓDIGO HTTP como
+discriminador (`P823`), y clon cuando la escalera dice «ninguno» (`92-L1`).**
+⚠️ **Dos de las cinco ramas por defecto NO son `main`** (`master` en `ExamGen`): iterar `main`/`master`
+a ciegas habría fabricado un falso «sin concesión» justo en el repositorio NO COMERCIAL, que es el
+peligroso.
+
+### 🔴 `94-L4` — EL CANAL QUE DA SUMINISTRO DA TRAMPAS AL MISMO RITMO, Y HAY QUE DECIRLO ASÍ
+
+De `5` candidatos nuevos: **`2` usables**, **`2` sin concesión**, **`1` NO COMERCIAL disfrazado de
+hallazgo**. ⇒ **la tasa de aprovechamiento de la pierna por función es `2/5`, no `5/5`**, y el
+resumen del buscador describía los cinco en presente y sin signo. **Segunda trampa NonCommercial de
+esta KB tras `sira313/rapkumer` (`p1131`)** ⇒ 📌 **`93-L7` se refuerza con un caso de OTRA región y
+OTRO canal: «licencia no mostrada» no es un hueco neutro, es riesgo de signo desconocido.**
+
+### 🟢 Y de paso, tercera y cuarta confirmación de la constante `MIT = 165` FUERA de las tablas de esta KB
+
+`1.069 B` (titular *Anand Kamble*, 2024) y `1.077 B` (titular *BOUHLALI Abdelfattah*, 2025) son
+**`8 B` distintos** y dan **el MISMO `165`**. ⇒ **la línea del titular era toda la diferencia, otra vez**
+(`62-L6` / `93-L1`), y ahora medido sobre dueños que esta KB no había tocado nunca.

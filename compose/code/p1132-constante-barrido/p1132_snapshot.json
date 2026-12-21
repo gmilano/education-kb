@@ -1,0 +1,45 @@
+{
+  "censo_1394": {
+    "anclado": 40,
+    "fechadas": 40,
+    "vigentes": 0
+  },
+  "censo_1400": {
+    "anclado": 16,
+    "cola_de_11400": 12,
+    "como_constante": 0,
+    "naive": 28
+  },
+  "censo_1416": 24,
+  "clasificadores_seccion": {
+    "v1_solo_h2_falsas": 1,
+    "v2_cercana_falsas": 26,
+    "v3_cadena_falsas": 0
+  },
+  "fecha": "2026-12-21",
+  "pase": 94,
+  "pid": "p1132",
+  "prediccion_94P4": {
+    "intervalo": [
+      120,
+      500
+    ],
+    "medido": 590,
+    "puntual": 250,
+    "veredicto": "FALLO ALTO"
+  },
+  "proporciones_n8": {
+    "RESPUESTA_tasas_limpias_n_menor_igual_8": 590,
+    "censo_exhaustivo_N_igual_M": 716,
+    "contaminacion_slug": 3,
+    "contaminacion_tupla": 12,
+    "tasa_N_menor_M": 591,
+    "total_definicion_sellada": 1321,
+    "viola_definicion_N_mayor_M": 14
+  },
+  "sobre": {
+    "bytes": 9597,
+    "sha256_12": "ce70a8779229",
+    "ts": "2026-12-21T19:36:54Z"
+  }
+}
