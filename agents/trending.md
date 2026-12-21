@@ -4,6 +4,166 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1126) — **🥇🥇🥇 LA CAUSA QUE ESTA KB PUBLICÓ DURANTE SEIS PASES ERA FALSA: NO SON SEIS PASES QUE NO EMPUJARON EL PUNTERO, SON TREINTA Y DOS QUE LO EMPUJARON BIEN A TREINTA Y DOS RAMAS HUÉRFANAS**
+
+🔵 Sobre sellado antes de la primera búsqueda y de la primera llamada a la API:
+`compose/predicciones_p1126.md` (**`5.361 B`**, `sha256₁₂ 2842e2354d33`, `2026-12-21T13:36:15Z`),
+copia fuera del repositorio. **Serie de ruido LOCAL: usadas `#444`–`#449`, siguiente `#450`.**
+`noise_series_next` sigue en **`400`, INTACTA** (16.ª pasada consecutiva de la flota que la respeta).
+
+🥇🥇🥇 **TITULAR 1 (`88-P5` ACIERTO, y por un factor de más de cinco) — EL TRABAJO NO FALTABA: FALTA UN `merge`.**
+El `p1125` publicó que *«los seis pases anteriores de esta KB no empujaron el puntero a NINGÚN
+sitio»*. **Comprobado con operador declarado** (`grep` de los nombres de rama que esta propia KB
+publica + `git ls-remote` + `gh api .../contents/rotation.json?ref=<rama>`): **`32` ramas de sesión
+publicadas, `32` vivas en `origin`, `32` divergentes de `main`, y `32` de `32` declaran
+`next: 9` / `last_industry: education`.** La más antigua es de **`2026-08-18`**. En `origin` hay
+**`3.170` ramas `claude/*`**. 🔴 **La serie de ruido lo sella: `main` dice `education: 306` y las
+ramas forman una escalera monótona `306 → 443`, un peldaño por pase, cada uno varado.**
+⇒ 📌 **`88-L1`: no es un fallo de ejecución repetido `32` veces, es un fallo de INTEGRACIÓN que
+nadie mira. Y predecir «el puntero sigue parado» —cosa que seis sobres cobraron como acierto— era
+cobrar por la consecuencia mientras la causa publicada estaba al revés.** **Yo soy la rama `33`.**
+
+🥇🥇🥇 **TITULAR 2 (`88-L2`) — LAS CUATRO CITAS POR NÚMERO DE LÍNEA DEL `p1125` RESUELVEN `0` DE `4`, Y LAS CUATRO ESTÁN DESPLAZADAS EXACTAMENTE `+142` LÍNEAS.**
+`P806` paso 2 manda localizar una laguna por su OBJETO; la narrativa de esta KB la cita por LÍNEA.
+**Puerta nueva, `compose/code/p1126-citation-resolve/`, `11` asertos VERDES** (con control positivo,
+control de desplazamiento, control de id inexistente, control de forma vacía y control de dígitos
+—este último nació de un ROJO propio: mi primer *fixture* usaba un número de línea de `1` dígito y
+dejaba pasar un regex que no habría visto ninguna cita real). **Barrido: `4` citas, `0` resuelven.**
+`G1117-6` citada en `22262`, real `22404`; `G1118-6` `22468`→`22610`; `G1120-3` `22863`→`23005`;
+`G1124-2` `23262`→`23404`. ⇒ 📌 **El desplazamiento CONSTANTE es la prueba del mecanismo: el `p1125`
+midió los números y DESPUÉS insertó `142` líneas por encima de ellos. Las citas nacieron rancias en
+el mismo commit que las escribió.** 🔵 **Este pase paga la lección en código: sus `5` empalmes
+regionales se insertaron de abajo arriba y los índices se RE-MIDIERON después de escribir.**
+
+🥇🥇 **TITULAR 3 (`88-P1` ACIERTO, `3`–`12` predicho, `9` medido) — PERO EL HALLAZGO QUE VALE ES POR QUÉ EL INSTRUMENTO SUSPENDIÓ PRIMERO.**
+Nominación 1 del `p1125`: correr `P806` sobre el histórico ENTERO. Hecho, en
+`compose/code/p1126-reopening-sweep/`. **`390` lagunas, `53` con cierre.** Con el único umbral que
+sobrevive al control positivo (`≥3` palabras de objeto compartidas; el caso conocido-verdadero
+comparte exactamente `3`: `oriente`, `medio`, `africa`): **`19` pares, `9` OBJETOS distintos
+reabiertos**. A `≥5` el propio control positivo FALLA, así que ese umbral queda **rechazado por el
+control, no elegido**; a `≥2` salen `24` objetos **con falsos positivos visibles**.
+🔵 **Adjudicados a mano y publicados uno a uno: `4` VERDADEROS** (`G1099-3` Oriente Medio ×5 —el
+conocido, más `G1125-1`—; **`G1092-5` «North America» = sólo EE. UU. ×2**; `G1102-3` el conflicto de
+fechas del AI Act educativo ×3; `G1103-5` «ningún recuento de estrellas obtenible» ×1, que la propia
+KB escribe con la palabra *«hereda»*) **y `5` ARTEFACTOS DE ATRIBUCIÓN**, que son un defecto nuevo
+con nombre: 🔴 **`D5` — dos identificadores de laguna pueden quedar asignados a la MISMA línea de
+declaración**, porque la regla «la línea con el objeto más informativo» elige una línea que nombra a
+varias. ⇒ **`88-P1` ACIERTA bajo las dos lecturas (`9` crudo, `4` adjudicado), y se dice que el
+umbral se CALIBRÓ sobre su propio control positivo ⇒ el número es COTA INFERIOR con instrumento
+afinado, no medición limpia.**
+
+🥇🥇🥇 **TITULAR 4 — Y ÉSTE ES EL QUE CAMBIA CÓMO SE CONTROLA ESTA KB: UN CONTROL DE *FIXTURE* NO ES UN CONTROL DE CORPUS.**
+La primera versión del barrido pasó **`10` asertos en VERDE sobre *fixtures* y estaba ROTA sobre el
+corpus real**, con dos defectos que ningún *fixture* podía ver: **`D1`** «declaración = primera
+mención» eligió para `G1099-3` una referencia cruzada **`13.603` líneas antes** de su declaración
+real, con objeto de `2` palabras; **`D2`** «tiene cierre si ALGUNA línea de mención lleva palabra de
+cierre» marcó **CERRADAS las CUATRO reaperturas**, porque el `p1125` escribió *sobre* su cierre y las
+nombró ahí. **Un predicado de estado que cualquier pase posterior puede voltear no es un estado.**
+⇒ 📌 **`88-L5`: hacen falta DOS controles positivos, uno sintético y otro SOBRE EL CORPUS, y el
+segundo es el que decide. Los dos rojos de `v1` se CONSERVAN en la puerta** marcados
+`ROJO-CONSERVADO`, porque borrarlos sería borrar el hallazgo.
+🔴 **Y la causa estructural tiene nombre y es `G1126-4`: el estado de una laguna en esta KB se
+expresa con CUATRO dispositivos sintácticos distintos** (viñeta, posición de sujeto, párrafo de
+entrada `CERRADAS en este pase:`, y viñeta de OTRA laguna que cita a ésta). **Por eso la reapertura
+sobrevivió cuatro pases: no hay control posible sobre un campo que no existe.**
+
+🥇🥇 **TITULAR 5 (`88-L3`) — UNA LICENCIA ES PROPIEDAD DEL PAR (REPO, **RAMA**), Y ESTA KB NO DECLARA LA RAMA EN NINGUNA FILA.**
+`nomadicjosh/etsis` (SIS, `49 ★`, empujado `2026-12-20`) sirve **DOS concesiones distintas en dos
+ramas**: `main/LICENSE.md` = **MIT**, `1.114 B`, `sha256₁₂ 8f8a3e4bfffc`, *«The MIT License (MIT) ·
+Copyright (c) 2022 Joshua Parker»*; `master/LICENSE` = **GNU GPL v3**, `35.146 B`,
+`sha256₁₂ c53a65c2fd56`. **Y no es un fichero duplicado: `main/LICENSE` → `404`, `master/LICENSE.md`
+→ `404`.** Ramas vivas: `develop`, `main` (por defecto), `master`. **La API informa `MIT` porque lee
+la rama por defecto.** ⇒ 📌 **Extiende `62-L2` de `technology` a la capa más cara: un estudio que
+clone `master` —el nombre que todavía adivinan la mitad de las herramientas— se lleva `GPL-3.0`
+creyendo que tiene `MIT`. Y falla en la dirección COMERCIALMENTE PELIGROSA, igual que el aplanamiento
+de agregadores que esta KB mide desde el `p939`.** 🔴 **La laguna `G1126-3` es del FORMATO de esta
+base, no de ese repositorio: ninguna de sus `935`+ tablas dice de qué rama leyó los bytes.**
+
+🟢 **TITULAR 6 (`88-P2` ACIERTO) — `G1125-1` SE CIERRA `25` PASES DESPUÉS, CON `4/4` Y BYTE A BYTE.**
+`git ls-remote`: **`4` de `4` vivos**. Concesiones por bytes servidos, **`4` de `4` reproducen lo
+publicado en el `p1100`**: `Moha-abshir/SMS` **MIT `1.071 B`** `sha256₁₂ f8129bd4c094`;
+`Daveson012009/openlearn-africa` **MIT `1.070 B`** `09348ad50bb0`; `Rwanda-AI-Network/SomaAI`
+**Apache-2.0 `11.352 B`** `c3fdc7ac1022`; `masakhane-io/masakhane-mt` **MIT `1.068 B`**
+`059f59527200` (**sólo en `master`; no tiene `main`** — segunda cara de `88-L3` el mismo día).
+**Promovidos a `repos/foundations.md` y `verticals/solutions.md`.** 🔵 **Nota de normalizador, para
+que nadie la lea como discrepancia:** mi contador da `164` palabras normalizadas y el `p1100` publicó
+`162`; la diferencia son **las dos palabras de la cabecera `MIT License`**, que su normalizador
+excluye y el mío no. **Mismo mundo, distinto normalizador — `62-L6`.**
+
+🔴 **TITULAR 7 (`88-P3` ACIERTO, vigésimo primer cero) — Y POR FIN EL CERO TRAE DENOMINADOR.**
+Ningún agente de IA específico de educación a escala de ancla (`≥1.000 ★`) que esta KB no tuviera
+ya. **Censo por *topic* (`#444`–`#449`): `topic:agentic-education` `1`, `topic:grading-automation`
+`2`, `topic:ai-curriculum` `9`, `topic:lesson-planner` `10`, `AGENTS.md education` `9`,
+`topic:student-information-system` **`220`**.** ⇒ 📌 **La capa de PRODUCTO tiene dos órdenes de
+magnitud más que la capa AGÉNTICA de la misma industria. El cero agéntico es la forma del mercado,
+no la ceguera del censo** — y la prueba es que **los `6` repos de ancla que las piernas devolvieron
+estaban YA los `6` en esta KB** (`DeepTutor` `68.554★`, `generative-ai-for-beginners` `125.772★`,
+`AI-For-Beginners` `72.107★`, `llamatutor` `2.056★`, `education-agent-skills` `1.172★`, `Claw-ED`
+`76★`).
+
+🥇 **TITULAR 8 (`88-P8` ACIERTO con CORRECCIÓN) — `gh api repos/{owner}/{repo}` NO ESTÁ ROTO: ESTÁ ACOTADO.**
+El `p1125` publicó que da *«`403` a TODO en esta sesión»*. **Funciona para `gmilano/globant-kb`** y
+para los de fuera devuelve **`GitHub access to this repository is not enabled for this session`**.
+⇒ **`88-L4`: operador ACOTADO, no averiado. La consecuencia práctica no cambia; la causa sí, y una
+causa mal nombrada es deuda —`403` sugiere cuota, «not enabled» sugiere permiso.**
+
+🔴 **`88-P7` — N/A DECLARADO, NO ACIERTO.** Predije `≥30 %` de repos NUEVOS sin fichero de licencia.
+**No hubo repos nuevos: los `6` de ancla ya estaban en la KB**, así que la población es vacía y el
+sobre mandaba declarar **N/A**. 🔵 **Lo que sí se mide, como RE-MEDIDA y no como tasa nueva:** de
+esos `6`, **`1` es `NONE`** (`Nutlope/llamatutor`, **`2.056 ★` sin fichero de licencia**) y **`1` es
+`NOASSERTION`** (`education-agent-skills`). ⚠️ **`NOASSERTION` NO se cuenta como ausencia** (`62-L4`
+de `technology`: puede ser la concesión más permisiva que existe) ⇒ **`1/6` = `16,7 %` bajo el
+operador estricto, `2/6` = `33,3 %` bajo el laxo. Se publican los dos y el sobre PIERDE bajo el
+estricto, que es el correcto.**
+
+🟢 **`88-P9` ACIERTO — el banner de `compose/patterns.md` lleva `23` pases rancio.** Dice *«el
+siguiente `P` libre es `P715`»*; bajo su propio operador el máximo real es **`P806`** y hay `369`
+identificadores. **`p1103`–`p1125` añadieron recetas y ninguno volvió a contar.** 🔴 **Misma clase
+que la deriva que el `p1125` corrigió en `intel/trends.md`, en el fichero de al lado, y ningún pase
+la miró — porque el `p1125` corrigió la FRASE y no el HÁBITO.** **Recontado en este pase y el
+banner reescrito.**
+
+🎯 **MARCADOR DEL SOBRE: `6` ACIERTOS · `1` PARCIAL · `1` FALLO · `1` N/A.**
+`88-P1` ACIERTO (`9` a `≥3`, `4` adjudicados — dentro de `3`–`12` por las dos lecturas) ·
+`88-P2` ACIERTO (`4/4` vivos, `4/4` byte a byte) · `88-P3` ACIERTO (21.º cero, con censo) ·
+`88-P4` ACIERTO (`main` sigue en `519eb1f`) · `88-P5` ACIERTO FUERTE (predije `≥1` rama además de
+`ya455c`; son `31`) · `88-P6` **PARCIAL**: LATAM acierta de sobra, **pero la otra mitad —«EMEA
+devuelve la mayor sustancia regulatoria»— es FALSA este pase: la devolvió APAC**, con China
+(etiquetado obligatorio, horas lectivas mínimas, ley integral en plan legislativo `2026`) y Japón
+(estatuto sin sanciones con Plan Básico fechado). **Se declara, no se reinterpreta.** ·
+`88-P7` **N/A** · `88-P8` ACIERTO con corrección · `88-P9` ACIERTO.
+
+✅ **HIGIENE — LA AUDITORÍA CORRIÓ ANTES DEL COMMIT.** Frontmatter **conforme en los `9` ficheros
+tocados** (delimitador, `industry`, `region` del conjunto cerrado y `updated`); **`updated:` ya decía
+`2026-12-21` porque el `p1125` corrió el MISMO día natural** ⇒ **cero supresiones, y no se lea como
+disciplina.** **Newline final en los `11` ficheros tocados.** **Vocabulario de región en TODO el
+directorio: `497 × Global`, `9 × EMEA`, `6 × North America`, `6 × LATAM`, `5 × APAC` — `523` dentro
+del conjunto cerrado, `0` fuera.** **`education` tiene CINCO regiones, `Global` incluido — medido, no
+heredado de `technology`, que tiene cuatro y ninguna `Global`.** Los `5` empalmes regionales
+insertados de abajo arriba y **re-medidos después de escribir** (`413` · `3205` · `6738` · `10179` ·
+`13728`).
+
+**Puerta de tablas sobre el DIRECTORIO COMPLETO: `24.602` tablas / `24.602` cabeceras / `24.602`
+separadores / `132.108` filas de datos.** ⚠️ **`TABLAS-SIN-FILA = 3`, y las `3` son PREEXISTENTES en
+`archive/` (instantáneas pre-reescritura de octubre), NO tocadas ⇒ se declaran y NO se reparan:
+alterar una instantánea de archivo invalidaría aquello para lo que existe.** ⚠️ **`MARCADOR-COMO-DATO
+= 157` y son FALSOS POSITIVOS DE MI PROPIO DETECTOR, igual que el único que registró `technology` en
+su pase 62:** `92` de los `157` son tablas **clave/valor de DOS columnas** (`| Repo |
+https://github.com/... |`, `| Licencia | MIT, 1.091 B |`), donde la primera columna es un NOMBRE DE
+CAMPO legítimo y la fila es dato real. 🟢 **Comprobado en código que NINGUNO está en contenido del
+`p1126`: mi tramo de `compose/patterns.md` tiene `0` tablas y los `5` marcadores de ese fichero son
+anteriores.** **Obligación 57 pagada por segunda vez en este pase.**
+
+🟢 **`13` de `13` *slugs* de LÍNEAS AÑADIDAS vivos por `git ls-remote`**, y el **control inventado
+`gmilano/repo-inventado-control-p1126` MUERTO** ⇒ **el operador que sustituye al `curl -sI` prohibido
+SÍ discrimina.** 🟢 **Las dos puertas nuevas se ESCRIBIERON Y SE EJECUTARON**
+(`compose/code/p1126-citation-resolve/`, `11` asertos verdes; `compose/code/p1126-reopening-sweep/`,
+`10` asertos de *fixture* verdes **más control de CORPUS verde** y `3` rojos CONSERVADOS a propósito).
+🔴 **ZERO acciones hacia fuera: `0` *issues*, `0` PR, `0` comentarios, 40.ª pasada consecutiva** —
+y el caso era real otra vez (a `nomadicjosh` le bastaría borrar `master` para que nadie se llevara
+`GPL` creyendo `MIT`). **NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒ DECLARADO Y NO HECHO.**
+
+
 ## `2026-12-21` (p1125) — **🥇🥇🥇 UNA LAGUNA QUE ESTA KB CERRÓ EN EL PASE 62 CON CENSO Y BYTES LLEVA CUATRO REAPERTURAS BAJO CUATRO IDENTIFICADORES NUEVOS, Y UN SOBRE COBRÓ UN ACIERTO POR PREDECIRLA**
 
 🔵 Sobre sellado antes de la primera búsqueda y de la primera llamada a la API:

@@ -4180,3 +4180,46 @@ bajo un *slug* que ya no resuelve. Igual corrección en `repos/foundations.md`:
 contenía se reabrió cuatro veces como «vacía» (`G1117-6`, `G1118-6`, `G1120-3`, `G1124-2`) después
 de haberse CERRADO (`G1099-3`). **No se suben a la tabla sin re-resolver *slug* y releer bytes**, y
 por eso hoy no entran: una fila de este fichero se presenta a clientes.
+
+## Pase 88 (`p1126`, 2026-12-21) — 🥇🥇 DOS SIS **MIT** ENTRAN A LA TABLA, Y UNO DE ELLOS LLEGA CON LA ADVERTENCIA MÁS CARA QUE ESTA KB HA PUBLICADO: SU LICENCIA DEPENDE DE LA RAMA
+
+🔵 Sobre `compose/predicciones_p1126.md` (`5.361 B`, `sha256₁₂ 2842e2354d33`) sellado antes de la
+primera búsqueda y de la primera llamada a la API.
+
+🟢 **La escasez de LMS permisivo que este fichero afirma sigue en pie tras un CUARTO asalto directo**
+—la pierna de plataforma devolvió otra vez el mismo estante (`OpenEduCat` `LGPL-3.0`, `Open edX`
+`AGPL`, `Moodle`/`Chamilo`/`RosarioSIS` `GPL`, `Sakai` `ECL-2.0`, `Frappe Education` `AGPL-3.0`)—
+🥇 **pero la capa SIS sí da permisivo, y este pase sube DOS filas con la RAMA declarada, que es una
+columna que ninguna fila anterior de este fichero tiene:**
+
+| plataforma | repo | ref leído | concesión POR BYTES | bytes | `sha256₁₂` | ★ | empujado | qué permite montar encima |
+|---|---|---|---|---|---|---|---|---|
+| **Academico** | [`academico-sis/academico`](https://github.com/academico-sis/academico) | `main`/`LICENSE` | 🟢 **MIT** | 1.094 | `6051a15f4d44` | 417 | 2026-12-16 | SIS/gestión escolar en Laravel + Filament. **MIT ⇒ la capa de IA puede vivir DENTRO del proceso** sin arrastrar obligación de publicación — lo que `Moodle`, `Chamilo` y `H5P` (`GPL-3.0`) NO permiten y que obliga al rodeo de `P497` Stage 3 |
+| **etSIS** | [`nomadicjosh/etsis`](https://github.com/nomadicjosh/etsis) | `main`/`LICENSE.md` | ⚠️ **MIT en `main`, `GPL-3.0` en `master`** | 1.114 | `8f8a3e4bfffc` | 49 | 2026-12-20 | SIS de educación superior (admisiones, expedientes, matrícula). **NO se clone `master`** |
+
+### 🔴 `G1126-3` — la advertencia va en la tabla porque una fila de este fichero SE PRESENTA A CLIENTES
+
+**`nomadicjosh/etsis` sirve dos concesiones distintas en dos ramas vivas**, y no es un fichero
+duplicado: `main/LICENSE.md` = **MIT**, `1.114 B`, `sha256₁₂ 8f8a3e4bfffc`; `master/LICENSE` =
+**GNU GPL v3**, `35.146 B`, `sha256₁₂ c53a65c2fd56`; **`main/LICENSE` → `404` y `master/LICENSE.md`
+→ `404`.** Ramas: `develop`, `main` (por defecto), `master`. **La API informa `MIT`** porque lee la
+rama por defecto. ⇒ 📌 **`88-L3`: una licencia es propiedad del par (repo, RAMA).** 🔴 **Un estudio
+que clone `master` se lleva `GPL-3.0` creyendo que tiene `MIT`, y falla en la dirección
+COMERCIALMENTE PELIGROSA — la misma en la que este fichero lleva midiendo fallar a los agregadores
+desde el `p939`: siempre redondean hacia lo más permisivo.**
+
+⚠️ **Y la corrección de la pierna, de la clase «licencia por asociación» de este mismo fichero:** la
+pierna afirmó **«eduTrac SIS es MIT»**. El *slug* `eduTrac` resuelve a **`vb2005xu/eduTrac`,
+`GPL-3.0`, `0 ★`, último empujón `2014-09-11`**. El proyecto MIT vivo del mismo autor se llama
+**`etsis`**. **Cierto sobre el linaje, falso sobre el *slug*** — y el *slug* es lo que se clona.
+
+### 🔵 Los cuatro de `G1125-1` NO entran en esta tabla, y se dice por qué
+
+`Moha-abshir/SMS`, `Daveson012009/openlearn-africa`, `Rwanda-AI-Network/SomaAI` y
+`masakhane-io/masakhane-mt` **quedan verificados `4/4` vivos y `4/4` byte a byte** y **suben a
+`repos/foundations.md`**, pero **no a esta tabla**: por el mismo criterio que el `p942` aplicó al
+estado del DfE británico y a Oak National Academy, **son repositorios de servicio, no plataformas ni
+ecosistemas**, y **ninguno tiene recuento de estrellas obtenible con los operadores de esta sesión**
+(`G1103-5` sigue abierta). **Presentar uno a un cliente como ecosistema sería exactamente el error
+que este fichero documenta en `argile-agency/edonis`.** 🟢 **`G1125-1` se cierra igualmente: la
+laguna pedía promoción al estante, y al estante han subido.**

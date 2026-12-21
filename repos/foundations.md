@@ -6065,3 +6065,50 @@ q="repo:<owner>/<name>"`; desambiguación por `-f q="<name> in:name"`. 🔴 **`g
 repos/{owner}/{repo}` da `403` a TODO en esta sesión, `kolibri` incluido** (`#438`), y **`curl -sI`
 da `403` a los cuatro controles incluido el inventado** (`87-P7`): **ninguno de los dos operadores
 que el disparador sugiere discrimina nada aquí.**
+
+## Pase 88 (`p1126`, 2026-12-21) — 🟢 `G1125-1` PAGADA: LOS CUATRO PERMISIVOS DE ORIENTE MEDIO Y ÁFRICA SUBEN AL ESTANTE `25` PASES DESPUÉS DE SER CENSADOS
+
+🔵 Sobre `compose/predicciones_p1126.md` (`5.361 B`, `sha256₁₂ 2842e2354d33`) sellado antes de la
+primera búsqueda y de la primera llamada a la API.
+
+🟢 **`88-P2` ACIERTO y la laguna se CIERRA.** El `p1100` censó `11` candidatos de Oriente Medio y
+África y leyó `4` concesiones permisivas por bytes; **`25` pases después nadie los había promovido**,
+y el `p1125` lo dejó escrito como `G1125-1` con *«objeto conocido y ruta de pago conocida»*. **Pagada
+aquí, con la condición que aquel pase impuso: re-resolver *slug* y releer bytes.**
+
+| repo | ref leído | concesión POR BYTES | bytes | `sha256₁₂` | ★ | país | qué aporta a un encargo |
+|---|---|---|---|---|---|---|---|
+| [`Moha-abshir/SMS`](https://github.com/Moha-abshir/SMS) | `main`/`LICENSE` | **MIT** | 1.071 | `f8129bd4c094` | n/d | Kenia | gestión escolar, base reutilizable sin pedir permiso |
+| [`Daveson012009/openlearn-africa`](https://github.com/Daveson012009/openlearn-africa) | `main`/`LICENSE` | **MIT** | 1.070 | `09348ad50bb0` | n/d | panafricano | plataforma de aprendizaje abierto panafricana |
+| [`Rwanda-AI-Network/SomaAI`](https://github.com/Rwanda-AI-Network/SomaAI) | `main`/`LICENSE` | **Apache-2.0** | 11.352 | `c3fdc7ac1022` | n/d | Ruanda | el único con **concesión expresa de patente** del cuarteto |
+| [`masakhane-io/masakhane-mt`](https://github.com/masakhane-io/masakhane-mt) | 🔴 `master`/`LICENSE` | **MIT** | 1.068 | `059f59527200` | n/d | panafricano | traducción automática para lenguas africanas; **sustrato de localización** |
+
+🟢 **`4` de `4` vivos por `git ls-remote <url> HEAD`** y **`4` de `4` reproducen byte a byte lo que
+el `p1100` publicó.** 🔴 **Columna `★` a `n/d` a propósito: `G1103-5`/`G1102-7` siguen abiertas —
+ningún recuento de estrellas es obtenible para estos cuatro con los operadores de esta sesión, y se
+deja vacío en vez de rellenarlo.** 🔵 **Nota de normalizador, para que no se lea como discrepancia:**
+este pase cuenta `164` palabras normalizadas donde el `p1100` publicó `162`; la diferencia son las
+**dos palabras de la cabecera `MIT License`**, que aquel normalizador excluye. **Mismo mundo,
+distinto normalizador** (`62-L6` de `technology`).
+
+### 🔴 Y el cuarteto trae, sin buscarlo, la segunda cara de `88-L3`
+
+**`masakhane-io/masakhane-mt` NO tiene rama `main`.** Su concesión `MIT` se sirve únicamente desde
+`master`. ⇒ **Un sondeo que probara sólo `main` —y la escalera de esta KB prueba `main` primero—
+habría publicado «sin fichero de licencia» sobre un repositorio MIT impecable.** **Junto con
+`nomadicjosh/etsis`, que sirve `MIT` en `main` y `GPL-3.0` en `master`, esto establece `88-L3`: la
+licencia es propiedad del par (repo, RAMA), y esta KB no declara la rama en ninguna de sus `935`+
+tablas.** **Laguna `G1126-3`, abierta, del FORMATO de esta base.**
+
+### 🥇 Una fila más para el estante, con la rama declarada desde el principio
+
+| repo | ref leído | concesión POR BYTES | bytes | `sha256₁₂` | ★ | empujado | qué es |
+|---|---|---|---|---|---|---|---|
+| [`academico-sis/academico`](https://github.com/academico-sis/academico) | `main`/`LICENSE` | **MIT** | 1.094 | `6051a15f4d44` | 417 | 2026-12-16 | plataforma de gestión escolar Laravel + Filament, el SIS **MIT** de más estrellas que este pase localizó |
+
+⚠️ **Operadores declarados (`62-L2`):** liveness por `git ls-remote`; concesión por `curl -s` a
+`raw.githubusercontent.com` con código HTTP, bytes y `sha256₁₂`; estrellas por
+`gh api -X GET search/repositories -f q="repo:<slug>"`. ⛔ **`curl -sI` no se corrió** (cuarto pase
+medido a `403`, control inventado incluido ⇒ cero bits; `NO REABRIR` por nominación del `p1125`).
+🟢 **El control inventado `gmilano/repo-inventado-control-p1126` sale MUERTO por `ls-remote`: el
+operador que sustituye al prohibido SÍ discrimina.**

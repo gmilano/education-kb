@@ -6187,3 +6187,61 @@ per_page=100`; la presencia en la KB, de `grep -rl <nombre> --include='*.md'`. �
 repos/{owner}/{repo}` NO sirve en esta sesión: devuelve `403` incluso para `kolibri`, que esta KB
 byte-verificó ayer** (`#438`). 🔴 **Y `curl -sI`, que el disparador ORDENA, da `403` a los cuatro
 controles incluido el inventado: cero bits** (`87-P7`, cuarto pase).
+
+## Pase 88 (`p1126`, 2026-12-21) — 🥇🥇🥇 EL CERO AGÉNTICO CUMPLE VEINTIÚN PASES Y POR FIN TIENE DENOMINADOR: LA CAPA DE PRODUCTO DE ESTA INDUSTRIA ES DOS ÓRDENES DE MAGNITUD MAYOR QUE LA AGÉNTICA
+
+🔵 Sobre sellado antes de la primera búsqueda y de la primera llamada a la API:
+`compose/predicciones_p1126.md` (`5.361 B`, `sha256₁₂ 2842e2354d33`, `2026-12-21T13:36:15Z`).
+
+### 🔴 `88-P3` ACIERTO — `0` agentes nuevos de ancla, por VIGÉSIMO PRIMER pase, y esta vez el cero se publica con el censo que lo mide
+
+**NO se añade ninguna fila a la tabla de este fichero, y se dice en vez de rellenarla.** Las cuatro
+piernas globales y las cuatro regionales no devolvieron **ni un solo agente de IA específico de
+educación a escala de ancla (`≥1.000 ★`) que esta KB no tuviera ya**.
+
+**Censo por *topic*, operador declarado `gh api -X GET search/repositories -f q=<token>`, serie de
+ruido `#444`–`#449`:**
+
+| `#` | token | `total_count` | lectura |
+|---|---|---|---|
+| `#444` | `topic:agentic-education` | **1** | 🔴 la capa agéntica educativa, por su propio nombre, es **un** repositorio |
+| `#445` | `topic:lesson-planner` | **10** | la tarea docente más obvia para un agente |
+| `#446` | `topic:grading-automation` | **2** | la segunda más obvia |
+| `#447` | `topic:student-information-system` | **220** | 🟢 la capa de **PRODUCTO** |
+| `#448` | `AGENTS.md education` | **9** | el plano de instrucción de agente, cruzado con la industria |
+| `#449` | `topic:ai-curriculum` | **9** | currículo |
+
+⇒ 📌 **`88-L6`: `220` contra `1`. La capa de producto de esta industria es dos órdenes de magnitud
+mayor que su capa agéntica, medido por *topic* y con los seis tokens publicados.** **El cero
+agéntico de veintiún pases no es un fallo del instrumento: es la forma real del mercado**, y por
+primera vez se le puede enseñar a un cliente con números en vez de con una ausencia.
+⚠️ **Contaminación declarada ANTES de leer el número:** `topic:*` es un censo por **etiqueta
+declarada por el dueño**, no por contenido; `AGENTS.md education` es una consulta de **texto libre**
+y por tanto la menos limpia de las seis. **Ninguno de los seis se suma a los otros.**
+
+### 🟢 La prueba de que el cero no es ceguera: los `6` de ancla que devolvieron las piernas ya estaban los `6` aquí
+
+`HKUDS/DeepTutor` (**`68.554 ★`**, `Apache-2.0`, empujado **HOY**, `2026-12-21T09:28:29Z`) ·
+`microsoft/generative-ai-for-beginners` (**`125.772 ★`**, `MIT`) · `microsoft/AI-For-Beginners`
+(**`72.107 ★`**, `MIT`) · `Nutlope/llamatutor` (**`2.056 ★`**, 🔴 `NONE`) ·
+`GarethManning/education-agent-skills` (**`1.172 ★`**, ⚠️ `NOASSERTION`) · `SirhanMacx/Claw-ED`
+(`76 ★`, `MIT`). **Presencia en esta KB comprobada por `grep -rl` sobre `*.md`: `6` de `6`
+presentes.** ⇒ **Las piernas reprodujeron el estante; no lo ampliaron.**
+
+### 🔴 El aviso de reutilización que este pase deja en este fichero, y vale para toda fila de abajo
+
+**`88-L3`: una licencia es propiedad del par (repo, RAMA), y NINGUNA fila de este fichero declara de
+qué rama se leyeron los bytes.** `nomadicjosh/etsis` sirve **MIT en `main`** y **GPL-3.0 en
+`master`**, con un fichero distinto en cada una y `404` cruzado. `masakhane-io/masakhane-mt` **no
+tiene `main`**: su `MIT` sólo existe en `master`. ⇒ **Hasta que `G1126-3` se pague con una columna
+de rama, cualquier fila de concesión de esta KB debe leerse como «la concesión de la rama por
+defecto EN LA FECHA DE VERIFICACIÓN», y así se dice a un cliente.**
+
+⚠️ **Operadores declarados (`62-L2`):** estrellas, licencia declarada y `pushed_at` por
+`gh api -X GET search/repositories -f q="repo:<slug>"`; **liveness por `git ls-remote <url> HEAD`**,
+que **discrimina** (control inventado `gmilano/repo-inventado-control-p1126` → MUERTO); concesiones
+por **bytes servidos** de `raw.githubusercontent.com`. 🔴 **`gh api repos/{owner}/{repo}` NO está
+averiado como publicó el `p1125`: está ACOTADO al ámbito de la sesión** — funciona para
+`gmilano/globant-kb` y responde `not enabled for this session` fuera (`88-L4`). ⛔ **`curl -sI` no se
+corrió: cuarto pase medido a `403` incluido el control inventado ⇒ cero bits; `p1125` lo marcó NO
+REABRIR y este pase lo respeta y lo declara.**

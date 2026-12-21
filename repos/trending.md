@@ -4,6 +4,85 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1126) — **🥇🥇 UNA LICENCIA ES PROPIEDAD DEL PAR (REPO, RAMA): `etsis` SIRVE `MIT` EN `main` Y `GPL-3.0` EN `master`, Y NINGUNA DE LAS `935`+ TABLAS DE ESTA KB DICE DE QUÉ RAMA LEYÓ LOS BYTES**
+
+🔵 Sobre `compose/predicciones_p1126.md` (`5.361 B`, `sha256₁₂ 2842e2354d33`) sellado antes de la
+primera búsqueda y de la primera llamada a la API. **Serie de ruido: `#444`–`#449`, siguiente `#450`.**
+
+🥇🥇 **`88-L3`, y es el hallazgo de estante del pase.** `nomadicjosh/etsis` —el SIS que la pierna de
+plataforma devolvió como *«el SIS de código abierto más avanzado»*— **sirve DOS concesiones
+distintas en DOS ramas vivas**, y no son el mismo fichero duplicado:
+
+| ref | fichero | HTTP | bytes | `sha256₁₂` | concesión |
+|---|---|---|---|---|---|
+| `main` (por defecto) | `LICENSE.md` | `200` | **1.114** | `8f8a3e4bfffc` | 🟢 **MIT** (*Copyright (c) 2022 Joshua Parker*) |
+| `main` | `LICENSE` | 🔴 `404` | — | — | no existe |
+| `master` | `LICENSE` | `200` | **35.146** | `c53a65c2fd56` | 🔴 **GNU GPL v3** |
+| `master` | `LICENSE.md` | 🔴 `404` | — | — | no existe |
+
+**Ramas vivas por `git ls-remote --heads`: `develop`, `main`, `master`.** **La API informa `MIT`**
+porque lee la rama por defecto. ⇒ 📌 **Un estudio que clone `master` —el nombre que todavía adivinan
+la mitad de las herramientas y el que esta KB usa como segundo intento en su propia escalera de
+sondeo— se lleva `GPL-3.0` creyendo que tiene `MIT`.** 🔴 **Falla en la dirección COMERCIALMENTE
+PELIGROSA, que es la misma en la que esta KB mide fallar a los agregadores desde el `p939`: siempre
+redondean hacia lo más permisivo.** **Laguna `G1126-3`: es del FORMATO de esta base, no de ese
+repositorio.**
+
+🟢 **Y la segunda cara del mismo hallazgo apareció el mismo día, por accidente:**
+`masakhane-io/masakhane-mt` **no tiene rama `main` en absoluto** — su concesión `MIT` sólo se sirve
+desde `master`. **Un sondeo que probara únicamente `main` habría publicado «sin fichero de
+licencia» sobre un repositorio MIT perfectamente licenciado.** ⇒ **La escalera de sondeo de esta KB
+necesita declarar RAMA y ORDEN DE RAMAS, no sólo orden de nombres de fichero.**
+
+### 🟢 `G1125-1` PAGADA Y CERRADA — `4/4` vivos, `4/4` reproducen BYTE A BYTE, `25` pases después
+
+Nominación 2 del `p1125`, la única que podía **añadir filas reales al estante**. Operadores:
+liveness por `git ls-remote <url> HEAD`; concesión por bytes servidos de `raw.githubusercontent.com`.
+
+| repo | ref leído | concesión POR BYTES | bytes | `sha256₁₂` | país | ¿reproduce el `p1100`? |
+|---|---|---|---|---|---|---|
+| [`Moha-abshir/SMS`](https://github.com/Moha-abshir/SMS) | `main` | **MIT** | 1.071 | `f8129bd4c094` | Kenia | 🟢 sí |
+| [`Daveson012009/openlearn-africa`](https://github.com/Daveson012009/openlearn-africa) | `main` | **MIT** | 1.070 | `09348ad50bb0` | panafricano | 🟢 sí |
+| [`Rwanda-AI-Network/SomaAI`](https://github.com/Rwanda-AI-Network/SomaAI) | `main` | **Apache-2.0** | 11.352 | `c3fdc7ac1022` | Ruanda | 🟢 sí |
+| [`masakhane-io/masakhane-mt`](https://github.com/masakhane-io/masakhane-mt) | `master` | **MIT** | 1.068 | `059f59527200` | panafricano | 🟢 sí |
+
+🟢 **Control inventado `gmilano/repo-inventado-control-p1126`: MUERTO por `ls-remote`** ⇒ **el
+operador DISCRIMINA**, que es justo lo que `curl -sI` no hace en esta sesión (cuarto pase medido a
+`403` incluido el control; **este pase ya ni lo corre, y lo declara**).
+
+### 🔴 Lo que la pierna de *trending* devolvió, y por qué NO hay filas nuevas de ancla
+
+**Los `6` repositorios de ancla que devolvieron las piernas estaban YA LOS `6` en esta KB** — ése es
+el censo que convierte el cero agéntico en forma del mercado y no en ceguera del instrumento:
+
+| repo | ★ | licencia (API) | empujado | ¿nuevo para esta KB? |
+|---|---|---|---|---|
+| [`microsoft/generative-ai-for-beginners`](https://github.com/microsoft/generative-ai-for-beginners) | 125.772 | **MIT** | 2026-12-20 | no |
+| [`microsoft/AI-For-Beginners`](https://github.com/microsoft/AI-For-Beginners) | 72.107 | **MIT** | 2026-12-20 | no |
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | 68.554 | **Apache-2.0** | 2026-12-21 | no |
+| [`Nutlope/llamatutor`](https://github.com/Nutlope/llamatutor) | 2.056 | 🔴 **NONE** | 2026-10-23 | no |
+| [`GarethManning/education-agent-skills`](https://github.com/GarethManning/education-agent-skills) | 1.172 | ⚠️ **NOASSERTION** | 2026-12-05 | no |
+| [`SirhanMacx/Claw-ED`](https://github.com/SirhanMacx/Claw-ED) | 76 | **MIT** | 2026-09-19 | no |
+
+🔴 **`Nutlope/llamatutor` lleva `2.056 ★` y NO tiene fichero de licencia** — quinta pierna
+consecutiva en que la pieza más visible del estrato no es reutilizable. ⚠️ **`NOASSERTION` NO se lee
+como riesgo** (`62-L4` de `technology`: puede ser `CC0`, la concesión más permisiva que existe);
+**`NONE` sí es ausencia, y es la que cuesta dinero.**
+
+### 🥇 Dos SIS PERMISIVOS que el estante sí puede usar, con la rama declarada
+
+| repo | ref | concesión POR BYTES | bytes | `sha256₁₂` | ★ | empujado |
+|---|---|---|---|---|---|---|
+| [`academico-sis/academico`](https://github.com/academico-sis/academico) | `main`/`LICENSE` | **MIT** | 1.094 | `6051a15f4d44` | 417 | 2026-12-16 |
+| [`nomadicjosh/etsis`](https://github.com/nomadicjosh/etsis) | `main`/`LICENSE.md` | **MIT** ⚠️ ver `88-L3` | 1.114 | `8f8a3e4bfffc` | 49 | 2026-12-20 |
+
+🔴 **Y una corrección a la pierna, de la clase «licencia por asociación» que esta KB mide desde el
+`p939`:** la pierna afirmó que **«eduTrac SIS es MIT»**. **El *slug* `eduTrac` resuelve a
+`vb2005xu/eduTrac`, `GPL-3.0`, `0 ★`, último empujón `2014-09-11`.** El proyecto MIT vivo del mismo
+autor se llama **`etsis`**. ⇒ **La afirmación era cierta sobre el LINAJE y falsa sobre el *slug***,
+que es exactamente la forma en que un estudio acaba clonando el repositorio equivocado.
+
+
 ## `2026-12-21` (p1125) — **🥇🥇 `87-P9` FALLA POR TERCERA VEZ Y SE RETIRA POR CLÁUSULA DEL PROPIO SOBRE: `9/9` REPRODUCEN Y CERO CONCESIONES SE MUEVEN — Y LOS `3` «NO EXISTE» ERAN *SLUGS* MÍOS OTRA VEZ, CON DOS RENOMBRADOS DE ORGANIZACIÓN QUE ESTA KB PUBLICA RANCIOS**
 
 🔵 Sobre `compose/predicciones_p1125.md` (`7.403 B`, `sha256₁₂ 8dd2741ac0d3`) sellado antes de la

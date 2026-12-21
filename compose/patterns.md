@@ -10,7 +10,7 @@ Concrete recipes. Each names the exact repos, how they wire together, the licenc
 the result, and a realistic build estimate. Every repo referenced is verified in
 `agents/top.md`, `repos/foundations.md` or `verticals/solutions.md`.
 
-**Doscientas setenta y siete recetas, recontadas mecánicamente en `p1102` — y el número depende del OPERADOR, así que se publican LOS DOS.** `grep -ohE '^#{2,5} `?P[0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **277**; el comando LITERAL que este banner traía desde `p1066` (`'^#{2,5} P[0-9]+'`, **sin** tolerar la comilla invertida) → **190**. 🔴 **La diferencia son 87 encabezados escritos como `` `PNNN` ``, que el operador heredado NO VE.** ⇒ 📌 **El recuento es propiedad del par (fichero, OPERADOR), no del fichero — es exactamente `62-L2` de `technology` (`filename:` frente a `path:`, factor 9.475×) aplicada al propio instrumento de control de esta KB.** 🔴 **Y la ironía se dice entera: `p1066` corrigió este mismo banner porque su comando anterior (`grep -cE '^## P[0-9]+'`) era CIEGO A LA PROFUNDIDAD, y el que puso en su lugar es CIEGO AL DELIMITADOR. Se arregló un eje y se estrenó otro.** 🔴 **Además estaba RANCIO: decía «Ciento cuarenta y cuatro» y, incluso bajo su propio operador, son 190 — `p1071`-`p1101` añadieron recetas y ninguno volvió a contar.** ⚠️ **La serie NO es contigua a propósito: va `P1`-`P59` (serie local) y luego `P497`-`P714` (serie de la flota). El máximo de ENCABEZADO es `714`, no el total.** 🔵 **Serie hermana independiente en este mismo fichero: `Pattern 1`-`Pattern 38` (`Pattern 38` añadido en `p1102`). Son DOS series y no se mezclan.** 🔵 El siguiente `P` libre es `P715`. 🔵 **No editar estos números a mano, y al contarlos DECLARAR EL OPERADOR.**
+**Trescientas setenta y dos recetas, recontadas mecánicamente en `p1126` — y el recuento sigue dependiendo del OPERADOR, así que se publican LOS DOS.** `grep -ohE '^#{2,5} `?P[0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **372**, con máximo de ENCABEZADO en **`P809`**; el operador original del banner (`grep -cE '^## P[0-9]+'`, ciego a la profundidad y al delimitador) → **95**. 🔴 **ESTE BANNER DECÍA «Doscientas setenta y siete» Y «siguiente `P` libre es `P715`», Y ESTABA RANCIO `23` PASES: `p1103`-`p1125` añadieron recetas hasta `P806` y NINGUNO volvió a contar.** 🔴 **Y el hallazgo que lo acompaña es peor que la deriva: el `p1125` recontó el banner equivalente de `intel/trends.md` el MISMO día y no miró éste, que está en el fichero de al lado.** ⇒ 📌 **`88-L7`: un control por FICHERO no es un control de la KB. La lección del `p1123` —«un control es algo que CORRE»— se cumplió en un fichero y se incumplió en su vecino, en el mismo pase.** ⚠️ **La serie NO es contigua a propósito:** va `P1`-`P59` (serie local) y luego `P497`-`P809` (serie de la flota); **el máximo de encabezado es `809`, no el total.** 🔵 **Serie hermana independiente en este mismo fichero: `Pattern 1`-`Pattern 62` (`Pattern 62` añadido en `p1126`). Son DOS series y no se mezclan.** 🔵 El siguiente `P` libre es **`P810`**; el siguiente `Pattern` libre es **`Pattern 63`**. 🔵 **No editar estos números a mano, y al contarlos DECLARAR EL OPERADOR.**
 
 **Ciento cuarenta y cuatro recetas, recontadas mecánicamente en `p1070`** (`grep -ohE '^#{2,5} P[0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **144**, sin duplicados; `P578`–`P581` añadidas en `p1070`, comando ejecutado después de escribirlas y antes de escribir este número). 🔴 **ESTA LÍNEA DECÍA «Ciento veintiocho» y ESTABA DOCE CORTA: `P566`–`P577` se añadieron en `p1067`–`p1069` sin que ninguno volviera a contar.** ⚠️ **Y la serie NO es contigua a propósito: va `P1`–`P59` (serie local) y luego `P497`–`P581` (serie de la flota). El máximo es `581`, no el total.** 🔵 **Serie hermana independiente en este mismo fichero: `Pattern 1`–`Pattern 29` (`Pattern 29` añadido en `p1070`). Son DOS series y no se mezclan.** 🔵 El siguiente `P` libre es `P582`. No editar estos números a mano. *(banner anterior:* **Ciento veintiocho recetas, recontadas mecánicamente en `p1066`** (`grep -ohE '^#{2,5} P[0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **128**, sin duplicados; `P562`–`P565` añadidas en `p1066`, comando ejecutado después de escribirlas y antes de escribir este número). 🔴 **ESTA LÍNEA DECÍA «Fifty-five patterns … → 55» hasta `p1066`, y el número era RANCIO DESDE `p927` —treinta y nueve pases— porque el comando que lo producía (`grep -cE '^## P[0-9]+'`) SÓLO CUENTA PROFUNDIDAD `##`, y desde `p1061` las recetas nuevas se escriben a `###` dentro del bloque del pase. Ese comando da **95** hoy y seguiría ocultando 33 recetas. Cuenta a TODAS las profundidades o no cuentes.** ⚠️ **Y la serie NO es contigua a propósito: va `P1`–`P59` (serie local) y luego `P497`–`P565` (serie de la flota). El máximo es `565`, no el total.** (resto de la nota histórica: `P54`–`P55` added in `p927`, command run after writing them and before writing this number), **plus the new payload-address licence gate `927-G1`**, which extends `904-G1` from *probe the payload directory* to **probe the payload repository, and read the README when there is no licence file**. 🟢 **Three passes running that the re-count rule has held.** 🔵 The count is `grep -cE '^## P[0-9]+' compose/patterns.md`; **do not hand-edit it.** *(prior banner:* **Fifty-three patterns, re-counted mechanically in `p926`** (`grep -cE '^## P[0-9]+' compose/patterns.md` → **53**; `P51`–`P53` added in `p926`, command run after writing them and before writing this number). 🟢 **Two passes running that the rule has held.** 🔵 The count is `grep -cE '^## P[0-9]+' compose/patterns.md`; **do not hand-edit it.** *(prior banner:* **Fifty patterns, re-counted mechanically in `p925`** (`grep -cE '^## P[0-9]+' compose/patterns.md` → **50**; `P48`–`P50` added in `p925`, command run after writing them and before writing this number). *)* 🔴 **This line read *"Thirty-seven"* and was ten short — `P38`–`P47` were added across `p917`–`p923` and not one of those passes re-ran the command.** That is the largest drift this sentence has ever had to correct, and the fourth time it has had to. 🔵 The count is `grep -cE '^## P[0-9]+' compose/patterns.md`; **do not hand-edit it.** *(prior banner:* **Thirty-seven patterns, re-counted mechanically in `p916`** (`grep -cE '^## P[0-9]+' compose/patterns.md` → **37**; `P36`–`P37` added in `p916`, both run through the command rather than the word) (*prior banner:* **Thirty-five patterns, re-counted mechanically in `p915`** (🔴 **this line read *"Thirty-two"* and was three short — `P33` was added in `p914` and `P34`–`P35` in `p915`.** The count is `grep -cE '^## P[0-9]+' compose/patterns.md`, it is **35**, and a pass that adds one re-runs that command rather than editing the word — the same drift recurred in `intel/trends.md` this pass and is corrected there too.*)* (🔴 this line read *"Twenty-six, counted mechanically in `p907`"* and was **six short**: `P27`–`P31` were added in `p908`–`p912` and `P32` in `p913`, none of them re-counting. `p907` corrected the same line from *"twenty-three"* and wrote the rule — **a pass that adds a pattern should re-count, not increment** — and the drift resumed on the very next pass. 🔵 The count is now `grep -cE '^## P[0-9]+' compose/patterns.md`; **do not hand-edit this number**), **plus the G1 licence gate added in p897 and extended with gate `904-G1` in p904, `905-G1` in p905, `907-G1` in `p907`, `912-G1` in `p912` and `913-G1` in `p913`** (**P26 added in `p907`** — the sanctioned LMS-to-agent bridge, built from the seven per-institution user-credential bridges `intel/trends.md` **T30** measured, and the only end-to-end permissive pattern here that touches a commercial LMS) (**P22 added in `p903`** — the
 national-curriculum corpus pattern, built from the Arabic-language channel's finding that the
@@ -12465,3 +12465,96 @@ está **entre la KB y la KB**, en dos líneas del mismo fichero (`19286` frente 
 falta una familia de controles distinta —KB contra KB, histórico contra presente— y `P806` es la más
 barata que existe: dos `grep`.** 🔴 **Y mientras no corra, el incentivo está invertido: predecir una
 ausencia conocida es la predicción más fácil de acertar que puede escribir un sobre.**
+
+### `P807` — Escalera de sondeo de concesión CON RAMA DECLARADA (sustituye a la escalera por nombre de fichero)
+
+**Problema, medido hoy en dos repositorios a la vez.** `nomadicjosh/etsis` sirve **MIT** en
+`main/LICENSE.md` y **GPL-3.0** en `master/LICENSE`, con `404` cruzado; `masakhane-io/masakhane-mt`
+**no tiene rama `main`** y su `MIT` sólo vive en `master`. **La escalera actual de esta KB prueba
+nombres de FICHERO sobre una rama implícita, y por eso puede devolver dos respuestas correctas y
+contradictorias para el mismo repositorio.**
+
+**Receta (ejecutable, sin terceros).**
+
+1. `git ls-remote --heads <url>` → **lista de ramas REALES.** Nunca asumir `main` ni `master`.
+2. `gh api -X GET search/repositories -f q="repo:<slug>" --jq '.items[0].default_branch'` → **rama
+   por defecto**, que es la que la API usa para informar la licencia.
+3. Para **cada** rama de `{default, main, master}` que exista de verdad, y para cada nombre de
+   `{LICENSE, LICENSE.md, LICENSE.txt, COPYING}`:
+   `curl -s -o f -w '%{http_code}' https://raw.githubusercontent.com/<slug>/<rama>/<fichero>`
+4. Publicar **una fila por (rama, fichero) con `200`**, con bytes y `sha256₁₂`.
+5. 🔴 **Si dos ramas dan concesiones DISTINTAS, la fila de cliente lleva la advertencia, no la
+   concesión más favorable.** Es el caso `etsis`.
+
+**Coste:** `3`–`4` peticiones más por repositorio. **Lo que evita:** entregar a un cliente un estante
+`MIT` del que una rama es `GPL-3.0`. **Columna nueva obligatoria en toda tabla de concesión: `ref
+leído`.** Ver `G1126-3`.
+
+### `P808` — Campo de ESTADO por laguna (hace que `P806` se pueda correr de verdad)
+
+**Problema, medido hoy.** `P806` manda buscar cierres previos por OBJETO. **No se puede correr sobre
+el histórico entero porque el ESTADO de una laguna en esta KB no es legible por máquina:** se
+expresa con **cuatro dispositivos sintácticos distintos** — viñeta (`- 🔴 **`G1117-6`** — ...`),
+posición de sujeto (`**`G1099-3`** (el cero ... era del instrumento`), **párrafo de entrada**
+(`🟢 **CERRADAS en este pase:**` y el id en la línea SIGUIENTE) y **viñeta de OTRA laguna que cita a
+ésta** (`- **`G1100-9`** — **`G1099-1` queda CERRADA**`). **Un barrido que acierte en tres falla en
+el cuarto, y falla EN SILENCIO.**
+
+**Receta.**
+
+1. En las lagunas de los **últimos `5` pases solamente** (no las `390`), añadir una línea fija
+   inmediatamente bajo la declaración: `estado: ABIERTA | CERRADA | REAPERTURA de <id> | RECLASIFICADA`.
+2. El barrido lee **sólo** ese campo: `grep -A1 -oE '^\s*-?\s*\**`?G[0-9]+-[0-9]+' ... | grep estado:`.
+3. **Control positivo OBLIGATORIO sobre el CORPUS**, no sobre *fixtures*: el barrido debe marcar
+   `G1099-3` como cerrada y `G1117-6`/`G1118-6`/`G1120-3`/`G1124-2` como abiertas. **Si no, se
+   rechaza el instrumento y no se publica ningún número** — que es lo que hizo este pase dos veces.
+4. Conservar en rojo los casos que la versión anterior fallaba. **Borrarlos borra el hallazgo.**
+
+**Coste:** una línea por laguna nueva. **Lo que habría evitado:** cuatro reaperturas invisibles, un
+acierto de sobre cobrado de más y `25` pases con `4` repositorios permisivos sin promover.
+
+### `P809` — Higiene de cita: por OBJETO, y si es por línea, RE-MEDIR después de escribir
+
+**Problema, medido hoy con constante.** Las `4` citas por número de línea del `p1125` resuelven
+**`0` de `4`**, todas desplazadas **exactamente `+142`**: el pase midió y **después** insertó `142`
+líneas por encima. **Nacieron rancias en el mismo `commit`.**
+
+**Receta.**
+
+1. **Por defecto, citar por OBJETO** (`"Oriente Medio"`, `"LMS permisivo"`), que es lo que `P806`
+   paso 1 ya ordena, y por identificador de laguna. **Un objeto no se desplaza.**
+2. Si hace falta número de línea: **insertar DE ABAJO ARRIBA** (los índices superiores siguen
+   válidos) y **re-medir los índices DESPUÉS de escribir, antes de publicarlos.**
+3. Puerta: `compose/code/p1126-citation-resolve/test_control.py --sweep` — `11` asertos, control
+   positivo, de desplazamiento, de id inexistente, de forma vacía y **de dígitos** (este último nació
+   de un rojo propio: un *fixture* con número de línea de `1` dígito dejaba pasar un regex que no
+   habría visto ninguna cita real).
+
+**Coste:** dos `grep` y un orden de escritura. **Este pase lo pagó:** sus `5` empalmes regionales se
+insertaron de abajo arriba y los índices publicados (`413` · `3205` · `6738` · `10179` · `13728`) se
+re-midieron al cerrar.
+
+## Pattern 62 — «**Un trabajo puede estar hecho, completo y verificable treinta y dos veces y no existir, porque lo que falta no es ejecución sino integración — y el aparato de puntuación premia predecir la parálisis**»
+
+El `Pattern 61` dijo que una laguna cerrada puede reabrirse sin que ningún control lo vea, porque
+todos los controles miran al mundo y el mundo reproduce. **Este pase mide la forma institucional de
+lo mismo una capa más arriba, y es peor, porque aquí no se perdió memoria: se perdió el `merge`.**
+
+**Medido:** `32` ramas de sesión publicadas en esta KB, **`32` vivas, `32` divergentes de `main`,
+`32` de `32` con `rotation.json` declarando `next: 9`**, la más antigua de **`2026-08-18`**; `3.170`
+ramas `claude/*` en `origin`; y la serie de ruido formando una escalera monótona `306 → 443`, un
+peldaño por pase. **`main` sigue en `519eb1f`, el mismo commit que midieron ocho pases seguidos.**
+
+📌 **La lección no es «empujad mejor».** Los `32` empujaron **bien**. Es que **cuando el coste de
+hacer el trabajo es bajo, el de integrarlo es cero y nadie lo tiene asignado, el sistema produce
+treinta y dos copias correctas y ningún efecto** — y cada copia *parece* progreso desde dentro.
+🔴 **Y el incentivo está doblemente invertido:** seis sobres cobraron 🟢 ACIERTO por predecir «el
+puntero sigue parado», **que es la predicción más barata que existe cuando la causa publicada está
+al revés**; y el `p1125` publicó como diagnóstico que los pases anteriores *«no empujaron a ningún
+sitio»*, **cuando habían empujado `32` veces.** ⇒ **Un diagnóstico que culpa a la ejecución protege
+al fallo de integración, porque manda el esfuerzo al sitio donde no está el problema.**
+
+🔵 **Y la forma general, que sirve fuera de esta KB y es lo que un estudio debería llevarse:** en
+cualquier flota de agentes, **medir «¿se hizo el trabajo?» no mide nada si nadie mide «¿llegó?».**
+El control que falta no es otro verificador de salida: es **un control de que la salida se consumió**
+— y es el único control de esta familia que ninguno de los `88` pases ha escrito.

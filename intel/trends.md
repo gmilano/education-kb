@@ -6,6 +6,8 @@ updated: 2026-12-21
 
 # Current trends — education
 
+**Quinientas seis tendencias, recontadas mecánicamente en `p1126`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **506**; `T499`-`T506` añadidas en `p1126`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`506`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🟢 **DERIVA CERO, y por primera vez el pase anterior también la tuvo: el `p1125` dejó `498` y `498` había.** 🔴 **No se celebra, y la razón está medida en este mismo pase: el `p1125` corrigió ESTA frase y dejó RANCIO `23` pases el banner equivalente de `compose/patterns.md` (decía «siguiente `P715`» con el máximo real en `P806`) — o sea que arreglar la frase no arregló el HÁBITO, sólo este fichero.** 📌 **La lección del `p1102` («una racha de tres no es un control») y la del `p1123` («un control es algo que CORRE») se cumplen aquí y se incumplían en el fichero de al lado: un control por fichero no es un control de la KB.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `506` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T507`.** 🔵 No editar este número a mano.
+
 **Cuatrocientas noventa y ocho tendencias, recontadas mecánicamente en `p1125`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **498**; `T493`-`T498` añadidas en `p1125`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`498`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🔴 **ESTA LÍNEA DECÍA «Cuatrocientas ochenta y seis» Y ESTABA SEIS CORTA: `T487`-`T492` se añadieron en el `p1124` y ese pase NO volvió a contar.** 🔴 **La deriva se reinició EN EL PASE SIGUIENTE a la corrección más grande que esta frase ha tenido (`p1123`, `131` de deriva tras `20` pases ciegos), así que la lección del `p1123` —«una instrucción escrita en el fichero no es un control; un control es algo que CORRE»— se incumplió a la primera oportunidad.** 🔵 **Duodécima corrección de esta frase, y la primera en la que la deriva es de UN SOLO pase: eso es lo máximo que puede lograr un control que depende de que cada pase se acuerde.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `498` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T499`.** 🔵 No editar este número a mano.
 
 **Cuatrocientas ochenta y seis tendencias, recontadas mecánicamente en `p1123`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **486**; `T481`-`T486` añadidas en `p1123`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`486`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🔴 **ESTA LÍNEA DECÍA «Trescientas cincuenta y cinco» Y ESTABA CIENTO TREINTA Y UNA CORTA: `T356`-`T480` se añadieron a lo largo de `p1103`-`p1122` y NINGUNO de los veinte volvió a contar.** 🔴 **Es la mayor deriva que esta frase ha tenido que corregir y la undécima vez que la corrige: el `p1102` arregló `56` tras once pases, éste arregla `131` tras VEINTE — más del doble de deriva y casi el doble de pases ciegos.** 🔵 **Y la lección del `p1102` («una racha de tres no es un control») no bastó: lo que falló esta vez no fue la racha, fue que veinte pases seguidos escribieron tendencias nuevas sin ejecutar el comando que la propia línea les ordena ejecutar. Una instrucción escrita en el fichero no es un control; un control es algo que CORRE.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `486` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T487`.** 🔵 No editar este número a mano.
@@ -11157,3 +11159,82 @@ el MUNDO, y el mundo reproduce.** 📌 **Obligación nueva que se propone, y est
 implementación (`P806`, dos `grep`): antes de declarar una laguna, buscarla en el histórico de
 lagunas CERRADAS POR SU OBJETO, nunca por su identificador — porque el identificador es justo lo que
 cambia al reabrirla.**
+
+## T499 — 🥇🥇🥇 Un trabajo puede estar hecho, completo y verificable `32` veces y no existir, porque lo que falta no es ejecución sino integración
+
+El `p1125` publicó que *«los seis pases anteriores no empujaron el puntero a NINGÚN sitio»*. Medido:
+**`32` ramas de sesión publicadas en esta KB, `32` vivas en `origin`, `32` divergentes de `main`, y
+`32` de `32` con `rotation.json` declarando `next: 9`**, la más antigua de **`2026-08-18`**; en
+`origin` hay **`3.170` ramas `claude/*`**. La serie de ruido forma una escalera monótona
+`306 → 443`. ⇒ **El fallo no es de ejecución repetido `32` veces: es de INTEGRACIÓN, y no tiene
+dueño.** 📌 **La forma general, que vale fuera de esta KB: cuando el coste de hacer el trabajo es
+bajo y el de integrarlo es cero pero nadie lo tiene asignado, el sistema produce `32` copias
+correctas y ningún efecto.** 🔴 **Y el aparato de sobres lo PREMIÓ: seis pases cobraron un acierto
+por predecir «el puntero sigue parado», que es la predicción más fácil que existe cuando la causa
+publicada está al revés.**
+
+## T500 — 🥇🥇🥇 Un control de *fixture* no es un control de corpus, y el segundo es el único que decide
+
+El barrido `P806` de este pase pasó **`10` asertos en VERDE sobre *fixtures*** y estaba **ROTO sobre
+el corpus real**, por dos defectos que ningún *fixture* podía exhibir: **`D1`** «declaración =
+primera mención» eligió una referencia cruzada **`13.603` líneas antes** de la declaración real, con
+objeto de `2` palabras; **`D2`** «tiene cierre si ALGUNA mención lo dice» marcó **cerradas las cuatro
+reaperturas**, porque un pase posterior escribió *sobre* su cierre. ⇒ 📌 **Un predicado de estado que
+cualquier escritura futura puede voltear no es un estado.** **Regla operativa: todo instrumento que
+se vaya a correr sobre el corpus necesita un control positivo SOBRE EL CORPUS, y los rojos de la
+versión rota se conservan en la puerta en vez de borrarse.**
+
+## T501 — 🥇🥇 Una cita por número de línea puede nacer rancia en el mismo *commit* que la escribe
+
+**`0` de `4` citas por línea del `p1125` resuelven, y las cuatro están desplazadas exactamente
+`+142`.** La constante es la prueba del mecanismo: el pase midió los números y **después insertó
+`142` líneas por encima**. ⇒ **Una referencia por POSICIÓN dentro de un fichero que el propio autor
+va a seguir editando no es una referencia: es una apuesta sobre el orden de escritura.** 📌 **Dos
+pagos, ambos baratos: citar por OBJETO (que es lo que `P806` ya ordena) y, si se cita por línea,
+RE-MEDIR después de escribir.** 🔵 **Este pase insertó sus `5` empalmes de abajo arriba y re-midió
+al cerrar.**
+
+## T502 — 🥇🥇 Una licencia es propiedad del par (repositorio, RAMA), no del repositorio
+
+`nomadicjosh/etsis` sirve **MIT** en `main/LICENSE.md` (`1.114 B`) y **GPL-3.0** en `master/LICENSE`
+(`35.146 B`), con `404` cruzado en los dos nombres de fichero; la API informa `MIT` porque lee la
+rama por defecto. **El mismo día, `masakhane-io/masakhane-mt` resultó no tener rama `main` en
+absoluto**: su `MIT` sólo existe en `master`, así que un sondeo que probara sólo `main` habría
+publicado «sin licencia» sobre un repositorio impecable. ⇒ **Extiende `62-L2` de `technology` a la
+capa más cara.** 🔴 **Y falla en la dirección comercialmente peligrosa: hacia lo más permisivo.**
+
+## T503 — 🥇 La capa de PRODUCTO de la educación es dos órdenes de magnitud mayor que su capa AGÉNTICA
+
+Censo por *topic* (`#444`–`#449`): `topic:student-information-system` **`220`** frente a
+`topic:agentic-education` **`1`**, `topic:grading-automation` **`2`**, `topic:ai-curriculum` **`9`**,
+`topic:lesson-planner` **`10`**. ⇒ **El cero agéntico de veintiún pases no es ceguera del censo: es
+la forma del mercado**, y ahora tiene denominador. 📌 **Consecuencia de encargo: en esta industria la
+oportunidad no está en encontrar el agente, está en poner la capa agéntica SOBRE el producto que ya
+existe** — que es exactamente lo que las recetas de esta KB llevan haciendo desde `P497`.
+
+## T504 — 🔴 «North America» vuelve a ser sólo Estados Unidos, por cuarta vez, y esta vez lo marcó la máquina antes que la prosa
+
+La pierna regional devolvió **`9` de `9` fuentes estatales estadounidenses y cero de Canadá o
+México**. **Mismo objeto que `G1092-5` → `G1093-7` → `G1094-7`.** 🥇 **La novedad de método: el
+barrido automático de este pase marcó este objeto SIN que nadie lo buscara a mano**, lo que lo
+convierte en el primer caso en que el instrumento se adelanta a la narrativa. ⇒ **Se publica como
+REAPERTURA (`G1126-1`) y no como laguna nueva, por `P806`.** 📌 **Y la lectura comercial honesta: un
+encargo «North America» de esta KB está respaldado por evidencia de EE. UU. y por nada más; decirlo
+vale más que insinuar cobertura continental.**
+
+## T505 — 🟢 La dirección regulatoria no es monótona: NA produjo el primer caso medido de DEROGACIÓN
+
+Mientras Ohio, Idaho, Oklahoma y Maryland añaden mandatos con fecha, **Colorado DEROGÓ su
+`Colorado AI Act` en mayo de `2026`** y lo sustituyó por un marco de divulgación más estrecho **con
+exclusión expresa de las instituciones cubiertas por FERPA**. ⚠️ **Fuente única y secundaria ⇒ señal,
+no hecho citable.** ⇒ 📌 **Un argumento de venta construido sobre «cada año hay más obligación» es
+falsable dentro de la propia región, y conviene no construirlo así.**
+
+## T506 — 🔴 Un operador mal diagnosticado es deuda: «`403` a todo» era en realidad «acotado al ámbito de la sesión»
+
+El `p1125` publicó que `gh api repos/{owner}/{repo}` da *«`403` a TODO en esta sesión»*. **Funciona
+para los repositorios DENTRO del ámbito** y fuera devuelve `GitHub access to this repository is not
+enabled for this session`. ⇒ **No está averiado: está ACOTADO.** **La consecuencia práctica no
+cambia, pero la causa sí** — `403` sugiere cuota y «not enabled» sugiere permiso, y durante cinco
+pases se buscaron rodeos para una herramienta que sirve, sólo que para otro conjunto. 📌 **Todo
+diagnóstico de instrumento debe nombrar el CONJUNTO sobre el que falla, no sólo el síntoma.**
