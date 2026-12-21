@@ -4,6 +4,53 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1120) — **🥇🥇🥇 EL RELICENCIAMIENTO ES UNA CLASE, NO UN CASO ÚNICO: `5` DE `17` ÁRBOLES EDUCATIVOS HAN CAMBIADO DE CONCESIÓN — Y `4` DE LOS `5` VAN HACIA EL COPYLEFT, AL REVÉS QUE EL TITULAR DEL PASE ANTERIOR**
+
+🔵 **Umbral declarado en el sobre ANTES de medir: `≥ 3` de la población ⇒ CLASE.** Medido: **`5` de
+`17` = `29,4 %` ⇒ CLASE.** `82-P1` acierto.
+
+| Repo | De | A | Cuándo | Dirección |
+|---|---|---|---|---|
+| `HKUDS/DeepTutor` | `AGPL-3.0` (`34.523 B`) | `Apache-2.0` (`11.408 B`) | `2026-03-24` | 🟢 permisiva |
+| `frappe/lms` | `MIT` (`12 B`, `License: MIT`) | `AGPL-3.0` | `2021-05-03` → `2021-10-27` | 🔴 copyleft |
+| `plastic-labs/tutor-gpt` | `MIT` (`1.069 B`) | `GPL-3.0` (`35.149 B`) | `2023-06-12`, **`13` días después** | 🔴 copyleft |
+| `HugeCatLab/ChatTutor` | `MIT` | `AGPL-3.0` (`34.522 B`) | — | 🔴 copyleft |
+| `24kchengYe/human-skill-tree` | `MIT` | `AGPL-3.0` (**`1.134 B`, forma corta**) | — | 🔴 copyleft |
+
+🔴 **Y la corrección al `p1119` se dice sin suavizarla: su titular era correcto en el hecho y engañoso
+en la forma. `DeepTutor` es el ÚNICO de los cinco que va hacia lo permisivo — el pase anterior
+generalizó desde la excepción.**
+
+🥇🥇 **`82-L5`, que es el hallazgo estructural: el corte cae entre CAPAS.** `0` de `8` plataformas
+(`chamilo`, `openeducat_erp`, `GibbonEdu/core`, `H5P-Nodejs-library`, `PrairieLearn`, `kolibri`,
+`openSIS-Classic`, `frappe/education`) cambiaron de concesión; **`4` de `6` agentes sí.** ⇒ **la
+licencia permisiva de un agente educativo es un HECHO DE HOY, no una propiedad del proyecto, y
+`13` días es la ventana más corta medida.**
+
+🔴 **MINA `#409`, la más cara del pase: el cuerpo canónico de `GPL-3.0` CITA a la AGPL por su nombre
+en su sección 13.** Casar el nombre en cualquier posición convierte todo `GPL-3.0` íntegro en
+`AGPL-3.0`. ⇒ **`plastic-labs/tutor-gpt`, `GibbonEdu/core`, `Lumieducation/H5P-Nodejs-library` y
+`OS4ED/openSIS-Classic` salen `GPL-3.0` leídos por TÍTULO, no `AGPL-3.0`.** 🔴 **Y el defecto es
+simétrico: mi `grep -c 'AFFERO'` sobre ese mismo fichero dio `0` porque el texto dice `Affero`. Dos
+instrumentos equivocados en direcciones OPUESTAS sobre el MISMO fichero.**
+
+🔵 **`82-P4` acierto: contar *commits* sobrestima.** `PrairieLearn` tiene `9` commits sobre `LICENSE`
+y `0` cambios de concesión (le crece el preámbulo de copyright: `36.939` → `36.983` → `37.237 B`);
+`kolibri`, `7` commits y `0` cambios. **`16` commits que un censo por recuento habría publicado como
+`16` relicenciamientos.**
+
+🔴 **Mina `#412`, y nace de MI ARREGLO de `#409`:** anclar el clasificador al título en las primeras
+`6` líneas marca como CAMBIO a los proyectos que ponen un preámbulo de copyright ENCIMA del título,
+que es justo lo que hacen `PrairieLearn` y `kolibri`. **Corregido marcando la respuesta degradada con
+el sufijo `?cuerpo` y tratándola como la misma concesión base.** Tercera vez en esta KB que un arreglo
+de clasificador engendra su propio falso positivo.
+
+🟢 **Puerta ESCRITA Y EJECUTADA: `compose/code/p1120-grant-time-series/` con `gate.py`,
+`test_gate.py`, `census.py`, `snapshot.json` y `11` *fixtures* de bytes servidos por los propios
+repositorios. `29` asertos, `0` rojos al cerrar** — 🔴 **y `1` rojo real durante, el aserto `N5`, que
+destapó que mi propio `changed_grant()` fabricaba un cambio en `MIT → DESCONOCIDA → MIT` por colapsar
+antes de descartar. Se arregló y el caso se CONSERVA.**
+
 ## `2026-12-21` (p1119) — **🥇🥇🥇 EL AGENTE EDUCATIVO Nº 1 DEL MUNDO (`68.476★`) SE RELICENCIÓ DE `AGPL-3.0` A `Apache-2.0` EN UN COMMIT TITULADO «update», Y SU `Apache-2.0` CITA UNA MARCA QUE NO EXISTE**
 
 🔒 Sobre sellado antes de buscar: `8.167 B`, `sha256_12 c725177bfb80`, `2026-12-21T06:35:34Z`.

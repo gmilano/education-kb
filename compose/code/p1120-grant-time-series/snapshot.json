@@ -1,0 +1,38 @@
+{
+  "pase": 82,
+  "p": "p1120",
+  "fecha": "2026-12-21",
+  "pregunta": "Nominacion 1 del p1119: generalizar 81-L1. Es el relicenciamiento una CLASE o un SINGLETON?",
+  "umbral_declarado_en_el_sobre": ">= 3 de la poblacion censada => CLASE",
+  "operador": "git clone --filter=blob:none --no-checkout + git log -- <nombres LITERALES> + git show <sha>:<fichero>",
+  "poblacion_censada": 17,
+  "con_cambio_de_concesion": 5,
+  "tasa": "29.4%",
+  "veredicto": "CLASE",
+  "cambios": [
+    {"slug":"HKUDS/DeepTutor","de":"AGPL-3.0","a":"Apache-2.0","fecha":"2026-03-24","direccion":"permisiva","verificado_por":"p1120 de forma independiente","bytes":[34523,11408]},
+    {"slug":"frappe/lms","de":"MIT","a":"AGPL-3.0","fecha":"2021-05-03 / 2021-10-27","direccion":"restrictiva","bytes":[12,14,34523]},
+    {"slug":"plastic-labs/tutor-gpt","de":"MIT","a":"GPL-3.0","fecha":"2023-06-12","direccion":"restrictiva","dias_desde_el_primer_LICENSE":13,"bytes":[1069,35149]},
+    {"slug":"HugeCatLab/ChatTutor","de":"MIT","a":"AGPL-3.0","direccion":"restrictiva","bytes":[null,34522]},
+    {"slug":"24kchengYe/human-skill-tree","de":"MIT","a":"AGPL-3.0","direccion":"restrictiva","nota":"el AGPL-3.0 son 1.134 B: forma CORTA, no el cuerpo canonico de 34.523 B","bytes":[null,1134]}
+  ],
+  "sin_cambio": ["chamilo/chamilo-lms","openeducat/openeducat_erp","GibbonEdu/core","Lumieducation/H5P-Nodejs-library","PrairieLearn/PrairieLearn","learningequality/kolibri","OS4ED/openSIS-Classic","frappe/education","CAHLR/OATutor","Li-Evan/BloomTutor","GarethManning/education-agent-skills","Nutlope/llamatutor"],
+  "direccion_dominante": "4 de 5 van de permisiva a copyleft; solo DeepTutor va al reves",
+  "correcciones_al_censo_previo": [
+    "GibbonEdu/core, Lumieducation/H5P-Nodejs-library y OS4ED/openSIS-Classic salen GPL-3.0, no AGPL-3.0, leidos por TITULO",
+    "plastic-labs/tutor-gpt aterriza en GPL-3.0, no en AGPL-3.0"
+  ],
+  "falsos_positivos_de_mi_propio_arreglo": [
+    {"slug":"PrairieLearn/PrairieLearn","causa":"preambulo de copyright ENCIMA del titulo; 9 commits tocan LICENSE y 0 mueven la concesion"},
+    {"slug":"learningequality/kolibri","causa":"idem; 7 commits, 0 cambios"}
+  ],
+  "coste_medido": {
+    "operador_caro_--all_--name-only": {"ILIAS-eLearning/ILIAS":"714 MB","chamilo/chamilo-lms":"262 MB","HKUDS/DeepTutor":"185 MB"},
+    "operador_acotado": {"GibbonEdu/core":"12 MB","frappe/lms":"11 MB","openeducat/openeducat_erp":"3 MB","GarethManning/education-agent-skills":"0.4 MB","Nutlope/llamatutor":"0.3 MB"},
+    "leccion": "el coste es propiedad de la CONSULTA, no de la bandera de clonado: --filter=blob:none deja de ser barato en cuanto pides nombres de fichero sobre toda la historia, porque rellena todos los arboles"
+  },
+  "asertos": 29,
+  "rojos_al_cerrar": 0,
+  "rojos_durante": 1,
+  "rojo_que_cazo_un_defecto_real": "N5: changed_grant() colapsaba ANTES de descartar DESCONOCIDA y fabricaba un cambio en MIT -> DESCONOCIDA -> MIT"
+}

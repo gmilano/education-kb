@@ -10524,3 +10524,139 @@ la posición `40`.
 🔴 **`81-P8` FALLO:** predijo `1`–`5` de `20` sin licencia; fueron **`0`**.
 🔴 **`81-P10` — se cumple, pero NO se apunta como acierto:** era una predicción de higiene sobre el
 trabajo de uno mismo, y acertar en ella no informa de nada. **Se marca NO PUNTUABLE.**
+
+## T465 — Norteamérica: la regla sigue viviendo en los ESTADOS, y en 2026 el recuento sube a 31 estados y >130 proyectos de ley
+
+🔵 **Medido contra el plano del `p1119`, que ya situaba la regla en el nivel subnacional: el dato de
+2026 la CONFIRMA y la cuantifica.** A marzo de 2026 hay **más de `130` proyectos de ley sobre IA en
+educación en `31` estados**, y **al menos `28` estados** han publicado guía oficial para escuelas
+([Education Commission of the States](https://www.ecs.org/ai-in-education-state-policy-trends/)).
+**Illinois obliga a su consejo estatal a publicar guía para distritos y docentes antes del
+`1 de julio de 2026`** — plazo concreto, que es lo que distingue una guía de una obligación.
+🔴 **El marco federal de marzo de 2026 NO aborda educación específicamente**
+([análisis de Heritage](https://www.heritage.org/sites/default/files/2026-03/BG3948.pdf)), de modo
+que el mosaico estatal no es una fase transitoria: es el régimen.
+🥇 **Y aparece una figura regulatoria que no es ni ley ni guía: el COMPROMISO PRIVADO.** Microsoft se
+comprometió en septiembre de 2026 a aplicar barreras de privacidad para sus herramientas de IA en
+escuelas, **negociadas con la American Federation of Teachers**, y OpenAI y Anthropic declararon estar
+discutiendo pactos equivalentes
+([EdWeek](https://www.edweek.org/technology/microsoft-commits-to-ai-guardrails-for-schools-will-other-tech-giants-follow/2026/09),
+[Euronews](https://euronews.com/next/2026/09/15/microsoft-introduces-ai-guardrails-for-us-schools-amid-growing-backlash)).
+🔴 **Nueva York fue en la dirección contraria: moratoria de un año sobre herramientas de IA de cara al
+alumno en primaria y secundaria básica.** ⇒ 📌 **En NA conviven, en el mismo trimestre, una moratoria
+municipal y un pacto voluntario de proveedor. Un encargo no puede responder «cumplimos con EE. UU.»;
+responde por estado y por distrito.**
+🔵 **Canadá: la Canadian Teachers' Federation pide clasificar los sistemas de IA de K-12 como
+ALTO RIESGO en la legislación de privacidad**
+([CTF-FCE, agosto 2026](https://www.ctf-fce.ca/wp-content/uploads/2026/08/AI-policy-brief-2026-EN-august.pdf)),
+**que es exactamente lo que el AI Act europeo ya hace** — primera vez que esta KB mide a NA pidiendo
+prestado el instrumento de EMEA.
+
+## T466 — EMEA: la obligación supranacional se mantiene y gana un marco de competencias con fecha, pero la adopción nacional sigue sin armonizar
+
+🟢 **`AI Act` (Reglamento 2024/1689) sigue siendo el ÚNICO instrumento vinculante supranacional del
+plano, y clasifica usos educativos clave como de alto riesgo.** Lo nuevo de 2026 es el
+**marco de alfabetización en IA `AILit`, publicado por la Comisión Europea y la OCDE en junio de
+2026** para primaria y secundaria — 🔴 **pero su adopción queda en manos de los estados miembros, con
+lo que el ritmo volverá a divergir**
+([Comisión Europea](https://education.ec.europa.eu/whats-new/news/new-reports-examine-how-ai-and-digital-technologies-are-shaping-education-in-europe)).
+🔵 **El Consejo de Europa lanzó un comité de expertos sobre gobernanza de IA y EdTech y lo llevó a
+Bett UK 2026**, apoyándose en AI Act y GDPR y pidiendo **claridad jurídica MÁS herramientas prácticas
+para centros** ([Council of Europe](https://www.coe.int/en/web/education/-/council-of-europe-advances-work-on-ai-and-edtech-governance-at-bett-uk-2026-following-launch-of-new-expert-committee)).
+🔴 **La divergencia nacional está medida, no supuesta: Lituania por encima de la media europea de
+adopción; España SIN regulación nacional específica de IA en el aula**
+([Il Sole 24 Ore](https://en.ilsole24ore.com/art/where-do-we-stand-on-the-adoption-of-the-ai-schools-and-universities-in-europe-AIPRAtLB)).
+🥇 **Y BCG pone el diagnóstico que más le sirve a un estudio de consultoría: la restricción dominante
+NO es tecnológica, es la falta de alineación institucional entre ministerios y organismos
+educativos** ([BCG, abril 2026](https://www.bcg.com/publications/2026/ambition-to-action-education-in-the-ai-driven-economy)).
+🔴 **Oriente Medio y África: el `p1119` había cerrado `G1118-6` «a medias». Este pase NO mejora esa
+cota: las búsquedas globales y la de EMEA devolvieron UN solo documento con sección sobre actores de
+IA educativa en África y NADA sustantivo sobre adopción o regulación en Oriente Medio. Se declara
+como laguna `G1120-3`, no como cobertura.**
+
+## T467 — APAC: la región pone el CÓDIGO y además la OBLIGACIÓN CURRICULAR, que es lo que NA y EMEA no tienen
+
+🥇🥇 **APAC vuelve a poner el código — `3` de los `5` agentes nuevos de este pase son de APAC
+(`PhysicsOS` `Apache-2.0`, `stardust-agent` `MIT`, `Wisepen` `BUSL-1.1`), y los dos permisivos son
+suyos.** 🟢 **Y este pase ya no lo atribuye por el proxy de lengua: `Wisepen` declara en su propio
+`LICENSE` que el licenciante es el *Fudan University Oriole Team*, que es atribución PRIMARIA.**
+🥇🥇🥇 **Lo nuevo de 2026 es que APAC es la única región con MANDATO CURRICULAR medido:
+Malasia incorpora IA y pensamiento computacional a TODAS las escuelas desde `3.º` de primaria en el
+curso `2026-27`, y China lo exige en algunas regiones**
+([Ipsos Education Monitor 2026](https://www.ipsos.com/en-th/different-rules-different-technologies-how-asia-pacific-thinking-about-education-ai-and-future),
+[LegCo Hong Kong](https://www.legco.gov.hk/research-publications/english/2025ise11-reference-20251017-e.pdf)).
+**Japón se mantiene NEUTRAL: su ministerio monitoriza pilotos en vez de mandatar.**
+🟢 **Adopción con cifra: Tailandia declara `>90 %` de uso entre estudiantes y `81 %` entre docentes**
+([Nation Thailand](https://www.nationthailand.com/business/tech/40062452)), **y el Education Monitor
+de Ipsos cubre `9` mercados y mide MENOR apoyo a prohibir la IA en la escuela en los mercados
+asiáticos que el `39 %` global.** 🔴 **Pero el techo no es la política: la investigación
+`AI Ready ASEAN` de la ASEAN Foundation mide que la brecha ENTRE países se está ensanchando porque la
+inversión se acelera de forma desigual** ⇒ **«APAC» no es una unidad de venta; Singapur, Corea y China
+no comparten plano con el resto de ASEAN.**
+
+## T468 — LATAM: SÉPTIMO pase sin dar cero, y la brecha medida ya no es de adopción sino de GOBERNANZA
+
+🟢 **LATAM no da cero por séptimo pase consecutivo, y esta vez la cifra viene de organismos
+multilaterales, no de prensa.** 🔴 **La forma de la brecha está medida y es la misma que en los dos
+pases anteriores, con más muestra: un relevamiento de 2025 sobre `200` instituciones en `19` países
+sitúa la distancia entre ADOPCIÓN y GOBERNANZA institucional como particularmente pronunciada en la
+región, y una encuesta de 2026 cifra en `30 %` las universidades latinoamericanas con políticas
+publicadas sobre uso de IA** ([UNESCO IESALC](https://ess.iesalc.unesco.org/index.php/ess3/article/download/1278/833?inline=1),
+[Times Higher Education](https://www.timeshighereducation.com/news/latin-america-must-address-uneven-ai-adoption-across-region)).
+📌 **`70 %` sin política publicada con uso intensivo ya instalado es, literalmente, el hueco de un
+encargo de gobernanza — y es el único plano de esta KB donde la demanda está cuantificada.**
+🥇 **El BID aporta el dato que ninguna otra región tiene: mapeó `193` iniciativas de IA en escuelas de
+América Latina y el Caribe y concluye que la región está construyendo sistemas HÍBRIDOS y sensibles
+al contexto, no copiando modelos diseñados fuera**
+([BID](https://www.iadb.org/en/blog/education/how-ai-transforming-education-latin-america-and-caribbean-lessons-193-solutions)).
+🔴 **Contrapeso declarado, porque apunta en dirección contraria: OEI/ProFuturo sostiene que el proceso
+de adopción en los sistemas educativos latinoamericanos es MUY LIMITADO salvo contadas excepciones**
+([OEI/ProFuturo](https://oei.int/wp-content/uploads/2025/06/en-final-oei-profuturo-the-arrival-of-ai-in-education-in-latin-america-under-constructionindd.pdf)).
+**Las dos cosas pueden ser ciertas a la vez —`193` iniciativas y adopción sistémica limitada— y la KB
+publica las dos en vez de elegir la que le conviene.**
+🔴 **Y el cero que SÍ persiste es de CÓDIGO: `0` de los `5` agentes nuevos de este pase tienen
+marcador hispano o luso. Es un cero de INSTRUMENTO sobre un proxy de lengua, no una medida de la
+región, y se declara como tal por tercer pase.**
+
+## T469 — 🔴 La cifra de mercado de IA educativa sigue NO CITABLE en primaria — SÉPTIMO pase — pero la DISPERSIÓN ya está medida y es de `2,74×` en el MISMO año base
+
+🔴 **`82-P8` ACIERTO EN SUS DOS MITADES.** La verificación en fuente primaria sigue sin ser posible
+desde esta sesión por límite de red (`81-L10`), **y no se promete por octava vez.** Lo que sí se puede
+hacer, y se hizo, es medir la DISPERSIÓN de las estimaciones secundarias para el MISMO año base:
+
+| Fuente | Tamaño declarado para 2025 | Año base |
+|---|---|---|
+| Grand View Research | `8,3` MM USD | 2025 |
+| Mordor Intelligence | `6,90` MM USD | 2025 |
+| Precedence Research (vía recopilador) | `7,05` MM USD | 2025 |
+| Fuente secundaria A | `9,7` MM USD | 2025 |
+| Fuente secundaria B | `18,92` MM USD | 2025 |
+| MarketsandMarkets | `2,21` MM USD | 🔴 **2024, NO comparable** |
+
+📌 **Dispersión medida sobre el año base solapado 2025: `18,92 / 6,90 = 2,74×`. El umbral de
+descalificación que esta KB usa es `2×`** ⇒ 🔴 **la cifra NO es citable, y ahora hay un NÚMERO que lo
+justifica en vez de una impresión.** 🔴 **Y la trampa está nombrada: `MarketsandMarkets` publica
+`2,21` MM con año base 2024; comparar ese `2,21` con el `8,3` de Grand View fabricaría un «factor
+3,8×» que no existe, porque son años distintos. La mitad de la dispersión aparente de este plano es
+de AÑO BASE, no de mercado.**
+🟢 **Convergencia que sí aguanta y que sí se puede citar sin cifra: Norteamérica conserva la mayor
+cuota de ingresos y APAC es la región de crecimiento más rápido. Las seis fuentes coinciden en eso, y
+es cualitativo, que es el nivel al que la evidencia alcanza.**
+
+## §305 — Balance de método del pase 82
+
+🟢 **Lo que este pase pagó:** la nominación 1 del `p1119` ENTERA, con umbral declarado antes y
+veredicto CLASE (`5` de `17`); la nominación 3 (usar `P778` como DETECTOR) con respuesta que CORRIGE
+la expectativa; `G1119-2` cerrada midiendo los `8` repos bajo la barra; y `G1116-5` reverificada de
+forma INDEPENDIENTE en vez de heredada.
+🔴 **Lo que NO pagó, declarado y no escondido:** `G1118-7` (censo de restricción embarcada sobre
+`25`–`31` árboles) **NO INTENTADA por decimosexto pase** — y esta vez con una razón MEDIDA en lugar de
+un presupuesto inventado: `82-L3` demuestra que el presupuesto que el `p1119` le puso era del CLON y
+no del TRABAJO, así que **la nominación habría arrancado con una cifra falsa.** `G1119-5` (verificar si
+los assets de `DeepTutor` y `human-skill-tree` son salida de modelo generativo) **NO INTENTADA**: se
+eligió pagar la nominación 1, que puntuaba más alto.
+🥇 **Hallazgo de segundo orden del pase, y es el que más vale:** de los `6` instrumentos que este pase
+usó para la MISMA pregunta, **`3` estaban rotos y `2` de los `3` fallaban PERMISIVO**. El que los cazó
+no fue la revisión: fue **comparar cuatro operadores sobre la misma población y ver un cero UNIFORME**
+(`82-L4`). 🔴 **Y la puerta dio un rojo real al cerrar (`N5`), que destapó que mi propio
+`changed_grant()` fabricaba un cambio en `MIT → DESCONOCIDA → MIT`. Se arregló y se CONSERVA el caso.**

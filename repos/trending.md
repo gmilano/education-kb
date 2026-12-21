@@ -4,6 +4,69 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1120) — **🥇🥇🥇 EL COSTE DE UN CLON PARCIAL NO ES DE LA BANDERA, ES DE LA CONSULTA: EL MISMO ÁRBOL CUESTA `714 MB` O `12 MB` SEGÚN QUÉ LE PREGUNTES DESPUÉS, Y ESO INVALIDA DOS PRESUPUESTOS HEREDADOS**
+
+🔴 **El `p1119` tituló que el operador «caro» cuesta `808 KB`. Este pase lo ejecutó sobre `17` árboles
+y la cifra no se reproduce — pero el `p1119` no midió mal: midió el CLON, y la factura la pasa la
+CONSULTA.**
+
+| Árbol | `--filter=blob:none` **+ `--all --name-only`** | `--filter=blob:none` **+ consulta acotada** |
+|---|---|---|
+| `ILIAS-eLearning/ILIAS` | **`714 MB`** (creciendo al detenerlo) | — |
+| `chamilo/chamilo-lms` | `262 MB` | — |
+| `HKUDS/DeepTutor` | `185 MB` | — |
+| `GibbonEdu/core` | — | `12 MB` |
+| `frappe/lms` | — | `11 MB` |
+| `openeducat/openeducat_erp` | — | `3,0 MB` |
+| `GarethManning/education-agent-skills` | — | `0,4 MB` |
+| `Nutlope/llamatutor` | — | `0,3 MB` |
+
+📌 **`82-L3`: `--filter=blob:none` deja de ser barato en cuanto pides nombres de fichero sobre TODA la
+historia, porque `--name-only` obliga a rellenar los árboles que el filtro acababa de no descargar.**
+⇒ 🔴 **`G1118-7` se presupuestó dos veces (`5,6 GB` en el `p1118`, «barata» en el `p1119`) y las dos
+cifras eran del clon, no del trabajo. Un presupuesto de operador NO es heredable sin su consulta.**
+
+🥇🥇🥇 **CUATRO OPERADORES PARA LA MISMA PREGUNTA Y TRES ROTOS — DOS FALLANDO PERMISIVO.**
+*¿Qué commits tocan el fichero de licencia?*, sobre los mismos cinco árboles, con la verdad
+establecida aparte (`git log -- license.txt`, nombre a nombre):
+
+| Árbol | `'LICEN[CS]E*'` | `:(icase)…` | `--icase-pathspecs` | **literal** | `HEAD` |
+|---|---|---|---|---|---|
+| `frappe/lms` | `0` 🔴 | `0` 🔴 | `0` 🔴 | **`3`** 🟢 | `license.txt` |
+| `frappe/education` | `0` 🔴 | `0` 🔴 | `0` 🔴 | **`1`** 🟢 | `license.txt` |
+| `openeducat/openeducat_erp` | `2` 🟢 | `0` 🔴 | `0` 🔴 | **`2`** 🟢 | `LICENSE` |
+| `GibbonEdu/core` | `4` 🟢 | `0` 🔴 | `0` 🔴 | **`4`** 🟢 | `LICENSE` |
+| `GarethManning/education-agent-skills` | `1` 🟢 | `0` 🔴 | `0` 🔴 | **`1`** 🟢 | `LICENSE` |
+
+- 🔴 **`#410`** — el glob de corchetes es **SENSIBLE A MAYÚSCULAS** y no ve `license.txt`: cero falso
+  en `2` de `5`.
+- 🔴🔴 **`#411`, la grave** — `:(icase)` y `--icase-pathspecs`, **los dos arreglos que la propia
+  documentación de git ofrece para esto, devuelven `0` para TODOS los árboles**: no componen con el
+  glob de corchetes. **Cero bits, pinta de autoridad, y fallan PERMISIVO.**
+
+📌 **`82-L4` y `Pattern 56`: un cero UNIFORME sobre toda la población es más sospechoso que un cero
+disperso — un mundo real es desigual. Antes de publicar un `0`, ejecuta el operador contra un caso de
+signo POSITIVO conocido.**
+
+🔵 **Instrumentos de verificación, re-medidos este pase con control negativo** (`gmilano/repo-inventado-control-1120`):
+
+| Operador | Repo vivo | Repo inventado | ¿Discrimina? |
+|---|---|---|---|
+| `curl -sI https://github.com/…` | `403` | `403` | 🔴 **NO** |
+| `curl -sI` a host bloqueado | — | `000` | ⚠️ sólo distingue host alcanzable de bloqueado |
+| `gh api repos/{owner}/{repo}` | cuerpo de rechazo, **`exit 0`** | ídem | 🔴 **NO** |
+| **`gh api search/repositories`** | ★, SPDX, `pushed_at` | sin resultados | 🟢 **SÍ** |
+| **`git ls-remote --exit-code`** | ALIVE | DEAD | 🟢 **SÍ** |
+| **`git clone` + leer bytes** | texto de la licencia | falla | 🟢 **SÍ (el único para la CONCESIÓN)** |
+
+🥇🥇 **`82-P5` y `82-P6` aciertos, y los dos CORRIGEN al `p1119`.** La mina `#407` decía que «`curl`
+devuelve `000` para TODO host»: hoy devuelve **`403` para `github.com`** y `000` sólo para un host que
+la política de red bloquea. **Y `81-L7` («el único operador con poder discriminante es clonar entero»)
+estaba DEMASIADO FUERTE por partida doble: `git ls-remote` discrimina existencia a coste casi nulo, y
+`gh api search/repositories` SÍ alcanza repositorios fuera del ámbito de la sesión con estrellas y
+licencia — es el endpoint `repos/{owner}/{repo}` el que está cerrado, no la API entera.** 🔴 **Esta KB
+lleva pases infrautilizando un instrumento que funciona.**
+
 ## `2026-12-21` (p1119) — **🥇🥇🥇 EL OPERADOR QUE ESTA KB LLAMÓ «CARO» DURANTE CINCO PASES CUESTA `808 KB` EN VEZ DE `1 GB`, Y TRAE MÁS: LA HISTORIA ENTERA POR `11 MB`**
 
 🔒 Sobre sellado antes de buscar: `8.167 B`, `sha256_12 c725177bfb80`, `2026-12-21T06:35:34Z`.

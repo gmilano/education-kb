@@ -5678,3 +5678,70 @@ MISMO OPERADOR, de la posición `20` a la `40`.** A `≥ 100★`, que es la barr
 `9` repositorios más sin censar (`55★`–`96★`), **y NO se publican como si cumplieran la barra**: se
 dejan nombrados en `G1119-2` con su cota de estrellas. **`G1118-3` se paga por el método, no por el
 número.**
+
+## Pase 82 (`p1120`, 2026-12-21) — 🥇🥇🥇 LA SATURACIÓN DEL CENSO NO ES DEL MUNDO, ES DEL *TOPIC*: `0` AGENTES NUEVOS EN LOS `40` PRIMEROS DE `topic:ai-tutor` Y `5` EN CUANTO SE CAMBIA DE OPERADOR
+
+🔵 **Censo previo medido EN CÓDIGO antes de buscar: `700` *slugs* distintos ya en este fichero.**
+
+🔴 **El `p1119` midió `0` de `20` nuevos en la cabeza de `topic:ai-tutor` y lo llamó «primera señal
+MEDIDA de saturación del censo de agentes». Este pase bajó a las posiciones `21`–`40` del MISMO
+operador y la señal se confirma y se agrava: `0` de `40` por encima de la barra de `100★`.** Los `8`
+que quedan sin censar están todos por debajo (`51★`–`96★`) y son exactamente los nombrados en
+`G1119-2`, de modo que la laguna se cierra sin añadir una sola fila inventada.
+
+🥇🥇🥇 **Y aquí está el hallazgo, porque la conclusión del `p1119` era DEMASIADO FUERTE.** La unión de
+otros `7` operadores de la misma familia (`topic:ai-education`, `topic:education-ai`,
+`topic:ai-teacher`, `topic:tutoring-agent`, `topic:lms topic:ai`, `topic:grading ai`,
+`topic:ai-agent topic:education`) da **`10` candidatos nuevos por encima de `100★`**, de los cuales
+**`5` son educación de verdad.** ⇒ 📌 **`82-L1`: «el censo está saturado» no es un enunciado sobre el
+mundo, es un enunciado sobre el PAR (mundo, OPERADOR). `topic:ai-tutor` está agotado; el plano NO lo
+está. Extiende la mina `#401` del `p1118` con el primer caso en que el operador agotado y el operador
+fértil son de la MISMA familia.**
+
+🔴 **CONTAMINACIÓN DECLARADA Y MEDIDA, no estimada: `5` de los `10` candidatos no son educación** —
+`SWE-agent/SWE-agent` (`21.010★`, agente de *issues* de código), `edmozley/freeitsm` (`149★`, ITSM),
+`pguso/agents-from-scratch` (`1.096★`, tutorial de arquitectura), `ystemsrx/sql-to-ER` (`196★`,
+conversor SQL→ER) y `brycewang-stanford/Auto-Empirical-Research-Skills` (`5.663★`, metodología de
+investigación empírica, que es academia pero no entrega docente). **Tasa de contaminación del
+operador ampliado: `50 %`. Se publica el número, no la impresión.**
+
+### Agentes NUEVOS de este pase — `5` filas, todas con la licencia LEÍDA EN BYTES
+
+| Agente | Repo | ★ | Licencia (leída en bytes) | Región | Qué hace y para qué sirve en un encargo |
+|---|---|---|---|---|---|
+| moodle-ai-skill-navigator | `github.com/Berserk-hub150/moodle-ai-skill-navigator` | `281` | 🔴 **`GPL-3.0`** (`LICENSE`, **`35.153 B`**, con BOM UTF-8) | EMEA | *plugin* de Moodle en PHP: tutoría, cuestionarios, mapas mentales y RAG sobre el material del curso. **El único de los cinco que se enchufa a un LMS que Globant ya despliega**; copyleft ⇒ sirve de referencia de integración, no de base propietaria |
+| PhysicsOS | `github.com/122-syf-wcy/PhysicsOS` | `296` | 🟢 **`Apache-2.0`** (`LICENSE`, **`11.356 B`**, canónica exacta) | APAC | agente de física de secundaria que combina comprensión del enunciado con un motor físico y convierte el proceso abstracto en escena interactiva. **Permisivo y con apéndice intacto ⇒ punto de partida real** |
+| stardust-agent | `github.com/cuic19053-hue/stardust-agent` | `190` | 🟢 **`MIT`** (`LICENSE`, **`1.070 B`** = `1.057 + 13`) | APAC | banco de trabajo para material de convocatorias universitarias (`35` escenarios): lee la convocatoria, localiza el fundamento textual, redacta por capítulos y exporta Word editable. **Patrón de «documento con fundamento citado» reutilizable fuera de educación** |
+| learnhouse | `github.com/learnhouse/learnhouse` | `2.558` | 🔴 **`AGPL-3.0`** (`LICENSE`, **`34.523 B`**) | EMEA | plataforma de aprendizaje de nueva generación en Python. **Copyleft de red ⇒ NO sirve de base para un SaaS de cliente** |
+| Wisepen | `github.com/Oriole-FDU/Wisepen` | `126` | 🔴 **`BUSL-1.1`** — **NO ES CÓDIGO ABIERTO** (`LICENSE`, `4.539 B`) | APAC | plataforma de conocimiento y colaboración de agentes para docencia e investigación (equipo Oriole, Universidad Fudan) | 
+
+🔴🔴 **TITULAR DE LICENCIA DEL PASE, Y ES COMPROBABLE EN UN SOLO CAMPO: `Oriole-FDU/Wisepen` se
+describe a sí mismo como «Open-source platform for education and research» en su propio campo
+`description` de GitHub, y el fichero que sirve es una `Business Source License 1.1`.** Medido en
+bytes: `Licensor: Fudan University Oriole Team and WisePen contributors`, **`Additional Use Grant:
+You may make non-production use of the Licensed Work`**, restricción explícita de **«Any commercial
+or revenue-generating production use»**, y `Change License: Apache License, Version 2.0` a **cuatro
+años** de cada versión. ⇒ 📌 **`82-L2` EXTIENDE `81-L4` A LA TERCERA DIRECCIÓN: `NOASSERTION` ya
+apuntó a lo MÁS permisivo que existe (`CC0`, `technology` `p1119`) y a licencias de CONTENIDO
+(`CC BY-NC-SA`, `education` `p1119`); hoy apunta a **source-available que NO es código abierto**. El
+indicador no tiene signo en NINGÚN sentido, y la palabra «open-source» en la descripción de un
+repositorio NO es un dato de licencia: es *marketing* que el clasificador no lee.**
+
+🟢 **Para un encargo, el número que importa: de los `5` agentes nuevos, `2` son permisivos
+(`Apache-2.0` y `MIT`), `2` son copyleft (`GPL-3.0` y `AGPL-3.0`) y `1` no es código abierto.
+`40 %` utilizable como punto de partida — y eso se sabe por haber leído cinco ficheros, no cinco
+insignias.**
+
+### 🔴 CORRECCIÓN AL PROPIO CENSO: tres filas de esta KB dicen `AGPL-3.0` donde el título dice `GPL-3.0`
+
+🥇🥇🥇 **El clasificador de concesión que esta KB venía usando casa el NOMBRE de la licencia en
+cualquier posición del fichero. El cuerpo canónico de `GPL-3.0` CITA a la AGPL por su nombre en su
+sección 13 («Use with the GNU Affero General Public License»).** ⇒ **cualquier `GPL-3.0` íntegro se
+clasifica como `AGPL-3.0`.** Medido sobre bytes servidos: `plastic-labs/tutor-gpt` (`35.149 B`),
+`GibbonEdu/core`, `Lumieducation/H5P-Nodejs-library` y `OS4ED/openSIS-Classic` salen **`GPL-3.0`**
+leídos por TÍTULO, no `AGPL-3.0`. **La diferencia no es cosmética: `AGPL` obliga sobre el uso en RED
+y `GPL` no, que es exactamente la pregunta que un encargo SaaS hace primero.**
+🔴 **Y el defecto es simétrico: mi propio `grep -c 'AFFERO'` sobre ese mismo fichero devolvió `0`,
+porque el texto dice `Affero` y el `grep` iba sensible a la caja. DOS instrumentos equivocados en
+DIRECCIONES OPUESTAS sobre EL MISMO fichero.** Mina `#409`, con control negativo en rojo en
+`compose/code/p1120-grant-time-series/test_gate.py` (asertos `N1`, `N1b`, `N1c`, `N2`, `N2b`).

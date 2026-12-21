@@ -11859,3 +11859,112 @@ también el hallazgo es una regresión disfrazada de limpieza.
 🔴 **Corolario incómodo y medido en este mismo pase: el arreglo de una mina es el sitio más probable
 de la siguiente.** `#400` → arreglo → `#402`. Ya pasó en el `p1118` (`#398` nació de reescribir los
 patrones de `#388`). **Dos pases seguidos, mismo mecanismo: no es casualidad, es el patrón.**
+
+## Recetas `P783`–`P786` — añadido `p1120`
+
+### `P783` — Tutor de física visual sobre LMS existente, con la única pila PERMISIVA del censo
+
+**Problema de encargo:** un ministerio o una red de colegios ya tiene Moodle y quiere tutoría de
+ciencias que no sea una caja negra de proveedor.
+
+**Piezas, todas con licencia leída en bytes este pase:**
+
+| Pieza | Repo | Licencia | Papel |
+|---|---|---|---|
+| Motor de tutoría de física | `github.com/122-syf-wcy/PhysicsOS` | 🟢 `Apache-2.0` (`11.356 B`, canónica) | comprende el enunciado y lo convierte en escena física interactiva |
+| LMS anfitrión | `github.com/moodle/moodle` | 🔴 `GPL-3.0` (`COPYING.txt`, `35.147 B`) | matrícula, calificación, identidad |
+| Puente LMS↔agente | `github.com/Berserk-hub150/moodle-ai-skill-navigator` | 🔴 `GPL-3.0` (`35.153 B`, con BOM) | **sólo como REFERENCIA de integración**, no como base |
+| Contenido interactivo | `github.com/Lumieducation/H5P-Nodejs-library` | 🔴 `GPL-3.0` (corregido este pase) | empaquetado del ejercicio |
+
+**Cableado:** `PhysicsOS` se despliega como servicio aparte y se expone al LMS por LTI 1.3 o por el
+`local_mcp` de Moodle; **el límite de proceso es lo que mantiene el `Apache-2.0` separado del `GPL-3.0`
+del LMS.** 🔴 **Lo que NO se hace: copiar código del `skill-navigator` dentro del servicio
+`Apache-2.0`. Es `GPL-3.0`, y al mezclarlo el servicio entero pasa a ser `GPL-3.0`.** 🟢 **Léelo para
+saber QUÉ llamadas hace Moodle; escribe tú el puente.**
+
+### `P784` — Expediente con fundamento citado, reutilizable fuera de educación
+
+**Problema:** cualquier dominio donde haya que redactar un documento contra una normativa y poder
+señalar de dónde sale cada afirmación (convocatorias, licitaciones, acreditaciones, becas).
+
+| Pieza | Repo | Licencia | Papel |
+|---|---|---|---|
+| Banco de trabajo | `github.com/cuic19053-hue/stardust-agent` | 🟢 `MIT` (`1.070 B` = `1.057 + 13`) | sube la convocatoria y el material, localiza el fundamento textual, redacta por capítulos, exporta Word editable |
+| Cimiento de contenido | `github.com/Lumieducation/H5P-Nodejs-library` | 🔴 `GPL-3.0` | opcional, sólo si el entregable es interactivo |
+
+**Por qué esta receta vale más que su dominio:** `stardust-agent` implementa el patrón
+**«cada párrafo apunta a su fuente en el documento de origen»** sobre `35` escenarios de convocatoria.
+🟢 **Es `MIT`, `190★` y en Python ⇒ es la pieza más barata del censo para empezar un encargo de
+«documento auditable», y el dominio educativo es accidental.** 🔴 **Riesgo declarado: `190★` y un
+único mantenedor ⇒ trátalo como punto de partida de código, no como dependencia.**
+
+### `P785` — Diligencia de licencia como SERIE TEMPORAL, no como instantánea
+
+**Problema:** el pase 82 midió que `5` de `17` árboles educativos han cambiado de concesión, y que
+`plastic-labs/tutor-gpt` pasó de `MIT` a `GPL-3.0` en `13` días. **Una diligencia hecha como foto es
+cierta y caduca a la vez.**
+
+**Operador, medido y acotado (no el caro: ver `82-L3`):**
+
+```bash
+git clone --filter=blob:none --no-checkout https://github.com/<OWNER>/<REPO> /ruta/arbol
+# NOMBRES LITERALES: el glob de corchetes es sensible a mayusculas (mina #410)
+# y :(icase) / --icase-pathspecs devuelven 0 para TODO (mina #411)
+git -C /ruta/arbol log --format='%h %ad' --date=short -- \
+  LICENSE LICENSE.md LICENSE.txt LICENCE license license.txt COPYING COPYING.txt UNLICENSE
+# y la concesion EN CADA revision, clasificada por TITULO y no por mencion (mina #409)
+git -C /ruta/arbol show <sha>:<fichero>
+```
+
+**Clasificador listo para usar:** `compose/code/p1120-grant-time-series/gate.py`, con
+`compose/code/p1120-grant-time-series/test_gate.py` (`29` asertos, `13` de ellos controles negativos
+que reproducen en rojo `#409`, `#410`, `#411` y `#412`).
+
+🔴 **Las tres cosas que esta receta existe para que no vuelvas a hacer:** no cuentes *commits* como
+cambios (`PrairieLearn`: `9` commits, `0` cambios); no clasifiques por el NOMBRE de la licencia en
+cualquier posición (el cuerpo de `GPL-3.0` cita a la AGPL en su sección 13); y **no heredes el
+presupuesto de un operador sin la consulta que lo acompaña** (`ILIAS` cuesta `714 MB` o `12 MB` según
+qué le preguntes después).
+
+### `P786` — Oferta de gobernanza para LATAM, con el hueco cuantificado
+
+**Problema:** `30 %` de las universidades latinoamericanas tienen política publicada sobre uso de IA
+y el uso por parte del alumnado ya es intensivo. **`70 %` sin política es el encargo.**
+
+| Pieza | Repo | Licencia | Papel |
+|---|---|---|---|
+| LMS de baja conectividad | `github.com/learningequality/kolibri` | 🟢 **`MIT`** (constante en `7` commits) | **la única plataforma PERMISIVA del censo; pensada para conectividad intermitente** |
+| SIS regional | `github.com/portabilis/i-educar` | `GPL-2.0` | SIS brasileño, ya censado por esta KB |
+| Tutor permisivo | `github.com/CAHLR/OATutor` | 🟢 `MIT` | tutoría con andamiaje, de origen académico |
+| Puerta de diligencia | `compose/code/p1120-grant-time-series/` | — | **se entrega como artefacto del encargo**: la política de uso de IA incluye cómo se verifica la licencia de cada pieza |
+
+🟢 **El argumento de venta no es la tecnología, es que `193` iniciativas mapeadas por el BID conviven
+con `70 %` de instituciones sin política: hay implantación y no hay marco.** 🔴 **Y la honestidad que
+hay que sostener delante del cliente: OEI/ProFuturo sostiene que la adopción sistémica es MUY
+LIMITADA salvo excepciones. Las dos cosas son ciertas; la oferta se construye sobre la brecha, no
+sobre una cifra de adopción inflada.**
+
+## Pattern 56 — «**Cuando un instrumento devuelve `0` para TODA la población, la primera hipótesis NO es que la población sea cero: es que el instrumento no está preguntando nada. Un cero UNIFORME es más sospechoso que un cero disperso**»
+
+🔵 **De dónde sale.** Este pase hizo la misma pregunta —*¿qué commits tocan el fichero de licencia?*—
+con cuatro operadores sobre los mismos cinco árboles. Dos de ellos (`:(icase)` y `--icase-pathspecs`)
+devolvieron **`0` para los cinco**. Son los dos arreglos que la documentación de git ofrece para
+exactamente ese problema, de modo que **tenían toda la pinta de ser la respuesta correcta**, y fallan
+PERMISIVO: informan de que nadie tocó nunca la licencia.
+
+🔴 **Por qué el cero uniforme es la señal.** Un mundo real es desigual. Si cinco repositorios con
+historias, tamaños y convenciones distintas devuelven exactamente el mismo `0`, la explicación
+parsimoniosa no es que los cinco coincidan: es que la consulta no llega al dato. **El `p1119` ya había
+medido una versión de esto con `curl` (`#407`); lo de hoy lo generaliza fuera de la red y a una
+herramienta que sí tiene bits para otras preguntas.**
+
+🟢 **Cómo se aplica, en una línea:** antes de publicar un `0`, **ejecuta el mismo operador contra un
+caso que SABES positivo**. Aquí ese caso fue `frappe/lms`, cuya verdad se estableció aparte con
+`git log -- license.txt` nombre a nombre: `3` commits. Un operador que da `0` donde la verdad es `3`
+queda descartado sin discusión.
+
+⚠️ **Relación con `Pattern 53` y con `Pattern 55`.** `53` dice que un cero del instrumento barato hay
+que repetirlo con el caro; **`56` añade la asimetría que faltaba: no todos los ceros son igual de
+sospechosos, y la UNIFORMIDAD es la pista.** `55` pide dimensionar el control como el dato;
+**`56` pide que el control tenga SIGNO CONOCIDO.** Un control negativo prueba que el instrumento no
+inventa; **un control POSITIVO prueba que el instrumento ve — y es el que faltaba.**

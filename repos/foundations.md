@@ -5701,3 +5701,75 @@ discriminante CERO (ver `81-L7`).**
 🔵 **`5` filas porque hay `5` que cumplen las tres condiciones a la vez (permisiva + verificada en
 bytes + masa). No se rellena hasta una cifra bonita:** la cohorte tiene `19` ficheros `MIT` más, casi
 todos de `< 600` ficheros, y están en el censo acumulado de los `81` pases.
+
+## Pase 82 (`p1120`, 2026-12-21) — 🥇🥇🥇 EL COSTE DE UN CLON PARCIAL NO ES PROPIEDAD DE LA BANDERA, ES PROPIEDAD DE LA CONSULTA: EL MISMO ÁRBOL CUESTA `714 MB` O `12 MB` SEGÚN LO QUE LE PREGUNTES DESPUÉS
+
+🔴 **El `p1119` tituló que «el operador que esta KB llevaba cinco pases llamando demasiado caro cuesta
+`808 KB` en vez de `1 GB`». Este pase ejecutó ese mismo operador sobre `17` árboles y la cifra NO se
+reproduce — pero la causa no es que el `p1119` midiera mal: es que midió el CLON y la factura la pasa
+la CONSULTA.**
+
+**Medido, no estimado.** `git clone --filter=blob:none --no-checkout` seguido de
+`git log --all --pretty=format: --name-only --diff-filter=A`, que es lo que hace falta para
+descubrir **qué nombres de fichero de licencia han existido alguna vez**:
+
+| Árbol | Tamaño del clon con `--filter=blob:none` + `--all --name-only` |
+|---|---|
+| `ILIAS-eLearning/ILIAS` | **`714 MB`** (y seguía creciendo cuando se detuvo) |
+| `chamilo/chamilo-lms` | `262 MB` |
+| `HKUDS/DeepTutor` | `185 MB` |
+
+Y el MISMO operador de clonado, con la consulta ACOTADA (nombres literales, sin `--all`, sin
+`--name-only`):
+
+| Árbol | Tamaño del clon |
+|---|---|
+| `GibbonEdu/core` | `12 MB` |
+| `frappe/lms` | `11 MB` |
+| `openeducat/openeducat_erp` | `3,0 MB` |
+| `GarethManning/education-agent-skills` | `0,4 MB` |
+| `Nutlope/llamatutor` | `0,3 MB` |
+
+📌 **`82-L3`: `--filter=blob:none` deja de ser barato en el instante en que pides nombres de fichero
+sobre TODA la historia, porque `--name-only` obliga a rellenar todos los árboles que el filtro
+acababa de no descargar. Factor medido entre las dos consultas sobre árboles comparables: `~58×`, y
+sobre `ILIAS` frente a su propio coste acotado, dos órdenes de magnitud.** ⇒ 🔴 **El presupuesto que
+un pase publica para un operador NO es heredable sin la consulta que lo acompaña. `G1118-7` se
+presupuestó dos veces (`5,6 GB` en el `p1118`, «barata» en el `p1119`) y las dos cifras eran del
+clon, no del trabajo.**
+
+### 🥇🥇🥇 CUATRO OPERADORES PARA LA MISMA PREGUNTA, Y TRES ESTÁN ROTOS — DOS DE ELLOS FALLAN PERMISIVO
+
+La pregunta es trivial: *¿qué commits tocan el fichero de licencia?* Medida sobre los mismos cinco
+árboles, con la verdad establecida aparte (`git log -- license.txt` nombre a nombre):
+
+| Árbol | `'LICEN[CS]E*'` | `:(icase)LICEN[CS]E*` | `--icase-pathspecs 'LICENSE*'` | **lista LITERAL** | fichero en `HEAD` |
+|---|---|---|---|---|---|
+| `frappe/lms` | `0` 🔴 | `0` 🔴 | `0` 🔴 | **`3`** 🟢 | `license.txt` |
+| `frappe/education` | `0` 🔴 | `0` 🔴 | `0` 🔴 | **`1`** 🟢 | `license.txt` |
+| `openeducat/openeducat_erp` | `2` 🟢 | `0` 🔴 | `0` 🔴 | **`2`** 🟢 | `LICENSE` |
+| `GibbonEdu/core` | `4` 🟢 | `0` 🔴 | `0` 🔴 | **`4`** 🟢 | `LICENSE` |
+| `GarethManning/education-agent-skills` | `1` 🟢 | `0` 🔴 | `0` 🔴 | **`1`** 🟢 | `LICENSE` |
+
+- 🔴 **Mina `#410`** — el *pathspec* de corchetes `'LICEN[CS]E*'` es **SENSIBLE A MAYÚSCULAS** y no ve
+  `license.txt`. **Cero falso en `2` de `5` árboles.**
+- 🔴🔴 **Mina `#411`, y es la grave** — `:(icase)` y `--icase-pathspecs`, que son los DOS arreglos que
+  la documentación de git ofrece para exactamente esto, **devuelven `0` para TODOS los árboles**: no
+  componen con el glob de corchetes. ⇒ **Dos «arreglos» con pinta de autoridad, CERO bits, y fallan
+  PERMISIVO: informan de que nadie tocó nunca la licencia.** 🟢 **Sólo la enumeración LITERAL de
+  nombres coincide con la verdad, y se verificó contra un tercer instrumento independiente.**
+
+📌 **`82-L4`: cuando un instrumento devuelve `0` para TODA la población, la primera hipótesis no es
+que la población sea cero — es que el instrumento no está preguntando nada. Un cero UNIFORME es más
+sospechoso que un cero disperso.** Controles `N3` y `N3b` de la puerta.
+
+### Lo que esto obliga sobre el corpus de cimientos
+
+🟢 **`Nutlope/llamatutor` (`MIT` según la API) NO TIENE FICHERO DE LICENCIA EN LA RAÍZ, y nunca lo
+tuvo: `0` commits tocando cualquiera de los `18` nombres literales.** La concesión que esta KB le
+atribuye no está respaldada por ningún byte servido por el repositorio. **Se declara: la fila no se
+borra, se MARCA, porque «no hay fichero» no es «no hay licencia» — pero tampoco es prueba de nada.**
+🟢 **`frappe/education` sirve `19 B` (`License: GNU GPL V3`) y `frappe/lms` sirvió `12 B`
+(`License: MIT`) en su primer commit. Son concesiones DECLARADAS, no cuerpos canónicos, y la puerta
+las clasifica con el sufijo `(1L)` para que nunca se confundan con un texto íntegro** (asertos `B1`,
+`B2`, `B3`).

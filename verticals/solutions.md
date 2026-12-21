@@ -3865,3 +3865,77 @@ coinciden en que **ningún LMS de ancla trae SIS** y en que la integración real
 **LTI** (lanzamiento de curso) y **OneRoster** (sincronización de matrícula). **Ésos son los dos
 contratos sobre los que se enchufa un agente sin tocar el núcleo GPL del LMS** — y por tanto la
 forma de usar Moodle en un encargo sin heredar su copyleft. Ver `P781`.
+
+## Pase 82 (`p1120`, 2026-12-21) — 🥇🥇🥇 LA CAPA DE PLATAFORMA NO MUEVE SU CONCESIÓN Y LA CAPA DE AGENTE SÍ: `0` DE `8` PLATAFORMAS FRENTE A `4` DE `6` AGENTES, Y LOS CUATRO VAN HACIA EL COPYLEFT
+
+🔵 **El `p1119` dejó abierta la nominación 1: ¿el relicenciamiento de `DeepTutor` es una CLASE o un
+SINGLETON? El umbral se declaró en el sobre ANTES de medir: `≥ 3` de la población ⇒ CLASE.**
+🟢 **Medido sobre `17` árboles: `5` cambiaron de concesión ⇒ `29,4 %` ⇒ CLASE. `82-P1` ACIERTO.**
+
+**Y el corte no cae donde se esperaba. Cae entre las dos CAPAS de este plano:**
+
+| Capa | Árboles censados | Con cambio de concesión |
+|---|---|---|
+| Plataforma / LMS / SIS / ERP | `8` (`chamilo`, `openeducat_erp`, `GibbonEdu/core`, `H5P-Nodejs-library`, `PrairieLearn`, `kolibri`, `openSIS-Classic`, `frappe/education`) | 🟢 **`0`** |
+| Agente educativo | `6` (`DeepTutor`, `tutor-gpt`, `ChatTutor`, `human-skill-tree`, `OATutor`, `BloomTutor`) | 🔴 **`4`** |
+| Caso a caballo | `1` (`frappe/lms`: aplicación joven sobre *framework* maduro) | 🔴 **`1`** |
+
+📌 **`82-L5`: la rotación de licencia es propiedad de la CAPA, no del plano. Un LMS que lleva una
+década sirviendo el mismo `GPL-3.0` es un activo con riesgo de concesión ESTABLE; un agente de dos
+años no lo es, y la diligencia que basta para el primero NO basta para el segundo.** 🔴 **Para un
+encargo esto se traduce en una frase: la licencia permisiva de un agente educativo es un HECHO de
+hoy, no una propiedad del proyecto.**
+
+### Los cinco cambios, con fecha y dirección
+
+| Repo | De | A | Cuándo | Dirección |
+|---|---|---|---|---|
+| `HKUDS/DeepTutor` | `AGPL-3.0` (`34.523 B`) | `Apache-2.0` (`11.408 B`) | `2026-03-24`, en un commit titulado «update» | 🟢 hacia permisiva |
+| `frappe/lms` | `MIT` (`License: MIT`, `12 B`) | `AGPL-3.0` (`34.523 B`) | `2021-05-03` → `2021-10-27` | 🔴 hacia copyleft |
+| `plastic-labs/tutor-gpt` | `MIT` (`1.069 B`) | `GPL-3.0` (`35.149 B`) | `2023-06-12`, **`13` días después de publicar el primero** | 🔴 hacia copyleft |
+| `HugeCatLab/ChatTutor` | `MIT` | `AGPL-3.0` (`34.522 B`) | — | 🔴 hacia copyleft |
+| `24kchengYe/human-skill-tree` | `MIT` | `AGPL-3.0` (**`1.134 B`: forma CORTA, no el cuerpo canónico**) | — | 🔴 hacia copyleft |
+
+🥇🥇 **`82-P2` ACIERTO Y POR GOLEADA: predije `≥ 1` cambio en dirección permisiva→copyleft y hay
+`4` de `5`. El caso de `DeepTutor`, que el `p1119` tituló, es el ÚNICO que va al revés — es decir, el
+pase anterior generalizó desde la excepción.** 🔴 **Se dice sin suavizarlo: el titular del `p1119` era
+correcto en el hecho y engañoso en la forma, porque presentaba como tendencia lo que la población
+completa muestra como contracorriente.**
+
+🟢 **`13` días es el dato más accionable de la tabla.** `plastic-labs/tutor-gpt` publicó `MIT` el
+`2023-05-30` y `GPL-3.0` el `2023-06-12`. **Una diligencia hecha en esa ventana habría registrado
+`MIT` y habría sido cierta y obsoleta a la vez.** ⇒ 📌 **Obligación nueva que este pase propone para
+la KB: toda celda de licencia de un agente lleva la FECHA en que se leyeron los bytes, no sólo la
+concesión.**
+
+### 🔴 `82-P4` ACIERTO: contar *commits* sobre el fichero sobrestima los cambios de concesión
+
+**`PrairieLearn/PrairieLearn` tiene `9` commits que tocan `LICENSE` y `0` cambios de concesión**
+(crece el preámbulo de copyright: `36.939 B` → `36.983 B` → `37.237 B`, `AGPL-3.0` las tres veces).
+**`learningequality/kolibri`: `7` commits, `0` cambios, `MIT` constante.** ⇒ **`16` commits que un
+censo por recuento habría publicado como `16` relicenciamientos.**
+
+🔴 **Y estos dos casos cazaron un defecto de MI PROPIO ARREGLO (mina `#412`): anclar el clasificador
+al título en las primeras `6` líneas falla cuando el proyecto pone un preámbulo de copyright ENCIMA
+del título, que es justo lo que hacen `PrairieLearn` y `kolibri`. La primera versión del arreglo los
+marcó como CAMBIO. Se corrigió marcando la respuesta degradada con el sufijo `?cuerpo` y tratándola
+como la MISMA concesión base** (asertos `N4`, `N4b`, `N4c`). **El arreglo de `#409` fabricó `#412`:
+es la tercera vez en esta KB que un arreglo de clasificador engendra su propio falso positivo.**
+
+### Plataformas: lo que un encargo puede tomar hoy, con la concesión leída por TÍTULO
+
+| Plataforma | Repo | Licencia leída por TÍTULO | Nota para Globant |
+|---|---|---|---|
+| Moodle | `github.com/moodle/moodle` | `GPL-3.0` (`COPYING.txt`, `35.147 B` canónico) | LMS de referencia; el *plugin* nuevo de este pase se enchufa aquí |
+| Chamilo | `github.com/chamilo/chamilo-lms` | `GPL-3.0` | **`3` nombres de fichero de licencia a lo largo de su historia** (`LICENSE`, `LICENSE.md`, `license.txt`) |
+| OpenEduCat | `github.com/openeducat/openeducat_erp` | `LGPL` | ERP/SIS/LMS sobre Odoo; `LGPL` es más manejable que `GPL` para módulos |
+| Gibbon | `github.com/GibbonEdu/core` | 🔴 **`GPL-3.0`, NO `AGPL-3.0`** (corregido este pase) | SIS escolar |
+| H5P (Node) | `github.com/Lumieducation/H5P-Nodejs-library` | 🔴 **`GPL-3.0`, NO `AGPL-3.0`** (corregido este pase) | contenido interactivo embebible |
+| openSIS Classic | `github.com/OS4ED/openSIS-Classic` | 🔴 **`GPL-3.0`, NO `AGPL-3.0`** (corregido este pase) | SIS |
+| PrairieLearn | `github.com/PrairieLearn/PrairieLearn` | `AGPL-3.0` (con preámbulo propio encima del título) | evaluación con generación de variantes |
+| Kolibri | `github.com/learningequality/kolibri` | 🟢 **`MIT`**, constante en `7` commits | **la única plataforma PERMISIVA del censo, y es la pensada para baja conectividad** |
+| learnhouse | `github.com/learnhouse/learnhouse` | 🔴 `AGPL-3.0` (`34.523 B`) | **nueva este pase**; copyleft de red ⇒ no vale de base SaaS |
+| Wisepen | `github.com/Oriole-FDU/Wisepen` | 🔴 **`BUSL-1.1` — NO es código abierto** | **nueva este pase**; se autodescribe «open-source» y no lo es |
+
+🟢 **El ancla permisiva sigue siendo `kolibri`, y el decimoquinto pase consecutivo sin un LMS
+permisivo de porte completo se confirma: de `10` plataformas, `1` es permisiva.**
