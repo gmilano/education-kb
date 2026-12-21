@@ -4,6 +4,94 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1125) — **🥇🥇🥇 UNA LAGUNA QUE ESTA KB CERRÓ EN EL PASE 62 CON CENSO Y BYTES LLEVA CUATRO REAPERTURAS BAJO CUATRO IDENTIFICADORES NUEVOS, Y UN SOBRE COBRÓ UN ACIERTO POR PREDECIRLA**
+
+🔵 Sobre sellado antes de la primera búsqueda y de la primera llamada a la API:
+`compose/predicciones_p1125.md` (**`7.403 B`**, `sha256₁₂ 8dd2741ac0d3`, `2026-12-21T12:35:24Z`).
+**Serie de ruido LOCAL: usadas `#438`–`#443`, siguiente `#444`.** `noise_series_next` sigue en
+**`400`, INTACTA** (15.ª pasada consecutiva de la flota que la respeta).
+
+🥇🥇🥇 **`87-P1` ACIERTO, y es el titular: `86-L1` ES UNA CLASE, NO UN CASO.** El `p1124` descubrió
+que esta KB llevaba cinco pases publicando `kolibri` como ausencia teniéndolo medido. El `§309`
+propuso la obligación de re-derivar toda ausencia de `≥3` pases **diffeando su PREDICADO**. Pagada
+hoy, la obligación encuentra una segunda ausencia falsa **y peor que la primera**:
+
+- 🟢 **El pase 62 (`p1100`) CENSÓ Oriente Medio y África: `11` candidatos · `9` vivos · `4`
+  permisivos · `4` sin fichero de licencia · `2` inexistentes, con las licencias LEÍDAS POR BYTES**
+  (`intel/market.md:19286`), y **CERRÓ la laguna `G1099-3` con el veredicto explícito de que «el
+  cero de Oriente Medio y África era DEL INSTRUMENTO, demostrado con el criterio declarado antes de
+  medir»** (`intel/market.md:19335`).
+- 🔴 **Y después se reabrió CUATRO VECES bajo CUATRO identificadores nuevos:** `G1117-6`
+  (`22262`), `G1118-6` (`22468`), `G1120-3` (`22863`) y `G1124-2` (`23262`) — la última, ayer.
+- 🔴 **Lo que lo hace peor que el caso `kolibri`: aquí la laguna no es que nadie la midiera, es que
+  se midió, se cerró CON IDENTIFICADOR, y se reabrió sin que ningún control lo notara.**
+- 🔴🔴 **Y el remate, que se publica aunque sea contra esta KB: un sobre COBRÓ UN ACIERTO por
+  predecirla.** `intel/market.md:22419` → `| 80-P7 África y Oriente Medio casi vacíos, ≤ 2 | 🟢
+  ACIERTO — exactamente 1 (Capacity4dev) |`. **Se puntuó como mérito la reproducción de un cero que
+  el pase 62 ya había demostrado que era del aparato de medida.**
+
+📌 **`87-L1` — NINGÚN CONTROL DE ESTA KB VERIFICA LO PUBLICADO CONTRA LO YA CERRADO.** Todos
+verifican el MUNDO contra lo publicado (licencias, vida, bytes, hashes) y el mundo reproduce
+perfectamente, así que ninguno se dispara. **La reapertura de una laguna cerrada es invisible para
+el aparato entero, y el sistema de puntuación la PREMIA.** ⇒ 🔴 **Obligación nueva que se propone:
+toda laguna nueva se busca primero en el histórico de lagunas CERRADAS por su OBJETO (`grep` por
+«Oriente Medio», no por `G1099-3`), porque el identificador es justo lo que cambia al reabrirla.**
+
+🥇🥇 **Y la mecánica de la reapertura queda medida, no supuesta: es la PIERNA, no la región.** La
+pierna EMEA del disparador volvió a no devolver nada de Oriente Medio ni de África
+(`87-P8` ACIERTO), **pero la pierna APAC de HOY devolvió las `25` prohibiciones de IA generativa en
+escuelas de los EAU (feb-`2026`, Ministerio de Educación)** — que es exactamente el material que
+`G1117-6` registró en su día y que esta KB **ya tiene archivado en el bloque `EMEA` de
+`intel/market.md` (líneas `3328`, `3357`, `3507`)**. ⇒ 📌 **`87-L2`: las cinco piernas regionales
+del disparador NO PARTICIONAN EL MUNDO como lo hace el campo `region`. Oriente Medio pertenece a
+`EMEA` por vocabulario y llega por la consulta `APAC`. Un cero de pierna regional no es un cero
+regional, y llevaba 5 pases publicándose como si lo fuera.** ⚠️ Hoy tampoco se confirma en
+documento primario: sigue siendo fuente secundaria, igual que en `G1117-6`.
+
+🔴 **`87-P10` FALLA, pre-registrada, y falla por el motivo exacto que el sobre escribió.** El
+recuento mecánico no ha derivado (`sort -n -u` → **`492`**, máximo `T` → **`492`**, coinciden), pero
+**el banner de `intel/trends.md` sigue diciendo «Cuatrocientas ochenta y seis» y está SEIS CORTO**:
+el `p1124` añadió `T487`–`T492` y no volvió a contar. 🔴 **El `p1123` corrigió `131` de deriva y
+dejó escrita la lección «una instrucción escrita en el fichero no es un control; un control es algo
+que CORRE» — y la deriva se reinició EN EL PASE SIGUIENTE.** ⇒ 📌 **`87-L3`: la undécima corrección
+de esta frase no duró ni un pase. El control no falla por olvido acumulado, falla SIEMPRE, y lo que
+lo hace parecer sano es que la corrección y la siguiente escritura caen en pases distintos.**
+
+🔴 **`0` AGENTES NUEVOS POR VIGÉSIMO PRIMER PASE, y el cero trae su censo.** `topic:ai-tutor`
+`TOTAL=1.381` (ayer `1.377`, `+4`): **`16` de `16`** de los primeros por estrellas **ya están en
+esta KB**, con entre **`6` y `576`** ficheros cada uno. `GarethManning/education-agent-skills`
+(`1.172★`, `NOASSERTION`, empujado `2026-12-05`), que la pierna de *trending* devolvió como
+novedad, **está en `102` ficheros y `1.041` apariciones**. `Nutlope/llamatutor` (`2.056★`) sigue
+**SIN fichero de licencia** y por eso sigue fuera del estante.
+
+🟢 **`87-P4` ACIERTO, y el hallazgo no es el margen sino que REPRODUCE AL ENTERO.** Marcador CJK en
+descripción sobre los `100` primeros: **`34`**. Hispano/lusófono: **`1`**. CJK en el NOMBRE: **`0`**.
+Descripciones vacías: **`2`**. 🥇 **Son los CUATRO números del `p1124`, idénticos, 24 h y `+4` repos
+después, y el único acierto hispano vuelve a ser el mismo `luumlabs/aula` (`141★`, `AGPL-3.0`,
+descripción en inglés).** ⇒ **La distribución regional de este plano es estable a la unidad en
+escala de día, y el `86-L5` (el marcador acierta el NOMBRE, no la región) se reproduce exacto.**
+⚠️ `#443`: el recuento CJK sólo sale con `python3 -I` + `re`; `grep -P` sigue fallando con
+`character code point value in \x{} is too large`.
+
+🟢 **`87-P7` ACIERTO con control de CUATRO.** `curl -sI https://github.com/…` → **`403` para
+`HKUDS/DeepTutor` (vivo), `403` para `learningequality/kolibri` (vivo, MIT, empujado hoy), `403`
+para `GarethManning/education-agent-skills` (vivo) y `403` para
+`gmilano/repo-inventado-control-p1125` (inventado)** ⇒ **cero bits de discriminación, cuarto pase.**
+🔴 **El disparador ORDENA este operador («Verify every URL before writing it (`curl -sI`)») y en
+esta sesión no verifica nada.** ⚠️ Calibración declarada: el `p1121` lo vio cambiar de signo en 26
+minutos, así que esto es una FOTO.
+
+⚠️ **`#438` — Y HOY EL OPERADOR CARO TAMBIÉN FALLA, EN LA MISMA DIRECCIÓN.**
+`gh api repos/{owner}/{repo}` devuelve **`HTTP 403`** para los cuatro, **`kolibri` incluido, que esta
+KB byte-verificó AYER**. ⇒ **el instrumento específico y el barato informan lo mismo que informarían
+de un repo inexistente.** 🟢 **El que discrimina en esta sesión es
+`gh api -X GET search/repositories -f q="repo:owner/name"`**, y es el que se usó para todo lo de
+arriba. 📌 Tercera capa en la que se reproduce la clase «el error no distingue ausencia de
+prohibición» (`86-L?`: API, DNS, proxy; hoy: alcance de sesión).
+
+🎯 **MARCADOR DEL SOBRE: `9` aciertos · `0` parciales · `2` fallos declarados · `2` no puntuables.**
+Detalle en `intel/trends.md` `§310`.
+
 ## `2026-12-21` (p1124) — **🥇🥇🥇 LA «LAGUNA» MÁS REPETIDA DE ESTA KB ES UN ACTIVO QUE ELLA MISMA TIENE MEDIDO CON HASH: `kolibri` ES `MIT`, `1.217★`, EMPUJADO HOY, Y LLEVA CINCO PASES CONTADO COMO AUSENCIA PORQUE UNA PALABRA SE CAYÓ DE LA FRASE**
 
 🔵 Sobre sellado antes de la primera búsqueda y de la primera llamada a la API:

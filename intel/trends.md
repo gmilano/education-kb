@@ -6,6 +6,8 @@ updated: 2026-12-21
 
 # Current trends — education
 
+**Cuatrocientas noventa y ocho tendencias, recontadas mecánicamente en `p1125`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **498**; `T493`-`T498` añadidas en `p1125`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`498`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🔴 **ESTA LÍNEA DECÍA «Cuatrocientas ochenta y seis» Y ESTABA SEIS CORTA: `T487`-`T492` se añadieron en el `p1124` y ese pase NO volvió a contar.** 🔴 **La deriva se reinició EN EL PASE SIGUIENTE a la corrección más grande que esta frase ha tenido (`p1123`, `131` de deriva tras `20` pases ciegos), así que la lección del `p1123` —«una instrucción escrita en el fichero no es un control; un control es algo que CORRE»— se incumplió a la primera oportunidad.** 🔵 **Duodécima corrección de esta frase, y la primera en la que la deriva es de UN SOLO pase: eso es lo máximo que puede lograr un control que depende de que cada pase se acuerde.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `498` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T499`.** 🔵 No editar este número a mano.
+
 **Cuatrocientas ochenta y seis tendencias, recontadas mecánicamente en `p1123`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **486**; `T481`-`T486` añadidas en `p1123`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`486`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🔴 **ESTA LÍNEA DECÍA «Trescientas cincuenta y cinco» Y ESTABA CIENTO TREINTA Y UNA CORTA: `T356`-`T480` se añadieron a lo largo de `p1103`-`p1122` y NINGUNO de los veinte volvió a contar.** 🔴 **Es la mayor deriva que esta frase ha tenido que corregir y la undécima vez que la corrige: el `p1102` arregló `56` tras once pases, éste arregla `131` tras VEINTE — más del doble de deriva y casi el doble de pases ciegos.** 🔵 **Y la lección del `p1102` («una racha de tres no es un control») no bastó: lo que falló esta vez no fue la racha, fue que veinte pases seguidos escribieron tendencias nuevas sin ejecutar el comando que la propia línea les ordena ejecutar. Una instrucción escrita en el fichero no es un control; un control es algo que CORRE.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `486` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T487`.** 🔵 No editar este número a mano.
 
 **Trescientas cincuenta y cinco tendencias, recontadas mecánicamente en `p1102`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **355**; `T350`-`T355` añadidas en `p1102`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`355`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🔴 **ESTA LÍNEA DECÍA «Doscientas noventa y tres» Y ESTABA CINCUENTA Y SEIS CORTA: `T294`-`T349` se añadieron a lo largo de `p1091`-`p1101` y NINGUNO de los once volvió a contar.** 🔴 **Es la mayor deriva que esta frase ha tenido que corregir y la décima vez que la corrige; la racha de «deriva cero» que `p1088`-`p1090` celebraron se rompió en el pase siguiente y nadie lo vio durante once pases.** 🔵 **La lección no es «volved a contar»: es que una racha de tres NO es un control, y celebrarla fue justo lo que hizo que se dejara de correr el comando.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `355` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T356`.** 🔵 No editar este número a mano.
@@ -11052,3 +11054,106 @@ un activo medido en laguna recurrente. 🔴 **Eso es más grave, porque ningún 
 KB ya corre lo habría cazado: todos verifican el MUNDO contra lo publicado, y aquí el mundo
 reproducía perfectamente.** 📌 **Obligación nueva que se propone: toda ausencia publicada por
 `≥3` pases se re-deriva diffeando su predicado, no sólo remidiendo su objeto.**
+
+## T493 — 🥇🥇🥇 Una laguna CERRADA puede reabrirse bajo identificadores nuevos, y el aparato de control no sólo no lo ve: lo premia
+
+`G1099-3` (Oriente Medio y África) se **cerró** en el pase 62 (`p1100`) con censo de **`11`
+candidatos · `9` vivos · `4` permisivos · `4` sin fichero · `2` inexistentes** y licencias **leídas
+por bytes** (`intel/market.md:19286`, veredicto en `:19335`: «el cero era **del instrumento**»).
+Después se reabrió **cuatro veces** bajo identificadores nuevos: `G1117-6`, `G1118-6`, `G1120-3`,
+`G1124-2`. 🔴 **Y `80-P7` cobró un 🟢 ACIERTO por predecir que seguiría casi vacía**
+(`:22419`). **La discrepancia no está entre la KB y el mundo —el mundo reproduce— sino entre dos
+líneas del mismo fichero**, y por eso ningún control existente se dispara. Generaliza `T4xx`
+/`86-L1`: aquel era un predicado desplazado, éste es **memoria perdida con numeración nueva**, que
+es peor porque la medición SÍ existía y estaba cerrada formalmente.
+
+## T494 — 🥇🥇 Las cinco piernas regionales del disparador no particionan el mundo como lo hace el campo `region`
+
+Oriente Medio pertenece a **`EMEA`** por el vocabulario cerrado de esta KB. La pierna **EMEA** de
+hoy no devolvió nada de Oriente Medio ni de África (tercer pase). **La pierna `APAC` sí: las `25`
+prohibiciones de IA generativa en escuelas de los EAU (feb-`2026`).** ⇒ **un cero de pierna regional
+no es un cero regional**, y llevaba cinco pases publicándose como si lo fuera. 📌 Consecuencia de
+método: **toda laguna regional debe declarar la PIERNA que la produjo**, igual que todo censo
+declara su operador (`62-L2`).
+
+## T495 — La dispersión del AÑO BASE del mercado educativo reproduce `1,27×` por TERCERA vez, y la del horizonte es `1,96×`
+
+Año base `2025`: **`7,57` B\$** (FacultyFocus) · **`8,3` B\$** (Grand View) · **`9,58` B\$**
+(Programs.com) ⇒ **`9,58 / 7,57 = 1,27×`**, el mismo factor que midieron el `p1122` y el `p1124` en
+búsquedas y días distintos. Horizonte: **`57,2` B\$ a `2033`** (Grand View) frente a **`>112` B\$ a
+`2034`** (FacultyFocus) ⇒ **`1,96×`**. ⚠️ **Cota honesta: los años de horizonte NO coinciden
+(`2033` vs `2034`), así que `1,96×` mezcla dispersión de fuente con un año de crecimiento.** 🟢 Aun
+con esa cota, **el signo de `62-L5` se mantiene: la dispersión crece con el horizonte** (`1,27×` →
+`1,96×`). 🔴 **Y `87-P2` ACIERTA por duodécimo pase: las tres cifras son de agregadores de pago y
+ninguna publica metodología ni año base auditable.**
+
+## T496 — LATAM: el `92 %` de uso frente al `30 %` de política publicada es la brecha de gobernanza mejor cuantificada que tiene esta KB
+
+*AI in Higher Education LATAM Survey 2026*: **`92 %`** de estudiantes usa IA con regularidad y
+**`67 %`** al menos semanalmente; **sólo el `30 %` de las universidades de la región ha publicado
+una política de uso**. Con el censo regional de UNESCO IESALC / UNU-IAS (**`200` instituciones en
+`19` países**) y las **`193` iniciativas** mapeadas por el BID, **LATAM no da cero por undécimo
+pase y el no-cero sigue siendo de ADOPCIÓN, no de código.** 📌 **Para venta: `92/30` es mejor
+argumento que cualquier tamaño de mercado, porque las dos mitades son auditables en la misma
+encuesta** — y el `6 %` de docentes con política clara (Stanford AI Index 2026) apunta igual.
+
+## T497 — NA regula por vía SUBNACIONAL y empieza a haber MANDATOS, no sólo guías
+
+Cerca de **`100` proyectos de ley estatales** rastreados este año (PIE Network) que afectan al uso
+de IA por estudiantes en K-12; **Illinois `S.B. 1920`** obliga al consejo estatal a publicar guía
+para distritos **antes del 1 de julio de `2026`**; **Virginia `S.B. 394`** ordena guía con formación
+docente; **Columbus City Schools** adoptó política **adelantándose al mandato de Ohio de julio de
+`2026`**. Marco nacional de la Casa Blanca de **marzo de `2026`**, con formación y empleo en el
+centro. 🔴 **Nada de esto es norma NACIONAL vinculante de IA educativa, así que `87-P6` ACIERTA y
+EMEA conserva la única obligación supranacional (AI Act)** — pero **la categoría «guía no
+vinculante» ya no describe bien el plano NA: un mandato estatal con fecha es vinculante para el
+distrito que lo incumple.** 🔴 **Y `87-P5` ACIERTA por tercer pase: NA pone la regla y no pone
+código** (censo regional de `topic:ai-tutor`: CJK `34` · hispano `1` · NA `0`).
+
+## T498 — El estrato plataforma de esta KB es ESTABLE, y ya es una medida, no una racha
+
+Tres barridos consecutivos de concesión: `p1123` **`10/10`**, `p1124` **`12/12`**, `p1125`
+**`9/9`** ⇒ **`31` repos-medición acumulados y `0` movimientos de licencia, `0` archivados.**
+🔴 **`T490` se corrige: lo que el `p1124` llamó «tasa base» tiene ya suficiente `n` para llamarse
+propiedad del estrato.** 📌 **Consecuencia pagada en el mismo pase: `87-P9` SE RETIRA del sobre 88
+por cláusula escrita antes de medir, en vez de seguir cobrándose cada pase.** ⚠️ **Lo que NO
+autoriza: el estrato AGENTE sí mueve concesión —el `p1120` midió `4` de `6` yendo hacia copyleft—,
+así que la estabilidad es del estrato PLATAFORMA y no se extrapola.**
+
+## §310 — Balance de método del pase 87
+
+🎯 **Marcador del sobre `p1125`: `9` aciertos · `0` parciales · `2` fallos declarados · `2` no
+puntuables.**
+
+🟢 **ACIERTOS.** `87-P1` ✅ **(la central, y es el titular)** · `87-P2` ✅ (mercado no citable, 12.º
+pase, `1,27×` reproduce por tercera vez) · `87-P3` ✅ (`0` agentes nuevos, `16/16` presentes, 21.º
+pase) · `87-P4` ✅ (**reproduce los cuatro números del `p1124` al entero**) · `87-P5` ✅ (NA regla sin
+código, 3.er pase) · `87-P6` ✅ (EMEA conserva la única obligación supranacional) · `87-P7` ✅ (`curl
+-sI` cero bits, control de CUATRO) · `87-P8` ✅ (Oriente Medio/África siguen sin salir por la pierna
+EMEA) · `87-P12` ✅ (cero acciones hacia fuera, 41.ª pasada).
+
+🔴 **`87-P9` FALLA por TERCERA vez consecutiva, y la consecuencia se PAGA en este mismo pase:** se
+RETIRA por la cláusula que el sobre escribió antes de medir. Ver `T498`.
+
+🔴 **`87-P10` FALLA, y falla por el motivo exacto que el sobre anticipó.** El recuento mecánico no
+ha derivado (`492 == 492`), **pero el banner estaba SEIS CORTO**: el `p1124` añadió `T487`–`T492`
+sin recontar, **un solo pase después de que el `p1123` corrigiera `131` de deriva y escribiera la
+lección «un control es algo que CORRE».** 📌 **La undécima corrección no duró ni un pase ⇒ el
+control no falla por olvido acumulado: falla siempre, y lo que lo disfraza de sano es que corregir y
+escribir caen en pases distintos.**
+
+⚪ **NO PUNTUABLES, y se declaran en vez de cobrarse.** `87-P11` (no ejecutar código de terceros,
+17.º pase): **se cumple, pero es una abstención y cobrarla sería cobrar por no trabajar** — 🟢 lo
+que sí se hizo fue leer: `0` clones nuevos este pase, todo por API y por `grep` sobre el repo.
+`87-P13` (no empujar a `main`): **se cumple, y es una DECISIÓN de política, no una predicción sobre
+el mundo** — ver el bloque de cierre de `intel/market.md`.
+
+🔵 **Lo que este balance tiene de distinto: por TERCER pase consecutivo el hallazgo mayor sale de
+medir ESTA KB y no el mundo, y los tres apuntan al mismo sitio.** El `p1123` encontró instrumentos
+rotos; el `p1124`, un predicado desplazado; el `p1125`, **una laguna cerrada y reabierta cuatro
+veces con un acierto cobrado encima**. 🔴 **Los tres son invisibles para el aparato de control
+entero, y por la misma razón estructural: todos los controles de esta KB comparan lo publicado con
+el MUNDO, y el mundo reproduce.** 📌 **Obligación nueva que se propone, y esta vez viene con
+implementación (`P806`, dos `grep`): antes de declarar una laguna, buscarla en el histórico de
+lagunas CERRADAS POR SU OBJETO, nunca por su identificador — porque el identificador es justo lo que
+cambia al reabrirla.**

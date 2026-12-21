@@ -12374,3 +12374,94 @@ a un cliente a forkear Moodle `GPL-3.0`. La frase correcta («hay `2` permisivos
 de `kolibri` para despliegues de baja conectividad —LATAM rural, África, Sur de Asia— y mantener el
 entregable relicenciable.** 🔴 **Cinco pases publicando la laguna al revés es cinco pases ofreciendo
 copyleft donde había permisivo.**
+
+## Recetas `P803`–`P806` — añadido `p1125`
+
+🔵 Sobre `compose/predicciones_p1125.md` (`7.403 B`, `sha256₁₂ 8dd2741ac0d3`) sellado antes de
+buscar. Series medidas EN CÓDIGO al abrir: último encabezado `P802`, último `Pattern 60`; **el
+siguiente `P` libre es `P807` y el siguiente `Pattern` es `62`.** ⚠️ **Recuento declarando OPERADOR
+(`62-L2`): `365` con el operador tolerante a comilla invertida, `194` con el estricto heredado.
+Ninguno de los dos es «el» número.**
+
+### `P803` — Pila K-12 para el Golfo, construida sobre la prohibición y no contra ella
+
+**Problema.** Los EAU publicaron en **feb-`2026`** **`25` prohibiciones** de IA generativa en
+escuelas (idoneidad por edad, privacidad, integridad académica, restricciones en examen). Es la
+norma más específica que esta KB tiene censada **fuera de EMEA-Europa**, y la mayoría de pilas de
+tutoría se diseñan para una política permisiva y luego se recortan.
+
+**Receta.** 1) Núcleo **[`learningequality/kolibri`](https://github.com/learningequality/kolibri)**
+(`MIT`, `1.217★`, empujado `2026-12-21`): *offline-first* y **`MIT`, así que el recorte por política
+se hace EN EL NÚCLEO sin obligación de publicar** — es la única pieza de ancla de esta KB que lo
+permite. 2) Capa de tutoría **fuera del proceso del LMS**, vía servicio LTI/REST, con
+**[`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor)** (`Apache-2.0`, `68.537★`) o
+**[`Li-Evan/BloomTutor`](https://github.com/Li-Evan/BloomTutor)** (`MIT`, `385★`) si se quiere
+taxonomía de Bloom explícita. 3) **Las `25` prohibiciones se compilan a una tabla de políticas
+leída en el borde del servicio**, no a `if`s repartidos: en examen el borde devuelve `deny` y el
+cliente no sabe por qué, que es justo lo que pide la restricción de integridad.
+🔴 **Límite declarado: las `25` prohibiciones están en esta KB por FUENTE SECUNDARIA y sin confirmar
+contra el texto del ministerio, desde `G1117-6` y otra vez hoy.** **Se diseña con ellas y se dice al
+cliente que el texto primario hay que leerlo en el encargo.**
+
+### `P804` — Credencial verificable de punta a punta, con los dos *slugs* corregidos
+
+**Receta.** Emisión y validación con
+**[`1EdTech/openbadges-validator-core`](https://github.com/1EdTech/openbadges-validator-core)**
+(`Apache-2.0`, `61★`) — 🔴 **ojo: esta KB lo publicaba como `IMSGlobal/…`, que ya no resuelve; IMS
+Global se renombró a 1EdTech** — y cartera del titular con
+**[`digitalcredentials/learner-credential-wallet`](https://github.com/digitalcredentials/learner-credential-wallet)**
+(`MIT`, `91★`). **Las dos permisivas ⇒ la pila entera se puede relicenciar en el entregable del
+cliente**, que es raro en este plano y es el argumento. **Wiring:** el validador corre como servicio
+*stateless* detrás del SIS; la cartera sólo habla con él por el perfil de verificación, nunca con la
+base de datos académica. **Estimación realista:** `3`–`5` semanas para emisión + verificación de un
+tipo de credencial; la integración con el SIS es el `70 %` del coste, no la criptografía.
+
+### `P805` — Captura de clase con capa de IA en la posición de licencia más cómoda de la KB
+
+**Receta.** **[`opencast/opencast`](https://github.com/opencast/opencast)** (`ECL-2.0`, `514★`) para
+captura y publicación de vídeo — 🔴 **y no `apereo/opencast`, que es el *slug* rancio que esta KB
+publicaba** — más transcripción y resumen como *workers* externos que consumen la cola de Opencast.
+🟢 **Por qué esta receta y no la misma sobre Moodle: `ECL-2.0` es Apache-2.0 con cláusula de patentes
+educativa**, así que **la capa de IA puede vivir DENTRO del proceso** sin arrastrar obligación de
+publicación, cosa que `GPL-3.0` (Moodle, Chamilo, H5P) no permite y que obliga al rodeo de `P497`
+Stage 3. ⚠️ **No se presente `ECL-2.0` a un cliente como «Apache 2.0»**: esta KB tiene medido tres
+veces que los agregadores lo aplanan **y siempre hacia lo más permisivo**.
+
+### `P806` — Puerta de laguna cerrada (correr ANTES de declarar una laguna nueva)
+
+**Problema, medido hoy.** `87-P1` encontró que `G1099-3` —Oriente Medio y África— **se cerró en el
+pase 62 con censo de `11` candidatos y licencias leídas por bytes, y se reabrió CUATRO veces bajo
+identificadores nuevos** (`G1117-6`, `G1118-6`, `G1120-3`, `G1124-2`), **y que un sobre llegó a
+COBRAR un acierto por predecirla** (`80-P7`). Ningún control existente lo vio, porque todos
+verifican el MUNDO contra lo publicado y el mundo reproducía.
+
+**Receta (ejecutable, sin API y sin terceros).** Antes de escribir `G<pase>-<n>`:
+
+1. Extraer el OBJETO de la laguna en lenguaje llano (`"Oriente Medio"`, `"LMS permisivo"`), **no su
+   identificador** — el identificador es justo lo que cambia al reabrirla.
+2. `grep -n "<objeto>" intel/market.md | grep -iE 'CERRADA|CERRADAS|cierra'` sobre el histórico.
+3. Si aparece **cualquier** cierre previo del mismo objeto: **está PROHIBIDO declararla nueva.** Se
+   escribe como **REAPERTURA**, citando el pase que la cerró y **qué medición de aquel pase se está
+   contradiciendo**.
+4. Si el cierre previo traía censo (números, bytes, *slugs*), **la reapertura debe explicar por qué
+   ese censo ya no vale** — y si no puede, lo que hay no es una laguna: es un estante sin promover,
+   que es `G1125-1`.
+
+**Coste:** dos `grep` por laguna. **Lo que habría evitado:** cuatro reaperturas, un acierto cobrado
+de más, y `4` repositorios permisivos sin promover durante `25` pases.
+
+## Pattern 61 — «**Una laguna cerrada puede reabrirse bajo un identificador nuevo sin que ningún control lo vea, porque todos los controles miran al mundo y el mundo reproduce — y el sistema de puntuación llega a PREMIARLO**»
+
+El `Pattern 60` dijo que un predicado desplazado convierte el activo de una base en su propia
+laguna. **Este pase mide la forma institucional de lo mismo, y es peor:** aquí no hubo desplazamiento
+de predicado, hubo **pérdida de memoria con numeración nueva**. La laguna se cerró con identificador
+(`G1099-3`), con censo y con bytes; cuatro pases posteriores la volvieron a abrir como si fuera
+inédita; **y el aparato de sobres, que es el control más fuerte de esta KB, le dio un 🟢 ACIERTO a
+quien predijo que seguiría vacía.**
+
+📌 **La lección operativa no es «recordad mejor».** Es que **un control que compara lo publicado con
+el mundo nunca puede detectar esta clase**, porque la discrepancia no está entre la KB y el mundo:
+está **entre la KB y la KB**, en dos líneas del mismo fichero (`19286` frente a `23262`). ⇒ **Hace
+falta una familia de controles distinta —KB contra KB, histórico contra presente— y `P806` es la más
+barata que existe: dos `grep`.** 🔴 **Y mientras no corra, el incentivo está invertido: predecir una
+ausencia conocida es la predicción más fácil de acertar que puede escribir un sobre.**

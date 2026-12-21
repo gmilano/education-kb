@@ -4137,3 +4137,46 @@ que `G1123-1` había invertido el signo. **Lo invertido era mi censo, por DOS ca
 dar el signo contrario. El operador correcto ya estaba escrito en `P797` y bastaba con ejecutarlo
 en vez de improvisar uno.** 🥇 **Hallazgo de 2.º orden: la receta que el pase anterior dejó escrita
 era más fiable que el instrumento que yo inventé para comprobarla.**
+
+## Pase 87 (`p1125`, 2026-12-21) — 🥇🥇 LA PIERNA DE PLATAFORMA DEVUELVE UN ÚNICO PROVEEDOR POR TERCER PASE Y ES `LGPL-3.0`, Y SUS DOS CIFRAS DE VENTA NO TIENEN FUENTE LOCALIZABLE — MÁS UN RENOMBRADO QUE MUEVE UNA FILA DE ESTE FICHERO A `ECL-2.0`
+
+🔵 Sobre `compose/predicciones_p1125.md` (`7.403 B`, `sha256₁₂ 8dd2741ac0d3`) sellado antes de la
+primera búsqueda. Ruido local `#438`–`#443`, siguiente `#444`.
+
+🔴 **La pierna de plataforma del disparador (`open source platform education ERP CRM MIT Apache`)
+vuelve a devolver UN SOLO PROVEEDOR, y vuelve a ser copyleft: OpenEduCat sobre Odoo, `LGPL-3.0`.**
+TERCERA reproducción exacta del resultado (`p1121`, `p1123`, hoy). 🔴 **Y la reproducción trae algo
+que los dos pases anteriores no midieron: de `10` resultados devueltos, los `10` son material del
+PROPIO proveedor** —glosario y páginas de producto en siete idiomas— **y la consulta, que pide
+literalmente `MIT Apache`, NO DEVOLVIÓ NI UNA CIFRA DE LICENCIA.**
+
+🔴 **Dos cifras de venta de ese material se dejan FUERA DE CITABLE, con el motivo dicho:** el
+**`60-80 %` de ahorro de coste total de propiedad** y la **«EDUCAUSE research»** que su web invoca
+**no tienen fuente localizable desde esta sesión**. 📌 **Un estudio citado sin referencia no es una
+fuente secundaria: es una cifra sin dueño, y en una propuesta la paga el estudio que la repite.**
+
+🟢 **El `87-P1` cierra, en cambio, el titular que este fichero llevaba cinco pases publicando mal, y
+hoy se escribe en positivo:** el LMS permisivo de ancla **existe, se llama
+[`learningequality/kolibri`](https://github.com/learningequality/kolibri)**, hoy reproduce `MIT`,
+`1.217★`, **empujado `2026-12-21`** — y lleva en este fichero desde la línea `63`. Lo que derivó no
+fue el mundo, fue el PREDICADO (`86-L1`).
+
+### Corrección de fila por renombrado de organización
+
+🔴 **`apereo/opencast` está RANCIO: el proyecto vive en
+[`opencast/opencast`](https://github.com/opencast/opencast) (`514★`), y su concesión es `ECL-2.0`.**
+Importa para este fichero más que un cambio de URL: **`ECL-2.0` es Apache-2.0 con cláusula de
+patentes educativa**, la misma familia que **`Sakai`**, y esta KB ya tiene medido —tres veces— que
+los agregadores la aplanan a «Apache 2.0» **y que el aplanamiento siempre redondea hacia lo más
+permisivo**. 🔵 Para una captura de clase en vídeo con capa de IA encima, `ECL-2.0` es **la
+posición más cómoda de toda la capa de plataforma de este fichero**, y hasta hoy estaba publicada
+bajo un *slug* que ya no resuelve. Igual corrección en `repos/foundations.md`:
+**`IMSGlobal/…` → `1EdTech/openbadges-validator-core`** (`Apache-2.0`, `61★`).
+
+### 🔴 Lo que este fichero NO puede ofrecer todavía, y ahora tiene nombre
+
+`G1125-1`: **`4` plataformas/repositorios PERMISIVOS de Oriente Medio y África, censados en el pase
+62 con licencias leídas por bytes, nunca promovidos a este fichero** porque la laguna que los
+contenía se reabrió cuatro veces como «vacía» (`G1117-6`, `G1118-6`, `G1120-3`, `G1124-2`) después
+de haberse CERRADO (`G1099-3`). **No se suben a la tabla sin re-resolver *slug* y releer bytes**, y
+por eso hoy no entran: una fila de este fichero se presenta a clientes.

@@ -4,6 +4,75 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1125) — **🥇🥇 `87-P9` FALLA POR TERCERA VEZ Y SE RETIRA POR CLÁUSULA DEL PROPIO SOBRE: `9/9` REPRODUCEN Y CERO CONCESIONES SE MUEVEN — Y LOS `3` «NO EXISTE» ERAN *SLUGS* MÍOS OTRA VEZ, CON DOS RENOMBRADOS DE ORGANIZACIÓN QUE ESTA KB PUBLICA RANCIOS**
+
+🔵 Sobre `compose/predicciones_p1125.md` (`7.403 B`, `sha256₁₂ 8dd2741ac0d3`) sellado antes de la
+primera búsqueda y de la primera llamada a la API.
+
+🔴 **`87-P9` FALLA, y es la TERCERA consecutiva** (`p1123` falló con `10/10`, `p1124` con `12/12`).
+Barrido de hoy por `gh api -X GET search/repositories`: **`9/9` reproducen concesión, `0` se
+movieron, `0` archivados.**
+
+| Repo | ★ | Licencia API | `pushed_at` | Veredicto |
+|---|---|---|---|---|
+| `HKUDS/DeepTutor` | `68.537` | `Apache-2.0` | `2026-12-21` | reproduce |
+| `moodle/moodle` | `7.733` | `GPL-3.0` | `2026-12-15` | reproduce |
+| `oppia/oppia` | `7.067` | `Apache-2.0` | `2026-12-21` | reproduce |
+| `learningequality/kolibri` | `1.217` | `MIT` | `2026-12-21` | reproduce |
+| `chamilo/chamilo-lms` | `1.062` | `GPL-3.0` | `2026-12-21` | reproduce |
+| `frappe/education` | `737` | `NOASSERTION` | `2026-12-21` | reproduce (`G1123-1` cerrada en `p1124`) |
+| `OS4ED/openSIS-Classic` | `355` | `NONE` | `2026-12-21` | reproduce — **y el `NONE` es el ESPERADO** |
+| `h5p/h5p-php-library` | `157` | `GPL-3.0` | `2026-12-08` | reproduce |
+| `digitalcredentials/learner-credential-wallet` | `91` | `MIT` | `2026-10-15` | reproduce |
+
+🟢 **El `NONE` de `openSIS-Classic` NO es una concesión perdida y se dice por qué:** esta KB ya
+publica que su grant vive en **`master/docs/License.txt`** y que **no hay fichero de licencia en
+raíz** (`repos/foundations.md`, `p941`). **La API informa de la raíz; el `NONE` concuerda con lo
+publicado en vez de contradecirlo** — y un pase que no hubiera leído su propio estante lo habría
+publicado como muerte de licencia.
+
+📌 **CONSECUENCIA PAGADA, NO PROMETIDA: `87-P9` SE RETIRA.** El sobre de hoy escribió literalmente
+que, si fallaba por tercera vez, **«deja de ser tasa base y pasa a ser PREDICCIÓN MUERTA, y este
+sobre se compromete a RETIRARLA en el pase 88 en vez de seguir cobrándola»**. ⇒ 🔴 **El pase 88 NO
+debe incluir una predicción de deriva de concesión sobre el estrato plataforma. Tres fallos
+consecutivos con `31` repos-medición acumulados (`10 + 12 + 9`) y `0` movimientos no son mala
+suerte: son la medida de que este estrato es ESTABLE.** `T490` se corrige en consecuencia.
+
+🥇🥇 **`#439` — LOS TRES `422` DEL BARRIDO ERAN *SLUGS* MÍOS, Y DOS SON RENOMBRADOS DE ORGANIZACIÓN
+QUE ESTA KB PUBLICA RANCIOS.** `gh api -X GET search/repositories` devolvió `HTTP 422` («the listed
+users and repositories cannot be searched either because the resources do not exist or you do not
+have permission to view them») para `openedx/edx-platform`, `IMSGlobal/openbadges-validator-core` y
+`apereo/opencast`. 🔴 **El `422` no distingue «no existe» de «no puedes verlo» de «tu *slug* está
+mal» — tercera reproducción de la clase (`p1123`, `p1124`, hoy).** 🟢 **Lo que SÍ discrimina es
+repreguntar por NOMBRE (`-f q="<name> in:name"`), y las tres resuelven:**
+
+| *Slug* publicado | Resuelve a | ★ | Licencia | Nota |
+|---|---|---|---|---|
+| `IMSGlobal/openbadges-validator-core` | **`1EdTech/openbadges-validator-core`** | `61` | `Apache-2.0` | **IMS Global se renombró a 1EdTech**; el *slug* de esta KB es RANCIO |
+| `apereo/opencast` | **`opencast/opencast`** | `514` | **`ECL-2.0`** | el proyecto salió del *namespace* `apereo`; `ECL-2.0` = Apache-2.0 con cláusula de patentes educativa, **igual que Sakai** |
+| `openedx/edx-platform` | *no resuelve en los `3` primeros por estrellas* | — | `AGPL-3.0` en los forks | **NO se declara muerto: se declara NO RESUELTO por este operador** |
+
+🔵 **Las dos primeras correcciones se aplican al estante** (`repos/foundations.md`,
+`verticals/solutions.md`). 🔴 **La tercera no se toca:** `openedx/edx-platform` es el ancla
+`AGPL-3.0` de esta KB y **un `422` más un nombre que no entra en el top-3 por estrellas no es
+evidencia de nada** — se publica como no resuelto, que es lo que es. ⚠️ **`#440`: medir presencia en
+la KB por subcadena contamina** — `nichochar/ari` da `576` ficheros porque `ari` es subcadena de
+media lengua; el censo de presencia se lee con esa cota puesta.
+
+🔴 **La pierna de plataforma del disparador vuelve a devolver UN SOLO PROVEEDOR, y vuelve a ser
+copyleft: OpenEduCat sobre Odoo (`LGPL-3.0`).** TERCERA reproducción exacta (`p1121`, `p1123`, hoy).
+Todo lo devuelto fue material de marketing del propio proveedor —glosario y páginas de producto— y
+**la búsqueda no devolvió NI UNA cifra de licencia**: el `60-80 %` de ahorro de TCO y la «EDUCAUSE
+research» que cita su web **no tienen fuente localizable y se dejan fuera de citable.**
+
+🟢 **`87-P1` paga lo que el estante no veía: la laguna de Oriente Medio y África estaba CENSADA en
+este repo desde el pase 62** — `11` candidatos, `9` vivos, **`4` permisivos**, licencias leídas por
+bytes — **y cuatro pases posteriores la volvieron a declarar vacía.** Ver `agents/trending.md`
+`p1125`. 📌 **Para este fichero la consecuencia es concreta: hay `4` repositorios permisivos
+censados de Oriente Medio y África que NUNCA se promovieron al estante porque la laguna que los
+contenía se dio por vacía.** Laguna `G1125-1`, abierta, **con objeto conocido y ruta de pago
+conocida.**
+
 ## `2026-12-21` (p1124) — **🥇🥇 `12/12` REPRODUCEN Y NINGUNA CONCESIÓN SE MUEVE POR SEGUNDO PASE: LA PREDICCIÓN DE RELICENCIAMIENTO DEJA DE SER UN FALLO Y PASA A SER UNA TASA BASE — Y UN BARRIDO DE `13` REPOS DEVOLVIÓ `12` SIN NOMBRAR AL AUSENTE**
 
 🔵 Sobre `compose/predicciones_p1124.md` (`6.809 B`, `sha256₁₂ 763bea08f1c5`) sellado antes de la

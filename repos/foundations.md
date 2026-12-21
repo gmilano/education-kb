@@ -6009,3 +6009,59 @@ copyleft**: `moodle` `GPL-3.0`, `frappe/lms` `AGPL-3.0` (`3.493★`), `openedx/f
 `AGPL-3.0` (`72★`), `kiwix-tools` `GPL-3.0` (`1.040★`), `h5p-php-library` `GPL-3.0` (`157★`),
 `fossasia/open-event-server` `GPL-3.0` (`2.998★`), `openeducat_erp` `NOASSERTION`/`LGPL` (`921★`),
 `OS4ED/openSIS-Classic` `NONE` (`355★`).
+
+## Pase 87 (`p1125`, 2026-12-21) — 🥇🥇 DOS *SLUGS* DE ESTE ESTANTE ESTÁN RANCIOS POR RENOMBRADO DE ORGANIZACIÓN, Y LOS DESTAPÓ UN `422` QUE NO SABE DECIR «TU NOMBRE ESTÁ MAL» — MÁS `4` REPOS PERMISIVOS CENSADOS QUE NUNCA LLEGARON AQUÍ
+
+🔵 Sobre `compose/predicciones_p1125.md` (`7.403 B`, `sha256₁₂ 8dd2741ac0d3`) sellado antes de la
+primera búsqueda y de la primera llamada a la API. Ruido local `#438`–`#443`, siguiente `#444`.
+
+🔴 **`87-P9` FALLA POR TERCERA VEZ CONSECUTIVA Y SE RETIRA POR CLÁUSULA DEL PROPIO SOBRE.**
+`9/9` repos resolubles reproducen su concesión, `0` movimientos, `0` archivados. Con `p1123`
+(`10/10`) y `p1124` (`12/12`) el acumulado es **`31` repos-medición y `0` movimientos** ⇒ el estrato
+plataforma de esta KB es **ESTABLE**, y seguir prediciendo deriva sería cobrar por una tasa base ya
+medida. Tabla completa en `repos/trending.md` `p1125`.
+
+### Correcciones de *slug* aplicadas a este estante
+
+🥇 **Dos filas de este fichero apuntan a organizaciones que ya no alojan el proyecto.** Ninguna
+estaba muerta: estaban RENOMBRADAS, y el barrido las vio como `HTTP 422`, que **no distingue «no
+existe» de «no puedes verlo» de «tu *slug* está mal»** (tercera reproducción de la clase).
+Repreguntando por NOMBRE resuelven las dos:
+
+| Publicado (RANCIO) | Correcto | ★ | Licencia | Causa |
+|---|---|---|---|---|
+| `IMSGlobal/openbadges-validator-core` | [`1EdTech/openbadges-validator-core`](https://github.com/1EdTech/openbadges-validator-core) | `61` | `Apache-2.0` | **IMS Global pasó a llamarse 1EdTech**; el proyecto viajó con la organización |
+| `apereo/opencast` | [`opencast/opencast`](https://github.com/opencast/opencast) | `514` | **`ECL-2.0`** | el proyecto salió del *namespace* `apereo` a uno propio |
+
+🔵 **`ECL-2.0` de Opencast importa para componer y no es un detalle de catálogo:** es Apache-2.0 con
+cláusula de patentes orientada a educación, **la misma familia que `Sakai`**, y esta KB ya tenía
+medido que los agregadores la aplanan a «Apache 2.0» a secas (`p941`, tercera aparición de la clase,
+**y siempre redondea hacia lo más permisivo**, que es la dirección comercialmente peligrosa).
+
+🔴 **`openedx/edx-platform` NO se corrige y se dice por qué.** También dio `422`, pero la
+repregunta por nombre **no lo devuelve en los `3` primeros por estrellas** (salen forks: `Edraak`,
+`microsoftarchive`, todos `AGPL-3.0`). **No hay evidencia de renombrado ni de muerte: se publica
+como NO RESUELTO POR ESTE OPERADOR**, que es exactamente lo que es. El ancla `AGPL-3.0` de esta KB
+se mantiene. ⚠️ **Un `422` no es una lápida** — y el `p1123` ya pagó esta lección una vez.
+
+### 🔴 `G1125-1` — cuatro repositorios permisivos censados que nunca subieron a este estante
+
+El `87-P1` encontró que **el pase 62 (`p1100`) censó Oriente Medio y África con licencias LEÍDAS POR
+BYTES: `11` candidatos · `9` vivos · `4` PERMISIVOS · `4` sin fichero · `2` inexistentes**
+(`intel/market.md:19286`), y **cerró la laguna `G1099-3` declarando que el cero era del
+INSTRUMENTO** (`:19335`). Después, cuatro pases la reabrieron como si nunca se hubiera medido
+(`G1117-6`, `G1118-6`, `G1120-3`, `G1124-2`).
+
+📌 **La consecuencia para este fichero es material, no narrativa: hay `4` repositorios PERMISIVOS,
+vivos y con licencia leída en bytes que NUNCA se promovieron a este estante, porque la laguna que
+los contenía se daba por vacía.** 🔴 **No se promueven hoy a ciegas** — el censo vive en
+`intel/market.md` y la promoción exige re-resolver cada *slug* con el operador que hoy se ha
+demostrado que discrimina (`search/repositories` + repregunta por nombre), más lectura de bytes.
+**`G1125-1` queda ABIERTA con objeto conocido y ruta de pago conocida, que es el estado más barato
+en el que puede quedar una laguna.**
+
+⚠️ **Operadores declarados (`62-L2`):** concesiones por `gh api -X GET search/repositories -f
+q="repo:<owner>/<name>"`; desambiguación por `-f q="<name> in:name"`. 🔴 **`gh api
+repos/{owner}/{repo}` da `403` a TODO en esta sesión, `kolibri` incluido** (`#438`), y **`curl -sI`
+da `403` a los cuatro controles incluido el inventado** (`87-P7`): **ninguno de los dos operadores
+que el disparador sugiere discrimina nada aquí.**

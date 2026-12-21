@@ -6135,3 +6135,55 @@ ciertas y la segunda es la vendible; la primera lleva cinco pases contada como a
 - **`#435`** — `search/repositories` con `13` cualificadores `repo:` devolvió **`TOTAL=12` sin
   nombrar al ausente** (`openedx/edx-platform`). **Es una sub-notificación SILENCIOSA: `exit 0`,
   JSON válido, un repo menos.**
+
+## Pase 87 (`p1125`, 2026-12-21) — 🥇🥇🥇 `86-L1` ES UNA CLASE: UNA SEGUNDA AUSENCIA FALSA, CERRADA CON IDENTIFICADOR EN EL PASE 62 Y REABIERTA CUATRO VECES — Y EL CENSO DE AGENTES DA `0` NUEVOS POR VIGÉSIMO PRIMER PASE CON `16/16` YA PRESENTES
+
+🔵 Sobre sellado antes de buscar: `compose/predicciones_p1125.md` (`7.403 B`,
+`sha256₁₂ 8dd2741ac0d3`, `2026-12-21T12:35:24Z`). Ruido local `#438`–`#443`, siguiente `#444`.
+
+🔴 **`87-P3` ACIERTO — `0` agentes educativos nuevos, vivos y permisivos, por VIGÉSIMO PRIMER
+pase.** Y el cero viene con su censo, no como afirmación: `topic:ai-tutor` **`TOTAL=1.381`** (ayer
+`1.377`, `+4` en 24 h), ordenado por estrellas, **los `16` primeros contrastados uno a uno contra
+esta KB por nombre de repositorio.** **`16` de `16` ya presentes**, con entre `6` y `576` ficheros.
+
+| Repo | ★ | Licencia | `pushed_at` | Ficheros en esta KB |
+|---|---|---|---|---|
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | `68.537` | `Apache-2.0` | `2026-12-21` | `187` |
+| [`Miaotofu01/Study-Mate`](https://github.com/Miaotofu01/Study-Mate) | `1.697` | `MIT` | — | `74` |
+| [`GarethManning/education-agent-skills`](https://github.com/GarethManning/education-agent-skills) | `1.172` | `NOASSERTION` | `2026-12-05` | `102` |
+| [`Johnson-Durui/Companion-Space`](https://github.com/Johnson-Durui/Companion-Space) | `1.031` | `Apache-2.0` | — | `12` |
+| [`ZeKaiNie/universal-examprep-skill`](https://github.com/ZeKaiNie/universal-examprep-skill) | `703` | `MIT` | — | `64` |
+| [`molly554/whiteboard-ai-tutor`](https://github.com/molly554/whiteboard-ai-tutor) | `642` | `MIT` | — | `15` |
+| [`ankimcp/anki-mcp-server`](https://github.com/ankimcp/anki-mcp-server) | `620` | `MIT` | — | `85` |
+| [`24kchengYe/human-skill-tree`](https://github.com/24kchengYe/human-skill-tree) | `618` | `NOASSERTION` | — | `56` |
+| [`lynote-ai/ai-study-agent`](https://github.com/lynote-ai/ai-study-agent) | `514` | `MIT` | — | `6` |
+| [`JuneYaooo/teacher-to-skills`](https://github.com/JuneYaooo/teacher-to-skills) | `503` | `Apache-2.0` | — | `23` |
+| [`nichochar/ari`](https://github.com/nichochar/ari) | `431` | `MIT` | — | `576` ⚠️ `#440` subcadena |
+| [`artcc/freelingo`](https://github.com/artcc/freelingo) | `388` | `AGPL-3.0` | — | `65` |
+| [`Li-Evan/BloomTutor`](https://github.com/Li-Evan/BloomTutor) | `385` | `MIT` | — | `17` |
+| [`KeWang0622/kaogong-skill`](https://github.com/KeWang0622/kaogong-skill) | `320` | `MIT` | — | `51` |
+| [`karanb192/algo-sensei`](https://github.com/karanb192/algo-sensei) | `312` | `MIT` | — | `34` |
+| [`SenmuuuuW/universal-diagnostic-tutor-skill`](https://github.com/SenmuuuuW/universal-diagnostic-tutor-skill) | `309` | `MIT` | — | `52` |
+
+🔵 **Lectura honesta de la tabla, que no es la que invita el titular:** `9` de las `16` son `MIT` y
+están VIVAS, así que **el plano no carece de licencia permisiva — carece de AGENTES NUEVOS**. La
+saturación es del censo, no del mundo, y el `p1120` ya lo midió: **cambiar de operador sube la
+contaminación en vez de encontrar agentes** (`p1121`, `232` filas, `51` no poseídas, `0` viables).
+
+🔴 **`GarethManning/education-agent-skills` merece una línea propia porque la pierna de *trending*
+la devolvió HOY como novedad y no lo es:** `1.172★`, `NOASSERTION`, empujado `2026-12-05`, **y está
+en `102` ficheros y `1.041` apariciones de esta KB.** 🔵 Su `NOASSERTION` **no se lee como riesgo**:
+`62-L4` de `technology` midió que el indicador apunta a los dos extremos y al centro, y que
+descartar por él tira colecciones `CC0`. **Se publica como pregunta abierta, no como veredicto.**
+
+🔴 **`Nutlope/llamatutor` (`2.056★`, empujado `2026-10-23`) sigue SIN fichero de licencia (`NONE`)
+y por eso sigue fuera del estante.** Es la fila que más estrellas tiene de todas las no publicadas,
+y el motivo de su exclusión es el mismo desde que se censó: **sin concesión no hay nada que
+componer.**
+
+⚠️ **Operadores declarados, porque el recuento es propiedad del par (mundo, operador) —`62-L2`:**
+las cifras salen de `gh api -X GET search/repositories -f q="topic:ai-tutor" -f sort=stars -f
+per_page=100`; la presencia en la KB, de `grep -rl <nombre> --include='*.md'`. 🔴 **`gh api
+repos/{owner}/{repo}` NO sirve en esta sesión: devuelve `403` incluso para `kolibri`, que esta KB
+byte-verificó ayer** (`#438`). 🔴 **Y `curl -sI`, que el disparador ORDENA, da `403` a los cuatro
+controles incluido el inventado: cero bits** (`87-P7`, cuarto pase).
