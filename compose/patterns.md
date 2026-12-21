@@ -12249,3 +12249,128 @@ tratarlo como sospechoso por defecto, y emparejarlo con un control que SÍ pueda
 (`moodle/moodle` → `ALIVE` / `total_count 1`), y **un segundo instrumento independiente para la
 misma magnitud** (`LIS` frente a descensos). 🔴 **Sin el tercero, el titular de este pase habría
 sido falso y habría culpado por escrito a un pase inocente.**
+
+## Recetas `P799`–`P802` — añadido `p1124`
+
+### `P799` — Barrido por `repo:` que no sub-notifica en silencio
+
+**Problema que resuelve.** `gh api search/repositories` con `N` cualificadores `repo:` puede
+devolver `M < N` con `exit 0`, JSON válido **y sin nombrar al ausente**. Medido en el `p1124`:
+`13` enviados, `TOTAL=12`, el que faltaba era `openedx/edx-platform` y nada lo dijo.
+
+```bash
+SLUGS="HKUDS/DeepTutor frappe/education moodle/moodle learningequality/kolibri"
+Q=$(for s in $SLUGS; do printf 'repo:%s ' "$s"; done)
+gh api -X GET search/repositories -f q="$Q" -f per_page=100 \
+  --jq '.items[].full_name' | sort > /tmp/got.txt
+printf '%s\n' $SLUGS | sort > /tmp/want.txt
+echo "enviados=$(wc -l </tmp/want.txt) devueltos=$(wc -l </tmp/got.txt)"
+comm -23 /tmp/want.txt /tmp/got.txt | sed 's/^/AUSENTE SIN AVISO: /'   # <-- el dato
+```
+
+🔴 **Un `comm` vacío es la única prueba de que el barrido fue completo.** Sin él, una ausencia se
+publica como si fuera una medición. 🟢 **Y un ausente NO significa «no existe»**: puede ser
+`422`, puede ser ámbito de sesión. **Discriminar siempre con `git clone --depth 1`.**
+
+### `P800` — Puerta de deriva de predicado: diffear la FRASE, no sólo remedir el objeto
+
+**Problema que resuelve.** Una base `append-only` que publica una AUSENCIA cada pase copia la frase
+del pase anterior. Si un calificativo se cae por el camino, la frase se vuelve falsa **sin que
+ninguna medición cambie**, así que ningún control contra el mundo lo detecta. Medido en el `p1124`:
+«sin un LMS permisivo **de porte completo**» (`p1120`, cierto) → «el LMS permisivo **de ancla** sigue
+sin existir» (`p1121`–`p1123`, falso, con contraejemplo `MIT` byte-verificado en la propia KB).
+
+```bash
+# 1) Reúne todas las versiones vivas de la afirmación recurrente
+grep -n 'LMS permisivo\|permissive LMS' verticals/solutions.md > /tmp/claim.txt
+# 2) Extrae el NÚCLEO y el CALIFICATIVO de cada una
+python3 -I -c "
+import re
+for ln in open('/tmp/claim.txt',encoding='utf-8'):
+    n,_,txt = ln.partition(':')
+    quals = re.findall(r'de (porte completo|ancla)|≥ ?[\d.]+★|MIT|Apache', txt)
+    print(n.strip(), '|', sorted(set(quals)) or '🔴 SIN CALIFICATIVO', '|', txt[:90].strip())
+"
+# 3) 🔴 Si el conjunto de calificativos CAMBIA entre pases consecutivos, la afirmación DERIVÓ.
+# 4) Control obligatorio: busca el contraejemplo DENTRO de la propia base antes de republicarla.
+grep -rloF 'learningequality/kolibri' --include=*.md . | wc -l      # 149 en el p1124
+```
+
+📌 **Regla pagadera: toda ausencia publicada `≥3` pases seguidos se re-deriva por esta puerta antes
+de volver a publicarse.** 🔴 **Y el contraejemplo se busca primero en la propia KB**: en el `p1124`
+estaba en `149` ficheros con `1.573` apariciones y con hash ya publicado.
+
+### `P801` — Distinguir «no existe» de «no puedes llegar» con control `2×2`
+
+**Problema que resuelve.** `ENOTFOUND`, `curl_code=000` y el `403` del proxy son la MISMA firma para
+un host real bloqueado y para uno inventado. Un pase que concluya «el documento primario no existe»
+se equivoca, y se equivoca hacia declarar irresoluble algo que sólo está vetado.
+
+```bash
+for h in education.ec.europa.eu www.ipsos.com github.com host-inventado-control.example; do
+  printf '%-42s ' "$h"
+  getent hosts "$h" >/dev/null 2>&1 && printf 'DNS=OK  ' || printf 'DNS=FAIL '
+  printf 'curl=%s\n' "$(curl -sI -o /dev/null -w '%{http_code}' --max-time 12 https://$h/)"
+done
+# 🔴 Si el host REAL y el INVENTADO dan la misma firma => el instrumento tiene CERO bits.
+# 🟢 Desempate barato: ¿lo devolvió una búsqueda web con título y ruta? Entonces EXISTE.
+```
+
+📌 **Dos instrumentos de la misma sesión pueden discrepar sobre si un host existe, y el barato
+(la búsqueda) puede ser el que acierta.** ⇒ **Nunca se publica «no existe» desde un fallo de fetch;
+se publica «no alcanzable desde esta sesión», que es una afirmación distinta y verdadera.**
+
+### `P802` — Proxy regional con suelo declarado, y el artefacto nombrado antes de leerlo
+
+**Problema que resuelve.** Atribuir región por lengua de la descripción. Funciona para CJK y
+**falla para el español**, porque dispara con el NOMBRE del repo.
+
+```bash
+gh api -X GET search/repositories -f q='topic:ai-tutor' -f sort=stars -f per_page=100 \
+  --jq '.items[] | "\(.full_name)\t\(.description // "")"' > rows.tsv
+python3 -I -c "
+import re
+rows=[l.rstrip('\n').split('\t') for l in open('rows.tsv',encoding='utf-8')]
+cjk=re.compile(r'[\u4e00-\u9fff\u3040-\u30ff\uac00-\ud7af]')
+esp=re.compile(r'español|aprendiz|tutor[ií]a|escuela|profesor|alumno|educa[cç][aã]o|brasil|aula',re.I)
+print('filas       =',len(rows))
+print('CJK  descrip=',sum(bool(cjk.search(r[1])) for r in rows if len(r)>1))
+print('CJK  nombre =',sum(bool(cjk.search(r[0])) for r in rows))
+print('ESP  descrip=',sum(bool(esp.search(r[1])) for r in rows if len(r)>1))
+print('SUELO vacias=',sum(1 for r in rows if len(r)<2 or not r[1]))   # <-- se publica
+"
+```
+
+🔴 **`grep -P '[\x{4e00}-…]'` FALLA en este entorno** (`code point value in \x{} is too large`): usa
+`python3 -I` + `re`, nunca `grep -P`, o publicarás un cero de instrumento.
+🟢 **Se publica SIEMPRE el suelo** (descripciones vacías: `2` de `100` en el `p1124`) **y se audita
+cada acierto escaso**: el único hit español del `p1124` fue `luumlabs/aula` — inglés,
+multiplataforma, `AGPL-3.0`, ya en la KB ⇒ **el proxy acertó el nombre y no la región.**
+
+## Pattern 60 — «**Un predicado que se desplaza convierte el activo de una base en su propia laguna, y ningún control contra el mundo lo detecta porque el mundo reproduce**»
+
+**Forma.** Una base `append-only` publica una ausencia recurrente («X sigue sin existir, N.º pase»).
+Cada pase copia la frase del anterior y **la medición del objeto reproduce perfectamente**, lo que
+se lee como confirmación. Si en alguna copia se cayó un calificativo, lo que se confirma ya no es lo
+que se afirma.
+
+**Caso medido (`p1124`).** `p1120`: «el ancla permisiva **sigue siendo `kolibri`**, y el 15.º pase
+sin un LMS permisivo **de porte completo** se confirma» ⇒ **verdadero**. `p1121`–`p1123`: «el LMS
+permisivo **de ancla** sigue sin existir» ⇒ **falso**, con contraejemplo `MIT` de `1.217★` empujado
+el mismo día y presente en `149` ficheros de la propia base. **La palabra `ancla` pasó de nombrar lo
+que existe a calificar lo que no.**
+
+**Por qué los controles existentes no lo cazan.** Todos verifican *mundo vs. publicado*:
+`ls-remote` para vida, `search/repositories` para cifras, clon + `sha256` para concesión.
+🔴 **Los tres daban verde cada pase** (`1.097 B` / `3c056b34a476`, invariable). **El defecto no está
+entre la base y el mundo: está entre la base y SU PROPIA FRASE ANTERIOR.**
+
+**Receta de detección:** `P800`. **Umbral de disparo:** toda ausencia publicada `≥3` pases.
+**Control obligatorio:** buscar el contraejemplo DENTRO de la base (`grep -rl`) antes de republicar.
+
+**Consecuencia comercial, que es la que importa.** La frase derivada («no hay LMS permisivo») manda
+a un cliente a forkear Moodle `GPL-3.0`. La frase correcta («hay `2` permisivos de porte medio,
+`kolibri` `MIT` y `oppia` `Apache-2.0`; ninguno de porte completo») abre una opción real: **partir
+de `kolibri` para despliegues de baja conectividad —LATAM rural, África, Sur de Asia— y mantener el
+entregable relicenciable.** 🔴 **Cinco pases publicando la laguna al revés es cinco pases ofreciendo
+copyleft donde había permisivo.**

@@ -10957,3 +10957,98 @@ una pierna de plataforma con `10/10` enlaces del mismo proveedor; el valor del p
 `1123-L1`–`1123-L7`, que son propiedades de los instrumentos y de la estantería. 🔴 **Eso es un
 dato sobre el disparador, no un mérito: con estas ocho consultas, esta industria ya no produce
 hallazgos externos nuevos, y conviene decirlo antes que fabricar filas.**
+
+## T487 — 🥇🥇🥇 Una laguna que se repite pase tras pase puede ser un activo con hash, y lo que cambió no fue el mundo sino el predicado
+
+`learningequality/kolibri` es `MIT` (`LICENSE` `1.097 B` / `3c056b34a476`), tiene `1.217★`, se
+empujó el `2026-12-21` y su árbol trae `plugins/{coach,learn,facility,device}` ⇒ **es un LMS
+permisivo real.** Esta KB lo tiene en **`149` ficheros y `1.573` apariciones** y aun así publicó
+durante los pases `83`, `84` y `85` que «el LMS permisivo de ancla sigue sin existir». 🔴 **El
+`p1120` había escrito la frase verdadera —«sin un LMS permisivo *de porte completo*»— y el
+calificativo se cayó.** 📌 **La re-medición no detecta esto: `kolibri` reproduce byte a byte en
+cada pase. Lo detecta un `diff` de la FRASE contra su versión anterior.** ⇒ Toda base que publique
+una ausencia de forma recurrente debe re-derivar su predicado, no sólo su medición.
+
+## T488 — 🥇🥇 El rechazo de un proxy y la inexistencia comparten firma, y la clase es independiente de la capa
+
+Control `2×2`: `education.ec.europa.eu` (real), `www.ipsos.com` (real) y un host inventado dan **los
+tres** `DNS=FAIL` + `curl_code=000` + `connect_rejected / HTTP 403`. 🥇 **Y las búsquedas web
+devolvieron esos dos hosts reales con título y ruta ⇒ dos instrumentos de la misma sesión discrepan
+sobre si un host existe, y el barato acierta.** El `p1123` midió esta clase en el `422` de
+`search/repositories`; aquí aparece en DNS/proxy. 📌 **«El error no distingue ausencia de
+prohibición» es una propiedad de los instrumentos en general, no de la API de GitHub.** 🔴 **Coste
+pagado y no prometido: la fecha de `AILit` queda irresoluble en esta sesión y `G1123-3` sigue
+abierta.**
+
+## T489 — 🔴 Un censo por token no sabe leer un veredicto negado, y puede dar el signo contrario
+
+Sobre `frappe/education` en `verticals/solutions.md`, `grep -ioE` dio **`12` `GPL-3.0` contra `7`
+«sin resolver/NOASSERTION»**; el operador correcto (`P797`: filas de tabla antes del corte de región
+viva, línea `2289`) da **`7` celdas y `6`-a-`1` en sentido contrario**. Dos cegueras independientes:
+**la negación** («do not record as `GPL-3.0`» contiene el token que niega) y **el corte de región
+viva** (la narrativa histórica suma apariciones). 📌 **En una base cuyo estilo de casa es corregir
+en prosa negada, la frecuencia de un token no estima la frecuencia del veredicto.**
+
+## T490 — 🥇 Una predicción repetida a propósito tras fallar convierte el fallo en tasa base
+
+`86-P9` falló por segunda vez consecutiva: `22` observaciones de concesión en dos pases, **`0`
+cambios**. Al haberse repetido **declarando que se repetía a propósito**, el segundo fallo no es
+ruido sino medida: **el estrato establecido es estable en licencia a escala de días.** 🔴 Corrige el
+marco del `p1120` (relicenciamiento como clase): la clase existe, su tasa por pase es
+indistinguible de cero. 📌 **Cadencia correcta: semanal, no horaria.**
+
+## T491 — 🔴 Un proxy regional puede dispararse por un nombre y por nada más
+
+`1` de `100` filas de `topic:ai-tutor` lleva marcador hispano/lusófono, y es `luumlabs/aula`:
+**descripción en inglés, producto macOS/Windows/Linux, `AGPL-3.0`, ya presente en esta KB.** El
+acierto es el NOMBRE, no la región. 🟢 Paga la deuda del `85-P10`, que el `§308` declaró **fallido
+por no medirse**: no se publica `0 de 10`, se publica **`1 de 100`** con el `1` marcado como
+artefacto. Cota declarada: `2` de `100` descripciones vacías. ⚠️ `grep -P` sobre rangos CJK falla en
+este entorno (`code point value too large`); el `34 %` de CJK sólo salió con `python3 -I` + `re`.
+
+## T492 — 🔴 La cifra de mercado de IA educativa sigue NO CITABLE en primaria — UNDÉCIMO pase — y la dispersión del AÑO BASE reproduce `1,27×` exacto
+
+Fuentes de la pierna, todas agregadores: Grand View Research **`8,3 B USD` (2025) → `11,4 B` (2026)**
+(`+37,3 %` en un año), más **`7,57 B` (2025)** y **`9,58 B`** de otros dos. **Dispersión del año
+base `2025` = `9,58/7,57` = `1,2655` ⇒ `1,27×`.** 🥇 **Reproduce EXACTO el `1,27×` que publicó el
+`p1123`**, en otra búsqueda y otro día. ⚠️ **No se afirma que sean las MISMAS tres fuentes: no se
+pudo comprobar, y el proxy impide abrir los informes.** 🔴 **Ninguna trae metodología ni año base
+explícito en abierto ⇒ `G1121-2` sigue abierta por undécimo pase.** 🟢 **Lo que sí es citable es la
+ADOPCIÓN por región, y es mejor argumento de venta que un tamaño de mercado que nadie puede auditar.**
+
+## §309 — Balance de método del pase 86
+
+🎯 **Marcador del sobre `p1124`: `9` aciertos · `1` parcial · `3` fallos declarados.**
+`86-P2` ✅ (mercado no citable, 11.º pase, `1,27×` reproduce) · `86-P3` ✅ (`0` agentes nuevos,
+`17/17` ya presentes, 20.º pase) · `86-P4` ✅ (APAC `34` vs LATAM `1` sobre `100`, criterio
+explícito) · `86-P5` ✅ (no-cero LATAM de ADOPCIÓN; ningún repo LATAM clonado) · `86-P6` ✅ (EMEA
+conserva la única obligación supranacional) · `86-P7` ✅ (`curl -sI` cero bits, control de tres) ·
+`86-P8` ✅ (el árbol da el mismo puntero de `19 B`, sin tercera concesión) · `86-P12` ✅ (no se
+ejecuta código de terceros) · `86-P13` ✅ (cero acciones hacia fuera).
+
+🔴 **`86-P1` FALLA y es el titular del pase.** Byte-verificada contra su propio criterio de fallo:
+`kolibri` `MIT`, `1.097 B` / `3c056b34a476`, `1.217★`, LMS real. **Un fallo que descubre que la KB
+llevaba cinco pases publicando una ausencia falsa vale más que el acierto que habría sido copiar la
+frase heredada.**
+
+🔴 **`86-P9` FALLA por segunda vez consecutiva** ⇒ `T490`: deja de ser fallo y pasa a ser tasa base.
+
+🔴 **`86-P10` FALLA por su propia cláusula declarada**: ningún documento primario es alcanzable
+desde esta sesión (`T488`), así que la fecha de `AILit` **no se adjudica** y se dice que no se
+adjudica. 🟢 **Se eligió fallar la predicción antes que resolver la contradicción con una fuente
+secundaria.**
+
+⚪ **`86-P11` PARCIAL, y la mitad fallada se nombra.** Acierta el QUÉ —`G1123-4` sigue sin cubrirse
+para China, Japón, Corea, Australia e India— y **falla el MECANISMO**: predije que la pierna APAC
+«no pregunta por norma nacional», y sí devolvió material nacional (requisito de módulos de
+competencia en IA para universidades autónomas y politécnicos de **Filipinas**, informe del LegCo de
+**Hong Kong**, comparativa `PIPL`/GDPR/ASEAN). **El hueco no es que la pierna no pregunte: es que
+devuelve OTROS países.**
+
+🔵 **Lo que este balance tiene de distinto: por segundo pase consecutivo el hallazgo mayor sale de
+medir ESTA KB y no el mundo — pero esta vez lo que falla no es un instrumento, es una FRASE.** El
+`p1123` encontró instrumentos rotos; el `p1124` encuentra un predicado que se desplazó y convirtió
+un activo medido en laguna recurrente. 🔴 **Eso es más grave, porque ningún control de los que esta
+KB ya corre lo habría cazado: todos verifican el MUNDO contra lo publicado, y aquí el mundo
+reproducía perfectamente.** 📌 **Obligación nueva que se propone: toda ausencia publicada por
+`≥3` pases se re-deriva diffeando su predicado, no sólo remidiendo su objeto.**

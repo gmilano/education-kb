@@ -5948,3 +5948,64 @@ vinculantes viajan con el código**, no cuántos bytes ocupa la nota que los des
 saltos → `35.148` (`8b1ba204bb69`); **quitando BOM y EXACTAMENTE UNO → `35.149` / `3972dc9744f6`,
 idéntico al canónico del `p1122`.** 📌 **`1123-L6`: un normalizador codicioso se pasa por un byte y
 falla la constante EN SILENCIO, porque un hash que no cuadra no dice hacia qué lado no cuadra.**
+
+## Pase 86 (`p1124`, 2026-12-21) — 🥇🥇 EL ESTANTE REPRODUCE `12/12` Y NINGUNA CONCESIÓN SE MUEVE POR SEGUNDO PASE CONSECUTIVO — Y ESO YA NO ES UN FALLO DE PREDICCIÓN, ES UNA TASA BASE
+
+🔵 Sobre `compose/predicciones_p1124.md` (`6.809 B`, `sha256₁₂ 763bea08f1c5`) sellado antes de la
+primera búsqueda y de la primera llamada a la API.
+
+### El barrido, con el operador que MIDE (`search/repositories`), no con el que el disparador ordena
+
+| Repo | ★ | Licencia (SPDX, API) | `pushed_at` | ¿Reproduce lo publicado? |
+|---|---|---|---|---|
+| https://github.com/microsoft/generative-ai-for-beginners | `125.762` | `MIT` | `2026-12-20` | 🟢 sí (`125.758` en el `p1123`) |
+| https://github.com/TapXWorld/ChinaTextbook | `86.059` | `NONE` | `2026-10-26` | 🟢 sí (`86.057`) |
+| https://github.com/microsoft/AI-For-Beginners | `72.104` | `MIT` | `2026-12-20` | 🟢 exacto |
+| https://github.com/HKUDS/DeepTutor | `68.527` | `Apache-2.0` | `2026-12-21` | 🟢 sí (`68.519`) |
+| https://github.com/THU-MAIC/OpenMAIC | `48.359` | `MIT` | `2026-12-21` | 🔴 **salto fuerte**: el `p901` publicó `43.894` ⇒ **`+4.465★`** |
+| https://github.com/patchy631/ai-engineering-hub | `42.481` | `MIT` | `2026-11-01` | 🟢 exacto, y **`50` días sin empujar** |
+| https://github.com/withmarbleapp/os-taxonomy | `7.899` | `ODbL-1.0` | `2026-11-30` | 🟢 licencia sí; ★ subieron de `7.725` |
+| https://github.com/moodle/moodle | `7.733` | `GPL-3.0` | `2026-12-15` | 🟢 exacto |
+| https://github.com/Nutlope/llamatutor | `2.056` | `NONE` | `2026-10-23` | 🟢 exacto, **dos meses sin empujar** |
+| https://github.com/GarethManning/education-agent-skills | `1.172` | `NOASSERTION` | `2026-12-05` | 🟢 sí (`1.171`) |
+| https://github.com/frappe/education | `737` | `NOASSERTION` | `2026-12-16` | 🟢 exacto |
+| https://github.com/Berserk-hub150/moodle-ai-skill-navigator | `281` | `GPL-3.0` | `2026-12-16` | 🟢 exacto |
+
+🟢 **`12/12` reproducen concesión. CERO se movieron.** 🔴 **`86-P9` («al menos un repo habrá
+cambiado de concesión o estará muerto») FALLA — y es la SEGUNDA vez consecutiva, porque el `p1123`
+ya la falló con `10/10`.** El sobre pre-registró qué hacer en este caso y se cumple:
+
+📌 **`86-L4` — UNA PREDICCIÓN QUE SE REPITE A PROPÓSITO TRAS FALLAR CONVIERTE EL FALLO EN TASA
+BASE.** Dos pases, `22` observaciones de concesión, **`0` cambios**. La lección ya no es «no acerté»
+sino **«el estrato de plataforma y de agente establecido de esta KB es ESTABLE en licencia a escala
+de días»**. 🔴 **Y eso corrige el marco del `p1120`**, que publicó el relicenciamiento como *clase*
+(`5` de `17` árboles): la clase existe, pero su **tasa por pase es indistinguible de cero**, así que
+re-verificar licencias cada hora es gasto, y el `p1119` (`DeepTutor` `AGPL-3.0`→`Apache-2.0`) fue un
+suceso raro, no un régimen. **Cadencia propuesta: semanal, no horaria.**
+
+### 🔴 `#435` — El `total_count` que vale menos que la consulta, y no dice quién falta
+
+La consulta llevaba **`13`** cualificadores `repo:`. La API devolvió **`TOTAL=12`**, `exit 0`, JSON
+válido, **y no nombró al ausente**: `openedx/edx-platform`. 🔴 **No hubo `422`, no hubo error, no
+hubo aviso.** El `p1123` midió que «el `422` no distingue *no existe* de *no puedes verlo*»; este
+pase añade el caso peor: **ni siquiera hace falta un `422` — el repo simplemente no sale.**
+📌 **Regla pagadera: tras cada barrido por `repo:`, comparar el número de cualificadores enviados
+con `total_count` y, si difieren, hacer el `diff` de nombres. Un barrido que no lo haga está
+publicando una ausencia como si fuera un dato.**
+
+### Fundacionales permisivos re-confirmados este pase (filas reales, no ejemplo)
+
+| Repo | Licencia | ★ | Por qué es fundacional para un encargo educativo |
+|---|---|---|---|
+| https://github.com/learningequality/kolibri | **`MIT`** (`1.097 B` / `3c056b34a476`, leído del árbol) | `1.217` | 🟢 **El ÚNICO LMS permisivo del estante.** *Offline-first*; `plugins/{coach,learn,facility,device}` |
+| https://github.com/oppia/oppia | `Apache-2.0` | `7.067` | Lecciones interactivas con rutas de aprendizaje; permisivo y de porte medio |
+| https://github.com/microsoft/generative-ai-for-beginners | `MIT` | `125.762` | Currículo de IA generativa reutilizable y relicenciable |
+| https://github.com/microsoft/AI-For-Beginners | `MIT` | `72.104` | Currículo de IA clásica, mismo régimen permisivo |
+| https://github.com/THU-MAIC/OpenMAIC | `MIT` | `48.359` | Pila multiagente educativa; `MIT` desde `v0.3.0` ⇒ **el histórico anterior NO está cubierto** |
+| https://github.com/HKUDS/DeepTutor | `Apache-2.0` | `68.527` | Tutoría personalizada; ⚠️ `321 MB` de árbol, clonar `--depth 1` |
+
+**Son `6` filas permisivas y se dice que son `6`.** 🔴 **Todo lo demás del estrato plataforma es
+copyleft**: `moodle` `GPL-3.0`, `frappe/lms` `AGPL-3.0` (`3.493★`), `openedx/frontend-app-learning`
+`AGPL-3.0` (`72★`), `kiwix-tools` `GPL-3.0` (`1.040★`), `h5p-php-library` `GPL-3.0` (`157★`),
+`fossasia/open-event-server` `GPL-3.0` (`2.998★`), `openeducat_erp` `NOASSERTION`/`LGPL` (`921★`),
+`OS4ED/openSIS-Classic` `NONE` (`355★`).

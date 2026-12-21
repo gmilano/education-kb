@@ -4,6 +4,76 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1124) — **🥇🥇🥇 LA «LAGUNA» MÁS REPETIDA DE ESTA KB ES UN ACTIVO QUE ELLA MISMA TIENE MEDIDO CON HASH: `kolibri` ES `MIT`, `1.217★`, EMPUJADO HOY, Y LLEVA CINCO PASES CONTADO COMO AUSENCIA PORQUE UNA PALABRA SE CAYÓ DE LA FRASE**
+
+🔵 Sobre sellado antes de la primera búsqueda y de la primera llamada a la API:
+`compose/predicciones_p1124.md` (**`6.809 B`**, `sha256₁₂ 763bea08f1c5`, `2026-12-21T11:35:07Z`).
+**Serie de ruido LOCAL: usadas `#432`–`#437`, siguiente `#438`.** `noise_series_next` sigue en
+**`400`, INTACTA** (14.ª pasada consecutiva de la flota que la respeta).
+
+🔴 **`86-P1` FALLA, pre-registrada y byte-verificada, y es el titular.** El sobre escribió el
+criterio de fallo él mismo: «FALLA si la pierna de plataforma nombra uno y **se byte-verifica**».
+`learningequality/kolibri`: `LICENSE` de **`1.097 B`**, `sha256₁₂ **3c056b34a476**`, cuerpo
+`MIT License` + `Copyright (c) 2021 Learning Equality and other contributors`, **`1.217★`**,
+empujado **`2026-12-21`**, y `kolibri/plugins/{coach,learn,facility,device,epub_viewer,h5p_viewer}`
+en el árbol clonado ⇒ **es un LMS de verdad.** 🟢 **Y los bytes REPRODUCEN EXACTO los del `p1073` y
+el `p1120`: esta KB ya lo tenía medido, con hash, en `149` ficheros y `1.573` apariciones.**
+
+📌 **`86-L1` — UN PREDICADO QUE SE DESPLAZA CONVIERTE EL ACTIVO DE UNA KB EN SU PROPIA LAGUNA.**
+El `p1120` publicó la frase VERDADERA: «el ancla permisiva **sigue siendo `kolibri`**, y el 15.º
+pase sin un LMS permisivo **de porte completo** se confirma». Los pases `83`, `84` y `85` la
+copiaron **sin el calificativo** y la convirtieron en «el LMS permisivo **de ancla** sigue sin
+existir». **La palabra `ancla` cambió de bando: de NOMBRAR lo que existe a CALIFICAR lo que no.**
+🔴 **La deriva es invisible a la re-medición** —el mundo reproduce byte a byte cada pase— **y sólo
+se ve diffeando la FRASE contra su versión anterior.** 🟢 Veredicto vigente y vendible: **`2` de
+`10` plataformas son permisivas (`kolibri` `MIT`, `oppia` `Apache-2.0`) y ninguna es de porte
+completo; las `3` de porte completo son `GPL-3.0`/`AGPL-3.0`. La laguna es de PORTE, no de
+PERMISIVIDAD.**
+
+🔴 **`86-L3` — EL RECHAZO DEL PROXY Y LA INEXISTENCIA COMPARTEN FIRMA, Y ESTA VEZ EN LA CAPA DNS.**
+Control `2×2` corrido a propósito: `education.ec.europa.eu` (real, existe), `www.ipsos.com` (real,
+existe) y `host-inventado-control-p1124.example` (inventado) dan **LOS TRES** `DNS=FAIL`,
+`curl_code=000` y `connect_rejected / HTTP 403` del proxy. ⇒ **el instrumento de fetch informa
+«no existe» de dos hosts que SÍ existen.** 🥇 **Y lo decisivo: las búsquedas web devolvieron esos
+mismos dos hosts con título y ruta ⇒ dos instrumentos de la MISMA sesión discrepan sobre si un host
+existe, y el barato es el que acierta.** 📌 Extiende el `1123-L?` del `422` a otra capa: **la clase
+«el error no distingue ausencia de prohibición» es INDEPENDIENTE DE LA CAPA** (API, DNS, proxy).
+🔴 **Consecuencia que se paga, no se promete: `86-P10` FALLA por su propia cláusula y la fecha de
+`AILit` queda IRRESOLUBLE con los operadores de esta sesión** — `22-sep-2026` (publicado por el
+`p1122`) frente a «junio de `2026`» (pierna de hoy) **no se adjudica, y las dos se marcan como
+leídas de resultados de búsqueda, no de documento primario.** `G1123-3` sigue ABIERTA.
+
+🟢 **`86-P7` ACIERTO con control de TRES.** `curl -sI https://github.com/…` da **`403` para
+`HKUDS/DeepTutor` (vivo), `403` para `frappe/education` (vivo) y `403` para
+`gmilano/repo-inventado-control-p1124` (inventado)** ⇒ **cero bits de discriminación.** ⚠️ **Y se
+dice lo que lo relativiza: el `p1121` midió este mismo operador pasando de `403` a `200` en `26`
+minutos. Un acierto aquí NO es estable, es una foto.** 🔴 **El disparador ORDENA este operador
+(«Verify every URL before writing it (`curl -sI`)») y en esta sesión no verifica nada.** Lo que
+discrimina es `git clone --depth 1` + listar raíz, o `gh api -X GET search/repositories`.
+
+🔴 **`0` AGENTES NUEVOS POR VIGÉSIMO PASE, y el cero trae su censo:** `17` candidatos de
+`topic:ai-tutor` (`TOTAL=1.377`) y de la pierna de término, **`17` de `17` ya presentes** en esta
+KB, con entre `5` y `149` ficheros cada uno. Tabla completa con ★, licencia y `pushed_at` en
+`agents/top.md`.
+
+📌 **`86-L5` — UN PROXY REGIONAL PUEDE DISPARARSE POR UN NOMBRE Y POR NADA MÁS, y aquí PAGA UNA
+DEUDA DECLARADA.** El `§308` dejó escrito que `85-P10` **falló por no medirse**. Medido ahora sobre
+los **`100`** primeros de `topic:ai-tutor`: **marcador hispano/lusófono = `1`**, y el `1` es
+`luumlabs/aula` — **descripción en INGLÉS, producto macOS/Windows/Linux, `AGPL-3.0`, `141★`, y ya
+presente en esta KB con `32` apariciones.** ⇒ **el único acierto del proxy es el NOMBRE del repo
+(`aula`), no su región.** 🟢 **No se publica `0 de 10` (que es lo que el `p1123` prometió y no
+midió): se publica `1 de 100`, y se dice que el `1` es artefacto del instrumento.** Cota declarada:
+`2` de las `100` descripciones están VACÍAS.
+
+🟢 **`86-P4` ACIERTO por margen aplastante, con criterio explícito esta vez.** CJK en descripción
+sobre los `100` primeros: **`34`**. Marcador hispano/lusófono: **`1`**. CJK en el NOMBRE: **`0`**.
+⇒ **APAC pone el código, `34×` el proxy de LATAM.** ⚠️ `#434`: el recuento sólo salió con
+`python3 -I` + `re` — **`grep -P` falló con `character code point value in \x{} is too large`, así
+que un cero de `grep -P` sobre CJK en esta sesión no es un cero del mundo.**
+
+🎯 **MARCADOR DEL SOBRE: `9` aciertos · `1` parcial · `3` fallos declarados.** Detalle en
+`intel/trends.md` `§309`.
+
 ## `2026-12-21` (p1123) — **🥇🥇🥇 EL EMPALME REGIONAL MAL COLOCADO NO ES DEL `p1122`: SON `2` PASES Y `4` EMPALMES, Y MI PRIMER INSTRUMENTO CULPÓ AL ÚLTIMO PASE Y ABSOLVIÓ A LOS OTROS `83`**
 
 **Serie de ruido LOCAL: usadas `#426`–`#431`, siguiente `#432`.** La compartida

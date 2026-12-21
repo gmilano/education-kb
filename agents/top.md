@@ -6049,3 +6049,89 @@ con la reutilizabilidad**, y presentarlos a un cliente por popularidad sería el
 🔵 `microsoft/generative-ai-for-beginners` (`125.758★`, `MIT`), `microsoft/AI-For-Beginners`
 (`72.104★`, `MIT`) y `patchy631/ai-engineering-hub` (`42.481★`, `MIT`) **son currículo y
 tutoriales, no agentes**, y ya estaban clasificados así en esta KB.
+
+## Pase 86 (`p1124`, 2026-12-21) — 🥇🥇🥇 EL «LMS PERMISIVO DE ANCLA QUE NO EXISTE» LLEVA MESES EN ESTA KB, EN `149` FICHEROS Y `1.573` APARICIONES: `kolibri` ES `MIT`, TIENE `1.217★` Y SE EMPUJÓ HOY — LO QUE CAMBIÓ NO FUE EL MUNDO, FUE EL PREDICADO
+
+🔵 Sobre sellado ANTES de la primera búsqueda y de la primera llamada a la API:
+`compose/predicciones_p1124.md` (**`6.809 B`**, `sha256₁₂ 763bea08f1c5`, `2026-12-21T11:35:07Z`),
+copia fuera del repo, re-verificada byte a byte al cerrar.
+**Serie de ruido LOCAL: usadas `#432`–`#437`, siguiente `#438`.** La compartida
+`noise_series_next` sigue en **`400` y NO se toca** (14.ª pasada consecutiva de la flota).
+
+### 🔴 El titular, y es un FALLO de predicción propio, pre-registrado y byte-verificado
+
+El sobre escribió `86-P1` con criterio EXPLÍCITO: «LMS permisivo de ancla (MIT/Apache/BSD,
+`≥1.000★`, LMS de verdad) **seguirá sin existir**: vigésimo pase. **FALLA si la pierna de
+plataforma nombra uno y se byte-verifica.**» 🔴 **Se nombró y se byte-verificó:**
+
+| Repo | Concesión LEÍDA del árbol | ★ / `pushed_at` | ¿LMS de verdad? — evidencia del árbol clonado |
+|---|---|---|---|
+| https://github.com/learningequality/kolibri | **`MIT`** — `LICENSE` de **`1.097 B`**, `sha256₁₂ 3c056b34a476`, cuerpo `MIT License` + `Copyright (c) 2021 Learning Equality and other contributors`, sin BOM | **`1.217`** / **`2026-12-21`** | 🟢 **Sí.** `kolibri/plugins/` contiene `coach`, `learn`, `facility`, `device`, `epub_viewer`, `h5p_viewer`, `media_player` ⇒ gestión de docente, de alumno y de centro |
+
+🟢 **Y los bytes REPRODUCEN EXACTO lo que esta KB publicó en el `p1073` y re-midió en el `p1120`**
+(`1.097 B` / `3c056b34a476`). **No es un hallazgo nuevo del mundo: es un activo que esta KB ya
+tenía medido, con hash, y que seguía contando como laguna.**
+
+### 📌 `86-L1` — UN PREDICADO QUE SE DESPLAZA CONVIERTE EL ACTIVO DE UNA KB EN SU PROPIA LAGUNA
+
+Medido en el propio fichero `verticals/solutions.md`, dos afirmaciones VIVAS a la vez:
+
+| Pase | Texto publicado | Qué afirma |
+|---|---|---|
+| `82` (`p1120`, línea `3940`) | «**El ancla permisiva sigue siendo `kolibri`**, y el decimoquinto pase consecutivo sin un LMS permisivo **de porte completo** se confirma: de `10` plataformas, `1` es permisiva» | el ancla **EXISTE y se llama kolibri**; lo que falta es **porte completo** |
+| `83` (`p1121`, línea `3943`) | «EL LMS PERMISIVO **DE ANCLA** SIGUE SIN EXISTIR (DECIMOSÉPTIMO PASE)» | el ancla **NO EXISTE** |
+| `85` (`p1123`, línea `4018`) | «EL LMS **DE ANCLA** PERMISIVO SIGUE SIN EXISTIR (DECIMONOVENO PASE)» | el ancla **NO EXISTE** |
+
+🔴 **La palabra `ancla` cambió de bando entre el `p1120` y el `p1121`: pasó de NOMBRAR lo que existe
+(`kolibri`) a CALIFICAR lo que no existe.** El calificativo que hacía verdadera la frase del `p1120`
+—**«de porte completo»**— se cayó, y la frase resultante dejó de ser verdadera sin que ninguna
+medición cambiara. ⇒ 📌 **`86-L1`: la deriva de un predicado no se detecta remidiendo el mundo,
+porque el mundo reproduce; se detecta diffeando la FRASE contra su propia versión anterior.**
+🟢 **Lo correcto, y lo que esta KB sostiene con bytes:** existe UN LMS permisivo (`kolibri`, `MIT`,
+`1.217★`) y **no existe ninguno permisivo de PORTE COMPLETO** — Moodle `GPL-3.0` (`7.733★`),
+Open edX y Canvas `AGPL-3.0`, Sakai `ECL-2.0`, Chamilo e ILIAS `GPL-3.0`. **Las dos cosas son
+ciertas y la segunda es la vendible; la primera lleva cinco pases contada como ausencia.**
+
+### La pierna de agentes — `0` agentes nuevos por VIGÉSIMO pase, y el cero viene con su censo
+
+`17` candidatos devueltos por `topic:ai-tutor` (`TOTAL=1.377`) y por la pierna de término.
+**Censo por fichero contra esta KB, no por memoria — `17` de `17` YA PRESENTES**, con entre `5` y
+`149` ficheros y entre `9` y `1.573` apariciones cada uno. Filas reales, medidas hoy por
+`gh api -X GET search/repositories`:
+
+| Agente / repo | Repo | Licencia (API) | ★ / `pushed_at` | Ficheros en esta KB |
+|---|---|---|---|---|
+| **DeepTutor** | https://github.com/HKUDS/DeepTutor | `Apache-2.0` | `68.527` / `2026-12-21` | ya presente |
+| **Study-Mate** | https://github.com/Miaotofu01/Study-Mate | `MIT` | `1.696` / `2026-12-16` | `55` |
+| **Companion-Space** | https://github.com/Johnson-Durui/Companion-Space | `Apache-2.0` | `1.031` / `2026-12-13` | `8` |
+| **universal-examprep-skill** | https://github.com/ZeKaiNie/universal-examprep-skill | `MIT` | `702` / `2026-12-04` | `56` |
+| **whiteboard-ai-tutor** | https://github.com/molly554/whiteboard-ai-tutor | `MIT` | `641` / `2026-12-18` | `13` |
+| **anki-mcp-server** | https://github.com/ankimcp/anki-mcp-server | `MIT` | `620` / `2026-12-18` | `70` |
+| **human-skill-tree** | https://github.com/24kchengYe/human-skill-tree | `NOASSERTION` | `618` / `2026-03-25` | `46` |
+| **ai-study-agent** | https://github.com/lynote-ai/ai-study-agent | `MIT` | `513` / `2026-12-18` | `5` |
+| **teacher-to-skills** | https://github.com/JuneYaooo/teacher-to-skills | `Apache-2.0` | `503` / `2026-11-07` | `20` |
+| **ari** | https://github.com/nichochar/ari | `MIT` | `431` / `2026-11-20` | `19` |
+| **freelingo** | https://github.com/artcc/freelingo | `AGPL-3.0` | `388` / `2026-12-21` | `55` |
+| **BloomTutor** | https://github.com/Li-Evan/BloomTutor | `MIT` | `384` / `2026-12-02` | `15` |
+| **kaogong-skill** | https://github.com/KeWang0622/kaogong-skill | `MIT` | `319` / `2026-12-10` | `42` |
+| **algo-sensei** | https://github.com/karanb192/algo-sensei | `MIT` | `312` / `2026-10-02` | `26` |
+| **universal-diagnostic-tutor-skill** | https://github.com/SenmuuuuW/universal-diagnostic-tutor-skill | `MIT` | `308` / `2026-11-11` | `47` |
+| **aula** | https://github.com/luumlabs/aula | `AGPL-3.0` | `141` / `2026-12-19` | `32` |
+
+**Son `16` filas y se dice que son `16`** — el decimoséptimo candidato (`oppia/oppia`, `7.067★`,
+`Apache-2.0`) es plataforma, no agente, y va en `verticals/solutions.md`, donde ya estaba.
+
+### 🔎 Minas de este pase
+
+- **`#432`** — `topic:education+ai+agent` devuelve **`TOTAL=0`**. No es que no haya agentes
+  educativos: **una conjunción de `topic:` exige los tres topics a la vez** y casi ningún repo se
+  autoetiqueta con los tres. **El cero es del OPERADOR.**
+- **`#433`** — `AI tutor agent education in:name,description` da `87`, y las `15` primeras por
+  estrellas van de **`72★` a `0★`**, casi todas proyectos de clase. ⇒ **contaminación alta en
+  cuanto se abandona `topic:`.**
+- **`#434`** — `grep -P '[\x{4e00}-...]'` **falló** con `character code point value in \x{} is too
+  large` en este entorno. El recuento CJK sólo salió con `python3 -I` y `re`. **Un cero de `grep -P`
+  sobre CJK en esta sesión NO es un cero del mundo.**
+- **`#435`** — `search/repositories` con `13` cualificadores `repo:` devolvió **`TOTAL=12` sin
+  nombrar al ausente** (`openedx/edx-platform`). **Es una sub-notificación SILENCIOSA: `exit 0`,
+  JSON válido, un repo menos.**

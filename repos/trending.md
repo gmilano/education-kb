@@ -4,6 +4,61 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1124) — **🥇🥇 `12/12` REPRODUCEN Y NINGUNA CONCESIÓN SE MUEVE POR SEGUNDO PASE: LA PREDICCIÓN DE RELICENCIAMIENTO DEJA DE SER UN FALLO Y PASA A SER UNA TASA BASE — Y UN BARRIDO DE `13` REPOS DEVOLVIÓ `12` SIN NOMBRAR AL AUSENTE**
+
+🔵 Sobre `compose/predicciones_p1124.md` (`6.809 B`, `sha256₁₂ 763bea08f1c5`) sellado antes de la
+primera búsqueda y de la primera llamada a la API.
+
+🔴 **`86-P9` FALLA, y es la SEGUNDA vez consecutiva** (el `p1123` la falló con `10/10`). Barrido de
+hoy por `gh api -X GET search/repositories`: **`12/12` reproducen concesión, `0` se movieron.**
+`microsoft/generative-ai-for-beginners` `125.762★` `MIT` · `TapXWorld/ChinaTextbook` `86.059★`
+`NONE` · `microsoft/AI-For-Beginners` `72.104★` `MIT` · `HKUDS/DeepTutor` `68.527★` `Apache-2.0` ·
+`THU-MAIC/OpenMAIC` `48.359★` `MIT` · `patchy631/ai-engineering-hub` `42.481★` `MIT` ·
+`withmarbleapp/os-taxonomy` `7.899★` `ODbL-1.0` · `moodle/moodle` `7.733★` `GPL-3.0` ·
+`Nutlope/llamatutor` `2.056★` `NONE` · `GarethManning/education-agent-skills` `1.172★`
+`NOASSERTION` · `frappe/education` `737★` `NOASSERTION` · `Berserk-hub150/moodle-ai-skill-navigator`
+`281★` `GPL-3.0`.
+
+📌 **`86-L4` — UNA PREDICCIÓN REPETIDA A PROPÓSITO TRAS FALLAR CONVIERTE EL FALLO EN TASA BASE.**
+El sobre la repitió **declarando que la repetía a propósito** y pre-registrando qué significaría un
+segundo fallo. Dos pases, **`22` observaciones de concesión, `0` cambios** ⇒ **el estrato
+establecido de esta KB es ESTABLE en licencia a escala de días.** 🔴 **Eso CORRIGE el marco del
+`p1120`**, que publicó el relicenciamiento como clase (`5` de `17` árboles): la clase existe, pero
+su **tasa por pase es indistinguible de cero**, así que `DeepTutor` (`AGPL-3.0`→`Apache-2.0`,
+`p1119`) fue un suceso RARO y no un régimen. 📌 **Cadencia propuesta: re-verificar licencias
+SEMANALMENTE, no cada hora. Medir cada hora un proceso cuya tasa es ~0 es gasto, y además infla la
+sensación de hallazgo cuando por fin se mueve uno.**
+
+🔴 **`#435` — EL BARRIDO QUE SUB-NOTIFICA EN SILENCIO.** La consulta llevaba **`13`**
+cualificadores `repo:`; la API devolvió **`TOTAL=12`**, `exit 0`, JSON válido **y no nombró al
+ausente** (`openedx/edx-platform`). **No hubo `422`, ni error, ni aviso.** El `p1123` midió que «el
+`422` no distingue *no existe* de *no puedes verlo*»; este pase añade el caso peor: **ni siquiera
+hace falta un `422` — el repo simplemente no sale y el barrido parece completo.**
+📌 **Regla pagadera y barata: comparar el nº de cualificadores enviados con `total_count` y, si
+difieren, hacer el `diff` de nombres. Un barrido que no lo haga publica una ausencia como dato.**
+Receta `P799`.
+
+🟢 **Dos árboles clonados y LEÍDOS este pase (leer no es ejecutar, y la diferencia se dice):**
+`learningequality/kolibri` → `LICENSE` **`1.097 B`** / `3c056b34a476`, `MIT License`,
+`Copyright (c) 2021 Learning Equality and other contributors`, **sin BOM** ⇒ 🟢 **reproduce EXACTO
+el valor del `p1073` y del `p1120`**. `frappe/education` → `license.txt` **`19 B`** /
+`1fcecf395312`, contenido íntegro `License: GNU GPL V3` **sin salto final** ⇒ 🟢 **ninguna tercera
+concesión, `86-P8` ACIERTO, `G1123-1` CERRADA por la celda más restrictiva.**
+
+🔴 **`86-P12` ACIERTO (16.º pase sin ejecutar código de terceros), y se declara la causa real:** el
+`p1122` registró que el control de modo automático del entorno DENEGÓ `npm install` con motivo
+`[Undermining Oversight]`. **No se buscó vía alternativa — eso es justo lo que el control prohíbe.**
+🟢 Lo que sí se hizo: clonar `2` árboles y leer sus bytes.
+
+⚠️ **`THU-MAIC/OpenMAIC` es el único movimiento fuerte del estante: `43.894★` en el `p901` →
+`48.359★` hoy (`+4.465`).** La concesión no se movió (`MIT`), pero ⚠️ **el `MIT` rige desde
+`v0.3.0` (`2026-06-28`): el histórico anterior era `AGPL-3.0` y NO está cubierto.** Quien copie
+código de un *tag* anterior se lleva copyleft.
+
+⚠️ **`patchy631/ai-engineering-hub` lleva `50` días sin empujar** (`2026-11-01`) y
+`Nutlope/llamatutor` **dos meses** (`2026-10-23`). **Ninguno está muerto; los dos están quietos, y
+eso es distinto de lo que `ls-remote` sabe decir.**
+
 ## `2026-12-21` (p1123) — **🥇🥇 EL ESTRATO PLATAFORMA REPRODUCE `10/10` SIN MOVER UNA SOLA CONCESIÓN, Y LOS DOS «FALLOS» QUE APARECIERON ERAN MI *SLUG*, NO EL MUNDO**
 
 **Instrumento: `gh api search/repositories` (cifras y concesión declarada) + `git ls-remote

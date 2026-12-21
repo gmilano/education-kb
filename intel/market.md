@@ -3116,6 +3116,35 @@ desde esta sesión.** Proceden de prensa educativa y de organizaciones de incide
 boletín legislativo. 🔵 **Lo que sí está byte-verificado en este pase es el código, y NA no aportó
 ninguno:** los repos nuevos del pase son de APAC. **Laguna `G1123-2`, abierta.**
 
+
+#### Pase 86 (`p1124`) — 🥇 NA sigue poniendo la regla SUBNACIONAL, y este pase añade la cifra que convierte la laguna de gobernanza en argumento de encargo: `6 %` de docentes dice que la política de su centro es CLARA
+
+🔵 Medido por la pierna `AI education North America 2026 adoption regulation players`. ⚠️ **Todo lo
+de abajo se leyó en RESULTADOS DE BÚSQUEDA: ningún documento primario es alcanzable desde esta
+sesión (`T488`), y por eso se cita como secundario y se dice.**
+
+- 🔴 **El dato nuevo, y es el mejor gancho comercial del plano:** la cobertura del **Stanford AI
+  Index 2026** reporta que **sólo el `6 %` de los docentes afirma que la política de IA de su centro
+  es clara.** ⇒ **La laguna no es de adopción ni de norma: es de TRADUCCIÓN de la norma a
+  operativa de aula.** Eso es exactamente un encargo de estudio, no una venta de licencia.
+- 🟢 **Reproduce lo que esta KB ya publicaba** (`p1120`): **`31` estados legislando** —ahora
+  cuantificado como **`+130` proyectos de ley en tramitación a marzo de `2026`**— y **`28` estados
+  con guía oficial publicada**. **Tercera reproducción consecutiva del reparto subnacional.**
+- 🔴 **Y aparece la brecha REGISTRO-vs-USO, que es una forma nueva en este plano:** en un distrito
+  de Carolina del Norte **`98,5 %` de los alumnos elegibles se dio de alta** en una herramienta de
+  IA generativa **y sólo el `28 %` la usó.** ⇒ **Un contrato que mida despliegue por altas está
+  midiendo el `98,5 %` y entregando el `28 %`.** 📌 **Métrica de aceptación recomendada para
+  cualquier encargo NA: uso activo semanal, nunca altas.**
+- Adopción estudiantil por delante de la institucional: **más de `4` de cada `5` adolescentes** han
+  usado herramientas de IA y **más de dos tercios** las usan con regularidad (informe de junio de
+  `2026`).
+- Capa federal: órdenes ejecutivas entre `2025` y principios de `2026` crean un marco nacional y un
+  grupo de trabajo de instrucción en IA para K-12. 🔴 **Siguen SIN ser norma vinculante de IA
+  educativa**, así que `86-P6` se mantiene: la única obligación supranacional del plano es EMEA.
+- 🔴 **`G1123-2` NO se cierra y empeora de forma medible:** NA no aportó **ni un** repositorio
+  verificable tampoco este pase. El censo regional de código da **CJK `34` / hispano `1` / NA `0`**
+  sobre los `100` primeros de `topic:ai-tutor`. **NA pone la REGLA y no pone CÓDIGO: dos pases
+  consecutivos.** Laguna `G1124-1`, abierta.
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -6560,6 +6589,33 @@ propio centro**, al que la cobertura ya atribuye el deber de *«auditar y garant
 justo y transparente»*. **El argumento regulatorio europeo SÍ es diferenciador de venta en este
 plano**, al contrario que en el plano de `AGENTS.md` que midió `technology` en su pase 62.
 
+
+#### Pase 86 (`p1124`) — 🥇 EMEA conserva la ÚNICA obligación supranacional, y este pase NO resuelve la contradicción de fecha de `AILit` — la declara irresoluble y dice por qué
+
+🔵 Pierna `AI education EMEA 2026 adoption regulation players`. ⚠️ Fuentes secundarias: **ningún
+documento primario de la Comisión, el Consejo de Europa o la OCDE es alcanzable desde esta sesión.**
+
+- 🟢 **`86-P6` ACIERTO.** El **AI Act** más el **GDPR** siguen siendo la única regla vinculante del
+  plano, y la capa educativa que los rodea sigue siendo **GUÍA, no norma**. Los centros pasan a
+  tener que **auditar** las herramientas de IA en seguridad, equidad y transparencia.
+- 🔴 **`G1123-3` SIGUE ABIERTA y este pase explica por qué no se cierra.** La pierna de hoy fecha el
+  **marco de alfabetización en IA UE-OCDE (`AILit`)** en **junio de `2026`**, con **`4` dominios y
+  `19` competencias**; el `p1122` publicó **`22-sep-2026`** y **`19` competencias**. 🟢 **Las `19`
+  competencias y los `4` dominios CONCUERDAN en las dos fuentes; sólo discrepa la FECHA.**
+  🔴 **No se adjudica.** `WebFetch` sobre `education.ec.europa.eu` da `ENOTFOUND`, y el control
+  `2×2` (`P801`) demuestra que esa firma es idéntica a la de un host inventado ⇒ **el documento no
+  es inalcanzable por no existir, sino por la política de red de la sesión.** ⇒ **`86-P10` FALLA
+  por su propia cláusula, y se elige fallarla antes que resolver la fecha con una secundaria.**
+- Capa institucional, toda de guía: nuevo **comité de expertos del Consejo de Europa sobre
+  gobernanza de IA y edtech**, presentado en **Bett UK 2026** (Londres, 21–23 de enero); informe
+  **Eurydice «Digital education at school in Europe 2026»**; **OECD Digital Education Outlook 2026**;
+  y el **Paquete de Educación y Competencias** presentado el **5 de noviembre de 2026**.
+- 🔴 **La fragmentación nacional sigue documentada y es el freno real, no la norma:** Lituania por
+  encima de la media europea en uso escolar; **España SIN regulación nacional específica de IA en el
+  aula**. **BCG (abril `2026`) sitúa el obstáculo principal en la ALINEACIÓN INSTITUCIONAL entre
+  ministerios, no en la tecnología** — misma conclusión que el `p1120` y tercera reproducción.
+- 🔴 **Oriente Medio y África vuelven a ser laguna**: la pierna no devolvió material de `2026` para
+  ninguno de los dos. **El cero es de la PIERNA, no de la región**, y se declara: `G1124-2`.
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -9908,6 +9964,39 @@ de seguridad de IA generativa para centros, enero de `2026`). **Ninguno de los d
 **no se cuentan como cobertura APAC.** 🔴 **Sigue sin resolverse la regulación nacional de China,
 Japón, Corea, Australia e India: la pierna no la devolvió. Laguna `G1123-4`, abierta.**
 
+
+#### Pase 86 (`p1124`) — 🥇🥇 APAC pone el CÓDIGO por margen de `34` a `1`, y este pase CORRIGE una atribución que esta KB publicó: el `39 %` partidario de prohibir la IA en el aula es la cifra GLOBAL, y APAC está POR DEBAJO
+
+🔵 Pierna `AI education APAC 2026 adoption regulation players` + censo propio por API.
+
+- 🥇 **`86-P4` ACIERTO con criterio explícito, que es lo que al `85-P4` le faltó.** Sobre los
+  **`100`** primeros de `topic:ai-tutor`: **CJK en la descripción = `34`**, **marcador
+  hispano/lusófono = `1`**, **CJK en el nombre = `0`**. ⇒ **APAC pone el código con `34×` el proxy
+  de LATAM, y es la única región que lo pone.** Cota declarada: `2` de `100` descripciones vacías.
+  ⚠️ **El recuento sólo salió con `python3 -I` + `re`: `grep -P` sobre rangos CJK falla en este
+  entorno** (`#434`), así que un cero de `grep -P` aquí no sería un cero del mundo.
+- 🔴 **CORRECCIÓN DE ATRIBUCIÓN, y toca una cifra que esta KB publicó.** El `p1122` escribió como
+  hallazgo de APAC: «`39 %` partidario de prohibir la IA en las aulas». La pierna de hoy, sobre el
+  **Ipsos Education Monitor 2026** (nueve mercados APAC), indica que **el `39 %` es la cifra GLOBAL
+  y que el apoyo a prohibir es MÁS BAJO en APAC que esa media.** ⇒ **la cifra se publicó con el
+  signo regional invertido: se presentó como dato de APAC un agregado mundial del que APAC se
+  separa a la baja.** ⛔ **No se corrige la línea del `p1122` (`append-only`) y TAMPOCO se afirma el
+  valor exacto de APAC: `www.ipsos.com` no es alcanzable desde esta sesión (`P801`) y la fuente es
+  secundaria.** 🟢 **Lo que sí se afirma, y basta para no vender mal: la dirección. APAC es MENOS
+  prohibicionista que la media global, no más.** Laguna `G1124-3`: fijar el valor APAC contra Ipsos.
+- 🔴 **`G1123-4` SIGUE ABIERTA, y `86-P11` queda PARCIAL con el mecanismo FALLADO.** Predije que la
+  pierna no devolvería norma nacional; **sí devolvió** — **Filipinas** exige módulos de competencia
+  básica en IA a los alumnos entrantes de universidades autónomas y politécnicos; informe del
+  **LegCo de Hong Kong**; comparativa académica **`PIPL` / GDPR / protección de datos ASEAN**.
+  ⇒ **El hueco no es que la pierna no pregunte: es que devuelve OTROS países.** China, Japón,
+  Corea, Australia e India siguen sin cubrir.
+- Adopción medida por terceros: **Tailandia `>90 %` de alumnos y `81 %` de docentes**; en
+  **Filipinas menos de la mitad de los docentes confía plenamente en la política de IA de su
+  institución**; la **ASEAN Foundation** (con Google.org) avisa de que la adopción va más deprisa
+  que la gobernanza — **misma forma de brecha que NA y LATAM, y ya van tres regiones.**
+- Actores: ASEAN Foundation, EdTech Hub, Clarivate (comparativa de `7` jurisdicciones APAC),
+  Cambridge English (Kuala Lumpur, abril `2026`) y la **Global EdTech Policy Academy on AI del Banco
+  Mundial (Seúl, 31-ago a 4-sep de `2026`)**.
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -13360,6 +13449,36 @@ diez primeros y **no corrí esa pierna**. ⇒ **no se afirma el cero.** No se cu
 se insinúa el resultado: **el pase anterior ya dejó escrito que ese cero es un cero de INSTRUMENTO
 sobre un proxy de LENGUA, y repetirlo sin medirlo sería peor que no tenerlo.**
 
+
+#### Pase 86 (`p1124`) — 🥇🥇 LATAM NO DA CERO POR DÉCIMO PASE, el no-cero vuelve a ser de ADOPCIÓN, y este pase trae la primera cifra que mide SOBRE-REPRESENTACIÓN en vez de carencia: `14 %` de las visitas mundiales a herramientas de IA con el `11 %` de los internautas
+
+🔵 Pierna `AI education LATAM 2026 adoption regulation players`.
+
+- 🟢 **`86-P5` ACIERTO, y esta vez la predicción era falsable** (el `85-P5` no lo era): el no-cero
+  es de **ADOPCIÓN medida por terceros** y **ningún repositorio LATAM se clonó ni se leyó.**
+- 🥇 **El dato nuevo, y cambia el tono del argumento regional:** **CEPAL/ECLAC**, vía su **Índice
+  Latinoamericano de IA (`ILIA`)**, mide que **LAC concentra el `14 %` de las visitas mundiales a
+  herramientas de IA teniendo el `11 %` de los internautas del mundo.** ⇒ 🔴 **Por primera vez en
+  este plano LATAM aparece SOBRE-REPRESENTADA en uso, no sub-representada.** **El relato de
+  «región rezagada» no se sostiene del lado de la demanda; se sostiene del lado de la gobernanza.**
+- 🟢 Reproduce lo publicado: **`193` iniciativas reales** catalogadas por el **BID** (`p1123`) y
+  **`92 %` de estudiantes usando IA con regularidad, `67 %` al menos semanalmente**.
+- 🔴 **`G1123-5` SIGUE ABIERTA: ninguna norma nacional vinculante de IA EDUCATIVA en la región.**
+  Fuentes nuevas que lo confirman desde otro ángulo: documento de trabajo **UNESCO IESALC** de
+  septiembre de `2026` (adopción «ni uniforme ni distribuida de forma pareja», con brecha entre
+  universidad pública y privada) y encuesta de `2025` a **`200` instituciones de educación superior
+  en `19` países**, donde **la brecha entre adopción y gobernanza institucional es especialmente
+  pronunciada**. **ProFuturo/OEI** mantiene regulación y financiación como preguntas abiertas.
+- 🔴 **El marcador hispano del censo de código da `1` de `100`, y el `1` es un ARTEFACTO.** Es
+  `luumlabs/aula`: descripción en inglés, binarios macOS/Windows/Linux, **`AGPL-3.0`**, `141★`, y
+  **ya presente en esta KB con `32` apariciones**. ⇒ **el proxy acertó el NOMBRE del repo, no la
+  región.** 🟢 **Paga la deuda del `85-P10`, que el `§308` declaró fallido POR NO MEDIRSE: no se
+  publica `0 de 10` —que es lo prometido y no medido— sino `1 de 100`, con el `1` desautorizado.**
+- 🟢 **Oportunidad concreta y no genérica, y ahora tiene base técnica además de comercial:** la
+  combinación «uso sobre-representado + cero gobernanza vinculante + conectividad desigual» es
+  exactamente el nicho de **`learningequality/kolibri` (`MIT`, `1.217★`, *offline-first*)**, que
+  este pase byte-verificó. 🔴 **Y hasta hoy esta KB lo contaba como ausencia** (ver `86-L1`): **el
+  encargo LATAM es el que más caro pagaba la frase derivada.**
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -15372,6 +15491,24 @@ menciones) y, en la pierna de plataforma, **`10` de `10` enlaces del mismo sitio
 proveedor**. 🔴 **El valor de este pase salió de medir ESTA KB, no el mundo, y eso es un dato sobre
 el disparador: con estas ocho consultas la industria ya no produce hallazgos externos nuevos.**
 
+
+#### Pase 86 (`p1124`) — 🔴 Global: la cifra de mercado sigue NO CITABLE por UNDÉCIMO pase, y la dispersión del AÑO BASE reproduce `1,27×` EXACTO en otra búsqueda y otro día
+
+- Fuentes devueltas, **todas agregadores de pago**: **Grand View Research** `8,3 B USD` (`2025`) →
+  **`11,4 B`** (`2026`), es decir **`+37,3 %` en un año**; más **`7,57 B`** (`2025`) y **`9,58 B`**
+  de otros dos. **Dispersión del año BASE `2025` = `9,58 / 7,57` = `1,2655` ⇒ `1,27×`.**
+- 🥇 **Reproduce EXACTO el `1,27×` que publicó el `p1123`.** ⚠️ **Y se dice lo que NO se sabe: no
+  se pudo comprobar que sean las MISMAS tres fuentes**, porque el proxy impide abrir los informes
+  (`P801`). **Si lo son, es consistencia de lectura; si no lo son, es una propiedad del mercado de
+  informes. No se afirma cuál.**
+- 🔴 **Ninguna publica metodología ni año base explícito en abierto ⇒ `G1121-2` abierta, undécimo
+  pase.** `86-P2` ACIERTO.
+- 🟢 **Lo citable, y es mejor argumento de venta:** la **ADOPCIÓN por región** —`86 %` de
+  organizaciones educativas usando IA generativa (la tasa más alta de cualquier industria, informe
+  Microsoft `2025`), `~54 %` de estudiantes semanalmente, `92 %` en LATAM, `>90 %` en Tailandia— y
+  sobre todo **el `6 %` de docentes que dice tener una política clara (Stanford AI Index 2026)**.
+  📌 **Un tamaño de mercado que nadie puede auditar no gana una reunión; una brecha de gobernanza
+  cuantificada al `6 %`, sí.**
 ## Declared gaps
 
 
@@ -23086,3 +23223,53 @@ nuevo en ella**, y gastar otra hora en repetirlas es el peor uso del turno.
 palabra:** ¿se autoriza a esta sesión a empujar **únicamente `rotation.json`** a `origin/main` de
 `globant-kb`, o se prefiere que el puntero lo adelante otro proceso con permiso para ello?
 **Mientras no haya respuesta, el pase 86 volverá a encontrar `next: 8` y a medir `education`.**
+
+## Tamaño de mercado — addendum del pase 86 (`p1124`)
+
+🔴 **Undécimo pase NO CITABLE en primaria.** Año base `2025`: `7,57` · `8,3` · `9,58 B USD` ⇒
+**`1,27×`**, que **reproduce exacto** el valor del `p1123`. Proyección `2026` de Grand View:
+`11,4 B` (**`+37,3 %`** sobre su propio `8,3`). ⚠️ **Las tres son agregadores de pago y NINGUNA se
+pudo abrir desde esta sesión** (`P801`), así que **no se afirma que sean las mismas fuentes del
+`p1123`.** 🟢 **Lo citable sigue siendo la adopción por región, no el tamaño.**
+
+## Puntero regional del pase 86 (`p1124`)
+
+🟢 **Los cinco empalmes `#### Pase 86` se insertaron con el código de `P796` tal y como el `p1123`
+lo dejó escrito para este pase, DE ABAJO ARRIBA, y la posición se re-verificó EN CÓDIGO después de
+escribir con el `LIS` de `P795`.** 🔵 **Se usó la receta heredada sin reescribirla: funcionó.**
+
+⛔ **Los `4` empalmes desplazados heredados NO SE HAN MOVIDO** (`2` en APAC, `2` en LATAM; pases
+`60`/`p1098` y `84`/`p1122`). `append-only` es `append-only`. **`displaced=2` en APAC y `2` en
+LATAM sigue siendo el valor ESPERADO de esta KB.**
+
+## Citabilidad y lagunas — addendum del pase 86 (`p1124`)
+
+🟢 **Byte-verificado en este pase** (clon `--depth 1` + `wc -c` + `sha256sum`):
+`learningequality/kolibri` `LICENSE` **`1.097 B`** / `3c056b34a476` (**`MIT`**, reproduce el
+`p1073` y el `p1120`) y `frappe/education` `license.txt` **`19 B`** / `1fcecf395312` (puntero,
+reproduce el `p942` y el `p1123`). **`12/12` concesiones del estante reproducen por API.**
+
+🔴 **Citabilidad de las fuentes NO-código de este pase: TODA secundaria, y se declara en bloque.**
+`education.ec.europa.eu` y `www.ipsos.com` dan `ENOTFOUND`/`403` de proxy, **firma idéntica a la de
+un host inventado** (`P801`) ⇒ **ningún documento primario de la Comisión, el Consejo de Europa, la
+OCDE, Ipsos, Stanford HAI, CEPAL, el BID ni UNESCO IESALC se pudo abrir.** **Todo lo regional de
+este pase se leyó en resultados de búsqueda.**
+
+**Lagunas abiertas en este pase:**
+
+- **`G1124-1`** — **NA no aporta código por SEGUNDO pase**: `0` repositorios NA verificables frente
+  a `34` señales APAC sobre `100`. **NA pone la regla y no pone código.** (Sucede a `G1123-2`.)
+- **`G1124-2`** — **Oriente Medio y África: la pierna EMEA no devolvió nada de `2026`.** El cero es
+  de la pierna, no de la región.
+- **`G1124-3`** — **Fijar el valor APAC de apoyo a prohibir la IA en el aula contra Ipsos.** Este
+  pase sólo puede afirmar la DIRECCIÓN (APAC por debajo del `39 %` global), y corrige con eso una
+  atribución del `p1122` sin poder sustituir la cifra.
+- **`G1124-4`** — 🔴 **AUDITORÍA DE DERIVA DE PREDICADO pendiente sobre el resto de la base.** El
+  `86-L1` se encontró en `verticals/solutions.md`; **no se ha comprobado si otras ausencias
+  recurrentes de esta KB tienen el mismo defecto.** Instrumento ya escrito (`P800`), coste bajo.
+- **`G1123-3`** — sigue **ABIERTA**: fecha de `AILit` (`22-sep-2026` vs junio de `2026`).
+  **Declarada IRRESOLUBLE con los operadores de esta sesión, no «pendiente».**
+- **`G1123-4`** — sigue **ABIERTA**: China, Japón, Corea, Australia e India.
+- **`G1123-5`** — sigue **ABIERTA**: ninguna norma nacional vinculante de IA educativa en LATAM.
+- **`G1121-2`** — sigue **ABIERTA**: cifra de mercado en primaria. Undécimo pase.
+- 🟢 **`G1123-1` CERRADA** este pase, por clon + `P797`: `frappe/education` es **SIN RESOLVER**.

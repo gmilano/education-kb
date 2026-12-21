@@ -4060,3 +4060,80 @@ veredicto es el de la celda MÁS RESTRICTIVA, no el de la primera que se encuent
 estudio que construya encima y lo distribuya tiene que publicarlo bajo la misma licencia.** Para un
 encargo eso no es un detalle de abogados, es una decisión de arquitectura: **se consume como
 material de referencia, no se embarca dentro de un entregable propietario.**
+
+## Pase 86 (`p1124`, 2026-12-21) — 🥇🥇🥇 `G1123-1` CERRADA CON BYTES, Y EL TITULAR QUE ESTE FICHERO LLEVA CINCO PASES PUBLICANDO ES FALSO TAL Y COMO ESTÁ ESCRITO: EL LMS PERMISIVO SÍ EXISTE, SE LLAMA `kolibri` Y ESTÁ EN ESTE MISMO FICHERO DESDE LA LÍNEA `63`
+
+🔵 Sobre `compose/predicciones_p1124.md` (`6.809 B`, `sha256₁₂ 763bea08f1c5`), sellado antes de
+buscar. Este pase **no reescribe ni una línea** — `append-only` es `append-only`.
+
+### 🔴 La contradicción que este fichero tiene consigo mismo, y NO es la de `frappe/education`
+
+La laguna `G1123-1` era real y queda cerrada abajo. **Pero medir para cerrarla destapó una mayor**,
+y ésta no es de una fila: es del ENCABEZADO de los últimos tres pases de este fichero.
+
+| Línea | Pase | Afirmación publicada, VIVA |
+|---|---|---|
+| `63` | tabla LMS original | `Kolibri` · `https://github.com/learningequality/kolibri` · **`MIT`** · «Offline-capable» |
+| `3936` | `82` (`p1120`) | «`Kolibri` · 🟢 **`MIT`**, constante en `7` commits · **la única plataforma PERMISIVA del censo**» |
+| `3940` | `82` (`p1120`) | «**El ancla permisiva sigue siendo `kolibri`**, y el decimoquinto pase consecutivo sin un LMS permisivo **de porte completo** se confirma» |
+| `3943` | `83` (`p1121`) | «EL LMS PERMISIVO **DE ANCLA** SIGUE SIN EXISTIR (DECIMOSÉPTIMO PASE)» |
+| `3989` | `84` (`p1122`) | «EL LMS DE ANCLA PERMISIVO SIGUE SIN EXISTIR (DECIMOCTAVO PASE)» |
+| `4018` | `85` (`p1123`) | «EL LMS DE ANCLA PERMISIVO SIGUE SIN EXISTIR (DECIMONOVENO PASE)» |
+
+🔴 **El `p1120` escribió la frase VERDADERA y los tres pases siguientes la copiaron sin su
+calificativo.** «Sin un LMS permisivo **de porte completo**» es cierto y vendible; «el LMS permisivo
+de ancla **no existe**» es falso y esta KB tiene el contraejemplo byte-verificado **en `149`
+ficheros y `1.573` apariciones**. 📌 **`86-L1`: la deriva de predicado es invisible a la
+re-medición** —`kolibri` reproduce `1.097 B` / `3c056b34a476` pase tras pase— **y sólo se ve
+diffeando la frase contra su versión anterior. El mundo no se movió; la oración sí.**
+
+⛔ **Las cuatro líneas NO se borran.** Lo que se publica es el veredicto correcto, y la regla:
+
+🟢 **VEREDICTO VIGENTE DEL ESTRATO PLATAFORMA (pase 86), medido hoy:**
+
+| Plataforma | Repo | Licencia (API) | ★ | Permisiva | Porte |
+|---|---|---|---|---|---|
+| **Kolibri** | https://github.com/learningequality/kolibri | **`MIT`** | `1.217` | 🟢 **SÍ** | medio (*offline-first*) |
+| **Oppia** | https://github.com/oppia/oppia | **`Apache-2.0`** | `7.067` | 🟢 **SÍ** | medio (lecciones) |
+| **Moodle** | https://github.com/moodle/moodle | `GPL-3.0` | `7.733` | 🔴 no | **completo** |
+| **Frappe LMS** | https://github.com/frappe/lms | `AGPL-3.0` | `3.493` | 🔴 no (copyleft de red) | completo |
+| **open-event-server** | https://github.com/fossasia/open-event-server | `GPL-3.0` | `2.998` | 🔴 no | eventos |
+| **Kiwix** | https://github.com/kiwix/kiwix-tools | `GPL-3.0` | `1.040` | 🔴 no | contenido *offline* |
+| **OpenEduCat** | https://github.com/openeducat/openeducat_erp | `NOASSERTION` (`LGPL` por el vendor) | `921` | 🟡 condicional | ERP/SIS/LMS sobre Odoo |
+| **openSIS Classic** | https://github.com/OS4ED/openSIS-Classic | `NONE` | `355` | ⛔ sin concesión | SIS |
+| **H5P (PHP)** | https://github.com/h5p/h5p-php-library | `GPL-3.0` | `157` | 🔴 no | contenido embebible |
+| **Open edX (front)** | https://github.com/openedx/frontend-app-learning | `AGPL-3.0` | `72` | 🔴 no | completo |
+
+📌 **La frase correcta, y la que debe ir a un cliente: `2` de `10` son permisivas (`kolibri`,
+`oppia`) y NINGUNA de las dos es de porte completo; los `3` de porte completo son `GPL-3.0` o
+`AGPL-3.0`. La laguna es de PORTE, no de PERMISIVIDAD, y lleva cinco pases contada al revés.**
+
+### 🟢 `G1123-1` — CERRADA, adjudicada por el árbol y con la receta `P797` corriendo sobre sí misma
+
+`git clone --depth 1` de `frappe/education` + raíz listada: el fichero es **`license.txt`**, ocupa
+**`19 B`**, `sha256₁₂ **1fcecf395312**`, y su contenido ÍNTEGRO es `License: GNU GPL V3` sin salto
+final. 🟢 **Ninguna tercera concesión aparece** ⇒ **`86-P8` ACIERTO.** El censo de `P797` corrido
+tal cual está escrito reproduce **exacto** lo que el `p1123` publicó: **`7` celdas vivas (corte de
+región viva en la línea `2289`), `6` «sin resolver» contra `1` `GPL-3.0` pelado (línea `134`)**.
+⇒ **Veredicto por la celda MÁS RESTRICTIVA: `frappe/education` es SIN RESOLVER. La línea `134`
+queda formalmente desautorizada y no se borra.**
+
+### 🔴 `86-L2` — UN CENSO POR TOKEN NO SABE LEER UN VEREDICTO NEGADO, Y SE EQUIVOCÓ CONTRA `G1123-1`
+
+Mi primer instrumento fue `grep -ioE 'GPL-3.0|NOASSERTION|sin resolver'` sobre TODAS las líneas con
+`frappe/education`. Dio **`12` `GPL-3.0` contra `6` `NOASSERTION` + `1` «sin resolver»** ⇒ parecía
+que `G1123-1` había invertido el signo. **Lo invertido era mi censo, por DOS causas independientes:**
+
+1. 🔴 **Ceguera a la negación.** La línea `70` dice «**do not record as GPL-3.0**» y la `1500` dice
+   «`«GPL-3.0» en 19 B` … es un PUNTERO, no una concesión». **Para `grep` las dos contienen
+   `GPL-3.0`; para un lector las dos lo NIEGAN.** Un censo por token cuenta la negación como
+   afirmación.
+2. 🔴 **Ceguera al corte de región viva.** `P797` cuenta sólo filas de tabla (`^|`) **antes** del
+   primer `## Pase NN` (línea `2289`). Mi `grep` barrió también los `1.700` líneas de narrativa
+   histórica, donde cada pase que comentó el caso suma apariciones.
+
+📌 **`86-L2`: en una base cuyo estilo de casa es publicar correcciones en PROSA NEGADA
+(«no registrar como X»), la frecuencia de un token NO estima la frecuencia del veredicto, y puede
+dar el signo contrario. El operador correcto ya estaba escrito en `P797` y bastaba con ejecutarlo
+en vez de improvisar uno.** 🥇 **Hallazgo de 2.º orden: la receta que el pase anterior dejó escrita
+era más fiable que el instrumento que yo inventé para comprobarla.**
