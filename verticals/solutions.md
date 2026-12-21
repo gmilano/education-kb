@@ -4014,3 +4014,49 @@ que esta KB les tenía anotada, **y la única variación de bytes hallada en tod
 relicenciamiento sino un BOM** (`moodle-ai-skill-navigator`, `3` bytes invisibles; véase
 `compose/code/gpl3-bom-delta/`). ⇒ 📌 **La estabilidad de la capa de plataforma es tan alta que el
 ÚNICO cambio detectable a nivel de byte en un pase entero es invisible a la vista.**
+
+## Pase 85 (`p1123`, 2026-12-21) — 🔴 EL LMS DE ANCLA PERMISIVO SIGUE SIN EXISTIR (DECIMONOVENO PASE), Y ESTE PASE AÑADE ALGO PEOR QUE UNA LAGUNA: ESTE FICHERO PUBLICA DOS CONCESIONES INCOMPATIBLES PARA EL MISMO REPO
+
+🔵 **La pierna de plataforma del disparador** (`open source platform education LMS SIS ERP MIT
+Apache`) **volvió a no nombrar ni un LMS permisivo de ancla.** Decimonoveno pase consecutivo.
+🔴 **Y la calidad de la fuente empeora: `10` de los `10` enlaces devueltos eran el MISMO sitio
+comparativo de un proveedor** (`openeducat.org`, en ocho idiomas distintos) **que se compara a sí
+mismo y cuyas propias cifras de usuarios se contradicen entre páginas** (`>400 M` usuarios y
+`150.000` sitios en una, `~200.000` sitios activos y `350 M+` usuarios en otra). ⇒ **cero fuentes
+independientes en la pierna; se declara y no se cita ninguna de sus cifras.**
+
+🟢 **El reparto medido por API, que es lo que sí se cita** (detalle en `repos/trending.md` `p1123`):
+`GPL-3.0` en Moodle (`7.733★`), Chamilo (`1.062★`) e ILIAS (`519★`); `AGPL-3.0` en Open edX
+(`8.272★`) y Canvas (`6.949★`); **`ECL-2.0`** en Sakai (`1.249★`) — **Apache-2.0 con cláusula de
+patentes educativa, que NO es Apache-2.0 a secas y la pierna volvió a aplanarlo**; `LGPL-3.0` en el
+único ERP educativo (`openeducat_erp`, `921★`); `NOASSERTION` explicado en OpenOLAT (`455★`);
+`GPL-2.0` fuera de la raíz en openSIS (`355★`); y la concesión **sin resolver** de
+`frappe/education` (`737★`). ⇒ **`10/10` reproducen lo que esta KB ya publicaba. Ninguno se movió.**
+
+### 🔴 `G1123-1` — este fichero se contradice a sí mismo sobre `frappe/education`
+
+En la región VIVA de ESTE fichero, `frappe/education` sale **`7` veces**. La línea **`70`** dice
+🔴 **«UNRESOLVED — do not record as GPL-3.0»**; la línea **`134`** dice **«GPL-3.0 (`license.txt`:
+"License: GNU GPL V3")»**. **Están a `64` líneas, en el mismo fichero, las dos vivas, y la primera
+prohíbe literalmente lo que la segunda afirma.** Las otras cinco (`992`, `1328`, `1500`, `1603`,
+`1733`) concuerdan con la `70` ⇒ **censo `6` a `1`.**
+
+🔴 **Por qué ocurrió, y no es descuido de nadie: el `p942` AÑADIÓ la fila corregida y no podía
+RETIRAR la obsoleta**, porque este fichero es `append-only`. 📌 **`1123-L4`: una corrección añadida
+reduce la tasa de error del fichero y NO reduce su superficie de error — quien lea la tabla de ERP
+en vez de la de plataformas se lleva la versión equivocada, y nada en la fila `134` le avisa de que
+hay una `70`.** 🔴 **Dirección del error, cuarta vez en esta KB: hacia lo MÁS permisivo** (concesión
+GPL-3.0 resuelta donde sólo hay un puntero de `19 B`), que es la dirección comercialmente peligrosa.
+⛔ **La fila `134` NO se borra** — se declara como laguna `G1123-1` y queda abierta. 🟢 **Puerta de
+admisión que esta KB puede pagar ya, sin reescribir nada: ante `N` celdas para el mismo *slug*, el
+veredicto es el de la celda MÁS RESTRICTIVA, no el de la primera que se encuentre** (receta `P797`).
+
+### 🔴 Un segundo «puntero» entra en el catálogo, y éste tiene `1.171★`
+
+`GarethManning/education-agent-skills` **no entra en la tabla de plataformas** — son `503` ficheros
+`SKILL.md`, no un sistema — pero sí entra en el aviso de concesiones, porque repite la forma del
+`license.txt` de `19 B` de `frappe/education` a otra escala: **`1.230 B` de aviso legible de
+`CC BY-SA 4.0` que remite los términos operativos a una URL externa.** 🔴 **Y es *ShareAlike*: un
+estudio que construya encima y lo distribuya tiene que publicarlo bajo la misma licencia.** Para un
+encargo eso no es un detalle de abogados, es una decisión de arquitectura: **se consume como
+material de referencia, no se embarca dentro de un entregable propietario.**

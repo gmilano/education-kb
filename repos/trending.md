@@ -4,6 +4,81 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1123) — **🥇🥇 EL ESTRATO PLATAFORMA REPRODUCE `10/10` SIN MOVER UNA SOLA CONCESIÓN, Y LOS DOS «FALLOS» QUE APARECIERON ERAN MI *SLUG*, NO EL MUNDO**
+
+**Instrumento: `gh api search/repositories` (cifras y concesión declarada) + `git ls-remote
+--exit-code` (vida) + `git clone --depth 1` con `wc -c`/`sha256sum`/`od` (bytes).**
+🔴 **`curl -sI` medido otra vez al abrir: `403` a vivo y a inventado ⇒ cero bits, tercera sesión.**
+🟢 Controles: `search/repositories` negativo inventado **`422`**, positivo **`total_count 1`**.
+
+🥇 **EL ESTRATO PLATAFORMA, RE-MEDIDO ENTERO CONTRA LO QUE ESTA KB PUBLICA.**
+
+| Repo | API dice | ★ | `pushed_at` | Lo que esta KB publica | ¿Se movió? |
+|---|---|---|---|---|---|
+| [`moodle/moodle`](https://github.com/moodle/moodle) | `GPL-3.0` | `7.733` | `2026-12-15` | `GPL-3.0` (`COPYING.txt`) | 🟢 No |
+| [`openedx/openedx-platform`](https://github.com/openedx/openedx-platform) | `AGPL-3.0` | `8.272` | `2026-12-21` | `AGPL-3.0` | 🟢 No |
+| [`instructure/canvas-lms`](https://github.com/instructure/canvas-lms) | `AGPL-3.0` | `6.949` | `2026-11-10` | `AGPL-3.0` | 🟢 No |
+| [`sakaiproject/sakai`](https://github.com/sakaiproject/sakai) | `ECL-2.0` | `1.249` | `2026-12-19` | `ECL-2.0` | 🟢 No |
+| [`chamilo/chamilo-lms`](https://github.com/chamilo/chamilo-lms) | `GPL-3.0` | `1.062` | `2026-12-21` | `GPL-3.0` | 🟢 No |
+| [`openeducat/openeducat_erp`](https://github.com/openeducat/openeducat_erp) | `NOASSERTION` | `921` | `2026-12-17` | `LGPL-3.0` byte-leído `p891`, y **explica** el `NOASSERTION` | 🟢 No |
+| [`OpenOLAT/OpenOLAT`](https://github.com/OpenOLAT/OpenOLAT) | `NOASSERTION` | `455` | `2026-12-21` | `Apache-2.0` byte-leído `p905`/`p941`, y **explica** el `NOASSERTION` | 🟢 No |
+| [`OS4ED/openSIS-Classic`](https://github.com/OS4ED/openSIS-Classic) | `NONE` | `355` | `2026-12-21` | `GPL-2.0` en `master/docs/License.txt` (no hay fichero raíz) | 🟢 No |
+| [`frappe/education`](https://github.com/frappe/education) | `NOASSERTION` | `737` | `2026-12-16` | puntero de `19 B`, concesión **SIN RESOLVER** | 🟢 No |
+| [`ILIAS-eLearning/ILIAS`](https://github.com/ILIAS-eLearning/ILIAS) | `GPL-3.0` | `519` | `2026-12-21` | `GPL-3.0` | 🟢 No |
+
+⇒ **`10/10` reproducen. `85-P9` FALLA en esta población y se declara fallada**: predije que al menos
+uno habría cambiado de concesión o estaría muerto, y ninguno lo hizo. 🔵 **Lo que el estrato sí
+confirma por decimonoveno pase es `85-P1`: NO existe LMS de ancla permisivo. La pierna de
+plataforma del disparador devolvió exactamente el mismo reparto de siempre** — `GPL`/`AGPL` en los
+núcleos, `ECL-2.0` en Sakai (Apache-2.0 con cláusula de patentes educativa, **no** Apache-2.0 a
+secas), `LGPL-3.0` en el único ERP educativo — **y la única fuente que la pierna devuelve es el
+sitio comparativo de un proveedor que se compara a sí mismo.**
+
+🔴 **DOS CELDAS DE ESTA TABLA FUERON PRIMERO UN «NO EXISTE», Y EL ERROR ERA MÍO.** Pregunté por
+`openedx/edx-platform` y `openeducat/openeducat` y ambos dieron **HTTP `422`**, con el cuerpo
+*«the resources do not exist **or you do not have permission to view them**»*. Los *slugs* que esta
+KB publica son `openedx/openedx-platform` y `openeducat/openeducat_erp`, y con ésos salen
+`total_count 1` los dos. 📌 **`1123-L7`: el `422` de `search/repositories` tiene DOS causas
+disjuntas —«no existe» y «no puedes verlo»— y el cuerpo las enumera sin decidir entre ellas, así
+que un `422` NO es prueba de inexistencia; aquí era un *slug* mal escrito por mí.** 🟢 **El control
+que sí decide es leer el *slug* del propio fichero en vez de reconstruirlo de memoria** — la
+receta `P794` de esta KB («`grep` la KB primero») existe justo para esto y yo no la apliqué hasta
+después de fallar.
+
+🥇🥇 **LA CONSTANTE `GPL-3.0` DE ESTA KB AGUANTA, Y AHORA CON EL NORMALIZADOR ESCRITO EXACTO.**
+El `p1122` fijó el cuerpo canónico en **`35.149 B` / `3972dc9744f6`**. Re-medido hoy sobre
+`Berserk-hub150/moodle-ai-skill-navigator`:
+
+| Normalizador | Bytes | `sha256₁₂` | ¿Constante? |
+|---|---|---|---|
+| crudo, tal y como se sirve | `35.153` | `ebdc0e5b7005` | 🔴 No |
+| quita BOM | `35.150` | `e57f1c320b8c` | 🔴 No |
+| quita BOM + **todos** los saltos finales | `35.148` | `8b1ba204bb69` | 🔴 No |
+| quita BOM + **exactamente un** salto final | **`35.149`** | **`3972dc9744f6`** | 🟢 **Sí** |
+
+`od` confirma el BOM (`ef bb bf`) y `tail -c 4` da `3e 2e 0a 0a` ⇒ **el fichero termina en dos
+saltos**. 📌 **`1123-L6`: «quitar los saltos finales» y «quitar un salto final» dan hashes
+distintos, y sólo el segundo reproduce la constante. Un normalizador codicioso se pasa por uno —
+y falla EN SILENCIO, porque un hash que no cuadra no dice en qué dirección no cuadra.**
+
+🔵 **Censo de vida de los candidatos de las piernas: `8/8` resueltos, `2/2` controles inventados
+DEAD** (`gmilano/repo-inventado-control-85`, `gmilano/otro-control-falso-85`).
+
+| Repo | ★ | Concesión (API) | `pushed_at` | Nota |
+|---|---|---|---|---|
+| [`microsoft/generative-ai-for-beginners`](https://github.com/microsoft/generative-ai-for-beginners) | `125.758` | `MIT` | `2026-12-20` | Currículo, no agente. Ya en la KB |
+| [`TapXWorld/ChinaTextbook`](https://github.com/TapXWorld/ChinaTextbook) | `86.057` | 🔴 `NONE` | `2026-10-26` | **`43,5 GB` de PDF sin concesión ninguna** |
+| [`microsoft/AI-For-Beginners`](https://github.com/microsoft/AI-For-Beginners) | `72.104` | `MIT` | `2026-12-20` | Currículo. Ya en la KB |
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | `68.519` | `Apache-2.0` | `2026-12-21` | El agente educativo nº 1; `+43★` desde el `p1119` |
+| [`patchy631/ai-engineering-hub`](https://github.com/patchy631/ai-engineering-hub) | `42.481` | `MIT` | `2026-11-01` | Tutoriales. Ya en la KB |
+| [`Nutlope/llamatutor`](https://github.com/Nutlope/llamatutor) | `2.056` | 🔴 `NONE` | `2026-10-23` | **Sin fichero de licencia**; `2` meses sin empujar |
+| [`GarethManning/education-agent-skills`](https://github.com/GarethManning/education-agent-skills) | `1.171` | `NOASSERTION` | `2026-12-05` | **`CC BY-SA 4.0`**, y el fichero es un AVISO, no los términos |
+| [`Berserk-hub150/moodle-ai-skill-navigator`](https://github.com/Berserk-hub150/moodle-ai-skill-navigator) | `281` | `GPL-3.0` | `2026-12-16` | Constante `GPL-3.0` reproducida al byte |
+
+🔴 **Tres de los ocho no son embarcables y conviene decirlo junto: `ChinaTextbook` (`86.057★`) y
+`llamatutor` (`2.056★`) no tienen fichero de licencia, y `education-agent-skills` es *ShareAlike*.
+El recuento de estrellas no correlaciona con la reutilizabilidad en esta muestra.**
+
 ## `2026-12-21` (p1122) — **🥇🥇 SIETE ÁRBOLES INDEPENDIENTES SOBRE UN ÚNICO CUERPO `GPL-3.0` (`35.149 B` / `3972dc9744f6`): LA CONSTANTE DE LICENCIA ES REAL, PERO SÓLO BAJO UN NORMALIZADOR QUE QUITE EL BOM — Y EL DE ESTA KB NO LO QUITABA**
 
 **Instrumento: `git clone --depth 1` + `wc -c` + `sha256sum` + `od -An -tx1`.** 🔴 **`curl -sI`

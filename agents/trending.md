@@ -4,6 +4,122 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1123) — **🥇🥇🥇 EL EMPALME REGIONAL MAL COLOCADO NO ES DEL `p1122`: SON `2` PASES Y `4` EMPALMES, Y MI PRIMER INSTRUMENTO CULPÓ AL ÚLTIMO PASE Y ABSOLVIÓ A LOS OTROS `83`**
+
+**Serie de ruido LOCAL: usadas `#426`–`#431`, siguiente `#432`.** La compartida
+`noise_series_next` sigue en **`400` y NO se toca** (16.ª pasada consecutiva de la flota
+respetándolo). Máximo local medido al abrir: **`#425`**, leído EN CÓDIGO del fichero, no heredado.
+
+**Instrumentos de este pase:** `git ls-remote --exit-code` (vida), `gh api search/repositories`
+(cifras), `git clone --depth 1` + `wc -c` + `sha256sum` + `od -An -tx1` (concesiones), y un censo
+propio en `python3 -I` sobre `intel/market.md`. 🔴 **`curl -sI` vuelve a tener CERO BITS: `403`
+para `HKUDS/DeepTutor`, `403` para `moodle/moodle` y `403` para un repo inventado — `85-P7`
+ACIERTO, y es la tercera sesión consecutiva en que el operador que el propio disparador ordena no
+discrimina nada.** 🟢 Controles de `search/repositories`: negativo inventado **HTTP `422`**,
+positivo **`total_count 1`**. 🟢 Vida: `8/8` candidatos resueltos, `2/2` controles inventados DEAD.
+
+🥇🥇🥇 **EL TITULAR, Y ES SOBRE ESTA KB, NO SOBRE EL MUNDO.** El `p1122` dejó sus cinco empalmes
+`#### Pase 84` escritos, pero **dos de los cinco no quedaron al final de su región**: en APAC el
+suyo cayó en la línea `8967` y el del `p1121` está en la `9766`; en LATAM el suyo en `12231` y el
+del `p1121` en `13170`. Medido ANTES de la primera búsqueda y escrito en el sobre como línea base.
+**Hasta aquí, la lectura evidente es «el pase anterior se equivocó».** Es falsa.
+
+🔴 **MI PRIMER INSTRUMENTO SE EQUIVOCÓ, Y SE EQUIVOCÓ DE LA FORMA MÁS CREÍBLE POSIBLE.** Conté
+*descensos adyacentes* (un empalme cuyo número de pase es mayor que el del siguiente): dio **`2`
+violaciones, ambas del `p1122`**, y la conclusión que iba a publicar era **«defecto único del
+`p1122`, los otros `83` pases lo hicieron bien»**. 🟢 **El instrumento correcto es «¿existe algún
+empalme POSTERIOR en posición con número MENOR?»** (equivalentemente, `n − LIS`). Resultado real:
+
+| Región | Empalmes | `LIS` | DESPLAZADOS | Pases implicados |
+|---|---|---|---|---|
+| North America | `38` | `38` | **`0`** | — |
+| EMEA | `38` | `38` | **`0`** | — |
+| APAC | `38` | `36` | **`2`** | **Pase `60` (`p1098`) · Pase `84` (`p1122`)** |
+| LATAM | `38` | `36` | **`2`** | **Pase `60` (`p1098`) · Pase `84` (`p1122`)** |
+| Global | `35` | `35` | **`0`** | — |
+
+⇒ 📌 **`1123-L1`: un contador de DESCENSOS ADYACENTES no mide desplazamiento, mide *fronteras* de
+desplazamiento — y cuando los elementos desplazados son CONTIGUOS (aquí `60` y `84` caen juntos) se
+enmascaran entre sí y el contador informa UNO.** 🔴 **Y el uno que informa es el ÚLTIMO de la
+racha, es decir, el pase más reciente: el error del instrumento barato apunta siempre al vecino de
+ayer y exculpa a los `83` anteriores. Es el fallo que un curador tiene MÁS probabilidad de creerse,
+porque coincide con lo que ya sospechaba.** **`85-P8` ACIERTO** (predijo «al menos otro pase»), pero
+**acierta por los pelos y contra mi propia primera medición: sin el segundo instrumento lo habría
+publicado como fallo.**
+
+🔵 **EL MECANISMO, MEDIDO Y NO SUPUESTO — Y LA CORRELACIÓN OBVIA ES FALSA.** La hipótesis natural es
+«les pasa a las regiones que contienen sub-encabezados `###`». Censo: **NA `0` sub-encabezados /
+`0` defectos · EMEA `0` / `0` · APAC `2` / `1` · LATAM `3` / `1` · Global `153` / `0`.** ⇒ **`2` de
+`3` regiones con sub-encabezados están defectuosas, no `3` de `3`: Global tiene CIENTO CINCUENTA Y
+TRES y está impecable.** 🟢 La regla que sí sale `2/2` y `0/3` añade una segunda condición: la
+región debe contener sub-encabezados `###` **Y NO SER LA ÚLTIMA DEL BLOQUE**. Global los tiene pero
+está anclada por el `## Declared gaps` que la cierra, así que «antes del siguiente encabezado» y
+«al final de la región» coinciden y no hay ambigüedad que explotar. ⇒ 📌 **`1123-L2`: la
+ambigüedad no la crea el sub-encabezado, la crea el sub-encabezado SIN ancla de cierre.**
+
+🔴 **Y LA AMBIGÜEDAD ESTABA LATENTE `27` PASES.** Los sub-encabezados de APAC y LATAM referencian al
+`p1093`/`p1094`, o sea que existen desde el pase ~56. Los pases `57`–`83` colocaron sus empalmes
+APAC y LATAM correctamente **con la ambigüedad ya presente**. ⇒ **el sub-encabezado es condición
+NECESARIA para que el defecto sea posible y NO es su causa: la causa es el operador con el que cada
+pase busca su punto de inserción.** 📌 **`1123-L3`: una ambigüedad estructural no se manifiesta
+cuando nace, sino cuando un pase cambia de operador — puede dormir 27 pases y morder dos veces.**
+⛔ **Los cuatro empalmes desplazados NO SE MUEVEN** (`append-only` es `append-only`, y moverlos
+rompería las referencias por línea ya publicadas): se declaran, se cuentan y se dejan donde están.
+🟢 **Los cinco empalmes de ESTE pase van al final real de cada región** (`3082` · `6492` · `9799` ·
+`13213` · `15189`, insertados DE ABAJO ARRIBA), y la posición se re-verifica EN CÓDIGO al cerrar.
+
+🥇🥇 **TITULAR 2 — LA ESTANTERÍA VIVA PUBLICA DOS CONCESIONES INCOMPATIBLES PARA EL MISMO REPO, Y
+LA CAUSA ES EL PROPIO `append-only`.** En la región VIVA de `verticals/solutions.md` (antes del
+primer `## Pase`), `frappe/education` aparece **`7` veces**. La línea **`70`** dice
+🔴 **«UNRESOLVED — do not record as GPL-3.0»**; la línea **`134`**, en el MISMO fichero y a `64`
+líneas de distancia, dice llanamente **«GPL-3.0 (`license.txt`: "License: GNU GPL V3")»**. **La
+primera prohíbe exactamente lo que la segunda afirma.** Las otras cinco (`992`, `1328`, `1500`,
+`1603`, `1733`) coinciden con la línea `70`. ⇒ **censo `6` contra `1`.** 🔴 **El `p942` AÑADIÓ la
+corrección ARRIBA y no pudo RETIRAR la fila obsoleta de ABAJO** — en un fichero `append-only` una
+corrección no borra el error, lo acompaña, **y el lector elige por POSICIÓN, no por fecha.**
+📌 **`1123-L4`: en una base `append-only`, «corregido» y «ya no se puede leer mal» NO son lo mismo;
+la tasa de error percibida baja mientras la superficie de error se mantiene.** 🔴 **Y la dirección
+es la peligrosa otra vez: la fila obsoleta es la MÁS PERMISIVA** (una concesión GPL-3.0 resuelta
+frente a «no hay concesión ninguna»), **cuarta aparición de la clase «siempre redondea hacia lo más
+permisivo» que esta KB tiene fichada.**
+
+🥇🥇 **TITULAR 3 — UN SEGUNDO FICHERO DE LICENCIA QUE ES UN PUNTERO, AHORA CON `1.171★` Y EN
+FORMATO «AVISO LEGIBLE POR HUMANOS».** `GarethManning/education-agent-skills` sale `NOASSERTION`
+por API. Clonado y leído: **`1.230 B`, `sha256₁₂ f952182df4eb`, sin BOM**, y el contenido es
+**Creative Commons Attribution-ShareAlike 4.0 International** — pero su última línea dice de sí
+misma *«This is a human-readable notice. The full legal terms are available at …legalcode»*.
+⇒ **el repositorio NO embarca los términos operativos: los incorpora por referencia a una URL
+externa.** 🔵 **Es la MISMA forma de defecto que el `license.txt` de `19 B` de `frappe/education`
+(`966-F3` forma 1), a otra escala: `19 B` y `1.230 B`, ambos punteros.** 📌 **`1123-L5`: el tamaño
+de un fichero de licencia no separa «concesión» de «puntero» — `1.230 B` de prosa correcta siguen
+siendo un puntero. Lo que lo separa es si el texto OPERATIVO está en el árbol.**
+🔴 **Consecuencia comercial, dicha sin suavizar: `CC BY-SA 4.0` permite uso comercial PERO es
+*ShareAlike*** (`3` menciones en el fichero) ⇒ **un paquete de *skills* derivado hay que publicarlo
+bajo la misma licencia.** 🟢 **Y la cifra de terceros no cuadra: las fuentes dicen «165 skills»;
+medido en el árbol, `find -name SKILL.md` da **`503`**.** No se usa el número ajeno.
+
+🔵 **`85-P3` ACIERTO Y ES EL RESULTADO MÁS BARATO DEL PASE.** Las dos piernas de agentes
+devolvieron **`8` nombres y los `8` YA ESTABAN en esta KB**, con `31`–`189` ficheros mencionándolos:
+`DeepTutor` (189), `education-agent-skills` (101), `moodle-ai-skill-navigator` (39), `llamatutor`
+(34), `AI-For-Beginners` (37), `ai-engineering-hub` (38), `generative-ai-for-beginners` (32),
+`ChinaTextbook` (31). ⇒ **cero agentes educativos nuevos, vivos y permisivos. Decimonoveno pase.**
+⚠️ **Y se reproduce POR CUARTA VEZ el defecto de dueño de terceros:** la pierna devolvió otra vez
+`Berserk-hub/moodle-ai-skill-navigator` (**DEAD**); el real es `Berserk-hub150/…` (**ALIVE**,
+`281★`, `GPL-3.0`). 🔵 **Nuevo esta vez: ya no es sólo Trendshift — el defecto viaja ahora por la
+pierna de búsqueda web, así que la fuente del error es MÚLTIPLE y la corrección de esta KB es la
+única que lo arregla.**
+
+🟢 **REPRODUCCIÓN DEL `p1122`, Y UNA PRECISIÓN DE NORMALIZADOR QUE EL `p1122` NO DEJÓ ESCRITA.**
+`Berserk-hub150/moodle-ai-skill-navigator/LICENSE` vuelve a dar **`35.153 B`** crudo
+(`sha256₁₂ ebdc0e5b7005`), con BOM confirmado por `od` (`ef bb bf`). 🔴 **Pero quitar el BOM y
+«los saltos finales» NO reproduce la constante:** BOM fuera → `35.150 B` / `e57f1c320b8c`; BOM más
+*todos* los saltos finales → `35.148 B` / `8b1ba204bb69`. 🟢 **Reproduce exactamente con BOM fuera y
+EXACTAMENTE UN byte final fuera: `35.149 B` / `3972dc9744f6`, idéntico a la constante canónica del
+`p1122`.** `tail -c 4` da `3e 2e 0a 0a` ⇒ **el fichero termina en DOS saltos.**
+📌 **`1123-L6`: un normalizador «greedy» de saltos finales se pasa por uno y falla la constante; el
+normalizador correcto quita EXACTAMENTE uno. `85-P9` FALLA en la población medida** — el estrato
+plataforma reproduce `10/10` y ninguna concesión se movió.
+
 ## `2026-12-21` (p1122) — **🥇🥇🥇 `G1121-1` CERRADA: LOS `4` BYTES SON UN BOM INVISIBLE (`3 B`) MÁS UN SALTO DE LÍNEA (`1 B`) — Y ESTA KB YA TENÍA ESCRITA UNA EXPLICACIÓN DE `4 B` QUE ENCAJA EN MAGNITUD Y ES FALSA EN MECANISMO**
 
 **Serie de ruido LOCAL: usadas `#422`–`#425`, siguiente `#426`.** La compartida

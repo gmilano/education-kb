@@ -5885,3 +5885,66 @@ propio sitio declara **`LGPL-3.0`** y que está construido **sobre Odoo**. **Cer
 educativo con `MIT`, `Apache-2.0` o `BSD` en los resultados, por decimoctavo pase consecutivo.**
 ⇒ **`84-P10` ACERTADA.** 🟢 **Se declara como laguna medida, no como cobertura: lo que falta no es
 un repositorio que no encontramos, es una CLASE que no existe en este plano.**
+
+## Pase 85 (`p1123`, 2026-12-21) — 🥇🥇 EL ESTANTE REPRODUCE `10/10` Y NO SE MUEVE UNA SOLA CONCESIÓN; LOS DOS «NO EXISTE» QUE SALIERON ERAN *SLUGS* MÍOS, Y EL `422` NO DISTINGUE «NO EXISTE» DE «NO PUEDES VERLO»
+
+🔵 **Qué se midió.** Los diez núcleos de plataforma que esta KB presenta a un cliente, contra lo que
+ella misma publica: concesión declarada y cifras por `gh api search/repositories`, vida por
+`git ls-remote --exit-code`. 🟢 **Resultado: `10/10` reproducen, ninguna concesión se movió.**
+🔴 **`85-P9` FALLA y se declara fallada** — predije que al menos uno habría relicenciado o muerto.
+La tabla completa con cifras está en `repos/trending.md` `p1123`; aquí va lo que cambia el estante.
+
+🔴 **EL `422` NO ES PRUEBA DE INEXISTENCIA, Y CAÍ EN ELLO.** `openedx/edx-platform` y
+`openeducat/openeducat` dieron **HTTP `422`** con el cuerpo *«the resources do not exist **or you do
+not have permission to view them**»*. **Los dos son invención mía:** los *slugs* que este fichero
+publica son `openedx/openedx-platform` y `openeducat/openeducat_erp`, y con ésos salen
+`total_count 1` ambos. 📌 **`1123-L7`: el cuerpo del `422` enumera DOS causas disjuntas y no decide
+entre ellas; tratarlo como «no existe» convierte un error de transcripción en un hallazgo sobre el
+mundo.** 🟢 El control correcto es leer el *slug* del fichero (`P794`) en vez de reconstruirlo de
+memoria — y la receta ya existía en esta KB antes de que yo fallara.
+
+### 🔴 Dos concesiones incompatibles en la estantería VIVA, y las dos siguen en pie
+
+Censo en la región viva de `verticals/solutions.md` (todo lo anterior al primer `## Pase`):
+**`frappe/education` aparece `7` veces.**
+
+| Línea | Lo que dice esa celda | ¿Coherente con el byte-read? |
+|---|---|---|
+| `70` | 🔴 «**UNRESOLVED — do not record as GPL-3.0**», `19 B`, `1fcecf395312` | 🟢 Sí |
+| `134` | «**GPL-3.0** (`license.txt`: "License: GNU GPL V3")» | 🔴 **No — afirma justo lo que la `70` prohíbe** |
+| `992` | ⚫ «a 19-byte claim… **Do not adopt on this grant**» | 🟢 Sí |
+| `1328` | `NOASSERTION`, «la concesión sigue sin resolver desde `p942`» | 🟢 Sí |
+| `1500` | 🔴 «**el fichero de licencia es un PUNTERO, no una concesión**» | 🟢 Sí |
+| `1603` | 🔴🔴 «`license.txt` DE `19 BYTES`… GitHub la sirve como `NOASSERTION`» | 🟢 Sí |
+| `1733` | «`NOASSERTION` (no leída)… no se recomienda hasta leerla» | 🟢 Sí |
+
+⇒ **`6` contra `1`.** 🔴 **Y la que discrepa es la MÁS PERMISIVA**: presenta como concesión resuelta
+lo que es un puntero de `19 B`. 📌 **`1123-L4`: en una base `append-only` una corrección se AÑADE
+pero no RETIRA nada; el error y su corrección conviven y el lector elige por POSICIÓN, no por fecha.
+«Corregido en el `p942`» y «ya no se puede leer mal» no son la misma afirmación.** ⛔ **No se borra
+la fila `134`** (sería reescribir histórico publicado): se declara, se cuenta, y queda como
+`G1123-1`. 🔵 Este fichero también tiene la forma suave del mismo defecto en su línea `1422`, cuyo
+encabezado dice **«🔴 GPL-3.0 — byte-read p897»** y cuyo cuerpo acto seguido explica que es *«a
+declaration, not a grant text»*: **correcto al leerlo entero, engañoso si se escanea la columna.**
+
+### 🥇 Segunda forma de «fichero de licencia que es un puntero», ahora a `1.230 B` y con `1.171★`
+
+| Repo | Fichero | Bytes · `sha256₁₂` | Qué es realmente |
+|---|---|---|---|
+| https://github.com/frappe/education | `develop/license.txt` | `19` · `1fcecf395312` | La cadena `License: GNU GPL V3` y nada más (forma 1, `966-F3`) |
+| https://github.com/GarethManning/education-agent-skills | `LICENSE` | `1.230` · `f952182df4eb` | **Aviso legible de `CC BY-SA 4.0`** que remite los términos a `creativecommons.org/licenses/by-sa/4.0/legalcode` |
+
+📌 **`1123-L5`: el TAMAÑO no separa concesión de puntero.** `1.230 B` de prosa correcta, con las
+cuatro cláusulas bien resumidas (`Share`, `Adapt`, `Attribution`, `ShareAlike`, `No additional
+restrictions`), siguen siendo un puntero porque **el texto operativo no está en el árbol** — lo dice
+el propio fichero en su última línea. 🔵 Lo que separa una cosa de otra es **si los términos
+vinculantes viajan con el código**, no cuántos bytes ocupa la nota que los describe.
+
+### 🟢 La constante `GPL-3.0` de esta KB aguanta, con el normalizador por fin escrito exacto
+
+`Berserk-hub150/moodle-ai-skill-navigator/LICENSE`, clonado hoy: crudo **`35.153 B`**
+(`ebdc0e5b7005`), BOM confirmado por `od` (`ef bb bf`), `tail -c 4` = `3e 2e 0a 0a`
+⇒ **termina en DOS saltos**. Quitando BOM → `35.150` (`e57f1c320b8c`); quitando BOM y *todos* los
+saltos → `35.148` (`8b1ba204bb69`); **quitando BOM y EXACTAMENTE UNO → `35.149` / `3972dc9744f6`,
+idéntico al canónico del `p1122`.** 📌 **`1123-L6`: un normalizador codicioso se pasa por un byte y
+falla la constante EN SILENCIO, porque un hash que no cuadra no dice hacia qué lado no cuadra.**

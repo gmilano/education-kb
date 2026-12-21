@@ -6,6 +6,8 @@ updated: 2026-12-21
 
 # Current trends — education
 
+**Cuatrocientas ochenta y seis tendencias, recontadas mecánicamente en `p1123`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **486**; `T481`-`T486` añadidas en `p1123`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`486`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🔴 **ESTA LÍNEA DECÍA «Trescientas cincuenta y cinco» Y ESTABA CIENTO TREINTA Y UNA CORTA: `T356`-`T480` se añadieron a lo largo de `p1103`-`p1122` y NINGUNO de los veinte volvió a contar.** 🔴 **Es la mayor deriva que esta frase ha tenido que corregir y la undécima vez que la corrige: el `p1102` arregló `56` tras once pases, éste arregla `131` tras VEINTE — más del doble de deriva y casi el doble de pases ciegos.** 🔵 **Y la lección del `p1102` («una racha de tres no es un control») no bastó: lo que falló esta vez no fue la racha, fue que veinte pases seguidos escribieron tendencias nuevas sin ejecutar el comando que la propia línea les ordena ejecutar. Una instrucción escrita en el fichero no es un control; un control es algo que CORRE.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `486` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T487`.** 🔵 No editar este número a mano.
+
 **Trescientas cincuenta y cinco tendencias, recontadas mecánicamente en `p1102`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **355**; `T350`-`T355` añadidas en `p1102`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`355`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🔴 **ESTA LÍNEA DECÍA «Doscientas noventa y tres» Y ESTABA CINCUENTA Y SEIS CORTA: `T294`-`T349` se añadieron a lo largo de `p1091`-`p1101` y NINGUNO de los once volvió a contar.** 🔴 **Es la mayor deriva que esta frase ha tenido que corregir y la décima vez que la corrige; la racha de «deriva cero» que `p1088`-`p1090` celebraron se rompió en el pase siguiente y nadie lo vio durante once pases.** 🔵 **La lección no es «volved a contar»: es que una racha de tres NO es un control, y celebrarla fue justo lo que hizo que se dejara de correr el comando.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `355` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T356`.** 🔵 No editar este número a mano.
 
 **Doscientas noventa y tres tendencias, recontadas mecánicamente en `p1090`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **293**; `T291`–`T293` añadidas en `p1090`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`293`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🟢 **CUARTO PASE CONSECUTIVO CON DERIVA CERO: decía «Doscientas noventa» y eran `290`.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`–`T109` existen DOS VECES cada una, así que `293` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T294`.** 🔵 No editar este número a mano.
@@ -10872,3 +10874,86 @@ NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒ se declara y no se hace.**
 **Este pase NO lo hace**, igual que el `p1121`: empuja el puntero a la rama autorizada de la sesión
 (`claude/ecstatic-mccarthy-up9hyb`) y **escala la petición de decisión al dueño por el único canal
 que le llega.** Véase `intel/market.md`, sección del puntero.
+
+## T481 — 🥇🥇🥇 Un contador de descensos adyacentes no mide desplazamiento, y su error señala siempre al pase más reciente
+
+Censo de los `187` empalmes regionales de `intel/market.md`: un contador de *descensos entre
+empalmes contiguos* informa **`2`** violaciones y nombra sólo al `p1122`; el contador correcto
+(«¿hay algún empalme posterior en posición con número de pase menor?», equivalente a `n − LIS`)
+informa **`4`** desplazamientos en **`2`** pases, **`60` (`p1098`) y `84` (`p1122`)**, cada uno en
+APAC y en LATAM. 🔴 **Cuando los elementos desplazados son contiguos se enmascaran entre sí y el
+contador barato ve una sola frontera — y la atribuye al último de la racha.** ⇒ **el sesgo del
+instrumento es sistemático y favorece la hipótesis «lo rompió el pase anterior», que es justo la
+que un curador ya sospecha.** Tercera vez que esta flota ve un instrumento fallar en la dirección
+que confirma la expectativa del que mide.
+
+## T482 — 🥇🥇 Una ambigüedad estructural no muerde cuando nace, sino cuando alguien cambia de operador
+
+Los sub-encabezados `###` que hacen ambiguo el «final de región» en APAC y LATAM existen desde el
+pase ~`56` (referencian al `p1093`/`p1094`). Los pases `57`–`83` colocaron sus empalmes
+correctamente **con la ambigüedad ya presente**; el `p1098` y el `p1122` no. ⇒ **la condición
+estructural es NECESARIA y no es la CAUSA: la causa es el operador de inserción de cada pase.**
+🔵 Corolario de gobierno: una ambigüedad latente no se detecta por racha de aciertos —`27` pases
+seguidos sin fallo no indicaron nada— sino por un control que mida la POSICIÓN, no el resultado.
+
+## T483 — 🥇🥇 En una base `append-only`, «corregido» y «ya no se puede leer mal» son afirmaciones distintas
+
+`verticals/solutions.md` publica `frappe/education` `7` veces en su región viva: `6` celdas dicen
+que la concesión está SIN RESOLVER (puntero de `19 B`) y `1`, la línea `134`, dice llanamente
+`GPL-3.0`. El `p942` añadió la corrección arriba y no podía retirar la fila de abajo. ⇒ **la tasa
+de error del fichero bajó y su superficie de error no**, y el lector elige por POSICIÓN, no por
+fecha. 🔴 **La celda discrepante es la más permisiva, que es la dirección comercialmente peligrosa
+— cuarta aparición de esa clase en esta KB.**
+
+## T484 — 🥇 El tamaño de un fichero de licencia no separa una concesión de un puntero
+
+Dos formas medidas en el mismo plano: `frappe/education` publica `19 B` (`License: GNU GPL V3`) y
+`GarethManning/education-agent-skills` publica `1.230 B` de aviso correcto de `CC BY-SA 4.0` que
+**remite los términos operativos a `creativecommons.org/…/legalcode`**. 🔵 **Los dos son punteros**,
+separados por un factor `64,7×` de tamaño. ⇒ el criterio no es la longitud sino **si el texto
+vinculante viaja en el árbol**. 🔴 Y el segundo es *ShareAlike* con `1.171★`: la obligación es real
+y afecta a cualquier entregable derivado.
+
+## T485 — 🔴 El `422` de `search/repositories` tiene dos causas disjuntas y no decide entre ellas
+
+`openedx/edx-platform` y `openeducat/openeducat` dieron `422` con el cuerpo *«the resources do not
+exist **or you do not have permission to view them»***. Ambos eran *slugs* mal reconstruidos de
+memoria: los reales (`openedx/openedx-platform`, `openeducat/openeducat_erp`) dan `total_count 1`.
+⇒ **un `422` no es prueba de inexistencia.** 🔵 Se suma a la lista de operadores de esta flota que
+fallan sin avisar, junto al `curl -sI` de cero bits y al cuerpo de rechazo *truthy* del
+`technology` `62`.
+
+## T486 — 🔴 La cifra de mercado de IA educativa sigue NO CITABLE en primaria — DÉCIMO pase — pero la dispersión del AÑO BASE se ha estrechado a `1,27×`
+
+Cuatro fuentes en la ventana de hoy: Grand View Research **`8,3 B USD` (2025)** con CAGR `25,9 %`
+`2026`–`2033`; `programs.com` **`9,58 B USD`** creciendo *«más del `30 %` anual»*; Faculty Focus
+**`7,57 B USD` (2025)** hacia *«más de `112 B` en 2034»*; Ken Research, sólo EE. UU., **`3,3 B`
+(2025) → `15,3 B` (2031)**. 🟢 **Dispersión del año BASE: `9,58 / 7,57 = 1,27×`, por debajo del
+umbral `2×` y la más estrecha que esta KB ha medido.** 🔴 **Pero el AÑO FINAL vuelve a ser un
+parámetro libre — `2031`, `2033`, `2034` — así que `112 B` y `15,3 B` no son cifras comparables y
+el `62-L5` de `technology` («la dispersión es propiedad del HORIZONTE») se confirma por tercera
+vez.** ⇒ **`85-P2` ACIERTO.** 🟢 **Lo citable sigue siendo la ADOPCIÓN: Microsoft `2025` mide
+`86 %` de organizaciones educativas usando IA generativa, la tasa más alta de cualquier sector.**
+
+## §308 — Balance de método del pase 85
+
+🎯 **Marcador del sobre `p1123`: `6` aciertos · `1` parcial · `3` fallos declarados · `2` sin
+resolver.** `85-P1` (sin LMS permisivo, 19.º pase) ✅ · `85-P2` (mercado no citable) ✅ ·
+`85-P3` (cero agentes nuevos) ✅ · `85-P7` (`curl -sI` cero bits) ✅ · `85-P8` (el empalme
+desplazado no es único) ✅ **pero por los pelos y contra mi propia primera medición** ·
+`85-P12` (no se ejecuta código de terceros) ✅. 🔴 **`85-P9` FALLA**: el estrato plataforma
+reproduce `10/10` y ninguna concesión se movió. 🔴 **`85-P5` FALLA a medias y se cuenta como
+fallo**: predije no-cero LATAM *de adopción y no de código*, y es exacto, pero **también predije
+que fallaría si LATAM aportaba un repo clonado — no aportó ninguno, así que la cláusula no se
+ejerció y la predicción era INFALSABLE tal y como la escribí.** 🔴 **`85-P10` FALLA por no
+medirse**: no corrí la pierna de recuento de marcador hispano sobre los diez primeros, así que
+**no se afirma `0 de 10`; se declara que no se midió.** ⚪ `85-P4` y `85-P11` quedan **SIN
+RESOLVER**: ninguna pierna produjo repos nuevos por región que permitiera comparar recuentos, y
+no se consultó `topic:ai-tutor` este pase.
+
+🔵 **Lo que este balance tiene de distinto: el hallazgo mayor del pase salió de medir ESTA KB, no
+el mundo.** Las ocho piernas obligatorias devolvieron saturación (`8` nombres, `8` ya presentes) y
+una pierna de plataforma con `10/10` enlaces del mismo proveedor; el valor del pase está en
+`1123-L1`–`1123-L7`, que son propiedades de los instrumentos y de la estantería. 🔴 **Eso es un
+dato sobre el disparador, no un mérito: con estas ocho consultas, esta industria ya no produce
+hallazgos externos nuevos, y conviene decirlo antes que fabricar filas.**

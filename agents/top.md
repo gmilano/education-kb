@@ -5998,3 +5998,54 @@ vida/tamaño (`83`).** El caso vive en `test_C1` en vez de haberse borrado.
 al BOM**. Los `NOASSERTION` de este plano (`PageLM`, `education-agent-skills`) vienen de
 **licencias no-software o no casadas**, no de bytes invisibles. **El detector de GitHub normaliza
 el BOM; mi puerta tuvo que aprender a hacerlo, él ya sabía.**
+
+## Pase 85 (`p1123`, 2026-12-21) — 🥇🥇🥇 CERO AGENTES NUEVOS POR DECIMONOVENO PASE, Y ESTA VEZ EL CERO VIENE CON SU PROPIA PRUEBA: LOS `8` NOMBRES DEVUELTOS TENÍAN YA ENTRE `31` Y `189` FICHEROS EN ESTA KB
+
+🔵 **Las dos piernas de agentes del disparador** (`top open source AI agents education 2026 github
+MIT` y `github trending education AI 2026`) **devolvieron `8` nombres identificables. Los `8` ya
+estaban aquí.** Medido con `grep -ril` ANTES de llamar a la API, que es el orden que manda la receta
+`P794` de esta KB:
+
+| Nombre devuelto por la pierna | Ficheros de esta KB que ya lo mencionan |
+|---|---|
+| `DeepTutor` | `189` |
+| `education-agent-skills` | `101` |
+| `moodle-ai-skill-navigator` | `39` |
+| `ai-engineering-hub` | `38` |
+| `AI-For-Beginners` | `37` |
+| `llamatutor` | `34` |
+| `generative-ai-for-beginners` | `32` |
+| `ChinaTextbook` | `31` |
+
+⇒ 🔴 **`85-P3` ACIERTO: cero agentes educativos nuevos, vivos y permisivos. Decimonoveno pase.**
+🔵 **El cero es de SATURACIÓN DE PIERNA, no del mundo, y la diferencia importa para la venta:** no
+se afirma que no existan agentes educativos nuevos, se afirma que **estas dos consultas ya no los
+encuentran**, cosa que el `p1120` y el `p1121` midieron por otra vía (cambiar de operador sube la
+contaminación en vez de descubrir).
+
+### Las filas que este pase SÍ verifica de cero, con bytes
+
+Sólo se publican filas con *slug* resuelto, vida por `git ls-remote --exit-code`, cifras por
+`gh api search/repositories` y concesión leída del árbol clonado. **Son `3`, y se dice que son `3`.**
+
+| Agente | Repo | Concesión REAL (leída) | ★ / `pushed_at` | Qué hace y qué limita |
+|---|---|---|---|---|
+| **DeepTutor** | https://github.com/HKUDS/DeepTutor | `Apache-2.0` (API; relicenciado desde `AGPL-3.0`, fichado en el `p1119`) | `68.519` / `2026-12-21` | Tutoría personalizada de por vida (HKUDS). 🟢 **El agente educativo más estrellado del mundo y permisivo.** ⚠️ `321 MB` de árbol: clonar `--depth 1` o no clonar |
+| **education-agent-skills** | https://github.com/GarethManning/education-agent-skills | 🔴 **`CC BY-SA 4.0`** — `LICENSE` de `1.230 B`, `sha256₁₂ f952182df4eb`, sin BOM | `1.171` / `2026-12-05` | **`503` ficheros `SKILL.md`** (medido con `find`, no los «165» que dicen las fuentes) para docentes y dirección escolar. 🔴 ***ShareAlike*: todo paquete derivado se publica bajo la misma licencia.** 🔴 El fichero se autodenomina *«human-readable notice»* y remite los términos operativos a `creativecommons.org/…/legalcode` ⇒ **es un PUNTERO, no una concesión** |
+| **moodle-ai-skill-navigator** | https://github.com/Berserk-hub150/moodle-ai-skill-navigator | `GPL-3.0` — cuerpo canónico reproducido al byte (`35.149 B` / `3972dc9744f6` tras quitar BOM y **exactamente un** salto final; crudo `35.153 B` / `ebdc0e5b7005`) | `281` / `2026-12-16` | *Plugin* de Moodle: tutoría, cuestionarios, mapas mentales y RAG sobre materiales del curso. 🔴 **Copyleft: vive DENTRO del proceso Moodle, así que arrastra la obligación — ver `P497` etapa 3** |
+
+⚠️ **Dueño equivocado, cuarta reproducción y ahora por una fuente nueva.** La pierna web volvió a
+devolver `Berserk-hub/moodle-ai-skill-navigator`, que da **DEAD** por `ls-remote`. El real lleva
+`150` en el nombre del dueño. 🔵 **Hasta hoy esta KB atribuía el defecto a Trendshift; hoy viaja
+también por la búsqueda web ⇒ la fuente del error es MÚLTIPLE y no se corrige aguas arriba.**
+
+### Lo que NO entra en la tabla, y por qué se nombra igual
+
+🔴 **`TapXWorld/ChinaTextbook` (`86.057★`) y `Nutlope/llamatutor` (`2.056★`) NO tienen fichero de
+licencia** (`NONE` por API, confirmado por `ls-remote` vivo + raíz listada). El primero son
+`43,5 GB` de libros de texto chinos; el segundo lleva **dos meses sin empujar**. 🔵 **Ninguno es
+adoptable y los dos suman `88.113★`:** en esta muestra **el recuento de estrellas no correlaciona
+con la reutilizabilidad**, y presentarlos a un cliente por popularidad sería el error.
+🔵 `microsoft/generative-ai-for-beginners` (`125.758★`, `MIT`), `microsoft/AI-For-Beginners`
+(`72.104★`, `MIT`) y `patchy631/ai-engineering-hub` (`42.481★`, `MIT`) **son currículo y
+tutoriales, no agentes**, y ya estaban clasificados así en esta KB.

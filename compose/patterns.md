@@ -12144,3 +12144,108 @@ existe, **la laguna sigue abierta y se declara** — que es exactamente lo que e
 **Corolario de higiene, pagado en carne propia este pase:** la primera versión de mi propia puerta
 falló **en rojo** (`test_A3`) porque contaba palabras sobre bytes crudos. **El aserto rojo valía más
 que la puerta verde**, y por eso el caso se conserva en `test_C1` en lugar de borrarse.
+
+## Recetas `P795`–`P798` — añadido `p1123`
+
+### `P795` — Medir desplazamiento con `LIS`, nunca con descensos adyacentes
+
+**Problema que resuelve.** Comprobar que una secuencia de secciones fechadas o numeradas
+(`#### Pase NN`, `## T NNN`, entradas de changelog) está en orden. El atajo evidente —contar
+descensos entre vecinos— **enmascara rachas contiguas y atribuye la racha entera a su último
+elemento**, que casi siempre es el trabajo más reciente.
+
+```python
+import bisect, re
+def displaced(nums):
+    tails = []
+    for x in nums:
+        i = bisect.bisect_left(tails, x)
+        tails.append(x) if i == len(tails) else tails.__setitem__(i, x)
+    return len(nums) - len(tails)          # n - LIS
+
+def offenders(items):                       # items = [(linea, numero), ...]
+    return [(ln, p) for k, (ln, p) in enumerate(items)
+            if any(p2 < p for _, p2 in items[k+1:])]
+```
+
+**Control obligatorio.** Corre los dos y compara. Si discrepan, **el que informa MENOS está mal**;
+en `intel/market.md` dieron `2` frente a `4`, y el barato exculpaba a `83` pases.
+**Medido en el `p1123`:** `187` empalmes, `4` desplazados, `2` pases (`p1098`, `p1122`).
+
+### `P796` — Localizar el final real de una sección antes de apendar dentro de ella
+
+**Problema que resuelve.** «Apendar al final de la región» es ambiguo en cuanto la región contiene
+encabezados del MISMO nivel que la delimitan. No lo arregles a ojo: **calcula el ancla.**
+
+```python
+import re
+CLOSED = r'^### (North America|EMEA|APAC|LATAM|Global)$'   # vocabulario CERRADO
+def region_end(lines, start, closers=(CLOSED, r'^## ')):
+    for i in range(start, len(lines)):
+        if any(re.match(c, lines[i]) for c in closers):
+            return i                                        # insertar ANTES de i
+    return len(lines)
+```
+
+🔴 **El cierre de una región puede ser un encabezado de nivel SUPERIOR, no sólo la región
+siguiente**: en `intel/market.md` el bloque `Global` lo cierra `## Declared gaps`, no otra `###`.
+🟢 **Inserta SIEMPRE de abajo arriba** (mayor línea primero) para no invalidar los demás anclas.
+🟢 **Y re-verifica la posición EN CÓDIGO al cerrar**, con `P795`, antes de hacer *commit*.
+
+### `P797` — Veredicto por la celda MÁS RESTRICTIVA cuando una base `append-only` se contradice
+
+**Problema que resuelve.** Un fichero `append-only` acumula varias celdas para el mismo *slug*, y
+una corrección añadida no retira la fila corregida. El lector elige por POSICIÓN, no por fecha.
+
+```bash
+slug='frappe/education'
+python3 -I -c "
+import re,sys
+L=open('verticals/solutions.md',encoding='utf-8').read().split('\n')
+cut=next((i for i,l in enumerate(L) if re.match(r'^## Pase \d+',l)),len(L))
+hits=[(i+1,l) for i,l in enumerate(L[:cut]) if l.startswith('|') and '$slug' in l]
+print(len(hits),'celdas vivas'); [print(' ',n,':',l[:160]) for n,l in hits]"
+```
+
+**Regla de decisión:** con `N` celdas discrepantes, **vale la más restrictiva**, y si alguna dice
+«sin resolver» el veredicto es **sin resolver** — nunca la primera que aparece ni la más reciente.
+🔴 **Medido en el `p1123`: `6` celdas «sin resolver» contra `1` que dice `GPL-3.0`, y la discrepante
+es la más permisiva.** Presentar la permisiva a un cliente es el fallo caro.
+
+### `P798` — Separar concesión de PUNTERO, y no por el tamaño del fichero
+
+```bash
+# tras: git clone --depth 1 <repo> arbol
+f=arbol/LICENSE
+printf 'bytes=%s sha256_12=%s\n' "$(wc -c <"$f")" "$(sha256sum "$f"|cut -c1-12)"
+head -c3 "$f" | od -An -tx1                      # efbbbf => BOM
+grep -ciE 'human-readable|full (legal )?terms|legalcode|see https?://' "$f"
+grep -ciE 'TERMS AND CONDITIONS|GRANT OF (COPYRIGHT|PATENT)|Permission is hereby granted' "$f"
+```
+
+**Criterio.** Si la segunda cuenta es `0` y la primera `≥1`, **es un PUNTERO**: los términos
+vinculantes no viajan en el árbol. 🔴 **El tamaño no decide** — `19 B` (`frappe/education`) y
+`1.230 B` (`education-agent-skills`, `CC BY-SA 4.0`) son ambos punteros, con un factor `64,7×`
+entre ellos. 🟢 **Normalizador para comparar contra una constante: quita el BOM y EXACTAMENTE UN
+salto final**, nunca todos (`35.149` / `3972dc9744f6` frente a `35.148` / `8b1ba204bb69`).
+
+## Pattern 59 — «**El instrumento barato no se equivoca al azar: se equivoca hacia la hipótesis que ya traías, y por eso su error es el que más fácil se publica**»
+
+🔵 **Tres medidas de este pase apuntan al mismo sitio.** (1) El contador de descensos adyacentes
+informó `1` pase culpable en vez de `2`, **y el que nombró fue el más reciente** — exactamente la
+hipótesis «lo rompió el pase anterior» con la que yo había abierto el sobre. (2) El `422` de
+`search/repositories` dijo «no existe o no puedes verlo» para dos *slugs* **que yo había escrito
+mal**, y leerlo como «no existe» habría convertido mi error de transcripción en un hallazgo sobre
+el mundo. (3) `curl -sI` da `403` a todo, **y un `403` uniforme se lee como «protegido» en vez de
+como «no mide nada»**.
+
+🔴 **Lo que une los tres no es que fallen, es la DIRECCIÓN:** ninguno falla hacia «no sé». Los tres
+devuelven una respuesta con forma de dato, compatible con lo que el que mide ya esperaba, y
+ninguno señala su propia ceguera. ⇒ 📌 **Un operador que nunca devuelve «indeterminado» hay que
+tratarlo como sospechoso por defecto, y emparejarlo con un control que SÍ pueda salir en rojo.**
+
+🟢 **La contramedida es barata y este pase la ejerció tres veces:** un control negativo inventado
+(`gmilano/repo-inventado-control-85` → `DEAD` / `422`), un control positivo conocido
+(`moodle/moodle` → `ALIVE` / `total_count 1`), y **un segundo instrumento independiente para la
+misma magnitud** (`LIS` frente a descensos). 🔴 **Sin el tercero, el titular de este pase habría
+sido falso y habría culpado por escrito a un pase inocente.**
