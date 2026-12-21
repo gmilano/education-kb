@@ -4,6 +4,43 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1117) — **🥇🥇🥇 LA «CONSTANTE MIT» NO EXISTE: ES `1.057 B + len(TITULAR)`, EXACTA EN `5` DE `5`, Y REFUTA MI PROPIO SOBRE**
+
+🔴 **Mi sobre predijo que un `MIT` nuevo mediría `1.060`–`1.080 B` y que el que se saliera NO sería
+MIT.** `molly554/whiteboard-ai-tutor` mide **`1.089 B`** y **SÍ es MIT**: el `diff` contra el de
+`1.067 B` devuelve **una sola línea**, la del titular (`yijiejiang` `10` car. →
+`Whiteboard AI Tutor contributors` `32` car. = `+22 B`).
+
+🟢 **La fórmula, medida sobre `5` ficheros leídos HOY en `raw.githubusercontent.com`:**
+`kaogong-school` `1.067−10`, `good-learning` `1.064−7`, `ai-study-agent` `1.063−6`,
+`whiteboard-ai-tutor` `1.089−32`, `BloomTutor` `1.069−12` ⇒ **BASE = `1.057 B` las cinco veces,
+varianza CERO.**
+⇒ 📌 **`79-L2`: una concesión no se identifica por bytes crudos, sino normalizando fuera la línea de
+copyright. La banda `1.067`–`1.069` de esta KB nunca midió MIT: midió que tres titulares eran de
+longitud parecida.**
+🟢 **Y rescata el acierto del `p1116`:** `open-tutor-ai-CE` con `1.531 B` exigiría un titular de `474`
+caracteres ⇒ la sospecha era buena, el mecanismo era otro.
+
+🟢 **`2` agentes NUEVOS en esta KB (`0` apariciones previas, medido con `grep -rl`), los dos `≥ 100★`
+y con la concesión leída en bytes hoy** ⇒ **tercer pase consecutivo con agentes nuevos:**
+
+| Agente | ★ | Concesión | Bytes | `sha256_12` | Empuje |
+|---|---|---|---|---|---|
+| `yijiejiang/kaogong-school` — multiagente *local-first* de oposiciones chinas (国考/省考) | `220` | `MIT` | `1.067` | `536abf708df1` | `2026-12-20` |
+| `zjmdong/studypal` — el alumno señala un paso en el papel y pide pista de ESE paso | `106` | `Apache-2.0` | `11.358` | `cfc7749b96f6` | `2026-12-17` |
+
+🟢 **`Apache-2.0` SÍ parece tener constante: `studypal` mide `11.358 B` y el `LICENSE.txt` de
+`public/fonts/opensans/` dentro de `chamilo-lms` mide `11.358 B` también** — dos proyectos sin relación.
+⚠️ **Hipótesis declarada, no ley: `Apache-2.0` no lleva el titular en el cuerpo sino en un apéndice que
+casi nadie rellena. `n = 2`.**
+
+🟢 **Control negativo EJECUTADO y DISCRIMINA:** `8/8` *slugs* reales `HTTP 200` frente a `2/2`
+inventados `HTTP 404`. 🔴 **No se usó `search/repositories` como censo de vivacidad** — mina `#390`.
+
+🔴 **`kaogong-school`→APAC es un indicio de CONTENIDO (descripción en chino, dominio de oposiciones
+chinas), NO una atribución de la API: `gh api users/{login}` sigue en `HTTP 403`.** Las `6` filas de
+`agents/top.md` se publican SIN región.
+
 ## `2026-12-21` (p1116) — **🥇🥇 SEGUNDO PASE CONSECUTIVO CON AGENTES NUEVOS, Y EL QUE PARECÍA MIT ES `BSD-3-Clause` LEÍDO EN BYTES**
 
 🟢 **`4` agentes nuevos con la concesión LEÍDA HOY en `raw.githubusercontent.com`, `3` de ellos

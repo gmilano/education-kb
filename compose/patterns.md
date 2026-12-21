@@ -11537,3 +11537,125 @@ distinto** — y si no se reintenta, se publica etiquetado como cero DE INSTRUME
 🔴 **El caso límite que esta KB ya pagó caro y que cierra el patrón:** el censo por nombre informó `0`
 restricciones ocultas en `Sakai` **después de que el operador hubiera leído el contrato de Sun con sus
 propios ojos**. **Un cero que contradice lo que ya viste no es un hallazgo: es un instrumento roto.**
+
+## Recetas `P771`–`P774` — añadido `p1117`
+
+### `P771` — Barrido de diligencia de concesiones en DOS vías sobre la plataforma que el cliente ya corre
+
+**Por qué:** `2` de `10` núcleos de plataforma educativa esconden algo que su raíz no declara, y lo
+hacen por vías que exigen instrumentos distintos (`T442`). Un solo barrido da falsa tranquilidad.
+
+**Repos concretos:** `chamilo/chamilo-lms`, `Koha-Community/Koha`, `sakaiproject/sakai`,
+`moodle/moodle`, `openedx/edx-platform`, `ILIAS-eLearning/ILIAS`, `GibbonEdu/core`,
+`Lumieducation/H5P-Nodejs-library`.
+
+**Cómo se cablea, en el orden que importa:**
+
+1. **Vía A — barata, primero.** `git clone --filter=blob:none --no-checkout --depth 1 <repo>`
+   (**`0,19 %` del coste del clon completo, medido**), luego `git ls-tree -r HEAD --name-only` y el
+   patrón de concesiones **anclado al SUFIJO del nombre base**, no al principio:
+   `(LICEN[CS]E|COPYING|NOTICE|UNLICENSE|COPYRIGHT)`. **Descarta extensiones de código**
+   (`.pm .vue .ts .yaml .sql .tt .js .php …`) o `Koha` te devolverá `52` concesiones de las que `44`
+   son su módulo ERM.
+2. **Trae sólo esos ficheros** con `git cat-file -p HEAD:<ruta>` — el *fetch* perezoso baja los blobs
+   uno a uno sin materializar el árbol.
+3. **Vía B — cara, obligatoria si se va a firmar.** `git clone --depth 1` COMPLETO y
+   `grep -rliE 'non-?commercial|CC BY-NC|NC 4\.0|internal use only'` sobre el árbol entero.
+   🔴 **Sin este paso no habrías visto `chat.js` de `chamilo`.**
+4. **Clasifica con el discriminador, no con el *grep*.** Usa
+   `compose/code/p1117-grant-vs-content-audit/gate.py::is_real_nc`, que descarta `F1` (el propio texto
+   GPL diciendo *«allowed only occasionally and noncommercially»*, que AUTORIZA), `F2` (catálogos de
+   licencias seleccionables de H5P y Open edX) y los términos de SERVICIO de terceros.
+5. **Para cada *hit* real, comprueba si SE EJECUTA:** `grep -rn '<ruta relativa>'` sobre el árbol.
+   En `chamilo` la respuesta es `template.lib.php:489` y `:657` ⇒ se encola, no es residuo.
+
+**Lo que entrega:** una tabla por plataforma con `ficheros en árbol / concesiones reales / restricción
+oculta sí-no / ¿se ejecuta?`, que es lo que pregunta el cliente antes de firmar.
+
+### `P772` — Identificar una concesión por su TEXTO NORMALIZADO, nunca por sus bytes
+
+**Por qué:** `MIT` = `1.057 B + len(titular)` y `GPL-3.0` tiene al menos tres transcripciones genuinas
+(`T443`). Comparar bytes crudos produce falsos positivos (`whiteboard-ai-tutor`, `1.089 B`, marcado
+«no MIT» por mi propio sobre) y falsos negativos.
+
+**Cómo se cablea:**
+
+1. Baja el fichero de `https://raw.githubusercontent.com/<slug>/HEAD/LICENSE` y **guarda `sha256`,
+   bytes y las `3` primeras líneas** — los tres, siempre.
+2. **Normaliza antes de comparar:** quita la línea `Copyright (c) …`, el `All rights reserved.`, la
+   indentación del título, el apéndice «How to apply» de `Apache-2.0` y el salto final.
+3. **Compara el texto normalizado**, y usa los bytes sólo como *tripwire* barato:
+   `BASE = bytes − len(titular)`; si `BASE` no cae en `1.057 ± 0` para un supuesto MIT, **ábrelo**.
+4. ⚠️ **`All rights reserved` NO es señal de restricción: es la fórmula normal de BSD y MIT**
+   (`515` apariciones sólo en `moodle`).
+
+### `P773` — Clasificar la regulación APAC por RÉGIMEN, no por país ni por región
+
+**Por qué:** tres países vecinos tienen tres regímenes distintos (`T444`), y el entregable cambia con
+el régimen, no con la geografía.
+
+**Cómo se cablea en una propuesta:**
+
+| Régimen | País medido | Instrumento | Qué se le vende |
+|---|---|---|---|
+| **Ley dura con categoría de alto riesgo** | Corea del Sur | AI Basic Act, vigor `22-ene-2026`, evaluación de alumnos = alto impacto | expediente de conformidad y supervisión humana auditable sobre la evaluación |
+| **Derecho blando ministerial** | Japón | Directrices MEXT v2.0, dic-2024, revisión ordenada en 2026 | alineamiento documentado con las directrices y trazabilidad, sin expediente legal |
+| **Política operativa sin norma** | Singapur | ninguno citable; MOE despliega sobre el *Student Learning Space* | integración con la plataforma estatal y formación docente (`1` módulo obligatorio antes de fin de 2026) |
+
+🔵 **Operador de investigación que lo hizo posible y que se reutiliza: consultar POR PAÍS.** La consulta
+por región dio `0/6` en el `p1115`; por país da resultado al primer intento.
+
+### `P774` — Agentes permisivos embarcables HOY sobre una plataforma copyleft
+
+**Por qué:** la capa de plataforma es copyleft en `8` de `8` (decimocuarto pase), así que el agente se
+integra por **LTI 1.3** o **MCP** y se mantiene obra separada; no se forkea el LMS.
+
+**Repos concretos, los seis con concesión leída en bytes en este pase:**
+
+| Agente | Concesión | Para qué sirve en un encargo |
+|---|---|---|
+| `molly554/whiteboard-ai-tutor` (`641★`) | `MIT` `1.089 B` | explicación visual paso a paso; el componente más vendible a primaria/secundaria |
+| `lynote-ai/ai-study-agent` (`514★`) | `MIT` `1.063 B` | **permisos dirigidos por tabla** — el único con control de acceso declarativo, que es lo que pide un expediente de supervisión |
+| `yoli-mi/good-learning` (`449★`) | `MIT` `1.064 B` | planes de estudio y repaso de errores; encaja como *skill* sobre un LMS existente |
+| `Li-Evan/BloomTutor` (`383★`) | `MIT` `1.069 B` | socrático adaptativo por niveles de Bloom; el que mejor mapea a un currículo |
+| `yijiejiang/kaogong-school` (`220★`) | `MIT` `1.067 B` | multiagente de preparación de exámenes de alto riesgo, *local-first*; referencia para certificación profesional |
+| `zjmdong/studypal` (`106★`) | `Apache-2.0` `11.358 B` | multimodal sobre papel: el alumno señala un paso y pide pista de ESE paso. **Apache-2.0 trae concesión expresa de patentes, que MIT no** |
+
+🔵 **Cómo se componen con la plataforma:** el agente corre fuera, el LMS lo invoca por LTI 1.3 y el
+agente lee el estado del curso por MCP (`compose/patterns.md` P11, los siete servidores MCP de Moodle).
+🔴 **Ninguno de los seis trae estudio de resultados de aprendizaje publicado, y eso se dice al cliente.**
+
+## Pattern 53 — «**Un cero producido por el instrumento barato no es un cero: antes de publicarlo, repite la medida con el instrumento caro, y si los dos coinciden, comprueba que no coinciden POR LA MISMA CAUSA**»
+
+**El caso que lo funda, y es mío:** el censo de restricciones ocultas de este pase corrió primero sobre
+los **`36` ficheros de concesión** de `chamilo` y `Koha`. Resultado: **`0` restricciones reales** —
+las `11` coincidencias eran todas `F1`, el propio texto GPL autorizando una alternativa. **Con ese
+número habría publicado `0` de `2` y habría confirmado mi propia predicción central.**
+El censo por **CONTENIDO del árbol completo** —`23.070` ficheros, `588 MB`— devolvió **`1` restricción
+real**: `chat.js`, encolada en ejecución, sin concesión propia en su directorio.
+
+📌 **Los dos instrumentos no discrepaban sobre el mundo: medían OBJETOS DISTINTOS.** El barato mide
+*«¿qué concesiones declara este árbol?»*; el caro mide *«¿qué restricciones contiene?»*. **Son
+preguntas diferentes y la segunda es la que firma el cliente.**
+
+🔴 **La variante que esta KB ya pagó y que este patrón generaliza:** en el `p1116` el control negativo
+`gmilano/repo-inventado-control-78` dio vacío **igual que el repo real**, porque el proxy bloquea
+`github.com` entero — *«un control negativo que falla por la MISMA causa que el brazo de prueba no es
+un control: es dos veces el mismo error»* (`#391`).
+
+🔴 **Y la variante NUEVA, cazada por el aserto `N1` en rojo dentro de este mismo pase (mina `#393`):**
+al escribir el control negativo que debía reproducir la mina `#387` —el patrón anclado al PRINCIPIO,
+que perdió `86` de `86` en `sakai/licenses/`— lo apliqué a la RUTA COMPLETA. **Y salió verde sin
+discriminar nada: `licenses/servlet.license.txt` casa `LICEN[CS]E` por el nombre del DIRECTORIO.** El
+defecto sólo se reproduce anclando al **nombre base**.
+📌 **Un control negativo que pasa a la primera es sospechoso: comprueba que FALLA por la razón que
+dices, no que pasa.**
+
+**Las tres obligaciones que deja, y son comprobables:**
+
+1. **Todo cero de ausencia declara el OBJETO que midió el instrumento**, no sólo el resultado
+   («`0` concesiones restrictivas DECLARADAS» ≠ «`0` restricciones»).
+2. **Si el cero va a sostener una conclusión, se repite con un instrumento que mire otro objeto**, y se
+   publica el coste de hacerlo (`1,1 MB` frente a `588 MB`).
+3. **Todo control negativo se verifica EN ROJO antes de darlo por bueno.** Si pasa a la primera, el
+   siguiente paso no es publicar: es romperlo a propósito y ver si se entera.

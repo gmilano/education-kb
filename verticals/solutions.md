@@ -3665,3 +3665,70 @@ diligence*, y es lo que hay que decirle al cliente antes de prometer plazos.**
 *build* actual o son residuo histórico del árbol; (2) si siguen, sustituirlos por las implementaciones
 de Jakarta EE, que son `EPL-2.0`/`Apache-2.0`; (3) documentar la sustitución antes de firmar.
 🔴 **Los tres pasos los tiene que validar asesoría legal: esta KB lee ficheros, no da asesoría.**
+
+## Pase 79 (`p1117`, 2026-12-21) — 🥇🥇🥇 LOS `4` CONTRATOS DE SUN DE `Sakai` SON RESIDUO DEL ÁRBOL: `0` DE `4` ESTÁN EN EL *BUILD*, Y EL HALLAZGO DEL `p1116` SE DEGRADA A «DOCUMENTA UN ÁRBOL»
+
+🟢 **El censo de plataformas verticales queda CERRADO: `10` de `10` árboles auditados en profundidad**
+(`8` en el `p1116`, los `2` indeterminados en éste). La tabla sustituye las dos filas `⚪` del `p1116`.
+
+| Plataforma | Qué es | Repo | ★ | Concesión de RAÍZ | Árbol auditado | Restricción OCULTA |
+|---|---|---|---|---|---|---|
+| `Moodle` | LMS de referencia mundial | https://github.com/moodle/moodle | `7.733` | `GPL-3.0` (`COPYING.txt`, `35.147 B`) | 🟢 `68.814` ficheros | 🟢 no |
+| `Open edX` | plataforma MOOC de referencia | https://github.com/openedx/edx-platform | — | `AGPL-3.0` + excepción de red `615 B` | 🟢 `9.079` ficheros | 🟢 no |
+| `Sakai` | LMS universitario | https://github.com/sakaiproject/sakai | `1.249` | `ECL-2.0` (no `Apache-2.0`, `p1115`) | 🟢 `18.580` ficheros | 🟡 **`4` contratos de Sun EN EL ÁRBOL, `0` EN EL *BUILD*** |
+| `ILIAS` | LMS europeo orientado a cumplimiento | https://github.com/ILIAS-eLearning/ILIAS | — | `GPL-3.0` (`35.147 B`) | 🟢 `17.117` ficheros | 🟢 no |
+| `Chamilo` | LMS centrado en facilidad de uso y accesibilidad | https://github.com/chamilo/chamilo-lms | `1.062` | `GPL-3.0` (`35.147 B`, `8ceb4b9ee5ad`) | 🟢 **`14.472` ficheros** | 🔴 **SÍ — cabecera NO COMERCIAL en `chat.js`, encolada en ejecución** |
+| `Koha` | sistema integrado de biblioteca (ILS) | https://github.com/Koha-Community/Koha | `602` | `GPL-3.0` (`35.151 B`, `e79e9c8a0c85`) | 🟢 **`8.598` ficheros** | 🟢 **no** |
+| `Gibbon` | SIS escolar ligero | https://github.com/GibbonEdu/core | — | `GPL-3.0` | 🟢 `3.853` ficheros | 🟢 no |
+| `H5P` (Nodejs) | contenido interactivo embebible | https://github.com/Lumieducation/H5P-Nodejs-library | — | `GPL-3.0` | 🟢 `913` ficheros | 🟢 no |
+
+🟢 **`8` filas, `8` repos reales, `8` concesiones de raíz establecidas, `8` árboles auditados,
+`0` indeterminados, `0` filas de ejemplo.**
+
+### 🥇🥇🥇 `Sakai`: la pregunta que decidía si bloquea o sólo documenta, RESUELTA Y EN LA DIRECCIÓN BUENA
+
+El `p1116` dejó escrito el orden de trabajo: *«(1) confirmar si los `4` artefactos de Sun siguen en el
+*build* actual o son residuo histórico del árbol»*. **Se ha hecho, sobre los `449` `pom.xml` del árbol
+clonado.**
+
+| `artifactId` de Sun (contrato binario en `licenses/`) | ¿En algún `pom.xml`? | Qué hay hoy en su lugar |
+|---|---|---|
+| `servlet` (`servlet.license.txt`, `12.816 B`) | 🟢 **`0` de `449`** | `jakarta.servlet-api` × **`183`** |
+| `activation` (`activation.license.txt`, `10.760 B`) | 🟢 **`0` de `449`** | `jakarta.activation-api` × **`16`** |
+| `jta` (`jta.license.txt`, `9.830 B`) | 🟢 **`0` de `449`** — y el token `jta` da **`0` apariciones en todo el volcado** | nada: la dependencia desapareció |
+| `jdbc2_0-stdext` (`jdbc2_0-stdext.license.txt`, `7.934 B`) | 🟢 **`0` de `449`** | `spring-jdbc` × `15`, `ojdbc17` × `1` |
+
+🟢 **Los `4` ficheros de licencia SIGUEN en el árbol** (`ls-tree` los encuentra, `1` cada uno), **pero
+ninguno de los `4` artefactos se resuelve ya.** `Sakai` **ya hizo** la migración a Jakarta EE que el
+`p1116` prescribía como paso (2).
+
+⇒ 🔴 **`79-P13` es un FALLO DECLARADO de mi sobre: predije `≥ 1` en el *build* y son `0`.** Y el sobre
+escribió por adelantado qué hacer con ese resultado, así que se hace con esas palabras:
+📌 **el hallazgo del `p1116` sobre `Sakai` pasa de «bloquea un encargo» a «documenta un árbol».**
+🔵 **Para un encargo esto es la buena noticia: `Sakai` NO necesita el orden de trabajo de tres pasos que
+el `p1116` escribió. Necesita una nota de que `licenses/` conserva contratos de dependencias ya
+sustituidas, y nada más.** 🔴 **Lo sigue teniendo que validar asesoría legal: esta KB lee ficheros.**
+
+⚠️ **Lo único del espacio de nombres de Sun que QUEDA en el *build*:
+`com.sun.istack:istack-commons-runtime:4.1.1`.** 🔵 **No es uno de los `4` contratos: `istack-commons`
+se mantiene hoy bajo el paraguas EE4J de la Fundación Eclipse. Se nombra para que nadie lo descubra
+después y crea que se ocultó.** ⚠️ **Su concesión NO se ha leído en bytes en este pase** (`G1117-4`).
+
+### 🔴 Y el relevo: el que bloquea ahora es `Chamilo`, no `Sakai`
+
+**La tabla cambia de riesgo, no lo pierde.** `Sakai` se despeja y `Chamilo` se complica: su raíz es
+`GPL-3.0` pero embarca `chat/js/chat.js` con *«may be used for non-commercial purposes only»*, y el
+fichero **se encola en ejecución** desde `template.lib.php:489` y `:657`.
+🔵 **Orden de trabajo para un encargo con `Chamilo` de por medio:** (1) comprobar si el módulo de chat
+está activado en el despliegue del cliente —el fichero se encola sólo en esas dos ramas—; (2) si lo
+está, sustituir el componente de chat o adquirir la licencia comercial que el propio encabezado ofrece
+(`anant.garg@inscripts.com`); (3) documentarlo antes de firmar. 🔴 **Igual que con `Sakai`: los tres
+pasos los valida asesoría legal.**
+
+### 🔴 DECIMOCUARTO pase sin LMS permisivo de ancla — y ya no se busca
+
+`8` de `8` plataformas siguen siendo copyleft: `6` × `GPL-3.0`, `1` × `AGPL-3.0`, `1` × `ECL-2.0`.
+🔵 **El `p1116` dejó de prometer que buscaría otro; este pase no lo reabre.** Lo que SÍ añade es que
+**la única permisiva del censo (`Sakai`, `ECL-2.0`) ya no es la que esconde lo propietario** — y eso
+invierte la lectura del `p1116`: **la asimetría de diligencia (`78-L6`) sigue en pie como cifra de
+presupuesto, pero la correlación «permisiva ⇒ esconde contratos» era de `n = 1` y acaba de caerse.**

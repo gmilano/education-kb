@@ -5399,3 +5399,72 @@ bound to their configured repositories»** (reconfirmado este pase, `78-P13`). �
 pagada y no se puede pagar por este canal.** Las cuatro concesiones nuevas se publican **SIN región**;
 la única atribución regional defendible del pase es `DeepTutor`→APAC, y lo es por la institución del
 propietario (`HKUDS`, Universidad de Hong Kong), no por un campo de la API.
+
+## Pase 79 (`p1117`, 2026-12-21) — 🥇🥇🥇 EL TAMAÑO DE UN FICHERO `MIT` NO ES UNA CONSTANTE: ES `1.057 B + len(TITULAR)`, Y SALE EXACTO `5` DE `5`
+
+🟢 **Operador y su control, los mismos del `p1116` y por la misma razón:** `gh api -X GET
+search/repositories` para existencia + estrellas + `spdx_id`, y **`curl` a `raw.githubusercontent.com`
+para LEER EL FICHERO EN BYTES.** 🟢 **Control negativo EJECUTADO y DISCRIMINA: `8/8` *slugs* reales
+`HTTP 200` frente a `2/2` inventados `HTTP 404`** (`gmilano/repo-inventado-control-79`,
+`yijiejiang/kaogong-school-inventado`). 🔴 **No se usa `search/repositories` como censo de vivacidad:
+la mina `#390` del `p1116` midió que un cuerpo `422` leído con `--jq` informa MUERTO un repo vivo.**
+
+| Agente | Repo | ★ | Concesión LEÍDA EN BYTES | Bytes | `sha256_12` | Último empuje | Lectura |
+|---|---|---|---|---|---|---|---|
+| `kaogong-school` — sistema multiagente *local-first* de preparación de oposiciones chinas (国考/省考): análisis de material, mapa de competencias, RAG, generación y corrección de exámenes | https://github.com/yijiejiang/kaogong-school | `220` | `MIT` | `1.067` | `536abf708df1` | `2026-12-20` | 🟢 LEÍDA HOY |
+| `studypal` — tutor multimodal: el alumno señala un paso en el papel, pregunta en voz alta y recibe una pista de ESE paso | https://github.com/zjmdong/studypal | `106` | `Apache-2.0` | `11.358` | `cfc7749b96f6` | `2026-12-17` | 🟢 LEÍDA HOY |
+| `good-learning` — *agent skill* para planes de estudio estructurados, lecciones diarias y repaso de errores | https://github.com/yoli-mi/good-learning | `449` | `MIT` | `1.064` | `ab76adc704d0` | `2026-09-24` | 🟢 LEÍDA HOY |
+| `whiteboard-ai-tutor` — tutor de pizarra: dibuja mientras explica | https://github.com/molly554/whiteboard-ai-tutor | `641` | `MIT` (**`1.089 B` y SÍ es MIT** — ver abajo) | `1.089` | `ed7406a62bcb` | `2026-12-18` | 🟢 LEÍDA HOY |
+| `ai-study-agent` — tutor con permisos dirigidos por tabla | https://github.com/lynote-ai/ai-study-agent | `514` | `MIT` | `1.063` | `7a1aecaf14eb` | `2026-12-18` | 🟢 LEÍDA HOY |
+| `BloomTutor` — tutor socrático adaptativo por niveles de Bloom | https://github.com/Li-Evan/BloomTutor | `383` | `MIT` | `1.069` | `7d574cf3632e` | `2026-12-02` | 🟢 LEÍDA HOY |
+
+🟢 **`6` filas, `6` repos reales, `6` concesiones LEÍDAS EN BYTES HOY, `0` heredadas, `0` inferidas,
+`0` filas de ejemplo, `0` filas de cabecera como dato.**
+🔵 **De las `6`, DOS son nuevas en esta KB (`0` apariciones previas medidas con `grep -rl`):
+`kaogong-school` y `studypal`, las dos `≥ 100★`** ⇒ `79-P11` cumplida y **tercer pase consecutivo con
+agentes nuevos**. Las otras cuatro ya estaban citadas y aquí reciben por primera vez su concesión
+leída en bytes.
+
+### 🥇🥇🥇 El hallazgo del pase: la «constante MIT» no existe, y la fórmula que la sustituye sale exacta
+
+Esta KB venía publicando que un `MIT` mide `1.067`–`1.069 B` y usando esa banda para sospechar de lo que
+se saliera. **`whiteboard-ai-tutor` mide `1.089 B` y mi propio sobre predijo que por tanto NO sería
+MIT. Es MIT.** El `diff` contra el de `1.067 B` devuelve **una sola línea**:
+
+```
+< Copyright (c) 2026 yijiejiang
+> Copyright (c) 2026 Whiteboard AI Tutor contributors
+```
+
+| Repo | Bytes | `len(titular)` | Titular | **BASE = bytes − len** |
+|---|---|---|---|---|
+| `yijiejiang/kaogong-school` | `1.067` | `10` | `yijiejiang` | **`1.057`** |
+| `yoli-mi/good-learning` | `1.064` | `7` | `yoli-mi` | **`1.057`** |
+| `lynote-ai/ai-study-agent` | `1.063` | `6` | `Lynote` | **`1.057`** |
+| `molly554/whiteboard-ai-tutor` | `1.089` | `32` | `Whiteboard AI Tutor contributors` | **`1.057`** |
+| `Li-Evan/BloomTutor` | `1.069` | `12` | `Li Zhengping` | **`1.057`** |
+
+⇒ 📌 **`79-L2`: el tamaño de un fichero `MIT` es `1.057 B + len(titular)`, con varianza CERO en `5` de
+`5`. El nombre del titular es TODA la varianza.** 🔵 **La banda `1.067`–`1.069` nunca midió la licencia:
+midió que tres titulares tenían longitud parecida.** 🟢 **Y la fórmula RESCATA el acierto del `p1116`:
+`open-tutor-ai-CE` con `1.531 B` exigiría un titular de `474` caracteres, que es absurdo ⇒ la sospecha
+era correcta, pero por la razón equivocada.**
+🔴 **Obligación nueva: una concesión NO se identifica por bytes crudos. Se identifica normalizando
+fuera la línea de copyright y comparando después** — que es exactamente lo que el pase 62 de
+`technology` concluyó con su normalizador (`62-L6`) y lo que esta KB no había aplicado a MIT.
+
+### 🟢 `Apache-2.0` sí tiene constante, y se confirma en dos árboles sin relación
+
+`zjmdong/studypal` mide **`11.358 B`**, y el `LICENSE.txt` de `public/fonts/opensans/` dentro de
+`chamilo-lms` mide **`11.358 B`** también. **Dos proyectos sin ninguna relación, misma cifra exacta.**
+🔵 **Causa probable y declarada como HIPÓTESIS, no medida: `Apache-2.0` no lleva el nombre del titular
+en el cuerpo de la concesión, sino en el apéndice «How to apply», que la mayoría de los proyectos no
+rellena.** ⚠️ **No se afirma como ley con `n = 2`.**
+
+### 🔴 Atribución regional: `G1115-7` sigue SIN pagar, y el canal sigue cerrado
+
+`gh api users/{login}` responde **`HTTP 403` — «sessions are bound to their configured repositories»**
+(reconfirmado, `79-P6`). ⇒ **Las `6` filas se publican SIN región.** 🔵 **El único indicio regional
+defendible del pase es `kaogong-school`→APAC, y lo es por el CONTENIDO (descripción en chino, dominio
+de oposiciones a la función pública china), no por un campo de la API.** 🔴 **Un indicio de LENGUA no
+es una región: el `p1111` ya midió que ese proxy falla, y se dice aquí en vez de cobrarlo como dato.**

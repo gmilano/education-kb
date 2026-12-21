@@ -4,6 +4,47 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1117) — **🥇🥇🥇 `chamilo` EMBARCA UNA CABECERA «NON-COMMERCIAL ONLY» QUE EL *FRAMEWORK* ENCOLA, Y NINGUNA AUDITORÍA DE CONCESIONES LA VE**
+
+🔴 **`public/main/inc/lib/javascript/chat/js/chat.js`** — `23.687 B`, `sha256_12 51ff38d57e17`,
+*«Copyright (c) 2009 Anant Garg … This script may be used for non-commercial purposes only. For any
+commercial purposes, please contact the author at anant.garg@inscripts.com»*, dentro de un proyecto cuya
+raíz es **`GPL-3.0`**.
+🔴 **No es residuo:** `public/main/inc/lib/template.lib.php` lo encola **dos veces** —líneas **`489`** y
+**`657`**, `$js_files[] = 'chat/js/chat.js';`— y el directorio `chat/` **no lleva concesión propia**
+(`find -iname '*licen*'` → vacío).
+⇒ 📌 **`79-L1`: el censo por FICHEROS DE CONCESIÓN informó `0`; el censo por CONTENIDO del árbol
+completo informó `1`. `G1116-3` no era teórica.**
+
+🔴 **Y la cláusula de refutación de mi sobre se cumple sin negociar:** predije `0` de `2` árboles con
+restricción oculta y salió **`1` de `2`** ⇒ tasa **`2` de `10`** ⇒ **«auditar la raíz basta» queda
+DEGRADADA a `80 %`, y se publica con una segunda frase obligatoria: los dos que fallan lo hacen por
+VÍAS DISTINTAS** (`Sakai` por ficheros de terceros en `licenses/`, `chamilo` por cabecera de código)
+⇒ **no hay UN operador que cace las dos.**
+
+🥇🥇 **La «constante canónica `GPL-3.0` = `35.147 B`» es UNA TRANSCRIPCIÓN, y los `4 B` que el `p1116`
+anotó sin explicar quedan nombrados:** `chamilo` `35.147` (`http`) vs `Koha` `35.151` (`https`) —
+**`674` líneas las dos, mismo texto, y el `diff` es exactamente una `s` en cada una de `4` URL de la
+FSF.** Tercera transcripción: `35.126 B` en tres *plugins* de `chamilo` (título sin indentar `−20 B`,
+sin salto final `−1 B`). **Ninguna está alterada.**
+⇒ 📌 **`79-L3`: `35.147 B` identifica una transcripción, no la licencia.**
+
+🟢 **Coste del operador, medido:** `--filter=blob:none --no-checkout` + *fetch* perezoso de sólo las
+concesiones = **`1.101.488 B`** de `.git` para los dos árboles, frente a **`588.341.015 B`** con
+`--depth 1` y *checkout* ⇒ **`0,1872 %`**, `534×` más barato. **Confirma `78-L1`: lo que abarata es
+`--no-checkout`, no el filtro.**
+
+🔴 **Mina `#392`, de mi propio instrumento:** el patrón por sufijo da **`52` *hits* en `Koha` y sólo `8`
+son concesiones.** Los otros `44` son **vocabulario de negocio**: el módulo ERM de `Koha` tiene un
+objeto llamado *licencia* (`Koha/ERM/License.pm`, `ErmLicense.pm`, `LicenseResource.vue`,
+`Licenses_spec.ts`) y toda la familia `Notice*` de avisos. **En una biblioteca, «licencia» y «aviso»
+son el dominio.** 🟢 **Discrimina la EXTENSIÓN; fijado en la puerta con `N2` en verde.**
+
+🥇 **`Sakai` se despeja: `0` de `4` contratos de Sun están en el *build*** — `0` de `449` `pom.xml` para
+los cuatro `artifactId`, y el token `jta` da `0` apariciones en todo el volcado. En su lugar:
+`jakarta.servlet-api` × `183`, `jakarta.activation-api` × `16`. **Los `4` ficheros siguen en el árbol;
+las dependencias no.** Ver `verticals/solutions.md`.
+
 ## `2026-12-21` (p1116) — **🥇🥇🥇 `--filter=blob:none` CUESTA UN `4,2 %` MÁS, NO UN `80 %` MENOS — Y LA DIFERENCIA ES UNA SOLA BANDERA**
 
 🔴 **Medido sobre `GibbonEdu/core`, los tres operadores sobre el MISMO árbol de `3.855` ficheros:**

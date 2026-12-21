@@ -5443,3 +5443,127 @@ repo»* con el seguimiento de fallos fuera de GitHub.** ⇒ **`G1115-4` CERRADA.
   barrió los árboles completos y dio los mismos `4` contratos, pero **no se afirma cobertura total.**
 - 🔵 **`G1116-4`** — `moodle` declara `102` ficheros de concesión y **sólo se leyeron íntegros los que
   la puerta necesitó clasificar**; no hay lectura humana de los `102`.
+
+## Pase 79 (`p1117`, 2026-12-21) — 🥇🥇🥇 SE PAGA `G1116-7`, Y LA CONCLUSIÓN «AUDITAR LA RAÍZ BASTA» QUEDA DEGRADADA POR SU PROPIA CLÁUSULA: `1` DE `2`
+
+🟢 **Operador, medido y barato:** `git clone --filter=blob:none --no-checkout --depth 1`, luego
+`ls-tree -r` para los nombres y `cat-file` para traer SÓLO los ficheros de concesión por *fetch*
+perezoso. **Coste real combinado de los dos árboles: `1.101.488 B` de `.git`**, frente a
+**`588.341.015 B`** que cuestan los mismos dos árboles con `--depth 1` y *checkout* ⇒ **`0,1872 %`**.
+🔵 **`79-P2` acertada con holgura** (predije `< 20 MB` y `≤ 5 %`), y confirma `78-L1`: **lo que abarata
+el clon parcial es `--no-checkout`, no el filtro.**
+
+| Repo | Ficheros en árbol | *Hits* crudos del patrón | Concesiones REALES | Restricción OCULTA |
+|---|---|---|---|---|
+| https://github.com/chamilo/chamilo-lms | `14.472` | `30` | `28` | 🔴 **SÍ — `1`, en una CABECERA DE CÓDIGO** |
+| https://github.com/Koha-Community/Koha | `8.598` | `52` | `8` | 🟢 no |
+
+🟢 **`2` filas, `2` repos reales, `2` árboles auditados EN PROFUNDIDAD, `0` indeterminados** ⇒
+**`G1116-7` CERRADA.** Con esto los `10` árboles del censo están auditados: `8` del `p1116` + estos `2`.
+
+### 🔴🔴🔴 `chamilo` embarca un fichero de USO NO COMERCIAL en la aplicación que se ejecuta, y su raíz `GPL-3.0` no lo cubre
+
+**`public/main/inc/lib/javascript/chat/js/chat.js`** — `23.687 B`, `sha256_12 51ff38d57e17`. Texto
+leído, literal:
+
+```
+Copyright (c) 2009 Anant Garg (anantgarg.com | inscripts.com)
+
+This script may be used for non-commercial purposes only. For any
+commercial purposes, please contact the author at
+anant.garg@inscripts.com
+```
+
+🔴 **No es residuo: SE ENCOLA EN TIEMPO DE EJECUCIÓN.** `public/main/inc/lib/template.lib.php` lo
+registra **dos veces**, en las líneas **`489`** y **`657`**, con `$js_files[] = 'chat/js/chat.js';`, y
+hay además una vista Twig del panel de vídeo (`src/CoreBundle/Resources/views/Chat/video.html.twig`).
+🔴 **Y el directorio `chat/` NO lleva ningún fichero de concesión propio** (`find -iname '*licen*'` →
+vacío), así que **ni una auditoría de raíz ni una auditoría de FICHEROS DE CONCESIÓN lo ven.**
+
+⇒ 📌 **`79-L1`: una restricción no comercial puede viajar en una CABECERA DE CÓDIGO de un fichero que el
+*framework* encola, dentro de un proyecto cuya raíz es `GPL-3.0`. El censo por ficheros de concesión
+informó `0`; el censo por CONTENIDO del árbol completo informó `1`.**
+🔴 **Por tanto `G1116-3` NO era una laguna teórica: era real, y se paga aquí encontrando exactamente el
+caso que describía.**
+
+### 🔴 La cláusula de refutación de mi propio sobre se cumple, y la conclusión se degrada sin negociar
+
+El sobre `compose/predicciones_p1117.md` (sellado `8.297 B`, `sha256_12 aba3c3559215`,
+`2026-12-21T04:35:49Z`) predijo **`0` de `2`** y escribió antes de medir qué haría con cada resultado:
+
+> *Si exactamente `1` de `2` ⇒ tasa `2/10` = `20 %` ⇒ la afirmación queda DEGRADADA a «la raíz basta en
+> `4` de cada `5` núcleos», y se publica con la tasa pegada, nunca sola.*
+
+**El resultado es `1` de `2`.** ⇒ 🔵 **La afirmación de esta KB pasa a ser: «auditar la raíz basta en
+`8` de cada `10` núcleos de plataforma educativa (`80 %`), y los `2` que fallan lo hacen por vías
+DISTINTAS — `Sakai` por ficheros de concesión de terceros en un directorio `licenses/`, `chamilo` por
+una cabecera de código.»** 🔴 **No se publica el `80 %` sin esa segunda frase: dos mecanismos distintos
+en dos repos significa que no hay UN operador que los cace a los dos.**
+
+### 🥇🥇 La «constante canónica de `GPL-3.0` = `35.147 B`» es UNA TRANSCRIPCIÓN, no la licencia
+
+Las dos raíces se leyeron por DOS canales independientes que coinciden al byte y al *hash*
+(`cat-file` sobre el clon, y `curl` a `raw.githubusercontent.com`):
+
+| Transcripción | Bytes | Dónde | Qué la distingue |
+|---|---|---|---|
+| **A** | `35.147` | `chamilo/LICENSE` (`8ceb4b9ee5ad`), `Pens/COPYING`, `Pens/lib/COPYING`, `documentation/license.txt` | esquema `http`, título indentado, salto final |
+| **B** | `35.151` | `Koha/LICENSE` (`e79e9c8a0c85`) | **esquema `https`: `+4 B` = UNA `s` en cada una de `4` URL** |
+| **C** | `35.126` | `CardGame`, `H5pImport`, `ExtraMenuFromWebservice` | `http`, título SIN indentar (`−20 B`) y SIN salto final (`−1 B`) |
+
+**Las tres tienen `674` líneas y el mismo texto.** El `diff` A↔B es exactamente:
+`<http://fsf.org/>`→`<https://fsf.org/>` y tres URL `gnu.org` más. **Ninguna está alterada: las dos son
+texto de la FSF.**
+⇒ 📌 **`79-L3`: `35.147 B` identifica una TRANSCRIPCIÓN de `GPL-3.0`, no `GPL-3.0`. La diferencia
+`Koha`−`chamilo` que el `p1116` publicó como `4 B` sin explicar es la migración de la FSF a TLS en sus
+propias URL.** 🟢 **Esto CIERRA la pregunta abierta del `p1116`, que anotó los `4 B` y no los nombró.**
+
+### 🟢 El patrón por SUFIJO se confirma, y trae una mina nueva de la que no se había hablado
+
+`79-P3` **acertada**: hay concesiones cuyo nombre base NO empieza por el token —
+`public/main/inc/lib/javascript/d3/d3.LICENSE`, `jscss/GPL-LICENSE.txt`, `jscss/MIT-LICENSE.txt`,
+`dompdf/LICENSE.LGPL`, `crystal-clear/_COPYING.txt`. **El patrón de prefijo del `p1116` los perdería.**
+
+🔴 **Pero en `Koha` el patrón por sufijo da `52` *hits* y sólo `8` son concesiones.** Los otros `44` son
+**una ENTIDAD DE DOMINIO**: `Koha` tiene un módulo ERM (*Electronic Resource Management*) cuyo objeto de
+negocio se llama **licencia** — `Koha/ERM/License.pm`, `Koha/ERM/Licenses.pm`,
+`Koha/REST/V1/ERM/Licenses.pm`, `Koha/Schema/Result/ErmLicense.pm`, `erm_license.yaml`,
+`LicenseResource.vue`, `Licenses_spec.ts`, más toda la familia `Notice*` de avisos al usuario.
+⇒ 📌 **`79-L4` (mina `#392`): un censo de licencias por NOMBRE no distingue una CONCESIÓN de un
+HOMÓNIMO DE DOMINIO. En una biblioteca, «licencia» y «aviso» son vocabulario del negocio.** 🟢 **El
+filtro que discrimina es la EXTENSIÓN** (`.pm`, `.vue`, `.ts`, `.yaml`, `.sql`, `.tt`…), y está fijado
+en la puerta de este pase con el aserto `N2` en verde y el caso conservado.
+
+### ✅ Censo por CONTENIDO del árbol completo — lo que paga `G1116-3`
+
+`grep -rliE 'non-?commercial|CC BY-NC|NC 4\.0'` sobre los `23.070` ficheros de los dos árboles:
+**`28` ficheros casan**, y la puerta los clasifica así:
+
+- 🔴 **`1` restricción REAL** — `chat.js` (arriba).
+- 🟡 **`12` falsos positivos `F2`** — catálogos de licencias seleccionables de H5P dentro de
+  `CStudio/editor/oel-plug/*` (`"licenseCCBYNC":"Attribution-NonCommercial"`). **Listan `CC BY-NC` sin
+  concederla.**
+- 🟡 **`13` falsos positivos `F1`** — el propio texto `GPL-2.0`/`GPL-3.0`/`AGPL-3.0`, que dice
+  *«allowed only occasionally and noncommercially»* al **PERMITIR** una alternativa de entrega de
+  fuente. **No restringe: autoriza.**
+- 🟡 **`2` términos de SERVICIO de terceros, que no son concesiones de código y se separan** —
+  `ExtraFieldInput.vue` (política de uso de las teselas de OpenStreetMap) y, en `Koha`,
+  `installer/data/mysql/updatedatabase.pl` (*«The xISBN Web service is free for non-commercial use when
+  usage does not exceed 500 requests per day»*, en un *script* histórico de migración de BD).
+  🔵 **Se nombran y NO se cuentan como restricción del árbol: obligan al operador del servicio, no al
+  redistribuidor del código.**
+
+🟢 **`79-P4` acertada: había falsos positivos de las clases ya catalogadas, y se nombran ANTES de
+descartarlos.**
+
+### 🔴 Lagunas declaradas de este pase
+
+- 🔴 **`G1117-1`** — el censo por contenido busca `non-commercial` y variantes. **Una restricción
+  redactada sin esa palabra** (por ejemplo *«for internal use only»*, que es como la escribe Sun) **no la
+  ve.** El caso de `Sakai` se cazó por FICHERO, no por contenido ⇒ **ningún operador de este pase caza
+  las dos vías a la vez, y por eso el `80 %` va con su segunda frase.**
+- 🔵 **`G1117-2`** — de las `36` concesiones leídas se clasificaron por familia las que la puerta
+  necesitó; **no hay lectura humana de las `36`.**
+- 🔴 **`G1117-3`** — `openedx/edx-platform` **no apareció** en la consulta por lotes de
+  `search/repositories` de este pase. 🟢 **NO se informa como muerto: es exactamente la mina `#390` del
+  `p1116`, y la lección se aplica en vez de repetir el error.**

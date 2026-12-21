@@ -10159,3 +10159,119 @@ instrumento está roto en los dos brazos, y se lee como si confirmara el resulta
 `raw.githubusercontent.com` separó los brazos (`15/15` × `200` frente a `2/2` × `404`).
 ⇒ **Obligación nueva para esta KB: un control negativo sólo vale si su resultado es DISTINTO del brazo
 de prueba; si coinciden, el control ha fallado y hay que cambiar de canal antes de publicar nada.**
+
+## T442 — 🥇 La diligencia de concesiones en educación tiene DOS vías de fallo y ningún operador cubre las dos
+
+Cerrado el censo de `10` árboles de plataforma, el dato es: **`2` de `10` esconden algo que la raíz no
+declara, y lo esconden de formas que exigen instrumentos distintos.** `Sakai` guarda `4` contratos
+binarios propietarios en un directorio `licenses/` — se cazan con un censo de FICHEROS por nombre con
+el token anclado al SUFIJO. `Chamilo` lleva una cláusula de uso no comercial en la CABECERA de un
+`.js` que el *framework* encola — sólo se caza con un censo por CONTENIDO del árbol completo.
+📌 **Para un encargo esto es una cifra de presupuesto, no una curiosidad: una fase de *due diligence*
+sobre una plataforma educativa necesita los dos barridos, y el segundo obliga a materializar el árbol
+entero (`588 MB` para dos repos) mientras el primero cuesta `1,1 MB`.**
+
+## T443 — 🥇🥇 El tamaño en bytes de un fichero de licencia no identifica la licencia
+
+Medido en este pase sobre `MIT` (`5` ficheros) y `GPL-3.0` (`3` transcripciones): **`MIT` = `1.057 B` +
+`len(titular)`, con varianza cero; `GPL-3.0` aparece en `35.147`, `35.151` y `35.126 B` siendo el MISMO
+texto de `674` líneas.** La diferencia `35.147`→`35.151` es la migración de la FSF a `https` en `4` URL
+propias; la `35.147`→`35.126` es la indentación del título y el salto de línea final.
+📌 **La identificación correcta normaliza fuera la línea de copyright y los espacios, y compara
+después.** 🔵 **Esto alinea `education` con lo que `technology` concluyó por su cuenta en el pase 62
+(`62-L6`): dos KB de la flota llegaron a la misma regla desde licencias distintas, lo que la hace
+transferible y no una peculiaridad de este dominio.**
+
+## T444 — 🔴 La regulación de IA educativa en APAC existe país por país, pero NO como mapa regional
+
+`G1116-2` se cierra **`2` de `3`** con consulta POR PAÍS, que es el operador que el `p1116` midió como
+bueno (`3/3` donde la consulta por región daba `0/6`):
+
+| País | Instrumento | Fecha | Qué dice de educación |
+|---|---|---|---|
+| **Corea del Sur** | *Act on the Development of Artificial Intelligence and Establishment of Trust* (**AI Basic Act**) | **en vigor `22-ene-2026`**; reforma de etiquetado de IA generativa **`21-jul-2026`** | 🟢 **Educación es IA DE ALTO IMPACTO por nombre**: la evaluación de alumnos en educación infantil, primaria y secundaria, bajo el art. 9(1) de la *Framework Act on Education* |
+| **Japón** | *Directrices de uso de IA generativa en educación primaria y secundaria* (MEXT), **v2.0** | **dic-2024**; la *Basic Policy* de 2026 ordena revisarlas «con prontitud» | 🟡 **Derecho BLANDO declarado**: objetivos no vinculantes sobre uso seguro, seguridad de la información, datos personales, propiedad intelectual y equidad |
+| **Singapur** | 🔴 **ninguno citable** | — | 🔴 **No hay instrumento: hay POLÍTICA administrada.** MOE despliega por fases sobre el *Singapore Student Learning Space*, desde `4.º` de primaria y bajo supervisión docente; `1` módulo de IA obligatorio para profesores antes de fin de `2026` |
+
+⇒ 📌 **El patrón APAC no es «sin regular»: es TRES REGÍMENES DISTINTOS en tres países vecinos** — ley
+dura con categoría de alto riesgo (Corea), derecho blando ministerial (Japón) y política operativa sin
+norma (Singapur). 🔵 **Para una oferta esto manda más que el tamaño de mercado: en Corea se vende
+cumplimiento auditable, en Japón alineamiento con directrices, en Singapur integración con una
+plataforma estatal concreta.**
+🔴 **El cero de Singapur se publica como CERO DE INSTRUMENTO, no del mundo: MOE sí emite respuestas
+parlamentarias fechadas, que no son normas.**
+
+## T445 — 🔴 `T426` aguanta `4/4` por cuarto pase consecutivo, y esta vez con una grieta nombrada
+
+**APAC pone el CÓDIGO** (`DeepTutor` `68.451★`; y el agente nuevo mejor colocado del pase,
+`kaogong-school`, trae descripción en chino). **NA pone la REGLA SUBNACIONAL** (≈`100` proyectos de ley
+estatales seguidos este año; Illinois S.B. 1920 obliga a publicar guía para K-12 antes del
+`1-jul-2026`; Virginia S.B. 394; NYC DOE con guía preliminar en mar-2026). **EMEA pone la ÚNICA
+OBLIGACIÓN SUPRANACIONAL** (deber de alfabetización en IA del art. 4 del AI Act, vivo desde
+`2-feb-2025`). **LATAM pone el DESPLIEGUE** (`92 %` de estudiantes y `79 %` de profesorado).
+⚠️ **La grieta: el eje APAC se sostiene en `DeepTutor` desde hace cuatro pases.** 🔵 **Si APAC pone el
+código, debería ponerlo también sin su repo de cabecera; eso no se ha comprobado y se deja escrito.**
+
+## T446 — 🥇 EMEA deja de ser sólo «la región que obliga» y empieza a publicar el CURRÍCULO
+
+El marco conjunto **UE–OCDE de alfabetización en IA**, publicado en **jun-2026**, define **`4` dominios
+y `19` competencias** para primaria y secundaria y se difunde en **las 24 lenguas oficiales**. Es
+**voluntario**, así que la velocidad de adopción variará por país. Al lado, Eurydice publica
+*«Digital education at school in Europe 2026»* y el Consejo de Europa levanta un comité de expertos en
+gobernanza de IA y EdTech presentado en Bett UK 2026.
+📌 **Cambia la forma del argumento de venta europeo: hasta ahora era «te ayudo a cumplir»; ahora puede
+ser «te implemento un currículo ya especificado por la Comisión y la OCDE», que es un encargo con
+alcance cerrado en vez de una consultoría de riesgo.**
+🔴 **La asimetría interna sigue: Lituania por encima de la media europea en uso de aula, y España sin
+norma nacional específica para IA en el aula.**
+
+## T447 — 🔴 El argumento «la gobernanza va por detrás de la adopción» ya no es una intuición: tiene cifra en dos regiones y es la MISMA
+
+**LATAM**: `92 %` de estudiantes y `79 %` de profesorado usan IA activamente (Digital Education Council,
+*AI in Higher Education LATAM Survey 2026*, `>30.000` respuestas en `29` instituciones), mientras el
+diagnóstico de Fundación Ceibal sobre `27` países señala **la gobernanza de la IA como una de las
+carencias más apremiantes**. **NA**: los distritos gastan en IA mientras el Departamento de Educación
+federal apenas da guía de compra, y la adopción se describe como fragmentada.
+📌 **La oferta que vende en las dos regiones es la misma y no es «adopta IA»: es gobernanza, criterios
+de compra y supervisión humana auditable para la IA que el cliente YA tiene dentro.**
+
+## T448 — 🔴 La cifra de mercado de IA educativa sigue NO CITABLE, y este pase NO la recalcula
+
+Lo encontrado: Grand View `8,3` mil M USD (2025) → `11,4` mil M (2026); Faculty Focus `7,57` mil M
+(2025); Programs.com `9,58` mil M con `>30 %` anual; Ken Research `3,3` mil M (EE. UU., 2025) → `15`
+mil M (2031). **Año base solapado con dispersión de `~1,3×` entre `7,57` y `9,58`.**
+🔴 **Ninguna está verificada en primaria: `4` de `4` dominios institucionales atacados fueron RECHAZADOS
+por la política de red de la sesión** (`oecd.org`, `unesco.org`, `publications.iadb.org`,
+`education.ec.europa.eu` → `connect_rejected, HTTP 403`). ⇒ **`79-P14` se declaró en el sobre como NO
+PUNTUABLE y así se cierra: no se abre fuente nueva y no se cobra el acierto.**
+🟢 **Lo que sí se publica como dato propio del pase no es dinero, es adopción, y lleva la atribución
+pegada.**
+
+## §302 — Balance de método del pase 79
+
+🟢 **Lo que funcionó:** `git clone --filter=blob:none --no-checkout --depth 1` (`3/3` repos) con *fetch*
+perezoso por `cat-file` — **`0,1872 %` del coste del clon completo**; `curl` a
+`raw.githubusercontent.com` (**`8/8` reales `200`, `2/2` inventados `404`: el ÚNICO canal que separa los
+brazos**); `gh api search/repositories` con `repo:` por lotes y con filtros de estrellas; `WebSearch`
+(**`11/11`**: `4` globales + `4` regionales + `3` por país); la puerta de código
+(`16` asertos verdes, `0` rojos, `5` controles negativos).
+
+🔴 **Lo que fue rechazado, medido `6` de `6` intentados:** `gh api users/{login}` y
+`gh api repos/{o}/{r}/contents/` (los dos `HTTP 403`), y `4` dominios institucionales
+(`connect_rejected`).
+
+🔴 **CORRECCIÓN DE UNA AFIRMACIÓN HEREDADA, y es de esta misma familia (`62-L4`).** Esta KB venía
+escribiendo que los canales rechazados de `gh api` «fallan con `exit 0`». **Medido en tres
+invocaciones distintas en este pase: `exit = 1` en las tres.** 🟢 **Pero el defecto real SOBREVIVE y
+está peor descrito que antes: el cuerpo de rechazo sale por STDOUT incluso a través de `--jq`**, de
+modo que `x=$(gh api … --jq '.login')` deja en `x` el JSON de rechazo entero y `[ -n "$x" ]` es
+VERDADERO.
+⇒ 📌 **La regla operativa cambia de sitio: no es «desconfía del código de salida», es «comprueba `$?`
+y NO la cadena». `62-L4` tenía razón en el síntoma (fallo permisivo) y se equivocaba en el
+mecanismo.** 🔴 **Se propone retirar «`exit 0`» de las próximas pasadas de esta KB y sustituirlo por
+«cuerpo de rechazo en stdout».**
+
+🔵 **Nota de higiene sobre una advertencia heredada que era falsa:** el `p1116` dejó escrito que `/tmp`
+no sobrevive entre llamadas de `Bash` en este entorno. **Se comprobó antes de sellar el sobre y es
+FALSO: `/tmp/education-kb` sobrevivió a toda la pasada.** Se corrige para que el `p1118` no pague un
+coste que no existe.
