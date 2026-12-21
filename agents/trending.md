@@ -29,15 +29,29 @@ cobrar por la consecuencia mientras la causa publicada estaba al revés.** **Yo 
 control de desplazamiento, control de id inexistente, control de forma vacía y control de dígitos
 —este último nació de un ROJO propio: mi primer *fixture* usaba un número de línea de `1` dígito y
 dejaba pasar un regex que no habría visto ninguna cita real). **Barrido: `4` citas, `0` resuelven.**
-`G1117-6` citada en `22262`, real `22404`; `G1118-6` `22468`→`22610`; `G1120-3` `22863`→`23005`;
-`G1124-2` `23262`→`23404`. ⇒ 📌 **El desplazamiento CONSTANTE es la prueba del mecanismo: el `p1125`
-midió los números y DESPUÉS insertó `142` líneas por encima de ellos. Las citas nacieron rancias en
-el mismo commit que las escribió.** 🔵 **Este pase paga la lección en código: sus `5` empalmes
-regionales se insertaron de abajo arriba y los índices se RE-MIDIERON después de escribir.**
+**Medido a mitad de este pase: desplazamiento `+142` en las cuatro.** ⇒ 📌 **La constante ES la
+prueba del mecanismo: el `p1125` midió los números y DESPUÉS insertó `142` líneas por encima. Las
+citas nacieron rancias en el mismo commit que las escribió.**
+
+🥇🥇🥇 **Y AQUÍ VIENE EL HALLAZGO DE SEGUNDO ORDEN, QUE VALE MÁS QUE EL PRIMERO: ESTE PASE COMETIÓ EL
+MISMO DEFECTO MIENTRAS LO DENUNCIABA.** Al re-correr la puerta **después** de escribir los `5`
+empalmes regionales, el desplazamiento ya no era `+142` sino **`+293`** — **mis propias `151` líneas
+insertadas por encima volvieron a mover las cuatro declaraciones**, y los números «reales» que yo
+acababa de publicar quedaron rancios **en el mismo commit que los escribió**, exactamente igual que
+los del `p1125`. 🔴 **Lo cazó la puerta al re-ejecutarla, no mi prosa, y por eso se publica en vez de
+corregirse en silencio.** ⇒ 📌 **`88-L8`: «re-medir después de escribir» NO BASTA como regla, porque
+cualquier escritura POSTERIOR del mismo pase la vuelve a invalidar. Mientras haya una sola escritura
+pendiente por encima, todo número de línea es provisional.** **La única cita estable de una posición
+es (a) por OBJETO —`P809` paso 1, que yo escribí y no seguí— o (b) por línea ANCLADA A UN COMMIT
+INMUTABLE.** 🟢 **Así se publican ahora, ancladas al commit `69c78e2` de `education-kb`:**
+`G1117-6` citada `22262` → real **`22555`**; `G1118-6` `22468` → **`22761`**; `G1120-3` `22863` →
+**`23156`**; `G1124-2` `23262` → **`23555`**. **Las cuatro a `+293`, constante.**
 
 🥇🥇 **TITULAR 3 (`88-P1` ACIERTO, `3`–`12` predicho, `9` medido) — PERO EL HALLAZGO QUE VALE ES POR QUÉ EL INSTRUMENTO SUSPENDIÓ PRIMERO.**
 Nominación 1 del `p1125`: correr `P806` sobre el histórico ENTERO. Hecho, en
-`compose/code/p1126-reopening-sweep/`. **`390` lagunas, `53` con cierre.** Con el único umbral que
+`compose/code/p1126-reopening-sweep/`. **`390` lagunas y `53` con cierre antes de escribir; `395` y
+`55` al re-ejecutarlo como último paso antes del `commit`** —la diferencia son las `5` lagunas
+`G1126-*` de este pase— 🟢 **y el resultado NO se movió en ninguna de las dos.** Con el único umbral que
 sobrevive al control positivo (`≥3` palabras de objeto compartidas; el caso conocido-verdadero
 comparte exactamente `3`: `oriente`, `medio`, `africa`): **`19` pares, `9` OBJETOS distintos
 reabiertos**. A `≥5` el propio control positivo FALLA, así que ese umbral queda **rechazado por el

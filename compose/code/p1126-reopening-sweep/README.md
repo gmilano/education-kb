@@ -27,7 +27,12 @@ que no existe.**
 
 ## Resultado (`v2`, control de corpus VERDE)
 
-`390` lagunas en `intel/market.md`, **`53` con cierre**, `337` abiertas.
+**Medido ANTES de escribir este pase:** `390` lagunas en `intel/market.md`, **`53` con cierre**,
+`337` abiertas. **Re-ejecutado como ÚLTIMO paso antes del `commit`** (ver `88-L8`): `395` lagunas,
+**`55` con cierre**, `340` abiertas — la diferencia son las `5` lagunas `G1126-1`…`G1126-5` que este
+pase declara. 🟢 **El resultado que importa NO se movió: `9` objetos a umbral `≥3` en las dos
+ejecuciones** (`19` pares antes, `18` después), lo que hace al hallazgo independiente de la propia
+escritura del pase.
 
 | umbral (palabras de objeto compartidas) | pares | **objetos distintos reabiertos** | estado |
 |---|---|---|---|

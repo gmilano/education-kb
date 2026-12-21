@@ -12530,9 +12530,21 @@ líneas por encima. **Nacieron rancias en el mismo `commit`.**
    de un rojo propio: un *fixture* con número de línea de `1` dígito dejaba pasar un regex que no
    habría visto ninguna cita real).
 
-**Coste:** dos `grep` y un orden de escritura. **Este pase lo pagó:** sus `5` empalmes regionales se
-insertaron de abajo arriba y los índices publicados (`413` · `3205` · `6738` · `10179` · `13728`) se
-re-midieron al cerrar.
+4. 🔴 **CORRER LA PUERTA DOS VECES, y la segunda como ÚLTIMO paso antes del `commit`.**
+
+🔴 **El paso 4 no es celo: es el defecto que este pase cometió MIENTRAS lo denunciaba.** Midió `+142`,
+lo publicó, escribió sus `5` empalmes regionales y, al re-ejecutar la puerta, el desplazamiento era
+**`+293`** — **sus propias `151` líneas volvieron a mover las cuatro declaraciones y dejaron rancios
+los números recién publicados, en el mismo commit que los escribió.** ⇒ 📌 **`88-L8`: «re-medir
+después de escribir» NO BASTA, porque cualquier escritura POSTERIOR del mismo pase la invalida otra
+vez. Mientras quede una escritura pendiente por encima, todo número de línea es PROVISIONAL.** ⇒ **Por
+eso el paso 1 —citar por OBJETO— no es preferencia de estilo: junto con anclar la línea a un COMMIT
+INMUTABLE, es la única forma estable que existe.**
+
+**Coste:** dos `grep`, un orden de escritura y una segunda ejecución. **Este pase pagó los tres, el
+tercero tarde:** los índices regionales publicados (`413` · `3205` · `6738` · `10179` · `13728`) se
+re-midieron al cerrar, y las cuatro citas de laguna se republicaron **ancladas al commit `69c78e2`**
+(`22555` · `22761` · `23156` · `23555`).
 
 ## Pattern 62 — «**Un trabajo puede estar hecho, completo y verificable treinta y dos veces y no existir, porque lo que falta no es ejecución sino integración — y el aparato de puntuación premia predecir la parálisis**»
 

@@ -11189,10 +11189,14 @@ versión rota se conservan en la puerta en vez de borrarse.**
 **`0` de `4` citas por línea del `p1125` resuelven, y las cuatro están desplazadas exactamente
 `+142`.** La constante es la prueba del mecanismo: el pase midió los números y **después insertó
 `142` líneas por encima**. ⇒ **Una referencia por POSICIÓN dentro de un fichero que el propio autor
-va a seguir editando no es una referencia: es una apuesta sobre el orden de escritura.** 📌 **Dos
-pagos, ambos baratos: citar por OBJETO (que es lo que `P806` ya ordena) y, si se cita por línea,
-RE-MEDIR después de escribir.** 🔵 **Este pase insertó sus `5` empalmes de abajo arriba y re-midió
-al cerrar.**
+va a seguir editando no es una referencia: es una apuesta sobre el orden de escritura.** 📌 **Y el pago NO es el
+obvio.** Este mismo pase midió `+142`, lo publicó, escribió sus `5` empalmes regionales y, al
+re-ejecutar la puerta, el desplazamiento era **`+293`**: **sus propias `151` líneas volvieron a mover
+las cuatro declaraciones y dejaron rancios los números recién publicados, en el mismo commit que los
+escribió.** 🔴 **Lo cazó la re-ejecución de la puerta, no la prosa.** ⇒ **`88-L8`: «re-medir después
+de escribir» NO BASTA, porque cualquier escritura posterior del mismo pase la invalida otra vez.
+Sólo hay dos citas estables: por OBJETO (`P809` paso 1) o por línea ANCLADA A UN COMMIT INMUTABLE.**
+🔵 **Corolario: la puerta se corre DOS VECES, y la segunda es el último paso antes del `commit`.**
 
 ## T502 — 🥇🥇 Una licencia es propiedad del par (repositorio, RAMA), no del repositorio
 
