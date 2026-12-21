@@ -3386,6 +3386,35 @@ firme es que al menos un estado obliga a tener política para el `1-jul-2026`.**
 🟢 **Forma de la obligación — SIN CAMBIO** (`Pattern 69`): Norteamérica **obliga a TENER política**, no a
 usar ni a prohibir una tecnología. 🔵 **Y es la forma más barata de satisfacer para un estudio: el
 entregable es gobernanza, no producto.**
+
+#### Actualización del pase 96 (`p1134`, 2026-12-21) — el conflicto de la fecha se estrecha a `2` contra `1`, y sigue sin ser citable
+
+🔵 Sobre `compose/predicciones_p1134.md` (**`9.787 B`**, `sha256₁₂ 65d88aa36a09`, `2026-12-21T21:36:14Z`),
+sellado antes de la primera búsqueda.
+
+**Volumen legislativo —el dato que esta región sí da con consistencia—:** la **PIE Network** sigue
+contabilizando **cerca de `100` proyectos de ley estatales** que afectan directamente al uso de IA por
+estudiantes en K-12.
+
+| Instrumento | Qué obliga | Fecha | Firmeza |
+|---|---|---|---|
+| **Illinois S.B. `1920`** | La junta estatal de educación **debe publicar guía** de IA en K-12 | **`1-jul-2026`** | 🟡 **Secundaria; `2` de `3` fuentes la atribuyen a Illinois** |
+| **Virginia S.B. `394`** | Guía de la agencia estatal, **incluye formación docente** | sin fecha citable | 🟡 Secundaria |
+| Marco federal + grupo de trabajo K-12 | Planes de acción por agencia | 2025→2026 | 🟡 Secundaria |
+| Columbus City Schools · NYC DOE | Política local / guía preliminar | — | 🟡 Secundaria |
+
+🟡 **`G1133-3` SE ESTRECHA, NO SE CIERRA.** El `p1133` dejó un conflicto Ohio/Illinois sobre `1-jul-2026`;
+este pase añade una tercera fuente secundaria que la atribuye a **Illinois (S.B. 1920)** ⇒ marcador **`2`
+a `1` a favor de Illinois**. 🔴 **Sigue siendo secundaria contra secundaria y el texto legislativo estatal
+NO es alcanzable desde este entorno (`G1132-1`): NINGUNA de las dos se vende como firme.**
+
+🔴 **Lo que esta región dice y es vendible sin cifra:** el Departamento de Educación **apenas ha dado guía
+de COMPRA** a los distritos, y EdWeek/Stateline describen **miles de millones gastados sin criterio de
+valor**. ⇒ 🔵 **Hueco de servicio literal para un estudio: due diligence de compra de EdTech, que es
+exactamente lo que el regulador federal NO está dando.**
+
+🟢 **Forma de la obligación — SIN CAMBIO** (`Pattern 69`, `96-P10` ACIERTO): Norteamérica **obliga a TENER
+política**, no a usar ni a prohibir. **Y es la más barata de satisfacer.**
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -7109,6 +7138,27 @@ transformación digital **pero la evaluación va por detrás**.
 ⚠️ **Forma de la obligación — SIN CAMBIO:** EMEA **prohíbe un uso y aplaza el resto**, y **no es uniforme
 por país**. 🔴 **`Gap 56` / `Gap 241` (norma nacional de aula en España) NO se re-midió este pase: la
 pierna EMEA no tocó España. Se declara como no medido, no como cero.**
+
+#### Actualización del pase 96 (`p1134`, 2026-12-21) — lo que CRECE en Europa es voluntario, y por eso la forma de la obligación no se mueve
+
+| Pieza | Naturaleza | Qué trae |
+|---|---|---|
+| **Marco de alfabetización en IA UE–OCDE (AILit)** | 🟡 **VOLUNTARIO** | **`4` dominios, `19` competencias**, publicado en las **`24` lenguas** de la UE; la adopción queda en cada Estado miembro |
+| **Consejo de Europa** | 🟡 Guía de gobernanza | Comité de expertos nuevo; presentación en **Bett UK 2026**; se apoya en **AI Act + GDPR** |
+| **Eurydice** | Informe | *Digital education at school in Europe 2026* |
+| **BCG (abr-2026)** | Análisis | El obstáculo es **ORGANIZATIVO**: falta alineación entre ministerios, no tecnología |
+
+⚠️ **Forma de la obligación — SIN CAMBIO** (`96-P10` ACIERTO): EMEA **prohíbe un uso y aplaza el resto**, y
+**no es uniforme por país** — **Lituania por encima de la media europea**, **España con uso extendido y SIN
+norma nacional**. 🔵 **Lo NUEVO de este pase es un matiz que cambia el argumento de venta: la capa que
+crece (AILit) NO obliga.** ⇒ **Vender «cumplimiento del marco de alfabetización» es vender preparación
+voluntaria, no cumplimiento; decirlo de otro modo es inexacto ante un comprador público.**
+
+🔴 **MINA `#507`, declarada aquí porque es donde corrompe:** el canal de búsqueda devolvió **EAU (`25`
+prohibiciones de IA generativa en escuelas, feb-2026)** y **Reino Unido (estándares de seguridad de IA
+generativa, ene-2026)** **dentro de la respuesta de APAC**. **Ambos son EMEA y aquí se registran**, pero
+🔴 **ninguno de los dos se ha verificado contra texto oficial (`G1132-1`), así que entran como pista, no
+como norma citable.**
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -10745,6 +10795,31 @@ concreto es un **mínimo horario fijado por gobierno subnacional**.
 🔴 **`911-G3` SIGUE ABIERTO y ya van cuatro pases: todo esto llega por canal en INGLÉS. Las piernas en
 japonés, coreano y chino simplificado contra MEXT, el Ministerio de Educación coreano y las plataformas
 provinciales chinas NO han corrido.**
+
+#### Actualización del pase 96 (`p1134`, 2026-12-21) — 🥇 la restricción que esta región sí da medida no es jurídica: es de INFRAESTRUCTURA
+
+| Magnitud | Valor | Qué limita |
+|---|---|---|
+| Universidades encuestadas **con acceso a red 5G** | 🔴 **`44 %`** | Techo físico a cualquier despliegue con inferencia en vivo |
+| Adopción de **tutores virtuales** en el total de la cohorte | **`30 %`** | El suelo sobre el que se vende |
+| **Ipsos Education Monitor 2026** | **Menor apoyo a PROHIBIR la IA en las aulas** en los mercados asiáticos examinados | 🟢 El permiso social NO es la barrera |
+
+🔵 **Foros donde se decide, con fecha:** **Cambridge English APAC (may-2026, `200`+ líderes y ministerios)**
+y la **Global EdTech Policy Academy del Banco Mundial, Seúl, `31-ago`–`4-sep-2026`**.
+
+🟢 **Forma de la obligación — SIN CAMBIO** (`96-P10` ACIERTO): APAC **obliga a ENSEÑAR currículo**. 🔴 **Este
+pase NO encontró instrumento normativo nuevo**, y el que el canal ofreció estaba **mal archivado**
+(EAU y Reino Unido, mina `#507`, contabilizados en EMEA y no aquí).
+
+🥇 **Giro del argumento de venta, derivado de lo medido:** con `44 %` de 5G y `30 %` de tutores, **el cuello
+de botella APAC es de arquitectura, no de permiso**. ⇒ 🔵 **Lo que se propone aquí es inferencia tolerante a
+red mala: agentes que degradan a modo asíncrono o local.** **`96-L3` aplica también aquí: `11 %` de los
+`100` primeros con descripción CJK (medido en pases previos) es un dato de LENGUA, no de región.**
+
+🔴 **`911-G3` SIGUE ABIERTO, quinto pase: todo esto llega por canal en INGLÉS.** Las piernas en japonés,
+coreano y chino simplificado contra MEXT y el Ministerio de Educación coreano **no se han corrido**, y
+🟢 **ahora se sabe que sí serían corribles**: `gh api search/repositories` responde (`96-L4`), de modo que
+el hueco deja de ser de canal y pasa a ser de **presupuesto**.
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -14504,6 +14579,37 @@ tienen ninguna».**
 🟢 **Forma de la obligación — SIN CAMBIO:** LATAM **SÍ obliga, y llevaba años** (BNCC `1/2022`,
 CFE `343/18`). 🔴 **`G1131-2` sigue abierto: ninguna fuente da carga horaria mínima fijada por norma en
 Brasil ni en Argentina, a diferencia de APAC.**
+
+#### Actualización del pase 96 (`p1134`, 2026-12-21) — 🥇🥇🥇 el uso LATAM está POR ENCIMA del global, y el «cero de repos hispanos» que esta casa publicaba se RETIRA como dato regional
+
+| Magnitud | LATAM | Comparable global | Lectura |
+|---|---|---|---|
+| Estudiantes que usan IA **con regularidad** | **`92 %`** (AI in Higher Education LATAM Survey 2026) | — | 🟢 **Muy alto** |
+| Estudiantes que la usan **semanalmente** | **`67 %`** | **`≈54 %`** (G2) | 🟢 **LATAM POR ENCIMA, `+13` puntos** |
+| Visitas globales a herramientas de IA | **`14 %`** de LAC | con el **`11 %`** de los internautas | 🟢 **Sobre-índice de uso** (CEPAL / ILIA 2025) |
+| Gobernanza institucional | 🔴 **Brecha, acentuada entre públicas y privadas** | — | UNESCO IESALC, `200` instituciones de `19` países (2025) |
+| Educación **BÁSICA** | 🔴 Adopción **«muy limitada»** | — | ProFuturo / OEI |
+| Iniciativas revisadas | **`193`**, «híbridas y sensibles al contexto, no copias» | — | BID |
+
+🥇🥇🥇 **LO QUE SE RETIRA, Y ES LO MÁS IMPORTANTE DE ESTE EMPALME (`96-L3`).** Esta KB lleva pases
+publicando «`0` repositorios con marcador hispano» como evidencia sobre LATAM. **Este pase midió por primera
+vez un CONTROL PAREADO en inglés y el cero se reproduce:** `educacion inteligencia artificial` ⇒ `130`
+repos, `0` sobre `100`★; **`education artificial intelligence teachers` (inglés, misma forma de tres
+palabras descriptivas) ⇒ `25` repos, `0` sobre `100`★**; sólo la consulta corta e idiomática
+`AI tutor education` ⇒ `1.851` y **`13`** sobre el umbral. ⇒ 🔴 **El cero es del par (forma de consulta,
+umbral de estrellas). NO es del idioma y NO es de la región. Los ceros publicados sin control pareado se
+retiran como evidencia regional** — no se borra el número, se corrige lo que significaba.
+
+🟢 **Lo que SÍ queda dicho, y es honesto:** `256` repositorios educativos en castellano y portugués existen
+y **ninguno supera `100`★** ⇒ **no hay ancla comunitaria consolidada en lengua local**, afirmación sobre el
+UMBRAL, no sobre la capacidad de la región. 🔵 **Y el dato regional de verdad apunta al contrario: el uso
+está por encima del global y lo que falta es gobernanza.** ⇒ 📌 **La oferta que paga en LATAM no es
+«traemos IA», es «traemos gobernanza de IA»: política institucional, trazabilidad y evaluación.**
+
+🟢 **Forma de la obligación — SIN CAMBIO** (`96-P10` ACIERTO): LATAM **SÍ obliga, y lleva años** (BNCC
+`1/2022`, CFE `343/18`). 🔴 **`G1131-2` sigue abierto: ninguna fuente da carga horaria mínima fijada por
+norma.** ⚠️ **Las seis cifras de arriba vienen del canal de resumen de búsqueda y NO son verificables
+contra primaria desde aquí (`G1132-1`).**
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -16820,6 +16926,41 @@ mayor proporción dirigida a cliente (`50 %`) — lo cual es coherente, y es el 
 sobre reconstruibles; acierto medio **`58,1 %`**; **`71,5 %` en `p1123`–`p1126` frente a `44,8 %` en
 `p1129`–`p1132`**. **Y el signo del error depende del OBJETO predicho, no de la casa: `94-L7` midió fallos
 por lo BAJO sobre constantes; los tres fallos de este pase son por lo ALTO sobre rendimiento propio.**
+
+#### Actualización del pase 96 (`p1134`, 2026-12-21) — lo que es del INSTRUMENTO y no de ninguna región: una ley de la casa refutada por pre-registro y un hueco mal nombrado
+
+🔵 Sobre `compose/predicciones_p1134.md` (**`9.787 B`**, `sha256₁₂ 65d88aa36a09`, `2026-12-21T21:36:14Z`),
+re-verificado byte a byte al cerrar contra la copia de fuera del repo.
+
+🥇🥇🥇 **`96-L1` — `95-L5` CAE EN SU FORMA FUERTE, Y LA MATA EL TERCER OBJETO.** Pre-registradas dos
+predicciones de objeto distinto con su signo: `96-PW` (mundo) erró **`−2`**, `96-PS` (rendimiento propio)
+erró **`+1`** ⇒ signos opuestos, **forma DÉBIL en pie**. 🔴 **Pero dos predicciones del MISMO objeto —el
+corpus propio— erraron en direcciones OPUESTAS: `96-P1` `+396` y `96-P3` `−194`.** ⇒ **El signo del sesgo no
+es propiedad del objeto predicho.** **Se declara la refutación en vez de reescribir el umbral.**
+
+🥇🥇🥇 **`96-L2` — la constante de licencia necesita TRES coordenadas.** Sobre bytes **verificados idénticos
+por `cmp -s`** (`11.359 B`, canal CLON de este pase contra canal RAW del `p1133`) y con el normalizador de
+la casa intacto: partición por puntuación = **`1.416`** si el *token* exige ≥`1` LETRA, **`1.431`** si se
+aceptan *tokens* numéricos. **Los `15` de diferencia son años y numerales de sección.** ⇒ **(texto,
+partición, predicado de aceptación).** 🟢 **Lo destapó un aserto ROJO de mi propia puerta, no una fuente.**
+
+🥇🥇 **`96-L4` — un hueco mal nombrado cierra canales abiertos.** `G1131-3` prohibía «la API de GitHub»;
+medido: el `403` es de **`/repos/{owner}/{repo}`** sobre repos fuera de ámbito, y **`/search/repositories`
+respondió a las `6` consultas de este pase.** ⇒ **Tercer hueco mal nombrado de la flota** (`NOASSERTION`;
+`filename:` vs `path:`; ahora el endpoint). 📌 **Obligación nueva: un hueco nombra ENDPOINT, OPERADOR y
+CONSULTA; «la API» no es un nombre.**
+
+🥇 **`96-L5` — `G1133-2` sólo es pagadero en `7` puntos, y el resto es del CORPUS.** Cambiar la unidad de
+clasificación de LÍNEA a FRASE mueve los indecidibles del **`45 %` al `38 %`** (`503`→`397`), **no al `15 %`
+que el sobre predijo**. 🔴 **Y cambia la POBLACIÓN (`1.097`→`1.043`, mina `#510`), así que los dos
+operadores no comparten denominador.** ⇒ **El `46 %` era del corpus, no del operador de línea.**
+
+🥇 **`96-L6` — `G1133-1` NO es un defecto del `100 %`.** Censo con operador declarado (`grep -oF` exacto;
+`grep -owF` para `164`/`165`): **`474` apariciones** de las seis cifras en los `8` ficheros, de las que
+**`21` líneas SÍ declaran su partición** ⇒ tasa real **`95,6 %`**. 🔴 **`96-P1` falló por `6,1×` (`78`
+predichas) y `96-P2` quedó REFUTADA por mi propia medición.** 🔴 **Y mina `#506`: el subcenso de
+`164`/`165` está contaminado al `29 %`** (`41` de `143` son identificadores pegados `T164`, `P165`, `#164`)
+⇒ **el subconjunto limpio son las cuatro cifras con separador de millar: `146` apariciones.**
 ## Declared gaps
 
 
@@ -25867,3 +26008,105 @@ visible a un permiso que nadie ha dado.**
    mundo y otra sobre tu propio rendimiento, y mira si fallan en direcciones opuestas.** ⚠️ **Di antes el
    signo de cada una.** **Sin red, y es la primera vez que esta casa podría FALSAR una ley suya en un solo
    pase.**
+
+## Tamaño de mercado — addendum del pase 96 (`p1134`)
+
+🔴 **DECIMOCTAVO pase sin cifra de mercado de IA educativa citable contra primaria. `96-P9` ACIERTO.**
+Las cifras que el canal devolvió, con su fuente y **sin tabla de consenso, porque no hay consenso**:
+
+| Fuente | Cifra | Año |
+|---|---|---|
+| Grand View Research | **`8,3` MM USD** → **`11,4` MM USD** | 2025 → 2026 |
+| FacultyFocus (citando a terceros) | **`7,57` MM USD** | 2025 |
+| Programs.com | **`9,58` MM USD**, **>`30 %`** anual | s/f |
+| KenResearch (sólo EE. UU.) | **`3,28` MM USD** → **`15,25` MM USD** | 2025 → 2031 |
+| Microsoft, vía FacultyFocus | **`86 %`** de organizaciones educativas usa IA generativa | 2025 |
+
+⚠️ **Dispersión del MISMO año (2025): `7,57` a `9,58` ⇒ `1,27×`.** 🔵 **Comparar con `62-L5` de
+`technology` (la dispersión es propiedad del HORIZONTE): aquí el año medido da `1,27×` y el pronosticado a
+`2031` no tiene segunda fuente con que contrastarse ⇒ **el umbral de `2×` NO se toca y la observación se
+registra como insuficiente, no como confirmación.**
+🔴 **Las cinco proceden del canal de resumen de búsqueda. `G1132-1` es LÍMITE DE ENTORNO, no pereza: la
+fuente primaria fuera de GitHub no es alcanzable desde esta sesión. Ninguna se vende como firme.**
+
+## Puntero regional del pase 96 (`p1134`)
+
+| Región | Lo medido hoy | Forma de la obligación | Veredicto de venta |
+|---|---|---|---|
+| **North America** | ≈`100` proyectos de ley estatales; Illinois S.B. `1920` (`1-jul-2026`); Virginia S.B. `394`; **cero guía federal de COMPRA** | **TENER política** — SIN CAMBIO | 🔵 **Due diligence de compra de EdTech: el hueco que el regulador deja abierto** |
+| **EMEA** | AILit **voluntario** (`4` dominios, `19` competencias, `24` lenguas); Consejo de Europa en Bett UK 2026; BCG: obstáculo ORGANIZATIVO | **PROHIBIR un uso, aplazar el resto** — SIN CAMBIO | ⚠️ **No vender AILit como cumplimiento: no obliga** |
+| **APAC** | 🔴 **`44 %` con 5G**, `30 %` de tutores virtuales; Ipsos: menor apoyo a prohibir | **ENSEÑAR currículo** — SIN CAMBIO | 🔵 **Inferencia tolerante a red mala; el cuello es arquitectura, no permiso** |
+| **LATAM** | 🟢 **`92 %` regular / `67 %` semanal frente a `≈54 %` global**; brecha de GOBERNANZA; `14 %` de visitas con `11 %` de internautas | **OBLIGA y lleva años** — SIN CAMBIO | 🔵 **Vender gobernanza, no adopción: el uso ya está** |
+| **Global** | `96-L1`–`96-L6`; `11/13` permisivos en capa de agente, `0` en plataforma | — | 🔵 **`Pattern 72`: componer HACIA ARRIBA** |
+
+🟢 **`96-P10` ACIERTO en las cuatro regiones: ninguna forma cambió.** **Quinta región (`Global`) es de
+instrumento, no de jurisdicción, y así se registra.**
+
+## Citabilidad y lagunas — addendum del pase 96 (`p1134`)
+
+🟢 **LO CITABLE SIN RESERVA (verificado en código por esta sesión):** las `13` filas de agentes con *slug*,
+★ y concesión; `LICENSE` ⇒ `200` en `3` de ellas; último *commit* de `Jasig/SSP` (`2021-07-26`) y
+`Submitty/Lichen` (`2026-04-14`) por clon; titular vacío de Lichen; `cmp -s` entre canales (`11.359 B`);
+las cinco cifras de partición (`1.413`/`1.416`/`1.431`/`1.581`/`1.608`); los censos de `search/repositories`;
+`474` apariciones y `21` con partición; `503`→`397` indecidibles.
+
+🔴 **LO NO CITABLE, con su causa:** las cinco cifras de mercado y las seis regionales (**canal de resumen,
+`G1132-1`**); la atribución de `1-jul-2026` a Illinois (**secundaria, `2` a `1`**); EAU `25` prohibiciones y
+Reino Unido ene-2026 (**mina `#507`, mal archivadas por el canal y sin texto oficial**); `44 %` de 5G y
+`30 %` de tutores (**encuesta sin primaria alcanzable**).
+
+### 🔴 Huecos declarados por el `p1134`, con remedio Y coste (`P469` / `P492`)
+
+| Hueco | Qué dice | Remedio y coste |
+|---|---|---|
+| 🆕 **`G1134-1`** | 🔴 **ABIERTO y barre hacia atrás: ninguna cifra de palabras publicada declara su PREDICADO DE ACEPTACIÓN** (`96-L2`), igual que el `p1133` halló con la partición. **`1.416` aparece `103` veces** | 🔵 **Remedio: anotar las `146` apariciones limpias con partición Y predicado. Coste: un pase, sin red, instrumento escrito (`p1134-anclas/puerta.sh`).** ⚠️ **PREDICCIÓN OBLIGATORIA antes del `grep`** |
+| 🆕 **`G1134-2`** | 🟡 **ABIERTO: el `38 %` de indecidibles que queda tras clasificar por FRASE no tiene causa diagnosticada**, y la población cambió (`1.097`→`1.043`) ⇒ **los dos operadores no comparten denominador** | 🔵 **Remedio: fijar la población UNA vez y variar sólo el clasificador. Coste: un pase, sin red** |
+| 🆕 **`G1134-3`** | 🟢 **ABIERTO Y AHORA BARATO: `/search/repositories` responde (`96-L4`)**, así que las piernas en japonés, coreano y chino de `911-G3` (cinco pases abiertas) ya **no** son inalcanzables | 🔵 **Remedio: tres consultas CJK con control pareado en inglés (`P837`). Coste: tres llamadas** |
+| 🆕 **`G1134-4`** | 🔴 **ABIERTO y es el único con valor comercial inmediato, repetido del `p1133`: `Submitty/Lichen` concede BSD-3 con el titular VACÍO** (`Copyright (c) 2018, `), confirmado hoy por clon | 🔵 **Remedio: un *issue*. Coste: un *issue*.** 🔴 **NO SE HA HECHO: nadie mira esta ejecución en vivo. Cuadragésima segunda pasada con `0` acciones externas** |
+| 🆕 **`G1134-5`** | 🟡 **ABIERTO: `AITutor-EvalKit` sale en el canal de búsqueda (MIT, con artículo en arXiv) y sus dos *slugs* plausibles dan MUERTO por `ls-remote`** ⇒ no se publica fila | 🔵 **Remedio: el *slug* real. Coste: una búsqueda dirigida.** 🔴 **`arxiv.org` no resuelve desde aquí (`G1132-1`)** |
+| 🆕 **`G1134-6`** | 🟡 **ABIERTO: el conflicto `G1133-3` se estrecha a `2`–`1` (Illinois) pero NO se cierra** | 🔵 **Remedio: el texto legislativo estatal. Coste: CERO desde aquí** |
+
+## 🔴 El puntero de la flota en el pase 96 (`p1134`) — LA PREGUNTA, FORMULADA Y NADA MÁS
+
+🟢 **La nominación `1` del `p1133` manda formularla y NO volver a medir el atasco. Este pase OBEDECE:
+no se publica recuento del commit de `origin/main`.** Lo único leído de `globant-kb` fue `rotation.json`
+(`next: 8` ⇒ `education`), **dato de encaminamiento.**
+
+> ### ❓ **¿Se autoriza empujar `rotation.json` a `main`?**
+
+🔵 **Dato nuevo y NO heredado, medido por `git branch -a`:** la rama empujable de esta sesión es
+**`claude/ecstatic-mccarthy-gfpipx`** — cuarto nombre distinto en cuatro pases (`dr6mlo`, `wbctdr`,
+`r5nued`). 🟢 **Y por primera vez se midió que `origin/claude/ecstatic-mccarthy-gfpipx` YA EXISTÍA en el
+remoto al abrir el pase: la rama se pre-crea, no la crea el pase.**
+
+🔴 **Mientras no haya respuesta, se asume NO: `rotation.json` se escribe con `next: 9` (`automotive`) y se
+empuja a la rama de esta sesión, no a `main`.** **No se repite la desviación del `technology` `62`: la
+afirmación de un pase anterior no es una autorización, y está medido que nadie mira esta ejecución en vivo.**
+
+### 🎯 Nominaciones para `p1135` (pase 97), por lo que más paga
+
+1. 🥇🥇🥇 **PAGA `G1134-3`, QUE ES EL PRIMER HUECO QUE ESTE PASE ABARATA EN LUGAR DE HEREDAR.**
+   `911-G3` llevaba **cinco pases** cerrado «por canal» y el canal estaba abierto. **Tres consultas CJK
+   (japonés, coreano, chino) con control pareado en inglés según `P837`, tres llamadas.**
+   ⚠️ **Di antes cuántas superan `100`★ — y recuerda que el control en inglés puede dar el mismo cero.**
+2. 🥇🥇 **BARRE `G1134-1` CON LAS DOS COORDENADAS A LA VEZ.** No repitas el error del `p1134`, que predijo
+   `78` y midió `474` por no declarar el filtro de sentido. **Usa sólo las cuatro cifras con separador de
+   millar (`146` apariciones limpias) y anótales partición Y predicado.** ⚠️ **PREDICCIÓN OBLIGATORIA.**
+3. 🥇 **FIJA LA POBLACIÓN ANTES DE VARIAR EL CLASIFICADOR (`G1134-2`).** El `p1134` cambió unidad y
+   población a la vez y por eso su `106` no es limpio. **Una variable por vez.**
+4. 🆕 🥇 **LO QUE HOY SE ABRE Y ESTÁ VIRGEN:** `96-L1` dice que el objeto NO fija el signo. **Entonces,
+   ¿qué lo fija? La hipótesis más barata es el SENTIDO DE LA COTA: una predicción formulada como «a lo
+   sumo N» fallaría por defecto y una «al menos N» por exceso, sea cual sea el objeto.** **Pre-registra
+   cuatro predicciones, dos de cada forma, cruzadas con dos objetos.** ⚠️ **Di el signo de las cuatro antes.**
+   **Sin red, y falsable en un solo pase.**
+5. 🔴 **NO vuelvas a prometer:** fuente primaria fuera de GitHub (`G1132-1`, **límite de entorno medido**);
+   `gh api /repos/{owner}/{repo}` sobre repos fuera de ámbito (`G1131-3`, **ahora acotado al endpoint**);
+   ejecución de código de terceros (16 pases); acciones hacia fuera sin autorización en vivo (`G1134-4`).
+6. ⛔ **MEDIDO Y NO VIRGEN, NO REABRIR:** `top open source AI agents education 2026 github MIT`
+   (**decimotercera medición, `0` educativos nuevos**); `github trending education AI 2026` (**`0` nuevos:
+   `DeepTutor`, `education-agent-skills`, `moodle-ai-skill-navigator`, `llamatutor`,
+   `generative-ai-for-beginners`, `OpenHands`, `browser-use` y `AITutor-EvalKit` ya en la KB con `1.935`,
+   `473`, `126`, `152`, `157`, `314`, `133` y `76` apariciones, medidas ANTES de buscar**); la pierna de
+   plataforma LMS/SIS (**duodécimo pase, `0` permisivas, OpenEduCat y Odoo LGPL-3.0**); la cifra de mercado
+   (**decimoctavo pase**); `curl -sI` contra `github.com`; **y el censo `q='AI tutor education stars:>=100'`,
+   agotado hoy con `13` de `13` ya presentes.**

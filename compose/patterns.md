@@ -13164,3 +13164,78 @@ hablar de corroboración cuando la diferencia se **descompone** y cada término 
 suman y de los que restan; **si no suman exactamente `d`, no están de acuerdo: están empatando.**
 **Contraste con `Pattern 70`:** aquél manda correr un control antes de los datos; éste dice qué hacer
 cuando el control **casi** pasa. 🔴 **Y casi pasar es el modo de fallo más caro, porque no dispara alarma.**
+
+## Pase 96 (`p1134`, 2026-12-21) — recetas `P834`–`P837` y `Pattern 72`
+
+### `Pattern 72` — En educación, compón HACIA ARRIBA: el permisivo está en el agente, el *copyleft* en el sistema
+
+**Medido en una sola pasada con un solo umbral (`≥100`★) y un solo instrumento
+(`gh api search/repositories` + `raw`/`LICENSE`):** capa de AGENTE **`11/13` permisivos (`85 %`)**; capa de
+PLATAFORMA **`0` permisivas en `12` pases** (OpenEduCat y Odoo, **LGPL-3.0**).
+
+🔵 **Regla de arquitectura, no de preferencia:**
+1. **NUNCA** derives el LMS/SIS: `openeducat_erp` y `odoo` son LGPL-3.0 y el módulo derivado hereda.
+2. **SIEMPRE** habla con el LMS por su API/plugin documentado y deja tu lógica FUERA del árbol LGPL.
+3. Pon los agentes permisivos (MIT/Apache-2.0/BSD) en tu propio proceso, del lado que sí puedes cerrar.
+
+🔴 **Frase que NO debe ir a una propuesta:** «personalizamos vuestro LMS con IA».
+🟢 **Frase que SÍ:** «desplegamos agentes sobre vuestro LMS, integrados por API, sin tocar su licencia».
+
+### `P834` — Detección de plagio componible, con la reserva de atribución dicha al cliente
+
+**Piezas:** `https://github.com/Submitty/Lichen` (**BSD-3-Clause**, último *commit* **`2026-04-14`**,
+`hasher` + `tokenizer` + `compare_hashes` + `similarity_ranking`) · el LMS del cliente por API ·
+un agente permisivo de informe (`https://github.com/Li-Evan/BloomTutor`, **MIT**, `LICENSE` `200`).
+
+**Cableado:** el LMS exporta entregas → `tokenizer` normaliza → `hasher` indexa → `compare_hashes` +
+`similarity_ranking` puntúan → BloomTutor redacta la devolución al docente por nivel de Bloom.
+**Lichen corre como PROCESO APARTE invocado por CLI; no se enlaza dentro del LMS** (`Pattern 72`).
+
+🔴 **Reserva OBLIGATORIA en el entregable (`G1133-4`, confirmada hoy):** el `LICENSE` de Lichen dice
+`Copyright (c) 2018, ` **con el titular VACÍO**, y BSD-3 exige retener el aviso de copyright. **La cláusula
+de atribución no tiene destinatario.** 🔵 **Remedio para el cliente: conservar el aviso TAL CUAL y
+documentar la anomalía; no inventar un titular.** 🔴 **El *issue* que lo arreglaría NO se ha abierto:
+cuadragésima segunda pasada sin acciones hacia fuera, por falta de autorización en vivo.**
+
+### `P835` — Preparación de examen nacional, montada sobre lo que sí está verificado
+
+**Piezas:** `https://github.com/ZeKaiNie/universal-examprep-skill` (**MIT**, `706`★) ·
+`https://github.com/yijiejiang/kaogong-school` (**MIT**, `223`★, oposición pública china) ·
+`https://github.com/liangxiao777/TeachMeCoding` (**Apache-2.0**, `225`★, `LICENSE` `200`).
+
+**Cableado:** `universal-examprep-skill` como capa de plan y temario → `kaogong-school` aporta el corpus de
+formato de examen del mercado CJK → `TeachMeCoding` cubre la rama técnica.
+🟢 **Las tres concesiones permiten producto cerrado encima.**
+⚠️ **`kaogong-school` está orientado a China: para otro mercado nacional el corpus NO se reutiliza, sólo la
+estructura.** (La pierna de exámenes nacionales de `906-G2` sigue sin ancla verificada en `5` de `6`
+mercados.)
+
+### `P836` — Puerta de cifras: ninguna palabra contada se publica sin sus TRES coordenadas (`96-L2`)
+
+**Instrumento ya escrito y ejecutado:** `compose/code/p1134-anclas/puerta.sh`.
+**Antes de publicar cualquier cifra de palabras de una licencia, se declara:**
+
+| Coordenada | Valores observados en esta KB | Consecuencia si falta |
+|---|---|---|
+| **Texto** (recorte) | crudo (`1.581`/`1.608`) vs normalizado (`1.413`/`1.416`/`1.431`) | La cifra no identifica el fichero |
+| **Partición** | espacio (`tr -s '[:space:]'`) vs puntuación (`tr -cs '[:alnum:]'`) | `95-L1`: dos cifras del mismo texto |
+| 🆕 **Predicado de aceptación** | exige ≥1 LETRA (`grep -cE '[A-Za-z]'`) vs acepta numéricos (`grep -c .`) | 🔴 **`96-L2`: `1.416` vs `1.431` sobre bytes IDÉNTICOS** |
+
+🔵 **Uso comercial:** es la puerta que permite decir a un cliente «esta licencia es la Apache-2.0 íntegra»
+con un número reproducible detrás, en vez de con una impresión.
+
+### `P837` — Cero regional: no se publica sin control pareado en el otro idioma (`96-L3`)
+
+**Instrumento:** `compose/code/p1134-latam/censo_lengua.sh`.
+**Procedimiento, obligatorio antes de afirmar nada sobre una región por proxy de lengua:**
+1. Cuenta con la consulta en lengua local (`educacion inteligencia artificial` ⇒ `130`, `0` sobre `100`★).
+2. 🔴 **Cuenta con una consulta en INGLÉS DE LA MISMA FORMA** (`education artificial intelligence teachers`
+   ⇒ `25`, **`0` sobre `100`★**).
+3. Cuenta con una consulta inglesa CORTA E IDIOMÁTICA (`AI tutor education` ⇒ `1.851`, **`13`**).
+4. **Si (2) da el mismo cero que (1), el cero es del INSTRUMENTO y NO se publica como dato regional.**
+
+🔵 **Lo que sí se puede decir al cliente LATAM, y es verdad:** *«existen cientos de repositorios educativos
+en castellano y portugués; ninguno supera `100`★, de modo que no hay un ancla comunitaria consolidada en
+lengua local — pero tampoco la hay en inglés bajo una consulta de la misma forma, así que esto describe el
+umbral, no la región.»* 🟢 **Y el dato que sí es regional viene de tercero: `92 %` de estudiantes LATAM usa
+IA con regularidad y `67 %` semanalmente, POR ENCIMA del `≈54 %` semanal global.**

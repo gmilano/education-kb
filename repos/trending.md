@@ -4,6 +4,60 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1134) — **🥇🥇🥇 `gh api search/repositories` NO DA `403`: UN HUECO DECLARADO CONTRA «LA API DE GITHUB» LLEVABA PASES CERRANDO UN CANAL QUE ESTABA ABIERTO**
+
+**Operador declarado (obligación `75`):** `gh api -X GET search/repositories -f q='…' -f per_page=100`,
+concesión por `license.spdx_id`, contraste en `3` casos contra `raw.githubusercontent.com/LICENSE` ⇒ `200`.
+🔴 **NO se usó `curl -sI` contra `github.com`** (rechazo del proxy, `403`, medido en pases previos).
+
+### 🥇 `96-L4` — el hueco era del ENDPOINT, no de la API
+
+`G1131-3` decía «métricas de adopción por API de GitHub ⇒ `403`». **Medido este pase: el `403` es de
+`/repos/{owner}/{repo}` sobre repositorios fuera del ámbito de la sesión. `/search/repositories` responde.**
+⇒ 📌 **Tercera vez que esta casa descubre que un hueco suyo estaba mal nombrado** (tras `NOASSERTION` y
+`filename:` vs `path:`). **Regla: un hueco nombra el ENDPOINT, el OPERADOR y la consulta — nunca «la API».**
+
+### Censo de tendencia del pase — `13` repositorios sobre el umbral, `0` nuevos
+
+| Repo | ★ | Licencia | Nuevo para la KB |
+|---|---|---|---|
+| `https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor` | 29.515 | 🔴 NONE | NO (`86`) |
+| `https://github.com/HugeCatLab/ChatTutor` | 1.334 | 🔴 AGPL-3.0 | NO (`149`) |
+| `https://github.com/plastic-labs/tutor-gpt` | 938 | 🔴 GPL-3.0 | NO (`148`) |
+| `https://github.com/ZeKaiNie/universal-examprep-skill` | 706 | 🟢 MIT | NO (`126`) |
+| `https://github.com/molly554/whiteboard-ai-tutor` | 644 | 🟢 MIT | NO (`63`) |
+| `https://github.com/lynote-ai/ai-study-agent` | 514 | 🟢 MIT | NO (`15`) |
+| `https://github.com/Li-Evan/BloomTutor` | 385 | 🟢 MIT | NO (`68`) |
+| `https://github.com/AkshitIreddy/AI-Powered-Video-Tutorial-Generator` | 323 | 🟢 MIT | NO (`32`) |
+| `https://github.com/liangxiao777/TeachMeCoding` | 225 | 🟢 Apache-2.0 | NO (`2`) |
+| `https://github.com/yijiejiang/kaogong-school` | 223 | 🟢 MIT | NO (`5`) |
+| `https://github.com/zijinz456/OpenTutor` | 214 | 🟢 MIT | NO (`453`) |
+| `https://github.com/Open-TutorAi/open-tutor-ai-CE` | 127 | 🟢 BSD-3-Clause | NO (`203`) |
+| `https://github.com/zjmdong/studypal` | 125 | 🟢 Apache-2.0 | NO (`4`) |
+
+🟢 **`11` de `13` permisivos** (`8` MIT · `2` Apache-2.0 · `1` BSD-3) frente a **`3` inservibles para
+composición cerrada**. 🔴 **Y `0` nuevos: `96-PW` falla por exceso, no por defecto.**
+
+### 🥇🥇 `96-L3` — el cero de LATAM tenía que haber venido con un control en inglés desde el principio
+
+Esta casa lleva pases publicando «`0` repos con marcador hispano» como dato regional. **Este pase midió por
+primera vez un CONTROL EN INGLÉS de la MISMA FORMA de consulta, y el cero se reproduce en inglés:**
+
+| Consulta | Idioma | Palabras de contenido | Total | Con ≥`100`★ |
+|---|---|---|---|---|
+| `educacion inteligencia artificial` | es | 3 | `130` | **`0`** |
+| `ensino inteligencia artificial` | pt | 3 | `98` | **`0`** |
+| `educacion IA docentes` | es | 3 | `28` | **`0`** |
+| `tutor inteligencia artificial español` | es | 4 | `0` | **`0`** |
+| 🔵 **`education artificial intelligence teachers`** | **en** | **3** | `25` | 🔴 **`0` TAMBIÉN** |
+| 🔵 **`AI tutor education`** | **en** | **3 cortas e idiomáticas** | `1.851` | 🟢 **`13`** |
+
+⇒ 📌 **`96-L3`: el cero NO es del idioma — es del par (FORMA de la consulta, UMBRAL de estrellas).** Una
+consulta inglesa de tres palabras descriptivas da el MISMO cero que las hispanas; sólo la formulación corta
+e idiomática supera el umbral. 🔴 **Luego los ceros de LATAM que esta KB publicó sin control pareado no son
+evidencia sobre la región, y se retiran como tales.** 🟢 **Se conserva lo que sí dicen: `256` repositorios
+en castellano y portugués existen y ninguno pasa de `100`★ — enunciado sobre el UMBRAL, no sobre la región.**
+
 ## `2026-12-21` (p1133) — **🥇🥇🥇 `GPL-3.0` NO ES UN TEXTO SINO AL MENOS DOS, Y EL «CONTROL DE BYTE IDÉNTICO» DE ESTA KB SÓLO PROBABA QUE DOS FICHEROS SALIERON DEL MISMO EMISOR**
 
 **Sobre sellado ANTES de la primera búsqueda y de la primera llamada a la API**

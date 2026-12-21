@@ -6553,3 +6553,55 @@ EFECTO DE PARTICIÓN CAMBIA CON LA LICENCIA.** En `Apache-2.0` la puntuación da
 letra que la partición descarta. ⇒ **No existe desplazamiento fijo entre los dos normalizadores: hay que
 declarar cuál se usó, siempre.** **NACE LA OBLIGACIÓN `76`: toda cifra de palabras de una concesión
 publica su PARTICIÓN junto al número.**
+
+## Pase 96 (`p1134`, 2026-12-21) — 🥇🥇🥇 LA CONSTANTE DE `Apache-2.0` TIENE UNA TERCERA COORDENADA, Y EL ÚNICO ANCLA APACHE EDUCATIVA DEL ESTANTE LLEVA CINCO AÑOS Y MEDIO MUERTA
+
+### 🟢 `G1133-5` cerrado — actividad medida por CLON, no por API (el canal que `G1131-3` daba por cerrado)
+
+**Operador: `git clone --depth 1` + `git log -1 --format='%H | %ad' --date=iso`.** Ningún `gh api` sobre
+`/repos/{owner}/{repo}`, que sigue dando `403` fuera de ámbito.
+
+| Repo | Concesión | Último *commit* | Antigüedad | Ficheros en raíz | Veredicto comercial |
+|---|---|---|---|---|---|
+| `https://github.com/Jasig/SSP` | **Apache-2.0** (`LICENSE`, `11.359 B`) | **`2021-07-26`** (`711244d`) | 🔴 **`5` a `5` m** | `10` (`pom.xml`, `src`, `doc`, `scripts`) | 🔴 **NO reutilizable como base viva.** Maven/Java sin mantenimiento desde la rama `rel-2-9` |
+| `https://github.com/Submitty/Lichen` | **BSD-3-Clause**, 🔴 titular **VACÍO** (`Copyright (c) 2018, `) | **`2026-04-14`** (`ceb38be`) | 🟢 **`8` m** | `11` (`hasher`, `tokenizer`, `compare_hashes`, `tests`) | 🟢 **SÍ reutilizable** — detección de plagio componible; ⚠️ **la atribución no tiene destinatario** |
+
+🔴 **`96-P4` FALLA Y SE DICE: el sobre predijo «anterior a `2021-01-01`» y el commit es de julio de `2021`.**
+**Error de `7` meses, en dirección PESIMISTA.** 🟢 **La conclusión de negocio no cambia —sigue muerta— pero
+el número publicado es el medido, no el predicho.**
+
+### 🥇🥇🥇 `96-L2` — `1.416` no es del par (texto, partición): es del TRIPLE (texto, partición, predicado de aceptación)
+
+**El fichero es el MISMO.** `A1` de `compose/code/p1134-anclas/puerta.sh` lo prueba: `cmp -s` entre el
+`LICENSE` que este pase CLONÓ y el `compose/code/p1133-constante-normalizador/L_jasig_ssp.txt` que el
+`p1133` trajo por `raw` ⇒ **idénticos, `11.359 B`.** **Dos canales distintos, cero bytes de diferencia.**
+
+| Medición sobre esos mismos bytes | Partición | Predicado de *token* | Cifra |
+|---|---|---|---|
+| Normalizada (sin copyright, sin *all rights reserved*, sin apéndice) | espacio | cualquiera | **`1.413`** 🟢 `A2` verde |
+| Normalizada, igual | puntuación | **exige ≥1 LETRA** (`grep -cE '[A-Za-z]'`, el del `p1133`) | **`1.416`** |
+| Normalizada, igual | puntuación | **acepta *tokens* sólo numéricos** (`grep -c .`, el de este pase) | 🔴 **`1.431`** — `A3` ROJO |
+| CRUDA (con apéndice) | espacio | cualquiera | **`1.581`** |
+| CRUDA (con apéndice) | puntuación | cualquiera | **`1.608`** |
+
+**Los `15` de diferencia son exactamente los *tokens* puramente numéricos** (años `2004`, numerales de
+sección). ⇒ 📌 **Una cifra de palabras sin su predicado de aceptación no identifica nada, igual que sin su
+partición. `95-L1` queda EXTENDIDA, no contradicha.**
+
+🟢 **`A4` verde y es un dato aparte:** la sensibilidad a la partición **se concentra en el apéndice**.
+Sobre el texto normalizado el salto espacio→puntuación es de **`18`**; sobre el crudo es de **`27`**.
+⇒ **El apéndice «How to apply» amplifica `1,5×` la discrepancia entre particiones**, de modo que **las
+cifras publicadas sobre texto CRUDO son las menos comparables entre sí**.
+
+### `96-PW` — el estante no crece, y se dice con el censo delante
+
+🔴 **`0` repositorios permisivos nuevos con ≥`100`★.** Censo por `gh api search/repositories`
+(`q='AI tutor education stars:>=100'`): **`13` repositorios, los `13` ya en esta KB** (de `2` a `453`
+apariciones por *slug* completo). **El sobre pre-registró `2` y declaró que fallaría por defecto; falló
+por EXCESO.** **Decimotercera medición de la pierna de agentes con `0` nuevos.**
+
+### El sustrato nuevo del pase — `2` anclas, ambas verificadas por clon Y por `git ls-remote`
+
+🟢 `Submitty/Lichen` **VIVO** · 🟢 `Jasig/SSP` **VIVO como repositorio, MUERTO como proyecto** (la
+distinción importa: `ls-remote` mide que el *ref* existe, **no** que alguien lo toque) ·
+🔴 control inventado `gmilano/repo-inventado-control-96` **MUERTO** ⇒ el instrumento discrimina.

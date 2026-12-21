@@ -4559,3 +4559,35 @@ ancla de licencia y de arquitectura, no como recomendación de despliegue.**
 `Apereo/SSP` y `apereo/ssp` devuelven los tres `rc=128`. El proyecto vive bajo `Jasig/SSP`, el nombre que
 la fundación dejó de usar.** ⇒ 📌 **Un cero de esta KB puede ser un cambio de nombre de organización. `3`
 de `4` rutas plausibles eran tumbas.**
+
+## Pase 96 (`p1134`, 2026-12-21) — 🔴 DUODÉCIMO PASE DE LA PIERNA DE PLATAFORMA Y EL CERO PERMISIVO AGUANTA, PERO AHORA TIENE SU CONTRAPARTE MEDIDA EN LA MISMA PASADA
+
+**Consulta de la pierna (la del encargo, sin cambiar):** `open source platform education ERP CRM MIT Apache`.
+**Resultado: `0` plataformas permisivas.** 🟢 **`96-P8` ACIERTO.**
+
+| Plataforma | Repo / sede | Concesión | Capa | Veredicto para Globant |
+|---|---|---|---|---|
+| **OpenEduCat** | `https://github.com/openeducat/openeducat_erp` | 🔴 **LGPL-3.0** (declarada por el proveedor; **NO** MIT ni Apache) | ERP/SIS académico sobre Odoo | ⚠️ **Personalizable, pero el módulo derivado hereda LGPL.** Admisiones, finanzas, RRHH, biblioteca y **CRM de matriculación** en un solo *pipeline* |
+| **Odoo** (sustrato de la anterior) | `https://github.com/odoo/odoo` | 🔴 LGPL-3.0 (Community) | ERP generalista | ⚠️ Base real, misma herencia |
+
+🔴 **Reserva de canal, dicha sin adorno:** las páginas de OpenEduCat son **material de proveedor**. Lo
+verificable desde aquí es la concesión; **las afirmaciones de funcionalidad NO se han contrastado contra el
+código y se publican como lo que son, marketing.**
+
+### 🥇🥇 Lo NUEVO del pase: el cero de plataforma deja de ser un cero suelto y pasa a ser la mitad de un contraste
+
+El mismo pase midió la capa de AGENTE con el mismo umbral (`≥100`★) y el mismo instrumento:
+
+| Capa | Censo del pase | Permisivas | Proporción |
+|---|---|---|---|
+| **PLATAFORMA** (LMS / SIS / ERP educativo) | la pierna de `12` pases | **`0`** | 🔴 **`0 %`** |
+| **AGENTE / TUTOR** (`q='AI tutor education stars:>=100'`) | `13` repositorios | **`11`** (`8` MIT · `2` Apache-2.0 · `1` BSD-3) | 🟢 **`85 %`** |
+
+⇒ 📌 **`Pattern 72` (abajo, en `compose/patterns.md`): en educación lo permisivo vive en la capa de AGENTE
+y el *copyleft* vive en la capa de SISTEMA.** 🔵 **Consecuencia de venta, concreta: una propuesta que
+prometa «personalizamos vuestro LMS con IA» entra en LGPL/AGPL por el sustrato; una que prometa
+«montamos agentes POR ENCIMA de vuestro LMS, hablando con su API» no toca la herencia.** **El cero de once
+pases no era una laguna del censo: era la mitad barata de una regla de arquitectura.**
+
+🟢 **Y el suministro permisivo de la capa de agente está VERIFICADO**, no citado: `LICENSE` ⇒ `200` por
+`raw` en `Li-Evan/BloomTutor`, `liangxiao777/TeachMeCoding` y `zjmdong/studypal`.

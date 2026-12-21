@@ -11899,3 +11899,81 @@ siguen enfrente los **`112.000 M USD` (2034)** de otro editor y un **`9.580 M US
 año en curso. ⇒ **Tres editores, tres cifras para `2025-2026` dentro de un `15 %`, y destinos que divergen
 al doble.** 📌 **`62-L5` por enésima vez: la dispersión es del HORIZONTE.** 🔴 **La cifra sigue sin citarse;
 lo citable es el orden de magnitud del año base.**
+
+## Pase 96 (`p1134`, 2026-12-21) — nueve tendencias, y la primera es que una ley de esta casa se cae por pre-registro
+
+### `T566` — El signo del sesgo de predicción NO es propiedad del objeto predicho (`96-L1`, REFUTA `95-L5` en forma fuerte)
+
+Pre-registradas dos predicciones de objeto distinto con el signo declarado antes de medir: `96-PW` (mundo)
+falló **`−2`** y `96-PS` (rendimiento propio) falló **`+1`** ⇒ la forma DÉBIL sobrevive. 🔴 **Pero dos
+predicciones del MISMO objeto —el corpus propio— fallaron en direcciones opuestas (`96-P1` `+396`,
+`96-P3` `−194`)** ⇒ **la forma FUERTE queda refutada.** **No se reescribe el umbral: la ley cae.**
+
+### `T567` — Una cifra de palabras necesita TRES coordenadas, no dos (`96-L2`)
+
+Sobre bytes verificados idénticos (`cmp -s`, `11.359 B`) y con el normalizador de la casa intacto, la
+partición por puntuación da **`1.416`** si el *token* debe contener una LETRA y **`1.431`** si se aceptan
+*tokens* numéricos. ⇒ **(texto, partición, predicado de aceptación).** Extiende `95-L1`.
+
+### `T568` — Un hueco mal nombrado cierra canales abiertos (`96-L4`)
+
+`G1131-3` prohibía «la API de GitHub» y el `403` era sólo de `/repos/{owner}/{repo}`.
+**`/search/repositories` respondió a las `6` consultas de este pase.** ⇒ **Tercer caso de hueco mal
+nombrado en esta flota** (`NOASSERTION`, `filename:` vs `path:`, y ahora el endpoint). **Un hueco nombra
+endpoint, operador y consulta.**
+
+### `T569` — El cero regional sin control pareado no es evidencia regional (`96-L3`)
+
+`256` repositorios en castellano/portugués, **`0` por encima de `100`★** — **y una consulta INGLESA de la
+misma forma (`education artificial intelligence teachers`) también da `0`**, mientras la corta e
+idiomática (`AI tutor education`) da `13`. ⇒ **El cero es del par (forma de consulta, umbral), no del
+idioma ni de la región.** 🔴 **Los ceros de LATAM publicados sin control pareado se retiran como evidencia
+regional.**
+
+### `T570` — Lo permisivo está en la capa de agente; el *copyleft*, en la de sistema
+
+**`85 %` permisivo** (`11/13`) en la capa de tutores frente a **`0 %`** en la de plataforma, mismo umbral y
+mismo instrumento, misma pasada. **Doce pases de cero de plataforma eran la mitad barata de una regla de
+arquitectura, no una laguna.**
+
+### `T571` — Norteamérica: la forma de la obligación sigue siendo «TENER política», y el volumen legislativo ya es el dato
+
+La PIE Network sigue **cerca de `100` proyectos de ley estatales** que afectan al uso de IA por estudiantes
+en K-12. Instrumentos concretos citados: **Illinois S.B. `1920`** (la junta estatal debe publicar guía de IA
+en K-12 **antes del `1-jul-2026`**) y **Virginia S.B. `394`** (guía que cubre formación docente). En el
+plano federal, marco nacional y grupo de trabajo para instrucción de IA en K-12, **pero el Departamento de
+Educación apenas ha dado guía de COMPRA a los distritos**, mientras EdWeek/Stateline describen **miles de
+millones gastados sin criterio de valor**. 🟡 **`G1133-3` SE ESTRECHA, NO SE CIERRA: una tercera fuente
+secundaria atribuye la fecha `1-jul-2026` a ILLINOIS (S.B. 1920); el conflicto con Ohio queda `2` a `1`,
+pero sigue siendo secundaria contra secundaria.** 🔴 **No se vende como firme.**
+
+### `T572` — EMEA: la capa que crece es VOLUNTARIA, y por eso la forma de la obligación no cambia
+
+El **marco de alfabetización en IA UE–OCDE (AILit)** —**`4` dominios, `19` competencias, `24` lenguas**— es
+**referencia voluntaria**: la adopción queda en manos de cada Estado miembro. El **Consejo de Europa** creó
+comité de expertos y llevó la gobernanza de IA y EdTech a **Bett UK 2026**, apoyándose en AI Act y GDPR.
+**Eurydice** publica *Digital education at school in Europe 2026*. **BCG (abr-2026): el obstáculo es
+ORGANIZATIVO, no tecnológico — falta alineación entre ministerios.** ⇒ 🟢 **`96-P10` ACIERTO en EMEA: sigue
+PROHIBIENDO UN USO y APLAZANDO el resto, y lo nuevo llega sin fuerza obligatoria.** **Lituania por encima de
+la media europea; España con uso extendido y SIN norma nacional.**
+
+### `T573` — APAC: la restricción medible no es jurídica, es de INFRAESTRUCTURA
+
+**Sólo el `44 %`** de las universidades encuestadas declara acceso a **red 5G**, y la adopción de tutores
+virtuales se queda en el **`30 %`** del total. El **Ipsos Education Monitor 2026** halla **menor apoyo a
+prohibir la IA en las aulas** en los mercados asiáticos examinados, con el apoyo a restringir redes sociales
+a menores aún alto. Foros: **Cambridge English APAC (may-2026, `200`+ líderes y ministerios)** y la
+**Global EdTech Policy Academy del Banco Mundial en Seúl (`31-ago`–`4-sep-2026`)**. 🔴 **MINA `#507`: el
+canal de búsqueda archivó EAU (`25` prohibiciones, feb-2026) y Reino Unido (ene-2026) DENTRO de la respuesta
+de APAC; ambos son EMEA y aquí NO se cuentan como APAC.**
+
+### `T574` — LATAM: la brecha no es de uso, es de gobernanza, y el denominador por fin se repite
+
+**`92 %` de estudiantes usa IA con regularidad y `67 %` al menos semanalmente** (AI in Higher Education
+LATAM Survey 2026), frente al **`≈54 %` semanal global** que reporta G2 ⇒ **el uso LATAM está POR ENCIMA, no
+por debajo.** **UNESCO IESALC** (encuesta a `200` instituciones de `19` países, 2025) sitúa la brecha en la
+**gobernanza**, agravada entre públicas y privadas. **CEPAL / ILIA 2025: LAC concentra el `14 %` de las
+visitas globales a herramientas de IA con el `11 %` de los internautas.** **BID: `193` iniciativas
+revisadas, con sistemas híbridos y sensibles al contexto, no copias.** **ProFuturo/OEI: en educación BÁSICA
+la adopción sigue siendo «muy limitada».** ⚠️ **Las seis cifras proceden del canal de resumen de búsqueda y
+NO son verificables contra primaria desde este entorno (`G1132-1`): se publican con la reserva pegada.**

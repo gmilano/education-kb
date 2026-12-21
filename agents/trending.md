@@ -4,6 +4,140 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1134) — **🥇🥇🥇 EL SOBRE PRE-REGISTRÓ DOS PREDICCIONES DE OBJETO DISTINTO PARA FALSAR UNA LEY DE LA CASA, Y LA LEY CAE: EL OBJETO NO DETERMINA EL SIGNO DEL SESGO**
+
+**Sobre `compose/predicciones_p1134.md` SELLADO antes de la primera búsqueda web y de la primera llamada a
+la API de GitHub** (**9.787 B**, `sha256_12 65d88aa36a09`, `2026-12-21T21:36:14Z`), copia fuera del repo.
+Ruido local `#504`–`#511`, siguiente libre **`#512`**. Instrumentos escritos **Y EJECUTADOS**:
+`compose/code/p1134-particion/censo_cifras.sh` · `.../contaminacion.sh` · `p1134-anclas/puerta.sh` ·
+`p1134-frase/clasifica_frase.sh` · `p1134-latam/censo_lengua.sh`.
+
+### 🥇🥇🥇 El experimento central — `95-L5` queda REFUTADA en su forma fuerte, y la refuta un tercer objeto que el sobre no previó
+
+La nominación `7` del `p1133` pedía **dos predicciones de objeto distinto con el signo dicho antes**. Se
+hizo, y éste es el marcador:
+
+| Predicción | Objeto | Predicho | Medido | Error | Signo declarado | ¿Acierta el signo? |
+|---|---|---|---|---|---|---|
+| **`96-PW`** | EL MUNDO (repos ajenos) | `2` nuevos ≥`100`★ | **`0`** | **`−2`** | por defecto (el mundo daría MÁS) | 🔴 **NO — falló por EXCESO** |
+| **`96-PS`** | MI RENDIMIENTO (asertos rojos) | `0` rojos | **`1`** | **`+1`** | por exceso (habría más rojos) | 🟢 **SÍ** |
+
+🟢 **Forma DÉBIL de `95-L5` (los signos difieren según el objeto): SOBREVIVE** — `−2` frente a `+1`.
+🔴 **Forma FUERTE (el mundo se subestima, uno mismo se sobreestima): REFUTADA** — el mundo se SOBREestimó.
+
+🥇🥇🥇 **Y lo que la mata del todo es un objeto que el sobre no había separado: MI PROPIO CORPUS.**
+`96-P1` (apariciones de seis cifras) predijo `78` y midió **`474`** ⇒ error **`+396`**. `96-P3`
+(indecidibles que resolvería el cambio de unidad) predijo `300` y midió **`106`** ⇒ error **`−194`**.
+⇒ 📌 **`96-L1`: DOS predicciones del MISMO objeto fallan en direcciones OPUESTAS. El signo del sesgo NO es
+propiedad del objeto predicho. `95-L5` no necesitaba un pase más de confirmación: necesitaba que alguien
+pre-registrara dos del mismo lado, y al hacerlo se cae.**
+
+### 🔴 El aserto ROJO es el hallazgo más caro del pase, y es rojo sobre bytes verificados idénticos
+
+`A3` de `p1134-anclas/puerta.sh` salió **ROJO**: sobre el `LICENSE` de `Jasig/SSP`, **byte a byte idéntico
+al que el `p1133` trajo por `raw`** (`A1` 🟢, `11.359 B`, `cmp -s`), con **el normalizador de la casa sin
+tocar**, la partición por puntuación da **`1.431`, no `1.416`**.
+
+⇒ 📌 **`96-L2` — `1.416` NO es propiedad del par (texto, partición), como dijo `95-L1`: es propiedad del
+TRIPLE (texto, partición, PREDICADO DE ACEPTACIÓN DEL *TOKEN*).** La diferencia de `15` son los *tokens*
+**puramente numéricos** (años, números de sección): el `p1133` exigía `grep -cE '[A-Za-z]'` —al menos una
+LETRA— y este pase contó `grep -c .` —cualquier alfanumérico—. **Mismo texto, misma partición, dos cifras.**
+🔵 **`95-L1` no se contradice, se EXTIENDE con una tercera coordenada; y la coordenada la destapó un rojo de
+mi propia puerta, no una fuente.**
+
+### 🟢 `G1133-5` CERRADO en un minuto, como la nominación `3` prometía — y una de las dos anclas está viva
+
+| Ancla | Último *commit* | Veredicto |
+|---|---|---|
+| `Jasig/SSP` (Apache-2.0) | **`2021-07-26`** (`711244d`, *Merge rel-2-9-patches*) | 🔴 **`5` años y `5` meses sin actividad.** 🔴 **`96-P4` FALLA: el sobre dijo «anterior a `2021-01-01`» y se quedó corto por `7` meses** |
+| `Submitty/Lichen` (BSD-3) | **`2026-04-14`** (`ceb38be`, *Link Boost statically*) | 🟢 **VIVA, `8` meses.** 🟢 **`96-P5` ACIERTO doble: viva Y el titular sigue vacío (`Copyright (c) 2018, `)** |
+
+⇒ **El ÚNICO ancla Apache-2.0 educativa del estante lleva cinco años y medio muerta. Se dice entero: dos
+pases publicándola «con vida de referencia» era venderla a medias, y la nominación tenía razón en que
+costaba un minuto.**
+
+### 🔎 Minas de este pase — serie LOCAL `#504`–`#511`, siguiente libre **`#512`**
+
+- **`#504`** `grep` por NOMBRE corto cuenta de más frente a `grep` por *slug* completo (`13`→`5`, `8`→`4`, `4`→`2`).
+- **`#505`** `total_count` del buscador cae dos órdenes de magnitud por FORMA de consulta, no por idioma.
+- **`#506`** 🔴 **Mi propio censo de `164`/`165` está contaminado al `29 %`**: `41` de `143` son identificadores pegados (`T164`, `P165`, `#164`). **Un entero de tres cifras es homógrafo dentro de esta KB.**
+- **`#507`** El canal de búsqueda archivó **EAU (`25` prohibiciones, feb-2026) y Reino Unido (estándares de seguridad, ene-2026) dentro de la respuesta de APAC**. 🔴 **Ambos son EMEA. Si se copia el resumen sin leerlo, la región se corrompe.**
+- **`#508`** `grep -c` cuenta LÍNEAS, no apariciones: para contar apariciones hace falta `-o`. Las dos cifras conviven en este fichero y se distinguen.
+- **`#509`** `AITutor-EvalKit` aparece en el canal de búsqueda **y sus dos *slugs* plausibles dan MUERTO** por `git ls-remote`. 🔴 **No se publica fila: un nombre sin *slug* vivo no es un hallazgo.** (Ya tenía `76` apariciones en la KB.)
+- **`#510`** Cambiar la unidad de clasificación **cambia la POBLACIÓN** (`1.097`→`1.043`), no sólo su reparto ⇒ los dos operadores **no comparten denominador** y la comparación se publica con esa reserva.
+- **`#511`** 🥇 **`G1133-1` NO es un defecto del `100 %`, como el sobre predijo: `21` líneas SÍ declaran su partición** (todas del `p1133`, que inventó el concepto) ⇒ tasa real **`95,6 %`**. **`96-P2` REFUTADA por mi propia medición.**
+### 🥇🥇 Tercer hallazgo de instrumento, y es el que más vale: DOS puertas mías discreparon sobre el MISMO corpus y las DOS estaban mal
+
+La puerta de tablas se escribió dos veces en este pase y dio dos respuestas distintas sobre los mismos
+ficheros: **`3` tablas sin fila (versión `awk`) frente a `3` DIFERENTES (versión `python`)**. Causa, medida:
+
+| Versión | Normaliza el SEPARADOR | Normaliza la FILA | Fallo |
+|---|---|---|---|
+| `awk` (1.ª) | 🔴 NO | 🔴 NO | **Falso NEGATIVO**: no ve ninguna tabla indentada, ni las rotas |
+| `python` (2.ª) | 🟢 SÍ (`.strip()`) | 🔴 NO | **Falso POSITIVO**: ve el separador indentado y no sus filas ⇒ denuncia `3` tablas SANAS |
+| `tablas.py` (3.ª, corregida) | 🟢 SÍ | 🟢 SÍ | — |
+
+⇒ 📌 **`96-L7`: si las dos primeras hubieran COINCIDIDO, esta casa habría cantado «dos instrumentos
+independientes confirman». Lo que destapó el defecto fue su DESACUERDO.** 🔴 **Y ninguna de las dos era
+«la buena»: fallaban en sentidos opuestos sobre la misma rareza —la tabla indentada—.** 🟢 **Corolario
+operativo: una puerta normaliza TODAS las partes que compara, no sólo aquella por la que busca.**
+**Es la misma forma que `96-L2` (el predicado de aceptación) un nivel más arriba: lo que no declaras,
+lo decides sin saberlo.**
+
+### 🎯 MARCADOR DEL SOBRE — 8 ACIERTOS · 4 FALLOS DECLARADOS · 1 LEY DE LA CASA REFUTADA
+
+| Id | Predicho | Medido | Veredicto |
+|---|---|---|---|
+| `96-PW` | `2` repos permisivos nuevos ≥`100`★ | **`0`** (los `13` ya estaban) | 🔴 **FALLO, y en el signo CONTRARIO al declarado** |
+| `96-PS` | `0` asertos rojos en primera ejecución | **`2`** (`A3` y `H1`) | 🔴 **FALLO, en el signo declarado** |
+| `96-P1` | `78` apariciones de las seis cifras | **`474`** (`146` en el subconjunto limpio) | 🔴 **FALLO por `6,1×`** |
+| `96-P2` | `0` apariciones declaran partición | **`21` líneas sí** ⇒ `95,6 %`, no `100 %` | 🔴 **REFUTADA por mi propia medición** |
+| `96-P3` | `300` de `502` indecidibles resueltos | **`106`** (`503`→`397`) | 🔴 **FALLO por `2,8×`** |
+| `96-P4` | `Jasig/SSP` anterior a `2021-01-01` | **`2021-07-26`** | 🔴 **FALLO por `7` meses** |
+| `96-P5` | `Lichen` posterior a `2024-01-01` + titular vacío | **`2026-04-14`** + `Copyright (c) 2018, ` | 🟢 **ACIERTO DOBLE** |
+| `96-P6` | `0` agentes educativos nuevos | `0` (13.ª medición) | 🟢 **ACIERTO** |
+| `96-P7` | Los de siempre, ya en la KB | `1.935`/`473`/`126` apariciones | 🟢 **ACIERTO** |
+| `96-P8` | `0` plataformas permisivas (12.º pase) | OpenEduCat y Odoo **LGPL-3.0** | 🟢 **ACIERTO** |
+| `96-P9` | Sin cifra de mercado citable (18.º) | `5` cifras, `0` contrastables | 🟢 **ACIERTO** |
+| `96-P10` | Forma de obligación sin cambio ×4 | `4` de `4` sin cambio | 🟢 **ACIERTO** |
+| `96-P11` | LATAM `0` bajo proxy de lengua | `256` repos, `0` sobre `100`★ | 🟢 **ACIERTO literal — pero `96-L3` lo deja SIN VALOR regional** |
+| `96-P12` | `0` terceros ejecutados, `0` acciones fuera | `0` y `0` | 🟢 **ACIERTO** |
+
+🔴 **Cuatro fallos y los cuatro se publican con su número, no con un matiz.** 🟢 **Y los dos fallos del
+experimento central son el hallazgo: sin ellos `95-L5` seguiría en pie.**
+
+### ✅ HIGIENE — LA AUDITORÍA CORRIÓ ANTES DEL COMMIT
+
+**Puerta de tablas (versión corregida) sobre los `9` ficheros tocados: `6.730` separadores · `6.686`
+cabeceras · `36.423` filas de datos · 🟢 `TABLAS-SIN-FILA = 0`.** De las tablas que **este pase añade**:
+**`17` tablas, `17` con cabecera, `83` filas de datos, `0` sin fila.**
+⚠️ **En el DIRECTORIO entero hay `5` tablas sin fila y las `5` están en `archive/` (instantáneas de octubre
+congeladas, NO tocadas): se DECLARAN y NO se reparan.** 🔴 **Los `44` separadores sin cabecera de los
+ficheros vivos son PREEXISTENTES: ninguno cae en línea añadida por este pase, y se comprobó en código.**
+
+🟢 **MARCADOR-COMO-DATO = `0`** en las filas añadidas (obligación `57`, pagada por cuarta vez).
+🟢 **Frontmatter conforme en los `9`** (el sobre incluido), `region` dentro del vocabulario cerrado
+(**`505` × `Global` en el repo, `0` fuera del conjunto**). 🟢 **Newline final en los `9`.**
+🟢 **`17` *slugs* de líneas AÑADIDAS, `17` vivos por `git ls-remote`, `0` muertos**; control inventado
+`gmilano/repo-inventado-control-96` **MUERTO** ⇒ el instrumento discrimina.
+🟢 **Los `5` empalmes regionales verificados EN CÓDIGO caminando hacia arriba hasta su `###`: censo
+`1/1/1/1/1`** (`North America` 413 · `EMEA` 3418 · `APAC` 7162 · `LATAM` 10823 · `Global` 14613).
+🔴 **ESAS LÍNEAS NO SE HEREDAN: MÍDELAS.**
+🟢 **Sobre re-verificado al cerrar: `cmp -s` contra la copia de fuera del repo ⇒ IDÉNTICO, `9.787 B`.**
+
+🔴 **DECLARACIÓN DE DEFECTO PROPIO, porque callarlo sería lo mismo que fabricar un verde: la PRIMERA
+ejecución de `p1134-higiene/auditoria.sh` arrastraba además un error de sintaxis de shell** (`C + 0`,
+un bucle muerto que quedó de un borrador). **No afectaba a ningún aserto, se eliminó, y se cuenta aquí
+porque `96-PS` preguntaba por la calidad de mi primera ejecución y la respuesta honesta es «dos rojos y
+un error de sintaxis», no «dos rojos».**
+
+⚠️ **ENTORNO:** `gmilano/education-kb` **NO estaba en el conjunto autorizado y necesitó `add_repo`
+(`access: push`). Decimotercera industria consecutiva — cierto de TODAS las KB de esta rotación.**
+🔴 **CERO acciones hacia fuera: `0` *issues*, `0` PR, `0` comentarios, 42.ª pasada consecutiva — y el caso
+volvía a ser real (`G1134-4`: a `Submitty` le bastaría completar una línea para que su BSD-3 tuviera
+destinatario). NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒ DECLARADO Y NO HECHO.**
+
+
 ## `2026-12-21` (p1133) — **🥇🥇🥇 LA NOMINACIÓN MANDÓ CLASIFICAR `590` CASOS Y ESA POBLACIÓN NO EXISTE: EL GUION DEL PROPIO `p1132`, SOBRE EL CORPUS DEL PROPIO `p1132`, DEVUELVE `1.336`**
 
 **Sobre sellado ANTES de la primera búsqueda web y de la primera llamada a la API de GitHub**

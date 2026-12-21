@@ -6694,3 +6694,55 @@ los tres **`rc=128`**; el proyecto vive en **`Jasig/SSP`**. ⇒ 📌 **`3` de `4
 sepulcros y la pierna de orientación llevaba pases declarándose vacía por buscar bajo el dueño de hoy en
 vez del de 2013.** 🔴 **Esta KB NO puede afirmar que otras lagunas suyas no sean del mismo tipo: lo que
 está medido es este caso.**
+
+## Pase 96 (`p1134`, 2026-12-21) — 🥇🥇🥇 EL CENSO DE AGENTES SE CIERRA POR UN CANAL QUE ESTA CASA CREÍA PROHIBIDO, Y LOS `13` QUE SUPERAN EL UMBRAL YA ESTABAN TODOS DENTRO
+
+🔵 **Canal nuevo y declarado (`96-L4`):** `gh api -X GET search/repositories`. **`G1131-3` decía «métricas por
+API de GitHub ⇒ `403`» y es DEMASIADO ANCHO: el `403` es del endpoint `/repos/{owner}/{repo}` sobre repos
+fuera de ámbito; `/search/repositories` responde sin problema desde esta sesión.** ⇒ 📌 **Un hueco
+declarado contra «la API» cerró un canal que estaba abierto. La lección de la obligación `75` otra vez:
+se declara el ENDPOINT, no «la API».**
+
+**Operador del censo, declarado:** `q='AI tutor education stars:>=100'`, `per_page=100`; concesión por el
+campo `license.spdx_id` del buscador, **y en `3` casos contrastada contra `raw.githubusercontent.com`
+(`LICENSE` ⇒ `200` en los tres)**. Vida por `git ls-remote --symref`. **Control inventado
+`gmilano/repo-inventado-control-96` ⇒ MUERTO**, luego el instrumento discrimina.
+
+| Agente / tutor | Repo | ★ | Licencia | Qué es | Apariciones previas en esta KB |
+|---|---|---|---|---|---|
+| Mr. Ranedeer AI Tutor | `https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor` | 29.515 | 🔴 **NONE** | Tutor personalizable por *prompt*, el más estrellado del umbral | `86` |
+| ChatTutor | `https://github.com/HugeCatLab/ChatTutor` | 1.334 | 🔴 AGPL-3.0 | Tutor conversacional; copyleft de red ⇒ **no componible por Globant sin abrir** | `149` |
+| tutor-gpt | `https://github.com/plastic-labs/tutor-gpt` | 938 | 🔴 GPL-3.0 | Tutor con teoría de la mente | `148` |
+| Open TutorAI CE | `https://github.com/Open-TutorAi/open-tutor-ai-CE` | 127 | 🟢 **BSD-3-Clause** | Edición comunitaria de plataforma tutora | `203` |
+| BloomTutor | `https://github.com/Li-Evan/BloomTutor` | 385 | 🟢 **MIT** | Tutor guiado por taxonomía de Bloom; `LICENSE` `200` verificado | `68` |
+| whiteboard-ai-tutor | `https://github.com/molly554/whiteboard-ai-tutor` | 644 | 🟢 **MIT** | Tutor sobre pizarra compartida | `63` |
+| OpenTutor | `https://github.com/zijinz456/OpenTutor` | 214 | 🟢 **MIT** | Tutor abierto de propósito general | `453` |
+| AI-Powered-Video-Tutorial-Generator | `https://github.com/AkshitIreddy/AI-Powered-Video-Tutorial-Generator` | 323 | 🟢 **MIT** | Genera videotutoriales desde texto | `32` |
+| ai-study-agent | `https://github.com/lynote-ai/ai-study-agent` | 514 | 🟢 **MIT** | Agente de estudio con plan y seguimiento | `15` (por *slug* completo) |
+| TeachMeCoding | `https://github.com/liangxiao777/TeachMeCoding` | 225 | 🟢 **Apache-2.0** | Tutor de programación; `LICENSE` `200` verificado | `2` (por *slug* completo) |
+| universal-examprep-skill | `https://github.com/ZeKaiNie/universal-examprep-skill` | 706 | 🟢 **MIT** | Habilidad de preparación de exámenes | `126` |
+| studypal | `https://github.com/zjmdong/studypal` | 125 | 🟢 **Apache-2.0** | Compañero de estudio; `LICENSE` `200` verificado | `4` (por *slug* completo) |
+| kaogong-school | `https://github.com/yijiejiang/kaogong-school` | 223 | 🟢 **MIT** | Preparación de oposición pública china | `5` (por *slug* completo) |
+
+🔴 **`96-PW` FALLA, Y FALLA EN EL SIGNO CONTRARIO AL DECLARADO.** El sobre pre-registró **`2` repositorios
+permisivos nuevos (≥`100`★) ausentes de la KB** y declaró que, si fallaba, fallaría **por defecto**.
+**Medido: `0` de `13` son nuevos — los trece ya estaban, con `2` a `453` apariciones.** ⇒ **Error `−2`:
+sobreestimación, no subestimación.** **La dirección declarada queda REFUTADA y no se reescribe el umbral.**
+
+🟢 **Lo que sí vale para vender:** de los `13`, **`10` son permisivos** (`8` MIT, `2` Apache-2.0) **más `1`
+BSD-3**, y **`3` son inservibles para composición cerrada** (`NONE`, AGPL-3.0, GPL-3.0). **La proporción
+permisiva del estante de TUTORES (`11/13`) es la inversa de la del estante de PLATAFORMAS (`0/n`, duodécimo
+pase).** 📌 **Regla de venta derivada: en educación lo permisivo está en la capa de AGENTE, no en la de
+SISTEMA; cualquier propuesta que prometa personalizar el LMS choca con copyleft, y la que se monte por
+encima del LMS no.**
+
+🔎 **MINA `#504` — MI PROPIO `grep` DE NOVEDAD CUENTA DE MÁS POR NOMBRE Y DE MENOS POR *SLUG*.**
+`grep -ioF` del nombre corto da `4`, `8` y `13` apariciones para `TeachMeCoding`, `studypal` y
+`kaogong-school`; por *slug* completo dan **`2`, `4` y `5`**. **El nombre corto casa texto que no es el
+repositorio.** 🟢 **La conclusión NO cambia (todos siguen presentes), pero el número publicado es el del
+*slug*, que es el que identifica.**
+
+🔎 **MINA `#505` — `total_count` del buscador es sensible a la FORMA de la consulta, no sólo al idioma.**
+`AI tutor education` ⇒ `1.851`; `education artificial intelligence teachers` ⇒ `25`. **Cuatro palabras de
+contenido en el mismo idioma hunden el censo dos órdenes de magnitud.** ⚠️ **Se declara ANTES de usar
+ninguna de las dos como base de una afirmación regional.**
