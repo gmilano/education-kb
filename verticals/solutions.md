@@ -3786,3 +3786,82 @@ Es copiable como plantilla aunque sus assets no lo sean.**
 | Gibbon | SIS / ERP escolar K-12 | `github.com/GibbonEdu/core` | `GPL-3.0` | 🟢 sí |
 | Koha | ILS de biblioteca académica | `github.com/Koha-Community/Koha` | `GPL-3.0` | 🟢 sí, vía plugin Perl |
 | H5P (Node) | motor de contenido interactivo embebible | `github.com/Lumieducation/H5P-Nodejs-library` | `AGPL-3.0` | 🟢 sí; es la capa de contenido de Moodle y Open edX |
+
+## Pase 81 (`p1119`, 2026-12-21) — 🥇🥇🥇 `G1118-2` ADJUDICADA, Y LA LECTURA «CONSERVADORA» DEL `p1118` ERA LA EQUIVOCADA: LO QUE RESUELVE UNA CONTRADICCIÓN DE LICENCIA ES UN *TEST*, NO UN FICHERO DE LICENCIA
+
+🔒 **Sobre sellado antes de medir: `8.167 B`, `sha256_12 c725177bfb80`, `2026-12-21T06:35:34Z`.**
+
+### 🥇🥇🥇 El `p1118` declaró `52` assets INDETERMINADOS. No lo están, y el árbitro estaba en `services/api/tests/`
+
+El `p1118` encontró que el índice `assets/avatars/LICENSES.md` de `Johnson-Durui/Companion-Space`
+marca `allow_redistribution: false` sobre `52` assets mientras que `4` `manifest.json` dicen `true`
+sobre los MISMOS ficheros, y concluyó: *«son INDETERMINADOS, y la lectura conservadora (`false`) es
+la que gobierna un encargo»*. **Este pase leyó un fichero que ningún pase anterior había mirado:**
+
+**`services/api/tests/test_avatar_asset_licenses.py` (`3.696 B`) — un test de CI que el propio
+proyecto ejecuta en cada commit.** Lo que ASEVERA, literal:
+
+- `assert active_files <= rows.keys()` — **todo asset activo tiene que estar registrado** en el índice.
+- Si el GENERADOR de un asset casa `"minimax h3"` ⇒ `assert "allow_redistribution: false" in redist_col`.
+- Si el generador de un `manifest.json` casa `"minimax h3"` ⇒ `assert lic.get("allow_redistribution") is False`.
+
+🥇🥇🥇 **El proyecto NO tiene dos fuentes que se contradicen: tiene UNA regla, aplicada por
+GENERADOR, y verificada por máquina.** Los `4` packs que dicen `true` (`tutor-panda`, `tutor-rabbit`,
+`tutor-hero`, `tutor-robot`) son los **«Four Original Layered Puppets», declarados Apache-2.0** en
+`assets/THIRD_PARTY_NOTICES.md`, con **cero fotogramas derivados de MiniMax**. Los `false` son los
+derivados de MiniMax H3 y de Google Flow Omni. **Describen conjuntos DISTINTOS de ficheros.**
+
+🔴 **⇒ `G1118-2` NO era una contradicción, y la «lectura conservadora» habría tirado `52` assets
+`Apache-2.0` perfectamente redistribuibles.** El error es caro en la dirección que no se suele
+vigilar: **un falso NEGATIVO de reutilización, que no rompe nada y por eso nadie lo audita.**
+📌 **`81-L8`: cuando dos fuentes de licencia DEL MISMO repositorio parecen discrepar, el árbitro no
+es la más restrictiva — es la INVARIANTE QUE EL PROYECTO VERIFICA EN CI, porque es la única que
+alguien paga por mantener cierta en cada commit. En `81` pases esta KB nunca había buscado la
+respuesta a una pregunta de licencia en el directorio de tests.**
+
+### 🥇🥇 Y la restricción territorial de `80-L3` tiene INTERRUPTOR, documentado y con nombre
+
+`assets/THIRD_PARTY_NOTICES.md` (`15.786 B`, leído entero) documenta la cláusula con una precisión
+que el `p1118` no había alcanzado, **y además la salida de ingeniería**:
+
+| Familia de assets | Generador | Licencia | Redistribuible | Restricción territorial |
+|---|---|---|---|---|
+| `297` clips `.mp4` + `11` atlas de visemas | **Google Flow Omni 1.2 Flash** | **Google AI Terms**, NO Apache-2.0 | `false` | **ninguna** |
+| `4` packs `.webm` + `12` WAV de referencia de voz | **MiniMax H3-Base** local | **MiniMax H3 Community License (2026-08-02)** | `false` | 🔴 **Sección V.4: excluidos UE, Reino Unido, Corea del Sur y EE. UU.** |
+| Retratos ancla y *stills* de expresión | OpenAI Images 2.6 / Gemini Nano Banana 3 | **Apache-2.0** | `true` | ninguna |
+| `4` *layered puppets* + rig 2.5D | originales del proyecto | **Apache-2.0** | `true` | ninguna |
+| Fuentes `Geist`, `Noto Sans SC` | — | **SIL OFL 1.1** | — | ninguna |
+
+🟢 **EL INTERRUPTOR: `scripts/build-portable.ps1 -ExcludeVideoClips`** — documentado en el propio
+`THIRD_PARTY_NOTICES.md` como la forma de *«omit all restricted video clips and voice references
+cleanly while running built-in tutors on Apache-2.0 portraits, stills, and layered puppets»*.
+🥇🥇 ⇒ 📌 **`81-L9` AFINA `80-L3` en vez de repetirlo: la región no es una propiedad del
+REPOSITORIO, es una propiedad del ARTEFACTO QUE CONSTRUYES. El mismo árbol produce un entregable
+inutilizable en EMEA y Norteamérica y otro perfectamente utilizable, y lo que los separa es UNA
+BANDERA DE COMPILACIÓN. Para un encargo la pregunta deja de ser «¿podemos usar este repo en la UE?»
+y pasa a ser «¿con qué bandera lo compilamos, y quién lo verifica en el *pipeline*?».**
+🔴 **Y la restricción `V.3` NO tiene interruptor: los `12` WAV de voz no pueden usarse para
+entrenar ni afinar ningún modelo, se compile como se compile. Esa sí es dura.**
+
+### El LMS permisivo de ancla SIGUE sin existir — decimoquinto pase, y la cifra no se mueve
+
+🔴 **Censo heredado y RE-DECLARADO, no re-medido este pase** (se dice cuál es cuál):
+
+| Plataforma | Licencia | Permisiva para Globant | Nota |
+|---|---|---|---|
+| **Moodle** | **GPL-3.0** | 🔴 no | el más desplegado del mundo; cifras de sitios y usuarios **en conflicto entre fuentes** (`~200.000` sitios / `350 M+` usuarios frente a `>150.000` / `>400 M`) ⇒ **no se cita ninguna como verificada** |
+| **Sakai** (Apereo) | 🟢 **Apache-2.0** | 🟢 **sí** | **el único LMS de ancla con licencia permisiva**, y el `p1117` ya midió que sus `4` contratos de Sun son residuo del árbol y `0` de `4` están en el *build* |
+| **Open edX** | **AGPL-3.0** | 🔴 no | origen MIT/Harvard, pero hoy copyleft de red |
+| **Canvas LMS** | **AGPL-3.0** + SaaS comercial | 🔴 no | doble licencia; autoalojarlo es notablemente más complejo que Moodle |
+| **ILIAS** | **GPL-3.0** | 🔴 no | — |
+| **Chamilo** | **GPL-3.0** | 🔴 no | y el `p1117` midió que **embarca una cabecera «non-commercial only» que el *framework* encola** |
+| **OpenEduCat** | **LGPL-3.0** | 🟡 parcial | el único que une LMS + SIS sobre una sola base de datos |
+
+🔴 **Ninguna de estas licencias se ha re-leído en bytes en ESTE pase: son herencia de los pases
+`p1104`–`p1118` y se marcan como tal.** Lo medido hoy en bytes son las `31` licencias de la cohorte
+de agentes, no las de los LMS.
+🟢 **Lo que el plano SÍ gana este pase: el patrón de integración.** Las fuentes de esta pasada
+coinciden en que **ningún LMS de ancla trae SIS** y en que la integración real se hace por
+**LTI** (lanzamiento de curso) y **OneRoster** (sincronización de matrícula). **Ésos son los dos
+contratos sobre los que se enchufa un agente sin tocar el núcleo GPL del LMS** — y por tanto la
+forma de usar Moodle en un encargo sin heredar su copyleft. Ver `P781`.

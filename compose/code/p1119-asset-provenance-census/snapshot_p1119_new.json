@@ -1,0 +1,227 @@
+[
+ {
+  "repo": "youufis/SmartKBS",
+  "files": 1313,
+  "assets": 1,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": null,
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 138,
+  "api_license": "AGPL-3.0"
+ },
+ {
+  "repo": "mahseema/aibooks",
+  "files": 1,
+  "assets": 0,
+  "root_license": [],
+  "mit": null,
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 96,
+  "api_license": null
+ },
+ {
+  "repo": "yh2072/ahafrog",
+  "files": 114,
+  "assets": 44,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": null,
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 79,
+  "api_license": "AGPL-3.0"
+ },
+ {
+  "repo": "codeXsidd/Studivexa",
+  "files": 88,
+  "assets": 0,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": {
+   "file": "LICENSE",
+   "holder": "Siddharth S",
+   "len_holder": 11,
+   "measured": 1068,
+   "predicted": 1068,
+   "exact": true,
+   "canonical": true,
+   "why": "canonico"
+  },
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 72,
+  "api_license": "MIT"
+ },
+ {
+  "repo": "A-R007/Multi-Agent-Study-Assistant",
+  "files": 19,
+  "assets": 0,
+  "root_license": [],
+  "mit": null,
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 72,
+  "api_license": null
+ },
+ {
+  "repo": "ozerozdas/sprigo",
+  "files": 383,
+  "assets": 26,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": {
+   "file": "LICENSE",
+   "holder": "Mehmet Özer Özdaş",
+   "len_holder": 17,
+   "measured": 1077,
+   "predicted": 1074,
+   "exact": false,
+   "canonical": true,
+   "why": "canonico"
+  },
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 71,
+  "api_license": "MIT"
+ },
+ {
+  "repo": "push-based/ai-life-performance-coach",
+  "files": 1063,
+  "assets": 3,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": {
+   "file": "LICENSE",
+   "holder": "push-based",
+   "len_holder": 10,
+   "measured": 1067,
+   "predicted": 1067,
+   "exact": true,
+   "canonical": true,
+   "why": "canonico"
+  },
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 59,
+  "api_license": "MIT"
+ },
+ {
+  "repo": "BaronCyrus/dsh-aha-tutor",
+  "files": 282,
+  "assets": 13,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": {
+   "file": "LICENSE",
+   "holder": "BaronCyrus",
+   "len_holder": 10,
+   "measured": 1067,
+   "predicted": 1067,
+   "exact": true,
+   "canonical": true,
+   "why": "canonico"
+  },
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 59,
+  "api_license": "MIT"
+ },
+ {
+  "repo": "pruettlazaro143-a11y/smc-ai-tutor",
+  "files": 153,
+  "assets": 39,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": null,
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 55,
+  "api_license": "NOASSERTION"
+ },
+ {
+  "repo": "InfinityZero3000/LexiLingo",
+  "files": 3726,
+  "assets": 192,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": {
+   "file": "LICENSE",
+   "holder": "Nguyen Thang",
+   "len_holder": 12,
+   "measured": 1069,
+   "predicted": 1069,
+   "exact": true,
+   "canonical": true,
+   "why": "canonico"
+  },
+  "territorial_files": [
+   {
+    "file": "ai-service/data/kg/07_vocabulary_anki.json",
+    "hits": [
+     "are shown,nhà hát, rạp hát\", \"level\": \"A1\" }, { \"id\": \"concept:vocab.word.address\", \"title\": \"address\", \"keywords\": \"a written or spoken statement of a person's name and location,địa chỉ, nơi ở\", \"level\": \"B1\" }, { \"id\": \"concept:vocab.word.lord\", \"title\": \"lord\", \"keywords\": \"a man of high social rank, especially a nobleman,chúa, lãnh chúa\", \"level\": \"B1\" }, { \"id\": \"concept:vocab.word.sewing\", \"",
+     "very much,rất nhiều\", \"level\": \"A2\" }, { \"id\": \"concept:vocab.word.bishop\", \"title\": \"bishop\", \"keywords\": \"a senior member of the Christian clergy,giám mục\", \"level\": \"B1\" }, { \"id\": \"concept:vocab.word.drinking\", \"title\": \"drinking\", \"keywords\": \"the act of consuming liquids, especially alcohol,uống\", \"level\": \"A2\" }, { \"id\": \"concept:vocab.word.acceptance\", \"title\": \"acceptance\", \"keywords\": \"t",
+     "(slang) very,máu me\", \"level\": \"B2\" }, { \"id\": \"concept:vocab.word.associated\", \"title\": \"associated\", \"keywords\": \"connected or linked with something,liên quan\", \"level\": \"B2\" }, { \"id\": \"concept:vocab.word.withdrawal\", \"title\": \"withdrawal\", \"keywords\": \"the act of taking something back or out,rút tiền\", \"level\": \"B2\" }, { \"id\": \"concept:vocab.word.refrigerator\", \"title\": \"refrigerator\", \"keywor"
+    ],
+    "n": 3
+   }
+  ],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 51,
+  "api_license": "MIT"
+ },
+ {
+  "repo": "olele114/teach-to-learn",
+  "files": 16,
+  "assets": 0,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": {
+   "file": "LICENSE",
+   "holder": "Matt Pocock",
+   "len_holder": 11,
+   "measured": 1096,
+   "predicted": 1068,
+   "exact": false,
+   "canonical": true,
+   "why": "canonico"
+  },
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 51,
+  "api_license": "MIT"
+ }
+]

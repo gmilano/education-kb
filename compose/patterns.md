@@ -11749,3 +11749,113 @@ restricción» y habría contradicho su propio pase anterior sin darse cuenta.
 🔴 **Y el corolario que duele:** el segundo aserto (`F2b`) describía un defecto que mi propio parche
 acababa de corregir, así que estaba **falso aunque sonara severo**. **Un aserto que afirma que algo
 sigue roto también hay que verificarlo: la autocrítica no se autovalida.**
+
+## Recetas `P779`–`P782` — añadido `p1119`
+
+### `P779` — Diligencia de licencia CON FECHA, sobre cualquier repo del plano
+
+**Problema que resuelve:** `license.spdx_id` describe el `HEAD` de hoy. `HKUDS/DeepTutor` era
+`AGPL-3.0` hasta el `2026-03-24` y hoy es `Apache-2.0`; una copia hecha antes de esa fecha es
+copyleft de red y nada en el árbol actual lo dice (`81-L1`).
+
+```bash
+# 1. Historia COMPLETA sin pagar el arbol: 11 MB para 5.132 commits en DeepTutor.
+git clone --filter=blob:none --no-checkout https://github.com/HKUDS/DeepTutor dt
+cd dt
+git rev-parse --is-shallow-repository          # debe decir false
+# 2. Toda la vida del fichero de licencia, con fecha y autor.
+git log --format='%h | %ad | %an | %s' --date=iso -- LICENSE
+# 3. El diff del cambio: que licencia habia ANTES.
+git diff <commit>^ <commit> -- LICENSE | head -40
+# 4. Tamanio de cada version historica, sin checkout.
+git cat-file -s $(git rev-parse <commit>:LICENSE)
+```
+
+**Cómo se lee la salida:** `34.52x B` ⇒ `AGPL-3.0`. `11.357 B` ⇒ `Apache-2.0` **canónico**.
+`≠ 11.357` ⇒ `Apache-2.0` **alterado, ábrelo**. `1.057 + len(titular en BYTES)` ⇒ `MIT` canónico.
+**Entregable del encargo: una tabla `repo → fecha de la copia → licencia VIGENTE ESE DÍA`.**
+
+### `P780` — Entregable multimodal territorialmente limpio, a partir de `Companion-Space`
+
+**Problema:** `Johnson-Durui/Companion-Space` (`1.028★`, Apache-2.0) embarca `4` packs de vídeo y
+`12` WAV de voz bajo **MiniMax H3 Community License Sección V.4**, que excluye **UE, Reino Unido,
+Corea del Sur y EE. UU.** Construido tal cual, el entregable es inutilizable justo en EMEA y
+Norteamérica.
+
+1. **Construir con el interruptor que el propio repo documenta:**
+   `scripts/build-portable.ps1 -ExcludeVideoClips` ⇒ deja fuera clips y voces restringidos y corre
+   los tutores sobre retratos, *stills* y *puppets* `Apache-2.0`.
+2. **Copiar su test, no sólo su código.** `services/api/tests/test_avatar_asset_licenses.py` es la
+   pieza reutilizable: asevera que **todo asset activo está registrado** y que **todo asset cuyo
+   GENERADOR case una lista de generadores restringidos lleve `allow_redistribution: false`**.
+   Adaptarlo al encargo = una invariante de licencia verificada en cada commit.
+3. **Lo que NO arregla la bandera:** la **Sección V.3** prohíbe usar los `12` WAV para entrenar o
+   afinar cualquier modelo. **Eso se respeta por política, no por *build*.**
+4. **Atribución obligatoria que sobrevive al filtrado:** CC BY 3.0 de Salamander Grand Piano y los
+   créditos de NASA / Pexels / Mixkit / VSCO 2 CE siguen exigiéndose.
+
+### `P781` — Agente de IA sobre un LMS `GPL` SIN heredar su copyleft
+
+**Problema:** el LMS que el cliente ya tiene es casi siempre **Moodle (`GPL-3.0`)**, **Open edX** o
+**Canvas** (`AGPL-3.0`). Tocar el núcleo arrastra la licencia al trabajo de Globant.
+
+**Receta: no tocar el núcleo. Enchufarse por los dos contratos estándar.**
+
+- **`LTI`** para el lanzamiento de la actividad (el LMS lanza al agente como herramienta externa).
+- **`OneRoster`** para la sincronización de matrícula y grupos.
+- El agente vive **fuera**, con licencia propia: `github.com/Miaotofu01/Study-Mate` (`MIT`,
+  `1.064 B`) o `github.com/ZeKaiNie/universal-examprep-skill` (`MIT`, `1.065 B`) como base.
+- **Repetición espaciada enchufada a lo que el alumno YA usa:**
+  `github.com/ankimcp/anki-mcp-server` (`MIT`, `1.074 B`, `620★`) expone Anki por MCP.
+- 🟢 **Si hace falta tocar el LMS de verdad, el único de ancla permisivo es `Sakai`
+  (`Apache-2.0`, Apereo).** Es la salida cuando el requisito es modificar el núcleo.
+
+🔴 **Lo que esta receta NO afirma:** que `LTI`/`OneRoster` basten funcionalmente para todo encargo.
+Afirma que son la frontera de licencia, que es la pregunta de esta KB.
+
+### `P782` — Puerta de CI que caza ficheros de licencia alterados por el TAMAÑO
+
+```python
+CANON = {"apache-2.0": 11357}          # medido en bytes, p1119
+MIT_BASE = 1057                        # + len(titular.encode("utf-8"))
+
+def mit_expected(holder: str) -> int:
+    return MIT_BASE + len(holder.encode("utf-8"))   # BYTES, no caracteres (81-L3)
+```
+
+**Qué caza, con los casos reales que lo probaron:**
+`olele114/teach-to-learn` ⇒ `+28 B` sobre lo predicho = **la línea `Copyright (c) 2026 olele114`
+añadida sobre la de `Matt Pocock`**. `HKUDS/DeepTutor` ⇒ `+51 B` sobre `Apache-2.0` canónico = **una
+frase del apéndice sustituida, que cita una marca inexistente**.
+🔴 **Control obligatorio para no fallar permisivo: `ozerozdas/sprigo` da `+3 B` y NO está alterado —
+su titular `Mehmet Özer Özdaş` tiene `3` caracteres multibyte. Si la puerta mide caracteres en vez de
+bytes, acusa a un fichero intacto.**
+
+## Pattern 55 — «**Un control negativo MÁS PEQUEÑO que los datos reales no puede cazar un defecto de ESCALA: dimensiona el control como el dato, no como el ejemplo**»
+
+El `p1118` documentó la mina `#400` (un fichero minificado mete todo en la línea `1`) y este pase
+escribió el arreglo: trocear el texto **sin depender del salto de línea**. Se le puso su control
+negativo, `E4`, con un catálogo minificado de **`~90` bytes**, y salió **verde**.
+
+🔴 **Y aun así el censo publicó un falso positivo.** Sobre
+`InfinityZero3000/LexiLingo`, un JSON de vocabulario de **`1.155.118 B`**, el mismo troceador produjo
+**pseudo-frases de hasta `348.957` caracteres**, y dentro de una de `130.232` convivían
+**«European Union»** —de la definición del término *«euro»*— y **«not used»** —de la definición de
+*«fresh»*—, **a `61.044` caracteres de distancia.** El clasificador dio `3` cláusulas territoriales
+donde hay `0`.
+
+📌 **La lección no es «añade proximidad» (eso es el parche: ventana de `240` caracteres, `G1`–`G4` en
+la puerta). La lección es que `E4` NO PODÍA FALLAR: un control de `90` bytes no tiene sitio para que
+dos términos estén a `61.044` caracteres. El control reprodujo la FORMA del defecto anterior y no la
+ESCALA del dato real, y por eso certificó un arreglo que fabricaba una mina nueva.**
+
+🔵 **Regla operativa, que esta KB ya puede ejecutar:** todo control negativo de un clasificador de
+texto se escribe **en dos tallas** — un caso mínimo que fija la semántica y **el fichero REAL más
+grande del censo** que fija la escala. En la puerta del `p1119` eso son `E4` (`~90 B`, semántica) y
+**`G1` (el `1,1 MB` de LexiLingo, escala)**, más **`G2`, que comprueba que el arreglo no mata el
+verdadero positivo de `Companion-Space`** — porque un arreglo que apaga el falso positivo apagando
+también el hallazgo es una regresión disfrazada de limpieza.
+
+🔴 **Corolario incómodo y medido en este mismo pase: el arreglo de una mina es el sitio más probable
+de la siguiente.** `#400` → arreglo → `#402`. Ya pasó en el `p1118` (`#398` nació de reescribir los
+patrones de `#388`). **Dos pases seguidos, mismo mecanismo: no es casualidad, es el patrón.**

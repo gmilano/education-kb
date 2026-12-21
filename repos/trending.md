@@ -4,6 +4,53 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1119) — **🥇🥇🥇 EL OPERADOR QUE ESTA KB LLAMÓ «CARO» DURANTE CINCO PASES CUESTA `808 KB` EN VEZ DE `1 GB`, Y TRAE MÁS: LA HISTORIA ENTERA POR `11 MB`**
+
+🔒 Sobre sellado antes de buscar: `8.167 B`, `sha256_12 c725177bfb80`, `2026-12-21T06:35:34Z`.
+
+🥇🥇🥇 **El `p1116` midió que `--filter=blob:none` cuesta un `4,2 %` MÁS. La medida es correcta y
+está INCOMPLETA: midió el filtro SOLO, con *checkout* del árbol entero.** Las dos combinaciones que
+faltaban, medidas hoy sobre repos reales:
+
+| Operador | Coste medido | Qué trae |
+|---|---|---|
+| `clone --depth 1` de `Companion-Space` | **`~1,0 GB`** | árbol completo del último commit |
+| `--filter=blob:none --sparse` + `sparse-checkout set --no-cone` | 🥇 **`808 KB`** | **sólo los ficheros pedidos** — factor **`~1.357×`** |
+| `--filter=blob:none --no-checkout` de `DeepTutor` | 🥇 **`11 MB`** | **`5.132` commits, `is-shallow = false`: TODA la historia** |
+
+📌 **`81-L5`: «clonar es caro» es propiedad del `--depth 1` CON *checkout*, no de clonar. El clon
+filtrado sin *checkout* da MÁS información por MENOS bytes que el superficial que esta KB lleva `81`
+pases usando por defecto.** 🔴 **Y ése es el operador que pagó `G1116-5` tras CINCO pases de
+arrastrarla: la laguna no estaba viva por imposibilidad, sino por un coste NUNCA MEDIDO que se
+heredó como si lo estuviera.** ⇒ **`G1118-7` (censo de `25` árboles) pasa de «cara» a «barata y
+pendiente»: el presupuesto de `5,6 GB` del `p1118` no aplica a lectura dirigida.**
+🔴 **Trampa del operador, medida: `git sparse-checkout set` con una RUTA DE FICHERO falla
+(`is not a directory`) salvo con `--no-cone`, y aun así avisa de la barra inicial. Mina `#406`.**
+
+🔴 **`81-L7` — DOS instrumentos de verificación con CERO bits en esta sesión, los dos con control
+negativo:**
+- **`curl` (GET y `-sI`) devuelve `000` para `oecd.org`, `unesco.org`, `education.ec.europa.eu`,
+  `iadb.org` Y TAMBIÉN para un dominio inventado.** Extiende `80-L1`/mina `#397` de `github.com` a
+  **todo host**: la causa es la política de red de la sesión. **Mina `#407`.**
+- **`gh api repos/{owner}/{repo}/contents/...` sobre repos FUERA del ámbito devuelve un cuerpo `403`
+  IDÉNTICO con `exit 0` para (A) fichero que existe, (B) fichero inexistente y (C) repo inventado.**
+  🥇 **Replica en `education` el TITULAR 4 de `technology` 62 y lo endurece: no sólo es *truthy*, es
+  INDISTINGUIBLE, así que ni comparar cuerpos salva.** ⇒ **El único operador que discrimina sobre
+  estos repos es `git clone`, y por eso los `31` árboles se CLONARON.**
+
+🟢 **Censo de licencia en raíz, `31` árboles clonados (`topic:ai-tutor`, posiciones `1`–`40`):
+`20` de `20` CON licencia en la cabeza (`139★`–`68.476★`) y `2` de `11` SIN ella en la cola
+(`51★`–`138★`: `mahseema/aibooks`, `A-R007/Multi-Agent-Study-Assistant`).** 🔴 **`81-P8` FALLADO
+(predijo `1`–`5` de `20`), pero su MECANISMO confirmado** ⇒ **`81-L6`: la presencia de licencia
+correlaciona con las ESTRELLAS, no con el ecosistema. El `6` de `8` de `technology` 62 no contradice
+este `20` de `20`: son bandas de estrellas distintas, y compararlas sin decirlo sería comparar dos
+mundos.**
+
+🔵 **Constantes de licencia medidas en bytes este pase, utilizables como puerta de CI (`P782`):**
+`Apache-2.0` canónico **`11.357 B` / `201` líneas**; `AGPL-3.0` **`34.523 B` / `661` líneas**
+(**`34.522` midió el `p1118` en otro repo ⇒ `1 B` de diferencia, primera vez que se mide en dos**);
+`MIT` **`1.057 + len(titular en BYTES)`**.
+
 ## `2026-12-21` (p1118) — **🥇🥇🥇 EL OPERADOR DE VERIFICACIÓN QUE EL PROPIO DISPARADOR ORDENA (`curl -sI`) TIENE CERO BITS EN ESTA SESIÓN: DEVUELVE `403` PARA REPOS VIVOS Y PARA REPOS INEXISTENTES**
 
 🥇🥇🥇 **Medido con control positivo Y negativo, que es lo que ningún pase anterior había hecho con

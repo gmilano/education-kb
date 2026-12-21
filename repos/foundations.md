@@ -5630,3 +5630,74 @@ escrito para que nadie crea que el patrón de ruta quedó arreglado.**
 **`#400` — un fichero MINIFICADO tiene todo el contenido en la línea `1`**, así que la regla «línea
 `≤ 30` = región de cabecera» mete el fichero ENTERO en la cabecera. `lib/vis/dist/vis.js.map` de
 `GibbonEdu` entró por ahí. ⇒ **La posición sola tampoco basta; el control `F5` la reproduce en rojo.**
+
+## Pase 81 (`p1119`, 2026-12-21) — 🥇🥇🥇 EL OPERADOR QUE ESTA KB LLEVABA CINCO PASES LLAMANDO «DEMASIADO CARO» CUESTA `808 KB` EN VEZ DE `1 GB`, Y ES EL QUE PAGÓ `G1116-5`
+
+🔒 **Sobre sellado antes de medir: `8.167 B`, `sha256_12 c725177bfb80`, `2026-12-21T06:35:34Z`.**
+
+### 🥇🥇🥇 `--filter=blob:none` NO es lo que el `p1116` midió, porque el `p1116` lo midió SOLO
+
+El `p1116` midió que `--filter=blob:none` **cuesta un `4,2 %` MÁS, no un `80 %` menos**, y esa
+medida es CORRECTA — para un clon que luego hace *checkout* de todo el árbol. **Este pase mide las
+dos combinaciones que el `p1116` no midió, y cambian el orden de magnitud:**
+
+| Operador | Qué trae | Coste MEDIDO sobre `Johnson-Durui/Companion-Space` (`1.096.866 KB` según la API) | Factor |
+|---|---|---|---|
+| `clone --depth 1` (lo que hizo el `p1118`) | árbol completo del último commit | **`~1,0 GB`** | `1×` |
+| `clone --filter=blob:none --sparse` + `sparse-checkout set --no-cone <ficheros>` | **sólo los ficheros pedidos** | 🟢 **`808 KB`** (`.git` = `732 KB`) | 🥇 **`~1.357×` más barato** |
+| `clone --filter=blob:none --no-checkout` sobre `HKUDS/DeepTutor` | **TODA la historia, `5.132` commits, `is-shallow = false`** | 🟢 **`11 MB`** | — |
+
+🥇🥇🥇 **La tercera fila es la que importa, porque es la que pagó una laguna de CINCO pases.**
+`G1116-5` (datar la alteración del `Apache-2.0` de `DeepTutor`) se arrastró desde el `p1114` con la
+excusa implícita de que hacía falta historia y la historia era cara. **Es falso: `--filter=blob:none
+--no-checkout` devuelve la historia COMPLETA y no deja el repositorio *shallow*, por `11 MB`.**
+⇒ 📌 **`81-L5`: «clonar es caro» es una propiedad del `--depth 1` con *checkout*, NO de clonar. Un
+clon FILTRADO sin *checkout* da más información (toda la historia) por menos bytes que el clon
+superficial que esta KB lleva 81 pases usando por defecto. El `--depth 1` optimiza el eje
+equivocado.**
+🔴 **Y la laguna no estaba viva por imposibilidad: estaba viva por un coste NO MEDIDO que se heredó
+como si lo estuviera.** El `p1118` escribió su presupuesto en gigabytes (`5,6 GB` por `25` árboles) y
+decidió no pagarlo; con este operador, `25` árboles de lectura dirigida caben en decenas de MB.
+🔵 **Lo que NO se afirma: este pase NO ha reintentado el censo de `25` árboles de `G1118-7`** —se
+declaró en el sobre que no se intentaría—, **pero sí deja medido que el argumento de coste que lo
+bloqueaba no se sostiene. Eso convierte `G1118-7` de «cara» en «barata y pendiente».**
+
+### Censo de ficheros de licencia en la RAÍZ — `31` árboles clonados, `31` medidos
+
+🔵 **Operador declarado: `topic:ai-tutor` ordenado por estrellas, posiciones `1`–`40`, de las que se
+clonaron las `20` primeras (cohorte A) y las `11` no censadas de las posiciones `21`–`40`
+(cohorte B).** Clasificador de licencia de raíz = **conjunto CERRADO de nombres**, nunca un patrón de
+ruta (mina `#398`).
+
+| Cohorte | Árboles | CON fichero de licencia en raíz | SIN |
+|---|---|---|---|
+| A — posiciones `1`–`20` (`139★`–`68.476★`) | `20` | 🟢 **`20`** | **`0`** |
+| B — posiciones `21`–`40` sin censar (`51★`–`138★`) | `11` | `9` | 🔴 **`2`** (`mahseema/aibooks`, `A-R007/Multi-Agent-Study-Assistant`) |
+
+🔴 **`81-P8` FALLA, y falla en el denominador que declaró.** El sobre predijo «entre `1` y `5` de
+`20`» sin licencia en la cabeza; medido: **`0` de `20`**. 🟢 **Pero el MECANISMO que la predicción
+invocaba —«la cabeza de un *topic* popular está más cuidada»— sale CONFIRMADO por la cohorte B:
+`0 %` sin licencia entre `139★` y `68.476★`, frente a `18 %` entre `51★` y `138★`.** ⇒ 📌 **`81-L6`:
+la presencia de licencia correlaciona con las estrellas, no con el ecosistema. El `6` de `8` SIN
+licencia que midió `technology` 62 no contradice este `20` de `20`: aquel censo era de colecciones
+`agents.md` ad hoc, éste es la cabeza de un *topic* estrellado. Comparar las dos tasas sin nombrar
+la banda de estrellas sería comparar dos mundos.**
+
+### Los repositorios fundacionales del plano, con la licencia LEÍDA EN BYTES
+
+🔵 **Las `5` filas siguientes son los árboles de la cohorte con licencia PERMISIVA verificada en
+bytes y con masa suficiente para ser punto de partida, no demo.** Existencia verificada con
+`git clone` real —los `31` se clonaron—, **NO con `curl -sI`, que en esta sesión tiene poder
+discriminante CERO (ver `81-L7`).**
+
+| Repo | ★ | Licencia (bytes leídos) | Ficheros | Assets | Por qué es fundacional para un encargo |
+|---|---|---|---|---|---|
+| `github.com/HKUDS/DeepTutor` | `68.476` | **`Apache-2.0`**, `11.408 B` 🔴 **apéndice alterado, ver `81-L2`**; **era `AGPL-3.0` hasta `2026-03-24`** | `6.068` | `322` | tutoría personalizada permanente; el núcleo de referencia del plano — **y el que obliga a fechar la copia** |
+| `github.com/Johnson-Durui/Companion-Space` | `1.028` | **`Apache-2.0`**, `11.357 B` **canónico** (código); assets en `5` familias | `2.410` | `1.278` | agente tutor multimodal con avatar, voz y vídeo; **el único del censo con cláusula territorial, y trae el interruptor para quitarla** |
+| `github.com/Miaotofu01/Study-Mate` | `1.693` | **`MIT`**, `1.064 B`, titular `Cattofu` | `527` | `18` | compañero de estudio; base limpia y pequeña para personalizar |
+| `github.com/ZeKaiNie/universal-examprep-skill` | `700` | **`MIT`**, `1.065 B`, titular `ZeKaiNie` | `602` | `12` | preparación de exámenes como *skill*; encaja en certificación y empleabilidad |
+| `github.com/ankimcp/anki-mcp-server` | `620` | **`MIT`**, `1.074 B`, titular `Anatoly Tarnavsky` | `279` | `4` | servidor MCP sobre Anki: **la pieza de repetición espaciada que conecta un agente a un sistema de estudio que los alumnos YA usan** |
+
+🔵 **`5` filas porque hay `5` que cumplen las tres condiciones a la vez (permisiva + verificada en
+bytes + masa). No se rellena hasta una cifra bonita:** la cohorte tiene `19` ficheros `MIT` más, casi
+todos de `< 600` ficheros, y están en el censo acumulado de los `81` pases.

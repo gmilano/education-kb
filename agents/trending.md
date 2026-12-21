@@ -4,6 +4,52 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1119) — **🥇🥇🥇 EL AGENTE EDUCATIVO Nº 1 DEL MUNDO (`68.476★`) SE RELICENCIÓ DE `AGPL-3.0` A `Apache-2.0` EN UN COMMIT TITULADO «update», Y SU `Apache-2.0` CITA UNA MARCA QUE NO EXISTE**
+
+🔒 Sobre sellado antes de buscar: `8.167 B`, `sha256_12 c725177bfb80`, `2026-12-21T06:35:34Z`.
+
+🥇🥇🥇 **`HKUDS/DeepTutor`: `fbb0b15c` (`2025-12-28`, `Initial commit`) traía `LICENSE` de `34.523 B`
+= `AGPL-3.0`; `06cdc0b8` (`2026-03-24 18:33:11 +0800`, asunto `update`) lo dejó en `11.408 B` =
+`Apache-2.0`. `378` de `5.132` commits son ANTERIORES.** ⇒ **`81-L1`: `license.spdx_id` describe el
+`HEAD` de hoy; quien copió entre esas dos fechas tiene copyleft de red. La diligencia lleva FECHA.**
+🔵 **Si hubo consentimiento de los titulares para relicenciar NO se ha comprobado y NO se afirma
+(`G1119-1`).**
+
+🥇🥇🥇 **Y ese `Apache-2.0` NO es canónico.** Contra el de `Companion-Space` (`11.357 B` / `201`
+líneas) mide `11.408 B` / `202`, y el `diff` tiene DOS trozos: la línea de copyright rellenada
+(normal) y **una frase del apéndice SUSTITUIDA, que habla de un encabezado `"Alarm or alarm"` y dice
+que «Alarm» es la marca paraguas de una colección de proyectos de código abierto. Esa marca no
+existe y la frase no está en el `Apache-2.0`.** Entró en el commit del relicenciamiento y **lleva
+`9` meses sin tocarse.** `api.github.com` sigue diciendo `Apache-2.0`: su clasificador casa el
+CUERPO. 📌 **`81-L2`: el fichero se detecta ALTERADO por el TAMAÑO SOLO.**
+
+🥇🥇 **`P778` asciende de regla a INSTRUMENTO, y el sobre falló el mecanismo.** `19` ficheros `MIT`
+nuevos, `2` incumplidores de naturaleza OPUESTA: **`ozerozdas/sprigo` `+3 B` NO está alterado — mi
+UNIDAD estaba mal** (`Mehmet Özer Özdaş` tiene `3` caracteres multibyte ⇒ `1.057 + 20 BYTES = 1.077`
+exacto); **`olele114/teach-to-learn` `+28 B` SÍ lo está, y los `28` son exactamente
+`"Copyright (c) 2026 olele114\n"`, una segunda línea sobre la de `Matt Pocock`.** 📌 **`81-L3`: la
+fórmula es `1.057 + len(TITULAR.encode("utf-8"))` y EL RESIDUO MIDE LOS BYTES INSERTADOS.**
+`26` ficheros acumulados, `25` conformes, `1` alterado **y detectado**.
+
+🥇 **`NOASSERTION`, tercer caso y lectura más fina.** `pruettlazaro143-a11y/smc-ai-tutor` (`55★`) es
+**CC BY-NC-SA 4.0** (`19.018 B`): **NO COMERCIAL ⇒ inutilizable en un encargo.** Con `CC0`
+(`technology` 62) y `AGPL-3.0` (`p1118`), **`2` de `3` son licencias de CONTENIDO, no de software**
+⇒ **`81-L4`: `NOASSERTION` suele significar «esto probablemente no es una licencia de software»,
+que en educación es justo lo esperable.**
+
+🔴 **`0` agentes nuevos en los `20` primeros de `topic:ai-tutor` — `81-P7` FALLADO (predijo `2`–`4`).
+El censo previo eran `697` *slugs*; la cabeza está SATURADA.** 🟢 **NO se cambió de operador para
+rescatar la predicción (mina `#401`); se BAJÓ en el mismo, de la posición `20` a la `40`, y se
+declara: a `≥ 100★` eso da `1` repo nuevo, `youufis/SmartKBS` (`138★`, `AGPL-3.0`, no permisivo).**
+Los `9` restantes (`51★`–`96★`) quedan nombrados en `G1119-2` **sin publicarse como si cumplieran la
+barra.**
+
+🔴 **Mina propia `#402`, cazada por el control de ESCALA:** mi detector territorial dio `3` falsos
+positivos en `InfinityZero3000/LexiLingo` porque «European Union» (definición de *euro*) y «not used»
+(definición de *fresh*) convivían **a `61.044` caracteres** en una pseudo-frase de `130.232`.
+**Arreglado con ventana de `240` y verificado con el fichero REAL; `G2` comprueba que el arreglo no
+mata el verdadero positivo.** Puerta: **`29` asertos, `0` rojos.**
+
 ## `2026-12-21` (p1118) — **🥇🥇🥇 UN AGENTE `Apache-2.0` CON `1.028★` EMBARCA `124` ASSETS QUE LA UE, REINO UNIDO, COREA Y EE. UU. NO PUEDEN REDISTRIBUIR, Y LA REGIÓN PASA A SER PROPIEDAD DE LA LICENCIA**
 
 🔒 Sobre sellado antes de buscar: `7.778 B`, `sha256_12 245d00e38fbd`, `2026-12-21T05:36:05Z`.

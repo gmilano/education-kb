@@ -5556,3 +5556,125 @@ la fórmula está ALTERADO y hay que leerlo entero.**
 `3`, no más.** `0` filas nuevas habría sido un resultado publicable; `3` lo es igual. **No se rellena.**
 🔴 **`G1118-4`: ninguno de los `3` agentes nuevos tiene marcador regional propio** más allá del
 proxy de lengua, que esta KB ya midió que NO es la región (`p1050`, `p1051`).
+
+## Pase 81 (`p1119`, 2026-12-21) — 🥇🥇🥇 EL AGENTE EDUCATIVO MÁS ESTRELLADO DEL MUNDO SE RELICENCIÓ DE `AGPL-3.0` A `Apache-2.0` EN UN COMMIT TITULADO «update», Y SU `Apache-2.0` CITA UNA MARCA QUE NO EXISTE
+
+🔒 **Sobre sellado ANTES de la primera búsqueda y de la primera llamada a la API: `8.167 B`,
+`sha256_12 c725177bfb80`, `2026-12-21T06:35:34Z`**, copia fuera del repo.
+
+### `G1116-5` CERRADA EN POSITIVO tras SEIS pases mencionándola — y lo que había dentro no era «una alteración»
+
+El `p1118` la dejó escrita por quinta vez con la nota «o se paga en el `p1119` o se declara
+RETIRADA». **Se ha pagado, y la predicción `81-P5` —que decía que NO se podía datar— está
+REFUTADA por un operador que esta KB tenía delante desde el `p1116`.**
+
+`HKUDS/DeepTutor` (**`68.476★`**, el primero de `topic:ai-tutor` y el repositorio educativo más
+estrellado que esta KB ha censado en `81` pases) **tiene exactamente DOS commits sobre `LICENSE`**:
+
+| Commit | Fecha (autor) | Autor | Asunto | `LICENSE` | Qué es |
+|---|---|---|---|---|---|
+| `fbb0b15c` | `2025-12-28 23:35:55 +0800` | Pancake | `Initial commit` | **`34.523 B` / `661` líneas** | **`AGPL-3.0`** — copyleft de red |
+| `06cdc0b8` | **`2026-03-24 18:33:11 +0800`** | Bingxi Zhao (Frank) | **`update`** | **`11.408 B` / `202` líneas** | **`Apache-2.0`** — permisiva |
+
+🥇🥇🥇 **No es una alteración: es un RELICENCIAMIENTO COMPLETO de copyleft de red a permisiva, y el
+mensaje del commit dice «update».** **`378` de los `5.132` commits del repositorio son ANTERIORES a
+esa fecha.** ⇒ 📌 **`81-L1`: el campo `license.spdx_id` de la API describe el `HEAD` de HOY y NADA
+MÁS. Quien bifurcó, copió o vendorizó `DeepTutor` entre el `2025-12-28` y el `2026-03-24` tiene
+código `AGPL-3.0` en las manos, y ni la API ni el fichero actual se lo dirán.** Para un encargo esto
+no es trivia: **la pregunta de diligencia no es «qué licencia tiene» sino «qué licencia tenía el día
+que lo copiamos».**
+
+🔵 **Lo que este pase NO afirma, y se dice:** un relicenciamiento de `AGPL-3.0` a `Apache-2.0`
+requiere el consentimiento de todos los titulares de copyright. **Este pase NO ha comprobado si se
+obtuvo** —no hay artefacto en el repositorio que lo acredite ni se ha preguntado a los autores— y
+por tanto **no se afirma ni que sea válido ni que no lo sea.** Se afirma la FECHA y el CONTENIDO del
+cambio, que es lo medido. **Queda como `G1119-1`.**
+
+### 🥇🥇🥇 Y el `Apache-2.0` que puso ese commit NO es el texto canónico: cita «Alarm», una marca que no existe
+
+Medido contra el `Apache-2.0` de `Johnson-Durui/Companion-Space`, de la MISMA cohorte
+(**`11.357 B` / `201` líneas**, canónico):
+
+| | Canónico (`Companion-Space`) | `DeepTutor` (`HEAD`) |
+|---|---|---|
+| Tamaño | **`11.357 B`** | **`11.408 B`** (`+51 B`) |
+| Líneas | `201` | `202` (`+1`) |
+| Apéndice, frase final | *«We also recommend that a file or class name and description of purpose be included on the same "printed page" as the copyright notice for easier identification within third-party archives.»* | 🔴 *«Please also get an **"Alarm or alarm"** copyright header and make that the reference to the Apache License and the Disclaimer of Warranty (**Alarm** is the umbrella trademark for a collection of Open Source projects).»* |
+| Línea de copyright | `Copyright [yyyy] [name of copyright owner]` | `Copyright 2025 Data Intelligence Lab, The University of Hong Kong` |
+
+🔴 **El `diff` tiene exactamente DOS trozos y ninguno más: la frase del apéndice y la línea de
+copyright.** Rellenar el marcador `[yyyy] [name of copyright owner]` es práctica NORMAL y no es
+hallazgo. **La frase sustituida sí lo es: «Alarm» no es una marca paraguas de ningún proyecto de
+código abierto, y la frase no existe en el `Apache-2.0`.**
+🔵 **CAUSA NO DETERMINADA, y se declara en vez de inventarse.** La forma —una palabra sustituida de
+manera consistente dentro de una sola frase— es compatible con una sustitución de texto automática,
+pero **este pase no ha encontrado el artefacto que lo pruebe y por tanto no lo afirma.** Lo medido es
+la desviación, su fecha (**entró en `06cdc0b8` y NO se ha tocado en los `9` meses siguientes**: el
+blob de `06cdc0b8:LICENSE` y el de `HEAD:LICENSE` miden los dos `11.408 B`) y que
+**`api.github.com` sigue diciendo `Apache-2.0`**, porque su clasificador casa el CUERPO y el apéndice
+le da igual.
+
+🥇🥇 **Y esto GENERALIZA `P778` de `MIT` a `Apache-2.0`:** el fichero se detecta como ALTERADO **por
+el TAMAÑO SOLO** (`11.408 ≠ 11.357`), sin leer una palabra. 📌 **`81-L2`: para toda licencia de
+texto fijo existe un tamaño canónico, y el residuo respecto de él mide los bytes insertados.
+`Apache-2.0` canónico = `11.357 B`; `MIT` = `1.057 B + len(TITULAR EN BYTES)`;
+`AGPL-3.0` ≈ `34.52x B` (`34.523` aquí, `34.522` medido por el `p1118` en `HugeCatLab/ChatTutor`:
+**`1 B` de diferencia, que es la primera vez que esta constante se mide en dos repos distintos**).**
+
+### 🥇🥇 `P778` no sólo DETECTA: CUANTIFICA. Y el sobre falló el mecanismo
+
+Se usó la constante `MIT` como DETECTOR (nominación `3` del `p1118`) sobre **`19` ficheros `MIT`
+nuevos** de dos cohortes. **Aparecieron `2` incumplidores, y son de naturaleza OPUESTA:**
+
+| Repo | Titular | `len` chars | Predicho | Medido | Residuo | Veredicto tras LEERLO EN BYTES |
+|---|---|---|---|---|---|---|
+| `github.com/ozerozdas/sprigo` | `Mehmet Özer Özdaş` | `17` | `1.074 B` | `1.077 B` | `+3` | 🟢 **NO está alterado: MI UNIDAD estaba mal.** `Ö`,`Ö`,`ş` son multibyte en UTF-8 ⇒ `len` en BYTES es `20` y `1.057 + 20 = 1.077` **EXACTO** |
+| `github.com/olele114/teach-to-learn` | `Matt Pocock` | `11` | `1.068 B` | `1.096 B` | `+28` | 🔴 **ALTERADO DE VERDAD: lleva DOS líneas de copyright**, `Matt Pocock` y `olele114`, y `len("Copyright (c) 2026 olele114\n")` = **`28` EXACTOS** |
+
+🥇🥇🥇 **El residuo no es ruido: es la medida del injerto.** En `teach-to-learn` la fórmula no sólo
+dijo «está alterado», dijo **CUÁNTO** y al abrirlo los `28` bytes eran exactamente la línea añadida.
+📌 **`81-L3` corrige `P778` en la UNIDAD y lo asciende de regla a INSTRUMENTO: la fórmula es
+`1.057 + len(TITULAR.encode("utf-8"))`, y el residuo respecto de ella mide los bytes insertados.
+El sobre `81-P3` predijo que el incumplidor aparecería (ACIERTO) y predijo que la causa sería
+`CRLF` (🔴 **FALLO**: fue UTF-8 multibyte en un caso y una línea de copyright añadida en el otro).**
+🔵 **Acumulado con el `p1117` (`5`) y el `p1118` (`2`): `26` ficheros `MIT`, `25` conformes bajo la
+unidad de BYTES y `1` alterado Y DETECTADO. No se declara cerrada:** `26` ficheros producidos casi
+todos por el mismo generador (el selector de licencias de GitHub) siguen siendo **una muestra de un
+generador, no del mundo** — y por eso `teach-to-learn`, que NO salió de él, es el caso que más vale.
+
+### `80-L4` gana un TERCER caso, y ahora dice algo más preciso que «ábrelo»
+
+`pruettlazaro143-a11y/smc-ai-tutor` (`55★`) sale **`NOASSERTION`** en la API. **Leído en bytes: su
+`LICENSE` mide `19.018 B` / `170` líneas y es `Creative Commons Attribution-NonCommercial-ShareAlike
+4.0 International`.** 🔴 **`NonCommercial` ⇒ INUTILIZABLE en un encargo de cliente, y la API no lo
+dice.**
+
+| Caso | Pase / KB | Qué resultó ser el `NOASSERTION` | Dirección |
+|---|---|---|---|
+| `Ischca/awesome-agents-md` | `technology` 62 | **CC0 1.0** | lo MÁS permisivo que existe |
+| `24kchengYe/human-skill-tree` | `education` `p1118` | referencia a **`AGPL-3.0`** | copyleft de red |
+| `pruettlazaro143-a11y/smc-ai-tutor` | **`education` `p1119`** | **CC BY-NC-SA 4.0** | **no comercial** |
+
+📌 **`81-L4` afina `80-L4`: `2` de los `3` casos son licencias de CONTENIDO (Creative Commons), no de
+software. La señal de `NOASSERTION` no es «indeterminado» a secas — es «aquí hay un fichero que el
+clasificador de GitHub no reconoce PORQUE PROBABLEMENTE NO ES UNA LICENCIA DE SOFTWARE», y en
+educación eso es exactamente lo que cabe esperar de un repositorio cargado de material didáctico.**
+
+### Agentes NUEVOS de este pase — `1` fila, y se dice por qué no son más
+
+🔵 **Censo previo medido en código ANTES de buscar: `697` *slugs* distintos ya en `agents/top.md`.**
+🔴 **Los `20` primeros de `topic:ai-tutor` están SATURADOS: `0` de `20` son nuevos.** El `p1118` sacó
+`3` filas de esa misma cabeza; este pase saca `0`. **`81-P7` predijo `2`–`4` ⇒ FALLO DECLARADO.**
+🟢 **Y NO se cambió de operador para rescatar la predicción**, porque la mina `#401` del `p1118` ya
+midió que cada operador fabrica un mundo distinto. **Lo que sí se hizo, y se declara: BAJAR EN EL
+MISMO OPERADOR, de la posición `20` a la `40`.** A `≥ 100★`, que es la barra del sobre, eso da
+**exactamente `1` repositorio nuevo:**
+
+| Agente | Repo | ★ | Licencia (leída en bytes) | Qué hace y para qué sirve en un encargo |
+|---|---|---|---|---|
+| SmartKBS | `github.com/youufis/SmartKBS` | `138` | 🔴 **`AGPL-3.0`** (`LICENSE` presente en raíz; la API coincide) | base de conocimiento inteligente para centros educativos; **copyleft de red ⇒ NO sirve de punto de partida permisivo para Globant**, sólo como referencia de arquitectura |
+
+🔴 **Una sola fila, y la barra se respeta.** Por debajo de `100★` las posiciones `21`–`40` tienen
+`9` repositorios más sin censar (`55★`–`96★`), **y NO se publican como si cumplieran la barra**: se
+dejan nombrados en `G1119-2` con su cota de estrellas. **`G1118-3` se paga por el método, no por el
+número.**

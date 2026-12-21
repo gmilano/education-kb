@@ -1,0 +1,673 @@
+[
+ {
+  "repo": "HKUDS/DeepTutor",
+  "files": 6068,
+  "assets": 322,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": null,
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 68476,
+  "api_license": "Apache-2.0"
+ },
+ {
+  "repo": "Miaotofu01/Study-Mate",
+  "files": 527,
+  "assets": 18,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": {
+   "file": "LICENSE",
+   "holder": "Cattofu",
+   "len_holder": 7,
+   "measured": 1064,
+   "predicted": 1064,
+   "exact": true,
+   "canonical": true,
+   "why": "canonico"
+  },
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 1693,
+  "api_license": "MIT"
+ },
+ {
+  "repo": "Johnson-Durui/Companion-Space",
+  "files": 2410,
+  "assets": 1278,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": null,
+  "territorial_files": [
+   {
+    "file": "assets/THIRD_PARTY_NOTICES.md",
+    "hits": [
+     "Governed by the **MiniMax H3 Community License Agreement (2026-08-02)** (`https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE`): - **Regional restriction (Section V.4)**: Excluded territories include the European Union, United Kingdom, South Korea, and United States;"
+    ],
+    "n": 1
+   }
+  ],
+  "redist_true": 601,
+  "redist_false": 515,
+  "catalogs": [
+   {
+    "file": "CHANGELOG.md",
+    "true": 0,
+    "false": 2
+   },
+   {
+    "file": "services/api/tests/test_avatar_asset_licenses.py",
+    "true": 0,
+    "false": 3
+   },
+   {
+    "file": "assets/THIRD_PARTY_NOTICES.md",
+    "true": 2,
+    "false": 2
+   },
+   {
+    "file": "assets/avatars/LICENSES.md",
+    "true": 571,
+    "false": 487
+   },
+   {
+    "file": "assets/avatars/packs/tutor-panda/manifest.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "assets/avatars/packs/tutor-sufeiyu/manifest.json",
+    "true": 0,
+    "false": 1
+   },
+   {
+    "file": "assets/avatars/packs/tutor-lingyao/manifest.json",
+    "true": 0,
+    "false": 1
+   },
+   {
+    "file": "assets/avatars/packs/tutor-hero/manifest.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "assets/avatars/packs/tutor-guqingyan/manifest.json",
+    "true": 0,
+    "false": 1
+   },
+   {
+    "file": "assets/avatars/packs/tutor-robot/manifest.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "assets/avatars/packs/tutor-tangling/manifest.json",
+    "true": 0,
+    "false": 1
+   },
+   {
+    "file": "assets/avatars/packs/tutor-rabbit/manifest.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "assets/avatars/packs/tutor-lanyue/manifest.json",
+    "true": 0,
+    "false": 1
+   },
+   {
+    "file": "assets/avatars/packs/tutor-xuechuan/manifest.json",
+    "true": 0,
+    "false": 1
+   },
+   {
+    "file": "assets/avatars/packs/tutor-xuechuan/rig25d/puppet.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "assets/avatars/packs/tutor-shenyan/manifest.json",
+    "true": 0,
+    "false": 1
+   },
+   {
+    "file": "assets/avatars/packs/tutor-luzhixing/manifest.json",
+    "true": 0,
+    "false": 1
+   },
+   {
+    "file": "assets/avatars/packs/tutor-luzhixing/rig25d/puppet.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "assets/avatars/packs/tutor-lumian/manifest.json",
+    "true": 0,
+    "false": 1
+   },
+   {
+    "file": "assets/avatars/packs/tutor-qingheng/manifest.json",
+    "true": 0,
+    "false": 1
+   },
+   {
+    "file": "assets/avatars/packs/tutor-chutang/manifest.json",
+    "true": 0,
+    "false": 1
+   },
+   {
+    "file": "assets/avatars/packs/tutor-jimingge/manifest.json",
+    "true": 0,
+    "false": 1
+   },
+   {
+    "file": "assets/avatars/packs/tutor-jimingge/rig25d/puppet.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "assets/avatars/packs/tutor-lanyin/manifest.json",
+    "true": 0,
+    "false": 1
+   },
+   {
+    "file": "assets/avatars/packs/tutor-xiaxingye/manifest.json",
+    "true": 0,
+    "false": 1
+   },
+   {
+    "file": "assets/avatars/packs/tutor-yuwanci/manifest.json",
+    "true": 0,
+    "false": 1
+   },
+   {
+    "file": "assets/avatars/packs/tutor-yuwanci/rig25d/puppet.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "content/characters/5-qingheng.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "content/characters/17-luzhixing.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "content/characters/11-lumian.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "content/characters/7-lingyao.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "content/characters/19-jimingge.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "content/characters/18-yuwanci.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "content/characters/1-xuechuan.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "content/characters/6-lanyin.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "content/characters/13-panda.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "content/characters/3-lanyue.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "content/characters/12-sufeiyu.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "content/characters/8-xiaxingye.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "content/characters/15-hero.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "content/characters/4-chutang.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "content/characters/2-shenyan.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "content/characters/14-rabbit.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "content/characters/16-robot.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "content/characters/10-tangling.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "content/characters/9-guqingyan.json",
+    "true": 1,
+    "false": 0
+   },
+   {
+    "file": "docs/rebuild/DECISIONS.md",
+    "true": 0,
+    "false": 2
+   },
+   {
+    "file": "docs/rebuild/PROGRESS.md",
+    "true": 0,
+    "false": 4
+   },
+   {
+    "file": "docs/rebuild/spec/tutor-video-avatar.md",
+    "true": 1,
+    "false": 0
+   }
+  ],
+  "stars": 1028,
+  "api_license": "Apache-2.0"
+ },
+ {
+  "repo": "ZeKaiNie/universal-examprep-skill",
+  "files": 602,
+  "assets": 12,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": {
+   "file": "LICENSE",
+   "holder": "ZeKaiNie",
+   "len_holder": 8,
+   "measured": 1065,
+   "predicted": 1065,
+   "exact": true,
+   "canonical": true,
+   "why": "canonico"
+  },
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 700,
+  "api_license": "MIT"
+ },
+ {
+  "repo": "molly554/whiteboard-ai-tutor",
+  "files": 495,
+  "assets": 74,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": {
+   "file": "LICENSE",
+   "holder": "Whiteboard AI Tutor contributors",
+   "len_holder": 32,
+   "measured": 1089,
+   "predicted": 1089,
+   "exact": true,
+   "canonical": true,
+   "why": "canonico"
+  },
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 641,
+  "api_license": "MIT"
+ },
+ {
+  "repo": "ankimcp/anki-mcp-server",
+  "files": 279,
+  "assets": 4,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": {
+   "file": "LICENSE",
+   "holder": "Anatoly Tarnavsky",
+   "len_holder": 17,
+   "measured": 1074,
+   "predicted": 1074,
+   "exact": true,
+   "canonical": true,
+   "why": "canonico"
+  },
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 620,
+  "api_license": "MIT"
+ },
+ {
+  "repo": "24kchengYe/human-skill-tree",
+  "files": 569,
+  "assets": 330,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": null,
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 618,
+  "api_license": "NOASSERTION"
+ },
+ {
+  "repo": "lynote-ai/ai-study-agent",
+  "files": 93,
+  "assets": 15,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": {
+   "file": "LICENSE",
+   "holder": "Lynote",
+   "len_holder": 6,
+   "measured": 1063,
+   "predicted": 1063,
+   "exact": true,
+   "canonical": true,
+   "why": "canonico"
+  },
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 514,
+  "api_license": "MIT"
+ },
+ {
+  "repo": "JuneYaooo/teacher-to-skills",
+  "files": 83,
+  "assets": 1,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": null,
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 503,
+  "api_license": "Apache-2.0"
+ },
+ {
+  "repo": "nichochar/ari",
+  "files": 248,
+  "assets": 3,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": {
+   "file": "LICENSE",
+   "holder": "ARI contributors",
+   "len_holder": 16,
+   "measured": 1073,
+   "predicted": 1073,
+   "exact": true,
+   "canonical": true,
+   "why": "canonico"
+  },
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 431,
+  "api_license": "MIT"
+ },
+ {
+  "repo": "artcc/freelingo",
+  "files": 1647,
+  "assets": 34,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": null,
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 387,
+  "api_license": "AGPL-3.0"
+ },
+ {
+  "repo": "Li-Evan/BloomTutor",
+  "files": 578,
+  "assets": 6,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": {
+   "file": "LICENSE",
+   "holder": "Li Zhengping",
+   "len_holder": 12,
+   "measured": 1069,
+   "predicted": 1069,
+   "exact": true,
+   "canonical": true,
+   "why": "canonico"
+  },
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 383,
+  "api_license": "MIT"
+ },
+ {
+  "repo": "KeWang0622/kaogong-skill",
+  "files": 51,
+  "assets": 2,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": {
+   "file": "LICENSE",
+   "holder": "kaogong-skill contributors",
+   "len_holder": 26,
+   "measured": 1083,
+   "predicted": 1083,
+   "exact": true,
+   "canonical": true,
+   "why": "canonico"
+  },
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 318,
+  "api_license": "MIT"
+ },
+ {
+  "repo": "karanb192/algo-sensei",
+  "files": 17,
+  "assets": 1,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": {
+   "file": "LICENSE",
+   "holder": "Algo Sensei Contributors",
+   "len_holder": 24,
+   "measured": 1081,
+   "predicted": 1081,
+   "exact": true,
+   "canonical": true,
+   "why": "canonico"
+  },
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 312,
+  "api_license": "MIT"
+ },
+ {
+  "repo": "SenmuuuuW/universal-diagnostic-tutor-skill",
+  "files": 176,
+  "assets": 0,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": {
+   "file": "LICENSE",
+   "holder": "universal-diagnostic-tutor-skill contributors",
+   "len_holder": 45,
+   "measured": 1102,
+   "predicted": 1102,
+   "exact": true,
+   "canonical": true,
+   "why": "canonico"
+  },
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 308,
+  "api_license": "MIT"
+ },
+ {
+  "repo": "liangxiao777/TeachMeCoding",
+  "files": 319,
+  "assets": 9,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": null,
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 224,
+  "api_license": "Apache-2.0"
+ },
+ {
+  "repo": "yijiejiang/kaogong-school",
+  "files": 349,
+  "assets": 45,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": {
+   "file": "LICENSE",
+   "holder": "yijiejiang",
+   "len_holder": 10,
+   "measured": 1067,
+   "predicted": 1067,
+   "exact": true,
+   "canonical": true,
+   "why": "canonico"
+  },
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 220,
+  "api_license": "MIT"
+ },
+ {
+  "repo": "zijinz456/OpenTutor",
+  "files": 998,
+  "assets": 19,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": {
+   "file": "LICENSE",
+   "holder": "Zijin Zhang",
+   "len_holder": 11,
+   "measured": 1068,
+   "predicted": 1068,
+   "exact": true,
+   "canonical": true,
+   "why": "canonico"
+  },
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 214,
+  "api_license": "MIT"
+ },
+ {
+  "repo": "luumlabs/aula",
+  "files": 2765,
+  "assets": 214,
+  "root_license": [
+   "LICENSE.md"
+  ],
+  "mit": null,
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 141,
+  "api_license": "AGPL-3.0"
+ },
+ {
+  "repo": "flysheep-ai/education-skills",
+  "files": 20,
+  "assets": 0,
+  "root_license": [
+   "LICENSE"
+  ],
+  "mit": {
+   "file": "LICENSE",
+   "holder": "flysheep-ai",
+   "len_holder": 11,
+   "measured": 1068,
+   "predicted": 1068,
+   "exact": true,
+   "canonical": true,
+   "why": "canonico"
+  },
+  "territorial_files": [],
+  "redist_true": 0,
+  "redist_false": 0,
+  "catalogs": [],
+  "stars": 139,
+  "api_license": "MIT"
+ }
+]

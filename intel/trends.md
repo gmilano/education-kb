@@ -10396,3 +10396,131 @@ perdía el `chat.js` de `chamilo` —la única restricción demostrada— **ante
 publicara**; y al arreglarlo, el aserto `F2b` quedó describiendo un defecto que el propio parche
 acababa de corregir, lo que se detectó y se reescribió en vez de dejarlo verde por inercia.
 **`24` verdes · `0` rojos · `5` controles negativos al cerrar.**
+
+## T457 — 🥇🥇🥇 La licencia del repositorio líder del plano es una SERIE TEMPORAL, no un valor
+
+`HKUDS/DeepTutor` (`68.476★`) fue **`AGPL-3.0` desde el `2025-12-28` hasta el `2026-03-24`** y es
+`Apache-2.0` desde entonces, por un commit titulado **`update`**. **`378` de sus `5.132` commits son
+anteriores al cambio.** ⇒ **La tendencia que esto marca no es «el plano se vuelve permisivo»: es que
+`license.spdx_id` describe el `HEAD` de hoy y una bifurcación vieja puede llevar copyleft de red sin
+que nada en el repositorio actual lo advierta.** 🔵 **Para un encargo: la diligencia de licencia
+lleva FECHA, y la fecha es la de la copia, no la de la consulta.** (Si se obtuvo el consentimiento de
+los titulares para relicenciar **no se ha comprobado y no se afirma** — `G1119-1`.)
+
+## T458 — 🥇🥇 La restricción territorial de un entregable multimodal es una BANDERA DE COMPILACIÓN
+
+`Companion-Space` embarca `4` packs de vídeo y `12` WAV de voz bajo **MiniMax H3 Community License,
+Sección V.4**, que **excluye la UE, Reino Unido, Corea del Sur y EE. UU.** — y el mismo repositorio
+documenta `scripts/build-portable.ps1 -ExcludeVideoClips`, que **produce un entregable Apache-2.0
+limpio**. ⇒ **La tendencia es que la cadena de suministro de un agente multimodal se parte en dos
+artefactos con geografías distintas salidos del mismo árbol.** 🔴 **La restricción de NO ENTRENAR
+(Sección V.3) sobre los `12` WAV no tiene interruptor.**
+
+## T459 — La brecha entre ADOPCIÓN y GOBERNANZA es el patrón regional dominante, y LATAM la tiene medida
+
+**`92 %` de los estudiantes universitarios latinoamericanos usa IA con regularidad y `67 %` al menos
+semanalmente** (AI in Higher Education LATAM Survey 2026, citada en IFE Conference 2026), **frente a
+sólo `30 %` de universidades con política publicada.** El mismo patrón aparece en Norteamérica
+—distritos fijando reglas por su cuenta mientras el nivel federal da poca guía de compra— y en
+EMEA, donde **la adopción del marco AILit queda a criterio de cada Estado miembro.**
+⇒ 📌 **No es una brecha de tecnología: es de gobernanza, y es la MISMA en las cuatro regiones.
+Es la oportunidad de servicio más transversal que ha medido esta KB.**
+🔴 **Ninguna de estas cifras está verificada en fuente primaria (`G1119-3`): ver `T464`.**
+
+## T460 — Norteamérica: la regla vive en los ESTADOS y trae PLAZO
+
+Cerca de **`100` proyectos de ley estatales** este año tocan directamente el uso de IA por
+estudiantes en K-12. **Illinois obliga a su consejo estatal a publicar guía para distritos y docentes
+antes del `1 de julio de 2026`**; Ohio tiene mandato para julio de 2026 y **Columbus City Schools ya
+adoptó su política por delante del plazo**; el Departamento de Educación de Nueva York publicó guía
+preliminar. **Órdenes ejecutivas federales de 2025 a principios de 2026 crearon un marco nacional y
+un grupo de trabajo para instrucción en IA en K-12.**
+⇒ **La oportunidad con fecha sigue siendo subnacional, y el plazo es el gancho comercial.**
+
+## T461 — EMEA: la única obligación SUPRANACIONAL del plano, más un marco de competencias
+
+**El AI Act de la UE es el marco vinculante**, y bajo él los centros responden de auditar el uso de
+IA. Encima se ha publicado el **EU–OECD Joint Partnership AI Literacy Framework (AILit), junio de
+2026: `4` dominios y `19` competencias, en las `24` lenguas de la UE**, con **adopción a criterio de
+cada Estado miembro** ⇒ ritmo desigual. El **Consejo de Europa lanzó un comité de expertos** sobre
+gobernanza de IA y EdTech y lo llevó a **Bett UK 2026**. Eurydice publicó **«Digital education at
+school in Europe 2026»**. **Lituania por encima de la media europea en uso; España sin regulación
+nacional específica de aula.**
+
+## T462 — 🥇 Oriente Medio ENTRA en el censo con un instrumento concreto, y `G1118-6` se cierra A MEDIAS
+
+🟢 **Por primera vez en varios pases hay un hallazgo de Oriente Medio que no es una laguna: el
+Ministerio de Educación de los EAU introdujo `25` prohibiciones de IA generativa en los colegios en
+febrero de 2026.** Se le suma, fuera de la UE pero dentro de EMEA, **el estándar de seguridad de IA
+generativa para colegios del Reino Unido, de enero de 2026.**
+🔴 **África NO entra: el único resultado específico sigue siendo un documento de capacitación de la
+UE con una sección sobre «key players in AIED in Africa», y su contenido NO se pudo abrir
+(`G1119-3`).** ⇒ **`G1118-6` pasa de «África y Oriente Medio casi vacíos» a «África vacía, Oriente
+Medio con `1` instrumento». «EMEA» en esta KB sigue significando sobre todo Europa, y ahora se sabe
+por cuál de las dos mitades.** **El umbral del sobre (`≥ 2` hallazgos citables) NO se alcanza: hay
+`1`.**
+
+## T463 — APAC: el techo no es la política, es la INFRAESTRUCTURA
+
+En una encuesta de universidades asiáticas, **sólo el `44 %` declaró tener acceso a red 5G** y la
+**adopción de tutor virtual fue del `30 %`** en la cohorte. APAC es a la vez **el mayor mercado
+regional de EdTech** (East Asia dominante en 2025, China el mayor volumen por país, India el de mayor
+crecimiento) **y el que compra por MINISTERIO**: los proveedores que venden a ministerios e
+instituciones rinden por encima de los que venden a estudiantes sueltos, y **BCG señala la falta de
+alineamiento entre ministerios como barrera principal.** **Ipsos Education Monitor 2026: menor apoyo
+a prohibir la IA en los mercados asiáticos examinados.**
+🔴 **Las cifras de cuota de mercado proceden de material de investigación comercial (Ken Research,
+Arizton) y NO están verificadas en primaria.**
+
+## T464 — 🔴 La cifra de mercado de IA educativa sigue NO CITABLE — SEXTO pase — pero este pase CIERRA la laguna en vez de prometerla otra vez
+
+Recuperado por búsqueda, **con atribución pegada y SIN conciliar**: Grand View Research **`8,3` mil M
+USD (2025) → `57,2` mil M (2033)**; otra estimación **`7,57` mil M (2025) → `>112` mil M (2034)`**;
+Ken Research **sólo EE. UU., `3,28` mil M (2025) → `15,25` mil M (2031)**. **Adopción: Microsoft
+(2025) da `86 %` de organizaciones educativas usando IA generativa; otra fuente, `~54 %` de
+estudiantes usándola semanalmente.**
+🔴 **Dispersión del año base `8,3` vs `7,57` ≈ `1,10×` (estrecha); la del HORIZONTE sigue siendo la
+que descalifica (`57,2` en 2033 frente a `>112` en 2034).** Coherente con `62-L5` de `technology`:
+**la dispersión es propiedad del HORIZONTE, no de la fuente.**
+🟢 **Y lo que cambia hoy: `G1118-5` se CIERRA EN NEGATIVO POR CANAL, medido con DOS operadores
+independientes, no prometido.** `curl` devuelve `000` para `oecd.org`, `unesco.org`,
+`education.ec.europa.eu`, `iadb.org` **Y TAMBIÉN para un dominio inventado de control** ⇒ cero bits.
+`WebFetch` devuelve `ENOTFOUND` para `education.ec.europa.eu` y `www.coe.int`. **La causa es la lista
+de dominios permitidos de esta sesión, NO las instituciones.**
+⇒ 📌 **`81-L10`: esto deja de ser una laguna de investigación y pasa a ser un LÍMITE DEL ENTORNO, y
+se propone reclasificarlo como tal —igual que `technology` 62 hizo con `G60-6`—. Prometer
+verificación en primaria un séptimo pase sería deshonesto: NO SE PUEDE desde aquí, y ahora está
+medido con control negativo.**
+
+## §304 — Balance de método del pase 81
+
+🔵 **Se pagaron `3` de las `5` nominaciones del `p1118` (`1`, `3`, `4`/`5`) y se declaró en el sobre
+que la `2` (`G1118-7`, censo de `25` árboles) NO se intentaría — por coste de disco.**
+🔴 **Y el propio pase midió que ese argumento de coste era falso (`81-L5`): con
+`--filter=blob:none --no-checkout` la lectura dirigida de `25` árboles cuesta decenas de MB, no
+`5,6 GB`. Se declara la incoherencia en vez de esconderla: la decisión fue correcta con la
+información del sobre y quedó obsoleta DENTRO del mismo pase.**
+
+🎯 **Marcador del sobre: `3` aciertos · `4` parciales · `3` fallos declarados.**
+🟢 **`81-P1` (la central) ACIERTO:** `1` de `20` con cláusula territorial ⇒ **SINGLETON**, el umbral
+declarado se respeta y `80-L3` NO se generaliza.
+🟢 **`81-P6` ACIERTO:** las `4` regiones dan material y África sigue casi vacía.
+🟢 **`81-P9` ACIERTO:** puntero parado y serie de ruido falseada, otra vez.
+🟡 **`81-P2` PARCIAL por DEFECTO DEL SOBRE, no del mundo:** predijo «`≤ 6` de `20` embarcan assets
+generativos» **sin fijar el corte**. Con `≥ 1` asset son **`18` de `20`**; con `≥ 50` son **`5` de
+`20`**. **Se publican los dos y se declara el sobre MAL ESPECIFICADO: una predicción sin unidad no
+es puntuable, y colgarse del corte que conviene después es exactamente la trampa que el sobre
+existe para impedir.**
+🟡 **`81-P3` PARCIAL:** acierta que aparecería un incumplidor; **falla el MECANISMO** (predijo `CRLF`;
+fue UTF-8 multibyte y una línea de copyright añadida).
+🟡 **`81-P5` PARCIAL con la mitad central REFUTADA:** predijo que NO se podría datar ⇒ **se dató**.
+Y del mecanismo acierta sólo a medias: hay línea de copyright, pero **rellenando el marcador del
+apéndice (normal), no antepuesta**, y la anomalía real es **una frase SUSTITUIDA**.
+🟡 **`81-P4` PARCIAL:** acierta que `≥ 3` de `4` dominios no darían `200`; **falla la lectura**,
+porque `0` de `4` dieron `200` **y el control inventado tampoco** ⇒ no se midió el canal, se midió
+el bloqueo.
+🔴 **`81-P7` FALLO:** predijo `2`–`4` agentes nuevos; salieron **`0`** en la cabeza y `1` al bajar a
+la posición `40`.
+🔴 **`81-P8` FALLO:** predijo `1`–`5` de `20` sin licencia; fueron **`0`**.
+🔴 **`81-P10` — se cumple, pero NO se apunta como acierto:** era una predicción de higiene sobre el
+trabajo de uno mismo, y acertar en ella no informa de nada. **Se marca NO PUNTUABLE.**
