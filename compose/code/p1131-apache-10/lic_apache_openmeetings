@@ -1,0 +1,600 @@
+Apache OpenMeetings License:
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0
+
+======================================================================================================================
+
+Following components are direct work from the Apache OpenMeetings project:
+
+======================================================================================================================
+
+admin.bat
+admin.sh
+network_test.sh
+webapps/openmeetings/data/conf/om_ldap.cfg
+webapps/openmeetings/css/*.css
+
+webapps/openmeetings/docs/*
+webapps/openmeetings/languages/*
+webapps/openmeetings/public/**
+
+webapps/openmeetings/WEB-INF/classes/**
+webapps/openmeetings/WEB-INF/web.xml
+
+webapps/openmeetings/WEB-INF/lib/openmeetings-*.jar
+
+webapps/openmeetings/screenshare/icon.*
+webapps/openmeetings/screenshare/splashicon.*
+======================================================================================================================
+
+Further those components are either itself or derivate work from
+projects licensed under the Apache License 2.0:
+
+======================================================================================================================
+
+bin/*
+conf/*
+webapps/ROOT/index.html
+lib/*
+
+======================================================================================================================
+
+
+APACHE OPENMEETINGS THIRD-PARTY DEPENDENCIES:
+
+Apache OpenMeetings includes a number of third-party dependencies with separate copyright notices
+and license terms. Your use of these subcomponents is subject to the terms and
+conditions of the following licenses.
+
+======================================================================================================================
+
+
+    (CC-BY-4.0 AND OFL-1.1 AND MIT)
+
+        * Font Awesome (org.webjars:font-awesome:7.3.0 - https://www.webjars.org)
+
+    0BSD
+
+        * XZ for Java (org.tukaani:xz:1.12 - https://tukaani.org/xz/java.html)
+
+    BSD-2-Clause
+
+        * commonmark-java core (org.commonmark:commonmark:0.33.0 - https://github.com/commonmark/commonmark-java/commonmark)
+        * commonmark-java extension for strikethrough (org.commonmark:commonmark-ext-gfm-strikethrough:0.33.0 - https://github.com/commonmark/commonmark-java/commonmark-ext-gfm-strikethrough)
+        * commonmark-java extension for tables (org.commonmark:commonmark-ext-gfm-tables:0.33.0 - https://github.com/commonmark/commonmark-java/commonmark-ext-gfm-tables)
+        * PostgreSQL JDBC Driver (org.postgresql:postgresql:42.7.15 - https://jdbc.postgresql.org)
+
+    CDDL, v1.0, LGPL, v2.1 or later
+
+        * JHighlight (org.codelibs:jhighlight:2.0.0 - https://github.com/codelibs/jhighlight)
+
+    CPL
+
+        * WSDL4J (wsdl4j:wsdl4j:1.6.3 - http://sf.net/projects/wsdl4j)
+
+    Eclipse Distribution License - v 1.0
+
+        * Angus Activation Registries (org.eclipse.angus:angus-activation:2.0.3 - https://github.com/eclipse-ee4j/angus-activation/angus-activation)
+        * istack common utility code runtime (com.sun.istack:istack-commons-runtime:4.1.3 - https://projects.eclipse.org/projects/ee4j/istack-commons/istack-commons-runtime)
+        * Jakarta Activation API (jakarta.activation:jakarta.activation-api:2.1.4 - https://github.com/jakartaee/jaf-api)
+        * Jakarta SOAP with Attachments API (jakarta.xml.soap:jakarta.xml.soap-api:3.0.2 - https://github.com/jakartaee/saaj-api)
+        * Jakarta XML Binding API (jakarta.xml.bind:jakarta.xml.bind-api:4.0.4 - https://github.com/jakartaee/jaxb-api/jakarta.xml.bind-api)
+        * Jakarta XML Binding API (jakarta.xml.bind:jakarta.xml.bind-api:4.0.5 - https://github.com/jakartaee/jaxb-api/jakarta.xml.bind-api)
+        * Jakarta XML Binding API (jakarta.xml.bind:jakarta.xml.bind-api:4.0.6 - https://github.com/jakartaee/jaxb-api/jakarta.xml.bind-api)
+        * Jakarta XML Web Services API (jakarta.xml.ws:jakarta.xml.ws-api:4.0.3 - https://github.com/jakartaee/jax-ws-api)
+        * JAXB Core (org.glassfish.jaxb:jaxb-core:4.0.10 - https://eclipse-ee4j.github.io/jaxb-ri/)
+        * JAXB Runtime (org.glassfish.jaxb:jaxb-runtime:4.0.10 - https://eclipse-ee4j.github.io/jaxb-ri/)
+        * TXW2 Runtime (org.glassfish.jaxb:txw2:4.0.10 - https://eclipse-ee4j.github.io/jaxb-ri/)
+
+    Eclipse Public License, Version 1.0
+
+        * H2 Database Engine (com.h2database:h2:2.6.260 - https://h2database.com)
+
+    Eclipse Public License v2.0
+
+        * Angus Mail Provider (org.eclipse.angus:angus-mail:2.0.5 - http://eclipse-ee4j.github.io/angus-mail/angus-mail)
+        * AspectJ Tools (Compiler) (org.aspectj:aspectjtools:1.9.27 - https://www.eclipse.org/aspectj/)
+        * jakarta.transaction API (jakarta.transaction:jakarta.transaction-api:2.0.1 - https://projects.eclipse.org/projects/ee4j.jta)
+        * Jakarta Annotations API (jakarta.annotation:jakarta.annotation-api:3.0.0 - https://projects.eclipse.org/projects/ee4j.ca)
+        * Jakarta Mail API (jakarta.mail:jakarta.mail-api:2.1.5 - https://projects.eclipse.org/projects/ee4j/jakarta.mail-api)
+        * Jakarta Messaging API (jakarta.jms:jakarta.jms-api:3.1.0 - https://projects.eclipse.org/projects/ee4j.jms)
+        * Jakarta Persistence API (jakarta.persistence:jakarta.persistence-api:3.2.0 - https://github.com/jakartaee/persistence)
+        * Jakarta RESTful WS API (jakarta.ws.rs:jakarta.ws.rs-api:4.0.0 - https://github.com/jakartaee/rest/jakarta.ws.rs-api)
+        * JUnit Jupiter API (org.junit.jupiter:junit-jupiter-api:6.1.3 - https://junit.org/)
+        * JUnit Platform Commons (org.junit.platform:junit-platform-commons:6.1.3 - https://junit.org/)
+        * Logback Classic Module (ch.qos.logback:logback-classic:1.6.10 - http://logback.qos.ch/logback-classic)
+        * Logback Core Module (ch.qos.logback:logback-core:1.6.10 - http://logback.qos.ch/logback-core)
+
+    iCal4j - License
+
+        * ical4j (org.mnode.ical4j:ical4j:4.5.1 - http://ical4j.github.io)
+
+    Indiana University Extreme! Lab Software License
+
+        * MXParser (io.github.x-stream:mxparser:1.2.2 - http://x-stream.github.io/mxparser)
+
+    MIT License
+
+        * @eonasdan/tempus-dominus (org.webjars.npm:eonasdan__tempus-dominus:6.10.4 - https://www.webjars.org)
+        * @fullcalendar/bootstrap5 (org.webjars.npm:fullcalendar__bootstrap5:7.1.5 - https://www.webjars.org)
+        * @fullcalendar/core (org.webjars.npm:fullcalendar__core:7.1.5 - https://www.webjars.org)
+        * @fullcalendar/google-calendar (org.webjars.npm:fullcalendar__google-calendar:7.1.5 - https://www.webjars.org)
+        * @full-ui/headless-calendar (org.webjars.npm:full-ui__headless-calendar:7.1.5 - https://www.webjars.org)
+        * @popperjs/core (org.webjars.npm:popperjs__core:2.11.8 - https://www.webjars.org)
+        * @splidejs/splide (org.webjars.npm:splidejs__splide:4.1.4 - https://www.webjars.org)
+        * @types/bootstrap (org.webjars.npm:types__bootstrap:5.2.11 - https://www.webjars.org)
+        * Animate.css (org.webjars:animate.css:3.7.2 - http://webjars.org)
+        * animejs (org.webjars.npm:animejs:3.2.2 - https://www.webjars.org)
+        * bootstrap (org.webjars.npm:bootstrap:5.3.9 - https://www.webjars.org)
+        * bootstrap-select (org.webjars.npm:bootstrap-select:1.14.0-beta3 - https://www.webjars.org)
+        * Bouncy Castle ASN.1 Extension and Utility APIs (org.bouncycastle:bcutil-jdk18on:1.87 - https://www.bouncycastle.org/download/bouncy-castle-java/)
+        * Bouncy Castle JavaMail Jakarta S/MIME APIs (org.bouncycastle:bcjmail-jdk18on:1.87 - https://www.bouncycastle.org/download/bouncy-castle-java/)
+        * Bouncy Castle PKIX, CMS, EAC, TSP, PKCS, OCSP, CMP, and CRMF APIs (org.bouncycastle:bcpkix-jdk18on:1.87 - https://www.bouncycastle.org/download/bouncy-castle-java/)
+        * Bouncy Castle Provider (org.bouncycastle:bcprov-jdk18on:1.87 - https://www.bouncycastle.org/download/bouncy-castle-java/)
+        * Checker Qual (org.checkerframework:checker-qual:3.55.1 - https://checkerframework.org/)
+        * dd-plist (com.googlecode.plist:dd-plist:1.31 - http://www.github.com/3breadt/dd-plist)
+        * dev.samstevens.totp:totp (dev.samstevens.totp:totp:1.7.1 - https://github.com/samdjstevens/java-totp/totp)
+        * fullcalendar (org.webjars.npm:fullcalendar:7.1.5 - https://www.webjars.org)
+        * inputmask (org.webjars.npm:inputmask:5.0.10 - https://www.webjars.org)
+        * JCL 1.2 implemented over SLF4J (org.slf4j:jcl-over-slf4j:1.7.27 - http://www.slf4j.org)
+        * jQuery++ (org.webjars:jquerypp:1.0.1 - http://webjars.org)
+        * jquery-ui-touch-punch.js (org.webjars:jquery-ui-touch-punch:0.2.3-2 - http://webjars.org)
+        * js-cookie (org.webjars.npm:js-cookie:3.0.8 - https://www.webjars.org)
+        * jsoup Java HTML Parser (org.jsoup:jsoup:1.24.1 - https://jsoup.org/)
+        * just-validate (org.webjars.npm:just-validate:4.3.0 - https://www.webjars.org)
+        * lodash.merge (org.webjars.npm:lodash.merge:4.6.2 - http://webjars.org)
+        * Microsoft JDBC Driver for SQL Server (com.microsoft.sqlserver:mssql-jdbc:13.6.3.jre11 - https://github.com/Microsoft/mssql-jdbc)
+        * minimasonry (org.webjars.npm:minimasonry:1.3.2 - https://www.webjars.org)
+        * Modernizr (org.webjars:modernizr:2.8.3-1 - http://webjars.org)
+        * moment (org.webjars.npm:moment:2.31.0 - https://www.webjars.org)
+        * org.brotli:dec (org.brotli:dec:0.1.2 - http://brotli.org/dec)
+        * org.danekja.jdk-serializable-functional (org.danekja:jdk-serializable-functional:1.9.0 - https://github.com/danekja/jdk-serializable-functional)
+        * progressbar.js (org.webjars.npm:progressbar.js:1.1.1 - https://www.webjars.org)
+        * select2 (org.webjars.npm:select2:4.2.0 - https://www.webjars.org)
+        * select2-bootstrap-5-theme (org.webjars.npm:select2-bootstrap-5-theme:1.3.0 - https://www.webjars.org)
+        * shifty (org.webjars.npm:shifty:2.20.4 - https://www.webjars.org)
+        * SLF4J API Module (org.slf4j:slf4j-api:2.0.20 - http://www.slf4j.org)
+        * spin.js (org.webjars:spin-js:2.1.0 - http://webjars.org)
+        * summernote (org.webjars.npm:summernote:0.9.1 - https://www.webjars.org)
+        * Tempus Dominus Bootstrap 4 (org.webjars:tempusdominus-bootstrap-4:5.39.0 - http://webjars.org)
+        * typeahead.js (org.webjars:typeaheadjs:0.10.5-1 - http://webjars.org)
+        * uuid (org.webjars.npm:uuid:14.0.3 - https://www.webjars.org)
+        * wicketstuff-urlfragment (org.wicketstuff:wicketstuff-urlfragment:11.1.0 - https://github.com/Horsed/WicketUrlFragment/wicketstuff-urlfragment)
+
+    NOASSERTION
+
+        * jQuery UI (org.webjars:jquery-ui:1.14.2 - https://www.webjars.org)
+
+    Oracle Free Use Terms and Conditions (FUTC)
+
+        * ojdbc11 (com.oracle.database.jdbc:ojdbc11:23.26.4.0.0 - https://www.oracle.com/database/technologies/maven-central-guide.html)
+
+    Public Domain
+
+        * jain-sip-ri (javax.sip:jain-sip-ri:1.2.307 - http://code.google.com/p/jain-sip/)
+        * XML Pull Parsing API (xmlpull:xmlpull:1.1.3.1 - http://www.xmlpull.org)
+
+    The Apache Software License, Version 2.0
+
+        * Apache Commons CLI (commons-cli:commons-cli:1.11.0 - https://commons.apache.org/proper/commons-cli/)
+        * Apache Commons Codec (commons-codec:commons-codec:1.23.0 - https://commons.apache.org/proper/commons-codec/)
+        * Apache Commons Collections (org.apache.commons:commons-collections4:4.6.0 - https://commons.apache.org/proper/commons-collections/)
+        * Apache Commons Compress (org.apache.commons:commons-compress:1.28.0 - https://commons.apache.org/proper/commons-compress/)
+        * Apache Commons CSV (org.apache.commons:commons-csv:1.14.1 - https://commons.apache.org/proper/commons-csv/)
+        * Apache Commons DBCP (org.apache.commons:commons-dbcp2:2.14.0 - https://commons.apache.org/proper/commons-dbcp/)
+        * Apache Commons Exec (org.apache.commons:commons-exec:1.6.0 - https://commons.apache.org/proper/commons-exec/)
+        * Apache Commons FileUpload Core (org.apache.commons:commons-fileupload2-core:2.0.0-M5 - https://commons.apache.org/proper/commons-fileupload/commons-fileupload2-core/)
+        * Apache Commons FileUpload Jakarta Servlet 5 (org.apache.commons:commons-fileupload2-jakarta-servlet5:2.0.0-M5 - https://commons.apache.org/proper/commons-fileupload/commons-fileupload2-jakarta-servlet5/)
+        * Apache Commons IO (commons-io:commons-io:2.22.0 - https://commons.apache.org/proper/commons-io/)
+        * Apache Commons Lang (org.apache.commons:commons-lang3:3.22.0 - https://commons.apache.org/proper/commons-lang/)
+        * Apache Commons Math (org.apache.commons:commons-math3:3.6.1 - http://commons.apache.org/proper/commons-math/)
+        * Apache Commons Net (commons-net:commons-net:3.13.0 - https://commons.apache.org/proper/commons-net/)
+        * Apache Commons Pool (org.apache.commons:commons-pool2:2.13.1 - https://commons.apache.org/proper/commons-pool/)
+        * Apache Commons Secure XML (org.apache.commons:commons-secure-xml:1.1.1 - https://commons.apache.org/proper/commons-secure-xml/)
+        * Apache Commons Text (org.apache.commons:commons-text:1.15.0 - https://commons.apache.org/proper/commons-text)
+        * Apache CXF Advanced Logging Feature (org.apache.cxf:cxf-rt-features-logging:4.2.5 - https://cxf.apache.org/cxf-rt-features-logging)
+        * Apache CXF Core (org.apache.cxf:cxf-core:4.2.5 - https://cxf.apache.org)
+        * Apache CXF JAX-RS Extensions: Providers (org.apache.cxf:cxf-rt-rs-extension-providers:4.2.5 - https://cxf.apache.org)
+        * Apache CXF JAX-RS Service Description (org.apache.cxf:cxf-rt-rs-service-description:4.2.5 - https://cxf.apache.org)
+        * Apache CXF Runtime Core for WSDL (org.apache.cxf:cxf-rt-wsdl:4.2.5 - https://cxf.apache.org)
+        * Apache CXF Runtime HTTP Transport (org.apache.cxf:cxf-rt-transports-http:4.2.5 - https://cxf.apache.org)
+        * Apache CXF Runtime JAXB DataBinding (org.apache.cxf:cxf-rt-databinding-jaxb:4.2.5 - https://cxf.apache.org)
+        * Apache CXF Runtime JAX-RS Frontend (org.apache.cxf:cxf-rt-frontend-jaxrs:4.2.5 - https://cxf.apache.org)
+        * Apache CXF Runtime JAX-WS Frontend (org.apache.cxf:cxf-rt-frontend-jaxws:4.2.5 - https://cxf.apache.org)
+        * Apache CXF Runtime Security functionality (org.apache.cxf:cxf-rt-security:4.2.5 - https://cxf.apache.org)
+        * Apache CXF Runtime Simple Frontend (org.apache.cxf:cxf-rt-frontend-simple:4.2.5 - https://cxf.apache.org)
+        * Apache CXF Runtime SOAP Binding (org.apache.cxf:cxf-rt-bindings-soap:4.2.5 - https://cxf.apache.org)
+        * Apache CXF Runtime WS Addressing (org.apache.cxf:cxf-rt-ws-addr:4.2.5 - https://cxf.apache.org)
+        * Apache CXF Runtime WS Policy (org.apache.cxf:cxf-rt-ws-policy:4.2.5 - https://cxf.apache.org)
+        * Apache CXF Runtime XML Binding (org.apache.cxf:cxf-rt-bindings-xml:4.2.5 - https://cxf.apache.org)
+        * Apache Directory API All (org.apache.directory.api:api-all:2.1.9 - https://directory.apache.org/api-parent/api-all/)
+        * Apache FontBox (org.apache.pdfbox:fontbox:3.0.8 - http://pdfbox.apache.org/)
+        * Apache HttpClient (org.apache.httpcomponents:httpclient:4.5.13 - http://hc.apache.org/httpcomponents-client)
+        * Apache HttpClient (org.apache.httpcomponents.client5:httpclient5:5.5.1 - https://hc.apache.org/httpcomponents-client-5.5.x/5.5.1/httpclient5/)
+        * Apache HttpClient Fluent (org.apache.httpcomponents.client5:httpclient5-fluent:5.5.1 - https://hc.apache.org/httpcomponents-client-5.5.x/5.5.1/httpclient5-fluent/)
+        * Apache HttpComponents Core HTTP/1.1 (org.apache.httpcomponents.core5:httpcore5:5.3.6 - https://hc.apache.org/httpcomponents-core-5.3.x/5.3.6/httpcore5/)
+        * Apache HttpComponents Core HTTP/2 (org.apache.httpcomponents.core5:httpcore5-h2:5.3.6 - https://hc.apache.org/httpcomponents-core-5.3.x/5.3.6/httpcore5-h2/)
+        * Apache HttpCore (org.apache.httpcomponents:httpcore:4.4.13 - http://hc.apache.org/httpcomponents-core-ga)
+        * Apache James :: Mime4j :: Core (org.apache.james:apache-mime4j-core:0.8.15 - http://james.apache.org/mime4j/apache-mime4j-core)
+        * Apache James :: Mime4j :: DOM (org.apache.james:apache-mime4j-dom:0.8.15 - http://james.apache.org/mime4j/apache-mime4j-dom)
+        * Apache Log4j API (org.apache.logging.log4j:log4j-api:2.25.4 - https://logging.apache.org/log4j/2.x/)
+        * Apache Log4j API (org.apache.logging.log4j:log4j-api:2.26.1 - https://logging.apache.org/log4j/2.x/)
+        * Apache Log4j Core (org.apache.logging.log4j:log4j-core:2.25.4 - https://logging.apache.org/log4j/2.x/)
+        * Apache MINA Core (org.apache.mina:mina-core:2.2.3 - https://mina.apache.org/mina-core/)
+        * Apache MINA Core (org.apache.mina:mina-core:2.2.9 - https://mina.apache.org/mina-core/)
+        * Apache Neethi (org.apache.neethi:neethi:3.2.4 - https://ws.apache.org/neethi/)
+        * Apache PDFBox (org.apache.pdfbox:pdfbox:3.0.8 - https://www.apache.org/pdfbox-parent/pdfbox/)
+        * Apache PDFBox io (org.apache.pdfbox:pdfbox-io:3.0.8 - https://www.apache.org/pdfbox-parent/pdfbox-io/)
+        * Apache PDFBox tools (org.apache.pdfbox:pdfbox-tools:3.0.8 - https://www.apache.org/pdfbox-parent/pdfbox-tools/)
+        * Apache POI (org.apache.poi:poi-scratchpad:6.0.0 - https://poi.apache.org/)
+        * Apache POI - API based on OPC and OOXML schemas (org.apache.poi:poi-ooxml:6.0.0 - https://poi.apache.org/)
+        * Apache POI - Common (org.apache.poi:poi:6.0.0 - https://poi.apache.org/)
+        * Apache ServiceMix :: Bundles :: dom4j (org.apache.servicemix.bundles:org.apache.servicemix.bundles.dom4j:2.1.4_1 - http://servicemix.apache.org/bundles-pom/org.apache.servicemix.bundles.dom4j/)
+        * Apache ServiceMix :: Bundles :: xpp3 (org.apache.servicemix.bundles:org.apache.servicemix.bundles.xpp3:1.1.4c_7 - http://servicemix.apache.org/bundles-pom/org.apache.servicemix.bundles.xpp3/)
+        * Apache Tika Apple parser module (org.apache.tika:tika-parser-apple-module:4.3.0 - https://tika.apache.org/tika-parser-apple-module/)
+        * Apache Tika audiovideo parser module (org.apache.tika:tika-parser-audiovideo-module:4.3.0 - https://tika.apache.org/tika-parser-audiovideo-module/)
+        * Apache Tika cad parser module (org.apache.tika:tika-parser-cad-module:4.3.0 - https://tika.apache.org/tika-parser-cad-module/)
+        * Apache Tika code parser module (org.apache.tika:tika-parser-code-module:4.3.0 - https://tika.apache.org/tika-parser-code-module/)
+        * Apache Tika core (org.apache.tika:tika-core:4.3.0 - https://tika.apache.org/)
+        * Apache Tika crypto parser module (org.apache.tika:tika-parser-crypto-module:4.3.0 - https://tika.apache.org/tika-parser-crypto-module/)
+        * Apache Tika data URI commons (org.apache.tika:tika-parser-datauri-commons:4.3.0 - https://tika.apache.org/tika-parser-datauri-commons/)
+        * Apache Tika digest commons (org.apache.tika:tika-parser-digest-commons:4.3.0 - https://tika.apache.org/tika-parser-digest-commons/)
+        * Apache Tika font parser module (org.apache.tika:tika-parser-font-module:4.3.0 - https://tika.apache.org/tika-parser-font-module/)
+        * Apache Tika HTML encoding detector (org.apache.tika:tika-encoding-detector-html:4.3.0 - https://tika.apache.org/tika-encoding-detectors/tika-encoding-detector-html/)
+        * Apache Tika html parser module (org.apache.tika:tika-parser-html-module:4.3.0 - https://tika.apache.org/tika-parser-html-module/)
+        * Apache Tika image parser module (org.apache.tika:tika-parser-image-module:4.3.0 - https://tika.apache.org/tika-parser-image-module/)
+        * Apache Tika mail parser module (org.apache.tika:tika-parser-mail-module:4.3.0 - https://tika.apache.org/tika-parser-mail-module/)
+        * Apache Tika Microsoft parser module (org.apache.tika:tika-parser-microsoft-module:4.3.0 - https://tika.apache.org/tika-parser-microsoft-module/)
+        * Apache Tika miscellaneous office format parser module (org.apache.tika:tika-parser-miscoffice-module:4.3.0 - https://tika.apache.org/tika-parser-miscoffice-module/)
+        * Apache Tika ML charset encoding detector (org.apache.tika:tika-encoding-detector-mojibuster:4.3.0 - https://tika.apache.org/tika-encoding-detectors/tika-encoding-detector-mojibuster/)
+        * Apache Tika ML core (no Tika dependencies) (org.apache.tika:tika-ml-core:4.3.0 - https://tika.apache.org/tika-ml-core/)
+        * Apache Tika ML junk detector — runtime and training tools (org.apache.tika:tika-ml-junkdetect:4.3.0 - https://tika.apache.org/tika-ml-junkdetect/)
+        * Apache Tika news parser module (org.apache.tika:tika-parser-news-module:4.3.0 - https://tika.apache.org/tika-parser-news-module/)
+        * Apache Tika OCR parser module (org.apache.tika:tika-parser-ocr-module:4.3.0 - https://tika.apache.org/tika-parser-ocr-module/)
+        * Apache Tika package parser module (org.apache.tika:tika-parser-pkg-module:4.3.0 - https://tika.apache.org/tika-parser-pkg-module/)
+        * Apache Tika PDF parser module (org.apache.tika:tika-parser-pdf-module:4.3.0 - https://tika.apache.org/tika-parser-pdf-module/)
+        * Apache Tika readability (org.apache.tika:tika-readability:4.3.0 - https://tika.apache.org/tika-readability/)
+        * Apache Tika serialization (org.apache.tika:tika-serialization:4.3.0 - https://tika.apache.org)
+        * Apache Tika standard parser package (org.apache.tika:tika-parsers-standard-package:4.3.0 - https://tika.apache.org/tika-parsers/tika-parsers-standard/tika-parsers-standard-package/)
+        * Apache Tika text parser module (org.apache.tika:tika-parser-text-module:4.3.0 - https://tika.apache.org/tika-parser-text-module/)
+        * Apache Tika WARC parser module (org.apache.tika:tika-parser-webarchive-module:4.3.0 - https://tika.apache.org/tika-parser-webarchive-module/)
+        * Apache Tika XML parser module (org.apache.tika:tika-parser-xml-module:4.3.0 - https://tika.apache.org/tika-parser-xml-module/)
+        * Apache Tika XMP commons (org.apache.tika:tika-parser-xmp-commons:4.3.0 - https://tika.apache.org/tika-parser-xmp-commons/)
+        * Apache Tika ZIP commons (org.apache.tika:tika-parser-zip-commons:4.3.0 - https://tika.apache.org/tika-parser-zip-commons/)
+        * Apache Wicket IPageStore Common (org.wicketstuff:wicketstuff-datastore-common:11.1.0 - http://wicketstuff.org/datastores-parent/wicketstuff-datastore-common)
+        * Apache Wicket IPageStore Hazelcast (org.wicketstuff:wicketstuff-datastore-hazelcast:11.1.0 - http://wicketstuff.org/datastores-parent/wicketstuff-datastore-hazelcast)
+        * Apache XBean :: ASM shaded (repackaged) (org.apache.xbean:xbean-asm9-shaded:5.0.0 - http://geronimo.apache.org/maven/xbean/5.0.0/xbean-asm9-shaded)
+        * Asterisk-Java (org.asteriskjava:asterisk-java:3.42.2 - https://github.com/asterisk-java/asterisk-java)
+        * bootstrap-core (de.agilecoders.wicket:wicket-bootstrap-core:8.0.2 - https://github.com/martin-g/wicket-bootstrap/wicket-bootstrap-core)
+        * bootstrap-extensions (de.agilecoders.wicket:wicket-bootstrap-extensions:8.0.2 - https://github.com/martin-g/wicket-bootstrap/wicket-bootstrap-extensions)
+        * bootstrap-themes (de.agilecoders.wicket:wicket-bootstrap-themes:8.0.2 - https://github.com/martin-g/wicket-bootstrap/wicket-bootstrap-themes)
+        * Byte Buddy (without dependencies) (net.bytebuddy:byte-buddy:1.18.17 - https://bytebuddy.net/byte-buddy)
+        * Caffeine cache (com.github.ben-manes.caffeine:caffeine:2.9.3 - https://github.com/ben-manes/caffeine)
+        * CalDav4j (com.github.caldav4j:caldav4j:1.0.5 - https://github.com/caldav4j/caldav4j.git)
+        * com.drewnoakes:metadata-extractor (com.drewnoakes:metadata-extractor:2.22.0 - https://drewnoakes.com/code/exif/)
+        * core (org.kurento:kms-api-core:7.3.0 - https://kurento.openvidu.io/)
+        * elements (org.kurento:kms-api-elements:7.3.0 - https://kurento.openvidu.io/)
+        * error-prone annotations (com.google.errorprone:error_prone_annotations:2.41.0 - https://errorprone.info/error_prone_annotations)
+        * error-prone annotations (com.google.errorprone:error_prone_annotations:2.50.0 - https://errorprone.info/error_prone_annotations)
+        * filters (org.kurento:kms-api-filters:7.3.0 - https://kurento.openvidu.io/)
+        * FindBugs-jsr305 (com.google.code.findbugs:jsr305:3.0.2 - http://findbugs.sourceforge.net/)
+        * Gson (com.google.code.gson:gson:2.14.0 - https://github.com/google/gson)
+        * Gson (com.google.code.gson:gson:2.15.0 - https://github.com/google/gson)
+        * Guava: Google Core Libraries for Java (com.google.guava:guava:33.5.0-jre - https://github.com/google/guava)
+        * Guava InternalFutureFailureAccess and InternalFutures (com.google.guava:failureaccess:1.0.3 - https://github.com/google/guava/failureaccess)
+        * Guava ListenableFuture only (com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava - https://github.com/google/guava/listenablefuture)
+        * hazelcast (com.hazelcast:hazelcast:5.7.0 - http://www.hazelcast.com/hazelcast/)
+        * J2ObjC Annotations (com.google.j2objc:j2objc-annotations:3.1 - https://github.com/google/j2objc/)
+        * Jackcess (com.healthmarketscience.jackcess:jackcess:5.0.4 - https://jackcess.sourceforge.io)
+        * Jackcess Encrypt (com.healthmarketscience.jackcess:jackcess-encrypt:5.0.2 - http://jackcessencrypt.sf.net)
+        * Jackson-annotations (com.fasterxml.jackson.core:jackson-annotations:2.23 - https://github.com/FasterXML/jackson)
+        * Jackson-core (com.fasterxml.jackson.core:jackson-core:2.23.0 - https://github.com/FasterXML/jackson-core)
+        * Jackson-core (tools.jackson.core:jackson-core:3.3.0 - https://github.com/FasterXML/jackson-core)
+        * jackson-databind (com.fasterxml.jackson.core:jackson-databind:2.23.0 - https://github.com/FasterXML/jackson)
+        * jackson-databind (tools.jackson.core:jackson-databind:3.3.0 - https://github.com/FasterXML/jackson)
+        * Jakarta Dependency Injection (jakarta.inject:jakarta.inject-api:2.0.1.MR - https://github.com/eclipse-ee4j/injection-api)
+        * Jasney Bootstrap Extensions (org.webjars:jasny-bootstrap:3.1.3-2 - http://webjars.org)
+        * java-libpst (com.pff:java-libpst:0.9.3 - https://github.com/rjohnsondev/java-libpst)
+        * Java Runtime Interface Definition Library (org.openoffice:ridl:4.1.2 - https://wiki.openoffice.org/wiki/Uno)
+        * Javassist (org.javassist:javassist:3.28.0-GA - http://www.javassist.org/)
+        * Java Uno Helper (org.openoffice:juh:4.1.2 - https://wiki.openoffice.org/wiki/Uno)
+        * Java Uno RunTime (org.openoffice:jurt:4.1.2 - https://wiki.openoffice.org/wiki/Uno)
+        * javax.inject (javax.inject:javax.inject:1 - http://code.google.com/p/atinject/)
+        * JCL 1.2 implemented over SLF4J (org.slf4j:jcl-over-slf4j:2.0.20 - http://www.slf4j.org)
+        * jcommander (com.beust:jcommander:1.72 - http://jcommander.org)
+        * JDOM (org.jdom:jdom2:2.0.6.1 - http://www.jdom.org)
+        * Jettison (org.codehaus.jettison:jettison:1.5.8 - https://github.com/jettison-json/jettison)
+        * JODConverter Core (org.jodconverter:jodconverter-core:5.1.1 - https://github.com/jodconverter/jodconverter/)
+        * JODConverter Local (org.jodconverter:jodconverter-local:5.1.1 - https://github.com/jodconverter/jodconverter/)
+        * JSpecify annotations (org.jspecify:jspecify:1.0.0 - http://jspecify.org/)
+        * JSpecify annotations (org.jspecify:jspecify:1.0.1 - https://jspecify.dev/)
+        * jwarc (org.netpreserve:jwarc:0.37.0 - https://github.com/iipc/jwarc)
+        * Kurento Client (org.kurento:kurento-client:7.3.0 - https://kurento.openvidu.io/)
+        * Kurento Common utils (org.kurento:kurento-commons:7.3.0 - https://kurento.openvidu.io/kurento-commons/)
+        * Kurento JSON-RPC Client (org.kurento:kurento-jsonrpc-client:7.3.0 - https://kurento.openvidu.io/kurento-jsonrpc/kurento-jsonrpc-client/)
+        * library (de.agilecoders.wicket.webjars:wicket-webjars:5.0.1 - https://github.com/l0rdn1kk0n/wicket-webjars/wicket-webjars)
+        * Log4j Implemented Over SLF4J (org.slf4j:log4j-over-slf4j:2.0.20 - http://www.slf4j.org)
+        * micrometer-commons (io.micrometer:micrometer-commons:1.18.1 - https://github.com/micrometer-metrics/micrometer)
+        * micrometer-observation (io.micrometer:micrometer-observation:1.18.1 - https://github.com/micrometer-metrics/micrometer)
+        * Netty/Buffer (io.netty:netty-buffer:4.2.7.Final - https://netty.io/netty-buffer/)
+        * Netty/Codec/Base (io.netty:netty-codec-base:4.2.7.Final - https://netty.io/netty-codec-base/)
+        * Netty/Codec/Compression (io.netty:netty-codec-compression:4.2.7.Final - https://netty.io/netty-codec-compression/)
+        * Netty/Codec/HTTP (io.netty:netty-codec-http:4.2.7.Final - https://netty.io/netty-codec-http/)
+        * Netty/Codec/Socks (io.netty:netty-codec-socks:4.2.7.Final - https://netty.io/netty-codec-socks/)
+        * Netty/Common (io.netty:netty-common:4.2.7.Final - https://netty.io/netty-common/)
+        * Netty/Handler/Proxy (io.netty:netty-handler-proxy:4.2.7.Final - https://netty.io/netty-handler-proxy/)
+        * Netty/Handler (io.netty:netty-handler:4.2.7.Final - https://netty.io/netty-handler/)
+        * Netty/Resolver (io.netty:netty-resolver:4.2.7.Final - https://netty.io/netty-resolver/)
+        * Netty/Transport/Native/Unix/Common (io.netty:netty-transport-native-unix-common:4.2.7.Final - https://netty.io/netty-transport-native-unix-common/)
+        * Netty/Transport (io.netty:netty-transport:4.2.7.Final - https://netty.io/netty-transport/)
+        * Ogg and Vorbis for Java, Core (org.gagravarr:vorbis-java-core:0.10 - https://github.com/Gagravarr/VorbisJava)
+        * OpenJPA Aggregate Jar (org.apache.openjpa:openjpa:4.2.0 - https://openjpa.apache.org/openjpa)
+        * Open JSON (com.github.openjson:openjson:1.0.13 - https://github.com/openjson/openjson)
+        * Openmeetings Core (org.apache.openmeetings:openmeetings-core:9.3.0-SNAPSHOT - https://openmeetings.apache.org/openmeetings-core)
+        * Openmeetings DB (org.apache.openmeetings:openmeetings-db:9.3.0-SNAPSHOT - https://openmeetings.apache.org/openmeetings-db)
+        * Openmeetings Install (org.apache.openmeetings:openmeetings-install:9.3.0-SNAPSHOT - https://openmeetings.apache.org/openmeetings-install)
+        * Openmeetings MediaServer (org.apache.openmeetings:openmeetings-mediaserver:9.3.0-SNAPSHOT - https://openmeetings.apache.org/openmeetings-mediaserver)
+        * Openmeetings Screen Sharing applet (org.apache.openmeetings:openmeetings-screenshare:9.3.0-SNAPSHOT - https://openmeetings.apache.org/openmeetings-screenshare)
+        * Openmeetings Service (org.apache.openmeetings:openmeetings-service:9.3.0-SNAPSHOT - https://openmeetings.apache.org/openmeetings-service)
+        * Openmeetings Util (org.apache.openmeetings:openmeetings-util:9.3.0-SNAPSHOT - https://openmeetings.apache.org/openmeetings-util)
+        * Openmeetings Web (org.apache.openmeetings:openmeetings-web:9.3.0-SNAPSHOT - https://openmeetings.apache.org/openmeetings-web)
+        * Openmeetings Webservices (org.apache.openmeetings:openmeetings-webservice:9.3.0-SNAPSHOT - https://openmeetings.apache.org/openmeetings-webservice)
+        * org.apiguardian:apiguardian-api (org.apiguardian:apiguardian-api:1.1.2 - https://github.com/apiguardian-team/apiguardian)
+        * org.opentest4j:opentest4j (org.opentest4j:opentest4j:1.3.0 - https://github.com/ota4j-team/opentest4j)
+        * OWASP Java HTML Sanitizer (com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20261110.1 - https://github.com/OWASP/java-html-sanitizer)
+        * parso (com.epam:parso:2.0.14 - https://github.com/epam/parso)
+        * PDFBox JBIG2 ImageIO plugin (org.apache.pdfbox:jbig2-imageio:3.0.5 - https://www.apache.org/jbig2-imageio/)
+        * picocli (info.picocli:picocli:4.7.7 - https://picocli.info)
+        * Prometheus Metrics Annotations (io.prometheus:prometheus-metrics-annotations:1.10.0 - http://github.com/prometheus/client_java/client_java/prometheus-metrics-annotations)
+        * Prometheus Metrics Config (io.prometheus:prometheus-metrics-config:1.10.0 - http://github.com/prometheus/client_java/client_java/prometheus-metrics-config)
+        * Prometheus Metrics Core (io.prometheus:prometheus-metrics-core:1.10.0 - http://github.com/prometheus/client_java/client_java/prometheus-metrics-core)
+        * Prometheus Metrics Exporter - Common (io.prometheus:prometheus-metrics-exporter-common:1.10.0 - http://github.com/prometheus/client_java/client_java/prometheus-metrics-exporter-common)
+        * Prometheus Metrics Exporter - Servlet Jakarta (io.prometheus:prometheus-metrics-exporter-servlet-jakarta:1.10.0 - http://github.com/prometheus/client_java/client_java/prometheus-metrics-exporter-servlet-jakarta)
+        * Prometheus Metrics Exposition Formats (io.prometheus:prometheus-metrics-exposition-formats:1.10.0 - http://github.com/prometheus/client_java/client_java/prometheus-metrics-exposition-formats)
+        * Prometheus Metrics Exposition Text Formats (io.prometheus:prometheus-metrics-exposition-textformats:1.10.0 - http://github.com/prometheus/client_java/client_java/prometheus-metrics-exposition-textformats)
+        * Prometheus Metrics Model (io.prometheus:prometheus-metrics-model:1.10.0 - http://github.com/prometheus/client_java/client_java/prometheus-metrics-model)
+        * Prometheus Metrics Tracer Common (io.prometheus:prometheus-metrics-tracer-common:1.10.0 - http://github.com/prometheus/client_java/client_java/prometheus-metrics-tracer/prometheus-metrics-tracer-common)
+        * Prometheus Metrics Tracer Initializer (io.prometheus:prometheus-metrics-tracer-initializer:1.10.0 - http://github.com/prometheus/client_java/client_java/prometheus-metrics-tracer/prometheus-metrics-tracer-initializer)
+        * Prometheus Metrics Tracer OpenTelemetry (io.prometheus:prometheus-metrics-tracer-otel:1.10.0 - http://github.com/prometheus/client_java/client_java/prometheus-metrics-tracer/prometheus-metrics-tracer-otel)
+        * Prometheus Metrics Tracer OpenTelemetry Agent (io.prometheus:prometheus-metrics-tracer-otel-agent:1.10.0 - http://github.com/prometheus/client_java/client_java/prometheus-metrics-tracer/prometheus-metrics-tracer-otel-agent)
+        * quartz (org.quartz-scheduler:quartz:2.5.2 - https://www.quartz-scheduler.org/)
+        * Reflections (org.reflections:reflections:0.10.2 - http://github.com/ronmamo/reflections)
+        * rome (com.rometools:rome:2.1.0 - http://rometools.com/rome)
+        * rome-utils (com.rometools:rome-utils:2.1.0 - http://rometools.com/rome-utils)
+        * SparseBitSet (com.zaxxer:SparseBitSet:1.3 - https://github.com/brettwooldridge/SparseBitSet)
+        * Spring AOP (org.springframework:spring-aop:7.1.1 - https://github.com/spring-projects/spring-framework)
+        * Spring Beans (org.springframework:spring-beans:7.1.1 - https://github.com/spring-projects/spring-framework)
+        * Spring Context (org.springframework:spring-context:7.1.1 - https://github.com/spring-projects/spring-framework)
+        * Spring Context Support (org.springframework:spring-context-support:7.1.1 - https://github.com/spring-projects/spring-framework)
+        * Spring Core (org.springframework:spring-core:7.1.1 - https://github.com/spring-projects/spring-framework)
+        * Spring Expression Language (SpEL) (org.springframework:spring-expression:7.1.1 - https://github.com/spring-projects/spring-framework)
+        * Spring JDBC (org.springframework:spring-jdbc:7.1.1 - https://github.com/spring-projects/spring-framework)
+        * Spring Object/Relational Mapping (org.springframework:spring-orm:7.1.1 - https://github.com/spring-projects/spring-framework)
+        * Spring Transaction (org.springframework:spring-tx:7.1.1 - https://github.com/spring-projects/spring-framework)
+        * Spring Web (org.springframework:spring-web:7.1.1 - https://github.com/spring-projects/spring-framework)
+        * Spring Web MVC (org.springframework:spring-webmvc:7.1.1 - https://github.com/spring-projects/spring-framework)
+        * swagger-annotations (io.swagger.core.v3:swagger-annotations:2.2.56 - https://github.com/swagger-api/swagger-core/modules/swagger-annotations)
+        * tomcat (org.apache.tomcat:tomcat:11.0.30 - https://tomcat.apache.org/)
+        * UNO interface library (org.openoffice:unoil:4.1.2 - https://wiki.openoffice.org/wiki/Uno)
+        * Wicket Auth Roles (org.apache.wicket:wicket-auth-roles:11.1.0 - http://wicket.apache.org/wicket-auth-roles)
+        * Wicket Core (org.apache.wicket:wicket-core:11.1.0 - http://wicket.apache.org/wicket-core)
+        * Wicket Development Utilities (org.apache.wicket:wicket-devutils:11.1.0 - http://wicket.apache.org/wicket-devutils)
+        * Wicket Extensions (org.apache.wicket:wicket-extensions:11.1.0 - http://wicket.apache.org/wicket-extensions)
+        * Wicket IoC common code (org.apache.wicket:wicket-ioc:11.1.0 - http://wicket.apache.org/wicket-ioc)
+        * Wicket JQuery Selectors (de.agilecoders.wicket:jquery-selectors:5.0.1 - http://nexus.sonatype.org/oss-repository-hosting.html/jquery-selectors)
+        * wicket-jquery-ui-calendar (org.wicketstuff:wicketstuff-jquery-ui-calendar:11.1.0 - https://github.com/sebfz1/wicket-jquery-ui/wicketstuff-jquery-ui-calendar)
+        * wicket-jquery-ui-core (org.wicketstuff:wicketstuff-jquery-ui-core:11.1.0 - https://github.com/sebfz1/wicket-jquery-ui/wicketstuff-jquery-ui-core)
+        * wicket-jquery-ui-plugins (org.wicketstuff:wicketstuff-jquery-ui-plugins:11.1.0 - https://github.com/sebfz1/wicket-jquery-ui/wicketstuff-jquery-ui-plugins)
+        * Wicket Native WebSocket Core (org.apache.wicket:wicket-native-websocket-core:11.1.0 - http://wicket.apache.org/wicket-native-websocket/wicket-native-websocket-core)
+        * Wicket Native WebSocket Javax (org.apache.wicket:wicket-native-websocket-javax:11.1.0 - http://wicket.apache.org/wicket-native-websocket/wicket-native-websocket-javax)
+        * Wicket Request (org.apache.wicket:wicket-request:11.1.0 - http://maven.apache.org)
+        * Wicket Spring Integration (org.apache.wicket:wicket-spring:11.1.0 - http://wicket.apache.org/wicket-spring)
+        * Wicketstuff Dashboard Core (org.wicketstuff:wicketstuff-dashboard-core:11.1.0 - http://wicketstuff.org/wicketstuff-dashboard-parent/wicketstuff-dashboard-core)
+        * wicketstuff-jquery-ui (org.wicketstuff:wicketstuff-jquery-ui:11.1.0 - https://github.com/sebfz1/wicket-jquery-ui/wicketstuff-jquery-ui)
+        * Wicketstuff-Select2 Components (org.wicketstuff:wicketstuff-select2:11.1.0 - http://wicketstuff.org/wicketstuff-select2-parent/wicketstuff-select2)
+        * Wicket Util (org.apache.wicket:wicket-util:11.1.0 - http://wicket.apache.org/wicket-util)
+        * Woodstox (com.fasterxml.woodstox:woodstox-core:7.3.0 - https://github.com/FasterXML/woodstox)
+        * XmlBeans (org.apache.xmlbeans:xmlbeans:5.4.1 - https://xmlbeans.apache.org/)
+        * XML Commons Resolver Component (xml-resolver:xml-resolver:1.2 - http://xml.apache.org/commons/components/resolver/)
+        * XmlSchema Core (org.apache.ws.xmlschema:xmlschema-core:2.3.3 - https://ws.apache.org/commons/xmlschema20/xmlschema-core/)
+        * ZXing Core (com.google.zxing:core:3.4.0 - https://github.com/zxing/zxing/core)
+        * ZXing Java SE extensions (com.google.zxing:javase:3.4.0 - https://github.com/zxing/zxing/javase)
+
+    The BSD 2-Clause License
+
+        * Stax2 API (org.codehaus.woodstox:stax2-api:4.3.1 - http://github.com/FasterXML/stax2-api)
+
+    The BSD 3-Clause License (BSD3)
+
+        * Adobe XMPCore (com.adobe.xmp:xmpcore:6.1.11 - https://www.adobe.com/devnet/xmp/library/eula-xmp-library-java.html)
+        * asm (org.ow2.asm:asm:9.11.1 - http://asm.ow2.io/)
+        * bootstrap-italia (org.webjars.npm:bootstrap-italia:2.18.3 - https://www.webjars.org)
+        * dom4j (org.dom4j:dom4j:2.2.0 - http://dom4j.github.io/)
+        * Java Advanced Imaging Image I/O Tools API core (standalone) (com.github.jai-imageio:jai-imageio-core:1.4.0 - https://github.com/jai-imageio/jai-imageio-core)
+        * ThreeTen-Extra (org.threeten:threeten-extra:1.8.0 - https://www.threeten.org/threeten-extra)
+        * XStream Core (com.thoughtworks.xstream:xstream:1.4.21 - http://x-stream.github.io/xstream)
+
+    The BSD License
+
+        * curvesapi (com.github.virtuald:curvesapi:1.08 - https://github.com/virtuald/curvesapi)
+        * JMatIO (org.tallison:jmatio:1.5 - https://github.com/tballison/jmatio)
+        * ParaNamer Core (com.thoughtworks.paranamer:paranamer:2.8.3 - https://github.com/paul-hammant/paranamer/paranamer)
+
+    UnRar License
+
+        * Java Unrar (com.github.junrar:junrar:8.1.2 - https://github.com/junrar/junrar)

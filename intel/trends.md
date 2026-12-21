@@ -6,6 +6,8 @@ updated: 2026-12-21
 
 # Current trends — education
 
+**Quinientas cuarenta y siete tendencias, recontadas mecánicamente en `p1131`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **547**; `T540`-`T547` añadidas en `p1131`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`547`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🟢 **DERIVA CERO por TERCER pase consecutivo: el `p1130` no tocó este fichero y el `p1129` dejó `539`, que es lo que había al abrir.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `547` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T548`.** 🔵 No editar este número a mano.
+
 **Quinientas seis tendencias, recontadas mecánicamente en `p1126`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **506**; `T499`-`T506` añadidas en `p1126`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`506`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🟢 **DERIVA CERO, y por primera vez el pase anterior también la tuvo: el `p1125` dejó `498` y `498` había.** 🔴 **No se celebra, y la razón está medida en este mismo pase: el `p1125` corrigió ESTA frase y dejó RANCIO `23` pases el banner equivalente de `compose/patterns.md` (decía «siguiente `P715`» con el máximo real en `P806`) — o sea que arreglar la frase no arregló el HÁBITO, sólo este fichero.** 📌 **La lección del `p1102` («una racha de tres no es un control») y la del `p1123` («un control es algo que CORRE») se cumplen aquí y se incumplían en el fichero de al lado: un control por fichero no es un control de la KB.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `506` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T507`.** 🔵 No editar este número a mano.
 
 **Cuatrocientas noventa y ocho tendencias, recontadas mecánicamente en `p1125`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **498**; `T493`-`T498` añadidas en `p1125`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`498`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🔴 **ESTA LÍNEA DECÍA «Cuatrocientas ochenta y seis» Y ESTABA SEIS CORTA: `T487`-`T492` se añadieron en el `p1124` y ese pase NO volvió a contar.** 🔴 **La deriva se reinició EN EL PASE SIGUIENTE a la corrección más grande que esta frase ha tenido (`p1123`, `131` de deriva tras `20` pases ciegos), así que la lección del `p1123` —«una instrucción escrita en el fichero no es un control; un control es algo que CORRE»— se incumplió a la primera oportunidad.** 🔵 **Duodécima corrección de esta frase, y la primera en la que la deriva es de UN SOLO pase: eso es lo máximo que puede lograr un control que depende de que cada pase se acuerde.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `498` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T499`.** 🔵 No editar este número a mano.
@@ -11626,3 +11628,86 @@ La pierna de *trending* devolvió `Berserk-hub/moodle-ai-skill-navigator` descri
 firma que un repositorio inventado.** Y esta KB **lo publica en `7` ficheros**. ⇒ 📌 **Ninguna pierna de
 prosa es un censo de existencia. El único instrumento de vida barato y discriminante sigue siendo `git`,
 y hay que correrlo sobre lo que la prosa trae ANTES de ficharlo.**
+
+## Pase 93 (`p1131`, 2026-12-21) — ocho tendencias, y la primera tumba quince pases de «cero norma» en LATAM
+
+### `T540` — 🥇🥇🥇 LATAM SÍ TIENE NORMA CURRICULAR VINCULANTE, Y LLEVABA AÑOS AHÍ: EL CERO ERA DEL INSTRUMENTO
+
+Reformulada la pregunta como ordenó la nominación `6` del `p1130` —**mandato curricular, horas lectivas,
+calendario**, no «regulación»—, la región deja de dar cero a la primera consulta:
+**Brasil**, **Resolución CNE/CEB n.º 1/2022**, instituye las normas de Computación en la Educación Básica
+**como complemento de la BNCC** (dictamen CNE/CEB n.º 2/2022, aprobado el **17 de febrero de 2022**), con
+tres ejes —pensamiento computacional, mundo digital, cultura digital— e implantación **desde octubre de
+2023**, a cargo de estados y municipios. **Argentina**, **Resolución CFE 343/18** (89.ª Asamblea,
+**12 de septiembre de 2018**), aprueba los **NAP de Educación Digital, Programación y Robótica** para
+**toda la educación obligatoria**, con base en la Ley 26.206, y las provincias la citan como fundamento de
+sus diseños curriculares. ⇒ 📌 **`93-L8`: los quince pases de «cero norma vinculante» medían el par
+(mundo, PREGUNTA), no el mundo. Esta KB preguntaba por «regulación de IA» y la región legisla por
+CURRÍCULO.** 🔴 **Consecuencia comercial directa: esta KB ha estado vendiendo LATAM como vacío normativo y
+no lo es.**
+
+### `T541` — Y la otra mitad, que es la que evita pasarse de frenada
+
+**El recuento de reglamento nacional VINCULANTE específico de IA EDUCATIVA en LATAM sigue siendo `0`.**
+Lo que existe es mandato de **computación y educación digital**, anterior a la ola de IA generativa.
+⇒ **Las dos cosas son verdad a la vez, y confundirlas es el error que produjo el cero.** 🟢 **`93-P2`
+ACERTADA.**
+
+### `T542` — Norteamérica cruza de la guía a la OBLIGACIÓN, y ya hay fechas
+
+De guía consultiva a deber exigible: **Ohio** obliga a **todo distrito público, *community school* y
+escuela STEM** a adoptar una política formal de IA con fecha límite **1 de julio de 2026**;
+**Carolina del Norte** (*Session Law* 2026-41) fija política modelo a **31 de diciembre de 2026** y
+políticas locales a **30 de junio de 2027**; **Tennessee** y **Utah** también legislaron acción escolar.
+Cobertura de guía: **≈33–35 estados** más Puerto Rico (las fuentes discrepan y se dice), frente a ≈28 a
+principios de 2025. **134 proyectos de ley en 31 estados** en la sesión de 2026.
+📌 **El entregable NA ya no es «un marco de buenas prácticas»: es una POLÍTICA DE DISTRITO con fecha.**
+
+### `T543` — La contratendencia que nadie debería omitir de un pitch: la prohibición
+
+En el mismo plano y el mismo año, **Nueva York** anunció en **septiembre de 2026** una **moratoria de un
+año** de IA generativa de cara al alumno en **K-8**, y **Los Ángeles (LAUSD)** una **prohibición** de uso
+por el alumnado en dispositivos escolares. ⚠️ **Las fuentes discrepan en alcance y fechas y se publica así.**
+⇒ **Los dos mayores distritos del país restringen mientras los estados obligan a tener política: el plano NA
+es simultáneamente el más obligado y el más restrictivo.**
+
+### `T544` — EMEA: el deber se ABLANDA y la parte dura se APLAZA
+
+🔴 **Lo nuevo no es una norma más, es que la que había pierde filo.** Las obligaciones de alto riesgo del
+Anexo III aplicables a casos de uso educativos se **aplazan al 2 de diciembre de 2027**; el deber de
+alfabetización en IA del art. 4 quedó, tras la modificación ómnibus de **julio de 2026**, como deber de
+**«apoyar el desarrollo»** sin exigir nivel garantizado por persona (número de reglamento citado de forma
+inconsistente entre fuentes ⇒ **no se cita**). Sigue en pie y es tajante: **el reconocimiento de emociones
+en educación está PROHIBIDO desde febrero de 2025**. El marco **AILit** (Comisión Europea + OCDE,
+**junio de 2026**, 19 competencias en *Engage / Create / Manage / Shape*) es **voluntario**.
+⇒ 📌 **`93-P9` ACERTADA: `0` normas vinculantes nuevas de IA educativa.** **El argumento de venta europeo
+deja de ser «hay que cumplir ya» y pasa a ser «prepárate para 2027».**
+
+### `T545` — APAC es el único plano que manda HORAS, y es donde el mandato llega al aula
+
+**India**: IA y pensamiento computacional **obligatorios desde 3.º** a partir del curso **2026-27**
+(CBSE con IIT Madras); el cuello de botella declarado es formar a **más de 10 millones** de docentes.
+**China**: plan de acción **«IA+Educación»** del Ministerio de Educación con otras cuatro agencias, que
+integra IA **de infantil a formación continua** y añade alfabetización en IA al examen de habilitación
+docente; se reporta un **mínimo de 8 horas anuales** de enseñanza de IA en primaria y secundaria
+⚠️ **(cifra NO confirmada en segunda fuente; se publica como reportada)**. **Corea**: fuentes en conflicto
+⇒ **no se afirma**. **Japón**: nada encontrado ⇒ **hueco declarado, no cero**.
+
+### `T546` — 🔴 La cifra de mercado ya no sólo discrepa entre casas: LA MISMA CASA publica dos cifras para el MISMO año
+
+Decimoquinto pase sin cifra citable, y con una agravante nueva. Para **2026**: `2,1` mil M (IA agéntica en
+educación), `2,7` mil M (tutores IA, Grand View), `9,58` mil M (Precedence), `10,03` mil M, `10,26` mil M
+(Market Research Future), `11,40` mil M (Coherent) y **`18,13` mil M**. 🔴 **Los valores `10,03` y `18,13`
+proceden de notas de prensa de la MISMA casa (ResearchAndMarkets) sobre productos de nombre casi idéntico,
+ambos «+ 22 otros actores clave»** ⇒ **factor `1,81×` DENTRO de un mismo editor.** Dispersión total del año
+base: **`8,6×`**. ⇒ 📌 **Refuerza `T538` («no se puede sumar: cambia la FRONTERA») y añade que la frontera
+cambia incluso dentro de la familia de productos de un editor. La cifra NO es citable, y ahora tampoco
+«eligiendo una casa de confianza».**
+
+### `T547` — Una etiqueta de licencia no identifica un texto (y esto es tendencia de MÉTODO, no de mercado)
+
+Medido hoy en esta KB: **«`CC BY-SA 4.0`» cubre cuatro artefactos** que van de `289 B` a `20.138 B`
+(código legal completo, *deed* resumido, *deed* anidado fuera de la raíz, aviso a medida de un tercero);
+**«`Apache-2.0`» cubre desde `9.425 B` reflujado hasta `50.909 B` con dependencias empotradas**.
+⇒ 📌 **`93-L5`: la etiqueta nombra una FAMILIA, no un texto. Toda decisión de reutilización se toma sobre
+BYTES LEÍDOS, nunca sobre la columna «Licencia» de una tabla — ni de ésta.**

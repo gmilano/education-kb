@@ -4,6 +4,109 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1131) — **🥇🥇🥇 EL NORMALIZADOR DE ESTA CASA BORRABA LA CONCESIÓN DE §2: `1.394` NO ERA UNA CONSTANTE, ERA UN TEXTO MUTILADO POR `22` PALABRAS, Y EL DEFECTO SÓLO MUERDE A LAS LICENCIAS QUE ENVUELVEN LÍNEA**
+
+🔵 Sobre `compose/predicciones_p1131.md` (**`7.909 B`**, `sha256₁₂ d175237e3400`, `2026-12-21T18:37:01Z`)
+sellado **antes** de la primera búsqueda web y de la primera llamada a la API de GitHub; copia fuera del
+repo. Ruido local `#473`–`#483`, siguiente libre **`#484`**. Instrumentos:
+`compose/code/p1131-apache-10/` (muestreo sistemático, **las versiones fallidas conservadas**),
+`compose/code/p1131-license-content/` (**tres normalizadores, `v1` y `v2` FALLIDOS y conservados**),
+`compose/code/p1131-ausencias/` y `compose/code/p1131-puerta-slugs/`.
+
+### 🥇🥇🥇 `93-L1` — EL HALLAZGO CENTRAL, Y NO ES DEL MUNDO: ES DE MI PROPIO INSTRUMENTO HEREDADO
+
+El filtro que esta casa viene usando para normalizar concesiones —heredado de `technology` `62` como
+`62-L6`— es `grep -viE '^[[:space:]]*(copyright|all rights reserved)'`. Se escribió para excluir **la
+línea del titular** (`Copyright [yyyy] [name of copyright owner]`). Lo que hace de verdad es borrar
+**cualquier línea que EMPIECE por «copyright»**, y en un `Apache-2.0` canónico (ancho ≈55 caracteres) el
+ajuste de línea pone «copyright» al principio de **dos líneas OPERATIVAS**:
+
+| Línea | Contenido borrado | Qué es |
+|---|---|---|
+| `37` | `copyright notice that is included in or attached to the work` | cola de la definición de **«Work»** (§1) |
+| `69` | `copyright license to reproduce, prepare Derivative Works of,` | **la concesión de §2 en persona** |
+| `189` | `Copyright [yyyy] [name of copyright owner]` | lo único que se quería excluir |
+
+⇒ 📌 **`93-L1`: el normalizador borraba la concesión de derechos de autor y parte de la definición del
+objeto concedido. `1.394` no es la constante de `Apache-2.0`: es el texto operativo MENOS `22` palabras.**
+🔴 **Y pasó desapercibido TRES pases porque el error es CONSTANTE: casi todos los ficheros envuelven igual,
+así que el filtro se come siempre las mismas dos líneas y el número sale idéntico. Un sesgo constante es
+indistinguible de una constante — ésa es la lección, y es generalizable a toda esta KB.**
+
+### 🥇🥇 `93-L2` — EL DEFECTO ES FUNCIÓN DEL ENVOLTORIO DE LÍNEA, NO DE LA LICENCIA, Y POR ESO `MIT` NUNCA LO SUFRIÓ
+
+Medido sobre los dos ficheros `MIT` adjudicados hoy (`CAHLR/OATutor` `1.105 B` y
+`Cooperation-org/ctdl-extract-demo` `1.089 B`): **ambos dan `165` palabras normalizadas con el
+normalizador CORREGIDO, y el filtro roto no les quitaba ni una.** Causa medida: en `MIT` la palabra
+«copyright» sólo aparece a principio de línea en la línea del titular. ⇒ **El defecto muerde a las
+licencias lo bastante largas como para que «copyright» caiga en columna `1` al envolver — `Apache-2.0`
+sí, `MIT` no.** 🔵 **Esto explica, sin reescribir nada, por qué la constante `MIT` de esta casa
+(`164`/`165`) siempre se sostuvo y la de `Apache-2.0` no: no eran dos medidas de la misma calidad.**
+
+### 🥇🥇 `93-L3` — LA CONSTANTE VERDADERA EXISTE Y VALE `1.416`, Y SE SOSTIENE `13` DE `13`
+
+Población **nueva** y **muestreo SISTEMÁTICO** (cada `15.º` de `214` candidatos, no por conveniencia):
+`15` *slugs*, **`15` resuelven** (`rc=0`), `14` sirven fichero de licencia.
+
+| Normalizador | Valor | Colapso |
+|---|---|---|
+| `v1` heredado (roto) | `1.394` | `13` de `13` canónicos |
+| `v3` corregido | **`1.416`** | **`13` de `13` canónicos** |
+| Delta | **`+22`** | el texto operativo que el filtro se comía |
+
+🟢 **La constante NO desaparece al arreglar el instrumento: se desplaza `22` y queda igual de firme**
+(ficheros de `11.317 B` a `11.378 B`, `61 B` de dispersión, toda ella de la línea del titular).
+⇒ 📌 **`G1130-5` CERRADA: confirmada con población nueva y mayor, y corregido su valor.**
+
+### 🔴 `93-P4` FALLO DECLARADO, Y FALLÉ POR MUCHO
+
+Predije **`6`–`7` de `10` colapsando** y **`3`–`4` no canónicos**. Medido: **`13` de `15` colapsan
+(`86,7 %`)** y **`1` solo es no canónico**. 🔴 **Subestimé la fuerza de la constante casi por un factor `2`.
+La causa de mi error está medida: razoné desde el `3` de `8` del `p1130` como si fuera una tasa del mundo,
+cuando era la tasa de una muestra de `8` elegida por conveniencia.**
+
+### 🥇 `93-L4` — EL ÚNICO DESVIADO (`1.412`) QUEDA EXPLICADO ENTERO, Y MI PRIMERA HIPÓTESIS ERA FALSA
+
+`eu-digital-identity-wallet/av-srv-trust-validator` (`9.425 B`, `sha256₁₂ 30251107b551`, `132` líneas a
+`70,4` car./línea frente a `201` a `55,5` del canónico) da **`1.412`**, cuatro menos.
+🔴 **Hipótesis que me formé al ver el diff y que resultó FALSA: «la concesión es más estrecha, le faltan
+*publicly display* y *publicly perform*».** Comprobado contra los bytes: **las dos expresiones están
+presentes en los dos ficheros** (`display=1 perform=1` en ambos). **La retiro.**
+🟢 **Causa real:** el fichero está **reflujado** y **suprime los marcadores de enumeración `(a) (b) (c) (d)`
+de §4**, cuyas cuatro condiciones están íntegras como frases unidas por «; and». `1.416 − 4 = 1.412`.
+⇒ **Es `Apache-2.0` sin cambio de concesión; lo que cambia es la tipografía.** 📌 **Y el método: un diff de
+tokens ORDENADO dijo la verdad donde un diff de tokens ORDENADOS ALFABÉTICAMENTE me había sugerido un
+cambio de fondo que no existía.**
+
+### 🔵 `93-F1` — `93-P3` PARCIAL, Y LA MITAD FALLADA SE DICE PRIMERO
+
+`G1130-2` pagada con **una** llamada a `raw`. `programadores-obreros/Agente-editor-inet/main/LICENSE-CONTENT`
+**existe**: `20.138 B`, `sha256₁₂ 28a9529c7d0b`, `2.769` palabras en crudo.
+🟢 **Acierto:** el fichero existe y la declaración del `README` tiene respaldo.
+🔴 **Fallo:** predije el recuento **normalizado** en `2.700`–`3.400` y es **`2.218`** (`352` líneas,
+`sha256₁₂ 42d0371d74e8`). **Fuera del intervalo por abajo. El sobre hablaba del normalizado, así que esto
+es FALLO del intervalo, no «acierto con matiz».**
+🔵 **Además el repositorio concede DOBLE:** `LICENSE` es **`GPL-3.0` íntegra** (`35.149 B`,
+`sha256₁₂ 3972dc9744f6`) para el código y `CC BY-SA 4.0` para el contenido. **La ficha del estante tenía
+media concesión.**
+
+### 🔴 `93-L5` — «`CC BY-SA 4.0`» COMO ETIQUETA DE TABLA CUBRE **CUATRO** ARTEFACTOS DISTINTOS, Y POR ESO NO NACE LA TERCERA CONSTANTE
+
+Los `4` *slugs* que esta KB etiqueta `CC BY-SA` sirven cosas distintas:
+
+| Repo | Fichero servido | Bytes | Palabras norm. | Qué es realmente |
+|---|---|---|---|---|
+| `programadores-obreros/Agente-editor-inet` | `LICENSE-CONTENT` | `20.138` | **`2.218`** | **código legal completo** |
+| `GarethManning/education-agent-skills` | `LICENSE` | `1.230` | — | **resumen (*deed*)**, no el código legal |
+| `JoyTim-777/claude-education-skills` | **nada en la raíz**; `mcp-server/LICENSE` | `978` | `136` | *deed* **anidado**, raíz sin conceder |
+| `parmentelat/nbautoeval` | `LICENSE` | `289` | — | aviso **a medida** de Inria, no `CC` |
+
+⇒ 📌 **`93-L5`: la tercera constante NO nace, y el motivo es el hallazgo. Una etiqueta de licencia en una
+tabla no identifica un texto: identifica una FAMILIA cuyos miembros van de `289 B` a `20.138 B`.**
+**Extiende a la familia `CC` la clase de aplanamiento que el `p941` midió en `Sakai`/`Chamilo`.**
+🔵 `JoyTim-777` se adjudicó con **clon**, no con la escalera de `raw`: la escalera habría dicho
+«sin fichero» y el clon encuentra `mcp-server/LICENSE`. **Segunda vez que el clon gana a la escalera.**
+
 ## `2026-12-21` (p1130) — **🥇🥇🥇 TRES CANALES INDEPENDIENTES DIJERON «SIN LICENCIA» SOBRE UN REPOSITORIO QUE CONCEDE MIT ENTERA, Y EL QUE LO DESTAPA ES LA CONSTANTE DE `164` PALABRAS QUE EL `p1129` MIDIÓ PARA OTRA COSA**
 
 🔵 Sobre `compose/predicciones_p1130.md` (**`11.310 B`**, `sha256₁₂ 968a1e079209`, `2026-12-21T17:38:59Z`)

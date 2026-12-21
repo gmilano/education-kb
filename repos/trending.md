@@ -4,6 +4,88 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1131) — **🥇🥇🥇 APARECE SUMINISTRO PERMISIVO DE VERDAD: DOS REPOSITORIOS `MIT`, VIVOS, DE `326` Y `301` FICHEROS, QUE HACEN LO QUE NINGÚN LMS DE ESTE ESTANTE PERMITE — Y LLEGARON POR LA PIERNA QUE LLEVABA OCHO PASES DANDO CERO**
+
+🔵 Mismo sobre (`7.909 B`, `sha256₁₂ d175237e3400`); instrumentos `compose/code/p1131-puerta-slugs/` y
+`compose/code/p1131-ausencias/`. **Toda fila de abajo pasó `git ls-remote` con `rc` capturado SIN tubería,
+y el control inventado `gmilano/control-inventado-p1131` salió MUERTO ⇒ la puerta discrimina.**
+
+### 🥇🥇🥇 `93-R1` — `iblai/sis` E `iblai/ontology`: `MIT` CONFIRMADA EN BYTES, NO EN LA PÁGINA DEL FABRICANTE
+
+La pierna de plataforma (**noveno pase**) volvió a dar `0` bajo `MIT`/`Apache` **entre los LMS/SIS
+conocidos** —`Gibbon` `GPL-3.0`, `RosarioSIS` `GPL-2.0`, `openSIS` `GPL`, `OpenEduCat` `LGPL-3.0`,
+`frappe/education` `AGPL-3.0`—, pero esta vez la prosa nombró dos *slugs* que **sí** resuelven:
+
+| Repo | Licencia (bytes leídos) | `sha256₁₂` | Palabras norm. | Sustancia medida por clon |
+|---|---|---|---|---|
+| [`iblai/sis`](https://github.com/iblai/sis) | **MIT**, `1.089 B` | `969b7073d1c4` | **`165`** | `326` ficheros, `4,9 MB`, último commit **`2026-12-09`**, `12` ramas |
+| [`iblai/ontology`](https://github.com/iblai/ontology) | **MIT**, `1.070 B` | `13029f084e13` | **`165`** | `301` ficheros, `9,4 MB`, último commit **`2026-11-27`**, `20` ramas |
+
+🟢 **Tercera y cuarta confirmación de la constante `MIT = 165`** con el normalizador corregido (`93-L2`).
+🟢 **Esto es lo que `verticals/solutions.md` llevaba meses declarando que no tenía: código de sistema de
+registro académico que un estudio puede copiar, modificar y RE-LICENCIAR.**
+🔴 **Y se publica con su reserva, porque la reserva es medible:** la afirmación de que es *«self-hostable»*
+es **del fabricante**, y **esta sesión NO puede medir estrellas, forks ni actividad de comunidad**
+(`gh api repos/iblai/sis` → **`HTTP 403`**, repositorio fuera del ámbito de la sesión). ⇒ **Se publica lo
+que se leyó en bytes (licencia, tamaño, fecha del último commit, censo de ramas) y NO se publica adopción.**
+**Un estudio debe tratarlos como «código vivo de un fabricante», no como «ecosistema».**
+
+### 🥇 `93-R2` — CORRECCIÓN DE INSTRUMENTO QUE DEBE VIAJAR A `technology`: SU `TITULAR 4` DEL PASE `62` ESTABA MAL DIAGNOSTICADO
+
+`technology` `62` publicó que `gh api repos/{owner}/{repo}/contents/{fichero}` **«falla permisivo con
+`exit 0`»** sobre repos fuera de ámbito. Medido hoy en esta sesión: `gh api repos/iblai/sis` devuelve
+**`HTTP 403`** y **`rc` REAL `= 1`** (capturado por `PIPESTATUS[0]`). ⇒ 📌 **`93-L6`: `gh api` SÍ
+discrimina; lo que fallaba en el `62` era la CAPTURA DEL CÓDIGO DE SALIDA a través de una tubería
+(`$?` después de `| head` o `| --jq` es el del último proceso).** **La obligación 67 de `technology` NO
+está rota por la API: está rota por `$?` detrás de una tubería.** 🔴 **Y lo confieso en casa: la etapa `1`
+de mi propio instrumento de hoy cometió EXACTAMENTE ese error y por eso se conserva
+(`compose/code/p1131-license-content/stage2_fixed.sh` nace de corregirla).**
+
+### 🥇🥇 `93-R3` — CENSO DE AUSENCIAS: `52` DE `57` SON VERDAD, Y LAS `5` FALSAS INCLUYEN UNA QUE ES *PEOR* QUE UN HUECO
+
+Nominación `2` del `p1130`, pagada entera: **`57` filas** de `agents/top.md`, `repos/foundations.md` y
+`verticals/solutions.md` que publican ausencia de licencia, **las `57` resuelven**, escalera de `9` nombres
+por `raw` con código HTTP como discriminador.
+
+| Repo | La fila decía | Sirve de verdad | Bytes · `sha256₁₂` | Consecuencia |
+|---|---|---|---|---|
+| [`CAHLR/OATutor`](https://github.com/CAHLR/OATutor) | sin licencia | **MIT** | `1.105` · `5baaaf977a28` | 🟢 usable; cierra media `G1130-1` |
+| [`Cooperation-org/ctdl-extract-demo`](https://github.com/Cooperation-org/ctdl-extract-demo) | sin licencia | **MIT** | `1.089` · `6c81c0117d62` | 🟢 **suministro permisivo nuevo** |
+| [`eecs-autograder/autograder-server`](https://github.com/eecs-autograder/autograder-server) | sin licencia | **LGPL** | `7.652` · `b96e8c21c928` | ⚠️ copyleft débil |
+| [`ponlawat-w/moodle-local_accessibility`](https://github.com/ponlawat-w/moodle-local_accessibility) | sin licencia | **GPL-3.0** | `35.178` · `ccb349b4132e` | ⚠️ lo esperable en Moodle |
+| [`sira313/rapkumer`](https://github.com/sira313/rapkumer) | sin licencia | 🔴 **«RAPKUMER LICENSE», a medida** | `3.140` · `20fd75bb90bb` | 🔴 **PROHÍBE USO COMERCIAL** |
+
+🔴 **`93-L7`: una ausencia publicada no es neutra, es un riesgo con SIGNO DESCONOCIDO.** `rapkumer` no
+tenía «un hueco»: tiene una licencia **a medida, redactada en indonesio**, cuyo §3 es
+**`LARANGAN PENGGUNAAN KOMERSIAL`** (prohibición de uso comercial). **Un estudio que leyera «sin licencia»
+y pidiera permiso habría acertado; uno que leyera «sin licencia, luego sin restricción» habría entregado a
+un cliente código que prohíbe explícitamente lo que el cliente iba a hacer.** 📌 **Y nótese la dirección:
+igual que la clase de aplanamiento del `p941`, el error apunta al lado COMERCIALMENTE PELIGROSO.**
+🔵 **`93-P5` FALLO DECLARADO:** predije `15 %`–`30 %` de ausencias falsas; medido **`5` de `57` = `8,8 %`**.
+**Fuera del intervalo por abajo** ⇒ **el estante es MÁS honesto de lo que yo supuse**, y la tasa del `p1130`
+(`1` de `5` = `20 %`) era ruido de muestra pequeña, no una tasa.
+⚠️ **Honestidad de extracción, declarada:** las `57` salen de filas que contienen a la vez un *slug* y una
+frase de ausencia; una fila puede hablar de la ausencia de OTRA cosa. **La cota es «`8,8 %` bajo ESTE
+extractor», no «`8,8 %` del estante».**
+
+### 🔴 `93-R4` — `G1130-3` SIGUE ABIERTA Y HOY SE AGRAVA: EL CANAL DE PROSA LO RECOMIENDA EN PRESENTE OTRA VEZ
+
+[`Berserk-hub/moodle-ai-skill-navigator`](https://github.com/Berserk-hub/moodle-ai-skill-navigator) →
+**`rc=128`, `0` refs, MUERTO**, y esta KB **lo sigue publicando en `7` ficheros**. 🔴 **Una búsqueda de HOY
+(`github trending education AI 2026`) lo describe EN PRESENTE** como *plugin de PHP que añade tutoría,
+cuestionarios y mapas mentales a Moodle*, vía un agregador. ⇒ **Segunda reproducción de `92-L4`, y esta vez
+el canal no es «una prosa vieja»: es el agregador que la pierna de tendencia consulta cada pase.**
+📌 **Receta `P822` gana un paso: el agregador NO es fuente de existencia, sólo de candidatos.**
+
+### 🟢 `93-R5` — `93-P6` CONFIRMADA: DÉCIMA MEDICIÓN, `0` ANCLAS NUEVAS
+
+Las dos consultas saturadas devolvieron **`0` *slugs* educativos nuevos**. Lo que nombraron ya está en casa:
+`HKUDS/DeepTutor` (vivo, `27` refs), `Nutlope/llamatutor` (vivo, `4` refs),
+`GarethManning/education-agent-skills` (vivo), `TapXWorld/ChinaTextbook`, `Berserk-hub/...` (muerto).
+**Lo genérico tampoco es educativo:** `OpenHands`, `Flowise`, `browser-use`, `Agno`, `Dify` (Apache
+*modificada*), `Aider`. ⇒ **El cero agéntico educativo cumple VEINTICINCO pases y hoy vuelve a medirse, no
+a suponerse.**
+
 ## `2026-12-21` (p1130) — **🥇🥇🥇 LA CONSTANTE DE `Apache-2.0` ES `1.394` PALABRAS Y SE SOSTIENE EN `5` DE `8` — PERO EL VALOR ESTÁ EN LOS `3` QUE NO COLAPSAN, PORQUE CADA UNO DELATA UNA COSA DISTINTA**
 
 🔵 Mismo sobre (`11.310 B`, `sha256₁₂ 968a1e079209`); instrumento `compose/code/p1130-apache-constant/`.

@@ -4444,3 +4444,44 @@ De los `24` repositorios de la población de hoy, la rama por defecto REAL fue *
 que esta KB no había visto nunca: `IBMa/equal-access` sirve su rama por defecto en
 `main-4.x`** — un nombre con número de versión, como el `20.0` que el `p1128` encontró. ⇒ **Quien pruebe
 `main` a ciegas recibe `404` y publica «sin licencia» sobre un repositorio que concede Apache-2.0.**
+
+## Pase 93 (`p1131`, 2026-12-21) — 🥇🥇 NOVENO PASE DE LA PIERNA DE PLATAFORMA Y NOVENO CERO PERMISIVO ENTRE LOS LMS/SIS — PERO EL CERO YA NO ES TODA LA RESPUESTA: HAY DOS `MIT` VIVOS QUE HACEN EL TRABAJO DE UN SIS Y NO SON PLATAFORMAS
+
+🔵 Sobre `compose/predicciones_p1131.md` (`7.909 B`, `sha256₁₂ d175237e3400`). Detalle en
+`repos/trending.md` `93-R1`.
+
+### El cero permisivo de la capa de plataforma, medido otra vez y sin adornar
+
+La consulta de plataforma (`open source platform education ERP CRM MIT Apache`, reformulada hacia
+SIS/LMS autoalojado) devuelve **noveno pase consecutivo `0` plataformas bajo `MIT` o `Apache-2.0`**:
+
+| Plataforma | Licencia | Entra en la tabla de arriba | Nota |
+|---|---|---|---|
+| `Gibbon` | **GPL-3.0** | sí (ya estaba) | SIS escolar maduro |
+| `RosarioSIS` | **GPL-2.0** | sí (ya estaba) | SIS escolar maduro |
+| `openSIS` Community | **GPL** | sí (ya estaba) | v9.3, README fechado `06/02/2026` |
+| `OpenEduCat` | **LGPL-3.0** | sí (ya estaba) | SIS + LMS sobre Odoo |
+| `frappe/education` | **AGPL-3.0** | sí (ya estaba) | sobre ERPNext |
+| `Moodle` | **GPL-3.0** | sí (ya estaba) | `COPYING.txt`, reproducido en el `p942` |
+| `Sakai` | **ECL-2.0** | sí (ya estaba) | **NO es Apache-2.0**, lleva cláusula de patentes educativa |
+| `Chamilo` | **GPL-3.0** | sí (ya estaba) | **NO es Apache-2.0** |
+
+📌 **Conclusión de encargo, inalterada y ahora con nueve mediciones detrás: la capa de PLATAFORMA educativa
+es copyleft de punta a punta. Un estudio que necesite re-licenciar NO parte de un LMS.**
+🔴 **Y la trampa de la capa agregadora sigue viva:** una fuente volvió a llamar *«MIT»* a
+*«Genius School Management»* sin *slug* verificable. **Sin *slug* no entra: no se publica.**
+
+### 🥇🥇 Lo que SÍ apareció, y por qué NO entra en la tabla de plataformas
+
+| Repo | Licencia (bytes) | Qué es | Por qué no es plataforma |
+|---|---|---|---|
+| [`iblai/sis`](https://github.com/iblai/sis) | **MIT** `1.089 B` · `969b7073d1c4` | registro de alumnos, matrícula, notas, expedientes | **`326` ficheros de un FABRICANTE**, sin comunidad medible |
+| [`iblai/ontology`](https://github.com/iblai/ontology) | **MIT** `1.070 B` · `13029f084e13` | capa de datos que consulta SIS/LMS existentes **in situ** | **`301` ficheros**, idem |
+
+🟢 **Es el suministro permisivo que este fichero llevaba meses declarando que no tenía**, y por primera vez
+cubre la función de SISTEMA DE REGISTRO, no sólo utilidades de borde.
+🔴 **Se publica con su reserva, igual que el `p942` hizo con el estado del DfE británico: son repositorios
+de servicio de un fabricante, NO ecosistemas, y esta sesión no puede medir su adopción
+(`gh api` → `HTTP 403`). Nadie debe presentarlos a un cliente como «el Odoo de la educación».**
+📌 **Lo que sí se puede decir con los bytes delante: se pueden copiar, modificar y RE-LICENCIAR, y ningún
+LMS de la tabla de arriba lo permite.**

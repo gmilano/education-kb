@@ -6556,3 +6556,52 @@ firma exacta que el control inventado `gmilano/repo-inventado-control-p1130`**, 
 🔴 **Y el canal que lo trajo lo trajo HOY: la búsqueda de prosa lo describe como *«AI-powered Moodle
 plugin for tutoring, quizzes, mind maps, RAG»* en presente.** ⇒ 📌 **Un buscador describe en presente
 repositorios que ya no resuelven; la prosa no tiene instrumento de vida y `git` sí.**
+
+## Pase 93 (`p1131`, 2026-12-21) — 🥇🥇🥇 EL CERO AGÉNTICO CUMPLE VEINTICINCO PASES, Y HOY LO ACOMPAÑA UNA CORRECCIÓN QUE AFECTA A TODAS LAS FILAS DE ESTE FICHERO: EL NÚMERO CON EL QUE ESTA CASA CLASIFICA CONCESIONES ESTABA MUTILADO
+
+🔵 Sobre `compose/predicciones_p1131.md` (`7.909 B`, `sha256₁₂ d175237e3400`, `2026-12-21T18:37:01Z`),
+sellado antes de la primera búsqueda y de la primera llamada a la API. Detalle completo en
+`agents/trending.md` `p1131` y `repos/trending.md` `p1131`.
+
+### 🔴 El cero agéntico educativo, DÉCIMA medición de la misma consulta
+
+`top open source AI agents education 2026 github MIT` → **`0` anclas educativas nuevas** (décima vez).
+Lo que devuelve es agentes **generales** (`OpenHands` MIT, `Flowise` MIT, `browser-use`, `Agno`,
+`Dify` con Apache *modificada*, `Aider` Apache-2.0) y directorios que no publican licencia por fila.
+`github trending education AI 2026` → `0` nuevos; **todo lo nombrado ya está en casa**.
+📌 **No se añade ninguna fila de agente este pase, y se dice por qué: no se encontró ninguna.
+Menos filas reales siempre es mejor que relleno.**
+
+### 🥇🥇🥇 `93-L1` — LA CORRECCIÓN QUE TOCA A TODO ESTE FICHERO
+
+El normalizador heredado (`62-L6`) borraba **cualquier línea que empezara por «copyright»**, y en un
+`Apache-2.0` canónico el ajuste de línea pone esa palabra al principio de **la concesión de §2** y de la
+cola de la definición de **«Work»** (§1). ⇒ **`1.394` no era la constante: era el texto operativo menos
+`22` palabras.** La constante real, con el normalizador corregido, es **`1.416`**, y se sostiene **`13` de
+`13`** ficheros canónicos. **`MIT` nunca sufrió el defecto** (la palabra sólo encabeza la línea del
+titular) y su constante corregida es **`165`**, confirmada `4` veces hoy.
+🔴 **Lección transportable a toda la KB: un sesgo CONSTANTE es indistinguible de una CONSTANTE.**
+
+### Las filas del estante que CAMBIAN por lo medido hoy
+
+Cinco filas publicaban ausencia de licencia y **no era cierto** (censo completo de `57` en
+`repos/trending.md` `93-R3`). Adjudicadas contra los bytes servidos:
+
+| Repo | Decía | Concede de verdad | Bytes · `sha256₁₂` | Para un encargo |
+|---|---|---|---|---|
+| [`CAHLR/OATutor`](https://github.com/CAHLR/OATutor) | sin licencia | **MIT** | `1.105` · `5baaaf977a28` | 🟢 usable y re-licenciable |
+| [`Cooperation-org/ctdl-extract-demo`](https://github.com/Cooperation-org/ctdl-extract-demo) | sin licencia | **MIT** | `1.089` · `6c81c0117d62` | 🟢 usable y re-licenciable |
+| [`eecs-autograder/autograder-server`](https://github.com/eecs-autograder/autograder-server) | sin licencia | **LGPL** | `7.652` · `b96e8c21c928` | ⚠️ enlazable, no absorbible |
+| [`ponlawat-w/moodle-local_accessibility`](https://github.com/ponlawat-w/moodle-local_accessibility) | sin licencia | **GPL-3.0** | `35.178` · `ccb349b4132e` | ⚠️ copyleft fuerte |
+| [`sira313/rapkumer`](https://github.com/sira313/rapkumer) | sin licencia | 🔴 **a medida, NO COMERCIAL** | `3.140` · `20fd75bb90bb` | 🔴 **descartar para cliente** |
+
+🔴 **`93-L7`: «sin licencia» no es un hueco neutro, es un riesgo de signo desconocido** — y en `rapkumer`
+el signo era el peligroso (§3 `LARANGAN PENGGUNAAN KOMERSIAL`, prohibición expresa de uso comercial).
+
+### 🔴 La ficha de `Agente-editor-inet` estaba a medias
+
+[`programadores-obreros/Agente-editor-inet`](https://github.com/programadores-obreros/Agente-editor-inet)
+(`143` refs, vivo) concede **DOBLE**: **`GPL-3.0` íntegra** para el código (`LICENSE`, `35.149 B`,
+`sha256₁₂ 3972dc9744f6`) y **`CC BY-SA 4.0`** para el contenido (`LICENSE-CONTENT`, `20.138 B`,
+`sha256₁₂ 28a9529c7d0b`, **`2.218`** palabras operativas). ⇒ **`G1130-2` CERRADA.** **Quien lo tratara como
+«el repo CC BY-SA» estaría ignorando que el código es copyleft fuerte.**

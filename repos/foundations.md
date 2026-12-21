@@ -6357,3 +6357,61 @@ referencia africana activa pasa a ser `SomaAI`, 🔴 **con su cota dicha sin ado
 diminuto, no un ecosistema, y presentarlo de otro modo sería falso.**
 🔴 **El sobre falló aquí (`92-P3`, segunda mitad): predije que NO aparecería sustituto activo. Apareció,
 y llevaba `9` ficheros dentro de casa.**
+
+## Pase 93 (`p1131`, 2026-12-21) — 🥇🥇🥇 LA CONSTANTE DE `Apache-2.0` NO ERA `1.394` SINO `1.416`, Y LAS `22` PALABRAS QUE FALTABAN ERAN LA CONCESIÓN DE §2 Y LA DEFINICIÓN DE «WORK»
+
+🔵 Sobre `compose/predicciones_p1131.md` (`7.909 B`, `sha256₁₂ d175237e3400`). Instrumento:
+`compose/code/p1131-apache-10/` (**muestreo SISTEMÁTICO cada `15.º` de `214` candidatos**, no por
+conveniencia; versiones fallidas conservadas).
+
+### 🥇🥇🥇 `93-L3` — LA MEDICIÓN, FICHERO A FICHERO
+
+`15` *slugs*, **`15` resuelven** (`rc=0` capturado sin tubería), `14` sirven fichero de licencia.
+**`13` de `13` canónicos colapsan al MISMO número bajo los DOS normalizadores** — lo que cambia es el valor:
+
+| Repo | Fichero | Bytes | `v1` heredado | `v3` corregido |
+|---|---|---|---|---|
+| [`00015972/TaleemSAT`](https://github.com/00015972/TaleemSAT) | `LICENSE` | `11.357` | `1.394` | **`1.416`** |
+| [`Cvmcosta/ltijs`](https://github.com/Cvmcosta/ltijs) | `LICENSE` | `11.361` | `1.394` | **`1.416`** |
+| [`IQSS/dataverse-frontend`](https://github.com/IQSS/dataverse-frontend) | `LICENSE` | `11.357` | `1.394` | **`1.416`** |
+| [`OpenCerts/opencerts-website`](https://github.com/OpenCerts/opencerts-website) | `LICENSE` | `11.369` | `1.394` | **`1.416`** |
+| [`Unstructured-IO/unstructured`](https://github.com/Unstructured-IO/unstructured) | `LICENSE.md` | `11.360` | `1.394` | **`1.416`** |
+| [`bcgov/EDUC-INSTITUTE-API`](https://github.com/bcgov/EDUC-INSTITUTE-API) | `LICENSE` | `11.358` | `1.394` | **`1.416`** |
+| [`cyanheads/oecd-mcp-server`](https://github.com/cyanheads/oecd-mcp-server) | `LICENSE` | `11.317` | `1.394` | **`1.416`** |
+| [`graphhopper/graphhopper`](https://github.com/graphhopper/graphhopper) | `LICENSE.txt` | `11.359` | `1.394` | **`1.416`** |
+| [`k7cfo/remove-your-data`](https://github.com/k7cfo/remove-your-data) | `LICENSE` | `11.358` | `1.394` | **`1.416`** |
+| [`open-scratch/teaching-open`](https://github.com/open-scratch/teaching-open) | `LICENSE` | `11.371` | `1.394` | **`1.416`** |
+| [`oppia/oppia`](https://github.com/oppia/oppia) | `LICENSE` | `11.358` | `1.394` | **`1.416`** |
+| [`tep00018/LEA-platform`](https://github.com/tep00018/LEA-platform) | `LICENSE.txt` | `11.378` | `1.394` | **`1.416`** |
+| [`wonmortech/sanad`](https://github.com/wonmortech/sanad) | `LICENSE` | `11.337` | `1.394` | **`1.416`** |
+| [`eu-digital-identity-wallet/av-srv-trust-validator`](https://github.com/eu-digital-identity-wallet/av-srv-trust-validator) | `LICENSE` | `9.425` | `1.400` | **`1.412`** |
+| [`apache/openmeetings`](https://github.com/apache/openmeetings) | `LICENSE` | `50.909` | — | **NO CANÓNICO** |
+
+🟢 **Dispersión de bytes entre los `13`: `11.317`–`11.378`, `61 B`, toda ella de la línea del titular.**
+🟢 **La constante no desaparece al arreglar el instrumento: se desplaza `22` y queda igual de firme.**
+
+### 🥇 `93-L4` — EL DESVIADO QUEDA EXPLICADO, Y MI PRIMERA HIPÓTESIS SE RETIRA
+
+`av-srv-trust-validator` está **reflujado** (`132` líneas a `70,4` car. frente a `201` a `55,5`) y
+**suprime los marcadores `(a) (b) (c) (d)` de §4**; las cuatro condiciones están íntegras unidas por
+«; and». `1.416 − 4 = 1.412`. 🔴 **Llegué a formular que la concesión era MÁS ESTRECHA por faltarle
+*publicly display* y *publicly perform*: comprobado contra los bytes, ambas están en los DOS ficheros.
+Hipótesis RETIRADA.** ⇒ **Es `Apache-2.0` sin cambio de fondo; cambia la tipografía.**
+
+### 🔵 `apache/openmeetings` no es una excepción: es otra cosa
+
+`50.909 B` sin `END OF TERMS AND CONDITIONS` en posición canónica: el fichero agrega **la licencia del
+proyecto MÁS las concesiones de dependencias empotradas**. **Misma clase que
+`OS4ED/openSIS-Classic` (20+ concesiones vendorizadas) que este estante ya documentaba.** ⇒ **Un fichero
+de licencia de `>40 KB` no se cuenta: se lee.**
+
+### 🥇🥇 Suministro permisivo NUEVO en el sustrato, y es el que faltaba
+
+| Repo | Licencia | `sha256₁₂` | Sustancia (clon) | Por qué importa |
+|---|---|---|---|---|
+| [`iblai/sis`](https://github.com/iblai/sis) | **MIT** `1.089 B` | `969b7073d1c4` | `326` ficheros, `4,9 MB`, commit `2026-12-09` | **sistema de registro académico re-licenciable** |
+| [`iblai/ontology`](https://github.com/iblai/ontology) | **MIT** `1.070 B` | `13029f084e13` | `301` ficheros, `9,4 MB`, commit `2026-11-27` | **capa de datos unificada sobre SIS/LMS existentes** |
+
+🔴 **Reserva publicada con la fila:** *self-hostable* es afirmación **del fabricante**, y esta sesión
+**no puede medir estrellas ni forks** (`gh api` → `HTTP 403`, fuera de ámbito). **Se publica lo leído en
+bytes; NO se publica adopción.** **Trátense como código vivo de un fabricante, no como ecosistema.**

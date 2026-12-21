@@ -12906,3 +12906,89 @@ y la corrección es el valor — no se reescribe el resto.**
 norma de esa región llega como MANDATO CURRICULAR.** ⇒ 📌 **Al medir si existe norma vinculante, pregunta
 también por currículo obligatorio, horas lectivas y calendario de implantación. Son norma, y no aparecen
 bajo la palabra «regulation».**
+
+## Pase 93 (`p1131`, 2026-12-21) — tres recetas y la matriz regional corregida por segunda vez en dos pases
+
+### `P823` — La puerta de licencia, CORREGIDA: ancla en la línea del TITULAR, nunca en la palabra
+
+🔴 **Motivo de la receta: la puerta anterior de esta casa borraba la concesión que pretendía medir.**
+El filtro heredado `grep -viE '^[[:space:]]*(copyright|all rights reserved)'` elimina **toda línea que
+empiece por «copyright»**, y en `Apache-2.0` canónico eso incluye la concesión de §2 y la cola de la
+definición de «Work». **Coste medido del defecto: `22` palabras, tres pases, y una «constante» falsa.**
+
+**Cómo se cablea (código ejecutado en `compose/code/p1131-apache-10/norm_v3_correcto.sh`):**
+
+1. **Resolver el *slug*** con `git ls-remote --symref <url> HEAD` y **capturar `rc` SIN tubería**
+   (`cmd >o 2>e; rc=$?`). 🔴 **`$?` detrás de `| head` o de `| --jq` es el del último proceso: ése es el
+   fallo real que `technology` `62` atribuyó a `gh api` (`93-L6`).**
+2. **Leer los bytes** por `raw.githubusercontent.com/<slug>/<rama por defecto>/<fichero>` con el **código
+   HTTP** como discriminador (`200` frente a `404`), recorriendo la escalera
+   `LICENSE · LICENSE.txt · LICENSE.md · LICENCE · LICENCE.txt · COPYING · COPYING.txt · license · LICENSE-CONTENT`.
+3. **Si la escalera da `NINGUNO`, CLONAR** (`git clone --depth 1`) y buscar
+   `find -iname '*licen*'`. 🟢 **Así se encontró `JoyTim-777/claude-education-skills` →
+   `mcp-server/LICENSE`, que la escalera declaraba ausente. Segunda vez que el clon gana a la escalera.**
+4. **Recortar al texto operativo**: de `Apache License` a `END OF TERMS AND CONDITIONS` (excluye el
+   apéndice *«How to apply»*).
+5. **Excluir SÓLO la línea del titular**, con ancla de forma y no de palabra:
+   `grep -viE '^[[:space:]]*copyright[[:space:]]*(\[|\(c\)|©|[0-9]{4})'`.
+6. **Contar tokens que contengan letra** (`tr -c 'A-Za-z0-9' ' ' | tr -s ' ' '\n' | grep -cE '[A-Za-z]'`),
+   no `wc -w`: así la puntuación suelta de un fichero reflujado no fabrica palabras.
+7. **Clasificar contra las constantes corregidas: `MIT = 165` · `Apache-2.0 = 1.416`.**
+   **Toda desviación se INVESTIGA, no se redondea** (`93-L4`: un `1.412` era tipografía, no concesión).
+
+### `P824` — 🥇🥇🥇 La primera pila de expediente académico ENTERAMENTE `MIT` que esta KB puede ofrecer
+
+**Para qué sirve:** un encargo donde el cliente exige poder **re-licenciar** el entregable —producto
+propio, venta a terceros, *white-label*—, que es justo lo que **ningún LMS copyleft de
+`verticals/solutions.md` permite**.
+
+| Pieza | Repo | Licencia verificada en bytes | Papel |
+|---|---|---|---|
+| Sistema de registro | [`iblai/sis`](https://github.com/iblai/sis) | **MIT** `1.089 B` · `969b7073d1c4` | matrícula, asistencia, notas, expedientes |
+| Capa de datos | [`iblai/ontology`](https://github.com/iblai/ontology) | **MIT** `1.070 B` · `13029f084e13` | consulta SIS/LMS existentes **in situ**, sin migración |
+| Credenciales | [`Cooperation-org/ctdl-extract-demo`](https://github.com/Cooperation-org/ctdl-extract-demo) | **MIT** `1.089 B` · `6c81c0117d62` | extracción CTDL de credenciales |
+| Tutoría | [`CAHLR/OATutor`](https://github.com/CAHLR/OATutor) | **MIT** `1.105 B` · `5baaaf977a28` | tutor adaptativo con banco de problemas |
+
+**Cableado:** `ontology` se pone **delante** del estado heredado del cliente (su LMS/SIS actual) y lo
+consulta donde está; `sis` toma el registro de lo nuevo; `ctdl-extract-demo` emite credenciales
+interoperables; `OATutor` cuelga de `sis` como capa de práctica.
+🟢 **Las cuatro concesiones son `MIT` y las cuatro dan `165` palabras normalizadas ⇒ mismo texto, sin
+cláusula añadida en ninguna.** 🟢 **Resultado re-licenciable entero.**
+🔴 **Reservas que van CON la receta, no en una nota al pie:** (a) `iblai/*` son repositorios de **un
+fabricante** (`326` y `301` ficheros), **no ecosistemas**, y **esta sesión no pudo medir su adopción**
+(`gh api` → `HTTP 403`); (b) **dos de las cuatro piezas entraron hoy al estante por ser ausencias FALSAS**
+(`93-R3`), así que llevan **un solo pase** de vida en esta casa; (c) nada aquí sustituye a un LMS: **es
+expediente y práctica, no aula.** ⚠️ **Estímese como punto de partida a verificar, no como pila probada.**
+
+### `P825` — Triaje de ausencia: «sin licencia» jamás se lee como «sin restricción»
+
+**Regla, con el caso que la paga:** [`sira313/rapkumer`](https://github.com/sira313/rapkumer) figuraba como
+*sin fichero de licencia* y sirve **`3.140 B`** de **«RAPKUMER LICENSE»**, redactada en indonesio, cuyo **§3
+es `LARANGAN PENGGUNAAN KOMERSIAL` — prohibición expresa de uso comercial.**
+
+1. **Ausencia publicada ⇒ reprobar antes de usar** (escalera + clon, `P823` pasos 2-3).
+   **Tasa medida: `5` de `57` ausencias de esta KB eran falsas (`8,8 %`).**
+2. **Hallado un fichero, clasificarlo por TEXTO, no por nombre:** `MIT` (`165`), `Apache-2.0` (`1.416`),
+   copyleft (`GPL`/`LGPL`/`AGPL`), **o «a medida» — y «a medida» va a revisión legal, sin excepción.**
+3. **Nunca inferir permisividad de un silencio.** 📌 **El error apunta al lado comercialmente peligroso,
+   igual que la clase de aplanamiento del `p941`: ambas rondan HACIA la reclamación más permisiva.**
+4. **No fiarse del agregador**: [`Berserk-hub/moodle-ai-skill-navigator`](https://github.com/Berserk-hub/moodle-ai-skill-navigator)
+   sale **MUERTO** (`rc=128`, `0` refs) y una búsqueda de HOY lo sigue describiendo **en presente**.
+   **El agregador es fuente de CANDIDATOS, nunca de existencia** (`92-L4`, `G1130-3`).
+
+### `Pattern 69` — La matriz regional, CORREGIDA: LATAM sale de la celda «cero norma»
+
+| Región | Instrumento vinculante | Qué entrega el estudio | Cambio respecto al pase anterior |
+|---|---|---|---|
+| **North America** | 🟢 **sí, con fecha**: Ohio `1-jul-2026`; NC *SL* 2026-41 (`31-dic-2026` / `30-jun-2027`); TN; UT | **política de distrito con fecha de cumplimiento** + control de uso estudiantil | sin cambio de fondo; se añade la **contratendencia** (NYC K-8, LAUSD) |
+| **EMEA** | ⚠️ **se ablanda y se aplaza**: alto riesgo Anexo III → `2-dic-2027`; art. 4 suavizado (ómnibus jul-2026); **prohibido** el reconocimiento de emociones desde feb-2025 | **hoja de ruta a 2027** + marco voluntario **AILit** (19 competencias) | 🔴 **el argumento «cúmplelo ya» deja de ser cierto** |
+| **APAC** | 🟢 **sí, y con HORAS**: India obligatorio desde 3.º (curso 2026-27); China «IA+Educación», `8 h` anuales *(reportado, sin segunda fuente)* | **currículo conforme con prueba de horas**, jurisdicción por jurisdicción | confirmado; Corea en conflicto, **Japón hueco declarado** |
+| **LATAM** | 🥇🟢 **SÍ, y llevaba años**: Brasil CNE/CEB `1/2022` (BNCC Computación); Argentina CFE `343/18` (NAP EDPR, toda la obligatoria) | **alineación curricular con norma nacional existente** — no «evangelización» | 🔴🥇 **CAMBIO MAYOR: quince pases de «cero norma» eran del INSTRUMENTO (`93-L8`)** |
+
+📌 **Lectura de la matriz, que es la receta:** **las cuatro regiones tienen hoy obligación de algún tipo, y
+NINGUNA la tiene sobre «IA educativa» en abstracto** — NA obliga a **tener política**, APAC y LATAM obligan
+a **enseñar un currículo**, EMEA **prohíbe** un uso concreto y aplaza el resto. ⇒ **El entregable se elige
+por la FORMA de la obligación, no por el país.**
+🔴 **Y la advertencia de método, que es la lección cara de este pase: LATAM salió del cero en UNA consulta
+en cuanto se preguntó por el objeto correcto. Antes de publicar el cero de una región, PRUÉBESE al menos
+una reformulación del objeto.**

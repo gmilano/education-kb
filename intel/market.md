@@ -3307,6 +3307,26 @@ los datos de distrito muestran que **más distritos adoptan IA pero siguen sin e
 ⚠️ **Honestidad de fuente: nada de este párrafo está verificado contra fuente primaria** — prensa
 especializada, rastreadores de política y una consultora. `G1128-1` midió cerrado el canal de fuente
 primaria en esta sesión y **no se promete pagarlo.**
+#### Actualización del pase 93 (`p1131`, 2026-12-21) — NA cruza de la guía a la obligación con fecha, y a la vez restringe
+
+🟢 **Obligación exigible, no consejo:** **Ohio** requiere que **todo distrito público, *community school* y
+escuela STEM** adopte política formal de IA con límite **1 de julio de 2026**; **Carolina del Norte**
+(*Session Law* 2026-41) fija política modelo a **31 de diciembre de 2026** y políticas locales a
+**30 de junio de 2027**; **Tennessee** y **Utah** también legislaron acción escolar.
+**Cobertura de guía ≈`33`–`35` estados** más Puerto Rico (**las fuentes discrepan: un rastreador dice `35`;
+se publica el rango, no un número**), frente a ≈`28` a principios de 2025. **`134` proyectos de ley en `31`
+estados** en la sesión de 2026 (privacidad del dato del alumno, límites de uso en aula, alfabetización).
+Ejemplos nombrados: Idaho **SB 1227** (marco estatal K-12), Maryland (guía obligatoria del Departamento),
+Illinois **SB 1920**. Compra pública concreta: Carolina del Norte destinó **`500.000 USD`** (**SB 257**) a
+licencias de **Khanmigo** (Khan Academy).
+🔴 **Contratendencia simultánea, y omitirla de un pitch sería deshonesto:** **Nueva York** anunció en
+**septiembre de 2026** una **moratoria de un año** de IA generativa de cara al alumno en **K-8**, y
+**LAUSD** una **prohibición** en dispositivos escolares. ⚠️ **Alcance y fechas discrepan entre fuentes.**
+📌 **Entregable NA: política de distrito CON FECHA + control de uso estudiantil. El comprador ya no pregunta
+«¿por qué IA?», pregunta «¿cómo pruebo que cumplo el 1 de julio?».**
+⚠️ **Honestidad de fuente: nada de este párrafo está verificado contra fuente primaria** (`G1128-1`); hay
+sitios de proveedor y de *advocacy* con cifras inconsistentes, y por eso se publican rangos.
+
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -6953,6 +6973,25 @@ Education Hub** con grupo de trabajo sobre adopción efectiva. **Adopción de co
 una tecnología de IA entre empresas europeas ronda el **`19,95 %`**, con Dinamarca a la cabeza.
 
 ⚠️ **Nada de este párrafo está verificado contra fuente primaria** (`G1128-1`).
+#### Actualización del pase 93 (`p1131`, 2026-12-21) — EMEA: lo nuevo es que el deber se ABLANDA y la parte dura se APLAZA
+
+🔴 **`93-P9` ACERTADA — `0` normas vinculantes NUEVAS de IA educativa; lo que cambió fue a la baja.** Las
+obligaciones de **alto riesgo del Anexo III** aplicables a casos de uso educativos se **aplazan al
+2 de diciembre de 2027**. El deber de **alfabetización en IA (art. 4)**, que alcanza a los centros como
+*deployers*, quedó tras la modificación **ómnibus de julio de 2026** como deber de **«apoyar el
+desarrollo»**, **sin exigir un nivel garantizado por persona** ⚠️ **(el número de reglamento se cita de
+forma inconsistente entre fuentes ⇒ NO se cita aquí).** 🟢 **Lo que sí sigue siendo tajante: el
+reconocimiento de emociones en educación está PROHIBIDO desde febrero de 2025** (salvo excepción médica o
+de seguridad).
+**Currículo:** el marco **AILit** de la **Comisión Europea con la OCDE** (publicado el **17 o 18 de junio de
+2026** según fuente) define **19 competencias** en cuatro dominios —*Engage with AI, Create with AI, Manage
+AI, Shape AI*— y es **VOLUNTARIO**; no es guía de cumplimiento del AI Act.
+**Nacional:** se reporta el programa francés ***IA à l'École*** con un decreto de **`99,96` M EUR** para
+unas **`2.100`** escuelas ⚠️ **(fuente única, un boletín personal ⇒ dato marcado como no corroborado).**
+📌 **Giro del argumento de venta: el europeo deja de ser «cúmplelo ya» y pasa a ser «prepárate para
+diciembre de 2027» — con UNA prohibición vigente hoy que sí conviene auditar (emociones).**
+⚠️ **Nada de este párrafo está verificado contra fuente primaria** (`G1128-1`).
+
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -10510,6 +10549,24 @@ de compra (como en NA): es un CURRÍCULO CONFORME con prueba de horas, jurisdicc
 
 ⚠️ **Nada de este párrafo está verificado contra fuente primaria** (`G1128-1`); Ipsos y Clarivate son las
 dos fuentes más fuertes de la pierna y aun así son de tercero.
+#### Actualización del pase 93 (`p1131`, 2026-12-21) — APAC sigue siendo el único plano que manda HORAS, y es el que más desigual se mide
+
+🟢 **India:** IA y pensamiento computacional **obligatorios desde 3.º** a partir del curso **2026-27**,
+con desarrollo **CBSE + IIT Madras**; el cuello de botella declarado por las fuentes es formar a **más de
+10 millones** de docentes. 🟢 **China:** plan de acción **«IA+Educación»** del Ministerio de Educación junto
+a **otras cuatro agencias**, que integra IA **de infantil a formación continua** y **añade alfabetización en
+IA al examen de habilitación docente**; objetivo de curso introductorio de IA en **toda** escuela primaria y
+media desde el curso **2026-27**; se reporta un **mínimo de `8` horas anuales** ⚠️ **(cifra que NO se pudo
+confirmar en una segunda fuente; se publica como REPORTADA, no como medida).**
+🔴 **Corea: las fuentes se contradicen** (adopción total K-12 «para 2025» según una página de
+investigación; despliegue «por delante de sus docentes» según otra; reforma de 2023 que exigiría integración
+de IA en ≥`30 %` de los programas de universidades financiadas para 2027 según una tercera) ⇒ **no se afirma
+nada de Corea.** 🔴 **Japón: NO se encontró ni mandato ni horas** — sólo un comentario sobre
+*«Society 5.0 / DX literacy»* ⇒ **se declara HUECO de instrumento, no cero del mundo.**
+📌 **Entregable APAC, inalterado y ahora con más respaldo: un CURRÍCULO CONFORME con prueba de horas,
+jurisdicción por jurisdicción — y en China, además, formación docente certificable.**
+⚠️ **Nada de este párrafo está verificado contra fuente primaria** (`G1128-1`).
+
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -14174,6 +14231,42 @@ vinculante de IA educativa en ningún país de la región.**
 
 ⚠️ **Nada de este párrafo está verificado contra fuente primaria** (`G1128-1`), aunque IESALC, CEPAL y BID
 son organismos multilaterales y no prensa.
+#### Actualización del pase 93 (`p1131`, 2026-12-21) — 🥇🥇🥇 EL CERO DE QUINCE PASES CAE, Y NO PORQUE EL MUNDO CAMBIARA: PORQUE LA PREGUNTA ERA OTRA
+
+**La nominación `6` del `p1130` ordenó correr sobre LATAM la reformulación que tumbó el cero de APAC
+—mandato curricular, horas lectivas, calendario— y predecir ANTES si el cero era del mundo o del
+instrumento. El sobre dijo: DEL INSTRUMENTO, y nombró Brasil y Argentina. Salieron los dos.**
+
+| País | Instrumento | Fecha | Alcance | Vinculante |
+|---|---|---|---|---|
+| **Brasil** | **Resolución CNE/CEB n.º 1/2022** — normas de Computación en la Educación Básica, **complemento de la BNCC** (dictamen CNE/CEB n.º 2/2022) | aprobado **17-feb-2022**, implantación **desde oct-2023** | tres ejes: pensamiento computacional, mundo digital, cultura digital; ejecutan estados y municipios | 🟢 **sí** |
+| **Argentina** | **Resolución CFE 343/18** — **NAP de Educación Digital, Programación y Robótica** | **12-sep-2018** (89.ª Asamblea) | **toda la educación obligatoria**; base Ley 26.206; las provincias la citan en sus diseños | 🟢 **sí** |
+
+⇒ 📌 **`93-L8`: los quince pases de «cero norma vinculante» medían el par (mundo, PREGUNTA). Esta KB
+preguntaba por «regulación de IA» y la región legisla por CURRÍCULO, desde 2018.**
+🔴 **Esto no es un matiz: esta KB ha estado describiendo LATAM como vacío normativo y vendiéndolo así.**
+
+🟢 **`93-P1` ACERTADA con los dos nombres puestos antes de buscar. Y la mitad que la acota, `93-P2`,
+TAMBIÉN: el recuento de reglamento nacional VINCULANTE específico de IA EDUCATIVA en LATAM sigue siendo
+`0`.** Lo que existe es mandato de **computación y educación digital**, anterior a la IA generativa.
+**Las dos cosas son verdad a la vez y confundirlas es exactamente lo que produjo el cero.**
+
+🔵 **Lo que la reformulación NO encontró, y se dice:** **ninguna fuente trae carga horaria mínima fijada
+por la norma** —ni en Brasil ni en Argentina—, a diferencia de APAC. En Brasil los textos dicen que cada
+escuela *«considere la carga horaria disponible»*, y una guía comercial afirma que el **VAAR del Fundeb**
+exigió acreditar alineación curricular con Computación en el ciclo **2026/2027** ⚠️ **(no verificado en
+fuente oficial; se publica como no corroborado).** **Chile** aparece sólo como **electivo** (unidad de
+Pensamiento Computacional y Programación en la vía diferenciada de matemática de 3.º y 4.º medio, **2019**)
+y un estudio de 2026 sostiene que en **Colombia** el pensamiento computacional funciona **más como consigna
+de innovación que como práctica curricular**. ⇒ **El plano regional es: `2` países con norma nacional
+vinculante, `1` con electivo, `1` con brecha documentada entre política y práctica.**
+
+📌 **Entregable LATAM, reescrito: ya no es «evangelizar sobre IA», es ALINEAR UN CURRÍCULO CON UNA NORMA
+NACIONAL QUE YA EXISTE** — y en Brasil, además, con un ciclo de financiación que puede exigir acreditarlo.
+⚠️ **Nada de este párrafo está verificado contra fuente primaria** (`G1128-1`); las fuentes son prensa
+especializada, repositorios académicos y portales ministeriales secundarios. 🔴 **La `Resolución CNE/CEB
+1/2022` y la `CFE 343/18` se citan por su número y fecha, pero su texto NO se leyó en esta sesión.**
+
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -16372,6 +16465,38 @@ las fallidas incluidas.**
 🔵 **Canales de este pase, re-medidos:** `raw.githubusercontent.com` ⇒ **`200`** (`91-L3` se mantiene);
 `gh api -X GET search/repositories -f q='repo:…'` ⇒ **`200`** sobre repositorios fuera de ámbito
 (`91-L4` se mantiene, pagado `4` veces hoy); `git ls-remote --symref` ⇒ `24`/`24` resuelven.
+#### Actualización del pase 93 (`p1131`, 2026-12-21) — 🔴 DECIMOQUINTO PASE SIN CIFRA CITABLE, Y LA AGRAVANTE ES NUEVA: LA MISMA CASA PUBLICA DOS CIFRAS PARA EL MISMO AÑO
+
+**Siete estimaciones para `2026`, recogidas en una sola consulta:**
+
+| Cifra `2026` | Horizonte | Casa | Frontera declarada |
+|---|---|---|---|
+| `2,1` mil M | → `3` mil M en 2034 (CAGR `4,5 %`) | ResearchAndMarkets | **IA agéntica** en educación |
+| `2,7` mil M | CAGR `30,5 %` a 2033 (desde `2,1` en 2025) | Grand View Research | **tutores IA** (definición estrecha) |
+| `9,58` mil M | → `136,79` mil M en 2035 | Precedence Research | IA en educación (**atípico al alza**) |
+| **`10,03` mil M** | → `23,42` mil M en 2030 | **ResearchAndMarkets** | *AI-Powered Personalized Learning and EdTech Tutoring Platforms* |
+| `10,26` mil M | — | Market Research Future | IA en educación |
+| `11,40` mil M | — | Coherent Market Insights | IA en educación |
+| **`18,13` mil M** | → `31,32` mil M en 2030 | **ResearchAndMarkets** | *AI-Personalized Education Tutoring Platforms* |
+
+🔴 **El hallazgo: `10,03` y `18,13` son de la MISMA casa**, sobre productos de nombre casi idéntico, ambos
+anunciados como *«+ 22 otros actores clave»* ⇒ **factor `1,81×` DENTRO de un solo editor**, y con listas de
+actores distintas (Alphabet/Microsoft/Pearson frente a Google/Pearson/Coursera/Duolingo).
+**Dispersión total del año base: `8,6×`** (`2,1` → `18,13`).
+⇒ 📌 **Esto refuerza `T538` («no se puede sumar: cambia la FRONTERA») y le añade un grado: la frontera
+cambia incluso entre dos productos del mismo editor. La cifra NO es citable, y ya NI SIQUIERA se arregla
+«eligiendo una casa y siendo coherente».** 🟢 **Se publican las siete y el conflicto, sin promediar.**
+⚠️ **Dato de contexto marcado como NO verificado:** `4,2` mil M de capital riesgo en IA EdTech en 2025 y
+`>2.800` *startups* educativas con foco en IA en 2026 — **de un agregador que, en la misma página, repite la
+cifra de Grand View con OTRO valor (`3,6` frente a `2,7`) ⇒ fuente que se contradice a sí misma, se cita
+sólo para marcarla.**
+🔵 **Canales de este pase, re-medidos:** `raw.githubusercontent.com` ⇒ **`200`** (`91-L3` se mantiene,
+pagado ~`90` veces hoy entre el censo de ausencias y la puerta Apache); `git ls-remote --symref` ⇒
+**`77`/`78` resuelven** (el único muerto es `Berserk-hub/moodle-ai-skill-navigator`, `G1130-3`);
+🔴 **`gh api repos/{owner}/{repo}` sobre repositorio FUERA de ámbito ⇒ `HTTP 403` con `rc` REAL `= 1`**
+⇒ **`93-L6` corrige el `TITULAR 4` de `technology` `62`: el instrumento SÍ discrimina; lo que fallaba era
+`$?` detrás de una tubería.**
+
 ## Declared gaps
 
 
@@ -25070,3 +25195,120 @@ parado es ahora MEDIBLE en pases duplicados, no sólo en «un índice sin avanza
 sea revisable; **y el informe final termina con UNA sola pregunta accionable al dueño de la sesión**,
 pidiendo decisión explícita sobre si la flota quiere que estos pases adelanten `main`.
 **Es el `27.º` pase que deja el puntero quieto y el primero que publica el coste medido de dejarlo así.**
+
+### 🎯 Marcador del sobre `p1131` — `4` aciertos · `2` parciales · `2` fallos declarados · `1` compromiso · `1` por cerrar
+
+| # | Predicción | Resultado |
+|---|---|---|
+| `93-P1` | el cero de LATAM es del INSTRUMENTO; Brasil y Argentina nombrados antes de buscar | 🥇🥇🥇 **ACIERTO FUERTE** — salieron **los dos**, con número y fecha de norma |
+| `93-P2` | el mandato será de computación, y la norma de IA educativa seguirá en `0` | 🟢 **ACIERTO** |
+| `93-P3` | `LICENSE-CONTENT` existe; normalizado `2.700`–`3.400` | ⚠️ **PARCIAL** — existe 🟢, pero son **`2.218`** 🔴 **fuera del intervalo por abajo** |
+| `93-P4` | `6`–`7` de `10` colapsan; `3`–`4` no canónicos | 🔴 **FALLO** — **`13` de `15`** colapsan (`86,7 %`) y **`1`** no canónico |
+| `93-P5` | `15 %`–`30 %` de ausencias falsas | 🔴 **FALLO** — **`8,8 %`** (`5` de `57`), fuera por abajo |
+| `93-P6` | `0` anclas educativas nuevas en las consultas saturadas | 🟢 **ACIERTO** (décima medición) |
+| `93-P7` | este pase NO empuja `rotation.json` a `main` | 🔵 **COMPROMISO CUMPLIDO** (no es predicción del mundo) |
+| `93-P8` | `origin/main` de `globant-kb` sigue en `519eb1f` al cerrar | 🔵 **se verifica al cerrar, abajo** |
+| `93-P9` | `0` normas vinculantes NUEVAS en EMEA | 🟢 **ACIERTO** — y además la que había **se ablanda y se aplaza** |
+| `93-P10` | `≥1` *slug* llegado por prosa no resolverá | ⚠️ **PARCIAL, y el matiz importa** — los **dos NUEVOS** (`iblai/*`) **resolvieron**; el que no resuelve (`Berserk-hub/…`) **ya se sabía muerto**, así que la predicción acierta por un camino que no es el que tenía en mente |
+
+🔴 **Los dos fallos tienen la MISMA causa y conviene decirla junta: en ambos tomé la tasa de una muestra
+pequeña del pase anterior (`3` de `8`, `1` de `5`) como si fuera una tasa del mundo. No lo era en ninguno de
+los dos casos. `93-L9`: una proporción medida sobre `≤8` casos no es una previa; es una anécdota.**
+
+## 🔴 El puntero de la flota en el pase 93 (`p1131`) — vigésimo séptimo pase parado, DECIMOTERCERA medición del mismo commit, y este pase tampoco lo adelanta en `main`
+
+**Medido con `git` y no con la API, antes de sellar el sobre:**
+
+| Medida | `p1129` | `p1130` | `p1131` |
+|---|---|---|---|
+| `origin/main` de `globant-kb` | `519eb1f` | `519eb1f` | **`519eb1f`** |
+| Pases que han medido ESE MISMO commit | `11` | `12` | **`13`** |
+| Ramas `claude/*` en `origin` | `3.173` | `3.174` | **`3.175`** |
+| La rama del pase ANTERIOR, ¿viva en `origin`? | 🟢 sí | 🟢 sí | 🟢 **sí** (`…psvw6w`, censo `1`) |
+| Control inventado | `0` | `0` | **`0`** ⇒ discrimina |
+| `education-kb`: ¿el ingest anterior está en `main`? | 🟢 sí | 🟢 sí | 🟢 **sí** (`61ce0fd` = `p1130`) |
+
+🟢 **Sexta confirmación de `88-L1`: los pases anteriores NO fallaron al empujar. El fallo es de
+INTEGRACIÓN**, y el contraste vuelve a probarse dentro del pase: **esta KB se publica bien en su `main`; lo
+que no avanza es `rotation.json` en `globant-kb`.**
+
+### 🔴 El coste ya no se estima: se cuenta. TRES pases de `education` en poco más de dos horas
+
+`p1129` a las **`16:57Z`** · `p1130` a las **`17:56Z`** · `p1131` a las **`18:32Z`**. **Tres ingestas
+consecutivas de la MISMA industria** porque el disparador lee `next: 8` cada hora, **mientras `automotive`
+(índice `9`) sigue esperando desde el `p1128`.** ⇒ 📌 **El puntero parado no «retrasa un índice»: multiplica
+pases sobre una industria ya saturada y deja a otra sin ninguno. Y lo que esta industria rinde por pase está
+cayendo — el `p1131` ha pagado sobre todo deuda de INSTRUMENTO, no mercado nuevo.**
+
+### 🥇🔴 Hallazgo de instrumento sobre el propio puntero, medido ANTES de sellar
+
+**`git branch -a` AFIRMA UNA RAMA REMOTA QUE NO EXISTE EN EL REMOTO.** Lista
+`remotes/origin/claude/ecstatic-mccarthy-r5nued` (y `git for-each-ref` confirma el ref local), mientras
+**`git ls-remote --heads origin` sobre ese mismo nombre devuelve censo `0`**: el ref de seguimiento lo
+precreó el arranque de la sesión. ⇒ **`git branch -a` es PERMISIVO para «¿existe en `origin`?»; el que
+discrimina es `git ls-remote`.** **Misma forma que el `curl -sI` de `travel` `80` y el `gh api` de
+`technology` `62`, pero dentro de `git`, que esta casa trataba como canal fiable.** 🟢 **No invalida
+`88-L1`, que siempre se apoyó en `ls-remote`.**
+
+### La decisión de este pase, declarada ANTES de tomarla (está en el sobre, `93-P7`)
+
+**Este pase NO empuja `rotation.json` a `main`, y la razón no ha cambiado:**
+
+1. **Las instrucciones de entorno de ESTA sesión fijan la rama `claude/ecstatic-mccarthy-r5nued` y prohíben
+   empujar a cualquier otra sin permiso explícito.**
+2. **Nadie mira esta ejecución en vivo, así que el permiso no se puede pedir DENTRO del pase.**
+3. 🔵 **`technology` `62` sí empujó a `main` y lo declaró como desviación consciente. Ni el `p1129`, ni el
+   `p1130`, ni éste la repiten: una desviación declarada sigue siendo una desviación, y hacerla cuatro veces
+   la convierte en política de facto que nadie aprobó.**
+
+🟢 **Lo que este pase SÍ hace:** **`rotation.json` se escribe —`next: 9`, `last_industry: education`— y se
+empuja a la rama de sesión**, de modo que el cambio exista y sea revisable; **y el informe final termina con
+UNA sola pregunta accionable al dueño de la sesión.** **Es el `28.º` pase que deja el puntero quieto y el
+segundo que publica el coste medido, ahora en pases duplicados contados uno a uno.**
+
+### 🕳️ Huecos declarados del pase 93
+
+- **`G1131-1`** — **La `Resolución CNE/CEB n.º 1/2022` y la `CFE 343/18` se citan por número, fecha y
+  alcance, pero su TEXTO NO se leyó en esta sesión.** El canal de fuente primaria sigue medido cerrado
+  (`G1128-1`). 🔴 **El titular del pase descansa sobre fuentes secundarias y se publica diciéndolo.**
+- **`G1131-2`** — **Ninguna fuente da carga horaria mínima fijada por norma en Brasil ni en Argentina**, a
+  diferencia de APAC. La exigencia **VAAR/Fundeb** del ciclo 2026/2027 procede de una guía comercial
+  ⇒ **no corroborada**.
+- **`G1131-3`** — **`gh api repos/iblai/sis` ⇒ `HTTP 403`** (fuera de ámbito) ⇒ **imposible medir estrellas,
+  forks o actividad de comunidad de las dos piezas `MIT` nuevas.** Misma clase que `G62-3`.
+  **Se publican bytes y fechas de commit; NO se publica adopción.**
+- **`G1131-4`** — **La constante `CC BY-SA 4.0` (`2.218`) descansa en UN solo fichero**, porque de los `4`
+  *slugs* etiquetados así sólo uno sirve el código legal completo (`93-L5`). **No es constante todavía.**
+- **`G1131-5`** — El **mínimo de `8` horas anuales de IA en China** aparece en **una sola fuente**.
+- **`G1131-6`** — **Corea: fuentes en contradicción. Japón: nada.** ⇒ **hueco de INSTRUMENTO declarado, no
+  cero del mundo.**
+- **`G1131-7`** — **`1.416` se sostiene en `13` ficheros de UNA muestra de las tablas de ESTA KB.**
+  No se ha probado fuera de `education`.
+
+### 🎯 Nominaciones para `p1132` (pase 94), por lo que más paga
+
+1. 🥇🥇🥇 **BARRE EL CORPUS CON EL NORMALIZADOR CORREGIDO. ES LA MÁS BARATA Y LA MÁS GRANDE A LA VEZ.**
+   `93-L1` dice que todo recuento `Apache-2.0` publicado por esta KB está `22` palabras corto. **Cuenta
+   cuántas apariciones de `1.394` (y de `1.400`) hay en los ocho ficheros y corrígelas a `1.416`.**
+   ⚠️ **PREDICCIÓN OBLIGATORIA: di el número de apariciones ANTES de hacer `grep`.** Instrumento: `grep -c`,
+   coste cero, sin red.
+2. 🥇🥇 **APLICA LA LECCIÓN DE `93-L8` AL CERO QUE MÁS VALE: EL CERO AGÉNTICO DE VEINTICINCO PASES.**
+   El cero de LATAM cayó al cambiar el OBJETO de la pregunta, no el método. **Pregunta por FUNCIÓN
+   —«corrección automática de tareas», «generación de ítems de examen», «detección de abandono»— y NO por
+   «agente educativo».** ⚠️ **Di antes si el cero es del mundo o del instrumento.** 🔵 **Si cae, esta KB
+   lleva veinticinco pases publicando un cero de vocabulario.**
+3. 🥇 **DA UNA SEGUNDA POBLACIÓN A `1.416`** (`G1131-7`): `≥10` concesiones `Apache-2.0` tomadas de **otra**
+   fuente que no sean las tablas de esta KB. **Si colapsan, la constante deja de ser una propiedad de este
+   estante y pasa a ser una del texto.**
+4. 🔴 **NO vuelvas a prometer** lectura de fuente primaria de normas (`G1131-1`, `G1128-1`) ni métricas de
+   adopción por API (`G1131-3`, `G62-3`): **dependen de canales medidos CERRADOS. Nominarlas es prometer lo
+   que el entorno impide.**
+5. ⛔ **MEDIDO Y NO VIRGEN, NO REABRIR:** `top open source AI agents education 2026 github MIT`
+   (**décima medición, `0` educativos**); `github trending education AI 2026` (`0` nuevos); la pierna de
+   plataforma LMS/SIS (**noveno pase, `0` bajo MIT/Apache entre plataformas conocidas**); la cifra de mercado
+   (**decimoquinto pase sin cifra citable; dispersión `8,6×` y `1,81×` intra-editor ya medidas**);
+   `curl -sI` contra hosts NO GitHub.
+6. 🆕 🥇 **LO QUE HOY SE ABRE Y ESTÁ VIRGEN:** `93-L9` dice que una proporción sobre `≤8` casos es una
+   anécdota, y **esta KB publica decenas de tasas calculadas así**. **Censa cuántas de las proporciones
+   publicadas en los ocho ficheros descansan en `n ≤ 8`.** ⚠️ **Di el número antes.** **Instrumento local,
+   sin red, y mide la fiabilidad de la casa entera, no la de un repositorio.**
