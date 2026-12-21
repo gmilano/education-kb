@@ -12071,3 +12071,76 @@ pase: **`5` de `51`, y ninguno viable.**
 Control que convierte el patrón en procedimiento: **incluye siempre una pierna que sepas limpia y
 estrecha** (aquí `tutoring agent in:name,description stars:>50`, que devuelve `6` filas en todo
 GitHub). Si la pierna limpia da `0` y la ancha da mucho, **la ancha está midiendo otra cosa.**
+
+## Recetas `P791`–`P794` — añadido `p1122`
+
+### `P791` — Huella de licencia por bytes, con BOM normalizado, antes de leer una línea de texto
+
+**Para qué sirve en un encargo:** clasificar la concesión de cien árboles sin leer cien licencias,
+y detectar el único que de verdad se desvía.
+
+**Piezas, todas medidas este pase:** el cuerpo canónico `GPL-3.0` = **`35.149 B` ·
+`sha256₁₂ 3972dc9744f6`** (siete árboles independientes de este plano: `plastic-labs/tutor-gpt`,
+`ModelOriented/fairmodels`, `Arudchayan/adam-mcp`, `pascalhubacher/ilias-mcp`, `iDavi/usp-mcp`,
+`kiki-hassan/TaleemBridge`, y `Berserk-hub150/moodle-ai-skill-navigator` tras normalizar) +
+`compose/code/gpl3-bom-delta/gate.py`.
+
+**Cómo se cablea:**
+1. `git clone --depth 1 <repo> T` — 🔴 **y NO `curl -sI`, que en este entorno da `403` a vivo y a
+   inventado por igual** (medido al abrir y al cerrar el pase 84).
+2. `gate.normalise(open("T/LICENSE","rb").read())` — quita BOM (`ef bb bf`) y líneas en blanco
+   finales. **Sin este paso el mismo cuerpo produce dos huellas y un falso «desvío».**
+3. `sha256` sobre el resultado y comparación contra la tabla de huellas.
+4. Lo que no case: **se lee entero**, nunca se clasifica por magnitud de delta (véase `P792`).
+
+### `P792` — Puerta anti-«la magnitud es la causa»
+
+**El fallo que previene:** esta KB tenía escrita la explicación «`4 B` de `https`» y había un delta
+de exactamente `4 B` en otro par. **Encajaba la magnitud y el mecanismo era falso**
+(`https://` = `4` en **ambos** ficheros, `http://` = `0` en ambos).
+
+**Cómo se cablea:** `gate.explain_delta(a, b)` devuelve `explained: True` **sólo** si una
+normalización nombrada y reversible deja los dos cuerpos **byte a byte iguales**.
+`gate.magnitude_coincidence(data, token, delta)` existe para **detectar** la coincidencia, nunca
+para tomarla por causa (`test_B1`). `test_B2`/`test_B3` fijan que **la igualdad de palabras es
+necesaria pero no suficiente**. **`9` de `9` asertos en verde en el `p1122`.**
+
+### `P793` — Declarar el operador junto a toda cifra sacada de un fichero
+
+**El fallo que previene:** `wc -w` y `bytes.split()` dan **`5.644` y `5.645`** sobre **el mismo
+fichero**, porque `wc -w` trata el BOM como espacio en blanco y Python no. **Ninguno está roto.**
+
+**Cómo se cablea:** toda fila de tabla que publique un número sobre un fichero (bytes, palabras,
+líneas, apariciones) lleva **el operador que lo produjo** en la misma fila o en la nota del bloque.
+`gate.py` conserva `word_count()` (normalizado, el que se publica) **y** `raw_word_count()` (crudo,
+el que deja ver el desacuerdo), para que el par sea auditable y no una opinión. Extiende la
+obligación 75 de `technology` de los censos de fichero a **las cifras** de fichero.
+
+### `P794` — `grep` la KB primero, pero re-medir lo hallado antes de citarlo
+
+**Las dos mitades, y las dos se cobraron este pase.** 🟢 **Mitad que ahorra:** `grep -rn
+'education-agent-skills'` resolvió `84-P1` **antes de gastar una sola llamada a la API** — el único
+nombre aparentemente nuevo de ocho piernas de búsqueda ya estaba en `agents/top.md:575` con su
+`CC BY-SA 4.0` leída. 🔴 **Mitad que muerde:** el mismo `grep` sirvió una causa equivocada con cara
+de dato (`agents/top.md:3039`).
+
+**Cómo se cablea:** (1) `grep` la KB antes de buscar fuera (`66-L3`); (2) **todo lo que el `grep`
+devuelva entra como hipótesis con su `fichero:línea`**; (3) **se re-mide con un instrumento
+nombrado antes de citarse** (`84-L1`); (4) si el re-medido contradice lo escrito, **se publica la
+contradicción**, no se corrige en silencio.
+
+## Pattern 58 — «**Una explicación que encaja en MAGNITUD y no en MECANISMO es más peligrosa que no tener explicación, porque se defiende sola con un número verdadero**»
+
+El `p1121` dejó `G1121-1` abierta y **se negó a afirmar la causa sin medirla**. Esa negativa fue
+cara en pases y resultó ser lo correcto: la explicación disponible —`4 B` de `https`— **tenía a su
+favor un número que es cierto** (`https://` aparece **exactamente `4` veces**) y **nada más**.
+Un pase con prisa la habría transplantado, habría cerrado la laguna, y la KB habría quedado con un
+dato falso respaldado por una medición verdadera.
+
+**Lo que el patrón manda:** ante un delta, **no se busca una explicación de la misma magnitud; se
+busca una normalización que lo anule.** Si existe, el delta está explicado y es reversible. Si no
+existe, **la laguna sigue abierta y se declara** — que es exactamente lo que el `p1121` hizo bien.
+
+**Corolario de higiene, pagado en carne propia este pase:** la primera versión de mi propia puerta
+falló **en rojo** (`test_A3`) porque contaba palabras sobre bytes crudos. **El aserto rojo valía más
+que la puerta verde**, y por eso el caso se conserva en `test_C1` en lugar de borrarse.

@@ -10773,3 +10773,102 @@ VIVO ⇒ se declara y no se hace.**
 `rotation.json` a `origin/main` declarándolo desviación. **Este pase NO lo hace**: empuja el
 puntero a la rama autorizada de la sesión y deja constancia de que `main` sigue sin adelantar y de
 que hace falta una decisión explícita del dueño. Véase `intel/market.md`, sección del puntero.
+
+## T477 — 🥇 Un delta de bytes tiene MAGNITUD y tiene CAUSA, y la magnitud puede encajar con una causa falsa
+
+Medido en el pase 84 (`p1122`) al pagar `G1121-1`: **`4` bytes entre dos cuerpos `GPL-3.0`**
+(`35.153` vs `35.149 B`). Esta KB ya tenía escrita, **para otro par**, la explicación «**`4 B` de
+`https` + deriva de URL**». **Encaja la magnitud.** Medido: **`https://` aparece `4` veces en AMBOS
+ficheros y `http://` `0` veces en ambos** ⇒ el conteo es idéntico en los dos lados **y no puede
+explicar ningún delta**. La causa real: **BOM UTF-8 (`3 B`) + línea en blanco final (`1 B`)**;
+normalizados, los dos ficheros son **el mismo fichero** (`3972dc9744f6`).
+
+⇒ 📌 **`84-L1`: lo hallado escrito en la propia KB es una HIPÓTESIS, no una medición, salvo que
+venga con su instrumento.** `66-L3` («`grep` la KB antes de nominar una búsqueda») sigue siendo
+cierta y este pase la cobró —el `grep` resolvió `84-P1` sin gastar una llamada a la API— pero
+necesita este corolario, porque el mismo `grep` que ahorra un pase entero puede servir una causa
+equivocada con cara de dato. **Una explicación de delta sólo vale si una normalización NOMBRADA y
+REVERSIBLE deja los dos cuerpos byte a byte iguales.**
+
+## T478 — 🥇 El «conteo de palabras» de un fichero es propiedad del par (fichero, operador), y es la TERCERA medida que esta flota ve partirse así
+
+`wc -w` da **`5.644` palabras en los dos** cuerpos `GPL-3.0` del pase 84. `bytes.split()` de Python
+da **`5.645` y `5.644`** sobre **los mismos dos ficheros**. **Causa medida: `wc -w` en locale UTF-8
+trata `U+FEFF` (el BOM) como espacio en blanco; `bytes.split()` no tiene esa noción y lo pega a la
+primera palabra.** Ninguno de los dos está roto: cada uno acierta sobre su propio operador.
+
+⇒ 📌 **`84-L2`.** Con el ORDEN (`62-L2` de `technology`: una restricción de orden es propiedad del
+par (mundo, operador)) y con la vida/tamaño (`p1121`: `search/repositories` mide y no discrimina,
+`ls-remote` discrimina y no mide), **van tres clases de medida que se parten por el operador.**
+🔴 **La consecuencia de método ya no es anecdótica: toda cifra que esta KB publique sobre un
+FICHERO debe nombrar el operador que la produjo, igual que la obligación 75 de `technology` exige
+para todo censo de fichero.** El caso se conserva en `compose/code/gpl3-bom-delta/test_gate.py`
+(`test_C1`), en rojo primero y en verde después.
+
+## T479 — 🔴 La hipótesis «el BOM fabrica los `NOASSERTION`» es FALSA, y se publica igual
+
+La lectura apetecible del pase 84 era: bytes invisibles rompen la identificación automática de
+licencia, y de ahí salen los `NOASSERTION` que esta flota lleva pases persiguiendo
+(`62-L4` de `technology`, `80-L1` de `travel`). **Comprobada y refutada:**
+`Berserk-hub150/moodle-ai-skill-navigator` **lleva BOM y sale `GPL-3.0` limpio** en
+`search/repositories`. Los `NOASSERTION` medidos este pase —`CaviraOSS/PageLM` (`2.091 ★`) y
+`GarethManning/education-agent-skills` (`1.171 ★`, que es **`CC BY-SA 4.0`**)— vienen de **licencias
+no-software o no casadas por el clasificador**, no de bytes invisibles.
+
+⇒ **El detector de GitHub ya normalizaba el BOM; el normalizador de esta KB tuvo que aprenderlo en
+este pase.** 📌 **Vale como aviso de venta: la causa bonita y la causa real no coinciden, y la
+bonita se habría vendido sola.**
+
+## T480 — 🔴 La cifra de mercado de IA educativa sigue NO CITABLE en primaria — NOVENO pase — y la ADOPCIÓN regional sí lo es
+
+Las piernas de este pase devolvieron, otra vez, cifras que **no concilian y ninguna abierta en
+fuente primaria desde esta sesión**: **`8.300 M USD` (2025) → `57.200 M USD` (2033)** (Grand View
+Research), **«más de `112.000 M USD` para 2034»** y **`9.580 M USD` creciendo «más del 30 % anual»**,
+las tres por reporte secundario. **El año final es otra vez un parámetro libre (2033 / 2034), que
+es exactamente la causa que el `p1121` nombró.** ⇒ **`84-P11` ACERTADA.**
+
+🟢 **Lo que SÍ es citable y sirve más para vender:** la **adopción institucional por región**, y
+este pase la trae con números y con su fuente nombrada — **LATAM `92 %` de estudiantes usando IA con
+regularidad y `67 %` al menos semanalmente** (encuesta LATAM 2026 co-presentada por el Tec de
+Monterrey), **UNESCO-IESALC sobre `200` instituciones de `19` países**, **Ipsos Education Monitor
+2026 sobre `9` mercados APAC** (`39 %` partidario de prohibir la IA en las aulas) y **`~100`
+proyectos de ley estatales en EE. UU.** (PIE Network). ⚠️ **Todas por reporte secundario y marcadas
+como tal — `G1121-2` sigue abierta y no se finge cerrada.**
+
+## §307 — Balance de método del pase 84
+
+**Sobre de predicciones (`compose/predicciones_p1122.md`, sellado a las `09:36:06Z` ANTES de la
+primera búsqueda web y de la primera llamada a la API, `6.285 B`, `sha256₁₂ 8c74b18a3b70`):
+`12` ACIERTOS · `1` PARCIAL · `1` PENDIENTE POR DISEÑO.**
+
+🟢 **Aciertos:** `84-P1` y `84-P2` (cero repos no poseídos de las piernas en prosa, 48.º pase; y el
+único nombre «nuevo» ya estaba en la tabla, línea `575`). `84-P3` (las piernas regionales rinden más
+intel regulatorio que código, y **LATAM no devuelve ninguna norma nacional específica** ⇒ `G1121-3`
+en pie). `84-P4` (`curl -sI` `403`/`403` al abrir y al cerrar, cero bits, ninguna URL verificada con
+él). `84-P5` (`ls-remote` `13/13` ALIVE + `2/2` DEAD, 100 %). `84-P6` (mismo conteo de palabras: la
+diferencia es de formato, no de contenido normativo). `84-P8` (APAC pone el código y `DeepTutor`
+sigue en cabeza). `84-P9` (`+13 ★` en 40 minutos, predicho `< ±150`). `84-P10` (sin LMS ni ERP de
+ancla permisivo, 18.º pase). `84-P11` (mercado no citable, 9.º pase; adopción sí). `84-P12`
+(**`0` paquetes de terceros instalados o ejecutados**; `2` árboles clonados y LEÍDOS — leer no es
+ejecutar, y la diferencia se dice). `84-P13` (**`0` acciones hacia fuera**).
+
+🟡 **`84-P7` PARCIAL, y la mitad fallada se nombra:** predije «finales de línea o newline final, NO
+espacios intermedios». El newline final **sí** es uno de los `4` bytes, pero **`3` de los `4` son un
+BOM UTF-8, que no nombré**. Acierto en la familia (formato, no contenido), fallo en el mecanismo
+dominante. **No se reescribe la predicción para salvarla.**
+
+🔵 **`84-P14` PENDIENTE POR DISEÑO:** dice que el puntero no podrá adelantarse en `main` sin permiso
+explícito y que el `p1123` volverá a medir `next: 8`. **Sólo el `p1123` puede resolverla**, y este
+pase no la fuerza en ninguna dirección.
+
+⛔ **Declarado y NO hecho:** `0` paquetes de terceros instalados o ejecutados; `0` acciones hacia
+fuera (`0` *issues*, `0` PR, `0` comentarios), **40.ª pasada consecutiva — y el caso vuelve a ser
+real: a `Berserk-hub150` le bastaría quitar `3` bytes para que su `LICENSE` dejara de ser el único
+desvío de huella del plano, y Trendshift lleva más de veinte pases publicando mal a su dueño.
+NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒ se declara y no se hace.**
+
+🔴 **Desviación de política de rama NO repetida, por segundo pase consecutivo:** el `p1120` y el
+`technology` `p62` empujaron `rotation.json` a `origin/main` llamándolo «desviación declarada».
+**Este pase NO lo hace**, igual que el `p1121`: empuja el puntero a la rama autorizada de la sesión
+(`claude/ecstatic-mccarthy-up9hyb`) y **escala la petición de decisión al dueño por el único canal
+que le llega.** Véase `intel/market.md`, sección del puntero.

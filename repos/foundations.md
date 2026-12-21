@@ -5843,3 +5843,45 @@ medirlo.**
 
 🟢 **Observación de 2.º orden, barata y cruzada con `technology` `p62`: los DOS árboles clonados
 llevan `AGENTS.md` en la raíz.** Dos de dos, en un muestreo de dos — no se vende como tasa.
+
+## Pase 84 (`p1122`, 2026-12-21) — 🥇🥇 EL CUERPO `GPL-3.0` CANÓNICO ES UNA CONSTANTE REAL DE ESTE PLANO: `35.149 B` / `3972dc9744f6` EN SIETE ÁRBOLES INDEPENDIENTES, Y EL ÚNICO QUE SE SALE LO HACE POR `3` BYTES INVISIBLES
+
+**Instrumento: `git clone --depth 1` + lectura por bytes (`wc -c`, `sha256sum`, `od -An -tx1`).**
+🔴 **`curl -sI` NO se usó para verificar nada: medido este pase, da `403` a vivo y a inventado
+por igual (cero bits).** 🟢 **Vida por `git ls-remote --exit-code`: `13` de `13` ALIVE, `2` de `2`
+controles inventados DEAD.** Cifras por `search/repositories` (`422` negativo, `total_count 1`
+positivo).
+
+### La constante, medida y no heredada
+
+El `p1121` cerró con `G1121-1` abierta: `4` bytes sin explicar entre dos `GPL-3.0`. Este pase los
+explica (BOM `3 B` + salto de línea `1 B`; véase `agents/top.md` del pase 84 y
+`compose/code/gpl3-bom-delta/`) y, de paso, **convierte la coincidencia en una constante utilizable
+para la ingesta**:
+
+| Árbol | Repo | `LICENSE` bytes | `sha256₁₂` | Vida |
+|---|---|---|---|---|
+| **tutor-gpt** | https://github.com/plastic-labs/tutor-gpt | `35.149` | `3972dc9744f6` | 🟢 ALIVE |
+| **fairmodels** | https://github.com/ModelOriented/fairmodels | `35.149` | `3972dc9744f6` | 🟢 ALIVE |
+| **moodle-ai-skill-navigator** | https://github.com/Berserk-hub150/moodle-ai-skill-navigator | 🔴 `35.153` | `ebdc0e5b7005` | 🟢 ALIVE |
+
+⇒ 🟢 **Normalizado (BOM fuera, línea en blanco final fuera), el tercero COLAPSA sobre los otros
+dos: `35.149 B` · `3972dc9744f6`.** Con los cuatro árboles que pases anteriores ya habían medido en
+este mismo par de valores (`adam-mcp`, `ilias-mcp`, `usp-mcp`, `TaleemBridge`), **son siete árboles
+independientes sobre un único cuerpo.**
+⇒ 📌 **Consecuencia práctica de ingesta: `35.149 B` + `3972dc9744f6` sirve como huella de
+`GPL-3.0` sin texto añadido, y cualquier desvío se clasifica ANTES de leer el texto entero —
+siempre que el normalizador quite el BOM. El de esta KB no lo quitaba hasta este pase.**
+⇒ 🔗 **Esto cierra por el otro extremo la contradicción que `technology` `p62` resolvió para `MIT`
+y `Apache-2.0` (`62-L6`): la constante de longitud de un cuerpo de licencia es RECUPERABLE, pero
+sólo bajo un normalizador declarado. El de `p62` excluía la línea de copyright; al de esta KB le
+faltaba el BOM. Misma lección, otra capa del fichero.**
+
+### 🔴 La laguna de la capa de plataforma no se mueve — decimoctavo pase
+
+La pierna `open source platform education ERP CRM MIT Apache` volvió a rendir **un solo proveedor
+y es copyleft**: **OpenEduCat** (https://github.com/OpenEduCat/openeducat_erp, 🟢 ALIVE), que su
+propio sitio declara **`LGPL-3.0`** y que está construido **sobre Odoo**. **Cero ERP o CRM
+educativo con `MIT`, `Apache-2.0` o `BSD` en los resultados, por decimoctavo pase consecutivo.**
+⇒ **`84-P10` ACERTADA.** 🟢 **Se declara como laguna medida, no como cobertura: lo que falta no es
+un repositorio que no encontramos, es una CLASE que no existe en este plano.**

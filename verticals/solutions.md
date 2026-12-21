@@ -3985,3 +3985,32 @@ educativas que apareció el censo de agentes, **`1` es `GPL-3.0` (`obi-tutor`), 
 propiedad de la capa: es propiedad de la MADUREZ dentro de la capa.** Los proyectos de aula
 individuales se publican sin pensar la licencia (o sin ninguna); los que llegan a miles de
 estrellas han tenido que resolverla.
+
+## Pase 84 (`p1122`, 2026-12-21) — 🔴 EL LMS DE ANCLA PERMISIVO SIGUE SIN EXISTIR (DECIMOCTAVO PASE), Y ESTE PASE AÑADE EL DATO QUE FALTABA: LA CAPA DE PLATAFORMA ES COPYLEFT **Y ADEMÁS** NO MUEVE SU CONCESIÓN
+
+**Instrumento: `search/repositories` para licencia y cifra (control negativo `422`, positivo
+`total_count 1`); `git ls-remote --exit-code` para vida (`13/13` ALIVE, `2/2` controles DEAD).**
+🔴 **`curl -sI` descartado por medición propia: `403` a vivo y a inventado por igual.**
+
+### Censo de plataforma, re-medido este pase
+
+| Plataforma | Repo | Licencia | ★ | Qué aporta a un encargo |
+|---|---|---|---|---|
+| **Moodle** | https://github.com/moodle/moodle | ⚠️ `GPL-3.0` | — | LMS dominante del sector público; **la capa de IA se le monta ENCIMA, no dentro** (`P2`) |
+| **Open edX** | https://github.com/openedx/openedx-platform | ⚠️ `AGPL-3.0` | `8.272` | LMS de escala universitaria; **copyleft de red** |
+| **OpenEduCat** | https://github.com/OpenEduCat/openeducat_erp | ⚠️ `LGPL-3.0` | — | **El único ERP/CRM educativo que la pierna del disparador devuelve**; sobre **Odoo** |
+| **moodle-ai-skill-navigator** | https://github.com/Berserk-hub150/moodle-ai-skill-navigator | ⚠️ `GPL-3.0` | `281` | *Plugin* de IA para Moodle — **la vía «encima», ya catalogada y NO permisiva** |
+
+🔴 **Cero `MIT` / `Apache-2.0` / `BSD` en la capa de plataforma, por decimoctavo pase consecutivo.**
+**`84-P10` ACERTADA.** La consecuencia de venta no cambia y conviene no suavizarla: **un encargo que
+necesite producto cerrado NO puede forkear el LMS; tiene que integrarse por API/plugin y dejar el
+núcleo copyleft intacto** — que es exactamente lo que `P2` («capa de IA gobernada sobre Moodle o
+Canvas, sin fork») lleva pases diciendo.
+
+🟢 **Lo que este pase añade sobre el `p1120`:** aquel midió que **la capa de plataforma NO mueve su
+concesión y la de agente SÍ** (`0` de `8` frente a `4` de `6`). Este pase lo **corrobora por un
+camino distinto y más barato**: las cuatro plataformas de arriba conservan exactamente la concesión
+que esta KB les tenía anotada, **y la única variación de bytes hallada en toda la capa no es un
+relicenciamiento sino un BOM** (`moodle-ai-skill-navigator`, `3` bytes invisibles; véase
+`compose/code/gpl3-bom-delta/`). ⇒ 📌 **La estabilidad de la capa de plataforma es tan alta que el
+ÚNICO cambio detectable a nivel de byte en un pase entero es invisible a la vista.**

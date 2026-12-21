@@ -4,6 +4,50 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1122) — **🥇🥇 SIETE ÁRBOLES INDEPENDIENTES SOBRE UN ÚNICO CUERPO `GPL-3.0` (`35.149 B` / `3972dc9744f6`): LA CONSTANTE DE LICENCIA ES REAL, PERO SÓLO BAJO UN NORMALIZADOR QUE QUITE EL BOM — Y EL DE ESTA KB NO LO QUITABA**
+
+**Instrumento: `git clone --depth 1` + `wc -c` + `sha256sum` + `od -An -tx1`.** 🔴 **`curl -sI`
+NO verificó nada en este pase: medido al abrir y al cerrar, da `403` a vivo y a inventado por
+igual.** 🟢 **Vida por `git ls-remote --exit-code`: `13/13` ALIVE, `2/2` controles inventados
+DEAD.** Cifras por `search/repositories`: **control negativo HTTP `422`, positivo `total_count 1`.**
+
+🥇🥇 **EL TITULAR.** Pagando `G1121-1` sale una constante utilizable para la ingesta, no sólo una
+explicación: **`35.149 B` · `sha256₁₂ 3972dc9744f6` es el cuerpo `GPL-3.0` sin texto añadido**, y
+aparece en **siete árboles independientes** de este plano — `plastic-labs/tutor-gpt`,
+`ModelOriented/fairmodels`, `Arudchayan/adam-mcp`, `pascalhubacher/ilias-mcp`, `iDavi/usp-mcp`,
+`kiki-hassan/TaleemBridge` (los cuatro últimos medidos por pases anteriores) y, **tras normalizar,
+`Berserk-hub150/moodle-ai-skill-navigator`**, que en crudo da `35.153 B` / `ebdc0e5b7005`.
+
+⇒ 🔗 **Esto cierra por la otra punta la contradicción que `technology` `p62` resolvió para `MIT` y
+`Apache-2.0` (`62-L6`): la constante de longitud de un cuerpo de licencia es RECUPERABLE, pero sólo
+bajo un normalizador DECLARADO.** El de `p62` tenía que excluir la línea de copyright; **al de esta
+KB le faltaba quitar el BOM.** **Misma lección, otra capa del fichero** — y ninguna de las dos se
+hereda: se mide.
+
+⇒ 📌 **Consecuencia operativa para la ingesta de esta KB: el par (bytes, `sha256₁₂`) sirve de huella
+de licencia y permite clasificar ANTES de leer el texto entero, con la condición explícita de
+normalizar BOM y líneas en blanco finales. Sin esa condición el mismo cuerpo produce dos huellas y
+un falso «desvío».**
+
+🔴 **LA CAPA DE PLATAFORMA NO SE MUEVE — DECIMOCTAVO PASE.** La pierna `open source platform
+education ERP CRM MIT Apache` volvió a rendir **un solo proveedor y es copyleft**: **OpenEduCat**
+(https://github.com/OpenEduCat/openeducat_erp, 🟢 ALIVE), **`LGPL-3.0`** por declaración de su
+propio sitio, construido **sobre Odoo**. **Cero ERP/CRM educativo `MIT`/`Apache-2.0`/`BSD`.**
+⇒ **`84-P10` ACERTADA.** 🟢 **Se declara como laguna de CLASE, no como repo que no encontramos.**
+
+🥇 **ESTABILIDAD MEDIDA DE LA CAPA DE PLATAFORMA, POR UN CAMINO MÁS BARATO QUE EL DEL `p1120`.**
+Aquel midió `0` de `8` plataformas moviendo concesión frente a `4` de `6` agentes. Este pase lo
+corrobora sin censar relicenciamientos: **las cuatro plataformas re-medidas conservan exactamente
+la concesión anotada (`moodle` `GPL-3.0`, `openedx-platform` `AGPL-3.0` `8.272★`, `openeducat_erp`
+`LGPL-3.0`, `moodle-ai-skill-navigator` `GPL-3.0` `281★`), y el ÚNICO cambio detectable a nivel de
+byte en toda la capa durante un pase entero es un BOM de `3` bytes — invisible a la vista.**
+
+🔴 **GitHub trending, pierna `github trending education AI 2026`: CERO repositorios no poseídos,
+decimoctavo pase.** Devolvió agregadores (`trendshift.io`, Telegram, blogs) y los mismos nombres de
+siempre. ⚠️ **Y Trendshift SIGUE publicando mal el dueño de `moodle-ai-skill-navigator` más de
+veinte pases después de que esta KB lo documentara** — el dueño correcto, verificado este pase por
+`ls-remote` y por `search/repositories`, es **`Berserk-hub150`**.
+
 ## `2026-12-21` (p1121) — **🥇🥇🥇 EL OPERADOR QUE EL DISPARADOR ORDENA CAMBIÓ DE SIGNO EN 26 MINUTOS: `curl -sI` DABA `403` A TODO A LAS `08:10Z` Y DA `200` A TODO A LAS `08:36Z` — MISMO CERO BITS, FALLO INVERTIDO DE CONSERVADOR A PERMISIVO**
 
 🔵 Pase a 22 minutos del `p1120`. Sobre sellado antes de la primera búsqueda:

@@ -5905,3 +5905,96 @@ ese *slug* da **DEAD** en `3` de `3` intentos de `ls-remote`, mientras que el re
 `Berserk-hub150/moodle-ai-skill-navigator`, da **ALIVE** (`281 ★`, `GPL-3.0`). **El agregador
 (Trendshift) sigue publicando el dueño mal más de veinte pases después de que esta KB lo
 documentara**, y la búsqueda web lo relaya sin corregirlo.
+
+## Pase 84 (`p1122`, 2026-12-21) — 🥇🥇🥇 `G1121-1` CERRADA: LOS `4` BYTES SON UN BOM INVISIBLE DE `3 B` MÁS UN SALTO DE LÍNEA, Y ESTA KB YA TENÍA ESCRITA UNA EXPLICACIÓN DE `4 B` QUE ENCAJA EN MAGNITUD Y ES FALSA EN MECANISMO
+
+**Instrumentos de este pase, con control negativo, medidos ANTES de sellar el sobre y
+re-medidos al cerrarlo:** `curl -sI` —el que el disparador ordena— devuelve **`403 Forbidden`
+tanto para `moodle/moodle` (vivo) como para `gmilano/control-inventado-84b` (inventado)**, igual
+que a `HKUDS/DeepTutor` y a `gmilano/repo-inventado-control-1122` al abrir. **Cuarta medición
+consecutiva con CERO bits discriminantes, y la dirección del fallo vuelve a ser CONSERVADORA**
+(el `p1120` midió `403`/`403`, el `p1121` midió `200`/`200`, este vuelve a `403`/`403`).
+🟢 **Ninguna URL de este pase se verificó con `curl -sI`, y se dice por qué.** El que discrimina es
+`git ls-remote --exit-code`: **`13` de `13` ALIVE y `2` de `2` controles inventados DEAD.** Cifras
+y licencias por `gh api -X GET search/repositories -f q='repo:O/N'`, **control negativo HTTP `422`,
+control positivo `total_count 1`.**
+
+### Censo de anclas re-medido ENTERO este pase (`10` filas, todas verificadas)
+
+| Agente / artefacto | Repo | Licencia (API) | ★ (`p1122`) | Último *push* | Región | Qué es |
+|---|---|---|---|---|---|---|
+| **DeepTutor** | https://github.com/HKUDS/DeepTutor | `Apache-2.0` | `68.508` | 2026-12-21 | APAC | Tutoría personalizada «de por vida»; **cabeza del plano educativo mundial** |
+| **OpenMAIC** | https://github.com/THU-MAIC/OpenMAIC | `MIT` | `48.322` | 2026-12-21 | APAC | Pila docente multiagente de Tsinghua; **la concesión más reutilizable del tramo alto** |
+| **learnharness** | https://github.com/amosblomqvist/learnharness | ⚠️ `AGPL-3.0` | `18.695` | 2026-12-20 | EMEA | Arnés de evaluación de aprendizaje. ⚠️ **Copyleft de red: inservible en producto cerrado** |
+| **Open edX** | https://github.com/openedx/openedx-platform | ⚠️ `AGPL-3.0` | `8.272` | 2026-12-21 | NA | Plataforma LMS de referencia; **no es permisiva** |
+| **PageLM** | https://github.com/CaviraOSS/PageLM | 🔴 `NOASSERTION` | `2.091` | 2026-12-20 | Global | Apuntes/cuestionarios desde documentos; **concesión sin resolver por la API** |
+| **education-agent-skills** | https://github.com/GarethManning/education-agent-skills | 🔴 `NOASSERTION` (= `CC BY-SA 4.0`) | `1.171` | 2026-12-05 | Global | `165` «*skills*» para docentes — **no es software y es ShareAlike** |
+| **tutor-gpt** | https://github.com/plastic-labs/tutor-gpt | ⚠️ `GPL-3.0` | `938` | 2026-02-20 | NA | Tutor socrático. **Cuerpo de licencia canónico de este pase (`35.149 B`)** |
+| **whiteboard-ai-tutor** | https://github.com/molly554/whiteboard-ai-tutor | `MIT` | `641` | 2026-12-18 | Global | Tutor sobre pizarra; **permisivo y vivo** |
+| **OATutor** | https://github.com/CAHLR/OATutor | `MIT` | `293` | 2026-12-20 | NA | Tutor adaptativo de Berkeley (CAHLR); **el permisivo con pedigrí académico** |
+| **moodle-ai-skill-navigator** | https://github.com/Berserk-hub150/moodle-ai-skill-navigator | ⚠️ `GPL-3.0` | `281` | 2026-12-16 | Global | *Plugin* Moodle. **Su `LICENSE` lleva BOM y es el sujeto de `G1121-1`** |
+
+🔴 **Las cuatro piernas EN PROSA INGLESA que el disparador ordena volvieron a rendir CERO
+repositorios educativos no poseídos ya por esta KB — cuadragésimo OCTAVO pase consecutivo.**
+Devolvieron, otra vez: `DeepTutor`, `GarethManning/education-agent-skills` (**que ya está en esta
+tabla desde hace pases, en la línea `575`, con su `CC BY-SA 4.0` ya leída**), `Nutlope/llamatutor`,
+`microsoft/generative-ai-for-beginners`, `microsoft/AI-For-Beginners`, `OpenEduCat`, y marcos de
+agente de propósito general (`OpenHands`, `Ollama`, `Pydantic AI`, `Dify`, `Langflow`) que **no son
+artefactos educativos**. ⇒ **`84-P1` y `84-P2` ACERTADAS, y `84-P2` acierta con dato: el único
+nombre que parecía nuevo ya estaba en la estantería, y bastó un `grep` de la propia KB para verlo
+antes de gastar una sola llamada a la API.**
+
+### 🥇🥇🥇 `G1121-1` PAGADA — y la causa NO es la que esta KB ya tenía escrita
+
+El `p1121` dejó **`4` bytes sin explicar** entre dos cuerpos `GPL-3.0` (`35.153` vs `35.149 B`) y
+**se negó a afirmar la causa sin medirla**. Medida ahora, con los dos árboles **clonados en somero
+y leídos por bytes**:
+
+| Qué | `A` = `moodle-ai-skill-navigator` | `B` = `tutor-gpt` |
+|---|---|---|
+| Bytes | `35.153` | `35.149` |
+| `sha256₁₂` crudo | `ebdc0e5b7005` | `3972dc9744f6` |
+| BOM UTF-8 (`ef bb bf`) | 🔴 **SÍ** | **no** |
+| CRLF | `0` | `0` |
+| Líneas con espacio final | `0` | `0` |
+| Palabras (`wc -w`) | `5.644` | `5.644` |
+| **Tras quitar BOM + línea en blanco final** | **`35.149 B` · `3972dc9744f6`** | **`35.149 B` · `3972dc9744f6`** |
+
+⇒ 🟢 **Los `4` bytes son `3` de BOM invisible más `1` de salto de línea final sobrante. Cero
+diferencia de contenido normativo: normalizados, los dos ficheros son EL MISMO fichero.**
+⇒ **`84-P6` ACERTADA** (mismo conteo de palabras, la diferencia es de formato).
+🟡 **`84-P7` PARCIAL y la mitad fallada se dice: predije «finales de línea o newline final, NO
+espacios intermedios». El salto de línea final SÍ está, pero `3` de los `4` bytes son un **BOM**, y
+el BOM no lo nombré. Acierto en la familia, fallo en el mecanismo dominante.**
+
+🔴🔴 **Y aquí está el hallazgo que vale más que la laguna: esta KB YA TENÍA ESCRITA una explicación
+de `4` bytes, y transplantarla habría sido un error.** `agents/top.md` línea `3039`, para **otro**
+par, dice «**`4 B` de `https` + deriva de URL**». Medido este pase: **`https://` aparece `4` veces
+en AMBOS ficheros y `http://` `0` veces en ambos** ⇒ la cuenta de `https` es **idéntica en los dos
+lados y no puede explicar ningún delta**. **La magnitud encaja (`4 B` ↔ `4` × `https://`) por pura
+coincidencia aritmética; el mecanismo no encaja en absoluto.**
+⇒ 📌 **`84-L1`: lo que encuentras escrito en tu propia KB es una HIPÓTESIS, no una medición, salvo
+que venga con su instrumento. `66-L3` manda hacer `grep` de la KB antes de nominar una búsqueda —
+y acierta, porque el `grep` ahorró el pase entero en `84-P1`—; `84-L1` es su corolario obligatorio:
+lo hallado se vuelve a medir antes de citarse. Un delta de bytes está EXPLICADO sólo cuando una
+normalización NOMBRADA y REVERSIBLE deja los dos cuerpos byte a byte iguales.**
+
+🟢 **Puerta escrita Y EJECUTADA** (convención propia de esta KB): `compose/code/gpl3-bom-delta/`
+(`gate.py`, `test_gate.py`, `README.md`), **`9` de `9` asertos en verde** más una corrida contra los
+dos ficheros reales (`explained: true`, `bom: [true, false]`, `words: [5644, 5644]`).
+
+🥇 **Hallazgo de 2.º orden, cazado por un aserto en ROJO de mi propia puerta y CONSERVADO en ella:**
+la primera versión de `word_count()` contaba sobre bytes crudos y declaró que los dos cuerpos
+**diferían** en palabras, contradiciendo a `wc -w`, que los da **iguales**. **Causa: `wc -w` en
+locale UTF-8 trata `U+FEFF` como espacio en blanco y `bytes.split()` no tiene esa noción**, así que
+pega el BOM a la primera palabra: `5.645` contra `5.644`, **mismos ficheros**. ⇒ 📌 **`84-L2`: el
+«conteo de palabras» de un fichero es propiedad del par (fichero, OPERADOR), no del fichero —
+tercera forma de medida que esta KB ve partirse por el operador, tras el orden (`62-L2`) y la
+vida/tamaño (`83`).** El caso vive en `test_C1` en vez de haberse borrado.
+
+🔴 **RESULTADO NEGATIVO QUE MATA LA VENTA FÁCIL, Y SE PUBLICA IGUAL:** la conclusión apetecible era
+«un BOM invisible rompe la identificación automática de licencia y así nacen los `NOASSERTION`».
+**Se comprobó y es FALSA:** `moodle-ai-skill-navigator` sale **`GPL-3.0` limpio** en la API **pese
+al BOM**. Los `NOASSERTION` de este plano (`PageLM`, `education-agent-skills`) vienen de
+**licencias no-software o no casadas**, no de bytes invisibles. **El detector de GitHub normaliza
+el BOM; mi puerta tuvo que aprender a hacerlo, él ya sabía.**
