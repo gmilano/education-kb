@@ -1,0 +1,1 @@
+TALLY {"indeterminado": 8, "cerrada": 2, "sucedida": 2, "abierta": 6, "reclasificada": 1}

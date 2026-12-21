@@ -1,0 +1,17 @@
+Automattic/sensei
+ILIAS-eLearning/ILIAS
+claroline/Claroline
+emrex-eu/elmo-schemas
+farmOS/farmOS
+frappe/education
+frappe/hrms
+freedomofpress/securedrop
+globaleaks/globaleaks-whistleblowing-software
+gocodebox/lifterlms
+learningequality/kolibri
+mealie-recipes/mealie
+opencast/opencast
+oppia/oppia
+oppia/oppia-android
+portabilis/i-educar
+surlabs/AIChatForILIAS

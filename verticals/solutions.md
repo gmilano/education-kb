@@ -4223,3 +4223,95 @@ ecosistemas**, y **ninguno tiene recuento de estrellas obtenible con los operado
 (`G1103-5` sigue abierta). **Presentar uno a un cliente como ecosistema sería exactamente el error
 que este fichero documenta en `argile-agency/edonis`.** 🟢 **`G1125-1` se cierra igualmente: la
 laguna pedía promoción al estante, y al estante han subido.**
+
+## Pase 89 (`p1127`, 2026-12-21) — 🥇🥇🥇 `G1126-3` PAGADA EN EL FICHERO QUE SE PRESENTA A CLIENTES: DE `324` SLUGS VIVOS, `111` NO TIENEN `main` Y `17` NO TIENEN NI `main` NI `master`
+
+Nominación 2 del `p1126`: *«declara la rama en toda fila de concesión; empieza por las filas de
+`verticals/solutions.md`, que son las que se presentan a clientes»*. **Hecho, y primero se midió
+cuánto pesaba el problema antes de escribir una sola fila.**
+
+### El censo, con operador declarado y control que discrimina
+
+`git ls-remote --heads https://github.com/<slug>` sobre **los `322` *slugs* distintos que este
+fichero cita**, más `3` controles. Código y salida en
+`compose/code/p1127-branch-grant/` (`census.sh`, `branch_census.tsv`).
+
+| Resultado | Cuenta | % de los vivos |
+|---|---|---|
+| Vivos (`exit 0`, `≥1` rama) | `324` | — |
+| Muertos / no visibles (`exit 128`) | `1` | — |
+| Sólo `main` | `188` | `58,0 %` |
+| 🔴 **Sólo `master`** | **`111`** | **`34,3 %`** |
+| ⚠️ `main` **y** `master` | `8` | `2,5 %` |
+| 🔴 **Ni `main` ni `master`** | **`17`** | **`5,2 %`** |
+
+🟢 **Controles:** `THU-MAIC/OpenMAIC` → `exit 0`, `514` ramas, tiene `main`; `nomadicjosh/etsis` →
+`exit 0`, `3` ramas, tiene las dos; `masakhane-io/masakhane-mt` → `exit 0`, `41` ramas, **sólo
+`master`**; `gmilano/repo-inventado-control-p1127` → **`exit 128`, `0` ramas — MUERTO**.
+🔴 **Y un defecto de medición propio, declarado:** mi primera versión leía `$?` **después de una
+tubería**, así que medía el código de salida de `head`, no el de `git`. **Fallaba PERMISIVO** —
+exactamente la clase del `88-TITULAR 4` del `technology` 62. El censo de arriba está hecho con el
+código de salida capturado **sin tubería intermedia**.
+
+### 🔴 Los `17` que no tienen ni `main` ni `master`, con su rama real
+
+Resueltos por **`git ls-remote --symref <url> HEAD`**, que da la rama por defecto **sin tocar la
+API** y por tanto funciona en repositorios fuera del ámbito de la sesión.
+
+| Plataforma | Repo | Rama por defecto REAL |
+|---|---|---|
+| Kolibri (LMS sin conexión) | `github.com/learningequality/kolibri` | `develop` |
+| Oppia (lecciones interactivas) | `github.com/oppia/oppia` | `develop` |
+| Oppia Android | `github.com/oppia/oppia-android` | `develop` |
+| Opencast (vídeo académico) | `github.com/opencast/opencast` | `develop` |
+| Frappe Education (SIS) | `github.com/frappe/education` | `develop` |
+| Frappe HR | `github.com/frappe/hrms` | `develop` |
+| SecureDrop | `github.com/freedomofpress/securedrop` | `develop` |
+| ILIAS (LMS) | `github.com/ILIAS-eLearning/ILIAS` | 🔴 `release_11` |
+| AIChatForILIAS | `github.com/surlabs/AIChatForILIAS` | 🔴 `release_10` |
+| Claroline | `github.com/claroline/Claroline` | 🔴 `15.0` |
+| i-Educar (SIS, Brasil) | `github.com/portabilis/i-educar` | 🔴 `2.12` |
+| ELMO schemas (EMREX) | `github.com/emrex-eu/elmo-schemas` | 🔴 `v2.1.2` |
+| farmOS | `github.com/farmOS/farmOS` | `4.x` |
+| Sensei (LMS WordPress) | `github.com/Automattic/sensei` | `trunk` |
+| LifterLMS | `github.com/gocodebox/lifterlms` | `trunk` |
+| GlobaLeaks | `github.com/globaleaks/globaleaks-whistleblowing-software` | `stable` |
+| Mealie | `github.com/mealie-recipes/mealie` | `mealie-next` |
+
+🥇🥇🥇 **Y aquí está el hallazgo que `88-L3` no contenía: `5` de esas `17` ramas por defecto son
+NÚMEROS DE VERSIÓN** (`release_11`, `release_10`, `15.0`, `2.12`, `v2.1.2`). ⇒ 📌 **`89-L5`: una fila
+de concesión anclada a la rama por defecto de ILIAS, Claroline o i-Educar caduca SOLA en la próxima
+publicación, porque el NOMBRE de la rama se mueve con la versión.** `88-L3` decía que la licencia es
+propiedad del par (repo, rama); **este pase añade que la rama misma puede ser propiedad del par
+(repo, MOMENTO).** Para esas filas, la única cita estable es **(rama, *commit*)** — la misma
+conclusión que `88-L8` sacó para las citas por número de línea, ahora sobre la capa de producto.
+
+### ⚠️ Los `8` que tienen `main` Y `master`: la concesión medida en LAS DOS
+
+| Repo | `main` | `master` | ¿Difiere? |
+|---|---|---|---|
+| `github.com/nomadicjosh/etsis` | MIT `1.114 B` `8f8a3e4bfffc` | 🔴 GPL-3.0 `35.146 B` `c53a65c2fd56` | **SÍ** |
+| `github.com/parkerj/eduTrac-SIS` | MIT `1.114 B` `8f8a3e4bfffc` | 🔴 GPL-3.0 `35.146 B` `c53a65c2fd56` | **SÍ** |
+| `github.com/DMPRoadmap/roadmap` | MIT `1.185 B` `c160849f9e58` | MIT `1.185 B` `c160849f9e58` | no |
+| `github.com/Udayraj123/OMRChecker` | MIT `1.103 B` `87be8a065c2f` | MIT `1.103 B` `87be8a065c2f` | no |
+| `github.com/opensacorg/learning-blocks` | MIT `1.075 B` `26a742d8dfd9` | MIT `1.075 B` `26a742d8dfd9` | no |
+| `github.com/uemanet/harpia` | MIT `1.063 B` `afa9cfe1dcb6` | MIT `1.063 B` `afa9cfe1dcb6` | no |
+| `github.com/sira313/rapkumer` | `3.139 B` sin cabecera reconocida | 🔴 **sin fichero** | **SÍ** (sólo en `main`) |
+| `github.com/turnkeylinux-apps/canvas` | 🔴 sin fichero | 🔴 sin fichero | — (ninguna) |
+
+⇒ **`89-P2` ACIERTO, y se dice por qué apenas:** predije *«entre `0` y `2` sirven una concesión
+distinta según la rama»* y salieron **`2`** — el tope del intervalo. 🔴 **Pero `2` de `8` es el
+`25 %` de esa población: es una TASA, no una rareza, y el intervalo sólo aguantó porque la población
+con las dos ramas es diminuta (`8` de `324`).** La segunda mitad (*«`≥1` sirve su licencia sólo en
+`master`»*) acierta por un margen absurdo: **`111`**.
+
+### 🟢 Lo que un cliente debe leer en este fichero a partir de hoy
+
+**Toda fila de concesión de este fichero se lee como «la concesión de LA RAMA DECLARADA en la fecha
+de verificación».** Donde no hay rama declarada todavía, se lee como la rama **por defecto**, que en
+`1` de cada `3` casos **no es `main`** y en `5` casos **es un número de versión que cambiará**.
+🔴 **`G1127-2`: quedan `299` de los `324` *slugs* vivos de este fichero sin columna de rama.** Este
+pase paga **`25`** — los `17` sin `main` ni `master` más los `8` que tienen las dos (el linaje
+`etsis`/`eduTrac-SIS` está DENTRO de esos `8`, no aparte) — y deja el resto declarado en vez de
+silenciado. **La aritmética se escribe entera porque la primera versión de este párrafo decía `27`
+y `297` sumando dos veces el mismo linaje.**

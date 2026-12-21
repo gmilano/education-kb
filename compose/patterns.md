@@ -12570,3 +12570,93 @@ al fallo de integración, porque manda el esfuerzo al sitio donde no está el pr
 cualquier flota de agentes, **medir «¿se hizo el trabajo?» no mide nada si nadie mide «¿llegó?».**
 El control que falta no es otro verificador de salida: es **un control de que la salida se consumió**
 — y es el único control de esta familia que ninguno de los `88` pases ha escrito.
+
+## Pattern 63 — «**Un censo de ausencia no mide el mundo: mide el par (mundo, PIERNA) — y dos ejecuciones del mismo día pueden diferir en el segundo mayor elemento de la lista**»
+
+**Síntoma.** Una base publica «`0` nuevos» durante N pases y lo refuerza con una prueba del tipo
+*«los `k` que la búsqueda devolvió ya estaban todos aquí ⇒ la búsqueda reproduce mi estante»*.
+
+**Por qué engaña.** Esa prueba mide **recall de la pierna**, no cobertura del estante. Si la pierna
+devuelve un subconjunto distinto cada día, «todos los que devolvió ya estaban» es compatible con
+*«hay anclas que ninguna ejecución ha devuelto todavía»*. En el pase `89` la misma consulta, un día
+después, trajo `THU-MAIC/OpenMAIC` (`48.409★`, `MIT`, aula multiagente), **el segundo mayor de la
+lista y ausente de los `6` que el `p1126` había usado como prueba**.
+
+**Regla.** Un censo de ausencia publica **tres** cosas, no una: el operador, **la pierna** y el
+denominador. Y la frase honesta no es *«no existe»* sino **«esta pierna, esta vez, no lo devolvió»**.
+
+**Cómo se paga barato.** `grep -ril '<slug>' --include='*.md'` sobre la propia base, con control
+positivo (un slug que seguro está) y control inventado (uno que seguro no). Si el ancla nueva sale
+con `≥1` fichero, el cero es de la PIERNA; si sale con `0`, el cero era real y acaba de romperse.
+
+## Pattern 64 — «**Un clasificador por marcador léxico no puede leer un corpus que NIEGA, y el segundo falso positivo sólo aparece cuando se corrige el primero**»
+
+**Síntoma.** Se escribe un campo de estado leyendo palabras clave de la prosa (`cerrada`, `abierta`).
+Pasa los *fixtures*. Sobre el corpus real asigna lo contrario de lo escrito.
+
+**Dos mecanismos, y el orden importa.**
+1. **Atribución cruzada:** *«`G1099-3` como **cerrada** y `G1117-6`/…/`G1124-2` como abiertas»* — la
+   palabra pertenece a otro identificador de la misma frase.
+2. **Negación:** *«`G1124-2` — RECLASIFICADA, **no cerrada**»* — y este segundo caso **es invisible
+   mientras el primero siga activo**, porque el primero ya devolvía el valor equivocado.
+
+**Regla.** (a) El identificador debe **preceder** a la palabra de estado y no puede mediar otro
+identificador entre ambos; (b) toda palabra de estado se descarta si va bajo negación; (c) los
+**rojos se conservan** como casos de la puerta: borrarlos borra el hallazgo.
+
+**Y el corolario de esquema:** si al corregir aparecen valores como `sucedida` o `reclasificada`,
+**el campo no era booleano**. Un campo de dos valores sobre la cola del pase `89` habría falsificado
+`3` de `19` registros por diseño, sin que ningún aserto lo viera.
+
+## Recetas `P807`–`P810` — añadido `p1127`
+
+- **`P807` — Declara la RAMA en toda fila de concesión, y resuélvela sin API.**
+  `git ls-remote --symref https://github.com/<slug> HEAD` → `ref: refs/heads/<rama>`. **Funciona
+  fuera del ámbito de sesión, donde `gh api repos/{owner}/{repo}` responde `403`.** Luego la
+  concesión por bytes: `curl -s -o f -w '%{http_code}' https://raw.githubusercontent.com/<slug>/<rama>/LICENSE`
+  probando `LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`, `COPYING.txt`. **Escribe a FICHERO, no a
+  `$(...)`: la sustitución de comandos come el salto de línea final y sesga el recuento de bytes en
+  `0` o `1 B` según el fichero** (`89-L4`). Controles obligatorios: uno vivo conocido y uno inventado.
+
+- **`P808` — Antes de creer un `422`, pregúntale a `git`.**
+  `search/repositories` devuelve `422` sobre repositorios **vivos y públicos** cuando el *slug* ha
+  sido renombrado: `git` sigue la redirección y el índice no. Verificación en dos líneas:
+  `git ls-remote <url> HEAD` para el slug sospechoso y para el candidato canónico; **si el HEAD
+  coincide, es el mismo repositorio** y el `422` no dice nada sobre su existencia.
+
+- **`P809` — Escribe el campo de estado; no lo infieras.**
+  Sobre la cola corta (últimos `5` pases), no sobre el histórico. Vocabulario **cerrado y de al menos
+  cuatro valores** (`cerrada`, `abierta`, `sucedida`, `reclasificada`) más `indeterminado`, que **se
+  marca y no se fuerza**. Precedencia declarada, guarda de negación, y **dos controles positivos: uno
+  sintético y uno sobre el corpus — el segundo es el que decide** (`88-L5`).
+
+- **`P810` — Mide la dispersión de una cifra de mercado por FRONTERA, no por fuente.**
+  Antes de promediar nada, agrupa las cifras del año base por **alcance declarado** (*agentic* ·
+  tutoría estricta · tutoría + servicios · IA en educación en sentido amplio). La dispersión
+  **entre fronteras** fue `8,6×` y la **intra-fuente a través de un agregador** `1,33×`. **Publicar la
+  segunda como si fuera la primera es el error que esta KB cometió tres veces** (`89-L6`).
+
+### 🔧 Receta compuesta `C-p1127` — «estante educativo reutilizable, con rama y con pierna declaradas»
+
+Para una incorporación de estudio, en este orden y con estos repos concretos:
+
+1. **Base agéntica de aula:** `THU-MAIC/OpenMAIC` (`48.409★`, **MIT**, rama `main`, `LICENSE`
+   `1.065 B` `ba2525637432`) como orquestador multiagente del aula, con
+   `HKUDS/DeepTutor` (`68.568★`, **Apache-2.0**, `main`) para la capa de tutoría longitudinal.
+   **Las dos concesiones son incorporables; las dos están verificadas por bytes y por rama.**
+2. **Sustrato LMS/SIS permisivo:** `learningequality/kolibri` (`1.217★`, **MIT**) — ⚠️ **clónalo de
+   `develop`**, que es su rama por defecto; `.../kolibri/main/LICENSE` da `404`. Para SIS,
+   `nomadicjosh/etsis` (**MIT en `main`**) 🔴 **nunca de `master`, que es GPL-3.0** — y lo mismo para
+   su linaje `parkerj/eduTrac-SIS`, byte a byte.
+3. **Contenido y evaluación:** `CAHLR/OATutor` (`293★`, **MIT**, `main`) para *courseware* de tutoría
+   con banco de problemas abierto. ⛔ **No metas `GarethManning/education-agent-skills` en un
+   entregable sin pasar por legal: sus bytes dicen Creative Commons, no MIT**, aunque la API diga
+   `NOASSERTION`.
+4. **Puerta de conformidad UE, si el cliente es EMEA:** marca los cuatro supuestos de alto riesgo del
+   **Anexo III punto 3** (admisión/acceso · evaluación de resultados · determinación de nivel ·
+   **vigilancia en exámenes**) como *feature flags* separados, porque su obligación llega el
+   **2-dic-2027** (Reglamento (UE) 2026/1744) **mientras que la transparencia del artículo 50 ya es
+   exigible desde el 2-ago-2026**. **Son dos calendarios, no uno.**
+5. **Control de regresión del propio estante:** corre `compose/code/p1127-branch-grant/census.sh`
+   sobre los *slugs* del entregable antes de cada entrega. **Un tercio de los repos de esta KB no
+   tiene `main`, y cinco tienen por defecto un número de versión que cambiará.**

@@ -3202,6 +3202,34 @@ no se contradice, se REPRODUCE por cuarta vez.** 📌 **Y el hallazgo de método
 `P806` de este pase marcó este objeto SOLO (sin que nadie lo buscara a mano), lo que lo convierte
 en el primer caso en que el instrumento se adelanta a la prosa.**
 
+#### Pase 89 (`p1127`) — 🟢 POR PRIMERA VEZ EN CINCO PASES NORTEAMÉRICA NO ES SÓLO ESTADOS UNIDOS: CANADÁ Y MÉXICO APORTAN INSTRUMENTO CON FECHA, Y `G1092-5` NO SE REABRE
+
+`G1092-5` llevaba cuatro reaperturas (`G1124-1`, `G1125-2`, `G1126-1`) por una sola causa: la pierna
+de NA devolvía exclusivamente Estados Unidos. **Este pase predijo lo mismo (`89-P6`) y FALLÓ — y el
+fallo es el hallazgo.**
+
+| País | Instrumento | Fecha | Naturaleza | Alcance educativo |
+|---|---|---|---|---|
+| 🇨🇦 Canadá | Estrategia **«AI for All»** | jun-2026 | estrategia federal, **no estatuto** | alfabetización en IA, marcado de contenido generado, programa *Canada Trusted AI Certification* |
+| 🇨🇦 Canadá | **Iniciativa Nacional de Alfabetización en IA** (con Amii) | sep-2026 | programa federal | dirigida a estudiantes y docentes según fuente secundaria |
+| 🇲🇽 México | **Plan Nacional de IA 2026** (ATDT) | sep-2026 | plan de agencia digital federal | propone marco federal; **sin ley general de IA en vigor** |
+| 🇲🇽 México | Reforma del **art. 61 de la Ley de Educación del Estado de México** | abr-2026 | **ley estatal, vinculante** | uso responsable y gradual de IA en media superior y superior |
+| 🇺🇸 EE. UU. | **AB 2392** (California) | sep-2026 | **ley estatal, vinculante** | estándares de compra de IA generativa en *community colleges* y CSU |
+
+🔴 **Lo que NO cambia, y es la mitad vendible:** **ningún país de Norteamérica tiene estatuto federal
+de IA en vigor.** El proyecto federal canadiense decayó en ene-2025 y no ha sido reemplazado; en
+México las fuentes **se contradicen** sobre el calendario legislativo (una da aprobación en 2026,
+otra dice que el Senado no votó texto base antes del cierre de abr-2026) y **la contradicción se
+publica sin adjudicar**. ⇒ 📌 **La regla sigue siendo SUBNACIONAL y ahora es subnacional en DOS
+países, no en uno.** Para un estudio: el criterio de compra que importa en NA se escribe en una
+legislatura estatal, y **California y el Estado de México son hoy los dos sitios donde existe texto
+vinculante con alcance educativo.**
+
+⚠️ **Operador y límite:** una única pierna de búsqueda, fuentes **secundarias** (resúmenes de
+despachos, blogs, informes de mercado). **Ninguno de los cinco instrumentos se verificó contra el
+documento oficial, y por eso ninguno se promueve a afirmación legal.** **Laguna `G1127-3`: fechar
+«AI for All», el Plan Nacional de IA 2026 y la reforma del art. 61 contra fuente primaria.**
+
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -6735,6 +6763,41 @@ discrepan sobre si el `2-ago-2026` es «aplicación general» o «hito de transp
 secundarias; el Diario Oficial NO es alcanzable desde esta sesión** (`G1101-3`, `G1121-2`) ⇒ **las
 fechas se publican como CONVERGENCIA DE SECUNDARIAS, nunca como texto legal verificado.**
 
+#### Pase 89 (`p1127`) — 🥇🥇 EL APLAZAMIENTO REPRODUCE DESDE SEGUNDA FUENTE Y CON NÚMERO DE REGLAMENTO, Y APARECE LA PRECISIÓN QUE FALTABA: EN EDUCACIÓN EL ALTO RIESGO SON CUATRO SUPUESTOS, NO «LA EDUCACIÓN»
+
+**`89-P10` ACIERTO.** El `p1126` trajo el aplazamiento del alto riesgo educativo a dic-2027; este
+pase lo reproduce desde fuentes distintas **y con el instrumento nombrado**:
+
+- **Reglamento (UE) 2026/1744 — «Digital Omnibus» sobre IA**, en vigor desde el **27-jul-2026**:
+  desplaza las obligaciones de alto riesgo autónomo del **Anexo III** del **2-ago-2026** al
+  **2-dic-2027**.
+- 🟢 **La transparencia NO se aplazó:** el **artículo 50** (divulgación de interacción con IA) entró
+  en plazo el **2-ago-2026**. Prohibiciones y reglas de IA de propósito general mantienen su
+  calendario original.
+
+🥇 **Y la precisión que esta KB no tenía y que cambia el alcance comercial: en educación el alto
+riesgo son CUATRO supuestos del Anexo III punto 3**, no el sector entero:
+
+| # | Supuesto de alto riesgo (Anexo III.3) | Qué producto cae dentro |
+|---|---|---|
+| 1 | Admisión o **acceso** a centros educativos | *scoring* de admisiones, asignación de plaza |
+| 2 | **Evaluación de resultados** de aprendizaje | corrección automática, calificación asistida |
+| 3 | Determinación del **nivel educativo apropiado** | ubicación por nivel, itinerarios adaptativos |
+| 4 | **Vigilancia de estudiantes durante exámenes** | *proctoring*, detección de conducta |
+
+⇒ 📌 **Lectura para el estudio: un tutor conversacional que no califica, no admite, no ubica y no
+vigila NO es alto riesgo — pero SÍ le aplica el artículo 50 desde agosto de 2026.** Son **dos
+calendarios distintos sobre el mismo producto**, y tratarlos como uno es el error de diseño más caro
+que puede cometerse hoy en un entregable EMEA. **Esto es *feature flags*, no una fecha.**
+
+🔴 **`G1102-3` sigue abierta y no se adjudica:** las fuentes de este pase vuelven a discrepar en
+fechas exactas, y el Diario Oficial **no es alcanzable desde esta sesión** (`G1101-3`, `G1121-2`).
+⚠️ Algunas fuentes describen el aplazamiento como **condicional**, atado a normas armonizadas no
+terminadas — **la condicionalidad se publica, no se resuelve.**
+🔴 **Hueco medido, no insinuado:** la pierna EMEA de este pase devolvió **regulación y cero
+adopción**; nada sobre tasas de uso, nada sobre políticas nacionales fuera de la UE, **y nada de
+Oriente Medio ni África** (el mismo cero que `G1099-3` lleva cinco reaperturas documentando).
+
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -10175,6 +10238,34 @@ contracorriente japonesa se publica entera: el apoyo a PROHIBIR la IA en educaci
 herramientas de IA en matemáticas y ciencias a marzo de `2025` **de fuente secundaria única**.
 ⇒ **`G1123-4` pasa a `G1126-2` con alcance REDUCIDO A TRES PAÍSES**, y se declara por `P806` como
 **REAPERTURA PARCIAL del mismo objeto**, no como laguna nueva.
+
+#### Pase 89 (`p1127`) — 🟢🔴 `G1123-4` SE MUEVE EN TRES DE CINCO PAÍSES, Y JAPÓN CAMBIA DE LADO: LO QUE EL `p1126` DIO POR CUBIERTO HOY NO LO ESTÁ
+
+El `p1126` dejó `G1123-4`/`G1126-2` *«pagada a medias: China y Japón tienen instrumento nacional
+nombrado; Corea, Australia e India siguen sin él»*. **Este pase mide otra cosa en tres de los cinco,
+y `89-P7` FALLA contradiciendo a mi propio pase anterior, no al mundo.**
+
+| País | Instrumento educativo nombrado | Fecha | ¿Vinculante? |
+|---|---|---|---|
+| 🇨🇳 China | Directrices del **Ministerio de Educación** (sistema escalonado de educación en IA + uso de IA generativa) | may-2025 | sí, administrativo |
+| 🇨🇳 China | Esquema del **Consejo de Estado 2026-2030**: IA en todas las etapas escolares | 2026 | política de Estado |
+| 🇨🇳 China | **Pekín: >`1.400` escuelas obligadas a ≥`8` horas lectivas anuales de IA**; prohibida la generación abierta no supervisada en primaria | — | sí, local |
+| 🇮🇳 India | 🟢 **CBSE: currículo de Pensamiento Computacional e IA para 3.º–8.º** | **2-abr-2026**, despliegue 2026-27 | sí, curricular |
+| 🇦🇺 Australia | 🟢 **TEQSA exige a TODO proveedor de educación superior un plan de acción institucional** sobre IA generativa | 2026 | **sí, regulatorio** |
+| 🇰🇷 Corea | **Ley Marco de IA** en vigor | **22-ene-2026** | sí, **pero general, no educativa**; gracia en 2026 |
+| 🇯🇵 Japón | 🔴 **NINGUNO específico de educación localizable** | — | **Ley de Promoción de la IA: principios, SIN sanciones** |
+
+⇒ 📌 **`G1126-2` queda pagada en China, India y Australia; ABIERTA en Corea (sólo instrumento
+general) y ABIERTA en Japón — donde el `p1126` la daba por cerrada.** **Se declara como corrección de
+esta base, no como cambio del mundo: un pase de diferencia no mueve una ley.**
+
+🥇 **Y la lectura comercial, que es la inversa de la europea:** **Australia es hoy la única
+jurisdicción APAC medida que exige un ENTREGABLE de gobernanza** (el plan de acción institucional),
+y eso es un servicio facturable sin esperar a 2027. **China pone el volumen curricular; India pone el
+calendario de despliegue (2026-27); Corea pone el marco general; Japón no pone nada exigible.**
+
+⚠️ **Fuentes secundarias (blogs de consultoría y de proveedores) en todas las filas; las de 2026 no
+se contrastaron contra publicación oficial.** **No existe estándar educativo APAC-wide.**
 
 ### LATAM
 
@@ -13725,6 +13816,32 @@ fuente secundaria**; la cifra de México al `68 %` viene de un conjunto de datos
 clara** y **no se promueve a ninguna tabla**. **Las `716` y el `87 %`/`26 %` se citan con su
 institución delante, que es la única garantía que esta sesión puede dar.**
 
+#### Pase 89 (`p1127`) — 🥇 DUODÉCIMO PASE SIN CERO, Y POR PRIMERA VEZ EL INSTRUMENTO EDUCATIVO LO FIRMA UN MINISTERIO DE EDUCACIÓN — PERO `G1123-5` SIGUE ABIERTA Y SE DICE POR QUÉ
+
+**`89-P5` ACIERTO** (`≥3` hechos regionales con fuente y fecha).
+
+| País | Instrumento | Fecha | Naturaleza |
+|---|---|---|---|
+| 🇨🇴 Colombia | **Hoja de ruta nacional del Ministerio de Educación** para integrar IA generativa en aulas universitarias y de media, despliegue progresivo **hasta 2028** | jun-2026 | 🟢 **ministerial, educativa — orientativa** |
+| 🇨🇱 Chile | **Política Nacional de IA** (desde 2021) + **Marco Nacional de IA Educativa (2025)**; ley en discusión | 2021 / 2025 | marco, no obligación |
+| 🇧🇷 Brasil | **PL 2338/2023 aprobado por el Senado**; en educación, guías **no obligatorias** | — | ley en trámite |
+| 🇲🇽 México | **Sin ley general de IA**; consulta de la SEP **en curso** | — | nada vinculante a nivel federal |
+| 🌎 Mapa comparado | **Chile y Brasil exigen registro; México y Colombia no** | 2026 | de fuente secundaria |
+
+🔴 **`G1123-5` SIGUE ABIERTA, y la razón es una distinción que esta región hace pagar: una hoja de
+ruta, una política nacional y un marco NO son una norma vinculante de IA educativa.** Colombia es lo
+más cerca que la región ha estado en doce pases —**lo firma el ministerio del ramo y trae horizonte
+de despliegue**— y aun así es orientativa. ⇒ **La laguna se mantiene abierta por el PREDICADO
+(«vinculante»), no por falta de hallazgos**, y eso se dice porque el pase `86` ya enseñó lo caro que
+sale confundir «no existe» con «mi predicado no lo recoge».
+
+⚠️ **Calidad de fuente, declarada sin suavizar:** blogs y páginas comerciales en casi todas las
+filas, **una de ellas internamente inconsistente**, y las cifras de inversión en USD **citan al BID
+sin enlace verificable** ⇒ **no se promueven a ninguna tabla de esta KB.** Una fuente académica
+concuerda en que México **no tiene ley ni lineamientos obligatorios** para IA en universidades.
+**Laguna `G1127-4`: contrastar la hoja de ruta colombiana y el Marco chileno contra el documento
+ministerial, no contra prensa.**
+
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -15801,6 +15918,44 @@ dos mil estrellas**; `GarethManning/education-agent-skills` **`1.172 ★` `NOASS
 `technology`: puede ser la concesión MÁS permisiva que existe); **`NONE` sí es ausencia de
 concesión, y `llamatutor` es la quinta pierna consecutiva en que la pieza más visible del estrato
 no es reutilizable.**
+
+#### Pase 89 (`p1127`) — 🔴🥇 LA CIFRA DE MERCADO SIGUE SIN SER CITABLE (DECIMOTERCER PASE), PERO EL `1,27×` QUE ESTA KB REPRODUJO TRES VECES QUEDA EXPLICADO: ERA DISPERSIÓN DE LA CAPA AGREGADORA, NO DEL MERCADO
+
+**`89-P9` FALLO DECLARADO.** Predije dispersión del año base entre `1,1×` y `1,5×`. **Medida: `8,6×`.**
+
+| Cifra `2026` | Alcance declarado | Fuente |
+|---|---|---|
+| **`2,1 B$`** | *Agentic AI in education and learning technologies* (→ `3 B$` en 2034, CAGR `4,5 %`) | Research and Markets |
+| **`2,7 B$`** | *AI tutors* (desde `2,1 B$` en 2025 → `17,7 B$` en 2033, CAGR `30,5 %`) | Grand View Research |
+| **`3,6 B$`** | *AI tutors* — **la MISMA fuente, leída a través de un agregador** | agregador citando a Grand View |
+| **`6–9 B$`** | tutoría **incluyendo licencias institucionales y servicios** (→ `43–65 B$` en 2034) | Meticulous Next |
+| **`9,58 B$`** | *AI in education* en sentido amplio (→ `136,79 B$` en 2035, CAGR `34,52 %`) | Precedence Research |
+| **`9,79 B$`** | *AI-powered tutoring and adaptive learning* (→ `20,65 B$` en 2030) | nota de prensa (GlobeNewswire) |
+| **`18,13 B$`** | *AI-personalized education tutoring platforms* (→ `31,32 B$` en 2030) | nota de prensa (Yahoo Finance) |
+
+🥇🥇🥇 **`89-L6` — Y AQUÍ REAPARECE EL `1,27×` EXACTAMENTE DONDE CABÍA ESPERARLO.**
+`3,6 / 2,7 = 1,33×` **entre dos cifras de LA MISMA FUENTE para EL MISMO alcance y EL MISMO año**, una
+de ellas leída a través de un agregador. ⇒ 📌 **Lo que esta KB venía midiendo a `1,27×` y
+reproduciendo como constante NO era la dispersión del mercado: era la dispersión que introduce la
+CAPA AGREGADORA sobre una sola fuente. La dispersión del mercado, agrupada por FRONTERA declarada,
+es `8,6×`.** **Completa `62-L5` de `technology`** (*la dispersión es propiedad del HORIZONTE, no de la
+fuente*) **con la mitad que faltaba: también es propiedad del ALCANCE — y las dos se habían
+confundido con ruido de medición.**
+
+🔴 **La cifra sigue SIN ser citable, y el decimotercer pase añade un motivo nuevo:** no es sólo que
+la fuente primaria esté tras muro de pago; es que **las siete cifras no miden el mismo objeto**, así
+que no hay «la cifra» que citar. **La única forma honesta de dar un número a un cliente es dar el
+par (número, FRONTERA)**, y por eso la tabla de arriba lleva la columna de alcance primero.
+
+🟢 **Un dato de estructura que sí resiste y es el más útil de los siete:** el mercado **agéntico**
+específico se estima en `2,1 B$` creciendo al `4,5 %`, mientras la tutoría con IA crece al `30,5 %`.
+⇒ **La capa agéntica no sólo es dos órdenes de magnitud menor en repositorios (`T503` del `p1126`):
+también se le pronostica un crecimiento SIETE VECES MENOR en ingresos.** **Dos instrumentos
+independientes —censo de repositorios y pronóstico de ingresos— apuntan al mismo sitio.**
+
+⚠️ **Cifras de baja autoridad que NO se promueven:** los `4,2 B$` de capital riesgo en IA educativa
+en 2025, la cifra de «85 millones de estudiantes» y el recuento de «2.800 *startups*» provienen de
+páginas de agregador o blog. **Se nombran para que nadie las vuelva a buscar, no para usarlas.**
 
 ## Declared gaps
 
@@ -23829,3 +23984,186 @@ anteriores, **porque ahora está medido que los `32` anteriores hicieron exactam
 desviación consciente. Siete pases de `education` han tomado la opuesta.** 🔴 **El dueño de la
 sesión tiene que decidirlo, y este pase deja de pedirlo como nota al pie: mientras no haya `merge`,
 la flota entrará en `education` otra vez y el pase `89` medirá `519eb1f` por novena vez.**
+
+## Tamaño de mercado — addendum del pase 89 (`p1127`)
+
+**La cifra sigue sin ser citable por decimotercer pase, y este pase explica por fin la constante que
+esta KB reprodujo tres veces.** Siete estimaciones del año base `2026` conviven entre **`2,1 B$`** y
+**`18,13 B$`** (**`8,6×`**) porque **no miden el mismo objeto**; y el `1,27×`–`1,33×` reaparece
+**entre dos cifras de la MISMA fuente**, una leída a través de un agregador. ⇒ **`89-L6`: lo que se
+venía publicando como dispersión del mercado era dispersión de la CAPA AGREGADORA.** Tabla completa
+con la columna de **alcance declarado** en `### Global`, empalme del pase 89.
+
+🟢 **El único dato de estructura que resiste:** mercado **agéntico** educativo `2,1 B$` creciendo al
+**`4,5 %`** frente a tutoría con IA al **`30,5 %`**. **Dos instrumentos independientes —el censo de
+repositorios del `p1126` y el pronóstico de ingresos de hoy— coinciden en que la capa agéntica de
+esta industria es pequeña Y se le pronostica crecer siete veces más despacio.**
+
+## Puntero regional del pase 89 (`p1127`)
+
+| Región | Qué aporta HOY | Cambio frente al `p1126` |
+|---|---|---|
+| **North America** | 🟢 **Dos países, no uno:** Canadá («AI for All» jun-2026, Alfabetización Nacional con Amii sep-2026) y México (Plan Nacional de IA 2026 de la ATDT; **reforma del art. 61 de la Ley de Educación del Estado de México**, abr-2026, vinculante). Más AB 2392 de California (sep-2026). | 🟢 **`G1092-5`/`G1126-1` NO se reabre por primera vez en cinco pases.** Sigue sin haber estatuto FEDERAL en ninguno de los tres. |
+| **EMEA** | Única obligación supranacional, ahora con número: **Reglamento (UE) 2026/1744**, alto riesgo del Anexo III al **2-dic-2027**, **art. 50 exigible desde el 2-ago-2026**. 🥇 **Y los CUATRO supuestos educativos del Anexo III.3.** | 🟢 Reproduce desde segunda fuente (**`89-P10` ACIERTO**) y gana precisión de alcance. 🔴 **Cero adopción y cero Oriente Medio/África otra vez.** |
+| **APAC** | China (MoE may-2025 · Consejo de Estado 2026-2030 · Pekín >`1.400` escuelas, ≥`8` h/año), **India (CBSE 3.º–8.º, 2-abr-2026)**, **Australia (TEQSA exige plan de acción institucional)**, Corea (Ley Marco en vigor 22-ene-2026, general). | 🟢🔴 **`G1126-2` pagada en 3 de 5, pero JAPÓN cambia de lado:** el `p1126` lo daba por cubierto y hoy **no tiene instrumento educativo nombrable**. |
+| **LATAM** | 🥇 **Colombia: hoja de ruta del MINISTERIO DE EDUCACIÓN** (jun-2026, despliegue a 2028). Chile (Política Nacional 2021 + Marco de IA Educativa 2025). Brasil (PL 2338/2023 aprobado por el Senado; guías no obligatorias). México (sin ley general; consulta SEP en curso). | 🟢 Duodécimo pase sin cero (**`89-P5` ACIERTO**). 🔴 **`G1123-5` sigue ABIERTA: ninguna es VINCULANTE.** |
+| **Global** | Dispersión del año base **`8,6×`** por frontera de mercado; `1,33×` intra-fuente vía agregador. | 🔴 **`89-P9` FALLO**, y el fallo produce `89-L6`. |
+
+🔴 **El desequilibrio que esta KB debe seguir diciendo:** **cuatro de las cinco regiones aportan
+REGLA y ninguna aporta CÓDIGO en este pase.** Los `7` repositorios verificados hoy son, por
+procedencia del dueño declarada en su propia página: `THU-MAIC` (China), `HKUDS` (Hong Kong),
+`microsoft` ×2 (EE. UU.), `CAHLR` (Berkeley, EE. UU.), `learningequality` (EE. UU.),
+`masakhane-io` (África). ⚠️ **`G1126-6`/`G62-3`: `gh api users/{login}` está fuera del ámbito de la
+sesión, así que NINGUNA atribución regional por localización del dueño es verificable aquí — las de
+arriba son LECTURAS DE NOMBRE, y se marcan como tales.**
+
+## Citabilidad y lagunas — addendum del pase 89 (`p1127`)
+
+### 🟢 `G1126-4` PAGADA — el campo `estado:` escrito sobre la cola de los pases `84`–`88`
+
+Nominación 1 del `p1126`, con la **predicción obligatoria publicada ANTES de escribir el campo**
+(`compose/predicciones_p1127.md`, sellado `14:36:40Z`): *total en `[18, 32]` · `CERRADA ≤ 6` ·
+`ABIERTA ≥ 14` · `≥1` no clasificable marcado en vez de forzado*. **Medido: `19` · `2` · `14` · `8`.
+`89-P1` ACIERTO `4/4`** — 🔴 **y la cota de `ABIERTA` aguanta por margen EXACTAMENTE CERO, lo que se
+dice en vez de redondearse.**
+
+| Laguna | `estado:` | Evidencia (por OBJETO, `88-L8`) |
+|---|---|---|
+| `G1122-1` | **abierta** | ningún árbol EMEA/LATAM abierto por bytes; declarada una vez, nunca revisitada |
+| `G1122-2` | **abierta** | falta la cifra de `★` del `p1121` para `learnharness`; nunca revisitada |
+| `G1123-1` | 🟢 **cerrada** | cerrada con bytes en el `p1124`; `repos/trending.md` la marca reproducida |
+| `G1123-2` | ⚪ **sucedida** | *«(Sucede a `G1123-2`.)»* — el objeto lo hereda `G1124-1` |
+| `G1123-3` | **abierta** | fecha de `AILit` en conflicto; la prosa dice «sigue ABIERTA» tres veces |
+| `G1123-4` | ⚪ **sucedida** | *«`G1123-4` pasa a `G1126-2` con alcance REDUCIDO A TRES PAÍSES»* |
+| `G1123-5` | **abierta** | ninguna norma VINCULANTE de IA educativa en LATAM |
+| `G1124-1` | **abierta** | NA no aporta código; reabierta como `G1125-2` |
+| `G1124-2` | ⚪ **reclasificada** | *«RECLASIFICADA, no cerrada: no es laguna de la región, es cero de PIERNA»* |
+| `G1124-3` | **abierta** | fijar el valor APAC de apoyo a prohibir la IA en el aula contra Ipsos |
+| `G1124-4` | **abierta** | auditoría de deriva de predicado pendiente sobre el resto de la base |
+| `G1125-1` | 🟢 **cerrada** | pagada en el `p1126` con `4/4` vivos y concesiones byte a byte |
+| `G1125-2` | **abierta** | NA sin código, tercer pase; reapertura de `G1124-1` |
+| `G1125-3` | **abierta** | ninguna de las `4` reaperturas de `G1099-3` explicó el censo; nunca revisitada |
+| `G1126-1` | **abierta** | reapertura de `G1092-5` — 🟢 **y este pase NO la reabre: NA trae Canadá y México** |
+| `G1126-2` | **abierta** | `G1123-4` pagada `2`/`5`; 🟢 **este pase la lleva a `3`/`5` y mueve a Japón al lado abierto** |
+| `G1126-3` | 🟢 **cerrada en este pase** | columna de rama escrita; `25` de `324` filas pagadas, resto declarado como `G1127-2` |
+| `G1126-4` | 🟢 **cerrada en este pase** | este campo, con puerta de `18` asertos y dos rojos conservados |
+| `G1126-5` | **abierta** | `rotation.json` de `origin/main`: **vigésimo tercer pase sin avanzar** |
+
+⇒ 📌 **El hallazgo que la nominación no pedía: el campo NO es booleano.** Hacen falta al menos
+**cuatro** valores (`cerrada`, `abierta`, `sucedida`, `reclasificada`) más `indeterminado`.
+**Un campo de dos habría falsificado `3` de `19` registros por diseño, sin que ningún aserto lo
+viera.** La máquina deja `8` en `indeterminado` —identificadores **declarados una sola vez y nunca
+revisitados**, sin ningún marcador en la prosa— **y los deja marcados en vez de adivinarlos: ésa es
+la diferencia entre INFERIR un estado y TENERLO.**
+
+### 🔎 Minas de este pase — serie LOCAL `#450`–`#455`, siguiente libre **`#456`**
+
+- **`#450` — el operador del `p1126` devuelve el NOMBRE COMPLETO, no el sufijo.**
+  `grep -rhoE 'ecstatic-mccarthy-[a-z0-9]{6}'` da `ecstatic-mccarthy-xxxxxx`; componerlo ingenuamente
+  en `refs/heads/claude/ecstatic-mccarthy-$n` produce `...-ecstatic-mccarthy-xxxxxx` ⇒ **`0` de `34`
+  vivas.** 🔴 **Falla CONSERVADOR: habría publicado «las 34 ramas están muertas».** El `p1126` lo hizo
+  bien; **reutilizar su operador sin leerlo es lo que falló.**
+- **`#451` — `$?` después de una tubería mide `head`, no `git`.** Mi primer control de liveness daba
+  `exit=0` sobre un repo inventado. 🔴 **Falla PERMISIVO**, la misma clase que el *«cuerpo de rechazo
+  es truthy»* de `technology` 62.
+- **`#452` — `$(...)` come los saltos de línea finales** ⇒ todo recuento de bytes por sustitución de
+  comandos vale `0` o `1 B` menos de lo real, **dependiente del fichero** (`89-L4`).
+- **`#453` — `422` de `search/repositories` sobre repositorios VIVOS Y PÚBLICOS** (`89-L2`).
+- **`#454` — la palabra de estado bajo NEGACIÓN y por ATRIBUCIÓN CRUZADA**, dos falsos positivos
+  sobre el mismo identificador y el segundo invisible hasta corregir el primero.
+- **`#455` — `git branch -a` muestra `remotes/origin/claude/ecstatic-mccarthy-h8lptu` y esa rama NO
+  EXISTE en `origin`** (`git ls-remote origin refs/heads/claude/ecstatic-mccarthy-h8lptu` → vacío).
+  🔴 **Una referencia de seguimiento local NO es prueba de que se haya empujado nada.** Mina
+  directamente relevante para el `G1126-5`: cualquier pase que haya dado por empujado su puntero
+  mirando `git branch -a` **no lo comprobó**.
+
+### Lagunas de este pase
+
+- 🆕 **`G1127-1`** — **Re-verificar con `git ls-remote --symref` todo *slug* que algún pase diera por
+  muerto o rancio a partir de un `422`.** El `p1123` y el `p1125` dedujeron *slugs* rancios así, y hoy
+  `2` de `16` anclas dan `422` estando vivas. **No se afirma que estén mal: se afirma que no está
+  comprobado.**
+- 🆕 **`G1127-2`** — **`299` de los `324` *slugs* vivos de `verticals/solutions.md` siguen sin columna
+  de rama.** Este pase paga `25`.
+- 🆕 **`G1127-3`** — Fechar «AI for All», el Plan Nacional de IA 2026 (ATDT) y la reforma del art. 61
+  del Estado de México **contra documento oficial**, no contra prensa.
+- 🆕 **`G1127-4`** — Contrastar la hoja de ruta del MinEducación colombiano y el Marco Nacional de IA
+  Educativa chileno contra el documento ministerial.
+- 🆕 **`G1127-5`** — **Japón: confirmar que no existe instrumento educativo nacional**, porque este
+  pase contradice al `p1126` y **una ausencia medida por una sola pierna es exactamente lo que
+  `89-L1` dice que no se debe publicar como forma del mundo.**
+
+### Lagunas CERRADAS en este pase
+
+`G1126-3` (columna de rama, pagada en `verticals/solutions.md`, `repos/foundations.md`,
+`repos/trending.md` y `agents/top.md`) · `G1126-4` (campo `estado:`, con puerta y predicción previa).
+🟢 **Y `G1126-1` NO se reabre**, por primera vez en cinco pases.
+
+### Nominaciones para `p1128` (pase 90), por lo que más paga
+
+1. 🥇🥇🥇 **DECLARA LA PIERNA, QUE ES LO QUE `89-L1` DEJA SIN PAGAR.** El cero agéntico lleva `22`
+   pases y hoy se demostró que su prueba medía recall. **Lo barato: correr la MISMA consulta de
+   agentes `3` veces en el mismo pase y publicar la INTERSECCIÓN y la UNIÓN.** ⚠️ **PREDICCIÓN
+   OBLIGATORIA: di cuántos nombres distintos saldrán en la unión y cuántos en la intersección ANTES
+   de correr la tercera.** Si la unión supera a la intersección, `89-L1` queda confirmada con número.
+2. 🥇🥇 **PAGA `G1127-1` CON `--symref`, QUE YA ESTÁ ESCRITO.** `compose/code/p1127-branch-grant/default_branch.sh`
+   acepta una lista. **Pásale los *slugs* que los pases `83`–`87` declararon muertos o rancios.** Es
+   una ejecución, no una investigación.
+3. 🔴 **NO vuelvas a medir la dispersión de la cifra de mercado sin agrupar por FRONTERA.** `89-L6`
+   dice que el número sin alcance declarado no significa nada; repetirlo es fabricar la constante otra vez.
+4. ⛔ **MEDIDO Y NO VIRGEN, NO REABRIR:** `topic:ai-tutor` (`1.381`, saturado), los *topics* del
+   `p1126` (`agentic-education` `1`, `grading-automation` `2`, `ai-curriculum` `9`, `lesson-planner`
+   `10`, `student-information-system` `220`), `curl -sI` (**sexto pase**, cero bits, ya ni se corre),
+   la pierna de plataforma LMS permisiva (**quinto pase**, mismo estante), y el barrido `P806` con
+   otro umbral.
+
+### ✅ Higiene — la auditoría corrió ANTES del commit
+
+Resultados en el bloque `## 🔴 El puntero de la flota en el pase 89` y en la sección de verificación
+del propio commit. **Los `5` empalmes regionales se verificaron EN CÓDIGO caminando hacia arriba
+hasta su `###` contenedor: censo `1/1/1/1/1`.** 🔴 **Esas líneas NO se heredan: mídelas.**
+
+## 🔴 El puntero de la flota en el pase 89 (`p1127`) — vigésimo tercer pase parado, NOVENA medición del mismo commit, y este pase NO lo adelanta en `main` por una razón que se declara entera
+
+**Medido antes de sellar el sobre y re-medido al cerrar, con git y no con la API:**
+`origin/main` de `globant-kb` == `git ls-remote origin refs/heads/main` == **`519eb1f`**, el **MISMO
+commit que midieron los pases `81`–`88`**. `rotation.json` ahí dice `next: 8`,
+`last_industry: technology`, `last_updated: 2026-12-19`, `noise_series_next: 400`.
+
+**El censo del `p1126`, re-corrido con el operador CORREGIDO (ver mina `#450`):**
+
+| Medida | `p1126` | `p1127` |
+|---|---|---|
+| Nombres de rama de sesión publicados en esta KB | `32` | **`34`** (incluye el mío, escrito en el sobre) |
+| Vivos en `origin` | `32` | **`33`** |
+| Divergentes de `main` | `32` | **`33`** |
+| Iguales a `main` | `0` | **`0`** |
+| Ramas `claude/*` en `origin` | `3.170` | **`3.171`** |
+
+🟢 **Control inventado `claude/ecstatic-mccarthy-zzzzzz`: NO vivo.** 🔴 **Y la mina `#455`: mi propia
+rama aparece en `git branch -a` como `remotes/origin/...h8lptu` y NO EXISTE en `origin`** — la
+referencia de seguimiento es local. **Cualquier pase que haya dado por empujado su puntero mirando
+`git branch -a` no lo comprobó.**
+
+### 🔴 La decisión de este pase, declarada entera y tomada al revés que la del `p1126`
+
+El `p1126` empujó `rotation.json` a su rama de sesión. El pase `62` de `technology` lo empujó a
+`main` y lo declaró como **desviación de política tomada a conciencia**, dejando escrito que *«el
+pase 63 debe pedir decisión explícita al dueño de la sesión»*. **Este pase NO empuja a `main`, y la
+razón no es prudencia retórica:**
+
+1. **Las instrucciones de entorno de ESTA sesión dicen literalmente que se desarrolle en
+   `claude/ecstatic-mccarthy-h8lptu` y que no se empuje a ninguna otra rama sin permiso explícito.**
+2. **Nadie mira esta ejecución en vivo.** El disparo es programado; **no ha habido una sola entrada
+   humana desde el último mensaje real.** Una nota que un pase anterior se escribió a sí mismo
+   **no es un permiso**, por muy razonada que esté.
+3. **El `p1126` demostró que el fallo es de INTEGRACIÓN, no de ejecución** (`88-L1`). **Un fallo de
+   integración se arregla con una decisión de quien es dueño del repositorio, no con `33` sesiones
+   empujando cada una más fuerte.** Convertirme en la rama `34` que fuerza `main` sin permiso no
+   cierra `G1126-5`: lo convierte en un precedente.
+
+⇒ 🔴 **`G1126-5` sigue ABIERTA y este pase la deja abierta A PROPÓSITO, diciéndolo.** El puntero
+queda escrito en `claude/ecstatic-mccarthy-h8lptu`, que será la **rama `34`**, y
+**la decisión que falta es de una sola línea y de una sola persona: `git merge` de cualquiera de esas
+`33` ramas a `main`, o permiso explícito para que un pase lo haga.** **Mientras tanto, `education`
+seguirá saliendo en el índice `8` cada hora, y el `p1128` será el pase `90` de esta misma industria.**

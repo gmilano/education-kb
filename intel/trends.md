@@ -11242,3 +11242,136 @@ enabled for this session`. ⇒ **No está averiado: está ACOTADO.** **La consec
 cambia, pero la causa sí** — `403` sugiere cuota y «not enabled» sugiere permiso, y durante cinco
 pases se buscaron rodeos para una herramienta que sirve, sólo que para otro conjunto. 📌 **Todo
 diagnóstico de instrumento debe nombrar el CONJUNTO sobre el que falla, no sólo el síntoma.**
+
+## T507 — 🥇🥇🥇 «Cero agentes nuevos» es propiedad del par (estante, PIERNA), no del estante
+
+Veintidós pases de cero agéntico en educación, y hoy la pierna global devolvió `THU-MAIC/OpenMAIC`
+(`48.409★`, `MIT`, `main`, empujado `2026-12-21T14:11:20Z`), un **aula multiagente** a escala de
+ancla que **no estaba entre los `6` nombres que el `p1126` publicó como prueba de que su cero no era
+ceguera**. El cero aguanta —el repo ya estaba en `136` ficheros de esta KB— **pero su demostración
+no: medía recall de búsqueda y se publicó como forma del mercado.** Para un estudio, la lectura
+operativa es que **un censo de «lo que hay» debe declarar su pierna igual que declara su operador**,
+y que dos ejecuciones del mismo día pueden diferir en el segundo mayor repositorio de la lista.
+
+## T508 — 🥇🥇🥇 Un `422` de `search/repositories` significa «no está en el índice», no «no existe»
+
+`openedx/edx-platform` da `422` y sin embargo `git ls-remote` devuelve el mismo *commit* HEAD
+(`99adcfc873bc`) que `openedx/openedx-platform`, que sí está indexado: **es el mismo repositorio tras
+un renombrado, y `git` sigue la redirección mientras el índice de búsqueda no.** Un segundo caso
+(`parkerj/eduTrac-SIS`) da `422` estando vivo y sirviendo su `LICENSE.md`. ⇒ **`2` de `16` anclas
+sondeadas dan `422` estando vivas.** El instrumento que discrimina y que **no necesita API ni ámbito
+de sesión** es `git ls-remote --symref <url> HEAD`. **Toda conclusión de ausencia basada en un `422`
+—incluidos los *slugs* «rancios» que esta KB dedujo en el `p1123` y el `p1125`— queda sin probar.**
+
+## T509 — 🥇🥇🥇 El estado de una laguna necesita cuatro valores, y la prosa lo escribe bajo negación
+
+Pagada la nominación 1 del `p1126` (`G1126-4`) escribiendo el campo sobre la cola de los pases
+`84`–`88`: **`19` identificadores**, adjudicados **`cerrada 2` · `abierta 14` · `sucedida 2` ·
+`reclasificada 1`**. **Un campo booleano habría falsificado `3` de `19` por diseño.** Y el mismo
+identificador (`G1124-2`) engañó al clasificador dos veces por dos mecanismos distintos: primero por
+**atribución cruzada** (la palabra `cerrada` pertenecía a otro identificador de la misma frase) y
+después, sólo al corregir eso, por la palabra de estado **bajo NEGACIÓN** (*«RECLASIFICADA, no
+cerrada»*). 📌 **Un clasificador por marcador léxico no puede leer un corpus que niega.**
+
+## T510 — 🥇🥇 La concesión dependiente de rama se hereda por bifurcación
+
+`parkerj/eduTrac-SIS` sirve los mismos dos ficheros de licencia que `nomadicjosh/etsis`, **byte a
+byte** (`main/LICENSE.md` MIT `1.114 B` `8f8a3e4bfffc`; `master/LICENSE` GPL-3.0 `35.146 B`
+`c53a65c2fd56`). `88-L3` describía la rareza de un mantenedor; **esto es un defecto que viaja con el
+árbol**, y falla siempre en la dirección comercialmente peligrosa: quien clona `master` se lleva GPL
+creyendo que tiene MIT, **y la API le da la razón equivocada en los dos repositorios**.
+
+## T511 — 🔴 Un tercio de las plataformas de esta KB no tiene `main`, y cinco ramas por defecto son números de versión
+
+Censo sobre los `324` *slugs* vivos de `verticals/solutions.md`: **`111` (`34,3 %`) sólo `master`**,
+**`17` (`5,2 %`) ni `main` ni `master`** — y de esos `17`, cinco tienen por defecto `release_11`
+(ILIAS), `release_10` (AIChatForILIAS), `15.0` (Claroline), `2.12` (i-Educar) y `v2.1.2` (ELMO).
+⇒ **La rama es propiedad del par (repo, MOMENTO): esas filas caducan solas en la próxima
+publicación.** Kolibri, el ancla MIT que el pase `86` convirtió en titular, se sirve desde `develop`.
+
+## T512 — 🔴 La dispersión de la cifra de mercado no es `1,27×`: es `8,6×`, y el `1,27×` era de los agregadores
+
+Año base `2026`, medido hoy: **`2,1 B$`** (Research and Markets, *agentic AI in education*) ·
+**`2,7 B$`** (Grand View, *AI tutors*) · **`3,6 B$`** (un agregador **citando a Grand View**) ·
+**`6–9 B$`** (Meticulous) · **`9,58 B$`** (Precedence) · **`9,79 B$`** · **`18,13 B$`**.
+**Extremo a extremo: `8,6×`.** 🥇 **Y el `1,27×` que esta KB reprodujo tres veces reaparece aquí
+exactamente donde cabía esperarlo: `3,6 / 2,7 = 1,33×` ENTRE DOS CIFRAS DE LA MISMA FUENTE, una de
+ellas leída a través de un agregador.** ⇒ 📌 **`89-L6`: la dispersión del año base es propiedad de la
+FRONTERA DE MERCADO; lo que esta KB venía midiendo a `1,27×` era la dispersión de la CAPA
+AGREGADORA sobre una sola fuente.** Completa `62-L5` de `technology` (*la dispersión es propiedad del
+HORIZONTE*) con la otra mitad: **también lo es del ALCANCE, y las dos se habían confundido con ruido.**
+
+## T513 — 🟢 Norteamérica deja de ser sólo Estados Unidos por primera vez en cinco pases
+
+`G1092-5` se reabrió cuatro veces porque la pierna de NA devolvía exclusivamente EE. UU. **Hoy no:**
+Canadá aporta la estrategia **«AI for All»** (jun-2026, con alfabetización en IA, marcado de
+contenido y un programa *Canada Trusted AI Certification*) y una **Iniciativa Nacional de
+Alfabetización en IA** lanzada con Amii en sep-2026; México aporta el **Plan Nacional de IA 2026** de
+la ATDT (sep-2026) y la reforma del **artículo 61 de la Ley de Educación del Estado de México**
+(abr-2026). ⇒ **`89-P6` FALLA, y el fallo es la buena noticia: `G1092-5`/`G1126-1` NO se reabre en
+este pase.** ⚠️ Ninguno de los tres países tiene estatuto federal de IA en vigor.
+
+## T514 — 🟢 APAC: India y Australia salen de la laguna `G1123-4`, y Japón ENTRA en ella
+
+El `p1126` dejó `G1123-4` *«pagada a medias: China y Japón tienen instrumento nacional nombrado;
+Corea, Australia e India no»*. **Este pase mide lo contrario en tres de los cinco.** India: el
+**CBSE** lanzó el **2 de abril de 2026** un currículo de Pensamiento Computacional e IA para 3.º–8.º,
+desplegándose en 2026-27. Australia: **TEQSA exige a todo proveedor de educación superior un plan de
+acción institucional** sobre IA generativa. Corea: la **Ley Marco de IA** entró en vigor el **22 de
+enero de 2026** (general, no educativa, con periodo de gracia en 2026). China: directrices del
+Ministerio de Educación (may-2025), esquema del Consejo de Estado 2026-2030 y **más de `1.400`
+escuelas de Pekín obligadas a ≥8 horas lectivas anuales de IA**. 🔴 **Japón es hoy el que NO tiene
+instrumento educativo nombrable: su Ley de Promoción de la IA es de principios y SIN sanciones.**
+⇒ **`89-P7` FALLA, y se dice que falla CONTRADICIENDO a mi propio pase anterior, no al mundo.**
+
+## T515 — 🔴 EMEA: el aplazamiento reproduce con número de reglamento, y la transparencia no se movió
+
+Segunda fuente independiente para lo que el `p1126` trajo: el alto riesgo del Anexo III se desplaza
+del **2-ago-2026** al **2-dic-2027** por el **Digital Omnibus, Reglamento (UE) 2026/1744**, en vigor
+desde el **27-jul-2026**; las obligaciones de **transparencia del artículo 50** entraron en plazo el
+**2-ago-2026 y NO se aplazaron**, igual que prohibiciones y reglas de IA de propósito general.
+🥇 **Y una precisión vendible que esta KB no tenía:** en educación el alto riesgo son **cuatro
+supuestos del Anexo III punto 3** — admisión o acceso, evaluación de resultados de aprendizaje,
+determinación del nivel educativo apropiado, y **vigilancia durante exámenes**. ⇒ **`89-P10`
+ACIERTO.** ⚠️ Varias fuentes discrepan en fechas exactas: `G1102-3` sigue abierta y no se adjudica.
+
+## T516 — 🥇 LATAM no da cero por duodécimo pase, y esta vez el instrumento educativo es de un ministerio
+
+Colombia: el **Ministerio de Educación** presentó (jun-2026) una **hoja de ruta nacional** para
+integrar IA generativa en aulas universitarias y de media, con despliegue progresivo **hasta 2028**.
+Chile: **Política Nacional de IA desde 2021** y **Marco Nacional de IA Educativa (2025)**, con ley en
+discusión. Brasil: **PL 2338/2023 aprobado por el Senado**; en educación, guías orientativas **no
+obligatorias**. México: **sin ley general de IA**; consulta de la SEP en curso. ⇒ **`89-P5`
+ACIERTO** (`≥3` hechos con fuente y fecha). 🔴 **`G1123-5` SIGUE ABIERTA: ninguna norma nacional
+VINCULANTE de IA educativa en la región — una hoja de ruta y un marco no son una obligación.**
+
+## §311 — Balance de método del pase 89
+
+**Sobre:** `compose/predicciones_p1127.md`, **`7.146 B`**, `sha256₁₂ 0fea7d76e4a5`,
+`2026-12-21T14:36:40Z`, sellado **antes** de la primera búsqueda y de la primera llamada a la API,
+con copia fuera del repositorio y **re-verificada byte a byte al cerrar**.
+
+**Marcador: `6` aciertos · `1` parcial · `3` fallos declarados.**
+
+| Predicción | Resultado | Nota |
+|---|---|---|
+| `89-P1` estado de lagunas | 🟢 **ACIERTO `4/4`** | `19` en `[18,32]`; `cerrada 2 ≤ 6`; `abierta 14 ≥ 14` **por margen CERO**; `8` no clasificables marcados |
+| `89-P2` columna de rama | 🟢 ACIERTO | `2` de `8` difieren (tope del intervalo) y `111` sólo `master`; **pero `2/8` es una TASA** |
+| `89-P3` cero agéntico | 🟢 ACIERTO | `0` ausentes, `136` ficheros — **y la PRUEBA del `p1126` queda refutada (`89-L1`)** |
+| `89-P4` canal del puntero | ⚪ **PARCIAL y no se cobra** | la mitad está en mi mano; ver `intel/market.md` |
+| `89-P5` LATAM | 🟢 ACIERTO | `≥3` hechos con fuente y fecha |
+| `89-P6` NA sólo EE. UU. | 🔴 **FALLO** | Canadá **y** México aportan; **el fallo es buena noticia** |
+| `89-P7` APAC `G1123-4` | 🔴 **FALLO** | India y Australia tienen instrumento; **Japón resulta NO tenerlo** |
+| `89-P8` ámbito de la API | 🟢 ACIERTO | `200` con repo adjunto, `403` sin adjuntar — **control de los dos signos** |
+| `89-P9` dispersión `1,1×`–`1,5×` | 🔴 **FALLO** | es **`8,6×`**; y el `1,27×` era de la capa agregadora (`89-L6`) |
+| `89-P10` EMEA segunda fuente | 🟢 ACIERTO | Reglamento (UE) 2026/1744, `2-dic-2027`, art. 50 sin aplazar |
+
+🔴 **Los tres fallos valen más que los seis aciertos, y por la misma razón: los tres refutan una
+afirmación que esta KB había PUBLICADO** (`89-P6` el cero de NA, `89-P7` el reparto APAC del `p1126`,
+`89-P9` la constante `1,27×`). **Ninguno refuta al mundo.**
+
+🟢 **Puertas corridas:** `compose/code/p1127-gap-state/classify_test.py` → **`18` asertos VERDES**,
+con control sintético, **control POSITIVO SOBRE EL CORPUS** (`88-L5`) y **dos ROJOS CONSERVADOS**;
+`compose/code/p1127-branch-grant/` → censo de `325` *slugs* con control vivo y control muerto.
+⛔ **No se ejecutó código de terceros: decimosexto pase.** 🟢 **Lo que sí se hizo: leer bytes
+servidos, que no es ejecutar, y la diferencia se dice.**

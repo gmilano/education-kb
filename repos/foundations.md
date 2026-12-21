@@ -6112,3 +6112,79 @@ tablas.** **Laguna `G1126-3`, abierta, del FORMATO de esta base.**
 medido a `403`, control inventado incluido ⇒ cero bits; `NO REABRIR` por nominación del `p1125`).
 🟢 **El control inventado `gmilano/repo-inventado-control-p1126` sale MUERTO por `ls-remote`: el
 operador que sustituye al prohibido SÍ discrimina.**
+
+## Pase 89 (`p1127`, 2026-12-21) — 🥇🥇🥇 EL `422` QUE ESTA KB USA DESDE EL `p1123` PARA DECIR «NO EXISTE O NO LO VES» ES FALSO SOBRE DOS REPOS VIVOS, PÚBLICOS Y QUE SIRVIERON SUS BYTES HACE UN MINUTO
+
+### El estante, releído con la RAMA DECLARADA (`G1126-3` pagada en este fichero)
+
+Rama por defecto por **`git ls-remote --symref <url> HEAD`** (sin API). Concesión por **bytes
+servidos** de esa rama. `★` y licencia declarada por `search/repositories`.
+
+| Repo | ★ | Rama por defecto | Fichero | Bytes | `sha256₁₂` | Concesión por BYTES | Declarada |
+|---|---|---|---|---|---|---|---|
+| `github.com/THU-MAIC/OpenMAIC` | `48.409` | `main` | `LICENSE` | `1.065 B` | `ba2525637432` | **MIT** | `MIT` |
+| `github.com/microsoft/generative-ai-for-beginners` | `125.772` | `main` | `LICENSE` | `1.141 B` | `c2cfccb812fe` | **MIT** | `MIT` |
+| `github.com/microsoft/AI-For-Beginners` | `72.109` | `main` | `LICENSE` | `1.141 B` | `c2cfccb812fe` | **MIT** | `MIT` |
+| `github.com/HKUDS/DeepTutor` | `68.568` | `main` | `LICENSE` | `11.408 B` | `cd2f54e1e506` | **Apache-2.0** | `Apache-2.0` |
+| `github.com/learningequality/kolibri` | `1.217` | 🔴 **`develop`** | `LICENSE` | `1.097 B` | `3c056b34a476` | **MIT** | `MIT` |
+| `github.com/oppia/oppia` | `7.068` | 🔴 **`develop`** | `LICENSE` | `11.358 B` | `cfc7749b96f6` | **Apache-2.0** | `Apache-2.0` |
+| `github.com/masakhane-io/masakhane-mt` | `334` | 🔴 **`master`** (no tiene `main`) | `LICENSE` | `1.068 B` | `059f59527200` | **MIT** | `MIT` |
+| `github.com/CAHLR/OATutor` | `293` | `main` | `LICENSE` | `1.105 B` | `5baaaf977a28` | **MIT** | `MIT` |
+| `github.com/nomadicjosh/etsis` | `49` | `main` | `LICENSE.md` | `1.114 B` | `8f8a3e4bfffc` | **MIT** ⚠️ *en `master` es GPL-3.0* | `MIT` |
+| `github.com/parkerj/eduTrac-SIS` | 🔴 `422` | `main` | `LICENSE.md` | `1.114 B` | `8f8a3e4bfffc` | **MIT** ⚠️ *en `master` es GPL-3.0* | 🔴 no indexado |
+
+🔴 **`kolibri`, el ancla permisiva que el pase `86` promovió a titular, se sirve desde `develop`.**
+Ni `main` ni `master`. **Durante tres pases esta KB publicó su `MIT` sin decir de dónde salía, y
+`https://raw.githubusercontent.com/learningequality/kolibri/main/LICENSE` da `404`.** La fila ya no
+es reproducible «por el nombre»: ahora lo es porque dice `develop`.
+
+### 🥇🥇🥇 `89-L2` — EL `422` NO ES PRUEBA DE AUSENCIA, Y EL MECANISMO TIENE NOMBRE: EL REDIRECCIONAMIENTO POR RENOMBRADO
+
+`gh api -X GET search/repositories -f q="repo:openedx/edx-platform"` → **`422` Validation Failed**,
+*«the resources do not exist or you do not have permission to view them»*. **Y sin embargo:**
+
+- `git ls-remote https://github.com/openedx/edx-platform HEAD` → **`99adcfc873bc`**
+- `git ls-remote https://github.com/openedx/openedx-platform HEAD` → **`99adcfc873bc`** — **el MISMO**
+- `search/repositories` SÍ indexa el canónico: `openedx/openedx-platform`, **`8.272★`**, `AGPL-3.0`,
+  rama por defecto `master`; y sus bytes: `master/LICENSE`, **`35.136 B`**, `sha256₁₂ e12d78569742`,
+  **GNU AFFERO**.
+
+⇒ 📌 **El `422` significa «no está en el ÍNDICE DE BÚSQUEDA», y un renombrado basta para producirlo
+sobre un repositorio vivo y público. `git` sigue la redirección; `search/repositories` no.**
+🔴 **Segundo caso, y éste ni siquiera es un renombrado conocido: `parkerj/eduTrac-SIS` da `422`,
+pero `--symref` lo resuelve (`main`, `4bae0b5dc18d`) y `main/LICENSE.md` responde `200` con
+`1.114 B`.** ⇒ **`2` de `16` anclas sondeadas dan `422` estando VIVAS.**
+
+🔴 **Consecuencia para esta base, dicha sin suavizar:** el `p1123` y el `p1125` publicaron *«el `422`
+no distingue "no existe" de "no puedes verlo"»* y de ahí dedujeron *slugs* rancios. **La deducción
+era correcta en un caso y es INSUFICIENTE como regla: un `422` también sale sobre un slug
+PERFECTAMENTE BUENO.** El operador que discrimina, y que no necesita API ni ámbito de sesión, es
+**`git ls-remote --symref`**. **Laguna `G1127-1`: re-verificar con `--symref` todo *slug* que algún
+pase de esta KB haya dado por muerto o rancio a partir de un `422`.**
+
+### 🥇🥇 `89-L3` — DOS SIS DISTINTOS SIRVEN LOS MISMOS DOS FICHEROS DE LICENCIA, BYTE A BYTE, EN LAS MISMAS DOS RAMAS
+
+El `p1126` presentó `nomadicjosh/etsis` (`MIT` en `main`, `GPL-3.0` en `master`) como una rareza.
+**No lo es: `parkerj/eduTrac-SIS` hace exactamente lo mismo y con los MISMOS BYTES.**
+
+| Repo | `main/LICENSE.md` | `master/LICENSE` |
+|---|---|---|
+| `nomadicjosh/etsis` | MIT, `1.114 B`, `8f8a3e4bfffc` | GPL-3.0, `35.146 B`, `c53a65c2fd56` |
+| `parkerj/eduTrac-SIS` | MIT, `1.114 B`, `8f8a3e4bfffc` | GPL-3.0, `35.146 B`, `c53a65c2fd56` |
+
+⇒ 📌 **La concesión dependiente de rama se HEREDA por bifurcación: no es un descuido de un
+mantenedor, es un defecto que viaja con el árbol.** `etsis` se describe como *«the most advanced open
+source student information system for higher education»* y `eduTrac-SIS` es su linaje. **Un estudio
+que clone `master` de CUALQUIERA de los dos se lleva `GPL-3.0` creyendo que tiene `MIT`, y la API
+le dará la razón equivocada en los dos casos.**
+
+### 🔴 Un defecto de MI PROPIO instrumento, cazado por un control conocido-verdadero
+
+Mi primera medición dio `etsis main/LICENSE.md` = **`1.113 B`** / `8d66d7d7f8cc`; el `p1126` publicó
+**`1.114 B`** / `8f8a3e4bfffc`. **El `p1126` tiene razón.** Causa: `$(...)` **elimina los saltos de
+línea finales**, y mi contador perdía el `\n` de cierre. 🟢 **El GPL salió IDÉNTICO en las dos
+versiones porque ese fichero no termina en salto de línea** ⇒ **el sesgo no era constante, era
+dependiente del fichero**, y una sola comprobación no lo habría separado de un error de red.
+⇒ **`89-L4`: toda cifra de bytes de esta KB medida por sustitución de comandos está sesgada a la
+baja en `0` o `1 B` según el fichero.** El `35.147 B` de `moodle/moodle` (`main/COPYING.txt`, GPL-3.0)
+frente al `35.146 B` de `etsis master` es **el mismo texto con y sin salto final**, no dos versiones.

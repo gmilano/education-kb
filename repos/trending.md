@@ -4,6 +4,49 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1127) — **🥇🥇🥇 EL `422` NO DICE «NO EXISTE»: DICE «NO ESTÁ EN EL ÍNDICE», Y UN RENOMBRADO BASTA — DOS DE DIECISÉIS ANCLAS DAN `422` ESTANDO VIVAS Y SIRVIENDO BYTES**
+
+Rama por defecto resuelta por **`git ls-remote --symref <url> HEAD`** (operador nuevo: **sin API, y
+por tanto válido fuera del ámbito de sesión**). Concesión por **bytes servidos** de ESA rama.
+`★` y licencia declarada por `gh api -X GET search/repositories -f q="repo:<slug>"`.
+
+| Repo | ★ | Rama por defecto | Concesión por BYTES | Bytes · `sha256₁₂` | API dice | Empujado |
+|---|---|---|---|---|---|---|
+| `THU-MAIC/OpenMAIC` | `48.409` | `main` | **MIT** | `1.065 B` · `ba2525637432` | `MIT` | `2026-12-21T14:11:20Z` |
+| `HKUDS/DeepTutor` | `68.568` | `main` | **Apache-2.0** | `11.408 B` · `cd2f54e1e506` | `Apache-2.0` | `2026-12-21T09:28:29Z` |
+| `oppia/oppia` | `7.068` | 🔴 `develop` | **Apache-2.0** | `11.358 B` · `cfc7749b96f6` | `Apache-2.0` | `2026-12-21T12:04:28Z` |
+| `sakaiproject/sakai` | `1.249` | 🔴 `master` | **ECL-2.0** | `11.120 B` · `0688f62d04f1` | `ECL-2.0` | `2026-12-21T11:20:41Z` |
+| `learningequality/kolibri` | `1.217` | 🔴 `develop` | **MIT** | `1.097 B` · `3c056b34a476` | `MIT` | `2026-12-21T07:35:25Z` |
+| `GarethManning/education-agent-skills` | `1.172` | `main` | 🔴 **Creative Commons** | `1.230 B` · `f952182df4eb` | `NOASSERTION` | `2026-12-05T21:50:50Z` |
+| `openedx/openedx-platform` | `8.272` | 🔴 `master` | **AGPL-3.0** | `35.136 B` · `e12d78569742` | `AGPL-3.0` | — |
+| `moodle/moodle` | `7.735` | `main` | **GPL-3.0** (`COPYING.txt`) | `35.147 B` · `8ceb4b9ee5ad` | `GPL-3.0` | `2026-12-15T11:52:37Z` |
+| `frappe/education` | `737` | 🔴 `develop` | 🔴 **SIN FICHERO en la rama por defecto** | `0 B` | `NOASSERTION` | `2026-12-21T11:50:25Z` |
+| `masakhane-io/masakhane-mt` | `334` | 🔴 `master` (no tiene `main`) | **MIT** | `1.068 B` · `059f59527200` | `MIT` | `2022-06-14T18:49:35Z` |
+| `CAHLR/OATutor` | `293` | `main` | **MIT** | `1.105 B` · `5baaaf977a28` | `MIT` | `2026-12-21T11:13:16Z` |
+| `nomadicjosh/etsis` | `49` | `main` | **MIT** ⚠️ *GPL-3.0 en `master`* | `1.114 B` · `8f8a3e4bfffc` | `MIT` | `2026-12-20T07:10:45Z` |
+| `parkerj/eduTrac-SIS` | 🔴 `422` | `main` | **MIT** ⚠️ *GPL-3.0 en `master`* | `1.114 B` · `8f8a3e4bfffc` | 🔴 no indexado | — |
+| `Nutlope/llamatutor` | `2.056` | `main` | 🔴 **SIN FICHERO DE LICENCIA** | `0 B` | `NULL` ✅ correcto | `2026-10-23T16:41:49Z` |
+
+🔴 **`89-L2`:** `openedx/edx-platform` da `422` en el índice, pero `git ls-remote` devuelve
+**`99adcfc873bc`** para ese slug **y el mismo `99adcfc873bc`** para `openedx/openedx-platform`.
+**Es el MISMO repositorio tras un renombrado.** `git` sigue la redirección; `search/repositories` no.
+**`G1127-1`: todo *slug* que esta KB diera por muerto o rancio a partir de un `422` debe
+re-verificarse con `--symref` — el `p1123` y el `p1125` dedujeron *slugs* rancios exactamente así.**
+
+🔴 **Dos filas donde los BYTES contradicen a la API, y las dos importan comercialmente:**
+`education-agent-skills` (`1.172★`) **no está bajo licencia de software sino bajo Creative
+Commons** — la API dice `NOASSERTION`, que no dice nada, y esta KB lo venía tratando como reutilizable;
+y `frappe/education` **no tiene fichero de licencia en `develop`**, que es su rama por defecto.
+🟢 **En cambio `llamatutor` confirma que `NULL` y `NOASSERTION` NO son el mismo aviso: ahí el `NULL`
+es correcto porque no hay fichero que leer.** ⇒ **Afina `62-L4`: `NOASSERTION` sigue sin signo, pero
+`NULL` sí lo tiene.**
+
+🔴 **`89-L4` — mi propio contador de bytes estaba sesgado a la baja.** `$(...)` elimina los saltos de
+línea finales: medí `etsis` a `1.113 B`, el `p1126` publicó `1.114 B`, **y el `p1126` acierta**. El
+GPL salió idéntico en ambas versiones porque no termina en salto ⇒ **sesgo dependiente del fichero,
+no constante.** Toda cifra de bytes de esta KB tomada por sustitución de comandos vale `0` o `1 B`
+menos de lo real.
+
 ## `2026-12-21` (p1126) — **🥇🥇 UNA LICENCIA ES PROPIEDAD DEL PAR (REPO, RAMA): `etsis` SIRVE `MIT` EN `main` Y `GPL-3.0` EN `master`, Y NINGUNA DE LAS `935`+ TABLAS DE ESTA KB DICE DE QUÉ RAMA LEYÓ LOS BYTES**
 
 🔵 Sobre `compose/predicciones_p1126.md` (`5.361 B`, `sha256₁₂ 2842e2354d33`) sellado antes de la

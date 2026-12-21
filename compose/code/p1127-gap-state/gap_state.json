@@ -1,0 +1,97 @@
+{
+ "G1122-1": {
+  "estado": "indeterminado",
+  "apariciones": 1,
+  "evidencia": null
+ },
+ "G1122-2": {
+  "estado": "indeterminado",
+  "apariciones": 1,
+  "evidencia": null
+ },
+ "G1123-1": {
+  "estado": "cerrada",
+  "apariciones": 13,
+  "evidencia": "repos/trending.md:102"
+ },
+ "G1123-2": {
+  "estado": "sucedida",
+  "apariciones": 4,
+  "evidencia": "intel/market.md:23554"
+ },
+ "G1123-3": {
+  "estado": "abierta",
+  "apariciones": 9,
+  "evidencia": "agents/trending.md:306"
+ },
+ "G1123-4": {
+  "estado": "sucedida",
+  "apariciones": 13,
+  "evidencia": "intel/market.md:10176"
+ },
+ "G1123-5": {
+  "estado": "abierta",
+  "apariciones": 4,
+  "evidencia": "intel/market.md:13624"
+ },
+ "G1124-1": {
+  "estado": "abierta",
+  "apariciones": 6,
+  "evidencia": "intel/market.md:3147"
+ },
+ "G1124-2": {
+  "estado": "reclasificada",
+  "apariciones": 14,
+  "evidencia": "intel/market.md:23637"
+ },
+ "G1124-3": {
+  "estado": "indeterminado",
+  "apariciones": 2,
+  "evidencia": null
+ },
+ "G1124-4": {
+  "estado": "indeterminado",
+  "apariciones": 1,
+  "evidencia": null
+ },
+ "G1125-1": {
+  "estado": "cerrada",
+  "apariciones": 20,
+  "evidencia": "repos/foundations.md:6069"
+ },
+ "G1125-2": {
+  "estado": "abierta",
+  "apariciones": 2,
+  "evidencia": "intel/market.md:3172"
+ },
+ "G1125-3": {
+  "estado": "indeterminado",
+  "apariciones": 1,
+  "evidencia": null
+ },
+ "G1126-1": {
+  "estado": "abierta",
+  "apariciones": 4,
+  "evidencia": "intel/market.md:3200"
+ },
+ "G1126-2": {
+  "estado": "indeterminado",
+  "apariciones": 2,
+  "evidencia": null
+ },
+ "G1126-3": {
+  "estado": "abierta",
+  "apariciones": 9,
+  "evidencia": "repos/foundations.md:6101"
+ },
+ "G1126-4": {
+  "estado": "indeterminado",
+  "apariciones": 6,
+  "evidencia": null
+ },
+ "G1126-5": {
+  "estado": "indeterminado",
+  "apariciones": 2,
+  "evidencia": null
+ }
+}

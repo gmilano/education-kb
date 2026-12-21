@@ -1,0 +1,16 @@
+CAHLR/OATutor	293	MIT	main	2026-12-21T11:13:16Z
+GarethManning/education-agent-skills	1172	NOASSERTION	main	2026-12-05T21:50:50Z
+HKUDS/DeepTutor	68568	Apache-2.0	main	2026-12-21T09:28:29Z
+Nutlope/llamatutor	2056	NULL	main	2026-10-23T16:41:49Z
+THU-MAIC/OpenMAIC	48409	MIT	main	2026-12-21T14:11:20Z
+frappe/education	737	NOASSERTION	develop	2026-12-21T11:50:25Z
+learningequality/kolibri	1217	MIT	develop	2026-12-21T07:35:25Z
+masakhane-io/masakhane-mt	334	MIT	master	2022-06-14T18:49:35Z
+microsoft/AI-For-Beginners	72109	MIT	main	2026-12-20T22:53:24Z
+microsoft/generative-ai-for-beginners	125772	MIT	main	2026-12-20T03:28:24Z
+moodle/moodle	7735	GPL-3.0	main	2026-12-15T11:52:37Z
+nomadicjosh/etsis	49	MIT	main	2026-12-20T07:10:45Z
+oppia/oppia	7068	Apache-2.0	develop	2026-12-21T12:04:28Z
+sakaiproject/sakai	1249	ECL-2.0	master	2026-12-21T11:20:41Z
+{"message":"Validation Failed","errors":[{"message":"The listed users and repositories cannot be searched either because the resources do not exist or you do not have permission to view them.","resource":"Search","field":"q","code":"invalid"}],"documentation_url":"https://docs.github.com/v3/search/","status":"422"}openedx/edx-platform	-	API_FAIL	-	-
+{"message":"Validation Failed","errors":[{"message":"The listed users and repositories cannot be searched either because the resources do not exist or you do not have permission to view them.","resource":"Search","field":"q","code":"invalid"}],"documentation_url":"https://docs.github.com/v3/search/","status":"422"}parkerj/eduTrac-SIS	-	API_FAIL	-	-

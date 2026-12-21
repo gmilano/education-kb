@@ -1,0 +1,16 @@
+THU-MAIC/OpenMAIC
+HKUDS/DeepTutor
+microsoft/generative-ai-for-beginners
+microsoft/AI-For-Beginners
+Nutlope/llamatutor
+GarethManning/education-agent-skills
+learningequality/kolibri
+masakhane-io/masakhane-mt
+nomadicjosh/etsis
+parkerj/eduTrac-SIS
+oppia/oppia
+frappe/education
+CAHLR/OATutor
+openedx/edx-platform
+moodle/moodle
+sakaiproject/sakai

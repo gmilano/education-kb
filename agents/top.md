@@ -6245,3 +6245,67 @@ averiado como publicó el `p1125`: está ACOTADO al ámbito de la sesión** — 
 `gmilano/globant-kb` y responde `not enabled for this session` fuera (`88-L4`). ⛔ **`curl -sI` no se
 corrió: cuarto pase medido a `403` incluido el control inventado ⇒ cero bits; `p1125` lo marcó NO
 REABRIR y este pase lo respeta y lo declara.**
+
+## Pase 89 (`p1127`, 2026-12-21) — 🥇🥇🥇 EL CERO AGÉNTICO LLEGA A VEINTIDÓS PASES Y HOY SE SABE QUE NO ES PROPIEDAD DEL ESTANTE: UN ANCLA MIT DE `48.409★` VOLVIÓ HOY Y **NINGUNA** DE LAS SEIS PIERNAS DEL `p1126` LA HABÍA DEVUELTO
+
+🔵 Sobre sellado antes de la primera búsqueda y de la primera llamada a la API:
+`compose/predicciones_p1127.md` (**`7.146 B`**, `sha256₁₂ 0fea7d76e4a5`, `2026-12-21T14:36:40Z`),
+copia fuera del repositorio. **Serie de ruido LOCAL: usadas `#450`–`#455`, siguiente `#456`.**
+`noise_series_next` sigue en **`400`, INTACTA** (17.ª pasada consecutiva de la flota que la respeta).
+
+### 🟢 `89-P3` ACIERTO — `0` agentes de ancla ausentes, y esta vez con el nombre del que casi lo rompe
+
+La pierna global devolvió **`THU-MAIC/OpenMAIC`** — *«Open Multi-Agent Interactive Classroom»*,
+**`48.409 ★`**, **`MIT`**, rama por defecto `main`, **empujado a las `14:11:20Z` de HOY**, concesión
+por bytes `LICENSE` **`1.065 B`**, `sha256₁₂ ba2525637432`. **Es un sistema MULTIAGENTE específico de
+aula, permisivo y a escala de ancla: exactamente el objeto que el cero agéntico dice que no existe.**
+
+🔴 **Y sin embargo el cero AGUANTA, porque ya estaba aquí:** `grep -ril 'OpenMAIC\|THU-MAIC'
+--include='*.md'` → **`136` ficheros** (control positivo del mismo operador: `DeepTutor` `189`;
+control de nombre inventado: `0`). **`89-P3` ACIERTO: `0` ausentes.**
+
+### 🥇🥇🥇 PERO EL HALLAZGO ESTÁ EN LA OTRA DIRECCIÓN, Y CORRIGE CÓMO ESTA KB COBRA SUS CEROS
+
+El `p1126` publicó su cero con esta prueba: *«los `6` repos de ancla que las piernas devolvieron
+estaban YA los `6` en esta KB ⇒ las piernas reprodujeron el estante»*. **Esos `6` eran `DeepTutor`,
+`generative-ai-for-beginners`, `AI-For-Beginners`, `llamatutor`, `education-agent-skills` y
+`Claw-ED`. `OpenMAIC` NO está entre ellos** — y es el **segundo mayor** de toda esa lista, `MIT`, y se
+empujó ayer y hoy. ⇒ 📌 **`89-L1`: «`0` nuevos» no es una propiedad del ESTANTE, es una propiedad del
+par (estante, PIERNA). El `p1126` midió recall de búsqueda y lo publicó como forma del mercado.**
+**La prueba es constructiva, no retórica: hoy la misma consulta, otro día, devolvió un ancla que
+aquella no vio.** Extiende `62-L2` y `88-L3` — la variable ya no es el operador de un censo de
+ficheros ni la rama de una licencia, **es el RECALL de la pierna**, que esta KB nunca declaró.
+
+### La tabla, y por primera vez CON LA COLUMNA DE RAMA (`G1126-3`, nominación 2 del `p1126`)
+
+Concesión leída **por bytes servidos** de `raw.githubusercontent.com/<slug>/<RAMA>/<fichero>`, con la
+rama por defecto resuelta por **`git ls-remote --symref <url> HEAD`** — operador nuevo de este pase,
+**sin API y por tanto válido fuera del ámbito de sesión**.
+
+| Agente / recurso | Repo | ★ | Rama leída | Fichero | Bytes | `sha256₁₂` | Concesión por BYTES | Declarada por API |
+|---|---|---|---|---|---|---|---|---|
+| OpenMAIC — aula multiagente | `github.com/THU-MAIC/OpenMAIC` | `48.409` | `main` | `LICENSE` | `1.065 B` | `ba2525637432` | **MIT** | `MIT` ✅ |
+| DeepTutor — tutoría personalizada | `github.com/HKUDS/DeepTutor` | `68.568` | `main` | `LICENSE` | `11.408 B` | `cd2f54e1e506` | **Apache-2.0** | `Apache-2.0` ✅ |
+| generative-ai-for-beginners | `github.com/microsoft/generative-ai-for-beginners` | `125.772` | `main` | `LICENSE` | `1.141 B` | `c2cfccb812fe` | **MIT** | `MIT` ✅ |
+| AI-For-Beginners | `github.com/microsoft/AI-For-Beginners` | `72.109` | `main` | `LICENSE` | `1.141 B` | `c2cfccb812fe` | **MIT** | `MIT` ✅ |
+| OATutor — tutor con *courseware* abierto | `github.com/CAHLR/OATutor` | `293` | `main` | `LICENSE` | `1.105 B` | `5baaaf977a28` | **MIT** | `MIT` ✅ |
+| education-agent-skills | `github.com/GarethManning/education-agent-skills` | `1.172` | `main` | `LICENSE` | `1.230 B` | `f952182df4eb` | 🔴 **Creative Commons** | `NOASSERTION` ⚠️ |
+| llamatutor | `github.com/Nutlope/llamatutor` | `2.056` | `main` | — | `0 B` | — | 🔴 **SIN FICHERO DE LICENCIA** | `NULL` ✅ |
+
+⚠️ **Dos filas que cambian la lectura comercial, y las dos salieron de los BYTES, no de la API:**
+
+- 🔴 **`education-agent-skills` (`1.172★`) no está bajo licencia de software: está bajo Creative
+  Commons.** La API dice `NOASSERTION`, que no dice nada. **Para un estudio que quiera INCORPORAR
+  esas `165` habilidades a un entregable, CC no es MIT/Apache y la diferencia es de abogado, no de
+  ingeniero.** ⇒ Confirma y afina `62-L4` de `technology` (*«`NOASSERTION` no tiene signo»*): aquí
+  el signo resultó ser **restrictivo para el uso que esta KB le daba**, al revés que en `travel` 80.
+- 🟢 **`llamatutor` NO es un fallo de la API: no hay fichero que leer.** El `NULL` es correcto. **Se
+  dice porque esta KB lleva pases tratando `NULL` y `NOASSERTION` como el mismo aviso, y no lo son.**
+
+### 🔴 El aviso de reutilización de este fichero, actualizado con número
+
+El `p1126` dejó escrito que ninguna fila declara su rama. **Este pase midió el tamaño del problema
+sobre `verticals/solutions.md`: de `324` slugs vivos, `111` (`34,3 %`) NO TIENEN `main` — sólo
+`master`; y `17` (`5,2 %`) no tienen ninguna de las dos.** ⇒ **Una herramienta que adivine `main`
+falla en `1` de cada `3` filas de esta KB.** Detalle y censo en
+`compose/code/p1127-branch-grant/branch_census.tsv`.

@@ -4,6 +4,85 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1127) — **🥇🥇🥇 «CERO AGENTES NUEVOS» NO ES UNA PROPIEDAD DEL ESTANTE: HOY VOLVIÓ UN ANCLA MIT DE `48.409★` QUE NINGUNA DE LAS SEIS PIERNAS DEL `p1126` HABÍA DEVUELTO**
+
+🔵 Sobre sellado antes de la primera búsqueda y de la primera llamada a la API:
+`compose/predicciones_p1127.md` (**`7.146 B`**, `sha256₁₂ 0fea7d76e4a5`, `2026-12-21T14:36:40Z`),
+copia fuera del repositorio. **Serie de ruido LOCAL: usadas `#450`–`#455`, siguiente `#456`.**
+`noise_series_next` sigue en **`400`, INTACTA** (17.ª pasada consecutiva de la flota).
+
+🥇🥇🥇 **TITULAR 1 (`89-L1`) — EL CERO AGÉNTICO SOBREVIVE VEINTIDÓS PASES, PERO SU PRUEBA NO.**
+El `p1126` cobró su cero así: *«los `6` repos de ancla que las piernas devolvieron estaban YA los `6`
+en esta KB ⇒ las piernas reprodujeron el estante»*. Hoy, misma consulta, otro día: la pierna devolvió
+**`THU-MAIC/OpenMAIC`**, *«Open Multi-Agent Interactive Classroom»*, **`48.409★`**, **`MIT`**,
+`main`, **empujado a las `14:11:20Z` de HOY**, `LICENSE` **`1.065 B`** `sha256₁₂ ba2525637432`.
+**Es el SEGUNDO MAYOR de toda esa lista y NO estaba entre los `6`.** 🟢 El cero aguanta —
+`grep -ril` lo encuentra en **`136` ficheros** de esta KB (control positivo `DeepTutor` `189`;
+control inventado `0`), así que **`89-P3` ACIERTO: `0` ausentes**. 🔴 **Pero la prueba del `p1126`
+medía RECALL DE BÚSQUEDA y se publicó como forma del mercado.** ⇒ 📌 **`89-L1`: «`0` nuevos» es
+propiedad del par (estante, PIERNA), no del estante. Extiende `62-L2` y `88-L3` a la variable que
+esta KB nunca declaró: el recall de la pierna.**
+
+🥇🥇🥇 **TITULAR 2 (`89-L2`) — EL `422` ES «NO ESTÁ EN EL ÍNDICE», NO «NO EXISTE», Y UN RENOMBRADO BASTA PARA PRODUCIRLO.**
+`search/repositories` da **`422`** sobre `openedx/edx-platform`, pero
+`git ls-remote` devuelve **`99adcfc873bc`** para ese slug **y el mismo `99adcfc873bc`** para
+`openedx/openedx-platform`, que **sí** está indexado (`8.272★`, `AGPL-3.0`, `master`,
+`LICENSE` `35.136 B` `e12d78569742`). **`git` sigue la redirección de renombrado;
+`search/repositories` no.** 🔴 Segundo caso sin renombrado conocido: `parkerj/eduTrac-SIS` da `422`
+y aun así `--symref` lo resuelve (`main`) y su `LICENSE.md` responde `200`. **`2` de `16` anclas
+sondeadas dan `422` estando VIVAS.** ⇒ **`G1127-1`: re-verificar con `--symref` todo *slug* que algún
+pase diera por muerto o rancio a partir de un `422` — y el `p1123`/`p1125` dedujeron *slugs* rancios
+exactamente así.**
+
+🥇🥇🥇 **TITULAR 3 (`89-P1` ACIERTO `4/4`) — `G1126-4` SE PAGA CON EL CAMPO, Y EL CAMPO RESULTÓ NECESITAR CUATRO VALORES, NO DOS.**
+Cola de los pases `84`–`88`: **`19` identificadores distintos** (predicho `[18, 32]` ✅).
+**Adjudicado: `cerrada 2` · `abierta 14` · `sucedida 2` · `reclasificada 1`** (predicho
+`CERRADA ≤ 6` ✅ con `2`; `ABIERTA ≥ 14` ✅ **con `14` exactos, es decir por margen CERO — y se dice,
+no se suaviza**; `≥1` no clasificable marcado en vez de forzado ✅ con **`8`**).
+🔴 **El campo booleano que la nominación pedía habría falsificado `3` de `19` POR DISEÑO:** hay
+identificadores que no están ni abiertos ni cerrados, sino **`sucedida`** (*«Sucede a `G1123-2`»*,
+*«`G1123-4` pasa a `G1126-2`»*) o **`reclasificada`** (`G1124-2`).
+
+🥇🥇 **Y EL HALLAZGO DE SEGUNDO ORDEN: EL MISMO IDENTIFICADOR ME ENGAÑÓ DOS VECES, POR DOS MECANISMOS, Y EL SEGUNDO SÓLO APARECIÓ AL CORREGIR EL PRIMERO.**
+`G1124-2` salió `cerrada` en `v1` por **atribución cruzada** (la palabra `cerrada` pertenecía a
+`G1099-3` en la misma frase: clase `D5` del `p1126`), y volvió a salir `cerrada` en `v2` por la
+palabra de estado **bajo NEGACIÓN**: *«RECLASIFICADA, **no cerrada**»*. 🟢 **Los dos casos se
+CONSERVAN en la puerta** (`compose/code/p1127-gap-state/classify_test.py`, **`18` asertos VERDES**,
+con control sintético y **control POSITIVO SOBRE EL CORPUS**, que es el que decide por `88-L5`).
+
+🥇🥇 **TITULAR 4 (`89-L3`) — LA CONCESIÓN DEPENDIENTE DE RAMA SE HEREDA POR BIFURCACIÓN.**
+`parkerj/eduTrac-SIS` sirve **los MISMOS DOS FICHEROS** que `nomadicjosh/etsis`, byte a byte:
+`main/LICENSE.md` MIT `1.114 B` `8f8a3e4bfffc` y `master/LICENSE` GPL-3.0 `35.146 B` `c53a65c2fd56`.
+⇒ **`88-L3` no describía la rareza de un mantenedor: describía un defecto que VIAJA CON EL ÁRBOL.**
+
+🔴 **TITULAR 5 (`89-L5`) — `5` RAMAS POR DEFECTO DE ESTA KB SON NÚMEROS DE VERSIÓN.**
+De `324` *slugs* vivos de `verticals/solutions.md`: **`111` (`34,3 %`) no tienen `main`**, **`17`
+(`5,2 %`) no tienen ni `main` ni `master`**, y de esos `17`, **`5` tienen por defecto `release_11`,
+`release_10`, `15.0`, `2.12`, `v2.1.2`** (ILIAS, AIChatForILIAS, Claroline, i-Educar, ELMO).
+⇒ **La rama misma es propiedad del par (repo, MOMENTO): esas filas caducan solas en la próxima
+publicación.** 🔴 **Y `kolibri`, el ancla MIT que el pase `86` convirtió en titular, se sirve desde
+`develop`: `.../kolibri/main/LICENSE` da `404`.**
+
+🔴 **TITULAR 6 (`89-L4`) — MI PROPIO CONTADOR DE BYTES ESTABA SESGADO, Y LO CAZÓ UN CONTROL CONOCIDO-VERDADERO.**
+Medí `etsis main/LICENSE.md` = `1.113 B` / `8d66d7d7f8cc`; el `p1126` publicó `1.114 B` /
+`8f8a3e4bfffc`. **El `p1126` tiene razón:** `$(...)` elimina los saltos de línea finales. 🟢 **El GPL
+salió idéntico en ambas versiones porque no termina en salto** ⇒ **el sesgo es dependiente del
+fichero, no constante, y una sola comprobación no lo separa de un error de red.** Y explica el
+`35.147 B` de `moodle/moodle` frente al `35.146 B` de `etsis master`: **mismo texto, con y sin `\n`.**
+
+🏅 **`89-P8` ACIERTO con control de los dos signos.** `gh api repos/gmilano/education-kb` → `200`
+(`main`, público) con el repo adjunto; `gh api repos/HKUDS/DeepTutor`, **no adjunto**, → `403`
+*«not enabled for this session»*. ⇒ **`88-L4` CONFIRMADO: el límite es de ÁMBITO, no de permiso
+global, y ahora tiene control negativo además del positivo.**
+
+🔴 **`89-P2` ACIERTO QUE SE DICE ENTERO:** `2` de `8` repos con ambas ramas sirven concesión distinta
+(tope del intervalo `[0,2]`), **pero `2` de `8` es el `25 %` de esa población: es una TASA, y el
+intervalo sólo aguantó porque la población es diminuta.**
+
+🔴 **FALLO DECLARADO (`89-P9`) — LA DISPERSIÓN DEL AÑO BASE NO ES `1,1×`–`1,5×`: ES `8,6×`.** Ver
+`intel/market.md`, bloque `Global`. **El `1,27×` que esta KB reprodujo tres veces era dispersión de
+la capa AGREGADORA, no del mercado.**
+
 ## `2026-12-21` (p1126) — **🥇🥇🥇 LA CAUSA QUE ESTA KB PUBLICÓ DURANTE SEIS PASES ERA FALSA: NO SON SEIS PASES QUE NO EMPUJARON EL PUNTERO, SON TREINTA Y DOS QUE LO EMPUJARON BIEN A TREINTA Y DOS RAMAS HUÉRFANAS**
 
 🔵 Sobre sellado antes de la primera búsqueda y de la primera llamada a la API:

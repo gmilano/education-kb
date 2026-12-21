@@ -1,0 +1,26 @@
+== A. CONTROLES SINTETICOS (fixtures) ==
+  VERDE  A1 cierre directo
+  VERDE  A2 apertura directa
+  VERDE  A3 sucesion
+  VERDE  A4 id inexistente no se clasifica
+  VERDE  A5 forma vacia
+== B. ROJOS CONSERVADOS: los dos falsos positivos que este pase cometio ==
+  VERDE  B1 atribucion cruzada NO da 'cerrada'
+  VERDE  B2 negacion NO da 'cerrada'
+  VERDE  B3 y la negacion se lee como el CUARTO valor
+  VERDE  B4 la guarda no mata el cierre real
+== C. CONTROL POSITIVO SOBRE EL CORPUS (el que decide, 88-L5) ==
+  VERDE  C1 G1125-1 CERRADA (p1126 la pago con 4/4 y bytes)
+  VERDE  C2 G1123-1 CERRADA (p1124 la cerro con bytes)
+  VERDE  C3 G1123-3 ABIERTA (la prosa lo dice 3 veces)
+  VERDE  C4 G1124-2 NO es 'cerrada' sobre el corpus real
+  VERDE  C5 el sobre de ESTE pase no es evidencia de estado
+== D. LA COLA Y EL RECUENTO PREDICHO EN EL SOBRE ==
+  VERDE  D1 la cola tiene 19 identificadores distintos
+     TALLY MAQUINA: {'indeterminado': 8, 'cerrada': 2, 'sucedida': 2, 'abierta': 6, 'reclasificada': 1}
+  VERDE  D2 cerradas <= 6 (sobre 89-P1)
+  VERDE  D3 total dentro de [18,32] (sobre 89-P1)
+  VERDE  D4 >=1 NO CLASIFICABLE, y se marca en vez de forzarse (sobre 89-P1)
+  VERDE  D5 el campo necesita >=4 valores, no 2
+
+TODOS VERDES
