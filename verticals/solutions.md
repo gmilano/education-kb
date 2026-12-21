@@ -4640,3 +4640,53 @@ el primer entregable de cualquier compromiso sobre SIS/LMS abierto.**
 plataformas es permisiva, de modo que la regla sigue siendo **hablar con el LMS/SIS por su API documentada
 y dejar los agentes permisivos fuera del árbol copyleft.** 🆕 **Se le añade un paso cero: comprobar que la
 plataforma CONCEDE algo, antes de razonar sobre qué concede.**
+
+## Pase 98 (`p1136`, 2026-12-21) — 🥇🥇 EL PASO CERO DE `Pattern 72` SE VUELVE EXIGIBLE: «CONCEDE ALGO» NO BASTA, HAY QUE COMPROBAR QUE CONCEDE **ESO**
+
+El `p1135` añadió a `Pattern 72` un paso cero: *comprobar que la plataforma CONCEDE algo, antes de razonar
+sobre qué concede.* 🔴 **Este pase mide que el paso cero es insuficiente, y lo mide sobre el propio
+estante de plataformas.**
+
+### 🟢 `sakaiproject/sakai` — la ficha de esta casa queda CONFIRMADA DESDE LOS BYTES, no desde la ficha
+
+El `p941` corrigió a los agregadores que llamaban *«Apache 2.0»* a Sakai y dejó escrito que es **`ECL-2.0`**.
+🥇 **Hoy eso se re-deriva sin mirar la ficha:** el fichero servido tiene **`1.472`** palabras operativas
+frente a las `1.406` del canónico de la ASF, y las **`+66`** son, textualmente, el párrafo
+*«Any patent license granted hereby with respect to contributions by an individual employed by an
+institution or organization is limited to patent claims…»* ⇒ **la limitación de patente institucional que
+define `ECL-2.0`.** 🟢 **Cuarta sesión de esta KB que lo dice y la PRIMERA que lo demuestra por diferencia
+contra el emisor.**
+
+🔵 **Consecuencia práctica para una entrega sobre Sakai:** `ECL-2.0` **no** es `Apache-2.0`. La concesión de
+patente es **más estrecha** para contribuciones de personal universitario, que es exactamente el perfil del
+contribuyente de Sakai. **Un estudio que presente Sakai a un cliente como «Apache 2.0» está prometiendo una
+cobertura de patente que el fichero no da.**
+
+### 🔴 Una plataforma del estante cambia de licencia al leerla: `chimple/bahama`
+
+| Qué publicaba esta KB | Qué sirve el repositorio | Diferencia para el cliente |
+|---|---|---|
+| `Apache-2.0` | **Mozilla Public License 2.0** | 🔴 **copyleft POR FICHERO**: los ficheros modificados de la plataforma deben publicarse, cosa que `Apache-2.0` no exige |
+
+🟢 **`MPL-2.0` sigue siendo gobernable por `Pattern 72`** —es copyleft de fichero, no de proyecto, y la
+frontera de servicio lo contiene— **pero es una obligación que no estaba en la ficha, y `Pattern 72` se
+eligió contra una licencia equivocada.**
+
+### 🔴 LA TRAMPA NUEVA DEL ESTANTE: LA CABECERA COMPLETA CON EL ARTICULADO AUSENTE
+
+[zavora-ai/mcp-education](https://github.com/zavora-ai/mcp-education) sirve un `LICENSE` de **`738` B**
+cuyo encabezado es el título íntegro *«Apache License / Version 2.0, January 2004»* y cuyo cuerpo son
+**`85` de `1.413` palabras**: el aviso por referencia y nada más. **Ni §2, ni §3, ni §4, ni
+`END OF TERMS AND CONDITIONS`.**
+
+⇒ 📌 **El paso cero de `Pattern 72` queda REDACTADO ASÍ, y es la aportación de este pase al patrón:**
+
+1. ¿Existe fichero de licencia? *(paso del `p1135`)*
+2. 🆕 **¿El fichero contiene el ARTICULADO, o sólo el TÍTULO y un puntero?** Control: contar palabras y
+   exigir las cláusulas `2.`, `3.`, `4.` y `END OF TERMS AND CONDITIONS`, **no** la cabecera.
+3. 🆕 **¿El articulado es el del EMISOR?** Control: `diff` contra `apache.org`, no contra otra ficha.
+
+🔵 **Para la forma por referencia la respuesta de negocio no es «rechazar»** —la concesión es real y el
+emisor es estable— **sino `fijar la versión`: el texto vive en un servidor de un tercero y puede cambiar de
+redacción sin que el repositorio se entere.** 🔴 **Eso, para un contrato, es materialmente distinto de
+tener el texto en el árbol, y hoy el estante tiene `4` plataformas y herramientas en esa situación.**

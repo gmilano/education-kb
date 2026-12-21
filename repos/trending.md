@@ -4,6 +4,60 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1136) — **🥇🥇🥇 `G1135-2` SE PAGA Y PARTE LA PREGUNTA EN DOS: EL RECUENTO DE PALABRAS ACREDITA «ES EL CANÓNICO» CON `0` FALLOS EN `185`, Y NO ACREDITA «CUÁL ES» CON `3` COLISIONES**
+
+🟢 **El hueco que el `p1135` dejó como «único que este pase abre y puede cerrar solo» queda cerrado con
+una medición de `185` ficheros, no con una muestra de conveniencia de `4`.**
+
+### 🥇🥇🥇 TITULAR — `98-L2`: LA CONSTANTE DE PALABRAS ES SEGURA COMO PRUEBA DE IDENTIDAD Y FALSA COMO IDENTIFICADOR
+
+**Dos preguntas distintas que el `p1135` trataba como una:**
+
+| Pregunta | Operador | Resultado sobre `185` ficheros | Veredicto |
+|---|---|---|---|
+| *¿Es este fichero EL canónico?* | recuento == `1.413` | **`0`** falsas coincidencias: los `29` que difieren del canónico difieren TAMBIÉN en recuento | 🟢 **el recuento SIRVE** |
+| *¿CUÁL de las variantes es este fichero?* | recuento como identificador | **`3` pares en colisión** sobre `7` grupos de recuento repetido | 🔴 **el recuento NO SIRVE** |
+
+| Recuento | Ficheros que lo comparten | ¿Mismo texto? |
+|---|---|---|
+| `78` | [numbas/numbas-lti-provider](https://github.com/numbas/numbas-lti-provider) · [smart-on-fhir/client-js](https://github.com/smart-on-fhir/client-js) | 🔴 **COLISIÓN — textos distintos** |
+| `1.406` | [Peaky8linders/eu-ai-act-scanner](https://github.com/Peaky8linders/eu-ai-act-scanner) · [jcputney/elearning-module-parser](https://github.com/jcputney/elearning-module-parser) | 🔴 **COLISIÓN — textos distintos** |
+| `1.414` | [SimonsTang/feifei-companion](https://github.com/SimonsTang/feifei-companion) · [XimilalaXiang/DeLive](https://github.com/XimilalaXiang/DeLive) | 🔴 **COLISIÓN — textos distintos** |
+| `164` | `3` ficheros MIT | 🟢 mismo texto |
+| `1.409` | `3` ficheros | 🟢 mismo texto |
+| `1.415` | `2` ficheros | 🟢 mismo texto |
+| `1.493` | `3` ficheros | 🟢 mismo texto |
+
+⇒ 📌 **`98-L2` REFINA `97-L1` en vez de confirmarlo o tumbarlo.** El `p1135` dijo *«un `1.416` que cuadra
+NO demuestra que la licencia esté íntegra»* a partir de **un** par. Hoy, con `185` ficheros: **contra el
+VALOR CANÓNICO el recuento no se equivocó ni una vez**, y **entre VARIANTES se equivoca `3` veces de `7`
+oportunidades (`43 %`)**. 🔴 **La afirmación útil no es «la constante colisiona», es «la constante
+colisiona SÓLO FUERA del canónico» — y eso cambia qué control hay que poner: comparar contra el emisor
+sirve, comparar entre concesiones de la KB no.**
+
+### 🆕 `G1136-1`, ABIERTO Y HEREDADO DE LA ARITMÉTICA DE ESTA CASA: EL CANÓNICO DA `1.413` Y ESTA KB PUBLICA `1.416`
+
+Bajo `normaliza3.sh`, el fichero traído de `apache.org` da **`1.413`** palabras. **Esta casa publica
+`1.416` como constante de `Apache-2.0` desde el `p1133`, con `113` apariciones.** 🔴 **Faltan `3`
+palabras y este pase NO sabe de dónde salen.** Las dos explicaciones posibles —que el normalizador de la
+casa difiera del mío en `3` palabras, o que los ficheros que la casa midió lleven `3` palabras de más— **no
+se distinguen sin leer el normalizador original, que este pase no localizó.** 🟢 **Se declara ABIERTO en
+vez de elegir la cómoda.** ⚠️ **Mientras tanto, `1.416` queda anotado con la reserva que `G1135-2` pedía:
+no acredita integridad, y además NO coincide con el emisor.**
+
+### 🔵 El estante Apache, por tamaño de desviación
+
+Desviaciones respecto a las `1.406` palabras del cuerpo operativo canónico, de los `18` ficheros Apache con
+articulado modificado: **`+2` (×`5`, la plantilla mutada), `+1`, `−4` (×`3`), `−5`, `−6`, `−7` (×`3`),
+`−13`, `+66` (ECL-2.0), `+99` (OpenOLAT), `−149` (texto abreviado).**
+🟢 **La moda es `±7` palabras**, es decir, **la mayoría de las «reescrituras» son ruido de edición y no
+cambios de cláusula** — lo cual hace más valioso, no menos, aislar los tres casos grandes.
+
+---
+
+*Censo completo reproducible: `compose/code/p1136-apache/censo_v3.tsv` (`185` filas),
+`clasificacion.tsv`, `terminos_v3.tsv`. Canónico `sha256₁₂ cfc7749b96f6`.*
+
 ## `2026-12-21` (p1135) — **🥇🥇🥇 EL CENSO CJK SE ABRE Y DA `31` FILAS SOBRE `100`★, PERO DOS DE SUS TRES PIERNAS MIDEN LA MISMA POBLACIÓN: `教育` ES LA MISMA CADENA EN JAPONÉS Y EN CHINO**
 
 🟢 **`G1134-3` CERRADO.** `911-G3` llevaba **cinco pases** declarada inalcanzable. **Siete consultas a

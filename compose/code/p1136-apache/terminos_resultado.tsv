@@ -1,0 +1,31 @@
+DISTINTO	1EdTech/OpenCASE	pal=1408	sha=7d85e9fe0857
+DISTINTO	Crosstalk-Solutions/project-nomad	pal=1408	sha=7d85e9fe0857
+DISTINTO	HKUDS/DeepTutor	pal=1408	sha=7d85e9fe0857
+DISTINTO	Habitat-Thinking/ai-literacy-superpowers	pal=1393	sha=5ab1701f3bf9
+DISTINTO	Man0dya/Tutor-AI	pal=1406	sha=18f7e45580e6
+DISTINTO	OpenOLAT/OpenOLAT	pal=1505	sha=9dd67babd4b4
+DISTINTO	Peaky8linders/eu-ai-act-scanner	pal=1399	sha=5434286bbb8b
+DISTINTO	SimonsTang/feifei-companion	pal=1400	sha=fe7cc4fa6904
+DISTINTO	VibeTensor/attestix	pal=1408	sha=7d85e9fe0857
+DISTINTO	XimilalaXiang/DeLive	pal=1407	sha=af9189ceb011
+DISTINTO	adlnet/xAPIWrapper	pal=1402	sha=4c0f352319c9
+DISTINTO	alphadl/AdaRubrics	pal=1408	sha=7d85e9fe0857
+DISTINTO	beltromatti/get-it	pal=1401	sha=d7bf41f67f56
+DISTINTO	cananzeyneppmit-droid/urban-park-green-space-chat	pal=1402	sha=4c0f352319c9
+DISTINTO	clouatre-labs/math-mcp-learning-server	pal=1257	sha=5d0503cf1faf
+DISTINTO	jcputney/elearning-module-parser	pal=1399	sha=5ce270ed3712
+DISTINTO	sakaiproject/sakai	pal=1472	sha=86c6288be581
+DISTINTO	tsugiproject/tsugi	pal=1402	sha=4c0f352319c9
+DISTINTO	uchit/mcp-regulated-ai-compliance	pal=1399	sha=5434286bbb8b
+IGUAL	AIEd-Innovations/assessment_agent
+IGUAL	CTFd/CTFd
+IGUAL	Sion612/rubrictrail
+IGUAL	appsmithorg/appsmith
+IGUAL	autolab/Autolab
+IGUAL	autolab/Tango
+IGUAL	cyanheads/mcp-ts-core
+IGUAL	denisk20/programmer-dvorak
+IGUAL	eGovFramework/egovframe-common-components
+IGUAL	okpy/ok
+IGUAL	terracotta-education/terracotta
+IGUAL	thm-mni-ii/feedbacksystem

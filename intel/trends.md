@@ -6,6 +6,8 @@ updated: 2026-12-21
 
 # Current trends — education
 
+**Quinientas noventa y una tendencias, recontadas mecánicamente en `p1136`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **591**; `T584`-`T591` añadidas en `p1136`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`591`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🔴 **DERIVA DE `27`, Y SE DICE DE FRENTE: al abrir había `583` y el banner superior decía `556`, de modo que los pases `p1133`-`p1135` añadieron `T557`-`T583` sin volver a contar.** 📌 **Quinta vez que esta frase se corrige por deriva; la lección del `p1123` —«un control es algo que CORRE»— se vuelve a incumplir y por eso el instrumento de este pase queda ESCRITO en `compose/code/p1136-higiene/auditoria.sh`, no prometido.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `591` es el número de IDENTIFICADORES distintos, no de tendencias distintas.** 🔵 **El siguiente libre es `T592`.** 🔵 No editar este número a mano.
+
 **Quinientas cincuenta y seis tendencias, recontadas mecánicamente en `p1132`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **556**; `T548`-`T556` añadidas en `p1132`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`556`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🟢 **DERIVA CERO por CUARTO pase consecutivo: al abrir había `547`, que es exactamente lo que el `p1131` dejó escrito.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `556` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T557`.** 🔵 No editar este número a mano.
 
 **Quinientas seis tendencias, recontadas mecánicamente en `p1126`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **506**; `T499`-`T506` añadidas en `p1126`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`506`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🟢 **DERIVA CERO, y por primera vez el pase anterior también la tuvo: el `p1125` dejó `498` y `498` había.** 🔴 **No se celebra, y la razón está medida en este mismo pase: el `p1125` corrigió ESTA frase y dejó RANCIO `23` pases el banner equivalente de `compose/patterns.md` (decía «siguiente `P715`» con el máximo real en `P806`) — o sea que arreglar la frase no arregló el HÁBITO, sólo este fichero.** 📌 **La lección del `p1102` («una racha de tres no es un control») y la del `p1123` («un control es algo que CORRE») se cumplen aquí y se incumplían en el fichero de al lado: un control por fichero no es un control de la KB.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `506` es el número de IDENTIFICADORES distintos, no de tendencias distintas; renumerarlas rompería toda referencia cruzada publicada.** 🔵 **El siguiente libre es `T507`.** 🔵 No editar este número a mano.
@@ -12082,3 +12084,69 @@ sigue «muy limitada».** **CEPAL/ILIA 2025** tiene subdimensión de regulación
 (`T579`): `130` repos en castellano y `168` en portugués, `0` por encima de `100`★, máximos de `2`★ y
 `4`★.** ⚠️ **Las seis cifras de encuesta proceden del canal de resumen y NO son verificables contra
 primaria desde este entorno (`G1132-1`): se publican con la reserva pegada.**
+
+## `T584` — El identificador de licencia dejó de ser dato y pasó a ser hipótesis
+
+Medido en el `p1136` sobre `185` ficheros servidos: **`15,7 %` de las concesiones que esta KB publica como
+`Apache-2.0` NO son el texto canónico de la ASF.** La tendencia que importa para una práctica de estudio no
+es la proporción, es que **el campo `license` de un catálogo —el de GitHub, el de esta KB o el de un SBOM—
+es una ETIQUETA que nadie verificó contra el emisor.**
+
+## `T585` — Circulan plantillas de licencia mutadas, y se propagan por copia entre proyectos sin relación
+
+`5` repositorios de dueños, países y propósitos distintos sirven el MISMO `Apache-2.0` mutado en §1 y §4(d).
+La mutación `excluding any notices` aparece en `6` de `185` ficheros y `to the Licensor for inclusion` en
+`8` de `185`. ⇒ **No es descuido individual: es herencia de plantilla.** 🔵 **Implicación: la unidad de
+análisis de una auditoría de licencias no es el repositorio, es la PLANTILLA.**
+
+## `T586` — La concesión «por referencia» crece y traslada el texto del contrato a un servidor de un tercero
+
+`4` de `185` ficheros conceden apuntando a `apache.org` en vez de incluir el articulado; uno de ellos
+(`738` B) lleva la cabecera completa y `85` de `1.413` palabras. **Para un contrato, el texto deja de estar
+en el árbol y pasa a depender de la disponibilidad y la redacción de un tercero.**
+
+## `T587` — Estados Unidos regula por estado y la compra pública va por delante de la guía federal
+
+Pierna NA del `p1136`: cerca de **`100`** proyectos de ley estatales con efecto directo sobre el uso de IA
+por el alumnado en K-12 (PIE Network); **Illinois** obliga a su consejo estatal a publicar guía antes del
+**`1-jul-2026`**; **Virginia S.B. 394** manda guía con formación docente; **Boston** exige alfabetización en
+IA a todo el alumnado de secundaria desde **sep-2026**. 🔴 **Y en paralelo se informa de que el
+Departamento de Educación federal ha dado poca guía de COMPRA**, con distritos gastando a escala sin
+criterio de adquisición. ⚠️ **Canal de resumen, no primaria (`G1132-1`).**
+
+## `T588` — En la UE el marco de competencias llegó antes que la obligación, y es voluntario
+
+Pierna EMEA: el **marco de alfabetización en IA UE-OCDE (AILit)** se publicó en **jun-2026** con `4`
+dominios y `19` competencias, y **su adopción queda en manos de cada estado miembro**. El Consejo de Europa
+constituyó **comité de expertos en gobernanza de EdTech** y presentó en **Bett UK 2026**, empujando la idea
+de un instrumento jurídico nuevo. 🔵 **Lectura para venta: en EMEA hay MARCO y no hay OBLIGADO, que es la
+celda que `technology` 62 midió como la de menor demanda de verificación.**
+
+## `T589` — APAC compra por ministerio, no por usuario, y la infraestructura es el techo
+
+Pierna APAC: los mercados de mayor crecimiento están **empujados por programa de gobierno y demanda
+institucional**, de modo que quien vende a ministerios rinde más que quien vende a aprendices sueltos.
+🔴 **Pero el techo es físico: sólo el `44 %` de las universidades asiáticas encuestadas declara acceso a red
+`5G`, y la adopción de tutor virtual se queda en el `30 %`.** ⚠️ **Encuesta, canal de resumen.**
+🔵 **Nota de higiene regional: las dos normas concretas que la pierna APAC devolvió —los `25` vetos de
+IA generativa del ministerio de los EAU (feb-2026) y los estándares de seguridad del Reino Unido
+(ene-2026)— NO son de APAC.** 🔴 **La propia pierna lo advirtió; si no se lee con cuidado, se publica
+regulación de EMEA en la ficha de APAC.**
+
+## `T590` — En LATAM la brecha no es de uso, es de GOBIERNO, y ahora tiene cifra
+
+Pierna LATAM: **sólo el `30 %` de las universidades latinoamericanas ha publicado política de uso de IA**,
+frente a un uso estudiantil declarado del **`92 %`**. **UNESCO-IESALC** (documento de trabajo de
+**sep-2026**) describe adopción desigual; **ILIA 2025 de la CEPAL** tiene subdimensión de regulación.
+⇒ 🥇 **Es la MEJOR oportunidad de servicio de las cuatro regiones y la más concreta: no se vende
+capacidad de IA, se vende GOBIERNO de IA sobre una base que ya la usa.** ⚠️ **Canal de resumen
+(`G1132-1`); las cifras `30 %` y `92 %` no se pudieron contrastar contra primaria desde este entorno.**
+
+## `T591` — Un puntero de rotación que se escribe en una rama que nadie lee no es un puntero
+
+Medido en el `p1136` contra `origin` de `gmilano/globant-kb`: **`rotation.json` en `main` lleva congelado
+en `next: 8` desde el `2026-12-19T22:01Z`**, mientras que el `p1135` escribió `next: 9` el
+`2026-12-21T23:00:57Z` **en su propia rama de sesión**, una de **`3.180`** ramas `claude/*` del remoto.
+⇒ **La rotación de la flota no avanza: `education` se reabre cada hora.** 🔵 **No es un defecto de esta
+KB sino de la coordinación entre la política de rama de la sesión y el puntero compartido, y se resuelve
+con una decisión humana, no con más mediciones.**

@@ -6841,3 +6841,110 @@ nombre que devolvieron ya estaba en la KB (`OpenHands` `307`, `OpenClaw` `254`, 
 AMPLIO** (sumando las piernas inglesas de `search/repositories`): **`1`** (`Haleshot/Deep-ML`, MIT, `104`★)
 ⇒ **acierto exacto, error `0`.** 🟢 **Bajo NINGUNA de las dos lecturas falla por defecto, de modo que el
 veredicto de la celda no depende del alcance.**
+
+## Pase 98 (`p1136`, 2026-12-21) — 🥇🥇🥇 EL IDENTIFICADOR `Apache-2.0` NO ACREDITA EL TEXTO: CIRCULA UNA PLANTILLA MUTADA QUE CAMBIA §1 Y §4, Y LA LLEVA EL AGENTE INSIGNIA DE ESTA CASA
+
+🟢 **La nominación `4` del `p1135` se paga ENTERA y `G1135-2` se cierra con número.** Se censaron los
+*slugs* que esta KB publica como `Apache-2.0`, se descargó su fichero servido y se comparó contra el
+canónico de la ASF. **Instrumento en el repositorio: `compose/code/p1136-apache/` (`censo.sh`,
+`normaliza3.sh`, `terminos2.sh`, `censo_v3.tsv`, `clasificacion.tsv`).**
+
+**Operador DECLARADO antes de medir (obligación `75`):** población = *slug* seguido de celda de tabla
+`| Apache-2.0 |` en el mismo renglón ⇒ **`194`**. El operador laxo (*slug* y `Apache-2.0` en la misma
+línea, sin exigir celda) da **`1.873`** ⇒ **factor `9,7×` entre operadores sobre la MISMA pregunta.**
+🔴 **Se publica el estricto y se dice cuál es, que es justo lo que `62-L2` de `technology` exige.**
+
+| Magnitud | Valor |
+|---|---|
+| Canónico ASF (`www.apache.org/licenses/LICENSE-2.0.txt`) | `11.358` B · `sha256₁₂ cfc7749b96f6` · `1.581` palabras en crudo |
+| Canónico normalizado (`normaliza3.sh`) | **`1.413`** palabras · `9.129` B · `sha256₁₂ 59d8f0ba87ad` |
+| Población (operador estricto) | **`194`** *slugs* |
+| Obtenidos | **`185`** (`95,4 %`); **`9`** no obtenidos |
+| **IDÉNTICOS al canónico** | **`156` / `185` = `84,3 %`** |
+| **DIFIEREN** | **`29` / `185` = `15,7 %`** |
+
+### 🥇🥇🥇 TITULAR — `98-L1`: UNA PLANTILLA `Apache-2.0` MUTADA CIRCULA ENTRE REPOSITORIOS SIN RELACIÓN
+
+**Cinco repositorios sirven el MISMO texto operativo mutado**: cuerpo operativo **byte-idéntico entre los
+cinco** (`1.408` palabras, `sha256₈ 1d3957a3`), con **tres cambios dentro de ese cuerpo** respecto al
+canónico. ⚠️ **Precisión que esta casa se exige: el FICHERO ENTERO no coincide entre los cinco** —se
+reparten en `1.415` y `1.493` palabras normalizadas según qué apéndice y qué titular lleven— **y la
+afirmación fuerte es sólo sobre el ARTICULADO. El primer borrador de este pase decía «un único `sha`» y
+era falso; lo cazó re-medir bajo el normalizador corregido.**
+
+| Cambio | Canónico ASF | Plantilla mutada | Sección |
+|---|---|---|---|
+| 1 | `submitted to Licensor for inclusion` | `submitted to **the** Licensor for inclusion` | §1 *Contribution* |
+| 2 | `received by Licensor and` | `received by **the** Licensor and` | §1 *Contributor* |
+| 3 | `excluding **those** notices that do not` | `excluding **any** notices that do not` | **§4(d) Redistribution** |
+
+| *Slug* | ★ aprox. | Bytes servidos | Lleva la mutación |
+|---|---|---|---|
+| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | insignia de esta KB | `11.408` | 🔴 sí |
+| [1EdTech/OpenCASE](https://github.com/1EdTech/OpenCASE) | consorcio de estándares | `11.264` | 🔴 sí |
+| [alphadl/AdaRubrics](https://github.com/alphadl/AdaRubrics) | investigación | `10.761` | 🔴 sí |
+| [VibeTensor/attestix](https://github.com/VibeTensor/attestix) | herramienta | `10.766` | 🔴 sí |
+| [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad) | herramienta | `10.779` | 🔴 sí |
+
+🔴 **El cambio `3` no es cosmético: está en la obligación de redistribución del fichero `NOTICE`.** Los
+cambios `1` y `2` sí lo son. ⚠️ **NO se adjudica el efecto jurídico — esta casa mide bytes, no dictamina;
+lo que se afirma es que el texto NO es el canónico y que el identificador `Apache-2.0` no lo delata.**
+🟢 **La mutación se extiende más allá del grupo de coincidencia exacta: `excluding any notices` aparece en
+`6` de `185` ficheros y `to the Licensor for inclusion` en `8` de `185`** ⇒ **no es un repositorio
+descuidado, es una plantilla en circulación.**
+
+🔵 **Y un detalle que sólo lleva `DeepTutor`:** su apéndice *«How to apply»* está destrozado — sustituye la
+recomendación canónica por *«Please also get an "Alarm or alarm" copyright header… (Alarm is the umbrella
+trademark for a collection of Open Source projects)»*, con **`2`** apariciones de `Alarm`. **Está FUERA del
+cuerpo operativo**, por eso los cinco siguen colapsando en el mismo `sha` normalizado, y por eso se cuenta
+aparte en vez de sumarlo al titular.
+
+### 🔴 `98-PD` — LA PREDICCIÓN CENTRAL ACIERTA, PERO BAJO DOS INSTRUMENTOS Y UNO ERA MÍO Y ESTABA ROTO
+
+**`98-P7` predijo reescritura en `[15 %, 40 %]`.** El primer instrumento midió **`22,2 %`** y el corregido
+**`15,7 %`**. 🟢 **ACIERTO bajo los DOS, de modo que el veredicto no depende del defecto** — pero el
+defecto es el hallazgo de segundo orden y se publica entero en `agents/trending.md` `98-L4`.
+
+### 🔴 TRES CONCESIONES MAL PUBLICADAS POR ESTA KB, VERIFICADAS UNA A UNA
+
+| *Slug* | Esta KB publicaba | El fichero servido dice | Veredicto |
+|---|---|---|---|
+| [chimple/bahama](https://github.com/chimple/bahama) | `Apache-2.0` | **Mozilla Public License 2.0** | 🔴 **ERROR, copyleft de fichero no declarado** |
+| [MuriloCalegari/Ifes-Academico](https://github.com/MuriloCalegari/Ifes-Academico) | `Apache-2.0` **y** `GPL-3.0` en filas distintas | **GNU GPL v3** (`4.622` palabras operativas) | 🔴 **LA KB SE CONTRADICE; la fila correcta es la de GPL** |
+| [birkanyavuz/educational-tools](https://github.com/birkanyavuz/educational-tools) | `Apache-2.0` | **CC BY 4.0** (*Attribution 4.0 International*) | 🔴 **ERROR, y ni siquiera es licencia de software** |
+
+🟢 **Y TRES que mi propio operador acusó EN FALSO, con la KB en lo cierto:**
+[openfun/ralph](https://github.com/openfun/ralph), [DaRL-GenAI/instructional_agents](https://github.com/DaRL-GenAI/instructional_agents)
+y [LongsightGroup/qti3](https://github.com/LongsightGroup/qti3) **sirven MIT y esta KB ya los publica como
+MIT**; el renglón los emparejó con un `Apache-2.0` que pertenecía a OTRA columna. 🔴 **`3` aciertos y `3`
+falsos positivos con el mismo instrumento ⇒ la tasa bruta de «error de la KB» habría sido el DOBLE de la
+real si no se verifica fila por fila. La mina `#517` («el `grep` localiza; no acredita») se paga por
+tercera vez y hoy habría costado tres acusaciones falsas.**
+
+### 🎯 MARCADOR DEL SOBRE `p1136` — `13` ACIERTOS · `1` PARCIAL · `2` FALLOS DECLARADOS · `1` NO-PREDICCIÓN
+
+| Predicción | Qué decía | Resultado |
+|---|---|---|
+| `98-P1` | `0` agentes educativos nuevos en las `4` piernas globales | 🟢 **ACIERTO** (`11` nombres, `11` ya en la KB) |
+| `98-P2` | LATAM `0` repos ≥ `100`★ con marcador hispano/luso | 🟢 **ACIERTO** |
+| `98-P3` | NA y EMEA sin repo nuevo; APAC la única con posibilidad | 🟢 **ACIERTO** |
+| `98-P4` | ninguna de las `8` piernas produce fila nueva | 🟢 **ACIERTO** (y era el peor resultado posible para el valor del *prompt*) |
+| `98-P5` | el `curl` a `apache.org` funciona | 🟢 **ACIERTO** (`200`, `11.358` B) |
+| `98-P6` | ≥ `15` *slugs* `Apache-2.0` localizados | 🟢 **ACIERTO FUERTE** (`194` bajo operador estricto) |
+| **`98-P7`** | **reescritura en `[15 %, 40 %]`** | 🟢 **ACIERTO bajo los DOS instrumentos** (`22,2 %` roto · **`15,7 %`** corregido) |
+| **`98-P8`** | **≥ `2` colisiones contra el canónico** | 🔴 **FALLO: `0`.** La predicción se apoyaba en las `12` colisiones del instrumento ROTO |
+| **`98-P9`** | **ningún reescrito altera la concesión operativa** | 🔴 **FALLO, y es el mejor fallo del pase:** `18` de `29` difieren DENTRO de `TERMS AND CONDITIONS`, con `§4(d)` cambiada en `5` repos |
+| `98-P10` | `gh api search/*` sin `403` | ⚪ **NO EVALUADA: este pase no la necesitó** — el censo se hizo con `curl` a `raw.githubusercontent.com`. **No se cuenta como acierto** |
+| `98-P11` | `0` acciones hacia fuera | 🟢 **ACIERTO** (`0` *issues*, `0` PR, `0` comentarios) |
+| `98-P12` | `0` ejecuciones de código de terceros | 🟢 **ACIERTO** (`18.º` pase; **límite de entorno, no virtud**) |
+| `98-P13` | TABLAS-SIN-FILA `0` y MARCADOR-COMO-DATO `0` | 🟢 **ACIERTO** (`0` y `0` sobre `662` líneas) |
+| `98-P14` | frontmatter `9/9`, `region` en conjunto cerrado | 🟢 **ACIERTO** |
+| `98-P15` | `100 %` *slugs* vivos y control inventado muerto | 🟢 **ACIERTO** (`24/24`) |
+| `98-P16` | `main` seguirá en `next: 8`; se escribe `9` en la rama de sesión | 🟢 **ACIERTO** (ver `intel/market.md` `98-L5`) |
+| `98-P17` | si nada cambia, el `p1137` reabrirá `education` | ⏳ **PARCIAL — comprobable sólo por el `p1137`**; la mitad medible (que el `p1135` acertó lo mismo) se CONFIRMA |
+
+🔴 **Los dos fallos valen más que los trece aciertos, y la razón es estructural: `98-P7`, la central,
+acertó porque el intervalo era ancho (`15`–`40 %`) y el resultado cayó en su mismísimo borde (`15,7 %`).
+Un intervalo que sobrevive a un instrumento roto Y a su corrección no estaba midiendo gran cosa.**
+📌 **`98-L6`: una predicción de intervalo lo bastante ancha para absorber un defecto de instrumento no es
+una predicción, es una cobertura. El `p1137` debería estrechar o apostar por un VALOR.**

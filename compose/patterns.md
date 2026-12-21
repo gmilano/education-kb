@@ -10,6 +10,8 @@ Concrete recipes. Each names the exact repos, how they wire together, the licenc
 the result, and a realistic build estimate. Every repo referenced is verified in
 `agents/top.md`, `repos/foundations.md` or `verticals/solutions.md`.
 
+**Cuatrocientas recetas, recontadas mecánicamente en `p1136`, y se publican LOS DOS OPERADORES porque el recuento depende de ellos (obligación `75`).** `grep -ohE '^#{2,5} `?P[0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **400**, con máximo de ENCABEZADO en **`P842`**; el operador original del banner (`grep -cE '^## P[0-9]+'`, ciego a la profundidad y al delimitador) → **95**. 🥇 **Y este pase aporta la DEMOSTRACIÓN en vez del argumento: la receta `P842` añadida hoy lleva el delimitador de tilde invertida, de modo que el operador ingenuo NO LA VE y sigue diciendo `95` después de añadirla.** 🔴 **DERIVA DE `28` RECETAS Y DE `33` EN EL MÁXIMO: el banner de abajo decía `372` / `P809` y lo dejó el `p1126`; los pases `p1127`-`p1135` añadieron hasta `P841` sin recontar.** 📌 **Es la misma deriva que `intel/trends.md` tenía este mismo pase (`27`), en el fichero de al lado y por la misma causa ⇒ `88-L7` («un control por FICHERO no es un control de la KB») se confirma por TERCERA vez, y la respuesta de este pase es un instrumento ÚNICO que recuenta los DOS ficheros: `compose/code/p1136-higiene/auditoria.sh`.** ⚠️ **La serie NO es contigua a propósito:** va `P1`-`P59` (serie local) y luego `P497`-`P842` (serie de la flota); **el máximo de encabezado es `842`, no el total.** 🔵 **Serie hermana independiente en este mismo fichero: `Pattern 1`-`Pattern 74` (`Pattern 74` añadido en `p1136`). Son DOS series y no se mezclan.** 🔵 El siguiente `P` libre es **`P843`**; el siguiente `Pattern` libre es **`Pattern 75`**. 🔵 **No editar estos números a mano, y al contarlos DECLARAR EL OPERADOR.**
+
 **Trescientas setenta y dos recetas, recontadas mecánicamente en `p1126` — y el recuento sigue dependiendo del OPERADOR, así que se publican LOS DOS.** `grep -ohE '^#{2,5} `?P[0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **372**, con máximo de ENCABEZADO en **`P809`**; el operador original del banner (`grep -cE '^## P[0-9]+'`, ciego a la profundidad y al delimitador) → **95**. 🔴 **ESTE BANNER DECÍA «Doscientas setenta y siete» Y «siguiente `P` libre es `P715`», Y ESTABA RANCIO `23` PASES: `p1103`-`p1125` añadieron recetas hasta `P806` y NINGUNO volvió a contar.** 🔴 **Y el hallazgo que lo acompaña es peor que la deriva: el `p1125` recontó el banner equivalente de `intel/trends.md` el MISMO día y no miró éste, que está en el fichero de al lado.** ⇒ 📌 **`88-L7`: un control por FICHERO no es un control de la KB. La lección del `p1123` —«un control es algo que CORRE»— se cumplió en un fichero y se incumplió en su vecino, en el mismo pase.** ⚠️ **La serie NO es contigua a propósito:** va `P1`-`P59` (serie local) y luego `P497`-`P809` (serie de la flota); **el máximo de encabezado es `809`, no el total.** 🔵 **Serie hermana independiente en este mismo fichero: `Pattern 1`-`Pattern 62` (`Pattern 62` añadido en `p1126`). Son DOS series y no se mezclan.** 🔵 El siguiente `P` libre es **`P810`**; el siguiente `Pattern` libre es **`Pattern 63`**. 🔵 **No editar estos números a mano, y al contarlos DECLARAR EL OPERADOR.**
 
 **Ciento cuarenta y cuatro recetas, recontadas mecánicamente en `p1070`** (`grep -ohE '^#{2,5} P[0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **144**, sin duplicados; `P578`–`P581` añadidas en `p1070`, comando ejecutado después de escribirlas y antes de escribir este número). 🔴 **ESTA LÍNEA DECÍA «Ciento veintiocho» y ESTABA DOCE CORTA: `P566`–`P577` se añadieron en `p1067`–`p1069` sin que ninguno volviera a contar.** ⚠️ **Y la serie NO es contigua a propósito: va `P1`–`P59` (serie local) y luego `P497`–`P581` (serie de la flota). El máximo es `581`, no el total.** 🔵 **Serie hermana independiente en este mismo fichero: `Pattern 1`–`Pattern 29` (`Pattern 29` añadido en `p1070`). Son DOS series y no se mezclan.** 🔵 El siguiente `P` libre es `P582`. No editar estos números a mano. *(banner anterior:* **Ciento veintiocho recetas, recontadas mecánicamente en `p1066`** (`grep -ohE '^#{2,5} P[0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **128**, sin duplicados; `P562`–`P565` añadidas en `p1066`, comando ejecutado después de escribirlas y antes de escribir este número). 🔴 **ESTA LÍNEA DECÍA «Fifty-five patterns … → 55» hasta `p1066`, y el número era RANCIO DESDE `p927` —treinta y nueve pases— porque el comando que lo producía (`grep -cE '^## P[0-9]+'`) SÓLO CUENTA PROFUNDIDAD `##`, y desde `p1061` las recetas nuevas se escriben a `###` dentro del bloque del pase. Ese comando da **95** hoy y seguiría ocultando 33 recetas. Cuenta a TODAS las profundidades o no cuentes.** ⚠️ **Y la serie NO es contigua a propósito: va `P1`–`P59` (serie local) y luego `P497`–`P565` (serie de la flota). El máximo es `565`, no el total.** (resto de la nota histórica: `P54`–`P55` added in `p927`, command run after writing them and before writing this number), **plus the new payload-address licence gate `927-G1`**, which extends `904-G1` from *probe the payload directory* to **probe the payload repository, and read the README when there is no licence file**. 🟢 **Three passes running that the re-count rule has held.** 🔵 The count is `grep -cE '^## P[0-9]+' compose/patterns.md`; **do not hand-edit it.** *(prior banner:* **Fifty-three patterns, re-counted mechanically in `p926`** (`grep -cE '^## P[0-9]+' compose/patterns.md` → **53**; `P51`–`P53` added in `p926`, command run after writing them and before writing this number). 🟢 **Two passes running that the rule has held.** 🔵 The count is `grep -cE '^## P[0-9]+' compose/patterns.md`; **do not hand-edit it.** *(prior banner:* **Fifty patterns, re-counted mechanically in `p925`** (`grep -cE '^## P[0-9]+' compose/patterns.md` → **50**; `P48`–`P50` added in `p925`, command run after writing them and before writing this number). *)* 🔴 **This line read *"Thirty-seven"* and was ten short — `P38`–`P47` were added across `p917`–`p923` and not one of those passes re-ran the command.** That is the largest drift this sentence has ever had to correct, and the fourth time it has had to. 🔵 The count is `grep -cE '^## P[0-9]+' compose/patterns.md`; **do not hand-edit it.** *(prior banner:* **Thirty-seven patterns, re-counted mechanically in `p916`** (`grep -cE '^## P[0-9]+' compose/patterns.md` → **37**; `P36`–`P37` added in `p916`, both run through the command rather than the word) (*prior banner:* **Thirty-five patterns, re-counted mechanically in `p915`** (🔴 **this line read *"Thirty-two"* and was three short — `P33` was added in `p914` and `P34`–`P35` in `p915`.** The count is `grep -cE '^## P[0-9]+' compose/patterns.md`, it is **35**, and a pass that adds one re-runs that command rather than editing the word — the same drift recurred in `intel/trends.md` this pass and is corrected there too.*)* (🔴 this line read *"Twenty-six, counted mechanically in `p907`"* and was **six short**: `P27`–`P31` were added in `p908`–`p912` and `P32` in `p913`, none of them re-counting. `p907` corrected the same line from *"twenty-three"* and wrote the rule — **a pass that adds a pattern should re-count, not increment** — and the drift resumed on the very next pass. 🔵 The count is now `grep -cE '^## P[0-9]+' compose/patterns.md`; **do not hand-edit this number**), **plus the G1 licence gate added in p897 and extended with gate `904-G1` in p904, `905-G1` in p905, `907-G1` in `p907`, `912-G1` in `p912` and `913-G1` in `p913`** (**P26 added in `p907`** — the sanctioned LMS-to-agent bridge, built from the seven per-institution user-credential bridges `intel/trends.md` **T30** measured, and the only end-to-end permissive pattern here that touches a commercial LMS) (**P22 added in `p903`** — the
@@ -13338,3 +13340,64 @@ identificador de arXiv al lado.**
 ⚠️ **Con la reserva de la mina `#517`: `grep` por NOMBRE CORTO de producto no es censo de *slug*
 (`openSIS` da `458` apariciones y nadie había mirado su licencia — que resulta no existir). El `grep`
 localiza; no acredita.**
+
+## `P842` — Puerta de procedencia de licencia para un compromiso educativo: `diff` contra el EMISOR, no contra la ficha
+
+**Problema que resuelve, medido y no supuesto:** el `p1136` midió que **`15,7 %`** de las concesiones
+`Apache-2.0` de esta KB no son el texto canónico, que **`3`** fichas publicaban una familia de licencia
+equivocada (`MPL-2.0`, `GPL-3.0`, `CC-BY-4.0` bajo la etiqueta `Apache-2.0`) y que **`4`** conceden por
+referencia a un servidor de terceros. **Ninguna de esas tres cosas la ve el campo `license` de la API.**
+
+**Piezas, todas verificadas en este repositorio:**
+
+| Pieza | Qué aporta | Licencia |
+|---|---|---|
+| `compose/code/p1136-apache/censo.sh` | escalera de descarga: `main`/`master` × `LICENSE`, `LICENSE.txt`, `LICENSE-2.0.txt`, `COPYING`, `LICENSE.md` | código de esta KB |
+| `compose/code/p1136-apache/normaliza3.sh` | normalizador con los DOS defectos de este pase corregidos (titular por FORMA, extremos recortados) | código de esta KB |
+| `compose/code/p1136-apache/terminos2.sh` | aísla `TERMS AND CONDITIONS` … `END OF TERMS AND CONDITIONS` | código de esta KB |
+| [aboutcode-org/scancode.io](https://github.com/aboutcode-org/scancode.io) | escaneo de procedencia a escala de árbol, ya censado en este estante | `Apache-2.0` |
+| [mlcommons/croissant](https://github.com/mlcommons/croissant) | metadatos de conjunto de datos, para el tramo de datos del compromiso | `Apache-2.0` |
+
+**Cableado, en el orden en que hay que correrlo:**
+
+1. **Emisor primero.** `curl https://www.apache.org/licenses/LICENSE-2.0.txt` y fijar
+   `sha256₁₂ cfc7749b96f6`, `11.358` B. **Sin ancla del emisor, los pasos siguientes comparan fichas entre
+   sí, que es el error que `98-L2` nombra.**
+2. **Descargar el fichero SERVIDO de cada *slug*** con la escalera de `censo.sh`. 🔴 **Declarar los no
+   obtenidos; `9` de `194` en este censo, y no equivalen a «sin licencia».**
+3. **Normalizar con `normaliza3.sh` y comparar `sha` contra el emisor.** Igual ⇒ cerrado.
+4. **Si difiere, aislar el cuerpo operativo con `terminos2.sh`** y clasificar: ¿`+66` (ECL-2.0)? ¿`+99`
+   (procedencia)? ¿`−149` (texto abreviado)? ¿`±7` (ruido de edición)?
+5. **Antes de acusar a nadie, leer la fila.** `3` de las `6` discrepancias de este censo eran **falsos
+   positivos del extractor**, con la ficha en lo cierto.
+6. **`scancode.io` sólo al final**, sobre los que sobreviven: es caro y responde una pregunta distinta
+   (procedencia del árbol, no identidad de la concesión).
+
+**Postura de licencia del resultado:** todo el instrumento es `bash` + `curl` de esta KB, y las dos piezas
+de terceros son `Apache-2.0` ⇒ **componible sin obligación de publicar nada.**
+**Estimación realista:** `0,5` día para `≤ 200` *slugs*; el censo de `185` ficheros de este pase corrió en
+minutos con `xargs -P 10`.
+⚠️ **Lo que esta receta NO hace: dictaminar. Produce «este texto no es el del emisor y aquí está la
+diferencia», que es un entregable de abogacía, no un dictamen.**
+
+## `Pattern 74` — Tres controles de licencia que fallan PERMISIVO, y el orden en que hay que ponerlos
+
+**Esta KB lleva cuatro industrias acumulando instrumentos que informan de MÁS concesión de la que hay.**
+El `p1136` añade dos y los ordena por peligro:
+
+| # | Control | Cómo falla | Evidencia |
+|---|---|---|---|
+| 1 | Campo `license` de la API / ficha del catálogo | dice `Apache-2.0` sobre MPL-2.0, GPL-3.0 y CC-BY-4.0 | `3` casos, `p1136` |
+| 2 | **Cabecera del fichero** | título *«Apache License Version 2.0»* completo con `85` de `1.413` palabras debajo | `zavora-ai/mcp-education`, `p1136` |
+| 3 | **Índice de secciones** | `9/9` encabezados presentes y `149` palabras ausentes | `clouatre-labs/math-mcp-learning-server`, `p1136` |
+| 4 | Recuento de palabras | **NO falla contra el canónico** (`0` de `29`), **sí entre variantes** (`3` pares) | `98-L2` |
+| 5 | `curl -sI` sobre el fichero | `travel` 80: un `200` no prueba contenido | heredado |
+| 6 | `gh api contents/{fichero}` fuera de ámbito | `technology` 62: cuerpo de rechazo *truthy* con `exit 0` | heredado |
+
+📌 **La regla del patrón: el único control que falla RESTRICTIVO es el `diff` contra el emisor.** Todos los
+demás, cuando se equivocan, se equivocan prometiendo más derechos de los concedidos — que es la dirección
+que le cuesta dinero al cliente y reputación al estudio.
+🔴 **Y el corolario incómodo de este pase: el instrumento que cazó los defectos `2` y `3` tenía él mismo
+dos defectos, y los dos también fabricaban hallazgo.** ⇒ **Un control de licencias necesita su propio
+control, y la forma barata de tenerlo es un caso de CONTROL NEGATIVO conocido** (aquí: el canónico contra sí
+mismo debe dar `0` diferencias, y un *slug* inventado debe dar MUERTO).

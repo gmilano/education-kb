@@ -4,6 +4,80 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1136) — **🥇🥇🥇 MI PROPIO NORMALIZADOR FABRICÓ `12` DE LOS `41` HALLAZGOS, Y LO CAZÓ UN `cmp` DE UN SOLO BYTE: LA DIFERENCIA ERA UN ESPACIO INICIAL**
+
+🟢 **`G1135-2` CERRADO con número** (ver `repos/trending.md` `98-L2`). 🟢 **La nominación `4` pagada
+entera** (ver `agents/top.md` `Pase 98`). 🔴 **Pero el hallazgo que manda en este pase es contra el
+instrumento de este pase, y se cazó DOS VECES en la misma hora.**
+
+### 🥇🥇🥇 TITULAR — `98-L4`: DOS DEFECTOS DE NORMALIZADOR EN UN SOLO PASE, Y LOS DOS FALLABAN HACIA «HAY HALLAZGO»
+
+**Defecto `1`, heredado y REPRODUCIDO de frente.** El primer normalizador eliminaba toda línea que
+empezara por `copyright`, y en el canónico de la ASF eso son **`2` líneas ENVUELTAS** — la línea `38` (§1,
+definición de *Derivative Works*) y **la línea `70`, que es la concesión operativa de §2**
+(`copyright license to reproduce, prepare Derivative Works of,`). **Resultado: `1.394` palabras en vez de
+`1.413`, `19` de diferencia.** 🟢 **Es EXACTAMENTE el defecto que el `p1131` publicó, reproducido desde
+cero y sin mirar su diagnóstico**, y confirma su alcance: **sólo muerde a las licencias que ENVUELVEN
+línea.** 🔵 **Corregido reconociendo el titular por su FORMA (`Copyright (c)` / `Copyright <año>`) y no
+por contener la palabra.**
+
+**Defecto `2`, NUEVO, mío, y peor porque sobrevivió a la primera corrección.** Con el normalizador ya
+arreglado, el censo daba **`41` reescritos de `185` (`22,2 %`)**, y **`12`** de ellos compartían un único
+`sha` alternativo con el MISMO recuento de `1.413` palabras. **Parecía el hallazgo del pase: una colisión
+masiva de la constante.** 🔴 **Era un espacio.** `cmp` sobre el primer caso:
+`canonico.norm2` **`9.131` B**, `CTFd.norm` **`9.130` B**, *differ: char 1* — **el canónico conservaba el
+espacio de sangrado inicial y los otros no.** Secuencia de palabras **idéntica token a token**.
+
+| Instrumento | Reescritos | % | Qué pasó |
+|---|---|---|---|
+| `normaliza.sh` (defecto `1`) | — | — | mutilaba §1 y §2: `1.394` palabras |
+| `normaliza2.sh` (defecto `2`) | **`41`** | **`22,2 %`** | 🔴 **`12` falsos por un espacio inicial** |
+| `normaliza3.sh` (corregido, `sed 's/^ *//; s/ *$//'`) | **`29`** | **`15,7 %`** | 🟢 cifra publicada |
+
+⇒ 📌 **`98-L4`: un normalizador que no normaliza los EXTREMOS no es un normalizador, y su defecto falla
+hacia el lado que más gusta — «he encontrado algo».** 🥇 **Los dos defectos fabricaban hallazgo, ninguno lo
+ocultaba. Esa asimetría no es casualidad: un instrumento se escribe mirando lo que se espera encontrar.**
+🟢 **Y el control que los cazó no fue un aserto en verde, fue la curiosidad de preguntar POR QUÉ `12`
+ficheros de dueños sin relación coincidían tan bien.**
+
+### 🔴 `98-P8` FALLA, Y LA PREDICCIÓN FALLADA VALE MÁS QUE EL ACIERTO
+
+El sobre predijo **≥ `2` colisiones contra el canónico**. Bajo el instrumento corregido son **`0`**: de los
+`29` que difieren, **los `29` difieren TAMBIÉN en el recuento de palabras.** 🔴 **La predicción se apoyaba
+en las `12` colisiones del instrumento ROTO, es decir, el sobre acertó lo que el defecto iba a producir.**
+🟢 **Se declara FALLO limpio y no se reescribe el umbral.**
+
+### 📋 LAS `8` PIERNAS OBLIGADAS: DECIMOQUINTA MEDICIÓN, `0` AGENTES NUEVOS — Y ESTA VEZ SE DICE CUÁNTO COSTÓ
+
+`98-P1`, `98-P2`, `98-P3` y `98-P4` **ACIERTAN los cuatro.** Las `4` consultas globales y las `4`
+regionales devolvieron **`11` nombres de repositorio y los `11` ya estaban en esta KB**:
+
+| Nombre devuelto | Apariciones previas en la KB |
+|---|---|
+| `HKUDS/DeepTutor` | `3.615` |
+| `agno` | `1.832` |
+| `education-agent-skills` | `787` |
+| `Hermes` | `451` |
+| `Claw-ED` | `342` |
+| `ai-engineering-hub` | `284` |
+| `llamatutor` | `183` |
+| `moodle-ai-skill-navigator` | `165` |
+| `awesome-edtech-tools` | `9` |
+| `Haleshot/Deep-ML` | `7` |
+| `OpenHands` / `OpenClaw` | presentes desde el `p254` |
+
+⚠️ **Con la reserva de la mina `#517` pegada y hoy AGRANDADA: `Hermes` (`451`) y `agno` (`1.832`) son
+palabras comunes y ese recuento está contaminado; los que acreditan son los *slugs* distintivos
+(`moodle-ai-skill-navigator` `165`, `llamatutor` `183`, `Claw-ED` `342`).** 🔵 **`awesome-edtech-tools`
+`9` y `Deep-ML` `7` son recuentos BAJOS pero NO cero — presentes, no nuevos.**
+
+🔴 **Lo que esto significa y no se suaviza: la pierna de descubrimiento del *prompt* lleva `15` pases sin
+producir una sola fila. No es que el mundo no se mueva; es que ESTE instrumento ya no lo ve.**
+🆕 **`G1136-3`, ABIERTO: el *prompt* manda `8` consultas en lenguaje natural y la KB tiene `583`
+tendencias y `399` recetas. Nadie ha medido nunca si el agotamiento es del MUNDO o de la CONSULTA.
+Remedio barato: una sola consulta con discriminante distinto — por ejemplo por TAREA (`autograding`,
+`rubric`, `proctoring`) en vez de por sector. Coste: una pierna.**
+
 ## `2026-12-21` (p1135) — **🥇🥇🥇 LA CONSTANTE DE PALABRAS DE ESTA CASA ES UN RESUMEN CON COLISIONES, Y UNA COLISIONÓ AL PRIMER INTENTO: DOS `Apache-2.0` CON CLÁUSULAS OPERATIVAS DISTINTAS DAN EL MISMO `1.416`**
 
 🟢 **La nominación `1` del `p1134` mandaba pagar `G1134-3` y se paga y se cierra** (ver `agents/top.md`

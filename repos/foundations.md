@@ -6674,3 +6674,65 @@ consecuencia, y en GPL omitirla cuesta `59` palabras.**
 🟢 **Los tres bytes difieren (`1.061` · `1.065` · `1.076`, `15` B de variación de titular) y las palabras
 NO** ⇒ **tercera confirmación independiente de que el normalizador de la casa neutraliza el titular, que es
 justo para lo que se escribió.**
+
+## Pase 98 (`p1136`, 2026-12-21) — 🥇🥇 EL ESTANTE SE RE-MIDE CONTRA EL CANÓNICO DE LA ASF Y `156` DE `185` CONCESIONES `Apache-2.0` REPRODUCEN AL BYTE
+
+**Primer censo de esta casa que compara el texto SERVIDO contra el texto EMISOR**, y no una concesión
+contra otra concesión. Canónico traído de `www.apache.org/licenses/LICENSE-2.0.txt` (`11.358` B,
+`sha256₁₂ cfc7749b96f6`). **Instrumento: `compose/code/p1136-apache/`.**
+
+🟢 **La noticia buena, y es la mayoritaria: `84,3 %` del estante `Apache-2.0` sirve el texto canónico
+EXACTO bajo el normalizador corregido.** Ningún pase anterior lo había comprobado contra el emisor: se
+comprobaba que dos concesiones de la KB coincidieran entre sí, que es una propiedad mucho más débil.
+
+### 🔴 Los `29` que NO reproducen, desglosados — y la mitad no es «reescritura» sino OTRA COSA
+
+| Clase | Ficheros | Qué es realmente |
+|---|---|---|
+| Cuerpo operativo `Apache-2.0` MODIFICADO | **`18`** | texto Apache con cambios dentro de `TERMS AND CONDITIONS` |
+| Sin sección `TERMS AND CONDITIONS` | **`9`** | `3` × MIT, `1` × MPL-2.0, `1` × CC-BY-4.0, `4` × Apache **por referencia** |
+| `GPL-3.0` capturada por el extractor | **`1`** | `MuriloCalegari/Ifes-Academico`, `4.622` palabras |
+| Difiere sólo FUERA del cuerpo operativo | **`1`** | `thm-mni-ii/feedbacksystem` |
+
+🔴 **`98-L3` — `TERMS AND CONDITIONS` NO ES UN ENCABEZADO DE `Apache-2.0`: la `GPL-3.0` lo lleva igual.**
+Un detector de Apache basado en esa sección informa de un fichero GPL como «Apache modificado», que es el
+error en la dirección COMERCIALMENTE PELIGROSA. **Se añade a la familia de `98-L1`: ni el identificador,
+ni el encabezado de sección, ni el recuento de palabras son el texto.**
+
+### 🥇 Tres desviaciones grandes, y las tres tienen causa conocida y distinta
+
+| *Slug* | Palabras operativas | Δ vs canónico (`1.406`) | Causa MEDIDA |
+|---|---|---|---|
+| [sakaiproject/sakai](https://github.com/sakaiproject/sakai) | `1.472` | **`+66`** | 🟢 **es `ECL-2.0`**: el párrafo que limita la concesión de patente a las contribuciones de personal de una institución. **Reproducido DESDE LOS BYTES**, no copiado de la ficha |
+| [OpenOLAT/OpenOLAT](https://github.com/OpenOLAT/OpenOLAT) | `1.505` | **`+99`** | 🟢 los dos párrafos *«Additional license statement»* de procedencia, ya publicados por el `p905` y el `p941`; **tercera reproducción independiente** |
+| [clouatre-labs/math-mcp-learning-server](https://github.com/clouatre-labs/math-mcp-learning-server) | `1.257` | 🔴 **`−149`** | **texto ABREVIADO**: los `9` encabezados de sección están TODOS presentes, de modo que falta prosa DENTRO de las secciones. Un control por encabezados lo habría dado por completo |
+
+🔴 **El caso `math-mcp-learning-server` es el que más enseña del estante: `9/9` encabezados presentes y
+`149` palabras menos.** ⇒ **Un control de completitud por ÍNDICE no es un control de completitud.**
+
+### 🔵 La forma POR REFERENCIA no es un defecto, y este pase casi la cuenta como tal
+
+`4` ficheros no llevan el articulado porque **apuntan** a él. Esta KB ya los tenía bien fichados y con la
+reserva puesta; **mi clasificador los marcó en rojo por carecer de §2/§3/§4 y la revisión manual los
+devolvió a verde.**
+
+| *Slug* | Bytes | Palabras | Cómo concede |
+|---|---|---|---|
+| [zavora-ai/mcp-education](https://github.com/zavora-ai/mcp-education) | `738` | `85` | 🔴 **cabecera COMPLETA de «Apache License / Version 2.0» y `85` de `1.413` palabras** — un detector por cabecera lo lee como texto íntegro |
+| [numbas/numbas-lti-provider](https://github.com/numbas/numbas-lti-provider) | `560` | `78` | aviso por referencia, titular *Newcastle University* |
+| [smart-on-fhir/client-js](https://github.com/smart-on-fhir/client-js) | `571` | `78` | por referencia a URL externa, titular *Boston Children's Hospital* |
+| [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | `654` | `91` | `SPDX-License-Identifier` autodeclarado + referencia |
+
+🔴 **`zavora-ai/mcp-education` es el peor caso posible para un instrumento automático: el título dice
+«Apache License Version 2.0» y debajo no hay articulado.** **Falla PERMISIVO**, igual que el cuerpo de
+rechazo *truthy* que `technology` 62 midió y que el `curl -sI` de `travel` 80.
+
+### ⚠️ `G1136-2` — LOS `9` NO OBTENIDOS, DECLARADOS EN VEZ DE CALLADOS
+
+`EsupPortail/esup-siscol`, `adlnet/SCORM-to-xAPI-Wrapper`, `contentauth/c2pa-rs`,
+`ibm-skills-network/mark`, `kunaltyagi9/University-Management-System`, `mitodl/keycloak-scim`,
+`moodlehq/moodleapp`, `openedx/XBlock`, `openedx/xblock-sdk`. **La escalera probó `main` y `master` ×
+`LICENSE`, `LICENSE.txt`, `LICENSE-2.0.txt`, `COPYING`, `LICENSE.md`.** 🔴 **No se afirma que no tengan
+licencia: se afirma que NO ESTÁ COMPROBADA por esta escalera** — `openedx/XBlock` y `moodlehq/moodleapp`
+son anclas del estante y casi con certeza la sirven en otra ruta o rama. **Coste de cerrarlo: una rama más
+en la escalera.**
