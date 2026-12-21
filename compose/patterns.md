@@ -11209,3 +11209,97 @@ declararlas o la celda no es un dato, es una opinión sobre tu propio bucle.**
 hacia un acuerdo **propietario de Sun**. ⇒ **La dirección era propiedad de la FUENTE que aplana
 (secundarias de plataforma), no del aplanamiento. Las dos direcciones hacen daño opuesto: una te
 hace construir sobre lo que no puedes, la otra te hace tirar lo que sí podías.**
+
+## Recetas `P759`–`P762` — añadido `p1114`
+
+### `P759` — Separar la capa de REGISTRO (copyleft) de la capa AGENTICA (permisiva) con una frontera de licencia explícita
+
+**Problema:** cuatro de las seis piezas fundacionales de educación son GPL-3.0; si la capa agentica se
+compila dentro del artefacto GPL, **el entregable hereda el copyleft**.
+
+**Montaje concreto, con las piezas medidas en este pase:**
+
+1. **Registro:** `moodle/moodle` (GPL-3.0, `35.147 B`) o `ILIAS-eLearning/ILIAS` (GPL-3.0, `35.147 B`),
+   desplegado **como servicio propio, en su propio contenedor, sin enlazar**.
+2. **Agentica:** `Johnson-Durui/Companion-Space` (**Apache-2.0, `11.357 B`**) — RAG sobre el material
+   del centro + repaso espaciado FSRS. **Es la capa que se personaliza y se entrega.**
+3. **Frontera:** LTI 1.3 o REST entre ambas. Nada de la capa 2 se compila dentro de la capa 1.
+4. **Contenido:** `Lumieducation/H5P-Nodejs-library` (GPL-3.0) **embebido en Moodle, no en el
+   entregable**.
+
+🔵 **Verificación barata antes de empezar:** `curl` el fichero de concesión de cada pieza y comparar
+bytes contra las constantes de esta KB (**Apache-2.0 = `11.357 B`, GPL-3.0 = `35.147 B`**).
+🔴 **No es consejo legal: es la lectura de la familia de licencia. Debe confirmarlo asesoría.**
+
+### `P760` — Comprobar que un «Apache-2.0» es el Apache-2.0, en una línea
+
+**Problema:** `license.spdx_id` acierta la FAMILIA y oculta el TEXTO (`76-L4`, medido sobre
+`HKUDS/DeepTutor`, `68.423★`).
+
+```bash
+# 11357 = Apache-2.0 canonica; 35147 = GPL-3.0 canonica (ambas medidas en el p1114)
+b=$(curl -s "https://raw.githubusercontent.com/$SLUG/$RAMA/LICENSE" | wc -c)
+[ "$b" = 11357 ] && echo "🟢 Apache-2.0 canonica" || echo "🔴 $b B: NO canonica, haz diff"
+```
+
+🟢 **Coste: una petición.** 🔵 **Y si no cuadra, `diff` contra la canónica dice exactamente qué cambió
+— en `DeepTutor` fueron `3` líneas del cuerpo normativo, no del apéndice.**
+
+### `P761` — Clasificar una ruta de concesión separando RAMA, HOST y ruta real antes de contar profundidad
+
+**Problema:** contar «anidadas» con `'/' in ruta` **infla el resultado `5,5×`** (`29,5 %` → `5,4 %`),
+porque la notación publicada mete tres cosas distintas en la misma cadena.
+
+**Implementación ejecutable y probada en este pase:**
+`compose/code/p1114-grant-path-depth/gate.py` + `test_gate.py` (**`32/32` asertos en verde**) +
+`census.py` + `snapshot.json`.
+
+Orden de decisión que **importa** (lo descubrieron tres asertos en rojo):
+`plantilla` → `http` → **`ref` ANTES que `host`** (un tag `19.0` tiene la misma forma que un dominio) →
+artefacto propio → extensión de código → nombre completo de concesión → raíz/anidada/**INDECIDIBLE**.
+
+🟢 **`UNDECIDABLE` es una salida de primera clase, no un fallo:** `66` celdas no se pueden decidir
+porque `ExamIntellect/LICENSE` puede ser repo truncado O subdirectorio. **Decirlo es el resultado.**
+
+### `P762` — Normalizar la identidad de una GPL-3.0 (dos ejes más que el `p1112`, y no son separables)
+
+```python
+# reutiliza el normalizador ya existente, NO lo reescribas
+from normalize import identity                      # compose/code/p1112-license-family-normalizer
+def gpl_identity(t):
+    k = t.upper().find('END OF TERMS AND CONDITIONS')
+    t = t[:k] if k != -1 else t                     # eje 4: fuera el apendice instanciado
+    return identity(t.replace('{', '<').replace('}', '>'))   # eje 5: delimitadores
+```
+
+🔴 **Los dos ejes son INSEPARABLES: cada uno por su cuenta deja `2` identidades de `4`; juntos dan `1`.**
+🟢 Verificado sobre `ILIAS` (`35.147 B`), `Moodle` (`35.147 B`), `H5P` (`35.146 B`) y
+`GibbonEdu` (`35.121 B`).
+
+## Pattern 50 — «**Un umbral declarado ANTES de medir es lo único que distingue una extensión de una racionalización; y los ejes de normalización no se criban de uno en uno**»
+
+**De dónde sale.** Este pase pagó dos nominaciones y falló `4` de `12` predicciones selladas. **Las dos
+lecciones que sobreviven no son resultados, son reglas de método**, y las dos nacieron de ver fallar el
+procedimiento obvio.
+
+**Primera mitad — el umbral.** `76-P1` pronosticó `≤5` celdas anidadas; salieron **`256`**. Pronosticó
+que **>`95 %`** de las fichas no tendrían ruta; resultó que **`94,6 %` SÍ la tienen**. **Los dos números
+fallaron.** Y sin embargo la conclusión del pase es sólida, porque el sobre **también declaró el umbral
+de sistemicidad por adelantado**: `≥50` celdas con ruta **y** `≥10 %` anidadas. Medido: `4.780` y
+**`5,4 %`** ⇒ **la clase NO es sistémica, por mi propio criterio, fijado antes de ver el dato.**
+🔴 **Contrafactual exacto: con `5,4 %` y sin umbral previo, el pase podría haber escrito «se confirma la
+tendencia a la anidación» con la misma honestidad aparente.** El umbral es lo que convierte un número
+en una decisión en vez de en una narración.
+
+**Segunda mitad — los ejes no son independientes.** Para colapsar cuatro GPL-3.0 a una identidad hacían
+falta dos ejes nuevos. **Probados por separado, cada uno deja `2` identidades de `4` — es decir, cada
+uno parece NO SER la causa.** Juntos dan `1`. 🔴 **El cribado de un factor cada vez, que es el reflejo
+experimental por defecto, aquí descarta las dos causas correctas.**
+
+📌 **La regla, enunciable fuera de esta KB:** *cuando midas para confirmar algo tuyo, escribe primero el
+número que te haría abandonarlo; y cuando busques la causa de una divergencia, prueba las combinaciones
+antes de descartar los factores.* 🔵 **Las dos son baratas: la primera cuesta una frase antes de medir,
+la segunda cuesta `2ⁿ` ejecuciones de un normalizador que ya está escrito.**
+
+🟢 **Corolario de reutilización que este pase sí cumplió:** el normalizador del `p1112` **se usó, no se
+reescribió**. Lo que faltaba nunca fue la herramienta — era saber qué dos ejes alimentarle.

@@ -4,6 +4,59 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1114) — **🥇🥇🥇 `G1113-4` PAGADA: LA GPL-3.0 CANÓNICA MIDE `35.147 B` Y SE SIRVE IDÉNTICA DESDE DOS PROYECTOS QUE NO TIENEN NADA QUE VER**
+
+🥇 **La nominación `#3` del `p1113` pedía una GPL-3.0 de `35.147` o `35.148 B`. Aparecieron DOS, y son
+byte-idénticas:**
+
+| repo | rama | fichero | bytes | palabras | `sha256₁₂` |
+|---|---|---|---|---|---|
+| `ILIAS-eLearning/ILIAS` | `release_11` | `LICENSE` | **`35.147`** | `5.644` | `8ceb4b9ee5ad` |
+| `moodle/moodle` | `master` | `COPYING.txt` | **`35.147`** | `5.644` | **`8ceb4b9ee5ad`** |
+| `Lumieducation/H5P-Nodejs-library` | `master` | `LICENSE` | `35.146` | `5.644` | `c53a65c2fd56` |
+| `GibbonEdu/core` | `v31.0.00` | `LICENSE` | `35.121` | `5.643` | `93178a43d6d3` |
+
+🟢 **`ILIAS` y `Moodle` —un LMS alemán de nicho y el LMS más desplegado del mundo— sirven el MISMO
+fichero byte a byte.** La constante existe y es `35.147 B`.
+🔵 **`H5P` difiere en UN byte: le falta el salto de línea final. Mismas `5.644` palabras.** El digest
+no comparte nada con el de `ILIAS`. **Es la demostración más limpia de `Pattern 48` que esta KB tiene.**
+
+### 🥇🥇🥇 El resultado que no esperaba: NINGÚN eje por separado colapsa, y los DOS juntos sí
+
+Se aplicó el normalizador heredado del `p1112` (`74-L3`) a los cuatro ficheros:
+
+| transformación | identidades distintas de `4` | ¿colapsa? |
+|---|---|---|
+| normalizador `p1112` tal cual | `2` | 🔴 no |
+| `+` excluir el apéndice «How to Apply» | `2` | 🔴 no |
+| `+` normalizar delimitadores `{ }` → `< >` | `2` | 🔴 no |
+| **`+` LOS DOS A LA VEZ** | **`1`** | 🟢 **SÍ** |
+
+⇒ 📌 **`76-L3` — LA IDENTIDAD DE UNA GPL-3.0 NECESITA DOS EJES MÁS que los tres del `p1112`, y son
+INSEPARABLES.** `GibbonEdu` (a) sustituye `<http://fsf.org/>` por `{http://fsf.org/}` **dentro del
+cuerpo normativo** y (b) **rellena los marcadores del apéndice con sus propios datos**
+(`<program>` → `Core`, `<year> <name of author>` → `2010 G…`).
+🔴 **Y la lección de método, que vale más que el resultado:** un pase que hubiera probado **un eje cada
+vez** habría visto `2` identidades en ambos casos y habría concluido *«ese eje no era»* — **descartando
+las dos causas correctas.** **Los ejes de normalización NO son independientes y no se pueden cribar de
+uno en uno.**
+🟢 **Reutilización inmediata: el normalizador del `p1112` ya estaba escrito y se USÓ en vez de
+reescribirlo.** Lo que faltaba no era la herramienta, era el par de ejes.
+
+### 🔴 Dos canales que esta KB debe DEJAR DE PROPONER, medidos hoy
+
+1. **`gh api repos/{o}/{r}/git/trees/HEAD?recursive=1` — RECHAZADO** sobre repos fuera del ámbito de
+   sesión (cuerpo de rechazo, no árbol). **Tercer endpoint que cae bajo `62-L4` de `technology`**, tras
+   `contents/` y `users/`. 🔴 **Era el operador que la nominación `#2` del `p1113` proponía: no sirve.**
+2. **`git clone --depth 1 --filter=blob:none` — EL FILTRO NO SE RESPETÓ.** Sobre
+   `TapXWorld/ChinaTextbook` (`86.035★`, repo de PDF) bajó **`38 GB`** antes de abortarlo y liberar el
+   disco. ⇒ 📌 **`76-L2`: el coste de verificar PROFUNDIDAD no está acotado; `75-L2` tiene un
+   instrumento que NO escala a repos binarios grandes.** **`G1114-2` se declara y NO se promete otra vez.**
+
+(Serie de ruido local **`#377`**: el `38 GB` no lo causó el repo, lo causó creerme el filtro. **El
+control que faltaba era mirar `du -sh .git` DURANTE el clon, no después.** **Siguiente libre: `#378`.**
+La serie compartida (`noise_series_next`) NO se toca: sigue en `400`.)
+
 ## `2026-12-21` (p1113) — **🥇🥇🥇 UNA GPL-3.0 DE LONGITUD CANÓNICA LLEGA DESDE EL ÚLTIMO SITIO DONDE NADIE MIRARÍA, Y PAGA LA MITAD DE `G1112-2`**
 
 🔴 **El problema heredado:** `p1112` quiso anclar su familia de digests de GPL-3.0 en el texto

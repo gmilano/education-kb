@@ -3499,3 +3499,36 @@ mantener la capa de IA **fuera** del proceso del LMS e integrar por frontera de 
 de modo que la obligación copyleft se quede en la plataforma (`P497` etapa 3). **Y la pieza más
 permisiva del *tier* sigue siendo OpenEduCat `LGPL-3.0`, que permite módulos propietarios
 ENLAZADOS** — ni Open edX con su excepción de red llega a eso (`P754`).
+
+## Pase 76 (`p1114`, 2026-12-21) — Plataformas verticales: la capa de registro es copyleft y la capa agentica es permisiva, y conviene no mezclarlas
+
+| plataforma | repo | concesión | procedencia | papel en una propuesta |
+|---|---|---|---|---|
+| **Moodle** | https://github.com/moodle/moodle | **GPL-3.0** (`35.147 B`, `COPYING.txt@master`) | 🟢 LEÍDA | LMS más desplegado del mundo: **sistema de registro**, se despliega aparte |
+| **ILIAS** | https://github.com/ILIAS-eLearning/ILIAS | **GPL-3.0** (`35.147 B`, `LICENSE@release_11`) | 🟢 LEÍDA | LMS con fuerte implantación en EMEA (sector público DE/AT/CH) |
+| **Open edX** | https://github.com/openedx/edx-platform | AGPL-3.0 | 🔵 heredada de pases previos de esta KB | MOOC a escala; 🔴 **AGPL: copyleft DE RED, el más exigente para SaaS** |
+| **Sakai** | https://github.com/sakaiproject/sakai | Apache-2.0 | 🔵 heredada / por releer | 🟢 **el único LMS de peso con licencia PERMISIVA** — candidato preferente si el entregable es cerrado |
+| **OpenEduCat** | https://github.com/OpenEduCat/openeducat_erp | LGPL-3.0 | 🔵 heredada | **LMS + SIS + cuotas sobre Odoo**: la pieza ERP-ish del sector |
+| **H5P** | https://github.com/Lumieducation/H5P-Nodejs-library | GPL-3.0 (`35.146 B`) | 🟢 LEÍDA | contenido interactivo embebible en Moodle/edX |
+| **Gibbon** | https://github.com/GibbonEdu/core | GPL-3.0 (`35.121 B`) | 🟢 LEÍDA | SIS escolar ligero |
+| **Companion-Space** | https://github.com/Johnson-Durui/Companion-Space | **Apache-2.0** (`11.357 B`) | 🟢 LEÍDA | 🥇 **la capa AGENTICA permisiva que faltaba**: RAG sobre material propio + FSRS |
+
+🟢 **`8` filas, `8` repos reales. `4` concesiones leídas en bytes en ESTE pase; las `4` heredadas van
+marcadas como heredadas y no se presentan como medidas hoy.**
+
+### 📌 La receta vertical que sale de esta tabla, y por qué es distinta de la del pase anterior
+
+**El eje útil NO es «qué LMS es mejor», es DÓNDE CAE LA FRONTERA DE LICENCIA.**
+
+- **Capa de registro (alumnos, matrícula, notas, cumplimiento):** `Moodle` o `ILIAS`, **GPL-3.0,
+  desplegada como servicio propio**. El copyleft se queda ahí y no toca el entregable.
+- **Capa agentica (tutoría, generación, repaso):** `Companion-Space` (Apache-2.0) o `Sakai`-side
+  tooling, **permisiva, es la que se personaliza y se entrega**.
+- **Frontera:** API/LTI entre las dos. 🔴 **Si la capa agentica se compila dentro del artefacto GPL,
+  el entregable hereda GPL-3.0.** Es la decisión que hay que tomar en la semana 1, no en la auditoría.
+
+🔴 **Y una corrección de rumbo para esta KB:** durante varios pases esta estantería recomendó Open edX
+por capacidad. **Con la frontera arriba explícita, `Open edX` (AGPL) es la PEOR opción cuando el
+cliente quiere SaaS cerrado, y `Sakai` (Apache-2.0) es la que nadie estaba mirando.**
+🔵 **`G1114-7`: la concesión de `Sakai` y `Open edX` NO se releyó en bytes en este pase.** Se marcan
+como heredadas, y **releerlas es trabajo barato para el `p1115`** — `curl` a dos ficheros.

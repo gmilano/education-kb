@@ -1,0 +1,12 @@
+{
+ "total": 5709,
+ "counts": {
+  "REPO_ROOT": 4524,
+  "OUT_NOT_GRANT_FILE": 568,
+  "OUT_URL": 39,
+  "UNDECIDABLE": 66,
+  "REPO_NESTED": 256,
+  "OUT_TEMPLATE": 135,
+  "OUT_KB_ARTIFACT": 121
+ }
+}

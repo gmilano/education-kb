@@ -2816,6 +2816,26 @@ con demanda declarada es el marco de evaluación y adquisición de herramientas 
 herramienta. 🔴 **Y el cero de fuente oficial se publica sin maquillarlo: este tramo NO es citable
 ante un cliente sin volver a verificarlo en fuente primaria.**
 
+#### Pase 76 (`p1114`) — NA sigue poniendo la REGLA SUBNACIONAL, y es la única región donde la obligación ya tiene FECHA PASADA
+
+🔵 **Medido por resumen de búsqueda, NO por fuente primaria: `www.ecs.org` fue RECHAZADO por el
+entorno en este pase (HTTP 403 del proxy). Se cita como secundario y se dice.**
+
+| pieza | dato | por qué importa a una propuesta |
+|---|---|---|
+| cobertura de guía K-12 | **más de `28` estados + DC** con guía de IA publicada (Education Commission of the States) | la guía NO es obligación: es el suelo, no el techo |
+| Ohio | **primer estado que EXIGE a cada distrito K-12 una política formal de uso de IA**, con fecha **`2026-07-01`** | 🔴 **la fecha YA PASÓ: hay distritos en incumplimiento HOY, y eso es demanda, no previsión** |
+| Idaho | ley de `2026`: marco estatal, políticas locales, estándares de alfabetización en IA, formación docente y privacidad de datos | el paquete completo en una sola jurisdicción |
+| educación superior | ~`92 %` de estudiantes usa IA; ~`70 %` de universidades SIN política definida | el hueco es de GOBERNANZA, no de herramienta |
+
+🟢 **Oportunidad concreta y fechada:** el producto que NA pide no es un tutor, es **el expediente de
+cumplimiento del distrito** — inventario de herramientas, base legal, retención de datos del alumno
+y registro de revisión humana. **La fecha de Ohio lo convierte en trabajo vencido.**
+
+🔴 **Laguna `G1114-5`: Canadá y México salen VACÍOS otra vez.** La búsqueda regional devolvió
+EE. UU. casi en exclusiva. **No se afirma que no haya regla en Canadá o México: se afirma que ESTA
+búsqueda no la encontró, y que la consulta usada llevaba sesgo a EE. UU.**
+
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -5943,6 +5963,32 @@ verificado.** ⇒ **Tres fechas en circulación, cero cadenas de custodia. Se de
 obligación que no depende de ella: el centro educativo es responsable de auditar su propio uso de
 IA.** 🔵 **Eso es trabajo de auditoría, y existe con o sin la fecha.**
 
+#### Pase 76 (`p1114`) — 🔴 EMEA ES LA ÚNICA REGIÓN CON OBLIGACIÓN CITABLE, Y LA FECHA ESTÁ EN CONFLICTO MEDIDO ENTRE FUENTES
+
+🔵 **`education.ec.europa.eu` y `ai-act-service-desk.ec.europa.eu` RECHAZADOS por el entorno
+(HTTP 403). Todo lo de abajo es SECUNDARIO y se declara como tal.**
+
+| capa | contenido | estado |
+|---|---|---|
+| Anexo III | usos de IA en educación son **alto riesgo** cuando deciden admisión/acceso, evalúan resultados de aprendizaje o vigilan exámenes | 🟢 clasificación estable entre fuentes |
+| obligaciones de alto riesgo | **`2026-08-02`** según unas fuentes · **`2027-12-02`** según otras (acuerdo provisional de mayo de `2026` que aplaza el Anexo III) | 🔴 **CONFLICTO DE FECHA SIN RESOLVER** |
+| alfabetización en IA (art. 4) | en vigor desde **`2025-02-02`**, **NO aplazada** | 🟢 **exigible HOY, pase lo que pase con el Anexo III** |
+
+🔴 **Por qué el conflicto NO se resuelve en este pase y no se disimula:** las dos fechas vienen de
+resúmenes secundarios y **la fuente primaria (`eur-lex`, Comisión) está bloqueada desde esta sesión**.
+⇒ **`G1114-1`: la fecha operativa del Anexo III para educación queda SIN VERIFICAR.** Decir «agosto
+de 2026» a un cliente y que el aplazamiento sea el texto vigente es un error de propuesta caro.
+
+🟢 **Lo que SÍ se puede vender sin tocar el conflicto:** el deber de **alfabetización del personal**
+está en vigor y no depende del aplazamiento. **Es la única obligación de IA educativa en el mundo
+medido por esta KB cuya fecha de entrada en vigor ya pasó y nadie discute.**
+
+🥇 **Distinción que esta KB mantiene y que aquí paga:** un tutor genérico NO es alto riesgo por serlo;
+lo es **la función**. El mismo motor (p. ej. `Companion-Space`, Apache-2.0) cae dentro o fuera del
+Anexo III según se use para **practicar** o para **calificar**. ⇒ **La arquitectura debe separar el
+camino de práctica del de evaluación DESDE EL PRIMER DÍA**, o toda la instalación hereda el régimen
+más estricto. Es una decisión de diseño, no de cumplimiento, y se toma antes de escribir código.
+
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -8958,6 +9004,31 @@ fuente de las horas de China) y da **`403 connect_rejected`**, medido. **Las hor
 secundarias y se marcan.**
 🔵 **Agenda verificable por si un pase futuro tiene red: World Bank Global EdTech Policy Academy on
 AI, Seúl, `31-ago` a `4-sep-2026`.** **CAGR regional citada: `20,9 %`, de casa de análisis ⇒ estimación.**
+
+#### Pase 76 (`p1114`) — 🥇🥇🥇 APAC SE LLEVA LA CABEZA AGÉNTICA DEL PASE, Y ROMPE UNA RACHA DE 57 PASES
+
+🥇 **El agente que rompe la racha es de APAC, con descripción en chino e inglés:**
+**`Johnson-Durui/Companion-Space`** — **`1.028★`**, **`Apache-2.0` LEÍDA EN BYTES en la raíz
+(`11.357 B`, `200`)**, creado `2026-08-18`, empujado `2026-12-13`. Local-first, RAG sobre el material
+propio del docente, repaso espaciado **FSRS**, `19` tutores, demo sin clave de API.
+🟢 **Es la pieza más reutilizable que esta KB ha añadido en 57 pases: licencia permisiva, auto-alojable
+y sin dependencia de proveedor.**
+
+| pieza APAC | ★ | concesión (LEÍDA, no inferida) | nota |
+|---|---|---|---|
+| `Johnson-Durui/Companion-Space` | **`1.028`** | **`Apache-2.0`** (`11.357 B` en `main/LICENSE`) | 🥇 **rompe la racha** |
+| `HKUDS/DeepTutor` | **`68.423`** | `Apache-2.0` **PERO NO CANÓNICA** (`11.408 B`; `3` líneas del cuerpo normativo alteradas) | 🔴 **ver titular del pase** |
+| `EasyRoc/edu-rag` | `77` | 🔴 **SIN CONCESIÓN en la raíz** (`4` nombres, `404`; `README.md` `200` como control) | K-12 chino, NO reutilizable |
+| `TapXWorld/ChinaTextbook` | **`86.035`** | 🔴 **SIN CONCESIÓN en la raíz** (`8` nombres, `404`) | profundidad **NO verificable**, ver `G1114-2` |
+
+**Regla regional, por resumen secundario (`www.legco.gov.hk` y ministerios no consultados):** China
+publicó en abril de `2026` el plan de acción «IA + Educación» con horizonte de educación inteligente
+en `2030`, y hay **horas obligatorias por jurisdicción** (Pekín `8 h`/año, Guangdong `6 h`). India
+mete **IA y pensamiento computacional desde `3.º` curso** en el año académico `2026-27`.
+
+⇒ 📌 **APAC es la región donde la regla EMPUJA currículo y el código SALE de la misma región.** Para
+una propuesta esto significa que el punto de partida técnico y el marco normativo coinciden
+geográficamente por primera vez en esta KB — **NA pone la regla pero no el código; APAC pone los dos.**
 
 ### LATAM
 
@@ -12071,6 +12142,30 @@ y dejar de escribirlo como rasgo regional es una corrección de esta KB sobre s�
 superior, con universo multilateral declarado (`200` instituciones / `19` países) sobre el que
 dimensionar. **Es el único tramo del pase con fuente multilateral y universo explícito.**
 
+#### Pase 76 (`p1114`) — 🟢 LATAM **NO** DA CERO ESTE PASE, Y ES LA PRIMERA VEZ EN VARIOS QUE NO HAY QUE ATENUAR NADA
+
+🔴 **`www.iadb.org` RECHAZADO por el entorno (HTTP 403). Lo de abajo es resumen secundario y se dice.**
+
+| pieza | dato | lectura |
+|---|---|---|
+| BID (IDB) | catálogo de **`193` iniciativas de IA educativa** en América Latina y el Caribe | 🟢 **el cero de pases anteriores era DE INSTRUMENTO, y aquí está la cota que lo prueba** |
+| TecScience (`2026`) | **`92 %`** de estudiantes de educación superior usa IA con regularidad; **faltan políticas institucionales formales** | mismo patrón que NA: uso alto, gobernanza ausente |
+| Brasil | plan nacional de IA (**PBIA**, `R$ 23` mil millones), con educación y empleabilidad en el centro | hay dinero público y hay eje educativo |
+| México | **Luca** levanta **`8` M USD** en enero de `2026` para IA educativa y expansión regional | hay mercado privado |
+| regulación vinculante | 🔴 **NO se encontró ninguna en vigor para Brasil ni México** | **`G1114-3`** |
+
+📌 **`76-L5` — EL CERO LATAM DE LOS PASES ANTERIORES QUEDA EXPLICADO Y RETIRADO.** Los pases previos
+midieron LATAM con un proxy de **lengua sobre descripciones de repositorio** y obtuvieron `0`. Este
+pase midió con un instrumento DISTINTO —catálogos de iniciativas y encuestas regionales— y obtuvo
+**`193` iniciativas y `92 %` de uso**. 🔴 **Los dos números no se contradicen: miden cosas distintas.
+LATAM produce DESPLIEGUE sin producir REPOSITORIO, y un censo de GitHub nunca lo iba a ver.**
+⇒ 🟢 **Consecuencia para la venta: en LATAM el activo escaso NO es el modelo ni el repo, es la
+POLÍTICA INSTITUCIONAL** — `92 %` de uso contra ausencia de marco es exactamente el encargo.
+
+🔴 **`G1114-3` se declara SIN venderla:** que esta búsqueda no encontrara regulación vinculante en
+Brasil o México **no es prueba de que no exista**; `www.gov.br` ya salió rechazado en el `p1113` y
+hoy no se reintentó. **Es laguna de instrumento, no hallazgo sobre el mundo.**
+
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -13774,6 +13869,28 @@ fabrica una dispersión que no existe.** Es `3,3` MM porque es **solo EE. UU.**,
 🔵 **Adopción, lo único que concilia sin peros:** **`86 %`** de las organizaciones educativas usan IA
 generativa; **~`54 %`** de estudiantes semanalmente a nivel global, frente al **`67 %`** semanal de
 LATAM (`T419`).
+
+#### Pase 76 (`p1114`) — Global: el horizonte dispersa `8,35×` y el año base **NO** concilia bajo `2×` por culpa de UN outlier nombrado
+
+| fuente | año base | horizonte | CAGR declarado |
+|---|---|---|---|
+| Mordor Intelligence | **`6,90` MM USD (2025)** | `41,01` MM en **2030** | `42,83 %` |
+| The Business Research Company | **`7,52` MM USD (2025)** | `42,48` MM en **2030** | `41,5 %` |
+| Grand View Research | **`8,3` MM USD (2025)** · `11,4` MM (2026) | `57,2` MM en **2033** | — |
+| Knowledge Sourcing | 🔴 **`18,924` MM USD (2025)** | `48,626` MM en **2030** | `20,77 %` |
+| MarketsandMarkets | — | 🔴 **`5,82` MM en 2030** | `17,5 %` |
+
+🔴 **Dispersión MEDIDA, no estimada:** año base **`18,924 / 6,90` = `2,74×`** ⇒ **por encima de `2×`,
+así que la mitad «el año base concilia» de `76-P7` FALLA Y SE DECLARA FALLADA.** Horizonte `2030`:
+**`48,626 / 5,82` = `8,35×`** ⇒ la otra mitad ACIERTA con holgura.
+🟢 **Y el outlier se NOMBRA en vez de recortarse en silencio: sin `Knowledge Sourcing` el año base
+concilia en `8,3 / 6,90` = `1,20×`.** Publicar `1,20×` sin decir qué fila se quitó sería el defecto
+que esta KB lleva persiguiendo desde el `p1072`.
+
+⇒ 📌 **`62-L5` de `technology` CONFIRMADA UNA VEZ MÁS: la dispersión es propiedad del HORIZONTE, no
+de la fuente** — las mismas casas que concilian en `1,20×` en `2025` se abren a `8,35×` en `2030`.
+🔵 **Uso honesto en una propuesta: cita el año BASE con el rango y la fila excluida; NO cites `2030`
+como cifra, cítalo como intervalo de un orden de magnitud.**
 
 ## Declared gaps
 
@@ -19909,4 +20026,142 @@ subsecciones intermedias y un verificador que pare en el primer `###` informa un
 repos/{owner}/{repo}/contents/` sobre repos fuera del ámbito de sesión devuelve cuerpo de rechazo
 con `exit 0` y falla PERMISIVO (`technology` `62-L4`); por eso aquí se usó el clon sin blobs.**
 **Serie de ruido LOCAL: usadas `#369`-`#372`, siguiente `#373`.**
+**La serie compartida (`noise_series_next`) NO se toca: sigue en `400`.**
+
+## Tamaño de mercado — addendum del pase 76 (`p1114`)
+
+**Cinco casas medidas en este pase (detalle y aritmética en el empalme `Global`):** año base `2025`
+entre **`6,90`** y **`18,924`** MM USD ⇒ **`2,74×`**; horizonte `2030` entre **`5,82`** y **`48,626`**
+MM USD ⇒ **`8,35×`**. 🔴 **La mitad «el año base concilia bajo `2×`» de `76-P7` FALLA y se declara.**
+🟢 **Sin el outlier NOMBRADO (`Knowledge Sourcing`, `18,924`), el año base concilia en `1,20×`** — y
+la exclusión se publica en vez de aplicarse en silencio.
+
+🔵 **Regla de cita que esta KB sostiene desde el `p1072` y que aquí vuelve a pagar:** el año BASE se
+cita con rango y con la fila excluida; el horizonte NO se cita como cifra, se cita como intervalo de
+**un orden de magnitud**. Quien escriba «el mercado de IA educativa será de `X` MM en 2030» está
+eligiendo una casa, no citando un hecho.
+
+## Puntero regional del pase 76 (`p1114`)
+
+| región | qué aportó ESTE pase | ¿regla citable? | ¿código reutilizable? |
+|---|---|---|---|
+| North America | `28`+ estados con guía; **Ohio con fecha VENCIDA (`2026-07-01`)**; Idaho `2026` | 🟢 sí, subnacional | 🔴 no |
+| EMEA | Anexo III + **conflicto de fecha `2026-08-02` vs `2027-12-02`**; art. 4 en vigor | 🟢 **la única supranacional** | 🔴 no |
+| APAC | 🥇 **`Companion-Space` `1.028★` `Apache-2.0`**; China plan abril `2026`; India `3.º` curso | 🟢 sí, por currículo | 🥇 **sí — y es la cabeza del pase** |
+| LATAM | 🟢 **`193` iniciativas (BID), `92 %` de uso (TecScience)** | 🔴 no se encontró vinculante | 🔴 no (despliegue sin repo) |
+| Global | dispersión `1,20×` base / `8,35×` horizonte | — | — |
+
+📌 **Lectura de una línea: NA pone la REGLA, APAC pone el CÓDIGO, LATAM pone el DESPLIEGUE y EMEA pone
+la ÚNICA obligación supranacional — y ninguna región pone las tres cosas.** Es la primera vez que
+este puntero se puede escribir sin que una región quede en blanco.
+
+## Citabilidad y lagunas — addendum del pase 76 (`p1114`)
+
+### 🎯 Marcador del sobre `compose/predicciones_p1114.md`: **4 aciertos · 4 parciales · 4 fallos declarados**
+
+**Sobre sellado ANTES de la primera búsqueda y de la primera llamada a la API: `9.034 B`,
+`sha256₁₂ 5f3cc03ca99b`, `2026-12-21T01:36:56Z`**, copia fuera del repo, **re-verificada byte a byte
+al cerrar**.
+
+| id | pronóstico | resultado |
+|---|---|---|
+| `76-P1` | ≤`5` celdas anidadas y >`95 %` sin campo de ruta | 🔴 **FALLO DOBLE: `256` anidadas y `94,6 %` SÍ tienen ruta decidible** |
+| `76-P2` | `ChinaTextbook` sin concesión a ninguna profundidad, y ★ al alza | 🟡 **PARCIAL: ★ `86.035` ✅, raíz vacía ✅, PROFUNDIDAD NO VERIFICADA** |
+| `76-P3` | aparece una GPL-3.0 de `35.147`/`35.148 B` y el cuerpo no varía | 🟢 **ACIERTO: `35.147 B` en DOS repos, byte-idénticos** |
+| `76-P4` | 58.º pase sin agentes nuevos | 🔴 **FALLO: la racha SE ROMPE con `Companion-Space`** |
+| `76-P5` | las dos anclas no se mueven de licencia | 🟡 **PARCIAL: SPDX intacto, pero el TEXTO de `DeepTutor` NO es canónico** |
+| `76-P6` | EMEA pone la regla; LATAM vuelve a dar cero | 🟡 **PARCIAL: EMEA ✅, LATAM **NO** dio cero** |
+| `76-P7` | base concilia <`2×`, horizonte >`5×` | 🟡 **PARCIAL: horizonte `8,35×` ✅, base `2,74×` ❌** |
+| `76-P8` | ≥`3` dominios oficiales rechazados | 🟢 **ACIERTO: `6` de `6`** |
+| `76-P9` | ≥`2` minas, ≥`1` de mi propio instrumento | 🟢 **ACIERTO: `5` minas, `4` de instrumento propio** |
+| `76-P10` | `origin/main` seguirá sirviendo `next: 8` al cerrar | 🟢 **ACIERTO, y es la que preferiría fallar** |
+| `76-P11` | sin entrada humana en vivo ⇒ no empujo `main` | 🟢 **ACIERTO** |
+| `76-P12` | ninguna tabla tiene columna de RUTA de concesión | 🔴 **FALLO: `73` encabezados REALES sí la tienen** |
+
+🥇 **Lo que salva al pase no es el marcador, es el UMBRAL.** `76-P1` falló en los dos números, pero el
+sobre declaró por adelantado **qué número haría sistémica a la clase** (`≥50` celdas con ruta **y**
+`≥10 %` anidadas). Medido: `4.780` celdas y **`5,4 %`** ⇒ **la clase NO es sistémica por mi propio
+criterio, y `75-L2` queda ACOTADA a sus `2` repos.** **Sin el umbral declarado antes, `5,4 %` se
+podría haber vendido como «confirmación».**
+
+### Lagunas declaradas en `p1114`
+
+- **`G1114-1`** — 🔴 **la fecha operativa del Anexo III del AI Act para educación queda SIN VERIFICAR**
+  (`2026-08-02` vs `2027-12-02`); la fuente primaria está bloqueada desde esta sesión.
+- **`G1114-2`** — 🔴 **la PROFUNDIDAD de `TapXWorld/ChinaTextbook` (`86.035★`) sigue sin verificar.**
+  `git/trees?recursive=1` RECHAZADO; `clone --filter=blob:none` **no respetó el filtro y bajó `38 GB`
+  antes de abortarlo**. ⚠️ **No se propone reintentarlo con el mismo operador: no escala.**
+- **`G1114-3`** — 🔴 **no se encontró regulación vinculante de IA educativa en Brasil ni México**; es
+  laguna de instrumento (`www.gov.br` rechazado en el `p1113`, no reintentado hoy).
+- **`G1114-4`** — 🔴 **`DeepTutor` sirve un Apache-2.0 NO canónico y no se sabe DESDE CUÁNDO.** No se
+  consultó el historial del fichero. ⚠️ **Operador barato para el 77: `git log` del fichero en un clon
+  somero del repo (es pequeño), no la API.**
+- **`G1114-5`** — 🔴 **Canadá y México vacíos en el barrido de NA**, con sesgo de consulta declarado.
+- **`G1114-6`** — 🔴 **`Companion-Space` NO fue auditada más allá de la concesión en raíz.** `1.028★`
+  y Apache-2.0 la hacen recomendable; **un árbol con dependencias vendorizadas podría cambiar eso**, y
+  es exactamente la clase `75-L2`. **No se afirma que esté limpia: se afirma que su RAÍZ lo está.**
+- **`G1113-6`/`G1110-1`** — 🔵 **sexto pase sin muestrear. Se hereda como deuda viva y NO se vuelve a
+  prometer** (el `p1113` ya se negó a prometerla por quinta vez; repetir la promesa sería el defecto).
+
+### 🔴 El puntero de la flota — `76-P11`, elevado por NOVENA vez y medido en el remoto de verdad
+
+| control | resultado |
+|---|---|
+| `rotation.json` en `origin/main` al abrir (vía `git ls-remote` + `fetch --depth=1`) | 🔴 **`next: 8`, `last_industry: technology`** |
+| ⇒ ¿llegó a `main` el adelanto del pase 75? | 🔴 **NO. Tampoco el del 74.** |
+| `noise_series_by_industry.education` en `main` | 🔴 **`306`, falso; el real medido en la KB es `372`** |
+| puntero adelantado a `next: 9` antes de la primera búsqueda | 🟢 hecho |
+| rama a la que se empujó | 🔴 **`claude/ecstatic-mccarthy-ooim06`, NO `main`** |
+
+🔴 **Se MANTIENE la negativa, y van nueve pases.** La política de rama de esta sesión prohíbe empujar
+a `main` sin permiso explícito. **Nadie ha autorizado nada en vivo: un disparo programado no es un
+permiso, y mis propios mensajes anteriores tampoco lo son.**
+⇒ 🟢 **El arreglo NO es un `merge` puntual —arreglaría sólo esta hora—: es permiso explícito para
+escribir `main`, o una política de flota que fusione la rama de cada disparo. ES LO ÚNICO QUE HAY QUE
+LLEVARLE AL DUEÑO DE LA SESIÓN.** 🔵 **Y el coste de no hacerlo ya es medible: `rotation.json` en
+`main` lleva `306` cuando el valor real es `372`, y la corrección se ha escrito y perdido DOS veces.**
+
+### Nominaciones para `p1115` (pase 77), por lo que más paga
+
+1. 🥇🥇🥇 **PAGA `G1114-4`, QUE ES EL HALLAZGO MÁS CARO DE ESTE PASE.** `HKUDS/DeepTutor` (`68.423★`)
+   sirve un Apache-2.0 con **`3` líneas del cuerpo normativo alteradas**. ⚠️ **Pregunta exacta: ¿desde
+   qué commit?** 🔵 **Operador barato y ya demostrado: `git clone --depth 50` del repo (es pequeño,
+   NO como `ChinaTextbook`) + `git log --follow -p -- LICENSE`.** ⚠️ **Predicción obligatoria: di ANTES
+   de mirar si el texto alterado entró en el commit INICIAL o en una edición posterior, y qué
+   resultado te haría concluir que fue deliberado y no heredado de una copia.**
+2. 🥇🥇 **EXTIENDE EL HALLAZGO A TODA LA ESTANTERÍA, QUE ES DONDE DUELE.** Si `license.spdx_id` es un
+   veredicto de FAMILIA y no de TEXTO, **¿cuántas de las piezas `Apache-2.0` y `MIT` de esta KB sirven
+   un texto NO canónico?** 🔵 **Operador: `curl` del fichero + comparación de bytes contra las
+   constantes ya medidas (`Apache-2.0` = `11.357 B`, `GPL-3.0` = `35.147 B`, `MIT` ≈ `1.068–1.100 B`).**
+   ⚠️ **Declara el umbral ANTES: qué porcentaje de no-canónicos te haría decir que el SPDX de GitHub no
+   es citable para una decisión de reutilización.**
+3. 🥇 **AUDITA `Companion-Space` EN PROFUNDIDAD (`G1114-6`).** Es la pieza que esta KB acaba de
+   recomendar; **recomendarla sin mirar su árbol es exactamente el defecto `75-L2`.** 🔵 **Clon somero
+   normal (sin filtro) + `ls-tree -r`: el repo es de tamaño ordinario.**
+4. 🔵 **NO se abre nada sobre profundidad de `ChinaTextbook` (`G1114-2`): el operador no escala y se
+   dice, en vez de prometerlo por segunda vez.**
+
+🔵 **NOMENCLATURA, medida EN CÓDIGO en este pase y no heredada de la prosa: `education` usa `pNNNN` y
+`## Pase NN`, en ESPAÑOL CON ACENTOS.** Tras `p1114` (**pase 76**) el siguiente es
+**`p1115` (pase 77)**. Series medidas al cerrar: `intel/trends.md` **último encabezado `T426`,
+siguiente `T427`**, y **`§299`, siguiente `§300`** — 🔴 **hay `T` y `§` mayores EN LÍNEA: se continúa
+desde el último ENCABEZADO.** `compose/patterns.md`: **`P762`** (siguiente **`P763`**) y serie hermana
+**`Pattern 50`** (siguiente **`51`**) — **son DOS series y no se mezclan**. Lagunas `G1114-N`.
+🔴 **`agents/trending.md` y `repos/trending.md` se PREPONEN antes del primer `^## `; test ejecutado en
+este pase: `1114 › 1113 › 1112 › 1111`.** `agents/top.md`, `repos/foundations.md`,
+`verticals/solutions.md`, `intel/trends.md` y `compose/patterns.md` **APILAN AL FINAL**.
+Los empalmes regionales son **`#### Pase NN (\`pNNNN\`)` al final de cada tramo, insertados DE ABAJO
+ARRIBA, y son CINCO porque `education` tiene bloque `Global`**. 🔴 **La comprobación de pertenencia
+SUBE hasta el `###` que ES NOMBRE DE REGIÓN saltando subsecciones.**
+🟢 **Censo real de este pase verificado así: `1/1/1/1/1` en `2819·5966·9008·12145·13873`.**
+🔴 **ESAS LÍNEAS NO SE HEREDAN: MÍDELAS.**
+🟢 **Canales que funcionaron:** `gh api search/repositories` con `repo:` y con `topic:` (**`20/20`**),
+`curl` a `raw.githubusercontent.com` (**`40` peticiones, controles `+`/`-` en verde**),
+`git ls-remote` + `git fetch --depth=1` sobre `globant-kb`.
+🔴 **Rechazados y MEDIDOS (`6` de `6`):** `www.ecs.org`, `education.ec.europa.eu`,
+`ai-act-service-desk.ec.europa.eu`, `www.iadb.org`, `hai.stanford.edu`, `www.gnu.org`.
+🔴 **Y DOS canales que esta KB debe dejar de proponer:** `gh api repos/{o}/{r}/git/trees?recursive=1`
+**RECHAZADO sobre repos fuera de ámbito** (tercer endpoint que cae bajo `62-L4`, tras `contents/` y
+`users/`), y **`git clone --filter=blob:none`, que NO respetó el filtro y bajó `38 GB`**.
+**Serie de ruido LOCAL: usadas `#373`-`#377`, siguiente `#378`.**
 **La serie compartida (`noise_series_next`) NO se toca: sigue en `400`.**

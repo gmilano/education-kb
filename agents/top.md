@@ -5187,3 +5187,82 @@ en el catálogo que el clasificador de la API casa, así que un repo CC bien lic
 `HKUDS/DeepTutor` **`68.414★`** `Apache-2.0` (`push 2026-12-20`), `CAHLR/OATutor` **`293★`** `MIT`
 (`push 2026-12-20`). **Ambas siguen siendo los motores recomendables, y siguen sin ser de educación
 el primero.**
+
+## Pase 76 (`p1114`, 2026-12-21) — 🥇🥇🥇 SE ROMPE LA RACHA DE 57 PASES SIN AGENTES NUEVOS, Y EL ANCLA DE `68.423★` RESULTA SERVIR UN APACHE-2.0 QUE NO ES EL APACHE-2.0
+
+🔴 **Dos hallazgos de este pase van en contra de lo que yo mismo sellé antes de buscar, y los dos se
+declaran como fallos míos, no como descubrimientos afortunados.**
+
+### 🥇 1. El agente que rompe la racha
+
+**`Johnson-Durui/Companion-Space`** — `1.028★`, **`Apache-2.0` LEÍDA EN BYTES** (`main/LICENSE`,
+`11.357 B`, HTTP `200`), creado `2026-08-18`, empujado `2026-12-13`, origen **APAC** (descripción en
+chino e inglés). Tutor **local-first**: RAG sobre el material propio del docente, repaso espaciado
+**FSRS**, `19` tutores, demo sin clave de API, `ollama` + `fastapi` + `react`.
+
+🟢 **Por qué SÍ pasa el listón de esta KB cuando 57 pases de candidatos no pasaron:** concesión
+permisiva **leída en el fichero** (no inferida del badge), auto-alojable, sin dependencia de
+proveedor, y resuelve la pieza que esta KB lleva pidiendo desde el `p1090` —**ingesta del material
+del propio centro**— en vez de ser otro envoltorio de un modelo remoto.
+🔴 **`G1114-6`: su ÁRBOL no se auditó. Se afirma que su RAÍZ está limpia, NO que la pieza lo esté.**
+**Recomendarla sin mirar dependencias vendorizadas sería justo el defecto `75-L2`.**
+
+### 🔴 2. El ancla de `68.423★` no sirve el Apache-2.0 canónico
+
+| fichero | bytes | palabras | `sha256₁₂` | SPDX que declara GitHub |
+|---|---|---|---|---|
+| `Companion-Space` `main/LICENSE` | **`11.357`** | `1.581` | `0ffddef9e48f` | `Apache-2.0` |
+| `HKUDS/DeepTutor` `main/LICENSE` | **`11.408`** | `1.592` | `1b0a7e619445` | `Apache-2.0` |
+
+**`3` líneas del CUERPO NORMATIVO difieren palabra por palabra** (más `1` *hunk* en el apéndice y una
+línea en blanco inicial; `19` líneas divergentes en `5` *hunks* en total):
+
+| § | canónica dice | `DeepTutor` dice |
+|---|---|---|
+| Definiciones | `submitted to Licensor for inclusion` | `submitted to **the** Licensor for inclusion` |
+| Definiciones | `received by Licensor and` | `received by **the** Licensor and` |
+| Redistribución | `excluding **those** notices that do not` | `excluding **any** notices that do not` |
+
+⇒ 📌 **`76-L4` — `license.spdx_id` ES UN VEREDICTO DE FAMILIA, NO DE TEXTO.** GitHub clasifica como
+`Apache-2.0` un fichero cuyo cuerpo normativo NO coincide con el canónico. **Esta KB lleva muchos
+pases publicando `Apache-2.0` para `DeepTutor` y la etiqueta nunca fue falsa — simplemente no decía
+lo que la KB creía que decía.**
+🔵 **Lo que NO se afirma, y se dice explícitamente:** los tres cambios son de carácter **editorial**
+(`the` ×2, `any`/`those` ×1) y **esta KB NO afirma que tengan efecto jurídico alguno.** Eso es
+cuestión de asesoría legal, no de un censo. **Lo que sí se afirma es lo medible: el texto no es el
+canónico, y quien necesite los términos exactos tiene que leer el fichero, no el badge.**
+🔴 **`G1114-4`: no se sabe DESDE CUÁNDO.** No se consultó el historial. **Nominación `#1` del `p1115`.**
+
+### Censo agéntico de este pase — `16` piezas, concesión por canal declarado
+
+🔴 **Columna «concesión» con su PROCEDENCIA, que es la lección del pase: `LEÍDA` = bytes del fichero
+descargado; `API` = `license.spdx_id` de GitHub, que acaba de demostrarse veredicto de FAMILIA.**
+
+| agente | repo | ★ | concesión | procedencia | empujado | región | nota |
+|---|---|---|---|---|---|---|---|
+| **Companion-Space** | https://github.com/Johnson-Durui/Companion-Space | **1.028** | **Apache-2.0** | 🟢 **LEÍDA** (`11.357 B`) | 2026-12-13 | APAC | 🥇 **rompe la racha**; local-first, RAG, FSRS |
+| **DeepTutor** | https://github.com/HKUDS/DeepTutor | **68.423** | `Apache-2.0` **NO canónica** | 🟢 **LEÍDA** (`11.408 B`) | 2026-12-20 | APAC | 🔴 `3` líneas normativas alteradas |
+| **Study-Mate** | https://github.com/Miaotofu01/Study-Mate | 1.693 | MIT | 🔵 API | 2026-12-16 | APAC | compañero de estudio |
+| **education-agent-skills** | https://github.com/GarethManning/education-agent-skills | 1.170 | `NOASSERTION` → **CC-BY-SA-4.0** | 🟢 LEÍDA en `p1113` | 2026-12-05 | EMEA | licencia de CONTENIDO, no de código |
+| **Companion de examen** (`universal-examprep-skill`) | https://github.com/ZeKaiNie/universal-examprep-skill | 699 | MIT | 🔵 API | 2026-12-04 | APAC | preparación de exámenes |
+| **whiteboard-ai-tutor** | https://github.com/molly554/whiteboard-ai-tutor | 640 | MIT | 🔵 API | 2026-12-18 | APAC | pizarra tutorizada |
+| **anki-mcp-server** | https://github.com/ankimcp/anki-mcp-server | 620 | MIT | 🔵 API | 2026-12-18 | Global | MCP sobre Anki: repaso espaciado |
+| **ai-study-agent** (Lynote) | https://github.com/lynote-ai/ai-study-agent | 514 | MIT | 🔵 API | 2026-12-18 | APAC | permisos dirigidos por tabla |
+| **teacher-to-skills** | https://github.com/JuneYaooo/teacher-to-skills | 503 | Apache-2.0 | 🔵 API | 2026-11-07 | APAC | convierte material docente en *skills* |
+| **ari** | https://github.com/nichochar/ari | 431 | MIT | 🔵 API | 2026-11-20 | North America | asistente de aprendizaje |
+| **freelingo** | https://github.com/artcc/freelingo | 387 | **AGPL-3.0** | 🔵 API | 2026-12-20 | EMEA | 🔴 copyleft de red: NO para SaaS cerrado |
+| **BloomTutor** | https://github.com/Li-Evan/BloomTutor | 383 | MIT | 🔵 API | 2026-12-02 | APAC | taxonomía de Bloom; ya en la KB (`324★`→`383★`) |
+| **OATutor** | https://github.com/CAHLR/OATutor | 293 | MIT | 🟢 LEÍDA en `p927` | 2026-12-20 | North America | ITS con BKT; ancla estable |
+| **llamatutor** | https://github.com/Nutlope/llamatutor | 2.056 | 🔴 **SIN CONCESIÓN** | 🔵 API (`NULL`) | 2026-10-23 | North America | 🔴 no reutilizable |
+| **edu-rag** | https://github.com/EasyRoc/edu-rag | 77 | 🔴 **SIN CONCESIÓN en raíz** | 🟢 **LEÍDA** (`4` nombres `404`) | 2026-12-05 | APAC | K-12 chino; `README.md` `200` como control |
+| **sage** | https://github.com/kruthvik/sage | 6 | MIT | 🟢 **LEÍDA** (`1.074 B`) | 2026-12-20 | North America | alfa; **se publica por honestidad del censo, NO se recomienda a `6★`** |
+
+🟢 **`16` filas, `16` repos reales, `0` filas de ejemplo, `0` cabeceras como dato.** `6` concesiones
+**leídas en bytes**, `9` por API **declaradas como tales**, y `1` heredada de un pase anterior con su
+pase citado.
+🔴 **`TapXWorld/ChinaTextbook` (`86.035★`) NO entra en esta tabla**: su raíz está vacía (`8` nombres,
+`404`, con `README.md` `200` de control) y **su profundidad no se pudo verificar** — `G1114-2`.
+**Un repo sin concesión verificable no es un agente del censo: es una laguna con estrellas.**
+
+🟢 **Anclas re-medidas sin que se muevan:** `HKUDS/DeepTutor` **`68.423★`** (`≥68.414` del `p1113`),
+`CAHLR/OATutor` **`293★`** `MIT`. **`76-P5` acierta en el SPDX y falla en lo que no predijo: el texto.**

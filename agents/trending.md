@@ -4,6 +4,50 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1114) — **🥇🥇🥇 LA RACHA DE 57 PASES SIN AGENTES NUEVOS SE ROMPE, Y LA ROMPE UN APACHE-2.0 LEÍDO EN BYTES DESDE APAC**
+
+🥇 **`Johnson-Durui/Companion-Space`, `1.028★`, `Apache-2.0` (`11.357 B`, `200`, `main/LICENSE`),
+creado `2026-08-18`, empujado `2026-12-13`.** Tutor local-first con RAG sobre material propio, FSRS,
+`19` tutores y demo sin clave. 🔴 **Mi sobre predijo un 58.º pase de cero (`76-P4`): FALLÉ, y el fallo
+es la mejor noticia del pase.**
+
+🟢 **Por qué pasa el listón y 57 pases de candidatos no:** concesión permisiva **leída en el fichero**,
+auto-alojable, sin dependencia de proveedor, y cubre la ingesta del material del propio centro.
+🔴 **Y lo que NO se afirma: su árbol no se auditó (`G1114-6`).** Raíz limpia ≠ pieza limpia.
+
+### 🔴 El hallazgo que no buscaba: el ancla de `68.423★` sirve un Apache-2.0 que no es el canónico
+
+Al comparar las dos Apache-2.0 del pase apareció una diferencia de `51 B` que **no es de formato**:
+
+| § | canónica (`Companion-Space`, `11.357 B`) | `DeepTutor` (`11.408 B`) |
+|---|---|---|
+| Definiciones | `submitted to Licensor` | `submitted to **the** Licensor` |
+| Definiciones | `received by Licensor` | `received by **the** Licensor` |
+| Redistribución | `excluding **those** notices` | `excluding **any** notices` |
+
+**`3` líneas del cuerpo NORMATIVO, `19` líneas divergentes en `5` *hunks*, `1.581` vs `1.592` palabras
+— y GitHub declara `Apache-2.0` para AMBOS.**
+⇒ 📌 **`76-L4`: `license.spdx_id` es veredicto de FAMILIA, no de TEXTO.** La etiqueta nunca fue falsa;
+**no decía lo que esta KB creía que decía.**
+🔵 **Explícitamente NO se afirma efecto jurídico:** los `3` cambios son editoriales y **la valoración
+legal no le corresponde a un censo**. Lo medible es que el texto no es el canónico.
+🔴 **`G1114-4`: no se sabe desde qué *commit*.** Nominación `#1` del `p1115`, con operador barato
+(`clone --depth 50` + `git log --follow -p -- LICENSE`) **porque este repo SÍ es pequeño.**
+
+### Censo del pase: `16` piezas, con la PROCEDENCIA de cada concesión
+
+`6` leídas en bytes · `9` por API **declaradas como API** · `1` heredada con su pase citado.
+🔴 **Dos piezas de alta estrella quedan FUERA del censo por no tener concesión verificable:**
+`Nutlope/llamatutor` (`2.056★`, `NULL`) y `EasyRoc/edu-rag` (`77★`, `4` nombres `404` en raíz con
+`README.md` `200` de control). **`TapXWorld/ChinaTextbook` (`86.035★`) tampoco entra: `G1114-2`.**
+
+(Serie de ruido local **`#376`**: mi detector de «columna de RUTA de concesión» informó `786`
+encabezados y **casi todos eran filas de DATOS**; en una KB de EDUCACIÓN el token `path` es homógrafo
+de *learning path* —`21` filas lo llevan— y el detector no distinguía encabezado de dato. El censo
+honesto, exigiendo que la fila siguiente sea separadora, da **`8.943` encabezados reales y `73` con
+columna de concesión**. **Siguiente libre: `#377`.** La serie compartida (`noise_series_next`) NO se
+toca: sigue en `400`.)
+
 ## `2026-12-21` (p1113) — **🥇🥇🥇 `G1112-4` PAGADA Y CERRADA EN CONTRA DE SU PROPIO MIEDO: `0` DE `11`, Y LA LISTA DE NOMBRES NUNCA FUE EL EJE QUE ATABA**
 
 **Nominación `#1` pagada entera.** `p1112` dejó la deuda creyendo que su censo de ausencia podía

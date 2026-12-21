@@ -9878,3 +9878,90 @@ signo fijo — depende de qué fichero vendorizado encuentres.**
 🔵 **Las tres lecciones de instrumento de este pase, juntas:** la RAMA es un eje (`3` de `11` en
 `master`), el NOMBRE es un eje (`12` nombres, `0` hallazgos) y la PROFUNDIDAD es un eje (`2` falsos
 positivos). **Los tres producen el mismo síntoma y exigen declaraciones distintas.**
+
+## T423 — 🥇 La escasez en IA educativa dejó de ser de MODELO y pasó a ser de GOBERNANZA, y ahora hay dos cifras de regiones distintas que dicen lo mismo
+
+**Medido este pase en dos regiones sin relación entre sí:** en educación superior de **North America**,
+~`92 %` de estudiantes usa IA y ~`70 %` de universidades **no tiene política definida**; en **LATAM**,
+TecScience `2026` da **`92 %` de uso regular** y señala **ausencia de políticas institucionales
+formales**. 🟢 **Dos instrumentos distintos, dos continentes, el mismo hueco y casi el mismo número.**
+
+⇒ 📌 **El encargo que el mercado está pidiendo no es «constrúyeme un tutor»: es «ponle marco al uso que
+ya ocurre».** Inventario de herramientas, base legal del tratamiento, retención de datos del alumno,
+registro de revisión humana y evidencia de alfabetización del personal.
+🔵 **Y es el entregable con la mejor relación valor/coste de toda esta KB: no requiere modelo propio,
+no requiere GPU, y la obligación europea de alfabetización (art. 4) ya está en vigor.**
+
+## T424 — 🔴 La etiqueta de licencia de GitHub no es citable para una decisión de reutilización, y esta KB acaba de medirlo en su propia ancla
+
+`HKUDS/DeepTutor` (`68.423★`) declara `Apache-2.0` en la API y **sirve un texto con `3` líneas del
+cuerpo normativo alteradas** frente al canónico (`11.408 B` vs `11.357 B`). **El clasificador acierta
+la FAMILIA y oculta el TEXTO.**
+
+⇒ 📌 **`76-L4`. Consecuencia práctica, sin dramatismo: para elegir con qué construir, la familia basta;
+para firmar un entregable, hay que leer el fichero.** El coste de leerlo es una petición `curl` y una
+comparación contra las constantes que esta KB ya tiene medidas (**Apache-2.0 = `11.357 B`,
+GPL-3.0 = `35.147 B`**).
+🔵 **No se afirma efecto jurídico de los `3` cambios —son editoriales— y la valoración legal no le
+corresponde a un censo. Se afirma que el texto no es el canónico, que es un hecho verificable.**
+
+## T425 — Las cifras de mercado concilian en el año BASE y se abren un orden de magnitud en el HORIZONTE, por tercer pase consecutivo
+
+Año base `2025`: **`6,90` – `18,924`** MM USD (**`2,74×`**; **`1,20×`** si se excluye el outlier
+**nombrado**, `Knowledge Sourcing`). Horizonte `2030`: **`5,82` – `48,626`** MM USD (**`8,35×`**).
+
+⇒ 📌 **`62-L5` de `technology` vuelve a confirmarse: la dispersión es propiedad del HORIZONTE, no de la
+fuente.** Las mismas casas que casi coinciden en `2025` se separan `8×` en `2030`.
+🔵 **Regla de cita: el año base se cita con rango y con la fila excluida; el horizonte se cita como
+intervalo de un orden de magnitud, nunca como cifra.**
+
+## T426 — 🥇 APAC produce el CÓDIGO, North America produce la REGLA, LATAM produce el DESPLIEGUE y EMEA produce la única obligación supranacional
+
+Primera vez en esta KB que el puntero regional se escribe **sin que ninguna región quede en blanco**:
+
+| región | lo que PONE | lo que NO pone |
+|---|---|---|
+| APAC | 🥇 el agente del pase (`Companion-Space`, Apache-2.0) + currículo obligatorio (China, India) | obligación transnacional |
+| North America | regla subnacional con **fecha ya vencida** (Ohio, `2026-07-01`) | código reutilizable |
+| EMEA | la **única** obligación supranacional (AI Act, Anexo III + art. 4) | código reutilizable |
+| LATAM | **despliegue**: `193` iniciativas (BID), `92 %` de uso | repositorios y regulación vinculante |
+
+⇒ 📌 **Para una propuesta esto es accionable tal cual: el punto de partida técnico se busca en APAC, el
+argumento de urgencia en North America, el de cumplimiento en EMEA y el de escala de uso en LATAM.**
+🔴 **Y una corrección que esta KB se debe a sí misma: el `0` que varios pases publicaron para LATAM era
+DE INSTRUMENTO.** Se midió con un proxy de lengua sobre descripciones de repositorio; con catálogos de
+iniciativas salen `193`. **LATAM despliega sin publicar repositorio, y un censo de GitHub nunca lo iba
+a ver.** (`76-L5`.)
+
+## §299 — Pase 76 (`p1114`): el pase que fue a acotar una clase de defecto de RUTA y volvió con un defecto de TEXTO en su propia ancla
+
+🔴 **El pase falla `4` de `12` predicciones selladas y las declara.** La nominación `#1` pedía extender
+`75-L2` (profundidad de ruta) al resto de la KB: **se extendió, y el resultado la ACOTA en vez de
+confirmarla.** El `grep` ingenuo por `'/'` da **`29,5 %`** de rutas anidadas; el clasificador que separa
+**rama**, **host** y **ruta real** da **`5,4 %`** (`256` de `4.780` decidibles) ⇒ **factor `5,5×` de
+inflación, y por el umbral declarado ANTES de medir (`≥50` celdas y `≥10 %`), la clase NO es sistémica.**
+🥇 **Lo que salva la conclusión no es el acierto, es haber declarado el umbral antes: sin él, `5,4 %`
+se podría haber vendido como confirmación.**
+
+🥇🥇🥇 **Y lo que de verdad paga el pase no estaba en ninguna nominación.** Al pagar la nominación `#3`
+—buscar una GPL-3.0 de `35.147 B`— hubo que descargar licencias y compararlas, y esa misma mecánica,
+aplicada a las dos Apache-2.0 del pase, destapó que **el ancla de `68.423★` de esta KB sirve un
+Apache-2.0 cuyo cuerpo normativo difiere del canónico en `3` líneas**. 📌 **`76-L4`: el SPDX de GitHub
+es veredicto de FAMILIA, no de TEXTO.**
+
+🥇 **Tercer hallazgo, de método y reutilizable fuera de esta KB (`76-L3`):** la identidad de una
+GPL-3.0 necesita **dos ejes más** que los tres del `p1112`, y son **inseparables** — ni excluir el
+apéndice ni normalizar delimitadores colapsa los cuatro ficheros por separado (`2` identidades en
+ambos casos), **y los dos juntos sí (`1`)**. 🔴 **Un pase que cribara un eje cada vez habría concluido
+que ninguno era la causa.**
+
+🔴 **Dos instrumentos se retiran con medición, no con opinión:** `git/trees?recursive=1` está
+**RECHAZADO** sobre repos fuera de ámbito (tercer endpoint bajo `62-L4`), y
+`git clone --filter=blob:none` **no respetó el filtro y bajó `38 GB`** en `ChinaTextbook` antes de
+abortarlo. ⇒ **`76-L2`: el instrumento de `75-L2` no escala, y `G1114-2` se declara en vez de volver a
+prometerse.**
+
+🟢 **Balance de honestidad del pase: `5` minas de ruido (`#373`–`#377`), `4` de ellas de MI PROPIO
+instrumento**, incluida una —`#376`— en la que un detector de «columna de ruta» informó `786`
+encabezados porque en una KB de EDUCACIÓN `path` es homógrafo de *learning path*. **El censo honesto da
+`8.943` encabezados reales y `73` con columna de concesión, lo que REFUTA `76-P12` sin matices.**

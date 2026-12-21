@@ -5202,3 +5202,43 @@ habrían informado como ausencia de fichero. **Dos ejes distintos, el mismo sín
 
 🟢 **Anclas re-verificadas sin movimiento:** `HKUDS/DeepTutor` `68.414★` `Apache-2.0`,
 `CAHLR/OATutor` `293★` `MIT`, ambas con `push` de `2026-12-20`.
+
+## Pase 76 (`p1114`, 2026-12-21) — La estantería fundacional, con la concesión LEÍDA EN BYTES y la constante GPL-3.0 por fin fijada
+
+🔴 **Este pase cambia el criterio de la columna «concesión» de esta estantería, y el cambio es el
+hallazgo: `license.spdx_id` de GitHub es veredicto de FAMILIA, no de TEXTO (`76-L4`).** Por eso abajo
+se publica el **tamaño en bytes y el `sha256₁₂` del fichero descargado**, no sólo el identificador.
+
+| repo | rama medida | fichero | concesión | bytes | `sha256₁₂` | ¿Globant puede construir encima? |
+|---|---|---|---|---|---|---|
+| https://github.com/Johnson-Durui/Companion-Space | `main` | `LICENSE` | **Apache-2.0 CANÓNICA** | **`11.357`** | `0ffddef9e48f` | 🟢 **SÍ — permisiva, es la referencia canónica del pase** |
+| https://github.com/HKUDS/DeepTutor | `main` | `LICENSE` | `Apache-2.0` **NO canónica** | `11.408` | `1b0a7e619445` | 🟡 **sí en familia, pero LEE EL FICHERO: `3` líneas normativas alteradas** |
+| https://github.com/moodle/moodle | `master` | `COPYING.txt` | **GPL-3.0 canónica** | **`35.147`** | `8ceb4b9ee5ad` | 🔴 **copyleft fuerte — extensión sí, SaaS cerrado NO** |
+| https://github.com/ILIAS-eLearning/ILIAS | `release_11` | `LICENSE` | **GPL-3.0 canónica** | **`35.147`** | **`8ceb4b9ee5ad`** | 🔴 copyleft fuerte |
+| https://github.com/Lumieducation/H5P-Nodejs-library | `master` | `LICENSE` | GPL-3.0 (sin salto final) | `35.146` | `c53a65c2fd56` | 🔴 copyleft fuerte |
+| https://github.com/GibbonEdu/core | `v31.0.00` | `LICENSE` | GPL-3.0 (apéndice instanciado) | `35.121` | `93178a43d6d3` | 🔴 copyleft fuerte |
+
+🟢 **`6` filas, `6` repos reales, `6` concesiones LEÍDAS en bytes, `0` inferidas, `0` filas de ejemplo.**
+🥇 **La constante queda fijada: GPL-3.0 canónica = `35.147 B` / `5.644` palabras, confirmada en DOS
+repositorios sin relación entre sí (`ILIAS` y `Moodle`, mismo `sha256`).** Sirve de patrón de
+comparación barato para cualquier pase futuro: **si una GPL-3.0 no mide `35.147 B`, algo la ha tocado,
+y el `diff` dice qué.**
+
+### 🔴 La consecuencia de arquitectura que esta tabla obliga a decir
+
+**Cuatro de las seis piezas fundacionales de educación son copyleft fuerte (GPL-3.0), y las dos
+permisivas son ambas agénticas y ambas de APAC.** ⇒ 📌 **El patrón de composición para un encargo con
+entregable cerrado NO es «partir de Moodle»: es `Moodle`/`ILIAS` **como sistema de registro
+desplegado aparte**, con la capa agentica permisiva (`Companion-Space`, Apache-2.0) hablándole por
+API.** Mezclar GPL-3.0 en el mismo artefacto compilado arrastra el copyleft al entregable.
+🔵 **Esto no es consejo legal; es la lectura directa de la familia de licencia que acabamos de leer en
+bytes, y debe confirmarla asesoría antes de firmar.**
+
+### Lagunas de esta estantería, declaradas
+
+- 🔴 **`Koha-Community/Koha` `main/COPYING` devolvió `404`**: el nombre o la rama cambiaron. **No se
+  publica concesión para Koha en este pase en vez de inferirla del badge.**
+- 🔴 **`chamilo/chamilo-lms` `master/license.txt` mide `1.816 B`**: NO es un texto de licencia
+  completo, es un aviso de cabecera. **Su concesión real NO queda establecida aquí.**
+- 🔴 **`G1114-6`: ninguno de estos árboles se auditó en profundidad.** Las seis filas hablan de la
+  RAÍZ. **`75-L2` sigue sin pagarse sobre esta estantería.**
