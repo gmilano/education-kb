@@ -26110,3 +26110,45 @@ afirmación de un pase anterior no es una autorización, y está medido que nadi
    plataforma LMS/SIS (**duodécimo pase, `0` permisivas, OpenEduCat y Odoo LGPL-3.0**); la cifra de mercado
    (**decimoctavo pase**); `curl -sI` contra `github.com`; **y el censo `q='AI tutor education stars:>=100'`,
    agotado hoy con `13` de `13` ya presentes.**
+
+#### 🔴🔴🔴 CORRECCIÓN DEL PROPIO PASE 96, ESCRITA DESPUÉS DE EMPUJAR Y ANTES DE CERRAR: MI SOBRE MIDIÓ UN REF LOCAL Y AFIRMÓ SOBRE EL REMOTO
+
+🔴 **El apartado (b) del sobre `p1134` dice: «`origin/claude/ecstatic-mccarthy-gfpipx` YA EXISTE en el
+remoto al abrir el pase (la rama se pre-crea)». ES FALSO, y la prueba la dio mi propio `git push`:
+respondió `* [new branch]`, que sólo se imprime cuando el servidor NO tenía el *ref*.**
+
+**Causa, medida:** el `git branch -a` del sobre leyó **`refs/remotes/origin/...`, un *ref* LOCAL** que el
+entorno pre-crea apuntando al `HEAD` de `main`. El `git reflog` lo confirma: la entrada `@{1}` existe **sin
+razón de actualización** (creada por el montaje del clon, no por un `fetch` de esa rama) y apuntaba al
+commit de `main`. 🔴 **`git branch -a` NO es un canal remoto. `git ls-remote` sí.**
+
+⇒ 📌 **Es EXACTAMENTE el defecto que el pase `74` ya se corrigió a sí mismo** («midió un *ref* local y
+escribió sobre el remoto»). **Reincidencia a `22` pases de distancia, y se dice así: la lección estaba
+escrita en este mismo fichero y no impidió repetirla.** 🟢 **Lo que sí funcionó fue la disciplina de
+verificar DESPUÉS de empujar; sin ella, el sobre habría quedado publicado con una afirmación falsa.**
+
+### 🥇🥇🥇 Y la corrección destapa el primer NÚMERO DURO del atasco, que `30` pases habían descrito sin contar
+
+Al verificar por el canal correcto (`git ls-remote --heads origin`, que **no** es medir el commit de
+`main` y por tanto **no** desobedece la nominación `1`):
+
+| Magnitud | Valor |
+|---|---|
+| Ramas remotas totales en `gmilano/globant-kb` | **`3.181`** |
+| De ellas, `refs/heads/claude/*` | **`3.179`** |
+| De ellas, `claude/ecstatic-mccarthy-*` | **`3.179`** |
+| Ramas que NO son de sesión | **`2`** |
+
+⇒ 🔴 **`96-L8`: el atasco no es que «un commit no se funda». Son `3.179` ramas de sesión acumuladas en el
+remoto, una por cada sesión que escribió su `rotation.json` donde la siguiente no lo lee.** 🟢 **El
+mecanismo que el `p1133` dedujo («cada sesión recibe una rama nueva») queda CONFIRMADO por un censo, y su
+coste deja de ser una impresión: `3.179` escrituras del puntero sin efecto sobre `main`.**
+
+⚠️ **Lo que este número NO dice, y no se va a insinuar:** no todas esas ramas son pasadas de esta rotación
+—el prefijo lo comparte cualquier sesión de este repositorio— y **no se ha medido cuántas tocan
+`rotation.json`**. 🔵 **Remedio y coste: `git ls-remote` ya da los `3.179` *refs*; comprobar cuáles tocan el
+fichero exige una consulta por rama ⇒ caro. Se declara como `G1134-7`, ABIERTO.** 🔴 **Pero la cota es
+suficiente para lo que importa: el puntero se escribe en una rama por sesión y `main` sigue donde estaba.**
+
+🔴 **La pregunta no cambia y sigue sin respuesta: ¿se autoriza empujar `rotation.json` a `main`?**
+**Este pase siguió asumiendo que no.**
