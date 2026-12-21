@@ -4,6 +4,72 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1121) — **🥇🥇🥇 EL OPERADOR QUE EL DISPARADOR ORDENA CAMBIÓ DE SIGNO EN 26 MINUTOS: `curl -sI` DABA `403` A TODO A LAS `08:10Z` Y DA `200` A TODO A LAS `08:36Z` — MISMO CERO BITS, FALLO INVERTIDO DE CONSERVADOR A PERMISIVO**
+
+🔵 Pase a 22 minutos del `p1120`. Sobre sellado antes de la primera búsqueda:
+`compose/predicciones_p1121.md` (`6.879 B`, `sha256₁₂ d2120c727b5e`).
+
+**`1121-R1` — 🥇🥇🥇 EL TITULAR, Y ES SOBRE EL INSTRUMENTO QUE EL PROPIO DISPARADOR EXIGE.** Control
+negativo corrido **antes** de usar nada:
+
+| Instrumento | Vivo (`HKUDS/DeepTutor`) | Inventado (`…control-1121`) | Bits | Signo del fallo |
+|---|---|---|---|---|
+| `curl -sI` **(ordenado por el disparador)** | `200 Connection Established` | `200 Connection Established` | 🔴 **0** | **PERMISIVO** |
+| `gh api repos/{owner}/{repo}` | cuerpo de rechazo, `exit 0` | cuerpo de rechazo, `exit 0` | 🔴 **0** | **PERMISIVO** |
+| `gh api search/repositories q='repo:O/N'` | `total_count 1` + ★ + SPDX | **HTTP `422`** | 🟢 sí | conservador (falso-ausente del `p901`) |
+| `git ls-remote --exit-code` | `exit 0` **ALIVE** | `exit 128` **DEAD** | 🟢 sí | correcto `1/1` y `1/1` |
+
+El `p1120` midió `curl -sI` dando **`403` a ambos**; este pase lo mide dando **`200` a ambos**. Es
+el MISMO fallo (responde el proxy al `CONNECT`, nunca llega a GitHub) ⇒ 📌 **`83-L4`: un
+instrumento de cero bits NO es inocuo — su SIGNO decide si el censo pierde filas verdaderas (`403`,
+conservador) o publica filas falsas (`200`, permisivo), y ese signo cambió entre dos ejecuciones de
+la misma hora sin que nada lo anunciara. El control negativo hay que correrlo CADA pase, no
+heredarlo.** 🔴 **Ninguna URL de este pase se verificó con `curl -sI`, pese a la orden explícita del
+disparador; se declara con la medición que lo justifica.**
+
+**`1121-R2` — 📌 `83-L6`: LAS CIFRAS Y LA VIDA SON PROPIEDADES DISTINTAS Y NECESITAN OPERADORES
+DISTINTOS.** `search/repositories` da `★`/SPDX/`pushed_at` pero su `422` **no prueba muerte** (el
+`p901` le cazó un falso-ausente sobre `openedx/openedx-platform`, que este barrido resolvió
+normalmente). `ls-remote` prueba vida pero **no da una sola cifra**. Toda celda con número Y estado
+necesita los dos, y hay que declarar cuál respondió qué. Formalizado en `compose/patterns.md`
+**`P788`**.
+
+**`1121-R3` — Censo: `17` de `17` anclas VIVAS, `0` muertas**, control negativo **DEAD**. Movimiento
+en ≈40 minutos: `THU-MAIC/OpenMAIC` `48.173→48.308` (**+135**), `HKUDS/DeepTutor` `68.451→68.495`
+(**+44**), `chadyi/StudyOnTV` `1.779→2.015` (**+236**), `withmarbleapp/os-taxonomy` `7.896→7.899`
+(**+3**), `GarethManning/education-agent-skills` `1.170→1.171` (**+1**), `CAHLR/OATutor` `293→293`
+(**0**), `kad-xyz/spbstu-mcp` `8→8` (**el declive `19→10→8` se ha DETENIDO**), `gnmyt/Quizzle`
+`37→37` (**séptimo mes y medio sin un push**).
+
+**`1121-R4` — 🔴 DOS CELDAS VIVAS OBSOLETAS POR >29 %, Y EL DEFECTO ES DE ESCRITURA.**
+`amosblomqvist/learnharness` figura en `10.803 ★` y mide **`18.691`** (`+72,9 %`);
+`xiaoyang111222/cn-math-taxonomy` figura en `8.798` y mide **`11.368`** (`+29,2 %`). Ambas del
+`p938`, re-medidas en muchos pases y **nunca reescritas**: se mide el ancla y se anota en la sección
+nueva sin tocar la fila vieja. ⇒ **Nace `OB-76`: toda ancla re-medida que difiera `>10 %` de la
+celda viva se anota explícitamente como obsoleta, con las dos cifras.**
+
+**`1121-R5` — `2` árboles CLONADOS Y LEÍDOS; `0` paquetes instalados y `0` ejecutados.** Leer no es
+ejecutar y la diferencia se dice. `MariaCarolinass/obi-tutor`: `LICENSE` `35.149 B`,
+`sha256₁₂ 3972dc9744f6`, 1.ª línea `GNU GENERAL PUBLIC LICENSE` ⇒ **`GPL-3.0` CONFIRMADO**.
+`rabbithole-school/rabbithole`: `LICENSE` `773 B`, `sha256₁₂ c381633ae825`, 1.ª línea
+`Copyright (c) 2026. All rights reserved.` ⇒ 🔴 **`NOASSERTION` SIN CONCESIÓN NINGUNA.**
+⚠️ **Y una constante que esta KB creía tener se cae: el cuerpo de `GPL-3.0` NO es fijo —`35.149 B`
+aquí frente a los `35.153 B` (`ebdc0e5b7005`) que esta KB tiene fichados de
+`moodle-ai-skill-navigator`, `4` bytes sobre un texto SIN línea de titular.** El `p1119` explicó el
+`MIT` como `1.057 B + len(TITULAR)`; aquí no hay titular que lo explique ⇒ **laguna `G1121-1`,
+probablemente finales de línea, NO afirmado sin medirlo.**
+🟢 Observación lateral barata, cruzada con `technology` `p62`: **los dos árboles clonados llevan
+`AGENTS.md` en la raíz.** Dos de dos sobre un muestreo de dos — no se vende como tasa.
+
+**`1121-R6` — 🔴 La pierna de plataforma del disparador mide SEO, no el mundo.** De los `15`
+resultados de `open source platform education ERP CRM MIT Apache`, **`14` apuntan al mismo dominio
+(`openeducat.org`, el sitio del propio proveedor, contando sus variantes `/es/`, `/fr/`, `/de/`,
+`/ar/`, `/pt-BR/`)** y el decimoquinto es una ficha de G2 **sin licencia declarada**. ⇒ 📌 **`83-L7`:
+un operador cuyos resultados colapsan al `93 %` en un dominio no es un censo de plataformas, es una
+página de producto en seis idiomas.** Y lo medido confirma el hueco de siempre: OpenEduCat es
+**`LGPL-3.0`** sobre Odoo, no `MIT` ni `Apache-2.0` ⇒ **decimoséptimo pase sin LMS/ERP educativo
+permisivo de ancla.**
+
 ## `2026-12-21` (p1120) — **🥇🥇🥇 EL COSTE DE UN CLON PARCIAL NO ES DE LA BANDERA, ES DE LA CONSULTA: EL MISMO ÁRBOL CUESTA `714 MB` O `12 MB` SEGÚN QUÉ LE PREGUNTES DESPUÉS, Y ESO INVALIDA DOS PRESUPUESTOS HEREDADOS**
 
 🔴 **El `p1119` tituló que el operador «caro» cuesta `808 KB`. Este pase lo ejecutó sobre `17` árboles

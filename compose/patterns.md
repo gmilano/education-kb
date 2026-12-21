@@ -11968,3 +11968,106 @@ que repetirlo con el caro; **`56` añade la asimetría que faltaba: no todos los
 sospechosos, y la UNIFORMIDAD es la pista.** `55` pide dimensionar el control como el dato;
 **`56` pide que el control tenga SIGNO CONOCIDO.** Un control negativo prueba que el instrumento no
 inventa; **un control POSITIVO prueba que el instrumento ve — y es el que faltaba.**
+
+## Recetas `P787`–`P790` — añadido `p1121`
+
+### `P787` — Censo de agentes de dominio con tasa de contaminación publicada (el que este pase habría necesitado)
+
+**Problema:** una pierna de búsqueda devuelve filas nuevas y el equipo las cuenta como hallazgos.
+Medido este pase: `51` filas no poseídas de las que `46` no eran del dominio.
+
+**Receta concreta, con los operadores exactos:**
+1. Corre **al menos tres** operadores de distinta familia, no uno: *topic* curado
+   (`topic:ai-tutor`), *topic* amplio (`topic:education`) y texto libre
+   (`ai tutor in:name,description`). Instrumento:
+   `gh api -X GET search/repositories -f q='<OP>' -f sort=stars -f order=desc -f per_page=40`.
+2. Resta lo ya poseído con un `grep -qiF` del *slug* contra la concatenación de los ficheros de
+   contenido vivos — no contra el repo entero, que incluye archivo y *scratchpad*.
+3. 🔴 **Clasifica a mano CADA fila no poseída y publica dos números, no uno: «no poseídas» y
+   «no poseídas QUE SON DEL DOMINIO».** Sin el segundo, el primero es ruido con formato de dato.
+4. Nombra la clase de contaminación de cada pierna (homógrafo, dominio equivocado, suelo de ruido).
+5. Si una pierna da `0`, comprueba si da `0` **porque está limpia**. `0` limpio es un resultado;
+   `0` sucio es un fallo de operador. **No son lo mismo y se confunden por defecto.**
+
+**Criterio de parada:** si tres familias de operador coinciden en `0` del dominio por encima del
+umbral de viabilidad, el plano está saturado **en ese umbral** — y eso se escribe con el umbral
+dentro de la frase, nunca sin él.
+
+### `P788` — Verificación de existencia en dos operadores obligatorios (cifra + vida)
+
+**Problema:** `search/repositories` mide pero su `422` no prueba muerte (falso-ausente del `p901`);
+`ls-remote` prueba vida pero no da cifras; `curl -sI` y `gh api repos/{o}/{r}` tienen **cero bits**
+en esta sesión y **fallan permisivo**.
+
+**Receta:**
+```
+# 1) cifras (★, SPDX, pushed_at) — NO concluye vida
+gh api -X GET search/repositories -f q="repo:$SLUG" \
+  --jq '[.total_count,(.items[0].stargazers_count//"-"),(.items[0].license.spdx_id//"NONE"),(.items[0].pushed_at//"-")]|@tsv'
+# 2) vida — NO da cifras
+git ls-remote --exit-code "https://github.com/$SLUG" HEAD >/dev/null 2>&1 && echo ALIVE || echo DEAD
+# 3) control negativo, cada pase, en los dos operadores
+SLUG=gmilano/repo-inventado-control-<pase>   # debe dar 422 y DEAD
+```
+🔴 **Nunca uses `[ -n "$x" ]` sobre la salida de `gh api repos/…`: el cuerpo de rechazo es *truthy*
+y sale con `exit 0`.** 🔴 **Nunca uses `curl -sI` para esto: en esta sesión devuelve el `200` del
+`CONNECT` del proxy tanto para lo vivo como para lo inventado.** Y corre el control **cada pase**:
+el signo del fallo de `curl -sI` cambió de `403` (conservador) a `200` (permisivo) en 26 minutos.
+
+### `P789` — Capa de agente permisiva sobre plataforma copyleft, con el *gate* de licencia delante
+
+**Problema:** decimoséptimo pase sin un LMS/ERP educativo permisivo. Toda la capa de plataforma es
+copyleft (`AGPL-3.0`, `GPL-3.0`, `LGPL-3.0`); la capa de agente sí es permisiva.
+
+**Montaje concreto, nombrando los repos:**
+- **Plataforma (NO se forkea, se habla con ella por API):** `openedx/openedx-platform` (`AGPL-3.0`,
+  `8.272 ★`) o Moodle (`GPL-3.0`), o `OpenEduCat` (`LGPL-3.0`, sobre Odoo) si el encargo es ERP/SIS.
+- **Capa de agente, permisiva y por tanto entregable al cliente:** `CAHLR/OATutor` (**`MIT`**,
+  `293 ★`) para *tutoring* con modelo de conocimiento; `molly554/whiteboard-ai-tutor` (**`MIT`**,
+  `641 ★`) para pizarra; `Li-Evan/BloomTutor` (**`MIT`**, `383 ★`) para secuenciación por taxonomía
+  de Bloom; `THU-MAIC/OpenMAIC` (**`MIT`**, `48.308 ★`) como base de agente general.
+- **Frontera:** LTI 1.3 / xAPI entre las dos capas. **Proceso separado, repositorio separado,
+  despliegue separado.** El copyleft se queda del lado de la plataforma.
+- ⛔ **Fuera del montaje, con la razón:** `HKUDS/DeepTutor` (`Apache-2.0`, `68.495 ★`) es técnicamente
+  apto **pero se relicenció desde `AGPL-3.0` en un commit titulado «update»** (`p1119`) — audita el
+  historial antes de comprometerlo contractualmente. `amosblomqvist/learnharness` es `AGPL-3.0`.
+  `Nutlope/llamatutor` **no tiene concesión ninguna** (ausencia probada, `46` ficheros, `0`
+  coincidencias). `rabbithole-school/rabbithole` es **«All rights reserved»** pese a salir
+  `NOASSERTION`.
+
+### `P790` — Argumentar un encargo educativo con adopción, no con tamaño de mercado
+
+**Problema:** la cifra de mercado lleva **ocho pases** sin fuente primaria y dispersa `1,38×` en el
+año base entre cinco firmas comerciales, con el año final elegido libremente por cada una.
+
+**Receta:** construye el caso con cifras que tengan organismo detrás y cítalo por su nombre —
+**OCDE/PISA 2025 (`45,5 %` de estudiantes usan *chatbots* al menos semanalmente)**, UNESCO-IESALC
+(`200` instituciones, `19` países LATAM), Eurydice *Digital education at school in Europe 2026*,
+*OECD Digital Education Outlook 2026*, el BID (`193` iniciativas catalogadas en ALC). Usa la cifra
+de mercado **sólo** si la acompañas de la firma, el año base Y el año final, porque sin los tres no
+es comparable con ninguna otra. ⚠️ Las cifras de adopción de arriba llegaron por **reporte
+secundario** y no se abrieron en primaria: cítalas pidiendo el documento, no la nota de prensa.
+
+## Pattern 57 — «**Un `0` LIMPIO y un `0` SUCIO son resultados opuestos, y el formato los hace idénticos**»
+
+Este pase midió ocho operadores. Tres dieron `0` candidatos no poseídos y cinco dieron entre `4` y
+`18`. La lectura ingenua —y la del pase anterior— es que los que dan `0` están ciegos y los que
+rinden descubren. **Medido al revés: los tres que dan `0` son los únicos cuyas filas pertenecen
+todas al dominio, y los cinco que rinden devuelven tutoriales, CRMs y clones de Udemy.**
+
+El patrón generalizable, que no es sobre GitHub:
+
+> **Un `0` puede significar «no hay nada» o «mi instrumento no ve nada», y además «no hay nada
+> POR ENCIMA DEL UMBRAL». Los tres se escriben igual: `0`. La única forma de distinguirlos es
+> clasificar lo que el instrumento SÍ devuelve: si todo lo que devuelve es del dominio, su `0` es
+> del mundo; si lo que devuelve es basura, su `0` no vale nada — y si el dominio aparece sólo por
+> debajo del umbral, el `0` es del UMBRAL y hay que publicarlo dentro de la frase.**
+
+Corolario que esta KB paga caro cada pase: **el rendimiento de un operador y su precisión se mueven
+en direcciones opuestas**, así que «probé otro operador y salieron cinco más» nunca es, por sí
+solo, evidencia de descubrimiento. Hay que decir cuántos de los cinco eran del dominio. En este
+pase: **`5` de `51`, y ninguno viable.**
+
+Control que convierte el patrón en procedimiento: **incluye siempre una pierna que sepas limpia y
+estrecha** (aquí `tutoring agent in:name,description stars:>50`, que devuelve `6` filas en todo
+GitHub). Si la pierna limpia da `0` y la ancha da mucho, **la ancha está midiendo otra cosa.**

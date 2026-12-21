@@ -10660,3 +10660,116 @@ usó para la MISMA pregunta, **`3` estaban rotos y `2` de los `3` fallaban PERMI
 no fue la revisión: fue **comparar cuatro operadores sobre la misma población y ver un cero UNIFORME**
 (`82-L4`). 🔴 **Y la puerta dio un rojo real al cerrar (`N5`), que destapó que mi propio
 `changed_grant()` fabricaba un cambio en `MIT → DESCONOCIDA → MIT`. Se arregló y se CONSERVA el caso.**
+
+## T470 — 🥇🥇🥇 Cambiar de operador no descubre agentes: sube la contaminación, y el rendimiento aparente ES la tasa de contaminación
+
+`8` piernas de operador sobre el plano del agente educativo, `232` filas, `51` no poseídas,
+**`5` agentes educativos y `0` viables.** Las tres piernas que devuelven `0` no poseídas
+(`topic:ai-tutor`, `topic:ai-tutor stars:>50`, `tutoring agent … stars:>50`) son exactamente las
+tres piernas **limpias**: todas sus filas son agentes educativos de verdad, y todos están ya
+poseídos. Las cinco piernas que «rinden» devuelven *jailbreaks*, CRMs, clones de Udemy, material
+para aprender a programar y tutoriales. ⇒ **El `0` de `topic:ai-tutor` es la lectura HONESTA del
+mundo en la línea de viabilidad, no la ceguera del operador — invierte la lectura del `p1120`
+(`82-L1`).** Un censo que cuente el rendimiento de un cambio de operador como descubrimiento está
+midiendo su propio ruido. **Regla operativa: antes de celebrar filas nuevas, clasifícalas una a una
+y publica la proporción que de verdad pertenece al dominio.**
+
+## T471 — 🥇🥇🥇 La diversidad regional del plano educativo está INVERSAMENTE correlacionada con las estrellas
+
+La cabeza del censo es APAC y ya está poseída (`HKUDS/DeepTutor` `68.495 ★` `Apache-2.0`,
+`THU-MAIC/OpenMAIC` `48.308 ★` `MIT`). El suelo de `1`–`3 ★` contiene, medido este pase, **el único
+agente educativo de origen LATAM que esta KB ha visto en código** (`MariaCarolinass/obi-tutor`,
+tutor de Python para *Ensino Médio* con desafíos de la **OBI** brasileña, descripción en portugués,
+`GPL-3.0`, `2 ★`) y **el único tutor desplegado en un colegio norteamericano real**
+(`rabbithole-school/rabbithole`, K–8 en Honolulu, `1 ★`). ⇒ **Un censo con umbral de viabilidad por
+encima de `~50 ★` es estructuralmente ciego a LATAM y a la NA de aula.** Para una KB cuyo trabajo es
+colocar hallazgos por región, el umbral de estrellas y el objetivo regional están en conflicto
+directo, y hay que declarar cuál gana en cada tabla. ⚠️ **Sin venderlo: `4` de esas `5` filas no son
+adoptables (`GPL-3.0`, `NONE`×2, `All rights reserved`). Valen como inteligencia de demanda, no
+como punto de partida.**
+
+## T472 — 🥇🥇 `NOASSERTION` cubre ya el eje COMPLETO de permisividad: de `CC0-1.0` a «All rights reserved»
+
+Leído byte a byte este pase: `rabbithole-school/rabbithole` sale `NOASSERTION` en la API y su
+`LICENSE` (`773 B`, `sha256₁₂ c381633ae825`) empieza por `Copyright (c) 2026. All rights reserved.`
+Con lo ya medido en esta KB (`PageLM` = licencia propia no comercial; `cn-math-taxonomy` =
+`CC BY-NC 4.0`) y en `technology` `p62` (`Ischca/awesome-agents-md` = `CC0-1.0`, la concesión más
+permisiva que existe), **el indicador apunta ahora a los dos extremos absolutos del eje y al
+centro.** ⇒ **`NOASSERTION` transporta exactamente cero bits sobre adoptabilidad y sólo se resuelve
+abriendo el fichero.** Nótese quién sí informa: `rabbithole` se autodescribe «*Source-available*».
+El que calla no es el autor, es el campo SPDX.
+
+## T473 — 🥇🥇🥇 Un instrumento de cero bits no es inocuo: el operador que el disparador ORDENA cambió de signo en 26 minutos
+
+`curl -sI` devolvió `403` a vivo e inventado por igual a las `08:10Z` (medición del `p1120`) y
+`200 Connection Established` a vivo e inventado por igual a las `08:36Z` (medición de este pase).
+Es el MISMO fallo — la petición nunca llega a GitHub, responde el proxy al `CONNECT` — **pero el
+signo se invirtió: `403` fallaba CONSERVADOR (mata filas verdaderas), `200` falla PERMISIVO
+(certifica filas inventadas).** ⇒ **El signo de un instrumento roto decide si un censo pierde datos
+o publica mentiras, y puede cambiar sin aviso entre dos ejecuciones de la misma hora.** Un control
+negativo no es higiene opcional: es lo único que distingue los dos modos de fallo, y hay que
+correrlo CADA pase, no heredarlo.
+
+## T474 — 🥇🥇 La caducidad de una celda crece con `★ × Δt`, no con `Δt`
+
+Re-medición a 40 minutos del pase anterior: `THU-MAIC/OpenMAIC` **`+135 ★`** y `HKUDS/DeepTutor`
+**`+44 ★`**, mientras `CAHLR/OATutor` (`293 ★`) y `kad-xyz/spbstu-mcp` (`8 ★`) no se movieron **nada**
+y `gnmyt/Quizzle` lleva siete meses y medio sin un *push*. A `48.000 ★` el plano crece a
+~`3 ★`/minuto. ⇒ **Sustituye la formulación de `T77`: no es «cuanto más rápido crece, más yerra la
+cifra transportada», es que el error de una celda es proporcional al producto de su tamaño por el
+tiempo transcurrido.** Consecuencia práctica medida: dos celdas vivas de `agents/top.md` están
+obsoletas por **`+72,9 %`** (`learnharness` `10.803` vs `18.691`) y **`+29,2 %`**
+(`cn-math-taxonomy` `8.798` vs `11.368`), ambas del `p938`, re-medidas muchas veces y nunca
+reescritas — el defecto está en la ESCRITURA, no en la medición. Nace **`OB-76`**: toda ancla
+re-medida que difiera `>10 %` de la celda viva se anota explícitamente como obsoleta, con las dos
+cifras.
+
+## T475 — 🔴 La cifra de mercado de IA educativa sigue NO CITABLE en primaria — OCTAVO pase — y ahora se nombra por qué el horizonte ni siquiera es comparable
+
+Búsqueda extendida contra fuente oficial: **ninguna institución pública (UNESCO, OCDE, Comisión
+Europea) publica una cifra de tamaño de mercado.** Las cinco cifras de 2026 son todas de firmas
+comerciales: Straits Research **`8,24` B USD**, Grand View **`11,4` B**, Precedence **`9,58` B**,
+Market Research Future **`10,26` B**, Research & Markets **`10,6` B** ⇒ **dispersión del año base
+`1,38×`.** Los horizontes: Grand View `57,2` B a **2033**, Straits `98,71` B a **2034**, Precedence
+`136,79` B a **2035**, MRF `207,62` B a **2035** ⇒ las dos que comparten año dispersan `1,52×`.
+⇒ 📌 **El hallazgo no es la dispersión, es que el AÑO FINAL es un parámetro libre que cada firma
+elige: cuatro cifras de horizonte terminan en tres años distintos, de modo que «el horizonte
+dispersa más que el año base» no se puede ni evaluar sin re-basar, y re-basar exige el CAGR, que
+sólo `2` de `5` publican.** Esto afila el `62-L5` de `technology` («la dispersión es propiedad del
+horizonte»): antes de ser propiedad del horizonte, es propiedad de la LIBERTAD DE ELEGIRLO.
+
+## T476 — 🥇 La ADOPCIÓN sí es citable aunque el MERCADO no lo sea, y para vender eso es mejor noticia
+
+El mismo barrido que falla en encontrar una cifra de mercado primaria devuelve cifras de adopción
+con institución detrás: **OCDE/PISA 2025 — `45,5 %` de los estudiantes usan *chatbots* de IA para
+aprender al menos semanalmente**; UNESCO-IESALC sobre `200` instituciones en `19` países de LATAM;
+Eurydice *Digital education at school in Europe 2026*; el *Digital Education Outlook 2026* de la
+OCDE. ⚠️ **Todas llegadas por reporte secundario y NO abiertas en primaria este pase — se declara
+como laguna `G1121-2`, no como verificación.** ⇒ **Regla de venta derivada: argumentar sobre
+adopción medida por organismos públicos, no sobre tamaño de mercado de firma comercial. La primera
+resiste la pregunta «¿de dónde sale ese número?»; la segunda lleva ocho pases sin resistirla.**
+
+## §306 — Balance de método del pase 83
+
+**Sobre de predicciones:** `11` ACIERTOS · `1` PARCIAL · `1` FALLO DECLARADO.
+`83-P1`, `83-P2`, `83-P3` (cero no poseídos de las piernas en prosa, listículos y anclas
+re-nombradas, la prosa no gana al *topic*) — **acierto, y `83-P3` acierta por una razón que no
+preví: la prosa no pierde por rendir menos, pierde por el homógrafo `tutor`/`tutorial`.**
+`83-P4`, `83-P5`, `83-P6` (instrumentos) — **acierto `3` de `3`.** `83-P7`, `83-P8`, `83-P10`,
+`83-P11`, `83-P12` — **acierto.** 🟡 **`83-P9` PARCIAL: APAC pone el código, sí (`68.495` y
+`48.308 ★`), pero la segunda mitad —«Vietnam sigue siendo la única jurisdicción con lista enumerada
+y portal vivo»— NO SE RE-MIDIÓ este pase; ninguna pierna la devolvió y no se sale a buscarla para
+salvar la predicción. Se declara NO COMPROBADA, no confirmada.**
+🔴 **`83-P13` FALLO DECLARADO, y la causa sustituye a la predicción:** dije que a 40 minutos del
+pase anterior `≥8` de `~12` anclas estarían en `±1`; sólo `2` de las `5` comparables lo están, y la
+lección (`T474`) vale más que el acierto que buscaba.
+⛔ **Declarado y NO hecho:** `0` paquetes de terceros instalados o ejecutados (`2` árboles clonados
+y LEÍDOS — leer no es ejecutar); `0` acciones hacia fuera (`0` *issues*, `0` PR, `0` comentarios),
+**y el caso era real otra vez: a `rabbithole-school` le bastaría cambiar una línea para dejar de
+aparecer `NOASSERTION` cuando lo que quiere decir es «Source-available», y Trendshift lleva más de
+veinte pases publicando mal el dueño de `moodle-ai-skill-navigator`. NADIE MIRA ESTA EJECUCIÓN EN
+VIVO ⇒ se declara y no se hace.**
+🔴 **Desviación de política de rama NO repetida:** el `p1120` (y el `technology` `p62`) empujaron
+`rotation.json` a `origin/main` declarándolo desviación. **Este pase NO lo hace**: empuja el
+puntero a la rama autorizada de la sesión y deja constancia de que `main` sigue sin adelantar y de
+que hace falta una decisión explícita del dueño. Véase `intel/market.md`, sección del puntero.

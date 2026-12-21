@@ -5773,3 +5773,73 @@ borra, se MARCA, porque «no hay fichero» no es «no hay licencia» — pero ta
 (`License: MIT`) en su primer commit. Son concesiones DECLARADAS, no cuerpos canónicos, y la puerta
 las clasifica con el sufijo `(1L)` para que nunca se confundan con un texto íntegro** (asertos `B1`,
 `B2`, `B3`).
+
+## Pase 83 (`p1121`, 2026-12-21) — 🥇🥇🥇 EL INSTRUMENTO QUE DA LAS CIFRAS Y EL QUE DA LA VIDA SON DISTINTOS, Y NINGUNO DE LOS DOS BASTA SOLO: `search/repositories` MIDE Y NO DISCRIMINA, `ls-remote` DISCRIMINA Y NO MIDE
+
+🔵 Pase a 22 minutos del `p1120` (ingesta `9fdeb2e`, `08:10:25Z`), que no adelantó el puntero.
+Sobre sellado antes de la primera búsqueda: `compose/predicciones_p1121.md` (`6.879 B`,
+`sha256₁₂ d2120c727b5e`).
+
+### Los cuatro instrumentos, con control negativo, medidos ANTES de usarlos
+
+| Instrumento | Repo VIVO (`HKUDS/DeepTutor`) | Control INVENTADO (`gmilano/repo-inventado-control-1121`) | Bits | Dirección del fallo |
+|---|---|---|---|---|
+| `curl -sI` (**el que ordena el disparador**) | `HTTP/1.1 200 Connection Established` | `HTTP/1.1 200 Connection Established` | 🔴 **0** | **PERMISIVO** — acepta lo inventado |
+| `gh api repos/{owner}/{repo}` | cuerpo de rechazo, **`exit 0`** | cuerpo de rechazo, **`exit 0`** | 🔴 **0** | **PERMISIVO** — `[ -n "$x" ]` da verdadero para ambos |
+| `gh api -X GET search/repositories -f q='repo:O/N'` | `total_count 1` + `★` + SPDX + `pushed_at` | **HTTP `422` Validation Failed** | 🟢 **sí** | conservador, **pero con falso-ausente intermitente documentado (`p901`)** |
+| `git ls-remote --exit-code` | `exit 0` → **ALIVE** | `exit 128` → **DEAD** | 🟢 **sí** | correcto `1/1` y `1/1`, `3` de `3` repeticiones |
+
+🥇🥇🥇 **TITULAR DEL FICHERO — EL OPERADOR MANDADO CAMBIÓ DE SIGNO ENTRE LAS `08:10Z` Y LAS `08:36Z`
+DE HOY.** El `p1120` midió `curl -sI` dando **`403` a vivo e inventado por igual**; este pase lo mide
+dando **`200` a vivo e inventado por igual**. ⇒ 📌 **`83-L4`: los dos son el MISMO fallo —
+`curl -sI` nunca llega a GitHub en esta sesión, responde el proxy (`200 Connection Established` es
+la respuesta al `CONNECT`, no a la petición) — pero la DIRECCIÓN del fallo se invirtió: `403`
+fallaba CONSERVADOR (mata vivos) y `200` falla PERMISIVO (certifica inventados). Un instrumento de
+cero bits NO es inocuo: su signo decide si el censo pierde filas verdaderas o publica filas
+falsas, y ese signo puede cambiar sin que nada en el entorno lo anuncie.** 🔴 **Ninguna URL de este
+pase se ha verificado con `curl -sI`, pese a que el disparador lo ordena explícitamente; la
+desobediencia se declara aquí con la medición que la justifica.**
+
+⇒ 📌 **`83-L6`: las cifras y la vida son propiedades DISTINTAS y necesitan operadores distintos.
+`search/repositories` da `★`/SPDX/`pushed_at` pero su ausencia (`422`) no prueba muerte — el `p901`
+ya le cazó un falso-ausente sobre `openedx/openedx-platform`, que este barrido resolvió
+normalmente. `ls-remote` prueba vida pero no da ni una cifra. Toda celda de esta KB con número Y
+estado necesita LOS DOS, y declarar cuál respondió qué.**
+
+### Censo de fundación — `17` de `17` anclas VIVAS, `0` muertas
+
+Re-resueltas con `ls-remote` en este pase, control negativo incluido: `HKUDS/DeepTutor`,
+`THU-MAIC/OpenMAIC`, `patchy631/ai-engineering-hub`, `amosblomqvist/learnharness`,
+`openedx/openedx-platform`, `withmarbleapp/os-taxonomy`, `CaviraOSS/PageLM`,
+`molly554/whiteboard-ai-tutor`, `Li-Evan/BloomTutor`, `CAHLR/OATutor`, `kad-xyz/spbstu-mcp`,
+`gnmyt/Quizzle`, `xiaoyang111222/cn-math-taxonomy`, `chadyi/StudyOnTV`,
+`Berserk-hub150/moodle-ai-skill-navigator`, `GarethManning/education-agent-skills`,
+`Nutlope/llamatutor` — **todas ALIVE**; `gmilano/repo-inventado-control-1121` **DEAD**.
+
+🔴 **Y un *slug* que esta KB cita `19` veces da DEAD: `Berserk-hub/moodle-ai-skill-navigator`.** No
+es un repo muerto: es el **dueño equivocado** que un agregador (Trendshift) publica y que la pierna
+de búsqueda web volvió a relayar este pase. El real es `Berserk-hub150/…`, **ALIVE**, `281 ★`,
+`GPL-3.0`. Las `19` menciones de esta KB son, en su mayoría, la propia documentación del defecto
+— no filas de datos erróneas — y la fila de censo de `agents/top.md:3150` ya usa el dueño correcto.
+
+### Lo que se leyó en el disco, no en la API — `2` árboles clonados y sus ficheros abiertos
+
+**Leer no es ejecutar, y la diferencia se dice: `0` paquetes de terceros instalados, `0`
+ejecutados.** Clon `--depth 1` en directorio aislado fuera del repo, lectura con `sed`/`head`:
+
+| Árbol | `LICENSE` en raíz | Bytes | `sha256₁₂` | 1.ª línea | Veredicto frente al campo SPDX |
+|---|---|---|---|---|---|
+| `MariaCarolinass/obi-tutor` | sí | `35.149` | `3972dc9744f6` | `GNU GENERAL PUBLIC LICENSE` | **`GPL-3.0` CONFIRMADO** |
+| `rabbithole-school/rabbithole` | sí | `773` | `c381633ae825` | `Copyright (c) 2026. All rights reserved.` | 🔴 **`NOASSERTION` → SIN CONCESIÓN NINGUNA** |
+
+⚠️ **Dato lateral que contradice una constante que esta KB creía tener: el cuerpo canónico de
+`GPL-3.0` NO es un tamaño fijo.** `obi-tutor` mide `35.149 B` y esta KB tiene fichado
+`moodle-ai-skill-navigator` en `35.153 B` (`sha256₁₂ ebdc0e5b7005`): **`4` bytes de diferencia
+sobre un texto que no lleva línea de titular** (la `GPL` pone el copyright en las cabeceras de
+fuente, no en el `LICENSE`). El `p1119` estableció que un `MIT` mide `1.057 B + len(TITULAR)`; para
+`GPL-3.0` no hay titular que explique la diferencia, así que **queda como laguna `G1121-1`: los `4`
+bytes son probablemente finales de línea (`CRLF` vs `LF`) o salto final, y NO se afirma cuál sin
+medirlo.**
+
+🟢 **Observación de 2.º orden, barata y cruzada con `technology` `p62`: los DOS árboles clonados
+llevan `AGENTS.md` en la raíz.** Dos de dos, en un muestreo de dos — no se vende como tasa.

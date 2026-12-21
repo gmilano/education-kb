@@ -5745,3 +5745,163 @@ y `GPL` no, que es exactamente la pregunta que un encargo SaaS hace primero.**
 porque el texto dice `Affero` y el `grep` iba sensible a la caja. DOS instrumentos equivocados en
 DIRECCIONES OPUESTAS sobre EL MISMO fichero.** Mina `#409`, con control negativo en rojo en
 `compose/code/p1120-grant-time-series/test_gate.py` (asertos `N1`, `N1b`, `N1c`, `N2`, `N2b`).
+
+## Pase 83 (`p1121`, 2026-12-21) — 🥇🥇🥇 CAMBIAR DE OPERADOR NO ENCUENTRA AGENTES NUEVOS: SUBE LA CONTAMINACIÓN. `8` PIERNAS, `232` FILAS, `51` NO POSEÍDAS Y `0` AGENTES EDUCATIVOS VIABLES — Y EL `p1120` LEYÓ SU PROPIA TASA DE CONTAMINACIÓN COMO DESCUBRIMIENTO
+
+🔵 **Contexto que este pase declara ANTES de nada: el `p1120` cerró su ingesta a las `08:10:25Z` de
+HOY (`9fdeb2e`) y NO adelantó el puntero de la flota. Este pase arranca a las `08:32Z`, 22 minutos
+después, y el disparador lo manda otra vez a `education` porque `rotation.json` sigue en `next: 8`,
+no porque `education` lo necesite.** Es la decimoséptima parada consecutiva y el tercer pase que
+mide **el mismo commit** `519eb1f`. Sobre `compose/predicciones_p1121.md` **SELLADO antes de la
+primera búsqueda web y de la primera llamada a la API** (`6.879 B`, `sha256₁₂ d2120c727b5e`,
+`2026-12-21T08:36:48Z`).
+
+### El hallazgo central — el `82-L1` se INVIERTE, no se confirma
+
+El `p1120` midió `0` agentes nuevos en los `40` primeros de `topic:ai-tutor` y `5` en cuanto cambió
+de operador, y concluyó que **«la saturación es del *topic*, no del mundo»**. Este pase corrió
+**ocho** piernas de operador sobre el mismo plano y clasificó **cada fila no poseída una por una**:
+
+| Pierna | Operador | Filas | No poseídas | De ellas, agentes educativos | Clase de la contaminación |
+|---|---|---|---|---|---|
+| A | `topic:ai-tutor` (top 30 ★) | 30 | **0** | 0 | — (limpia) |
+| F | `topic:ai-tutor stars:>50` | 40 | **0** | 0 | — (limpia) |
+| H | `tutoring agent in:name,description stars:>50` | 6 | **0** | 0 | — (limpia, y sólo hay 6 en el mundo) |
+| B | `topic:education topic:ai-agent` | 30 | 4 | **0** | *benchmark* de seguridad, *jailbreak* de prompts, CRM, asistente genérico |
+| C | `topic:intelligent-tutoring-system` | 30 | 5 | **5** | educación REAL, pero `1`–`3 ★`: suelo de ruido |
+| D | `topic:education stars:>100` | 40 | 17 | **0** | «enseña a programar» — `Learn-Vim`, `30-seconds-of-css`, `raspberry-pi-os`, `hacker101` |
+| E | `ai tutor in:name,description stars:>100` | 40 | 18 | **0** | 🔴 **HOMÓGRAFO: `18` de `18` son `tutorial`, no `tutor`** |
+| G | `topic:e-learning stars:>100` | 16 | 7 | **0** | clones de web de cursos y placas de insignias |
+| **Σ** | **8 operadores** | **232** | **51** | **5** | — |
+
+⇒ 📌 **`83-L1`: cambiar de operador NO sube el rendimiento de agentes educativos reales por encima
+de cero — sube la CONTAMINACIÓN. De `51` filas no poseídas, `46` no son agentes educativos en
+absoluto y las `5` que sí lo son están en `1`–`3 ★`. Y lo que es peor para el método del `p1120`:
+las TRES piernas que devuelven `0` no poseídas son exactamente las TRES piernas LIMPIAS — las
+únicas cuyas filas son todas agentes educativos de verdad. El `0` de `topic:ai-tutor` no es la
+ceguera del operador: es la lectura HONESTA del mundo en la línea de viabilidad. Un censo que
+cuente el rendimiento de un cambio de operador como descubrimiento está midiendo su propia tasa
+de contaminación.**
+
+🔴 **MINA `#414`, la más cara del pase y la que el propio disparador ordena.** El operador en prosa
+libre `ai tutor` casa **`tutorial`** porque `tutor` es prefijo de `tutorial`: `Tensorflow-Tutorial`
+(`4.328 ★`), `airflow-tutorial` (`978 ★`), `stable-diffusion-tutorial` (`1.700 ★`),
+`Vitis-AI-Tutorials` (`521 ★`)… **`18` de `18` no poseídas de la pierna E son tutoriales y NINGUNA
+es un tutor.** El disparador manda buscar en prosa; la prosa, sobre este plano, es el peor
+instrumento que existe.
+
+🔴 **MINA `#413`: `topic:education` no quiere decir «software para el sector educativo», quiere
+decir «material que enseña».** `17` de `40` no poseídas, hasta `37.789 ★`
+(`FreeCodeCampChina/freecodecamp.cn`), y **`0` son software de sector.** **MINA `#415`:
+`topic:e-learning` devuelve clones de Udemy en Laravel. MINA `#416`: añadir `topic:ai-agent` a
+`topic:education` trae un *jailbreak* de GigaChat y un CRM. MINA `#417`: `topic:intelligent-
+tutoring-system` es el único operador sucio que trae educación de verdad, y la trae a `1`–`3 ★`.**
+**MINA `#418` y `#419` salen LIMPIAS y por eso dan `0`.** **MINA `#420`: `gh api repos/{o}/{r}`
+sobre repos fuera de ámbito devuelve el MISMO cuerpo de rechazo con `exit 0` para el vivo
+(`HKUDS/DeepTutor`) y para el inventado (`gmilano/repo-inventado-control-1121`) — reproducción, no
+hallazgo nuevo.** Serie de ruido LOCAL: uso **`#413`–`#420`**, siguiente libre **`#421`**;
+⚠️ **`#408` quedó SIN USAR por el `p1120` pese a declararlo «siguiente libre» — se declara el hueco
+y NO se rellena.** `noise_series_next` compartida: **400, INTACTA.**
+
+### 🥇🥇 El segundo hallazgo: la diversidad REGIONAL vive en el suelo de ruido
+
+Las `5` no poseídas que **sí** son tutores educativos están todas por debajo de `3 ★` — y son las
+únicas filas no-APAC-dominantes que este plano ha producido en código:
+
+| Agente | Repo | Licencia (SPDX) | ★ | Región | Qué es, medido en su propia descripción |
+|---|---|---|---|---|---|
+| `obi-tutor` | https://github.com/MariaCarolinass/obi-tutor | **GPL-3.0** (`LICENSE`, `35.149 B`, `sha256₁₂ 3972dc9744f6`, 1.ª línea `GNU GENERAL PUBLIC LICENSE`) | 2 | **LATAM** | Sistema tutor inteligente «Olimpio» que enseña fundamentos de Python a 1.º y 2.º de *Ensino Médio* con desafíos de la **OBI** (Olimpíada Brasileira de Informática); descripción en portugués |
+| `RobotLearnLab` | https://github.com/yuzhang-zhong/RobotLearnLab | **MIT** | 3 | **APAC** | Tutor de *example-tracing* **sobre CTAT** para diagnóstico de caídas de robot humanoide; descripción bilingüe chino/inglés |
+| `jee-ai-tutor` | https://github.com/goelanmol124/jee-ai-tutor | 🔴 **NONE** (sin concesión) | 1 | **APAC** | Tutor adaptativo para **IIT JEE** (India): grafo de conceptos, *knowledge tracing*, selector 80/20, diagnóstico paso a paso de desarrollo manuscrito |
+| `rabbithole` | https://github.com/rabbithole-school/rabbithole | 🔴 **NOASSERTION → «All rights reserved»** (`LICENSE`, `773 B`, `sha256₁₂ c381633ae825`) | 1 | **North America** | Tutor socrático **en uso diario en un colegio K–8 de Honolulu**, con el profesor dirigiéndolo en vivo; su propia descripción dice *«Source-available»* |
+| `EduLeap` | https://github.com/Tarak-D/EduLeap | 🔴 **NONE** (sin concesión) | 1 | **Global** | Plataforma de tutoría personalizada que se adapta a lagunas y ritmo del alumno; sin señal regional |
+
+⇒ 📌 **`83-L2`: en el plano del agente educativo la diversidad regional está INVERSAMENTE
+correlacionada con las estrellas. La cabeza del censo (`DeepTutor` `68.495 ★`, `OpenMAIC`
+`48.308 ★`) es APAC y ya está poseída; el suelo de `1`–`3 ★` contiene el ÚNICO agente educativo
+de origen LATAM que esta KB ha visto en CÓDIGO y el ÚNICO tutor desplegado en un colegio
+norteamericano real. Un censo con umbral de viabilidad por encima de `~50 ★` es estructuralmente
+ciego a LATAM y a la NA de aula. El `p1120` descartó esas filas como «ruido» y mi propio sobre
+`83-P3` razonaba igual: los dos nos equivocábamos por la misma razón.**
+
+⚠️ **Y la consecuencia comercial se dice sin adornarla: `4` de las `5` NO son adoptables.**
+`GPL-3.0` contamina, `NONE` no concede nada y `NOASSERTION → All rights reserved` es lo contrario
+de abierto. **El valor de estas filas es de INTELIGENCIA (dónde está la demanda regional), no de
+reutilización.** Ninguna entra en la estantería recomendada de esta KB.
+
+### 🥇 Tercer hallazgo: `NOASSERTION` ya cubre el eje ENTERO, de `CC0` a «All rights reserved»
+
+`rabbithole-school/rabbithole` sale `NOASSERTION` en la API y su fichero, **leído byte a byte**,
+empieza por `Copyright (c) 2026. All rights reserved.` en `773 B`. Con lo ya medido en esta KB
+(`CaviraOSS/PageLM` = licencia propia no comercial; `xiaoyang111222/cn-math-taxonomy` = `CC BY-NC
+4.0`) y lo traído de `technology` `p62` (`Ischca/awesome-agents-md` = **`CC0-1.0`, la concesión más
+permisiva que existe**):
+
+⇒ 📌 **`83-L3`: `NOASSERTION` abarca ahora el eje COMPLETO de permisividad — `CC0-1.0` en un
+extremo y «All rights reserved» en el otro — luego transporta EXACTAMENTE CERO bits sobre si algo
+es adoptable, y sólo se resuelve leyendo el fichero. Nótese además cuál es la fuente honesta:
+`rabbithole` se autodescribe «Source-available» en su propia descripción. El que no informa no es
+el autor: es el campo SPDX.**
+
+### Re-medición de anclas — `17` de `17` vivas, y `83-P13` FALLA
+
+Instrumento: `git ls-remote --exit-code` para vida (control negativo
+`gmilano/repo-inventado-control-1121` = **DEAD**, `3` de `3` intentos) y
+`gh api -X GET search/repositories -f q='repo:OWNER/NAME'` para las cifras (control negativo =
+**HTTP `422`**, control positivo `gmilano/education-kb` = `total_count 1`).
+
+| Ancla | ★ ahora | SPDX | Último *push* | Δ vs. última cifra publicada aquí |
+|---|---|---|---|---|
+| `HKUDS/DeepTutor` | **68.495** | `Apache-2.0` | 2026-12-20 | `68.451` → **+44** |
+| `THU-MAIC/OpenMAIC` | **48.308** | `MIT` | 2026-12-21 | `48.173` → **+135** |
+| `amosblomqvist/learnharness` | **18.691** | `AGPL-3.0` | 2026-12-20 | fila viva aún en `10.803` (del `p938`) → **+72,9 %, celda OBSOLETA** |
+| `patchy631/ai-engineering-hub` | **42.480** | `MIT` | 2026-11-01 | — |
+| `xiaoyang111222/cn-math-taxonomy` | **11.368** | `NOASSERTION` | 2026-12-21 | fila viva aún en `8.798` (del `p938`) → **+29,2 %, celda OBSOLETA** |
+| `openedx/openedx-platform` | **8.272** | `AGPL-3.0` | 2026-12-21 | sin `422` este barrido |
+| `withmarbleapp/os-taxonomy` | **7.899** | `ODbL-1.0` | 2026-11-30 | `7.896` → **+3** |
+| `CaviraOSS/PageLM` | **2.091** | `NOASSERTION` | 2026-12-20 | — |
+| `Nutlope/llamatutor` | **2.056** | 🔴 `NONE` | 2026-10-23 | `2.054`/`2.055` → **+1/+2; la celda «ausencia PROBADA» AGUANTA** |
+| `chadyi/StudyOnTV` | **2.015** | `NOASSERTION` | 2026-12-21 | `1.779` → **+236** |
+| `GarethManning/education-agent-skills` | **1.171** | `NOASSERTION` | 2026-12-05 | `1.170` → **+1** |
+| `molly554/whiteboard-ai-tutor` | **641** | `MIT` | 2026-12-18 | — |
+| `Li-Evan/BloomTutor` | **383** | `MIT` | 2026-12-02 | — |
+| `CAHLR/OATutor` | **293** | `MIT` | 2026-12-20 | `293` → **0** |
+| `Berserk-hub150/moodle-ai-skill-navigator` | **281** | `GPL-3.0` | 2026-12-16 | `280` → **+1** |
+| `gnmyt/Quizzle` | **37** | `MIT` | **2026-05-06** | `37` → **0**, séptimo mes y medio quieto |
+| `kad-xyz/spbstu-mcp` | **8** | `MIT` | 2026-12-14 | `8` → **0**, el declive `19→10→8` se ha DETENIDO |
+
+🔴 **`83-P13` ES UN FALLO DECLARADO, Y LA CAUSA ES MEJOR QUE LA PREDICCIÓN.** Predije que, al correr
+a 22–40 minutos del `p1120`, **`≥8` de `~12` anclas estarían iguales o en `±1`.** Medido: de las
+`5` anclas con cifra previa fiable y comparable, **sólo `2` caen en `±1`** (`OATutor` `0`,
+`education-agent-skills` `+1`) y dos se movieron materialmente en **≈40 minutos** (`DeepTutor`
+`+44`, `OpenMAIC` `+135`). ⇒ 📌 **`83-L5`: «apenas se ha movido» NO es propiedad del INTERVALO, es
+propiedad del TAMAÑO. A `48.000 ★` el plano crece a ~`3 ★`/minuto y una cifra transportada caduca
+en una hora; a `293 ★` es estable durante semanas. Esto sustituye la formulación de `T77` («cuanto
+más rápido crece, más por DEBAJO yerra la cifra transportada») por una cuantificada: el error de
+una celda crece con `★ × Δt`, no con `Δt`.**
+
+🔴 **Y la consecuencia inmediata: DOS celdas vivas de esta tabla están OBSOLETAS por más del 29 %**
+(`learnharness` `10.803` vs `18.691`; `cn-math-taxonomy` `8.798` vs `11.368`), ambas heredadas del
+`p938` y **nunca refrescadas en los 182 pases posteriores pese a que el ancla se re-mide cada
+pase.** El defecto no es de medición, es de ESCRITURA: se mide el ancla y se anota en la sección
+nueva sin corregir la fila vieja. Se declara; no se reescribe la fila histórica porque las filas de
+pases anteriores son registro, pero **la obligación nace: `OB-76` — toda ancla re-medida cuyo valor
+difiera `>10 %` de la celda viva más reciente se anota EXPLÍCITAMENTE como celda obsoleta, con
+ambas cifras.**
+
+### Las cuatro piernas en prosa inglesa que el disparador ordena — `83-P1` y `83-P2`, ACIERTO
+
+🔴 **CERO repositorios educativos no poseídos, por cuadragésimo-séptimo pase consecutivo.** Los
+ocho nombres que devolvieron las piernas globales **ya estaban en esta estantería**, con `16` a
+`928` menciones cada uno: `GarethManning/education-agent-skills` (295), `Nutlope/llamatutor` (84),
+`TapXWorld/ChinaTextbook` (88), `microsoft/generative-ai-for-beginners` (96),
+`microsoft/AI-For-Beginners` (16), `HKUDS/DeepTutor` (928), `amosblomqvist/learnharness` (63),
+`Berserk-hub/moodle-ai-skill-navigator` (19). El resto fue listículo genérico de agentes
+(`dev.to`, `nocobase`, `geekflare`, `gumloop`, `toolradar`) sin una sola fila educativa.
+
+⚠️ **Y se reproduce un defecto de TERCERO que esta KB ya tenía fichado: la pierna de *GitHub
+trending* volvió a entregar `Berserk-hub/moodle-ai-skill-navigator` — dueño EQUIVOCADO.** Medido:
+ese *slug* da **DEAD** en `3` de `3` intentos de `ls-remote`, mientras que el real,
+`Berserk-hub150/moodle-ai-skill-navigator`, da **ALIVE** (`281 ★`, `GPL-3.0`). **El agregador
+(Trendshift) sigue publicando el dueño mal más de veinte pases después de que esta KB lo
+documentara**, y la búsqueda web lo relaya sin corregirlo.

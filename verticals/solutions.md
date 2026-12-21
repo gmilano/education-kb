@@ -3939,3 +3939,49 @@ es la tercera vez en esta KB que un arreglo de clasificador engendra su propio f
 
 🟢 **El ancla permisiva sigue siendo `kolibri`, y el decimoquinto pase consecutivo sin un LMS
 permisivo de porte completo se confirma: de `10` plataformas, `1` es permisiva.**
+
+## Pase 83 (`p1121`, 2026-12-21) — 🥇🥇 EL LMS PERMISIVO DE ANCLA SIGUE SIN EXISTIR (DECIMOSÉPTIMO PASE), Y ESTE PASE AÑADE POR QUÉ EL ERP EDUCATIVO TAMPOCO LO ES: LA PIERNA DE PLATAFORMA DEL DISPARADOR DEVUELVE UN SOLO PROVEEDOR Y ES `LGPL-3.0`
+
+🔵 Pase a 22 minutos del `p1120`. Sobre sellado: `compose/predicciones_p1121.md`
+(`6.879 B`, `sha256₁₂ d2120c727b5e`).
+
+### La pierna `open source platform education ERP CRM MIT Apache` — medida, no resumida
+
+El disparador ordena esta búsqueda literal para encontrar «plataformas reales tipo Odoo». Medido:
+**`14` de los `15` resultados devueltos apuntan al mismo dominio, `openeducat.org`, que es el sitio
+de marketing del propio proveedor** (sus variantes `/ar/`, `/fr/`, `/de/`, `/es/`, `/pt-BR/` cuentan
+como resultados distintos). El decimoquinto es una ficha de `G2` que **no declara licencia**.
+
+⇒ 📌 **`83-L7`: la pierna de plataforma del disparador no mide el mundo, mide el SEO de un
+proveedor. Un operador cuyos resultados colapsan en un solo dominio al 93 % (`14/15`) no es un
+censo de plataformas: es la página de producto de OpenEduCat servida en seis idiomas. Esto no
+refuta que OpenEduCat exista ni que sea relevante — refuta que esta pierna pueda decir qué MÁS
+existe.**
+
+🔴 **Y lo que sí se midió de OpenEduCat confirma el hueco de siempre: es `LGPL-3.0`, no `MIT` ni
+`Apache-2.0`.** Copyleft débil sobre un núcleo **Odoo**. Sigue siendo integrable por enlace, pero
+no es el ancla permisiva que esta KB lleva diecisiete pases sin encontrar.
+
+### Estado del hueco estructural — sin cambio, y se dice sin adornarlo
+
+| Capa | ¿Existe ancla permisiva (`MIT`/`Apache-2.0`/`BSD`)? | Lo que hay, con su concesión real | Pases consecutivos sin ancla |
+|---|---|---|---|
+| LMS / plataforma de aprendizaje | 🔴 **NO** | `openedx/openedx-platform` `AGPL-3.0` (`8.272 ★`), Moodle `GPL-3.0`, `frappe/lms` | **17** |
+| ERP / SIS educativo | 🔴 **NO** | OpenEduCat `LGPL-3.0` sobre Odoo; `OS4ED/openSIS-Classic` `GPL-3.0`; `GibbonEdu/core` `GPL-3.0` | **17** |
+| Contenido interactivo | 🔴 **NO** | `Lumieducation/H5P-Nodejs-library` `GPL-3.0` | 17 |
+| Evaluación / *autograding* | 🟡 parcial | `PrairieLearn`; `CAHLR/OATutor` **`MIT`** (`293 ★`) pero es tutor, no plataforma | — |
+| Capa de agente sobre plataforma | 🟢 **SÍ** | `CaviraOSS/PageLM`, `molly554/whiteboard-ai-tutor` **`MIT`** (`641 ★`), `Li-Evan/BloomTutor` **`MIT`** (`383 ★`) | — |
+
+⇒ **El patrón que esta KB viene midiendo aguanta un pase más y ahora con la causa nombrada: la capa
+de PLATAFORMA es copyleft sin excepción medida, la capa de AGENTE es permisiva, y por eso la única
+arquitectura vendible sigue siendo agente permisivo HABLANDO con plataforma copyleft por API
+—nunca forkeándola.** Es exactamente lo que `compose/patterns.md` `P2` formaliza.
+
+🟡 **Contraste medido este pase, y va en la misma dirección:** de las `5` no poseídas genuinamente
+educativas que apareció el censo de agentes, **`1` es `GPL-3.0` (`obi-tutor`), `2` son `NONE`
+(`jee-ai-tutor`, `EduLeap`), `1` es `NOASSERTION → All rights reserved` (`rabbithole`) y sólo `1` es
+`MIT` (`RobotLearnLab`, `3 ★`).** En el suelo del plano la proporción permisiva se DERRUMBA:
+`1` de `5` frente a los `MIT` que dominan la capa de agente establecida. **La permisividad no es
+propiedad de la capa: es propiedad de la MADUREZ dentro de la capa.** Los proyectos de aula
+individuales se publican sin pensar la licencia (o sin ninguna); los que llegan a miles de
+estrellas han tenido que resolverla.
