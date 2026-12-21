@@ -1,0 +1,188 @@
+{
+ "trees": {
+  "GibbonEdu/core": {
+   "clone": "OK",
+   "clone_s": 2,
+   "mb": 66,
+   "git_mb": 12,
+   "files": 3853,
+   "sun_hits": 6,
+   "sun_files": 6,
+   "old_hits": 1,
+   "old_files": 1
+  },
+  "HugeCatLab/ChatTutor": {
+   "clone": "OK",
+   "clone_s": 1,
+   "mb": 15,
+   "git_mb": 7,
+   "files": 351,
+   "sun_hits": 0,
+   "sun_files": 0,
+   "old_hits": 1,
+   "old_files": 1
+  },
+  "ILIAS-eLearning/ILIAS": {
+   "clone": "OK",
+   "clone_s": 6,
+   "mb": 251,
+   "git_mb": 38,
+   "files": 17117,
+   "sun_hits": 8,
+   "sun_files": 5,
+   "old_hits": 38,
+   "old_files": 10
+  },
+  "Lumieducation/H5P-Nodejs-library": {
+   "clone": "OK",
+   "clone_s": 1,
+   "mb": 63,
+   "git_mb": 22,
+   "files": 913,
+   "sun_hits": 0,
+   "sun_files": 0,
+   "old_hits": 151,
+   "old_files": 48
+  },
+  "moodle/moodle": {
+   "clone": "OK",
+   "clone_s": 9,
+   "mb": 776,
+   "git_mb": 120,
+   "files": 68814,
+   "sun_hits": 135,
+   "sun_files": 55,
+   "old_hits": 55,
+   "old_files": 23
+  },
+  "openedx/edx-platform": {
+   "clone": "OK",
+   "clone_s": 4,
+   "mb": 169,
+   "git_mb": 42,
+   "files": 9079,
+   "sun_hits": 5,
+   "sun_files": 5,
+   "old_hits": 18,
+   "old_files": 10
+  },
+  "plastic-labs/tutor-gpt": {
+   "clone": "OK",
+   "clone_s": 0,
+   "mb": 12,
+   "git_mb": 4,
+   "files": 158,
+   "sun_hits": 0,
+   "sun_files": 0,
+   "old_hits": 1,
+   "old_files": 1
+  },
+  "sakaiproject/sakai": {
+   "clone": "OK",
+   "clone_s": 9,
+   "mb": 260,
+   "git_mb": 47,
+   "files": 18580,
+   "sun_hits": 29,
+   "sun_files": 13,
+   "old_hits": 2,
+   "old_files": 1
+  },
+  "chamilo/chamilo-lms": {
+   "clone": "OK",
+   "clone_s": 28,
+   "mb": 471,
+   "git_mb": 99,
+   "files": 14472,
+   "sun_hits": 156,
+   "sun_files": 147,
+   "old_hits": 23,
+   "old_files": 23
+  },
+  "Koha-Community/Koha": {
+   "clone": "OK",
+   "clone_s": 4,
+   "mb": 155,
+   "git_mb": 28,
+   "files": 8598,
+   "sun_hits": 2,
+   "sun_files": 2,
+   "old_hits": 2,
+   "old_files": 2
+  }
+ },
+ "tree_mb_total": 2238,
+ "tree_files_total": 141935,
+ "sun_hits_total": 341,
+ "adjudicated_restricted_trees": [
+  "sakaiproject/sakai",
+  "chamilo/chamilo-lms"
+ ],
+ "classifier_marker_rule_trees": 1,
+ "classifier_position_rule_trees": 8,
+ "classifier_hand_adjudicated_trees": 2,
+ "istack": {
+  "url": "https://raw.githubusercontent.com/eclipse-ee4j/jaxb-istack-commons/master/LICENSE.md",
+  "http": 200,
+  "bytes": 1638,
+  "family": "BSD-3-Clause",
+  "holder": "Oracle and/or its affiliates",
+  "verdict": "NO PROPIETARIA"
+ },
+ "liveness": {
+  "curl_head_alive": 403,
+  "curl_head_dead": 403,
+  "curl_get_alive": 403,
+  "curl_get_dead": 403,
+  "ls_remote_alive": 5,
+  "ls_remote_dead": 2
+ },
+ "mit_constant": [
+  {
+   "slug": "karanb192/algo-sensei",
+   "bytes": 1081,
+   "holder": "Algo Sensei Contributors",
+   "predicted": 1081
+  },
+  {
+   "slug": "PrepLabsAI/InterviewMentor",
+   "bytes": 1071,
+   "holder": "Pratik Singhal",
+   "predicted": 1071
+  }
+ ],
+ "agpl_full_bytes": 34522,
+ "human_skill_tree_licence_bytes": 1134,
+ "companion_space": {
+  "asset_rows": 1058,
+  "families": {
+   "Apache-2.0": 571,
+   "Google AI Terms": 308,
+   "MiniMax H3 Community License": 124,
+   "See pack manifest": 52,
+   "Microsoft Azure/Edge TTS Terms": 3
+  },
+  "redistribution": {
+   "true": 571,
+   "false": 487
+  },
+  "territorial_excluded": 124
+ },
+ "companion_52_resolved": {
+  "packs": [
+   "tutor-hero",
+   "tutor-panda",
+   "tutor-rabbit",
+   "tutor-robot"
+  ],
+  "allow_redistribution": true,
+  "terms": "OpenAI Images 2.6 (Apache-2.0)",
+  "verdict": "BENIGNO"
+ },
+ "cjk_top10_excl_deeptutor": 4,
+ "new_slugs_ge_100_stars": [
+  "24kchengYe/human-skill-tree",
+  "karanb192/algo-sensei",
+  "PrepLabsAI/InterviewMentor"
+ ]
+}

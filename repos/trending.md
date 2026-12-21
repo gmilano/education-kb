@@ -4,6 +4,64 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1118) — **🥇🥇🥇 EL OPERADOR DE VERIFICACIÓN QUE EL PROPIO DISPARADOR ORDENA (`curl -sI`) TIENE CERO BITS EN ESTA SESIÓN: DEVUELVE `403` PARA REPOS VIVOS Y PARA REPOS INEXISTENTES**
+
+🥇🥇🥇 **Medido con control positivo Y negativo, que es lo que ningún pase anterior había hecho con
+este operador.** El enunciado del disparo dice literalmente *«Verify every URL before writing it
+(`curl -sI`). A 404 is not a finding»*. **En esta sesión `curl` NO PUEDE producir un `404` sobre
+`github.com`:**
+
+| Repo | ¿Existe? (prueba independiente) | `curl -sI` | `curl` GET | `git ls-remote` |
+|---|---|---|---|---|
+| `24kchengYe/human-skill-tree` | 🟢 sí — **clonado este pase** | `403` | `403` | 🟢 `ALIVE` |
+| `karanb192/algo-sensei` | 🟢 sí — **clonado este pase** | `403` | `403` | 🟢 `ALIVE` |
+| `PrepLabsAI/InterviewMentor` | 🟢 sí — **clonado este pase** | `403` | `403` | 🟢 `ALIVE` |
+| `HKUDS/DeepTutor` | 🟢 sí | `403` | `403` | 🟢 `ALIVE` |
+| `moodle/moodle` | 🟢 sí — **clonado este pase** | `403` | `403` | 🟢 `ALIVE` |
+| `gmilano/repo-inventado-control-1118` | 🔴 **NO existe** (control negativo) | `403` | `403` | 🔴 `DEAD` |
+| `24kchengYe/human-skill-tree-NO` | 🔴 **NO existe** (control negativo) | `403` | `403` | 🔴 `DEAD` |
+
+🔴 **`7` de `7` el mismo código. El cuerpo del `403` no es de GitHub, es del proxy de ámbito de la
+sesión** (*«GitHub access to this repository is not enabled for this session»*).
+⇒ 📌 **`80-L1`: el operador prescrito por el enunciado tiene PODER DISCRIMINANTE CERO aquí — no falla
+permisivo ni restrictivo, es que no mide nada. Y es PEOR que el `curl -sI` de `travel` 80 y que el
+cuerpo de rechazo de `technology` 62, porque aquellos al menos variaban.**
+🟢 **El operador que SÍ discrimina es `git ls-remote --exit-code`: `5/5` vivos y `2/2` muertos.**
+**NACE LA OBLIGACIÓN 76: en esta KB la existencia de un repositorio se acredita con `git ls-remote`
+o con un clon, NUNCA con un código HTTP, y todo pase que haya acreditado URLs con `curl -sI` sobre
+`github.com` publica que esa verificación NO ESTÁ HECHA** — no que esté mal, que no está comprobada.
+
+### El coste real del censo, medido y no estimado
+
+`10` árboles clonados en `--depth 1`, **`2.238 MB` y `141.935` ficheros**, pico de disco en
+`moodle/moodle` (**`776 MB`, `68.814` ficheros, `9 s` de clon**). **`80-P11` acierto** (`> 1 GB`).
+🟢 **Se clonó Y SE BORRÓ de uno en uno, así que el pico real nunca pasó de un árbol.**
+🔴 **NO se usó `--filter=blob:none`: el `p1116` midió que cuesta un `4,2 %` MÁS, no un `80 %` menos.
+Repetirlo habría sido ignorar una medición propia de esta KB.**
+
+| Árbol | MB | Ficheros | *Hits* vocabulario Sun | Restricción embarcada tras adjudicar |
+|---|---|---|---|---|
+| `moodle/moodle` | `776` | `68.814` | `135` | 🟢 **ninguna** — `127` son modismo de API, `13` son selectores CC-NC |
+| `chamilo/chamilo-lms` | `471` | `14.472` | `156` | 🔴 **sí**, pero por el vocabulario VIEJO (`chat.js`), no por el de Sun |
+| `sakaiproject/sakai` | `260` | `18.580` | `29` | 🔴 **sí** — los `4` contratos de Sun, ya conocidos |
+| `ILIAS-eLearning/ILIAS` | `251` | `17.117` | `8` | 🟢 ninguna |
+| `openedx/edx-platform` | `169` | `9.079` | `5` | 🟢 ninguna — los `5` son selectores de licencia de CONTENIDO |
+| `Koha-Community/Koha` | `155` | `8.598` | `2` | 🟢 ninguna |
+| `GibbonEdu/core` | `66` | `3.853` | `6` | 🟢 ninguna |
+| `Lumieducation/H5P-Nodejs-library` | `63` | `913` | `0` | 🟢 ninguna |
+| `HugeCatLab/ChatTutor` | `15` | `351` | `0` | 🟢 ninguna |
+| `plastic-labs/tutor-gpt` | `12` | `158` | `0` | 🟢 ninguna |
+
+🔴 **`319` de los `341` *hits* son el MODISMO DE VISIBILIDAD DE API** (*«this method is for internal
+use only»*, *«reserved for internal use by the KS»*). **`internal use only` es un HOMÓGRAFO: la misma
+cadena es término de licencia en `licenses/jta.license.txt` de `Sakai` y comentario de JavaDoc en
+`split.py` de Open edX.** ⇒ **mina `#399`, de la misma familia que el `AGENT.md` de `technology` 62,
+y por eso el número crudo NO se publica como adopción de nada.**
+
+🟢 **`AGPL-3.0` completo medido este pase sobre `HugeCatLab/ChatTutor`: `34.522 B` / `660` líneas.**
+Sirve de patrón para detectar avisos que se hacen pasar por concesiones (ver `human-skill-tree`,
+`1.134 B` / `29` líneas, factor `30×`).
+
 ## `2026-12-21` (p1117) — **🥇🥇🥇 `chamilo` EMBARCA UNA CABECERA «NON-COMMERCIAL ONLY» QUE EL *FRAMEWORK* ENCOLA, Y NINGUNA AUDITORÍA DE CONCESIONES LA VE**
 
 🔴 **`public/main/inc/lib/javascript/chat/js/chat.js`** — `23.687 B`, `sha256_12 51ff38d57e17`,

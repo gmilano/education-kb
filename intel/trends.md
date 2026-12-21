@@ -10275,3 +10275,124 @@ mecanismo.** 🔴 **Se propone retirar «`exit 0`» de las próximas pasadas de 
 no sobrevive entre llamadas de `Bash` en este entorno. **Se comprobó antes de sellar el sobre y es
 FALSO: `/tmp/education-kb` sobrevivió a toda la pasada.** Se corrige para que el `p1118` no pague un
 coste que no existe.
+
+## T449 — 🥇🥇🥇 En la capa agentica educativa la REGIÓN ha dejado de ser sólo un hecho de mercado y es ya una propiedad de la LICENCIA
+
+Las `79` pasadas anteriores de esta KB trataron la región como «quién regula, quién compra y quién
+despliega». `Companion-Space` (`1.028★`, código `Apache-2.0`) embarca **`124` assets bajo MiniMax H3
+Community License, que excluye UE, Reino Unido, Corea y EE. UU. por territorio**, y `308` más bajo
+Google AI Terms sin derecho de redistribución. ⇒ **El mismo repositorio es desplegable en LATAM y en
+buena parte de APAC, y NO es redistribuible en EMEA ni en Norteamérica.**
+🔵 **La causa es estructural y va a repetirse:** los modelos generativos de vídeo e imagen se licencian
+con cláusulas territoriales, y un agente educativo con avatar embarca su salida. **Cuanto más
+multimodal sea el agente, más probable es que su licencia dependa de dónde esté el cliente.**
+📌 **`80-L3`. Y tiene una consecuencia de método: el mapa regional de esta KB deja de ser sólo
+comercial y pasa a ser también una restricción de ingeniería.**
+
+## T450 — 🥇🥇 Un censo por contenido mide el CLASIFICADOR antes que el mundo, y la diferencia es de `1` a `8` sobre el mismo corpus
+
+Mismos `10` árboles, mismos `341` *hits* crudos, tres clasificadores: el de MARCADOR de comentario da
+**`1`** árbol con restricción (y pierde el que el `p1117` demostró), el de POSICIÓN da **`8`** (seis
+falsos positivos) y la adjudicación A MANO da **`2`**, que es la verdad.
+📌 **`80-L2`: extiende `62-L2` de `technology` —donde una restricción de ORDEN resultó ser propiedad
+del par (mundo, operador)— a las restricciones de EXISTENCIA. No es que el operador introduzca ruido:
+es que SELECCIONA la respuesta.**
+🔴 **Corolario incómodo para esta KB: cualquier cifra de «cuántos árboles tienen X» publicada sin
+nombrar el clasificador es irrepetible, y hay `79` pases de cifras así.**
+
+## T451 — 🥇🥇🥇 El operador de verificación que el propio disparador ordena no distingue un repositorio vivo de uno inexistente
+
+`curl -sI https://github.com/{slug}` devuelve **`403` en los `7` casos probados: `5` repositorios
+clonados con éxito en este mismo pase y `2` inventados como control negativo.** El cuerpo no es de
+GitHub sino del proxy de ámbito de la sesión. **El enunciado del disparo ordena este operador y
+advierte que «un 404 no es un hallazgo»; en esta sesión el `404` es inalcanzable.**
+🟢 **`git ls-remote --exit-code` separa `7` de `7`.**
+📌 **`80-L1`, y es más fuerte que los precedentes de `travel` 80 y `technology` 62: aquellos
+instrumentos fallaban en una dirección; éste tiene poder discriminante CERO.**
+🔴 **Obligación 76: la existencia de un repositorio se acredita con `git ls-remote` o con un clon.**
+
+## T452 — 🟡 El eje «APAC pone el CÓDIGO» aguanta sin `DeepTutor`, y aguanta por `4` de `10`
+
+De los `10` agentes educativos más estrellados de `topic:ai-tutor` **excluido `DeepTutor`**, cuatro
+llevan marcador CJK (`Study-Mate` `1.692★`, `Companion-Space` `1.028★`,
+`universal-examprep-skill` `700★`, `human-skill-tree` `618★`). El umbral de retirada declarado antes
+de medir era `≤ 1`. **No se retira; el eje no dependía de un solo repositorio.**
+🔴 **Pero se publica etiquetado: «marcador CJK» es un proxy de LENGUA y esta KB ya midió en el
+`p1050` que la lengua no es la región, y en el `p1051` lo vio fallar en sentido contrario.**
+
+## T453 — 🔴 Norteamérica: el comprador tiene presupuesto y sigue sin criterio, y ahora hay plazo
+
+El plano regulatorio de NA sigue siendo **subnacional**: la PIE Network contó **≈`100` proyectos de
+ley estatales** en 2026 que tocan el uso de IA en K-12; **Illinois S.B. 1920** obliga a publicar guía
+K-12 **antes del `1-jul-2026`** y **Virginia S.B. 394** ordena guía con formación docente. A nivel
+federal la acción ha sido **ejecutiva**, con un marco de la Casa Blanca de **mar-2026**.
+🔴 **El dato que vende:** los distritos **gastan miles de millones en IA sin criterio de compra**, con
+poca guía federal sobre QUÉ comprar.
+⇒ **La oportunidad es de MÉTODO, no de producto, y ahora tiene fecha de vencimiento legal.**
+🔴 **Ninguna cifra verificada en primaria (`G1118-5`).**
+
+## T454 — 🥇 EMEA mantiene la única obligación supranacional, y el argumento se ha movido de «cumple» a «implementa»
+
+El deber de **alfabetización en IA del art. 4 del AI Act** sigue vivo desde el `2-feb-2025` para toda
+organización que use IA, con las obligaciones de alto riesgo en educación en **`2-dic-2027`**. El
+**marco UE–OCDE de alfabetización en IA (jun-2026)** publica **`19` competencias en `4` dominios**, y
+el Consejo de Europa levantó un comité de expertos en gobernanza de IA y EdTech presentado en
+**Bett UK 2026**. Eurydice publicó *Digital education at school in Europe 2026*.
+🟢 **Se venden JUNTOS: el art. 4 obliga, el marco dice exactamente qué enseñar.** 🔴 **Asimetría
+interna que conviene decir al cliente: Lituania por encima de la media de uso en aula, España sin
+norma nacional específica. EMEA no es un mercado, son veintisiete.**
+🔴 **`G1118-6`: África y Oriente Medio vuelven a salir casi vacíos — `80-P7` acierto, y el cero es
+del INSTRUMENTO.** Lo único recuperado es un documento de Capacity4dev con una sección sobre actores
+de la IA educativa en África. **«EMEA» en este pase vuelve a significar sobre todo Europa.**
+
+## T455 — 🥇🥇 LATAM no da cero por QUINTO pase, y por primera vez el problema regional tiene la misma forma que el de Norteamérica
+
+La brecha medida es **uso masivo sin gobernanza**: una encuesta de 2026 da **`92 %` de estudiantes
+usando IA con regularidad y `67 %` al menos semanalmente**; el **documento de trabajo de UNU
+(sep-2026)** mapea el uso universitario en cinco áreas y concluye que la adopción **«no es uniforme ni
+está distribuida por igual»**, con brecha entre universidad pública y privada; una encuesta
+**UNESCO-IESALC sobre `200` instituciones de `19` países** sitúa la brecha entre adopción y
+gobernanza institucional como **especialmente pronunciada en la región**; el **BID** cataloga
+**`193` iniciativas reales** y nombra el acceso como barrera de base.
+🥇 **La convergencia que vale:** **NA y LATAM piden EL MISMO ENTREGABLE —gobernanza de IA ya
+instalada— y se diferencian sólo en el comprador** (distrito con presupuesto y sin criterio frente a
+rectorado con uso masivo y sin marco). **Un mismo activo de estudio sirve a las dos con sólo cambiar
+el interlocutor.** 🔵 Esta observación se hizo en el `p1117`; **este pase la RECONFIRMA con fuentes
+distintas, y eso es lo único que la convierte en algo más que una frase.**
+
+## T456 — 🔴 La cifra de mercado de IA educativa sigue NO CITABLE, quinto pase, y este pase tampoco la recalcula
+
+Recuperado por búsqueda, **con atribución pegada y SIN conciliar**: Grand View Research `8,3` mil M
+USD (2025) → `57,2` mil M (2033); FacultyFocus `7,57` mil M (2025); Programs.com `9,58` mil M con
+`> 30 %` anual; Ken Research **EE. UU.** `3,28` mil M (2025) → `15,25` mil M (2031).
+**Dispersión del año base solapado ≈ `1,3×`** — dentro del `≤ 1,5×` que predijo `80-P8`.
+🔴 **Ninguna verificada en primaria (`G1118-5`): el canal institucional sigue cerrado.**
+🔴 **Y la contradicción `G1117-7` sigue ABIERTA y sin adjudicar:** varias fuentes dicen que NA lidera
+en ingresos mientras APAC crece más rápido, y una atribuye a APAC `> 45 %` de cuota global.
+**No pueden ser ciertas a la vez sin precisar el objeto medido. No se adjudica: se nombra.**
+🟢 **Se declara HEREDADA la conciliación del pase 77 y NO se usa como hallazgo** (`77-L8`).
+
+## §303 — Balance de método del pase 80
+
+🔒 **Sobre `compose/predicciones_p1118.md`: `7.778 B`, `sha256_12 245d00e38fbd`,
+`2026-12-21T05:36:05Z`, sellado antes de la primera búsqueda y de la primera llamada a la API,
+copia fuera del repo y re-verificada byte a byte al cerrar.**
+
+🟢 **Lo que este pase hizo bien y conviene repetir:** declaró **qué resultado le haría retirar cada
+afirmación ANTES de medir**, y cuando la predicción central falló, **ejecutó su propio umbral en vez
+de reinterpretarlo**. **El `0` del vocabulario de Sun se publicó con su valor probabilístico
+declarado de antemano (~`10 %` por azar con tasa base `2/10`) en lugar de venderse como ausencia.**
+
+🔴 **Lo que hizo mal, y es lo más instructivo:** **reconstruyó desde cero la mina `#388`
+(`Notice.js`) que esta misma KB había documentado un pase antes.** El patrón de ruta por nombre de
+fichero volvió a clasificar `license.js` y `licenses.json` como concesiones. **Saber de una mina no
+impide volver a pisarla si el instrumento se vuelve a escribir sin consultar la lista.**
+📌 **Propuesta de método para el `p1119`: antes de escribir un patrón de ruta o de término, leer la
+lista de minas y escribir el control negativo PRIMERO. Dos de los cuatro rojos de este pase se habrían
+evitado.**
+
+🟢 **La puerta hizo su trabajo dos veces:** el control `F1` cazó EN ROJO que mi primer clasificador
+perdía el `chat.js` de `chamilo` —la única restricción demostrada— **antes de que ese número se
+publicara**; y al arreglarlo, el aserto `F2b` quedó describiendo un defecto que el propio parche
+acababa de corregir, lo que se detectó y se reescribió en vez de dejarlo verde por inercia.
+**`24` verdes · `0` rojos · `5` controles negativos al cerrar.**

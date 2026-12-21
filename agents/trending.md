@@ -4,6 +4,67 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1118) — **🥇🥇🥇 UN AGENTE `Apache-2.0` CON `1.028★` EMBARCA `124` ASSETS QUE LA UE, REINO UNIDO, COREA Y EE. UU. NO PUEDEN REDISTRIBUIR, Y LA REGIÓN PASA A SER PROPIEDAD DE LA LICENCIA**
+
+🔒 Sobre sellado antes de buscar: `7.778 B`, `sha256_12 245d00e38fbd`, `2026-12-21T05:36:05Z`.
+
+🥇🥇🥇 **`Johnson-Durui/Companion-Space` (`1.028★`), que la API etiqueta `Apache-2.0`, declara CINCO
+familias de licencia en `assets/avatars/LICENSES.md` (`1.058` filas): `571` `Apache-2.0`
+redistribuibles, `308` bajo Google AI Terms, `124` bajo MiniMax H3 Community License **con UE / Reino
+Unido / Corea / EE. UU. EXCLUIDOS por territorio**, `52` que difieren al manifiesto del pack y `3`
+de Azure/Edge TTS. **`487` de `1.058` (`46,0 %`) marcados `allow_redistribution: false`.**
+⇒ 📌 **`80-L3`: primera vez en `80` pases que la REGIÓN es propiedad de la CONCESIÓN y no del
+mercado — el mismo repo sirve en LATAM y no sirve en EMEA ni en NA.**
+
+🟢 **`G1116-6` CERRADA tras cuatro pases:** los `52` manifiestos resueltos uno a uno → `4` packs,
+todos `allow_redistribution: true`, términos *OpenAI Images 2.6 (Apache-2.0)*. 🔴 **Pero el índice
+dice `false` y el manifiesto dice `true`: contradicción interna del propio repo sobre los mismos
+`52` ficheros ⇒ INDETERMINADOS, gobierna la lectura conservadora (`G1118-2`).**
+
+🔴🔴 **`80-P1`, LA PREDICCIÓN CENTRAL, FALLA — y el umbral que yo mismo declaré se ejecuta.**
+Predije `3` de `10` árboles con restricción oculta usando el vocabulario de Sun. **Medido: `2` de
+`10`, los dos ya conocidos. El vocabulario de Sun NO añade NINGÚN árbol nuevo** ⇒ **`G1117-1` cierra
+en NEGATIVO: el término NO era la variable.**
+🟢 **Y el `0` se publica con su valor declarado de antemano, sin venderlo: con tasa base `2/10`, un
+`0` sobre `10` árboles ocurre por azar ~`10 %` de las veces ⇒ NO es evidencia de ausencia. Harían
+falta ~`30` árboles.**
+
+🥇🥇 **El hallazgo de 2.º orden es mejor que la predicción: el CLASIFICADOR, no el vocabulario, es
+quien decide el resultado.** Sobre los MISMOS `341` *hits* crudos de los MISMOS `10` árboles
+(`2.238 MB`, `141.935` ficheros clonados):
+
+| Clasificador | Árboles «con restricción» | Veredicto |
+|---|---|---|
+| por MARCADOR de comentario | `1` | 🔴 **pierde `chamilo`, la restricción que el `p1117` DEMOSTRÓ** |
+| por POSICIÓN (`línea ≤ 30`) | `8` | 🔴 `6` falsos positivos |
+| adjudicado A MANO | **`2`** | 🟢 la verdad |
+
+⇒ 📌 **`80-L2`: el resultado de un censo por contenido es propiedad del CLASIFICADOR antes que del
+vocabulario y antes que del mundo. Extiende `62-L2` de `technology` de las restricciones de ORDEN a
+las de EXISTENCIA.**
+
+🥇 **La constante MIT del `p1117` REPLICA FUERA DE MUESTRA, `2` de `2` exactas:** `algo-sensei`
+`1.057 + 24 = 1.081 B` y `InterviewMentor` `1.057 + 14 = 1.071 B`. **`7/7` acumulado y ya con poder
+predictivo.**
+
+🟢 **`G1117-4` CERRADA y BENIGNA (`80-P3` acierto):** `com.sun.istack:istack-commons-runtime:4.1.1`
+→ `eclipse-ee4j/jaxb-istack-commons/LICENSE.md`, `HTTP 200`, `1.638 B`, **`BSD-3-Clause`** con
+titular Oracle. **No es propietaria ⇒ el expediente de `Sakai` queda cerrado al `100 %` y el hallazgo
+del `p1117` (los `4` contratos de Sun son residuo del árbol) NO se revierte.**
+
+🟡 **`80-P2` PARCIAL: el eje «APAC pone el CÓDIGO» AGUANTA, y por más margen del que predije.**
+Predije `3` de los `10` más estrellados excluido `DeepTutor`; **medido `4`** (`Study-Mate`,
+`Companion-Space`, `universal-examprep-skill`, `human-skill-tree`). **Umbral de retirada era `≤ 1`:
+no se retira.** 🔴 **Etiquetado como proxy de LENGUA, que esta KB ya midió que no es la región.**
+
+🔴 **`80-P10` FALLA:** predije `> 50 %` de los agentes nuevos con marcador CJK; medido **`1` de `3`
+(`33 %`)**.
+
+🟢 Puerta `compose/code/p1118-sun-vocabulary-census/`: **`24` verdes · `0` rojos**, con **`5`
+controles NEGATIVOS**. 🔴 **Dos salieron ROJOS en la primera ejecución y por eso existen las minas
+`#396` y `#398`: el arreglo no arreglaba, y el segundo aserto describía un defecto que mi propio
+parche acababa de corregir. Se arreglaron y se volvió a ejecutar.**
+
 ## `2026-12-21` (p1117) — **🥇🥇🥇 LA «CONSTANTE MIT» NO EXISTE: ES `1.057 B + len(TITULAR)`, EXACTA EN `5` DE `5`, Y REFUTA MI PROPIO SOBRE**
 
 🔴 **Mi sobre predijo que un `MIT` nuevo mediría `1.060`–`1.080 B` y que el que se saliera NO sería

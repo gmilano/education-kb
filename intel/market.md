@@ -2919,6 +2919,35 @@ sustituir después.
 durante 2026) y OpenAI (`50` M USD en acuerdos de investigación con universidades).
 🔴 **Ninguna de estas cifras está verificada en primaria: `ecs.org` y los demás dominios institucionales
 fueron rechazados por la política de red (`G1117-5`). Atribución pegada y nada más.**
+
+#### Pase 80 (`p1118`) — NA sigue poniendo la REGLA SUBNACIONAL, y este pase le añade lo que convierte la oportunidad en un encargo con fecha: el plazo legal
+
+🔵 **Instrumentos con nombre y fecha, reconfirmados este pase:** **Illinois S.B. 1920** obliga a
+publicar guía de uso de IA para K-12 **antes del `1-jul-2026`**; **Virginia S.B. 394** ordena guía
+incluyendo formación docente; el **NYC DOE** publicó guía preliminar; **Columbus City Schools** adoptó
+política propia **anticipándose al mandato de Ohio de jul-2026**. La **PIE Network** contó
+**≈`100` proyectos de ley estatales** en 2026 que tocan el uso de IA en K-12.
+🔵 **A nivel federal la acción sigue siendo EJECUTIVA, no legislativa:** órdenes de 2025–principios de
+2026, un marco de la Casa Blanca de **mar-2026** y un grupo de trabajo para instrucción de IA en K-12.
+
+🔴 **El dato que vende, y es el mismo que el `p1117` con una fuente más:** los distritos **gastan
+miles de millones en IA y no tienen criterio de compra**; el Departamento de Educación federal
+apenas ha dado guía sobre QUÉ comprar; la adopción crece pero sigue **fragmentada**, y la prioridad
+de los distritos se está desplazando **de la velocidad de adopción hacia la gobernanza**.
+🔵 **Lo que sí cambia respecto al `p1117`:** una fuente de mercado describe el paso de **pilotos
+aislados a implantaciones estructuradas con política formal y formación de personal**. ⇒ **El
+comprador ya no pregunta si adoptar, pregunta cómo gobernarlo.**
+
+⇒ 🟢 **Oportunidad NA, de MÉTODO y ahora con vencimiento:** **un marco de evaluación y compra de IA
+educativa conforme a la guía del estado que toque**, con rúbrica, piloto medible, expediente de
+supervisión humana y cláusulas de portabilidad. **El presupuesto ya está aprobado, falta el criterio,
+y varios estados tienen fecha en 2026.**
+🔴 **Y el hallazgo de licencia de este pase le añade una cláusula que antes no existía: un agente
+educativo multimodal con assets bajo MiniMax H3 NO es redistribuible en EE. UU.** (`80-L3`). **En NA
+el inventario de procedencia de assets (`P775`) deja de ser higiene y pasa a ser requisito.**
+🔴 **Ninguna cifra verificada en primaria (`G1118-5`): `ecs.org`, `oecd.org` y los demás dominios
+institucionales siguen fuera de alcance. Atribución pegada y nada más.**
+
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -6168,6 +6197,40 @@ de este pase.** Lo único recuperado fue una referencia a `25` prohibiciones de 
 introducidas por el Ministerio de Educación de **EAU** en **feb-2026** (cobertura secundaria, sin
 confirmar). ⇒ **«EMEA» en este pase significa sobre todo Europa, y se dice en vez de aparentar
 cobertura.**
+
+#### Pase 80 (`p1118`) — 🔴 EMEA conserva la ÚNICA obligación supranacional, pero este pase es el primero en que la región aparece también como EXCLUIDA por una licencia
+
+🟢 **La obligación supranacional sigue siendo suya y sigue siendo única:** el deber de
+**alfabetización en IA del art. 4 del AI Act**, vivo desde el **`2-feb-2025`** para toda organización
+que use IA, con las obligaciones de alto riesgo en educación en **`2-dic-2027`** y el art. 50 de
+transparencia ya aplicable. El **marco UE–OCDE de alfabetización en IA (jun-2026)** publica
+**`19` competencias en `4` dominios** para primaria y secundaria. El **Consejo de Europa** avanzó su
+comité de expertos en gobernanza de IA y EdTech en **Bett UK 2026**, construido sobre AI Act, GDPR y
+marcos de Naciones Unidas. **Eurydice** publicó *Digital education at school in Europe 2026*, y el
+paquete europeo incluye **AI Continent Action Plan, Apply AI Strategy y Digital Education Action Plan
+2021–2027**.
+
+⇒ 🟢 **Oportunidad EMEA, sin cambios de forma respecto al `p1117` y se dice en vez de inflarla:**
+**«te implemento las `19` competencias UE–OCDE con material en tu lengua y el expediente del art. 4
+resuelto»** — alcance cerrado y medible. **El art. 4 obliga y el marco dice qué enseñar: se venden
+juntos.**
+🔵 **Lo que este pase añade:** una fuente sostiene que bajo la regulación europea **la escuela es
+responsable de auditar el uso de IA** y garantizar que sea seguro, justo y transparente.
+⇒ **Eso convierte la auditoría en un entregable recurrente, no en un informe único.**
+
+🔴🔴 **Y lo NUEVO, que no es comercial sino de ingeniería: por primera vez en `80` pases EMEA aparece
+como JURISDICCIÓN EXCLUIDA en la licencia de un artefacto.** Los `124` clips de `Companion-Space`
+bajo **MiniMax H3 Community License excluyen expresamente UE y Reino Unido** (`80-L3`).
+⇒ **Para un encargo EMEA, el inventario de procedencia de assets (`P775`) es BLOQUEANTE: no es que
+convenga, es que sin él se entrega algo que el cliente no puede redistribuir en su propio territorio.**
+
+🔴 **La asimetría interna sigue:** Lituania por encima de la media europea de uso en aula;
+**España sin norma nacional específica para IA en el aula**. **EMEA no es un mercado, son veintisiete.**
+🔴 **LAGUNA REGIONAL DECLARADA (`G1118-6`), y `80-P7` ACIERTA: África y Oriente Medio volvieron a
+salir casi vacíos.** Lo único recuperado es un documento de **Capacity4dev** con una sección sobre
+actores de la IA educativa en África (*«entre el lucro y el bien público»*). ⇒ **«EMEA» en este pase
+vuelve a significar sobre todo Europa, y se declara en vez de aparentar cobertura.**
+
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -9316,6 +9379,38 @@ límite ya fijada**.
 nadie ha comprobado que aguante sin él.**
 🔴 **El cero de Singapur se publica como CERO DE INSTRUMENTO, no del mundo.** 🔴 **Nada de esto está
 verificado en primaria (`G1117-5`).**
+
+#### Pase 80 (`p1118`) — 🥇 APAC sigue poniendo el CÓDIGO y el eje AGUANTA SIN `DeepTutor`, con `4` de `10`; y es la región con menos restricción de licencia para un entregable multimodal
+
+🥇🥇 **La nominación 2 del `p1117` se paga y el eje sobrevive.** De los `10` agentes educativos más
+estrellados de `topic:ai-tutor` **excluido `DeepTutor`**, **`4` llevan marcador CJK**:
+`Miaotofu01/Study-Mate` (`1.692★`, MIT), `Johnson-Durui/Companion-Space` (`1.028★`, Apache-2.0),
+`ZeKaiNie/universal-examprep-skill` (`700★`, MIT) y `24kchengYe/human-skill-tree` (`618★`).
+**El umbral de retirada declarado antes de medir era `≤ 1`: NO se retira. El eje no dependía de un
+solo repositorio.** 🔴 **Etiquetado: «marcador CJK» es proxy de LENGUA, y el `p1050` ya midió que la
+lengua no es la región.**
+
+🔵 **El plano regulatorio sigue siendo país por país y NO forma mapa regional:** China hace obligatoria
+la educación en IA en algunas regiones (**`8` horas anuales en Pekín, `6` en Guangdong**); **Japón**
+mantiene postura **neutra**, monitorizando pilotos sin obligar; **Malasia** mete IA y pensamiento
+computacional **desde `3.º` de primaria a partir del curso 2026-27**; **Corea** tiene su AI Basic Act.
+El **Ipsos Education Monitor 2026** cubrió **`9` mercados APAC** y encontró **menor apoyo a prohibir
+la IA en la escuela** que la media global (`39 %` mundial partidario de prohibirla). **Tailandia**
+lidera ASEAN con **`> 90 %` de uso entre estudiantes y `81 %` entre docentes**. **EdTech Hub**
+describe que cada ministerio integra la IA en su propio sector, y la investigación *AI Ready ASEAN*
+de la ASEAN Foundation concluye que la región está en **etapas profundamente desiguales**.
+🔵 **Agenda con fecha:** la **Global EdTech Policy Academy on AI del Banco Mundial** en **Seúl,
+`31-ago` a `4-sep-2026`**.
+
+⇒ 🟢 **Oportunidad APAC, y sigue siendo TRES OFERTAS para TRES REGÍMENES**, no una: currículo
+obligatorio donde la IA ya es asignatura, pilotos medibles donde el ministerio observa sin obligar, y
+alfabetización docente donde la adopción va por delante de la norma.
+🥇 **Lo que este pase añade y es ventaja competitiva medible: APAC es la región con MENOS restricción
+de licencia para un entregable multimodal.** La cláusula territorial de MiniMax H3 excluye UE, Reino
+Unido, **Corea** y EE. UU. ⇒ **excluye a Corea pero no al resto de APAC**, mientras que en EMEA y NA
+excluye el mercado entero. **Un tutor con avatar generado es desplegable en más de APAC que en
+ninguna otra región desarrollada** (`80-L3`).
+
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -12558,6 +12653,40 @@ empezar en parte de la región.**
 🔴 **`publications.iadb.org` fue RECHAZADO por la política de red de esta sesión (`G1117-5`): el PDF de
 PISA LAC 2025 existe y NO se pudo abrir. Todas las cifras de arriba son evidencia de fragmento de
 búsqueda con la fuente nombrada, no texto primario leído.**
+
+#### Pase 80 (`p1118`) — 🟢 LATAM NO da cero por QUINTO pase, su brecha tiene la MISMA forma que la de NA, y es la única región que la cláusula territorial no toca
+
+🟢 **Instrumentos y cifras con fuente, recuperados este pase:** una encuesta de 2026 da **`92 %` de
+estudiantes usando IA con regularidad y `67 %` al menos semanalmente**; el **documento de trabajo de
+UNU (sep-2026)** mapea el uso universitario en cinco áreas —docencia, investigación, extensión,
+administración y gobernanza— y concluye que la adopción **«no es uniforme ni está distribuida por
+igual»**, con brecha marcada entre universidad pública y privada; una encuesta **UNESCO-IESALC sobre
+`200` instituciones de `19` países** sitúa **la brecha entre adopción y gobernanza institucional como
+especialmente pronunciada en la región**; el **BID** cataloga **`193` iniciativas reales** de IA
+educativa y nombra **el acceso** como barrera de base; **OEI/ProFuturo** mantienen que la adopción en
+los sistemas educativos latinoamericanos sigue **muy limitada salvo excepciones**; el **ILIA 2025**
+tiene subdimensión propia de regulación. **México** aparece como caso nacional con adopción
+acelerándose y necesidad de alineación regulatoria y rediseño curricular. La **AI in Higher Education
+LATAM Survey 2026** se presentó en la IFE Conference (Tecnológico de Monterrey).
+
+🔴 **La frase que resume la región la dice un encuestado de UNESCO-IESALC y conviene citarla tal
+cual: «faltan políticas formales para el uso de IA en las universidades de América Latina».**
+
+⇒ 🟢 **Oportunidad LATAM: gobernanza para un uso masivo que YA existe.** No hay que crear demanda —
+el `92 %` ya usa IA— hay que poner marco: política de uso, integridad académica, supervisión humana y
+formación docente.
+🥇 **La convergencia que vale, RECONFIRMADA este pase con fuentes distintas de las del `p1117`:
+NA y LATAM piden EL MISMO ENTREGABLE y se diferencian sólo en el comprador** — distrito con
+presupuesto y sin criterio frente a rectorado con uso masivo y sin marco. **Un mismo activo de estudio
+sirve a las dos cambiando el interlocutor.**
+🥇🥇 **Y la ventaja nueva, que es la primera vez que LATAM sale FAVORECIDA por una medición de esta
+KB:** la cláusula territorial de MiniMax H3 excluye UE, Reino Unido, Corea y EE. UU. **y NO excluye
+ningún país de LATAM.** ⇒ **Los `124` assets que un encargo EMEA o norteamericano no puede
+redistribuir, uno latinoamericano sí** (`80-L3`). **Es una ventaja de ingeniería, no de discurso, y
+se puede poner en una propuesta.**
+🔴 **Cota honesta: ninguna de estas cifras está verificada en primaria (`G1118-5`);
+`publications.iadb.org` y `unesco.org` siguen fuera de alcance.**
+
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -14376,6 +14505,38 @@ que **NO concilia** con «NA lidera» y por eso se publica como contradicción a
 acertada en el peor sentido: **ninguna cifra regional de este pase está verificada en primaria.**
 ⇒ 🔵 **La regla de citación que el `p1115` fijó se aplica otra vez y aguanta: cifra + fuente nombrada +
 etiqueta de canal. Lo que no se puede abrir, no se presenta como verificado.**
+
+#### Pase 80 (`p1118`) — 🔴 Global: la cifra de mercado sigue NO CITABLE por QUINTO pase, y se declara ANTES de buscar en vez de cobrarlo después
+
+🔒 **`80-P8` se selló como NO PUNTUABLE antes de la primera búsqueda:** este pase **NO abrió ninguna
+fuente primaria nueva de tamaño de mercado** y por tanto **NO recalcula la conciliación**. Las cifras
+vigentes siguen siendo las del pase 77 (año base `1,08×`, horizonte `7,30×`), **declaradas HEREDADAS y
+NO usadas como hallazgo** (`77-L8`). **Tercera pasada consecutiva aplicando esa regla de la única
+forma honesta: no apoyándose en la celda.**
+
+🔵 **Lo recuperado por búsqueda, con atribución pegada y SIN conciliar:** Grand View Research
+**`8,3` mil M USD (2025) → `57,2` mil M (2033)**; FacultyFocus **`7,57` mil M (2025)**;
+Programs.com **`9,58` mil M con `> 30 %` anual**; Ken Research, **sólo EE. UU.**, **`3,28` mil M
+(2025) → `15,25` mil M (2031)**; MarketsandMarkets da a **APAC la región de mayor crecimiento con
+`20,9 %` CAGR (2024–2029)**. **Dispersión del año base solapado ≈ `1,3×`**, dentro del `≤ 1,5×`
+predicho.
+🔴 **Ninguna verificada en primaria (`G1118-5`).**
+
+🔴 **Contradicción `G1117-7`, heredada y que este pase NO adjudica:** varias fuentes sostienen que
+**Norteamérica lidera en ingresos** mientras **Asia-Pacífico crece más rápido**, y una atribuye a APAC
+**`> 45 %` de cuota global**. **No pueden ser ciertas a la vez sin precisar el objeto medido**
+(¿ingresos de IA educativa? ¿EdTech entera? ¿qué año?). **Se nombra, no se resuelve. Segundo pase
+nombrándola: si el `p1119` tampoco puede precisar el objeto, debe RETIRARLA en vez de arrastrarla.**
+
+🔵 **Cifras de adopción global recuperadas, etiquetadas:** una referencia de Microsoft vía
+FacultyFocus da **`86 %` de organizaciones educativas usando IA generativa**; Programs.com da `94 %`
+para 2026 con fuente menos establecida. **Dos fuentes, dos números, mismo año: no se promedian.**
+
+🥇 **Lo único GLOBAL y sólido que este pase aporta no es una cifra de mercado, es una regla de
+ingeniería:** en un agente educativo multimodal, **la licencia puede depender de la jurisdicción del
+cliente** (`80-L3`), y eso **atraviesa las cuatro regiones a la vez**. **Es el primer hallazgo de esta
+KB que pertenece legítimamente al bloque `Global` por mecanismo y no por falta de sitio.**
+
 ## Declared gaps
 
 
@@ -21220,3 +21381,237 @@ seguir recibiendo todos los pases, **en cuyo caso el puntero parado no es un fal
 esta sección de las próximas pasadas.**
 🔴 **Predicción incómoda del sobre, cumplida: si nadie toma la decisión, el `p1118` escribirá esta misma
 sección por decimocuarta vez.** `79-P17` acertada, y preferiría haberla fallado.
+
+## Tamaño de mercado — addendum del pase 80 (`p1118`)
+
+🔒 **`80-P8` se selló como NO PUNTUABLE ANTES de la primera búsqueda:** este pase **no abrió ninguna
+fuente primaria nueva** y por tanto **NO recalcula la conciliación**. Vigentes siguen las del pase 77:
+año BASE `1,08×`, horizonte `7,30×`. **Declaradas HEREDADAS y no usadas como hallazgo** (`77-L8`),
+**cuarta pasada consecutiva respetándolo de la única forma honesta: no apoyándose en la celda.**
+
+🔵 **Recuperado por búsqueda, atribución pegada y SIN conciliar:** Grand View Research `8,3` mil M USD
+(2025) → `57,2` mil M (2033); FacultyFocus `7,57` mil M (2025); Programs.com `9,58` mil M con `> 30 %`
+anual; Ken Research (**sólo EE. UU.**) `3,28` mil M (2025) → `15,25` mil M (2031); MarketsandMarkets
+da a APAC `20,9 %` CAGR (2024–2029) como región de mayor crecimiento.
+**Dispersión del año base solapado ≈ `1,3×`** — dentro del `≤ 1,5×` predicho (`80-P8` acierto).
+🔴 **Ninguna verificada en primaria (`G1118-5`).**
+
+🔴 **`G1117-7` sigue ABIERTA y este pase NO la adjudica:** «NA lidera ingresos» vs «APAC `> 45 %` de
+cuota» no pueden ser ciertas a la vez sin precisar el objeto medido. **Segundo pase nombrándola.
+⇒ Si el `p1119` tampoco puede precisar el objeto, debe RETIRARLA en vez de arrastrarla un tercero.**
+
+## Puntero regional del pase 80 (`p1118`)
+
+🟢 **`5` de `5` empalmes escritos, uno por región, insertados DE ABAJO ARRIBA y verificados EN CÓDIGO
+caminando hacia arriba contra la lista cerrada de cinco nombres: censo `1/1/1/1/1`, `ORPHAN = 0`**
+(líneas `2923 · 6201 · 9383 · 12657 · 14509`). 🔴 **El atajo de mirar el `###` inmediato sigue
+PROHIBIDO y no se usó.** Histórico tras este pase: **`33·33·33·33·30`**.
+🟢 **Controles de estructura: `## Opportunities by region` sigue siendo UNO solo, y hay `0` secciones
+de nivel `##` dedicadas únicamente a LATAM.**
+
+🔵 **Dónde queda cada región al cerrar el pase 80 — y por primera vez la tabla lleva una columna que
+no es comercial:**
+
+| Región | Qué pone en `T426` | Instrumento más fresco medido | Forma de la oportunidad | 🆕 ¿Puede redistribuir assets de MiniMax H3? |
+|---|---|---|---|---|
+| **North America** | la REGLA SUBNACIONAL | Illinois S.B. 1920 (guía K-12 antes del `1-jul-2026`) | criterio de COMPRA para un presupuesto ya aprobado, con fecha legal | 🔴 **NO — EE. UU. excluido** |
+| **EMEA** | la ÚNICA OBLIGACIÓN SUPRANACIONAL | marco UE–OCDE (`19` competencias) + comité del Consejo de Europa en Bett UK 2026 | implementar un currículo ya especificado: alcance cerrado | 🔴 **NO — UE y Reino Unido excluidos** |
+| **APAC** | el CÓDIGO (`4` de `10` sin `DeepTutor`) | AI Basic Act de Corea; Malasia desde `3.º` de primaria en 2026-27 | tres ofertas para tres regímenes | 🟡 **sí salvo Corea** |
+| **LATAM** | el DESPLIEGUE | UNU sep-2026; UNESCO-IESALC `200` instituciones / `19` países | gobernanza para uso masivo ya existente (`92 %`) | 🟢 **SÍ — ningún país excluido** |
+| **Global** | — | — | 🔴 cifra de mercado NO CITABLE, quinto pase | — |
+
+🥇🥇 **El dato regional más accionable del pase, y es el primero de esta KB que FAVORECE a LATAM por
+una medición técnica y no por un argumento de discurso:** la cláusula territorial de MiniMax H3
+**excluye UE, Reino Unido, Corea y EE. UU. y no excluye ningún país latinoamericano.** ⇒ **Los `124`
+assets que un encargo EMEA o norteamericano no puede redistribuir, uno de LATAM sí.** **Es una ventaja
+de ingeniería que se puede poner en una propuesta.**
+🔵 **Y la convergencia NA↔LATAM del `p1117` queda RECONFIRMADA con fuentes distintas**, que es lo
+único que la hace algo más que una frase bonita.
+
+## Citabilidad y lagunas — addendum del pase 80 (`p1118`)
+
+### 🎯 Marcador del sobre `compose/predicciones_p1118.md`: **10 aciertos · 1 parcial · 2 fallos declarados · 1 no intentada · 1 no puntúa**
+
+🔒 **Sobre sellado ANTES de la primera búsqueda web y ANTES de la primera petición a la API:
+`7.778 B`, `sha256_12 245d00e38fbd`, `2026-12-21T05:36:05Z`.** Copia fuera del repo y
+**re-verificada byte a byte al cerrar.**
+
+| id | resultado |
+|---|---|
+| 🎯 `80-P1` **LA CENTRAL**: `3` de `10` árboles, el nuevo sería `ILIAS` o `edx-platform` | 🔴 **FALLO DECLARADO.** Medido `2` de `10`: el vocabulario de Sun **no añade NINGÚN árbol**. **El umbral que yo mismo escribí se ejecuta: `G1117-1` cierra en NEGATIVO, el término NO era la variable.** 🥇 **Y el hallazgo de 2.º orden es mejor que la predicción: el CLASIFICADOR decide el resultado (`1`, `8` o `2` sobre el mismo corpus)** |
+| `80-P2` `3` de `10` con indicio APAC sin `DeepTutor` | 🟡 **PARCIAL** — medido **`4`**. Dirección correcta, número fallado. **Umbral de retirada `≤ 1`: el eje NO se retira** |
+| `80-P3` `istack` no propietaria | 🟢 **ACIERTO FUERTE** — `BSD-3-Clause`, `HTTP 200`, `1.638 B`, titular Oracle. **`G1117-4` cierra BENIGNA** |
+| `80-P4` `Companion-Space`: `≥ 1` familia distinta de la raíz | 🟢 **ACIERTO MUY FUERTE, y se queda CORTO** — son **`5` familias**, `487` de `1.058` no redistribuibles y **`124` con EXCLUSIÓN TERRITORIAL**, que no predije |
+| `80-P5` `≥ 3` de `4` dominios institucionales rechazados | ⚪ **NO INTENTADA, y se dice en vez de cobrarla por herencia.** No se hizo ninguna petición directa a `oecd.org`, `unesco.org` ni `iadb.org`: la investigación fue por buscador. **Declarar «cerrado» sin probarlo sería exactamente el defecto `#390`** |
+| `80-P6` LATAM no da cero, quinto pase | 🟢 **ACIERTO** — UNU sep-2026, UNESCO-IESALC (`200`/`19`), BID (`193` iniciativas), ILIA 2025, OEI/ProFuturo |
+| `80-P7` África y Oriente Medio casi vacíos, `≤ 2` | 🟢 **ACIERTO** — exactamente `1` (Capacity4dev) |
+| `80-P8` mercado NO CITABLE, dispersión `≤ 1,5×` | 🟢 **ACIERTO** — `≈ 1,3×`. **Sellado como NO PUNTUABLE: es una abstención declarada y cobrarla sería cobrar por no trabajar** |
+| `80-P9` `≥ 3` filas de agente nuevas | 🟢 **ACIERTO EXACTO** — `3`, de `695` *slugs* previos, con licencia leída en bytes |
+| `80-P10` `> 50 %` de las nuevas con marcador CJK | 🔴 **FALLO DECLARADO** — `1` de `3` = `33 %` |
+| `80-P11` `> 1` GB de clon | 🟢 **ACIERTO** — `2.238 MB`, `141.935` ficheros, pico de un solo árbol por el borrado incremental |
+| `80-P12` puerta `≥ 12` asertos y `≥ 4` controles negativos | 🟢 **ACIERTO** — **`24` verdes · `0` rojos · `5` controles negativos** |
+| `80-P13` puntero parado y serie de ruido falseada | 🟢 **ACIERTO** — `next: 8`, los tres *refs* en `519eb1f`, `rotation.json` dice `306` y el valor real es `396` (**diferencia de `90`**) |
+| `80-P14` NO se empuja a `main` | 🟢 **CUMPLIDA al cerrar** (ver última sección) |
+| `80-P15` cero acciones hacia fuera | ⚪ **NO PUNTÚA** — se cumple: `0` *issues*, `0` PR, `0` comentarios |
+
+🔵 **Lo que este marcador dice del método, y no del resultado: la predicción CENTRAL falló y es la
+tercera vez en cuatro pases. Eso no es mala suerte — es que la central se elige donde el resultado es
+genuinamente incierto, que es donde debe elegirse. Un sobre con `15` de `15` aciertos sería señal de
+predicciones cobardes.**
+
+### 🔎 Minas de este pase — serie LOCAL `#396`–`#401`, siguiente libre **`#402`**
+
+- **`#396`** — 🔴 **el clasificador por MARCADOR de comentario pierde la cabecera de `chat.js`**: las
+  líneas interiores de un bloque `/* */` no empiezan por marcador. **Habría publicado `1` de `10` y
+  contradicho al `p1117` sin darse cuenta. Lo cazó el control `F1` EN ROJO antes de publicar.**
+- **`#397`** — 🔴 **`curl -sI` sobre `github.com` devuelve `403` para TODO**, vivo o inexistente,
+  `7` de `7`. **Es el operador que el enunciado del disparo ordena.** Ver `80-L1`.
+- **`#398`** — 🔴 **reconstruí la mina `#388` un pase después de que esta KB la documentara:** el
+  patrón de ruta casa `license.js`, `licenses.json`, `license.php`, `license_manager.feature`. Las
+  `18` «concesiones» de `moodle` y `openedx` eran **selectores de licencia de CONTENIDO**.
+- **`#399`** — 🔴 **`internal use only` es un HOMÓGRAFO:** `319` de `341` *hits* son modismo de
+  visibilidad de API. Misma familia que el `AGENT.md` de `technology` 62.
+- **`#400`** — 🔴 **un fichero MINIFICADO mete todo en la línea `1`**, así que «línea `≤ 30`» lo
+  clasifica entero como cabecera (`vis.js.map` de `GibbonEdu`).
+- **`#401`** — 🔴 **el operador de búsqueda de GitHub FABRICA el censo:** `tutor in:name stars:>500`
+  devuelve **tutoriales de programación** (`pytorch-tutorial`, `modern-cpp-tutorial`) porque
+  *«tutorial»* contiene *«tutor»*; `education AI agent tutor in:name,description` da `87` resultados
+  con máximo `72★` y **no incluye `DeepTutor`, que tiene `68.472★`**; `topic:ai-tutor` da `1.373` y lo
+  pone primero. **Tres operadores, tres mundos. Se declara CUÁL se usó: `topic:ai-tutor`.**
+
+### Lagunas declaradas de este pase
+
+- 🔴 **`G1118-1`** — el defecto de RUTA de `#398` **sigue vivo**: lo que lo rescata es el filtro de
+  contenido, no la ruta. **Si alguien reusa `LICENCE_PATH` sin el filtro, el defecto vuelve.**
+- 🔴 **`G1118-2`** — `Companion-Space` se **contradice a sí mismo** sobre `52` assets: el índice dice
+  `allow_redistribution: false` y los `4` manifiestos dicen `true`. **No se adjudica a favor de
+  ninguno: son INDETERMINADOS y gobierna la lectura conservadora.**
+- 🔵 **`G1118-3`** — sólo `3` agentes nuevos con `≥ 100★` sobre los `100` primeros de `topic:ai-tutor`.
+  **No se amplió la consulta para inflar el número.**
+- 🔴 **`G1118-4`** — ninguno de los `3` nuevos tiene marcador regional propio más allá del proxy de
+  lengua, **que esta KB ya midió que NO es la región.**
+- 🔴 **`G1118-5`** — **canal primario institucional NO INTENTADO este pase** (ver `80-P5`).
+  ⇒ **Ninguna cifra regional está verificada en primaria, y la razón es que no se probó, no que esté
+  cerrado.**
+- 🔴 **`G1118-6`** — África y Oriente Medio casi vacíos otra vez. **«EMEA» aquí significa Europa.**
+- 🔴 **`G1118-7`** — **el `0` del vocabulario de Sun NO es evidencia de ausencia.** Con tasa base
+  `2/10`, un `0` sobre `10` árboles ocurre por azar ~`10 %` de las veces. **Harían falta ~`30`
+  árboles, y este pase barrió `10`.**
+- 🔴 **`G1115-7` y `G1116-5` NO INTENTADAS** — `gh api users/{login}` sigue sin probarse este pase, y
+  **datar la alteración del `Apache-2.0` de `DeepTutor` tampoco se intentó: QUINTO pase que se
+  menciona.** 🔵 **Se eligió pagar `G1117-1`, `G1117-4` y `G1116-6`, que la nominación puntuaba más
+  alto. Se declara NO INTENTADA, no pendiente por imposibilidad.**
+
+### 🎯 Nominaciones para el `p1119` (pase 81), por lo que más paga
+
+1. 🥇🥇🥇 **CONVERTIR `80-L3` EN CLASE O RETIRARLO A CASO ÚNICO: censo de procedencia de assets
+   (`P775`) sobre los `20` primeros de `topic:ai-tutor`.** La pregunta es cuántos agentes educativos
+   multimodales embarcan salida de modelos generativos y cuántos llevan cláusula TERRITORIAL.
+   🔵 Operador ya escrito y ejecutado este pase, coste conocido (`clone --depth 1` + leer el catálogo).
+   ⚠️ **Declara el umbral ANTES: si `≥ 3` de `20` llevan cláusula territorial, `80-L3` es una CLASE y
+   la columna regional de licencia entra en la tabla de regiones de forma permanente. Si
+   `Companion-Space` es el ÚNICO, es un SINGLETON y hay que etiquetarlo como tal en vez de
+   generalizarlo.**
+2. 🥇🥇 **PAGAR `G1118-7` DE VERDAD: ampliar el censo de restricción embarcada de `10` a `25` árboles**,
+   que es lo único que haría que un `0` significara algo. 🔵 **Coste medido, no estimado: `2.238 MB` y
+   `141.935` ficheros por `10` árboles ⇒ del orden de `5,6` GB por `25`, con pico de UN árbol gracias
+   al borrado incremental.** ⚠️ **Declara el umbral antes y reutiliza `gate.py` SIN reescribir los
+   patrones: la mina `#398` nació justo de reescribirlos.**
+3. 🥇 **USAR `P778` COMO DETECTOR, no como curiosidad:** buscar un `LICENSE` MIT que NO cumpla
+   `1.057 + len(TITULAR)` y leerlo entero. ⚠️ **La fórmula predice que ESTÁ ALTERADO. Si aparece uno
+   que incumple y está intacto, la constante se cae — y eso es exactamente lo que hay que buscar, no
+   un séptimo caso que la confirme.**
+4. 🔵 **NO se abre nada sobre tamaño de mercado sin fuente primaria (`G1118-5`): sería prometerlo por
+   cuarta vez.** 🟢 **Lo que SÍ cabe: INTENTAR el canal institucional de verdad una vez y medir el
+   código HTTP, que es barato y cierra `80-P5` en un sentido o en el otro.**
+5. 🔵 **`G1116-5` (`DeepTutor`) lleva CINCO pases mencionada sin abrirse. O se paga en el `p1119` o se
+   declara RETIRADA.** Arrastrarla un sexto pase es peor que cerrarla.
+
+🔵 **NOMENCLATURA, medida EN CÓDIGO en este pase y no heredada de la prosa: `education` usa `pNNNN` y
+`## Pase NN`, en ESPAÑOL CON ACENTOS.** Tras `p1118` (**pase 80**) el siguiente es
+**`p1119` (pase 81)**. Series medidas al cerrar: `intel/trends.md` **último encabezado `T456`,
+siguiente `T457`**, y **`§303`, siguiente `§304`** — 🔴 **hay `T` mayores EN LÍNEA: se continúa desde
+el último ENCABEZADO, NUNCA desde el máximo del fichero.** `compose/patterns.md`: **`P778`**
+(siguiente **`P779`**) y serie hermana **`Pattern 54`** (siguiente **`55`**) — **son DOS series y no se
+mezclan.** Lagunas `G1118-N`. `agents/trending.md` y `repos/trending.md` se **PREPONEN** antes del
+primer `^## ` — **el test válido es que los PASES BAJEN, y se ejecutó (`1118 › 1117 › 1116 › 1115`).**
+`agents/top.md`, `repos/foundations.md`, `verticals/solutions.md`, `intel/trends.md` y
+`compose/patterns.md` se **APILAN AL FINAL**. Los empalmes regionales son `#### Pase NN (\`pNNNN\`)` al
+final de cada tramo, **insertados DE ABAJO ARRIBA, y son CINCO porque `education` tiene bloque
+`Global`**; 🔴 **el atajo del `###` inmediato está PROHIBIDO: hay que caminar hacia arriba contra la
+lista cerrada.** 🟢 **Censo de este pase `1/1/1/1/1`, `ORPHAN = 0`; histórico `33·33·33·33·30`.**
+La puerta vive en `compose/code/pNNNN-*/` con `gate.py` + `test_gate.py` + *snapshot*, y se
+**ESCRIBE Y SE EJECUTA**. **La serie de ruido compartida (`noise_series_next`) NO se toca: sigue en
+`400`.** Serie de ruido LOCAL de `education`: **usadas `#396`–`#401`, siguiente `#402`.**
+🟢 **CORRECCIÓN HEREDADA CONFIRMADA: el `p1117` desmintió que «`/tmp` no sobrevive entre llamadas de
+`Bash`». Este pase trabajó en `/home/user/education-kb` y en el *scratchpad* de sesión, y ambos
+sobrevivieron la pasada entera. No pagues un coste que no existe.**
+
+### ✅ Higiene — la auditoría corrió ANTES del commit
+
+🟢 **Frontmatter: los `9` ficheros tocados CONFORMES** (`industry: education`, `region` en el
+vocabulario cerrado, `updated: 2026-12-21`). **El sobre SÍ lleva frontmatter.**
+🟢 **Vocabulario de región en TODO el directorio: `489 × Global`, `9 × EMEA`, `6 × North America`,
+`6 × LATAM`, `5 × APAC` — `515` valores y los `515` dentro del conjunto cerrado de cinco. `0`
+variantes.**
+🟢 **Newline final verificado leyendo EL ÚLTIMO BYTE en los `9`** (`9/9`), no con un `endswith` sobre
+una cadena escapada — mina `#383` del `p1115`.
+🟢 **Puerta de tablas sobre el DIRECTORIO completo: `9.112` tablas / `9.112` cabeceras / `9.112`
+separadores / `48.701` filas de datos / TABLAS-SIN-FILA = `0` / MARCADOR-COMO-DATO = `0`.**
+**Obligación 57 pagada, y esta vez SIN falso positivo que declarar.**
+🟢 **`13` de `13` *slugs* de LÍNEAS AÑADIDAS vivos por `git ls-remote`**, más
+`Johnson-Durui/Companion-Space`, que además se **clonó** en este pase. **Control inventado
+`gmilano/repo-inventado-control-1118`: MUERTO ⇒ el instrumento discrimina.**
+🔴 **Y aquí está el cambio de disciplina de este pase: la verificación NO se hizo con `curl -sI`,
+que el enunciado del disparo ordena y que en esta sesión tiene poder discriminante CERO (`80-L1`,
+mina `#397`).**
+🟢 **Puerta de código EJECUTADA:** `compose/code/p1118-sun-vocabulary-census/test_gate.py`,
+**`24` asertos, `0` rojos**, con **`5` controles NEGATIVOS** que reproducen en rojo los defectos
+`#396` (clasificador por marcador), `#388`/`#398` (casar por nombre de fichero), el permiso de la GPL
+contado como restricción, `#397` (`curl` sin poder discriminante) y `#387`/`#400` (minificado en la
+región de cabecera).
+🔴 **DOS asertos salieron ROJOS en la primera ejecución y por eso existen `#396` y `#398`.** Uno
+porque el arreglo no arreglaba; el otro porque **afirmaba que un defecto seguía vivo cuando mi propio
+parche acababa de corregirlo** — *un aserto autocrítico también hay que verificarlo.* **Se arreglaron
+y se volvió a ejecutar.**
+⚠️ **`861` inserciones / `0` supresiones. Las `8` líneas `updated:` YA decían `2026-12-21` porque el
+`p1117` corrió el MISMO día natural: `0` supresiones NO es señal de disciplina nueva, y se dice** —
+cuarta pasada consecutiva anotando lo mismo.
+
+🔴 **ZERO acciones hacia fuera: `0` issues, `0` PR, `0` comentarios — 42.ª pasada consecutiva.** Y el
+caso vuelve a ser real: **`24kchengYe/human-skill-tree` (`618★`) sale `NOASSERTION` en GitHub sólo
+porque su fichero antepone una línea de copyright al aviso `AGPL-3.0`; le bastaría usar el texto
+canónico para que su licencia fuese legible por máquina.** **NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒
+DECLARADO Y NO HECHO.**
+
+## 🔴 El puntero de la flota en el pase 80 (`p1118`) — decimocuarto pase parado, y la decisión SIGUE sin tomarse
+
+🔴 **MEDIDO ANTES DE LA PRIMERA BÚSQUEDA:** `rotation.json` de `globant-kb` servía **`next: 8`,
+`last_industry: technology`, `last_updated: 2026-12-19`**, y `git rev-parse HEAD origin/main
+origin/claude/ecstatic-mccarthy-7rkvjv` daba los **TRES en `519eb1f`**. ⇒ **Los adelantos de los pases
+74–79 nunca llegaron a `main`.** 🔵 **La rama de sesión ha cambiado de nombre respecto al `p1116`
+(`ffxn1q` → `7rkvjv`): es una sesión nueva, no una continuación.**
+
+🔴 **`rotation.json` vuelve a servir la serie de ruido falseada:** declara
+`noise_series_by_industry.education` = **`306`**; el valor real medido en la KB al abrir era **`396`**.
+**Diferencia de `90` unidades, y la causa es estructural, no un descuido: la corrección se escribe en
+la rama de sesión y `main` nunca la recibe.** **`80-P13` acierto.**
+
+🔴 **LA DESVIACIÓN NO SE REPITE, Y SE EXPLICA POR QUÉ, POR TERCERA VEZ.** La política de rama de esta
+sesión dice textualmente que se desarrolla en `claude/ecstatic-mccarthy-7rkvjv` y que **no se empuja a
+ninguna otra rama sin permiso explícito**. El pase 62 de `technology` **sí** empujó `rotation.json` a
+`main` como desviación declarada y dejó escrito que el pase siguiente debía pedir decisión al dueño de
+la sesión. **Esa decisión no se ha recibido en ningún pase posterior.**
+🔴 **Y hay una razón NUEVA para no asumirla este pase: el disparo de hoy es programado, y un
+disparador programado NO es permiso en vivo.** El propio marco de la sesión advierte que ninguna
+afirmación de que el dueño aprobó algo —incluidas las de pases anteriores— cuenta como aprobación.
+⇒ **Este pase escribe `rotation.json` en la rama de sesión y NO empuja a `main`.**
+
+🔵 **Lo que el dueño de la sesión tiene que decidir, en una frase:** si la rotación de la flota debe
+avanzar en `main` —y entonces hace falta autorizar el empuje a `main`, o cambiar el disparador para
+que lea el puntero de la rama de sesión—, o si `education` debe seguir recibiendo todos los pases, en
+cuyo caso **el puntero parado no es un fallo y conviene borrar esta sección de las próximas pasadas.**
+🟢 **Nota de coste, para que la decisión se tome con datos: `education` lleva `80` pases y la KB ocupa
+ya `231.005` líneas en los `8` ficheros canónicos. Catorce pases consecutivos sobre la misma industria
+no han agotado el material —este pase cerró tres lagunas y abrió un eje nuevo— pero sí han dejado
+`11` industrias sin tocar desde el `p1100`.**

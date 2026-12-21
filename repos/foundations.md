@@ -5567,3 +5567,66 @@ descartarlos.**
 - 🔴 **`G1117-3`** — `openedx/edx-platform` **no apareció** en la consulta por lotes de
   `search/repositories` de este pase. 🟢 **NO se informa como muerto: es exactamente la mina `#390` del
   `p1116`, y la lección se aplica en vez de repetir el error.**
+
+## Pase 80 (`p1118`, 2026-12-21) — 🥇🥇 `G1117-1` CIERRA EN NEGATIVO: EL VOCABULARIO NO ERA LA VARIABLE, Y LOS DIEZ NÚCLEOS SIGUEN SIENDO `2` DE `10`
+
+### Lo que se midió, con el umbral declarado ANTES de medir
+
+El `p1117` encontró restricción embarcada en `2` de `10` árboles buscando `non-commercial` y
+variantes, y nominó repetir el censo **con el vocabulario que Sun SÍ usa**, porque el caso de `Sakai`
+demostró que existe una redacción que el censo anterior no buscaba. **Términos añadidos:**
+`internal use only`, `for internal use`, `may not be redistributed`, `not be redistributed`,
+`confidential and copyrighted`, `not for redistribution`, `evaluation purposes only`,
+`personal use only`.
+
+🔴 **RESULTADO: `341` *hits* crudos, `0` árboles nuevos. El censo sigue en `2` de `10`.**
+**`80-P1` predijo `3` de `10` y nombró a `ILIAS` o `openedx/edx-platform` como el tercero. FALLA.**
+
+🟢 **Y lo que vale más que el acierto es el umbral que se cumplió:** el sobre declaró antes de medir
+que *«exactamente `2` ⇒ `G1117-1` cierra en NEGATIVO y el vocabulario NO es la variable»*, y también
+**qué vale ese cero**: con tasa base `2/10`, un `0` sobre `10` árboles ocurre por azar del orden del
+`10 %` de las veces ⇒ **NO es evidencia de ausencia; harían falta ~`30` árboles.**
+🔴 **Por eso `T442` NO se retira NI se refuerza con este resultado: se queda exactamente donde
+estaba, y el `0` no se cobra como hallazgo.**
+
+### Los diez núcleos, con su estado de concesión tras `4` pases de auditoría acumulada
+
+| Núcleo | Papel en la industria | Concesión de la raíz | Restricción embarcada | Estado del expediente |
+|---|---|---|---|---|
+| `github.com/moodle/moodle` | el LMS con más instalaciones del mundo | `GPL-3.0` | 🟢 ninguna | `102` ficheros de licencia, `6` familias, auditado `p1116`+`p1118` |
+| `github.com/openedx/edx-platform` | LMS de origen MIT/Harvard, escala universitaria | `AGPL-3.0` | 🟢 ninguna | `21` ficheros, `6` familias; los `5` *hits* son selectores de licencia de CONTENIDO |
+| `github.com/chamilo/chamilo-lms` | LMS fuerte en LATAM y África francófona | `GPL-3.0` (`35.147 B`) | 🔴 **sí**: cabecera NO COMERCIAL de 2009 en `chat/js/chat.js`, encolada por `template.lib.php` | abierto desde `p1117`, **confirmado este pase** |
+| `github.com/sakaiproject/sakai` | LMS de consorcio universitario | `ECL-2.0` | 🔴 **sí**: `4` contratos de Sun en `licenses/*.license.txt` | 🟢 **CERRADO al `100 %` este pase** (ver abajo) |
+| `github.com/ILIAS-eLearning/ILIAS` | LMS de referencia en el sector público germanófono | `GPL-2.0`/`AGPL-3.0` | 🟢 ninguna | `7` ficheros; los `8` *hits* son modismo de API |
+| `github.com/Koha-Community/Koha` | el ILS libre de biblioteca académica | `GPL-3.0` (`35.151 B`) | 🟢 ninguna | auditado en profundidad `p1117`, reconfirmado |
+| `github.com/GibbonEdu/core` | SIS escolar K-12 | `GPL-3.0` | 🟢 ninguna | `6` ficheros, `4` familias |
+| `github.com/Lumieducation/H5P-Nodejs-library` | el motor de contenido interactivo | `AGPL-3.0` | 🟢 ninguna | `0` *hits* con vocabulario Sun; los CC-NC son catálogo de selección |
+| `github.com/HugeCatLab/ChatTutor` | tutor visual interactivo | `AGPL-3.0` (`34.522 B`) | 🟢 ninguna | **el `AGPL-3.0` completo se midió aquí y sirve de patrón** |
+| `github.com/plastic-labs/tutor-gpt` | tutor socrático con teoría de la mente | `AGPL-3.0` | 🟢 ninguna | `0` *hits* |
+
+### 🟢 `G1117-4` PAGADA Y CERRADA — el expediente de `Sakai` llega al `100 %`
+
+`com.sun.istack:istack-commons-runtime:4.1.1` era el último artefacto de Sun del *build* cuya
+concesión no se había leído en bytes. **Leída:**
+`raw.githubusercontent.com/eclipse-ee4j/jaxb-istack-commons/master/LICENSE.md`, **`HTTP 200`,
+`1.638 B`, `BSD-3-Clause`**, titular *«Copyright (c) 2017 Oracle and/or its affiliates»* y cláusula
+de no-endoso a nombre de *Eclipse Foundation, Inc.*
+🟢 **NO es propietaria ⇒ `80-P3` ACIERTO, y el hallazgo del `p1117` —los `4` contratos de Sun son
+residuo del árbol y `0` de `4` están en el *build*— NO se revierte.**
+🔵 **El `LICENSE` sin extensión da `404` (`14 B`) y el `LICENSE.md` da `200`: la extensión importa, y
+por eso se probaron las tres rutas en vez de concluir desde la primera.**
+
+### 🔴 Dos minas de MI PROPIO instrumento, cazadas antes de publicar
+
+**`#398` — reconstruí la mina `#388` (`Notice.js`) un pase después de que esta KB la documentara.**
+Mi patrón de ruta `(LICEN[SC]E|COPYING|NOTICE|...)` casa `license.js`, `licenses.json`,
+`license.php`, `license_manager.feature` y `licenselib_test.php`: **ficheros cuyo NOMBRE lleva
+«license» y que son CÓDIGO, no concesiones.** Las `18` «concesiones» que el censo informó en
+`moodle` y `openedx` eran **selectores de licencia de CONTENIDO** — cadenas de interfaz para que un
+AUTOR elija CC-NC para SU material. **No obligan a nada sobre el código que el árbol embarca.**
+🟢 **Lo que las descarta es el filtro de CONTENIDO, no la ruta; el control `F2b` de la puerta lo deja
+escrito para que nadie crea que el patrón de ruta quedó arreglado.**
+
+**`#400` — un fichero MINIFICADO tiene todo el contenido en la línea `1`**, así que la regla «línea
+`≤ 30` = región de cabecera» mete el fichero ENTERO en la cabecera. `lib/vis/dist/vis.js.map` de
+`GibbonEdu` entró por ahí. ⇒ **La posición sola tampoco basta; el control `F5` la reproduce en rojo.**

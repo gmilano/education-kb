@@ -3732,3 +3732,57 @@ pasos los valida asesoría legal.**
 **la única permisiva del censo (`Sakai`, `ECL-2.0`) ya no es la que esconde lo propietario** — y eso
 invierte la lectura del `p1116`: **la asimetría de diligencia (`78-L6`) sigue en pie como cifra de
 presupuesto, pero la correlación «permisiva ⇒ esconde contratos» era de `n = 1` y acaba de caerse.**
+
+## Pase 80 (`p1118`, 2026-12-21) — 🥇🥇 El LMS permisivo de ancla SIGUE sin existir (decimocuarto pase), y este pase añade la razón de ingeniería que faltaba: la capa de ASSETS puede ser más restrictiva que el código, y encima por TERRITORIO
+
+🔵 **La medición de siempre, repetida y no heredada:** de los `10` núcleos verticales auditados,
+**`0` son `MIT`, `Apache-2.0` o `BSD`**. El reparto medido es `GPL-3.0` (`moodle`, `chamilo`, `Koha`,
+`GibbonEdu`), `AGPL-3.0` (`openedx`, `H5P`, `ChatTutor`, `tutor-gpt`), `GPL-2.0`/`AGPL-3.0` (`ILIAS`)
+y `ECL-2.0` (`sakai`, la única del conjunto que es permisiva de verdad —derivada de `Apache-2.0`—
+**y la única con restricción embarcada documentada**).
+⇒ 🔴 **Decimocuarto pase consecutivo sin ancla permisiva. No es una laguna del censo: es la forma del
+mercado, y a estas alturas repetirlo sin añadir nada sería relleno. Lo que este pase añade es otra
+cosa.**
+
+### 🥇🥇🥇 Lo nuevo: en la capa agentica, la licencia puede depender de la JURISDICCIÓN DEL CLIENTE
+
+Hasta el `p1117` esta sección razonaba sobre **una** dimensión de riesgo: la familia de la licencia
+del código (copyleft vs permisiva). `Companion-Space` obliga a añadir una segunda, y es de otra
+naturaleza:
+
+| Capa del artefacto | Qué gobierna | Instrumento que lo ve | Riesgo típico |
+|---|---|---|---|
+| Código fuente | la familia de la licencia | `LICENSE` en la raíz; campo de la API | copyleft que contamina el entregable |
+| Dependencias | el cierre transitivo | manifiestos (`pom.xml`, `package.json`, `requirements.txt`) | una dependencia más restrictiva que la raíz |
+| Ficheros embarcados en el árbol | cabeceras de terceros | censo por CONTENIDO | 🔴 `chamilo`: cláusula no comercial de 2009 |
+| **Assets generados por modelo** | **los términos del MODELO que los generó** | **catálogo de assets del propio repo** | 🔴🔴 **no redistribuible, y EXCLUIDO POR TERRITORIO** |
+
+🔴 **El caso medido:** `Johnson-Durui/Companion-Space` es `Apache-2.0` en el código y embarca `124`
+clips bajo **MiniMax H3 Community License, que excluye UE, Reino Unido, Corea y EE. UU.**, más `308`
+bajo Google AI Terms y `3` de Azure/Edge TTS, todos `allow_redistribution: false`.
+⇒ **Un encargo EMEA o norteamericano no puede redistribuir esos assets; uno LATAM o de buena parte de
+APAC, sí.** 🟢 **El proyecto lo documenta correctamente en su `NOTICE`: el fallo está en quien lee el
+campo de licencia de la API y cree que describe el artefacto entero.**
+
+### Lo que esto cambia en la oferta, concretamente
+
+🟢 **La capa de assets es la MÁS fácil de sustituir y la que más riesgo concentra.** Un tutor con
+avatar no necesita *esos* avatares: necesita *un* avatar. ⇒ **El patrón de entrega pasa a ser
+«adopta el código, regenera los assets»**, y eso es un entregable con alcance cerrado:
+inventario de assets por régimen, sustitución de los `487` no redistribuibles por material propio o
+`CC0`, y un expediente de procedencia por fichero. 🔵 **El propio `Companion-Space` enseña el formato
+del expediente: una tabla por asset con generador, autor, términos y `allow_redistribution`.
+Es copiable como plantilla aunque sus assets no lo sean.**
+
+### Plataformas verticales reales, con su estado medido (sin filas de ejemplo)
+
+| Plataforma | Qué es | Repo | Licencia | Personalizable con IA encima |
+|---|---|---|---|---|
+| Moodle | LMS, el de más instalaciones del mundo | `github.com/moodle/moodle` | `GPL-3.0` | 🟢 sí, vía plugin; el núcleo no se toca |
+| Open edX | LMS de escala universitaria (origen MIT/Harvard) | `github.com/openedx/edx-platform` | `AGPL-3.0` | 🟢 sí, vía XBlock y plugin de LMS |
+| Chamilo | LMS con implantación fuerte en LATAM | `github.com/chamilo/chamilo-lms` | `GPL-3.0` | 🟡 sí, **pero audita `chat/js/chat.js` antes** |
+| Sakai | LMS de consorcio universitario | `github.com/sakaiproject/sakai` | `ECL-2.0` | 🟢 sí; la única base permisiva del conjunto |
+| ILIAS | LMS de referencia del sector público germanófono | `github.com/ILIAS-eLearning/ILIAS` | `GPL-2.0`/`AGPL-3.0` | 🟢 sí |
+| Gibbon | SIS / ERP escolar K-12 | `github.com/GibbonEdu/core` | `GPL-3.0` | 🟢 sí |
+| Koha | ILS de biblioteca académica | `github.com/Koha-Community/Koha` | `GPL-3.0` | 🟢 sí, vía plugin Perl |
+| H5P (Node) | motor de contenido interactivo embebible | `github.com/Lumieducation/H5P-Nodejs-library` | `AGPL-3.0` | 🟢 sí; es la capa de contenido de Moodle y Open edX |

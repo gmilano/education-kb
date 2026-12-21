@@ -5468,3 +5468,91 @@ rellena.** ⚠️ **No se afirma como ley con `n = 2`.**
 defendible del pase es `kaogong-school`→APAC, y lo es por el CONTENIDO (descripción en chino, dominio
 de oposiciones a la función pública china), no por un campo de la API.** 🔴 **Un indicio de LENGUA no
 es una región: el `p1111` ya midió que ese proxy falla, y se dice aquí en vez de cobrarlo como dato.**
+
+## Pase 80 (`p1118`, 2026-12-21) — 🥇🥇🥇 EL REPO QUE LA API LLAMA `Apache-2.0` EMBARCA 124 ASSETS CUYA LICENCIA EXCLUYE A LA UE, REINO UNIDO, COREA Y EE. UU. POR TERRITORIO
+
+🔒 **Sobre sellado ANTES de la primera búsqueda y de la primera llamada a la API: `7.778 B`,
+`sha256_12 245d00e38fbd`, `2026-12-21T05:36:05Z`**, copia fuera del repo.
+
+### `G1116-6` CERRADA tras CUATRO pases de mencionarla sin abrirla — y el hallazgo es de primer orden
+
+`Johnson-Durui/Companion-Space` (**`1.028★`**, `topic:ai-tutor` puesto 3) aparece en la API con
+`license.spdx_id` = **`Apache-2.0`**. **Clonado y leído**, su catálogo
+`assets/avatars/LICENSES.md` (**`310.083 B`, `1.058` filas de asset**) declara **CINCO familias de
+licencia, no una**:
+
+| Familia declarada en el catálogo de assets | Assets | `allow_redistribution` | Qué implica para un encargo |
+|---|---|---|---|
+| `Apache-2.0` | `571` | `true` | redistribuible; sólo exige declarar que es generado por IA |
+| Google AI Terms | `308` | `false` | **no redistribuible**: los clips de movimiento de Flow Omni |
+| MiniMax H3 Community License | `124` | `false` | 🔴 **no redistribuible Y con EXCLUSIÓN TERRITORIAL: UE / Reino Unido / Corea / EE. UU. excluidos** |
+| «See pack manifest» | `52` | `false` en el índice | 🔴 **contradicho por su propio manifiesto, que dice `true`** |
+| Microsoft Azure/Edge TTS Terms | `3` | `false` | voces de síntesis, no redistribuibles |
+
+🔴 **`487` de `1.058` assets (`46,0 %`) están marcados `allow_redistribution: false`.** El código
+sí es `Apache-2.0` y el `NOTICE` del propio proyecto lo dice con todas las letras
+(*«This directory is outside the source-code Apache-2.0 license grant»*): **el fallo no es del
+proyecto, es de cualquiera que lea el campo de licencia de la API y crea que describe el
+artefacto.** El campo describe **el código fuente**; en un agente que embarca avatares, vídeo y voz,
+**el riesgo no está en el código.**
+
+🥇🥇🥇 **Y esto es lo que ningún pase anterior de esta KB había encontrado: por primera vez en `80`
+pases la REGIÓN es propiedad de la CONCESIÓN, no del mercado.** Las `79` pasadas previas trataban la
+región como «quién regula y quién compra». Aquí **el mismo repositorio es utilizable en LATAM y en
+casi toda APAC, y NO lo es en EMEA ni en Norteamérica**, por una cláusula territorial del modelo con
+el que se generaron `124` ficheros. ⇒ 📌 **`80-L3`: en un artefacto que embarca salida de modelos
+generativos, la licencia puede ser FUNCIÓN DE LA JURISDICCIÓN DEL CLIENTE, y entonces el mapa
+regional de esta KB deja de ser sólo comercial y pasa a ser una restricción de ingeniería.**
+
+🟢 **Los `52` manifiestos (`G1115-6`/`G1116-6`) RESUELTOS, uno por uno:** difieren a `4` packs
+(`tutor-hero`, `tutor-panda`, `tutor-rabbit`, `tutor-robot`) y los cuatro `manifest.json` dicen
+`"allow_redistribution": true` con términos *«OpenAI Images 2.6 (Apache-2.0)»*.
+🔴 **Pero el índice los marca `false`. Las dos fuentes del MISMO repositorio se contradicen sobre los
+MISMOS `52` ficheros ⇒ son INDETERMINADOS, y la lectura conservadora (`false`) es la que gobierna un
+encargo.** **No se adjudica a favor del manifiesto: se nombra la contradicción** (`G1118-2`).
+
+### Agentes NUEVOS de este pase — `3` filas, y las `3` con licencia LEÍDA EN BYTES
+
+🔵 **Censo previo medido en código antes de buscar: `695` *slugs* distintos ya en este fichero.**
+Las tres filas siguientes NO estaban entre ellos. **Existencia verificada con `git ls-remote`,
+NO con `curl -sI` — ver `80-L1`.**
+
+| Agente | Repo | ★ | Licencia (leída en bytes) | Qué hace y para qué sirve en un encargo |
+|---|---|---|---|---|
+| Algo Sensei | `github.com/karanb192/algo-sensei` | `312` | **MIT**, `LICENSE` de `1.081 B`, titular *Algo Sensei Contributors* | mentor de algoritmos y estructuras de datos como *skill* de Claude Code; base limpia para tutoría técnica evaluada por ejercicios |
+| InterviewMentor | `github.com/PrepLabsAI/InterviewMentor` | `123` | **MIT**, `LICENSE` de `1.071 B`, titular *Pratik Singhal* | simulacros de entrevista técnica con agentes; encaja en empleabilidad y *bootcamps* |
+| Human Skill Tree | `github.com/24kchengYe/human-skill-tree` | `618` | 🔴 **la API dice `NOASSERTION`; el fichero es una REFERENCIA de `1.134 B` a `AGPL-3.0`, no la licencia** | árbol de competencias de K-12 a carrera profesional, `30+` *skills*; útil como ONTOLOGÍA, **no como código a integrar** |
+
+🔴 **`24kchengYe/human-skill-tree` merece la advertencia completa, porque el campo de la API invita
+justo al error contrario al que corresponde:** `NOASSERTION` parece «licencia desconocida, habrá que
+mirarlo», y al mirarlo resulta ser **la concesión MÁS restrictiva de toda la cohorte nueva**
+(`AGPL-3.0`, copyleft de red). **El `AGPL-3.0` completo mide `34.522 B` y `660` líneas** —medido este
+mismo pase sobre `HugeCatLab/ChatTutor`—, **frente a los `1.134 B` y `29` líneas de este fichero:
+factor `30×`.** ⇒ **Es un AVISO que invoca la licencia («either version 3 or any later version»), no
+el texto de la concesión.** 📌 **`80-L4` corrige la dirección de `62-L4` de `technology`:
+`NOASSERTION` no apunta a «permisivo», apunta a «indeterminado» — y en este caso lo indeterminado
+era lo peor, no lo mejor. Sigue significando «ábrelo», pero NO «ábrelo porque probablemente te
+conviene».**
+
+### 🥇🥇 La constante MIT del `p1117` REPLICA FUERA DE MUESTRA: `2` de `2`, exactas al byte
+
+El `p1117` midió que un `LICENSE` MIT pesa **`1.057 B + len(TITULAR)`** y lo verificó en `5` repos de
+su propia cohorte. **Este pase la prueba en `2` repos NUEVOS, de otros dueños, encontrados por otro
+operador:**
+
+| Repo | Titular en la línea de copyright | `len` | Predicho `1057 + len` | Medido | ¿Exacto? |
+|---|---|---|---|---|---|
+| `karanb192/algo-sensei` | `Algo Sensei Contributors` | `24` | `1.081 B` | `1.081 B` | 🟢 **sí** |
+| `PrepLabsAI/InterviewMentor` | `Pratik Singhal` | `14` | `1.071 B` | `1.071 B` | 🟢 **sí** |
+
+⇒ **`7` de `7` acumulado, y por primera vez con casos que NO se usaron para construir la fórmula.**
+📌 **La constante deja de ser un ajuste dentro de muestra y pasa a ser una regla con poder
+predictivo: dado el titular, el tamaño del fichero MIT es calculable, y un fichero MIT que NO cumpla
+la fórmula está ALTERADO y hay que leerlo entero.**
+
+### Lo que este pase NO encontró, dicho antes de que parezca cobertura
+
+🔴 **`G1118-3`: los `5` agentes del censo con `≥ 100★` que la consulta devolvió como «nuevos» eran
+`3`, no más.** `0` filas nuevas habría sido un resultado publicable; `3` lo es igual. **No se rellena.**
+🔴 **`G1118-4`: ninguno de los `3` agentes nuevos tiene marcador regional propio** más allá del
+proxy de lengua, que esta KB ya midió que NO es la región (`p1050`, `p1051`).

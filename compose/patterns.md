@@ -11659,3 +11659,93 @@ dices, no que pasa.**
    publica el coste de hacerlo (`1,1 MB` frente a `588 MB`).
 3. **Todo control negativo se verifica EN ROJO antes de darlo por bueno.** Si pasa a la primera, el
    siguiente paso no es publicar: es romperlo a propósito y ver si se entera.
+
+## Recetas `P775`–`P778` — añadido `p1118`
+
+### `P775` — Inventario de procedencia de assets para un agente educativo multimodal
+
+🔴 **Cuándo se usa: SIEMPRE que el agente candidato embarque imagen, vídeo o voz.** El caso
+`Companion-Space` demuestra que el campo de licencia de la API describe **el código** y puede
+divergir de los assets en cuatro familias más, una de ellas con exclusión territorial.
+
+1. `git clone --depth 1 https://github.com/{owner}/{repo}` — **nunca `curl -sI`, que no discrimina
+   (`80-L1`); si hay que comprobar existencia sin clonar, `git ls-remote --exit-code`.**
+2. Localiza el catálogo de assets: `find . -iname 'LICENSES*' -o -iname 'THIRD_PARTY_NOTICES*'
+   -o -iname 'NOTICE*'` y **lee el `NOTICE` de la raíz primero**, que es donde el proyecto honesto
+   declara qué queda FUERA de la concesión del código.
+3. Cuenta por régimen, no por fichero: extrae la última columna de la tabla del catálogo y agrupa por
+   familia y por `allow_redistribution`. En `Companion-Space` eso da
+   `571 true` / `487 false` sobre `1.058` filas y **`5` familias donde la raíz declaraba `1`**.
+4. 🔴 **Busca cláusula TERRITORIAL explícitamente** (`excluded`, `restriction`, nombres de
+   jurisdicción). Es la que decide si el encargo es viable en la región del cliente.
+5. Cuando el catálogo difiera a un manifiesto (`See pack manifest`), **ábrelo y compara**: en este
+   caso el índice decía `false` y los `4` manifiestos decían `true` ⇒ **contradicción interna, y
+   gobierna la lectura conservadora.**
+
+🟢 **Entregable:** una tabla por asset con generador, autor, términos y `allow_redistribution`.
+**El formato se copia del propio `Companion-Space`, que lo hace bien aunque sus assets no sean
+reutilizables.**
+
+### `P776` — «Adopta el código, regenera los assets»
+
+**Composición concreta, con los repos de este censo:**
+`Johnson-Durui/Companion-Space` (código `Apache-2.0`, `1.028★`) como arquitectura de tutor con avatar
+→ se descartan los `487` assets no redistribuibles → se regeneran con el modelo que el cliente ya
+tenga licenciado → se publica el expediente de `P775` por fichero nuevo.
+🟢 **Por qué funciona: la capa de assets es la MÁS fácil de sustituir y la que concentra el riesgo.
+Un tutor con avatar no necesita *esos* avatares, necesita *un* avatar.**
+🔵 Para la capa pedagógica encima, `24kchengYe/human-skill-tree` (`618★`) sirve como **ontología de
+competencias de K-12 a carrera**, 🔴 **pero su código NO se integra: su `LICENSE` es un aviso de
+`1.134 B` que invoca `AGPL-3.0`.** Se usa la TAXONOMÍA, se reimplementa el código.
+
+### `P777` — Censo de restricción embarcada que no miente, en cuatro pasos
+
+🔴 **El resultado de un censo por contenido es propiedad del clasificador (`80-L2`). Esta receta
+existe para que el clasificador se declare en vez de esconderse.**
+
+1. **Escribe el control negativo ANTES que el patrón.** Toma una restricción YA DEMOSTRADA —aquí, la
+   cabecera de `chamilo/chamilo-lms` en `public/main/inc/lib/javascript/chat/js/chat.js:5`— y exige
+   que tu clasificador la vea. **Si no la ve, el clasificador está roto, no el árbol.**
+2. **No uses el marcador de comentario como test de cabecera.** Dentro de un bloque `/* */` las
+   líneas interiores no llevan marcador: así se pierde `chat.js`.
+3. **No uses sólo la posición.** Un fichero minificado tiene todo en la línea `1` y entra entero en
+   la «región de cabecera» (mina `#400`, `vis.js.map`).
+4. **Excluye por CONTENIDO, no por nombre de fichero:** `license.js`, `licenses.json`,
+   `license.php` y `license_manager.feature` son **código**; el texto de permiso de la propia GPL
+   (*«allowed only occasionally and noncommercially»*) **concede**, no restringe; y
+   `"Creative Commons - NonCommercial 4.0 International"` en un fichero de idioma es **la etiqueta de
+   un selector** para que el autor licencie SU material.
+
+🟢 **Instrumento ya escrito y ejecutado:** `compose/code/p1118-sun-vocabulary-census/gate.py`
+(`classify_hit`, `is_benign_boilerplate`) con `test_gate.py`, **`24` verdes · `0` rojos**.
+
+### `P778` — Verificar que un `LICENSE` MIT no está alterado, con aritmética
+
+Mide el fichero y el titular. **Si `bytes != 1057 + len(TITULAR)`, el fichero está ALTERADO y hay que
+leerlo entero.** Verificado `7` de `7`, con `2` casos fuera de muestra en este pase
+(`algo-sensei` `1.057+24=1.081`; `InterviewMentor` `1.057+14=1.071`).
+🔵 **Y el patrón hermano para copyleft: el `AGPL-3.0` completo mide `34.522 B` / `660` líneas
+(medido sobre `HugeCatLab/ChatTutor`). Un fichero de `1.134 B` que empieza por «GNU AFFERO GENERAL
+PUBLIC LICENSE» no es la licencia: es un AVISO que la invoca** — y esa diferencia es la que hace que
+`NOASSERTION` aparezca en la API.
+
+## Pattern 54 — «**Saber de una mina no impide volver a pisarla: si el instrumento se reescribe sin consultar la lista, el defecto vuelve — así que escribe el control negativo ANTES que el patrón**»
+
+Este pase documentó la mina `#398` y lo que la hace valiosa no es el defecto, es su **procedencia**:
+el `p1117` ya había publicado la mina `#388` (`Notice.js`, casar por nombre de fichero), **y aun así
+el instrumento de este pase la reprodujo exactamente, un pase después, en la misma KB, sobre otro
+corpus.** No fue olvido de la lección: fue que **el patrón se escribió antes de mirar la lista**.
+
+🔵 **La forma general.** Una lista de minas es memoria PASIVA: sólo sirve si algo la consulta en el
+momento en que el defecto puede entrar. El momento es **cuando se escribe el patrón**, no cuando se
+publica el número. ⇒ **El control negativo no es una comprobación posterior, es la forma ejecutable
+de la lista de minas**, y por eso va primero.
+
+🟢 **Evidencia de que funciona, en este mismo pase:** el control `F1` —escrito contra una restricción
+ya demostrada— cazó en rojo que el primer clasificador perdía el `chat.js` de `chamilo`, **antes de
+que el número se publicara**. Sin ese control, este pase habría publicado «`1` de `10` árboles con
+restricción» y habría contradicho su propio pase anterior sin darse cuenta.
+
+🔴 **Y el corolario que duele:** el segundo aserto (`F2b`) describía un defecto que mi propio parche
+acababa de corregir, así que estaba **falso aunque sonara severo**. **Un aserto que afirma que algo
+sigue roto también hay que verificarlo: la autocrítica no se autovalida.**
