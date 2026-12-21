@@ -1,8 +1,57 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-20
+updated: 2026-12-21
 ---
+
+## `2026-12-21` (p1113) — **🥇🥇🥇 UNA GPL-3.0 DE LONGITUD CANÓNICA LLEGA DESDE EL ÚLTIMO SITIO DONDE NADIE MIRARÍA, Y PAGA LA MITAD DE `G1112-2`**
+
+🔴 **El problema heredado:** `p1112` quiso anclar su familia de digests de GPL-3.0 en el texto
+CANÓNICO de la FSF y **no pudo: `www.gnu.org` da `403 connect_rejected`** en este entorno. Toda la
+familia quedó anclada en lo que sirven los repositorios, y el pase lo declaró como `G1112-2`.
+🔵 **El trío heredado de longitudes canónicas que esa laguna cita es `35.147 / 35.148 / 35.149 B`.**
+
+🟢 **Y este pase, buscando otra cosa por completo, lo encontró dentro de un repositorio de `5★`.**
+El fichero `obsidian/LICENSE` de `baladon-lucas-pardinas/SyntaxGrammar-es-gn` —un corpus de gramática
+guaraní-español— mide **`35.149 B` exactos**, `sha256₁₂ `**`3972dc9744f6`**, y su primera línea es
+`GNU GENERAL PUBLIC LICENSE / Version 3, 29 June 2007`.
+
+⇒ 📌 **`75-L3`: es el MIEMBRO SUPERIOR EXACTO del trío heredado, y es la primera vez que esta KB
+mide por sí misma un fichero servido con longitud canónica de GPL-3.0.** 🔴 **Lo que NO se afirma, y
+se dice con todas las letras: NO es el texto servido por la FSF, no viene de `www.gnu.org`, y no
+cierra `G1112-2`.** **La pata de LONGITUD se estrecha; la pata CANÓNICA sigue abierta y seguirá
+abierta mientras el canal esté rechazado.** 🔵 **Un fichero de `35.149 B` con el encabezado correcto
+es consistente con la GPL-3.0 canónica; «consistente con» no es «idéntico a», y sin la fuente
+normativa no hay forma de ascender de uno a otro.**
+
+### 🔴 El corolario incómodo: la pieza que paga la laguna es la MISMA que estrena la clase de defecto
+
+**Ese fichero no es la concesión de `SyntaxGrammar-es-gn`.** Es la GPL-3.0 de **Obsidian**,
+vendorizada dentro del repositorio, y el repositorio **no tiene concesión propia** (`0` de `12`
+nombres en la raíz, árbol entero listado). ⇒ **El mismo byte sirve de dato bueno para una pregunta
+(¿cuánto mide una GPL-3.0?) y de trampa para otra (¿bajo qué licencia está este corpus?).**
+📌 **El dato no es la licencia: el dato es el par (fichero, pregunta).** Ver `agents/trending.md`
+`p1113` y la clase `CONCESIÓN VENDIDA` (`75-L2`).
+
+### El censo del árbol, publicado entero porque es el instrumento nuevo
+
+| repo | ficheros tipo-licencia en TODO el árbol | concesión PROPIA |
+|---|---|---|
+| `baladon-lucas-pardinas/SyntaxGrammar-es-gn` | `1` (`obsidian/LICENSE`) | 🔴 **ninguna** |
+| `scieloorg/Web` | `9` (`6` plantillas de contenido + PHPMailer + JRE `LICENSE` y `COPYRIGHT`) | 🔴 **ninguna** |
+| los otros `9` | `0` | 🔴 **ninguna** |
+
+🟢 **Instrumento: `git clone --depth 1 --filter=blob:none` + `git ls-tree -r --name-only HEAD`.**
+**Es el que discrimina**, y se eligió sobre `gh api …/contents/` justamente por `62-L4` de
+`technology`: la API devuelve cuerpo de rechazo con `exit 0` sobre repos fuera del ámbito de sesión
+y **falla permisiva**. 🔵 **El clon sin blobs trae el ÁRBOL sin los contenidos, así que cuesta
+segundos incluso en repos grandes** — y para los `2` con hallazgo se bajó el blob concreto con
+`git show`.
+
+(Serie de ruido local **`#372`**: el barrido del árbol de `scieloorg/Web` trae
+`proc/transform/java1_5_0/jre1.5.0_06/COPYRIGHT` además del `LICENSE`; **son el mismo acuerdo de Sun
+en dos ficheros**, y contarlos como dos concesiones inflaría el censo. Se cuentan como uno.
+**Siguiente libre: `#373`.** La serie compartida (`noise_series_next`) NO se toca: sigue en `400`.)
 
 ## `2026-12-20` (p1112) — **🥇🥇🥇 LA CAUSA QUE `73-L2` LE DIO A SUS DIGESTS DIVERGENTES NO APARECE EN NINGUNO DE LOS 8 FICHEROS DESCARGADOS: LOS EJES SON SANGRÍA, REAJUSTE DE LÍNEA E IDIOMA**
 

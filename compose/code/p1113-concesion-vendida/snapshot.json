@@ -1,0 +1,75 @@
+{
+  "pase": 75,
+  "p": "p1113",
+  "fecha": "2026-12-21",
+  "deuda_pagada": "G1112-4",
+  "nombres_probados": 12,
+  "peticiones_curl": 132,
+  "slugs_vivos": 11,
+  "slugs_muertos": 0,
+  "hallazgos_en_raiz": 0,
+  "arboles": {
+    "HelmerH7319/Simulador-polizas-cumplimiento-Colombia": [],
+    "Llamacha/quechua_spanish_speech_translation_corpus": [],
+    "NicolasViruel/moodle-utn-mcp": [],
+    "ajdavidl/Portuguese-NLP": [],
+    "baladon-lucas-pardinas/SyntaxGrammar-es-gn": [
+      "obsidian/LICENSE"
+    ],
+    "commonwealth-of-puerto-rico/CAP": [],
+    "erchosky/classroom-mcp": [],
+    "johneortega/IWSLT2026_Quechua_data": [],
+    "luvanz-code/revalida": [],
+    "nikrichard/restapi-antecedentes": [],
+    "scieloorg/Web": [
+      "bases_modelo/license.example/en_general.txt",
+      "bases_modelo/license.example/en_sci_alphabetic",
+      "bases_modelo/license.example/es_general.txt",
+      "bases_modelo/license.example/es_sci_alphabetic",
+      "bases_modelo/license.example/pt_general.txt",
+      "bases_modelo/license.example/pt_sci_alphabetic",
+      "htdocs/applications/scielo-org/includes/phpmailer/LICENSE",
+      "proc/transform/java1_5_0/jre1.5.0_06/COPYRIGHT",
+      "proc/transform/java1_5_0/jre1.5.0_06/LICENSE"
+    ]
+  },
+  "ramas_reales": {
+    "NicolasViruel/moodle-utn-mcp": "master",
+    "commonwealth-of-puerto-rico/CAP": "master",
+    "scieloorg/Web": "master"
+  },
+  "concesiones_vendidas_leidas": {
+    "obsidian/LICENSE": {
+      "licencia": "GPL-3.0",
+      "bytes": 35149,
+      "sha256_12": "3972dc9744f6"
+    },
+    "jre1.5.0_06/LICENSE": {
+      "licencia": "Sun Microsystems Binary Code License Agreement (J2SE RE 5.0)",
+      "bytes": 10817,
+      "sha256_12": "31039e4fb877",
+      "restriccion_marcadores": 7,
+      "propietaria": true
+    },
+    "phpmailer/LICENSE": {
+      "licencia": "LGPL-2.1",
+      "bytes": 26421,
+      "sha256_12": "d0d3fa8b5394"
+    }
+  },
+  "controles": {
+    "positivos_hallados": 3,
+    "positivos_probados": 3,
+    "negativo_inventado": "gmilano/repo-inventado-control-75",
+    "negativo_codigo": 404
+  },
+  "serie_ruido_local": {
+    "usadas": [
+      "#369",
+      "#370",
+      "#371",
+      "#372"
+    ],
+    "siguiente": "#373"
+  }
+}

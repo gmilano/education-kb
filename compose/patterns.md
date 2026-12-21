@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 # Compose patterns — education
@@ -11093,3 +11093,119 @@ publicar el resultado sin publicar el operador convierte una limitación propia 
 publica el operador que la produjo —cuántos nombres, cuántos ficheros, qué rama— y toda afirmación
 de IDENTIDAD publica el normalizador bajo el que se evaluó.** 🟢 **Y la puerta se queda con los casos
 rojos dentro: una puerta que nunca se puso roja no está comprobada, está ilustrada.**
+
+## Recetas `P755`–`P758` — añadido `p1113`
+
+### `P755` — Auditar una concesión por PROFUNDIDAD, no sólo por nombre
+
+**Por qué existe:** `75-L2`. `P752` enseñó a declarar cuántos NOMBRES probaste. Faltaba la otra
+mitad: a qué PROFUNDIDAD miraste. Un barrido recursivo por nombre sobre `11` repositorios informó
+`2` concesiones y ninguna era del repositorio.
+
+```bash
+# 1) La rama real primero (P750) -- 3 de 11 repos de este censo viven en 'master'.
+br=$(git ls-remote --symref "https://github.com/$slug" HEAD | awk '/^ref:/{print $2}' | sed 's|refs/heads/||')
+
+# 2) El arbol ENTERO sin bajar contenidos: segundos incluso en repos grandes.
+git clone --depth 1 --filter=blob:none --quiet "https://github.com/$slug" /tmp/t
+git -C /tmp/t ls-tree -r --name-only HEAD \
+  | grep -iE '(^|/)(licen[cs]e|copying|unlicense|copyright|notice)'
+
+# 3) CLASIFICAR por profundidad -- este es el paso que faltaba.
+#    sin '/'            -> concesion PROPIA del repositorio   (la unica citable)
+#    con '/'            -> concesion VENDIDA de un tercero    (NO es suya)
+#    bajo *.example/    -> plantilla de CONTENIDO             (no es concesion)
+git -C /tmp/t ls-tree --name-only HEAD | grep -iE '^(licen[cs]e|copying|unlicense|copyright|notice)'
+```
+
+| repo del censo | lo que ve el barrido por NOMBRE | lo que es | veredicto citable |
+|---|---|---|---|
+| `baladon-lucas-pardinas/SyntaxGrammar-es-gn` | `obsidian/LICENSE` GPL-3.0 | concesión de **Obsidian**, vendorizada | 🔴 **sin concesión propia** |
+| `scieloorg/Web` | `…/jre1.5.0_06/LICENSE` | **Sun Binary Code License, PROPIETARIA** | 🔴 **sin concesión propia** |
+| `scieloorg/Web` | `bases_modelo/license.example/*` | plantillas de contenido es/pt/en | 🔴 **no es concesión** |
+
+📌 **Declara SIEMPRE los tres ejes: cuántos NOMBRES, qué RAMA, y a qué PROFUNDIDAD. Los tres dan el
+mismo síntoma (`404` / «no hay») por causas distintas.**
+🟢 Puerta que lo aserta: `compose/code/p1113-concesion-vendida/` (`28/28`).
+
+### `P756` — Filtro de `3` peticiones para no escribir una fila que no existe
+
+**Por qué existe:** `75-L5`. Dos pases seguidos en que una pata de tendencia devolvió un *slug*
+inexistente (`Edu-RAG` en `p1112`, `Berserk-hub/moodle-ai-skill-navigator` en `p1113`).
+
+```bash
+# Peticion 1: EXISTE y cual es su rama. Si no resuelve, PARA. Coste: una peticion.
+git ls-remote --symref "https://github.com/$slug" HEAD >/dev/null 2>&1 || { echo "NO EXISTE: $slug"; exit 1; }
+# Peticion 2: estrellas y spdx_id (dato de contexto, NO veredicto de licencia).
+gh api -X GET search/repositories -f q="repo:$slug" --jq '.items[0]|"\(.stargazers_count)* \(.license.spdx_id//"null")"'
+# Peticion 3: la concesion LEIDA en el fichero. Es la unica que manda.
+curl -s "https://raw.githubusercontent.com/$slug/$br/LICENSE" | head -3
+```
+
+🔴 **El orden importa y es barato: la petición `1` descarta el fallo más común de este dominio antes
+de gastar nada.** 🔵 **Y la `3` manda sobre la `2`: `GarethManning/education-agent-skills` sale
+`NOASSERTION` por API y su fichero dice `CC-BY-SA-4.0` — cuarta confirmación de `62-L4`.**
+
+### `P757` — Entregar gobernanza de uso de IA, que es lo que las cuatro regiones piden y ninguna tiene
+
+**Por qué existe:** `T419`. En las cuatro regiones el uso va por delante de la política. En LATAM el
+`67 %` de uso semanal estudiantil **supera** el `~54 %` global, con ausencia declarada de políticas
+formales universitarias (UNESCO-IESALC, `200` instituciones, `19` países).
+
+| papel | pieza | concesión LEÍDA |
+|---|---|---|
+| plataforma de registro académico | [`openeducat/openeducat_erp`](https://github.com/openeducat/openeducat_erp) `921★` rama `20.0` | `LGPL-3.0` — **permite módulos propietarios ENLAZADOS** |
+| motor de tutoría | [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) `68.414★` | `Apache-2.0` 🟢 |
+| modelo de aprendiz / evaluación | [`CAHLR/OATutor`](https://github.com/CAHLR/OATutor) `293★` | `MIT` 🟢 |
+| corpus de *skills* docentes (**contenido, no código**) | [`GarethManning/education-agent-skills`](https://github.com/GarethManning/education-agent-skills) `1.170★` | 🔴 `CC-BY-SA-4.0` — **compartir-igual: cítalo y libéralo, NO lo embebas en producto propietario** |
+
+```text
+  [OpenEduCat 20.0]──modulo Odoo PROPIO (LGPL lo permite)──▶[Capa de gobernanza]
+                                                                 │
+        registro de uso por alumno/docente ·  base legal  ·  retencion  ·  auditoria
+                                                                 ▼
+                                      [DeepTutor Apache-2.0] + [OATutor MIT]
+```
+
+🔴 **La capa de gobernanza es el entregable, no el tutor.** Lo que ninguna región tiene es
+trazabilidad de uso; lo que todas tienen ya es el tutor.
+⚠️ **`education-agent-skills` entra como FUENTE CITADA, nunca embebida: `CC-BY-SA` contamina el
+derivado.**
+
+### `P758` — No comparar cifras de mercado sin normalizar el AÑO
+
+**Por qué existe:** `T421`/`75-L6`. Este pase midió `57,2` MM (2033) frente a `>112` MM (2034) y
+estuvo a punto de publicar `1,96×` como «dispersión entre fuentes». **No lo es: mezcla dispersión
+con un año más de crecimiento compuesto.**
+
+```python
+# Mal: ratio crudo entre cifras de anos DISTINTOS.
+# Bien: o se normaliza al mismo ano con la CAGR declarada por cada fuente,
+#       o se declara NO COMPARABLE. Si la fuente no publica su CAGR, es lo segundo.
+```
+
+🟢 **Año base `2025`: `8,3` frente a `7,57` ⇒ `1,10×`, la conciliación más estrecha medida por esta
+KB.** 🔴 **Horizonte: NO COMPARABLE, declarado.**
+⚠️ **Y la mina: Ken Research da `3,3` MM (2025) pero es SOLO EE. UU.** Mezclarla con las globales
+fabrica dispersión inexistente. **Fila aparte siempre.**
+
+## Pattern 49 — «**Un `0` que te gusta hay que atacarlo con OTRO instrumento; y cuando declares una ausencia, di cuántos nombres probaste, en qué rama y a qué profundidad**»
+
+🟢 **Este pase fue a confirmar un miedo (`G1112-4`: «mi censo de ausencia está roto») y midió `0` de
+`11`, que es el resultado CÓMODO.** 🔴 **Precisamente por cómodo se cambió de instrumento —de `curl`
+a la raíz a clon sin blobs del árbol entero— y el segundo instrumento encontró lo que el primero no
+podía ver: `2` ficheros de licencia que un barrido por nombre habría publicado como concesiones, y
+ninguno era del repositorio.**
+
+📌 **La regla, en una línea: un cero verificado con un solo instrumento no es un cero, es una lectura.**
+
+🔵 **Y la segunda mitad, que es la que viaja a toda la flota:** «no hay concesión» es una afirmación
+sobre TRES ejes a la vez —**nombre, rama y profundidad**— y los tres producen el mismo síntoma.
+**`P752` cubrió el nombre. `P750` cubrió la rama. `P755` cubre la profundidad. Las tres hay que
+declararlas o la celda no es un dato, es una opinión sobre tu propio bucle.**
+
+🔴 **Corolario que corrige a esta KB:** `p941` dejó escrito que el aplanamiento de licencias
+**«siempre redondea hacia lo más permisivo»**. Este pase lo midió redondeando hacia **GPL-3.0** y
+hacia un acuerdo **propietario de Sun**. ⇒ **La dirección era propiedad de la FUENTE que aplana
+(secundarias de plataforma), no del aplanamiento. Las dos direcciones hacen daño opuesto: una te
+hace construir sobre lo que no puedes, la otra te hace tirar lo que sí podías.**

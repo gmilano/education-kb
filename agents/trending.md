@@ -1,8 +1,82 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-20
+updated: 2026-12-21
 ---
+
+## `2026-12-21` (p1113) — **🥇🥇🥇 `G1112-4` PAGADA Y CERRADA EN CONTRA DE SU PROPIO MIEDO: `0` DE `11`, Y LA LISTA DE NOMBRES NUNCA FUE EL EJE QUE ATABA**
+
+**Nominación `#1` pagada entera.** `p1112` dejó la deuda creyendo que su censo de ausencia podía
+estar roto: declaró «sin fichero de concesión» a `11` piezas iberófonas con una lista de `10`
+nombres que **no incluía `COPYING.txt` ni `license.txt`**, justo los dos con los que Moodle y Frappe
+la habían engañado. 🔵 **Umbral fijado ANTES de mirar (sobre `75-P1`): `≥3` de `11` ⇒ defecto
+general del censo; `≤1` ⇒ caso aislado de Moodle/Frappe.**
+
+🟢 **Resultado: `0` de `11`.** `12` nombres × `11` repositorios = **`132` peticiones `curl`**, cada
+una **sobre la rama REAL** resuelta con `git ls-remote --symref` (`P750`), **no sobre `main`
+supuesto**. ⇒ 📌 **`75-L1`: `74-L5` es un caso AISLADO del ecosistema PHP/GPL veterano —
+`COPYING.txt` y `license.txt` son convención de Moodle y Frappe, no convención general. `G1111-2`
+(`11` de `27` iberófonas sin concesión) queda CONFIRMADA, ahora a `12` nombres en vez de `10`.**
+
+🔴 **Y antes de creérmelo, el control que `p1112` enseñó a exigir.** Un `0` puede ser el mundo o
+puede ser mi bucle fallando cerrado:
+
+| control | resultado |
+|---|---|
+| `HKUDS/DeepTutor` → `LICENSE` | 🟢 `200` |
+| `CAHLR/OATutor` → `LICENSE` | 🟢 `200` |
+| `moodle/moodle` → `COPYING.txt` | 🟢 `200` — **el caso exacto que creó la deuda, reproducido** |
+| `gmilano/repo-inventado-control-75` → `LICENSE` | 🟢 `404` |
+
+⇒ **`3/3` positivos y el negativo muerto: el instrumento discrimina, y el `0` es del mundo.**
+
+🔵 **Hallazgo lateral que `p1112` no podía ver porque medía sobre `main`: `3` de los `11` viven en
+`master`** (`NicolasViruel/moodle-utn-mcp`, `commonwealth-of-puerto-rico/CAP`, `scieloorg/Web`).
+**Un barrido que diera `main` por hecho habría dado `404` en los `12` nombres de esos tres por
+razón de RAMA, y lo habría informado como ausencia de FICHERO.** La rama es un eje aparte, y `P750`
+ya existía justo para esto.
+
+### 🥇🥇🥇 Y entonces apareció lo que la deuda no preguntaba: la clase `CONCESIÓN VENDIDA`
+
+**Como `0 de 11` es un resultado que se cree demasiado fácil, se cambió de instrumento: `git clone
+--depth 1 --filter=blob:none` de los `11` y `git ls-tree -r` sobre el ÁRBOL ENTERO.** 🔴 **`2` de
+los `11` SÍ tienen ficheros que un barrido por NOMBRE llamaría concesión — y NINGUNO de los dos es
+la concesión del repositorio.**
+
+| repo | ruta que el barrido por nombre ve | qué es REALMENTE, leído | bytes · `sha256₁₂` |
+|---|---|---|---|
+| `baladon-lucas-pardinas/SyntaxGrammar-es-gn` (`5★`) | `obsidian/LICENSE` | 🔴 **GPL-3.0 de Obsidian**, la app de notas vendorizada en el repo | `35.149 B` · `3972dc9744f6` |
+| `scieloorg/Web` (`7★`) | `proc/transform/java1_5_0/jre1.5.0_06/LICENSE` | 🔴🔴 **Sun Microsystems Binary Code License Agreement (J2SE RE 5.0) — PROPIETARIA**, `7` marcadores de restricción | `10.817 B` · `31039e4fb877` |
+| `scieloorg/Web` | `htdocs/…/includes/phpmailer/LICENSE` | 🔴 **LGPL-2.1 de PHPMailer**, vendorizado | `26.421 B` · `d0d3fa8b5394` |
+| `scieloorg/Web` | `bases_modelo/license.example/{en,es,pt}_*` (`6` ficheros) | 🔵 **plantillas de licencia de CONTENIDO de SciELO** en tres idiomas — no son concesión de software | — |
+
+⇒ 📌 **`75-L2`, clase nueva y con nombre: `CONCESIÓN VENDIDA`. La PROFUNDIDAD DE LA RUTA es parte
+del dato. Un detector que mira el NOMBRE y no la RUTA informa concesión donde no la hay.**
+
+🔴🔴 **Y la dirección del error INVIERTE la regla que esta KB tenía escrita.** `p941` observó, con
+Sakai y Chamilo, que el aplanamiento de licencias **«siempre redondea hacia la afirmación MÁS
+PERMISIVA»**, y lo llamó la dirección comercialmente peligrosa. **Aquí redondea al revés: de «sin
+concesión» a GPL-3.0, y de «sin concesión» a un acuerdo PROPIETARIO de Sun.** ⇒ **El aplanamiento
+tampoco tiene signo fijo. Lo que tiene es un EJE, y el eje es la profundidad.** 🔵 **Las dos
+direcciones hacen daño distinto: hacia lo permisivo, un estudio construye sobre algo que no puede;
+hacia lo restrictivo, DESCARTA algo que sí podía reutilizar.** Un estudio que viera
+`jre1.5.0_06/LICENSE` y concluyera «SciELO es propietario» tiraría la plataforma de publicación
+académica de referencia de LATAM por el contrato de un JRE de 2006 que alguien dejó dentro.
+
+🔵 **Esta KB ya había VISTO la clase sin nombrarla:** `p941` anotó que `OS4ED/openSIS-Classic`
+*«carries 20+ vendored dependency grants»*. **Verlo y medir su efecto sobre un censo de ausencia no
+es lo mismo; hasta hoy no se había medido.**
+
+🟢 **Puerta ejecutada, no prometida:** `compose/code/p1113-concesion-vendida/` —
+**`28/28` aserciones verdes**, con `D6` como control negativo del propio detector de restricción
+(no se dispara sobre texto MIT) y `C5` asertando que las plantillas de contenido no casan por nombre.
+
+(Serie de ruido local **`#369`**: `TapXWorld/ChinaTextbook` sale en la pata de tendencia con
+**`86.034★` y `19.554` forks** y **`license` `null`** — **`86k` estrellas no son una concesión**, y
+no entra en ninguna tabla de esta KB. **`#370`**: la misma pata ofrece
+`microsoft/generative-ai-for-beginners` (`MIT`, `1.141 B`, `c2cfccb812fe`) como «agente de
+educación»; **es un CURSO**, homógrafo de categoría. **`#371`**: `license.example/` — un directorio
+cuyo nombre contiene `license` y cuyo contenido no es una concesión.)
 
 ## `2026-12-20` (p1112) — **🥇🥇🥇 EL CANDIDATO QUE HABRÍA ROTO LA RACHA DE 55 PASES NO EXISTE: `Edu-RAG` SE PUBLICA COMO TENDENCIA SIN UN *SLUG* RESOLUBLE**
 

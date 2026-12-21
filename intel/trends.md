@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 # Current trends — education
@@ -9784,3 +9784,97 @@ promete un texto de la GPL que no contiene** (`74-L6`)—, `G1111-6` cerrada con
 `74-P7` confirmada (`COPYING.LESSER` da `404` en todos los *slugs* AGPL). 🔴 **Lo que deja sin
 cobrar y no disimula:** `G1110-1` sigue sin muestrearse por CUARTO pase, y la nominación `#2`
 —barrer excepciones de red— **se pagó con un instrumento que resultó no discriminar** (`74-L7`).
+
+## T419 — 🥇 La adopción de IA en educación ya no es la variable interesante: la gobernanza es la que falta, y se mide igual en las cuatro regiones
+
+**Lo que las cuatro patas regionales de este pase devuelven, sin excepción, es la MISMA forma: uso
+alto, política ausente o en borrador.**
+
+| región | uso medido (fuente secundaria) | gobernanza |
+|---|---|---|
+| **Global** | **`86 %`** de organizaciones educativas usan IA generativa; **~`54 %`** de estudiantes la usan semanalmente | — |
+| **North America** | gasto de distritos en «miles de millones» | 🔴 el Departamento de Educación **apenas ha dado guía de COMPRA**; adopción distrital descrita como fragmentada |
+| **EMEA** | acceso a IA avanzada en centros **desigual** (Eurydice 2026) | 🟡 marco (AILit, Compass del Consejo de Europa) **sin mandato**; adopción queda a los estados miembros |
+| **APAC** | Singapur, China y Corea del Sur a la cabeza, con enfoques **muy distintos entre sí** | 🟢 **el único caso PRESCRIPTIVO medido**: China con horas obligatorias |
+| **LATAM** | **`92 %`** de estudiantes usan IA con regularidad, **`67 %`** semanalmente (encuesta 2026) | 🔴 **ausencia de políticas formales** en universidades, brecha adopción-gobernanza «particularmente pronunciada» (UNESCO-IESALC, `200` instituciones, `19` países) |
+
+⇒ 📌 **El `67 %` semanal de LATAM está POR ENCIMA del `~54 %` semanal global.** 🔴 **Eso contradice
+de frente el relato de «LATAM va por detrás» que esta KB arrastró durante pases: en USO va por
+delante de la media; lo que le falta es REGLA, que es justo lo que un estudio puede entregar.**
+🔵 **Consecuencia de venta, y es la misma en las cuatro regiones pero por motivos distintos: el
+producto escaso no es el tutor, es el marco de gobernanza, la trazabilidad y la auditoría de uso.**
+
+## T420 — China es el único régimen PRESCRIPTIVO medido en este plano, y se cuenta en HORAS
+
+🟢 **Dato citable y con unidad, que es lo que falta en casi toda la literatura de este dominio:**
+la educación en IA es **obligatoria** en algunas regiones de China, con **`8` horas anuales en
+Pekín** y **`6` horas anuales en la provincia de Guangdong**.
+🔵 **Contraste dentro de la misma región:** el Ministerio de Educación de **Japón** mantiene postura
+**neutral**, monitorizando programas piloto sin mandatar adopción. En **el Sudeste Asiático** cada
+ministerio integra la IA en su propio sector (Filipinas: DepEd con SEAMEO INNOTECH), y los propios
+analistas de la región argumentan que **la sobre-regulación ahogaría la innovación**.
+⇒ 📌 **«APAC» no es una política: es al menos tres políticas incompatibles —prescriptiva (China),
+neutral (Japón) y descentralizada (ASEAN)— y cualquier propuesta regional que no lo diga está
+vendiendo un promedio que no existe en ningún país.**
+🔴 **Cota de honestidad: las horas vienen de un documento de investigación legislativo de Hong Kong
+que NO se pudo alcanzar desde esta sesión (`www.legco.gov.hk` → `403 connect_rejected`). Se publica
+como secundaria y se marca como tal.**
+
+## T421 — 🔴 La cifra de mercado concilia en el año BASE por segundo pase y sigue sin conciliar en el horizonte, pero esta vez la causa es que los horizontes NO SON EL MISMO AÑO
+
+**Lo medido en este pase:**
+
+| fuente | año base | horizonte |
+|---|---|---|
+| Grand View Research | **`8,3` MM USD (2025)**, ~`11,4` MM (2026) | **`57,2` MM en 2033** |
+| FacultyFocus | **`7,57` MM USD (2025)** | **>`112` MM en 2034** |
+| Ken Research (**solo EE. UU.**) | `3,3` MM USD (2025) | `15,3` MM en 2031 |
+
+🟢 **Año base: `8,3` frente a `7,57` ⇒ `1,10×`. Es la conciliación MÁS ESTRECHA que esta KB ha
+medido** (el pase 73 celebró `1,27×`).
+🔴 **Horizonte: NO es comparable y se dice en vez de calcularlo.** `57,2` apunta a **2033** y `112`
+a **2034**: la razón `1,96×` mezcla dispersión entre fuentes con un año más de crecimiento
+compuesto, y **no hay forma de separar las dos con lo que se alcanzó.**
+⇒ 📌 **`75-L6` corrige el instrumento, no el mundo: comparar cifras de horizonte exige NORMALIZAR EL
+AÑO primero. `62-L5`/`73-L2` («la dispersión es propiedad del horizonte») sigue sin refutarse, pero
+este pase NO la confirma — la mide mal y lo declara.** 🔴 **La predicción `75-P10` pedía un factor
+`≥3×` peor en el horizonte; el dato crudo da `1,78×` y ni siquiera eso es limpio. SE DECLARA COMO NO
+MEDIBLE y no puntúa a favor.**
+⚠️ **Y la mina de siempre: la cifra de Ken Research es SOLO EE. UU. Meterla en la misma columna que
+las globales fabrica una dispersión que no existe. Se publica en fila aparte.**
+
+## T422 — 🔴 El cero de instrumento de este pase NO es regional: es GLOBAL, y es el primero así en la historia de esta KB
+
+**Las cuatro patas regionales nombraron una fuente oficial o multilateral. NINGUNA se pudo
+alcanzar.**
+
+| región | fuente oficial NOMBRADA por la búsqueda | alcance |
+|---|---|---|
+| North America | `www.ecs.org` (rastreador de política estatal) | 🔴 `403 connect_rejected` |
+| EMEA | `education.ec.europa.eu` (Eurydice, **Comisión Europea**) | 🔴 `403` por `curl` **y `ENOTFOUND` por `WebFetch`** |
+| APAC | `www.legco.gov.hk` (investigación legislativa de Hong Kong) | 🔴 `403 connect_rejected` |
+| LATAM | `www.iadb.org` (BID, catálogo de `193` iniciativas) | 🔴 `403 connect_rejected` |
+| heredadas | `eur-lex.europa.eu` · `www.gov.br` · `www.gnu.org` | 🔴 `403` las tres, **re-medidas en este pase** |
+
+⇒ **`7` de `7` rechazadas.** 📌 **Esta KB lleva pases escribiendo el cero de fuente primaria como si
+fuera un rasgo de LATAM, y luego como si fuera de APAC. Este pase lo mide en las CUATRO a la vez y
+con la Comisión Europea entre las rechazadas: el cero es del ENTORNO DE RED, no del mundo, y no
+pertenece a ninguna región.**
+🟢 **Y por una vez el instrumento no engaña: `curl` y `WebFetch` COINCIDEN** sobre
+`education.ec.europa.eu` (uno `403`, el otro `ENOTFOUND`, ambos «fuera de los dominios permitidos»).
+🔴 **Eso lo distingue del `curl -sI` de `travel` 80, que fallaba permisivo. Aquí los dos canales
+fallan CERRADO y de acuerdo** ⇒ el cero es fiable como cero de acceso, y **no autoriza a concluir
+nada sobre el contenido de esos documentos.**
+
+## §298 — Pase 75 (`p1113`): el pase que fue a pagar una deuda sobre nombres de fichero y volvió con una clase de defecto sobre PROFUNDIDAD de ruta
+
+🟢 **Se pagó la nominación `#1` entera y se cerró `G1112-4` a favor del censo (`0` de `11`).**
+🥇 **Y el hallazgo que paga de verdad no estaba en la pregunta:** al cambiar de instrumento para no
+creerse un `0` demasiado fácil —clon sin blobs y listado del árbol entero en vez de `curl` a la
+raíz— aparecieron `2` repositorios con ficheros de licencia **que no son suyos**, uno de ellos un
+acuerdo **propietario de Sun** dentro de la plataforma académica de referencia de LATAM.
+📌 **`75-L2`: la profundidad de la ruta es parte del dato, y el aplanamiento de licencias no tiene
+signo fijo — depende de qué fichero vendorizado encuentres.**
+🔵 **Las tres lecciones de instrumento de este pase, juntas:** la RAMA es un eje (`3` de `11` en
+`master`), el NOMBRE es un eje (`12` nombres, `0` hallazgos) y la PROFUNDIDAD es un eje (`2` falsos
+positivos). **Los tres producen el mismo síntoma y exigen declaraciones distintas.**

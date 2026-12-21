@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 # Foundational repos — education
@@ -5162,3 +5162,43 @@ trasladada al censo de ficheros.** 🔴 **Habría declarado sin licencia al LMS 
 Cualquier «sin concesión» de pases anteriores medido con `≤4` nombres merece re-verificación: no se
 afirma que esté mal, se afirma que NO ESTÁ COMPROBADO.** **`G1111-2` (`11` de `27` iberófonas sin
 fichero en `10` nombres) queda tocada por esto y se re-declara como NO CONCLUYENTE.**
+
+## Pase 75 (`p1113`) — 🥇🥇🥇 El censo de ausencia de esta estantería queda CONFIRMADO a 12 nombres, y de paso nace la clase de defecto que lo habría roto al revés
+
+🟢 **`G1112-4` pagada y cerrada A FAVOR del censo.** Las `11` piezas iberófonas que esta estantería
+declara «sin fichero de concesión» (línea `5078`, `G1111-2`) se re-midieron con la lista de **`12`
+nombres** de `P752` **sobre su rama real**: **`0` de `11`** sirven concesión.
+⇒ **La columna «SIN fichero en `10` nombres» de esta estantería se actualiza a `12` nombres y su
+veredicto NO se mueve.** 🔵 **Umbral publicado antes de medir (`75-P1`): `≤1` ⇒ caso aislado;
+`≥3` ⇒ defecto general. Salió `0`.**
+
+| control de este pase | resultado |
+|---|---|
+| *slugs* vivos (`git ls-remote --symref`) | 🟢 **`11/11`** |
+| de ellos en `master` y no en `main` | 🔴 **`3`** — `moodle-utn-mcp`, `commonwealth-of-puerto-rico/CAP`, `scieloorg/Web` |
+| peticiones `curl` (`12` nombres × `11` repos) | **`132`** |
+| hallazgos en la RAÍZ | 🟢 **`0`** |
+| controles positivos (`DeepTutor`, `OATutor`, `moodle` vía `COPYING.txt`) | 🟢 **`3/3`** ⇒ no falla cerrado |
+| control negativo inventado | 🟢 `404` ⇒ discrimina |
+| concesión PROPIA en el árbol entero | 🟢 **`0` de `11`** |
+
+🔴 **La trampa que esta estantería tiene que incorporar, porque ya la sufrió sin nombrarla.** `p941`
+anotó que `OS4ED/openSIS-Classic` *«carries 20+ vendored dependency grants»* y lo trató como
+curiosidad. **Medido sobre un censo de ausencia, es una clase de defecto:** `2` de estos `11`
+tienen ficheros tipo-licencia ANIDADOS y ninguno es suyo — `obsidian/LICENSE` (**GPL-3.0**,
+`35.149 B`, `3972dc9744f6`) y, en `scieloorg/Web`, el **acuerdo binario PROPIETARIO de Sun para el
+JRE 5.0** (`10.817 B`, `31039e4fb877`) más PHPMailer (**LGPL-2.1**, `26.421 B`, `d0d3fa8b5394`).
+
+📌 **`75-L2` / clase `CONCESIÓN VENDIDA`: toda celda de esta estantería que diga «sin concesión» o
+«concesión X» debe declarar la PROFUNDIDAD a la que miró, igual que `P752` obliga a declarar cuántos
+NOMBRES probó.** 🔴 **Un barrido recursivo por nombre sobre estos `11` habría publicado `2`
+concesiones falsas, y una de ellas habría marcado como PROPIETARIA la plataforma de publicación
+académica de referencia de LATAM.**
+
+🔵 **Nota de método para quien use esta estantería: la rama es un eje tan real como el nombre.**
+`P750` (resolver la rama con `git ls-remote --symref` antes de pedir ficheros) **no es opcional**:
+con `main` supuesto, `3` de estos `11` habrían dado `404` en los `12` nombres por razón de rama y se
+habrían informado como ausencia de fichero. **Dos ejes distintos, el mismo síntoma.**
+
+🟢 **Anclas re-verificadas sin movimiento:** `HKUDS/DeepTutor` `68.414★` `Apache-2.0`,
+`CAHLR/OATutor` `293★` `MIT`, ambas con `push` de `2026-12-20`.

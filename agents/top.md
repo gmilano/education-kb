@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 # Top AI agents — education
@@ -5136,3 +5136,54 @@ regla:**
 ⇒ 📌 **`74-L2`, que CONFIRMA `62-L4` por tercera vez y le añade una causa nueva: `NOASSERTION` es
 una ORDEN DE ABRIR EL FICHERO. Descartar por él habría tirado el ERP vertical de ancla de esta KB
 y el único diario de clase iberófono que sirve concesión.**
+
+## Pase 75 (`p1113`, 2026-12-21) — 🥇🥇🥇 Quincuagésimo séptimo pase sin agentes nuevos, y por primera vez se publica el descarte CANDIDATO POR CANDIDATO con la razón de cada uno
+
+🔴 **`57.º` pase consecutivo sin un agente de educación NUEVO a escala de ancla** (≥`100★`,
+concesión permisiva LEÍDA EN EL FICHERO, específico de educación, *slug* resoluble).
+🟢 **Lo que cambia este pase no es el cero: es que el cero se desglosa.** `p1112` publicó por primera
+vez el nombre de UN candidato descartado; este publica los CINCO que devolvieron las patas
+obligatorias, con el motivo medido de cada uno.
+
+| candidato | `★` · forks · `push` | estado MEDIDO | por qué NO entra |
+|---|---|---|---|
+| `Berserk-hub/moodle-ai-skill-navigator` | — | 🔴 **NO RESUELVE** (`git ls-remote --symref`) | **el *slug* no existe**; un agregador publicó descripción sin repositorio ⇒ `G1113-1` |
+| [`GarethManning/education-agent-skills`](https://github.com/GarethManning/education-agent-skills) | `1.170★` · `159` · `2026-12-05` | 🟢 **VIVO y REAL** | 🔴 **no es un agente**: es una colección de *skills* para docentes. Y su concesión es **`CC-BY-SA-4.0`** (`1.230 B`, `sha256₁₂ f952182df4eb`), **compartir-igual** ⇒ un estudio no construye propietario encima |
+| [`Nutlope/llamatutor`](https://github.com/Nutlope/llamatutor) | `2.056★` · `343` · `2026-10-23` | 🟢 vivo | 🔴 **SIN concesión**: `0` ficheros tipo-licencia en TODO el árbol (clon sin blobs + `ls-tree -r`) |
+| [`TapXWorld/ChinaTextbook`](https://github.com/TapXWorld/ChinaTextbook) | `86.034★` · `19.554` · `2026-10-26` | 🟢 vivo | 🔴 **SIN concesión** (`license` `null` por API) y **no es un agente ni es IA**: son libros de texto |
+| [`microsoft/generative-ai-for-beginners`](https://github.com/microsoft/generative-ai-for-beginners) | ~`105.577★` (segunda mano) | 🟢 vivo, **`MIT`** (`1.141 B`, `c2cfccb812fe`) | 🔴 **es un CURSO**, no un agente — homógrafo de categoría |
+
+⇒ 📌 **`75-L4`: la racha de `57` pases no mide escasez de repositorios de educación con IA; mide
+escasez de AGENTES con concesión permisiva. De los cinco candidatos, uno no existe, dos no tienen
+concesión, uno es un curso y el único real y licenciado es una colección de contenido con
+compartir-igual.** 🔵 **El cero se sostiene, y ahora es auditable fila a fila.**
+
+🔴 **Segundo pase consecutivo en que una pata de tendencia devuelve un *slug* que no existe**
+(`Edu-RAG` en `p1112`, `moodle-ai-skill-navigator` aquí). 📌 **Deja de ser anécdota: `75-L5` — los
+agregadores de tendencia de este dominio publican descripciones sin comprobar que el repositorio
+exista, y `git ls-remote --symref` es el filtro más barato que existe contra eso. Cuesta una
+petición.**
+
+### 🥇🥇 `NOASSERTION` por CUARTA vez, y esta vez apunta a un punto NUEVO de la escala
+
+`GarethManning/education-agent-skills` sale **`NOASSERTION`** en `spdx_id` de la API y su fichero
+dice **Creative Commons Attribution-ShareAlike 4.0 International**, leído.
+
+| pase | pieza | `NOASSERTION` resultó ser | dirección |
+|---|---|---|---|
+| `retail` 62 | `opensourcepos` | restrictiva | 🔴 |
+| `travel` 80 | `LetsFG` | neutra | ⚪ |
+| `technology` 62 | `Ischca/awesome-agents-md` | **CC0-1.0, la más permisiva que existe** | 🟢 |
+| **`education` 75** | **`education-agent-skills`** | **`CC-BY-SA-4.0`: licencia de CONTENIDO con compartir-igual** | 🔵 **punto nuevo** |
+
+⇒ 📌 **`62-L4` CONFIRMADA POR CUARTA VEZ y ampliada: el indicador ya ha apuntado a permisivo,
+restrictivo, neutro Y AHORA a contenido-con-compartir-igual, que no es ninguno de los tres
+anteriores. `NOASSERTION` no transporta información sobre la concesión; transporta «ábrelo».**
+🔵 **Y aquí la causa es estructural, no un error de formato: las licencias Creative Commons no están
+en el catálogo que el clasificador de la API casa, así que un repo CC bien licenciado sale
+`NOASSERTION` por diseño.**
+
+🟢 **Anclas de esta KB re-verificadas en este pase, sin que ninguna se mueva:**
+`HKUDS/DeepTutor` **`68.414★`** `Apache-2.0` (`push 2026-12-20`), `CAHLR/OATutor` **`293★`** `MIT`
+(`push 2026-12-20`). **Ambas siguen siendo los motores recomendables, y siguen sin ser de educación
+el primero.**

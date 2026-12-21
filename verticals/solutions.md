@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 # Vertical solutions — education
@@ -3464,3 +3464,38 @@ Moodle: es la pieza infravalorada del plano, no la popular.**
 búsqueda: `74-L6` más `P747` muestran que la pregunta accionable no es «¿hay un LMS MIT?» sino
 «¿qué permite EXACTAMENTE el fichero de ESTE LMS?» — y esa sí tiene respuesta distinta para cada una
 de las ocho piezas de la tabla de arriba.** **Se declara como propuesta, no como decisión tomada.**
+
+## Pase 75 (`p1113`, 2026-12-21) — El LMS permisivo de ancla sigue sin existir por UNDÉCIMO pase, y la pata obligatoria vuelve a aplanar Sakai en la misma dirección de siempre
+
+🔴 **Undécimo pase consecutivo sin un LMS permisivo a escala de ancla.** La pata vertical obligatoria
+(`open source platform education LMS SIS ERP MIT Apache`) devolvió **el *tier* establecido, sin una
+sola pieza nueva**: Open edX `AGPL-3.0`, Moodle `GPL`, Chamilo `GPL-3.0`, Canvas `AGPL-3.0`
+(núcleo abierto, SaaS comercial), Sakai, OpenEduCat `LGPL-3.0`, openSIS Community.
+🔵 **Ningún LMS MIT o Apache por encima de `1.000★` fue nombrado por ninguna fuente de la pata.**
+
+🔴 **Y el aplanamiento de Sakai reaparece por CUARTA vez, con la misma dirección.** Una fuente de
+esta pata vuelve a listar Sakai como **«Apache 2.0»**; Sakai es **`ECL-2.0`** (Apache-2.0 con
+cláusula de patentes orientada a educación). 🟢 **Esta vez la propia fuente se corrige a sí misma en
+la misma página** («verify the exact license before relying on it»), lo cual es nuevo y se anota a
+su favor. 📌 **Pero el patrón de `p941` se confirma otra vez: cuando una fuente secundaria aplana
+una licencia de este *tier*, redondea hacia LO MÁS PERMISIVO.** Ver la puerta de admisión `P58`.
+
+🔴🔴 **Y aquí está el contraste que hace este pase distinto, porque la MISMA dirección NO se sostiene
+un nivel más abajo.** Medido sobre los `11` repositorios iberófonos de `G1111-2`, el aplanamiento
+va hacia **lo RESTRICTIVO**: de «sin concesión» a GPL-3.0, y de «sin concesión» a un acuerdo
+**propietario de Sun** (ver `75-L2`, clase `CONCESIÓN VENDIDA`).
+⇒ 📌 **La regla «siempre redondea hacia lo permisivo» era una regla sobre las FUENTES SECUNDARIAS de
+plataforma, no sobre el aplanamiento en general. Donde el error lo comete un INSTRUMENTO que lee
+ficheros, el signo depende de qué fichero vendorizado encuentre.** **Las dos direcciones hacen daño
+opuesto y las dos están ahora medidas en esta KB.**
+
+| dirección del aplanamiento | dónde se midió | qué le pasa al estudio |
+|---|---|---|
+| hacia **lo permisivo** | fuentes secundarias sobre Sakai, Chamilo, Open edX (`p939`, `p941`, y este pase) | 🔴 construye sobre algo que la licencia no permite |
+| hacia **lo restrictivo** | barrido por nombre sobre concesiones vendorizadas (`p1113`) | 🔴 **descarta algo que sí podía reutilizar** |
+
+🟢 **La disposición comercial de este fichero NO cambia y la recomendación sigue siendo la misma:**
+mantener la capa de IA **fuera** del proceso del LMS e integrar por frontera de servicio LTI/REST,
+de modo que la obligación copyleft se quede en la plataforma (`P497` etapa 3). **Y la pieza más
+permisiva del *tier* sigue siendo OpenEduCat `LGPL-3.0`, que permite módulos propietarios
+ENLAZADOS** — ni Open edX con su excepción de red llega a eso (`P754`).
