@@ -5323,3 +5323,123 @@ licencia distinta. Pero demuestran que el texto se copió a mano en algún punto
   ficheros; `Companion-Space`, `8`). **Los otros seis hablan de la RAÍZ y se dice.**
 - 🔵 **`G1115-4`: `chamilo/chamilo-lms` y `Koha` siguen sin concesión establecida** desde el `p1114`.
   No se re-intentaron en este pase; **no se promete por tercera vez, se deja apuntado.**
+
+## Pase 78 (`p1116`, 2026-12-21) — 🥇🥇🥇 SE PAGA `G1115-3`: LOS OCHO ÁRBOLES AUDITADOS EN PROFUNDIDAD, Y LA RESTRICCIÓN OCULTA ESTÁ EN EL REPO QUE YA NOS MINTIÓ UNA VEZ
+
+🔴 **Umbral DECLARADO ANTES de medir** (sobre `compose/predicciones_p1116.md`, `78-P1`, sellado
+`2026-12-21T03:36:04Z`): **restricción oculta `≤ 1` de `6`** y **pluralidad `≥ 3` familias SPDX en
+`≥ 4` de `6`**. Y se declaró también **qué resultado haría concluir que auditar la raíz no vale nada:
+`≥ 3` de `6` con restricción oculta.**
+
+### 🟢 El operador, con su coste medido y su versión equivocada publicada al lado
+
+| operador | bytes de `.git` (`GibbonEdu/core`) | % | ficheros listables |
+|---|---|---|---|
+| `clone --depth 1` (con *checkout*) | `12.254.086` | `100,0 %` | `3.855` |
+| `clone --depth 1 --filter=blob:none` (con *checkout*) | `12.768.383` | 🔴 **`104,2 %`** | `3.855` |
+| `clone --depth 1 --filter=blob:none --no-checkout` | `178.059` | 🟢 **`1,5 %`** | `3.855` |
+
+🔴 **`78-L1` — `--filter=blob:none` NO AHORRA NADA SI HAY *CHECKOUT*, Y CUESTA UN `4,2 %` MÁS.** El
+filtro **sí** se aplica (`remote.origin.partialclonefilter = blob:none`, paquetes marcados `.promisor`),
+pero **el *checkout* materializa todos los blobs del árbol y `git` los vuelve a traer en un segundo
+paquete**: el censo offline da **`3.732` blobs presentes en AMBOS clones, el mismo número**. 🔵 **El
+ahorro real es de `68,8×` y depende de UNA bandera: `--no-checkout`.** ⇒ **Mina `#385`, y es de mi
+propio instrumento: el sobre predijo `< 20 %` nombrando el operador SIN la bandera.**
+
+🟢 **Con el operador corregido, los `8` árboles costaron `5.855.937 B` y dieron `119.045` ficheros
+listados.** **El coste dejó de ser la restricción** (`moodle`: `68.814` ficheros por `3.073.843 B`).
+
+### 🎯 El censo, con la clasificación hecha por máquina determinista
+
+`compose/code/p1116-hidden-restriction-census/` (`gate.py` + `test_gate.py` + `run_census.py` +
+`snapshot.json`): **`17` asertos en verde, `0` rojos, `8` de ellos CONTROLES NEGATIVOS.**
+
+| Repo | Ficheros | Ficheros de concesión | Familias SPDX | `LIC/1k` | **Restricción OCULTA** |
+|---|---|---|---|---|---|
+| https://github.com/sakaiproject/sakai | `18.580` | `170` | `6` | `9,15` | 🔴 **SÍ — `4` contratos propietarios** |
+| https://github.com/moodle/moodle | `68.814` | `102` | `6` | `1,48` | 🟢 no |
+| https://github.com/openedx/edx-platform | `9.079` | `21` | `6` | `2,31` | 🟢 no |
+| https://github.com/GibbonEdu/core | `3.853` | `6` | `4` | `1,56` | 🟢 no |
+| https://github.com/ILIAS-eLearning/ILIAS | `17.117` | `7` | `2` | 🔴 `0,41` | 🟢 no |
+| https://github.com/Lumieducation/H5P-Nodejs-library | `913` | `3` | `1` | `3,29` | 🟢 no |
+| https://github.com/HugeCatLab/ChatTutor | `351` | `1` | `1` | `2,85` | 🟢 no |
+| https://github.com/plastic-labs/tutor-gpt | `158` | `1` | `1` | `6,33` | 🟢 no |
+
+⇒ **`1` de `8` con restricción oculta · `4` de `8` con pluralidad `≥ 3` familias.**
+
+### 🔴🔴 `Sakai` esconde CUATRO contratos binarios propietarios de Sun Microsystems
+
+| Fichero | Bytes | Veredicto de la puerta |
+|---|---|---|
+| `licenses/servlet.license.txt` | `12.816` | `PROPRIETARY` |
+| `licenses/activation.license.txt` | `10.760` | `PROPRIETARY` |
+| `licenses/jta.license.txt` | `9.830` | `PROPRIETARY` |
+| `licenses/jdbc2_0-stdext.license.txt` | `7.934` | `PROPRIETARY` |
+
+Texto leído, literal: *«Binary Code License Agreement … Sun grants you a non-exclusive and
+non-transferable license **for the internal use only** of the accompanying software … Software is
+**confidential and copyrighted** … you **may not make copies** of Software, other than a single copy
+for archival purposes … code **may not be redistributed** unless expressly…»*
+
+⇒ 📌 **El repo cuya raíz el `p1115` descubrió que NO era `Apache-2.0` sino `ECL-2.0` es también el
+único de los ocho que embarca concesiones propietarias.** 🔵 **No se afirma que Sakai infrinja nada —
+estas dependencias son interfaces Java históricas y muy probablemente ya no se distribuyan— se afirma
+que **el permiso que promete la raíz no cubre todo lo que hay en el árbol**, y que eso es exactamente
+lo que un cliente pregunta antes de firmar. **Lo debe confirmar asesoría legal antes de embarcar.**
+
+### 🔴🔴🔴 LA MINA MÁS CARA DEL PASE (`#387`): MI CENSO POR NOMBRE PERDIÓ `0` DE `86` — ES DECIR, LOS PERDIÓ TODOS
+
+La primera versión del censo anclaba la palabra al PRINCIPIO del nombre base
+(`(^|/)(LICEN[CS]E|COPYING|…)`). **`Sakai` los llama `<artefacto>.license.txt`.**
+
+```
+en licenses/: 86   capturados por el regex: 0   PERDIDOS: 86
+```
+
+**El censo informó `0` restricciones ocultas en `Sakai` DESPUÉS de que yo hubiera leído el contrato de
+Sun con mis propios ojos.** ⇒ 📌 **`78-L2`: un censo de licencias POR NOMBRE no es una versión más
+pobre de uno por CONTENIDO — es ciego de forma ESTRUCTURADA, y es ciego justo donde los proyectos
+recogen las concesiones de TERCEROS, que es el único sitio donde vive una restricción oculta.**
+🟢 **Corregido DENTRO del pase** (sufijo `*[._-]licen[cs]e*`): `Sakai` pasa de `79` a `170` ficheros,
+`moodle` de `96` a `102`, `edx-platform` de `19` a `21`, y aparecen los `4` contratos.
+🔴 **El regex corregido trae su PROPIO falso positivo (`#388`): `Chatroom/chat/Model/Messages/Notice.js`
+de ILIAS es un fichero JavaScript que casa el patrón `NOTICE`.** Se declara y no se esconde.
+
+### 🎯 Marcador de `78-P1`, la predicción central
+
+- **Restricción oculta: `1` de `8`** (y es `Sakai`, que está entre los pendientes) ⇒ 🟢 **ACIERTO**,
+  bajo el umbral `≤ 1`. ⇒ 📌 **El `2` de `2` del `p1115` era EFECTO DE SELECCIÓN: los repos de agente
+  empaquetan *datasets* y activos; los núcleos de LMS no.** **Auditar la raíz NO queda invalidado.**
+- **Pluralidad: `4` de `8` = `50 %`** ⇒ 🔴 **PARCIAL — el umbral pedía `≥ 4 de 6` (`67 %`).** Y la causa
+  medida refuta mi propia explicación: predije que la pluralidad vendría de «dos décadas de gobierno
+  legal», pero **los `8` repos tienen manifiesto de dependencias** (`composer.lock`, `package-lock.json`,
+  `uv.lock`, `pom.xml`…), así que el manifiesto NO discrimina. ⇒ 📌 **`78-L3`: la pluralidad mide si el
+  proyecto VENDORIZA terceros DENTRO del árbol, no su madurez legal.**
+
+### 🔴 El contraejemplo que rompe incluso esa regla, y es europeo
+
+**`ILIAS` tiene `17.117` ficheros y sólo `7` de concesión: `0,41` por millar, el ÚLTIMO de los ocho.**
+Vendoriza código de terceros —`Scorm2004/scripts/buildrte/rte-min.js` y compañía— **sin vendorizar sus
+licencias**, y de esos `7` dos son sobre IMÁGENES (`UI/resources/images/license.txt`,
+`ui-examples/images/Image/licence_images.txt`) y uno es el falso positivo `Notice.js`. ⇒ **Quedan `3`
+reales, uno de ellos el `GPL-3.0` de raíz.** 📌 **`78-L3b`: tamaño de árbol y declaración de terceros son
+variables INDEPENDIENTES, y ILIAS es la prueba.**
+
+### 🟢 Se paga `G1115-4`, y los DOS resuelven — con la causa del `404` por fin nombrada
+
+| Repo | ★ | Concesión LEÍDA EN BYTES | Bytes | `sha256_12` crudo | `terms_only` |
+|---|---|---|---|---|---|
+| https://github.com/chamilo/chamilo-lms | `1.062` | `GPL-3.0` | `35.147` | `8ceb4b9ee5ad` | `fa13086d743e` |
+| https://github.com/Koha-Community/Koha | `602` | `GPL-3.0` | `35.151` | `e79e9c8a0c85` | `fa13086d743e` |
+
+🔴 **La causa del `404` que el `p1114` archivó como «cambió el nombre o la rama» NO era ninguna de las
+dos: `Koha-Community/Koha` es, por su propia descripción, un *«synced mirror of the official Koha
+repo»* con el seguimiento de fallos fuera de GitHub.** ⇒ **`G1115-4` CERRADA.**
+
+### Lagunas de esta estantería, declaradas
+
+- 🔴 **`G1116-3`** — la auditoría clasifica **ficheros de concesión**; una cláusula no comercial escrita
+  en un `README` o en una cabecera de código **no la ve**. El censo por contenido (`grep -rli`) sí
+  barrió los árboles completos y dio los mismos `4` contratos, pero **no se afirma cobertura total.**
+- 🔵 **`G1116-4`** — `moodle` declara `102` ficheros de concesión y **sólo se leyeron íntegros los que
+  la puerta necesitó clasificar**; no hay lectura humana de los `102`.

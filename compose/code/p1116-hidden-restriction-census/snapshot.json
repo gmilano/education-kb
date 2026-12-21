@@ -1,0 +1,133 @@
+{
+ "GibbonEdu/core": {
+  "distinct_families": 4,
+  "families": {
+   "AGPL-3.0": 1,
+   "BSD": 1,
+   "GPL-2.0": 1,
+   "MIT": 3
+  },
+  "has_hidden_restriction": false,
+  "licence_files": 6,
+  "other": {},
+  "restrictions": []
+ },
+ "HugeCatLab/ChatTutor": {
+  "distinct_families": 1,
+  "families": {
+   "AGPL-3.0": 1
+  },
+  "has_hidden_restriction": false,
+  "licence_files": 1,
+  "other": {},
+  "restrictions": []
+ },
+ "ILIAS-eLearning/ILIAS": {
+  "distinct_families": 2,
+  "families": {
+   "AGPL-3.0": 1,
+   "GPL-2.0": 1
+  },
+  "has_hidden_restriction": false,
+  "licence_files": 7,
+  "other": {
+   "UNKNOWN": 5
+  },
+  "restrictions": []
+ },
+ "Lumieducation/H5P-Nodejs-library": {
+  "distinct_families": 1,
+  "families": {
+   "AGPL-3.0": 1
+  },
+  "has_hidden_restriction": false,
+  "licence_files": 3,
+  "other": {
+   "UNKNOWN": 2
+  },
+  "restrictions": []
+ },
+ "moodle/moodle": {
+  "distinct_families": 6,
+  "families": {
+   "AGPL-3.0": 5,
+   "Apache-2.0": 18,
+   "BSD": 11,
+   "GPL-2.0": 5,
+   "GPL-3.0": 5,
+   "MIT": 51
+  },
+  "has_hidden_restriction": false,
+  "licence_files": 102,
+  "other": {
+   "UNKNOWN": 7
+  },
+  "restrictions": []
+ },
+ "openedx/edx-platform": {
+  "distinct_families": 6,
+  "families": {
+   "AGPL-3.0": 1,
+   "Apache-2.0": 2,
+   "BSD": 5,
+   "GPL-2.0": 1,
+   "MIT": 2,
+   "MPL": 1
+  },
+  "has_hidden_restriction": false,
+  "licence_files": 21,
+  "other": {
+   "PICKER": 1,
+   "UNKNOWN": 8
+  },
+  "restrictions": []
+ },
+ "plastic-labs/tutor-gpt": {
+  "distinct_families": 1,
+  "families": {
+   "AGPL-3.0": 1
+  },
+  "has_hidden_restriction": false,
+  "licence_files": 1,
+  "other": {},
+  "restrictions": []
+ },
+ "sakaiproject/sakai": {
+  "distinct_families": 6,
+  "families": {
+   "Apache-2.0": 31,
+   "BSD": 41,
+   "ECL-2.0": 51,
+   "GPL-2.0": 5,
+   "MIT": 7,
+   "MPL": 1
+  },
+  "has_hidden_restriction": true,
+  "licence_files": 170,
+  "other": {
+   "UNKNOWN": 30
+  },
+  "restrictions": [
+   [
+    "licenses/activation.license.txt",
+    "PROPRIETARY",
+    10760
+   ],
+   [
+    "licenses/jdbc2_0-stdext.license.txt",
+    "PROPRIETARY",
+    7934
+   ],
+   [
+    "licenses/jta.license.txt",
+    "PROPRIETARY",
+    9830
+   ],
+   [
+    "licenses/servlet.license.txt",
+    "PROPRIETARY",
+    12816
+   ]
+  ]
+ }
+}

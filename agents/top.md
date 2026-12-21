@@ -5359,3 +5359,43 @@ y en esa frontera git da por «añadido» todo fichero. **Sin `--follow` sale `1
 frontera. ⇒ La pregunta NO es contestable con un clon somero, y se declara sin contestar en vez de
 contestarla mal.** 📌 **`77-L5`: `--follow` sobre un clon somero fabrica historial; úsese sólo con
 `--depth` suficiente para contener el commit inicial, o no se use.**
+
+## Pase 78 (`p1116`, 2026-12-21) — 🥇🥇 SEGUNDO PASE CONSECUTIVO CON AGENTES NUEVOS, Y UNO DE ELLOS NO ES MIT AUNQUE LO PAREZCA
+
+🟢 **Operador y su control:** `gh api -X GET search/repositories -f q="repo:<slug>"` para existencia +
+estrellas + `spdx_id`, y **`curl` a `raw.githubusercontent.com` para LEER EL FICHERO EN BYTES**. 🔴 **Las
+dos cosas son necesarias y la segunda manda: el campo `spdx_id` de la API es una AFIRMACIÓN de GitHub,
+no el texto. Esta KB ya publicó un `Apache-2.0` falso por fiarse de él (`Sakai`, pase 77).**
+
+| Agente | Repo | ★ | Concesión LEÍDA EN BYTES | Bytes | `sha256_12` | Último empuje | Lectura |
+|---|---|---|---|---|---|---|---|
+| `DeepTutor` — tutoría personalizada vitalicia, agéntica | https://github.com/HKUDS/DeepTutor | `68.451` | `Apache-2.0` | — | heredado `p1115` | `2026-12-20` | 🟡 **HEREDADA, no releída este pase — y se marca** |
+| `studyai` — plataforma de estudio *local-first* para clases universitarias, tutor opcional | https://github.com/zuhairhalawa/studyai | `226` | `MIT` | `1.069` | `24ef01c8186a` | `2026-12-16` | 🟢 LEÍDA HOY |
+| `OpenTutor` — espacio de aprendizaje adaptativo por bloques, local, 10+ proveedores de LLM | https://github.com/zijinz456/OpenTutor | `214` | `MIT` | `1.068` | `5352b4967982` | `2026-12-20` | 🟢 LEÍDA HOY |
+| `open-tutor-ai-CE` — plataforma educativa colaborativa con IA | https://github.com/Open-TutorAi/open-tutor-ai-CE | `126` | 🔴 **`BSD-3-Clause`, NO MIT** | `1.531` | `57c341d09920` | `2026-06-26` | 🟢 LEÍDA HOY |
+| `Smart-Study-Agent` — agente de estudio con RL para la acción y FSRS para el calendario | https://github.com/HumphreySun98/Smart-Study-Agent | `52` | `MIT` | `1.067` | `ca229b6dc765` | `2026-08-16` | 🟢 LEÍDA HOY |
+
+🟢 **`5` filas, `5` repos reales, `4` concesiones LEÍDAS EN BYTES HOY, `1` marcada HEREDADA, `0`
+inferidas, `0` filas de ejemplo, `0` filas de cabecera como dato.**
+
+### 🔴 La fila que justifica el operador doble: `open-tutor-ai-CE` no es MIT
+
+Las otras tres concesiones nuevas miden `1.067`–`1.069 B`: son `MIT` de titulares de longitud casi
+idéntica. **`open-tutor-ai-CE` mide `1.531 B`** y el texto leído empieza por
+`Copyright (c) 2023-2025 Mohamed El hajji On behalf of all R2D-dev` + `All rights reserved.`, seguido de
+`Redistribution and use in source and binary forms…` con **tres** condiciones numeradas.
+⇒ 📌 **Es `BSD-3-Clause`.** 🔵 **Para Globant da igual en la práctica —las tres son permisivas y
+embarcables— pero la ficha tiene que decir cuál es, porque la cláusula 3 de BSD prohíbe usar el nombre
+de los titulares para promocionar derivados y MIT no dice nada de eso.**
+
+⚠️ **`All rights reserved` aparece en este fichero y NO es señal de restricción: es la fórmula habitual
+de BSD.** La puerta de este pase lo fija como control negativo (`C4`), porque un censo que marque
+«propietario» por esa cadena da `515` falsos positivos sólo en `moodle`.
+
+### 🔴 Atribución regional: NO se hace, y se dice por qué
+
+`gh api users/{login}` responde **`HTTP 403` — «This GitHub API path is not available: sessions are
+bound to their configured repositories»** (reconfirmado este pase, `78-P13`). ⇒ **`G1115-7` NO está
+pagada y no se puede pagar por este canal.** Las cuatro concesiones nuevas se publican **SIN región**;
+la única atribución regional defendible del pase es `DeepTutor`→APAC, y lo es por la institución del
+propietario (`HKUDS`, Universidad de Hong Kong), no por un campo de la API.

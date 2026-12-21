@@ -10059,3 +10059,103 @@ Compras `44/2026`).
 🔴 **Matiz medido que corrige la atribución de una fuente: las `25` prohibiciones de IA generativa del
 Ministerio de Educación de EAU (feb-2026) aparecen en un informe de enfoque APAC, pero EAU es
 `EMEA` en el vocabulario cerrado de esta KB.** Se coloca donde corresponde y se dice por qué.
+
+## T434 — 🥇 NA cruzó de «legislar» a «tener legislado» en el mismo año natural, y ése es el umbral facturable
+
+El `p1115` midió **`130+` PROYECTOS** de ley sobre IA en educación. Este pase mide **`25` LEYES YA
+PROMULGADAS en `16` estados** sólo en 2026, **más del doble del conteo de 2025**, sobre `118` proyectos
+en `32` estados (AAAS EPI Center, julio de 2026; fuente secundaria, `G1116-1`). Los `16` estados están
+nombrados en `intel/market.md`. Alrededor de **`35` agencias educativas estatales** tienen guía
+publicada, **la mayoría voluntaria**. 📌 **Un proyecto de ley es una intención; una ley promulgada es un
+presupuesto de conformidad. El tramo NA pasó de lo primero a lo segundo en doce meses.**
+
+## T435 — 🔴 La fecha de alto riesgo del AI Act en educación lleva TRES pases en conflicto medido, y esta KB sigue sin adjudicarla
+
+Una fuente sitúa las obligaciones de alto riesgo en educación el **2 de diciembre de 2027**, otra habla
+de plena aplicación en **agosto de 2026**, y se reporta un **acuerdo provisional de modificación de 7 de
+mayo de 2026** que podría relajarlas. **Lo que NO está en conflicto:** el deber de alfabetización del
+personal (art. 4) rige **desde el 2 de febrero de 2025** y la prohibición del reconocimiento de
+emociones en centros educativos **desde febrero de 2025**. 📌 **Se vende lo que está firme y se declara
+lo que no. Tercer pase consecutivo publicando el conflicto en vez de elegir la fecha cómoda.**
+
+## T436 — 🥇🥇 `G1115-5` se paga `3/6`, y la laguna era del CANAL: una consulta por país la cierra donde la consulta por región daba cero
+
+`China` (plan de acción «IA+Educación» de **abril de 2026**, meta **2030**; marco de alfabetización
+**edición 2026 publicado en noviembre de 2026**; guía de IA generativa de **mayo de 2025** que **prohíbe
+al profesorado apoyarse directamente en IA para responder al alumnado**), `India` (**CBSE, 1 de abril de
+2026**, clases 3.ª-8.ª desde la sesión **2026-27**; módulo NCERT de `20` horas, **primera edición de
+octubre de 2026**; **Circular CBSE n.º 18 de 2026**) y `Australia` (**Framework de octubre de 2023**,
+revisión de 2024 **refrendada en junio de 2025**, informe parlamentario y respuesta del Gobierno en
+**abril de 2026**). **Corea, Japón y Singapur siguen sin documento citable.** 📌 **Una ausencia en un
+censo es una propiedad del OPERADOR hasta que se prueba que lo es del mundo — y aquí se probó que era
+del operador en el primer reintento.**
+
+## T437 — 🔴 LATAM tiene el MÁS despliegue medido y la MENOS regla sectorial: el inverso exacto de EMEA
+
+**`4` de cada `10` estudiantes de América Latina usan IA cada semana** en tareas escolares (Brasil,
+México y Chile en `36`–`39 %`; BID, *PISA en ALC 2025*), con **`193` iniciativas catalogadas** por el
+BID. Y **ningún país de la región tiene regulación específica de IA para educación**: en México no hay
+ley ni lineamiento obligatorio para universidades; Chile lidera con política nacional desde 2021 y la
+**Ley `21.719` entrando en vigor el 1 de diciembre de 2026**; Brasil y Colombia tienen estrategia
+nacional sin norma sectorial. 📌 **EMEA vende conformidad obligatoria; LATAM vende gobernanza
+anticipada. Son dos encargos distintos y el argumento de uno no funciona en el otro.**
+
+## T438 — 🥇🥇🥇 Un censo de licencias POR NOMBRE es ciego de forma ESTRUCTURADA, no simplemente incompleto
+
+El censo del pase perdió **`0` de `86`** —todos— los ficheros de `sakai/licenses/`, que se llaman
+`<artefacto>.license.txt`, porque el patrón anclaba la palabra al principio del nombre base.
+**Informó `0` restricciones ocultas DESPUÉS de que el operador hubiera leído un contrato binario de Sun
+con sus propios ojos.** 📌 **La ceguera no se reparte al azar: cae justo sobre el directorio donde los
+proyectos RECOGEN las concesiones de terceros, que es el único sitio donde una restricción oculta puede
+estar. Un censo por nombre no es un censo por contenido con menos recall; es un censo que mira donde no
+está la respuesta.**
+
+## T439 — 🔴 `--filter=blob:none` sin `--no-checkout` no es un clon parcial, y cuesta un `4,2 %` MÁS
+
+Sobre el mismo árbol de `3.855` ficheros: `100,0 %` / `104,2 %` / `1,5 %` para
+`--depth 1`, `+--filter=blob:none`, `+--no-checkout`. El filtro se aplica de verdad
+(`partialclonefilter` fijado, paquetes `.promisor`), pero **el *checkout* materializa todo el árbol y
+`git` vuelve a traer los blobs en un segundo paquete: `3.732` blobs presentes en AMBOS clones, el mismo
+número exacto.** 📌 **`68,8×` de diferencia dependiendo de una bandera, y la versión intuitiva es la
+peor de las tres. Todo «ahorro» de clonado que no mida los bytes de `.git` DESPUÉS es una suposición.**
+
+## T440 — 🥇 La «constante de `GPL-3.0`» existe, y el pase que la desmintió acertó la conclusión equivocándose en el mecanismo
+
+`chamilo/chamilo-lms` —tercer proyecto sin relación con los otros dos— mide **`35.147 B`** y da
+**`sha256` idéntico a `moodle` y `ILIAS` (`8ceb4b9ee5ad…`)**. El `p1115` concluyó que ese número era
+«el tamaño del fichero de `ILIAS`, coincidente con `Moodle` por casualidad estadística de dos titulares
+de longitud parecida». 📌 **No hay casualidad ni titulares: el texto canónico de `GPL-3.0` no lleva
+línea de titular del proyecto, y los tres copian el mismo fichero de la FSF. `77-L2` tenía razón en que
+el tamaño no es identidad y se equivocó en por qué.** El contraejemplo lo da `Koha` con `35.151 B`:
+**`4` bytes que son cuatro `http`→`https`** en URLs de la FSF, idénticos en `terms_only`
+(`fa13086d743e` los cuatro) y distintos en el digest completo.
+
+## T441 — 🔴 El canal primario institucional está CERRADO en esta sesión, y eso degrada TODA cifra regional de este pase
+
+**`6` de `6` dominios institucionales atacados fueron rechazados** por la política de red del entorno
+(`connect_rejected, HTTP 403`): `hai.stanford.edu`, `www.ecs.org`, `crpe.org`, `unu.edu`,
+`publications.iadb.org`, `education.ec.europa.eu`. El canal `WebFetch` da `ENOTFOUND` sobre los mismos
+*hosts*. 📌 **Ninguna cifra regional de este pase procede de su fuente primaria: todas vienen del canal
+de búsqueda, y así se etiquetan una por una. No es prudencia retórica — es que el instrumento no llega,
+y un número sin fuente abrible no es citable por mucho que el organismo sea serio.**
+
+## §301 — Balance de método del pase 78
+
+**`3` lecciones corrigen a un pase anterior de esta misma KB** (`78-L2` sobre el censo por nombre,
+`78-L4` corrigiendo `77-L2`, `78-L3` refutando mi propia explicación de la pluralidad), y **`2` de las
+`15` predicciones fallaron porque predije sobre el OPERADOR EQUIVOCADO**, no sobre el mundo
+(`78-P2` el coste, `78-P3` el filtro). 📌 **El patrón que llevo tres pases viendo: cuando una predicción
+de esta KB falla, la causa más frecuente no es que el mundo sorprenda, es que el instrumento nombrado en
+el sobre no era el que acabó midiendo. Declarar el OPERADOR dentro del sobre, y no sólo el umbral, es la
+corrección barata.**
+
+🔴 **Y la corrección que el propio cierre del pase obligó a añadir, porque llegó DESPUÉS de escribir
+estas líneas:** la puerta de higiene cazó dos minas más (`#390`, `#391`) y la segunda es de diseño
+experimental, no de código. **El control negativo de vivacidad de URLs —un *slug* inventado— dio el
+mismo resultado que los repositorios reales bajo DOS canales seguidos**: vacío bajo la API de búsqueda
+(que respondía `HTTP 422`, no `0`) y `HTTP 403` bajo `github.com` (bloqueado entero por el proxy).
+📌 **Un control que falla por la misma causa que el brazo de prueba no prueba nada: confirma que el
+instrumento está roto en los dos brazos, y se lee como si confirmara el resultado.** Sólo
+`raw.githubusercontent.com` separó los brazos (`15/15` × `200` frente a `2/2` × `404`).
+⇒ **Obligación nueva para esta KB: un control negativo sólo vale si su resultado es DISTINTO del brazo
+de prueba; si coinciden, el control ha fallado y hay que cambiar de canal antes de publicar nada.**

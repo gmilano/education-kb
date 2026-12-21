@@ -4,6 +4,35 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1116) — **🥇🥇 SEGUNDO PASE CONSECUTIVO CON AGENTES NUEVOS, Y EL QUE PARECÍA MIT ES `BSD-3-Clause` LEÍDO EN BYTES**
+
+🟢 **`4` agentes nuevos con la concesión LEÍDA HOY en `raw.githubusercontent.com`, `3` de ellos
+`≥ 100★`:** `zuhairhalawa/studyai` (**`226★`**, `MIT`, `1.069 B`, `24ef01c8186a`, empujado `2026-12-16`),
+`zijinz456/OpenTutor` (**`214★`**, `MIT`, `1.068 B`, `5352b4967982`, empujado `2026-12-20`),
+`Open-TutorAi/open-tutor-ai-CE` (**`126★`**, `1.531 B`, `57c341d09920`) y
+`HumphreySun98/Smart-Study-Agent` (`52★`, `MIT`, `1.067 B`, `ca229b6dc765`).
+
+🔴 **El hallazgo de la tanda: `open-tutor-ai-CE` NO es `MIT`.** Las otras tres miden `1.067`–`1.069 B`
+—`MIT` con titulares de longitud casi idéntica— y ésta mide `1.531 B`: el texto leído es
+`Copyright (c) 2023-2025 Mohamed El hajji On behalf of all R2D-dev` + `All rights reserved.` +
+`Redistribution and use in source and binary forms…` con **tres** condiciones ⇒ **`BSD-3-Clause`**.
+🔵 **Las tres son permisivas y embarcables; lo que cambia es que la cláusula 3 de BSD prohíbe usar el
+nombre de los titulares para promocionar derivados.**
+
+⚠️ **`All rights reserved` NO es señal de restricción** — es la fórmula habitual de BSD. Marcar
+«propietario» por esa cadena daría **`515` falsos positivos sólo en `moodle`**. La puerta de este pase
+lo fija como control negativo permanente.
+
+🔴 **Atribución regional: NO SE HACE.** `gh api users/{login}` → **`HTTP 403`, «sessions are bound to
+their configured repositories»**. **`G1115-7` no es pagable por este canal y las `4` concesiones nuevas
+se publican sin región.** La única atribución defendible del pase es `HKUDS/DeepTutor` → APAC
+(**`68.451★`**, `Apache-2.0`, empujado `2026-12-20`), y lo es por la institución del propietario, no
+por un campo de la API.
+
+🟡 **Censo de racha:** el `p1115` rompió `57` pases sin agentes nuevos con `6`; este pase añade `4`.
+⇒ **`78-P11` ACIERTO** (pedía `≥ 2` con `≥ 100★`: hubo `3`). **Dos pases seguidos con hallazgo agéntico
+⇒ el `6` del `p1115` no fue un pico de un canal recién abierto.**
+
 ## `2026-12-21` (p1115) — **🥇🥇🥇 EL FALLO NO ERA DE GITHUB: `Sakai` NUNCA FUE `Apache-2.0` Y LA CELDA EQUIVOCADA ERA LA NUESTRA, MARCADA «HEREDADA» ONCE PASES**
 
 🔴 **Lo nuevo de esta semana no es un agente: es que la tesis del pase anterior se cae en su propio

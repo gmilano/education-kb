@@ -4,6 +4,45 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1116) — **🥇🥇🥇 `--filter=blob:none` CUESTA UN `4,2 %` MÁS, NO UN `80 %` MENOS — Y LA DIFERENCIA ES UNA SOLA BANDERA**
+
+🔴 **Medido sobre `GibbonEdu/core`, los tres operadores sobre el MISMO árbol de `3.855` ficheros:**
+`clone --depth 1` → **`12.254.086 B`** (`100,0 %`); `--filter=blob:none` → **`12.768.383 B`**
+(**`104,2 %`**); `--filter=blob:none --no-checkout` → **`178.059 B`** (**`1,5 %`**). ⇒ **`68,8×` de
+ahorro, y depende de `--no-checkout`.**
+
+🟢 **La causa, comprobada y no supuesta:** el filtro SÍ se aplica
+(`remote.origin.partialclonefilter = blob:none`, paquetes marcados `.promisor`), **pero el *checkout*
+materializa todos los blobs y `git` los vuelve a traer en un segundo paquete.** Censo offline con
+`GIT_NO_LAZY_FETCH=1`: **`3.732` blobs presentes en AMBOS clones — el mismo número exacto.**
+⇒ 📌 **`78-L1`: un clon parcial con *checkout* no es un clon parcial; es un clon normal con metadatos
+de promisor encima.**
+
+🔴 **Mina `#386`, y es cara: `git sparse-checkout init` HACE *CHECKOUT* EN EL ACTO.** Escribir el
+patrón en `.git/info/sparse-checkout` DESPUÉS llega tarde: pedí `96` ficheros de `moodle` y
+materialicé **`68.814`**, con `.git` subiendo de `3.073.843 B` a **`131.149.792 B`** (`42,7×`). El
+operador correcto es `git sparse-checkout set --no-cone <patrones>`, que fija patrón y hace *checkout*
+en un solo paso. 🔵 **Efecto colateral útil, y se dice que fue colateral: con todos los blobs en disco
+la auditoría pudo hacerse sobre el ÁRBOL COMPLETO en vez de sobre el subconjunto de licencias.**
+
+🟢 **La estantería entera lista por `5.855.937 B` / `119.045` ficheros** con el operador corregido.
+**El coste dejó de ser la restricción** ⇒ **`78-P2` FALLO DECLARADO: predije que `≥ 1` árbol quedaría
+sin auditar por coste de disco o red, y se auditaron `8` de `8`.** La causa del fallo es que el
+operador corregido hizo el coste irrelevante — **predije sobre el operador equivocado.**
+
+🥇 **Y la constante de `GPL-3.0` vuelve, con un TERCER proyecto: `chamilo/chamilo-lms` mide `35.147 B`
+y da `sha256` IDÉNTICO a `moodle` y a `ILIAS` (`8ceb4b9ee5ad…`).** ⇒ 📌 **`78-L4` CORRIGE `77-L2`: no
+era «casualidad estadística de dos titulares de longitud parecida» — es el fichero canónico de la FSF
+copiado literalmente, y el texto canónico de `GPL-3.0` no lleva línea de titular del proyecto.**
+🔴 **`Koha` mide `35.151 B` y los `4` bytes de más son CUATRO `http`→`https`** en URLs de la FSF ⇒
+**`78-L5`: `terms_only` da `fa13086d743e` en los CUATRO (términos idénticos) y el digest COMPLETO separa
+a `Koha`. Los dos modos aciertan preguntas distintas.**
+
+🟢 **`G1115-4` CERRADA y la causa del `404` nombrada:** `chamilo/chamilo-lms` (`1.062★`, `GPL-3.0`) y
+`Koha-Community/Koha` (`602★`, `GPL-3.0`) resuelven los dos. **El `404` del `p1114` no era el nombre
+del fichero ni la rama: `Koha-Community/Koha` es un *mirror* sincronizado del repo oficial**, con el
+seguimiento de fallos fuera de GitHub, según su propia descripción.
+
 ## `2026-12-21` (p1115) — **🥇🥇🥇 LA «CONSTANTE GPL-3.0 = 35.147 B» QUE ESTA KB PUBLICÓ TRES PASES ERA EL TAMAÑO DE `ILIAS`, Y CINCO REPOS SIN RELACIÓN LO DEMUESTRAN**
 
 🔴 **El titular es una autocorrección, y es la más cara que ha hecho esta estantería.** El `p1113`

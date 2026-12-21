@@ -11422,3 +11422,118 @@ disolvió.
    porque `77-L7` demuestra que un normalizador que trunca en `END OF TERMS AND CONDITIONS` es ciego
    justo donde viven las excepciones (`Open edX`, `615 B`).
 3. **Toda celda «heredada» lleva el pase que la midió; si no lo lleva, no se cita en una recomendación.**
+
+## Recetas `P767`–`P770` — añadido `p1116`
+
+### `P767` — Puerta de procedencia de licencias para cualquier LMS que se vaya a embarcar
+
+**Qué resuelve:** el permiso que promete la raíz de un LMS no cubre lo que hay en el árbol. Medido en
+este pase: `1` de `8` plataformas educativas embarca contratos propietarios que su raíz no declara.
+
+**Piezas, todas verificadas en este pase:**
+- `compose/code/p1116-hidden-restriction-census/gate.py` — clasificador determinista
+  (`PROPRIETARY` / `NONCOMMERCIAL` / `PICKER` / familia SPDX / `UNKNOWN`), `17` asertos, `8` negativos.
+- `compose/code/p1116-hidden-restriction-census/run_census.py` — recorre el árbol y emite `snapshot.json`.
+- `git` ≥ 2.27 (necesita `--filter` y `sparse-checkout set`).
+
+**Cableado, en el orden exacto que funciona:**
+```bash
+# 1. Listar el arbol por el 1,5 % del coste. La bandera --no-checkout NO es opcional:
+#    sin ella el checkout re-trae todos los blobs y cuesta un 4,2 % MAS que el clon normal.
+git clone --depth 1 --filter=blob:none --no-checkout https://github.com/<owner>/<repo> t
+git -C t ls-tree -r --name-only HEAD > files.txt
+
+# 2. Censar POR CONTENIDO, no por nombre. El patron debe cubrir el SUFIJO
+#    (`<artefacto>.license.txt`): anclarlo al principio pierde el 100 % de sakai/licenses/.
+grep -iE '(^|/)([A-Za-z0-9._+-]*[._-])?(LICEN[CS]E|COPYING|NOTICE)([._-][A-Za-z0-9.]+)?$' files.txt
+
+# 3. Materializar SOLO esas rutas -- `set`, nunca `init` + escribir el fichero despues.
+git -C t sparse-checkout set --no-cone $(cat paths.txt)
+
+# 4. Clasificar y fallar el build si aparece una restriccion.
+python3 -I run_census.py && jq -e '[.[].has_hidden_restriction] | any | not' snapshot.json
+```
+**Criterio de parada:** `snapshot.json` con `has_hidden_restriction: true` en cualquier árbol **bloquea
+la firma hasta que asesoría legal se pronuncie**, no hasta que el equipo técnico opine.
+
+### `P768` — Tutor permisivo sobre LMS copyleft, con el presupuesto de diligencia calculado
+
+**Qué resuelve:** trece pases de esta KB han establecido que **no existe LMS de adopción seria bajo
+`MIT`/`Apache-2.0`/`BSD`**. El patrón deja de esperar que aparezca y presupuesta la asimetría.
+
+**Capa agéntica (permisiva, `1` fichero de concesión cada una — auditoría de minutos):**
+`zuhairhalawa/studyai` (`226★`, `MIT`), `zijinz456/OpenTutor` (`214★`, `MIT`),
+`Open-TutorAi/open-tutor-ai-CE` (`126★`, **`BSD-3-Clause`** — la cláusula 3 prohíbe usar el nombre de
+los titulares para promocionar derivados), `plastic-labs/tutor-gpt` (`GPL-3.0`, **ojo: ésta NO es
+permisiva**), `HKUDS/DeepTutor` (`68.451★`, `Apache-2.0`).
+
+**Capa de plataforma (copyleft, `6`–`170` ficheros de concesión — auditoría de días):**
+`moodle/moodle` (`102`, `6` familias), `openedx/edx-platform` (`21`, `6`),
+`sakaiproject/sakai` (`170`, `6`, 🔴 `4` contratos de Sun), `GibbonEdu/core` (`6`, `4`).
+
+**Cableado:** el tutor corre **como servicio separado** y habla con el LMS por LTI 1.3 / API REST.
+🟢 **Para `Open edX` esto está explícitamente bendecido:** su `AGPL-3.0` lleva `615 B` añadidos por
+`EdX Inc.` que declaran que **un servicio web independiente que comunica por RPC NO es obra derivada**
+y que su fuente **no entra en el *Corresponding Source*** (leído en bytes, `p1115`).
+**Presupuesto que hay que decir en la propuesta:** diligencia de la capa agéntica ≈ `1` fichero;
+de la capa de plataforma ≈ `170`. **No son la misma fase ni el mismo coste.**
+
+### `P769` — Material curricular conforme a temario oficial, para China e India
+
+**Qué resuelve:** los dos mercados más grandes de APAC **ya obligan por currículo**, con fechas pasadas
+o en curso, y el comprador es público.
+
+**Entradas normativas, con nombre y fecha (fuente secundaria, `G1116-1`):** China — marco de
+alfabetización en IA **edición 2026** (noviembre de 2026) con objetivos por tres etapas, sobre el plan
+«IA+Educación» de **abril de 2026**; India — **CBSE, 1 de abril de 2026**, clases 3.ª-8.ª desde la
+sesión **2026-27**, más el módulo NCERT de **`20` horas** (primera edición, octubre de 2026) para
+9.º-12.º bajo la **Circular n.º 18 de 2026**.
+
+**Cableado:** `H5P-Nodejs-library` (`GPL-3.0`) para los objetos interactivos → empaquetados como
+bloques de `Moodle` o `Open edX` → etiquetados contra el temario oficial por etapa.
+🔴 **Restricción de diseño que viene de la norma china y NO es negociable:** la guía de IA generativa de
+**mayo de 2025 prohíbe al profesorado apoyarse directamente en IA para responder al alumnado** ⇒
+**el producto no puede ser un «pregúntale al tutor»: tiene que ser material y evaluación.**
+⚠️ **Las horas lectivas exactas del marco chino de 2026 NO se pudieron verificar; confírmense contra el
+texto del Ministerio antes de dimensionar.**
+
+### `P770` — Gobernanza de IA educativa anticipada, para LATAM
+
+**Qué resuelve:** la región tiene **`40 %` de uso semanal medido** y **cero regla sectorial** — la
+combinación inversa a EMEA, y el argumento de venta es exactamente el opuesto.
+
+**Argumento, con las dos cifras que lo sostienen:** BID *PISA en ALC 2025* (`4` de cada `10`
+estudiantes usan IA cada semana; Brasil, México y Chile en `36`–`39 %`) y **`193` iniciativas
+catalogadas**, frente a **ninguna norma sectorial educativa en ningún país**.
+**Entregable:** política de centro + trazabilidad de uso + formación docente, **construida antes de que
+llegue la norma**, con `Moodle` o `Chamilo` (`GPL-3.0` los dos) como sustrato.
+**Hito con fecha para anclar la propuesta:** la **Ley chilena `21.719` entra en vigor el 1 de diciembre
+de 2026** — es de protección de datos, no de IA, **y por eso mismo aplica ya a todo despliegue
+educativo que trate datos de menores.**
+🔵 **El `6 %` de profesorado con política clara que midió NA sirve aquí como cota de lo que pasa si se
+espera:** es el estado al que llega un sistema que despliega antes de gobernar.
+
+## Pattern 52 — «**Cuando una predicción falla, sospecha primero del operador que nombraste y sólo después del mundo — y una ausencia en un censo es propiedad del instrumento hasta que se demuestre lo contrario**»
+
+Dos de las quince predicciones de este pase fallaron, y **ninguna falló porque el mundo sorprendiera**:
+
+- **`78-P2`** predijo que `≥ 1` árbol quedaría sin auditar por coste. Se auditaron `8` de `8` por
+  `5.855.937 B` en total. **Falló porque el operador corregido hizo el coste irrelevante.**
+- **`78-P3`** predijo que `--filter=blob:none` costaría `< 20 %`. Costó **`104,2 %`**. La versión con
+  `--no-checkout` cuesta `1,5 %`. **Falló porque el sobre nombró el operador sin la bandera.**
+
+Y el caso simétrico, que es el que da la segunda mitad del patrón: **`G1115-5` llevaba un pase declarada
+como «laguna del censo, no ausencia de regla» en APAC, y el `p1115` se negó a prometerla «sin un
+operador nuevo».** El operador nuevo resultó ser **preguntar por país en vez de por región**: la consulta
+con los seis países juntos devolvió **sólo resultados de Estados Unidos**, y la consulta país por país
+devolvió instrumento con nombre y fecha para `3` de `6` al primer intento.
+
+⇒ 📌 **Dos obligaciones nuevas para los sobres de esta KB:**
+**(1) un pronóstico declara el OPERADOR además del umbral**, porque un umbral correcto medido con el
+instrumento equivocado puntúa como fallo y enseña lo que no es;
+**(2) ningún cero se publica como propiedad del mundo hasta haberlo reintentado con un operador
+distinto** — y si no se reintenta, se publica etiquetado como cero DE INSTRUMENTO.
+
+🔴 **El caso límite que esta KB ya pagó caro y que cierra el patrón:** el censo por nombre informó `0`
+restricciones ocultas en `Sakai` **después de que el operador hubiera leído el contrato de Sun con sus
+propios ojos**. **Un cero que contradice lo que ya viste no es un hallazgo: es un instrumento roto.**

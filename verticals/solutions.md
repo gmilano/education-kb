@@ -3619,3 +3619,49 @@ es la que muerde:**
 🔵 **Coste real de aplicar la regla 2: bajo.** Son iconos y avatares sustituibles. **El coste de NO
 aplicarla es una cláusula no comercial dentro de un entregable facturado**, y eso no se arregla en la
 auditoría.
+
+## Pase 78 (`p1116`, 2026-12-21) — El LMS permisivo de ancla SIGUE sin existir (decimotercer pase), y ahora se sabe que la capa de registro es además la que esconde lo propietario
+
+🟢 **Plataformas verticales reales, con la concesión de raíz LEÍDA EN BYTES y la auditoría del ÁRBOL al
+lado.** Esta es la primera vez que esta tabla distingue las dos cosas.
+
+| Plataforma | Qué es | Repo | Concesión de RAÍZ | Árbol auditado | Restricción OCULTA |
+|---|---|---|---|---|---|
+| `Moodle` | LMS de referencia mundial (~`200.000` sitios activos) | https://github.com/moodle/moodle | `GPL-3.0` (`COPYING.txt`, `35.147 B`) | 🟢 `68.814` ficheros | 🟢 no (`102` concesiones, `6` familias) |
+| `Open edX` | plataforma MOOC de referencia (MIT + Harvard) | https://github.com/openedx/edx-platform | `AGPL-3.0` + excepción de red de `615 B` | 🟢 `9.079` ficheros | 🟢 no (`21` concesiones, `6` familias) |
+| `Sakai` | LMS universitario | https://github.com/sakaiproject/sakai | `ECL-2.0` (**no `Apache-2.0`**, `p1115`) | 🟢 `18.580` ficheros | 🔴 **SÍ — `4` contratos binarios de Sun** |
+| `ILIAS` | LMS europeo orientado a cumplimiento | https://github.com/ILIAS-eLearning/ILIAS | `GPL-3.0` (`35.147 B`) | 🟢 `17.117` ficheros | 🟢 no — pero `0,41` concesiones/millar, **el último de los `8`** |
+| `Chamilo` | LMS centrado en facilidad de uso y accesibilidad | https://github.com/chamilo/chamilo-lms | `GPL-3.0` (`35.147 B`, `8ceb4b9ee5ad`) | ⚪ no auditado este pase | ⚪ indeterminado |
+| `Koha` | sistema integrado de biblioteca (ILS) | https://github.com/Koha-Community/Koha | `GPL-3.0` (`35.151 B`, `e79e9c8a0c85`) | ⚪ no auditado (**es un *mirror***) | ⚪ indeterminado |
+| `Gibbon` | SIS escolar ligero | https://github.com/GibbonEdu/core | `GPL-3.0` | 🟢 `3.853` ficheros | 🟢 no (`6` concesiones, `4` familias) |
+| `H5P` (Nodejs) | contenido interactivo embebible | https://github.com/Lumieducation/H5P-Nodejs-library | `GPL-3.0` | 🟢 `913` ficheros | 🟢 no (`3` concesiones, `1` familia) |
+
+🟢 **`8` filas, `8` repos reales, `8` concesiones de raíz establecidas, `6` árboles auditados en
+profundidad, `2` declarados como indeterminados. `0` filas de ejemplo.**
+
+### 🔴 DECIMOTERCER pase sin LMS permisivo de ancla, y esta vez con el censo cerrado para probarlo
+
+**De las `8` plataformas verticales, `8` son copyleft**: `6` × `GPL-3.0`, `1` × `AGPL-3.0`,
+`1` × `ECL-2.0` (la única permisiva, y es la que esconde lo propietario). **No existe en este censo un
+LMS o SIS de adopción seria bajo `MIT`, `Apache-2.0` o `BSD`.** 🔵 **Ya no se promete buscarlo otra vez:
+trece pases es evidencia suficiente de que la capa de plataforma educativa es copyleft por norma, y el
+patrón de composición tiene que asumirlo en vez de esperar que cambie.**
+
+### 🥇 El hallazgo que reordena la recomendación de arquitectura
+
+El `p1114` escribió que «la capa de registro es copyleft y la capa agéntica es permisiva, y conviene no
+mezclarlas». **Este pase añade el dato que faltaba y que cambia el motivo:** la capa de registro no es
+sólo copyleft — **es la que acumula concesiones de terceros**, hasta `170` ficheros y `6` familias en
+`Sakai`, incluidos `4` contratos propietarios. La capa agéntica (`tutor-gpt`, `ChatTutor`, `studyai`,
+`OpenTutor`) tiene **`1` sola familia y `1` solo fichero** cada una.
+⇒ 📌 **`78-L6`: la razón para no mezclar las capas no es la incompatibilidad de concesiones, es la
+ASIMETRÍA DE DILIGENCIA. Auditar un tutor permisivo cuesta leer un fichero; auditar el LMS que lo aloja
+cuesta clasificar ciento setenta.** 🔵 **Eso es una cifra de PRESUPUESTO para una fase de *due
+diligence*, y es lo que hay que decirle al cliente antes de prometer plazos.**
+
+### 🔵 Lo que esto significa para un encargo con `Sakai` de por medio
+
+**No es un veto.** Es un orden de trabajo: (1) confirmar si los `4` artefactos de Sun siguen en el
+*build* actual o son residuo histórico del árbol; (2) si siguen, sustituirlos por las implementaciones
+de Jakarta EE, que son `EPL-2.0`/`Apache-2.0`; (3) documentar la sustitución antes de firmar.
+🔴 **Los tres pasos los tiene que validar asesoría legal: esta KB lee ficheros, no da asesoría.**
