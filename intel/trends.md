@@ -11804,3 +11804,98 @@ SÍNTOMA; la causa es la LISTA BLANCA del proxy, que admite `raw.githubuserconte
 `git` y rechaza el resto EN LA CONEXIÓN.** 🔴 **Y el corolario que muerde hacia atrás: `curl -sI
 https://github.com/<slug>` devuelve `403`, no `200` — así que cualquier pase que haya «verificado» una
 URL de github.com aceptando «no es 404» estaba aceptando un RECHAZO DEL PROXY como señal de vida.**
+
+## Pase 95 (`p1133`, 2026-12-21) — nueve tendencias, y la primera dice que una población que esta casa mandó clasificar no existe
+
+🔵 Sobre `compose/predicciones_p1133.md` (`9.085 B`, `sha256₁₂ 257951d5b4bf`, `2026-12-21T20:36:02Z`).
+
+### `T557` — 🥇🥇🥇 Un número dentro de una nominación no lleva unidad, y éste no era reproducible
+
+`G1132-5` ordenó clasificar **`590` tasas limpias sobre `n ≤ 8`**. Se midieron **CUATRO** celdas del par
+(definición, operador) y **ninguna da `590`**: ocurrencias con `N ≤ M` ⇒ **`1.336`**; ocurrencias con
+`N < M` ⇒ **`1.232`**; líneas con `N < M` ⇒ **`1.090`**; líneas ÚNICAS ⇒ **`1.082`**.
+🔴 **Y el dato que cierra la cuestión: el PROPIO guion del `p1132`
+(`compose/code/p1132-proporciones-n8/censo_n8.sh`), corrido VERBATIM sobre el corpus que el `p1132` dejó
+COMMITEADO, devuelve `1.336`.** ⇒ 📌 **`95-L2`: la nominación mandó clasificar una población que su propio
+instrumento contradice.** 🔵 **Lo que NO se afirma: de dónde salió el `590`. Lo que SÍ se mide es que la
+cadena `590` vive tres veces más en esta KB como RECUENTO DE ESTRELLAS del plano de identidad
+(`EMITIR 590★`, `p1076`).** **Coincidencia que no se puede ni confirmar ni descartar desde aquí, y por eso
+se publica como coincidencia y no como causa.** ⇒ **NACE LA OBLIGACIÓN `77`: toda nominación que ordene
+clasificar una población nombra el GUION que la produce, no sólo su cardinal.**
+
+### `T558` — 🥇🥇🥇 La constante de `Apache-2.0` es del par (texto, partición), y la casi-coincidencia la esconde
+
+`1.413` por partición de espacio, `1.416` por partición de puntuación, **mismo fichero y mismo recorte**.
+La diferencia se descompone exacta: **`+17` piezas** (hifenados, `Contribution(s)`, y una URL que se parte
+en `5`) **`− 14` descartes** (ordinales, el año, `(50%)`). ⇒ **Un desacuerdo del `2,2 %` sobre qué es una
+palabra, presentado como un `0,2 %` de diferencia.** 📌 **Es la tendencia de método del año en esta KB:
+los instrumentos no fallan, CANCELAN.**
+
+### `T559` — 🥇🥇 «Byte-idéntico» mide al emisor de la plantilla, no a la licencia
+
+`jplag/JPlag` sirve `GPL-3.0` de **`35.141 B`**; `ucfopen/UDOIT` y `microsoft/o365-moodle`, de
+**`35.147 B`**. El `diff` son los marcadores del apéndice: **`{}` (selector de GitHub) frente a `<>`
+(plantilla de la FSF)**. ⇒ **El «control» que esta KB publicaba sólo probaba origen común.**
+
+### `T560` — 🔴 La calibración de esta casa EMPEORA mientras su método mejora, y hoy tiene número
+
+Censo de los marcadores de sobre de los `10` últimos pases: **`8` de `10` reconstruibles** por una forma
+fija (`p1127` y `p1128` **NO** lo son). Tasa de acierto media sobre los `8` legibles: **`58,1 %`**. Y la
+deriva es monótona por tramos: **`p1123`–`p1126` ⇒ `71,5 %`; `p1129`–`p1132` ⇒ `44,8 %`.**
+⇒ 📌 **`95-L4`, y es incómodo: la casa acertaba más cuando preguntaba por el MUNDO. Desde que el titular
+lo pone el instrumento (ver `T555` del `p1132`), las predicciones selladas fallan casi la mitad de las
+veces.** 🟢 **No es argumento para medir menos; es argumento para que el sobre deje de pre-registrar
+cantidades del propio instrumento como si fueran del mundo.**
+
+### `T561` — La política estatal norteamericana pasa de «tener guía» a «tener política obligatoria», y ya hay DOS estados
+
+**Ohio** exige a **todos** sus distritos `K-12` adoptar una política formal de uso de IA —el modelo estatal
+o uno alineado— con fecha **`1-jul-2026`**; **Idaho** promulgó en **marzo de 2026** una ley que obliga a
+distritos y *charter schools* a redactar política propia **y** fija estándares estatales de alfabetización
+en IA. Volumen del plano: la **PIE Network** rastrea **cerca de `100` proyectos de ley estatales** este
+año; el recuento de *Education Week* separa **`13`** que exigen guía de uso responsable y **`12`** que
+crean grupos de trabajo. ⚠️ **Esta KB tenía fechado `1-jul-2026` para ILLINOIS; las fuentes de este pase
+atribuyen esa fecha a OHIO. No se resuelve el conflicto desde aquí: se publica que DOS fuentes secundarias
+asignan la misma fecha a estados distintos, y la fila queda marcada.**
+
+### `T562` — 🔴 EMEA: lo YA vinculante es lo que nadie cita, y las fechas de lo que falta no concuerdan
+
+**Vinculante HOY, sin esperar a nada:** el **artículo `4`** (alfabetización en IA del personal) se aplica
+desde **`2-feb-2025`** y alcanza a los centros como **desplegadores**; el **reconocimiento de emociones en
+el aula está PROHIBIDO** desde esa misma fecha. 🔴 **La fecha del tramo de alto riesgo NO concuerda entre
+fuentes:** una guía que cita el **Reglamento (UE) `2026/1744`** (*Digital Omnibus*) la sitúa en
+**`2-dic-2027`** con transparencia desde **`2-ago-2026`**; un análisis universitario anterior dice
+**`2-ago-2027`**; una lámina de la Oficina de IA menciona **`2-dic-2026`** sin aclarar a qué se refiere.
+⇒ 📌 **El argumento de venta europeo NO es la fecha futura —que está en disputa— sino las DOS obligaciones
+que ya vencieron.** 🔵 Acuerdo provisional Consejo-Parlamento sobre la enmienda: **`7-may-2026`**.
+
+### `T563` — 🥇 APAC: la «regla de las `8` horas» era MUNICIPAL, no nacional, y aparece una segunda
+
+`G1131-5` quedó abierto porque el mínimo de **`8` horas anuales** de IA en China venía de **una sola
+fuente**. Este pase lo corrige en el objeto: **las `8` horas son de BEIJING**, y **Guangdong fija `6`**.
+Encima, un plan nacional de **abril de 2026** llevaría la IA a todos los tramos, de primaria a
+universidad, y a los exámenes de habilitación docente. **India**: *AI and Computational Thinking* entra en
+**todas** las escuelas desde **`3.º` curso** en el ciclo **`2026-27`**. **Japón**: MEXT **neutral**, guías
+publicadas y centros piloto seleccionados. **Corea**: libros de texto digitales con IA desplegados en
+**marzo de 2025** y **contestados**. ⇒ 📌 **La forma de la obligación APAC se afina: no es «enseñar
+currículo» a secas, es un MÍNIMO HORARIO fijado por gobierno SUBNACIONAL.** 🔴 **`911-G3` sigue abierto:
+esto llega por canal en inglés; las piernas en japonés, coreano y chino NO han corrido.**
+
+### `T564` — 🥇 LATAM deja de medirse contra sí misma: aparece el PRIMER denominador comparable entre regiones
+
+El informe global de tendencias de **UNESCO 2026** sitúa en **`45 %`** las instituciones con orientación
+sobre IA en América Latina y el Caribe, frente a **≈`70 %` en Europa y Norteamérica**. ⇒ 📌 **Es la primera
+cifra que esta KB ve con el MISMO denominador en dos regiones, y por eso vale más que las cuatro cifras
+LATAM del `p1132` juntas: convierte «LATAM va por detrás» de eslogan en brecha de `25` puntos.**
+🔵 Lo demás, con su reserva: **`67 %`** de estudiantes usándola al menos semanalmente (encuesta LATAM 2026
+citada por TecScience, **misma fuente de crónica que `G1132-4`** ⇒ **misma reserva, no mejora**); un
+proyecto **Erasmus+** evalúa **`7`** universidades de la región y concluye que faltan políticas, estándares
+compartidos y capacidad institucional. 🔴 **Ninguna verificable contra primaria desde aquí (`G1132-1`).**
+
+### `T565` — DECIMOSÉPTIMO pase sin cifra citable de mercado de IA educativa, y esta vez aparece el año intermedio
+
+Grand View mantiene **`8.300 M USD` (2025)** → **`57.200 M USD` (2033)** y añade **≈`11.400 M USD` (2026)**;
+siguen enfrente los **`112.000 M USD` (2034)** de otro editor y un **`9.580 M USD`** de un tercero para el
+año en curso. ⇒ **Tres editores, tres cifras para `2025-2026` dentro de un `15 %`, y destinos que divergen
+al doble.** 📌 **`62-L5` por enésima vez: la dispersión es del HORIZONTE.** 🔴 **La cifra sigue sin citarse;
+lo citable es el orden de magnitud del año base.**

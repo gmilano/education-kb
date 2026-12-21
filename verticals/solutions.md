@@ -4530,3 +4530,32 @@ encontró por FUNCIÓN** (`automatic-grading-using-llm`, `rag_sql_quiz_generatio
 🔵 **Consecuencia de arquitectura para el estudio, y es la recomendación que se lleva un cliente:
 la plataforma se EXTIENDE (plugin, módulo, servicio lateral) y la capacidad de IA se ABSORBE.
 Invertir los dos verbos es lo que convierte un encargo en una auditoría de licencias.**
+
+## Pase 95 (`p1133`, 2026-12-21) — 🥇🥇 UNDÉCIMO PASE DE LA PIERNA DE PLATAFORMA, Y EL CERO PERMISIVO SE ROMPE POR FIN — PERO NO EN LMS/SIS, SINO EN LA CAPA QUE NADIE HABÍA PREGUNTADO
+
+🔵 Sobre `compose/predicciones_p1133.md` (`9.085 B`, `sha256₁₂ 257951d5b4bf`, `2026-12-21T20:36:02Z`).
+
+🔴 **EL CERO QUE SE MANTIENE, DICHO PRIMERO PARA QUE NO PAREZCA QUE SE VENDE LO QUE NO HAY:** entre las
+plataformas **LMS y SIS** conocidas de este estante —Moodle, Canvas, Open edX, Odoo, OpenEduCat— **sigue
+sin haber NINGUNA bajo MIT / Apache-2.0 / BSD. Undécimo pase consecutivo.** La causa estructural que el
+`p1132` dejó escrita en este mismo fichero **no se reabre: se confirma sin volver a medirla.**
+
+🥇🥇 **LO QUE SÍ CAE ES EL SUPUESTO DE QUE «PLATAFORMA» SIGNIFICA «LMS O SIS».** La pierna por FUNCIÓN
+—orientación académica y alerta temprana— devuelve una plataforma real, desplegada en *colleges*
+norteamericanos, con integración de SIS, **y bajo Apache-2.0**:
+
+| Plataforma | Repo | Concesión (verificada esta sesión) | Capa | Qué hace y qué le falta |
+|---|---|---|---|---|
+| **SSP — Student Success Plan** | https://github.com/Jasig/SSP | **Apache-2.0** (`11.359 B`, `1.416` palabras, `head 711244dc0d6d`, rama `master`) | orientación académica, gestión de casos, alerta temprana | 🟢 **PRIMERA plataforma permisiva de este estante en once pases.** Construye listas de seguimiento desde el SIS y dispara alerta temprana; adoptada por *community colleges* (Stanly, Jefferson). 🔴 **Rama `master` y dueño `Jasig` —el nombre ANTERIOR de Apereo— son dos señales de proyecto antiguo. NO se publica actividad: `gh api` sobre repos fuera de ámbito da `403` (`G1131-3`), así que esta fila trae CONCESIÓN y VIDA DE REFERENCIA, no comunidad** |
+| **Lichen** | https://github.com/Submitty/Lichen | **BSD 3-Clause** (`1.500 B`, `head ceb38bea2e68`, rama `main`) | integridad académica dentro del sistema de entregas | 🟢 Módulo de **Submitty**, la plataforma de entrega y corrección automática usada en universidades. 🔵 Permite componer integridad académica **sin tocar el LMS**, que es justo lo que `P2` pide |
+| **UDOIT** | https://github.com/ucfopen/UDOIT | **GPL-3.0** (`35.147 B`, `sha256₁₂ 8ceb4b9ee5ad`) | accesibilidad de contenido de curso | 🔵 **Fila PREEXISTENTE, re-verificada, sin cambio de veredicto**: copyleft ⇒ `DELIVERABLE — COPYLEFT` como máximo. Se repite aquí sólo porque este pase descubrió que su `GPL-3.0` **no es el único texto canónico** (ver `repos/foundations.md` `p1133`) |
+
+🔴 **LA ADVERTENCIA QUE ACOMPAÑA A LA FILA BUENA, Y VA EN ESTE FICHERO PORQUE ES EL QUE SE ENSEÑA A
+CLIENTES:** `SSP` resuelve la **concesión**, no la **modernidad**. Antes de proponerlo en una propuesta hay
+que medir lo que esta sesión NO puede medir: último *commit*, dependencias y si arranca. **Se publica como
+ancla de licencia y de arquitectura, no como recomendación de despliegue.**
+
+🥇 **Y la mina que explica once pases de cero en la pierna de orientación (`#502`): `Unicon/SSP`,
+`Apereo/SSP` y `apereo/ssp` devuelven los tres `rc=128`. El proyecto vive bajo `Jasig/SSP`, el nombre que
+la fundación dejó de usar.** ⇒ 📌 **Un cero de esta KB puede ser un cambio de nombre de organización. `3`
+de `4` rutas plausibles eran tumbas.**

@@ -4,6 +4,53 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1133) — **🥇🥇🥇 `GPL-3.0` NO ES UN TEXTO SINO AL MENOS DOS, Y EL «CONTROL DE BYTE IDÉNTICO» DE ESTA KB SÓLO PROBABA QUE DOS FICHEROS SALIERON DEL MISMO EMISOR**
+
+**Sobre sellado ANTES de la primera búsqueda y de la primera llamada a la API**
+(`compose/predicciones_p1133.md`, **`9.085 B`**, `sha256₁₂ 257951d5b4bf`, `2026-12-21T20:36:02Z`).
+**Canal único admitido por el proxy, re-confirmado este pase: `git ls-remote` + `raw.githubusercontent.com`.**
+⛔ **`curl -sI https://github.com/<slug>` devuelve `403` — un RECHAZO del proxy, nunca una señal de vida**
+(`94-L9`, no re-medido: heredado con su causa).
+
+### 🥇🥇 Las dos concesiones `GPL-3.0` que esta casa creía una sola
+
+| Repo | Bytes | `sha256₁₂` | Palabras (espacio / puntuación) | Plantilla del apéndice |
+|---|---|---|---|---|
+| https://github.com/ucfopen/UDOIT | `35.147` | `8ceb4b9ee5ad` | `5.644` / `5.641` | **`<>`** (FSF) |
+| https://github.com/microsoft/o365-moodle | `35.147` | `8ceb4b9ee5ad` | `5.644` / `5.641` | **`<>`** (FSF) |
+| https://github.com/jplag/JPlag | **`35.141`** | **`589ed823e9a8`** | **`5.642` / `5.639`** | **`{}`** (selector de GitHub) |
+
+El `diff` son tres líneas, todas marcadores de relleno: `{one line to give the program's name…}` frente a
+`<one line…>`, y `{project} Copyright (C) {year} {fullname}` frente a
+`<program> Copyright (C) <year> <name of author>`. ⇒ 📌 **`95-L3`: «byte-idéntico» mide al EMISOR de la
+plantilla. El control que esta KB publicaba (dos ficheros iguales ⇒ método de lectura bueno) no
+discriminaba nada: probaba origen común.**
+
+### 🥇 Y el corolario que impide una tabla de conversión (`#500`)
+
+**El signo del efecto de partición cambia con la licencia.** `Apache-2.0`: la puntuación da **MÁS**
+(`1.413 → 1.416`, `+3`, por hifenados y una URL que se parte en `5`). `GPL-3.0`: da **MENOS**
+(`5.644 → 5.641`, `−3`, porque la `GPL` está llena de ordinales sin letra). ⇒ **No hay desplazamiento fijo
+entre normalizadores: la partición se declara SIEMPRE. Obligación `76`.**
+
+### El suministro nuevo del pase — `2` repos, `0` por pierna regional, `2` por pierna de FUNCIÓN
+
+| Repo | Concesión | Vida (`git ls-remote`) | Apariciones previas en esta KB | Qué aporta |
+|---|---|---|---|---|
+| https://github.com/Jasig/SSP | **Apache-2.0** (`11.359 B`, `1.416` palabras por puntuación) | `head 711244dc0d6d`, rama `master` | **`0`**, medido antes de buscar | 🟢 **Orientación académica y alerta temprana. Primera plataforma permisiva del estante en once pases** y **tercera población independiente de `1.416`, la primera del dominio educativo** |
+| https://github.com/Submitty/Lichen | **BSD 3-Clause** (`1.500 B`, `219` palabras por espacio) | `head ceb38bea2e68`, rama `main` | **`0`**, medido antes de buscar | 🟢 Primera `BSD-3` del estante. 🔴 `219` **NO es constante**: un solo fichero |
+
+🔴 **Lo que salió MUERTO, con su código de salida, porque un cero sin instrumento no se distingue de un
+silencio:** `Unicon/SSP` `rc=128` · `Apereo/SSP` `rc=128` · `apereo/ssp` `rc=128` ·
+`IEPCoPilot/IEPCoPilot.AI` `rc=128` · control inventado `gmilano/repo-inventado-control-95` `rc=128`.
+🥇 **`3` de los `4` primeros son el MISMO proyecto bajo el nombre de dueño equivocado** (`#502`).
+
+### 🔵 Re-verificados sin cambio de veredicto
+
+[`dodona-edu/dolos`](https://github.com/dodona-edu/dolos) **MIT** (`1.084 B`, `164` palabras por espacio,
+`head 75751e523cb8`) · [`The-Burnes-Center/a-iep`](https://github.com/The-Burnes-Center/a-iep)
+**CC BY-NC 4.0** (`22.335 B`, `3.348` palabras, `head 3d326ee13174`) — **sigue sin ser reutilizable**.
+
 ## `2026-12-21` (p1132) — **🥇🥇🥇 `1.416` DEJA DE SER DE ESTE ESTANTE: `12` DE `12` CONCESIONES `Apache-2.0` DE INFRAESTRUCTURA COLAPSAN EN EL MISMO NÚMERO — PERO LA PRIMERA MEDICIÓN DIO `1.583` POR UN ANCLA DE RANGO QUE SE REABRE**
 
 🔵 Sobre `compose/predicciones_p1132.md` (**`9.597 B`**, `sha256₁₂ ce70a8779229`, `2026-12-21T19:36:54Z`)

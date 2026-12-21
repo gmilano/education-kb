@@ -4,6 +4,120 @@ region: Global
 updated: 2026-12-21
 ---
 
+## `2026-12-21` (p1133) — **🥇🥇🥇 LA NOMINACIÓN MANDÓ CLASIFICAR `590` CASOS Y ESA POBLACIÓN NO EXISTE: EL GUION DEL PROPIO `p1132`, SOBRE EL CORPUS DEL PROPIO `p1132`, DEVUELVE `1.336`**
+
+**Sobre sellado ANTES de la primera búsqueda web y de la primera llamada a la API de GitHub**
+(`compose/predicciones_p1133.md`, **`9.085 B`**, `sha256₁₂ 257951d5b4bf`, `2026-12-21T20:36:02Z`), copia
+fuera del repo. **Ruido local `#494`–`#503`, siguiente libre `#504`.** Instrumentos:
+`compose/code/p1133-funcion-cinco/`, `p1133-constante-normalizador/`, `p1133-tasas-cliente/`,
+`p1133-calibracion/` — **con sus versiones FALLIDAS conservadas al lado de las buenas.**
+
+### 🎯 MARCADOR DEL SOBRE: **`3` ACIERTOS · `3` PARCIALES · `3` FALLOS DECLARADOS · `1` NO ADJUDICABLE**
+
+| Predicción | Veredicto | Qué pasó |
+|---|---|---|
+| **`95-P1`** `325` de `590` (`55 %`) dirigidas a cliente | 🔴 **FALLO** | **El denominador no existe** (ver titular). Sobre la población real: **`308` cliente (`28 %`)**, `280` instrumento (`25 %`), `502` indecidibles (`46 %`). **El `55 %` falla ALTO por `27` puntos** |
+| `95-P1` sub: más instrumento en `agents/trending.md` | 🔴 **FALLO** | El máximo es **`agents/top.md`** (`39 %`); `agents/trending.md` da `27 %` |
+| `95-P1` sub: más cliente en `intel/market.md` | 🔴 **FALLO** | El máximo es **`verticals/solutions.md`** (`50 %`); `intel/market.md` da `22 %` |
+| `95-P1` sub: `≥ 40` indecidibles | 🟡 **PARCIAL** | **`502`**. Acierta la dirección y **la cota era tan floja que no predecía nada**: se dice en vez de cobrarlo |
+| **`95-P2`** `2` anclas permisivas nuevas, no `5` ni `0` | ✅ **ACIERTO** | **`2` exactas**: `Submitty/Lichen` (BSD-3) y `Jasig/SSP` (Apache-2.0) |
+| `95-P2` reparto por función | 🟡 **PARCIAL, Y FALLA JUSTO LA CELDA QUE DIO EL PREMIO** | `plagio` **SÍ** ✅, `horario` **ya en la KB** ✅, `accesibilidad` **parcial** ✅, `IEP` **NO** ✅ — pero dije **`orientación` NO** y es **de donde sale el ancla Apache-2.0**. 📌 **El número salió bien por la razón equivocada** |
+| **`95-P3`** sesgo general y conservador: `≥ 60 %` de los fallos por lo BAJO | 🔴 **FALLO** | **Los `3` fallos propios de este pase son ALTOS** (`0 %` bajos): sobre-predije cuota de cliente, rendimiento de la pierna y mi propia tasa de acierto |
+| `95-P3` sub: acierto de los `10` sobres entre `60 %` y `75 %` | 🔴 **FALLO por lo alto** | **`58,1 %`** sobre los `8` legibles |
+| `95-P3` sub: `≥ 1` pase con marcador NO reconstruible | ✅ **ACIERTO** | **`2`**: `p1127` y `p1128` |
+| **`95-P4`** `0` repos permisivos nuevos por pierna regional | ✅ **ACIERTO** | `0` en las cuatro. **Las `2` anclas vinieron por FUNCIÓN, no por región** |
+| `95-P4` demanda nueva en `≥ 3` de `4` regiones | ✅ **ACIERTO** | `4` de `4` |
+| `95-P4` sub: EMEA sigue sin norma nacional de aula en España | ⚪ **NO ADJUDICABLE** | **La pierna EMEA no tocó España. NO se re-midió ⇒ no se puntúa a favor ni en contra** |
+| **`95-P5`** la primera versión del clasificador de `95-P1` falla su control | 🔴 **FALLO, Y SE CELEBRA** | **Pasó `3`/`3` a la primera.** 🔴 **Pero el OTRO instrumento del pase falló su control DOS veces** (`#494`, `#495`), así que la familia de defecto predicha apareció — en otro sitio |
+| **`95-P6`** `0` agentes educativos nuevos y `0` plataformas LMS/SIS permisivas | 🟡 **PARCIAL** | `0` agentes ✅ (**vigésimo séptimo pase**) y `0` LMS/SIS permisivas ✅ (**undécimo**) — **pero aparece una PLATAFORMA permisiva fuera de LMS/SIS**, que es media predicción rota |
+| **`95-P7`** no se empuja a `main`, la pregunta queda sin respuesta | ✅ **ACIERTO** | Se cumple: ver `intel/market.md` `p1133` |
+
+### 🥇🥇🥇 TITULAR — `95-L2`: UNA NOMINACIÓN QUE ORDENA CLASIFICAR `N` CASOS DEBE NOMBRAR EL GUION, NO EL CARDINAL
+
+Cuatro celdas del par (definición, operador) sobre los ocho ficheros: **`1.336`** (ocurrencias, `N ≤ M`),
+**`1.232`** (ocurrencias, `N < M`), **`1.090`** (líneas), **`1.082`** (líneas únicas). **Ninguna es `590`.**
+🔴 **Y el `p1132` no discrepa conmigo: discrepa consigo mismo.** Su `censo_n8.sh`, verbatim, sobre el corpus
+que él mismo dejó en `6d3f23c`, imprime **`TOTAL = 1.336`**.
+🔵 **Mina `#498`, publicada como coincidencia y NO como causa: la cadena `590` aparece tres veces más en
+esta KB como RECUENTO DE ESTRELLAS del plano de identidad (`EMITIR 590★`, `p1076`).** No se puede
+confirmar ni descartar desde aquí que el cardinal viajara de un plano a otro. **Lo reproducible es que no
+es reproducible.** ⇒ **OBLIGACIÓN `77`.**
+
+### 🥇🥇🥇 SEGUNDO TITULAR — `95-L1`: `+17 − 14 = +3`, Y POR ESO `1.416` NO ES DEL TEXTO
+
+El control positivo de la puerta devolvió **`1.413`** donde esta casa publica **`1.416`**, sobre
+`apache/kafka`, **mismo fichero y mismo recorte**. Única variable: **dónde acaba una palabra**.
+`Contribution(s)`, cuatro hifenados, `and/or`, `NON-INFRINGEMENT,` y una **URL que se parte en `5`** suman
+`17`; los ordinales `1.`–`9.`, `2004`, `2.0,` y `(50%)` restan `14`. ⇒ 📌 **Un `0,2 %` de diferencia
+escondiendo un `2,2 %` de desacuerdo sobre la unidad. NACE `Pattern 71`: una casi-coincidencia no es una
+corroboración, es una cancelación hasta que se descomponga.** 🔴 **Y `#496`: el filtro laxo `^copyright`
+borra `19` palabras que son LA CONCESIÓN DE §2 y la atribución de §4 — `93-L1` otra vez, por causa nueva.**
+
+### 🔴 TERCER TITULAR — `95-L4`: LA CASA ACERTABA MÁS CUANDO PREGUNTABA POR EL MUNDO
+
+`8` de `10` marcadores de sobre reconstruibles (`p1127` y `p1128` no). Acierto medio **`58,1 %`**, y por
+tramos: **`p1123`–`p1126` = `71,5 %`** frente a **`p1129`–`p1132` = `44,8 %`**. ⇒ **Desde que el titular lo
+pone el instrumento, la predicción sellada falla casi la mitad de las veces.**
+🥇 **Y el signo del error NO es constante, lo que REFUTA `94-L7` como ley general: `94-L7` midió fallos por
+lo BAJO al predecir la fuerza de una constante; los tres fallos de este pase son por lo ALTO al predecir
+rendimiento propio.** ⇒ 📌 **`95-L5`: la dirección del sesgo es propiedad del OBJETO predicho, no de la
+casa. Optimista sobre lo que produce; pesimista sobre lo que mide.** **Misma forma que `62-L2` y `80-L4`,
+aplicada por primera vez a la CALIBRACIÓN.**
+
+### 🔵 Minas de este pase — `#494`–`#503`
+
+🔴 **`#494`** — `awk '/HEAD$/{print $1}'` sobre `git ls-remote --symref` casa la línea
+`ref: refs/heads/X	HEAD` **antes** que la del *sha*, e imprime `ref:` **como si fuera un hash**.
+**Falla PERMISIVO: devuelve algo con forma de dato.** Cazado por la puerta, no por los datos.
+🔴 **`#495`** — `1.416` frente a `1.413`: la partición de palabra, ver titular 2.
+🔴 **`#496`** — `grep -vi '^copyright'` **borra la concesión de §2**. `−19` palabras.
+🔴 **`#497`** — `590` no reproducible bajo ninguna de `4` celdas; el guion de su propio pase da `1.336`.
+🔵 **`#498`** — `590` vive en esta KB como **recuento de estrellas** de otro plano. Coincidencia declarada.
+🔴 **`#499`** — **dos `GPL-3.0` canónicas difieren `6 B`** (`{}` de GitHub frente a `<>` de la FSF).
+🔴 **`#500`** — **el signo del efecto de partición cambia con la licencia** (`Apache +3`, `GPL −3`) ⇒ **no
+hay desplazamiento fijo entre normalizadores.**
+🥇 **`#501`** — **mi puerta pasó `3`/`3`… y `n = 3`, que por `93-L9` de esta misma casa es una ANÉCDOTA.**
+**Una puerta puede pasar y seguir sin probar nada. Se declara en vez de cobrarse como aprobado.**
+🥇 **`#502`** — `Unicon/SSP`, `Apereo/SSP`, `apereo/ssp` ⇒ `rc=128`; **`Jasig/SSP` vive**. **Un cambio de
+nombre de organización fabrica un cero.**
+🔴 **`#503`** — `2` de `10` marcadores de sobre **no** son reconstruibles por forma fija.
+
+### ✅ Higiene — la auditoría corrió ANTES del commit (`compose/code/p1133-higiene/puerta.py`)
+
+**Puerta de tablas sobre el DIRECTORIO entero: `24.711` tablas / `24.711` cabeceras / `24.711` separadores
+/ `132.696` filas de datos.** ⚠️ **`TABLAS-SIN-FILA = 3`, las tres PREEXISTENTES y en `archive/`**
+(`2026-10-17-pre-rewrite`, `2026-10-19-p315-pre-rewrite`) — **declaradas y NO reparadas: tocar un archivo
+congelado lo deja de ser.** **En los `8` ficheros vivos: `6.665` tablas, `36.054` filas, `TABLAS-SIN-FILA = 0`.**
+
+🥇 **MARCADOR-COMO-DATO: `0` en las líneas añadidas por este pase, y el cero está MEDIDO, no supuesto.**
+Mi primer detector (sobre el `diff`) dio **`3`** y **los tres eran FALSOS POSITIVOS**: cabeceras legítimas de
+tabla (`| Repo | Concesión | … |`) seguidas de separador y de filas reales. 📌 **Un detector que lee el
+`diff` pierde el CONTEXTO de tabla y no puede distinguir una cabecera de una fila.** El detector con
+contexto da **`38` en los `8` ficheros, `0` de ellos en líneas de este pase, `38` preexistentes** —
+**declarados y no reparados**, porque el `p1132` ya documentó que al menos uno es censo POR NOMBRE, es
+decir **dato legítimo**.
+
+**Frontmatter: los `9` ficheros tocados CONFORMES** (`industry: education`, `region` dentro del conjunto
+cerrado, `updated: 2026-12-21`). ⚠️ **Cero cambios en `updated:` porque las ocho líneas YA decían
+`2026-12-21`: es el SÉPTIMO pase de `education` en el mismo día natural, no un relajo de disciplina.**
+**Un solo bloque `## Opportunities by region` con `5` subsecciones de región.** Newline final en los `8`.
+
+**Censo de vida de los *slugs* de LÍNEAS AÑADIDAS: `7` de `7` VIVOS** por `git ls-remote`
+(`Jasig/SSP`, `Submitty/Lichen`, `The-Burnes-Center/a-iep`, `dodona-edu/dolos`, `jplag/JPlag`,
+`microsoft/o365-moodle`, `ucfopen/UDOIT`). **Control inventado `gmilano/repo-inventado-control-95`:
+MUERTO (`rc=128`), como debía.**
+
+**Sobre re-verificado BYTE A BYTE al cerrar: `9.085 B`, `sha256₁₂ 257951d5b4bf`, idéntico a la copia
+guardada fuera del repo antes de la primera búsqueda.**
+
+### 🔴 Lo que este pase NO hizo, nombrado en vez de omitido
+
+**`0` acciones hacia fuera: `0` *issues*, `0` PR, `0` comentarios — cuadragésima primera pasada
+consecutiva.** El caso volvió a ser real: **`Submitty/Lichen` concede BSD-3 con el titular de copyright
+VACÍO** (`Copyright (c) 2018,`) y bastaría una línea para cerrarlo. **NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒
+DECLARADO Y NO HECHO.** **`0` código de terceros ejecutado** (límite de entorno, no política).
+**`0` fuentes primarias fuera de GitHub leídas** (`G1132-1`, reclasificado como límite de entorno).
+
 ## `2026-12-21` (p1132) — **🥇🥇🥇 EL CERO AGÉNTICO SE ROMPE EN EL PASE VEINTISÉIS, Y LA NOMINACIÓN QUE MANDÓ CORREGIR UN NÚMERO HABÍA FABRICADO ELLA MISMA SU ÚNICA APARICIÓN**
 
 🔵 Sobre `compose/predicciones_p1132.md` (**`9.597 B`**, `sha256₁₂ ce70a8779229`, `2026-12-21T19:36:54Z`)

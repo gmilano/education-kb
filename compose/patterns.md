@@ -13089,3 +13089,78 @@ patrón, QUÉ MÁS podría casar — y si no se sabe responder, el instrumento n
 🟢 **Y la prueba barata que los habría cazado los cinco: correr el instrumento contra un caso cuyo
 resultado se conoce de antemano** (`12` licencias canónicas ⇒ `1.416`; un repo inventado ⇒ `rc=128`).
 **Un control conocido cuesta una línea y vale tres pases.**
+
+## Pase 95 (`p1133`, 2026-12-21) — recetas `P830`–`P833` y `Pattern 71`
+
+🔵 Sobre `compose/predicciones_p1133.md` (`9.085 B`, `sha256₁₂ 257951d5b4bf`, `2026-12-21T20:36:02Z`).
+
+### `P830` — Integridad académica permisiva de extremo a extremo, SIN tocar el LMS
+
+**Problema de cliente:** una universidad quiere detección de plagio en programación y no puede incorporar
+copyleft a su producto interno.
+**Piezas, todas con concesión leída en esta sesión:**
+1. **Detector MIT** — [`dodona-edu/dolos`](https://github.com/dodona-edu/dolos) (MIT, `1.084 B`,
+   `head 75751e523cb8`). Análisis de similitud sobre código fuente, con interfaz web propia.
+2. **Detector BSD-3 de respaldo** — [`Submitty/Lichen`](https://github.com/Submitty/Lichen)
+   (BSD 3-Clause, `1.500 B`, `head ceb38bea2e68`), si el flujo ya vive dentro de **Submitty**.
+3. **Puente al LMS** — la capa `T30` de este fichero (bridge por institución), **no** un *fork* de Moodle.
+4. **Puerta de licencia** — `G1` de este fichero, corrida ANTES de integrar.
+**Cableado:** el LMS exporta entregas por su API → el detector corre fuera del LMS, en lote → los informes
+vuelven como adjunto del *gradebook*. 🔴 **Lo que esta receta NO incluye: `jplag/JPlag`, que es `GPL-3.0`
+(`35.141 B`) y contaminaría el producto. Se nombra para que nadie lo añada «porque es el más conocido».**
+🔵 **Ninguna de las dos piezas es un agente:** si el cliente quiere explicación en lenguaje natural del
+informe, eso es una capa LLM encima, y es trabajo de estudio, no suministro.
+
+### `P831` — Alerta temprana y orientación académica sobre base Apache-2.0
+
+**Problema de cliente:** un *community college* o una universidad pública quiere retención y alerta
+temprana, y necesita poder cerrar su integración.
+**Piezas:** [`Jasig/SSP`](https://github.com/Jasig/SSP) (**Apache-2.0**, `11.359 B`, `1.416` palabras,
+`head 711244dc0d6d`, rama `master`) como núcleo de gestión de casos + el conector de SIS del catálogo
+`T30` + la capa de política regional (`P3` para Norteamérica, `P4` para EMEA).
+**Cableado:** SIS → carga nocturna de cohortes a `SSP` → reglas de alerta → bandeja del orientador;
+la capa LLM, si se quiere, **resume el caso para el orientador y NO puntúa al estudiante**.
+🔴 **ADVERTENCIA OBLIGATORIA EN PROPUESTA: en EMEA, puntuar o priorizar estudiantes con IA cae en Anexo III
+(alto riesgo). La versión europea de esta receta deja la priorización en reglas deterministas y usa el
+modelo sólo para redactar.** 🔴 **Y la reserva de ingeniería: rama `master` y dueño `Jasig` (nombre previo
+de Apereo) ⇒ hay que medir última actividad y dependencias antes de prometer despliegue. Esta sesión NO
+puede (`G1131-3`).**
+
+### `P832` — Puerta de constante de licencia, versión que sí discrimina
+
+**Problema de método:** esta KB ha publicado constantes de licencia que no eran del texto sino del
+normalizador. **Receta de instrumento, para usar antes de citar cualquier cifra de palabras:**
+1. Trae el fichero por **`raw.githubusercontent.com`** sobre la rama que da `git ls-remote --symref`
+   (⛔ **nunca `curl -sI` contra `github.com`: el proxy devuelve `403`, no `200`** — `94-L9`).
+2. Recorta con `awk` y bandera que se apaga en el primer `END OF TERMS AND CONDITIONS` (`93-L1`).
+3. **Declara la PARTICIÓN** y publica las DOS: espacio y puntuación (`95-L1`).
+4. **Filtra la línea de copyright EXIGIENDO marcador detrás** (`[`, `(c)`, `©`, año). ⛔ **Nunca
+   `^copyright` a secas: borra la concesión de §2** (`#496`).
+5. **Control positivo y negativo antes de los datos nuevos** (`Pattern 70`).
+**Resultado esperado y comprobable:** `Apache-2.0` ⇒ `1.413` (espacio) / `1.416` (puntuación);
+`GPL-3.0` ⇒ `5.644`/`5.641` con plantilla `<>` y `5.642`/`5.639` con plantilla `{}`.
+🟢 Implementación corrida: `compose/code/p1133-constante-normalizador/`.
+
+### `P833` — Censo por FUNCIÓN con el operador declarado
+
+**Problema:** preguntar «agentes de educación» da cero desde hace veintisiete pases; preguntar por FUNCIÓN
+rompió el cero en el `p1132` y volvió a producir en éste.
+**Receta:** por cada función del dominio (`corrección`, `generación de ítems`, `abandono`, `plagio`,
+`accesibilidad`, `horario`, `orientación`, `IEP`) ⇒ consulta de suministro + **verificación por
+`git ls-remote` del slug** + **lectura de la concesión por `raw`** + **censo de apariciones previas en la
+KB antes de llamarlo nuevo**.
+🔴 **Paso que este pase añade y que vale la receta entera: PROBAR EL SLUG BAJO LOS NOMBRES ANTIGUOS DEL
+DUEÑO.** `Unicon/SSP`, `Apereo/SSP` y `apereo/ssp` dan `rc=128`; `Jasig/SSP` vive. **`3` de `4` rutas eran
+tumbas y la pierna llevaba once pases declarándose vacía.**
+
+### `Pattern 71` — Una casi-coincidencia entre dos instrumentos NO es una corroboración
+
+**Enunciado:** cuando dos mediciones del mismo objeto difieren poco, la hipótesis por defecto **no** es que
+el objeto esté bien medido; es que **dos errores de signo contrario se están cancelando**. Sólo se puede
+hablar de corroboración cuando la diferencia se **descompone** y cada término se nombra.
+**Evidencia que lo funda (este pase):** `1.413` frente a `1.416` es un `0,2 %`, y la descomposición da
+**`+17 / −14`**, es decir un desacuerdo del `2,2 %` sobre la unidad misma.
+**Prueba barata que lo aplica:** si dos normalizadores difieren en `d`, exige la lista de los términos que
+suman y de los que restan; **si no suman exactamente `d`, no están de acuerdo: están empatando.**
+**Contraste con `Pattern 70`:** aquél manda correr un control antes de los datos; éste dice qué hacer
+cuando el control **casi** pasa. 🔴 **Y casi pasar es el modo de fallo más caro, porque no dispara alarma.**

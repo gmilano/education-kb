@@ -6483,3 +6483,73 @@ dirección** (`93-P4` predijo `6`–`7` de `10` y midió `13` de `15`). ⇒ 📌
 fuerza de la constante DOS pases seguidos y siempre hacia abajo. Un sesgo de predicción con dirección
 estable no es mala suerte: es un prior mal calibrado, y queda registrado para que el `p1133` lo corrija
 al alza en vez de volver a descubrirlo.**
+
+## Pase 95 (`p1133`, 2026-12-21) — 🥇🥇🥇 `1.416` NO ES UNA PROPIEDAD DEL TEXTO `Apache-2.0`: ES DEL PAR (TEXTO, PARTICIÓN). LA MISMA LICENCIA DA `1.413` Ó `1.416` SEGÚN DÓNDE DECIDAS QUE ACABA UNA PALABRA
+
+🔵 Sobre `compose/predicciones_p1133.md` (`9.085 B`, `sha256₁₂ 257951d5b4bf`, `2026-12-21T20:36:02Z`).
+
+🥇🥇🥇 **EL HALLAZGO, Y LO DESTAPA LA PUERTA DE CONTROL, NO LOS DATOS NUEVOS.** La nominación `4` del
+`p1132` ordenó correr todo instrumento de texto contra un caso de resultado conocido **antes** de creérselo.
+Se hizo: control positivo `apache/kafka`, resultado esperado **`1.416`**. **Devolvió `1.413`.**
+**Mismo fichero (`11.358 B`), mismo recorte, misma licencia.** La única variable es **dónde acaba una
+palabra**:
+
+| Partición | Regla | `apache/kafka` `LICENSE` |
+|---|---|---|
+| Espacio en blanco | `tr -s '[:space:]' '\n'` — una palabra es lo que hay entre dos espacios | **`1.413`** |
+| Puntuación (la del `p1132`) | `tr -c 'A-Za-z0-9' ' '` — la puntuación también separa | **`1.416`** |
+
+🥇 **Y la diferencia se descompone EXACTA, que es lo que la convierte en hallazgo y no en discrepancia:**
+**`1.413` `+ 17` `− 14` `= 1.416`.** Las `17` piezas extra salen de `Contribution(s)` (`×3`),
+`royalty-free,` `non-exclusive,` `no-charge,` (`×2` cada una), `third-party`, `cross-claim`, `and/or`,
+`NON-INFRINGEMENT,` y de **`http://www.apache.org/licenses/`, que la puntuación parte en `5` piezas**.
+Los `14` que caen son los que se quedan sin letra: los ordinales `1.`–`9.`, el año `2004`, `2.0,` y `(50%)`.
+
+⇒ 📌 **`95-L1`: dos normalizadores que difieren un `0,2 %` NO están de acuerdo — están CANCELÁNDOSE.
+`+17` y `−14` son un desacuerdo del `2,2 %` sobre qué es una palabra, y la casi-coincidencia del total lo
+ESCONDE. Una constante publicada sin su partición invita al lector a aceptar `1.413` como «redondeo», y no
+lo es.** 🔴 **Corolario que muerde hacia atrás: `93-L1` y `94-L?` cerraron la discusión de `1.416`
+declarando el RECORTE; el recorte era necesario y NO suficiente.**
+
+🥇🥇 **SEGUNDO DEFECTO DE LA MISMA FAMILIA, AISLADO EN UNA SOLA VARIABLE (`#496`).** Un filtro laxo de la
+línea de copyright (`^[[:space:]]*copyright`, sin exigir marcador detrás) borra **`19` palabras** y las
+que borra son **del propio texto de la concesión**, porque el párrafo las deja al principio de línea:
+`copyright license to reproduce, prepare Derivative Works of,` (**la concesión de §2**) y
+`copyright notice that is included in or attached to the work` (**la atribución de §4**).
+**`1.416` → `1.397`, en `kafka` y en `Jasig/SSP` por igual.** ⇒ 📌 **Es `93-L1` otra vez —borrar §2— por
+una CAUSA DISTINTA: allí un ancla de rango, aquí un filtro de línea. El defecto no estaba en el ancla:
+estaba en suponer que una línea que empieza por «copyright» es una línea DE copyright.**
+
+### El sustrato nuevo del pase — `2` anclas, ambas verificadas por `git ls-remote` + `raw` `200`
+
+| Repo | Concesión | Bytes / palabras | Vida | Por qué está en un fichero de FUNDAMENTOS |
+|---|---|---|---|---|
+| https://github.com/Jasig/SSP | **Apache-2.0** | `11.359 B` / **`1.416`** (partición de puntuación) | `head 711244dc0d6d`, rama `master` | 🟢 **TERCERA población independiente de `1.416` y la PRIMERA del dominio educativo.** El `p1132` la probó en `12` repos de infraestructura ajenos al dominio; ésta es educación. 🔵 Difiere de `kafka` en **`1 B`: un espacio final en la línea `1`** |
+| https://github.com/Submitty/Lichen | **BSD 3-Clause** | `1.500 B` / `219` (espacio) | `head ceb38bea2e68`, rama `main` | 🟢 Primera `BSD-3` del estante educativo. 🔴 **`219` palabras NO es constante todavía: descansa en UN fichero** — misma reserva que `G1131-4` puso sobre `CC BY-SA 4.0` |
+
+### 🥇🥇 `GPL-3.0` NO ES UN TEXTO: SON AL MENOS DOS, Y DIFIEREN `6 B` (`#499`)
+
+Esta KB publica `ucfopen/UDOIT` y `microsoft/o365-moodle` como **byte-idénticas** (`35.147 B`,
+`sha256₁₂ 8ceb4b9ee5ad`) y lo usó como **control** del método de lectura. **`jplag/JPlag` sirve `35.141 B`,
+`sha256₁₂ 589ed823e9a8`.** El `diff` da **tres líneas**, todas en el apéndice de aplicación:
+
+```
+<     {one line to give the program's name and a brief idea of what it does.}
+>     <one line to give the program's name and a brief idea of what it does.>
+<     {project}  Copyright (C) {year}  {fullname}
+>     <program>  Copyright (C) <year>  <name of author>
+```
+
+**Llaves `{}` frente a ángulos `<>`**: la primera es la plantilla que emite el selector de licencias de
+GitHub; la segunda es la de la FSF. ⇒ 📌 **`95-L3`: «byte-idéntico» es propiedad del EMISOR de la
+plantilla, no de la licencia. Dos ficheros `GPL-3.0` igualmente canónicos dan `5.644` y `5.642` palabras,
+así que una «constante `GPL-3.0`» tiene al menos DOS valores legítimos.**
+🔴 **Y el control que esta KB daba por bueno sólo probaba que `UDOIT` y `o365-moodle` salieron del MISMO
+emisor — no que el método de lectura discrimine.**
+
+🥇 **Tercer corolario, y es el que impide arreglar esto con una tabla de conversión (`#500`): EL SIGNO DEL
+EFECTO DE PARTICIÓN CAMBIA CON LA LICENCIA.** En `Apache-2.0` la puntuación da **MÁS** (`1.413` → `1.416`,
+`+3`); en `GPL-3.0` da **MENOS** (`5.644` → `5.641`, `−3`), porque la `GPL` está llena de ordinales sin
+letra que la partición descarta. ⇒ **No existe desplazamiento fijo entre los dos normalizadores: hay que
+declarar cuál se usó, siempre.** **NACE LA OBLIGACIÓN `76`: toda cifra de palabras de una concesión
+publica su PARTICIÓN junto al número.**

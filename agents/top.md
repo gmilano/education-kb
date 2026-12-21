@@ -6662,3 +6662,35 @@ OTRO canal: «licencia no mostrada» no es un hueco neutro, es riesgo de signo d
 `1.069 B` (titular *Anand Kamble*, 2024) y `1.077 B` (titular *BOUHLALI Abdelfattah*, 2025) son
 **`8 B` distintos** y dan **el MISMO `165`**. ⇒ **la línea del titular era toda la diferencia, otra vez**
 (`62-L6` / `93-L1`), y ahora medido sobre dueños que esta KB no había tocado nunca.
+
+## Pase 95 (`p1133`, 2026-12-21) — 🥇🥇🥇 LA NOMINACIÓN MANDÓ CLASIFICAR `590` CASOS Y ESA POBLACIÓN NO EXISTE BAJO NINGÚN OPERADOR: EL PROPIO GUION DEL `p1132`, SOBRE EL CORPUS QUE EL `p1132` DEJÓ COMMITEADO, DEVUELVE `1.336`
+
+🔵 Sobre `compose/predicciones_p1133.md` (`9.085 B`, `sha256₁₂ 257951d5b4bf`, `2026-12-21T20:36:02Z`),
+sellado ANTES de la primera búsqueda web y de la primera llamada a la API de GitHub, copia fuera del repo.
+
+🔴 **VIGÉSIMO SÉPTIMO pase consecutivo sin un agente educativo nuevo bajo concesión permisiva, y por
+primera vez el cero se publica junto a la razón de que la pregunta de este pase NO era por agentes.**
+La nominación `3` del `p1132` ordenó preguntar por **FUNCIÓN**, no por «agente». Las cinco funciones que
+quedaban rindieron **`2` anclas permisivas vivas y nuevas** — y **ninguna de las dos es un agente**: son un
+detector determinista y una plataforma de gestión de casos. 📌 **Se apunta como SUMINISTRO, no como capa
+agéntica, y la distinción se mantiene aunque abulte menos.**
+
+| Artefacto | Repo | Concesión (verificada en esta sesión) | Función | Qué es y qué NO es |
+|---|---|---|---|---|
+| **Lichen** | https://github.com/Submitty/Lichen | **BSD 3-Clause** (`1.500 B`, `LICENSE`, `head ceb38bea2e68`, rama `main`) | detección de plagio | 🟢 **ANCLA NUEVA PARA ESTA KB** (`0` apariciones previas, medido). Detector de similitud del sistema de entregas **Submitty**. 🔴 **NO es un agente**: no hay modelo de lenguaje ni bucle de decisión. 🔵 Su `Copyright (c) 2018,` está **VACÍO de titular** — y aun así la concesión es completa |
+| **SSP (Student Success Plan)** | https://github.com/Jasig/SSP | **Apache-2.0** (`11.359 B`, `head 711244dc0d6d`, rama `master`, **`1.416` palabras bajo el normalizador de esta casa**) | orientación académica / alerta temprana | 🟢 **ANCLA NUEVA Y LA MÁS VALIOSA DEL PASE** (`0` apariciones previas). Gestión de casos de orientación con alerta temprana e integración con el SIS. 🔴 **NO es un agente** y 🔴 **su actividad NO se publica**: `gh api` sobre repos fuera de ámbito da `403` (`G1131-3`) |
+| **Dolos** | https://github.com/dodona-edu/dolos | **MIT** (`1.084 B`, `head 75751e523cb8`, `164` palabras por partición de espacio) | detección de plagio | 🔵 **YA EN LA KB** (`37` apariciones, medidas antes de buscar). Re-verificado este pase por el único canal admitido. Universidad de Gante |
+| **JPlag** | https://github.com/jplag/JPlag | **GPL-3.0** (`35.141 B`, `sha256₁₂ 589ed823e9a8`) | detección de plagio | 🔴 **COPYLEFT ⇒ no es base para producto cerrado.** 🥇 **Y es el hallazgo lateral del pase: su GPL-3.0 NO es byte-idéntica a la de `ucfopen/UDOIT` (`35.147 B`) — difieren `6 B`** (ver `repos/foundations.md` `p1133`) |
+
+🔴 **LO QUE NO RINDIÓ, DICHO CON EL SLUG Y EL CÓDIGO DE SALIDA, QUE ES LO ÚNICO QUE DISTINGUE UN CERO DE UN
+SILENCIO:** `generación de IEP` ⇒ `IEPCoPilot/IEPCoPilot.AI` **`rc=128`** (no existe; el único hallazgo de
+la pierna era una cita de tercero, no un repositorio). `remediación de accesibilidad` ⇒ el único artefacto
+educativo real es `ucfopen/UDOIT`, **GPL-3.0 y YA en la KB**. `horario y calendario` ⇒ `UniTime/unitime`,
+**Apache-2.0 y YA en la KB con puerta propia**.
+
+🥇 **MINA `#502`, Y ES LA MÁS CARA DEL PASE PARA QUIEN COMPRE ESTA KB: UN CAMBIO DE NOMBRE DE
+ORGANIZACIÓN CONVIERTE UN PROYECTO VIVO EN TRES TUMBAS.** `Unicon/SSP`, `Apereo/SSP` y `apereo/ssp` dan
+los tres **`rc=128`**; el proyecto vive en **`Jasig/SSP`**. ⇒ 📌 **`3` de `4` rutas plausibles son
+sepulcros y la pierna de orientación llevaba pases declarándose vacía por buscar bajo el dueño de hoy en
+vez del de 2013.** 🔴 **Esta KB NO puede afirmar que otras lagunas suyas no sean del mismo tipo: lo que
+está medido es este caso.**

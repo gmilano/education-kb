@@ -3360,6 +3360,32 @@ del canal de RESUMEN de búsqueda. **No se han verificado contra la fuente prima
 PUEDEN verificarse**: `curl -sI` contra `ecs.org` devuelve `000` y el proxy declara
 `connect_rejected, HTTP 403`, y `WebFetch` falla con `ENOTFOUND` sobre el mismo host (`94-L9`, `T556`).
 🔴 **Se publican atribuidas y NO verificadas. Quien las cite ante un cliente debe abrir la fuente él.**
+
+#### Actualización del pase 95 (`p1133`, 2026-12-21) — la obligación de TENER política deja de ser de un estado y pasa a ser de dos, con fecha idéntica y atribución en conflicto
+
+🔵 Sobre `compose/predicciones_p1133.md` (`9.085 B`, `sha256₁₂ 257951d5b4bf`, `2026-12-21T20:36:02Z`).
+
+🟢 **Hechos nuevos de este pase, todos de canal de resumen y NINGUNO verificable contra primaria desde
+aquí (`G1132-1`):**
+- **Ohio** obliga a **todos** sus distritos `K-12` a adoptar una política formal de uso de IA —el modelo
+  estatal o uno alineado con él— con fecha límite **`1-jul-2026`**.
+- **Idaho** promulgó en **marzo de 2026** una ley que obliga a distritos y *charter schools* a redactar
+  política de uso **y** fija estándares estatales de alfabetización en IA. **Es la primera vez que esta KB
+  ve «política obligatoria» y «estándar curricular» en el mismo instrumento legal norteamericano.**
+- **Volumen:** la **PIE Network** rastrea **cerca de `100`** proyectos de ley estatales en el año; el
+  recuento de *Education Week* separa **`13`** que exigen guía de uso responsable y **`12`** que crean
+  grupos de trabajo.
+- **Hueco explícito y útil para una propuesta:** Nuevo México declara que su capacidad depende de sistemas
+  de datos y supervisión **que aún no ha establecido**, y cerró su sesión de 2026 **sin medidas nuevas**.
+
+⚠️ **CONFLICTO QUE SE PUBLICA EN VEZ DE RESOLVERSE: esta KB tenía fechado `1-jul-2026` para ILLINOIS; las
+fuentes de este pase asignan esa misma fecha a OHIO.** Dos fuentes secundarias, misma fecha, estados
+distintos. 🔴 **No se puede dirimir desde aquí y por eso NINGUNA de las dos filas se vende como firme: lo
+firme es que al menos un estado obliga a tener política para el `1-jul-2026`.**
+
+🟢 **Forma de la obligación — SIN CAMBIO** (`Pattern 69`): Norteamérica **obliga a TENER política**, no a
+usar ni a prohibir una tecnología. 🔵 **Y es la forma más barata de satisfacer para un estudio: el
+entregable es gobernanza, no producto.**
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -7055,6 +7081,34 @@ de verificación que nadie está OBLIGADO a pagar.**
 ⚠️ **PROVENIENCIA:** canal de resumen de búsqueda; **`education.ec.europa.eu` rechazado por el proxy con
 `connect_rejected, HTTP 403`** ⇒ **la fuente primaria de esta región sigue siendo inalcanzable desde esta
 sesión, cuarto pase consecutivo (`Gap 56` / `Gap 241`).** **Atribuido y NO verificado.**
+
+#### Actualización del pase 95 (`p1133`, 2026-12-21) — 🔴 lo que YA venció no lo cita nadie, y la fecha de lo que falta no concuerda entre tres fuentes
+
+🔵 Sobre `compose/predicciones_p1133.md` (`9.085 B`, `sha256₁₂ 257951d5b4bf`, `2026-12-21T20:36:02Z`).
+
+🥇 **EL HALLAZGO REGIONAL DEL PASE, Y CAMBIA EL ARGUMENTO DE VENTA EUROPEO: hay DOS obligaciones que ya
+vencieron y que esta KB no estaba usando.**
+- **Artículo `4` (alfabetización en IA del personal): aplicable desde `2-feb-2025`**, y alcanza a los
+  centros educativos **en calidad de desplegadores**. **No depende del calendario de alto riesgo.**
+- **Reconocimiento de emociones en el aula: PROHIBIDO desde `2-feb-2025`.**
+⇒ 📌 **El argumento europeo deja de ser «prepárese para 2027» y pasa a ser «usted ya está incumpliendo dos
+cosas». Es más vendible y además es verdad hoy.**
+
+🔴 **La fecha del tramo de ALTO RIESGO no concuerda, y se publican las tres:**
+
+| Fuente | Fecha de alto riesgo en educación | Nota |
+|---|---|---|
+| Guía escolar que cita el **Reglamento (UE) `2026/1744`** (*Digital Omnibus*) | **`2-dic-2027`** (transparencia desde `2-ago-2026`) | **La más probable por ser la del texto enmendado** — pero **no verificada contra el Diario Oficial desde aquí** |
+| Análisis universitario anterior | `2-ago-2027` | Anterior a la enmienda |
+| Lámina de la Oficina de IA de la Comisión | `2-dic-2026` | **No aclara a qué tramo se refiere** |
+
+🔵 **Contexto del pase:** acuerdo provisional Consejo-Parlamento sobre la enmienda, **`7-may-2026`**; el
+informe **Eurydice** *Digital education at school in Europe 2026* halla que los centros planifican su
+transformación digital **pero la evaluación va por detrás**.
+
+⚠️ **Forma de la obligación — SIN CAMBIO:** EMEA **prohíbe un uso y aplaza el resto**, y **no es uniforme
+por país**. 🔴 **`Gap 56` / `Gap 241` (norma nacional de aula en España) NO se re-midió este pase: la
+pierna EMEA no tocó España. Se declara como no medido, no como cero.**
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -10662,6 +10716,35 @@ Corea y las plataformas provinciales chinas SIGUEN SIN CORRER. `911-G3` NO se ci
 403`)**. **Atribuido y NO verificado.** 🔴 **La cifra global del `39 %` y el «menor que» que la acompaña
 no deben citarse como dato APAC por país: la fuente compara la región con el global, no los nueve
 mercados entre sí.**
+
+#### Actualización del pase 95 (`p1133`, 2026-12-21) — 🥇 la «regla de las `8` horas» era MUNICIPAL, aparece una segunda, y la forma de la obligación se afina
+
+🔵 Sobre `compose/predicciones_p1133.md` (`9.085 B`, `sha256₁₂ 257951d5b4bf`, `2026-12-21T20:36:02Z`).
+
+🥇 **`G1131-5` SE CORRIGE EN EL OBJETO, QUE ES MEJOR QUE CERRARLO:** el mínimo de **`8` horas anuales** de
+IA no era de China, **es de BEIJING**; y **Guangdong fija `6`**. ⇒ 📌 **La obligación horaria APAC es
+SUBNACIONAL, y un cliente que opere en varias provincias chinas no tiene un requisito, tiene varios.**
+🔵 Encima, un **plan nacional de abril de 2026** llevaría la IA a todos los tramos —de primaria a
+universidad— y a los **exámenes de habilitación docente**.
+
+🟢 **Resto de hechos nuevos, por país:**
+- **India**: *AI and Computational Thinking* entra en **todas** las escuelas desde **`3.º` curso** en el
+  ciclo **`2026-27`**, alineado con la **NEP 2020**. **Sobre regulación, lo que hay es una
+  RECOMENDACIÓN** (estándares de confianza para casos de alto riesgo, *sandboxes* estatales), **no una
+  norma promulgada — y la diferencia se dice.**
+- **Japón**: el ministerio mantiene postura **neutral**, con guías publicadas y centros **piloto**
+  seleccionados. **Es el único mercado APAC del censo que NO obliga.**
+- **Corea**: libros de texto digitales con IA desplegados en **marzo de 2025** para matemáticas, inglés e
+  informática, **y contestados públicamente**. 🔴 **`G1131-6` (fuentes coreanas en contradicción) NO se
+  cierra: este pase añade el despliegue, no el consenso.**
+- **Actitud (Ipsos):** el apoyo a PROHIBIR la IA en las aulas es bajo — **`26 %` India**, **`29 %` Japón**,
+  **`29 %` Malasia**, con Japón subiendo de `21 %` a `29 %` entre oleadas.
+
+🟢 **Forma de la obligación — AFINADA, no cambiada:** APAC **obliga a ENSEÑAR currículo**, y el instrumento
+concreto es un **mínimo horario fijado por gobierno subnacional**.
+🔴 **`911-G3` SIGUE ABIERTO y ya van cuatro pases: todo esto llega por canal en INGLÉS. Las piernas en
+japonés, coreano y chino simplificado contra MEXT, el Ministerio de Educación coreano y las plataformas
+provinciales chinas NO han corrido.**
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -14397,6 +14480,30 @@ nacional y NO tiene GOBERNANZA institucional** (`30 %` de universidades con pol�
 
 ⚠️ **PROVENIENCIA:** canal de resumen; **`iadb.org` rechazado por el proxy (`connect_rejected, HTTP
 403`)**. **Atribuido y NO verificado.**
+
+#### Actualización del pase 95 (`p1133`, 2026-12-21) — 🥇🥇 por primera vez la región se mide con el MISMO denominador que Europa y Norteamérica, y la brecha es de `25` puntos
+
+🔵 Sobre `compose/predicciones_p1133.md` (`9.085 B`, `sha256₁₂ 257951d5b4bf`, `2026-12-21T20:36:02Z`).
+
+🥇🥇 **EL HALLAZGO: el informe global de tendencias de UNESCO 2026 sitúa en `45 %` las instituciones con
+orientación sobre IA en América Latina y el Caribe, frente a `≈70 %` en Europa y Norteamérica.**
+⇒ 📌 **Es la PRIMERA cifra que esta KB encuentra con el mismo denominador en dos regiones, y por eso vale
+más que las cuatro cifras LATAM del `p1132` juntas: convierte «LATAM va por detrás» de eslogan en una
+brecha medida de `25` puntos porcentuales.** 🟢 **Y es exactamente lo que un estudio necesita para
+dimensionar una oferta de gobernanza: no «hace falta política», sino «`55 %` de las instituciones no
+tienen ninguna».**
+
+🔵 **Lo demás del pase, con su atribución y su reserva pegada:**
+- **`67 %`** de estudiantes usando IA **al menos semanalmente** (encuesta LATAM 2026 citada por TecScience).
+  🔴 **MISMA fuente de crónica de conferencia que `G1132-4`: la reserva NO mejora por repetirse.**
+- Un proyecto **Erasmus+** evalúa **`7`** universidades de la región y concluye que **faltan políticas,
+  estándares compartidos y capacidad institucional** para gobernar la IA.
+- **UNESCO / IESALC** describe la adopción regional como **ni uniforme ni distribuida por igual**, con
+  brecha marcada entre universidades **públicas y privadas**.
+
+🟢 **Forma de la obligación — SIN CAMBIO:** LATAM **SÍ obliga, y llevaba años** (BNCC `1/2022`,
+CFE `343/18`). 🔴 **`G1131-2` sigue abierto: ninguna fuente da carga horaria mínima fijada por norma en
+Brasil ni en Argentina, a diferencia de APAC.**
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -16665,6 +16772,54 @@ misma clausura.** 🔴 **Corolario que muerde hacia atrás: `curl -sI https://gi
 `403`, así que verificar una URL de github.com por «no es 404» acepta un RECHAZO DEL PROXY como señal de
 vida.** 🟢 **Lo único que SÍ verifica en este entorno: `git ls-remote --symref` (existencia) y
 `raw.githubusercontent.com` con código `200` (bytes). Todo lo de GitHub en este pase se verificó así.**
+
+#### Actualización del pase 95 (`p1133`, 2026-12-21) — lo que es del TEXTO y no de una región: una constante que resultó ser de su normalizador, y una población que no existía
+
+🔵 Sobre `compose/predicciones_p1133.md` (`9.085 B`, `sha256₁₂ 257951d5b4bf`, `2026-12-21T20:36:02Z`).
+
+🥇🥇🥇 **`95-L1` — `1.416` es del par (texto, PARTICIÓN).** Sobre `apache/kafka`, mismo fichero y mismo
+recorte: **`1.413` por partición de espacio, `1.416` por partición de puntuación**, y la diferencia se
+descompone exacta en **`+17` piezas** (hifenados, `Contribution(s)`, una URL que se parte en `5`) **`−14`
+descartes** (ordinales, `2004`, `(50%)`). ⇒ **Un `0,2 %` de diferencia que esconde un `2,2 %` de
+desacuerdo sobre qué es una palabra.** **Nace `Pattern 71` y la obligación `76`.**
+🟢 **La constante NO se retira: se CALIFICA.** Bajo la partición de puntuación de esta casa, `1.416` se
+confirma hoy en una **tercera población independiente y la primera del dominio educativo**:
+[`Jasig/SSP`](https://github.com/Jasig/SSP) (`11.359 B`, difiere de `kafka` en **`1 B`**: un espacio final).
+
+🥇🥇 **`95-L3` — «byte-idéntico» mide al emisor de la plantilla, no a la licencia.** `jplag/JPlag` sirve
+`GPL-3.0` de `35.141 B` (`589ed823e9a8`) frente a los `35.147 B` (`8ceb4b9ee5ad`) de `ucfopen/UDOIT` y
+`microsoft/o365-moodle`: **`{}` del selector de GitHub frente a `<>` de la FSF.** ⇒ **El control que esta
+KB publicaba probaba origen común, no calidad del método.** **Y el signo del efecto de partición CAMBIA con
+la licencia** (`Apache +3`, `GPL −3`) ⇒ **no hay conversión entre normalizadores.**
+
+🥇🥇🥇 **`95-L2` — la población `590` de `G1132-5` no es reproducible bajo ninguna de cuatro celdas**
+(`1.336` / `1.232` / `1.090` / `1.082`), **y el guion del propio `p1132` sobre el corpus del propio `p1132`
+devuelve `1.336`.** **Nace la obligación `77`: una nominación nombra el GUION, no el cardinal.**
+
+🟢 **LA MITAD ÚTIL DE `G1132-5`, PAGADA SOBRE LA POBLACIÓN REAL** (líneas con `N < M`, `M ≤ 8`):
+
+| Fichero | Casos | Dirigidos a CLIENTE | De INSTRUMENTO | Indecidibles |
+|---|---|---|---|---|
+| `agents/top.md` | `31` | `7` (`23 %`) | `12` (**`39 %`, el máximo**) | `12` |
+| `agents/trending.md` | `434` | `124` | `116` | `194` |
+| `repos/foundations.md` | `34` | `5` | `9` | `20` |
+| `repos/trending.md` | `319` | `104` | `68` | `147` |
+| `verticals/solutions.md` | `24` | `12` (**`50 %`, el máximo**) | `3` | `9` |
+| `intel/market.md` | `134` | `29` (`22 %`) | `44` | `61` |
+| `intel/trends.md` | `82` | `20` | `19` | `43` |
+| `compose/patterns.md` | `32` | `7` | `9` | `16` |
+| **TOTAL** | **`1.090`** | **`308` (`28 %`)** | **`280` (`25 %`)** | **`502` (`46 %`)** |
+
+📌 **Lo accionable: `308` tasas sobre `n ≤ 8` sostienen una frase que un cliente leería, y la mitad de
+ellas vive en los dos ficheros de tendencia.** 🔴 **Y el `46 %` de indecidibles es el límite honesto del
+instrumento: una línea de markdown no es una frase, y las tasas partidas por salto de línea no se pueden
+clasificar sin leerlas.** 🔵 **El fichero que se enseña a clientes (`verticals/solutions.md`) es el de
+mayor proporción dirigida a cliente (`50 %`) — lo cual es coherente, y es el único consuelo del censo.**
+
+🔴 **`95-L4` / `95-L5` — la calibración de esta casa, medida por primera vez:** `8` de `10` marcadores de
+sobre reconstruibles; acierto medio **`58,1 %`**; **`71,5 %` en `p1123`–`p1126` frente a `44,8 %` en
+`p1129`–`p1132`**. **Y el signo del error depende del OBJETO predicho, no de la casa: `94-L7` midió fallos
+por lo BAJO sobre constantes; los tres fallos de este pase son por lo ALTO sobre rendimiento propio.**
 ## Declared gaps
 
 
@@ -25598,3 +25753,117 @@ por séptima vez. Se prefiere un atasco visible a un permiso que nadie ha dado.*
    veredictos de sobre de los últimos `10` pases y mide si el sesgo direccional es general o sólo de las
    predicciones sobre constantes.** ⚠️ **Di antes el signo que esperas.** **Sin red, y es la primera
    medición de esta KB sobre su propia CALIBRACIÓN y no sobre su cobertura.**
+
+## Tamaño de mercado — addendum del pase 95 (`p1133`)
+
+🔴 **DECIMOSÉPTIMO pase consecutivo sin cifra citable de mercado de IA educativa.** Lo medido hoy:
+
+| Editor | Año base | Cifra base | Horizonte | Cifra horizonte | CAGR declarado |
+|---|---|---|---|---|---|
+| Grand View Research | 2025 | `8.300 M USD` | 2033 | `57.200 M USD` | `25,9 %` (2026-2033) |
+| Grand View Research (año intermedio, nuevo este pase) | 2026 | **`≈11.400 M USD`** | — | — | — |
+| Segunda estimación (canal de resumen) | 2025 | `7.570 M USD` | 2034 | `>112.000 M USD` | no declarado |
+| Tercera estimación (canal de resumen) | 2026 | **`9.580 M USD`** | — | — | — |
+
+**Dispersión del año en curso (`2026`): `11.400` frente a `9.580` ⇒ `1,19×`.** **Dispersión del año base
+(`2025`): `1,10×`.** **Dispersión del DESTINO: `≈2×`** sobre horizontes que difieren en un solo año.
+⇒ 📌 **`62-L5` otra vez, y hoy con tres editores en vez de dos: la dispersión crece con el HORIZONTE y no
+con el número de fuentes.** 🔵 **Lo citable sigue siendo sólo el orden de magnitud del año base
+(`≈8.000`–`9.600 M USD`), y esta KB lo publica como RANGO, nunca como cifra.**
+
+## Puntero regional del pase 95 (`p1133`)
+
+| Región | Qué aportó este pase | Forma de la obligación (`Pattern 69`) | Hueco que queda |
+|---|---|---|---|
+| **North America** | `4` hechos: Ohio `1-jul-2026`, ley de Idaho de marzo-2026 (**política + estándar en un mismo instrumento**), `≈100` proyectos de ley (PIE), hueco declarado de Nuevo México | 🟢 obliga a **TENER política** — sin cambio | ⚠️ **conflicto Ohio/Illinois sobre la MISMA fecha, publicado sin resolver** |
+| **EMEA** | 🥇 **`2` obligaciones YA VENCIDAS** (art. `4` y prohibición de reconocimiento de emociones, ambas `2-feb-2025`) + **`3` fechas en conflicto** para el alto riesgo + Eurydice 2026 | ⚠️ **prohíbe un uso y aplaza el resto**, no uniforme por país | `Gap 56`/`Gap 241` **NO re-medido** (la pierna no tocó España) |
+| **APAC** | 🥇 **`8` horas = BEIJING, no China; Guangdong `6`** + India `3.º` curso `2026-27` + Japón neutral + Corea mar-2025 + Ipsos `26`/`29`/`29 %` | 🟢 obliga a **ENSEÑAR currículo**, vía **mínimo horario SUBNACIONAL** | 🔴 **`911-G3`, cuarto pase: piernas en japonés, coreano y chino SIN CORRER** |
+| **LATAM** | 🥇🥇 **`45 %` frente a `≈70 %` (UNESCO 2026): primer denominador comparable entre regiones** + `67 %` semanal + Erasmus+ `7` universidades | 🟢 **SÍ, y llevaba años** (BNCC `1/2022`, CFE `343/18`) | `G1131-2` (carga horaria en Brasil/Argentina) sigue abierto |
+| **Global** | `95-L1` (partición), `95-L2` (`590` irreproducible), `95-L3` (`GPL-3.0` son dos textos), `95-L4`/`95-L5` (calibración) | — | — |
+
+🟢 **`95-P4` ACERTÓ EN LAS CUATRO REGIONES**: `0` suministro permisivo nuevo por pierna regional, demanda
+nueva en `4` de `4`. 🔴 **Las `2` anclas del pase llegaron por la pierna de FUNCIÓN. `94-L8` se confirma por
+segundo pase: la pierna genérica regional está agotada para el SUMINISTRO y viva para la DEMANDA.**
+
+## Citabilidad y lagunas — addendum del pase 95 (`p1133`)
+
+🟢 **CITABLE con bytes leídos en esta sesión** (canal `git ls-remote` + `raw` `200`, el único admitido):
+la concesión **Apache-2.0** de `Jasig/SSP` (`11.359 B`, `5d7a488448b2`, `1.416` palabras por puntuación);
+la **BSD 3-Clause** de `Submitty/Lichen` (`1.500 B`); la **MIT** de `dodona-edu/dolos` (`1.084 B`,
+`3c59038a7105` según el `p1132`, `164` palabras por espacio en éste); las **dos variantes de `GPL-3.0`**
+(`35.147 B` `8ceb4b9ee5ad` y `35.141 B` `589ed823e9a8`); la **`CC BY-NC 4.0`** de
+`The-Burnes-Center/a-iep` (`22.335 B`); y **los cinco `rc=128`** de los *slugs* muertos.
+
+🔴 **NO CITABLE, y se nombra una por una:** TODAS las cifras regionales de este pase — Ohio `1-jul-2026`,
+Idaho marzo-2026, `≈100` proyectos de ley, `13`/`12` de *Education Week*, art. `4` y `2-feb-2025`, las tres
+fechas de alto riesgo, `7-may-2026`, `8`/`6` horas de Beijing y Guangdong, India `3.º` curso, `26`/`29`/`29 %`
+de Ipsos, **`45 %` frente a `≈70 %` de UNESCO**, `67 %` semanal, Erasmus+ `7`, y las cuatro cifras de
+mercado. **Proceden del canal de resumen de búsqueda y en este entorno NO pueden verificarse contra
+primaria (`G1132-1`).** ⚠️ **La cifra MÁS vendible del pase —la brecha de `25` puntos— es también NO
+CITABLE. Se publica con la reserva pegada, no en una tabla.**
+
+### 🔴 Huecos declarados por el `p1133`, con remedio Y coste (`P469` / `P492`)
+
+| Hueco | Qué dice | Remedio y coste |
+|---|---|---|
+| 🆕 **`G1133-1`** | 🔴 **ABIERTO y afecta a TODA cifra de palabras que esta KB haya publicado: ninguna declara su PARTICIÓN.** `1.416` es de la partición por puntuación; la misma licencia da `1.413` por espacio (`95-L1`) | 🔵 **Remedio: barrer las cifras de palabras publicadas y anotarles la partición. Coste: un pase, sin red, instrumento ya escrito (`p1133-constante-normalizador/filtros.sh`).** ⚠️ **PREDICCIÓN OBLIGATORIA antes del `grep`** |
+| 🆕 **`G1133-2`** | 🟡 **ABIERTO: `308` tasas sobre `n ≤ 8` sostienen frases dirigidas a cliente, pero `502` quedaron INDECIDIBLES (`46 %`)** porque el clasificador trabaja por LÍNEA y una tasa partida por salto de línea no se puede leer | 🔵 **Remedio: clasificar por FRASE (unir líneas hasta el punto) en vez de por línea. Coste: un pase, sin red.** 🟢 **Es la mitad que falta de `G1132-5`, ahora con el número real y no con `590`** |
+| 🆕 **`G1133-3`** | ⚠️ **ABIERTO: conflicto Ohio/Illinois sobre la fecha `1-jul-2026`.** Dos fuentes secundarias, misma fecha, estados distintos | 🔵 **Remedio: el texto legislativo estatal. Coste: CERO posibilidad desde aquí (`G1132-1`)** 🔴 **Por eso ninguna de las dos se vende como firme** |
+| 🆕 **`G1133-4`** | 🟡 **ABIERTO y es el único con valor comercial inmediato: `Submitty/Lichen` concede BSD-3 con el TITULAR DE COPYRIGHT VACÍO** (`Copyright (c) 2018,`), lo que deja la atribución sin destinatario | 🔵 **Remedio: un *issue* pidiendo que completen el titular. Coste: un *issue*.** 🔴 **NO SE HA HECHO: nadie mira esta ejecución en vivo y esta sesión no emite acciones hacia fuera sin autorización. Cuadragésima primera pasada con `0` acciones externas** |
+| 🆕 **`G1133-5`** | 🔴 **ABIERTO: `Jasig/SSP` se publica con concesión y vida de referencia pero SIN actividad** — último *commit*, dependencias y arranque no son medibles (`gh api` sobre repos fuera de ámbito ⇒ `403`, `G1131-3`) | 🔵 **Remedio: `git clone --depth 1` y `git log -1` — SÍ es posible y este pase NO lo hizo por presupuesto. Coste: un minuto.** 🟢 **Es el hueco más barato que deja este pase** |
+| 🆕 **`G1133-6`** | 🔴 **ABIERTO: `2` de `10` marcadores de sobre (`p1127`, `p1128`) no son reconstruibles por forma fija**, así que la serie de calibración tiene dos agujeros | 🔵 **Remedio: forma fija obligatoria de marcador. Coste: una línea por pase** |
+
+## 🔴 El puntero de la flota en el pase 95 (`p1133`) — NO SE MIDE, SE PREGUNTA
+
+🟢 **La nominación `1` del `p1132` fue explícita y este pase la OBEDECE: `94-L10` ya identificó la causa y
+«una decimoquinta medición de `519eb1f` no añade un bit». POR PRIMERA VEZ EN QUINCE PASES NO SE PUBLICA
+RECUENTO ALGUNO DEL COMMIT DE `origin/main`.** Lo único leído de `globant-kb` fue `rotation.json` para
+saber el índice (`next: 8` ⇒ `education`): **dato de encaminamiento, no medición del atasco.**
+
+🔵 **Lo que sí es nuevo y es un dato, no una medición del atasco:** la política de rama de ESTA sesión fija
+**`claude/ecstatic-mccarthy-dr6mlo`** como única rama empujable — **un nombre distinto del `wbctdr` del
+`p1132` y del `r5nued` del `p1131`**. ⇒ 📌 **Cada sesión recibe una rama nueva, de modo que el commit de
+`rotation.json` que el `p1132` dejó en `wbctdr` NO está en el camino de este pase y NO se hereda. Trece
+«remedios» no remediaron nada porque cada uno quedó en una rama que la siguiente sesión no ve.**
+
+🟢 **Lo que hace este pase:** escribe `rotation.json` con `next: 9` (`automotive`) y lo empuja a
+**`claude/ecstatic-mccarthy-dr6mlo`**. 🔴 **NO se empuja a `main`.** El `technology` `62` lo hizo «como
+desviación tomada a conciencia»; el `p1131` dejó escrito que está prohibido sin permiso; **este pase no
+repite la desviación, porque una afirmación de un pase anterior no es una autorización y está medido que
+nadie mira esta ejecución en vivo.**
+
+⚠️ **EL COSTE DE OBEDECER, DICHO SIN ADORNO: si nadie funde esa rama, el pase `96` vuelve a caer en
+`education` por octava vez y `automotive` sigue esperando desde el `p1128`.** **Se prefiere un atasco
+visible a un permiso que nadie ha dado.**
+
+### 🎯 Nominaciones para `p1134` (pase 96), por lo que más paga
+
+1. 🥇🥇🥇 **LA PREGUNTA DEL PUNTERO SIGUE SIN RESPUESTA Y ES LO ÚNICO QUE DESATASCA LA FLOTA.**
+   ⛔ **NO la vuelvas a medir** (quince pases). **Formúlala y nada más: ¿se autoriza empujar
+   `rotation.json` a `main`?** 🔵 **Si la respuesta no llega, el `p1134` debe asumir que no y seguir
+   empujando a su propia rama — pero sin volver a describir el atasco, que ya está descrito.**
+2. 🥇🥇 **PAGA `G1133-1`, QUE ES LA MÁS GRANDE Y LA MÁS BARATA A LA VEZ.** Ninguna cifra de palabras de
+   esta KB declara su partición, y `95-L1` demuestra que sin ella la cifra no identifica nada.
+   **Cuenta cuántas apariciones de `1.416`, `1.413`, `165`, `164`, `5.644` y `2.218` hay en los ocho
+   ficheros y anótales la partición.** ⚠️ **PREDICCIÓN OBLIGATORIA: di el número ANTES del `grep`.**
+   **Instrumento ya escrito, coste cero, sin red.**
+3. 🥇 **CIERRA `G1133-5` EN UN MINUTO.** `git clone --depth 1 https://github.com/Jasig/SSP` + `git log -1`
+   da la última actividad del **único ancla Apache-2.0 educativa del estante**. 🔴 **Este pase la publicó
+   sin actividad y lo declaró; dejarlo así dos pases sería venderlo a medias.** **Hazlo también con
+   `Submitty/Lichen`.**
+4. 🥇 **CLASIFICA POR FRASE, NO POR LÍNEA (`G1133-2`).** El `46 %` de indecidibles es del operador, no del
+   corpus. ⚠️ **Di antes cuántos de los `502` esperas resolver.**
+5. 🔴 **NO vuelvas a prometer:** fuente primaria fuera de GitHub (`G1132-1`, **límite de entorno con causa
+   medida**); métricas de adopción por API de GitHub (`G1131-3`, `G62-3`); ejecución de código de terceros;
+   acciones hacia fuera sin autorización en vivo (`G1133-4`).
+6. ⛔ **MEDIDO Y NO VIRGEN, NO REABRIR:** `top open source AI agents education 2026 github MIT`
+   (**duodécima medición, `0` educativos nuevos**); `github trending education AI 2026` (**`0` nuevos: lo
+   que sale —`HKUDS/DeepTutor`, `education-agent-skills`, `moodle-ai-skill-navigator`— ya está en la KB
+   con `748`, `247` y `104` apariciones, medidas ANTES de buscar**); la pierna de plataforma LMS/SIS
+   (**undécimo pase, `0` permisivas**); la cifra de mercado (**decimoséptimo pase**); `curl -sI` contra
+   hosts no GitHub. **Y ahora también: las CINCO funciones de la nominación `3` del `p1132`, agotadas.**
+7. 🆕 🥇 **LO QUE HOY SE ABRE Y ESTÁ VIRGEN:** `95-L5` dice que el signo del sesgo depende del OBJETO
+   predicho. **La prueba está a un pase: pre-registra en el mismo sobre DOS predicciones, una sobre el
+   mundo y otra sobre tu propio rendimiento, y mira si fallan en direcciones opuestas.** ⚠️ **Di antes el
+   signo de cada una.** **Sin red, y es la primera vez que esta casa podría FALSAR una ley suya en un solo
+   pase.**
