@@ -5043,3 +5043,40 @@ remitido a `documentation/license.html`, más `15` líneas de titularidad (`Beez
 Grenoble`, `VUB`, `UGent`, `UCL`…). ⇒ 🟢 **Chamilo CONCEDE, y concede `GPL-3.0`-o-posterior.** Nace la clase
 **`#570` `CONCESIÓN-SIN-TEXTO`**, espejo exacto de `#561` `LICENCIA-QUE-NIEGA`. **Ver `agents/top.md`
 `106-L6`: «no hay texto» y «no hay concesión» son proposiciones distintas.**
+
+## Pase 107 (`p1145`, 2026-12-22) — 🔴 LA PREGUNTA DEL *PROMPT* (`ERP`/`CRM` CON `MIT`/`Apache`) SIGUE SIN RESPUESTA POR `3.ER` PASE, Y ESTE SE DICE POR QUÉ: LA PIERNA VERTICAL DEVUELVE UN SOLO PRODUCTO Y SON SUS PROPIAS PÁGINAS DE MARKETING
+
+La pierna vertical obligatoria (`open source platform education ERP CRM MIT Apache`) se corrió tal cual.
+🔴 **De `10` resultados, `10` son del dominio `openeducat.org`** — `7` traducciones de la misma página de
+glosario (`ar`, `fr`, `de`, `es`, `pt-BR`…) más `3` de producto. **No hay una segunda plataforma en el
+resultado. Esto no es un mercado consultado: es un sitio consultado.**
+
+📌 **Y lo que la pierna afirma, medido contra lo que esta casa ya tiene en bytes:**
+
+| Afirmación de la fuente | Verificación de esta KB | Veredicto |
+|---|---|---|
+| OpenEduCat es «Open Source, 100% free» (edición Community) | `openeducat/openeducat_erp`, `HEAD/LICENSE`, **`8.241 B`**, `528f84036800`, `11` apariciones de `LESSER`/`LGPL` (`p1144`) | 🔴 **`LGPL-3.0`, NO `MIT` ni `Apache-2.0`.** «Open source» ≠ permisiva |
+| «El núcleo del framework es Odoo» | Odoo Community es **`LGPL-3.0`**; Odoo Enterprise es propietaria | 🟢 Coherente, y **refuerza** el copyleft: la base y el vertical comparten familia |
+| «Más de 70 módulos: expediente, LMS, finanzas; CRM de admisiones» | No verificado por bytes en este pase | 🟡 **Declarado como no comprobado** |
+| «$10K–$50K a 5 años para 5.000 alumnos vs $500K–$2M+ con Oracle/Ellucian» | Cifra **del propio vendedor** | 🔴 **NO CITABLE a cliente sin fuente independiente** |
+
+⇒ 🔴 **`T663`: `0` plataformas de escala de este vertical conceden bajo `MIT` o `Apache-2.0`, confirmado
+por tercer pase consecutivo y ahora con la CAUSA del vacío documental añadida: la consulta canónica del
+*prompt* devuelve un único vendedor hablando de sí mismo.** La restricción es real y es de LICENCIA, y la
+consecuencia de entrega no cambia: **mantener la capa de IA FUERA del proceso de la plataforma, integrando
+por frontera de servicio `LTI`/`REST`**, de modo que la obligación de copyleft se quede en la plataforma
+(ver `compose/patterns.md` `P497` etapa `3` y `P855`).
+
+### 🟢 Lo único que SÍ se mueve en este vertical este pase: la capa de EVALUACIÓN
+
+🥇 **[`OpenOLAT/qtiworks`](https://github.com/OpenOLAT/qtiworks) — `BSD-3-Clause`** (`LICENSE.txt`,
+`2.058 B`, `a5c692f12090`, **University of Edinburgh**), motor **QTI** de entrega y corrección de ítems.
+🔴 **No es una plataforma y no entra en la tabla de arriba** —es un motor, no un ecosistema, y presentarlo a
+un cliente como un LMS sería el error que el `p941` nombró con `argile-agency/edonis`. 🟢 **Lo que es: la
+pieza de *assessment* con la concesión MÁS PERMISIVA de este estante, y la primera que permite a un studio
+copiar, modificar y relicenciar en la capa de evaluación — cosa que NINGÚN LMS de este fichero permite.**
+Estaba clasificada `SIN-FICHERO` desde el `p1141` y era falso (`107-R5`).
+
+⚠️ **Advertencia de intake, cuarta vez que se paga en este fichero:** `OpenOLAT` (el LMS, `Apache-2.0`) y
+`OpenOLAT/qtiworks` (el motor QTI, `BSD-3-Clause`) **son dos artefactos distintos del mismo dueño, con dos
+licencias distintas y dos tamaños de comunidad distintos.** No se citan como si fueran uno.

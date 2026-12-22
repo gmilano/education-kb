@@ -14063,3 +14063,97 @@ en `HEAD/LICENSE` este pase, con control inventado `SIN-FICHERO` en el mismo lot
 5. 🔴 **Límite de mantenimiento, dicho por delante:** `8` de las `9` son de dueño `User` y `4` tienen
    `<10★`. **La única con dueño `Organization` es `rainewhk/gaokao` (`13` forks).** Presupuesta fork interno
    desde el día `1`: son un punto de partida con concesión limpia, **no un proveedor**.
+
+## `P857` — Puerta de concesión anclada al TÍTULO, con rama `BSD` y con el tamaño desacoplado del veredicto
+
+**Qué arregla.** Las tres formas en que la puerta de `P855` dejó pasar o bloqueó mal en el `p1145`:
+clasificar por cualquier aparición (`GNU Lesser` citada DENTRO de `GPL-2.0` ⇒ falso `LGPL`; `GNU Affero`
+citada en `MPL-2.0` §3.3 ⇒ falso `AGPL`), no tener rama `BSD`, y suponer que un fichero pequeño no concede
+(`88 B` = `MPL-2.0` completa por referencia).
+
+**Las 4 reglas, en orden:**
+
+1. **Acoplar estado y cuerpo en la MISMA decisión.** `curl -o f -w '%{http_code}'`; si `≠ 200`, descartar el
+   fichero. Un `404` de `raw` son **`14 B` que dicen `404: Not Found`** y pasan cualquier test de «no vacío»
+   (`#573`, y `#580` de este pase: un `diff` de dos ficheros inexistentes informa `0` diferencias).
+2. **Decidir sobre las `6` primeras líneas NO VACÍAS, no sobre el fichero.**
+   `head_txt=$(grep -v '^[[:space:]]*$' "$f" | head -6)`. Ramificar en este orden:
+   `GNU AFFERO GENERAL PUBLIC` → `GNU LESSER GENERAL PUBLIC` → `GNU GENERAL PUBLIC` (+`Version [23]`) →
+   `Apache License` → `Mozilla Public License` → `BSD`/`Redistribution and use in source` → MIT sólo por
+   `Permission is hereby granted, free of charge` **sobre el fichero entero**.
+3. **Rama de NEGACIÓN, obligatoria y antes de cualquier veredicto permisivo:** si el cuerpo contiene
+   `All Rights Reserved` **y no** un título de licencia conocido ⇒ **`NIEGA`**, aunque lleve el párrafo
+   `THE SOFTWARE IS PROVIDED "AS IS"` de MIT (`jankupczyk/EE-09`, `537 B`, `41★`).
+4. **Rama de REFERENCIA:** si `bytes < 500` y el cuerpo nombra `(licencia, versión, URL canónica)` ⇒
+   **`CONCEDE-POR-REFERENCIA`**, válida; si nombra sólo la licencia ⇒ **`DECLARACIÓN`**, no concede
+   (`frappe/education`, `19 B`). **Nunca decidir por tamaño.**
+
+**Salida obligatoria por fila:** `(slug, ruta, estado, bytes, palabras, líneas, sha256₁₂, familia, vía)`.
+**Y para familia `GNU`, la ficha se fija sobre `§§0–17`** (obligación 77): el apéndice *«How to Apply»*
+mueve el recuento de palabras sin tocar la concesión.
+
+**Control:** incluir siempre un *slug* inventado en el MISMO lote. Si no sale `404`, el lote no vale.
+
+---
+
+## `P858` — Censar un vertical por examen nacional sin que el VOLUMEN del token te fabrique un cero
+
+**Qué arregla.** `P856` enseñó a no dejar que el acrónimo fabrique población. Este arregla el error
+contrario, que costó a la flota cuatro pases: **dejar que el token fabrique un CERO.**
+
+**Receta:**
+
+1. **Por región, elegir `≥2` tokens de VOLUMEN distinto**, medidos antes de concluir nada:
+   `gh api -X GET search/repositories -f q="<token>" -f per_page=1 --jq '.total_count'`.
+   Medido en `p1145`: `Matura` **`2.848`** · `baccalaureat` `434` · `Bagrut` `358` · `Tawjihi` `256` ·
+   `EBAU` `186` · `selectividad` `71`. **`Abitur` daba `0` y la flota lo leyó como un hecho sobre EMEA.**
+2. **Preferir el token en la LENGUA NACIONAL al acrónimo en inglés.** `gaokao` funcionó en APAC por eso;
+   `Matura` y `selectividad` funcionan en EMEA por eso.
+3. **Atribuir el ruido en los `6` primeros por estrellas, uno a uno, ANTES de publicar el `total_count`.**
+   Tres especies medidas: **materia de la misma región** (`EBAU` → permiso de obra suizo, `EUPL-1.2`),
+   **salida del examen en vez de su herramienta** (`Bagrut` → `6/6` trabajos de alumno), **homógrafo de otra
+   lengua** (`Matura` → `maturador-de-chips`, maduración de SIM brasileña).
+4. **`total_count` NUNCA es la población.** `per_page` censura el conteo en silencio (`#576`): contar el
+   largo de la página es contar tu propia paginación.
+5. **Pasar cada candidato por `P857`, y cada `SIN-FICHERO` por `git clone --depth 1` + listado de raíz**
+   antes de llamarlo ausencia (`107-L4`).
+
+---
+
+## `Pattern 83` — Tutor y banco de ítems de examen nacional para EMEA, con las piezas cuya concesión se adjudicó en bytes este pase
+
+**Para quién.** Engagement EMEA (Polonia o España) de preparación de examen de acceso: `Matura` o
+`Selectividad`/`EBAU`.
+
+**Las piezas, y SÓLO las adoptables.** Concesión leída en bytes servidos en el `p1145`:
+
+| Capa | Pieza | Licencia | Por qué entra |
+|---|---|---|---|
+| Corpus de contenido | [`wernexnrs/MATURA-INFORMATYKA`](https://github.com/wernexnrs/MATURA-INFORMATYKA) (`206★`) | 🟢 **`MIT`** `1.107 B` `e8bc4641b315` | Temario oficial polaco de informática, algoritmos y teoría. **Copiable, modificable y relicenciable** |
+| Motor de evaluación | [`OpenOLAT/qtiworks`](https://github.com/OpenOLAT/qtiworks) | 🟢 **`BSD-3-Clause`** `2.058 B` `a5c692f12090` | Entrega y corrección de ítems **QTI**. La permisiva más limpia de la capa de evaluación |
+| Interoperabilidad | `1EdTech` LTI 1.3 + QTI 3.0 | Especificación | Frontera de servicio contra el LMS del cliente |
+| Capa agentica | **Ninguna pieza de este vertical** | — | 🔴 `22` pases con censo de agentes en `0`: **se construye, no se adopta** |
+
+**Cableado.** `qtiworks` como servicio de *assessment* **fuera** del proceso del LMS; los ítems del corpus
+`MIT` se transforman a **QTI 3.0** y se cargan en `qtiworks`; el LMS del cliente (Moodle `GPL-3.0`, Open edX
+`AGPL-3.0`) consume por **LTI 1.3** y nunca enlaza código. **Así la obligación de copyleft se queda en la
+plataforma del cliente y el entregable del studio permanece permisivo** (`P497` etapa `3`).
+
+🔴 **Lo que NO entra, y por qué se escribe:** `jankupczyk/EE-09` (`41★`) **niega todos los derechos**;
+`jeroarenas/fisica-2bach-pau` es **`CC BY-NC-SA 4.0`** y el `NonCommercial` excluye un *engagement* de
+cliente; `Pixel48/getLearn` y `DanielSevillano/matematicas-selectividad` son **`GPL-3.0`**, utilizables sólo
+tras la frontera de servicio; `Chr1skyy/Matura-Informatyka` (`37★`), `sondosaabed/Tawjihi-School-Records`,
+`Yousefjb/tawjihi-plain-data`, `bahaa-amjad/MADARIK` y
+`blazzqueezz/Asesoria-automatica-de-carrera-universitaria` **no tienen fichero de licencia** (confirmado por
+clon, no por escalera) ⇒ **sin concesión no hay adopción, por muchas estrellas que tengan.**
+
+⚠️ **Advertencia de titularidad, heredada de `Pattern 82` y ahora también aplicable aquí:** el corpus es
+contenido de examen. **La concesión de SOFTWARE no cubre la titularidad del examen.** En `Matura` esa
+titularidad es de la **Centralna Komisja Egzaminacyjna**; en `Selectividad`/`EBAU`, de las comisiones
+autonómicas. **Esta casa no ha medido ninguna declaración de procedencia en las piezas EMEA** —a diferencia
+de las `3` de `gaokao`, que sí la declaran (`107-F3`)— ⇒ **`G1145-2`: pedir al cliente validación jurídica
+del contenido antes de embarcar, y NO presentarlo como despejado.**
+
+**Estimación realista.** `6`–`9` semanas: `2` transformación de corpus a QTI 3.0, `2`–`3` despliegue y
+*hardening* de `qtiworks`, `1` integración LTI 1.3, `1`–`2` capa agentica a medida, `1` revisión jurídica
+de contenido.

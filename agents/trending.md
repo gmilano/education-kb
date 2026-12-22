@@ -4,6 +4,125 @@ region: Global
 updated: 2026-12-22
 ---
 
+## `2026-12-22` (p1145) — **🥇🥇🥇 EL CERO DE EMEA SE CAE AL CUARTO INSTRUMENTO Y SE CAE CON `206★` BAJO `MIT`: LA PREGUNTA NO ERA LA REGIÓN, ERA QUE LA FLOTA LLEVABA CUATRO PASES PREGUNTANDO POR `Abitur`**
+
+**Las `4` consultas globales del *prompt*, corridas tal cual por `24.ª` vez: `0` agentes nuevos
+adoptables.** Devolvieron `OpenHands`, `hermes-agent`, `Flowise`, `Langflow`, `browser-use`, `Dify`,
+`HKUDS/DeepTutor`, `Nutlope/llamatutor`, `moodle-ai-skill-navigator`, `TapXWorld/ChinaTextbook`,
+`microsoft/AI-For-Beginners`, `OpenEduCat` — **censados todos**, comprobado por `grep -ril` sobre los `8`
+ficheros más `intel/open-gaps.md`. ⇒ **`107-P1` ACIERTO.** 🔴 **Y el acierto ya no es información: `24`
+pases con el mismo resultado dicen que ESA PREGUNTA está agotada, no que el mundo esté vacío. Lo que
+encontró algo este pase fue la pierna REGIONAL.**
+
+### 🥇🥇🥇 `107-F1` — `107-P8` REFUTADA: EMEA DEJA DE SER `0` EN EL EJE DE CÓDIGO, Y NO POR POCO
+
+El `p1143` y el `p1144` dejaron EMEA en **`0` bajo tres instrumentos disjuntos**. Este pase probó un
+**cuarto**: preguntar por el **token del examen nacional EN LA LENGUA NACIONAL**, que es exactamente lo que
+hizo funcionar a `gaokao` en APAC. Resultado, con concesión **leída en bytes servidos**:
+
+| Repo | ★ | Concesión (bytes servidos) | País | Qué es |
+|---|---|---|---|---|
+| [`wernexnrs/MATURA-INFORMATYKA`](https://github.com/wernexnrs/MATURA-INFORMATYKA) | **`206`** | 🟢 **`MIT`** · `1.107 B` · `171 w` · `e8bc4641b315` | 🇵🇱 Polonia | Algoritmos de la *Matura* de informática en Python: temario oficial, años anteriores y teoría |
+| [`Pixel48/getLearn`](https://github.com/Pixel48/getLearn) | `20` | 🔴 `GPL-3.0` · `35.149 B` · `3972dc9744f6` | 🇵🇱 Polonia | Estudio en grupo para *Matura* |
+| [`DanielSevillano/matematicas-selectividad`](https://github.com/DanielSevillano/matematicas-selectividad) | `1` | 🔴 `GPL-3.0` · `35.149 B` · `3972dc9744f6` | 🇪🇸 España | Exámenes de Selectividad de matemáticas de Andalucía |
+| [`jankupczyk/EE-09`](https://github.com/jankupczyk/EE-09) | `41` | ⛔ **`All Rights Reserved`** · `537 B` · `89ffbb22b022` | 🇵🇱 Polonia | Arkusze resueltos del examen profesional `EE-09` |
+| [`jeroarenas/fisica-2bach-pau`](https://github.com/jeroarenas/fisica-2bach-pau) | `1` | ⛔ **`CC BY-NC-SA 4.0`** · `19.018 B` · `600ca4e25fe1` | 🇪🇸 España | Apuntes de física para la PAU |
+| [`Chr1skyy/Matura-Informatyka`](https://github.com/Chr1skyy/Matura-Informatyka) | `37` | 🔴 **SIN FICHERO** (`20` ficheros en raíz, `0` de licencia) | 🇵🇱 Polonia | *Matura* de informática |
+| [`sondosaabed/Tawjihi-School-Records`](https://github.com/sondosaabed/Tawjihi-School-Records) | `11` | 🔴 **SIN FICHERO** (`7` en raíz) | 🇵🇸 Palestina | Gestión de expedientes escolares en Java |
+| [`Yousefjb/tawjihi-plain-data`](https://github.com/Yousefjb/tawjihi-plain-data) | `3` | 🔴 **SIN FICHERO** (`9` en raíz) | 🇵🇸 Palestina | Resultados del *Tawjihi* palestino `2005`–`2020` |
+| [`bahaa-amjad/MADARIK`](https://github.com/bahaa-amjad/MADARIK) | `2` | 🔴 **SIN FICHERO** (`17` en raíz) | 🇵🇸 Palestina | App de estudio para alumnos de *Tawjihi* |
+| [`blazzqueezz/Asesoria-automatica-de-carrera-universitaria`](https://github.com/blazzqueezz/Asesoria-automatica-de-carrera-universitaria) | `1` | 🔴 **SIN FICHERO** (`11` en raíz) | 🇪🇸 España | Simulador de acceso universitario (`EBAU`) con ponderaciones |
+
+🟢 **Las `10` son ALTAS: `censado_en = 0` en los `8` ficheros más `intel/open-gaps.md`, comprobado una a una
+por `grep -ril` ANTES de escribirlas.** 🥇 **Y `wernexnrs/MATURA-INFORMATYKA` es el PRIMER repositorio de
+educación de EMEA con concesión permisiva Y adopción real que esta casa censa: `206★` bajo `MIT`, más
+estrellas que cualquier repo EMEA del censo anterior.**
+
+📌 **`107-L1` — EL CERO DE EMEA ERA PROPIEDAD DEL DISCRIMINANTE, NO DE EMEA, Y ES EL MISMO
+`105-L?` DE `p1143` EN SU SEGUNDA REGIÓN.** El `p1143` ya midió que el `0` global de `21` pases se caía al
+seleccionar POR región. Este pase mide que el `0` de EMEA se cae al seleccionar **por token nacional en
+lengua nacional**. 🔴 **Y dice por qué `Abitur` daba `0` y `Matura` da `2.848`: no es que Alemania no
+programe, es que `Abitur` es un token RARO y `Matura` es un token COMÚN. La flota saturó el token
+equivocado y leyó el resultado como un hecho sobre la región.** ⇒ **Obligación 76: un `0` regional no se
+publica como hecho sobre la región hasta haber probado `≥2` tokens de VOLUMEN distinto.**
+
+### 🔴 `107-F2` — ATRIBUCIÓN DEL RUIDO, DECLARADA ANTES DE MEDIR Y PUBLICADA DESPUÉS
+
+Declaración sellada antes de consultar: *«espero `Matura` muy contaminado por nombre común italiano/polaco,
+`baccalaureat` medio, y los acrónimos `EBAU`/`selectividad`/`Bagrut`/`Tawjihi` los más limpios»*. **Medido,
+acerté en la dirección y fallé en el idioma del contaminante:**
+
+| Token | `total_count` | En-plano (de `6` por ★) | Atribución del ruido |
+|---|---|---|---|
+| `Matura` | **`2.848`** | **`4` de `6`** | 🔴 `maturador-de-chips` (`37★`, `MIT`) es **maduración de chips SIM brasileña**, y `jacobstr/matura` (`35★`) es un *test runner* de PHP. **El contaminante es PORTUGUÉS, no italiano** |
+| `EBAU` | `186` | 🔴 **`0` de `6`** | **`inosca/ebau` (`27★`, `EUPL-1.2`) es el permiso de obra electrónico de los cantones suizos** — y `3` de los `6` son ese mismo estate. Más `EBAudioKit`, `MeuJogoEBaum` y `EbAU-Net` (¡una U-Net médica!) |
+| `Bagrut` | `358` | 🔴 **`0` de `6` en el plano útil** | **`6` de `6` son TRABAJOS DE ALUMNO** («my 30% bagrut project in 16bit asm»). Y `6` de `6` sin fichero de licencia |
+| `Tawjihi` | `256` | 🟢 **`3` de `6`** | Supply real palestino, **y `6` de `6` sin fichero de licencia** |
+| `selectividad` | `71` | 🟢 **`3` de `6`** | La señal más limpia de EMEA, con techo de `1★` |
+
+🥇 **ESPECIE DE RUIDO `#577`, NUEVA Y DE LA PEOR CLASE: el acrónimo del examen nacional de una región
+colisiona con un SISTEMA PÚBLICO DE OTRA MATERIA DE LA MISMA REGIÓN.** `EBAU` = *Elektronische
+BAUbewilligung*. No es un homógrafo de otro idioma ni un acrónimo de otro sector lejano: es **código
+público europeo real, vivo y con licencia europea (`EUPL-1.2`)**, que un revisor humano confirmaría como
+«EMEA, sector público, con licencia» sin darse cuenta de que es un **permiso de obra**. 🔴 **Distinta de
+`#574` (`NEET`→nombre de usuario) y de `technology #283` (`AGENT.md` homógrafo): aquí el falso positivo
+pasa TODOS los filtros de plausibilidad menos el de materia.**
+
+🥇 **ESPECIE `#578`, y es genuinamente nueva en la flota: `Bagrut` recupera la SALIDA del examen, no su
+herramienta.** El token devuelve los proyectos que los alumnos ENTREGAN para aprobar, no el software que
+SIRVE al examen. **Un censo de «repos del examen X» mide dos poblaciones disjuntas según si el examen se
+aprueba entregando código.** ⇒ **`T662`.**
+
+### 🥇🥇 `107-F3` — `G1144-1` NO SE CIERRA: SE INVIERTE. LAS `3` PIEZAS DE `gaokao` SÍ DECLARAN PROCEDENCIA, Y UNA LLEVA REGISTRO POR FICHA
+
+**`107-P5` FALLO DECLARADO, y es el fallo que más paga del pase.** Predije `0` de `3`. Medido: **`3` de `3`
+declaran procedencia**, leído en el `README` servido:
+
+- 🟢 **`choucisan/GaokaoCompass`** — *Data Disclaimer* **bilingüe** (líneas `2` y `300`): los datos se
+  compilan de *datasets* públicos y terceros, **NO directamente de los `教育考试院` provinciales**, y **sin
+  verificación manual ficha a ficha**. Más sección `## 数据来源`.
+- 🥇🥇🥇 **`qingshuo/China-Gaokao-Papers-Collection` — y esto no es un descargo, es un REGISTRO.** Sirve
+  `data/exams.csv` (**`879.712 B`, `200`**) con esquema formal
+  `record_id,year,region,paper_type,subject,title,source_url,source_type,license_status,availability,status,local_path,sha256,notes,material_type`.
+  **`1.189` fichas**, contadas con el módulo `csv` de Python (no con `cut -d,`):
+
+  | `license_status` | n | % |
+  |---|---:|---:|
+  | `permitted` | **`597`** | `50,2 %` |
+  | `unknown` | **`591`** | **`49,7 %`** |
+  | `restricted` | `1` | `0,1 %` |
+
+  Y `status`: `983` `indexed` · **`108` `verified` (`9,1 %`)** · `98` `discovered`. Sirve además
+  `docs/official-evidence.md` (**`19.356 B`**), que empareja exámenes con la **página oficial del
+  `教育考试院`** correspondiente y dice por escrito que eso **«no sustituye al origen del fichero, a la
+  verificación página a página ni al PERMISO DE RE-PUBLICACIÓN»**; y `THIRD-PARTY-NOTICES.md`
+  (`1.453 B`), que atribuye `deekur/gaokaomath` (**`CC-BY-4.0`**, `100` PDF) y `deekur/gaokaophysics`
+  (`125` PDF), **y declara que `5` PDF de origen sin licencia conservan `license_status: unknown` y «no
+  deben re-distribuirse comercialmente antes de obtener permiso del titular»**.
+- 🟢 **`rainewhk/gaokao`** — `## 数据来源` nombra los **dos proyectos de código abierto** de los que deriva,
+  más `## 免责声明`: todo de recursos públicos de la red, clasificación asistida por IA.
+
+📌 **`107-L2` — EL RIESGO DE `G1144-1` ERA REAL Y YA ESTABA GESTIONADO AGUAS ARRIBA, POR UN INSTRUMENTO
+MEJOR QUE EL NUESTRO.** Esta casa iba a escribir una advertencia legal de cosecha propia sobre
+`Pattern 82`. **Lo correcto es CITAR el registro del *upstream* y publicar su número: el `49,7 %` de fichas
+`unknown` es un dato del mantenedor, falsable, y vale infinitamente más en una conversación de cliente que
+una advertencia que nos inventemos nosotros.** 🔴 **Y el número operativo para un *engagement* es que **casi
+la mitad del corpus no está despejada para re-distribución según su propio mantenedor**, y sólo el `9,1 %`
+está `verified`.** ⇒ **`G1144-1` CERRADA; nace `G1145-1`: `Pattern 82` debe filtrar por
+`license_status == permitted`, que son `597` fichas, no `1.189`.**
+
+### 🔵 `107-F4` — LO QUE ESTE PASE **NO** ENCONTRÓ, DICHO COMO MEDICIÓN
+
+- 🔴 **`G1142-4` SIGUE ABIERTA, `9.º` pase**: Hong Kong, Singapur, Australia, Japón, Corea y China **sin
+  norma localizada citable de `2026`**. Lo de este pase: Ipsos *Education Monitor 2026* (menor apoyo a
+  prohibir IA en Asia), *EdTech policy academy* del Banco Mundial en Seúl (ago–sep `2026`), Cambridge
+  English (Singapur, may. `2026`, `200+` líderes) — **eventos y encuestas, ninguna norma.**
+- 🔴 **`G1144-2` SIGUE ABIERTA, `2.º` pase (`107-P9` ACIERTO)**: **ninguna ley nacional de IA en educación
+  aprobada en `2026` en LATAM.** Lo que sí hay: diagnóstico de **Fundación Ceibal sobre `27` países**, que
+  señala la **gobernanza de IA como una de las lagunas más urgentes**; IDB con **`193` iniciativas**
+  catalogadas; `PISA` ALC `2025`. **Se publica como laguna, no como cobertura.**
+- 🔴 **`G1142-3` SIGUE ABIERTA, `9.º` pase**: África sin cifra de `2026`, tampoco bajo la consulta EMEA.
+
 ## `2026-12-22` (p1144) — **🥇🥇🥇 EL DISCRIMINANTE REGIONAL REPLICA, PERO `ENEM` CASA CON «enemy» Y `NEET` CON UN NOMBRE DE USUARIO: DE `23` «NUEVOS», `15` SON HOMÓGRAFOS Y `1` ES EL PRIMER AGENTE LATAM ADOPTABLE DE ESTA CASA**
 
 **Las `4` consultas globales del *prompt*, corridas tal cual por `23.ª` vez: `0` agentes nuevos

@@ -7645,3 +7645,71 @@ homógrafos: `ENEM` casa con la subcadena «enemy» y `NEET` con el usuario `nee
 no se ejecutó código de terceros; `gh api repos/{slug}` **está RECHAZADO fuera del ámbito de la sesión**, de
 modo que toda la metadata de las `9` altas viene de `search/repositories` con `repo:` y de `raw`, nunca del
 *endpoint* de repositorio. Ver `repos/foundations.md`, `T649`–`T656` y `compose/patterns.md` `Pattern 82`.
+
+## Pase 107 (`p1145`, 2026-12-22) — 🥇🥇🥇 EL CENSO DE AGENTES CIERRA EN `0` POR `22.ª` VEZ, PERO EL DISCRIMINANTE REGIONAL ENTREGA LA PRIMERA PIEZA `MIT` DE EMEA CON ADOPCIÓN REAL (`206★`)
+
+**Las `4` consultas globales del *prompt*, por `24.ª` vez: `0` agentes nuevos adoptables** (`107-P1`
+ACIERTO; los `12` candidatos están censados, comprobado por `grep -ril`). **Y el censo de AGENTES de
+educación cierra en `0` por `22.ª` vez consecutiva — se publica como medición repetida, no como silencio.**
+
+🔴 **DECLARACIÓN DE ALCANCE, POR DELANTE: ninguna de las `10` altas de este pase es un AGENTE.** Son corpus,
+temarios, simuladores de acceso y gestión de expedientes. **Esta casa lleva `22` pases midiendo que la capa
+agentica de este vertical está vacía fuera de los `13` nombres ya censados, y el modo honesto de informarlo
+es seguir diciéndolo mientras se publica lo que SÍ hay.** El mínimo de `5` filas del *prompt* **no se paga
+con filas inventadas**: se paga con las `10` piezas reales de abajo, declarando qué son.
+
+### 🥇 Altas de EMEA y MENA — el cuarto instrumento regional (`107-F1`)
+
+Concesión **leída en bytes servidos** por `raw`, sondeo acoplado al código de estado; `SIN-FICHERO`
+confirmado por **`git clone --depth 1` + listado de raíz**, no por la escalera de nombres (`107-L4`).
+
+| Nombre | Repo | Licencia (bytes servidos) | ★ | Región | Qué es, y qué NO es |
+|---|---|---|---:|---|---|
+| MATURA-INFORMATYKA | [`wernexnrs/MATURA-INFORMATYKA`](https://github.com/wernexnrs/MATURA-INFORMATYKA) | 🟢 **`MIT`** · `1.107 B` · `e8bc4641b315` | **`206`** | EMEA | Algoritmos y teoría del temario oficial de la *Matura* polaca de informática, en Python. **Corpus de contenido, NO un agente** |
+| getLearn | [`Pixel48/getLearn`](https://github.com/Pixel48/getLearn) | 🔴 `GPL-3.0` · `35.149 B` · `3972dc9744f6` | `20` | EMEA | Estudio en grupo orientado a *Matura*. **Copyleft fuerte** |
+| Matemáticas Selectividad | [`DanielSevillano/matematicas-selectividad`](https://github.com/DanielSevillano/matematicas-selectividad) | 🔴 `GPL-3.0` · `35.149 B` · `3972dc9744f6` | `1` | EMEA | Exámenes de Selectividad de matemáticas de Andalucía |
+| EE-09 | [`jankupczyk/EE-09`](https://github.com/jankupczyk/EE-09) | ⛔ **`All Rights Reserved`** · `537 B` · `89ffbb22b022` | `41` | EMEA | Arkusze resueltos del examen profesional polaco. **NO IMPORTABLE: niega todos los derechos** (clase `#561`) |
+| Física 2.º Bach PAU | [`jeroarenas/fisica-2bach-pau`](https://github.com/jeroarenas/fisica-2bach-pau) | ⛔ **`CC BY-NC-SA 4.0`** · `19.018 B` · `600ca4e25fe1` | `1` | EMEA | Apuntes de física para la PAU. **`NonCommercial` ⇒ inservible en *engagement* de cliente** |
+| Matura-Informatyka | [`Chr1skyy/Matura-Informatyka`](https://github.com/Chr1skyy/Matura-Informatyka) | 🔴 **SIN FICHERO** (clon: `20` en raíz, `0` de licencia) | `37` | EMEA | *Matura* de informática. **Ausencia REAL, confirmada por clon** |
+| Tawjihi School Records | [`sondosaabed/Tawjihi-School-Records`](https://github.com/sondosaabed/Tawjihi-School-Records) | 🔴 **SIN FICHERO** (clon: `7` en raíz) | `11` | EMEA | Gestión de expedientes escolares en Java/JavaFX, Palestina |
+| tawjihi-plain-data | [`Yousefjb/tawjihi-plain-data`](https://github.com/Yousefjb/tawjihi-plain-data) | 🔴 **SIN FICHERO** (clon: `9` en raíz) | `3` | EMEA | Resultados del *Tawjihi* palestino `2005`–`2020` |
+| MADARIK | [`bahaa-amjad/MADARIK`](https://github.com/bahaa-amjad/MADARIK) | 🔴 **SIN FICHERO** (clon: `17` en raíz) | `2` | EMEA | App de estudio para alumnos de *Tawjihi* |
+| Asesoría automática de carrera | [`blazzqueezz/Asesoria-automatica-de-carrera-universitaria`](https://github.com/blazzqueezz/Asesoria-automatica-de-carrera-universitaria) | 🔴 **SIN FICHERO** (clon: `11` en raíz) | `1` | EMEA | Simulador de acceso universitario `EBAU` con ponderaciones y plan B |
+
+🟢 **`10` de `10` son ALTAS** (`censado_en = 0` comprobado antes de escribir). 🔴 **Y el reparto de concesión
+es el titular incómodo: de `10` piezas, `1` es adoptable (`MIT`), `2` son copyleft fuerte, `2` están
+expresamente cerradas y `5` no tienen licencia. `1` de `10` reutilizable.**
+
+### 🎯 `107-L1` — el `0` de EMEA era del OPERADOR, y la causa es el VOLUMEN DEL TOKEN
+
+El `p1143` y el `p1144` dejaron EMEA en `0` en el eje de código bajo **tres** instrumentos disjuntos. El
+cuarto —preguntar por el examen nacional **en la lengua nacional**— lo rompe. 🔴 **La causa medida no es
+«Europa no programa»: es que la flota eligió `Abitur` (token RARO, `0` resultados) y no `Matura` (token
+COMÚN, `2.848`).** ⇒ **Obligación 76: un `0` regional no se publica como hecho sobre la región hasta haber
+probado `≥2` tokens de VOLUMEN distinto.** Es `62-L2` de `technology` («una restricción de orden es
+propiedad del par (mundo, OPERADOR)») aplicada a un CERO en vez de a un orden.
+
+### 🎯 Marcador del sobre `p1145` — `7` ACIERTOS · `1` PARCIAL · `4` FALLOS DECLARADOS
+
+Sobre sellado **antes** de la primera búsqueda web y de la primera llamada a la API de GitHub:
+`compose/predicciones_p1145.md`, **`8.511 B`**, `sha256₁₂ 68cfffac1bcc`, `2026-12-22T09:35:28Z`.
+
+| # | Veredicto | Qué pasó |
+|---|---|---|
+| `107-P1` | 🟢 **ACIERTO** | `24.ª` vez: `0` agentes nuevos de las `4` consultas globales |
+| `107-P2` | 🟢 **ACIERTO** | `GPL-3.0`: `3` valores de palabra / `7` de byte. `AGPL-3.0`: `2` / `6`. ⚠️ `GPL-2.0` con `n=3`: test degenerado, **no se presenta como confirmación** |
+| `107-P3` | 🔴 **FALLO DECLARADO** | Predije `≥70 %` sirviendo `https://`. **Son `3` de `8` = `37,5 %`: `http://` es MAYORÍA.** La migración de la FSF es minoritaria en este corpus porque **un fichero de licencia copiado no se actualiza cuando la FSF cambia su web** |
+| `107-P4` | 🟢 **ACIERTO EXACTO** | `http→https` aporta `4 B` de `702 B` = `0,57 %`, y hay **`4` causas más**, no `2` |
+| `107-P5` | 🔴 **FALLO DECLARADO, y el que más paga** | Predije `0` de `3` declarando procedencia. **Son `3` de `3`**, una con registro de `1.189` fichas |
+| `107-P6` | 🟢 **ACIERTO** | Predije `≥1` con fichero en raíz; **salieron `7` de `7`** |
+| `107-P7` | 🟡 **PARCIAL, y la mitad fallada es MÍA** | `next: 8` sigue ✅; pero el umbral de «`3` días» era **aritméticamente imposible** (mina `#583`) |
+| `107-P8` | 🔴 **FALLO DECLARADO, y es EL TITULAR** | Predije EMEA en `0`. **Devolvió `10` altas, con `206★` bajo `MIT`** |
+| `107-P9` | 🟢 **ACIERTO** | `0` leyes nacionales de IA en educación de `2026` en LATAM |
+| `107-P10` | 🟢 **ACIERTO** | `5` de `7` minas son defecto de mi propio instrumento |
+| `107-P11` | 🔴 **FALLO** | Ramas `3.190` → `3.190`: **no crecieron** en los `~25` min del pase |
+| `107-P12` | 🟢 **ACIERTO** | Banner `656` = recuento `656`. **Deriva CERO, primera vez en ocho pases** |
+
+📌 **Los `4` fallos valen más que los `7` aciertos, y conviene decirlo: `107-P8` abrió una región entera,
+`107-P5` evitó que esta casa escribiera una advertencia legal de cosecha propia sobre un corpus que ya
+traía registro, y `107-P3` descubrió que un fichero de licencia es una FOTOGRAFÍA fechada de la web de la
+FSF, no un documento vivo.**

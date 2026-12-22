@@ -6,6 +6,8 @@ updated: 2026-12-22
 
 # Current trends — education
 
+**Seiscientas sesenta y cuatro tendencias, recontadas mecánicamente en `p1145`, con el OPERADOR publicado (obligación `75`).** `grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **664**; `T657`-`T664` añadidas en `p1145`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (**664**) coincide con el recuento ⇒ sin huecos ni duplicados nuevos. 🟢 **DERIVA CERO, y es la PRIMERA vez en ocho pases: al abrir había `656` y el banner superior decía `656`, que es exactamente lo que el `p1144` dejó escrito.** 📌 **La causa es verificable y no es que se arreglara la herramienta: este pase MIDIÓ el contador antes de escribir una sola tendencia, en vez de heredar el número del banner. El `p1141` metió el guion en `auditoria.sh` «que corre antes del commit» y la deriva volvió igual ⇒ lo que cierra la deriva no es la puerta, es medir al abrir.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que **664** es el número de IDENTIFICADORES distintos, no de tendencias distintas.** 🔵 **El siguiente libre es `T665`.** 🔵 No editar este número a mano.
+
 **Seiscientas cincuenta y seis tendencias, recontadas mecánicamente en `p1144`, con el OPERADOR publicado (obligación `75`).** `grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **656**; `T649`-`T656` añadidas en `p1144`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (**656**) coincide con el recuento ⇒ sin huecos ni duplicados nuevos. 🔴 **DERIVA DE `16`, Y SE DICE DE FRENTE: al abrir había `648` y el banner superior decía `632`, de modo que los pases `p1142` y `p1143` añadieron `T633`-`T648` sin volver a contar.** 📌 **SÉPTIMA vez que esta frase se corrige por deriva, y la causa ya no es que falte el guion: el `p1141` lo metió en `auditoria.sh` «que corre antes del commit» y la deriva volvió igual ⇒ la puerta existe y tampoco se corre. Lo que falla no es la herramienta, es que NADIE MIRA.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que **656** es el número de IDENTIFICADORES distintos, no de tendencias distintas.** 🔵 **El siguiente libre es `T657`.** 🔵 No editar este número a mano.
 
 **Seiscientas treinta y dos tendencias, recontadas mecánicamente en `p1141`, con el OPERADOR publicado (obligación `75`).** `grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **632**; `T625`-`T632` añadidas en `p1141`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`632`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos. 🔴 **DERIVA DE `25`, Y SE DICE DE FRENTE: al abrir había `624` y el banner superior decía `599`, de modo que los pases `p1138`-`p1140` añadieron `T600`-`T624` sin volver a contar.** 📌 **Sexta vez que esta frase se corrige por deriva. El `p1137` dejó el instrumento escrito y la deriva volvió igual ⇒ la lección del `p1123` («un control es algo que CORRE») es necesaria pero NO suficiente: el control existía y nadie lo corrió. Lo que falta no es el guion, es la PUERTA — y por eso este pase lo mete en `auditoria.sh`, que corre antes del commit, en vez de dejarlo como fichero suelto.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `632` es el número de IDENTIFICADORES distintos, no de tendencias distintas.** 🔵 **El siguiente libre es `T633`.** 🔵 No editar este número a mano.
@@ -12785,3 +12787,73 @@ Saldo tras `106` pases, con `OpenEduCat` ya adjudicado en bytes (`LGPL-3.0`, `8.
 · `Koha` `GPL-3.0` · `OpenEduCat` `LGPL-3.0`. 🟢 **Lo permisivo vive en los PUNTOS DE EXTENSIÓN
 (`openedx/XBlock`, `Apache-2.0`) y en el estado público (`DfE`/`Oak`, `MIT`).** Es la frase que va en una
 propuesta; «hay LMS open source permisivos» no lo es.
+
+## `T657` — 🥇🥇🥇 UN CERO REGIONAL ES PROPIEDAD DEL TOKEN QUE LO MIDIÓ, Y EL VOLUMEN DEL TOKEN ES LA VARIABLE
+
+EMEA estuvo en `0` en el eje de código durante los pases `105` y `106` bajo **tres** instrumentos
+disjuntos. Un **cuarto** —el examen nacional preguntado **en la lengua nacional**— devuelve
+`wernexnrs/MATURA-INFORMATYKA` (**`206★`, `MIT`**) más un escalón polaco y otro español. 🔴 **La causa no es
+la región: `Abitur` da `0` porque es un token RARO y `Matura` da `2.848` porque es COMÚN.** ⇒ **Obligación
+76: no se publica un `0` regional como hecho sobre la región hasta haber probado `≥2` tokens de VOLUMEN
+distinto.** Extiende `62-L2` de `technology` de las restricciones de ORDEN a los CEROS.
+
+## `T658` — 🥇🥇🥇 NI EL BYTE NI LA PALABRA MIDEN UNA LICENCIA: EL INVARIANTE ES EL ARTICULADO
+
+Las `8` fichas `GPL-3.0` de esta KB tienen **`674` líneas cada una**, **`7` tamaños distintos** y **`3`
+recuentos de palabras**. Las `5` mutaciones están atribuidas por `diff`: `http→https` (`+4 B`), ruta FSF
+`/licenses/`→`/philosophy/` (`−2 B`), `CRLF` (`+672 B`), marcadores `<x>`→`{x}` del apéndice (`−6`/`−26 B`
+**y palabras**) y salto de línea final (`±1 B`). **Cuatro de las cinco no tocan ni una palabra del
+articulado; la quinta vive ENTERA dentro del apéndice «How to Apply», que no es parte de la concesión.**
+⇒ **Obligación 77: `(bytes, palabras, líneas)`, fijadas sobre `§§0–17`.**
+
+## `T659` — 🔴 `SIN-FICHERO` NO ES UNA CLASE CON UNA TASA: SON DOS POBLACIONES CON SIGNOS OPUESTOS
+
+En *estate* institucional (`openedx`, DfE, `mozilla`, `OpenOLAT`), `7` de `7` clasificados `SIN-FICHERO`
+**SÍ tienen fichero en raíz** —el fallo era de la escalera de nombres (`LICENSE.TXT`, `LICENSE.AGPL.txt`,
+`MIT-LICENSE`). En repos de **autor único y pocas estrellas** (altas EMEA/MENA de este pase), `0` de `5` lo
+tienen: **la ausencia es real.** ⇒ **La tasa global del `8,4 %` mezcla ambas y no predice ninguna. El
+discriminante es el TIPO DE DUEÑO, no el nombre del fichero.**
+
+## `T660` — 🥇🥇 EL RIESGO DE PROCEDENCIA DE UN CORPUS DE EXAMEN PUEDE VENIR YA GESTIONADO, Y CON MEJOR INSTRUMENTO QUE EL NUESTRO
+
+`qingshuo/China-Gaokao-Papers-Collection` sirve `data/exams.csv` (**`879.712 B`, `1.189` fichas**) con
+columna `license_status`: **`597 permitted` · `591 unknown` (`49,7 %`) · `1 restricted`**, y sólo **`108`
+(`9,1 %`) `verified`**. Más `docs/official-evidence.md` (`19.356 B`), que empareja exámenes con la página
+del `教育考试院` y declara que **eso no sustituye al permiso de re-publicación**, y
+`THIRD-PARTY-NOTICES.md`, que atribuye `deekur/gaokaomath` como **`CC-BY-4.0`**. ⇒ **Citar el registro del
+*upstream* y publicar su número bate siempre a inventarse una advertencia legal propia.**
+
+## `T661` — 🔴 UNA CONCESIÓN PUEDE CABER EN `88` BYTES, Y UNA NEGACIÓN PUEDE DISFRAZARSE DE `MIT`
+
+`mozilla/openbadges-backpack` concede **`MPL-2.0` entera en `88 B`** nombrando licencia, versión y URL
+canónica (clase nueva `CONCESIÓN-POR-REFERENCIA`, espejo del `CONCESIÓN-SIN-TEXTO` de Chamilo).
+`jankupczyk/EE-09` (`41★`) sirve `537 B` que dicen **`All Rights Reserved`** y debajo **el párrafo de
+garantía de MIT literal** —un clasificador que case ese *boilerplate* lo llama MIT y el fichero niega todos
+los derechos (sexta aparición de `#561`, primera en EMEA). ⇒ **Ni el tamaño ni el *boilerplate* clasifican:
+sólo la LÍNEA DE TÍTULO.**
+
+## `T662` — 🔴 UN TOKEN DE EXAMEN NACIONAL PUEDE DEVOLVER LA SALIDA DEL EXAMEN EN VEZ DE SU HERRAMIENTA
+
+`Bagrut` (`358` repos) devuelve **`6` de `6` proyectos ENTREGADOS por alumnos** para aprobar («my 30%
+bagrut project in 16bit asm»), no software que sirva al examen. **Un censo de «repos del examen X» mide dos
+poblaciones disjuntas según si ese examen se aprueba entregando código.** Y `EBAU` colisiona con
+`inosca/ebau`, el **permiso de obra electrónico de los cantones suizos** (`EUPL-1.2`): código público
+europeo real, vivo y con licencia europea, que pasa todo filtro de plausibilidad menos el de materia.
+
+## `T663` — 🔴 NINGUNA PLATAFORMA DE ESCALA DE ESTE VERTICAL CONCEDE BAJO `MIT` O `Apache-2.0` (3.ER PASE), Y AHORA SE SABE POR QUÉ EL CENSO NO LA ENCUENTRA
+
+La consulta canónica del *prompt* (`open source platform education ERP CRM MIT Apache`) devuelve **`10` de
+`10` resultados del mismo dominio del vendedor**, `7` de ellos traducciones de la misma página. **No es un
+mercado consultado, es un sitio consultado.** Y `OpenEduCat` es **`LGPL-3.0`** en bytes (`8.241 B`), no
+`MIT`. ⇒ **La restricción de este vertical es de LICENCIA y vale más en una propuesta que cualquier cifra
+de mercado.**
+
+## `T664` — 🔵 LA ADOPCIÓN DE IA EN EDUCACIÓN YA NO ES LA MÉTRICA INTERESANTE EN NINGUNA REGIÓN; LA GOBERNANZA SÍ
+
+`2026` cierra con adopción alta y medida en las cuatro regiones operativas —`86 %` de organizaciones
+educativas con IA generativa (Microsoft), `92 %` de alumnos y `79 %` de profesores en LATAM (Digital
+Education Council, `30.000+` respuestas, `29` instituciones), `~54 %` de alumnos semanalmente— **frente a
+`40 %` de distritos de EE. UU. con política de IA y `30 %` de universidades LATAM con política.** ⇒ **El
+hueco no está en el uso: está entre el uso y la regla, y es donde se vende.** Fundación Ceibal lo nombra
+para `27` países de LATAM como «una de las lagunas más urgentes», y BCG (abr. `2026`) dice que la
+restricción principal no es tecnológica sino de **alineamiento institucional entre ministerios**.

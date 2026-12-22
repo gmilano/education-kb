@@ -4,6 +4,148 @@ region: Global
 updated: 2026-12-22
 ---
 
+## `2026-12-22` (p1145) — **🥇🥇🥇 BARRIDO `GNU` COMPLETO: LAS `8` FICHAS `GPL-3.0` DE ESTE ESTANTE TIENEN `674` LÍNEAS CADA UNA Y `7` TAMAÑOS DISTINTOS — LAS `5` CAUSAS ESTÁN ATRIBUIDAS UNA A UNA Y NINGUNA ES UNA LICENCIA DISTINTA**
+
+La nominación `1` del `p1144` pedía convertir `106-L4` (dos `GPL-3.0` que diferían en `4 B` y en ninguna
+palabra) en **barrido**, y **predecir a valor**. Sondeadas por `raw` **`19` fichas de `GNU` publicadas por
+esta KB**, con el sondeo **ACOPLADO al código de estado** (lección `#573`: el cuerpo de un `404` son `14 B`
+que dicen `404: Not Found`). 🟢 **`19` de `19` reproducen BYTE A BYTE lo que esta casa publicaba. Cero
+correcciones.** Control inventado `gmilano/repo-inventado-control-107` ⇒ `404` ⇒ **el instrumento
+discrimina.**
+
+### 🥇 `107-R1` — LA TABLA QUE REFUTA LA FICHA DE BYTES: MISMO DOCUMENTO, `7` TAMAÑOS
+
+| Repo | Ruta | Bytes | **Palabras** | **Líneas** | `http://` | `https://` | `sha256₁₂` |
+|---|---|---:|---:|---:|---:|---:|---|
+| `orangehrm/orangehrm` | `HEAD/LICENSE` | **`35.823`** | `5.644` | `674` | `0` | `4` | `230184f60bae` |
+| `Koha-Community/Koha` | `HEAD/LICENSE` | `35.151` | `5.644` | `674` | `0` | `4` | `e79e9c8a0c85` |
+| `ModelOriented/fairmodels` | `HEAD/LICENSE` | `35.149` | `5.644` | `674` | `0` | `4` | `3972dc9744f6` |
+| `Pixel48/getLearn` 🆕 | `HEAD/LICENSE` | `35.149` | `5.644` | `674` | `0` | `4` | `3972dc9744f6` |
+| `DanielSevillano/matematicas-selectividad` 🆕 | `HEAD/LICENSE` | `35.149` | `5.644` | `674` | `0` | `4` | `3972dc9744f6` |
+| `moodle/moodle` | `HEAD/COPYING.txt` | `35.147` | `5.644` | `674` | `4` | `0` | `8ceb4b9ee5ad` |
+| `ILIAS-eLearning/ILIAS` | `HEAD/LICENSE` | `35.147` | `5.644` | `674` | `4` | `0` | `8ceb4b9ee5ad` |
+| `chamilo/chamilo-lms` | `HEAD/LICENSE` | `35.147` | `5.644` | `674` | `4` | `0` | `8ceb4b9ee5ad` |
+| `jplag/JPlag` | `HEAD/LICENSE` | `35.141` | **`5.642`** | `674` | `4` | `0` | `589ed823e9a8` |
+| `GibbonEdu/core` | `HEAD/LICENSE` | **`35.121`** | **`5.643`** | `674` | `4` | `0` | `93178a43d6d3` |
+
+🟢 **`674` líneas en las `10`. `7` valores de BYTES. `3` valores de PALABRAS.** ⇒ **`107-P2` ACIERTO**
+(`≤3` palabras / `≥5` bytes). En `AGPL-3.0`: `6` valores de bytes contra **`2` de palabras** (`5.535` ×`5`,
+`5.632` para `openedx/edx-platform`, que lleva `+614 B` apendidos). 🔴 **En `GPL-2.0` el test NO PUEDE
+CORRERSE y se dice: `n = 3`, luego bytes `3` y palabras `3` por construcción. No se presenta como
+confirmación.**
+
+### 🥇🥇🥇 `107-R2` — LAS `5` MUTACIONES, ATRIBUIDAS POR `diff` Y NO POR CONJETURA
+
+| # | Mutación | Δ bytes | ¿Mueve palabras? | Evidencia |
+|---|---|---:|---|---|
+| `1` | `http://` → `https://` (×`4`) | **`+4`** | 🟢 No | `moodle` `35.147` → `Koha` `35.151` (`106-L4`, REPRODUCIDA) |
+| `2` | Ruta FSF `/licenses/why-not-lgpl.html` → **`/philosophy/`** | **`−2`** | 🟢 No | `fairmodels`/`orangehrm` vs `Koha`, línea `674`, `diff` de `1` línea |
+| `3` | **Terminadores `CRLF`** (×`674`) | **`+672`** | 🟢 No | `orangehrm` `CRLF=674`; `35.149 + 674 = 35.823` **exacto**, y tras `tr -d '\r'` sólo queda la mutación `2` |
+| `4` | Apéndice *«How to Apply»*: `<marcador>` → `{marcador}` | `−6` a `−26` | 🔴 **SÍ** (`5.644`→`5.643`→`5.642`) | `jplag` (`{project}`, `{fullname}`), `GibbonEdu` (además, título sin sangrar) |
+| `5` | **Salto de línea final en EOF** | **`±1`** | 🟢 No | `openedx-wordpress-ecommerce` `18.091` vs `course-tencent-cloud` `18.092`: `diff` = **`\ No newline at end of file`** y nada más |
+
+⇒ 🎯 **`107-P4` ACIERTO EXACTO: `http→https` aporta `4 B` de un recorrido de `702 B` = `0,57 %`.** El
+recorrido real (`35.121`→`35.823`) es **mayor** que los `335 B` que §0 midió sobre lo publicado, y **`672`
+de esos `702 B` son terminadores de línea.**
+
+🥇🥇🥇 **`107-L3` — NI EL BYTE NI LA PALABRA SON EL INVARIANTE: EL INVARIANTE ES EL ARTICULADO.** Las
+mutaciones `1`, `2`, `3` y `5` **no tocan ni una palabra del articulado** y mueven hasta `672 B`. La
+mutación `4` **sí mueve palabras — y ocurre ENTERAMENTE dentro del apéndice «How to Apply These Terms», que
+NO ES PARTE DE LA CONCESIÓN.** ⇒ **Una ficha de palabras es mejor que una de bytes y sigue estando
+contaminada, por el mismo apéndice que `technology 62-L6` ya tuvo que excluir a mano.** 📌 **Corrige la
+nominación `1`, que daba por hecho que la palabra sería invariante: lo es frente a la TRANSCRIPCIÓN, no
+frente a la PLANTILLA.** ⇒ **Obligación 77: toda ficha de concesión `GNU` declara `(bytes, palabras,
+líneas)` y la fija sobre `§§0–17`, nunca sobre el fichero entero.**
+
+🥇 **`107-R3` — Y LA MUTACIÓN `5` ES LA MISMA QUE COSTÓ TRES PASES A ESTA CASA.** Los `p940`–`p942`
+adjudicaron **`3.745` fichas** y encontraron **`218` calculadas un salto de línea por debajo del fichero
+servido — defecto del INSTRUMENTO.** Aquí el mismo salto de línea distingue **dos repositorios REALES**
+cuyos `GPL-2.0` son por lo demás idénticos (`2.968` palabras, `339` líneas). 🔴 **Luego una ficha de bytes
+no puede separar «otra licencia» de «a este fichero le falta el `\n` final», y esta casa ya pagó tres pases
+por confundir las dos cosas en la dirección contraria.**
+
+🟢 **`107-R4` — LA CONSTANTE `35.149 B` / `3972dc9744f6` GANA DOS TESTIGOS INDEPENDIENTES Y NUEVOS.**
+`Pixel48/getLearn` (🇵🇱) y `DanielSevillano/matematicas-selectividad` (🇪🇸), **sin relación entre sí ni con
+`ModelOriented/fairmodels`**, sirven el **mismo `sha256₁₂`**. ⇒ `3` repos, `3` países, `1` digest.
+**La constante es real y ahora es publicable con `n = 3`.**
+
+### 🥇🥇 `107-R5` — `G1143-3` CERRADA POR CLON, Y LA CLASE RESULTA SER **DEPENDIENTE DE LA POBLACIÓN**
+
+Corrido `git clone --depth 1` + listado de raíz, que es el operador que `technology 62` demostró y que la
+escalera de nombres no sustituye:
+
+| Población | n | Con fichero en raíz | Lectura |
+|---|---:|---:|---|
+| Deuda `G1143-3` (`openedx`, `OpenOLAT`, `codelitdev`, `mozilla/openbadges-*`, `wordpress-ecommerce`) | `7` | 🟢 **`7` de `7`** | **La escalera fallaba en sentido RESTRICTIVO** |
+| Altas EMEA/MENA de este pase que salieron `SIN-FICHERO` | `5` | 🔴 **`0` de `5`** | **La escalera ACERTABA: son ausencias reales** |
+| Control inventado `gmilano/control-inventado-p1145` | `1` | `0` | El instrumento discrimina |
+
+⇒ 🎯 **`107-P6` ACIERTO** (predije `≥1`; salieron `7`). 📌 **`107-L4`: `SIN-FICHERO` no es una clase con una
+tasa, es una clase con DOS poblaciones.** En repositorios de ESTATE institucional (`openedx`, DfE,
+`mozilla`) el `SIN-FICHERO` es casi siempre **nombre fuera de la escalera** (`LICENSE.TXT`,
+`LICENSE.AGPL.txt`, `MIT-LICENSE`); en repositorios de **autor único y pocas estrellas** es una **ausencia
+real**. **La tasa global de `8,4 %` que el `p1103` publicó mezcla las dos y no predice ninguna.**
+
+### 🔴 `107-R6` — TRES CUERPOS QUE UNA FICHA DE BYTES NO PUEDE REPRESENTAR
+
+- ⛔ **`jankupczyk/EE-09` (`41★`) sirve un `LICENSE` de `537 B` que dice `All Rights Reserved`** — y debajo
+  lleva **el párrafo de garantía de MIT literal** (`THE SOFTWARE IS PROVIDED "AS IS"…`). 🔴 **Sexta
+  aparición de la clase `#561` (`LICENCIA-QUE-NIEGA`) y la primera en EMEA. Peor que las anteriores: un
+  clasificador que case el *boilerplate* de MIT lo llama MIT, y el fichero NIEGA TODOS LOS DERECHOS.**
+  🟢 Mi clasificador anclado al TÍTULO dijo `INDETERMINADA` en vez de adivinar, **y acertó precisamente
+  porque se negó a responder.**
+- 🟡 **`mozilla/openbadges-backpack` sirve un `LICENSE` de `88 B` que es un PUNTERO:**
+  *«This software is available under version 2.0 of the MPL: https://www.mozilla.org/MPL/»*. **Clase nueva
+  `#579`: `CONCESIÓN-POR-REFERENCIA`.** Concede de verdad (nombra licencia, versión y URL canónica) y
+  **una ficha de `88 B` / `11` palabras no contiene ni un término de la concesión.** Espejo de `#570`
+  (`CONCESIÓN-SIN-TEXTO`) y pariente de los `19 B` de `frappe/education`, **pero con signo opuesto: aquélla
+  es una DECLARACIÓN sin concesión; ésta es una CONCESIÓN sin texto.**
+- 🔵 **`mozilla/openbadges-badgekit` sirve `MPL-2.0` ÍNTEGRA** (`15.977 B`, `2.346 w`). ⇒ **Los dos
+  `mozilla/openbadges-*` tienen LA MISMA licencia y DOS artefactos irreconciliables (`88 B` vs
+  `15.977 B`).** 🟢 **Salda la deuda de la mina `#571`: ninguno de los dos es `MIT-LICENSE`.**
+- 🟢 **Y aparece una permisiva útil que estaba escondida tras un `SIN-FICHERO`:
+  [`OpenOLAT/qtiworks`](https://github.com/OpenOLAT/qtiworks) es `BSD-3-Clause`** (`LICENSE.txt`, `2.058 B`,
+  `a5c692f12090`, **Copyright (c) 2014, University of Edinburgh**), un motor de *assessment* **QTI**. Ver
+  `repos/foundations.md`.
+
+### 🔎 Minas de este pase — serie LOCAL `#577`–`#583`, siguiente libre **`#584`**
+
+- **`#577`** 🔴 Especie: **el acrónimo de examen de una región colisiona con otro SISTEMA PÚBLICO de la
+  misma región** (`EBAU` = *Elektronische BAUbewilligung* suizo, `EUPL-1.2`). Pasa todos los filtros de
+  plausibilidad menos el de materia.
+- **`#578`** 🔴 Especie: **`Bagrut` devuelve la SALIDA del examen, no su herramienta** — `6` de `6` son
+  proyectos entregados por alumnos.
+- **`#579`** 🔴 **MÍA, y es la clase que esta casa ya había nombrado, dentro de mi propio código.** Mi
+  clasificador ramificaba `LESSER` antes que `GPL`, y **`GNU Lesser` aparece DOS VECES CITADA dentro del
+  cuerpo de `GPL-2.0`** (líneas `18` y `338`) ⇒ llamé `LGPL` a `openedx/openedx-wordpress-ecommerce`, que
+  es **`GPL-2.0`** por su línea de título. **Segunda vez en el mismo lote y en sentido contrario:
+  `MPL-2.0` §3.3 cita `GNU Affero` ⇒ llamé `AGPL-3.0` a `openbadges-badgekit`. `2` de `7` mal.**
+  🟢 **Reparado anclando al TÍTULO (`6` primeras líneas no vacías), no a cualquier aparición.** Es
+  `p1139` reencarnado, **y lo que lo cazó fue leer el fichero a mano, no el código.**
+- **`#580`** 🔴 **MÍA.** `diff` de **dos ficheros que no existen** devuelve `0` líneas de diferencia y mi
+  contador lo imprimió como *«difflines=0»* ⇒ **«idénticos»**. **Falla PERMISIVO, es el `truthy` de
+  `technology 62` en un tercer instrumento, y lo delató que los nombres de fichero estaban mal generados.**
+- **`#581`** 🔴 **MÍA.** Mi escalera no tenía rama **`BSD`** ⇒ `OpenOLAT/qtiworks` salió `INDETERMINADA`
+  siendo una permisiva limpia. **Un hueco en el clasificador se publica como «no sé», no como «no hay».**
+- **`#582`** 🔴 **MÍA, y con el signo declarado.** Partir `data/exams.csv` por comas con `awk -F','` sobre
+  un CSV **con comas dentro de campos entrecomillados** desplazó las columnas: nombres de provincia
+  (`广西)"`, `西藏`) aparecieron como valores de `license_status`, y **`permitted` salió `471` cuando son
+  `597` — mi error restaba `126` y hacía el corpus parecer PEOR de lo que es.** 🟢 Re-medido con el módulo
+  `csv` de Python.
+- **`#583`** 🔴 **MÍA, y es de las que más vergüenza dan: una predicción ARITMÉTICAMENTE IMPOSIBLE.**
+  `107-P7` predijo que el puntero superaría **`3` días** antes de cerrar el pase, cuando al sellar el sobre
+  llevaba `2 d 11 h 33 min` y el pase dura minutos. **No podía cumplirse jamás.** ⇒ **Obligación 78: una
+  predicción con umbral temporal se comprueba contra la DURACIÓN DEL PASE antes de sellarla.**
+
+⇒ 🎯 **`107-P10` ACIERTO: de las `7` minas, `5` (`#579`–`#583`) son defecto de MI PROPIO instrumento.**
+📌 **Y por cuarto pase consecutivo: NINGUNA la cazó el código. Las cazaron la lectura a mano y el control
+inventado.**
+
+🔴 **Serie de ruido: `rotation.json` sigue diciendo `education: 306` y era FALSO por DECIMOTERCER pase.**
+🟢 **ESTE PASE LO CORRIGE a `583` en vez de volver a declararlo:** trece pases declarando un valor falso sin
+repararlo es una deuda que se paga con un número, no con una frase. **`noise_series_next` compartida queda
+en `400`, INTACTA** (`14.ª` pasada de la flota respetándola).
+
 ## `2026-12-22` (p1144) — **🥇🥇🥇 DOS TEXTOS `GPL-3.0` DE ESTE ESTANTE DIFIEREN EN `4` BYTES Y EN NI UNA PALABRA: SON CUATRO `http://` → `https://`, Y POR ESO UNA FICHA DE BYTES NO DISTINGUE «OTRA LICENCIA» DE «LA FSF MIGRÓ SUS URLS»**
 
 Sondeados por `raw` los cuerpos de concesión de las `13` filas con ruta **no raíz**, aparecieron dos

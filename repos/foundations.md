@@ -7135,3 +7135,46 @@ línea, de modo que `master/MIT-LICENSE` —que es de `PRX/badges_engine`— que
 como MUERTOS y `MPL-2.0`**. Sus `404` no eran un defecto del estante: **eran la respuesta correcta a una
 ruta que yo me inventé.** ⇒ **Clase `#571`: en una línea con `N` *slugs*, la atribución por línea es una
 conjetura, no una medición.** 🟢 **Las dos las cazó el control de lectura a mano, no el código.**
+
+## Pase 107 (`p1145`, 2026-12-22) — 🥇🥇 `19` DE `19` FICHAS `GNU` DE ESTE ESTANTE REPRODUCEN BYTE A BYTE, Y APARECE UNA PERMISIVA QUE LLEVABA MESES ESCONDIDA TRAS UN `SIN-FICHERO`
+
+🟢 **CERO CORRECCIONES EN EL ESTANTE.** Sondeadas por `raw` las **`19`** fichas `GPL-3.0`/`GPL-2.0`/
+`AGPL-3.0` que esta KB publica, con el sondeo **acoplado al código de estado**, **las `19` reproducen
+exactamente los bytes publicados** (`Koha` `35.151`, `moodle` `35.147`, `ILIAS` `35.147`, `chamilo`
+`35.147`, `fairmodels` `35.149`, `JPlag` `35.141`, `GibbonEdu` `35.121`, `orangehrm` `35.823`,
+`archivematica` `34.519`, `frappe/lms` `33.893`, `vnlp` `34.523`, `torturedcheck` `34.524`,
+`busca-ativa-escolar-web` `34.520`, `edx-platform` `35.136`, `i-diario` `35.326`, `openSIS-Classic`
+`17.286`, `OpenEMIS/core` `15.518`, `openedx-wordpress-ecommerce` `18.091`, `course-tencent-cloud`
+`18.092`). Control inventado ⇒ `404`. **Tras los `3.745` arreglos de los `p940`–`p942`, el estante aguanta
+un barrido completo sin mover una cifra.**
+
+### 🟢 Alta: motor de *assessment* QTI con concesión permisiva — añadido `p1145`
+
+| Repo | Licencia (bytes servidos) | Titular | Qué aporta |
+|---|---|---|---|
+| [`OpenOLAT/qtiworks`](https://github.com/OpenOLAT/qtiworks) | 🟢 **`BSD-3-Clause`** · `LICENSE.txt` · `2.058 B` · `a5c692f12090` | **University of Edinburgh (2014)** | Motor de *assessment* **QTI** (entrega y corrección de ítems). **La concesión más permisiva de la capa de evaluación de este estante** |
+
+🔴 **Por qué no estaba: el `p1141` lo tenía clasificado `SIN-FICHERO`, y era FALSO.** `git clone --depth 1`
++ listado de raíz encuentra `LICENSE.txt` sin esfuerzo. ⚠️ **El fichero lleva un preámbulo de `6` líneas
+ANTES del articulado BSD** («you are strongly urged to contribute back to the QTI community»), que es un
+**ruego, no una obligación** — por eso GitHub puede informarlo como `NOASSERTION`. **El articulado BSD de
+`3` cláusulas está íntegro debajo.** ⚠️ Advierte además de cumplir las licencias de sus dependencias Java.
+
+### 🔵 Fichas corregidas en su FAMILIA, no en sus bytes — `107-R6`
+
+| Repo | Esta KB decía | Bytes servidos | Veredicto adjudicado por LÍNEA DE TÍTULO |
+|---|---|---|---|
+| [`openedx/openedx-wordpress-ecommerce`](https://github.com/openedx/openedx-wordpress-ecommerce) | `GPL-2.0`, `18.091 B` | `18.091 B` · `f9c375a1be4a` · `2.968 w` | 🟢 **`GPL-2.0` CONFIRMADA.** `LICENSE.txt` en raíz (no `LICENSE`), título `GNU GENERAL PUBLIC LICENSE / Version 2, June 1991`. **`GNU Lesser` aparece citada en las líneas `18` y `338` y NO es el título** |
+| [`mozilla/openbadges-backpack`](https://github.com/mozilla/openbadges-backpack) | *(tocado por la mina `#571`)* | `88 B` · `d547972c2558` | 🟡 **`MPL-2.0` POR REFERENCIA.** El fichero entero es: *«This software is available under version 2.0 of the MPL: https://www.mozilla.org/MPL/»*. **Concede, y no contiene ni un término** |
+| [`mozilla/openbadges-badgekit`](https://github.com/mozilla/openbadges-badgekit) | *(ídem)* | `15.977 B` · `bef1747eda88` · `2.346 w` | 🟢 **`MPL-2.0` ÍNTEGRA.** Título `Mozilla Public License, version 2.0`. **`GNU Affero` aparece citada en §3.3 y NO es el título** |
+| [`codelitdev/courselit`](https://github.com/codelitdev/courselit) | *(«ruta muerta» según `p1141`)* | `34.143 B` · `281e174e4d5f` · `5.572 w` | 🔴 **`AGPL-3.0`** en `LICENSE.md`. **Formato Markdown (`### GNU AFFERO…`) ⇒ `5.572` palabras frente a las `5.535` canónicas: el remaquetado mueve bytes Y palabras** |
+
+📌 **`107-L3` para este estante: una ficha de concesión `GNU` que publique sólo bytes es inauditable.** Las
+`5` mutaciones medidas (`http→https` `+4 B`; ruta FSF `−2 B`; `CRLF` `+672 B`; marcadores del apéndice
+`−6`/`−26 B` **y palabras**; salto de línea final `±1 B`) producen **`7` tamaños distintos del mismo
+documento de `674` líneas**. ⇒ **Obligación 77: `(bytes, palabras, líneas)` y fijada sobre `§§0–17`.**
+Detalle y `diff`s en `repos/trending.md` `107-R1`–`107-R4`.
+
+⚠️ **Y una advertencia de método para quien herede este estante: `mozilla/openbadges-backpack` demuestra
+que `wc -c` sobre un fichero de licencia puede dar `88` y la licencia ser correcta y completa.** No
+descartes por tamaño; **abre el fichero** (`technology 62-L4`, cuarta confirmación).
