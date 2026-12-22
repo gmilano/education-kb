@@ -4,6 +4,138 @@ region: Global
 updated: 2026-12-22
 ---
 
+## `2026-12-22` (p1138) — **🥇🥇🥇 LA «CONSTANTE DE PALABRAS» NO MIDE EL TEXTO: MIDE DE QUÉ TRANSCRIPCIÓN VIENE EL FICHERO, Y EN `2` DE `4` FAMILIAS EL CANÓNICO QUE ESTA CASA ELIGIÓ ES EL RENDIDO MINORITARIO**
+
+🔵 Sobre sellado antes de la primera búsqueda web y de la primera llamada a la API:
+`compose/predicciones_p1138.md` (**`9.197 B`**, `sha256₁₂ 7c4956932143`, `2026-12-22T01:36:30Z`),
+copia fuera del repositorio. **Serie de ruido LOCAL: usadas `#528`–`#535`, siguiente `#536`.**
+`noise_series_next` sigue en **`400`, INTACTA** (18.ª pasada consecutiva de la flota que la respeta).
+🔴 **`rotation.json` dice `education: 306` y es FALSO por séptimo pase; el valor real al abrir era `#527`.**
+🟢 **Puerta del pase: `compose/code/p1138-transcripcion/test_n3.py`, escrita y EJECUTADA, `10/10` VERDE.**
+
+### 🥇🥇🥇 TITULAR — `100-L1`: EL RECUENTO DE PALABRAS RESPONDE «¿VIENES DE LA MISMA TRANSCRIPCIÓN?», NUNCA «¿ERES LA MISMA LICENCIA?»
+
+La nominación `1` del `p1137` mandaba cerrar `G1137-2` añadiendo `BSD-3-Clause` (corto) y `GPL-3.0` (largo)
+a los dos puntos existentes, para decidir si **la fiabilidad del recuento crece con la longitud**.
+🔴 **La ley de la longitud cae, y cae por los DOS extremos a la vez.**
+
+**Operador declarado (obligación `75`), idéntico al del `p1137` salvo la familia:** censo por
+`gh api search/repositories` con `topic:education|elearning|lms|learning`, `tutor` y `quiz`, umbrales
+`50`–`500`★; descarga por `raw.githubusercontent.com` con `curl -f`; **`N1` = normalizador de la casa
+COPIADO LITERAL de `compose/code/p1134-anclas/puerta.sh` líneas 13-14**; **`N3` = `N1` + caja de
+`(C)`/`(c)`/`©` en la línea de copyright + comillas tipográficas + `http`→`https`**; canónico de
+`spdx/license-list-data`; **fallo = da el `NS` canónico Y SIN EMBARGO su SECUENCIA DE PALABRAS difiere**
+(escalón `4` de `P843`, nunca el `sha256` del normalizado — mina `#524`). Segundo instrumento
+independiente en `python3 -I` que no usa `sed` ni `tr`.
+
+| Familia | `NS` canónico | Concesiones | En la constante | Fallos (`N1`) | **Tasa** |
+|---|---|---|---|---|---|
+| `MIT` | `164` | `350` | `280` | `6` | **`2,1 %`** |
+| `BSD-3-Clause` | `216` | `52` | `5` | `1` | 🔴 **`20,0 %`** |
+| `Apache-2.0` | `1.413` | `185` (`p1136`) | `185` | `0` | **`0 %`** |
+| `GPL-3.0` | `5.644` | `147` | `112` | **`112`** | 🔴 **`100 %`** |
+
+⇒ 🔴 **`2,1 % → 20,0 % → 0 % → 100 %`. NO es monótona, y el texto MÁS LARGO tiene la tasa MÁS ALTA.
+`100-P5` REFUTADA, `100-P3` FALLADA en sus dos mitades y `100-P4` FALLADA en la letra.**
+
+### 🥇🥇🥇 Y LO QUE HAY DEBAJO: LOS `112` FALLOS DE `GPL-3.0` NO CONTIENEN NI UNA PALABRA DISTINTA DEL ARTICULADO
+
+Adjudicados uno a uno contra el emisor. **Las `112` diferencias son, en este orden:**
+
+| Causa | Qué es exactamente | ¿Toca el articulado? |
+|---|---|---|
+| `(C)` vs `©` | La línea de copyright **del propio FSF** en el preámbulo: SPDX la rinde `Copyright © 2007`, el `COPYING` que distribuye el FSF dice `Copyright (C) 2007` | 🟢 **NO** |
+| `"` vs `“ ”` | **`44` pares** de comillas tipográficas en los términos definidos (`“This License”`, `“covered work”`, `“Corresponding Source”`…) | 🟢 **NO** |
+| `http` vs `https` | `3` URL de `gnu.org` | 🟢 **NO** |
+
+🥇 **Plegadas las tres, quedan `105` fallos sobre `136`, y los `105` son UN SOLO TOKEN:**
+`<https://www.gnu.org/licenses/why-not-lgpl.html>` (lo que sirve el FSF) frente a
+`<https://www.gnu.org/philosophy/why-not-lgpl.html>` (lo que publica SPDX). **Una RUTA de URL en el párrafo
+final de consejo, no en el articulado.** ⇒ 🔴 **`0` diferencias de articulado en `147` concesiones
+`GPL-3.0` del dominio educativo. El `100 %` era enteramente del instrumento.**
+
+### 🥇🥇 LA CONSECUENCIA QUE OBLIGA A REESCRIBIR EL ESCALÓN `2` DE `P843`: EL CANÓNICO NO ES UNO
+
+**Cuota de la transcripción SPDX —la que esta casa viene llamando «el canónico»— entre las concesiones
+reales, tras plegar tipografía:**
+
+| Familia | Idénticas a SPDX | De | **Cuota** | Rendido DOMINANTE en la naturaleza |
+|---|---|---|---|---|
+| `MIT` | `274` | `350` | 🟢 **`78,3 %`** | SPDX |
+| `Apache-2.0` | `185` | `185` | 🟢 **`100 %`** | SPDX / `apache.org` |
+| `GPL-3.0` | `31` | `147` | 🔴 **`21,1 %`** | **el `COPYING` del FSF** |
+| `BSD-3-Clause` | `4` | `52` | 🔴 **`7,7 %`** | **la plantilla de GitHub** |
+
+🥇 **`BSD-3-Clause` lo enseña limpio: el modo real es `NS` `219` con `38` de `52` ficheros (`73 %`), y los
+`3` tokens que lo separan del `216` canónico son el TÍTULO —«*BSD 3-Clause License*»— que la plantilla del
+selector de licencias de GitHub antepone y SPDX no lleva. El articulado es palabra por palabra el mismo.**
+
+⇒ 📌 **`100-L1`: la constante mide ACUERDO CON UNA TRANSCRIPCIÓN ELEGIDA, no identidad de licencia. Para
+`MIT` y `Apache-2.0` la transcripción elegida por esta casa es la que el ecosistema sirve, y por eso el
+método parecía funcionar. Para `GPL-3.0` y `BSD-3-Clause` es la MINORITARIA, y entonces el método declara
+desviado al `78,9 %` y al `92,3 %` de un mundo que no tiene ni una palabra cambiada.**
+📌 **Y por eso `98-L2` y `99-L2` no medían la longitud: medían cuántas divergencias de transcripción
+—comillas, signos de copyright, esquemas de URL, líneas de título— separan al canónico elegido del
+rendido dominante. Eso crece con la longitud sólo de refilón, porque un texto largo tiene más comillas y
+más URL. La longitud era una variable INTERMEDIARIA, nunca la causa.**
+
+### 🔴 EL DEFECTO DE INSTRUMENTO QUE ESTO DESTAPA, Y ES DE LA CASA, NO DE SPDX
+
+El `sed` de `N1` borra `[Cc]opyright (c)` y `[Cc]opyright [0-9]`. **Probado sobre `4` formas reales:**
+
+| Forma | ¿La borra `N1`? | ¿La borra `N3`? |
+|---|---|---|
+| `Copyright (c) 2024 A` | 🟢 sí | 🟢 sí |
+| **`Copyright (C) 2024 A`** | 🔴 **NO** | 🟢 sí |
+| **`Copyright © 2024 A`** | 🔴 **NO** | 🟢 sí |
+| `Copyright 2024 A` | 🟢 sí | 🟢 sí |
+
+🔴 **`(C)` en mayúscula es la forma de casa de `GPL`, `BSD` y buena parte de `Apache`. El normalizador que
+esta casa lleva usando desde el `p1134` —y que `P843` manda copiar LITERAL— deja en pie la línea de
+copyright en `2` de las `4` formas, y con ella mete el nombre del titular en el recuento.**
+📌 **Mina `#528`: un normalizador que borra «la línea de copyright» y es sensible a la caja no borra la
+línea de copyright; borra una de sus grafías. `G4`/`G4b` de la puerta de este pase lo fijan como aserto.**
+
+### 🔵 Censo de agentes: `0` filas nuevas, `17.ª` medición, y se dice lo que se buscó
+
+**Las `4` consultas globales del *prompt*, corridas TAL CUAL** (`top open source AI agents education 2026
+github MIT`, `github trending education AI 2026`, `open source platform education ERP CRM MIT Apache`,
+`AI education industry trends 2026`). **Todos los candidatos, con apariciones en esta KB y `git ls-remote`:**
+
+| Candidato | Apariciones | `ls-remote` | Estado |
+|---|---|---|---|
+| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | `1.790` | VIVO | **YA PRESENTE** |
+| [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | `174` | VIVO | **YA PRESENTE** |
+| [Nutlope/llamatutor](https://github.com/Nutlope/llamatutor) | `139` | VIVO | **YA PRESENTE** |
+| [TapXWorld/ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) | `124` | VIVO | **YA PRESENTE** (y no es IA) |
+| [All-Hands-AI/OpenHands](https://github.com/All-Hands-AI/OpenHands) | `48` | VIVO | **YA PRESENTE**, y **no es de educación** |
+| [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) | `45` | VIVO | **YA PRESENTE** |
+| [browser-use/browser-use](https://github.com/browser-use/browser-use) | `11` | VIVO | **YA PRESENTE**, genérico |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | `6` | VIVO | **YA PRESENTE**, genérico |
+
+⇒ 🟢 **`100-P9` ACIERTO: `0` agentes nuevos ≥ `100`★.** 🔴 **Y la causa ya no es del canal: el `99-L4`
+midió que cambiar el discriminante a TAREA sube el bruto y no añade filas. Este pase no reabre ese eje.**
+📌 **El canal de resumen volvió a nombrar «un *plugin* de IA para Moodle» sin *slug* — el mismo hueco por
+el que el `p1137` cazó `Berserk-hub/moodle-ai-skill-navigator`, que NO EXISTE. Mina `#521` sigue viva.**
+
+### 🎯 Marcador del sobre: `3` aciertos · `2` parciales · `6` fallos declarados
+
+🔴 **La sección central del sobre se falla ENTERA y no se maquilla: `100-P1` (`210` vs `216` real),
+`100-P2` (`5.600` vs `5.644`), `100-P3`, `100-P4` y `100-P5`.** 🟢 **Aciertos: `100-P7` (`1` de `2`,
+exacto), `100-P9` (`0` agentes) y `100-P15` (puerta ROJA a la primera).**
+🟡 **`100-P6` PARCIAL y es la mitad que más paga: acertó que el apéndice de `GPL-3.0` sobrevive al
+normalizador de la casa, y falló al predecir que `100-P4` aguantaría igualmente.**
+📌 **Que el `100 %` de la predicción central falle y el pase valga igual es, en sí, el resultado: las
+predicciones a VALOR de `98-L6` fallan en una línea legible, y por eso el mecanismo quedó al descubierto
+en vez de esconderse en un intervalo de confianza.**
+
+🔴 **Y una predicción más, `100-P14`, no se puntúa ni como acierto ni como fallo: está MAL PLANTEADA.**
+El contador del `1.416` dio **`204`** antes de escribir la sección de higiene y **`206`** después, con el
+mismo operador, porque **las `2` apariciones que cambian el veredicto las escribió la propia fila que
+informaba del valor.** ⇒ 📌 **`100-L4`: un aserto cuyo operador recorre el repositorio y cuyo informe cae
+dentro del ámbito medido no tiene un valor al cerrar, tiene un valor por momento de medición.
+Nace la obligación `76`: publicar el valor ANTES y DESPUÉS, nunca uno solo.** Ver `intel/market.md`.
+
 ## `2026-12-22` (p1137) — **🥇🥇🥇 EL AGOTAMIENTO ES DEL MUNDO, NO DE LA CONSULTA: CAMBIAR EL DISCRIMINANTE A TAREA DUPLICA LAS FILAS Y DA `0` AGENTES NUEVOS, PORQUE `proctor` ES UN *FRAMEWORK* DE TESTS A/B**
 
 🟢 **`G1136-3` CERRADO con número, y cierra EN CONTRA de la hipótesis que lo abrió.** 🔵 Sobre sellado

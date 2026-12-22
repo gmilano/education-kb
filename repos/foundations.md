@@ -6792,3 +6792,55 @@ plataforma que los ejecuta** — que es exactamente la frontera que `compose/pat
 🔵 **`moodlehq/moodleapp` igual: `Apache-2.0` canónico, frente al `GPL-3.0` del núcleo de Moodle.**
 📌 **En los dos casos la pieza PERIFÉRICA es más permisiva que el núcleo, y es la pieza que un encargo
 toca.**
+
+## Pase 100 (`p1138`, 2026-12-22) — 🥇🥇🥇 EL ESTANTE SE RE-MIDE CONTRA **DOS** EMISORES Y LOS `5` ANCLAS SOBREVIVEN EN SUSTANCIA, PERO NINGUNA DE LAS `4` FAMILIAS TIENE UN ÚNICO TEXTO CANÓNICO
+
+🔵 Sobre: `compose/predicciones_p1138.md` (`9.197 B`, `sha256₁₂ 7c4956932143`).
+🟢 Puerta: `compose/code/p1138-transcripcion/test_n3.py`, **escrita y EJECUTADA, `10/10` VERDE**.
+Datos crudos y *fixtures*: `compose/code/p1138-transcripcion/`.
+
+### 🥇 Las `4` constantes de esta casa, re-medidas hoy contra `spdx/license-list-data`
+
+| Familia | Bytes del canónico SPDX | `sha256₁₂` | `NS` (`N1`, normalizador de la casa) | ¿Coincide con lo que publica esta KB? |
+|---|---|---|---|---|
+| `MIT` | `1.078` | `b05785f9f18e` | **`164`** | 🟢 sí |
+| `BSD-3-Clause` | `1.460` | `5a93d5831e12` | **`216`** | 🆕 primera vez medida |
+| `Apache-2.0` | `10.280` | `074e6e32c86a` | **`1.413`** | 🟢 sí (y 🔴 **NO** `1.416`, ver errata en `agents/top.md`) |
+| `GPL-3.0-only` | `34.674` | `fb981668c18a` | **`5.644`** | 🆕 primera vez medida |
+
+🔴 **`100-P1` predijo `210` para `BSD-3-Clause` y son `216`. `100-P2` predijo `5.600` para `GPL-3.0` y son
+`5.644`. Los dos FALLOS, declarados, y ninguno se redondea a posteriori.**
+
+### 🥇🥇 El ancla `Apache-2.0` del estante tiene DOS emisores válidos, no uno
+
+`https://www.apache.org/licenses/LICENSE-2.0.txt` (`11.358 B`, `cfc7749b96f6`) y el `text/Apache-2.0.txt`
+de SPDX (`10.280 B`, `074e6e32c86a`) **difieren desde el byte `1` y tienen `0` diferencias de secuencia de
+palabras bajo el normalizador de la casa.** 🟢 **Aserto `G2`/`G2b` de la puerta de este pase.**
+⇒ **El estante gana un segundo emisor citable y `P843` pierde la pretensión de tener «el» emisor.**
+Ver `100-L2` en `repos/trending.md`.
+
+### 🔴 Los `5` anclas de este estante, re-adjudicados con `clone` (no con escalera de sondas)
+
+**`3` de `5` son `sha256₁₂ cfc7749b96f6` exacto.** Los otros `2` —`contentauth/c2pa-rs` (`LICENSE-APACHE`,
+`11.335 B`) y `EsupPortail/esup-siscol` (`LICENCE`, `11.359 B`)— **no casan ningún emisor por `sha256` y
+pasan el escalón `4` con `0` diferencias contra los dos.** Tabla completa en `repos/trending.md`.
+🥇 **Hallazgo que corrige la ficha del estante: `contentauth/c2pa-rs` es DOBLE LICENCIA
+(`LICENSE-APACHE` + `LICENSE-MIT`, `NS` `1.413` y `164`), y esta KB lo publicaba como `Apache-2.0` a
+secas. Una `spdx_id` única no puede representar una concesión doble.**
+
+### 🔵 Lo que el estante NO gana este pase, y por qué se dice
+
+🔴 **`0` repositorios FUNDACIONALES nuevos.** El censo de `BSD-3-Clause` (`52` concesiones) y el de
+`GPL-3.0` (`147`) se levantaron **para medir el instrumento, no para fichar repos**: son poblaciones
+elegidas por LICENCIA, no por calidad ni por encaje de estudio, y publicarlas como «fundacionales» sería
+confundir una muestra con una recomendación. 🟢 **Los censos completos quedan en
+`compose/code/p1138-transcripcion/fixtures/censo_{mit,bsd3,gpl3}.tsv` con *slug*, ★, fichero servido y
+`NS`, para que el pase `101` no tenga que volver a descargarlos.**
+
+### 🔴 `G1138-7` que se abre aquí: el umbral de `100`★ nunca se validó contra el estante
+
+Los `3` censos de este pase usaron umbrales de `50`–`500`★ según el discriminante, **heredados del `p1137`
+sin que ningún pase haya medido qué deja fuera.** `OCA/vertical-education` (`45`★, `AGPL-3.0`) es un
+organismo real —la Odoo Community Association— y cae por debajo. **Remedio: contar cuántas de las filas
+que este estante YA publica superarían hoy su propio umbral. Coste: cero, los ★ están en los `.tsv`.**
+

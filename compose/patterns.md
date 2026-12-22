@@ -13492,3 +13492,81 @@ ciego no son las ramas sino la caja y la ortografía. Un `clone --depth 1` segui
 le pregunta al árbol— y cuesta menos que `65` peticiones.** 🔴 **Corolario contable: antes de declarar
 «sin licencia comprobada», hay que separar los MUERTOS, porque mezclarlos infla el hueco y hace pensar que
 falta instrumento cuando falta repositorio.**
+
+## `P845` — Puerta de IDENTIDAD de licencia que separa TRANSCRIPCIÓN de TEXTO (sustituye el escalón `2` de `P843`)
+
+**Problema que resuelve:** `P843` cablea UN emisor por familia y compara `sha256` del fichero crudo. El
+`p1138` midió que eso responde «¿vienes de ESTE rendido?» y no «¿eres esta licencia?»: sobre `147`
+concesiones `GPL-3.0` del dominio educativo produjo **`112` fallos de los que `0` tocan el articulado**.
+
+**Piezas, todas verificadas en este pase (`compose/code/p1138-transcripcion/`):**
+- **Conjunto** de emisores de `Apache-2.0`, no emisor único: `apache.org/licenses/LICENSE-2.0.txt`
+  (`11.358 B`, `cfc7749b96f6`) **y** `spdx/license-list-data` `text/Apache-2.0.txt` (`10.280 B`,
+  `074e6e32c86a`). **Difieren desde el byte `1`; `0` diferencias de secuencia de palabras.**
+- Emisores de `MIT` (`1.078 B`, `b05785f9f18e`, NS `164`), `BSD-3-Clause` (`1.460 B`, `5a93d5831e12`,
+  NS `216`) y `GPL-3.0-only` (`34.674 B`, `fb981668c18a`, NS `5.644`), todos de SPDX.
+  🔴 **`opensource.org` NO es alcanzable desde este entorno** (`403 connect_rejected`): el emisor es SPDX
+  y se declara.
+- **Normalizador `N3`** (`compose/code/p1138-transcripcion/n3.py`), que es el de la casa MÁS:
+  caja de `(C)`/`(c)`/`©` en la línea de copyright, comillas tipográficas `“ ” ‘ ’` plegadas a ASCII y
+  `http://`→`https://`.
+
+**Cableado, cinco escalones; los `3` primeros son los de `P843` y los `2` últimos son lo nuevo:**
+
+| # | Escalón | Qué decide | Coste |
+|---|---|---|---|
+| 1 | `git clone --depth 1` + `ls` de la raíz | si hay fichero y **CÓMO SE LLAMA** | 1 clon |
+| 2 | `sha256` crudo contra **CADA emisor del conjunto** | idéntico a alguno ⇒ FIN | 0 |
+| 3 | `NS` contra la constante de la familia | si está **TRUNCADO** | 0 |
+| 4 | 🆕 `diff` de secuencia de palabras **bajo `N3`** | **diferencias de TEXTO**, ya sin tipografía | 0 |
+| 5 | 🆕 `diff` bajo `N1` menos `diff` bajo `N3` | **cuánto del hallazgo era TRANSCRIPCIÓN** | 0 |
+
+🥇 **El escalón `5` es el que esta casa no tenía y el que evita el ridículo: sin él, `GPL-3.0` sale con
+`100 %` de desviación y la conclusión que se publica es falsa.** 📌 **Clasificar por gravedad exige
+primero restar la tipografía; si no, la gravedad que se mide es la del tipógrafo.**
+
+🔴 **Controles obligatorios (los tres defectos de normalizador de los pases `97`–`100` fallaron todos hacia
+«HAY HALLAZGO»):** positivo (emisor contra sí mismo ⇒ `0`), negativo (`Apache-2.0` contra el canónico `MIT`
+⇒ NO casa), **control de la línea de copyright sobre las `4` grafías** (`(c)`, `(C)`, `©`, desnuda) y
+**comparar SECUENCIA DE PALABRAS, nunca el `sha256` del texto normalizado** (mina `#524`).
+🟢 **Los cinco están como asertos `G1`–`G5` en `compose/code/p1138-transcripcion/test_n3.py`, `10/10`.**
+
+## `P846` — Qué rendido de cada licencia hay que cablear como «canónico», medido y no supuesto
+
+**Problema que resuelve:** elegir SPDX como canónico por defecto hace que el método declare desviada a la
+mayoría del mundo en la mitad de las familias. **Cuota de la transcripción SPDX entre concesiones reales
+del dominio educativo, tras plegar tipografía:**
+
+| Familia | Idénticas a SPDX | De | Cuota | **Rendido que hay que cablear** |
+|---|---|---|---|---|
+| `Apache-2.0` | `185` | `185` | `100 %` | 🟢 SPDX o `apache.org`, indistinto |
+| `MIT` | `274` | `350` | `78,3 %` | 🟢 SPDX |
+| `GPL-3.0` | `31` | `147` | 🔴 `21,1 %` | 🔴 **el `COPYING` que distribuye el FSF** |
+| `BSD-3-Clause` | `4` | `52` | 🔴 `7,7 %` | 🔴 **la plantilla del selector de GitHub** (`NS` `219`: el canónico `216` más el título «*BSD 3-Clause License*») |
+
+⇒ **La regla: antes de cablear un canónico, cuenta la moda del `NS` en una muestra de `≥ 30` concesiones de
+esa familia. Si la moda no es el canónico que ibas a cablear, cablea los dos y usa el escalón `2` contra el
+conjunto.** **Coste: una pasada de `wc` sobre ficheros que ya tienes.**
+
+## `Pattern 76` — Las tres cosas que un «control de identidad de licencia» puede estar midiendo, y cómo saber cuál
+
+Generalización de `100-L1` y `100-L2`, sobre `549` concesiones de `4` familias.
+
+| Lo que crees que mides | Lo que mides de verdad | Instrumento que los separa |
+|---|---|---|
+| «¿Es esta licencia?» | «¿Viene de ESTA transcripción?» | Escalón `5` de `P845`: `diff` bajo `N1` menos `diff` bajo `N3` |
+| «¿Es idéntico al emisor?» | «¿Es idéntico a UNO de los emisores, el que cableé?» | `sha256` contra el **conjunto**, no contra un elemento |
+| «¿El texto está íntegro?» | «¿El recuento cuadra?» — que colisiona y que un apéndice personalizado descuadra | Secuencia de palabras, nunca el recuento solo |
+
+**Y las cuatro divergencias de transcripción que, medidas, explican el `100 %` de los falsos hallazgos de
+este pase:** comillas tipográficas (`44` pares en `GPL-3.0`), el signo de copyright (`©` vs `(C)`), el
+esquema de URL (`http` vs `https`, `3` URL) y la **línea de título** que las plantillas de forja anteponen
+(`3` palabras en `BSD-3-Clause`).
+
+⇒ 📌 **Regla del patrón: una prueba de identidad de texto jurídico sin un paso de plegado tipográfico
+declarado NO es una prueba de identidad; es una prueba de procedencia, y confundirlas produce informes que
+acusan de desviación a ficheros que no tienen ni una palabra cambiada.**
+🔴 **Corolario contable, que es el que cuesta dinero en un compromiso: antes de llevar a un cliente una
+lista de «licencias desviadas», resta la tipografía. En esta KB, hacerlo convirtió `112` desviaciones en
+`0`.**
+

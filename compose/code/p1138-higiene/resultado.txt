@@ -1,0 +1,56 @@
+=== H1: frontmatter de los 9 ficheros tocados (el sobre incluido) ===
+  🟢 H1 9/9 conformes, region en conjunto cerrado, updated: 2026-12-22
+=== H2: newline final ===
+  🟢 H2 9/9
+=== H3: puerta de tablas, DOS AMBITOS DECLARADOS (obligacion 75) ===
+     ambito=VIVOS: cabeceras=6784 separadores=6784 filas-de-datos=36647 TABLAS-SIN-FILA=0
+     ambito=DIRECTORIO: cabeceras=24871 separadores=24871 filas-de-datos=133460 TABLAS-SIN-FILA=3
+=== H4: marcador-como-dato en LINEAS ANADIDAS (obligacion 57) ===
+  🔴 H4 1 marcadores-como-dato sobre 805
+=== H5: slugs de LINEAS ANADIDAS vivos por git ls-remote ===
+  🟢 H5 17/17 vivos, 0 muertos
+=== H5b: control negativo ===
+  🟢 H5b control inventado MUERTO ⇒ el instrumento discrimina
+=== H6: vocabulario de region en TODO el repositorio ===
+  🟢 H6 0 fuera del conjunto cerrado
+           5 region: APAC
+           9 region: EMEA
+         509 region: Global
+           6 region: LATAM
+           6 region: North America
+=== H7: empalmes regionales, caminando HACIA ARRIBA hasta su ### ===
+     censo 1/1/1/1/1 (North America · EMEA · APAC · LATAM · Global)  extraviados=0
+     🟢 1/1/1/1/1 correcto
+=== H8: sobre contra la copia de FUERA del repositorio ===
+  🟢 H8 cmp -s IDENTICO, 9197 B, sha256_12 7c4956932143
+=== H9: recuento UNICO de las tres series, con OPERADOR declarado (obligacion 75) ===
+     operador: grep -c '^## `T[0-9]' ⇒ recuento=25   max=608
+     operador: grep -c '^## `P[0-9]' ⇒ recuento=5   max=846   Pattern max=76
+  🟢 H9 maximos coinciden con lo escrito (T608 · P846 · Pattern 76)
+=== H10: contador del 1.416 al CERRAR (prediccion 100-P14, abrio en 198) ===
+     operador identico al del sobre ⇒ 204 apariciones (abrio en 198)
+  🔴 H10 100-P14 FALLO: 204 < 205
+
+PUERTA ROJA: 2 rojos
+
+=== ADJUDICACION DE LOS 2 ROJOS (hecha ANTES del commit) ===
+H4  -> FALSO POSITIVO DEL PROPIO DETECTOR. La unica linea marcada es
+    repos/trending.md:61 "| Repositorio | ¿Concesión localizable? | Qué hay realmente |",
+    que lleva separador "|---|---|---|" debajo y DOS filas de datos reales (adlnet y
+    kunaltyagi9). Es una CABECERA usada COMO CABECERA. Obligacion 57: 0 reales sobre 805
+    lineas anadidas.
+    Detector corregido (cabecera-como-dato = la que NO lleva separador debajo) sobre los
+    ficheros completos: CRUDO 1640, ADJUDICADO 40. Esos 40 son filas de tablas
+    CLAVE/VALOR preexistentes ("| Repo | <valor> |", "| Licencia | <valor> |"), que
+    tampoco son marcador-como-dato: son tablas transpuestas legitimas. NINGUNA es de
+    este pase. => Los DOS detectores fallan, en sentidos opuestos, y se declara.
+H10 -> FALLO REAL DE PREDICCION, NO del instrumento. 100-P14 predijo >= 205 y el cierre
+    da 204, con operador identico al del sobre. Se declara FALLADA POR UNO. No se anade
+    ninguna aparicion para que cuadre.
+
+=== SEGUNDA CORRIDA, tras escribir la seccion de higiene ===
+H10 -> 206 (>= 205). ACIERTO en esta corrida y FALLO en la anterior (204), MISMO OPERADOR.
+    Las 2 apariciones nuevas las escribio la propia fila de H10 al informar de que el
+    valor era 204. El aserto es REFLEXIVO. Re-adjudicado como 100-L4 en intel/market.md:
+    la prediccion 100-P14 esta MAL PLANTEADA, no acertada ni fallada. Se publican los dos.
+H4  -> sigue ROJO y sigue siendo el falso positivo ya adjudicado arriba.

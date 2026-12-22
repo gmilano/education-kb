@@ -12234,3 +12234,106 @@ son **`Apache-2.0` canónico byte a byte**; `Moodle` es `GPL-3.0` pero `moodlehq
 —no existe a escala de ancla— sino «trabajar en la periferia y cruzar el núcleo por un límite de
 servicio».** 🔵 **Es la misma frontera que `P497` dibujaba por prudencia, ahora sostenida por `sha256` y
 no por argumento.**
+
+## `T600` — NA estrena capa FEDERAL, y sigue sin ser el nivel que obliga
+
+Órdenes ejecutivas de 2025 a principios de 2026 crearon un marco nacional de IA en educación y un grupo de
+trabajo de IA para K-12 (`ecs.org`), y en **marzo de 2026** la Casa Blanca publicó un marco nacional de
+política de IA con la formación y la educación en el centro. 🔴 **Pero el Departamento de Educación ha dado
+a los distritos muy poca guía sobre COMPRA**, y el nivel que obliga sigue siendo el **ESTADO**.
+⚠️ Canal de resumen sobre agregadores de política; no primaria. **Región: North America.**
+
+## `T601` — 🥇 Por fin hay MAPA DE ACTORES en NA, y no sale de un informe de mercado sino de órdenes de compra
+
+`G1137-3` llevaba pases pidiendo proveedores en vez de instituciones. **Con discriminante de PRODUCTO, los
+hay, y con cifras de adquisición:** un análisis de órdenes de compra de distritos (FY2020→FY2026) cuenta el
+paso de **`5` a `281` distritos compradores en tres años**, sólo herramientas «IA-nativas»:
+
+| Proveedor | Distritos (FY2026) | Gasto (FY2026) |
+|---|---|---|
+| **MagicSchool AI** | `139` | ≈ `2,58 M$` |
+| **Brisk Teaching** | `67` | ≈ `1,32 M$` |
+| **Khanmigo** (Khan Academy) | `19` | ≈ `0,4 M$` |
+
+⚠️ 🔴 **Reserva FUERTE y declarada: es el análisis de UN actor sobre órdenes de compra, no un censo
+independiente, y cuenta distritos, no licencias ni alumnos.** 🟢 **Aun así es la primera cifra de ACTOR, y
+no de institución, que esta KB consigue en NA en `100` pases.** Añádase un presupuesto estatal de Carolina
+del Norte que proponía `2,5 M$` para Khanmigo y `2,5 M$` para MagicSchool — **propuesta, no ley**.
+📌 **`100-P10` predijo `≥ 3` proveedores nombrados y `0` con cuota de mercado citable: ACIERTO en las dos
+mitades — hay `3` nombrados con gasto, y cuota de mercado NO hay.** **Región: North America.**
+
+## `T602` — El gasto de NA corre muy por delante de la evidencia, y eso lo dicen los compradores
+
+Los distritos «gastan miles de millones en IA y no aciertan a saber qué merece la pena comprar». Susanna
+Loeb (Stanford): *«No tenemos investigación sólida que demuestre que la tutoría con IA pueda funcionar en
+EE. UU. a escala.»* Su trabajo encontró que con herramientas tipo Khanmigo **casi todos los alumnos la
+usaron al menos una vez y la implicación fue «delgada»** — el mismo patrón que la brecha `98,5 %` de alta
+contra `28 %` de uso real que esta KB ya publica. ⇒ 🎯 **El argumento de descubrimiento no es «usad IA»:
+es que el caso de negocio construido sobre altas está inflado.** ⚠️ Canal de prensa especializada.
+**Región: North America.**
+
+## `T603` — EMEA: TERCER pase consecutivo en que lo que CRECE es VOLUNTARIO
+
+- **Eurydice / Comisión Europea** publicó *Digital education at school in Europe 2026*.
+- **AILit**, marco de alfabetización en IA **UE–OCDE**: `4` dominios y `19` competencias para primaria y
+  secundaria. 🔴 **Es un MARCO, no un mandato**; la adopción queda en manos de cada Estado miembro.
+- **Consejo de Europa**: comité de expertos lanzado y trabajo de gobernanza presentado en **Bett UK 2026**;
+  sigue desarrollando una brújula de IA y educación y un **posible instrumento JURÍDICO**.
+- El **AI Act** está debajo de todo y las escuelas empiezan a ajustarse a él, pero el fichero de obligación
+  concreta no llega: lo que se les pide es auditar y garantizar un uso seguro, justo y transparente.
+
+⇒ 📌 **`100-P11` ACIERTO.** **La norma vinculante europea específica de IA en educación sigue sin existir;
+lo que existe es un instrumento EN TRABAJO y marcos voluntarios que se multiplican.** **Región: EMEA.**
+
+## `T604` — EMEA no es una jurisdicción: dentro de la región el rango va de «por encima de la media» a «sin norma»
+
+Lituania aparece con uso de IA en aula **por encima de la media europea**; España, **sin regulación
+nacional específica** del uso de IA en el aula. ⇒ 🎯 **Vender «cumplimiento del AI Act» como producto
+único en EMEA es un error de encuadre: el comprador no compra la norma europea, compra la distancia entre
+su ministerio y esa norma, y esa distancia es distinta en cada país.** ⚠️ Análisis de prensa nacional.
+**Región: EMEA.**
+
+## `T605` — APAC compra por MINISTERIO, y este pase lo confirma por el lado de la oferta
+
+APAC concentra **más del `45 %`** de la cuota global de EdTech, y los proveedores que venden a ministerios
+e instituciones **rinden mejor que los que venden a aprendices individuales**. Asia Oriental domina y
+China es la mayor bolsa de ingresos por país; India es el crecimiento esperado. Un informe cuenta
+**más de `3.000` actores** y perfila sólo los `10` primeros. **Actividad institucional medida:** Cambridge
+English reunió a **más de `200` altos cargos**, ministerios incluidos, en una cumbre APAC (mayo 2026); la
+Academia Global de Política EdTech del Banco Mundial sobre IA se celebra en **Seúl**, finales de 2026.
+🔴 **Instrumentos VINCULANTES nuevos específicos de APAC: `0` en este barrido** (las `25` prohibiciones de
+IA generativa para escuelas de febrero de 2026 son de los **Emiratos**, que esta KB clasifica en EMEA, y
+el estándar escolar de enero de 2026 es del **Reino Unido**). ⇒ 📌 **`100-P13` ACIERTO.**
+⚠️ Informes de mercado y notas de prensa. **Región: APAC.**
+
+## `T606` — 🥇 La restricción de APAC que sí está medida no es jurídica ni presupuestaria: es de INFRAESTRUCTURA
+
+Encuesta de universidades asiáticas: **sólo el `44 %` tiene acceso a 5G** y la adopción de tutor virtual se
+queda en el **`30 %`**. ⇒ 🎯 **En APAC el cuello de botella del despliegue se mide antes en la red que en
+el modelo, y eso cambia la arquitectura que se propone: inferencia local o asíncrona, no dependencia de
+sesión continua.** ⚠️ Encuesta de un medio sectorial. **Región: APAC.**
+
+## `T607` — LATAM: la brecha NO es de adopción, es de GOBIERNO, y los dos números siguen apuntando ahí
+
+| Hecho | Valor | Reserva |
+|---|---|---|
+| Estudiantes de educación superior LATAM que usan IA con regularidad | **`92 %`**; **`67 %`** al menos semanalmente | ⚠️ encuesta de evento, 2026 |
+| Universidades con política de uso de IA publicada | **≈ `30 %`** | 🔴 **afirmación de ponente, NO estadística verificada** |
+| Instituciones encuestadas / países | `200` instituciones en `19` países (ago–oct 2025) | ⚠️ UNESCO IESALC + UNU-IAS |
+| Iniciativas de aula mapeadas | **`193`** (BID, foto de 2026) | ⚠️ convocatoria, sesgada a quien se presenta |
+
+🔴 **Y la contraparte que impide venderlo como región homogénea:** un informe OEI/ProFuturo describe la
+adopción en los SISTEMAS educativos latinoamericanos como **«muy limitada», salvo contadas excepciones**.
+⇒ 📌 **Uso individual altísimo y adopción institucional muy baja no se contradicen: son los dos lados de
+la misma brecha de gobierno, y es exactamente el hueco que un estudio puede cerrar.** El ILIA 2025 de
+CEPAL/CENIA trae una subdimensión de REGULACIÓN con la que medirlo por país. **Región: LATAM.**
+
+## `T608` — La restricción que las CUATRO regiones comparten no es tecnológica
+
+BCG (abril 2026), sobre EMEA y APAC a la vez: **el mayor condicionante no es la tecnología, sino la falta
+de alineamiento institucional entre ministerios y organismos educativos.** ⇒ 🎯 **Coincide con el `T607` de
+LATAM y con el `G1137-3` de NA, donde el gasto corre y el criterio de compra no existe.** 📌 **Cuatro
+regiones, cuatro mecanismos distintos (estado que obliga, marco voluntario, ministerio que compra, uso sin
+política) y un mismo cuello de botella: nadie tiene el criterio de decisión escrito.** ⚠️ Consultora.
+**Región: Global.**
+

@@ -1,0 +1,26 @@
+{
+  "pase": 100, "id": "p1138", "fecha": "2026-12-22",
+  "normalizadores": {
+    "N1": "casa, literal de compose/code/p1134-anclas/puerta.sh:13-14",
+    "N3": "N1 + caja de (C)/(c)/(c) en la linea de copyright + comillas tipograficas + http->https"
+  },
+  "constantes_canonicas_spdx": { "MIT": 164, "BSD-3-Clause": 216, "Apache-2.0": 1413, "GPL-3.0-only": 5644 },
+  "censos": {
+    "MIT":          { "slugs": 356, "concesiones": 350, "no_obtenidas": 6, "en_constante_N1": 280, "fallos_N1": 6,   "en_constante_N3": 281, "fallos_N3": 7,   "identicos_spdx": 274, "cuota_spdx_pct": 78.3 },
+    "BSD-3-Clause": { "slugs": 55,  "concesiones": 52,  "no_obtenidas": 3, "en_constante_N1": 5,   "fallos_N1": 1,   "en_constante_N3": 5,   "fallos_N3": 1,   "identicos_spdx": 4,   "cuota_spdx_pct": 7.7,  "moda_NS": 219, "moda_n": 38 },
+    "GPL-3.0-only": { "slugs": 148, "concesiones": 147, "no_obtenidas": 1, "en_constante_N1": 112, "fallos_N1": 112, "en_constante_N3": 136, "fallos_N3": 105, "identicos_spdx": 31,  "cuota_spdx_pct": 21.1 }
+  },
+  "apache_dos_emisores": { "apache_org": "cfc7749b96f6", "spdx": "074e6e32c86a", "bytes": [11358, 10280], "NS": [1413, 1413], "diff_secuencia_palabras": 0 },
+  "g1137_6_anclas": {
+    "openedx/XBlock":          { "fichero": "LICENSE.TXT",    "sha256_12": "cfc7749b96f6", "escalon2": "=A", "NS": 1413 },
+    "openedx/xblock-sdk":      { "fichero": "LICENSE.TXT",    "sha256_12": "cfc7749b96f6", "escalon2": "=A", "NS": 1413 },
+    "moodlehq/moodleapp":      { "fichero": "COPYING.txt",    "sha256_12": "cfc7749b96f6", "escalon2": "=A", "NS": 1413 },
+    "contentauth/c2pa-rs":     { "fichero": "LICENSE-APACHE + LICENSE-MIT", "sha256_12": "86bdd5dafab7", "escalon2": "NO", "NS": 1413, "nota": "doble licencia" },
+    "EsupPortail/esup-siscol": { "fichero": "LICENCE",        "sha256_12": "0853f9c9bc54", "escalon2": "NO", "NS": 1413, "escalon4_contra_A": 0, "escalon4_contra_B": 0 }
+  },
+  "g1137_4": {
+    "adlnet/SCORM-to-xAPI-Wrapper": { "concesion": "Apache-2.0 en cabeceras + Creative Commons en README", "conflicto": true },
+    "kunaltyagi9/University-Management-System": { "concesion": null, "nota": "los unicos aciertos de grep -ri son JPEG binarios" }
+  },
+  "acciones_hacia_fuera": 0
+}

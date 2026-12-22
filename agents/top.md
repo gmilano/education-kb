@@ -7075,3 +7075,51 @@ separado (`9.706` separadores en ficheros vivos, `25.104` en el directorio enter
 obligación `75` exige y lo que el `p1136` debió hacer.**
 🔴 **Y el defecto REAL del pase —el censo MIT con `142` fallos falsos por comparar plegado de líneas— no lo
 cazó ningún aserto. Lo cazó que el número fuera demasiado redondo.** **Cuarta vez consecutiva.**
+
+## Pase 100 (`p1138`, 2026-12-22) — 🥇🥇🥇 EL CENSO DE AGENTES CIERRA EN `0` POR DECIMOSÉPTIMA VEZ, Y EL PASE GASTA SU PRESUPUESTO EN LO QUE SÍ SE MOVÍA: LA PRUEBA DE IDENTIDAD DE LICENCIA, QUE RESULTÓ MEDIR OTRA COSA
+
+🔵 Sobre sellado antes de la primera búsqueda web y de la primera llamada a la API:
+`compose/predicciones_p1138.md` (**`9.197 B`**, `sha256₁₂ 7c4956932143`, `2026-12-22T01:36:30Z`),
+copia fuera del repositorio, **re-verificada `cmp -s` al cerrar**.
+**Serie de ruido LOCAL: usadas `#528`–`#535`, siguiente `#536`.** `noise_series_next` = **`400`, INTACTA**.
+
+### 🔴 ERRATA EXIGIBLE — `G1137-1` PAGADA CON UNA LÍNEA, COMO MANDABA LA NOMINACIÓN `2`
+
+🔴 **Donde este repositorio publique `1.416` como recuento normalizado de `Apache-2.0`, el dato es FALSO.**
+**El valor correcto bajo el normalizador de la casa es `1.413`**, y la supuesta «colisión» que `97-L1`
+construyó sobre él **nunca existió**: véase `99-L1` en `agents/top.md` (pase `99`, `p1137`).
+🟢 **No se reescriben los ficheros *append-only* ni los sobres sellados: hacerlo destruiría la historia que
+existen para conservar e invalidaría *hashes* publicados.** Esta nota es el remedio, y es deliberadamente
+una línea. ⚠️ **Contador al abrir este pase: `198` apariciones** (operador
+`grep -rnoE '1[.,]416' --include='*.md' --include='*.sh' --include='*.py' .`), frente a las `179` que
+cifró el `p1137`. 📌 **Ni el tamaño del defecto estaba bien medido, y pagar la errata lo AGRANDA bajo su
+propio contador — eso es lo que `100-P14` pre-registró.**
+
+### 🔵 Censo de agentes: `0` filas nuevas sobre `100`★, `17.ª` medición consecutiva
+
+**Las `4` consultas globales del *prompt* se corrieron TAL CUAL**, declarando de antemano que el `p1137`
+las dejó SATURADAS. **Candidatos devueltos, con apariciones en esta KB y `git ls-remote`** — la tabla
+completa, con los genéricos y los no-educativos incluidos, está en `agents/trending.md` (`p1138`).
+**Resumen: `8` candidatos, `8` ya presentes, `0` nuevos, `8/8` vivos por `ls-remote`.**
+
+🔴 **Lo que este pase NO hizo y se dice en vez de callarlo: no reabrió el eje TAREA (`99-L4`, `0` netos de
+`21`) ni el eje `topic:` + fecha de *push* (`0` netos de `30`). Están medidos y la nominación `6` del
+`p1137` los marcaba como NO VÍRGENES. Repetirlos habría consumido el presupuesto que se gastó en
+`G1137-2`, `G1137-4` y `G1137-6`, que sí estaban abiertos.**
+
+📌 **Mina `#521` sigue viva: el canal de resumen volvió a describir «un *plugin* de IA para Moodle con
+tutoría, cuestionarios, mapas mentales y RAG» sin *slug* verificable — la misma descripción con la que el
+`p1137` cazó `Berserk-hub/moodle-ai-skill-navigator`, que NO EXISTE. Una descripción no es evidencia de
+existencia; `git ls-remote` sí.**
+
+### 🥇 Lo que el pase sí movió, con número y operador
+
+| Deuda | Estado al cerrar | Dónde está el detalle |
+|---|---|---|
+| `G1137-2` (¿la fiabilidad crece con la longitud?) | 🟢 **CERRADA — ley REFUTADA y sustituida por `100-L1`** | `agents/trending.md` |
+| `G1137-3` (mapa de ACTORES de NA) | 🟢 **PAGADA con `3` proveedores nombrados y cifras de compra** | `intel/market.md` → `### North America` |
+| `G1137-4` (`2` concesiones sin fichero en la raíz) | 🟢 **CERRADA con veredicto: `1` sí, `1` no** | `repos/trending.md` |
+| `G1137-6` (`P843` sobre las concesiones propias) | 🟢 **PAGADA: `3` de `5` en el escalón `2`** | `repos/trending.md` |
+| `G1137-1` (el `1.416`) | 🟢 **PAGADA con la errata de arriba** | esta sección |
+| `G1137-5` (`opensource.org`) | 🔴 **NO pagable: límite de entorno, se declara y no se promete** | `intel/market.md` |
+

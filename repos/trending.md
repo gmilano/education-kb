@@ -4,6 +4,84 @@ region: Global
 updated: 2026-12-22
 ---
 
+## `2026-12-22` (p1138) — **🥇🥇🥇 `Apache-2.0` TIENE DOS EMISORES CANÓNICOS QUE DIFIEREN EN `1.078` BYTES Y NO EN UNA SOLA PALABRA: EL ESCALÓN `2` DE `P843` ESTÁ MAL ESPECIFICADO Y ESTE PASE LO PAGA EN SUS PROPIOS ANCLAS**
+
+🟢 **`G1137-2` CERRADO con número** (ver `agents/trending.md` `100-L1`). 🟢 **Nominaciones `3` y `4` del
+`p1137` pagadas, las dos.** 🔴 **Y la `4` destapa que el escalón `2` nombra UN emisor por familia cuando
+hay DOS, con lo que una concesión idéntica al canónico puede FALLAR el escalón contra el otro.**
+
+### 🥇🥇🥇 TITULAR — `100-L2`: «IDÉNTICO AL EMISOR» NO ESTÁ DEFINIDO MIENTRAS NO SE DIGA A CUÁL
+
+| Emisor de `Apache-2.0` | Bytes | `sha256₁₂` | `NS` bajo `N1` |
+|---|---|---|---|
+| `https://www.apache.org/licenses/LICENSE-2.0.txt` | `11.358` | **`cfc7749b96f6`** | `1.413` |
+| `spdx/license-list-data` `text/Apache-2.0.txt` | `10.280` | **`074e6e32c86a`** | `1.413` |
+
+🔴 **`cmp` dice que difieren en el byte `1`. `diff` de SECUENCIA DE PALABRAS dice `0` diferencias.**
+⇒ 🥇 **Los dos son el canónico. El escalón `2` de `P843` —`sha256` del fichero crudo contra «el emisor»—
+da veredictos OPUESTOS según cuál de los dos se cablee, y `P843` cablea sólo `cfc7749b96f6`.**
+📌 **`100-L2`: un control de identidad por `sha256` necesita el CONJUNTO de emisores reconocidos, no un
+emisor. Un `sha256` contra un emisor arbitrario de ese conjunto responde «¿vienes de ESTE?», que no es la
+pregunta. Extiende `100-L1` del rendido dominante al conjunto de rendidos VÁLIDOS.**
+
+### 🥇🥇 `G1137-6` PAGADO — Y LA PUERTA DE ESTA CASA, CORRIDA SOBRE LAS CONCESIONES DE ESTA CASA, SACA `3` DE `5`
+
+**Ámbito acotado y declarado en el sobre:** los `5` anclas `Apache-2.0` que el `p1137` publica como
+«*la clase de dato más fuerte de esta KB*». **Instrumento: `git clone --depth 1` + `ls` de la raíz
+(escalón `1` de `P843`), luego escalones `2` y `4`.**
+
+| Ancla | Fichero en la raíz | Bytes | `sha256₁₂` | Escalón `2` | `NS` |
+|---|---|---|---|---|---|
+| [openedx/XBlock](https://github.com/openedx/XBlock) | `LICENSE.TXT` | `11.358` | `cfc7749b96f6` | 🟢 **`=A`** | `1.413` |
+| [openedx/xblock-sdk](https://github.com/openedx/xblock-sdk) | `LICENSE.TXT` | `11.358` | `cfc7749b96f6` | 🟢 **`=A`** | `1.413` |
+| [moodlehq/moodleapp](https://github.com/moodlehq/moodleapp) | `COPYING.txt` | `11.358` | `cfc7749b96f6` | 🟢 **`=A`** | `1.413` |
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | `LICENSE-APACHE` **+** `LICENSE-MIT` | `11.335` / `1.083` | `86bdd5dafab7` / `89375a50de90` | 🔴 **NO** | `1.413` / `164` |
+| [EsupPortail/esup-siscol](https://github.com/EsupPortail/esup-siscol) | `LICENCE` (grafía británica) | `11.359` | `0853f9c9bc54` | 🔴 **NO** | `1.413` |
+
+⇒ 🔴 **`100-P8` predijo `5` de `5` en el escalón `2`; salen `3`. FALLO declarado.**
+🟢 **Pero los `2` que fallan el escalón `2` pasan el escalón `4` con `0` diferencias contra los DOS
+emisores.** ⇒ **Son el canónico, y lo que los separa es un salto de línea.** 🥇 **La afirmación de
+citabilidad del `p1137` SOBREVIVE en sustancia y CAE en su formulación: no son «`5` con `sha256₁₂
+cfc7749b96f6`», son `3` con ese digest y `2` que son el mismo texto con otros bytes.**
+🥇 **Y `contentauth/c2pa-rs` es DOBLE LICENCIA (`Apache-2.0` + `MIT`), un hecho que la ficha de una sola
+`spdx_id` no puede representar y que esta KB publicaba como ancla `Apache-2.0` a secas.**
+
+### 🔴 `Pattern 75` CONFIRMADO POR TERCERA VEZ, Y QUIEN LO CONFIRMA ES EL PASE QUE SE SALTÓ LA REGLA
+
+**Declarado sin adorno: la primera sonda de este pase sobre los `5` anclas fue la ESCALERA de
+`raw.githubusercontent.com` que `Pattern 75` prohíbe. Resultado: `4` de `5` «SIN FICHERO».**
+🟢 **El `clone` dice que los `5` tienen fichero.** **Los `4` que la escalera perdió son exactamente las
+variantes que `Pattern 75` enumera:** `LICENSE.TXT` (**extensión en MAYÚSCULAS**: la escalera pedía
+`LICENSE.txt` y `raw.githubusercontent.com` DISTINGUE CAJA), `COPYING.txt`, `LICENSE-APACHE` y `LICENCE`.
+📌 **Mina `#529`: tener el patrón escrito no protege de nada si la sonda se escribe antes de releerlo. El
+coste fue `0` porque el `clone` lo arregló; el hallazgo es que la casa reincide en su propio punto ciego.**
+
+### 🥇 `G1137-4` PAGADO CON VEREDICTO, Y EL REMEDIO DEL `p1137` HABRÍA MENTIDO
+
+| Repositorio | ¿Concesión localizable? | Qué hay realmente |
+|---|---|---|
+| [adlnet/SCORM-to-xAPI-Wrapper](https://github.com/adlnet/SCORM-to-xAPI-Wrapper) | 🟢 **SÍ, y en CONFLICTO** | `Licensed under the Apache License, Version 2.0` en las cabeceras de `SCORM1.2/APIWrapper.js` y `SCORM2004/APIWrapper.js`, **pero el `README` dice que el código de los *wrappers* está «*licensed under the Creative Commons*»** |
+| [kunaltyagi9/University-Management-System](https://github.com/kunaltyagi9/University-Management-System) | 🔴 **NO** | Raíz con un solo directorio. **Los ÚNICOS aciertos de `grep -ri 'licen[cs]e'` son `src/icons/about.jpg` y `build/classes/icons/about.jpg`: ficheros JPEG binarios** |
+
+🟢 **`100-P7` ACIERTO EXACTO: `1` de `2`.**
+🔴 **Y el hallazgo de instrumento es del remedio que el `p1137` escribió: `grep -ri` sin `-I` casa dentro
+de BINARIOS. Aplicado tal cual, habría informado «concesión encontrada» en el repositorio que NO tiene
+ninguna, por dos JPEG.** 📌 **Mina `#530`: `grep -r` sobre un clon es un censo de BYTES, no de texto;
+sin `-I` o `--include`, una imagen vota.** 🔴 **Falla PERMISIVO, igual que el cuerpo de rechazo *truthy*
+de `technology` 62 y el `curl -sI` de `travel` 80 — tercer instrumento de licencia de la flota que
+falla hacia «HAY CONCESIÓN».**
+🥇 **Y el caso de `adlnet` es el primer CONFLICTO DE CONCESIÓN medido en esta KB: dos licencias
+incompatibles en su propósito (`Apache-2.0` es de software, `Creative Commons` no lo es) para el mismo
+código, una en la cabecera y otra en el `README`. Para un compromiso de cliente, eso no es «sin licencia»:
+es peor, porque parece resuelto.**
+
+### 🔵 Repos nuevos del dominio que este pase SÍ añade al estante
+
+Ninguno por la vía del agente. **Por la vía de la plataforma, uno**, y va en `verticals/solutions.md`:
+[OCA/vertical-education](https://github.com/OCA/vertical-education), **`45`★**, **`AGPL-3.0` leído del
+árbol**, `0` apariciones previas en esta KB. 🔴 **Bajo el umbral de `100`★ y copyleft fuerte: se publica
+como censo, NO como material reutilizable.**
+
 ## `2026-12-22` (p1137) — **🥇🥇🥇 `98-L2` NO SE GENERALIZA: EN LA FAMILIA `MIT` EL RECUENTO DE PALABRAS FALLA `5` VECES SOBRE `142`, Y DA EL MISMO VEREDICTO A UN PUNTO FINAL AUSENTE QUE A UNA CLÁUSULA DE ATRIBUCIÓN REESCRITA**
 
 🟢 **La nominación `2` del `p1136` mandaba falsar `98-L2` donde es falsable, sobre `MIT`, y se falsa.**

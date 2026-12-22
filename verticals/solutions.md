@@ -4728,3 +4728,71 @@ articulado estar tocado. **El único control que lo ve es el `diff` de secuencia
 emisor** — y para MIT el emisor citable es
 [`spdx/license-list-data`](https://github.com/spdx/license-list-data) (`text/MIT.txt`), porque
 `opensource.org` **no es alcanzable desde este entorno** (`403 connect_rejected` del proxy, declarado).
+
+## 🥇🥇🥇 PASE 100 (`p1138`) — LA PLATAFORMA LÍDER DEL VERTICAL PUBLICA UN FICHERO DE CONCESIÓN QUE AFIRMA ALGO FALSO SOBRE SU PROPIO CONTENIDO, Y LO QUE FALTA ES LA LICENCIA BASE DE LA QUE DEPENDE LO QUE SÍ ESTÁ
+
+🔵 Sobre: `compose/predicciones_p1138.md` (`9.197 B`, `sha256₁₂ 7c4956932143`).
+🔴 **DECIMOSÉPTIMO pase de la pierna de plataforma. El cero permisivo AGUANTA** — ni un ERP/LMS/SIS
+educativo con concesión `MIT`/`Apache-2.0`/`BSD` en la raíz. **Hoy el cero trae el mejor caso medido.**
+
+### 🥇🥇🥇 `OpenEduCat` — `NOASSERTION` en la ficha, `LGPL-3.0` en el texto, y una promesa incumplida
+
+[`openeducat/openeducat_erp`](https://github.com/openeducat/openeducat_erp) — **`921`★**, el ERP educativo
+sobre Odoo que el canal de resumen de este pase devolvió como respuesta a `open source platform education
+ERP CRM MIT Apache`. **Licencia LEÍDA DEL ÁRBOL (`git clone --depth 1` + `ls` de la raíz), nunca de la
+ficha:**
+
+| Hecho | Valor medido | Operador |
+|---|---|---|
+| Ficha de la API | 🔴 **`NOASSERTION`** | `gh api search/repositories -f q='repo:openeducat/openeducat_erp'` |
+| Fichero en la raíz | `LICENSE`, **`8.241 B`** | `clone --depth 1` + `ls -A` |
+| Lo que el texto DICE conceder | **`GNU LESSER GENERAL PUBLIC LICENSE, Version 3 (LGPLv3)`**, literal en la línea `4` | `grep -m6 -n .` |
+| `NS` bajo el normalizador de la casa | `1.316` | `compose/code/p1138-transcripcion/n3.py` |
+
+🔴 **Y aquí está el hallazgo. El propio fichero dice, en sus líneas `5`-`7`:** *«Since the LGPL is a set of
+additional permissions on top of the GPL, the text of the GPL is included at the bottom as well.»*
+**NO ESTÁ.** Medido sobre el fichero servido:
+
+| Marcador que tendría que aparecer si el `GPL-3.0` estuviera incluido | Ocurrencias |
+|---|---|
+| Cabecera `GNU GENERAL PUBLIC LICENSE` exacta | **`0`** |
+| `END OF TERMS AND CONDITIONS` | **`0`** |
+| `How to Apply These Terms` | **`0`** |
+| `Additional permissions` | **`0`** |
+
+**Y la aritmética lo cierra sin necesidad de buscar: `8.241 B` no pueden contener los `34.674 B` del
+`GPL-3.0` canónico.** El fichero termina en la cláusula `6` del `LGPL` (*«permanent authorization for you
+to choose that version for the Library»*). ⇒ 🔴 **Falta exactamente la parte de la que la parte presente
+declara depender: el `LGPLv3` está redactado como un conjunto de permisos ADICIONALES sobre el `GPL-3.0`,
+de modo que el texto servido es incompleto por diseño del propio `LGPL`, y el fichero promete resolverlo y
+no lo resuelve.**
+
+⇒ 🎯 **Lo que esto significa para un compromiso de cliente, dicho sin dramatizar:** no es que OpenEduCat
+no conceda —concede `LGPL-3.0`, y lo dice con todas las letras—, es que **la concesión servida no es
+autosuficiente y su propio fichero afirma lo contrario.** **Para un estudio: `LGPL-3.0` permite enlazar
+desde código propietario y NO permite derivar la biblioteca sin reciprocidad. El módulo de IA que Globant
+construya ENCIMA es defendible; el `fork` del núcleo no lo es sin publicar.** 🔵 **Y es un hecho
+verificable en `1` clon, que es lo que lo hace citable.**
+
+### 🥇🥇 Tercer caso de `62-L4`, y ahora el indicador apunta también al copyleft débil
+
+🔴 **`NOASSERTION` vuelve a NO tener signo.** La causa aquí es la MISMA que en `Ischca/awesome-agents-md`
+(`technology` 62): **unas líneas de prosa antepuestas al texto rompen el casado exacto del clasificador.**
+Con `opensourcepos` (`retail` 62, restrictiva), `LetsFG` (`travel` 80, neutra), `awesome-agents-md`
+(`CC0-1.0`, la más permisiva que existe) y ahora **`openeducat_erp` (`LGPL-3.0`, copyleft DÉBIL)**, el
+indicador ha apuntado a los dos extremos, al centro y a un intermedio.
+⇒ 📌 **`62-L4` se confirma por cuarta vez y se refuerza: `NOASSERTION` es señal de «ábrelo», y descartar
+por él habría tirado la plataforma líder del vertical.**
+
+### 🔵 Fila nueva del estante de plataforma
+
+| Plataforma | Repo | ★ | Licencia (leída del árbol) | Qué es | Reserva |
+|---|---|---|---|---|---|
+| OpenEduCat | [openeducat/openeducat_erp](https://github.com/openeducat/openeducat_erp) | `921` | **`LGPL-3.0`** (ficha: `NOASSERTION`) | ERP/SIS educativo sobre Odoo: admisiones, matrícula, asistencia, examen, biblioteca | 🔴 **El `GPL-3.0` base que el fichero promete NO está incluido** |
+| OCA vertical-education | [OCA/vertical-education](https://github.com/OCA/vertical-education) | `45` | **`AGPL-3.0`** (ficha concuerda) | Módulos educativos de la Odoo Community Association | 🔴 **Copyleft FUERTE y de red: `45`★, bajo el umbral. Censo, NO material reutilizable** |
+
+🔴 **Las cifras de coste que publica el sitio de OpenEduCat (`10K`–`50K` USD a `5` años frente a
+`500K`–`2M+` de Oracle/Ellucian para `5.000` alumnos) son MARKETING DEL PROPIO FABRICANTE y se citan como
+tales, no como dato de mercado.** 🟢 **Lo citable de esta sección es la licencia, porque está leída del
+árbol y es reproducible con un clon.**
+
