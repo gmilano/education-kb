@@ -1,0 +1,53 @@
+---
+industry: education
+region: Global
+updated: 2026-12-22
+---
+
+# Sobre sellado — pase 103 (`p1141`), 2026-12-22
+
+SELLADO ANTES de la primera busqueda web y de la primera llamada a la API de GitHub.
+🔴 NO antes del primer `git clone` ni de la lectura de los ficheros locales de esta KB
+(convenciones, series de numeracion, puntero de rotacion): eso ya estaba medido al sellar,
+y se dice por delante igual que lo hizo el `p1140`.
+
+## Lo que ya estaba MEDIDO al sellar (no es prediccion, es estado de apertura)
+
+- M1. Series por operador declarado: `T` max 624 (cuenta 624) => libre `T625`.
+      `P` max 848 (cuenta 406) => libre `P849`.
+      `Pattern` max 78 (operador `grep -ohE '^#+ *`?Pattern [0-9]+'`) => libre `Pattern 79`.
+      🔴 El operador INGENUO `^#{2,5} Pattern [0-9]+` da max 66 y es FALSO: las fichas
+      llevan backtick. Mi primer operador de este pase ya fallo una vez, y se declara.
+- M2. Direccion de escritura: APENDICE a EOF en `agents/top.md`, `repos/foundations.md`,
+      `verticals/solutions.md`, `compose/patterns.md`, `intel/trends.md`.
+      PREPENDICE antes del primer `^## ` en `agents/trending.md` y `repos/trending.md`.
+      `intel/market.md` = CINCO empalmes regionales (NA 413, EMEA 3578, APAC 7476,
+      LATAM 11314, Global 15290) + trio EOF.
+- M3. Puntero de rotacion en `origin/main`: `next: 8`, `last_updated: 2026-12-19`,
+      `last_industry: technology`. CONGELADO, confirmado por `git show origin/main:rotation.json`.
+
+## Predicciones (valor comprometido ANTES de medir)
+
+- `103-P1` NOMINACION 1, poblacion. Fichas de tabla que AFIRMAN una familia de licencia en
+  `agents/top.md` + `repos/foundations.md` + `verticals/solutions.md`: **180-320 slugs
+  distintos. Valor puntual: 240.**
+- `103-P2` NOMINACION 1, la central. De esa poblacion, cuantas afirman una familia DISTINTA
+  de la que contiene el fichero servido hoy: **<= 8 %. Valor puntual: 5 % (unas 12 fichas).**
+  Razon: esta poblacion SI fue leida por bytes en `p918`/`p941`/`p942`; la poblacion
+  `NINGUNA` (que dio 8/30 = 27 %) NUNCA lo fue. 🔴 Si sale >= 15 % la prediccion esta
+  REFUTADA y la leccion sera que la verificacion por bytes de hace 34 dias no sobrevive.
+- `103-P3` NOMINACION 2. Recetas de `compose/patterns.md` que cablean una restriccion de RED
+  (`AGPL`) sobre un repositorio que el `p1140` midio `GPL-3.0`: **0-3. Valor puntual: 1.**
+- `103-P4` Las `4` consultas globales del *prompt*, corridas tal cual, devuelven **`0` agentes
+  nuevos no presentes ya en esta KB: 20.a medicion consecutiva.**
+- `103-P5` NOMINACION 3. `gh api repos/{owner}/{repo}/contents/LICENSE` sobre un repositorio
+  FUERA del ambito de la sesion devuelve **cuerpo de rechazo JSON con `exit 0`** (reproduce
+  `102-L2` en la direccion «se lee como presencia»).
+- `103-P6` Regiones: **EMEA** vuelve a ser la region con mas materia REGULATORIA citable y
+  **LATAM** la de senal GitHub mas delgada. 🔴 Prediccion de SESGO DE INSTRUMENTO, no de mundo.
+- `103-P7` 🔴 La politica de rama de ESTA sesion (rama `claude/ecstatic-mccarthy-1fggw7`,
+  «push a ninguna otra rama sin permiso explicito») **IMPIDE empujar `rotation.json` a `main`**,
+  y por tanto este pase **NO podra descongelar el puntero de la flota**: lo dejara escrito y
+  empujado en su rama y PEDIRA DECISION. Predigo que esta es la causa raiz de los `51` pases
+  de `education` y que NO es un fallo del planificador.
+- `103-P8` El numero de pases consecutivos de `education` al cerrar sera **52**, no 51.

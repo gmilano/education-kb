@@ -692,8 +692,8 @@ byte size and `sha256₁₂` recorded so a later pass can detect an edit without
 | https://github.com/haxtheweb/haxcms-php | Apache-2.0 (11,362 B, `b662f44e55e8`) | 130 | **HAXcms** — build and manage a *universe of microsites* with **no database**, PHP backend, Lit web components. 🟢 Carries an **OpenSSF Scorecard badge** and a `repostatus: active` badge — the only row added this pass with a published supply-chain posture. 🔵 Database-free microsites is the right substrate for per-course or per-cohort sites that an agent generates and discards. |
 | https://github.com/pacewisdomhq/TutorLoom | Apache-2.0 (11,362 B, `a89039268428`) | 98 | 🟢 **Self-hosted, multi-tenant LMS** — Django 6 + DRF + React, course builder, trainer and student portals, progress tracking, CI badge green. **Multi-tenancy under a permissive grant is the gap in `verticals/solutions.md`'s LMS tier**: Moodle is GPL-3.0, Open edX and Canvas are AGPL-3.0, and Artemis/Kolibri/OpenOLAT are permissive but single-tenant by design. |
 | https://github.com/iblai/lms | MIT (1,063 B, `f1269b7b2313`) | 88 | **ibl.ai/lms** — self-described *agentic* LMS: skills/competency discovery, credential tracking, workforce development. Next.js 15 + React 19 + Tauri, so it ships as a desktop app as well as a web app. 🔵 The competency graph, not the course list, is the primary object — which is the shape `intel/trends.md` `T26` predicted. |
-| https://github.com/onemnemo/mnemo | Apache-2.0 (11,326 B, `62e02db7f9a1`) | 133 | **Mnemo** — a study application on Photino X + .NET 10. 🔵 The only .NET artefact on this shelf, which matters for a client estate that is Microsoft-standardised and will not take a Python or Node runtime. |
-| https://github.com/SJRiz/pytogether | MIT (1,073 B, `7d90ce36bb2a`) | 262 | **pytogether.org** — a fully browser-based **collaborative** Python IDE: real-time editing, live drawing on a shared canvas, voice chat. 🟢 Pairs directly with the assessment tier: a classroom coding session that a grading agent can observe without an install on the student's machine. |
+| https://github.com/onemnemo/mnemo | 🔴 **AGPL-3.0** (34,524 B, `8d56b405468a`) — **RELICENCIADO**, esta casa publicaba `Apache-2.0 (11,326 B, 62e02db7f9a1)` (`p1141`) | 133 | **Mnemo** — a study application on Photino X + .NET 10. 🔵 The only .NET artefact on this shelf, which matters for a client estate that is Microsoft-standardised and will not take a Python or Node runtime. |
+| https://github.com/SJRiz/pytogether | 🔴 **AGPL-3.0** (34,523 B, `0d96a4ff68ad`) — **RELICENCIADO**, esta casa publicaba `MIT (1,073 B, 7d90ce36bb2a)` y ningún peldaño sirve ya ese texto (`p1141`) | 262 | **pytogether.org** — a fully browser-based **collaborative** Python IDE: real-time editing, live drawing on a shared canvas, voice chat. 🟢 Pairs directly with the assessment tier: a classroom coding session that a grading agent can observe without an install on the student's machine. |
 | https://github.com/langx/langx | **BSD-3-Clause** (1,520 B, `19ec8f98fa19`, **non-endorsement clause present, no advertising clause**) | 111 | **LangX** — language-exchange app, Expo mobile/web + Fastify + MongoDB Atlas. 🔵 **Structurally confirmed 3-clause, not 4-clause**, which is the distinction `p924`'s `924-F1` found the grant authority could not make: 3-clause is GPL-compatible, 4-clause is not. The non-endorsement obligation survives into any branded derivative a client ships. |
 
 ### 🔵 Also verified this pass and deliberately *not* shelved
@@ -6968,3 +6968,37 @@ por defecto y evita el supuesto de `master`/`main`/`develop` que arruinó seis f
 nombres (`LICENSE`, `LICENSE.md`, `.txt`, `LICENCE`, `COPYING`, `COPYING.txt`, `UNLICENSE`,
 `LICENSE-MIT`, `LICENSE-APACHE`, `NOTICE`, …). **`#541` bloquea TERCEROS, no GitHub: la distinción
 estaba sin medir y ha costado seis plataformas.**
+
+## Pase 103 (`p1141`, 2026-12-22) — 🔴 DOS FILAS DE ESTE ESTANTE DECÍAN «PERMISIVA» SOBRE UN FICHERO QUE HOY ES `AGPL-3.0`, Y QUEDAN CORREGIDAS
+
+**Corregidas en este pase, en sitio y declarado:**
+
+- [`SJRiz/pytogether`](https://github.com/SJRiz/pytogether) — publicaba `MIT (1.073 B, 7d90ce36bb2a)`;
+  el fichero servido hoy es **`AGPL-3.0` (34.523 B, `0d96a4ff68ad`)**. La misma fila estaba **duplicada**
+  en `verticals/solutions.md` y también decía `MIT`; las dos corregidas.
+- [`onemnemo/mnemo`](https://github.com/onemnemo/mnemo) — publicaba `Apache-2.0 (11.326 B, 62e02db7f9a1)`;
+  hoy **`AGPL-3.0` (34.524 B, `8d56b405468a`)**.
+
+🔴 **Por qué estas dos importan más que su número.** `pytogether` entró en el estante como pieza de la capa
+de aula («una sesión de código que un agente de corrección puede observar sin instalar nada») y `mnemo`
+como **el único artefacto .NET del estante**, argumento de venta explícito para un cliente estandarizado en
+Microsoft. **Las dos se recomendaban por composición, y las dos acaban de pasar a copyleft de red.** Una
+receta que las monte detrás de un servicio obliga ahora a publicar el fuente del servicio.
+
+🟢 **El resto del estante aguanta: `0` errores de ficha en `224` comprobables** (`103-F2`). Las fichas de
+bytes del `p918`/`p941`/`p942` reproducen a `34` días vista, y la verificación por dos canales de
+2026-11-18 se sostiene. **Lo que NO se sostiene es la idea de que una ficha verificada quede verificada.**
+
+### La escalera de `15` nombres medida contra su propio alcance
+
+`22` de `278` salieron `SIN-FICHERO`; re-sondeados, **`0` son ausencias probadas** (`103-F4`). Los `14`
+«vivos, concesión fuera de la escalera» incluyen tres repositorios del **Department for Education**
+británico que el `p942` presentó como el hallazgo permisivo del vertical, y
+[`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-backend) y
+[`openfisca/openfisca-france`](https://github.com/openfisca/openfisca-france), ambos anclas de esta casa.
+🔵 **Sus concesiones no están ausentes: están donde esta casa no mira.**
+
+⚠️ **Deuda declarada, no pagada:** ampliar la escalera cambiaría el valor de `SIN-FICHERO` de los `103`
+pases anteriores, **y ninguno publicó la escalera con la que midió**. Obligación `75` de `technology`
+(«todo censo de fichero publica su OPERADOR») **se paga aquí por primera vez en esta KB y se deja escrita
+como obligación local**: la escalera de este pase está en `recuperar.sh`, con sus `15` nombres en orden.
