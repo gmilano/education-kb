@@ -13644,3 +13644,71 @@ el `p905`: no es reproducible desde sus propios manifiestos.**
 **Paso 5 — Entregar el operador junto al veredicto.** La entrega no es la tabla: es la tabla **más el
 guion que la produce** más la puerta en verde. 📌 **Un veredicto sin operador es exactamente el defecto que
 `101-L2` encontró en esta propia KB, y el cliente puede volver a correrlo en seis meses.**
+
+## `P848` — Cómo se comprueba de verdad si un fichero de concesión concede, sobre un repositorio FUERA DE ÁMBITO
+
+**Problema que resuelve:** `gh api repos/{owner}/{repo}/contents/{ruta}` sobre un repositorio que la
+sesión no tiene atado **devuelve una NEGATIVA, no un `404`**, y según cómo la pruebe quien llama sale
+«existe» (`technology` `62`) o «no existe» (esta KB, `6` plataformas). `102-L2`.
+
+**Receta, en tres pasos y sin API:**
+
+1. **Resolver la rama con `HEAD`, nunca por nombre.** `master`, `main` y `develop` son supuestos;
+   `HEAD` es un hecho. Seis fichas de esta KB murieron por suponer la rama.
+   ```bash
+   curl -sI -o /dev/null -w '%{http_code}' \
+     "https://raw.githubusercontent.com/$SLUG/HEAD/$NOMBRE"
+   ```
+2. **Escalera de nombres, no un nombre.** `LICENSE LICENSE.md LICENSE.txt LICENCE LICENCE.md COPYING`
+   `COPYING.txt COPYING.md LICENSE-MIT LICENSE.rst UNLICENSE license license.md LICENSE-APACHE NOTICE`.
+   **Moodle sólo aparece en `COPYING.txt`: una escalera que empiece y acabe en `LICENSE` lo pierde.**
+3. **Clasificar el TEXTO, no el nombre del fichero ni el campo del catálogo.**
+   `compose/code/p1139-ficha-vs-arbol/clasificar.py` — bloque de título, `ECL` antes que `Apache`,
+   familia GNU por cabecera.
+
+**Control negativo obligatorio:** un *slug* inventado debe dar `404` en los `15` nombres. Sin ese control
+no se distingue «no concede» de «el canal no responde».
+
+**Coste medido:** `30` repositorios × hasta `15` sondas = **`2` minutos**, `0` dependencias, `0` API.
+
+---
+
+## `Pattern 78` — Puerta de concesión para una propuesta de educación, con los TRES escalones ya adjudicados
+
+**Para qué:** decidir, en la primera semana de un compromiso, sobre qué plataforma se construye, **cuando
+el cliente quiere componente propietario encima**. Todo lo que sigue está medido en el `p1140`, no
+supuesto.
+
+```
+                 ¿el entregable incluye código CERRADO que se distribuye o se sirve?
+                                        |
+                 +----------------------+----------------------+
+                 | SI                                          | NO
+                 v                                             v
+   ESCALON 1 - PERMISIVA                          ESCALON 2 - COPYLEFT DE DISTRIBUCION
+   Kolibri      MIT        offline first          Moodle    GPL-3.0   LMS de referencia
+   Oppia        Apache-2.0 patente expresa        Chamilo   GPL-3.0   LATAM / Africa fr.
+   Sakai        ECL-2.0    §3 ESTRECHADO          -> operar como servicio SIN publicar: PERMITIDO
+                 |
+                 v
+   ESCALON 3 - COPYLEFT DE RED: Canvas LMS y Open edX (AGPL-3.0)
+   -> SaaS MODIFICADO obliga a publicar la fuente. Se evita o se asume por escrito.
+```
+
+**Cableado concreto, pieza a pieza:**
+
+- **Base permisiva + IA encima:** `learningequality/kolibri` (`MIT`) como *runtime* de contenido, y el
+  agente de tutoría como **servicio externo** que habla por HTTP. **No se enlaza nada dentro del árbol**,
+  de modo que la obligación de Kolibri se agota en conservar el aviso.
+- **Base `GPL-3.0` sin contagio:** `moodle/moodle` + *plugin* propio publicado bajo `GPL-3.0` + el modelo
+  servido **fuera** del proceso de Moodle. Patrón ya usado por `moodle-ai-skill-navigator` (en esta KB
+  desde el `p1134`).
+- **Si el cliente exige `Apache-2.0` «porque es lo que aprueba su legal»:** 🔴 **`sakaiproject/sakai` NO
+  vale como sustituto silencioso.** Es `ECL-2.0`: cuerpo de `Apache-2.0` con el `§3` de patente
+  estrechado. **Se declara en la propuesta o se descarta.**
+- **Due diligence, un solo comando:** `P848` sobre cada *slug* del diseño, **antes** de escribir la
+  arquitectura. En este vertical habría evitado proponer seis plataformas como «no adoptables».
+
+**Anti-patrón que este pase midió y que NO debe cablearse:** clasificar la familia por subcadena global.
+Pone `moodle` y `chamilo` en `AGPL-3.0` (`147/147` de la familia `GPL-3.0` mal etiquetadas) y pierde
+`sakai` a `DESCONOCIDA`. **Prohíbe lo permitido, y no dispara ninguna alarma.**

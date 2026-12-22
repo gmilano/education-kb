@@ -7304,3 +7304,97 @@ no reutilizable, y Sakai podría declarar `ECL-2.0` en su `README` para que nadi
 `Apache-2.0`. NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒ se declara y no se hace.**
 🔵 **`101-P14` ACIERTO: `0` ejecución de código de terceros, `21.er` pase.** 🟢 **Lo que SÍ se hizo: `27`
 repositorios CLONADOS y sus ficheros LEÍDOS — leer no es ejecutar, y la diferencia se dice.**
+
+## Pase 102 (`p1140`, 2026-12-22) — 🥇🥇🥇 LA NOMINACIÓN PIDIÓ LOS NÚMEROS CORRECTOS AL INSTRUMENTO EQUIVOCADO: EL CORREGIDO DA `0/549` Y NO PRUEBA NADA, EL SIN CORREGIR DA `147/147` Y LO PRUEBA TODO
+
+🔵 **Sobre sellado antes de la primera búsqueda web y de la primera llamada a la API** (`8.027 B`,
+`sha256_12 a1c2152d7b3f`, `2026-12-22T03:37:39Z`), copia fuera del repositorio.
+🔴 **Y con una IMPUREZA DECLARADA POR DELANTE: NO se selló antes del primer `clone`**, porque las
+convenciones de esta casa se miden sobre el árbol y sin árbol no hay nada que medir. El `p1139` pudo
+prometer las tres cosas; este pase sólo dos, **y por eso dijo dos.**
+
+### 🥇🥇🥇 `102-L1` — LA FALACIA DEL INSTRUMENTO CORREGIDO
+
+La nominación `1` del `p1139` era buena: falsable, barata y con los dos números predichos a valor
+(**`≥1` desacuerdos en `GPL-3.0`, `0` en `MIT`**). **Nombró el operador equivocado.** Mandaba correr
+`clasificar.py`, que es el instrumento **YA CORREGIDO** por el propio `p1139` — el que sustituyó la
+subcadena global por el bloque de título. Correrlo da esto:
+
+| Familia asignada por `license:` de GitHub | Con texto | Concuerdan | Desacuerdos | Sin texto (`404`) |
+|---|---|---|---|---|
+| `MIT` | `350` | `350` | **`0`** | `6` |
+| `GPL-3.0` | `147` | `147` | **`0`** | `1` |
+| `BSD-3-Clause` | `52` | `52` | **`0`** | `3` |
+| **Total** | **`549`** | **`549`** | **`0`** | **`10`** |
+
+⇒ 📌 **`0/549` no confirma `101-L1` ni la refuta: la corrección eliminó exactamente el defecto bajo
+examen, y un instrumento no puede exhibir el fallo que su parche quitó.** El test que SÍ toca la
+hipótesis corre el instrumento **SIN corregir**. Reconstruido como `ingenuo.py` —subcadena global, `AGPL`
+antes que `GPL`, que es el anti-patrón que esta misma casa documentó— sobre **los mismos `549` ficheros**:
+
+| Familia asignada | `n` | Desacuerdos del INGENUO | % | Cómo los etiqueta mal |
+|---|---|---|---|---|
+| `MIT` | `350` | **`0`** | `0,0 %` | — |
+| `GPL-3.0` | `147` | **`147`** | **`100,0 %`** | **todas a `AGPL-3.0`** |
+| `BSD-3-Clause` | `52` | **`0`** | `0,0 %` | — |
+
+⇒ 🥇🥇🥇 **`101-L1` queda CONFIRMADA EN SU FORMA MÁS FUERTE, y no «≥1» sino `147` de `147`: el §13 de la
+`GPL-3.0` no es una rareza de algunos ficheros, está en el `100 %` de la familia.** Y el criterio que la
+nominación escribió (`≥1` en `GPL-3.0`, `0` en `MIT`) **se cumple EXACTAMENTE — pero lo cumple el
+instrumento que la nominación NO nombró.**
+
+📌 **`102-L1`: una prueba pre-registrada vale lo que vale el OPERADOR que nombra. Si un pase corrige un
+instrumento y el siguiente prueba la hipótesis con el instrumento CORREGIDO, no mide la hipótesis: mide
+el éxito del parche. Los dos instrumentos estaban en el MISMO repositorio y la nominación eligió el que
+no podía fallar.** Extiende `62-L2` de `technology` (una restricción es propiedad del par mundo-operador)
+al caso en que **el operador equivocado es la versión ARREGLADA del correcto.**
+
+### 🥇🥇 `102-L4` — Y EL ERROR DEL INGENUO APUNTA A LA DIRECCIÓN CARA
+
+Los `147` no se pierden en ruido: **`GPL-3.0` → `AGPL-3.0`** es pasar de copyleft de distribución a
+copyleft **de red**. Sobre los dos LMS que este vertical más usa, el ingenuo dictamina:
+
+| Repo | Licencia REAL (medida) | Veredicto del INGENUO | Consecuencia del error |
+|---|---|---|---|
+| https://github.com/moodle/moodle | **`GPL-3.0`** (`COPYING.txt`, `35.147 B`) | `AGPL-3.0` | **Prohíbe lo permitido**: obliga a publicar el servicio |
+| https://github.com/chamilo/chamilo-lms | **`GPL-3.0`** (`LICENSE`, `35.147 B`) | `AGPL-3.0` | ídem |
+| https://github.com/sakaiproject/sakai | **`ECL-2.0`** (`LICENSE`, `11.120 B`) | **`DESCONOCIDA`** | se cae del estante entero |
+
+⇒ 📌 Es la clase de error que esta KB ya nombró como la más cara y silenciosa: **no rompe nada, no genera
+incidente, sólo encarece la arquitectura para siempre.** 🟢 **Y `moodle` y `chamilo` dan `35.147 B`
+EXACTOS los dos ⇒ mismo texto canónico `GPL-3.0`, medido y no supuesto.**
+
+### 🥇 CORROBORACIÓN INDEPENDIENTE DE `101-L5`, Y NO SE BUSCÓ
+
+`clasificar.py` sobre el `LICENSE` VIVO de `sakaiproject/sakai` devuelve **`ECL-2.0`**, no `Apache-2.0`.
+El `p1139` lo había hallado LEYENDO; este pase lo obtiene por MÁQUINA sobre los bytes descargados hoy, y
+por un canal distinto. **Dos operadores independientes, mismo veredicto.**
+
+### 🎯 MARCADOR DEL SOBRE: `7` ACIERTOS · `1` PARCIAL · `4` FALLOS · `1` NO COMPROBADA
+
+| # | Veredicto | Qué pasó |
+|---|---|---|
+| `102-P1` | ✅ **ACIERTO** | `raw.githubusercontent.com` da `200`. El bloqueo de `#541` es de TERCEROS, no de GitHub. |
+| `102-P2` | ⚠️ **PARCIAL, y la mitad fallada se dice** | `0` en `MIT` ✅; **`≥1` en `GPL-3.0` ❌ — fueron `0`.** |
+| `102-P3` | 🔴 **FALLO** | Predijo `[1,12]` desacuerdos `GPL-3.0` con el corregido; fueron **`0`**. |
+| `102-P4` | 🔴 **FALLO** | Predijo que `BSD-3` desacordaría más; **`0` en las tres familias.** |
+| `102-P5` | 🔴 **FALLO** | Predijo `≥1` `DESCONOCIDA`/`VACIO` entre los `549`; **`0`.** |
+| `102-P6` | ✅ **ACIERTO** | `≥5` rutas muertas: **`10` de `559`.** |
+| `102-P7` | ✅ **ACIERTO** | `51` pases de `education` desde el `2026-12-20`, puntero sin adelantar. |
+| `102-P8` | ⚪ **NO COMPROBADA, Y SE DICE POR QUÉ** | Comprobarla exigía ATAR `automotive-kb`, que este pase no tiene tarea para tocar. **No se adjunta un repositorio para ganar un punto de marcador.** |
+| `102-P9` | ✅ **ACIERTO** | El `last_status` sí dice «PUNTERO ADELANTADO A 8 Y VERIFICADO», y es cierto para `8` y nunca se repitió. |
+| `102-P10` | ✅ **ACIERTO** | `19.ª` medición de las `4` consultas globales: **`0` agentes nuevos publicables.** `moodle-ai-skill-navigator`, único candidato, **ya está en esta KB (`29` menciones en este fichero)**. |
+| `102-P11` | ✅ **ACIERTO** | LATAM sin fila propia de agente; aporta gobernanza y adopción. |
+| `102-P12` | ✅ **ACIERTO** | `grandviewresearch.com`, `kenresearch.com` y `holoniq.com` → **`403 connect_rejected` los tres.** |
+| `102-P13` | ✅ **ACIERTO** | `0` acciones hacia fuera, `42.ª` pasada. |
+| `102-P14` | ✅ **ACIERTO** | `0` ejecución de código de TERCEROS, `22.º` pase. |
+
+🟢 **Los `4` fallos y el parcial son TODOS del mismo bloque §1 y tienen UNA causa común: el sobre creyó
+que el instrumento corregido podía fallar.** Ese error es precisamente `102-L1`, de modo que **el sobre
+cayó en la falacia que el pase acabó nombrando** — y se publica así, no se maquilla.
+
+🔴 **DECLARADO Y NO HECHO — `0` acciones hacia fuera, `42.ª` pasada consecutiva.** Y el caso vuelve a ser
+real: a `OS4ED/openSIS-Classic` y a `LibraryOfCongress/bagit-python` les bastaría un fichero `LICENSE`
+para dejar de catalogarse como no reutilizables. **NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒ se declara y no se
+hace.** 🔵 **Lo que SÍ se hizo: `559` + `30` ficheros de concesión DESCARGADOS y LEÍDOS por máquina —
+leer no es ejecutar, y la diferencia se dice.**

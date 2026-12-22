@@ -6907,3 +6907,64 @@ metadatos NO entra en este canal — y el `101-L2` es exactamente lo que ese lí
 no.** Un HRIS autoalojado es justo el caso donde esa diferencia decide si un cliente puede explotarlo
 como servicio. **Si este pase hubiera publicado su primera corrida, habría inventado una obligación de
 red inexistente sobre la pieza de RRHH más veterana del estante.**
+
+## Pase 102 (`p1140`, 2026-12-22) — 🥇🥇🥇 ESTA CASA PUBLICABA «SIN CONCESIÓN» SOBRE LAS SEIS PLATAFORMAS MÁS GRANDES DEL VERTICAL, Y LAS SEIS CONCEDEN
+
+### El censo `NINGUNA` se re-mide con el canal que SÍ responde, y `8` de `30` fichas estaban mal
+
+La nominación `2` del `p1139` mandaba revisar «las `69` filas que esta KB marca `NINGUNA`».
+🔴 **Primer hallazgo, antes de tocar ninguna: `69` no es una población.** Separando en código filas de
+TABLA de líneas de PROSA (`NINGUNA` es además una palabra castellana corriente):
+
+| Qué | Cuántas |
+|---|---|
+| Líneas con `NINGUNA` que son PROSA, no fila | **`32`** |
+| Líneas con `NINGUNA` que SÍ son fila de tabla | **`36`** |
+| De ésas, con *slug* de GitHub extraíble | `34` |
+| *Slugs* **DISTINTOS** | **`30`** |
+
+⇒ **`36 + 32 = 68 ≈ 69`: el «`69`» era la suma de filas y prosa.** Misma clase que la mina `#543`
+(«`grep` suma APARICIONES, no repositorios»), **y esta vez la cometió una NOMINACIÓN, no una medición.**
+
+### 🔴 Las `8` fichas CORREGIDAS — repo real, licencia real medida hoy, byte a byte
+
+| Repo | La KB decía | Licencia REAL (clasificada sobre el fichero vivo) | Fichero · tamaño | Qué es |
+|---|---|---|---|---|
+| https://github.com/moodle/moodle | ⛔ `NINGUNA` — «`0` de `6` rutas» | **`GPL-3.0`** | `COPYING.txt` · `35.147 B` | El LMS de referencia mundial; base de la mayoría de los despliegues públicos |
+| https://github.com/instructure/canvas-lms | ⛔ `NINGUNA` — «`0` de `8` rutas en `master`» | **`AGPL-3.0`** | `LICENSE` · `34.520 B` | LMS dominante en educación superior de Norteamérica |
+| https://github.com/openedx/edx-platform | ⛔ `NINGUNA` — «`0` de `6` rutas» | **`AGPL-3.0`** | `LICENSE` · `35.136 B` | Plataforma MOOC de Open edX; base de despliegues nacionales |
+| https://github.com/sakaiproject/sakai | ⛔ `NINGUNA` — «`0` de `8` rutas en `master`» | **`ECL-2.0`** | `LICENSE` · `11.120 B` | LMS de consorcio universitario. **NO es `Apache-2.0`** (`101-L5`) |
+| https://github.com/chamilo/chamilo-lms | ⛔ `NINGUNA` — «`0` de `8` rutas en `master`» | **`GPL-3.0`** | `LICENSE` · `35.147 B` | LMS con fuerte implantación en LATAM y África francófona |
+| https://github.com/learningequality/kolibri | ⛔ `NINGUNA` — «`0` de `8` rutas en `develop`» | **`MIT`** | `LICENSE` · `1.097 B` | Aprendizaje **sin conexión**; la pieza más permisiva del estante |
+| https://github.com/oppia/oppia | ⛔ `NINGUNA` — «`0` de `6` rutas en `develop`» | **`Apache-2.0`** | `LICENSE` · `11.358 B` | Lecciones interactivas con *feedback*; fundación sin ánimo de lucro |
+| https://github.com/infinitimeless/LMStudio-MCP | ⛔ `NINGUNA — falso positivo` | **`MIT`** | `LICENSE` · `1.070 B` | Puente MCP a LM Studio. **Esta fila YA estaba marcada como falso positivo por el `p1139`: se confirma, no se descubre** |
+
+🟢 **`7` correcciones NUEVAS** (la octava ya la había cazado el pase anterior).
+🟢 **Y `22` de `30` fichas se CONFIRMAN: sí carecen de fichero de concesión** — entre ellas
+`OS4ED/openSIS-Classic`, `LibraryOfCongress/bagit-python` (coherente con el `CC0`-como-*badge* del
+`p1139`), `Nutlope/llamatutor`, `JushBJJ/Mr.-Ranedeer-AI-Tutor` y los `6` puentes MCP de Canvas.
+**El censo no estaba podrido: estaba mal EXACTAMENTE en los objetos más grandes.**
+
+### 🥇🥇🥇 `102-L2` — UN CUERPO DE RECHAZO NO TIENE SIGNO, Y LA MISMA NEGATIVA PRODUJO ERRORES OPUESTOS EN DOS KB DE LA FLOTA
+
+**La causa NO es la que parecía.** Se probaron dos hipótesis y se descartó la primera:
+
+| Hipótesis | Prueba | Resultado |
+|---|---|---|
+| «La rama sondeada no existe, y una rama ausente da `404` en TODA ruta» | `README` en la rama exacta que la ficha nombra | 🔴 **DESCARTADA**: `master` existe en `canvas-lms`, `sakai` y `chamilo`; `develop` en `kolibri`; `open-release/sumac.master` en `edx-platform`; `main` en `moodle` |
+| «El canal de la ficha devolvía una NEGATIVA que se leyó como ausencia» | Las combinaciones rama+ruta EXACTAS que la ficha declara vacías | 🟢 **SOSTENIDA**: `instructure/canvas-lms/master/LICENSE`, `sakaiproject/sakai/master/LICENSE`, `chamilo/chamilo-lms/master/LICENSE`, `learningequality/kolibri/develop/LICENSE`, `openedx/edx-platform/open-release/sumac.master/LICENSE` y `moodle/moodle/main/COPYING.txt` dan **`200` las seis** |
+
+⇒ 📌 **`102-L2`: `technology` `62` midió que un cuerpo de rechazo es *truthy* y se lee como PRESENCIA
+(informó los `11` nombres presentes en los `4` repositorios). Esta KB lo leyó como AUSENCIA. MISMA
+negativa, errores OPUESTOS.** La dirección del fallo **no es del rechazo: es del TEST que lo recibe.**
+**Corrige la forma en que la flota venía escribiendo el defecto: no es «falla permisivo», es
+«NO TIENE SIGNO».** 🔴 **Y por eso la obligación `67` tampoco es pagadera aquí por el canal de la API:
+el canal honesto sobre repositorios fuera de ámbito es `raw.githubusercontent.com` o `git clone`.**
+
+### 🟢 El canal que sí responde, declarado para que lo herede el pase siguiente
+
+`curl -sI https://raw.githubusercontent.com/{slug}/HEAD/{nombre}` → **`200`**. **`HEAD` resuelve la rama
+por defecto y evita el supuesto de `master`/`main`/`develop` que arruinó seis fichas.** Escalera de `15`
+nombres (`LICENSE`, `LICENSE.md`, `.txt`, `LICENCE`, `COPYING`, `COPYING.txt`, `UNLICENSE`,
+`LICENSE-MIT`, `LICENSE-APACHE`, `NOTICE`, …). **`#541` bloquea TERCEROS, no GitHub: la distinción
+estaba sin medir y ha costado seis plataformas.**

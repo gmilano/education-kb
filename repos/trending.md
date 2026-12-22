@@ -4,6 +4,55 @@ region: Global
 updated: 2026-12-22
 ---
 
+## `2026-12-22` (p1140) — **🥇🥇🥇 ESTA KB PUBLICABA «SIN CONCESIÓN» SOBRE MOODLE, CANVAS, OPEN edX, SAKAI, CHAMILO Y KOLIBRI — Y LAS SEIS CONCEDEN; LA NEGATIVA DE UN CANAL NO TIENE SIGNO**
+
+**Lo que se movió en el estante esta semana no es una estrella: es que `8` de `30` fichas `NINGUNA`
+estaban MAL, y justo en los objetos más grandes del vertical.**
+
+**🔴 Primero, la población no existía.** La nominación `2` hablaba de «las `69` filas que esta KB marca
+`NINGUNA`». Separando en código filas de TABLA de líneas de PROSA (`NINGUNA` es palabra castellana
+corriente): **`36` filas de tabla + `32` líneas de prosa = `68 ≈ 69`.** *Slugs* distintos: **`30`.**
+Misma clase que la mina `#543`, **y esta vez el error lo cometió una NOMINACIÓN.**
+
+**🥇🥇🥇 Las `8` correcciones, medidas hoy sobre el fichero vivo:**
+
+| Repo | Decía | Licencia REAL | Fichero · tamaño |
+|---|---|---|---|
+| https://github.com/moodle/moodle | ⛔ `NINGUNA` | **`GPL-3.0`** | `COPYING.txt` · `35.147 B` |
+| https://github.com/instructure/canvas-lms | ⛔ `NINGUNA` | **`AGPL-3.0`** | `LICENSE` · `34.520 B` |
+| https://github.com/openedx/edx-platform | ⛔ `NINGUNA` | **`AGPL-3.0`** | `LICENSE` · `35.136 B` |
+| https://github.com/sakaiproject/sakai | ⛔ `NINGUNA` | **`ECL-2.0`** | `LICENSE` · `11.120 B` |
+| https://github.com/chamilo/chamilo-lms | ⛔ `NINGUNA` | **`GPL-3.0`** | `LICENSE` · `35.147 B` |
+| https://github.com/learningequality/kolibri | ⛔ `NINGUNA` | **`MIT`** | `LICENSE` · `1.097 B` |
+| https://github.com/oppia/oppia | ⛔ `NINGUNA` | **`Apache-2.0`** | `LICENSE` · `11.358 B` |
+| https://github.com/infinitimeless/LMStudio-MCP | ⛔ `NINGUNA — falso positivo` | **`MIT`** | `LICENSE` · `1.070 B` |
+
+🟢 **`7` correcciones NUEVAS** (la `8.ª` ya la había cazado el `p1139`: se CONFIRMA, no se descubre).
+🟢 **Y `22` de `30` RESISTEN el re-censo:** `OS4ED/openSIS-Classic`, `LibraryOfCongress/bagit-python`,
+`Nutlope/llamatutor`, `JushBJJ/Mr.-Ranedeer-AI-Tutor` y los `6` puentes MCP de Canvas siguen sin fichero
+de concesión. **El censo no estaba podrido; estaba mal exactamente en lo grande.**
+
+**🥇🥇🥇 `102-L2` — UN CUERPO DE RECHAZO NO TIENE SIGNO.** Se probaron DOS causas y se descartó la primera:
+🔴 **«la rama no existía» queda DESCARTADA** — `master` existe en `canvas-lms`, `sakai` y `chamilo`;
+`develop` en `kolibri`; `open-release/sumac.master` en `edx-platform`; `main` en `moodle`.
+🟢 **Lo que se sostiene: las combinaciones rama+ruta EXACTAS que las fichas declaran vacías dan `200` las
+seis HOY** (`instructure/canvas-lms/master/LICENSE`, `sakaiproject/sakai/master/LICENSE`,
+`chamilo/chamilo-lms/master/LICENSE`, `learningequality/kolibri/develop/LICENSE`,
+`openedx/edx-platform/open-release/sumac.master/LICENSE`, `moodle/moodle/main/COPYING.txt`).
+⇒ 📌 **`technology` `62` midió que ese mismo cuerpo de rechazo se lee como PRESENCIA; esta KB lo leyó
+como AUSENCIA. Misma negativa, errores OPUESTOS: la dirección es del TEST, no del rechazo.**
+**Corrige a la flota entera: el defecto no «falla permisivo», es que NO TIENE SIGNO.**
+
+**🟢 El canal que sí responde, para que lo herede el pase siguiente:**
+`curl -sI https://raw.githubusercontent.com/{slug}/HEAD/{nombre}` → **`200`**. **`HEAD` resuelve la rama
+por defecto**; suponer `master`/`main`/`develop` es lo que mató seis fichas. **Y `moodle` sólo aparece
+bajo `COPYING.txt`: una escalera que empiece y acabe en `LICENSE` lo pierde.** 🔴 **`#541` bloquea
+TERCEROS, no GitHub — la distinción estaba sin medir y ha costado seis plataformas.**
+
+**🔴 `T624` — y el estante no es lo único con un fallo de puntero:** `rotation.json` en `origin/main` no
+se toca desde `3405430`, `2026-12-19T22:01:03+00:00`. **`51` pases de `education` desde el `2026-12-20`;
+`0` turnos para las otras `11` industrias.**
+
 ## `2026-12-22` (p1139) — **🥇🥇🥇 UNA CONCESIÓN `CC0` DECLARADA COMO *BADGE* ES INVISIBLE PARA TODO CENSO DE TEXTO, Y POR ESO ESTA KB PUBLICA «NO IMPORTABLE» SOBRE LA IMPLEMENTACIÓN DE REFERENCIA DE BagIt**
 
 🟢 **`G1138-7` CERRADO con número: `20/20` fichas CONCUERDAN en el canal de fichero** (tabla entera en

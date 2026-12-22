@@ -4871,3 +4871,42 @@ en la puerta (`A11`, más el control negativo `A12`); la puerta cierra `12/12` V
 censo (**OpenEduCat**) es `LGPL-3.0`; la única `Apache-2.0` limpia (**Oppia**) **no es una LMS ni una SIS**,
 es una plataforma de lecciones interactivas. ⇒ **El hueco estructural del vertical sigue intacto y ahora
 está medido en el árbol: quien quiera una LMS+SIS permisiva no la tiene, la construye.**
+
+## 🥇🥇🥇 PASE 102 (`p1140`) — EL ESTANTE DE PLATAFORMAS QUEDA UTILIZABLE OTRA VEZ: LAS SEIS QUE ESTA KB DABA POR NO ADOPTABLES CONCEDEN, Y CADA UNA CONCEDE DISTINTO
+
+**Por qué importa aquí y no sólo en `repos/`:** este fichero es el que un *studio* abre al empezar un
+compromiso para decidir **sobre qué plataforma se construye**. Durante los pases anteriores decía, sobre
+las seis plataformas más grandes del vertical, que no tenían concesión — y una fila de este fichero
+que dice «sin concesión» es una plataforma que **nadie propone**. Medido hoy sobre el fichero vivo:
+
+| Plataforma | Repo | Licencia REAL | Qué se puede hacer con ella en un compromiso | Qué NO |
+|---|---|---|---|---|
+| **Moodle** | https://github.com/moodle/moodle | **`GPL-3.0`** | *Plugins* y temas propios; despliegue gestionado; integrar IA por servicio externo | Enlazar código propietario DENTRO del árbol y distribuirlo cerrado |
+| **Canvas LMS** | https://github.com/instructure/canvas-lms | **`AGPL-3.0`** | Despliegue y extensión | 🔴 **Ofrecerlo como servicio con modificaciones SIN publicar la fuente** — el §13 muerde por RED |
+| **Open edX** | https://github.com/openedx/edx-platform | **`AGPL-3.0`** | *XBlocks* propios; despliegue nacional | ídem: SaaS modificado y cerrado |
+| **Sakai** | https://github.com/sakaiproject/sakai | **`ECL-2.0`** | 🥇 **Lo más cómodo del estante para producto cerrado**: permisiva, estilo `Apache-2.0` | Suponer que la concesión de PATENTE es la de `Apache-2.0`: el `§3` está ESTRECHADO (`101-L5`) |
+| **Chamilo** | https://github.com/chamilo/chamilo-lms | **`GPL-3.0`** | Igual que Moodle; fuerte en LATAM y África francófona | ídem Moodle |
+| **Kolibri** | https://github.com/learningequality/kolibri | **`MIT`** | 🥇🥇 **Todo: embeber, cerrar, redistribuir.** Aprendizaje SIN CONEXIÓN | Nada relevante salvo conservar el aviso |
+| **Oppia** | https://github.com/oppia/oppia | **`Apache-2.0`** | Lecciones interactivas; concesión de patente EXPRESA | Usar la marca |
+
+### 📌 La regla de selección que sale de la tabla, y que antes no se podía escribir
+
+**El eje que decide no es «abierto o no», son TRES escalones de obligación**, y en este vertical los tres
+están ocupados por plataformas de primera línea:
+
+1. **Permisiva (`MIT` / `Apache-2.0` / `ECL-2.0`) → Kolibri, Oppia, Sakai.** Se puede construir producto
+   cerrado encima. **Es donde va una propuesta con componente propietario.**
+2. **Copyleft de distribución (`GPL-3.0`) → Moodle, Chamilo.** Se puede operar como servicio sin publicar;
+   lo que no se puede es distribuir binario cerrado enlazado.
+3. **Copyleft de RED (`AGPL-3.0`) → Canvas, Open edX.** 🔴 **Un SaaS modificado obliga a publicar.**
+   **Es la decisión más cara del vertical y se toma en la primera semana o no se toma.**
+
+🥇 **Y el dato que lo vuelve accionable: los dos LMS más usados del mundo (`Moodle`, `Chamilo`) están en
+el escalón `2`, no en el `3`.** El clasificador ingenuo los ponía en el `3` (`AGPL-3.0`) — es decir,
+**prohibía exactamente el modelo de negocio que sí está permitido.** Ver `102-L4`.
+
+### 🔴 Lo que sigue SIN concesión en este estante, y por tanto sigue sin proponerse
+
+`OS4ED/openSIS-Classic` (SIS, `0` de `15` nombres en `HEAD`) y `LibraryOfCongress/bagit-python`
+(implementación de referencia de BagIt; su `CC0` vive como *badge* del `README`, `p1139`).
+**Confirmados, no corregidos: `22` de las `30` fichas `NINGUNA` resisten el re-censo.**

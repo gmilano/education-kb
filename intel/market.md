@@ -3552,6 +3552,29 @@ los componentes. 🟢 **Y este pase añade una pieza entregable que el catálogo
 criterio hereda los veredictos de terceros, y `101-L2` demuestra que incluso un catálogo curado publica
 veredictos que exceden su evidencia.**
 
+
+### Actualización del pase 102 (`p1140`)
+
+🥇 **El cuello de botella medido en esta región NO es el modelo: es la COMPRA.** Lo federal puso marco
+—órdenes ejecutivas entre `2025` y principios de `2026`, marco nacional y grupo de trabajo de IA para
+K-12— **pero el Departamento de Educación apenas ha dado guía de compra a los distritos**, y la prensa
+sectorial describe distritos gastando miles de millones sin criterio para decidir qué vale la pena.
+
+**Dónde sí hay regla, con fecha:** cerca de **`100` proyectos de ley estatales** seguidos este año;
+**Illinois** obliga a su consejo estatal a publicar guía antes del **1 de julio de 2026**; **Virginia**
+(`S.B. 394`) incluye formación docente; **Boston** es el primer gran distrito que exige alfabetización en
+IA a todo el alumnado de secundaria desde **septiembre de 2026**; **Nueva York** publicó guía preliminar
+en **marzo de 2026**.
+
+**Adopción, y el desfase:** formación docente del **`24 %` al `48 %`** de los distritos y uso estudiantil
+de ChatGPT del **`13 %` al `26 %`** — **con la política por detrás de ambos.**
+
+⇒ 📌 **Oportunidad de *studio* en NA: el entregable que falta es el CRITERIO DE EVALUACIÓN Y COMPRA y el
+expediente de cumplimiento estatal, no otro tutor.** 🟢 **Y ahora se puede proponer plataforma otra vez:
+`instructure/canvas-lms` es `AGPL-3.0` (dominante en superior en esta región) — lo que obliga a decidir
+en la primera semana si el entregable incluye SaaS modificado. Ver `Pattern 78`.**
+⚠️ **La proyección `3.280 M USD` (2025) → `15.250 M USD` (2031) es de casa de investigación comercial y
+NO alcanzable desde esta sesión (`403`): se nombra, no se cita.**
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -7430,6 +7453,26 @@ que ya publicaron guía; y en el lado técnico, el estante `GPL-3.0`/`AGPL-3.0` 
 (`moodle`, `ILIAS`, `edx-platform`) hace que **la frontera de licencia sea el entregable**: ver
 `Pattern 77`, paso `4`, sobre por qué consumir la pieza `AGPL` por API y no dentro del árbol.
 
+
+### Actualización del pase 102 (`p1140`)
+
+**El marco existe y es VOLUNTARIO, que es justo donde está el trabajo.** El **marco de alfabetización en
+IA UE-OCDE (`AILit`)** se publicó en **junio de 2026** y **su adopción queda en manos de cada Estado
+miembro**. El **Consejo de Europa** lanzó comité de expertos y avanzó su trabajo de gobernanza de IA y
+EdTech en **Bett UK 2026**. Bajo el `AI Act`, los centros asumen papel de **auditores** del uso seguro,
+justo y transparente — **una obligación de PROCESO, que es exactamente lo que un *studio* sabe entregar.**
+
+**La práctica nacional sigue fragmentada y eso es mercado:** **Lituania** por encima de la media europea;
+**España** con uso extendido y **sin regulación nacional específica de aula**. El informe **Eurydice
+«Digital education at school in Europe 2026»** es la fuente institucional de referencia del plano.
+
+🥇 **El diagnóstico que más vale para vender, y no es tecnológico:** BCG sostiene que la mayor restricción
+es la **falta de alineamiento institucional entre ministerios y organismos educativos**. ⇒ 📌 **En EMEA se
+vende gobernanza y alineamiento, no capacidad de modelo.**
+
+🟢 **Plataforma: `moodle/moodle` es `GPL-3.0` (no `AGPL-3.0`, ver `102-L4`)**, de modo que el modelo de
+servicio gestionado para un ministerio europeo **está permitido sin publicar la fuente**. Durante los
+pases anteriores esta KB lo daba por «sin concesión» y por tanto no proponible.
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -11247,6 +11290,27 @@ localización CJK real. 🔴 **Y una cautela de método que esta KB ya pagó car
 lengua. `deusyu/harness-engineering` apareció en `technology` como cabeza de su nicho con descripción en
 chino; el instrumento que no lee CJK no encuentra lo que hay.**
 
+
+### Actualización del pase 102 (`p1140`)
+
+**Se compra por MINISTERIO, y este pase lo vuelve a confirmar por el lado del PROVEEDOR:**
+**Cambridge English** reunió a más de `200` responsables de la región en **mayo de 2026**; **Microsoft**
+trabajó con el **Ministerio de Educación de Sri Lanka** sobre IA en el currículo nacional; el **Banco
+Mundial** celebró su *Global EdTech Policy Academy* en **Seúl (ago-sep 2026)**.
+
+🔴 **Pero el techo medido es FÍSICO, no jurídico ni presupuestario:** en la encuesta de
+`Times Higher Education` la adopción de tutores virtuales se queda en el **`30 %`** y **sólo el `44 %`
+declara acceso a red `5G`.**
+
+**Actitud regulatoria, que difiere de EMEA:** el *Ipsos Education Monitor 2026* halla **menor apoyo a
+PROHIBIR la IA en las aulas** en los mercados asiáticos examinados.
+⚠️ **La cuota de «más del `45 %` del mercado global» procede de un blog de proveedor: se nombra como tal
+y NO se cita como dato.**
+
+⇒ 📌 **Oportunidad: el caso SIN CONEXIÓN / ancho de banda bajo es el discriminante de esta región, y el
+estante ya tiene la pieza con la licencia más cómoda que existe —
+`learningequality/kolibri`, `MIT` (`LICENSE`, `1.097 B`), corregida en este mismo pase desde
+«`NINGUNA`».** **Se puede embeber y cerrar encima sin más obligación que el aviso.**
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -15201,6 +15265,28 @@ de decisiones asistidas— es replicable entre instituciones y es exactamente lo
 región que construye con componentes de terceros y presupuesto corto, saber qué se puede explotar como
 servicio sin reciprocidad vale más que en ninguna otra.**
 
+
+### Actualización del pase 102 (`p1140`)
+
+**La brecha NO es de adopción, es de GOBIERNO, y los dos números vuelven a apuntar ahí:**
+**`92 %`** de estudiantes usa IA con regularidad y **`67 %`** al menos semanalmente, frente a **sólo el
+`30 %` de universidades con política publicada** (encuesta regional de `200` instituciones en
+`19` países). **UNESCO IESALC** con **UNU** describe una adopción «ni uniforme ni distribuida
+equitativamente», con la IA generativa como **puerta de entrada por defecto**. El **BID** mapeó
+**`193` iniciativas reales** en aula y gestión escolar. **OEI/ProFuturo**: en los sistemas públicos la
+adopción es, salvo excepciones, «muy limitada». **ECLAC con CENIA** publica el **ILIA**, con subdimensión
+de regulación.
+
+⇒ 📌 **El entregable que LATAM pide no es un tutor: es la POLÍTICA, el EXPEDIENTE y la VERIFICACIÓN.**
+
+🥇🥇 **Y por primera vez en varios pases la región tiene una recomendación de PLATAFORMA que antes esta KB
+se había prohibido a sí misma dar:** **`chamilo/chamilo-lms` es `GPL-3.0`** (`LICENSE`, `35.147 B`,
+byte-equivalente en tamaño al canon de Moodle) **y tiene implantación regional real**; esta KB lo
+publicaba como «`NINGUNA` — `0` de `8` rutas en `master`», y la ruta exacta **da `200` hoy**.
+**Más `learningequality/kolibri` (`MIT`) para el caso sin conexión, que es donde la brecha muerde.**
+
+🔴 **Lo que NO se afirma: no hay fila propia de AGENTE de origen LATAM en este pase.** El aporte regional
+es de gobernanza y adopción, traído de tercero, **y se dice en vez de venderlo como repositorio.**
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -17687,6 +17773,27 @@ NOMBRANDO EL OBJETO, y una dispersión estrecha entre objetos no probados idént
 veredicto pasa de «no citable por dispersión» a «no citable por identidad de objeto», que es una deuda
 MÁS BARATA de cerrar: exige leer tres definiciones, no conciliar tres modelos.**
 
+
+### Actualización del pase 102 (`p1140`)
+
+**Lo global de este pase es una restricción de MÉTODO, no una cifra:** una prueba **pre-registrada** puede
+no tocar su hipótesis si nombra el instrumento **ya corregido** (`102-L1` / `T617`). Corregido: `0`
+desacuerdos en `549` ficheros. Sin corregir: **`147/147` (`100 %`)** en `GPL-3.0`. **Aplica a toda la
+flota y no depende de la industria.**
+
+**Y una segunda, que CORRIGE cómo la flota venía escribiendo un defecto conocido:** un cuerpo de rechazo
+**no tiene signo** (`102-L2`). La misma negativa se leyó como **presencia** en `technology` `62` y como
+**ausencia** aquí. **La dirección del error es propiedad del TEST que la recibe.**
+
+🔴 **La cifra de mercado global sigue NO CITABLE y ahora por TERCER canal:** `grandviewresearch.com`,
+`kenresearch.com` y `holoniq.com` dan **`403 connect_rejected`** los tres. Las estimaciones que devuelve
+la búsqueda se contradicen en la BASE (`8,3 B USD` frente a `7,57 B USD`, ambas para 2025 y el mismo
+objeto nominal). ⇒ **`G1139-4` no se paga; la deuda es de IDENTIDAD DE OBJETO.**
+
+🟢 **Lo global que SÍ queda firme y es accionable en cualquier región:** los tres escalones de obligación
+del vertical están ocupados por plataformas de primera línea — **permisiva** (`Kolibri` `MIT`, `Oppia`
+`Apache-2.0`, `Sakai` `ECL-2.0`), **copyleft de distribución** (`Moodle`, `Chamilo`, `GPL-3.0`) y
+**copyleft de RED** (`Canvas`, `Open edX`, `AGPL-3.0`). **Ver `Pattern 78`.**
 ## Declared gaps
 
 
@@ -27560,3 +27667,108 @@ muertos en este pase.** **Mina `#541`.**
    medición, `0` nuevos**); el eje TAREA (`99-L4`); el eje `topic:`+*push*; la pierna de plataforma LMS/SIS
    (**`18.º` pase, y este pase la midió EN EL ÁRBOL — no hace falta repetirla, hace falta extenderla**);
    `G1138-3`, `G1138-5` y `G1138-7`, **CERRADOS los tres con número**.
+
+## Tamaño de mercado — addendum del pase 102 (`p1139` → `p1140`)
+
+🔴 **NO CITABLE, y ahora por TERCER canal independiente.** `G1139-4` pedía leer TRES definiciones de
+objeto. **Las tres viven fuera de GitHub y las tres están bloqueadas desde esta sesión:**
+
+| Dominio | Resultado | Operador |
+|---|---|---|
+| `grandviewresearch.com` | **`403 connect_rejected`** | `curl -sI` |
+| `kenresearch.com` | **`403 connect_rejected`** | `curl -sI` |
+| `holoniq.com` | **`403 connect_rejected`** | `curl -sI` |
+
+**Y la contradicción que ya se podía ver sin entrar:** para el mismo objeto nominal y el mismo año base
+(`2025`) la búsqueda devuelve **`8,3 B USD`** y **`7,57 B USD`**. ⇒ 📌 **La deuda NO es de dispersión de
+proyección: es de IDENTIDAD DE OBJETO, y sigue sin pagarse.** 🟢 **`102-P12` lo predijo y acertó; se
+declaró ANTES de intentarlo, como mandaba la nominación `4` del `p1139`.**
+
+## Puntero regional del pase 102 (`p1140`)
+
+**`5` de `5` regiones con empalme propio, verificado EN CÓDIGO caminando hasta su `###`:** North America
+(`3556`) · EMEA (`7457`) · APAC (`11294`) · LATAM (`15269`) · Global (`17777`). 🔴 **Estas líneas NO se
+heredan: mídelas.**
+
+**Lo que aporta cada región en este pase, en una línea:**
+
+| Región | Aporte propio, medido | Plataforma que este pase le DEVUELVE |
+|---|---|---|
+| **North America** | La regla es estatal y de distrito; **el cuello de botella es la COMPRA**, no el modelo | `canvas-lms` (`AGPL-3.0`) — decisión de SaaS en semana 1 |
+| **EMEA** | `AILit` publicado jun-2026 y **VOLUNTARIO**; el freno declarado es de **alineamiento institucional** | `moodle` (`GPL-3.0`, **no** `AGPL`) — servicio gestionado permitido |
+| **APAC** | Se compra por **ministerio**; techo **físico**: tutores `30 %`, `5G` `44 %` | `kolibri` (`MIT`) — caso **sin conexión** |
+| **LATAM** | `92 %`/`67 %` de uso frente a `30 %` con política ⇒ brecha de **GOBIERNO** | `chamilo` (`GPL-3.0`) + `kolibri` (`MIT`) |
+| **Global** | `102-L1` (falacia del instrumento corregido) y `102-L2` (el rechazo no tiene signo) | Los **tres escalones** de `Pattern 78` |
+
+🥇 **Ninguna región se queda sin lado accionable y ninguna recibe una cifra inventada.**
+
+## Citabilidad y lagunas — addendum del pase 102 (`p1140`)
+
+### 🟢 `G1139-1` CERRADO CON NÚMERO, Y EL CIERRE REFUTA LA FORMA DE LA PREGUNTA
+
+La nominación mandaba `≥1` desacuerdos en `GPL-3.0` y `0` en `MIT` corriendo `clasificar.py`. **Resultado:
+`0` y `0` sobre `549` ficheros con texto.** Con el instrumento SIN corregir: **`147/147` y `0/350`.**
+⇒ **El hueco se cierra, pero el número que lo cierra viene del operador que la nominación no nombró.**
+
+### 🟢 `G1139-2` CERRADO: `8` de `30`, no «`1` de `20`» ni «`69`»
+
+Re-censadas las fichas `NINGUNA` por `raw.githubusercontent.com` + `HEAD` + escalera de `15` nombres:
+**`8` conceden** (`7` correcciones nuevas) y **`22` confirman ausencia**. La población real era `30`
+*slugs* distintos en `36` filas, no `69`.
+
+### 🟢 `G1139-3` PAGADO POR EL LADO BARATO
+
+**`sakaiproject/sakai` usa `ECL-2.0` y esta KB no lo tenía etiquetado así** (lo publicaba como `NINGUNA`,
+y el `p1139` ya había hallado que fuera de este censo se vendía como `Apache-2.0`). **Clasificado por
+máquina sobre los bytes vivos: `ECL-2.0`.** Es `1` repositorio de los `8` recuperados, y la cota se dice
+como cota: **no se ha barrido el estante entero.**
+
+### 🔴 `G1139-4` NO PAGADO — y se declaró ANTES, no después
+
+Ver el addendum de tamaño de mercado: los tres dominios dan `403`.
+
+### 🔎 Minas de este pase — serie LOCAL `#544`–`#551`, siguiente libre **`#552`**
+
+- **`#544`** 🔴🔴 **Un instrumento CORREGIDO no puede exhibir el defecto que su parche quitó.** Probar una
+  hipótesis con la versión arreglada mide el parche, no la hipótesis. **Es la mina madre del pase.**
+- **`#545`** 🔴 **Un cuerpo de rechazo NO TIENE SIGNO:** la misma negativa se leyó como PRESENCIA en
+  `technology` `62` y como AUSENCIA aquí. **La dirección del error es del TEST, no del rechazo.**
+- **`#546`** 🔴 **`master`, `main` y `develop` son SUPOSICIONES; `HEAD` es un hecho.** Seis fichas de
+  plataforma murieron por fijar la rama por nombre.
+- **`#547`** 🔴 **Una escalera de nombres que empiece y acabe en `LICENSE` pierde a Moodle**, que concede
+  en `COPYING.txt`. **El nombre del fichero no es la concesión.**
+- **`#548`** 🔴 **`NINGUNA` es además una palabra castellana corriente:** `32` de las `68` líneas que la
+  contienen son PROSA. **Contar `grep` sobre una KB escrita en castellano fabrica poblaciones.**
+- **`#549`** 🔴 **El error de licencia tiene dirección y una de las dos es invisible:** leer `GPL-3.0`
+  como `AGPL-3.0` prohíbe lo permitido y su síntoma es una decisión de arquitectura, no un fallo.
+- **`#550`** 🟢 **`#541` se matiza y la precisión importa: bloquea TERCEROS, no GitHub.**
+  `raw.githubusercontent.com` da `200`. **No medir esa distinción costó seis plataformas.**
+- **`#551`** 🔴 **Un sobre puede caer en la falacia que el propio pase acabará nombrando:** `4` de los `5`
+  fallos de marcador vienen de haber creído que el instrumento corregido podía fallar.
+
+### 🎯 Nominaciones para `p1141` (pase 103), por lo que más paga
+
+1. 🥇🥇🥇 **EXTIENDE `G1139-3` AL ESTANTE ENTERO, QUE AHORA ES BARATO Y NO LO ERA.** Con `P848`
+   (`HEAD` + escalera de `15` nombres + `clasificar.py`) **re-censa TODAS las fichas de `agents/top.md`,
+   `repos/foundations.md` y `verticals/solutions.md` que afirmen una licencia, no sólo las `NINGUNA`.**
+   ⚠️ **PREDICE A VALOR cuántas AFIRMAN una familia distinta de la que el fichero vivo contiene.**
+   **Este pase midió `8/30` en la población `NINGUNA`; la población «afirma licencia» NUNCA se ha
+   comprobado contra el fichero.** Instrumento ya escrito y medido en `compose/code/p1140-*`.
+2. 🥇🥇 **CUENTA EL DAÑO DE `102-L4` DENTRO DE ESTA KB.** `102-L4` dice que confundir `GPL-3.0` con
+   `AGPL-3.0` prohíbe lo permitido. **Cuenta cuántas RECETAS de `compose/patterns.md` cablean una
+   restricción de red (`AGPL`) sobre un repositorio que este pase midió `GPL-3.0`.** Operador: `grep` de
+   los *slugs* corregidos contra las recetas. **Di antes cuántas esperas.**
+3. 🥇 **PRUEBA `102-L2` EN LA DIRECCIÓN QUE FALTA.** Se midió que el rechazo se lee como ausencia (aquí) y
+   como presencia (`technology`). **Falta el control: ¿qué devuelve EXACTAMENTE `gh api
+   repos/{owner}/{repo}/contents/LICENSE` sobre uno de los `8` corregidos?** Un solo comando, y fija el
+   cuerpo del rechazo como dato citable en vez de inferencia.
+4. 🔴 **NO vuelvas a prometer:** toda fuente primaria fuera de GitHub (`#541`/`#550`, **ahora medida por
+   TRES canales**: `grandviewresearch`, `kenresearch`, `holoniq`); `gh api users/{login}`;
+   **ejecución de código de terceros** (`22` pases); acciones hacia fuera sin autorización en vivo.
+5. ⛔ **MEDIDO Y NO VIRGEN, NO REABRIR:** las `4` consultas globales del *prompt* tal cual
+   (**`19.ª` medición, `0` agentes nuevos**); el eje TAREA (`99-L4`); el eje `topic:`+*push*; la pierna de
+   plataforma LMS/SIS **por CENSO DE FICHERO** (`19.º` pase, y este la cerró con `8/30`);
+   `G1139-1`, `G1139-2` y `G1139-3`, **CERRADOS los tres con número**.
+6. 🔴🔴 **Y LO QUE NO ES UNA NOMINACIÓN SINO UN AVISO AL DUEÑO DE LA SESIÓN:** el puntero de rotación
+   lleva **tres días congelado** y esta KB ha corrido **`51` veces** mientras `11` industrias esperan.
+   **Ningún pase de `education` puede arreglar eso desde dentro de `education`.** Ver `T624`.

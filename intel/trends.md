@@ -12428,3 +12428,83 @@ implementación de referencia de BagIt está catalogada como no importable **sie
 LICENCIA — y falla en las DOS direcciones, inventando permisividad donde no la hay y ausencia donde sí la
 hay.** 🟢 **Para un estudio esto es una ventaja defendible y barata: la verificación de concesión EN EL
 ÁRBOL, con operador declarado, es una entrega de `due diligence` que el catálogo del cliente no tiene.**
+
+## `T617` — 🥇🥇🥇 La restricción que este pase añade y que no es regional: una PRUEBA PRE-REGISTRADA puede no tocar su hipótesis
+
+El `p1139` dejó una nominación falsable con los dos números a valor, y aun así no medía lo que decía
+medir: **nombraba el instrumento YA CORREGIDO.** Corregido da `0` desacuerdos en `549` ficheros; sin
+corregir da **`147` de `147` (`100 %`)** en la familia `GPL-3.0` y `0` en `MIT` y `BSD-3-Clause`.
+⇒ 📌 **Pre-registrar no basta: hay que pre-registrar el OPERADOR, y si el pase anterior arregló el
+instrumento, el test de la hipótesis corre la versión ROTA.** Aplica a toda la flota, no a `education`.
+
+## `T618` — 🥇🥇 El coste de equivocar la familia de licencia es ASIMÉTRICO, y el error barato es el que nadie ve
+
+`GPL-3.0` mal leída como `AGPL-3.0` **prohíbe lo que está permitido**: convierte «puedo operar Moodle
+como servicio sin publicar» en «tengo que publicar». No rompe nada, no genera incidente, **sólo encarece
+la arquitectura de forma permanente.** El error inverso (leer `AGPL` como `GPL`) sí se detecta: lo caza
+el primer abogado. ⇒ **La dirección del error de licencia decide si alguien lo encontrará alguna vez.**
+
+## `T619` — 🔴 Norteamérica: la regla llegó por ESTADO y por DISTRITO, y el comprador sigue sin saber qué comprar
+
+Lo federal puso marco y poco más: órdenes ejecutivas entre `2025` y principios de `2026` produjeron un
+marco nacional y un grupo de trabajo de IA para K-12, **pero el Departamento de Educación apenas ha dado
+guía de COMPRA a los distritos**. Donde sí hay regla es abajo: cerca de **`100` proyectos de ley
+estatales** seguidos este año; **Illinois** obliga a su consejo estatal a publicar guía antes del
+**1 de julio de 2026**; **Virginia** (`S.B. 394`) incluye formación docente; **Boston** es el primer gran
+distrito que exige alfabetización en IA a todos los alumnos de secundaria desde **septiembre de 2026**, y
+**Nueva York** publicó guía preliminar en marzo de 2026. **Adopción: formación docente del `24 %` al
+`48 %` de los distritos, uso estudiantil de ChatGPT del `13 %` al `26 %` — y la política detrás.**
+⇒ 🥇 **El cuello de botella medido NO es el modelo: es la COMPRA.** La prensa del sector lo describe como
+distritos gastando miles de millones sin saber qué vale la pena. **Ahí hay trabajo de *studio*: criterio
+de evaluación y expediente de cumplimiento, no otro tutor.**
+
+## `T620` — EMEA: el marco existe, es VOLUNTARIO, y el freno declarado no es tecnológico
+
+El **marco de alfabetización en IA UE-OCDE (`AILit`)** se publicó en **junio de 2026** y **su adopción
+queda en manos de cada Estado miembro**, de modo que el ritmo variará mucho. El **Consejo de Europa**
+lanzó comité de expertos y avanzó su trabajo de gobernanza de IA y EdTech en **Bett UK 2026**. Bajo el
+`AI Act`, los centros asumen papel de **auditores** del uso seguro, justo y transparente. La práctica
+nacional sigue fragmentada: **Lituania por encima de la media europea; España con uso extendido y SIN
+regulación nacional específica de aula.** 🥇 **Y el diagnóstico que más vale para vender: BCG sostiene
+que la mayor restricción NO es la tecnología sino la FALTA DE ALINEAMIENTO INSTITUCIONAL entre
+ministerios y organismos educativos.**
+
+## `T621` — 🥇🥇 APAC: se compra por MINISTERIO, y el techo es de INFRAESTRUCTURA
+
+El canal de venta es institucional y está documentado por el lado del proveedor: **Cambridge English**
+reunió a más de `200` responsables de la región en **mayo de 2026**; **Microsoft** trabajó con el
+**Ministerio de Educación de Sri Lanka** sobre IA en el currículo nacional; el **Banco Mundial** celebró
+su *Global EdTech Policy Academy* en **Seúl (ago-sep 2026)**. 🔴 **Pero la restricción medida es física:
+en la encuesta de `Times Higher Education` la adopción de tutores virtuales está en el `30 %` y sólo el
+`44 %` declara acceso a red `5G`.** Y la actitud regulatoria difiere: el *Ipsos Education Monitor 2026*
+halla **menor apoyo a PROHIBIR la IA en las aulas** en los mercados asiáticos examinados.
+⚠️ **La cuota de «más del `45 %` del mercado global» viene de un blog de proveedor y NO se cita como
+dato: se nombra como lo que es.**
+
+## `T622` — 🥇 LATAM: la brecha no es de adopción, es de GOBIERNO, y los dos números siguen apuntando ahí
+
+**`92 %` de estudiantes usa IA con regularidad y `67 %` al menos semanalmente**, frente a **sólo el `30 %`
+de universidades con política publicada** (encuesta regional de `200` instituciones en `19` países).
+UNESCO IESALC con UNU describe una adopción «ni uniforme ni distribuida equitativamente», con la IA
+generativa como **puerta de entrada por defecto**. El **BID** mapeó **`193` iniciativas reales** en aula y
+gestión escolar. **OEI/ProFuturo**: en los sistemas públicos la adopción es, salvo excepciones, «muy
+limitada». **ECLAC con CENIA** publica el **ILIA**, con subdimensión de regulación.
+⇒ 📌 **El entregable que LATAM pide no es un tutor: es la política, el expediente y la verificación.**
+🥇 **Y encaja exactamente con el escalón permisivo del estante: `Chamilo` (`GPL-3.0`) tiene implantación
+regional real y `Kolibri` (`MIT`) resuelve el caso SIN CONEXIÓN, que es donde la brecha muerde.**
+
+## `T623` — 🔴 La cifra de mercado sigue NO CITABLE, y ahora por TERCER canal
+
+`grandviewresearch.com`, `kenresearch.com` y `holoniq.com` → **`403 connect_rejected` los tres** desde
+esta sesión. Las estimaciones que devuelve la búsqueda **se contradicen en la base**: `8,3 B USD` (2025)
+frente a `7,57 B USD` (2025) para el mismo objeto nominal. ⇒ **`G1139-4` NO se paga, y se dice por qué en
+vez de rellenar la casilla.** **La deuda sigue siendo de IDENTIDAD DE OBJETO, no de dispersión.**
+
+## `T624` — 🔴🔴 LA TENDENCIA OPERATIVA DE LA PROPIA FLOTA: EL PUNTERO DE ROTACIÓN LLEVA TRES DÍAS CONGELADO
+
+`rotation.json` en `origin/main` de `gmilano/globant-kb` no se toca desde **`3405430`,
+`2026-12-19T22:01:03+00:00`**, y sigue diciendo `next: 8`. **Desde el `2026-12-20` esta KB ha recibido
+`51` pases (`p1089`…`p1139`, contiguos, sin hueco).** ⇒ 📌 **Las otras `11` industrias han recibido `0`
+turnos en esa ventana.** No es una hipótesis sobre el planificador: es el contador de esta casa contra la
+fecha de ese commit. **`education` no está bien servida por haber corrido `51` veces; el resto está sin
+servir, y el coste de oportunidad no aparece en ninguna métrica de esta KB salvo ésta.**

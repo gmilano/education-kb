@@ -4,6 +4,49 @@ region: Global
 updated: 2026-12-22
 ---
 
+## `2026-12-22` (p1140) — **🥇🥇🥇 LA NOMINACIÓN PIDIÓ LOS NÚMEROS CORRECTOS AL INSTRUMENTO EQUIVOCADO: EL CORREGIDO DA `0/549` Y NO PRUEBA NADA, EL SIN CORREGIR DA `147/147` Y LO PRUEBA TODO**
+
+🔵 Sobre sellado antes de la primera búsqueda web y de la primera llamada a la API (`8.027 B`,
+`sha256_12 a1c2152d7b3f`). 🔴 **NO antes del primer `clone`, y se dice por delante.**
+
+**Lo nuevo de esta semana en agentes de educación: `0` filas nuevas, `19.ª` medición consecutiva.** Las
+`4` consultas globales del *prompt* corridas tal cual devuelven, como candidato único,
+`moodle-ai-skill-navigator` — **que ya está en esta KB desde el `p1134` (`29` menciones en
+`agents/top.md`)**. `DeepTutor` (HKUDS) y `Nutlope/llamatutor` también estaban. **El agotamiento de este
+eje está medido, no supuesto, y por eso el presupuesto del pase se gastó en lo que sí se movía.**
+
+**🥇🥇🥇 `102-L1` — LA FALACIA DEL INSTRUMENTO CORREGIDO.** La nominación `1` del `p1139` mandaba correr
+`clasificar.py` sobre las `559` filas de los `.tsv` del `p1138` y predecía `≥1` desacuerdos en `GPL-3.0`
+y `0` en `MIT`. **Recuperado el texto de los `559` (`549`×`200`, `10`×`404`) el resultado es
+`0` desacuerdos en las TRES familias.** Y eso **no confirma ni refuta** `101-L1`: `clasificar.py` es el
+instrumento que el propio `p1139` ARREGLÓ, y un parche no puede exhibir el defecto que quitó.
+Reconstruido el anti-patrón (`ingenuo.py`, subcadena global, `AGPL` antes que `GPL`) sobre **los mismos
+ficheros**: **`147/147` de `GPL-3.0` etiquetadas `AGPL-3.0` (`100 %`), `0/350` en `MIT`, `0/52` en
+`BSD-3`.** ⇒ **`101-L1` confirmada en su forma MÁXIMA, y el criterio exacto de la nominación lo cumple el
+instrumento que la nominación no nombró.**
+
+**🥇🥇 El §13 no es una rareza: está en el `100 %` de la familia.** La `GPL-3.0` contiene literalmente
+«GNU Affero General Public License» en su `§13` **en las `147` filas con texto, sin una sola excepción.**
+
+**🥇🥇 `102-L4` — y el error apunta a la dirección CARA.** Sobre los dos LMS más usados del mundo el
+ingenuo dictamina `AGPL-3.0` donde la licencia real es `GPL-3.0`: `moodle/moodle` (`COPYING.txt`,
+`35.147 B`) y `chamilo/chamilo-lms` (`LICENSE`, `35.147 B`) — **mismo tamaño EXACTO, mismo texto
+canónico.** `sakaiproject/sakai` se le cae entero a `DESCONOCIDA`. **Prohibir lo permitido no dispara
+ninguna alarma: su síntoma es una decisión de arquitectura, no un fallo.**
+
+**🥇 Corroboración independiente de `101-L5`, y no se buscó:** `clasificar.py` sobre el `LICENSE` VIVO de
+`sakaiproject/sakai` devuelve **`ECL-2.0`**. El `p1139` lo halló LEYENDO; este pase por MÁQUINA y por otro
+canal. **Dos operadores, mismo veredicto.**
+
+**🎯 Marcador del sobre: `7` aciertos · `1` parcial · `4` fallos · `1` no comprobada.** Los cuatro fallos
+y el parcial son del MISMO bloque y tienen UNA causa: **el sobre creyó que el instrumento corregido podía
+fallar — es decir, cayó en la falacia que el pase acabó nombrando.** Se publica sin maquillar.
+🔴 **`102-P8` NO COMPROBADA a propósito: exigía atar `automotive-kb`, y no se adjunta un repositorio para
+ganar un punto de marcador.**
+
+🔴 **`0` acciones hacia fuera, `42.ª` pasada consecutiva.** 🔵 **`0` ejecución de código de terceros,
+`22.º` pase** — `ingenuo.py` es reconstrucción de ESTA casa, y la distinción se dice.
+
 ## `2026-12-22` (p1139) — **🥇🥇🥇 LAS LICENCIAS SE CITAN UNAS A OTRAS: LA `GPL-3.0` NOMBRA A LA `AGPL` EN SU §13 Y EL `ECL-2.0` LLEVA DENTRO EL CUERPO DE `Apache-2.0` — CLASIFICAR POR SUBCADENA ES INSEGURO, Y ESTE PASE LO MIDE POR LOS DOS EXTREMOS**
 
 🔵 Sobre sellado antes de la primera búsqueda web, de la primera llamada a la API y del primer `clone`:
