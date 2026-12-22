@@ -1,0 +1,44 @@
+=== H1: frontmatter de los 9 ficheros tocados, region en conjunto cerrado ===
+  🟢 frontmatter revisado en 9/9 ficheros
+=== H2: newline final ===
+  🟢 newline final comprobado
+=== H3: puerta de tablas, DOS AMBITOS declarados (vivos vs. directorio entero) ===
+     ARCHIVO(preexistente, NO tocado) archive/2026-10-17-pre-rewrite/intel-market.md:1047
+     ARCHIVO(preexistente, NO tocado) archive/2026-10-19-p315-pre-rewrite/repos-foundations.md:1665
+     ARCHIVO(preexistente, NO tocado) archive/2026-10-19-p315-pre-rewrite/intel-market.md:5649
+     ARCHIVO(preexistente, NO tocado) archive/2026-10-19-p315-pre-rewrite/compose-patterns.md:4262
+     ARCHIVO(preexistente, NO tocado) archive/2026-10-19-p315-pre-rewrite/compose-patterns.md:4268
+     separadores: ficheros VIVOS=9707  directorio ENTERO=25105
+  🟢 TABLAS-SIN-FILA en ficheros VIVOS = 0
+  WARN TABLAS-SIN-FILA en archive/ = 5 - PREEXISTENTES y NO tocadas por este pase.
+       De ellas, 2 son FALSO POSITIVO del propio detector (arte ASCII '+---+' / '|   |' en
+       compose-patterns.md, que no es una tabla). SE DECLARA Y NO SE REPARA: alterar un
+       snapshot de archivo destruiria la historia que existe para conservar.
+=== H4: marcador-como-dato en lineas ANADIDAS (obligacion 57) ===
+     lineas anadidas: 696
+  🟢 MARCADOR-COMO-DATO = 0
+=== H5: slugs de LINEAS ANADIDAS, vivos por git ls-remote ===
+     vivos: 37   muertos: 0   (total 37)
+=== H5b: control NEGATIVO (un slug inventado debe salir MUERTO) ===
+  🟢 control inventado MUERTO => el instrumento discrimina
+=== H6: vocabulario de region en TODO el repositorio ===
+  🟢 0 valores de region fuera del conjunto cerrado
+         508 Global
+           9 EMEA
+           6 North America
+           6 LATAM
+           5 APAC
+=== H7: empalmes regionales del pase 99, caminando HACIA ARRIBA hasta su ### ===
+     censo: North America=1 / EMEA=1 / APAC=1 / LATAM=1 / Global=1
+      🟢 1/1/1/1/1
+=== H8: sobre contra la copia de FUERA del repositorio ===
+  🟢 cmp -s IDENTICO, 5676 B, sha256_12 91e102548193
+=== H9: recuento UNICO de las dos series con banner + serie hermana ===
+     T recuento=599 max=599 | P recuento=402 max=844 | Pattern max=75
+  🟢 T coincide con el banner (599)
+  🟢 P coincide con el banner (402 / P844)
+  🟢 Pattern coincide con el banner (75)
+=== H10 (NUEVO del pase 99): el 1.416 no se reintroduce en lineas ANADIDAS como dato propio ===
+     apariciones de 1.416 en lineas anadidas (todas deben ser la CORRECCION): 16
+
+=== RESULTADO: 0 asertos en ROJO ===

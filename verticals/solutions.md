@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # Vertical solutions — education
@@ -4690,3 +4690,41 @@ cuyo encabezado es el título íntegro *«Apache License / Version 2.0, January 
 emisor es estable— **sino `fijar la versión`: el texto vive en un servidor de un tercero y puede cambiar de
 redacción sin que el repositorio se entere.** 🔴 **Eso, para un contrato, es materialmente distinto de
 tener el texto en el árbol, y hoy el estante tiene `4` plataformas y herramientas en esa situación.**
+
+## 🥇 PASE 99 (`p1137`) — LA PIEZA PERIFÉRICA ES MÁS PERMISIVA QUE EL NÚCLEO, Y AHORA ESTÁ MEDIDA EN LOS DOS ANCLAS DEL ESTANTE
+
+Este fichero lleva meses publicando que **no hay LMS permisivo a escala de ancla** y que la respuesta de
+entrega es mantener la capa de IA FUERA del proceso del LMS (`P497`). 🟢 **El `p1137` añade el dato que
+faltaba para que ese consejo sea accionable en vez de defensivo: la periferia de los dos LMS grandes SÍ es
+permisiva, y es la periferia lo que un encargo toca.**
+
+| Plataforma | Núcleo | Pieza periférica | Concesión de la pieza, BYTE-LEÍDA |
+|---|---|---|---|
+| [Open edX](https://github.com/openedx/edx-platform) | `AGPL-3.0` | [openedx/XBlock](https://github.com/openedx/XBlock) (`471`★) | **`Apache-2.0` canónico byte a byte** (`master/LICENSE.TXT`, `11.358 B`, `sha256₁₂ cfc7749b96f6`, NS `1.413`) |
+| [Open edX](https://github.com/openedx/edx-platform) | `AGPL-3.0` | [openedx/xblock-sdk](https://github.com/openedx/xblock-sdk) (`69`★) | **`Apache-2.0` canónico byte a byte** (mismo `sha256₁₂`) |
+| [Moodle](https://github.com/moodle/moodle) | `GPL-3.0` | [moodlehq/moodleapp](https://github.com/moodlehq/moodleapp) | **`Apache-2.0` canónico byte a byte** (`main/COPYING.txt`, `11.358 B`, mismo `sha256₁₂`) |
+
+🔴 **Las tres estaban en la lista de «`9` no obtenidos» del `p1136`, es decir: el estante no podía afirmar
+nada sobre ellas hace un día.** 🟢 **Las tres conceden, y conceden el texto íntegro sin mutar.**
+
+⇒ 📌 **Consecuencia de posicionamiento, y conviene decirla con cuidado porque es la que se lleva a una
+reunión:** un estudio puede escribir, distribuir y relicenciar **`XBlock`s** y **plugins de app móvil** sin
+heredar el copyleft de la plataforma que los ejecuta. **No** puede hacerlo con el núcleo. 🔴 **Eso NO
+convierte a Open edX ni a Moodle en «plataformas permisivas», y presentarlas así sería el mismo
+aplanamiento de licencias que este fichero lleva cuatro pases documentando** (`Sakai` = `ECL-2.0`, no
+Apache; `Chamilo` = `GPL-3.0`, no Apache). **La frontera es el proceso, y ahora tiene bytes detrás.**
+
+### 🔴 Y un aviso de intake que sale del censo MIT de este pase
+
+El `p1137` midió **`176` ficheros de licencia de repositorios que GitHub etiqueta `license:mit`** en el
+dominio educativo (ver `repos/trending.md` `99-L2`). **`5` de los `142` que dan el recuento canónico de
+`164` palabras NO son el texto canónico**, y uno de ellos cambia una cláusula operativa:
+`ai-infra-curriculum/ai-infra-engineer-learning` dice **«*The above **consent** notice […] shall be
+included in all copies*»** donde el canónico dice **«*copyright notice*»**.
+
+⇒ 📌 **Para el paso cero de `Pattern 72` esto añade un escalón que ningún pase había escrito:** la
+etiqueta SPDX y el recuento de palabras pueden coincidir los dos con el canónico y **aun así** el
+articulado estar tocado. **El único control que lo ve es el `diff` de secuencia de palabras contra el
+emisor** — y para MIT el emisor citable es
+[`spdx/license-list-data`](https://github.com/spdx/license-list-data) (`text/MIT.txt`), porque
+`opensource.org` **no es alcanzable desde este entorno** (`403 connect_rejected` del proxy, declarado).

@@ -1,8 +1,104 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-21
+updated: 2026-12-22
 ---
+
+## `2026-12-22` (p1137) — **🥇🥇🥇 `98-L2` NO SE GENERALIZA: EN LA FAMILIA `MIT` EL RECUENTO DE PALABRAS FALLA `5` VECES SOBRE `142`, Y DA EL MISMO VEREDICTO A UN PUNTO FINAL AUSENTE QUE A UNA CLÁUSULA DE ATRIBUCIÓN REESCRITA**
+
+🟢 **La nominación `2` del `p1136` mandaba falsar `98-L2` donde es falsable, sobre `MIT`, y se falsa.**
+🔵 Sobre sellado antes de la primera búsqueda: `compose/predicciones_p1137.md` (**`5.676 B`**,
+`sha256₁₂ 91e102548193`, `2026-12-22T00:35:20Z`).
+
+### 🥇🥇🥇 TITULAR — `99-L2`: LA CONSTANTE ES PROPIEDAD DE LA LONGITUD, NO DE LA FAMILIA
+
+**Censo: `177` repositorios `license:mit` del dominio educativo, `176` concesiones obtenidas** (operadores
+declarados: `topic:education|elearning|lms|learning license:mit`, `tutor`, `quiz`, con umbrales de
+`100`–`500`★; descarga por `raw.githubusercontent.com` con `curl -f`; normalizador de la casa copiado
+LITERAL de `compose/code/p1134-anclas/puerta.sh`). **Canónico de referencia: `spdx/license-list-data`
+`text/MIT.txt` ⇒ NS = `164`, que es exactamente la constante que esta casa publica.** 🟢
+
+| NS | Ficheros | Textos normalizados distintos | |
+|---|---|---|---|
+| **`164`** | `142` | **`3`** | 🔴 **COLISIÓN** |
+| `166` | `23` | `1` | 🟢 |
+| `165` | `4` | `2` | 🔴 **COLISIÓN** |
+| `162` | `4` | `1` | 🟢 |
+| `173` · `169` · `168` | `1` c/u | `1` c/u | 🟢 |
+
+**Las dos mitades de `98-L2`, adjudicadas:**
+
+| Mitad de `98-L2` | `Apache-2.0` (`p1136`) | **`MIT` (este pase)** |
+|---|---|---|
+| «acredita que **ES** el canónico» | 🟢 `0` fallos / `185` | 🔴 **`5` fallos / `142`** |
+| «acredita **CUÁL** es» | 🔴 `3` pares en colisión | 🔴 **colisiona en `164` y en `165`** |
+
+🔴 **Los `5` fallos, y aquí está el hallazgo que importa:**
+
+| Repositorio | NS | Diferencia contra el canónico |
+|---|---|---|
+| [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | `164` | palabra `164`: **`SOFTWARE` sin punto final** |
+| [microsoft/Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) | `164` | ídem |
+| [microsoft/python-sample-vscode-flask-tutorial](https://github.com/microsoft/python-sample-vscode-flask-tutorial) | `164` | ídem |
+| [microsoftarchive/Learn-LTI](https://github.com/microsoftarchive/Learn-LTI) | `164` | ídem |
+| [ai-infra-curriculum/ai-infra-engineer-learning](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning) | `164` | 🔴 **palabra `71`: «*The above **consent** notice*» donde el canónico dice «*copyright notice*»** |
+
+⇒ 📌 **`99-L2`: el recuento de palabras le pone LA MISMA ETIQUETA (`164` = canónico) a un punto final que
+falta y a la reescritura de la cláusula de atribución.** 🥇 **Y la variante de Microsoft lo demuestra por
+el lado limpio: `4` repositorios de un emisor serio comparten un MIT con una errata tipográfica de efecto
+jurídico NULO. Un control que grita igual por las dos cosas no es un control, es una alarma sin umbral.**
+
+🟢 **`99-P11` ACERTÓ y la causa es la que predijo: `164` palabras no tienen entropía suficiente.**
+📌 **Corolario que corrige la lectura del `p1136`: `98-L2` no era una propiedad de `Apache-2.0`; era una
+propiedad de sus `1.413` palabras. La misma prueba sobre un texto `8,6×` más corto falla donde aquélla
+pasaba. ⇒ La fiabilidad de la constante es función de la LONGITUD del texto, y debe declararse por
+familia, nunca heredarse de otra.**
+
+### 🔴 Y un defecto propio, cazado por desconfiar de mi propio titular
+
+Mi **primer** censo MIT informó **`142` fallos sobre `142`** —«*ninguno casa con el canónico*»—, que es un
+titular espectacular y era **FALSO**. Causa: comparaba el `sha256` del texto normalizado, y el canónico de
+SPDX **no está plegado a `80` columnas** mientras que los ficheros servidos sí. **Estaba comparando saltos
+de línea, no licencias.** 🟢 **Lo cazó que el número fuera demasiado redondo y demasiado dramático, no un
+aserto.** Corrección: comparar la **secuencia de palabras** (`tr -s '[:space:]' '\n'`), con **control
+positivo** (el canónico contra sí mismo ⇒ `0` diferencias) y **control negativo** (el `Apache-2.0`
+canónico ⇒ NO casa). ⇒ **Mina `#524`, y es la tercera vez en tres pases que un normalizador de esta casa
+falla hacia «HAY HALLAZGO».**
+
+### 📈 GitHub trending educativo — `topic:education`, empujados en los últimos `30` días, ≥ `100`★
+
+**Operador declarado:** `gh api -X GET search/repositories -f q='topic:education pushed:>=2026-11-22
+stars:>=100' -f sort=stars`. **`30` filas; `6` nuevas para esta KB; `0` son agentes de IA.**
+
+| Repo | ★ | Licencia | Último *push* | Qué es |
+|---|---|---|---|---|
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | `460.451` | `BSD-3-Clause` | `2026-12-21` | Currículo y plataforma de aprendizaje |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | `404.108` | `CC-BY-4.0` | `2026-12-21` | Catálogo de libros libres |
+| [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | `226.901` | `MIT` | `2026-12-08` | Algoritmos de referencia |
+| [krahets/hello-algo](https://github.com/krahets/hello-algo) | `133.480` | `NOASSERTION` | `2026-12-17` | Curso de estructuras de datos (CJK, multilingüe) |
+| [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | `92.951` | `MIT` | `2026-12-20` | `26` lecciones de ML clásico |
+| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | `11.406` | `NOASSERTION` | `2026-12-21` | 🥇 Grafo de conocimiento K-12: `4.234` nodos, `6.671` relaciones de prelación, `17.104` ítems, alineado al currículo nacional chino |
+| [ankidroid/Anki-Android](https://github.com/ankidroid/Anki-Android) | `12.520` | `GPL-3.0` | `2026-12-21` | Repetición espaciada en Android |
+| [oppia/oppia](https://github.com/oppia/oppia) | `7.070` | `Apache-2.0` | `2026-12-21` | Plataforma de lecciones interactivas |
+| [CTFd/CTFd](https://github.com/CTFd/CTFd) | `6.952` | `Apache-2.0` | `2026-12-21` | Plataforma de CTF, reutilizable como evaluación práctica |
+| [frappe/lms](https://github.com/frappe/lms) | `3.493` | `AGPL-3.0` | `2026-12-21` | LMS sobre Frappe |
+| [mortbopet/Ripes](https://github.com/mortbopet/Ripes) | `3.558` | `MIT` | `2026-11-30` | 🆕 Simulador gráfico de procesador RISC-V |
+| [liyupi/sql-mother](https://github.com/liyupi/sql-mother) | `4.560` | sin fichero | `2026-11-23` | 🆕 Tutorial interactivo de SQL por niveles (CJK) |
+
+🔴 **Las `6` filas nuevas (`carbon-app/carbon`, `dawdle-deer/awesome-learn-gamedev`,
+`hemanth/functional-programming-jargon`, `ivmm/Student-resources`, `liyupi/sql-mother`,
+`mortbopet/Ripes`) son material educativo REAL y `0` de ellas son agentes.** `carbon-app/carbon` ni
+siquiera es educativo: genera imágenes de código y lleva `topic:education` puesto por su dueño.
+📌 **Decimosexto pase consecutivo con `0` agentes nuevos, ahora también por el eje TAREA
+(`agents/trending.md` `99-L4`) y por el eje `topic:` con fecha de `push`. Tres ejes, un mismo cero.**
+
+### 🔎 Mina de instrumento del censo de tendencia
+
+🔴 **`#528` (abre serie para el `p1138`): la consulta `education OR tutor OR learning AI` de la API
+devuelve `30` repositorios de los que `0` son educativos** — salen pasarelas de modelos, *pentesting*
+autónomo, desbloqueo de GPU y motores 3D. **El `OR` de GitHub reparte sobre CUALQUIER término, así que
+basta `AI` para arrastrar el censo entero.** ⇒ **Una consulta con `OR` y un término genérico no es una
+consulta de dominio: es una consulta de popularidad con decorado de dominio.**
 
 ## `2026-12-21` (p1136) — **🥇🥇🥇 `G1135-2` SE PAGA Y PARTE LA PREGUNTA EN DOS: EL RECUENTO DE PALABRAS ACREDITA «ES EL CANÓNICO» CON `0` FALLOS EN `185`, Y NO ACREDITA «CUÁL ES» CON `3` COLISIONES**
 

@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # Compose patterns — education
@@ -9,6 +9,8 @@ updated: 2026-12-21
 Concrete recipes. Each names the exact repos, how they wire together, the licence posture of
 the result, and a realistic build estimate. Every repo referenced is verified in
 `agents/top.md`, `repos/foundations.md` or `verticals/solutions.md`.
+
+**Cuatrocientas dos recetas, recontadas mecánicamente en `p1137`, con LOS DOS OPERADORES publicados porque el recuento depende de ellos (obligación `75`).** `grep -ohE '^#{2,5} `?P[0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **402**, con máximo de ENCABEZADO en **`P844`**; el operador ingenuo del banner original (`grep -cE '^## P[0-9]+'`, ciego a la profundidad y al delimitador) → **97**. 🟢 **DERIVA CERO: al abrir había `400` recetas y máximo `P842`, que es exactamente lo que el `p1136` dejó escrito** — primera vez que este banner no se corrige por deriva, y la causa es que el `p1136` dejó el recuento en un instrumento que CORRE. ⚠️ **La serie NO es contigua a propósito:** va `P1`-`P59` (serie local) y luego `P497`-`P844` (serie de la flota); **el máximo de encabezado es `844`, no el total.** 🔵 **Serie hermana independiente en este mismo fichero: `Pattern 1`-`Pattern 75` (`Pattern 75` añadido en `p1137`). Son DOS series y no se mezclan.** 🔵 El siguiente `P` libre es **`P845`**; el siguiente `Pattern` libre es **`Pattern 76`**. 🔵 **No editar estos números a mano, y al contarlos DECLARAR EL OPERADOR.**
 
 **Cuatrocientas recetas, recontadas mecánicamente en `p1136`, y se publican LOS DOS OPERADORES porque el recuento depende de ellos (obligación `75`).** `grep -ohE '^#{2,5} `?P[0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **400**, con máximo de ENCABEZADO en **`P842`**; el operador original del banner (`grep -cE '^## P[0-9]+'`, ciego a la profundidad y al delimitador) → **95**. 🥇 **Y este pase aporta la DEMOSTRACIÓN en vez del argumento: la receta `P842` añadida hoy lleva el delimitador de tilde invertida, de modo que el operador ingenuo NO LA VE y sigue diciendo `95` después de añadirla.** 🔴 **DERIVA DE `28` RECETAS Y DE `33` EN EL MÁXIMO: el banner de abajo decía `372` / `P809` y lo dejó el `p1126`; los pases `p1127`-`p1135` añadieron hasta `P841` sin recontar.** 📌 **Es la misma deriva que `intel/trends.md` tenía este mismo pase (`27`), en el fichero de al lado y por la misma causa ⇒ `88-L7` («un control por FICHERO no es un control de la KB») se confirma por TERCERA vez, y la respuesta de este pase es un instrumento ÚNICO que recuenta los DOS ficheros: `compose/code/p1136-higiene/auditoria.sh`.** ⚠️ **La serie NO es contigua a propósito:** va `P1`-`P59` (serie local) y luego `P497`-`P842` (serie de la flota); **el máximo de encabezado es `842`, no el total.** 🔵 **Serie hermana independiente en este mismo fichero: `Pattern 1`-`Pattern 74` (`Pattern 74` añadido en `p1136`). Son DOS series y no se mezclan.** 🔵 El siguiente `P` libre es **`P843`**; el siguiente `Pattern` libre es **`Pattern 75`**. 🔵 **No editar estos números a mano, y al contarlos DECLARAR EL OPERADOR.**
 
@@ -13401,3 +13403,92 @@ que le cuesta dinero al cliente y reputación al estudio.
 dos defectos, y los dos también fabricaban hallazgo.** ⇒ **Un control de licencias necesita su propio
 control, y la forma barata de tenerlo es un caso de CONTROL NEGATIVO conocido** (aquí: el canónico contra sí
 mismo debe dar `0` diferencias, y un *slug* inventado debe dar MUERTO).
+
+## `P843` — Puerta de IDENTIDAD de licencia que distingue la GRAVEDAD, no sólo la diferencia
+
+**Problema que resuelve:** el `p1137` midió que el recuento de palabras le pone la misma etiqueta a un
+punto final ausente (`microsoft/ML-For-Beginners`) y a una cláusula de atribución reescrita
+(`ai-infra-curriculum/ai-infra-engineer-learning`, «*The above **consent** notice*»). **Una puerta que no
+gradúa obliga a revisar a mano `176` ficheros o a no revisar ninguno.**
+
+**Piezas, todas verificadas en este pase:**
+- Emisor citable de `MIT`: [`spdx/license-list-data`](https://github.com/spdx/license-list-data),
+  `text/MIT.txt` (**`1.078 B`**, NS `164`). 🔴 **`opensource.org` NO es alcanzable desde este entorno**
+  (`403 connect_rejected` del proxy) — por eso el emisor es SPDX y se declara.
+- Emisor citable de `Apache-2.0`: `https://www.apache.org/licenses/LICENSE-2.0.txt`
+  (**`11.358 B`**, `sha256₁₂ cfc7749b96f6`, NS `1.413`).
+- Normalizador: el de la casa, `compose/code/p1134-anclas/puerta.sh` líneas 13-14.
+
+**Cableado, en cuatro escalones de coste creciente — y el orden importa porque cada uno descarta trabajo
+del siguiente:**
+
+| # | Escalón | Qué decide | Coste |
+|---|---|---|---|
+| 1 | `git clone --depth 1` + `ls` de la raíz | **si hay fichero y CÓMO SE LLAMA** | 1 clon |
+| 2 | `sha256` del fichero crudo contra el emisor | **idéntico byte a byte ⇒ FIN, sin más análisis** | 0 |
+| 3 | NS (recuento normalizado) contra la constante | **si está TRUNCADO** (`1.404` ⇒ falta el apéndice) | 0 |
+| 4 | `diff` de SECUENCIA DE PALABRAS contra el emisor | **QUÉ cambió y si toca el articulado** | 0 |
+
+🥇 **El escalón `2` es el que esta casa no estaba usando y el que más paga: `5` de las `9` concesiones
+rescatadas en este pase son `sha256₁₂ cfc7749b96f6`, es decir el canónico EXACTO, y para ésas los
+escalones `3` y `4` sobran.** 📌 **Clasificar por gravedad es barato si antes se separa lo idéntico.**
+
+🔴 **Controles obligatorios, porque los tres defectos de normalizador de los pases `97`-`99` fallaron todos
+hacia «HAY HALLAZGO»:** control **positivo** (el emisor contra sí mismo ⇒ `0` diferencias), control
+**negativo** (`Apache-2.0` contra el canónico `MIT` ⇒ NO casa) y **comparar secuencia de palabras, nunca
+el `sha256` del texto normalizado** — este último compara el PLEGADO DE LÍNEAS y produjo `142` fallos
+falsos en este mismo pase (mina `#524`).
+
+## `P844` — Capa de tutoría de IA sobre Open edX sin heredar el `AGPL-3.0`, con las licencias byte-leídas
+
+**Por qué ahora:** hasta el `p1136` este fichero recomendaba mantener la IA fuera del proceso del LMS por
+PRUDENCIA (`P497`). El `p1137` convierte la prudencia en frontera medida.
+
+| Pieza | Repo | Licencia BYTE-LEÍDA | Papel |
+|---|---|---|---|
+| Núcleo LMS | [openedx/edx-platform](https://github.com/openedx/edx-platform) | `AGPL-3.0` | 🔴 **No se toca ni se enlaza en proceso** |
+| Contrato de componente | [openedx/XBlock](https://github.com/openedx/XBlock) (`471`★) | 🟢 **`Apache-2.0` canónico** (`master/LICENSE.TXT`, `11.358 B`, `cfc7749b96f6`) | El `XBlock` propio vive aquí |
+| Andamio de desarrollo | [openedx/xblock-sdk](https://github.com/openedx/xblock-sdk) (`69`★) | 🟢 **`Apache-2.0` canónico** (mismo `sha256₁₂`) | Ejecutar y probar el `XBlock` sin levantar el LMS |
+| Motor de tutoría | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) (`68.597`★) | 🟡 `Apache-2.0` **con plantilla mutada**, NS `1.415` (ver `agents/top.md` `Pase 99`) | Servicio HTTP separado |
+| Evaluación automática | [autolab/autolab](https://github.com/autolab/autolab) (`809`★) | `Apache-2.0` | Autograding fuera del LMS |
+| Canal móvil | [moodlehq/moodleapp](https://github.com/moodlehq/moodleapp) | 🟢 **`Apache-2.0` canónico** (`main/COPYING.txt`) | Sólo si el cliente es Moodle, no Open edX |
+
+**Montaje:**
+1. El `XBlock` propio implementa **sólo** la interfaz (`student_view`, `handle`) y **no** importa nada de
+   `edx-platform`. **Depende de `XBlock` (`Apache-2.0`), no del núcleo.**
+2. `DeepTutor` corre como **proceso aparte** detrás de HTTP; el `XBlock` lo llama por red.
+   🔴 **Ésta es la junta que mantiene el `AGPL` dentro del LMS:** el núcleo ejecuta el `XBlock`, el
+   `XBlock` habla por socket con el tutor, y el tutor nunca se enlaza con código `AGPL`.
+3. `autolab` recibe los envíos por API y devuelve nota; el `XBlock` sólo transporta el veredicto.
+4. 🟡 **Antes de embarcar `DeepTutor`, pasar `P843`**: su `LICENSE` **no** es el canónico (`11.408 B`,
+   `cd2f54e1e506`, NS `1.415`; añade «`the`» dos veces y cambia «`excluding those notices`» por
+   «`excluding any notices`»). **La concesión es `Apache-2.0` y es real; lo que NO se puede decir es que
+   el texto sea el del emisor** — y para un anexo contractual eso se declara, no se asume.
+
+**Estimación realista:** `2`-`3` semanas para el `XBlock` + servicio de tutoría con una asignatura piloto;
+el grueso no es la IA, es el mapeo de la taxonomía del curso (ver `T598`).
+🔴 **Lo que este patrón NO resuelve:** alineación curricular real. Para eso hace falta un grafo de
+prelación del currículo del cliente, y el único a escala pública está en `cn-math-taxonomy` con licencia
+`NOASSERTION`.
+
+## `Pattern 75` — Las tres causas de «licencia no obtenida», y por qué alargar la escalera casi nunca es la respuesta
+
+Generalización de `99-L3`, pagada sobre los `9` casos que el `p1136` dejó abiertos.
+**Cuando una sonda de licencia no obtiene fichero, la causa es una de estas tres y conviene separarlas
+ANTES de añadir un solo peldaño:**
+
+| Causa | Proporción medida (`9` casos) | Instrumento que la discrimina | Lo que NO la discrimina |
+|---|---|---|---|
+| **El repositorio no existe** | `2/9` | `git ls-remote` (+ `search` con `repo:` coincidiendo) | Cualquier escalera de rutas: pide ficheros a la nada |
+| **No hay fichero de licencia donde se busca** | `2/9` | `git clone --depth 1` + `ls` de la raíz | Ausencia de respuesta, que es indistinguible del `404` por nombre |
+| **El nombre del fichero no estaba en la lista de conjeturas** | `3/9` | `git clone --depth 1` + `ls` de la raíz | 🔴 **`5` ramas × `13` rutas = `65` sondas, que fallaron las tres** |
+
+**Variantes de nombre que costaron un hallazgo cada una, y que toda escalera debe enumerar si insiste en
+sondear:** `LICENSE.TXT` (**extensión en MAYÚSCULAS**; `raw.githubusercontent.com` distingue caja),
+`LICENCE` (**grafía británica**), `COPYING.txt`, `LICENSE-APACHE`, `docs/License.txt`.
+
+⇒ 📌 **La regla del patrón: una escalera de sondas es una lista de conjeturas sobre el NOMBRE, y su punto
+ciego no son las ramas sino la caja y la ortografía. Un `clone --depth 1` seguido de `ls` no conjetura —
+le pregunta al árbol— y cuesta menos que `65` peticiones.** 🔴 **Corolario contable: antes de declarar
+«sin licencia comprobada», hay que separar los MUERTOS, porque mezclarlos infla el hueco y hace pensar que
+falta instrumento cuando falta repositorio.**

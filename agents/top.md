@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # Top AI agents — education
@@ -6948,3 +6948,130 @@ acertó porque el intervalo era ancho (`15`–`40 %`) y el resultado cayó en su
 Un intervalo que sobrevive a un instrumento roto Y a su corrección no estaba midiendo gran cosa.**
 📌 **`98-L6`: una predicción de intervalo lo bastante ancha para absorber un defecto de instrumento no es
 una predicción, es una cobertura. El `p1137` debería estrechar o apostar por un VALOR.**
+
+## Pase 99 (`p1137`, 2026-12-22) — 🥇🥇🥇 EL `1.416` QUE ESTA CASA PUBLICA `179` VECES NO LO PRODUCE NINGÚN FICHERO NI NINGÚN NORMALIZADOR, Y LA «COLISIÓN» SOBRE LA QUE SE CONSTRUYERON DOS LECCIONES NUNCA EXISTIÓ
+
+🔵 Sobre sellado antes de la primera búsqueda web y de la primera llamada a la API:
+`compose/predicciones_p1137.md` (**`5.676 B`**, `sha256₁₂ 91e102548193`, `2026-12-22T00:35:20Z`),
+copia fuera del repositorio. **Serie de ruido LOCAL: usadas `#521`–`#527`, siguiente `#528`.**
+`noise_series_next` sigue en **`400`, INTACTA** (17.ª pasada consecutiva de la flota que la respeta).
+🔴 **`rotation.json` dice `education: 306` y es FALSO por sexto pase; el valor real al abrir era `#520`.**
+
+### 🥇🥇🥇 TITULAR — `99-L1`: `G1136-1` SE CIERRA, Y LA RESPUESTA NO ERA NINGUNA DE LAS DOS QUE LA NOMINACIÓN OFRECÍA
+
+La nominación `1` mandaba decidir entre **«`3` palabras de normalizador»** y **«`3` palabras de fichero»**.
+🔴 **Es una dicotomía falsa y las dos ramas son falsas.** Medido con el normalizador de la casa copiado
+LITERAL de `compose/code/p1134-anclas/puerta.sh` (líneas 13-14 y 23) y con un **segundo instrumento
+independiente en `python3 -I`** que no usa `sed` ni `tr`:
+
+| Fichero servido | Bytes | `sha256₁₂` crudo | NS medido HOY | NS que publica esta KB |
+|---|---|---|---|---|
+| **canónico `apache.org/licenses/LICENSE-2.0.txt`** | `11.358` | `cfc7749b96f6` | **`1.413`** | `1.413` 🟢 |
+| `liangxiao777/TeachMeCoding` | `11.358` | **`cfc7749b96f6`** | **`1.413`** | `1.416` 🔴 |
+| `philippwulff/TUM_RCI` | `11.357` | `c71d239df917` | **`1.413`** | `1.416` 🔴 |
+| `SimonsTang/feifei-companion` | `10.227` | `59a378bf23a0` | **`1.414`** | `1.416` 🔴 |
+
+🥇 **`liangxiao777/TeachMeCoding` es BYTE A BYTE el canónico** (`cmp -s` IDÉNTICO, mismo `sha256₁₂`), y
+🥇 **`philippwulff/TUM_RCI` difiere del canónico en UN SOLO BYTE: le falta el salto de línea inicial**
+(`cmp` dice `char 1, line 1`; de ahí los `11.357` frente a `11.358`). **Ninguno de los dos está mutado.**
+
+⇒ 📌 **`99-L1`: el `1.416` no es el recuento de ningún fichero bajo ningún normalizador de esta casa. Es
+un número sin referente, y aparece `179` veces en este repositorio** (operador declarado:
+`grep -rnoE '1[.,]416' --include='*.md' --include='*.sh' --include='*.py' .`). 🔴 **La nominación cifraba
+`113` apariciones; son `179`, así que ni siquiera el tamaño del defecto estaba bien medido.**
+
+### 🥇🥇🥇 Y LA CONSECUENCIA QUE BARRE HACIA ATRÁS: `97-L1` SE RETIRA
+
+`97-L1` decía que *«la constante de palabras es un resumen y una colisión apareció en la PRIMERA pareja
+examinada»*: `TUM_RCI` y `feifei-companion` daban **los dos `1.416`** con textos distintos.
+🔴 **Medidos hoy dan `1.413` y `1.414`. Son DISTINTOS. No hubo colisión.** La colisión la fabricó el
+`1.416`, que al ser constante igualaba artificialmente ficheros que el instrumento sí separaba.
+
+⇒ 📌 **El recuento de palabras hizo exactamente su trabajo y se le acusó de lo contrario.** El texto
+mutado (`feifei-companion`) sale a `1.414` ≠ `1.413` ⇒ **el instrumento SÍ lo discrimina.**
+🔴 **`97-L1` queda RETIRADA. `98-L2`, que se apoya en ella, queda bajo sospecha y se re-mide abajo.**
+
+### 🥇🥇 TERCERA PRUEBA, NO PEDIDA: LA PLANTILLA MUTADA DEL `p1136` EXISTE, Y LA LLEVA LA INSIGNIA
+
+`HKUDS/DeepTutor` (**`68.597`★**, `Apache-2.0` por API) sirve un `LICENSE` de **`11.408 B`**,
+`sha256₁₂ cd2f54e1e506`, **NS = `1.415`**. `diff` de secuencia de palabras contra el canónico:
+
+| Cambio | Palabras |
+|---|---|
+| Añade «`the`» dos veces (*submitted to **the** Licensor*, *received by **the** Licensor*) | **`+2`** |
+| Cambia «`excluding those notices`» por «`excluding any notices`» en la salvedad del `NOTICE` | **`±0`** |
+
+🟢 **Son EXACTAMENTE dos de los cambios que el `p1136` atribuyó a `feifei-companion`** ⇒ **la plantilla
+mutada circula de verdad y el `p1136` tenía razón en el QUÉ.** 🔴 **Lo que el `p1136` no podía ver, porque
+su `1.416` lo tapaba, es que la plantilla produce una ESCALERA de valores y no un valor único:**
+
+| NS | Ficheros medidos hoy |
+|---|---|
+| **`1.413`** | canónico · `liangxiao777/TeachMeCoding` · `philippwulff/TUM_RCI` · `openedx/XBlock` · `openedx/xblock-sdk` · `EsupPortail/esup-siscol` · `contentauth/c2pa-rs` · `moodlehq/moodleapp` |
+| **`1.414`** | `SimonsTang/feifei-companion` (plantilla mutada + apéndice ausente) |
+| **`1.415`** | `HKUDS/DeepTutor` (plantilla mutada, apéndice presente) |
+| **`1.416`** | 🔴 **ninguno** |
+
+### 📋 Marcador del sobre `p1137` — `7` aciertos · `2` parciales · `6` fallos declarados
+
+| Id | Predicción | Resultado |
+|---|---|---|
+| `99-P1` | `0` agentes nuevos ≥`100`★ de las `4` consultas globales | 🟢 **ACIERTO** (`16.ª` medición; `DeepTutor`, `llamatutor`, `edu-rag` y `ChinaTextbook` YA estaban: `1.820`, `152`, … apariciones) |
+| `99-P2` | LATAM `0` repositorios ≥`100`★ con marcador hispano/luso | 🟢 **ACIERTO** (la pierna devolvió `0` repositorios de cualquier clase) |
+| `99-P3` | NA y EMEA dan regulación pero `0` repos; APAC la única con opción | ⏳ **PARCIAL** — la primera mitad 🟢; **APAC también dio `0` repos**, así que la segunda mitad 🔴 |
+| `99-P4` | ninguna de las `8` piernas sectoriales da fila nueva | 🟢 **ACIERTO** |
+| **`99-P5`** | **CENTRAL, apuesta a VALOR: `2` filas nuevas por TAREA** | 🔴 **FALLO. Son `6`.** Ver `99-L4` |
+| `99-P6` | el agotamiento es de la CONSULTA, no del mundo | 🔴 **FALLO, y es el fallo informativo del pase.** Ver `99-L4` |
+| `99-P7` | `autograding` la tarea más productiva, `curriculum alignment` la menos | ⏳ **PARCIAL** — más 🟢 (`9`); la menos es **`rubric grading` (`1`)**, no `curriculum alignment` (`3`) |
+| `99-P8` | el `1.416` son `3` palabras de NORMALIZADOR, no de fichero | 🔴 **FALLO: ninguna de las dos.** Ver `99-L1` |
+| `99-P9` | el normalizador que produjo `1.416` está en el repositorio | 🔴 **FALLO: el que está produce `1.413`.** Ningún artefacto produce `1.416` |
+| `99-P10` | MIT generaliza la mitad «acredita QUE ES el canónico»: `0` fallos | 🔴 **FALLO: `5` fallos sobre `142`.** Ver `99-L2` |
+| `99-P11` | MIT colisiona PEOR que `Apache-2.0` por tener menos entropía | 🟢 **ACIERTO en dirección y magnitud** (`Apache`: `0`/`185`; `MIT`: `5`/`142`) |
+| `99-P12` | `≥ 7` de los `9` no obtenidos resuelven al ampliar la escalera | 🔴 **FALLO con lectura estricta: `5`/`9` concesiones obtenidas.** 🟢 Con lectura laxa («hay veredicto») `9/9`. **Se puntúa la ESTRICTA** |
+| `99-P13` | `openedx/XBlock` y `moodlehq/moodleapp` conceden permisivo | 🟢 **ACIERTO: los dos `Apache-2.0` BYTE A BYTE canónicos** (`cfc7749b96f6`) |
+| `99-P14` | `0` ejecuciones de código de terceros | 🟢 **ACIERTO** (`19.º` pase; **límite de entorno, no virtud**) |
+| `99-P15` | TABLAS-SIN-FILA `0` y MARCADOR-COMO-DATO `0` en líneas añadidas | 🟢 **ACIERTO** en ficheros VIVOS (`0` y `0` sobre `656` líneas); ⚠️ `5` en `archive/`, PREEXISTENTES |
+| `99-P16` | frontmatter `9/9`, `region` en conjunto cerrado | 🟢 **ACIERTO** (`9/9`; `0` valores fuera del conjunto en TODO el repositorio) |
+| `99-P17` | `100 %` de *slugs* añadidos vivos y control inventado muerto | 🟢 **ACIERTO** (`37/37` vivos, `0` muertos; `gmilano/repo-inventado-control-99` MUERTO) |
+| `99-P18` | `main` seguirá en `next: 8`; se escribe `9` en la rama de sesión | 🟢 **ACIERTO** (ver `99-L5`) |
+| `99-P19` | si nada cambia, el `p1138` reabrirá `education` | ⏳ **PARCIAL — comprobable sólo por el `p1138`** |
+| `99-P20` | la auditoría saldrá VERDE y NO cazará el defecto real del pase | ⏳ **PARCIAL, y la mitad fallada es la interesante: la puerta salió ROJA a la primera** (`H3` = `5`). 🔴 **Pero lo que cazó NO es el defecto del pase:** `3` tablas sin fila preexistentes en `archive/` y **`2` falsos positivos de mi propio detector** (arte ASCII `+---+`/`|   |` leído como separador de tabla). **La segunda mitad —que no cazaría el defecto real— se CONFIRMA** |
+
+🔴 **Seis fallos declarados, y la casa los cuenta como el mejor resultado del pase: cinco de ellos
+(`99-P5`, `99-P6`, `99-P8`, `99-P9`, `99-P10`) caen porque el MUNDO contestó distinto de lo apostado, no
+porque la apuesta fuera vaga.** 🟢 **`98-L6` pedía estrechar o apostar por un VALOR; se apostó `2`, salió
+`6`, y el fallo es legible en una línea. Eso es lo que un intervalo de `15`–`40 %` no permite.**
+
+### 🔵 Censo de agentes: `0` filas nuevas, y se dice lo que se buscó
+
+**Las `4` consultas globales del *prompt* se corrieron TAL CUAL** (`top open source AI agents education
+2026 github MIT`, `github trending education AI 2026`, `open source platform education ERP CRM MIT
+Apache`, `AI education industry trends 2026`). **Candidatos devueltos y su estado:**
+
+| Candidato | ★ | Licencia | Estado en esta KB |
+|---|---|---|---|
+| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | `68.597` | `Apache-2.0` | **YA PRESENTE** (`1.820` apariciones) |
+| [Nutlope/llamatutor](https://github.com/Nutlope/llamatutor) | `2.055` | sin fichero | **YA PRESENTE** (`152` apariciones) |
+| [TapXWorld/ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) | `86.076` | sin fichero | **YA PRESENTE** (y no es IA) |
+| [EasyRoc/edu-rag](https://github.com/EasyRoc/edu-rag) | `78` | sin fichero | **YA PRESENTE** y **bajo el umbral de `100`★** |
+| `Berserk-hub/moodle-ai-skill-navigator` | — | — | 🔴 **NO EXISTE**: `search` lo rechaza y `ls-remote` lo da MUERTO |
+
+🔴 **`Berserk-hub/moodle-ai-skill-navigator` es una fila que el canal de búsqueda describió con detalle
+—«*plugin PHP que añade tutoría, cuestionarios, mapas mentales y RAG a Moodle*»— y que NO EXISTE.**
+📌 **Mina `#521`: el canal de resumen describe funcionalidad de repositorios inexistentes con la misma
+voz con la que describe los reales. La descripción no es evidencia de existencia; `ls-remote` sí.**
+
+### 🔴 Nota de marcador — por qué `99-P20` se puntúa PARCIAL y no ACIERTO
+
+El sobre predijo *«la auditoría saldrá VERDE y no cazará el defecto real»*. **Salió ROJA**, con `H3`
+marcando `5` tablas sin fila ⇒ **la letra de la predicción falla y se dice.** 🔵 **Pero el contenido del
+rojo confirma la segunda mitad:** `3` son tablas de verdad defectuosas en `archive/`, **de pases de
+octubre y NO tocadas por éste**, y `2` son **falso positivo de mi propio detector**, que lee el arte ASCII
+`+-------+` / `|       |` de un diagrama de `compose-patterns.md` como cabecera y separador de tabla.
+⇒ 📌 **Mi `H3` del `p1136` decía `TABLAS-SIN-FILA 0` sobre «el directorio» con `6.725` separadores; el de
+este pase cuenta `25.104`. No es que el repositorio empeorara: es que los dos asertos NO medían el mismo
+ámbito y ninguno de los dos lo declaraba.** 🟢 **La puerta de este pase publica LOS DOS ÁMBITOS por
+separado (`9.706` separadores en ficheros vivos, `25.104` en el directorio entero), que es lo que la
+obligación `75` exige y lo que el `p1136` debió hacer.**
+🔴 **Y el defecto REAL del pase —el censo MIT con `142` fallos falsos por comparar plegado de líneas— no lo
+cazó ningún aserto. Lo cazó que el número fuera demasiado redondo.** **Cuarta vez consecutiva.**

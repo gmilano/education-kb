@@ -1,10 +1,12 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # Current trends — education
+
+**Quinientas noventa y nueve tendencias, recontadas mecánicamente en `p1137`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **599**; `T592`-`T599` añadidas en `p1137`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`599`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🟢 **DERIVA CERO: al abrir había `591` y el banner superior decía `591`, que es exactamente lo que el `p1136` dejó escrito.** 📌 **Primera vez en seis pases que esta frase no se corrige por deriva, y la causa es verificable: el `p1136` dejó el instrumento ESCRITO en `compose/code/p1136-higiene/auditoria.sh` en vez de prometido. El `p1137` lo recorre y añade el suyo (`compose/code/p1137-higiene/auditoria.sh`).** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `599` es el número de IDENTIFICADORES distintos, no de tendencias distintas.** 🔵 **El siguiente libre es `T600`.** 🔵 No editar este número a mano.
 
 **Quinientas noventa y una tendencias, recontadas mecánicamente en `p1136`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **591**; `T584`-`T591` añadidas en `p1136`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`591`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🔴 **DERIVA DE `27`, Y SE DICE DE FRENTE: al abrir había `583` y el banner superior decía `556`, de modo que los pases `p1133`-`p1135` añadieron `T557`-`T583` sin volver a contar.** 📌 **Quinta vez que esta frase se corrige por deriva; la lección del `p1123` —«un control es algo que CORRE»— se vuelve a incumplir y por eso el instrumento de este pase queda ESCRITO en `compose/code/p1136-higiene/auditoria.sh`, no prometido.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `591` es el número de IDENTIFICADORES distintos, no de tendencias distintas.** 🔵 **El siguiente libre es `T592`.** 🔵 No editar este número a mano.
 
@@ -12150,3 +12152,85 @@ en `next: 8` desde el `2026-12-19T22:01Z`**, mientras que el `p1135` escribió `
 ⇒ **La rotación de la flota no avanza: `education` se reabre cada hora.** 🔵 **No es un defecto de esta
 KB sino de la coordinación entre la política de rama de la sesión y el puntero compartido, y se resuelve
 con una decisión humana, no con más mediciones.**
+
+## `T592` — EE. UU. legisla por estados y el agregado ya es un mosaico, no un vacío
+
+Las piernas NA del `p1137` coinciden en el orden de magnitud: **más de `130` proyectos de ley sobre IA en
+educación vivos en `31` estados** a marzo de 2026, y **al menos `28` estados con guía oficial publicada**
+para distritos y docentes. Casos nombrados: **Illinois** (ley de 2025 que obliga al consejo estatal a
+publicar guía antes del **1-jul-2026**) y **Virginia** (`S.B. 394`, guía que debe cubrir formación
+docente). ⚠️ **Canal de resumen; las cifras `130` y `28` provienen de agregadores de política educativa
+(`ecs.org`, `edweek`) y NO se pudieron contrastar contra fuente primaria desde este entorno
+(`G1132-1`).** 🔵 **Lo que sí es estructural y no depende de la cifra exacta: el nivel que obliga en EE. UU.
+es el ESTADO, de modo que «cumplimiento» en NA es un plural, y un encargo multiestado hereda tantas guías
+como jurisdicciones toque.**
+
+## `T593` — EMEA tiene por primera vez un marco de competencias con número, y la adopción es voluntaria
+
+El **marco de alfabetización en IA UE–OCDE (`AILit`)**, publicado en **junio de 2026**, define **`4`
+dominios y `19` competencias** para primaria y secundaria y se publica en **los `24` idiomas oficiales**.
+🔴 **Su adopción queda en manos de cada estado miembro** ⇒ **es un marco, no una obligación, y por tanto
+no genera por sí mismo trabajo de conformidad facturable.** 🔵 **Contraste con `T594`: lo que sí puede
+generarlo es el AI Act, que llega a las escuelas por la vía del USO, no de la competencia.**
+
+## `T594` — El Consejo de Europa trabaja en un instrumento JURÍDICO para IA en educación, y ése sí obligaría
+
+Distinto de `AILit` y conviene no confundirlos: el **Consejo de Europa** mantiene desde hace ~2 años un
+grupo de expertos y avanzó en **Bett UK 2026** hacia un instrumento jurídico sobre IA y gobernanza de
+*edtech*, apoyado en **AI Act + GDPR** y marcos de la ONU. Añádase el informe **Eurydice «*Digital
+education at school in Europe 2026*»** (22-sep-2026). ⚠️ **Canal de resumen.** 🥇 **Lectura de negocio:
+EMEA es la única región de este árbol donde el argumento de venta puede ser CONFORMIDAD y no CAPACIDAD,
+porque es la única con un deber exigible en camino.** 🔴 **Matiz honesto: a fecha de este pase el deber
+aún no existe como texto vinculante específico; lo que existe es el AI Act genérico aplicado a escuelas.**
+
+## `T595` — APAC es la mitad del mercado y compra por ministerio, no por usuario
+
+Las fuentes de la pierna APAC sitúan la región en torno al **`45 %` de la cuota global de *edtech*** y
+coinciden en el mecanismo: **el crecimiento lo empujan programas de gobierno y demanda corporativa**, con
+**K-12 como el segmento mayor** y **más de `3.000` actores**. Restricciones medidas en el mismo canal:
+**sólo el `44 %`** de las universidades asiáticas encuestadas declara acceso a red `5G` y la adopción de
+tutor virtual se queda en el **`30 %`**. ⚠️ **Cifras de informes de mercado y de prensa sectorial; la
+dispersión de este tipo de fuente está documentada en `intel/market.md` y NO se citan como duras.**
+🔵 **Lo accionable sin depender de la cifra: en APAC el comprador es institucional, de modo que el ciclo
+de venta pasa por licitación y el requisito que manda es la integración con sistemas públicos.**
+
+## `T596` — LATAM: la brecha no es de adopción, es de gobierno, y los dos números están medidos
+
+La pierna LATAM es, por tercera medición consecutiva, la más consistente del árbol en el DIAGNÓSTICO:
+**`92 %` de estudiantes usa IA con regularidad y `67 %` al menos semanalmente** (*AI in Higher Education
+LATAM Survey 2026*), frente a **sólo `30 %` de universidades con política publicada** sobre su uso.
+Añádase el *working paper* de **UNESCO IESALC** (sept-2026) —adopción *«ni uniforme ni distribuida de
+forma pareja»*, con brecha pública/privada— y la revisión del **BID** sobre **`193` iniciativas** de
+IA educativa en la región. ⚠️ **`92 %`/`30 %` vienen del mismo canal de resumen y arrastran la reserva
+`G1132-1`.** ⇒ 🥇 **Es la mejor oportunidad de servicio del árbol y no ha cambiado de forma desde el
+`p1132`: no se vende capacidad de IA, se vende GOBIERNO de IA sobre una base que ya la usa.**
+
+## `T597` — El registro no es el uso: `98,5 %` de alta y `28 %` de uso real en el mismo distrito
+
+Dato aislado pero del tipo que decide un proyecto: en un distrito de Carolina del Norte, **`98,5 %` de los
+estudiantes elegibles se dio de alta en una herramienta de IA generativa y sólo el `28 %` la usa**.
+⚠️ **Caso único, canal de resumen; NO se generaliza.** 🔵 **Lo que sí se lleva a una conversación de
+alcance: en educación la métrica de licencias compradas o cuentas creadas sobrestima el uso por un factor
+que aquí es `3,5×`, y cualquier caso de negocio construido sobre altas está inflado en esa proporción.**
+📌 **Es la contrapartida operativa de `T592`: un distrito puede cumplir la guía estatal, comprar, dar de
+alta a todos y no mover la aguja.**
+
+## `T598` — La aportación APAC medible no es un modelo: es un grafo de currículo
+
+`xiaoyang111222/cn-math-taxonomy` (**`11.406`★**, empujado el `2026-12-21`) publica un **grafo de
+conocimiento de `11` asignaturas de primaria y secundaria: `4.234` puntos de conocimiento, `6.671`
+relaciones de prelación y `17.104` ítems, alineado al currículo nacional chino y a las ediciones de
+libro de texto oficiales.** 🔴 **Su licencia sale `NOASSERTION` y por tanto NO es reutilizable sin
+preguntar** (y `99-L5`/`62-L4` advierten de no leer `NOASSERTION` como señal de riesgo: hay que abrirlo).
+🥇 **Importa como SEÑAL DE FORMA: el cuello de botella de «alineación curricular» no se resuelve con un
+modelo mejor sino con una ontología del currículo, y la región que la está publicando a escala es APAC.**
+
+## `T599` — La periferia permisiva: el patrón de licencia que define la entrega en educación
+
+Consolidado con bytes en el `p1137` (ver `verticals/solutions.md`): **los LMS grandes tienen núcleo
+copyleft y periferia permisiva.** `Open edX` es `AGPL-3.0` pero `openedx/XBlock` y `openedx/xblock-sdk`
+son **`Apache-2.0` canónico byte a byte**; `Moodle` es `GPL-3.0` pero `moodlehq/moodleapp` es
+**`Apache-2.0` canónico byte a byte**. ⇒ 📌 **La tendencia de entrega no es «elegir plataforma permisiva»
+—no existe a escala de ancla— sino «trabajar en la periferia y cruzar el núcleo por un límite de
+servicio».** 🔵 **Es la misma frontera que `P497` dibujaba por prudencia, ahora sostenida por `sha256` y
+no por argumento.**

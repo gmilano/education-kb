@@ -1,8 +1,81 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-21
+updated: 2026-12-22
 ---
+
+## `2026-12-22` (p1137) — **🥇🥇🥇 EL AGOTAMIENTO ES DEL MUNDO, NO DE LA CONSULTA: CAMBIAR EL DISCRIMINANTE A TAREA DUPLICA LAS FILAS Y DA `0` AGENTES NUEVOS, PORQUE `proctor` ES UN *FRAMEWORK* DE TESTS A/B**
+
+🟢 **`G1136-3` CERRADO con número, y cierra EN CONTRA de la hipótesis que lo abrió.** 🔵 Sobre sellado
+antes de la primera búsqueda y de la primera llamada a la API: `compose/predicciones_p1137.md`
+(**`5.676 B`**, `sha256₁₂ 91e102548193`, `2026-12-22T00:35:20Z`), copia fuera del repositorio.
+**Serie de ruido LOCAL: usadas `#521`–`#527`, siguiente `#528`.**
+
+### 🥇🥇🥇 TITULAR — `99-L4`: LA CONSULTA POR TAREA DEVUELVE MÁS Y ENCUENTRA MENOS
+
+El `p1136` abrió `G1136-3` con una hipótesis razonable: `15` pases de `0` agentes nuevos con las mismas `8`
+consultas sectoriales podían estar midiendo el agotamiento **del instrumento**, no del mundo. **Remedio
+propuesto: cambiar el discriminante de SECTOR a TAREA.** Se hizo, con operador declarado:
+
+> `gh api -X GET search/repositories -f q='<TAREA> stars:>=100' -f per_page=100`
+
+| Tarea | Filas ≥`100`★ | Ya en la KB | **Nuevas** |
+|---|---|---|---|
+| `autograding` | `9` | `8` | `1` |
+| `proctoring` | `8` | `5` | `3` |
+| `curriculum alignment` | `3` | `1` | `2` |
+| `rubric grading` | `1` | `1` | `0` |
+| **total (deduplicado)** | **`21`** | **`15`** | **`6`** |
+
+🟢 **PRIMERO, LO QUE SALE BIEN: `15` de `21` ya estaban.** El censo devolvió `autolab/autolab` (`809`★,
+`Apache-2.0`), `submitty/submitty` (`825`★, `BSD-3-Clause`), `ls1intum/artemis` (`847`★, `MIT`),
+`ucbds-infra/otter-grader` (`163`★, `BSD-3-Clause`), `inginious/inginious` (`244`★),
+`okpy/ok` (`370`★, `Apache-2.0`) y `safeexambrowser/seb-win-refactoring` (`386`★, `MPL-2.0`).
+📌 **El eje TAREA ya estaba cosechado: las piernas sectoriales de pases anteriores sí habían llegado ahí.**
+
+🔴 **SEGUNDO, EL HALLAZGO. Las `6` «nuevas» no son `6` hallazgos: son `0`.** Adjudicadas una por una:
+
+| «Nueva» | ★ | Por qué NO es un agente educativo |
+|---|---|---|
+| [indeedeng/proctor](https://github.com/indeedeng/proctor) | `462` | 🔴 **HOMÓGRAFO PURO**: *framework* Java de **tests A/B** de Indeed. Nada educativo |
+| [azure-samples/openhack-devops-proctor](https://github.com/Azure-Samples/openhack-devops-proctor) | `103` | 🔴 **HOMÓGRAFO**: *«proctor»* es el ROL de quien arbitra un OpenHack de DevOps |
+| [jacobhilton/deep_learning_curriculum](https://github.com/jacobhilton/deep_learning_curriculum) | `1.744` | 🔴 Lista de lectura sobre alineamiento de LLM. **Es un documento, no una herramienta** |
+| [abusufyanvu/6s191_mit_deeplearning](https://github.com/abusufyanvu/6s191_mit_deeplearning) | `276` | 🔴 Copia de un curso del MIT. **«MIT» aquí es la universidad** (trampa ya nombrada en `939`) |
+| [venkivijay/java-solutions-tcs-xplore-proctored-assessment](https://github.com/venkivijay/java-solutions-tcs-xplore-proctored-assessment) | `267` | 🔴 **Soluciones a un examen.** Es el objeto evaluado, no el evaluador |
+| [sfedfcv/redesigned-pancake](https://github.com/sfedfcv/redesigned-pancake) | `290` | 🔴 **BASURA**: su descripción es cromo de GitHub raspado (*«Skip to content github / docs Code Issues 80 Pull requests 35…»*) |
+
+⇒ 📌 **`99-L4`: el agotamiento es DEL MUNDO. Cambiar el discriminante a TAREA sube el bruto de `0` a `6` y
+el neto sigue en `0`, porque lo que el eje TAREA aporta no son repositorios nuevos sino HOMÓGRAFOS
+NUEVOS.** 🔴 **`99-P6` queda REFUTADA por su propio remedio.** 🥇 **Y el mecanismo tiene nombre: el eje
+sectorial se contamina con repos educativos que no son agentes; el eje de tarea se contamina con agentes
+que no son educativos. La contaminación cambia de lado, no de tamaño.**
+
+🔴 **Tasa de homografía del eje TAREA: `6/6` de las filas nuevas (`100 %`). Del eje SECTOR, el `p1136`
+midió `0` filas nuevas, de modo que la comparación limpia es ésta: el eje TAREA produce filas y ninguna
+sobrevive; el eje SECTOR no produce filas.** 📌 **Ninguno de los dos encuentra nada, pero sólo uno de los
+dos te hace creer que sí. Un censo que devuelve `6` y adjudica `0` es MÁS peligroso que uno que devuelve
+`0`, porque el `6` se puede publicar sin adjudicar.**
+
+### 🔎 Minas de este pase — serie LOCAL `#521`–`#527`, siguiente libre **`#528`**
+
+- **`#521`** 🔴 **El canal de resumen describió con detalle funcional un repositorio que NO EXISTE**
+  (`Berserk-hub/moodle-ai-skill-navigator`, *«plugin PHP: tutoría, cuestionarios, mapas mentales, RAG»*).
+  `search` lo rechaza y `ls-remote` lo da MUERTO. **La descripción no es evidencia de existencia.**
+- **`#522`** `5` ramas × `13` rutas = `65` sondas por repositorio **discriminan MENOS que un
+  `git clone --depth 1` + `ls`**. El tamaño de la escalera mide el esfuerzo, no la cobertura.
+- **`#523`** 🥇 **`raw.githubusercontent.com` DISTINGUE MAYÚSCULAS: `LICENSE.TXT` ≠ `LICENSE.txt`.**
+  Dos anclas del estante (`openedx/XBlock`, `openedx/xblock-sdk`) se perdieron por la caja de la extensión.
+- **`#524`** 🥇 **Un *hash* de texto normalizado NO es un *hash* de contenido si el plegado de líneas
+  difiere.** Mi primer censo MIT informó **`142` fallos sobre `142`**; comparando SECUENCIA DE PALABRAS son
+  **`5`**. **Falla hacia «hay hallazgo», y el hallazgo falso era espectacular.**
+- **`#525`** 🔴 **Tercer pase consecutivo: la pierna APAC del *prompt* vuelve a archivar los EAU dentro de
+  su respuesta.** Las minas `#507` y `#512` dijeron lo mismo. **Los EAU son EMEA. Ya no es un accidente del
+  canal: es su taxonomía, y esta KB debe corregirla en cada pase o heredará el error.**
+- **`#526`** `search/repositories` con `repo:<slug>` devuelve **`422` con el mismo cuerpo** para un repo
+  inexistente y para uno sin permiso. **No distingue «no existe» de «no puedes verlo»**; quien discrimina,
+  coincidiendo con él, es `git ls-remote`.
+- **`#527`** 🔴 **La nominación `1` cifraba el defecto en `113` apariciones de `1.416`; son `179`.**
+  **Ni el tamaño del hueco heredado se hereda: se mide.**
 
 ## `2026-12-21` (p1136) — **🥇🥇🥇 MI PROPIO NORMALIZADOR FABRICÓ `12` DE LOS `41` HALLAZGOS, Y LO CAZÓ UN `cmp` DE UN SOLO BYTE: LA DIFERENCIA ERA UN ESPACIO INICIAL**
 

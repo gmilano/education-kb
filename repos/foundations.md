@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # Foundational repos — education
@@ -6736,3 +6736,59 @@ rechazo *truthy* que `technology` 62 midió y que el `curl -sI` de `travel` 80.
 licencia: se afirma que NO ESTÁ COMPROBADA por esta escalera** — `openedx/XBlock` y `moodlehq/moodleapp`
 son anclas del estante y casi con certeza la sirven en otra ruta o rama. **Coste de cerrarlo: una rama más
 en la escalera.**
+
+## 🔴 `G1136-2` CERRADO EN EL `p1137`: LOS «`9` NO OBTENIDOS» ERAN TRES PROBLEMAS DISTINTOS, Y AÑADIR RAMAS A LA ESCALERA NO RESOLVIÓ NINGUNO
+
+La nominación `3` del `p1136` mandaba ampliar la escalera con ramas (`develop`, `v2`, `release`) y rutas
+(`docs/`, `LICENSES/`). **Se amplió a `5` ramas × `13` rutas = `65` sondas por repositorio, canal
+`raw.githubusercontent.com` con `curl -sS -f`.** 🔴 **Resultado: `2` de `9`. La ampliación por RAMA pagó
+exactamente cero.** Lo que resolvió el caso fue cambiar de instrumento: **`git clone --depth 1` + listar la
+raíz**, que es el que `technology` 62 ya había demostrado y que esta KB tenía escrito sin usar aquí.
+
+| Repositorio | Veredicto del `p1137` | Concesión | Bytes · `sha256₁₂` · NS |
+|---|---|---|---|
+| [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | 🟢 **OBTENIDA** por escalera | `main/LICENSE-APACHE` | `11.335` · `86bdd5dafab7` · `1.413` |
+| [moodlehq/moodleapp](https://github.com/moodlehq/moodleapp) | 🟢 **OBTENIDA** por escalera | `main/COPYING.txt` | `11.358` · **`cfc7749b96f6`** · `1.413` |
+| [openedx/XBlock](https://github.com/openedx/XBlock) | 🟢 **OBTENIDA por CLON** | `master/LICENSE.TXT` | `11.358` · **`cfc7749b96f6`** · `1.413` |
+| [openedx/xblock-sdk](https://github.com/openedx/xblock-sdk) | 🟢 **OBTENIDA por CLON** | `master/LICENSE.TXT` | `11.358` · **`cfc7749b96f6`** · `1.413` |
+| [EsupPortail/esup-siscol](https://github.com/EsupPortail/esup-siscol) | 🟢 **OBTENIDA por CLON** | `main/LICENCE` | `11.359` · `0853f9c9bc54` · `1.413` |
+| [adlnet/SCORM-to-xAPI-Wrapper](https://github.com/adlnet/SCORM-to-xAPI-Wrapper) | 🔴 **SIN FICHERO DE LICENCIA EN RAÍZ** (clon verificado) | — | — |
+| [kunaltyagi9/University-Management-System](https://github.com/kunaltyagi9/University-Management-System) | 🔴 **SIN FICHERO DE LICENCIA EN RAÍZ** (clon verificado) | — | — |
+| `ibm-skills-network/mark` | 🔴 **REPOSITORIO MUERTO** | — | — |
+| `mitodl/keycloak-scim` | 🔴 **REPOSITORIO MUERTO** | — | — |
+
+### 📌 `99-L3` — LAS TRES CAUSAS, Y SÓLO UNA ERA «LA ESCALERA ES CORTA»
+
+1. 🔴 **`2` de `9` son REPOSITORIOS MUERTOS.** `ibm-skills-network/mark` y `mitodl/keycloak-scim` salen
+   MUERTOS por **dos canales independientes que coinciden**: `search/repositories` con `repo:` devuelve
+   `422` («*the listed users and repositories cannot be searched either because the resources do not
+   exist or you do not have permission to view them*») y **`git ls-remote` falla**. 🟢 **Control negativo
+   `gmilano/repo-inventado-control-99`: MUERTO ⇒ el instrumento discrimina.**
+   ⇒ **Ninguna escalera los iba a obtener nunca. Se les estaba pidiendo un fichero a un repositorio que
+   no existe, y el hueco los contaba como «falta de instrumento».**
+2. 🔴 **`2` de `9` genuinamente NO TIENEN fichero de licencia en la raíz.** Comprobado por clon y listado,
+   no por ausencia de respuesta. **El `p1136` acertó al negarse a afirmar que no tenían licencia; lo que
+   no podía decir es que `2` efectivamente no la tienen donde se la busca.**
+3. 🥇 **`3` de `9` los perdió la CAJA Y LA ORTOGRAFÍA DEL NOMBRE, no la rama.**
+   - `openedx/XBlock` y `openedx/xblock-sdk` la sirven en **`LICENSE.TXT`, con la extensión en
+     MAYÚSCULAS**. La escalera probaba `LICENSE.txt`. **`raw.githubusercontent.com` distingue
+     mayúsculas de minúsculas ⇒ `404`.**
+   - `EsupPortail/esup-siscol` la sirve en **`LICENCE`, grafía británica.**
+
+⇒ 📌 **`99-L3`: una escalera de sondas es una lista de CONJETURAS SOBRE EL NOMBRE, y su punto ciego no son
+las ramas que le faltan sino las variantes ortográficas y de caja que nadie enumeró. Un `clone --depth 1`
+seguido de `ls` no conjetura: pregunta al árbol qué hay.** 🔴 **Mina `#522`: `5 × 13 = 65` sondas por
+repositorio suena a exhaustivo y es menos discriminante que UN clon. El tamaño de la escalera mide el
+esfuerzo del probador, no la cobertura del espacio de nombres.**
+
+### 🟢 Lo que esto le devuelve al estante, en términos de entrega
+
+**`openedx/XBlock` concede `Apache-2.0` con el texto canónico BYTE A BYTE** (`sha256₁₂ cfc7749b96f6`,
+idéntico al servido por `apache.org`). 🥇 **Es el hallazgo comercialmente útil del pase:** `XBlock` es la
+capa de componentes de Open edX, cuya plataforma es `AGPL-3.0`, y el estante llevaba desde el `p1136`
+diciendo que su concesión «*casi con certeza existe pero NO está comprobada*». **Ahora está comprobada, y
+es permisiva.** ⇒ **Un estudio puede construir y distribuir `XBlock`s propios sin heredar el copyleft de la
+plataforma que los ejecuta** — que es exactamente la frontera que `compose/patterns.md` `P497` dibuja.
+🔵 **`moodlehq/moodleapp` igual: `Apache-2.0` canónico, frente al `GPL-3.0` del núcleo de Moodle.**
+📌 **En los dos casos la pieza PERIFÉRICA es más permisiva que el núcleo, y es la pieza que un encargo
+toca.**
