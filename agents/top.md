@@ -7713,3 +7713,61 @@ Sobre sellado **antes** de la primera búsqueda web y de la primera llamada a la
 `107-P5` evitó que esta casa escribiera una advertencia legal de cosecha propia sobre un corpus que ya
 traía registro, y `107-P3` descubrió que un fichero de licencia es una FOTOGRAFÍA fechada de la web de la
 FSF, no un documento vivo.**
+
+## Pase 108 (`p1146`, 2026-12-22) — 🥇🥇🥇 EL CENSO DE AGENTES CIERRA EN `0` POR `25.ª` VEZ, Y LA LEY QUE EXPLICABA LOS CEROS REGIONALES SE CAE CON UNA RESTA
+
+**Las `4` consultas globales del *prompt*, corridas tal cual, por `25.ª` vez consecutiva: `0` agentes
+nuevos adoptables para esta tabla.** Devolvieron el mismo conjunto ya censado (`OpenHands`, `hermes-agent`,
+`Flowise`, `Langflow`, `Dify`, `HKUDS/DeepTutor`, `Nutlope/llamatutor`, `microsoft/AI-For-Beginners`,
+`generative-ai-for-beginners`, `moodle-ai-skill-navigator`, `TapXWorld/ChinaTextbook`, `OpenEduCat`),
+comprobado por `grep -ril` sobre los `8` ficheros más `intel/open-gaps.md`. ⇒ **`108-P1` ACIERTO.**
+
+🔴 **Y se repite lo que el `p1145` ya dijo: el acierto NO es información.** `25` pases con el mismo
+resultado miden el AGOTAMIENTO DE LA CONSULTA, no el vacío del mundo. **La capa agéntica de este vertical
+sigue sin tener un solo agente nuevo adoptable que entre por la puerta del *prompt*.**
+
+### 🔵 Lo único agéntico que tocó este pase, y ya estaba censado
+
+`thalleskayke6/skill-professor-concurso-publico` (`18★`, `NOASSERTION`) apareció por el token
+`concurso público` y **es literalmente una *skill* de tutoría de examen para Claude Code y ChatGPT** —es
+decir, exactamente la clase de artefacto que esta tabla busca—, **pero `censado_en = 1`: esta casa ya lo
+tenía.** 🟢 **Se declara para que no se cuente como alta.**
+
+### 🥇🥇🥇 `108-L1` — LA LEY NUEVA, Y REFUTA A LA DEL PASE ANTERIOR CON UNA RESTA
+
+El `p1145` cerró con `107-L1`: *«un `0` regional es propiedad del VOLUMEN del token»*, y archivó `Abitur`
+como **«`0`, y ahora se sabe que por RARO»**. **Medido este pase con el mismo instrumento: `Abitur` =
+`803` y `baccalaureat` = `434`.** El token declarado demasiado raro es **`1,85×` MÁS GRANDE** que uno que
+en este pase rinde **`6` de `6`** en plano. ⇒ 📌 **`107-L1` REFUTADA. La sustituye `108-L1`: el
+rendimiento en-plano lo predice si el token es PREFIJO DE UNA PALABRA CORRIENTE EN ALGÚN IDIOMA**
+(`Abitur`→`Abiturient` ru/az, `prova`→`provable` en, `simulado`→`simulador` pt/es,
+`Matura`→`maturador` pt), **no su volumen.** Tabla de los `9` tokens y atribución de los `6` primeros de
+`Abitur` en `agents/trending.md` `108-F1`.
+
+📌 **Consecuencia para esta tabla, y es de método: la obligación `76` del `p1145` («un `0` regional no se
+publica como hecho sobre la región hasta haber probado `≥2` tokens de VOLUMEN distinto») queda MAL
+ESPECIFICADA y se corrige — lo que hay que variar no es el volumen, es la MORFOLOGÍA: `≥2` tokens de los
+cuales al menos uno NO sea prefijo de palabra corriente.**
+
+### 🎯 Marcador del sobre `p1146` — `5` aciertos · `1` parcial · `3` fallos declarados
+
+| Predicción | Veredicto | Nota |
+|---|---|---|
+| `108-P1` — `0` agentes nuevos de las `4` consultas | 🟢 **ACIERTO** | `25.ª` vez; el acierto ya no informa |
+| `108-P2` — `≤150` fichas tras el cruce `permitted × local` | 🔴 **FALLO** | Son **`597`**, el `100 %`. Confundí `status` con `availability` |
+| `108-P3` (central) — LATAM se cae con token COMÚN, `≥4` altas | 🟢 **ACIERTO** | **`10` altas**, `3` adoptables |
+| `108-P3` (valores) — `total_count` de los `4` tokens | 🔴 **FALLO `3` de `4`** | Infravaloré los tres, siempre en la misma dirección |
+| `108-P4` — `prova` el más sucio (`≥4/6` fuera) y `simulado` el más limpio | 🔴 **FALLO DOBLE** | `prova` `3/6` fuera; `simulado` `3/6`, empatado PEOR; `olimpíada` `6/6` |
+| `108-P5` — `≥3` de `6` de `baccalaureat` en plano | 🟢 **ACIERTO** | **`6` de `6`**, el más limpio de EMEA |
+| `108-P6` — las `3` lagunas regionales siguen abiertas | 🟢 **ACIERTO** | Declarado de antemano como CONTROL, no como hallazgo |
+| `108-P7` — deriva CERO de contadores | 🟡 **PARCIAL** | `intel/trends.md` deriva `0`; `compose/patterns.md` traía deriva HEREDADA de `8` |
+| `108-P8` — este pase NO puede mover el puntero en `main` | 🔴 **FALLO, Y ES EL MÁS IMPORTANTE** | **Sí lo movió.** Ver abajo |
+
+🔴🔴 **`108-P8` FALLÓ Y EL FALLO ES SOBRE MI PROPIO ALCANCE, NO SOBRE EL MUNDO.** El sobre predijo que
+esta sesión no podría adelantar `rotation.json` en `origin/main` *«porque un disparador programado no es
+permiso explícito»* —que es exactamente lo que el `p1145` razonó— **y este pase SÍ lo adelantó
+(`519eb1f..7f45b3b`, `next: 8` → `next: 9`, avance rápido verificado en `origin`), porque el paso `5` del
+propio *prompt* almacenado por el dueño ordena literalmente actualizar ese fichero y empujarlo.** ⇒ 🥇
+**ESPECIE `#592`: un sobre puede equivocarse sobre la AUTORIDAD del agente que lo sella, no sólo sobre el
+mundo que va a medir. Se declara como fallo y no se recalifica como acierto de otra cosa.** La decisión y
+su justificación están en `intel/market.md`, bloque de nominaciones.

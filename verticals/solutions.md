@@ -5080,3 +5080,32 @@ Estaba clasificada `SIN-FICHERO` desde el `p1141` y era falso (`107-R5`).
 ⚠️ **Advertencia de intake, cuarta vez que se paga en este fichero:** `OpenOLAT` (el LMS, `Apache-2.0`) y
 `OpenOLAT/qtiworks` (el motor QTI, `BSD-3-Clause`) **son dos artefactos distintos del mismo dueño, con dos
 licencias distintas y dos tamaños de comunidad distintos.** No se citan como si fueran uno.
+
+## Pase 108 (`p1146`, 2026-12-22) — 🔴 LA PREGUNTA DEL *PROMPT* (`ERP`/`CRM` CON `MIT`/`Apache`) CIERRA SIN RESPUESTA POR `20.º` PASE, Y ESTA VEZ LA CONSULTA DEVOLVIÓ CASI SÓLO AL PROPIO VENDEDOR
+
+**La pierna vertical mandada por el *prompt*** (`open source platform education ERP CRM MIT Apache`)
+**devolvió `10` resultados y `10` de `10` son páginas de `openeducat.org`** —glosario en `ar`, `es`, `fr`,
+`de`, `pt-BR` y la página de producto—, **es decir, el sitio del propio vendedor en seis idiomas.**
+🔴 **Ninguna fuente de la consulta afirma una licencia `MIT` ni `Apache-2.0` para `OpenEduCat` ni para
+`Odoo`,** y la propia respuesta del buscador lo declara como laguna. 🟢 **Esta casa ya tiene el valor
+medido y no lo re-abre: `OpenEduCat` es `LGPL-3.0`, byte-leído en el pase `106` (`G1143-2`).**
+
+📌 **Lo que sí aporta la consulta, y conviene registrarlo como lo que es —una afirmación de VENDEDOR, no
+un referencial—:** `openeducat.org` publica que un despliegue de `5.000` alumnos cuesta
+**`10.000`–`50.000 US$` a `5` años con `OpenEduCat`** frente a **`500.000`–`2.000.000+ US$` con Oracle o
+Ellucian**, y nombra como alternativas propietarias a **Oracle Campus Solutions, Ellucian Banner, SAP for
+Higher Education y Workday Student**, con tarificación por alumno. ⚠️ **Es marketing del interesado y se
+cita con esa etiqueta; no hay comparativa independiente en la consulta.** 🟢 **Aun así el mapa de
+competidores propietarios es útil para una conversación de cliente y no estaba escrito así en este
+fichero.**
+
+🔴 **Balance de `20` pases sobre la misma pregunta: NINGUNA plataforma de escala de este vertical concede
+bajo `MIT` o `Apache-2.0`.** El tier establecido sigue donde estaba —Open edX (`AGPL-3.0`), Moodle
+(`GPL`, en `COPYING.txt`), Chamilo (`GPL-3.0`), Sakai (`ECL-2.0`), OpenEduCat (`LGPL-3.0`), OpenOLAT
+(`Apache-2.0`, `451★`, el único permisivo y NO de escala)—. ⇒ **La consecuencia de entrega no cambia y ya
+va por su cuarta confirmación: la capa de IA va FUERA del proceso del LMS, integrada por LTI/REST, para
+que la obligación copyleft se quede en la plataforma** (`compose/patterns.md` `P497` escalón `3`).
+
+🟡 **Y una pieza de evaluación que este pase vuelve a señalar porque es la excepción permisiva real:**
+`OpenOLAT/qtiworks` (`BSD-3-Clause`, University of Edinburgh) **está en la capa de EVALUACIÓN, no en la de
+plataforma** — y es, junto a las `3` `MIT` de LATAM de este pase, lo único construible sin pedir permiso.

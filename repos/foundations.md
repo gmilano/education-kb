@@ -7178,3 +7178,33 @@ Detalle y `diff`s en `repos/trending.md` `107-R1`–`107-R4`.
 ⚠️ **Y una advertencia de método para quien herede este estante: `mozilla/openbadges-backpack` demuestra
 que `wc -c` sobre un fichero de licencia puede dar `88` y la licencia ser correcta y completa.** No
 descartes por tamaño; **abre el fichero** (`technology 62-L4`, cuarta confirmación).
+
+## Pase 108 (`p1146`, 2026-12-22) — 🥇🥇 TRES `MIT` NUEVAS EN LATAM, LEÍDAS EN BYTES, Y LA CONSTANTE DE PALABRAS GANA TRES PUNTOS MÁS
+
+**Tres altas permisivas entran en este estante**, todas por la pierna LATAM de `108-F3`
+(`agents/trending.md`), con la concesión **leída en los bytes servidos por `raw.githubusercontent.com`
+sobre `HEAD`** —no por *badge*, no por API— y el *slug* resuelto por `git ls-remote`:
+
+| Repo | ★ | Concesión (bytes servidos) | Región | Qué aporta a un encargo |
+|---|---:|---|---|---|
+| [`biogui/simulador-runcodes`](https://github.com/biogui/simulador-runcodes) | `22` | 🟢 **`MIT`** · `1.071 B` · `169 w` · `68f4f62e6eb1` | LATAM | Simulador de la corrección automática de `run.codes` para C: **el lazo de *feedback* de una evaluación programática, ya escrito** |
+| [`FeoSilva/OBR-2017`](https://github.com/FeoSilva/OBR-2017) | `18` | 🟢 **`MIT`** · `1.069 B` · `169 w` · `b1934ed31581` | LATAM | CAD, electrónica y control del robot campeón regional de la Olimpíada Brasileira de Robótica |
+| [`felipemfp/obi`](https://github.com/felipemfp/obi) | `15` | 🟢 **`MIT`** · `1.080 B` · `171 w` · `b6a5d540572a` | LATAM | Material de la Olimpíada Brasileira de Informática |
+
+🟢 **La constante de palabras de `MIT` recibe tres puntos independientes: `169`, `169` y `171`**
+(`1.069`–`1.080 B`). **Coherentes con los `168`·`169` de `technology 62-L6` y con los `172` de
+`qingshuo/China-Gaokao-Papers-Collection` (`1.100 B`), leído en el mismo pase.** 🔵 **La dispersión
+`169`–`172` la explica enteramente la línea de copyright, que es justo lo que `62-L6` predice: el
+titular más largo añade palabras y el texto operativo no cambia.**
+
+🔴 **Y la cota se dice como cota: son `3` de `10` altas. Las `7` restantes de la pierna LATAM NO TIENEN
+FICHERO DE LICENCIA en ninguno de los `8` nombres de la escalera** (`LICENSE`, `LICENSE.md`, `LICENSE.txt`,
+`COPYING`, `COPYING.txt`, `LICENCE`, `license`, `MIT-LICENSE.txt`) **sobre `HEAD`**, así que **no entran en
+este estante y nadie debe presentarlas a un cliente como reutilizables.** Están listadas una a una en
+`agents/trending.md` `108-F3` con su recuento de estrellas, para que la ausencia sea auditable y no un
+hueco silencioso.
+
+⚠️ **Advertencia de escala, y es la de siempre en LATAM: el mayor de estos tres tiene `22★`.** No son
+ecosistemas ni comunidades; son piezas de código que un estudio puede copiar, modificar y relicenciar.
+**La diferencia con un anclaje de plataforma se mantiene explícita** — ver `verticals/solutions.md`, donde
+la pregunta del *prompt* por un LMS/ERP `MIT`/`Apache` vuelve a cerrar sin respuesta.

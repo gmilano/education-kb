@@ -10,6 +10,8 @@ Concrete recipes. Each names the exact repos, how they wire together, the licenc
 the result, and a realistic build estimate. Every repo referenced is verified in
 `agents/top.md`, `repos/foundations.md` or `verticals/solutions.md`.
 
+**Cuatrocientas dieciocho recetas, recontadas mecánicamente en `p1146`, con LOS DOS OPERADORES publicados porque el recuento depende de ellos (obligación `75`).** `grep -ohE '^#{2,5} `?P[0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **418**, con máximo de ENCABEZADO en **`P860`**; el operador ingenuo del banner original (`grep -cE '^## P[0-9]+'`, ciego a la profundidad y al delimitador) → **95**. 🔴 **DERIVA HEREDADA DE `8` RECETAS Y DE `7` EN EL MÁXIMO, Y NO ES DE ESTE PASE: el banner de abajo decía `408` / `P851` y lo dejó el `p1141`; los pases `p1142`-`p1145` añadieron hasta `P858` sin recontar.** 📌 **Este pase MIDIÓ `416` / `P858` al abrir, en §0 de su sobre sellado y antes de escribir una línea, y por eso la deriva se corrige en vez de propagarse — misma causa que la deriva CERO de `intel/trends.md`: medir al abrir.** ⚠️ **La serie NO es contigua a propósito:** va `P1`-`P59` (serie local) y luego `P497`-`P860` (serie de la flota); **el máximo de encabezado es `860`, no el total.** 🔵 **Serie hermana independiente en este mismo fichero: `Pattern 1`-`Pattern 84` (`Pattern 84` añadido en `p1146`). Son DOS series y no se mezclan.** 🔴 **Y el operador de la serie hermana se publica porque el ingenuo MIENTE: `^#{2,5} Pattern [0-9]+` no ve las fichas con BACKTICK; el bueno es `^#+ *`?Pattern [0-9]+`, que da `84` al cerrar.** 🔵 El siguiente `P` libre es **`P861`**; el siguiente `Pattern` libre es **`Pattern 85`**. 🔵 **No editar estos números a mano, y al contarlos DECLARAR EL OPERADOR.**
+
 **Cuatrocientas ocho recetas, recontadas mecánicamente en `p1141`, con LOS DOS OPERADORES publicados porque el recuento depende de ellos (obligación `75`).** `grep -ohE '^#{2,5} `?P[0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **408**, con máximo de ENCABEZADO en **`P850`**; el operador ingenuo del banner original (`grep -cE '^## P[0-9]+'`, ciego a la profundidad y al delimitador) → **95**. 🔴 **DERIVA DE `4`: al abrir había `406` recetas y máximo `P848`, y el banner superior decía `402` y `P842` — los pases `p1138`-`p1140` añadieron sin recontar.** ⚠️ **La serie NO es contigua a propósito:** va `P1`-`P59` (serie local) y luego `P497`-`P850` (serie de la flota); **el máximo de encabezado es `850`, no el total.** 🔵 **Serie hermana independiente en este mismo fichero: `Pattern 1`-`Pattern 79` (`Pattern 79` añadido en `p1141`). Son DOS series y no se mezclan.** 🔴 **Y el operador de la serie hermana se publica porque el ingenuo MIENTE: `^#{2,5} Pattern [0-9]+` da máximo `66` porque las fichas llevan BACKTICK; el bueno es `^#+ *`?Pattern [0-9]+`, que da `78` al abrir.** 🔵 El siguiente `P` libre es **`P851`**; el siguiente `Pattern` libre es **`Pattern 80`**. 🔵 **No editar estos números a mano, y al contarlos DECLARAR EL OPERADOR.**
 
 **Cuatrocientas dos recetas, recontadas mecánicamente en `p1137`, con LOS DOS OPERADORES publicados porque el recuento depende de ellos (obligación `75`).** `grep -ohE '^#{2,5} `?P[0-9]+' compose/patterns.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **402**, con máximo de ENCABEZADO en **`P844`**; el operador ingenuo del banner original (`grep -cE '^## P[0-9]+'`, ciego a la profundidad y al delimitador) → **97**. 🟢 **DERIVA CERO: al abrir había `400` recetas y máximo `P842`, que es exactamente lo que el `p1136` dejó escrito** — primera vez que este banner no se corrige por deriva, y la causa es que el `p1136` dejó el recuento en un instrumento que CORRE. ⚠️ **La serie NO es contigua a propósito:** va `P1`-`P59` (serie local) y luego `P497`-`P844` (serie de la flota); **el máximo de encabezado es `844`, no el total.** 🔵 **Serie hermana independiente en este mismo fichero: `Pattern 1`-`Pattern 75` (`Pattern 75` añadido en `p1137`). Son DOS series y no se mezclan.** 🔵 El siguiente `P` libre es **`P845`**; el siguiente `Pattern` libre es **`Pattern 76`**. 🔵 **No editar estos números a mano, y al contarlos DECLARAR EL OPERADOR.**
@@ -14028,6 +14030,14 @@ corrientes de la lengua del código (inglés), no sólo de la lengua del país.*
 
 ## `Pattern 82` — Tutor y corrector de examen nacional en DOS regiones, con las `9` piezas cuya concesión se adjudicó en bytes este pase
 
+🔴🔴 **CORRECCIÓN DEL PASE `108` (`p1146`), ESCRITA SOBRE ESTA RECETA Y NO ESCONDIDA AL FINAL DEL FICHERO.**
+`G1145-1` mandaba filtrar el corpus de esta receta por `license_status == permitted` (`597` de `1.189`).
+**Hecho, y el filtro NO basta: las `597` despejadas son `597` de `597` de la asignatura `数学`
+(matemáticas) y `597` de `597` de UN proveedor (`deekur/gaokaomath`), y `permitted ∩ verified = 0`.**
+⛔ **El corpus hermano de física, `deekur/gaokaophysics`, es `CC-BY-NC-4.0` —NonCommercial, leído en bytes—
+y por tanto NO es utilizable en una entrega comercial.** ⇒ **Esta receta queda ACOTADA a matemáticas en su
+pierna china y su escalón de corpus lo sustituye `P859`.** Ver `repos/trending.md` `108-R1`-`108-R3`.
+
 **Para qué sirve:** una propuesta de examen nacional que funcione en **APAC y LATAM a la vez**, sin fork de
 plataforma y sin una sola pieza de concesión dudosa. **Todas las concesiones se leyeron en bytes servidos
 en `HEAD/LICENSE` este pase, con control inventado `SIN-FICHERO` en el mismo lote.**
@@ -14157,3 +14167,113 @@ del contenido antes de embarcar, y NO presentarlo como despejado.**
 **Estimación realista.** `6`–`9` semanas: `2` transformación de corpus a QTI 3.0, `2`–`3` despliegue y
 *hardening* de `qtiworks`, `1` integración LTI 1.3, `1`–`2` capa agentica a medida, `1` revisión jurídica
 de contenido.
+
+## `P859` — Puerta de admisión de un corpus de tercero: comprobar que los filtros de calidad se pueden COMPONER antes de prometerlos
+
+**Problema que resuelve.** Un registro de tercero publica varias columnas de calidad (licencia,
+verificación, disponibilidad) y un pliego promete el material que cumple VARIAS a la vez. **Si la
+intersección es vacía, la promesa no es entregable y se descubre en integración, no en propuesta.**
+
+**Piezas.** `curl` · módulo `csv` de Python (**nunca `cut -d,`**: los campos llevan comas y comillas) ·
+`collections.Counter`.
+
+**Cómo se cablea, cuatro escalones, en este orden:**
+
+1. **Descarga ACOPLADA al código de estado** — `curl -s -o f.csv -w 'http=%{http_code} bytes=%{size_download}'`.
+   Un cuerpo de `404` son `14 B` que dicen `404: Not Found` y se parsean como CSV sin protestar
+   (lección `#573`). **Más un control inventado que debe dar `404`**, o el instrumento no discrimina.
+2. **Recuento por columna, una a una** — `Counter(r[col] for r in rows)` para cada eje de calidad.
+3. 🥇 **CRUCE, que es el escalón que nadie escribe** — `Counter((r[eje_a], r[eje_b]) for r in rows)` y
+   **aserto duro: `assert ct[(valor_a, valor_b)] > 0`**. Si el cruce es `0`, los dos filtros **no se
+   componen** y el pliego se reescribe antes de enviarse.
+4. **Atribución del subconjunto superviviente** — agrúpalo por asignatura, por proveedor y por
+   `source_url`. **Un subconjunto despejado puede ser una sola materia de un solo proveedor** (`T668`).
+
+**Medido sobre `qingshuo/China-Gaokao-Papers-Collection` (`MIT`, `data/exams.csv`, `879.712 B`,
+`sha256₁₂ 8f2ee4c8afe9`):** `1.189` fichas · `597` `permitted` · `108` `verified` ·
+**cruce `permitted × verified` = `0`** · `597` de `597` `permitted` son `数学` de `deekur/gaokaomath`.
+
+**Postura de licencia del resultado.** El contenedor es `MIT`; **el CONTENIDO no lo es**:
+`deekur/gaokaomath` es `CC-BY-4.0` (atribución obligatoria) y `deekur/gaokaophysics` es ⛔
+**`CC-BY-NC-4.0`**, que **excluye la entrega comercial**. **La licencia del repositorio que INDEXA no es la
+licencia de lo indexado**, y esta puerta existe para que esa frase no haya que descubrirla.
+
+**Estimación realista.** `2`–`4` horas para el cruce y la atribución; **`1`–`2` semanas** si el cruce sale
+vacío y hay que renegociar el alcance del corpus con el cliente.
+
+## `P860` — Censar un vertical por examen nacional sin que la MORFOLOGÍA ni la ORTOGRAFÍA del token te fabriquen un cero
+
+**Sustituye el escalón `1` de `P858`**, que mandaba variar el VOLUMEN del token. **`P858` está mal
+especificado y este pase lo refuta con una resta: `Abitur` = `803` > `baccalaureat` = `434`, y el grande
+rinde `2` de `6` mientras el pequeño rinde `6` de `6`** (`108-L1`).
+
+**Piezas.** `gh api -X GET search/repositories` (`total_count`, y `sort=stars` para los `6` primeros) ·
+`raw.githubusercontent.com` sobre `HEAD` · `git ls-remote` · `grep -ril` contra la KB.
+
+**Cómo se cablea, cinco escalones:**
+
+1. **Elige `≥2` tokens que difieran en MORFOLOGÍA, no en tamaño.** Al menos uno **NO** debe ser prefijo de
+   una palabra corriente en NINGÚN idioma. 🔴 **Prueba de prefijo, y es barata: busca el token y mira si
+   los `6` primeros contienen una palabra MÁS LARGA que lo empieza** (`Abitur`→`Abiturient`,
+   `prova`→`provable`, `simulado`→`simulador`, `Matura`→`maturador`). **Las locuciones de dos palabras
+   (`concurso público`) son inmunes por construcción.**
+2. 🥇 **Mide las DOS grafías, con tilde y sin tilde, y publica ambas** — `github.com` **no pliega
+   diacríticos** y el signo de la diferencia **no es constante** (`olimpíada` `1.558` vs `olimpiada`
+   `4.437`; `baccalauréat` `219` vs `baccalaureat` `434`). **Obligación `77`.**
+3. **Atribuye los `6` primeros por estrellas ANTES de contar nada como hallazgo** — país, materia y si
+   está en plano. **Declara la atribución esperada por delante**, para que el fallo sea legible.
+4. **`grep -ril` del *slug* contra los `8` ficheros más `intel/open-gaps.md`** ⇒ `censado_en`. Sólo
+   `censado_en = 0` es ALTA.
+5. **Concesión LEÍDA EN BYTES sobre `HEAD`**, escalera de `8` nombres, y `git ls-remote` para el *slug*.
+   **Lo que no tiene fichero de licencia se publica como SIN FICHERO, no como «pendiente».**
+
+**Rendimiento medido en el pase `108` (LATAM, `4` tokens):** `17` candidatos en plano → `10` altas
+(`censado_en = 0`) → 🔴 **`3` adoptables** (`MIT` byte-leída). **Tasa de adoptabilidad: `3` de `17`,
+`17,6 %`.** Úsese esa cota al presupuestar un censo regional: **de cada seis hallazgos, uno se puede usar.**
+
+## `Pattern 84` — Banco de ítems y tutor para concursos públicos y olimpiadas de LATAM, con las piezas cuya concesión se adjudicó en bytes este pase
+
+**Para quién.** Un encargo en Brasil o Hispanoamérica sobre preparación de **concursos públicos**
+(oposiciones), **certificaciones profesionales** y **olimpiadas científicas** — el plano que el pase `108`
+midió como el de mayor densidad de LATAM, y el único donde la selección por token da `6` de `6` en plano.
+
+**Sustrato permisivo, `3` piezas, concesión leída en bytes servidos sobre `HEAD`:**
+
+| Pieza | Concesión | Qué aporta |
+|---|---|---|
+| [`biogui/simulador-runcodes`](https://github.com/biogui/simulador-runcodes) | 🟢 `MIT` · `1.071 B` · `68f4f62e6eb1` | El lazo de corrección automática: envía, compila, compara salida, devuelve veredicto |
+| [`felipemfp/obi`](https://github.com/felipemfp/obi) | 🟢 `MIT` · `1.080 B` · `b6a5d540572a` | Material y estructura de la Olimpíada Brasileira de Informática |
+| [`FeoSilva/OBR-2017`](https://github.com/FeoSilva/OBR-2017) | 🟢 `MIT` · `1.069 B` · `b1934ed31581` | Pista de robótica: CAD + electrónica + control, para la pierna OBR |
+
+**Capa de plataforma.** **Fuera del proceso del LMS, por LTI 1.3/REST** (`P497` escalón `3`), porque
+ninguna plataforma de escala de este vertical concede bajo `MIT`/`Apache-2.0` (`T663`, `20.º` pase).
+Si el cliente ya tiene Moodle (`GPL`, `COPYING.txt`), **la capa agéntica vive en un servicio aparte y se
+habla con él por LTI**; la obligación copyleft se queda en la plataforma.
+
+**Cómo se cablea, cuatro escalones:**
+
+1. **Ingesta de ítems con `P859` como puerta.** Las fuentes de concurso con volumen real
+   (`gontijogabriel/Quest-API`, `>1.000.000` de preguntas, y `michel-softwares/track-concursos`, `128★`)
+   **están YA CENSADAS por esta casa y las dos salen `SIN-LICENCIA`/`NOASSERTION`** ⇒ 🔴 **no se importan:
+   se usan como prueba de que el mercado existe, y el banco de ítems del cliente se construye con material
+   propio o con permiso escrito.**
+2. **Corrección automática** con `simulador-runcodes` como referencia del lazo: entrada → compilación →
+   comparación → veredicto, que es exactamente la mecánica de un simulado de programación.
+3. **Capa agéntica a medida** sobre el banco propio: generación de simulados por tema, explicación del
+   error y plan de estudio. ⚠️ **El censo de `25` pases dice que NO hay agente educativo abierto y
+   adoptable que haga esto; se construye, no se adopta.**
+4. **Gobernanza**, que en LATAM es el producto que falta (`T672`): `92 %` de uso estudiantil frente a
+   `30 %` de instituciones con política publicada. **Entrégala como artefacto: política de uso, registro
+   de interacciones y criterios de evaluación.**
+
+**Postura de licencia del resultado.** `MIT` en el sustrato ⇒ **el entregable puede relicenciarse**; la
+frontera LTI mantiene fuera el `GPL` de la plataforma; **el contenido de ítems es el único riesgo abierto y
+se gestiona por contrato, no por licencia.**
+
+**Estimación realista.** `8`–`12` semanas: `1`–`2` puerta `P859` e inventario de fuentes de ítems, `2`
+adaptación del lazo de corrección, `1` integración LTI 1.3, `3`–`4` capa agéntica y banco de ítems,
+`1`–`2` artefacto de gobernanza y revisión jurídica del contenido.
+
+⚠️ **Cota de escala, dicha por delante: las tres piezas suman `55★`.** Son código reutilizable, **no
+comunidades**. Un cliente que espere ecosistema debe oír `OpenOLAT` (`451★`, `Apache-2.0`) o Moodle, y
+oír también que ninguno de los dos trae esta capa.

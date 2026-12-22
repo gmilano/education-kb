@@ -4,6 +4,92 @@ region: Global
 updated: 2026-12-22
 ---
 
+## `2026-12-22` (p1146) — **🥇🥇🥇 ESTA CASA PUBLICÓ `CC-BY-4.0` SOBRE UN CORPUS QUE ES `CC-BY-NC-4.0`: EL *«NonCommercial»* ESTABA A UN `curl` DE DISTANCIA Y NOMBRAR DOS REPOS EN LA MISMA FRASE APLANÓ SUS LICENCIAS**
+
+La nominación `1` del `p1145` pedía pagar `G1145-1` —filtrar `data/exams.csv` por
+`license_status == permitted` y reescribir `Pattern 82`— y **predecir a valor** cuántas sobreviven al
+cruce con `availability == local`. **Pagada, y con dos sorpresas: el cruce no reduce nada y la licencia
+del corpus hermano no es la que esta KB tenía escrita.**
+
+### 🥇 `108-R1` — EL CRUCE `permitted × local`: `597` DE `597`, Y `permitted ∩ verified = 0`
+
+`data/exams.csv` descargado por `raw.githubusercontent.com` con el sondeo **ACOPLADO al código de estado**
+(lección `#573`): **`http=200`, `879.712 B`, `sha256₁₂ 8f2ee4c8afe9`** — reproduce BYTE A BYTE el tamaño
+que el `p1145` publicó. Control inventado `gmilano/repo-inventado-control-108` ⇒ **`404`** ⇒ **el
+instrumento discrimina.** Leído con el módulo `csv` de Python (no con `cut -d,`): **`1.189` fichas.**
+
+| `license_status` | `discovered` | `indexed` | `verified` | TOTAL |
+|---|---:|---:|---:|---:|
+| **`permitted`** | `0` | **`597`** | 🔴 **`0`** | **`597`** |
+| `unknown` | `97` | `386` | **`108`** | `591` |
+| `restricted` | `1` | `0` | `0` | `1` |
+
+🔴 **`permitted ∩ verified = 0`, y no es casualidad del muestreo: es la estructura entera del registro.**
+Las `108` fichas `verified` son **`108` de `108` `license_status: unknown`** y **`108` de `108` de origen
+NO-GitHub** (`local-upload`). ⇒ 📌 **`108-L2`: en este corpus los dos ejes de calidad están
+ANTI-CORRELACIONADOS POR CONSTRUCCIÓN. Lo despejado jurídicamente es exactamente lo que nadie verificó
+página a página, y lo verificado es exactamente lo que no tiene licencia. No existe ni una sola ficha que
+sea las dos cosas.** ⇒ **ESPECIE `#588`** y **`T667`.**
+
+🟢 **El cruce que la nominación mandaba hacer NO reduce la población:** `597` de `597` `permitted` son
+`availability == local`, **con `local_path` poblado en `597` y `sha256` poblado en `597`**, y **`597`
+`sha256` distintos, cero duplicados.** ⇒ **`108-P2` FALLO DECLARADO (predije `≤150`).**
+
+### 🥇🥇🥇 `108-R2` — LAS `597` SON UNA SOLA ASIGNATURA Y UN SOLO PROVEEDOR, Y ESO NO SE DEDUCE DE «`permitted`»
+
+| Asignatura | Fichas totales | De ellas `permitted` |
+|---|---:|---:|
+| `数学` (matemáticas) | `667` | 🟢 **`597`** |
+| `物理` (física) | `189` | 🔴 **`0`** |
+| `地理` (geografía) | `92` | 🔴 `0` |
+| `化学` (química) | `59` | 🔴 `0` |
+| `英语` (inglés) | `47` | 🔴 `0` |
+| `语文` (lengua) | `35` | 🔴 `0` |
+| `历史` (historia) | `35` | 🔴 `0` |
+| `生物` (biología) | `34` | 🔴 `0` |
+| `政治` (política) | `25` | 🔴 `0` |
+
+**Y el proveedor es UNO: `597` de `597` `source_url` apuntan a `raw.githubusercontent.com`, y las `597`
+`notes` dicen `来自 deekur/gaokaomath；仓库声明 CC-BY-4.0`** («procede de `deekur/gaokaomath`; el repositorio
+declara `CC-BY-4.0`»). ⇒ 🥇 **ESPECIE `#587`: `license_status: permitted` en un registro de tercero puede
+significar «vino de UN proveedor cuyo *badge* de repositorio lo dice», NO una adjudicación ficha a ficha.**
+⇒ 🥇 **ESPECIE `#590`: un subconjunto «despejado» puede ser UNA SOLA ASIGNATURA. La completitud de
+licencia no implica la completitud de materia, y `Pattern 82` prometía «tutor y corrector de examen
+nacional» sobre un corpus que, despejado, sólo da MATEMÁTICAS.** ⇒ **`T668`.**
+
+### 🥇🥇🥇 `108-R3` — LA CORRECCIÓN A ESTA CASA: `gaokaophysics` ES `NonCommercial`, Y EL `p1145` LO DEJÓ IMPLÍCITO COMO `CC-BY-4.0`
+
+El `p1145` escribió: *«`THIRD-PARTY-NOTICES.md` atribuye `deekur/gaokaomath` (**`CC-BY-4.0`**, `100` PDF) y
+`deekur/gaokaophysics` (`125` PDF)»*. **Los dos nombrados en la misma frase, la licencia escrita UNA vez.
+Leídas en bytes servidos las dos:**
+
+| Repo | Concesión LEÍDA | Bytes | Palabras | `sha256₁₂` | Primera línea servida |
+|---|---|---:|---:|---|---|
+| [`deekur/gaokaomath`](https://github.com/deekur/gaokaomath) | 🟢 **`CC-BY-4.0`** | `18.657` | `2.574` | `9ba9550ad484` | `Attribution 4.0 International` |
+| [`deekur/gaokaophysics`](https://github.com/deekur/gaokaophysics) | ⛔ **`CC-BY-NC-4.0`** | `19.347` | `2.655` | `41003d4a7474` | **`Attribution-NonCommercial 4.0 International`** |
+| [`qingshuo/China-Gaokao-Papers-Collection`](https://github.com/qingshuo/China-Gaokao-Papers-Collection) | 🟢 `MIT` | `1.100` | `172` | `980ac5794f41` | `MIT License` |
+
+🔴 **`NonCommercial` es un BLOQUEO DURO para un encargo de estudio: Globant entrega trabajo comercial, y la
+cláusula `NC` prohíbe exactamente eso.** 🥇 **ESPECIE `#589`: nombrar dos repositorios en la misma frase
+con una sola licencia la propaga del primero al segundo. Es la MISMA clase de aplanamiento que el `p941`
+documentó con Sakai y Chamilo** (`941`: *«siempre redondea hacia la afirmación MÁS permisiva, que es la
+dirección comercialmente peligrosa»*), **y ahora se paga dentro de casa, no en un agregador de terceros.**
+
+🟢 **Y el registro del *upstream* sale REIVINDICADO por segunda vez, que es el matiz valioso:** la física
+está atribuida en `THIRD-PARTY-NOTICES.md` **pero tiene `permitted = 0`** en el `csv`. **El mantenedor NO
+marcó despejado lo que es `NC`.** ⇒ 📌 **`107-L2` confirmada por un mecanismo NUEVO: el registro de aguas
+arriba era más conservador que nuestro resumen de él. Citarlo y publicar su número sigue siendo mejor que
+escribir nuestra propia advertencia — y en este caso también mejor que escribir nuestro propio resumen.**
+
+### 🟢 `108-R4` — HIGIENE DE DIRECCIONES DE LAS LÍNEAS AÑADIDAS
+
+**`13` *slugs* nuevos resueltos por `git ls-remote` (`HEAD` real, no rama supuesta — mina `#546`):
+`13` de `13` VIVOS.** Las `10` altas de LATAM (`108-F3` en `agents/trending.md`) más
+`deekur/gaokaomath`, `deekur/gaokaophysics` y `qingshuo/China-Gaokao-Papers-Collection`.
+**Escalera de `8` nombres de fichero de licencia** (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`,
+`COPYING.txt`, `LICENCE`, `license`, `MIT-LICENSE.txt`) **sobre `HEAD`** ⇒ **`6` conceden, `7` sin fichero
+de licencia en ninguno de los `8` nombres.**
+
 ## `2026-12-22` (p1145) — **🥇🥇🥇 BARRIDO `GNU` COMPLETO: LAS `8` FICHAS `GPL-3.0` DE ESTE ESTANTE TIENEN `674` LÍNEAS CADA UNA Y `7` TAMAÑOS DISTINTOS — LAS `5` CAUSAS ESTÁN ATRIBUIDAS UNA A UNA Y NINGUNA ES UNA LICENCIA DISTINTA**
 
 La nominación `1` del `p1144` pedía convertir `106-L4` (dos `GPL-3.0` que diferían en `4 B` y en ninguna

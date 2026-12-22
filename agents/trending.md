@@ -4,6 +4,146 @@ region: Global
 updated: 2026-12-22
 ---
 
+## `2026-12-22` (p1146) — **🥇🥇🥇 `107-L1` REFUTADA A VALOR: EL TOKEN QUE DIO `0` ES `1,85×` MÁS GRANDE QUE UNO QUE DA `6` DE `6`. EL VOLUMEN NO PREDICE NADA — LO QUE PREDICE ES SI EL TOKEN ES PREFIJO DE UNA PALABRA CORRIENTE EN OTRO IDIOMA**
+
+**Las `4` consultas globales del *prompt*, corridas tal cual por `25.ª` vez: `0` agentes nuevos
+adoptables.** Devolvieron `OpenHands`, `hermes-agent`, `Flowise`, `Langflow`, `Dify`, `HKUDS/DeepTutor`,
+`Nutlope/llamatutor`, `microsoft/AI-For-Beginners`, `generative-ai-for-beginners`,
+`moodle-ai-skill-navigator`, `TapXWorld/ChinaTextbook`, `OpenEduCat` — **censados todos**. ⇒ **`108-P1`
+ACIERTO, y por `25.ª` vez el acierto NO es información.** 🔴 **Lo que pagó este pase fue, otra vez, la
+pierna regional — y de paso tumbó la ley que el pase anterior había escrito para explicarla.**
+
+### 🥇🥇🥇 `108-F1` — `107-L1` REFUTADA, Y NO POR POCO: `Abitur` = `803` > `baccalaureat` = `434`
+
+El `p1145` cerró con esta ley: *«no es que Alemania no programe, es que `Abitur` es un token RARO y
+`Matura` es un token COMÚN»*, y dejó `Abitur` en la lista de SATURADOS con la etiqueta **«`0`, y ahora se
+sabe que por RARO»**. **Medido este pase, el mismo instrumento (`gh api search/repositories`, `total_count`):**
+
+| Token | `total_count` | En-plano (de `6` por ★) | Región | ¿Es prefijo de palabra corriente? |
+|---|---:|---|---|---|
+| `selectividad` | `71` | `3` de `6` (medido por `p1145`) | EMEA | 🟢 no |
+| `baccalaureat` | **`434`** | 🥇 **`6` de `6`** | EMEA | 🟢 no |
+| **`Abitur`** | **`803`** | 🔴 **`2` de `6`** | EMEA | 🔴 **sí — `Abiturient` (ru/az)** |
+| `olimpíada` | `1.558` | 🥇 **`6` de `6`** | LATAM | 🟢 no |
+| `gaokao` | `2.115` | `3` de `3` (medido por `p1143`) | APAC | 🟢 no |
+| `Matura` | `2.848` | `4` de `6` (medido por `p1145`) | EMEA | 🔴 sí — `maturador` (pt) |
+| `simulado` | **`51.848`** | 🔴 `3` de `6` | LATAM | 🔴 **sí — `simulador` (pt/es)** |
+| `prova` | **`109.181`** | 🔴 `3` de `6` | LATAM | 🔴 **sí — `provable` (en)** |
+| `concurso público` | `581` | 🥇 **`6` de `6`** | LATAM | 🟢 no (es LOCUCIÓN) |
+
+🔴 **La refutación es aritmética y no admite matiz: `Abitur` tiene `803` repositorios y `baccalaureat`
+tiene `434`. El token que el `p1145` declaró demasiado RARO para encontrar nada es casi el DOBLE de grande
+que el token que en este pase devuelve `6` de `6` en plano.** 🟢 **Y la segunda mitad tampoco se sostiene:
+`selectividad`, con `71` —el más pequeño de los nueve— es el que el propio `p1145` llamó «la señal más
+limpia de EMEA».**
+
+📌 **`108-L1` — LA LEY QUE SUSTITUYE A `107-L1`, Y ES FALSABLE: el rendimiento en-plano de un token de
+examen nacional lo predice si el token es PREFIJO DE UNA PALABRA CORRIENTE EN ALGÚN IDIOMA, no su volumen.**
+Los cuatro tokens prefijo rinden `2`–`4` de `6`; los cuatro no-prefijo rinden `3`–`6` de `6` con tres
+seises. **Y explica el `0` de `Abitur` mejor que la rareza: no es que Alemania no programe, es que
+`Abitur` es el prefijo de `Abiturient`/`абитуриент`, que en ruso y azerí significa ASPIRANTE A LA
+UNIVERSIDAD.** Medido en los `6` primeros por estrellas:
+
+| Repo | ★ | Concesión | Qué es realmente | ¿En plano? |
+|---|---:|---|---|---|
+| [`bekbulatov/scrapy-abitur`](https://github.com/bekbulatov/scrapy-abitur) | `12` | 🔴 SIN FICHERO | Rastreador de `abitur.nica.ru`, admisiones **rusas** | ⛔ no (ru) |
+| [`trueegorletov/analabit`](https://github.com/trueegorletov/analabit) | `10` | 🟢 `MIT` | *«The missing anal for abits of Russia»* — admisiones **rusas** | ⛔ no (ru) |
+| [`sschmitt98/informatik-abitur-bayern`](https://github.com/sschmitt98/informatik-abitur-bayern) | `7` | 🔴 SIN FICHERO | Programas de informática del *Abitur* **bávaro** | 🟢 **sí (de)** |
+| [`nurlanvalizada/Abituriyent`](https://github.com/nurlanvalizada/Abituriyent) | `7` | 🔴 SIN FICHERO | Plataforma de aprendizaje, *«Abituriyent»* **azerí** | ⛔ no (az) |
+| [`Mtron11/AbiturientMessage`](https://github.com/Mtron11/AbiturientMessage) | `5` | 🔴 SIN FICHERO | `Abiturient` **ruso**, sin descripción | ⛔ no (ru) |
+| [`INFOGruppeC/Lernzettel`](https://github.com/INFOGruppeC/Lernzettel) | `5` | 🔴 SIN FICHERO | *Lernzettel* para el *Abitur* `2023` | 🟢 **sí (de)** |
+
+🥇 **ESPECIE DE RUIDO `#585`, Y ES LA ESPECIE MADRE DEL PASE: el token de un examen nacional es PREFIJO del
+sustantivo corriente que OTRO idioma usa para «aspirante» o «simulacro».** `Abitur`→`Abiturient` (ru/az),
+`prova`→`provable` (en), `simulado`→`simulador` (pt/es), `Matura`→`maturador` (pt). 🔴 **Distinta de
+`#577` (`EBAU` = permiso de obra suizo, colisión de MATERIA) y de `#574` (`NEET` = nombre de usuario):
+aquí no hay colisión de siglas, hay MORFOLOGÍA — la subcadena entra en una palabra más larga y el índice
+no distingue.** ⇒ **`T665`.**
+
+### 🥇🥇🥇 `108-F2` — GITHUB **NO** PLIEGA DIACRÍTICOS, Y POR ESO MEDIO MUNDO DE CADA TOKEN ACENTUADO ESTÁ SIN MEDIR
+
+**Este control se corrió ANTES de publicar la lección del acento, precisamente para no publicarla mal.**
+`olimpíada` salía `6` de `6` y la explicación cómoda era *«la tilde filtra el ruido inglés»*. **Para que
+eso sea cierto, el índice tiene que distinguir la tilde. Medido, la distingue — y el signo NO es constante:**
+
+| Par ortográfico | Con tilde | Sin tilde | Razón |
+|---|---:|---:|---|
+| `olimpíada` / `olimpiada` | `1.558` | **`4.437`** | **`2,85×` MÁS la forma sin tilde** |
+| `concurso público` / `concurso publico` | `581` | `626` | `1,08×` |
+| `baccalauréat` / `baccalaureat` | `219` | **`434`** | 🔴 **`1,98×`, y aquí la forma «canónica» es la MINORITARIA** |
+
+🔴 **Consecuencia que ninguna lista de saturación de esta flota contempla: `olimpiada` sin tilde son
+`4.437` repositorios que NADIE de esta casa ha mirado, y la lista de SATURADOS dirá `olimpíada` y los dará
+por agotados.** ⇒ 🥇 **ESPECIE `#586`** y 📌 **OBLIGACIÓN `77`: todo censo de token publica su ORTOGRAFÍA,
+y declarar un token saturado obliga a decir en qué grafía.** **Extiende la obligación `75` («todo censo
+publica su OPERADOR») del operador al ARGUMENTO.** ⇒ **`T666`.**
+
+### 🥇🥇 `108-F3` — LATAM SE CAE: `10` ALTAS REALES, Y SÓLO `3` SON ADOPTABLES
+
+**`108-P3` ACIERTO en su afirmación central** (predije `≥4` altas; son **`10`**), **y FALLO en las `4`
+predicciones de valor, las cuatro en la MISMA dirección: infravaloré el volumen.** Predije
+`simulado` entre `300` y `1.500` → **`51.848`** (`34×`); `olimpíada` entre `150` y `800` → `1.558`;
+`concurso público` `<300` → `581`. Sólo acerté `prova` `>2.000` → `109.181`.
+🔴 **`108-P4` FALLO DOBLE: predije `simulado` como el token MÁS limpio de los cuatro (salió `3` de `6`,
+empatado con el peor) y `olimpíada` como contaminado por los Juegos Olímpicos (salió `6` de `6`).**
+
+**Las `10` altas, `censado_en = 0` comprobado por `grep -ril` sobre los `8` ficheros más
+`intel/open-gaps.md` ANTES de escribirlas, concesión leída en BYTES y `HEAD` resuelto por `ls-remote`:**
+
+| Repo | ★ | Concesión (bytes servidos) | País | Qué es |
+|---|---:|---|---|---|
+| [`maclausk/AWS_Cloud_Practitioner_CLF-C02`](https://github.com/maclausk/AWS_Cloud_Practitioner_CLF-C02) | `28` | 🔴 **SIN FICHERO** | 🇧🇷 Brasil | Simulados y casos de uso para la certificación AWS `CLF-C02` |
+| [`vmartins/simulado-coer-anatel`](https://github.com/vmartins/simulado-coer-anatel) | `23` | 🔴 **SIN FICHERO** | 🇧🇷 Brasil | Simulacro del examen de radioaficionado `COER` de Anatel |
+| [`biogui/simulador-runcodes`](https://github.com/biogui/simulador-runcodes) | `22` | 🟢 **`MIT`** · `1.071 B` · `169 w` · `68f4f62e6eb1` | 🇧🇷 Brasil | Simula la corrección de `run.codes` para programas en C |
+| [`FeoSilva/OBR-2017`](https://github.com/FeoSilva/OBR-2017) | `18` | 🟢 **`MIT`** · `1.069 B` · `169 w` · `b1934ed31581` | 🇧🇷 Brasil | Robot campeón regional SP de la Olimpíada Brasileira de Robótica |
+| [`Al0nnso/CompetitiveCPP`](https://github.com/Al0nnso/CompetitiveCPP) | `18` | 🔴 **SIN FICHERO** | 🇧🇷 Brasil | Apuntes de estudio para la Olimpíada Brasileira de Informática |
+| [`felipemfp/obi`](https://github.com/felipemfp/obi) | `15` | 🟢 **`MIT`** · `1.080 B` · `171 w` · `b6a5d540572a` | 🇧🇷 Brasil | Olimpíada Brasileira de Informática |
+| [`OlimpiadasCientificas/olimpiadascientificas.github.io`](https://github.com/OlimpiadasCientificas/olimpiadascientificas.github.io) | `12` | 🔴 **SIN FICHERO** | 🌎 LATAM | Sitio de Olimpíadas Científicas |
+| [`AlexGz9851/Fisica-Olimpiada-Biblioteca-Problemas`](https://github.com/AlexGz9851/Fisica-Olimpiada-Biblioteca-Problemas) | `12` | 🔴 **SIN FICHERO** | 🌎 LATAM | Problemas de olimpiadas de física (Iphos, Aphos, Ibero) en es/en |
+| [`claytonmaciel/obi`](https://github.com/claytonmaciel/obi) | `12` | 🔴 **SIN FICHERO** | 🇧🇷 Brasil | Olimpíada Brasileira de Informática |
+| [`Elielson68/Alerta-Concurso`](https://github.com/Elielson68/Alerta-Concurso) | `4` | 🔴 **SIN FICHERO** | 🇧🇷 Brasil | Alerta de concursos públicos de la región norte |
+
+🔴 **Y el número que importa para un encargo se dice sin adornar: de `10` altas, `7` NO TIENEN FICHERO DE
+LICENCIA y por tanto NO son adoptables. Las `3` `MIT` son el rendimiento real de esta pierna.** 🟢 **Las
+tres `MIT` aportan además tres puntos a la constante de palabras de esta casa: `169`, `169` y `171`
+palabras** (`1.069`–`1.080 B`), **coherentes con los `168`·`169` de `technology 62-L6` y con los `172` de
+la colección de `108-F4`.** 🔴 **El techo de estrellas de LATAM se confirma otra vez: el mayor de las `10`
+altas tiene `28★`, frente a los `206★` de la primera alta permisiva de EMEA.**
+
+⚠️ **`7` candidatos más salieron YA CENSADOS y se declaran para que nadie los cuente dos veces:**
+`amimaro/Provas-POSCOMP` (`931★`), `yunger7/enem-api` (`373★`), `michel-softwares/track-concursos`
+(`128★`), `gontijogabriel/Quest-API`, `thalleskayke6/skill-professor-concurso-publico`,
+`Jeiel0rbit/concursos-api-deno` y `bjverde/explodir-edital`.
+
+### 🥇🥇 `108-F4` — `G1145-1` PAGADA, Y EL CRUCE DICE LO CONTRARIO DE LO QUE LA NOMINACIÓN SUPONÍA
+
+Ver `repos/trending.md` `108-R1` para la ficha completa. **En una línea: las `597` fichas `permitted` de
+`qingshuo/China-Gaokao-Papers-Collection` son `597` de `597` `availability == local`, con `local_path` y
+`sha256` poblados — y `permitted ∩ verified = 0`.**
+🔴 **`108-P2` FALLO DECLARADO Y GRANDE: predije `≤150` (y «lo más probable entre `90` y `130`»). Son
+`597`, el `100 %`.** 📌 **Mi error fue inferir `local_path` a partir de `status`: razoné que `983`
+`indexed` contra `108` `verified` implicaba descarga incompleta. `status` y `availability` son EJES
+ORTOGONALES en este esquema —`indexed` no quiere decir «no bajado»— y el sobre trató uno como *proxy* del
+otro.** ⇒ **ESPECIE `#588`.**
+
+### 🔵 `108-F5` — LO QUE ESTE PASE **NO** ENCONTRÓ, DICHO COMO MEDICIÓN
+
+- 🔴 **`G1142-4` SIGUE ABIERTA, `10.º` pase**: APAC sin norma localizada citable de `2026`. Lo de este
+  pase: Ipsos *Education Monitor* (menor apoyo a prohibir IA en Asia), *Global EdTech Policy Academy* del
+  Banco Mundial en Seúl (`31`-ago a `4`-sep `2026`), Cambridge English con `200+` líderes. **Eventos y
+  encuestas, ninguna norma.** 🥇 **Y un hallazgo de INSTRUMENTO: la consulta de APAC devolvió DOS normas
+  de `2026`, y las dos son de EMEA** —Reino Unido, estándares de seguridad de IA generativa para colegios
+  (ene. `2026`) y Emiratos, `25` prohibiciones de IA generativa en colegios (feb. `2026`)—. ⇒ **ESPECIE
+  `#591`: una pierna regional puede devolver la norma de OTRA región, y contarla donde cayó la inflaría.**
+- 🔴 **`G1144-2` SIGUE ABIERTA, `3.er` pase (`108-P6` ACIERTO)**: ninguna ley nacional de IA en educación
+  aprobada en `2026` en LATAM. Lo que hay son organismos midiendo: UNESCO-IESALC + UNU-IAS (`5`
+  dimensiones), BID (`193` iniciativas), CEPAL/CENIA (ILIA `2025`), OEI/ProFuturo, PISA ALC `2025`.
+- 🔴 **`G1142-3` SIGUE ABIERTA, `10.º` pase**: África sin cifra de `2026`. 🟡 **Única pista nueva y se
+  publica como pista, no como dato:** `LeminEly/S3C-Challenge-BacIA` (`baccalaureat`, `6★`, **SIN
+  FICHERO**) es una aplicación de preparación del *bac* con IA de aspecto magrebí/saheliano, **pero
+  `gh api users/{login}` está rechazado en esta sesión ⇒ la localización del dueño NO es verificable y
+  no se atribuye.**
+
 ## `2026-12-22` (p1145) — **🥇🥇🥇 EL CERO DE EMEA SE CAE AL CUARTO INSTRUMENTO Y SE CAE CON `206★` BAJO `MIT`: LA PREGUNTA NO ERA LA REGIÓN, ERA QUE LA FLOTA LLEVABA CUATRO PASES PREGUNTANDO POR `Abitur`**
 
 **Las `4` consultas globales del *prompt*, corridas tal cual por `24.ª` vez: `0` agentes nuevos

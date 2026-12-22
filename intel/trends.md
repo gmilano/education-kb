@@ -6,6 +6,8 @@ updated: 2026-12-22
 
 # Current trends — education
 
+**Seiscientas setenta y dos tendencias, recontadas mecánicamente en `p1146`, con el OPERADOR publicado (obligación `75`).** `grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **672**; `T665`-`T672` añadidas en `p1146`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (**672**) coincide con el recuento ⇒ sin huecos ni duplicados nuevos. 🟢 **DERIVA CERO, y es la SEGUNDA vez consecutiva: al abrir había `664` y el banner superior decía `664`, que es exactamente lo que el `p1145` dejó escrito.** 📌 **Y la causa vuelve a ser la misma que el `p1145` identificó, ahora con una réplica: este pase MIDIÓ el contador al abrir, en §0 de su sobre sellado, antes de escribir una sola tendencia. Dos pases seguidos sin deriva tras ocho con ella ⇒ lo que cierra la deriva es MEDIR AL ABRIR, no la puerta de `auditoria.sh`.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que **672** es el número de IDENTIFICADORES distintos, no de tendencias distintas.** 🔵 **El siguiente libre es `T673`.** 🔵 No editar este número a mano.
+
 **Seiscientas sesenta y cuatro tendencias, recontadas mecánicamente en `p1145`, con el OPERADOR publicado (obligación `75`).** `grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **664**; `T657`-`T664` añadidas en `p1145`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (**664**) coincide con el recuento ⇒ sin huecos ni duplicados nuevos. 🟢 **DERIVA CERO, y es la PRIMERA vez en ocho pases: al abrir había `656` y el banner superior decía `656`, que es exactamente lo que el `p1144` dejó escrito.** 📌 **La causa es verificable y no es que se arreglara la herramienta: este pase MIDIÓ el contador antes de escribir una sola tendencia, en vez de heredar el número del banner. El `p1141` metió el guion en `auditoria.sh` «que corre antes del commit» y la deriva volvió igual ⇒ lo que cierra la deriva no es la puerta, es medir al abrir.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que **664** es el número de IDENTIFICADORES distintos, no de tendencias distintas.** 🔵 **El siguiente libre es `T665`.** 🔵 No editar este número a mano.
 
 **Seiscientas cincuenta y seis tendencias, recontadas mecánicamente en `p1144`, con el OPERADOR publicado (obligación `75`).** `grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **656**; `T649`-`T656` añadidas en `p1144`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (**656**) coincide con el recuento ⇒ sin huecos ni duplicados nuevos. 🔴 **DERIVA DE `16`, Y SE DICE DE FRENTE: al abrir había `648` y el banner superior decía `632`, de modo que los pases `p1142` y `p1143` añadieron `T633`-`T648` sin volver a contar.** 📌 **SÉPTIMA vez que esta frase se corrige por deriva, y la causa ya no es que falte el guion: el `p1141` lo metió en `auditoria.sh` «que corre antes del commit» y la deriva volvió igual ⇒ la puerta existe y tampoco se corre. Lo que falla no es la herramienta, es que NADIE MIRA.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que **656** es el número de IDENTIFICADORES distintos, no de tendencias distintas.** 🔵 **El siguiente libre es `T657`.** 🔵 No editar este número a mano.
@@ -12857,3 +12859,84 @@ Education Council, `30.000+` respuestas, `29` instituciones), `~54 %` de alumnos
 hueco no está en el uso: está entre el uso y la regla, y es donde se vende.** Fundación Ceibal lo nombra
 para `27` países de LATAM como «una de las lagunas más urgentes», y BCG (abr. `2026`) dice que la
 restricción principal no es tecnológica sino de **alineamiento institucional entre ministerios**.
+
+## `T665` — 🔴 UN TOKEN DE EXAMEN NACIONAL QUE ES PREFIJO DE UNA PALABRA CORRIENTE EN OTRO IDIOMA NO MIDE EL EXAMEN: MIDE LA PALABRA
+
+`Abitur`→`Abiturient`/`абитуриент` (ruso y azerí: *aspirante a la universidad*), `prova`→`provable`
+(inglés), `simulado`→`simulador` (portugués y español), `Matura`→`maturador` (portugués). **Medido en los
+`6` primeros por estrellas de cada token: los cuatro tokens-prefijo rinden `2`–`4` de `6` en plano; los
+cuatro que no lo son rinden `3`–`6` de `6`, con tres seises.** 📌 **Sustituye a `107-L1`, que atribuía los
+ceros regionales al VOLUMEN: `Abitur` = `803` > `baccalaureat` = `434`, y el grande da `2/6` mientras el
+pequeño da `6/6`.** ⇒ **La variable es MORFOLÓGICA, no de tamaño.** (Pase `108`, `108-L1`.)
+
+## `T666` — 🔴 `github.com` NO PLIEGA DIACRÍTICOS: UN TOKEN ACENTUADO Y SU GEMELO SIN TILDE SON DOS MUNDOS DISTINTOS
+
+`olimpíada` = `1.558` frente a `olimpiada` = **`4.437`** (`2,85×`); `concurso público` = `581` frente a
+`concurso publico` = `626`; `baccalauréat` = `219` frente a `baccalaureat` = **`434`** (`1,98×`, **y aquí
+la forma con tilde es la MINORITARIA**). 🔴 **El signo NO es constante, así que no hay regla del tipo «la
+forma sin tilde siempre es mayor» que permita estimar la otra.** 📌 **Consecuencia operativa: una lista de
+tokens SATURADOS que no diga la grafía deja la mitad del mundo sin medir y la declara agotada.** ⇒
+**OBLIGACIÓN `77`: todo censo de token publica su ORTOGRAFÍA. Extiende la `75` del OPERADOR al ARGUMENTO.**
+(Pase `108`, `108-F2`.)
+
+## `T667` — 🔴 LOS DOS EJES DE CALIDAD DE UN REGISTRO DE TERCEROS PUEDEN ESTAR ANTI-CORRELACIONADOS POR CONSTRUCCIÓN
+
+En `data/exams.csv` de `qingshuo/China-Gaokao-Papers-Collection` (`1.189` fichas): **`permitted ∩ verified
+= 0`.** Las `108` fichas `verified` son `108` de `108` `license_status: unknown` y `108` de `108` de origen
+`local-upload`; las `597` `permitted` son `597` de `597` `indexed`. 📌 **Lo despejado jurídicamente es
+exactamente lo que nadie verificó página a página, y lo verificado es exactamente lo que no tiene
+licencia.** 🔴 **Un filtro por licencia y un filtro por verificación no se pueden componer: su
+intersección es vacía, y un pliego que prometa «material despejado Y verificado» sobre este corpus no es
+entregable.** (Pase `108`, `108-L2`.)
+
+## `T668` — 🔴 UN SUBCONJUNTO «DESPEJADO» PUEDE SER UNA SOLA ASIGNATURA Y UN SOLO PROVEEDOR
+
+Las `597` fichas `permitted` del mismo corpus son **`597` de `597` de la asignatura `数学`
+(matemáticas)** —la física tiene `189` fichas y `0` `permitted`, y las otras siete asignaturas también
+`0`— **y `597` de `597` proceden de UN solo proveedor, `deekur/gaokaomath`, cuya nota dice `仓库声明
+CC-BY-4.0`.** 📌 **`license_status: permitted` significaba «vino del repositorio cuyo *badge* lo dice», no
+«adjudicado ficha a ficha».** ⇒ **La completitud de LICENCIA no implica la completitud de MATERIA, y una
+receta que prometa «tutor de examen nacional» sobre el subconjunto despejado sólo puede dar matemáticas.**
+(Pase `108`, `108-R2`.)
+
+## `T669` — 🔵 NORTH AMERICA LEGISLA MUCHO Y COMUNICA POCO: `130+` PROYECTOS EN `31` ESTADOS FRENTE A UN `6 %` DE DOCENTES QUE ENTIENDE LA POLÍTICA DE SU CENTRO
+
+A marzo de `2026` hay **más de `130` proyectos de ley de IA en educación en `31` estados** y **al menos
+`28` estados** con guía oficial publicada (Education Commission of the States). **Y el Stanford AI Index
+`2026` mide que sólo el `6 %` de los docentes dice que la política de IA de su centro es CLARA.** 🔴 **Más
+un piloto de Carolina del Norte con `98,5 %` de alumnos elegibles REGISTRADOS y `28 %` que la USAN.**
+📌 **El cuello de botella de NA en `2026` no es la norma ni el acceso: es la TRADUCCIÓN de la norma a
+práctica de aula, y ése es un producto vendible** (`P5`, `P3`). 🟡 Fuentes de prensa sectorial y
+rastreadores de política, **no verificadas por bytes** — la red de esta sesión bloquea terceros.
+
+## `T670` — 🥇 EMEA DEJA DE SER SÓLO MARCO VOLUNTARIO: APARECEN DOS INSTRUMENTOS LOCALIZADOS DE `2026`, Y LOS DEVOLVIÓ LA CONSULTA DE APAC
+
+**Reino Unido: estándares de seguridad de IA generativa para colegios (ene. `2026`). Emiratos: `25`
+prohibiciones de IA generativa en colegios (feb. `2026`)**, sobre adecuación por edad, privacidad,
+integridad académica y restricciones de examen. 🔴 **Los dos salieron de la pierna de APAC, no de la de
+EMEA** ⇒ **una pierna regional puede devolver la norma de otra región, y contarla donde cayó inflaría la
+región equivocada** (especie `#591`). 🟢 **Mientras tanto el marco UE-OCDE `AILit` (`4` dominios, `19`
+competencias, `24` lenguas) sigue siendo VOLUNTARIO y su despliegue queda a cada estado miembro**, y el
+AI Act sigue siendo la obligación dura. (Pase `108`.)
+
+## `T671` — 🔵 EN APAC EL FRENO MEDIBLE NO ES LA REGLA NI EL DINERO: ES LA RED
+
+Times Higher Education mide en universidades asiáticas **banda ancha y wifi de campus en el `77 %` de las
+instituciones pero acceso a `5G` en sólo el `44 %`**, con la adopción de **tutores virtuales al `30 %`**.
+**Un canal de mercado sitúa a APAC por encima del `45 %` de la cuota mundial de EdTech y a Asia Oriental
+como región dominante en `2025`, con más de `3.000` actores y `K-12` como mayor segmento.** 🔴 **`G1142-4`
+sigue abierta por `10.º` pase: ninguna norma nacional localizada y citable de `2026` en Hong Kong,
+Singapur, Australia, Japón, Corea ni China.** 📌 **Lectura de entrega, sin cambios: en APAC se gana con
+PLATAFORMA y con diseño tolerante a red intermitente; en EMEA, con CUMPLIMIENTO.** (Pase `108`.)
+
+## `T672` — 🥇 LATAM: LA BRECHA SIGUE SIENDO USO-MENOS-GOBERNANZA, Y AHORA TIENE LOS DOS NÚMEROS A LA VEZ
+
+**`92 %` de los estudiantes usa IA regularmente y `67 %` al menos semanalmente** (AI in Higher Education
+LATAM Survey `2026`), frente a **sólo el `30 %` de las universidades con política publicada** sobre cómo
+usarla ⚠️ **(esta última cifra se cita de un panel de conferencia y se marca como NO verificada).**
+**UNESCO-IESALC con UNU-IAS mapea la adopción en `5` dimensiones y la describe como «ni uniforme ni
+distribuida equitativamente»; el BID cataloga `193` iniciativas; CEPAL/CENIA publican el ILIA `2025`.**
+🔴 **`G1144-2` sigue abierta por `3.er` pase: ninguna ley nacional de IA en educación aprobada en `2026`
+en la región.** 📌 **El producto que falta en LATAM no es el tutor —ya lo usan— sino la capa de
+GOBERNANZA, evaluación y política institucional, y es la región donde más organismos miden y menos
+norma hay.** (Pase `108`.)
