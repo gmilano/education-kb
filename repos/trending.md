@@ -4,6 +4,38 @@ region: Global
 updated: 2026-12-22
 ---
 
+## `2026-12-22` (p1143) — **🥇🥇 LA POBLACIÓN REGIONAL ES `9` PARTES APAC DE `11`, Y EL CERO DE EMEA SOBREVIVE A DOS INSTRUMENTOS DISJUNTOS**
+
+Primera vez en `105` pasadas que esta casa construye la población **desde** el discriminante regional.
+Reparto de los `11` repositorios vivos (`≥5★`, empujados en `2026`, no censados):
+
+| Región | Filas devueltas | Vivos no censados | Adoptables (`MIT`/`Apache`/`BSD`) |
+|---|---|---|---|
+| **APAC** | `45` | **`9`** | **`3`** |
+| **NA** | `37` | `1` | `0` (el único es `LICENCIA-QUE-NIEGA`) |
+| **LATAM** | `36` | `1` | `0` (`SIN-FICHERO`) |
+| **EMEA** | `16` | **`0`** | `0` |
+
+⇒ `105-P5` **ACIERTO** (APAC la mayor). 🔴 `105-P4` **FALLO DECLARADO**: predijo que LATAM sería la menor
+y **la menor es EMEA**, con `16` filas frente a las `36` de LATAM.
+
+🥇 **El cero de EMEA es INSTRUMENTO-INDEPENDIENTE, y se comprobó antes de publicarlo.** Un cero regional es
+exactamente lo que fabrica un discriminante mal elegido, así que se re-sondeó EMEA con `6` consultas
+**disjuntas** de las primeras (`Schulverwaltung`, `ENT établissement scolaire`, `éducation nationale`,
+`Moodle plugin Germany school`, y **dos específicamente africanas**: `Kenya Nigeria school management`,
+`UNESCO education open source Africa`). **Resultado: `8` filas, `0` vivos no censados.** Los dos
+instrumentos coinciden ⇒ **la delgadez de EMEA en código de educación no es artefacto de mi consulta.**
+
+📌 **`105-L4`: la región mejor servida por la REGLA es la peor servida por el CÓDIGO.** EMEA es la única
+región con marco vinculante citable (`AI Act`, y el `AILit` del `EU`–`OECD` de junio `2026` con `4`
+dominios y `19` competencias en `24` lenguas) y es la que **menos** población de código devuelve. APAC es
+la inversa exacta: `6` pases sin norma localizable para Hong Kong, Singapur, Australia, Japón, Corea y
+China (`G1142-4`, que **sigue abierta**, `105-P6` **ACIERTO**) y la mayor población de código del sondeo.
+
+🔴 **`G1142-3` SIGUE ABIERTA y ahora con dato de los DOS lados:** África sigue sin cifra de `2026` por el
+lado de la noticia **y** sale `0` por el lado del código, con consulta propia y declarada. **Es un cero
+medido, no una laguna del censo — y no se vende como cobertura.** Clase `#565`.
+
 ## `2026-12-22` (p1142) — **🥇🥇🥇 `raw.githubusercontent.com` DISTINGUE MAYÚSCULAS Y EL ÍNDICE DE CÓDIGO DEL MISMO PROVEEDOR NO: `LICENSE.TXT` = `200` Y `LICENSE.txt` = `404` EN EL MISMO REPOSITORIO Y LA MISMA REFERENCIA**
 
 **Medido sobre `Project-OSRM/osrm-backend`, repetido en `openedx/XBlock`.** Y en el índice de búsqueda de

@@ -4971,3 +4971,30 @@ defecto de sondeo, no por una restricción del mundo.**
 misma casa es `GPL-3.0` (adjudicado en el `p1141`), pero **la aplicación de escritorio no lleva fichero de
 concesión y su `README` son `22` bytes**. Para una propuesta de autoría de contenido, el núcleo es
 utilizable bajo copyleft y **el escritorio no es utilizable en absoluto** hasta que alguien pregunte.
+
+## 🔵 PASE 105 (`p1143`) — EL SONDEO REGIONAL NO DEVUELVE NINGUNA PLATAFORMA NUEVA, Y ESO SE PUBLICA COMO MEDICIÓN, NO COMO SILENCIO
+
+El `p1143` construyó la primera población seleccionada **POR** región de las `105` pasadas (`132` *slugs*
+únicos, `116` no censados, `11` vivos adjudicables). **Para este estante el resultado es un cero, y es un
+cero informativo:** de los `11`, **`0` son plataformas verticales**. Son `3` *skills*/manuales con `MIT`,
+`3` obras bajo Creative Commons, `4` sin fichero de concesión y `1` con negación expresa de derechos.
+
+| Lo que el sondeo regional SÍ devolvió | Lo que este estante necesita |
+|---|---|
+| *Claude Skills*, manuales interactivos, bancos de ejercicios | LMS, SIS, ERP escolar, plataformas de evaluación |
+| Artefactos de `1.057`–`19.127` B de concesión, `5★`–`344★` | Sistemas con comunidad, *roadmap* y punto de extensión |
+
+📌 **`105-L5`: el discriminante regional encuentra la capa de CONTENIDO y de *SKILL*, no la capa de
+PLATAFORMA.** La plataforma de educación es un objeto **global** —`Moodle`, `Canvas`, `Open edX`, `Sakai`,
+`Chamilo`, `Kolibri`, `OpenEduCat`, `Frappe/Education`— y se localiza *después*, por idioma y por
+cumplimiento, no se origina en la región. **Por eso el sondeo regional es el instrumento correcto para
+`agents/` y el instrumento equivocado para `verticals/`: lo que mide no vive aquí.**
+
+🔵 **`OpenEduCat` — lo que el *prompt* preguntó y lo que se puede afirmar.** La consulta
+`open source platform education ERP CRM MIT Apache` devolvió casi sólo páginas de *marketing* del propio
+`OpenEduCat`, que se describe como «100 % open source» y construido sobre `Odoo` (ORM, framework web, motor
+de informes, modelo de seguridad) — **pero ninguna de esas páginas nombra licencia.** 🔴 **Este pase NO
+adjudica la concesión de `OpenEduCat`: la afirmación del vendedor no es un fichero servido, y el fichero no
+se sondeó en este pase.** Queda como `G1143-2`. **Las cifras de coste comparado que publica
+(`10K`–`50K` USD a `5` años frente a `500K`–`2M+` de `Oracle`/`Ellucian`) son del vendedor y NO son
+citables** — se registran como lo que son, no como dato de mercado.

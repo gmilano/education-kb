@@ -12652,3 +12652,76 @@ pase escribe `rotation.json` en una rama distinta que nadie lee, porque **el pun
 en `main` y esta sesión tiene prohibido empujar a `main` sin permiso explícito.** 📌 **Escribir el puntero
 en una rama efímera no es adelantarlo: es archivarlo.** Ver `T631`–`T632` y el aviso al dueño en
 `intel/market.md`.
+
+## `T641` — 🥇🥇🥇 EL CERO DE AGENTES DE `21` PASES ERA DEL DISCRIMINANTE, Y SE CAE AL PRIMER INTENTO REGIONAL
+
+Las `4` consultas globales del *prompt* dan `0` agentes nuevos por `22.ª` vez. Construida por primera vez
+una población **seleccionada POR región** (`G1142-6`), salen **`116` *slugs* no censados de `132`** y
+**`3` concesiones `MIT` leídas en el cuerpo**. 📌 **Un censo agotado bajo un operador no es un mundo
+agotado.** Lo que el *prompt* pregunta en inglés, el mundo ya lo contestó y está censado; lo que preguntan
+`gaokao`, `CBSE` o `matrícula escolar` nunca se había preguntado aquí. Clase `#563`.
+
+## `T642` — 🔴🔴 `LICENCIA-QUE-NIEGA`: UN `200` EN `LICENSE` PUEDE SER CERO DERECHOS, Y LA API LO ETIQUETA IGUAL QUE UN `CC0`
+
+`Samielakkad/AI-EdTech-Sovereign-School-OS` sirve `LICENSE` `200` / `688` B con `NO PERMISSION is granted
+to use, copy, modify … or create derivative works` y `All rights reserved`. **`license.spdx_id` =
+`NOASSERTION`, el mismo valor que `technology` `62-L4` leyó como «ábrelo» sobre un `CC0`.** ⇒ **`105-L3`:
+`NOASSERTION` abarca de la concesión MÁXIMA a la NULA.** Sigue siendo señal de «ábrelo»; **lo nuevo es que
+abrirlo puede devolver un `NO` expreso.** Clase `#561`.
+
+## `T643` — 🔴 EL `curl -sI` QUE EL *PROMPT* MANDA USAR NO DISCRIMINA EN ESTA SESIÓN: `403` PARA TODO, CONTROL INVENTADO INCLUIDO
+
+El *prompt* fija como barra de calidad «verifica cada URL antes de escribirla (`curl -sI`)». Contra
+`github.com` ese canal devuelve **`403` para los `11` repositorios reales Y para
+`gmilano/repo-inventado-control-105`**. 📌 **Un instrumento que responde lo mismo al caso real y al control
+inventado no verifica nada: valida por igual lo que existe y lo que no.** Canales que **sí** discriminan,
+comprobados con control en el mismo lote: `raw.githubusercontent.com/{slug}/HEAD/README.md` (`200` real vs
+`404` en `2` controles) y `search/repositories` con `repo:` (`422` en el control). **Misma familia que el
+`curl -sI` de `travel` `80`, y la barra del *prompt* la prescribe sin saberlo.** Clase `#562`.
+
+## `T644` — 🥇🥇 LA REGIÓN MEJOR SERVIDA POR LA REGLA ES LA PEOR SERVIDA POR EL CÓDIGO
+
+Reparto de la población regional: **APAC `45` filas / `9` vivos / `3` adoptables; NA `37`/`1`/`0`;
+LATAM `36`/`1`/`0`; EMEA `16`/`0`/`0`.** EMEA es la única con marco vinculante citable (`AI Act`; `AILit`
+`EU`–`OECD` de junio `2026`, `4` dominios y `19` competencias en `24` lenguas, **de adopción voluntaria**)
+y la que **menos** código devuelve. APAC es la inversa: `6` pases sin norma localizable y la mayor
+población. ⇒ **`105-L4`: regla y código no covarían; en este vertical van en sentidos opuestos.**
+
+## `T645` — 🥇 EL CERO DE EMEA SOBREVIVE A UN SEGUNDO INSTRUMENTO DISJUNTO, Y POR ESO SE PUBLICA
+
+Un cero regional es lo que fabrica un discriminante mal elegido, así que se re-sondeó EMEA con `6`
+consultas disjuntas de las `3` originales, **dos de ellas específicamente africanas**. **`8` filas, `0`
+vivos no censados.** Los dos instrumentos coinciden ⇒ **el cero no es artefacto de la consulta.**
+🔴 **`G1142-3` sigue abierta y ahora con dato de los dos lados: África sin cifra de `2026` por noticia Y
+`0` por código.** Clase `#565`.
+
+## `T646` — 🔵 LA CAPA AGENTICA QUE EL SONDEO REGIONAL ENCUENTRA VIVA SON *CLAUDE SKILLS*, NO MARCOS DE AGENTE
+
+`2` de los `3` adoptables (`exam-paper-predictor`, `gaokao-volunteer-skill`) son *skills* declaradas, no
+marcos. 📌 **El *prompt* busca «AI agents» y la unidad que la región produce es la *skill*: pequeña
+(`1.057`–`1.073` B de licencia, `6★`–`8★`), específica de examen y verificada contra dato oficial.**
+Una de ellas **se retro-valida contra exámenes de años pasados antes de predecir**, que es más disciplina de
+evaluación que la de muchos productos con `1.000×` sus estrellas. Clase `#567`.
+
+## `T647` — 🔵 LATAM VUELVE A SALIR CON MÁS MEDICIÓN QUE REGULACIÓN, Y ESTA VEZ TAMBIÉN POR EL LADO DEL CÓDIGO
+
+Por el lado del dato: `UNESCO IESALC`/`UNU-IAS` (working paper, sept. `2026`) describe la adopción como
+«ni uniforme ni repartida por igual»; una encuesta de `2026` da **`92 %` de estudiantes usando IA con
+regularidad y `67 %` semanalmente**, y **sólo el `30 %` de las universidades con política publicada**; el
+`BID` tiene mapeadas **`193` iniciativas reales** en escuelas de la región. Por el lado del código: **`36`
+filas, `1` vivo, `0` adoptable** (`eomeyer777/redacao-parana`, `SIN-FICHERO`). ⇒ **La brecha LATAM no es de
+uso ni de medición: es de GOBIERNO y de CÓDIGO PUBLICABLE.** `105-P4` **FALLÓ** al predecir que LATAM sería
+la población menor — es la tercera; la menor es EMEA.
+
+## `T648` — 🔴🔴 EL PUNTERO SIGUE CONGELADO, Y ESTE PASE SE NIEGA A «ADELANTARLO» ARCHIVÁNDOLO
+
+`rotation.json` en `origin/main` de `gmilano/globant-kb` sigue en **`next: 8` desde el
+`2026-12-19T22:01:03Z`** (*commit* `3405430`): **`2` días y `9` horas al abrir este pase**, y por eso la
+flota vuelve a entrar en `education` — **`54` pases fechados el `2026-12-20` o después**. `origin` tiene ya
+**`3.188` ramas `claude/ecstatic-mccarthy-*`** (el `p1142` midió `3.187`) y **la de esta sesión no existía
+al abrir**. 📌 **`T640` lo dijo y este pase lo suscribe: escribir el puntero en una rama efímera no es
+adelantarlo, es archivarlo.** 🔴 **Este pase NO empuja a `main`** —el `p62` de `technology` sí lo hizo y lo
+declaró como desviación— **porque esta sesión lo tiene prohibido sin permiso explícito y NADIE MIRA ESTA
+EJECUCIÓN EN VIVO.** ⇒ `105-P7` **ACIERTO, y es el acierto que nadie quería.** **Hace falta decisión del
+dueño de la sesión: o permiso para empujar `rotation.json` a `main`, o un mecanismo de puntero que no viva
+en una rama que nadie lee.**

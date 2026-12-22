@@ -4,6 +4,34 @@ region: Global
 updated: 2026-12-22
 ---
 
+## `2026-12-22` (p1143) — **🥇🥇🥇 PREGUNTAR POR `gaokao` EN VEZ DE POR «AI AGENTS EDUCATION» DEVUELVE `3` CONCESIONES `MIT` QUE ESTE CENSO NUNCA HABÍA VISTO, TRAS `21` PASES DE CERO**
+
+**Las `4` consultas globales del *prompt*: `0` agentes nuevos adoptables, `22.ª` vez consecutiva.** Lo que
+cambia hoy es de dónde viene el cero. Recogida la nominación `G1142-6`, se construyó por primera vez una
+población **seleccionada POR región** (`gh api search/repositories`, `12` consultas, `3` por región, con
+tokens propios de cada una). **`132` *slugs* únicos, `116` no censados, `11` adjudicables.**
+
+| Repo nuevo y adoptable | Concesión (bytes servidos) | ★ | Qué es |
+|---|---|---|---|
+| [`nanfeng081/ShiJieMath`](https://github.com/nanfeng081/ShiJieMath) | **`MIT`** · `LICENSE` `200` · `1.080` B | `170` | Manual interactivo de matemáticas para el nuevo `gaokao` `2027`: offline, sin anuncios, con suite de creación asistida |
+| [`YADUNANDAN-SINGH/exam-paper-predictor`](https://github.com/YADUNANDAN-SINGH/exam-paper-predictor) | **`MIT`** · `LICENSE` `200` · `1.073` B | `8` | *Claude skill* que predice el próximo examen desde exámenes reales y **se retro-valida contra años pasados** |
+| [`wuxidixi053-a11y/gaokao-volunteer-skill`](https://github.com/wuxidixi053-a11y/gaokao-volunteer-skill) | **`MIT`** · `LICENSE` `200` · `1.057` B | `6` | *Skill* de diligencia debida sobre centro y titulación, con verificación contra dato oficial |
+
+📌 **`105-L1`: el agotamiento del censo de agentes era del DISCRIMINANTE, no del mundo.** `2` de los `3`
+adoptables son ***Claude Skills***, no marcos de agente — **la capa agentica que el sondeo regional
+encuentra viva no es la que el *prompt* sabe nombrar.**
+
+🔴🔴 **Y el hallazgo que obliga a re-leer la capa de concesión: un `LICENSE` que sirve `200` puede NEGAR
+todos los derechos.** `Samielakkad/AI-EdTech-Sovereign-School-OS` sirve `688` B que dicen
+`NO PERMISSION is granted to use, copy, modify … or create derivative works`. **La API lo etiqueta
+`NOASSERTION`, exactamente igual que a un `CC0`.** Clase `#561`, `LICENCIA-QUE-NIEGA`. Ver `agents/top.md`.
+
+🔴 **Defecto de instrumento de ESTE pase, cazado por mi propio control y declarado:** el `prompt` manda
+verificar cada URL con `curl -sI`. **Contra `github.com` ese canal devuelve `403` para TODO en esta sesión
+—incluido un *slug* inventado de control—: no discrimina y no vale como verificación.** Los `11` se
+verificaron por `raw.githubusercontent.com` (`200` real vs `404` en los `2` controles inventados) y por
+`repo:` en la API de búsqueda (`422` para el control). Clase `#562`.
+
 ## `2026-12-22` (p1142) — **🥇🥇🥇 EL CENSO DE AGENTES CIERRA EN `0` POR `21.ª` VEZ Y LOS `4` «NUEVOS» DEL AGREGADOR SALEN SIENDO: `2` YA CENSADOS, `1` SIN CONCESIÓN DE SOFTWARE Y `1` QUE NI SIRVE `README`**
 
 **Las `4` consultas globales del *prompt*, corridas tal cual por `21.ª` vez: `0` agentes nuevos

@@ -1,0 +1,30 @@
+{
+  "pase": 105,
+  "pass_id": "p1143",
+  "fecha": "2026-12-22",
+  "operador_poblacion": "gh api -X GET search/repositories (12 consultas, 3 por region) + 6 de re-sondeo EMEA",
+  "operador_concesion": "escalera de 12 nombres sobre raw.githubusercontent.com/{slug}/HEAD/{nombre}, -P 3, + clasificacion del CUERPO servido",
+  "canal_verificacion": "raw.githubusercontent.com (control inventado -> 404) y search/repositories repo: (control inventado -> 422)",
+  "canal_descartado": "curl -sI https://github.com/{slug} -> 403 para los 11 reales Y para el control inventado: NO discrimina",
+  "slugs_unicos": 132,
+  "ya_censados": 16,
+  "no_censados": 116,
+  "vivos_adjudicables": 11,
+  "adjudicaciones": [
+    {"slug": "nanfeng081/ShiJieMath", "fichero": "LICENSE", "http": 200, "bytes": 1080, "veredicto": "MIT", "software": true, "estrellas": 170, "region": "APAC"},
+    {"slug": "YADUNANDAN-SINGH/exam-paper-predictor", "fichero": "LICENSE", "http": 200, "bytes": 1073, "veredicto": "MIT", "software": true, "estrellas": 8, "region": "APAC"},
+    {"slug": "wuxidixi053-a11y/gaokao-volunteer-skill", "fichero": "LICENSE", "http": 200, "bytes": 1057, "veredicto": "MIT", "software": true, "estrellas": 6, "region": "APAC"},
+    {"slug": "maxingan2412/MathInsight", "fichero": "LICENSE", "http": 200, "bytes": 19127, "veredicto": "CC-NO-ES-SOFTWARE", "software": false, "estrellas": 344, "region": "APAC"},
+    {"slug": "yulaoshizuikeai/Physics-Note", "fichero": "LICENSE", "http": 200, "bytes": 16304, "veredicto": "CC-NO-ES-SOFTWARE", "software": false, "estrellas": 5, "region": "APAC"},
+    {"slug": "XucroYuri/lever-gaokao", "fichero": "LICENSE", "http": 200, "bytes": 1207, "veredicto": "CC-NO-ES-SOFTWARE", "software": false, "estrellas": 12, "region": "APAC"},
+    {"slug": "Samielakkad/AI-EdTech-Sovereign-School-OS", "fichero": "LICENSE", "http": 200, "bytes": 688, "veredicto": "LICENCIA-QUE-NIEGA", "software": false, "estrellas": 5, "region": "North America", "spdx_api": "NOASSERTION"},
+    {"slug": "SvalTech/studylocus", "fichero": null, "http": 404, "bytes": 0, "veredicto": "SIN-FICHERO", "software": false, "estrellas": 8, "region": "APAC"},
+    {"slug": "beenhow/ESW", "fichero": null, "http": 404, "bytes": 0, "veredicto": "SIN-FICHERO", "software": false, "estrellas": 7, "region": "APAC"},
+    {"slug": "cvgoudartrain/notebooklm-education-hub", "fichero": null, "http": 404, "bytes": 0, "veredicto": "SIN-FICHERO", "software": false, "estrellas": 11, "region": "APAC"},
+    {"slug": "eomeyer777/redacao-parana", "fichero": null, "http": 404, "bytes": 0, "veredicto": "SIN-FICHERO", "software": false, "estrellas": 5, "region": "LATAM"}
+  ],
+  "control_concurrencia": {"sondeo": "-P 3", "resondeo": "serial", "sin_fichero": 4, "recuperados": 0, "tasa_recuperacion": 0.0, "comparacion_p1142": "55% a -P 10"},
+  "readme_servido": {"probados": 11, "http_200": 11, "caidos": 0},
+  "reparto_regional": {"APAC": {"filas": 45, "vivos": 9, "adoptables": 3}, "North America": {"filas": 37, "vivos": 1, "adoptables": 0}, "LATAM": {"filas": 36, "vivos": 1, "adoptables": 0}, "EMEA": {"filas": 16, "vivos": 0, "adoptables": 0}},
+  "emea_resondeo_disjunto": {"consultas": 6, "filas": 8, "vivos_no_censados": 0}
+}

@@ -7500,3 +7500,77 @@ que lo publicita. **El coste de volver a mirar es bajo; el de creérselo, no.**
 otro discriminante que los `4` del *prompt*. El `p1137` ya midió que cambiar el discriminante a tarea
 duplica las filas y sigue dando `0`, y por eso aquí no se gastó presupuesto: **se gastó en la capa de
 concesión, que era donde había movimiento.** Ver `repos/foundations.md` y `T633`–`T640`.
+
+## Pase 105 (`p1143`, 2026-12-22) — 🥇🥇🥇 EL CERO DE `21` PASES ERA PROPIEDAD DEL **DISCRIMINANTE GLOBAL**, NO DEL MUNDO: UNA POBLACIÓN SELECCIONADA **POR** REGIÓN DEVUELVE `3` CONCESIONES `MIT` AL PRIMER INTENTO
+
+**Las `4` consultas globales del *prompt* se corrieron tal cual, por `22.ª` vez, y volvieron a dar `0`
+agentes nuevos adoptables** (`105-P1` **ACIERTO**): los nombres que los agregadores presentan como novedad
+—`HKUDS/DeepTutor`, `Nutlope/llamatutor`, el *plugin* de Moodle— ya estaban censados aquí.
+🥇 **Pero este pase recogió la nominación `G1142-6` —en `104` pasadas NINGUNA había sondeado una población
+seleccionada *POR* región, todas atribuían región a una población global— y el resultado cambia la lectura
+del cero.**
+
+### El experimento, con su operador por delante
+
+Población construida **desde** el discriminante regional: `gh api -X GET search/repositories` con `12`
+consultas, `3` por región, con tokens propios de cada una (`FERPA`, `Common Core`, `Ed-Fi` · `Abitur`,
+`baccalauréat`, `GCSE` · `gaokao`, `CBSE`, `JEE NEET` · `educación escuela`, `ENEM`, `matrícula escolar`).
+Pertenencia al censo por `grep -ril <slug>` sobre los `8` ficheros. Concesión por escalera de `12` nombres
+sobre `raw.githubusercontent.com/{slug}/HEAD/{nombre}`, **a `-P 3`**.
+
+| Medida | Valor |
+|---|---|
+| Filas devueltas | `134` → `132` *slugs* únicos |
+| Ya censados en esta KB | **`16`** |
+| **NO censados** | **`116`** |
+| No censados, `≥5★` y empujados en `2026` | **`11`** ⇒ población adjudicable |
+
+📌 **`105-L1` (y `105-P2` ACIERTO FUERTE): el cero de `21` pases no mide el mundo, mide la consulta.**
+El *prompt* pregunta en inglés por «AI agents education» y el mundo que responde está en inglés y ya está
+censado. Preguntar por `gaokao` o por `matrícula escolar` devuelve población viva que este censo **nunca
+había visto**, y lo hace al primer intento. **El agotamiento era del instrumento.**
+
+### Los `11` adjudicados uno a uno, contra los bytes servidos
+
+| Repo | Concesión servida hoy | Veredicto | Región |
+|---|---|---|---|
+| [`nanfeng081/ShiJieMath`](https://github.com/nanfeng081/ShiJieMath) | **`MIT`** (`LICENSE`, `200`, `1.080` B) | 🟢 **ADOPTABLE** · `170★` · `HTML` · manual interactivo de matemáticas de bachillerato para el nuevo `gaokao` `2027`, offline y sin anuncios, con suite de creación asistida | APAC |
+| [`YADUNANDAN-SINGH/exam-paper-predictor`](https://github.com/YADUNANDAN-SINGH/exam-paper-predictor) | **`MIT`** (`LICENSE`, `200`, `1.073` B) | 🟢 **ADOPTABLE** · `8★` · *Claude skill* que predice el próximo examen a partir de exámenes reales anteriores y **se retro-valida contra años pasados** | APAC |
+| [`wuxidixi053-a11y/gaokao-volunteer-skill`](https://github.com/wuxidixi053-a11y/gaokao-volunteer-skill) | **`MIT`** (`LICENSE`, `200`, `1.057` B) | 🟢 **ADOPTABLE** · `6★` · `Python` · *skill* de diligencia debida sobre centro y titulación para la solicitud del `gaokao`, con verificación contra dato oficial | APAC |
+| [`maxingan2412/MathInsight`](https://github.com/maxingan2412/MathInsight) | 🔴 **Creative Commons** (`LICENSE`, `200`, `19.127` B) | 🔴 **NO es concesión de software** · `344★` · análisis de aprendizaje con modelo de Rasch sobre banco de `gaokao` | APAC |
+| [`yulaoshizuikeai/Physics-Note`](https://github.com/yulaoshizuikeai/Physics-Note) | 🔴 **Creative Commons** (`LICENSE`, `200`, `16.304` B) | 🔴 **NO es concesión de software** · `5★` | APAC |
+| [`XucroYuri/lever-gaokao`](https://github.com/XucroYuri/lever-gaokao) | 🔴 **Creative Commons** (`LICENSE`, `200`, `1.207` B) | 🔴 **NO es concesión de software** · `12★` · agente de relleno de solicitud | APAC |
+| [`Samielakkad/AI-EdTech-Sovereign-School-OS`](https://github.com/Samielakkad/AI-EdTech-Sovereign-School-OS) | 🔴🔴 **`LICENSE` que NIEGA** (`200`, `688` B) | 🔴🔴 **CERO DERECHOS** — ver `105-L2` · `5★` | NA |
+| [`SvalTech/studylocus`](https://github.com/SvalTech/studylocus) | **ninguna en la escalera de `12`** (`404` ×12) | 🔴 `SIN-FICHERO` · `8★` · panel de preparación `JEE/NEET` | APAC |
+| [`beenhow/ESW`](https://github.com/beenhow/ESW) | **ninguna en la escalera de `12`** | 🔴 `SIN-FICHERO` · `7★` | APAC |
+| [`cvgoudartrain/notebooklm-education-hub`](https://github.com/cvgoudartrain/notebooklm-education-hub) | **ninguna en la escalera de `12`** | 🔴 `SIN-FICHERO` · `11★` | APAC |
+| [`eomeyer777/redacao-parana`](https://github.com/eomeyer777/redacao-parana) | **ninguna en la escalera de `12`** | 🔴 `SIN-FICHERO` · `5★` · único hallazgo LATAM del sondeo | LATAM |
+
+**`3` de `11` sirven concesión permisiva = `27 %`** ⇒ `105-P3` **ACIERTO** (predijo `<50 %`).
+
+### 🔴🔴 `105-L2` — UN FICHERO LLAMADO `LICENSE` QUE SIRVE `200` PUEDE SER LA NEGACIÓN EXACTA DE UNA CONCESIÓN
+
+`Samielakkad/AI-EdTech-Sovereign-School-OS` sirve `LICENSE` con `200` y `688` B. Su cuerpo dice, literal:
+
+> `Copyright (c) 2026 Sami El Akkad. All rights reserved.` … `NO PERMISSION is granted to use, copy,
+> modify, merge, publish, distribute, sublicense, sell, train machine-learning models on, or create
+> derivative works from any part of this repository`
+
+📌 **Nace la clase `#561`: `LICENCIA-QUE-NIEGA`.** Hasta hoy esta casa trataba `ladder == 200` como
+«concesión localizada» y pasaba a clasificar el cuerpo; un `200` en el nombre correcto **no es evidencia de
+concesión, puede ser su opuesto exacto.** 🔴 **Toda afirmación de «concesión localizada» pagada en pases
+anteriores por `200` en la escalera SIN leer el cuerpo queda NO COMPROBADA para esta clase** — no se afirma
+que esté mal, se afirma que no está comprobado. **Y el `prompt` la cazaría menos aún: `license.spdx_id` de
+la API dice `NOASSERTION` para este repo, igual que para un `CC0`.**
+
+### 📌 `105-L3` — `NOASSERTION` NO TIENE SIGNO, Y AHORA SE SABE QUE ABARCA TAMBIÉN EL EXTREMO NEGATIVO
+
+`technology` `62-L4` concluyó que `NOASSERTION` es señal de «ábrelo» tras encontrar un `CC0` (la concesión
+más permisiva que existe). Este pase encuentra, bajo la **misma** etiqueta: `CC-BY` ×3 (contenido, no
+software) y **un «todos los derechos reservados» explícito**. ⇒ **El indicador abarca de la concesión
+máxima a la concesión nula. Sigue siendo señal de «ábrelo» — pero abrirlo puede devolver un `NO`.**
+
+🔴 **Lo que este pase NO midió, dicho para que no se lea como cobertura:** no se sondeó población regional
+con discriminante de **lengua** (el pase `50` ya midió que la lengua no es la región, y el `51` lo vio
+fallar al revés); no se buscó agente nuevo por discriminante de tarea (el `p1137` ya lo midió). Ver
+`repos/foundations.md`, `T641`–`T648` y `compose/patterns.md` `Pattern 81`.

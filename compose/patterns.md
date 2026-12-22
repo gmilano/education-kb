@@ -13872,3 +13872,87 @@ localizada» sobre las tres piezas que la hacen posible; `p1142` las adjudica y 
 `GarethManning/education-agent-skills` (`CC-BY-SA-4.0`, con cláusula `SA` que contamina la obra derivada)
 **no entran en el `bundle`**, por mucho que uno sea de la casa de `H5P` y el otro se anuncie como
 «*skills* para educación».
+
+## `P853` — Censar agentes de un vertical SIN que el discriminante global te devuelva un cero falso
+
+**Problema que resuelve:** `21` pases de esta KB cerraron el censo de agentes en `0` preguntando en inglés
+por «AI agents {industria}». El `p1143` midió que ese cero es del operador: la misma pregunta en tokens
+regionales devuelve `116` *slugs* no censados de `132`.
+
+**Receta, con los comandos que se corrieron:**
+
+1. **Construye la población DESDE la región, no al revés.** `3` consultas por región, con tokens que sólo
+   existen en ella — examen nacional, norma de datos, trámite:
+   ```
+   gh api -X GET search/repositories -f q='gaokao education'          -f sort=stars -f per_page=15
+   gh api -X GET search/repositories -f q='CBSE education'            -f sort=stars -f per_page=15
+   gh api -X GET search/repositories -f q='FERPA education'           -f sort=stars -f per_page=15
+   gh api -X GET search/repositories -f q='Ed-Fi education data'      -f sort=stars -f per_page=15
+   gh api -X GET search/repositories -f q='matricula escolar sistema' -f sort=stars -f per_page=15
+   ```
+   Pide `--jq '.items[]|[.full_name,(.license.spdx_id//"NONE"),.stargazers_count,.pushed_at,.description]|@tsv'`.
+2. **Filtra por viveza antes de gastar red:** `≥5★` y `pushed_at ≥ 2026-01-01`. De `132` quedan `11`.
+3. **Pertenencia al censo con `grep -ril <slug>`** sobre los `8` ficheros — no con memoria.
+4. **Concesión por escalera de `12` nombres** (`LICENSE`, `LICENSE.md`, `.txt`, `.TXT`, `LICENCE`,
+   `COPYING`, **`MIT-LICENSE`**, `LICENSE-MIT`, `UNLICENSE`…) sobre `raw.githubusercontent.com/{slug}/HEAD/`,
+   **a `-P 3` como máximo**.
+5. 🔴 **LEE EL CUERPO. Siempre.** Un `200` no es una concesión: ver `P854`.
+
+**Por qué `-P 3`:** el `p1142` midió que `-P 10` fabricó el `55 %` de sus ausencias. A `-P 3`, `4` de `4`
+`SIN-FICHERO` reprodujeron en re-sondeo serial: recuperación `0 %`.
+
+## `P854` — La puerta de concesión de 2 pasos: distinguir «hay fichero» de «hay permiso»
+
+**Problema que resuelve:** `Samielakkad/AI-EdTech-Sovereign-School-OS` sirve `LICENSE` con `200` y la API
+lo etiqueta `NOASSERTION`, igual que a un `CC0`. Su cuerpo niega **todos** los derechos. Un censo que se
+queda en el `200` publica «concesión localizada» sobre cero derechos.
+
+```bash
+# paso 1 — ¿hay fichero?  (escalera; devuelve nombre y bytes)
+code=$(curl -s -o /tmp/lic -w '%{http_code}' "https://raw.githubusercontent.com/$slug/HEAD/$name")
+# paso 2 — ¿hay permiso?  (clasifica el CUERPO SERVIDO, por subcadena ancla)
+case "$(head -c 3000 /tmp/lic)" in
+  *"Apache License"*)                                   v=Apache-2.0 ;;
+  *"Permission is hereby granted, free of charge"*)     v=MIT ;;
+  *"GNU Affero"*|*"GNU AFFERO"*)                        v=AGPL-3.0 ;;          # §13: contamina en red
+  *"Redistribution and use in source and binary"*)      v=BSD-family ;;
+  *"Creative Commons"*|*"CC BY"*)                       v=CC-NO-ES-SOFTWARE ;; # SA contamina la derivada
+  *"All rights reserved"*|*"NO PERMISSION is granted"*) v=LICENCIA-QUE-NIEGA ;; # 🔴 clase #561
+  *)                                                    v=UNKNOWN-LEER-A-MANO ;;
+esac
+```
+
+🔴 **El `UNKNOWN` NO es un veredicto: es una orden de leer a mano.** En este pase el único `UNKNOWN` resultó
+ser precisamente el `LICENCIA-QUE-NIEGA`. **Si tu puerta no tiene rama `UNKNOWN`, tu puerta miente.**
+⚠️ **Y no uses `curl -sI https://github.com/{slug}` como verificación: en esta sesión devuelve `403` para
+todo, *slug* inventado incluido** (`T643`). Verifica por `raw` o por `repo:` en la API de búsqueda, **y
+mete siempre un control inventado en el mismo lote** — si el control responde lo mismo que el caso real, el
+instrumento no sirve.
+
+## `Pattern 81` — Tutor de examen nacional, adoptable hoy, con las `3` piezas cuya concesión acaba de quedar adjudicada
+
+**Para qué engagement:** ministerio, editorial o cadena de refuerzo escolar en APAC que quiere un tutor de
+examen nacional sin partir de cero y sin riesgo de licencia. **Las `3` piezas tienen `MIT` leída en el
+cuerpo servido el `2026-12-22`, no inferida de una etiqueta.**
+
+| Pieza | Repo | Concesión | Papel en la arquitectura |
+|---|---|---|---|
+| Contenido curricular | [`nanfeng081/ShiJieMath`](https://github.com/nanfeng081/ShiJieMath) | `MIT` (`1.080` B) | `170★`, `HTML`. Manual interactivo del nuevo `gaokao` `2027`, **offline y sin anuncios**: la base de contenido que normalmente hay que licenciar a una editorial |
+| Predicción de examen | [`YADUNANDAN-SINGH/exam-paper-predictor`](https://github.com/YADUNANDAN-SINGH/exam-paper-predictor) | `MIT` (`1.073` B) | *Claude skill*. Predice el próximo examen desde exámenes reales **y se retro-valida contra años pasados**: trae su propio protocolo de evaluación |
+| Orientación de elección | [`wuxidixi053-a11y/gaokao-volunteer-skill`](https://github.com/wuxidixi053-a11y/gaokao-volunteer-skill) | `MIT` (`1.057` B) | `Python`. Diligencia debida sobre centro y titulación **con verificación contra dato oficial** y marcado de riesgo oculto |
+
+**Cómo se cablean:**
+
+1. **Puerta `G1` primero** (está arriba en este fichero) y **`P854` sobre las `3`**: re-adjudica los cuerpos
+   el día del *engagement*, porque el `p1141` midió `2` repositorios relicenciados hacia `AGPL-3.0` **bajo
+   los pies de esta KB** en un solo día.
+2. **El manual es el corpus, no la UI.** `ShiJieMath` es `HTML` offline: extrae su estructura curricular
+   como índice de recuperación y deja la UI al cliente.
+3. **Las `2` *skills* son herramientas de un agente, no el agente.** Decláralas como *tools* con contrato
+   explícito; la de predicción **expone su retro-validación: publícala al cliente como métrica, es el
+   argumento de venta más barato que tienes.**
+4. **Ninguna de las `3` cubre la capa de plataforma** (`105-L5`): el LMS sigue siendo `Moodle`/`Open edX`
+   —ya adjudicados en el `p1140`— y estas `3` van **encima**, sin fork.
+5. 🔴 **Límite declarado:** las `3` son de `1` persona (`owner.type = User`) y `2` tienen `<10★`. **Riesgo de
+   mantenimiento alto, y se dice por delante**: son un punto de partida con licencia limpia, no un
+   proveedor. Para el cliente, presupuesta fork interno desde el día `1`.

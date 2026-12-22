@@ -7057,3 +7057,36 @@ nombres de licencia de este pase anclaba `^(LICEN|COPY|UNLICEN|NOTICE)` y **perd
 empieza por `MIT-`. Se re-corrió por SUBCADENA insensible a mayúsculas y apareció. **El `MIT-LICENSE` que
 mi propio detector perdió es, además, el tercer nombre más poblado que la escalera omite: `75.520`
 ficheros en el índice de GitHub (mina `#555`).** Se declara y no se borra del historial.
+
+## Pase 105 (`p1143`, 2026-12-22) — 🔴🔴 LA ESCALERA DE NOMBRES NO BASTA: UN `200` EN `LICENSE` PUEDE SER UNA NEGACIÓN EXPRESA DE TODOS LOS DERECHOS
+
+Este estante se construye con un operador: escalera de nombres sobre `raw.githubusercontent.com` y, si
+`200`, clasificación del cuerpo. **El `p1143` encuentra el caso que rompe el primer paso.**
+
+`Samielakkad/AI-EdTech-Sovereign-School-OS` (`5★`, NA) sirve `LICENSE` con `200` y `688` B. El cuerpo es
+una **negación expresa**: `All rights reserved` … `NO PERMISSION is granted to use, copy, modify, merge,
+publish, distribute, sublicense, sell, train machine-learning models on, or create derivative works`.
+
+| Paso del operador | Qué respondió | Qué habría concluido un censo que se queda ahí |
+|---|---|---|
+| `curl` escalera de `12` nombres | `LICENSE` → `200`, `688` B | «concesión localizada» ✅ |
+| `license.spdx_id` de la API | `NOASSERTION` | «indeterminado, ábrelo» (`62-L4`) |
+| **Lectura del cuerpo servido** | **`NO PERMISSION is granted`** | 🔴 **`0` derechos. Ni embarcable ni forkable ni entrenable.** |
+
+📌 **`105-L2`: la presencia del fichero y la existencia de la concesión son dos hechos distintos, y esta
+casa los venía tratando como uno.** La escalera contesta a «¿hay fichero?»; **sólo el cuerpo contesta a
+«¿hay permiso?»**. 🔴 **Consecuencia honesta: toda fila de este estante cuya «permisiva» se pagó por `200`
+en la escalera SIN registrar el veredicto del cuerpo queda `NO COMPROBADA` para la clase `LICENCIA-QUE-NIEGA`.**
+No se afirma que ninguna esté mal; se afirma que el operador que las pagó no distinguía este caso. **Las
+filas del `p1140` (Moodle, Canvas, Open edX, Sakai, Chamilo, Kolibri) SÍ registraron cuerpo y no están en
+esa clase.**
+
+🟢 **Y la cara buena, medida en el mismo sondeo:** `3` repositorios nuevos con `MIT` **leída en el cuerpo**,
+no inferida de una etiqueta — `nanfeng081/ShiJieMath` (`170★`), `YADUNANDAN-SINGH/exam-paper-predictor`
+(`8★`) y `wuxidixi053-a11y/gaokao-volunteer-skill` (`6★`). Las tres entran al estante **con su veredicto de
+cuerpo publicado**, que es la forma en que este estante debería haberse construido desde el principio.
+
+✅ **`105-P10` ACIERTO — y esta vez el control se corrió ANTES de publicar la ausencia.** El `p1142` midió
+que `xargs -P 10` fabricaba el `55 %` de sus «sin fichero». Este pase sondeó a **`-P 3`** y re-sondeó los
+`4` `SIN-FICHERO` **en serie**: **`4` de `4` reproducen, recuperación `0 %`.** ⇒ **`-P 3` no fabrica
+ausencias, y la cifra de `SIN-FICHERO` de este pase es creíble.** Clase `#568`.
