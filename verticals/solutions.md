@@ -4937,3 +4937,37 @@ plataformas grandes de este vertical es permisiva**, la pierna de plataforma MIT
 nombrar ninguna a escala de ancla (`20.º` pase), y la arquitectura que sigue siendo correcta es
 **mantener la capa de IA FUERA del proceso del LMS e integrar por LTI 1.3 / REST**, de modo que la
 obligación copyleft se quede del lado de la plataforma. Ver `compose/patterns.md` **`P497`** y **`P850`**.
+
+## 🥇🥇🥇 PASE 104 (`p1142`) — EL PASO CERO DE `Pattern 72` SE CAE POR DONDE NADIE LO MIRABA: NO ES QUE LA PLATAFORMA NO CONCEDA, ES QUE EL SONDEO LA PIERDE A `-P 10`
+
+El `p1140` devolvió al estante las seis plataformas grandes que esta casa daba por no adoptables. **Este
+pase cierra la otra mitad del problema: de las piezas de plataforma que seguían en `SIN-FICHERO`, `12` de
+`22` vuelven con la MISMA escalera sin más cambio que bajar la concurrencia de `10` a `3`.**
+
+### Piezas de plataforma cuya concesión queda LOCALIZADA en este pase
+
+🔵 **Se declara el alcance: «localizada» significa que el fichero existe y el canal lo sirve `200`. Las
+cuatro primeras filas NO se re-clasificaron por texto en este pase; su familia es la que esta KB ya
+afirmaba y queda PENDIENTE de adjudicación por bytes.** Las tres últimas sí se clasificaron (ver
+`repos/foundations.md`).
+
+| Pieza de plataforma | Nombre del fichero | Cómo se perdía | Familia (estado) |
+|---|---|---|---|
+| [`openedx/codejail`](https://github.com/openedx/codejail) — caja de ejecución de código de Open edX | `LICENSE.txt` | 🔴 **Nombre YA en la escalera**; `404` por concurrencia | `Apache-2.0` — afirmada, pendiente de bytes |
+| [`codelitdev/courselit`](https://github.com/codelitdev/courselit) — LMS/`creator` autoalojable | `LICENSE.md` | 🔴 **Nombre YA en la escalera**; el `p1141` lo clasificó «ruta muerta, ni `README`» y **clona sin problema** | `AGPL-3.0` — afirmada, pendiente de bytes |
+| [`OpenOLAT/qtiworks`](https://github.com/OpenOLAT/qtiworks) — motor `QTI` de evaluación | `LICENSE.txt` | 🔴 **Nombre YA en la escalera**; `404` por concurrencia | `BSD-3-Clause` — afirmada, pendiente de bytes |
+| [`eu-digital-identity-wallet/av-app-ios-wallet-ui`](https://github.com/eu-digital-identity-wallet/av-app-ios-wallet-ui) — cartera de verificación de edad de la UE | `LICENSE.txt` + `NOTICE.txt` | 🔴 **Nombre YA en la escalera**; `404` por concurrencia | `EUPL-1.2` — afirmada, pendiente de bytes |
+| [`openedx/XBlock`](https://github.com/openedx/XBlock) — el contrato de componente de Open edX | `LICENSE.TXT` | 🟡 **Extensión en MAYÚSCULAS**, fuera de la escalera | 🟢 `Apache-2.0` **adjudicada por bytes** (`11.358` B) |
+| [`openedx/xblock-sdk`](https://github.com/openedx/xblock-sdk) — andamio para escribir `XBlock`s | `LICENSE.TXT` | 🟡 **Extensión en MAYÚSCULAS** | 🟢 `Apache-2.0` **adjudicada por bytes** (`11.358` B, idéntico al anterior) |
+| [`Lumieducation/Lumi`](https://github.com/Lumieducation/Lumi) — escritorio `H5P` | — | 🟢 El sondeo era correcto | 🔴 **NINGUNA en la raíz**, y el `README` tiene `22` bytes |
+
+🥇 **Lo que esto cambia para una propuesta.** Las tres piezas que un proyecto de Open edX necesita de
+verdad para extender la plataforma sin tocar el núcleo —`XBlock`, `xblock-sdk` y `codejail`— **las tres
+conceden `Apache-2.0`, y las tres estaban publicadas aquí como «sin concesión localizada»**. Es decir:
+📌 **la ruta de extensión gobernada de Open edX estuvo bloqueada en esta KB durante `103` pases por un
+defecto de sondeo, no por una restricción del mundo.**
+
+🔴 **Y lo que NO cambia: `Lumieducation/Lumi` sigue sin conceder.** El núcleo `H5P-Nodejs-library` de la
+misma casa es `GPL-3.0` (adjudicado en el `p1141`), pero **la aplicación de escritorio no lleva fichero de
+concesión y su `README` son `22` bytes**. Para una propuesta de autoría de contenido, el núcleo es
+utilizable bajo copyleft y **el escritorio no es utilizable en absoluto** hasta que alguien pregunte.

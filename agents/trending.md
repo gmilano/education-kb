@@ -4,6 +4,31 @@ region: Global
 updated: 2026-12-22
 ---
 
+## `2026-12-22` (p1142) — **🥇🥇🥇 EL CENSO DE AGENTES CIERRA EN `0` POR `21.ª` VEZ Y LOS `4` «NUEVOS» DEL AGREGADOR SALEN SIENDO: `2` YA CENSADOS, `1` SIN CONCESIÓN DE SOFTWARE Y `1` QUE NI SIRVE `README`**
+
+**Las `4` consultas globales del *prompt*, corridas tal cual por `21.ª` vez: `0` agentes nuevos
+adoptables.** Lo que este pase aporta no es el cero —ya no es noticia— sino **qué son exactamente los
+nombres que un agregador presenta como novedad**.
+
+| Repo que el agregador ofrece como novedad `2026` | Qué resultó ser | Operador |
+|---|---|---|
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | Ya censado en los `8` ficheros; tendencia del `2026-10-30`, reofrecida `53` días después | `grep -ril` |
+| [`Nutlope/llamatutor`](https://github.com/Nutlope/llamatutor) | Ya censado en los `8` ficheros, `MIT` | `grep -ril` |
+| [`GarethManning/education-agent-skills`](https://github.com/GarethManning/education-agent-skills) | 🔴 `CC-BY-SA-4.0` — **no es concesión de software**; la cláusula `SA` contamina la obra derivada | `LICENSE` `200` por `raw` |
+| [`Berserk-hub/moodle-ai-skill-navigator`](https://github.com/Berserk-hub/moodle-ai-skill-navigator) | 🔴 **`README.md` da `404`**: el agregador lo lista y el canal no lo sirve | `curl -o /dev/null -w '%{http_code}'` |
+
+📌 **`104-L1`: un agregador de tendencias es una caché, no un censo.** `4` de `4` revalidados, `2` caídos.
+
+🥇🥇🥇 **DONDE SÍ HUBO MOVIMIENTO: el `SIN-FICHERO` de esta casa era `55 %` artefacto de su propia
+concurrencia.** `12` de `22` ausencias publicadas ayer vuelven con **la misma escalera de `15` nombres y
+los mismos `278` *slugs*, sin más cambio que `xargs -P 3` en vez de `-P 10`**, y las `12` al primer
+intento. Descomposición con residuo `0`: `12` concurrencia · `5` nombre fuera de escalera · `4` sin
+concesión en todo el árbol de raíz · `1` repositorio ido. Ver `T633` y `repos/foundations.md`.
+
+🔴 **Defecto propio de este pase, declarado:** mi primera detección de nombres de licencia anclaba
+`^(LICEN|COPY|…)` y **perdió `MIT-LICENSE`** (`75.520` ficheros en el índice de GitHub). Lo cazó la
+re-corrida por subcadena, dentro del mismo pase.
+
 ## `2026-12-22` (p1141) — **🥇🥇🥇 LA POBLACIÓN QUE NUNCA SE HABÍA COMPROBADO SALE LIMPIA (`0` ERRORES DE FICHA EN `224`), Y LOS CUATRO «DESACUERDOS» RESULTAN SER CUATRO COSAS DISTINTAS, DOS DE ELLAS MIS PROPIOS INSTRUMENTOS**
 
 🔵 Sobre sellado antes de la primera búsqueda web y de la primera llamada a la API (`3.481 B`,

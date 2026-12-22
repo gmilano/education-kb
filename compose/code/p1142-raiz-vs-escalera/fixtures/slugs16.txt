@@ -1,0 +1,16 @@
+openfisca/openfisca-france
+DFE-Digital/apply-for-teacher-training
+DFE-Digital/check-free-school-meals-eligibility-parent
+DFE-Digital/dfe-analytics
+EduAgentX-Remake/EduAgentX-BackEnd
+Lumieducation/Lumi
+Project-OSRM/osrm-backend
+OpenOLAT/qtiworks
+eu-digital-identity-wallet/av-lib-ios-longfellow-zkp
+eu-digital-identity-wallet/av-app-ios-wallet-ui
+gatimartin/SwahBERT
+codelitdev/courselit
+openedx/XBlock
+openedx/codejail
+openedx/xblock-sdk
+zhangl1001/civil-ai

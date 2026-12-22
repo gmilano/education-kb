@@ -4,6 +4,46 @@ region: Global
 updated: 2026-12-22
 ---
 
+## `2026-12-22` (p1142) — **🥇🥇🥇 `raw.githubusercontent.com` DISTINGUE MAYÚSCULAS Y EL ÍNDICE DE CÓDIGO DEL MISMO PROVEEDOR NO: `LICENSE.TXT` = `200` Y `LICENSE.txt` = `404` EN EL MISMO REPOSITORIO Y LA MISMA REFERENCIA**
+
+**Medido sobre `Project-OSRM/osrm-backend`, repetido en `openedx/XBlock`.** Y en el índice de búsqueda de
+código del mismo proveedor, `filename:LICENSE.TXT` y `filename:LICENSE.txt` devuelven **exactamente
+`3.944.448` los dos**.
+
+| Mina | Consulta | Total | Qué prueba |
+|---|---|---|---|
+| `#553` | `filename:LICENSE.TXT` | `3.944.448` | — |
+| `#554` | `filename:LICENSE.txt` | `3.944.448` | 🔴 **Idéntico al anterior ⇒ el índice es INSENSIBLE a la caja** |
+| `#555` | `filename:MIT-LICENSE` | `75.520` | 🟡 El nombre que mi propio detector perdió **no es exótico** |
+| `#556` | `filename:LICENSE.AGPL.txt` | `49` | 🟢 Éste sí es raro, y aun así está en el estante (`openfisca/openfisca-france`) |
+
+📌 **`104-L3`: un censo construido sobre `filename:` NO predice lo que el canal de bytes servirá.** Los dos
+operadores son del mismo vendedor y discrepan. Es `62-L2` de `technology` en su forma más barata.
+⇒ **`T635`: ampliar la escalera de nombres es la reparación equivocada; el instrumento que cierra es
+`git ls-tree`.**
+
+### Repositorios del estante cuya concesión queda localizada, por nombre y por causa
+
+| Repo | Nombre real en la raíz | Causa del `SIN-FICHERO` anterior |
+|---|---|---|
+| [`openedx/XBlock`](https://github.com/openedx/XBlock) | `LICENSE.TXT` | 🟡 Extensión en mayúsculas, fuera de la escalera — `Apache-2.0` adjudicada por bytes |
+| [`openedx/xblock-sdk`](https://github.com/openedx/xblock-sdk) | `LICENSE.TXT` | 🟡 Ídem — `Apache-2.0`, `11.358` B idénticos |
+| [`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-backend) | `LICENSE.TXT` | 🟡 Ídem — `BSD-2-Clause`, `1.297` B |
+| [`openfisca/openfisca-france`](https://github.com/openfisca/openfisca-france) | `LICENSE.AGPL.txt` | 🟡 Nombre compuesto — `AGPL-3.0`, `34.520` B. **Adjudica `1` de los `2` *slugs* que el `p1141` dejó abiertos** |
+| [`DFE-Digital/dfe-analytics`](https://github.com/DFE-Digital/dfe-analytics) | `MIT-LICENSE` | 🟡 Nombre prefijado — `MIT`, `1.052` B |
+| [`DFE-Digital/apply-for-teacher-training`](https://github.com/DFE-Digital/apply-for-teacher-training) | `LICENCE` | 🔴 **El nombre YA estaba en la escalera** — `MIT`, `1.094` B |
+| [`OpenOLAT/qtiworks`](https://github.com/OpenOLAT/qtiworks) | `LICENSE.txt` | 🔴 **Nombre ya en la escalera**; `404` por concurrencia |
+| [`codelitdev/courselit`](https://github.com/codelitdev/courselit) | `LICENSE.md` | 🔴 **Nombre ya en la escalera**, y el `p1141` lo dio por «ruta muerta, ni `README`»: **clona sin problema** |
+| [`openedx/codejail`](https://github.com/openedx/codejail) | `LICENSE.txt` | 🔴 Ídem |
+| [`eu-digital-identity-wallet/av-app-ios-wallet-ui`](https://github.com/eu-digital-identity-wallet/av-app-ios-wallet-ui) | `LICENSE.txt` + `NOTICE.txt` | 🔴 Ídem |
+| [`eu-digital-identity-wallet/av-lib-ios-longfellow-zkp`](https://github.com/eu-digital-identity-wallet/av-lib-ios-longfellow-zkp) | `LICENSE.txt` + `NOTICE.txt` | 🔴 Ídem |
+
+🟢 **`6` fichas comprobadas por bytes, `6` coinciden con lo que esta KB ya afirmaba ⇒ `104-L2`: la casa
+tenía razón en la familia y el instrumento no tenía razón en nada.**
+🔴 **`4` de las `5` «rutas muertas» del `p1141` clonan sin problema** (`openedx/XBlock`, `openedx/codejail`,
+`openedx/xblock-sdk`, `codelitdev/courselit`); **la única muerta de verdad es `zhangl1001/civil-ai`.**
+⇒ `104-P3` **acierto exacto a valor.**
+
 ## `2026-12-22` (p1141) — **🥇🥇🥇 DOS REPOSITORIOS DEL ESTANTE SE RELICENCIARON HACIA `AGPL-3.0` BAJO NUESTROS PIES, Y UNA FICHA DE BYTES NO PUEDE VERLO PORQUE ES UNA MARCA DE TIEMPO**
 
 **Lo que se movió esta semana no es una estrella ni una fila nueva: es que `2` de los `224` repositorios

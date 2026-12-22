@@ -7471,3 +7471,32 @@ Operador: `extraer_afirmadas.py` agrupa `(slug, familia)` sobre los tres estante
 | [`ufal/udpipe`](https://github.com/ufal/udpipe) | `GPL-3.0` / `MPL-2.0` | `MPL-2.0` (vía `LICENSE`) | `MPL-2.0` | 🔴 familia distinta |
 | [`wannaphong/LaoNLP`](https://github.com/wannaphong/LaoNLP) | `Apache-2.0` / `MIT` | `Apache-2.0` (vía `LICENSE`) | `Apache-2.0` | 🔴 familia distinta |
 | [`zs-andy/lms-cli`](https://github.com/zs-andy/lms-cli) | `AGPL-3.0` / `MIT` | `MIT` (vía `LICENSE`) | `MIT` | 🔴🔴 **MIT vs AGPL** — máxima separación posible |
+
+## Pase 104 (`p1142`, 2026-12-22) — 🥇🥇🥇 EL CENSO DE AGENTES CIERRA EN `0` POR `21.ª` VEZ, Y LO QUE SÍ SE MOVIÓ ES QUE EL `SIN-FICHERO` DE ESTA CASA ERA `55 %` INVENTO DE SU PROPIA CONCURRENCIA
+
+**Las `4` consultas globales del *prompt* se corrieron tal cual, por `21.ª` vez consecutiva, y dieron
+`0` agentes nuevos adoptables.** El agotamiento ya no es noticia; lo que este pase aporta es que **los `2`
+nombres que los agregadores presentaron como novedad ya estaban censados aquí, y uno de ellos ni siquiera
+sirve `README`.** ⇒ `104-P6` **ACIERTO**.
+
+### Los `4` candidatos que las consultas globales devolvieron, adjudicados uno a uno
+
+Operador: `grep -ril <nombre>` sobre `agents/`, `repos/`, `verticals/`, `compose/patterns.md` e `intel/`
+para la pertenencia; escalera de nombres sobre `raw.githubusercontent.com/{slug}/HEAD/{nombre}` para la
+concesión; `README.md` por el mismo canal para la existencia.
+
+| Repo | Concesión servida hoy | ¿Ya estaba en esta KB? | Veredicto de este pase |
+|---|---|---|---|
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | `Apache-2.0` (adjudicado en el `p1141` vía `LICENSE`) | **Sí**, en los `8` ficheros | 🔵 **No es nuevo.** Entró con la tendencia de `2026-10-30`; el agregador lo reofrece `53` días después |
+| [`Nutlope/llamatutor`](https://github.com/Nutlope/llamatutor) | `MIT` | **Sí**, en los `8` ficheros | 🔵 **No es nuevo** |
+| [`GarethManning/education-agent-skills`](https://github.com/GarethManning/education-agent-skills) | 🔴 **`CC-BY-SA-4.0`** (`LICENSE`, `200`) | **Sí**, en los `8` ficheros, `intel/measured-unusable.md` incluido | 🔴 **No es una concesión de software.** Es contenido bajo `CC-BY-SA`: `Globant` no puede embarcarlo como código y la cláusula `SA` contamina la obra derivada |
+| [`Berserk-hub/moodle-ai-skill-navigator`](https://github.com/Berserk-hub/moodle-ai-skill-navigator) | 🔴 **ninguna: `README.md` da `404`** | **Sí**, en `7` ficheros | 🔴 **El agregador lo lista y el canal no lo sirve.** Renombrado, movido o privado — y la lista que lo anuncia no lo comprueba |
+
+📌 **`104-L1`: un agregador de tendencias no es un censo, es una caché.** De `4` nombres presentados como
+novedad de `2026`, `4` ya estaban aquí, `1` no tiene concesión de software y `1` no existe por el canal
+que lo publicita. **El coste de volver a mirar es bajo; el de creérselo, no.**
+
+🔴 **Lo que este pase NO midió, dicho para que no se lea como cobertura:** no se buscó agente nuevo por
+otro discriminante que los `4` del *prompt*. El `p1137` ya midió que cambiar el discriminante a tarea
+duplica las filas y sigue dando `0`, y por eso aquí no se gastó presupuesto: **se gastó en la capa de
+concesión, que era donde había movimiento.** Ver `repos/foundations.md` y `T633`–`T640`.

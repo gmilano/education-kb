@@ -13788,3 +13788,87 @@ operador que el pase midió a su costa:** separa filas de TABLA de líneas de PR
 llevan un token de licencia y contarlas fabrica población, lección `#548`), y **excluye las CABECERAS**,
 porque una fila `| Nombre | Repo | Licencia |` tomada por dato ha entrado ya en varias KB de esta flota
 como entidad llamada «nombre».
+
+## `P851` — Censar la concesión de un repositorio SIN escalera de nombres, y por qué es más barato
+
+`T635` demostró que una escalera de nombres literales no converge. El instrumento que sí cierra no adivina
+nombres: los lee.
+
+```bash
+# 1) Traer el arbol SIN los contenidos (segundos, no minutos, y sin gastar disco):
+git clone --depth 1 --filter=blob:none --no-checkout \
+    "https://github.com/${SLUG}" "/tmp/arbol/$(echo "$SLUG" | tr '/' '~')"
+
+# 2) Leer los NOMBRES de la raiz (nunca se ejecuta nada del arbol clonado):
+git -C "/tmp/arbol/$(echo "$SLUG" | tr '/' '~')" ls-tree --name-only HEAD \
+  | grep -iE 'licen[cs]e|copying|unlicense|notice|copyright'      # SUBCADENA, no anclaje
+
+# 3) Solo ENTONCES pedir el byte, con el nombre EXACTO que el arbol dio:
+curl -sS "https://raw.githubusercontent.com/${SLUG}/HEAD/${NOMBRE_EXACTO}"
+```
+
+🔴 **El paso `2` lleva `grep -iE` por SUBCADENA y no `^LICEN`: anclar al principio pierde `MIT-LICENSE`**
+(`75.520` ficheros en el índice), y es el defecto `104-F1` que este pase se hizo a sí mismo.
+🔴 **El paso `3` debe usar el nombre literal del árbol, con su caja: `raw` distingue
+`LICENSE.TXT` de `LICENSE.txt` (`T634`).**
+⚠️ **Coste real medido: `16` repositorios, `15` clones correctos, `< 3` minutos a `-P 4`.** El clon con
+`--filter=blob:none` no baja los contenidos, por eso `osrm-backend` cuesta lo mismo que un repositorio de
+dos ficheros.
+
+## `P852` — Separar «el mundo dice que no» de «mi sonda dice que no»: el control de concurrencia
+
+Un `404` en un censo de ausencia tiene al menos dos padres posibles, y hasta este pase esta casa sólo
+nombraba uno.
+
+```bash
+# Control de UNA variable: misma escalera, mismos slugs, mismo dia. Solo cambia -P.
+bash reprobe.sh   # xargs -P 3  + un reintento por nombre
+diff <(cut -f1,2 resultado_v1.tsv) <(cut -f1,2 reprobe.tsv)
+```
+
+**Lectura del resultado, sin ambigüedad:**
+
+| Lo que sale del `diff` | Qué se puede afirmar |
+|---|---|
+| Aparecen ficheros que antes no estaban | 🔴 **La sonda fabricaba ausencia.** Ninguna cifra de ausencia del censo anterior es publicable |
+| No cambia nada | 🟢 La ausencia sobrevive al control; **sigue sin probar ausencia**, pero ya no es atribuible al paralelismo |
+| Desaparecen ficheros que antes estaban | ⚠️ Inestabilidad del canal en los DOS sentidos: no publicar nada hasta una tercera corrida |
+
+📌 **Regla operativa: un censo de ausencia se corre DOS veces a concurrencias distintas antes de publicar
+una sola cifra.** Este pase lo pagó: `12` de `22` ausencias eran de la sonda (`T633`).
+
+## `Pattern 80` — Extender Open edX sin tocar el núcleo, con las tres piezas cuya concesión acaba de quedar adjudicada
+
+**Para qué sirve.** Es la propuesta de «capa de IA gobernada sobre la plataforma del cliente» cuando el
+cliente ya corre Open edX y no acepta un *fork*. Hasta este pase esta KB publicaba «sin concesión
+localizada» sobre las tres piezas que la hacen posible; `p1142` las adjudica y el patrón queda exigible.
+
+**Las piezas, con su concesión verificada por bytes en este pase:**
+
+| Capa | Pieza | Concesión | Por qué esta y no otra |
+|---|---|---|---|
+| Contrato de componente | [`openedx/XBlock`](https://github.com/openedx/XBlock) | 🟢 `Apache-2.0` (`LICENSE.TXT`, `11.358` B) | Es el punto de extensión oficial: un `XBlock` entra sin parchear `edx-platform` (que es `AGPL-3.0`, adjudicado en el `p1141`) |
+| Andamio de desarrollo | [`openedx/xblock-sdk`](https://github.com/openedx/xblock-sdk) | 🟢 `Apache-2.0` (`LICENSE.TXT`, `11.358` B, idéntico) | Permite desarrollar y probar el bloque fuera de la plataforma del cliente |
+| Caja de ejecución | [`openedx/codejail`](https://github.com/openedx/codejail) | `Apache-2.0` (`LICENSE.txt`, localizado; pendiente de bytes) | Aísla el código que el bloque de IA genere o ejecute. **Sin esto, un tutor que ejecuta código es una vía de entrada** |
+
+**Cómo se cablea, y dónde está la frontera de licencia que hay que respetar:**
+
+1. **El `XBlock` de IA se escribe como proyecto propio bajo `Apache-2.0`** y se instala en la plataforma
+   del cliente. **No se toca `edx-platform`:** su `AGPL-3.0` obliga a publicar la obra derivada, y un
+   `XBlock` instalado **no es obra derivada del núcleo**. 🔴 **El día que se parchea el núcleo, la
+   propuesta cambia de licencia; dilo en la propuesta, no después.**
+2. **El agente va detrás de una frontera de servicio, no dentro del bloque.** Candidatos ya censados con
+   concesión permisiva: `Nutlope/llamatutor` (`MIT`) para la capa de tutoría conversacional; la capa de
+   modelo queda a elección del cliente por el requisito de inferencia soberana (`T6`).
+3. **Todo lo que el bloque ejecute pasa por `codejail`.**
+4. **Puerta de concesión antes de firmar:** `P851` sobre CADA dependencia que entre en el `bundle`, y
+   `P849` (re-leer la licencia el día de la firma), porque `103` midió `2` relicenciamientos reales en
+   `34` días.
+5. **Control de la propia propuesta:** `Pattern 79` (coherencia de la KB consigo misma) sobre los *slugs*
+   citados, ahora sabiendo que la tasa de contradicción interna es `2,1 %` y estable (`T637`): **en una
+   propuesta de `50` *slugs*, espera `1` contradicción y búscala.**
+
+🔴 **Lo que este patrón NO autoriza:** `Lumieducation/Lumi` (sin concesión en la raíz) y
+`GarethManning/education-agent-skills` (`CC-BY-SA-4.0`, con cláusula `SA` que contamina la obra derivada)
+**no entran en el `bundle`**, por mucho que uno sea de la casa de `H5P` y el otro se anuncie como
+«*skills* para educación».

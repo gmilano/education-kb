@@ -7002,3 +7002,58 @@ británico que el `p942` presentó como el hallazgo permisivo del vertical, y
 pases anteriores, **y ninguno publicó la escalera con la que midió**. Obligación `75` de `technology`
 («todo censo de fichero publica su OPERADOR») **se paga aquí por primera vez en esta KB y se deja escrita
 como obligación local**: la escalera de este pase está en `recuperar.sh`, con sus `15` nombres en orden.
+
+## Pase 104 (`p1142`, 2026-12-22) — 🥇🥇🥇 `G1141-5` SE CIERRA ACUSANDO AL COMPONENTE EQUIVOCADO: LA ESCALERA DE `15` NOMBRES RESPONDE DE `5` DE `22`, Y LA CONCURRENCIA DE ESTA CASA, DE `12`
+
+**`G1141-5` decía: «la escalera de `15` nombres no localiza la concesión de `14` repositorios vivos».**
+Este pase la sondeó por el árbol, como `102-L2` mandaba, y **la laguna estaba mal formulada en los tres
+números que contiene**: no son `14` sino `11` (su propio fichero decía `11`), la escalera no es la causa
+mayoritaria, y los `5` que el `p1141` declaró «ruta muerta» no están muertos.
+
+### 🔴 Descomposición POR CAUSA de los `22` `SIN-FICHERO`, con el residuo en cero
+
+Operador declarado: `sondear_raiz.sh` (`git clone --depth 1 --filter=blob:none --no-checkout` +
+`git ls-tree --name-only HEAD`, `16` repos) y `reprobe.sh` (**la MISMA escalera de `15` nombres y los
+MISMOS `278` *slugs* del `p1141`, con `xargs -P 3` en vez de `-P 10`**). Fijaciones en
+`compose/code/p1142-raiz-vs-escalera/fixtures/`.
+
+| Causa real | Cuántos de `22` | Qué significa |
+|---|---|---|
+| 🔴🔴 **Artefacto de CONCURRENCIA de esta casa** | **`12`** (`55 %`) | La misma escalera, el mismo día, los recupera a `-P 3` **y todos al PRIMER intento**. No es un hecho sobre licencias: es un `404` fabricado por `xargs -P 10` |
+| 🔴 **Nombre fuera de la escalera, de verdad** | **`5`** (`23 %`) | `LICENSE.TXT` ×3 · `LICENSE.AGPL.txt` ×1 · `MIT-LICENSE` ×1 |
+| 🟡 **Sin fichero de concesión en TODO el árbol de raíz** | **`4`** (`18 %`) | De ellos `1` declara `MIT` **sólo como *badge* de `README`** |
+| ⚫ **Repositorio ido** | **`1`** (`5 %`) | `zhangl1001/civil-ai`: el `clone` falla, único de los `16` |
+
+**`12 + 5 + 4 + 1 = 22`. Residuo `0`.** 🥇 **Es la primera vez en `104` pases que el `SIN-FICHERO` de esta
+casa queda explicado sin remanente.**
+
+### Los `5` nombres que la escalera sí perdía, con su familia adjudicada
+
+| Repo | Nombre en la raíz | Bytes | Familia servida | ¿Coincide con lo que esta KB afirmaba? |
+|---|---|---|---|---|
+| [`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-backend) | `LICENSE.TXT` | `1.297` | `BSD-2-Clause` | 🟢 **Sí** |
+| [`openedx/XBlock`](https://github.com/openedx/XBlock) | `LICENSE.TXT` | `11.358` | `Apache-2.0` | 🟢 **Sí** |
+| [`openedx/xblock-sdk`](https://github.com/openedx/xblock-sdk) | `LICENSE.TXT` | `11.358` | `Apache-2.0` | 🟢 **Sí** |
+| [`openfisca/openfisca-france`](https://github.com/openfisca/openfisca-france) | `LICENSE.AGPL.txt` | `34.520` | `AGPL-3.0` | 🟢 **Sí** — y con esto **se adjudica `1` de los `2` *slugs* que el `p1141` dejó sin adjudicar** |
+| [`DFE-Digital/dfe-analytics`](https://github.com/DFE-Digital/dfe-analytics) | `MIT-LICENSE` | `1.052` | `MIT` | 🟢 **Sí** |
+
+🥇🥇 **`104-L2`: las `6` fichas comprobables de este pase dan `6/6` a favor de la KB y `0/6` a favor del
+instrumento.** La casa tenía razón en la familia y el instrumento tenía razón en nada: **`SIN-FICHERO`
+nunca fue un hecho sobre el repositorio, era un hecho sobre la sonda.** Extiende `103-L5` y lo agrava,
+porque allí el `SIN-FICHERO` «no probaba ausencia» y aquí **se sabe exactamente qué lo producía**.
+
+### 🟡 Los `4` que de verdad no conceden en la raíz, y el `1` que se fue
+
+| Repo | Raíz | Concesión | Qué puede hacer `Globant` con esto |
+|---|---|---|---|
+| [`DFE-Digital/check-free-school-meals-eligibility-parent`](https://github.com/DFE-Digital/check-free-school-meals-eligibility-parent) | `14` entradas, `README.md` incluido | 🔴 **Ninguna, y la palabra «licencia» no aparece en el `README`** | **Nada sin preguntar.** Es código del estado británico publicado sin concesión |
+| [`DFE-Digital/apply-for-teacher-training`](https://github.com/DFE-Digital/apply-for-teacher-training) | `LICENCE` (grafía británica) | `MIT` (`1.094` B) | 🟢 **Embarcable.** El `p1141` lo dio por `SIN-FICHERO` **con el nombre YA en la escalera** |
+| [`EduAgentX-Remake/EduAgentX-BackEnd`](https://github.com/EduAgentX-Remake/EduAgentX-BackEnd) | `11` entradas, sin fichero de licencia | 🟡 **`MIT` sólo como *badge*** (`img.shields.io/badge/License-MIT-yellow.svg` + «MIT License» en prosa) | ⚠️ **Un *badge* no es una concesión.** Misma clase que el `CC0` *badge* del `p1139` |
+| [`Lumieducation/Lumi`](https://github.com/Lumieducation/Lumi) | `25` entradas, `README.md` de **`22` B** | 🔴 **Ninguna** | ⚠️ El núcleo `H5P` de esta misma casa sí concede; **la aplicación de escritorio, no** |
+| [`gatimartin/SwahBERT`](https://github.com/gatimartin/SwahBERT) | `README.md` + `emotion_dataset` | 🔴 **Ninguna** | ⚠️ Modelo de suajili **sin concesión**: la única pieza africana del estante y no es importable |
+
+🔴 **`104-F1` — DEFECTO PROPIO, DE SEGUNDO ORDEN, CAZADO DENTRO DEL MISMO PASE.** La primera detección de
+nombres de licencia de este pase anclaba `^(LICEN|COPY|UNLICEN|NOTICE)` y **perdió `MIT-LICENSE`**, porque
+empieza por `MIT-`. Se re-corrió por SUBCADENA insensible a mayúsculas y apareció. **El `MIT-LICENSE` que
+mi propio detector perdió es, además, el tercer nombre más poblado que la escalera omite: `75.520`
+ficheros en el índice de GitHub (mina `#555`).** Se declara y no se borra del historial.

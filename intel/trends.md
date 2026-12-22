@@ -12579,3 +12579,76 @@ Escribe `rotation.json` con `next: 9` (`automotive`) y lo empuja **a su rama asi
 leer `8` y `education` correrá por `53.ª` vez. **No se empuja a `main` porque nadie lo ha autorizado en
 vivo y la desviación del pase `62` no es permiso, es precedente.** 📌 **La decisión pertenece al dueño de
 la sesión y se le pide explícitamente; esta casa deja de prometer que lo arreglará desde dentro.**
+
+## `T633` — 🥇🥇🥇 El `SIN-FICHERO` de un censo de licencias puede ser mayoritariamente un ajuste de CONCURRENCIA
+
+`12` de `22` ausencias publicadas por el `p1141` desaparecen al re-correr **la misma escalera de `15`
+nombres sobre los mismos `278` *slugs* con `xargs -P 3` en vez de `-P 10`**, y las `12` al PRIMER intento.
+`0` regresiones, `0` cambios de nombre servido. 📌 **La ausencia no era del mundo ni del nombre: era del
+paralelismo con el que se preguntó.** Un censo de ausencia debe publicar su concurrencia igual que publica
+su escalera. Fijaciones: `compose/code/p1142-raiz-vs-escalera/fixtures/reprobe.tsv`.
+
+## `T634` — 🥇🥇🥇 Dos canales del MISMO proveedor discrepan sobre si la CAJA de un nombre de fichero importa
+
+Sobre `Project-OSRM/osrm-backend`, misma referencia, mismo instante: `LICENSE.TXT` da **`200`** y
+`LICENSE.txt` da **`404`** en `raw.githubusercontent.com` (reproducido en `openedx/XBlock`). En el índice
+de búsqueda de código del mismo proveedor, `filename:LICENSE.TXT` y `filename:LICENSE.txt` devuelven
+**exactamente `3.944.448` los dos** (minas `#553`/`#554`). 📌 **`104-L3`: `raw` es SENSIBLE a mayúsculas y
+el índice de código es INSENSIBLE ⇒ un censo construido sobre `filename:` NO PREDICE lo que el canal de
+bytes servirá.** Es la forma más barata de `62-L2` de `technology`: la restricción es propiedad del par
+(mundo, OPERADOR), y aquí los dos operadores son del mismo vendedor.
+
+## `T635` — 🔴 Una escalera de nombres LITERALES no se puede completar, y por eso ampliarla es la reparación equivocada
+
+`G1141-5` proponía ampliar la escalera. Pero si el canal distingue caja, cada nombre se multiplica por sus
+variantes (`LICENSE.txt`, `LICENSE.TXT`, `license.txt`, `License.TXT`…) y la escalera crece sin converger;
+y aun completa, pierde los compuestos (`LICENSE.AGPL.txt`, `49` ficheros, mina `#556`) y los prefijados
+(`MIT-LICENSE`, **`75.520` ficheros**, mina `#555`). 📌 **El instrumento que cierra NO es una escalera más
+larga: es listar el árbol** (`git ls-tree`) **y leer el nombre que hay, que es lo que `102-L2` ya decía y
+este pase paga en moneda.**
+
+## `T636` — 🔵 Un agregador de tendencias es una CACHÉ, no un censo
+
+De los `4` nombres que las `4` consultas globales presentaron como novedad de `2026`, **`4` ya estaban en
+esta KB**, `1` concede `CC-BY-SA-4.0` (no es concesión de software) y `1`
+(`Berserk-hub/moodle-ai-skill-navigator`) **devuelve `404` en `README.md` por el canal que lo publicita**.
+📌 El agregador no revalida lo que lista; el coste de revalidarlo es un `curl`.
+
+## `T637` — 🥇🥇 La contradicción interna de una KB de apéndice ESCALA con el texto, no con el tema
+
+El `p1141` agrupó `(slug, familia)` sobre los `3` estantes: `28` contradicciones sobre `1.307` *slugs*.
+Este pase lo corrió sobre los `5` ficheros que nunca se habían agrupado: **`148` crudas, `10` falsas del
+propio operador** (rutas de fichero y `endpoints` de API capturados por el patrón de respaldo
+`` `x/y` ``) ⇒ **`138` reales sobre `4.663` *slugs* distintos**. Tasa: `2,1 %` contra `2,1 %` — **la misma
+tasa, `5` veces la población.** 📌 **`104-L4`: `103-L6` no describía un accidente de tres ficheros;
+describe la disciplina de apéndice, y la tasa es estable.**
+
+## `T638` — 🥇 `G1141-2` RECIBE SU PRIMER DATO DE `2026`, Y REFUTA LA PREDICCIÓN DE ESTE MISMO PASE
+
+`104-P7` predijo que la laguna «Oriente Medio y África, cero dato de `2026`» seguiría abierta por tercera
+vez. **Está parcialmente cerrada:** el **Ministerio de Educación de los Emiratos Árabes Unidos introdujo
+`25` prohibiciones de IA generativa en las escuelas en febrero de `2026`** (idoneidad por edad, privacidad,
+integridad académica, restricciones de examen). 🔴 **Sigue sin dato ÁFRICA**, y la única pieza africana del
+estante (`gatimartin/SwahBERT`) **no concede**. 📌 La etiqueta «EMEA» siguió escondiendo dos tercios de su
+territorio durante `103` pases porque **nadie preguntó por el tercio, no porque el tercio callara.**
+
+## `T639` — 🔵 LATAM vuelve a salir con más MEDICIÓN que REGULACIÓN, y esta vez con el denominador a la vista
+
+`92 %` de estudiantes y `79 %` de profesorado «activamente comprometidos con la IA» sobre **más de
+`30.000` respuestas en `29` instituciones** (Digital Education Council, LATAM `2026`); diagnóstico regional
+de Fundación Ceibal sobre **`27` países** que nombra la **gobernanza de IA** como una de las lagunas más
+apremiantes (alianza con EdTech Hub, septiembre `2026`); `193` soluciones catalogadas por el BID. **Frente
+a eso, `0` reglas nacionales vinculantes de IA educativa halladas en la región.** 📌 Confirma la segunda
+pierna de `104-P7` y repite el patrón que el `p1141` ya midió: **la región mejor medida es la menos
+regulada**, y el argumento de venta en LATAM no puede ser el cumplimiento.
+
+## `T640` — 🔴🔴 EL PUNTERO SIGUE CONGELADO, Y AHORA LA CAUSA TIENE UN NÚMERO DE CUATRO CIFRAS
+
+`rotation.json` en `origin/main` de `gmilano/globant-kb` lleva **`next: 8` desde el `2026-12-19T22:01:03Z`**
+(*commit* `3405430`), de modo que **cada ejecución horaria de la flota vuelve a entrar en `education`**:
+`53` pases fechados el `2026-12-20` o después. 🥇 **La causa medida: `origin` tiene `3.187` ramas
+`claude/ecstatic-mccarthy-*`** — una por sesión, **y la rama de ESTA sesión no existía al abrir**. Cada
+pase escribe `rotation.json` en una rama distinta que nadie lee, porque **el puntero que la flota lee vive
+en `main` y esta sesión tiene prohibido empujar a `main` sin permiso explícito.** 📌 **Escribir el puntero
+en una rama efímera no es adelantarlo: es archivarlo.** Ver `T631`–`T632` y el aviso al dueño en
+`intel/market.md`.
