@@ -3520,6 +3520,38 @@ que no escala es el criterio, no el presupuesto.** 🔴 **Y el contraargumento, 
 la misma página: Stanford dice que no hay investigación sólida de que la tutoría con IA funcione a escala
 en EE. UU., y la implicación medida fue «delgada». Vender resultados de aprendizaje aquí es insostenible;
 vender criterio de compra y evidencia es exactamente lo que falta.** Ver `T600`–`T602`.
+### Actualización del pase 101 (`p1139`)
+
+**Todas las cifras de tercero de esta sección: vía resumen de búsqueda; primaria NO verificable desde esta
+sesión** (`curl -sI` → `000`/`403` y `WebFetch` → `ENOTFOUND` sobre los `10` dominios probados). **Se
+marcan así y NO se presentan como comprobadas.**
+
+🥇 **El hallazgo regional del pase: en NA el interlocutor regulatorio es el ESTADO y el DISTRITO, no el
+nivel federal.** Señales de `2026`: casi **`100` proyectos de ley estatales** en un año con efecto
+potencial sobre IA en K-12; **Illinois S.B. 1920**, que obliga a publicar guía para distritos y docentes
+**antes del 1 de julio de 2026**; **Boston**, reportado como primer gran distrito urbano que **exige
+alfabetización en IA a toda la secundaria desde septiembre de 2026**. 🔴 **Frente a eso, se reporta que el
+*AI Action Plan* federal de `2025` no incluía ninguna iniciativa específica de educación.**
+
+🔴 **Y el dato que convierte esto en encargo: el comprador declara no saber qué compra.** Se reporta gasto
+de **miles de millones** en los distritos junto a dificultad para determinar **qué merece la pena
+comprar**, con poca guía federal sobre adquisición; y formación docente en IA que **casi se dobla, del
+`24 %` al `48 %` de los distritos**, con la política por detrás.
+
+| Cifra de mercado de NA | Valor reportado | Año base → horizonte |
+|---|---|---|
+| Mercado de IA en educación en EE. UU. | `3.280` M USD → `15.250` M USD | `2025` → `2031` |
+
+⚠️ **Una sola fuente comercial para la serie de NA ⇒ NO hay dispersión medible y por tanto tampoco hay
+citabilidad: una cifra sin segunda fuente no es más citable que cuatro que discrepan, y se dice.**
+
+**Oportunidad, y es de ESTUDIO y no de producto:** el encargo natural en NA es el **marco de criterio de
+compra** — evaluación comparada, piloto medido, criterios de aceptación y verificación de procedencia de
+los componentes. 🟢 **Y este pase añade una pieza entregable que el catálogo del cliente no tiene: la
+*due diligence* de concesión en el árbol de `Pattern 77`, con su guion y su puerta.** 📌 **Un comprador sin
+criterio hereda los veredictos de terceros, y `101-L2` demuestra que incluso un catálogo curado publica
+veredictos que exceden su evidencia.**
+
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -7365,6 +7397,39 @@ ningún emisor canónico por `sha256` y pasa el escalón `4` con `0` diferencias
 país** entre la práctica del ministerio y los marcos voluntarios que se acumulan (AILit, Eurydice, Consejo
 de Europa) **más el aviso de que el instrumento vinculante del Consejo de Europa sí llegará**. 🔵 **Quien
 tenga la traza hecha cuando llegue no rehace nada; quien no, rehace todo.** Ver `T603`–`T604`.
+### Actualización del pase 101 (`p1139`)
+
+**Cifras de tercero: vía resumen de búsqueda, primaria NO verificable desde esta sesión.**
+
+🥇 **Lo nuevo y lo que más cambia la venta: el marco de alfabetización ya existe y su adopción es
+VOLUNTARIA.** Se reporta el **marco UE–OCDE de alfabetización en IA (AILit), publicado en junio de 2026,
+con `4` dominios y `19` competencias**, y que **su adopción queda en manos de cada estado miembro**.
+🔴 **Contenido normativo alto, obligación cero: es la misma celda que `technology` 62 midió en su `62-L1`,
+donde un método con criterios de conformidad y sin obligado genera trabajo de verificación que nadie
+paga.** ⇒ 🟢 **Lectura accionable, contraria a la intuitiva: lo vendible NO es «cumplir AILit» —nadie lo
+exige— sino el MAPEO entre AILit y lo que sí obliga, AI Act (Reglamento 2024/1689) y GDPR.**
+
+**Lo vinculante y lo que se mueve:** el **AI Act junto a GDPR** sigue siendo el marco, y el **Consejo de
+Europa lanzó un comité de expertos sobre gobernanza de IA y *edtech*** que se apoya en ambos y pide guía
+específica para educación. La **Comisión** publica por Eurydice el estado de la educación digital escolar,
+y la **OCDE** su *Digital Education Outlook 2026*.
+
+🔴 **La fragmentación nacional es el riesgo de propuesta, y está reportada con casos opuestos:** Lituania
+por encima de la media europea en uso escolar de IA; **España con uso extendido y SIN regulación nacional
+específica de aula**. ⇒ 📌 **«EMEA» no es un interlocutor. La unidad de venta es el PAÍS, y el argumento
+regulatorio sólo diferencia donde el estado miembro ya movió ficha.**
+
+🔴 **Hueco declarado y no disimulado: de los resultados de esta región, prácticamente todo es EUROPA.
+Oriente Medio aparece sólo por un dato (las `25` prohibiciones de IA generativa en escuelas que se
+reportan del Ministerio de Educación de EAU, febrero de 2026, y la fuente es un blog sectorial) y África
+sólo por un capítulo en un informe vinculado al Consejo de Europa. `EMEA` en esta sección es un nombre
+que cubre una medición europea, y leerlo como regional sería un error de esta KB, no de la región.**
+
+**Oportunidad:** traducir AILit a evidencia de conformidad AI Act/GDPR por país, empezando por los estados
+que ya publicaron guía; y en el lado técnico, el estante `GPL-3.0`/`AGPL-3.0` dominante en Europa
+(`moodle`, `ILIAS`, `edx-platform`) hace que **la frontera de licencia sea el entregable**: ver
+`Pattern 77`, paso `4`, sobre por qué consumir la pieza `AGPL` por API y no dentro del árbol.
+
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -11145,6 +11210,43 @@ rasgo estable de la región y no una anécdota de un barrido.**
 (cumbre APAC, mayo 2026); la Academia Global de Política EdTech del Banco Mundial sobre IA se celebra en
 **Seúl**, finales de 2026. ⇒ 🎯 **Oportunidad placeada: en APAC el canal de entrada es el ministerio y el
 calendario es el de estas cumbres, no el del año fiscal del distrito.** Ver `T605`–`T606`.
+### Actualización del pase 101 (`p1139`)
+
+**Cifras de tercero: vía resumen de búsqueda, primaria NO verificable desde esta sesión.**
+
+🟢 **`G1138-3` PAGADA: el discriminante de PRODUCTO aplicado POR PAÍS devuelve actor nombrado y cifra de
+compra que esta KB no tenía.** 🔴 **Declarado ANTES de medir, como exigía el sobre (`101-P7`): el pase `97`
+midió BARRERA DE LENGUA en esta región y el `p1135` midió `11 %` de descripciones CJK; cualquier cero aquí
+es cero de instrumento sobre un proxy de lengua, no ausencia de mercado.**
+
+| País | Qué se midió | Valor reportado |
+|---|---|---|
+| **China** | Plan **«IA+Educación» de cinco ministerios** | fecha reportada en **abril de 2026** — 🔴 **las fuentes discrepan entre el `10` y el `25`; se publican las DOS y no se elige** |
+| **China** | Compromiso público en un año (revisión de registros por Reuters) | **≥ `31` M USD** en equipamiento de aula, formación y plataformas |
+| **China** | Proveedor nombrado que capta contratos provinciales y municipales | **iFLYTEK** |
+| **Corea del Sur** | Libro de texto digital con IA | pasa de **mandato nacional a ELECCIÓN DE CENTRO**; ministerio rediseñando en torno a autonomía docente |
+| **Japón** | Contratos o adquisición ministerial | 🔴 **`0` resultados — CERO DECLARADO, no omitido** |
+| **EAU** (cuenta en EMEA, se anota aquí por el canal) | Prohibiciones de IA generativa en escuelas | **`25`**, febrero de 2026, fuente: blog sectorial ⇒ **sin verificar** |
+
+**Tamaño y estructura:** se reporta **`3.000+` actores** en el mercado *edtech* de APAC, con **Asia
+oriental dominante**, **China como mayor bolsa de ingreso por país** y **Japón sosteniendo adopción
+institucional de alto valor**; otra fuente sitúa a APAC en **más del `45 %` de la cuota global**.
+⚠️ **Las dos son comerciales y no se cruzan con una primaria: se citan como orden de magnitud.**
+🟢 **Lo que SÍ converge entre fuentes y es la regla de venta: quien vende a MINISTERIO e INSTITUCIÓN rinde
+por encima de quien vende al aprendiz individual.** ⇒ **Es la estructura OPUESTA a la de NA (`T609`), donde
+el interlocutor es el estado o el distrito.**
+
+🔴 **La restricción dura no es jurídica ni presupuestaria: es de INFRAESTRUCTURA.** Sobre encuesta
+regional se reporta **`44 %` con acceso a red 5G** y **`30 %` de adopción de tutores virtuales**.
+⇒ 📌 **En buena parte de la región el techo del despliegue lo fija la red.** 🟢 **Consecuencia de diseño:
+arquitectura *offline-first*, inferencia local o en aula, y modelos pequeños — lo que cambia qué piezas
+del estante sirven, no sólo cómo se configuran.**
+
+**Oportunidad:** acompañamiento de compra ministerial con arquitectura degradable por ancho de banda, más
+localización CJK real. 🔴 **Y una cautela de método que esta KB ya pagó cara: el censo por lengua mide
+lengua. `deusyu/harness-engineering` apareció en `technology` como cabeza de su nicho con descripción en
+chino; el instrumento que no lee CJK no encuentra lo que hay.**
+
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -15064,6 +15166,41 @@ ser un dato por país. **Remedio concreto, coste una pierna. Queda como `G1138-5
 ⇒ 🎯 **Oportunidad placeada:** gobierno de IA para universidades —política publicable, registro de usos,
 criterio de compra— **con el `92 %` como argumento de urgencia y el `≈30 %` como tamaño del hueco**, y
 `19` países donde el mismo entregable se repite con la norma local cambiada. Ver `T607`.
+### Actualización del pase 101 (`p1139`)
+
+**Cifras de tercero: vía resumen de búsqueda, primaria NO verificable desde esta sesión.**
+
+🥇 **`T607` se sostiene con fuentes NUEVAS y los dos números siguen apuntando al mismo sitio: la brecha de
+LATAM no es de adopción, es de GOBIERNO.**
+
+| Hecho | Valor reportado | Fuente (no verificada en primaria) |
+|---|---|---|
+| Estudiantes de educación superior que usan IA con regularidad | **`92 %`** | encuesta LATAM de educación superior `2026` |
+| Universidades con política publicada sobre uso de IA | **`30 %`** | citado en cobertura de la misma región |
+| Instituciones encuestadas / países | **`200` instituciones · `19` países** (`2025`) | UNESCO IESALC |
+| Iniciativas de IA mapeadas en aula y gestión escolar | **`193`** | BID |
+| Adopción en sistemas escolares (K-12) | **«muy limitada, con pocas excepciones»** | OEI / ProFuturo |
+
+⇒ 📌 **La distancia entre `92 %` de uso y `30 %` de política es el encargo: no falta tecnología ni
+voluntad, falta REGLA.** 🟢 **Y el BID aporta el matiz que hace vendible el trabajo: el desplazamiento es
+hacia herramientas de CONTEXTO LOCAL, no hacia copias de modelos de fuera.**
+
+🔴 **`101-P8` ACIERTO, y se publica como límite y no como logro: la región sigue SIN cifra propia citable
+del plano.** Toda cota honesta sigue viniendo de tercero — BID, UNESCO IESALC, OEI/ProFuturo,
+CEPAL (índice ILIA, con subdimensión de regulación). **No se fabrica una cifra regional para rellenar la
+fila.**
+
+🔴 **Y el hueco de regulación nacional sigue abierto con su nombre: de los resultados de este pase NO sale
+un cuadro claro de regulación VINCULANTE de IA educativa por país. Se declara que se buscó y que no
+apareció, en lugar de inferirlo de los informes institucionales, que hablan de política INSTITUCIONAL y no
+de ley.**
+
+**Oportunidad:** la pieza de gobernanza —política de uso, criterios de integridad académica, trazabilidad
+de decisiones asistidas— es replicable entre instituciones y es exactamente lo que el `30 %` deja libre.
+🟢 **Con una ventaja técnica local: `Pattern 77` entrega verificación de concesión en el árbol, y en una
+región que construye con componentes de terceros y presupuesto corto, saber qué se puede explotar como
+servicio sin reciprocidad vale más que en ninguna otra.**
+
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -17511,6 +17648,45 @@ casa dentro de **binarios** — en `kunaltyagi9/University-Management-System` su
 **JPEG**, y el remedio tal como lo escribió el `p1137` habría informado «concesión encontrada» en un
 repositorio que no tiene ninguna. **Mina `#530`**, junto al cuerpo de rechazo *truthy* de `technology` 62
 y al `curl -sI` de `travel` 80.
+### Actualización del pase 101 (`p1139`)
+
+🥇🥇🥇 **Lo que este pase aporta al bloque global no es una cifra de mercado: es una restricción técnica
+medida que atraviesa las cuatro regiones — EL METADATO DE LICENCIA NO SOBREVIVE AL CATÁLOGO, Y FALLA EN
+LAS DOS DIRECCIONES.**
+
+| Caso medido en el árbol | Lo que el catálogo dice | Lo que el árbol dice | Dirección del error |
+|---|---|---|---|
+| [`sakaiproject/sakai`](https://github.com/sakaiproject/sakai) | «`Apache 2.0`» en toda comparativa de proveedor | 🔴 **`ECL-2.0`** (`11.120 B`, `sha256₁₂ 0688f62d04f1`), §3 de patente ESTRECHADO | **inventa permisividad** |
+| [`LibraryOfCongress/bagit-python`](https://github.com/LibraryOfCongress/bagit-python) | «`ninguna`» · `⛔ no se puede importar` (ficha de ESTA KB) | 🟢 **`CC0 1.0`**, declarada en `README.rst` como sustitución de imagen | **inventa ausencia** |
+| [`orangehrm/orangehrm`](https://github.com/orangehrm/orangehrm) | `GPL-3.0` (ficha de esta KB, correcta) | `GPL-3.0` — 🔴 **pero el clasificador `N1` de este pase dijo `AGPL-3.0` por el §13** | **inventa obligación de red** |
+
+⇒ 📌 **`T616`: en este vertical la capa que falla primero no es el modelo ni la regla, es el metadato de
+licencia.** 🟢 **Y es una ventaja defendible y barata para un estudio: la verificación de concesión EN EL
+ÁRBOL, con operador declarado y puerta ejecutada, es un entregable de `due diligence` que el catálogo del
+cliente no tiene. Ver `P847` y `Pattern 77`.**
+
+🔴 **Censo de agentes: `0` filas nuevas sobre `100`★ por DECIMOCTAVA vez consecutiva.** `9` candidatos
+devueltos por las `4` consultas globales corridas tal cual, `9` ya presentes, `9/9` vivos, control negativo
+muerto. ⇒ 📌 **El cero ya no es noticia; lo que sí lo es, y se repite, es que el canal de resumen vuelve a
+describir funcionalmente un *plugin* de Moodle SIN *slug* verificable (mina `#521`, tercer pase).**
+
+🔴 **`0` plataformas LMS+SIS bajo `MIT` o `Apache-2.0`, `18.ª` vez, y ahora MEDIDO EN EL ÁRBOL y no
+copiado:** la única LMS+SIS integrada (`OpenEduCat`) es `LGPL-3.0`; la única `Apache-2.0` limpia (`Oppia`)
+no es ni LMS ni SIS. ⇒ **El hueco estructural del vertical sigue intacto: quien quiera una LMS+SIS
+permisiva no la tiene, la construye.**
+
+🔴 **Cifra de mercado global, `23.er` pase — y este pase CAMBIA LA RAZÓN DEL VEREDICTO, no el veredicto.**
+Año base `2025` reportado por tres fuentes: **`7,57`**, **`8,3`** y **`9,58`** mil M USD.
+**Dispersión medida = `9,58 / 7,57` = `1,27×`**, muy por debajo del umbral de `2×`.
+🔴 **`101-P9` FALLA en su letra: apostó dispersión `≥2×` y es `1,27×`.** 🟢 **Pero la cifra SIGUE sin ser
+citable, por un motivo DISTINTO y mejor: no está comprobado que las tres midan el MISMO OBJETO.** Una
+(`8,3` → `57,2` mil M en `2033`) es «mercado de IA en educación»; otra describe «una industria de `9,58`
+mil M creciendo más del `30 %` anual»; la tercera da `7,57` sin definición localizable.
+⇒ 📌 **Se aplica la lección que esta casa ya adjudicó en el caso OCDE-vs-OCDE: la discrepancia se disuelve
+NOMBRANDO EL OBJETO, y una dispersión estrecha entre objetos no probados idénticos no acredita nada. El
+veredicto pasa de «no citable por dispersión» a «no citable por identidad de objeto», que es una deuda
+MÁS BARATA de cerrar: exige leer tres definiciones, no conciliar tres modelos.**
+
 ## Declared gaps
 
 
@@ -27286,3 +27462,101 @@ anterior no es una autorización, y que la decisión lleve cinco días pendiente
 número adicional la resuelve.** 🔵 **`100-P17` ACIERTO: `0` acciones hacia fuera — `0` *issues*, `0` PR,
 `0` comentarios, `40.ª` pasada consecutiva.**
 
+
+## Tamaño de mercado — addendum del pase 101 (`p1138` → `p1139`)
+
+🔴 **`23.er` pase sin cifra citable — Y LA RAZÓN DEL VEREDICTO CAMBIA, QUE ES EL HALLAZGO.**
+
+| Fuente (vía resumen; primaria NO verificable desde esta sesión) | Año base `2025` | Horizonte |
+|---|---|---|
+| Comercial A | **`8,3` mil M USD** | `57,2` mil M USD en `2033` |
+| Secundaria B | **`7,57` mil M USD** | — |
+| Secundaria C | **`9,58` mil M USD** | «creciendo más del `30 %` anual» |
+| Comercial D (sólo EE. UU.) | **`3,28` mil M USD** | `15,25` mil M USD en `2031` |
+
+**Dispersión del año base solapado = `9,58 / 7,57` = `1,27×`.**
+🔴 **`101-P9` FALLO DECLARADO: el sobre apostó dispersión `≥ 2×` y la medida es `1,27×`.**
+🟢 **Y sin embargo la cifra sigue SIN ser citable, por un motivo distinto y más barato de cerrar: no está
+comprobado que las tres midan el MISMO OBJETO** (una dice «mercado de IA en educación», otra «una
+industria», la tercera no define). ⇒ 📌 **Se aplica la adjudicación OCDE-vs-OCDE de esta casa: la
+discrepancia se disuelve NOMBRANDO EL OBJETO. Una dispersión ESTRECHA entre objetos no probados idénticos
+no acredita más que una ancha.** **El veredicto pasa de «no citable por DISPERSIÓN» a «no citable por
+IDENTIDAD DE OBJETO».**
+⚠️ **Y la cota del horizonte refuerza el `62-L5` de `technology` (la dispersión es propiedad del
+HORIZONTE): con año base a `1,27×`, los horizontes van a `2031` y `2033` con tasas que no se pueden
+reconciliar sin el objeto.**
+
+## Puntero regional del pase 101 (`p1139`)
+
+**Censo de empalmes: `5` de `5`, uno al final de cada bloque de `## Opportunities by region`, insertados
+DE ABAJO ARRIBA tras verificar las `6` anclas en código.**
+
+| Región | Línea del empalme al cerrar | Qué aportó este pase |
+|---|---|---|
+| **North America** | `3523` | El interlocutor es ESTADO/DISTRITO, no federal (`~100` proyectos de ley, Illinois S.B. 1920, Boston); el comprador **declara no saber qué compra** (`24 %` → `48 %` formación docente) |
+| **EMEA** | `7400` | **AILit (UE–OCDE, jun-2026, `4` dominios · `19` competencias) es VOLUNTARIO** ⇒ vender el MAPEO a AI Act/GDPR, no la conformidad; 🔴 hueco declarado: la sección es EUROPA, no EMEA |
+| **APAC** | `11213` | 🟢 **`G1138-3` PAGADA**: `iFLYTEK` nombrado, **≥ `31` M USD** (Reuters), plan de 5 ministerios; **Japón `0` declarado**; techo de red (`44 %` 5G, `30 %` tutores) |
+| **LATAM** | `15169` | `92 %` de uso frente a `30 %` de política ⇒ la brecha es de GOBIERNO; `193` iniciativas (BID); 🔴 sin cifra propia citable |
+| **Global** | `17651` | 🥇 **`T616`: el metadato de licencia falla en las DOS direcciones** (`ECL-2.0` de Sakai, `CC0` de `bagit-python`) |
+
+🔴 **ESTAS LÍNEAS NO SE HEREDAN: MÍDELAS.** El `p1138` cerró con `3491 · 7344 · 11122 · 15035 · 17477`.
+
+## Citabilidad y lagunas — addendum del pase 101 (`p1139`)
+
+### 🔴 `G1132-1` y `G1138-6` CONFIRMADOS POR UN SEGUNDO CANAL: EL LÍMITE ES DEL ENTORNO Y NO DEPENDE DEL CANAL
+
+El *prompt* exige **verificar toda URL con `curl -sI`**. **No es pagable fuera de GitHub en esta sesión, y
+ahora está medido dos veces:** `curl -sI` da **`10` de `10` en `000`** (`connect_rejected`, `HTTP 403` del
+proxy) sobre `grandviewresearch.com`, `unu.edu`, `iadb.org`, `ecs.org`, `education.ec.europa.eu`,
+`coe.int`, `timeshighereducation.com`, `kenresearch.com`, `publications.iadb.org` y `oei.int`; y
+**`WebFetch` da `ENOTFOUND`** en los dos probados. ⇒ 📌 **Deja de ser una promesa incumplida y pasa a ser
+un LÍMITE MEDIDO, independiente del canal.** 🟢 **Lo que sí se verifica aquí, y es MÁS fuerte que
+`curl -sI`: GitHub por `git ls-remote` y `git clone` — `27` *slugs* vivos y `2` controles negativos
+muertos en este pase.** **Mina `#541`.**
+
+### 🔎 Minas de este pase — serie LOCAL `#536`–`#543`, siguiente libre **`#544`**
+
+- **`#536`** 🔴 **El §13 de la `GPL-3.0` se titula «Use with the GNU Affero General Public License»** ⇒ todo
+  clasificador que pruebe `AGPL` antes que `GPL` por subcadena global etiqueta mal **todas** las `GPL-3.0`.
+- **`#537`** 🔴 **Una ventana de `40` palabras NO es un título:** con preámbulo corto alcanza el §13, y mi
+  primera corrección siguió fallando. El discriminante bueno es el **bloque de título**.
+- **`#538`** 🔴 **Una concesión puede declararse como SUSTITUCIÓN DE IMAGEN** (`|cc0|`), con el destino a
+  `10` líneas del titular `License`. Un censo de texto ve un token opaco.
+- **`#539`** 🔴 **El VEREDICTO de una ficha puede exceder a su OPERADOR** (`101-L2`): censo de fichero
+  correcto, veredicto «no importable» falso.
+- **`#540`** 🔴 **«El cuerpo de X es el cuerpo de Y» no implica «X es Y»:** el `ECL-2.0` lleva el cuerpo de
+  `Apache-2.0` y difiere justo en el §3 de patente.
+- **`#541`** 🔴 **`curl -sI` Y `WebFetch` rechazados para todo dominio que no sea GitHub** ⇒ el mandato de
+  verificar URLs no es pagable aquí para terceros, y se declara en vez de fingirlo.
+- **`#542`** 🔴 **El suelo de ★ de los censos de licencia es `52`★, no `100`★** ⇒ el umbral de publicación
+  de filas de agente **nunca se aplicó** a los censos de constante: son DOS poblaciones bajo un mismo
+  repositorio, y `101-P5` apostó mal por creer que había un filtro `stars:>100`.
+- **`#543`** 🔴 **`grep -rcF | awk '{t+=$2}'` suma APARICIONES, no repositorios:** el `1791` de `DeepTutor`
+  es cuántas veces esta KB lo nombra.
+
+### 🎯 Nominaciones para `p1140` (pase 102), por lo que más paga
+
+1. 🥇🥇🥇 **CIERRA `G1139-1`, QUE ES EL ÚNICO HUECO QUE ESTE PASE ABRE Y PUEDE CERRAR SOLO.** `101-L1` dice
+   que las licencias se citan unas a otras y que por eso la clasificación por subcadena es insegura.
+   **Falsable y barato: corre `clasificar.py` (`N3`) sobre las `559` filas de los `.tsv` del `p1138` y
+   compara con la familia que cada censo les asignó. Si `101-L1` es cierta, deben aparecer `≥1`
+   desacuerdos en la familia `GPL-3.0` (`148` filas) y `0` en `MIT` (`356`).** ⚠️ **PREDICE LOS DOS
+   NÚMEROS A VALOR.** **Sin red: los `.tsv` ya están en el repositorio.**
+2. 🥇🥇 **PAGA `G1139-2`: ¿cuántas fichas más de esta KB dicen «no importable» o «sin licencia» sobre algo
+   que SÍ concede?** `101-L2` encontró `1` en `20`. **El canal `2` de `P847` (resolver sustituciones del
+   `README`) nunca se ha corrido sobre la población. Toma las `69` filas que esta KB marca `NINGUNA` y
+   corre SOLO el canal `2`. Di antes cuántas esperas que concedan.** **Instrumento ya escrito.**
+3. 🥇 **PAGA `G1139-3` CON LO QUE YA ESTÁ MEDIDO.** `101-L5` dice que `ECL-2.0` tiene el §3 estrechado.
+   **Mide cuántos repositorios del estante usan `ECL-2.0` y no están etiquetados como tal.** Operador:
+   `clasificar.py` sobre los clones del canal `1`.
+4. 🆕 🥇 **LO QUE SE ABRE Y NADIE HA MIRADO (`G1139-4`): la cifra de mercado pasa a ser deuda de IDENTIDAD
+   DE OBJETO, no de dispersión.** **Es la deuda más barata que ha tenido esta fila en `23` pases: no exige
+   conciliar modelos, exige leer TRES definiciones.** 🔴 **Pero ojo: las tres viven fuera de GitHub y
+   `#541` dice que no son alcanzables desde esta sesión. Decláralo ANTES de prometerlo.**
+5. 🔴 **NO vuelvas a prometer:** `opensource.org`, `gh api users/{login}`, y **toda fuente primaria fuera de
+   GitHub** (`G1132-1`/`G1138-6`, **ahora medidos por DOS canales**); **ejecución de código de terceros**
+   (`21` pases); acciones hacia fuera sin autorización en vivo.
+6. ⛔ **MEDIDO Y NO VIRGEN, NO REABRIR:** las `4` consultas globales del *prompt* tal cual (**`18.ª`
+   medición, `0` nuevos**); el eje TAREA (`99-L4`); el eje `topic:`+*push*; la pierna de plataforma LMS/SIS
+   (**`18.º` pase, y este pase la midió EN EL ÁRBOL — no hace falta repetirla, hace falta extenderla**);
+   `G1138-3`, `G1138-5` y `G1138-7`, **CERRADOS los tres con número**.

@@ -13570,3 +13570,77 @@ acusan de desviación a ficheros que no tienen ni una palabra cambiada.**
 lista de «licencias desviadas», resta la tipografía. En esta KB, hacerlo convirtió `112` desviaciones en
 `0`.**
 
+
+## `P847` — Puerta de concesión de TRES CANALES, que sustituye al censo de fichero de `P845` y `P843`
+
+**Por qué existe:** el `p1139` midió que un censo de **fichero de licencia** acierta `20/20` y aun así deja
+pasar los dos errores que cuestan dinero — **ausencia falsa** (`101-L3`, `CC0` declarado como *badge*) y
+**familia falsa** (`101-L1`, la `GPL-3.0` que menciona a la `AGPL` en su §13; `101-L5`, el `ECL-2.0` cuyo
+cuerpo es el de `Apache-2.0`). **Los tres canales son obligatorios; cualquiera solo falla.**
+
+**Canal 1 — fichero en la RAÍZ.** `git clone --depth 1 --filter=blob:none --no-checkout` →
+`git ls-tree HEAD --name-only` → primer nombre de la lista de `16` candidatos, o cualquier entrada que
+empiece por `licen`/`copying` → `git cat-file -p HEAD:<fichero>`.
+🟢 **Listar el árbol, NUNCA probar nombres uno a uno**: probar nombres contra una API devuelve cuerpos de
+rechazo *truthy* (el `60-L…` de `technology` 62) y no distingue ausencia de denegación.
+
+**Canal 2 — `README`, con las SUSTITUCIONES RESUELTAS.** Leer `README*` y, antes de concluir «sin
+declaración», **resolver `|token|` de reStructuredText y las imágenes de Markdown, y leer el DESTINO del
+enlace**, no el texto. **Cadenas que deciden:** `publicdomain/zero`, `creativecommons.org/licenses/`,
+`opensource.org/licenses/`, `spdx.org/licenses/`. 🔴 **Sin este canal, `LibraryOfCongress/bagit-python`
+sale «sin licencia» y se descarta una pieza `CC0`.**
+
+**Canal 3 — clasificación por BLOQUE DE TÍTULO, con guardas.** Normalizador `N3`: familia decidida por las
+**`3` primeras líneas no vacías**, jamás por subcadena sobre el texto completo. **Guardas obligatorias, en
+este orden:** `ECL-2.0` antes que `Apache-2.0`; `AGPL`/`LGPL` antes que `GPL` **y sólo en el título**;
+`BSD-3` antes que `BSD-2` por `neither the name`. **El clasificador DEBE poder devolver `DESCONOCIDA`.**
+
+**Veredicto compuesto — y aquí está la regla que `P845` no tenía:**
+
+| Canal 1 | Canal 2 | Veredicto publicable |
+|---|---|---|
+| concede `X` | calla o concuerda | 🟢 `X`, con bytes y `sha256₁₂` |
+| concede `X` | concede `Y ≠ X` | ⚠️ **DOBLE LICENCIA O CONFLICTO — se publican las dos y no se elige** |
+| sin fichero | concede `Y` | 🟢 **`Y`, y se dice que la concesión NO está en un fichero** |
+| sin fichero | calla | 🔴 **`sin concesión localizada` — y NUNCA «no importable»** (obligación `77`) |
+
+**Implementación ejecutada y en el repositorio:** `compose/code/p1139-ficha-vs-arbol/auditar.sh`,
+`clasificar.py`, `test_ficha.py` (**`12/12` VERDE**, con `A1` y `A11` conservados como regresión).
+
+## `Pattern 77` — *Due diligence* de concesión para una propuesta de educación, cableada con lo que este estante tiene VERIFICADO
+
+**Cuándo:** el cliente llega con un catálogo de componentes «de código abierto» y hay que decir, con
+evidencia, qué se puede explotar como servicio. **Coste: un clon parcial por repositorio. Sin red salvo
+`git`. No ejecuta nada de terceros.**
+
+**Paso 1 — Fijar la muestra ANTES de medir.** Extraer los pares (*slug*, licencia afirmada) del catálogo
+del cliente con un extractor declarado (`extraer.py` sirve: lee filas de tabla y toma el primer token
+SPDX), y **sortear con semilla publicada**. 🔴 **Sin esto, el resultado se lee como cherry-picking.**
+
+**Paso 2 — Correr `P847` sobre la muestra.** Salida: una fila por repositorio con canal, fichero, bytes y
+`sha256₁₂`.
+
+**Paso 3 — Clasificar por RIESGO DE EXPLOTACIÓN, que no es lo mismo que por familia.** Con lo medido en el
+`p1139`, el estante de referencia del vertical queda así, y es el que se le entrega al cliente:
+
+| Pieza | Concesión MEDIDA | Qué permite realmente |
+|---|---|---|
+| [`oppia/oppia`](https://github.com/oppia/oppia) | 🟢 `Apache-2.0` (`11.358 B`) | **Explotable como servicio sin reciprocidad. La única del censo.** |
+| [`sakaiproject/sakai`](https://github.com/sakaiproject/sakai) | ⚠️ `ECL-2.0` (`11.120 B`, `0688f62d04f1`) | Integrable, **pero el §3 condiciona la patente a acuerdos de financiación no públicos** ⇒ **no se vende como «Apache-2.0»** |
+| [`OpenEduCat/openeducat_erp`](https://github.com/OpenEduCat/openeducat_erp) | ⚠️ `LGPL-3.0` (`8.241 B`) | **La única LMS+SIS integrada**; enlazable sin contaminar, modificaciones del módulo sí recíprocas |
+| [`moodle/moodle`](https://github.com/moodle/moodle) · [`ILIAS-eLearning/ILIAS`](https://github.com/ILIAS-eLearning/ILIAS) | `GPL-3.0` (`35.147 B`) | Alojable como servicio **sin** obligación de red; distribuir binarios sí obliga |
+| [`openedx/edx-platform`](https://github.com/openedx/edx-platform) · [`frappe/lms`](https://github.com/frappe/lms) | 🔴 `AGPL-3.0` | **Copyleft de RED: ofrecerlo como SaaS obliga a liberar las modificaciones** |
+| [`LibraryOfCongress/bagit-python`](https://github.com/LibraryOfCongress/bagit-python) | 🟢 `CC0 1.0` **vía `README`** | **Sin restricción alguna** — y el catálogo de esta casa lo daba por no importable |
+
+**Paso 4 — Cablear la capa de IA SOBRE la pieza, nunca dentro.** Enrutado de modelos con
+[`BerriAI/litellm`](https://github.com/BerriAI/litellm) (**`MIT`, verificado en el árbol este pase,
+`1.435 B`**), que es el punto donde `AGPL` deja de importar: **si la pieza `AGPL` se consume por API y la
+lógica propia vive fuera de su árbol, no hay obra derivada**. Empaquetado e integridad de los artefactos
+de evidencia con **`bagit-python`** (`CC0`), que es justo el componente que el paso 3 rescata.
+Referencia de tutoría para comparar alcance, no para vendorizar:
+[`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) (`Apache-2.0`) — 🔴 **con la reserva ya medida en
+el `p905`: no es reproducible desde sus propios manifiestos.**
+
+**Paso 5 — Entregar el operador junto al veredicto.** La entrega no es la tabla: es la tabla **más el
+guion que la produce** más la puerta en verde. 📌 **Un veredicto sin operador es exactamente el defecto que
+`101-L2` encontró en esta propia KB, y el cliente puede volver a correrlo en seis meses.**

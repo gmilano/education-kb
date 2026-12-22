@@ -12337,3 +12337,94 @@ regiones, cuatro mecanismos distintos (estado que obliga, marco voluntario, mini
 política) y un mismo cuello de botella: nadie tiene el criterio de decisión escrito.** ⚠️ Consultora.
 **Región: Global.**
 
+
+## `T609` — 🥇 NA: la regla de IA educativa se está escribiendo en los ESTADOS y en las CIUDADES, no en el nivel federal
+
+**Vía resumen de búsqueda; primaria NO verificable desde esta sesión** (`curl` y `WebFetch` rechazados por
+el entorno para los `10` dominios probados, ver `repos/trending.md` `p1139`).
+Señales concurrentes, todas de `2026`: casi **`100` proyectos de ley estatales** rastreados en un año que
+podrían afectar al uso de IA en K-12; **Illinois S.B. 1920** obliga a publicar guía para distritos y
+docentes **antes del 1 de julio de 2026**; **Boston** aparece como el primer gran distrito urbano en
+**exigir alfabetización en IA a todo el alumnado de secundaria, desde septiembre de 2026**.
+🔴 **Y el contraste es el dato: se reporta que el *AI Action Plan* federal de `2025` no llevaba NINGUNA
+iniciativa específica de educación.** ⇒ 📌 **Para una propuesta en NA, el interlocutor regulatorio es el
+ESTADO o el DISTRITO, no el ministerio. Es la estructura opuesta a la de APAC (`T613`).**
+
+## `T610` — 🔴 NA: el dinero ya se está gastando y el comprador declara que no sabe qué compra
+
+Se reporta que los distritos **gastan miles de millones en IA y no logran determinar qué merece la pena
+comprar**, con poca guía del Departamento de Educación sobre adquisiciones. En paralelo, la formación de
+docentes en IA **casi se dobló, del `24 %` al `48 %` de los distritos**, mientras la política iba por
+detrás. ⇒ 📌 **El cuello de botella de NA no es presupuesto ni voluntad: es CRITERIO DE COMPRA.**
+🟢 **Eso es exactamente lo que un estudio puede vender —marco de evaluación, prueba piloto medida,
+criterios de aceptación— y no requiere construir producto.** ⚠️ **Y encaja con lo medido por esta KB en su
+propio terreno: `101-L2` demuestra que incluso un catálogo curado publica veredictos que exceden a su
+evidencia. Un comprador sin criterio es un comprador que hereda los veredictos de otros.**
+
+## `T611` — 🥇 EMEA: el marco de alfabetización ya existe y su adopción es VOLUNTARIA, que es donde está el trabajo
+
+Se reporta el **marco de alfabetización en IA UE–OCDE (AILit), publicado en junio de 2026, con `4`
+dominios y `19` competencias**, y que **su adopción queda en manos de los estados miembros**, con ritmos
+muy distintos. ⇒ 📌 **Contenido normativo alto + obligación nula.** 🔴 **Es exactamente la celda que
+`technology` 62 midió con su `62-L1`: un método con criterios de conformidad y sin obligado genera trabajo
+de verificación que NADIE PAGA.** ⇒ 🟢 **Lectura accionable, y es la contraria a la intuitiva: lo
+vendible en EMEA no es «cumplir AILit» (nadie lo exige) sino el MAPEO entre AILit y lo que sí obliga —
+AI Act y GDPR—, porque ahí el incumplimiento sí cuesta.**
+
+## `T612` — EMEA: el marco vinculante es uno y la práctica nacional está fragmentada
+
+El **AI Act (Reglamento 2024/1689)** junto a **GDPR** es el marco vinculante, y el Consejo de Europa
+lanzó un **comité de expertos sobre gobernanza de IA y *edtech*** cuyo trabajo se apoya en ambos y pide
+guía específica para educación. 🔴 **Pero la práctica nacional diverge con fuerza: se reporta a Lituania
+por encima de la media europea en uso escolar de IA y a España con uso extendido y SIN regulación nacional
+específica de aula.** ⇒ 📌 **«EMEA» no es un interlocutor: en esta región la unidad de venta es el PAÍS,
+y el argumento regulatorio sólo diferencia donde el estado miembro ya ha movido ficha.**
+
+## `T613` — 🥇🥇 APAC: se compra por MINISTERIO, y este pase lo confirma por el lado del PROVEEDOR
+
+🟢 **Nominación `3` del `p1138` (`G1138-3`) PAGADA con el discriminante de PRODUCTO aplicado por país.**
+**China:** plan de acción **«IA+Educación» de cinco ministerios**, con fecha reportada en abril de 2026
+(🔴 **las fuentes discrepan entre el `10` y el `25` de abril — se publican las dos y no se elige**); se
+reporta, vía revisión de registros públicos por Reuters, **al menos `31` M USD comprometidos en un año** en
+equipamiento de aula, formación y plataformas; **iFLYTEK** aparece nombrado como el proveedor que crece
+«a medida que fluyen contratos de gobiernos provinciales y distritos municipales».
+**Corea del Sur:** el programa de **libro de texto digital con IA** pasa de mandato nacional a **elección
+de centro**, con el ministerio rediseñándolo en torno a la autonomía docente.
+**Japón:** 🔴 **`0` resultados de contrato o adquisición ministerial — cero declarado, no omitido.**
+⇒ 📌 **`101-P7` ACIERTO: el discriminante de producto devuelve actor nombrado (`iFLYTEK`) y cifra de
+compra (`31` M USD) que esta KB no tenía.** ⚠️ **Y la cautela que el sobre exigió de antemano: el `0` de
+Japón cae sobre un proxy de LENGUA y de canal, igual que el `11 %` de descripciones CJK del `p1135`; NO se
+lee como ausencia de mercado japonés.**
+
+## `T614` — 🔴 APAC: la restricción medida no es jurídica ni presupuestaria, es de INFRAESTRUCTURA
+
+Se reporta, sobre encuesta regional, que **sólo el `44 %` declaró acceso a red 5G** y que **la adopción de
+tutores virtuales se quedó en el `30 %`**. ⇒ 📌 **Confirma `T606` con cifra nueva y refuerza el orden de
+trabajo: en buena parte de APAC el límite superior de un despliegue lo fija la red, no el modelo.**
+🟢 **Consecuencia de diseño, no de discurso: en esta región la arquitectura por defecto es *offline-first*
+y con inferencia local o en aula, y eso cambia qué repos del estante sirven.**
+
+## `T615` — 🥇 LATAM: la brecha NO es de adopción, es de GOBIERNO, y los dos números vuelven a apuntar ahí
+
+Se reporta un **`92 %` de estudiantes usando IA con regularidad** (encuesta LATAM de educación superior,
+`2026`) frente a **sólo un `30 %` de universidades con política publicada** sobre cómo usarla, y una
+encuesta regional de **UNESCO IESALC sobre `200` instituciones de `19` países** que describe la misma
+distancia entre adopción y gobernanza formal. El **BID** mapea **`193` iniciativas** de IA en aula y
+gestión escolar, con desplazamiento hacia herramientas de contexto local en lugar de copias de modelos de
+fuera. 🔴 **Y la contracara K-12: OEI/ProFuturo describe la adopción en los sistemas escolares de la
+región como muy limitada, con pocas excepciones.** ⇒ 📌 **`T607` se sostiene con fuentes nuevas: lo que
+falta en LATAM no es uso, es REGLA — y eso es trabajo de estudio, no de producto.**
+🔵 **`101-P8` ACIERTO: la región sigue SIN cifra propia citable del plano y la cota honesta sigue
+viniendo de tercero (BID, UNESCO IESALC, OEI/ProFuturo, CEPAL/ILIA).**
+
+## `T616` — 🥇🥇🥇 LA RESTRICCIÓN QUE ESTE PASE AÑADE Y QUE NO ES REGIONAL: LA IDENTIDAD DE LA LICENCIA NO SOBREVIVE AL CATÁLOGO
+
+Las cuatro regiones comparten el cuello de botella de gobernanza (`T608`). **Este pase añade uno por
+debajo, y es técnico y comprobable:** de las `7` plataformas de referencia del vertical, **la que todo el
+mercado cataloga como `Apache-2.0` lleva `ECL-2.0`**, cuyo §3 condiciona la concesión de patente a
+acuerdos de financiación de investigación **que un tercero no puede comprobar** (`101-L5`); y la
+implementación de referencia de BagIt está catalogada como no importable **siendo `CC0`** (`101-L3`).
+⇒ 📌 **`T616`: en este vertical la capa que falla primero no es el modelo ni la regla, es el METADATO DE
+LICENCIA — y falla en las DOS direcciones, inventando permisividad donde no la hay y ausencia donde sí la
+hay.** 🟢 **Para un estudio esto es una ventaja defendible y barata: la verificación de concesión EN EL
+ÁRBOL, con operador declarado, es una entrega de `due diligence` que el catálogo del cliente no tiene.**

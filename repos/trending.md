@@ -4,6 +4,85 @@ region: Global
 updated: 2026-12-22
 ---
 
+## `2026-12-22` (p1139) — **🥇🥇🥇 UNA CONCESIÓN `CC0` DECLARADA COMO *BADGE* ES INVISIBLE PARA TODO CENSO DE TEXTO, Y POR ESO ESTA KB PUBLICA «NO IMPORTABLE» SOBRE LA IMPLEMENTACIÓN DE REFERENCIA DE BagIt**
+
+🟢 **`G1138-7` CERRADO con número: `20/20` fichas CONCUERDAN en el canal de fichero** (tabla entera en
+`repos/foundations.md`, `p1139`). 🔴 **Y el valor del pase no está en el `20/20`, sino en las DOS cosas que
+ese `20/20` deja fuera: una ficha que acierta el canal y falla el veredicto, y un auditor que se delató a
+sí mismo** (ver `101-L1` en `agents/trending.md`).
+
+### 🥇🥇🥇 `101-L3` — LA CONCESIÓN ESTÁ EN EL `README`, PERO NO COMO TEXTO: COMO SUSTITUCIÓN DE IMAGEN, Y SU DESTINO VIVE A `10` LÍNEAS DEL TITULAR
+
+`LibraryOfCongress/bagit-python` (`279★`) **CONCUERDA** en el canal de fichero: la ficha dice `ninguna`, y
+la raíz del árbol —listada entera, no probada por nombres— **no tiene fichero de concesión**. 🟢 **Dos
+canales independientes coinciden: la ficha probó `14` nombres, este pase lista `ls-tree HEAD`.**
+🔴 **Y aun así la ficha es falsa en lo único que un ingeniero le va a preguntar.** Esto está en su
+`README.rst`:
+
+```rst
+License
+-------
+
+|cc0|
+                                   ← aquí NO hay nada que un grep reconozca
+.. |cc0| image:: http://i.creativecommons.org/p/zero/1.0/88x31.png
+   :target: http://creativecommons.org/publicdomain/zero/1.0/
+```
+
+**La sección `License` contiene UN token opaco, `|cc0|`. Su definición —y con ella la única cadena
+reconocible, `publicdomain/zero/1.0`— está `10` líneas más abajo, al final del fichero, junto a los
+*badges* de cobertura.** ⇒ 📌 **`101-L3`: en reStructuredText y en Markdown una concesión puede declararse
+como SUSTITUCIÓN DE IMAGEN. Un censo que lea «alrededor del titular `License`» ve un token sin
+significado, y uno que busque `licen[cs]e` encuentra el TITULAR y concluye que no hay declaración. La
+ficha de esta casa escribió literalmente «`README` sin declaración localizable», y la declaración estaba
+ahí.** ⇒ **Nace la obligación `78`: todo censo de concesión sobre `README` resuelve las sustituciones y
+lee los DESTINOS de los *badges*, no sólo el texto.**
+
+🔴 **Y el coste de la ficha no es cosmético: publica `⛔ no se puede importar` sobre una concesión
+`CC0 1.0`, la más permisiva que existe.** 🟢 **Esto confirma dentro de esta casa el `62-L4` de
+`technology`: la señal de «sin licencia» no es señal de riesgo, es señal de «ábrelo».** 📌 **`101-P2`
+ACIERTO EXACTO: el sobre apostó que al menos una discrepancia sería un FALSO NEGATIVO de este tipo.**
+**Mina `#538` (la sustitución) y `#539` (el veredicto que excede a su operador, `101-L2`).**
+
+### 🟢 Lo que el canal de *payload* sí acredita, y conviene decirlo en positivo
+
+De las `20` fichas, `18` traían bytes y `sha256₁₂`. **Donde este pase volvió a medirlos, coinciden al
+byte** — `orangehrm/orangehrm`, `35.823 B` / `230184f60bae`, idéntico a lo publicado. ⇒ **El trabajo de
+calibración de los pases `p1130`–`p1138` RINDE: el estante no tiene un problema de transcripción de
+licencias. Tiene un problema de VEREDICTOS que afirman más que su canal.**
+
+### 🥇 Las `7` plataformas del vertical, re-medidas en el árbol (no en una comparativa de proveedor)
+
+| *slug* | Árbol | Fichero | Bytes |
+|---|---|---|---|
+| [`sakaiproject/sakai`](https://github.com/sakaiproject/sakai) | 🔴 **`ECL-2.0`**, no `Apache-2.0` | `LICENSE` | `11.120` |
+| [`openedx/edx-platform`](https://github.com/openedx/edx-platform) | `AGPL-3.0` | `LICENSE` | `35.136` |
+| [`moodle/moodle`](https://github.com/moodle/moodle) | `GPL-3.0` | `COPYING.txt` | `35.147` |
+| [`ILIAS-eLearning/ILIAS`](https://github.com/ILIAS-eLearning/ILIAS) | `GPL-3.0` | `LICENSE` | `35.147` |
+| [`OpenEduCat/openeducat_erp`](https://github.com/OpenEduCat/openeducat_erp) | `LGPL-3.0` | `LICENSE` | `8.241` |
+| [`frappe/lms`](https://github.com/frappe/lms) | `AGPL-3.0` | `license.txt` | `33.893` |
+| [`oppia/oppia`](https://github.com/oppia/oppia) | 🟢 `Apache-2.0` | `LICENSE` | `11.358` |
+
+🔴 **`0` plataformas LMS+SIS permisivas, `18.ª` vez.** 🟢 **Control: `apereo/opencast` sale MUERTO por
+`ls-remote`** ⇒ el canal discrimina. **El `ECL-2.0` de Sakai y su §3 estrechado, en `verticals/solutions.md`.**
+
+### 🔴 `G1132-1` / `G1138-6` CONFIRMADOS POR UN SEGUNDO CANAL INDEPENDIENTE — YA NO SON «DECLARADOS», SON MEDIDOS DOS VECES
+
+El *prompt* exige **verificar toda URL con `curl -sI`**. **En esta sesión eso NO es pagable fuera de
+GitHub, y ahora está medido por dos canales distintos:**
+
+| Canal | Resultado sobre `10` dominios de fuente (OCDE, CE, CoE, BID, UNU, THE, ECS, Ken, OEI, Grand View) |
+|---|---|
+| `curl -sI` | 🔴 **`10` de `10` → código `000`**, `connect_rejected` del proxy, `HTTP 403` |
+| `WebFetch` | 🔴 **`ENOTFOUND`** en los `2` probados |
+
+⇒ 📌 **El límite es del ENTORNO y es INDEPENDIENTE DEL CANAL; no es una política heredada ni una promesa
+incumplida.** 🟢 **Consecuencia que este pase SÍ acata: toda cifra de tercero que aparezca en
+`intel/market.md` y `intel/trends.md` va marcada como «vía resumen de búsqueda, primaria NO verificable
+desde esta sesión», y ninguna se presenta como comprobada.** 🟢 **Lo que SÍ es verificable aquí es GitHub,
+y se verifica con `git ls-remote` y `git clone`, que son MÁS fuertes que `curl -sI`: `27` *slugs* vivos
+comprobados en este pase y `2` controles negativos muertos.**
+
 ## `2026-12-22` (p1138) — **🥇🥇🥇 `Apache-2.0` TIENE DOS EMISORES CANÓNICOS QUE DIFIEREN EN `1.078` BYTES Y NO EN UNA SOLA PALABRA: EL ESCALÓN `2` DE `P843` ESTÁ MAL ESPECIFICADO Y ESTE PASE LO PAGA EN SUS PROPIOS ANCLAS**
 
 🟢 **`G1137-2` CERRADO con número** (ver `agents/trending.md` `100-L1`). 🟢 **Nominaciones `3` y `4` del

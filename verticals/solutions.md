@@ -4796,3 +4796,78 @@ por él habría tirado la plataforma líder del vertical.**
 tales, no como dato de mercado.** 🟢 **Lo citable de esta sección es la licencia, porque está leída del
 árbol y es reproducible con un clon.**
 
+
+## 🥇🥇🥇 PASE 101 (`p1139`) — LA PLATAFORMA `Apache-2.0` DE ESTE VERTICAL NO ES `Apache-2.0`: ES `ECL-2.0`, Y LO QUE LE CAMBIARON ES EXACTAMENTE LA CONCESIÓN DE PATENTE
+
+🔵 Sobre `compose/predicciones_p1139.md` (`10.034 B`, `sha256₁₂ 3a7ff84d8e85`). **Pierna de plataforma:
+`18.º` pase consecutivo.** 🔴 **Declarado de antemano: la nominación `6` del `p1138` marcaba esta pierna
+como NO VIRGEN, y se corre porque el *prompt* la manda. El cero permisivo se repite — pero esta vez el
+pase NO se limita a declararlo: mide en el árbol las `7` plataformas vivas del estante.**
+
+### 🔴 La licencia de cada plataforma, MEDIDA EN EL ÁRBOL y no copiada de una comparativa de proveedor
+
+**Operador:** clon parcial + `ls-tree` de la raíz + `cat-file` de un blob + `clasificar.py` (`N3`).
+**Ninguna de estas filas viene de una página de *marketing*.**
+
+| Plataforma | *slug* | Licencia EN EL ÁRBOL | Fichero | Bytes | ¿Permisiva? |
+|---|---|---|---|---|---|
+| **Sakai** | [`sakaiproject/sakai`](https://github.com/sakaiproject/sakai) | 🔴 **`ECL-2.0`** (`sha256₁₂ 0688f62d04f1`) | `LICENSE` | `11.120` | ⚠️ **casi** — ver abajo |
+| **Open edX** | [`openedx/edx-platform`](https://github.com/openedx/edx-platform) | **`AGPL-3.0`** | `LICENSE` | `35.136` | ❌ *copyleft* de red |
+| **Moodle** | [`moodle/moodle`](https://github.com/moodle/moodle) | **`GPL-3.0`** | `COPYING.txt` | `35.147` | ❌ |
+| **ILIAS** | [`ILIAS-eLearning/ILIAS`](https://github.com/ILIAS-eLearning/ILIAS) | **`GPL-3.0`** | `LICENSE` | `35.147` | ❌ |
+| **OpenEduCat** (LMS+SIS) | [`OpenEduCat/openeducat_erp`](https://github.com/OpenEduCat/openeducat_erp) | **`LGPL-3.0`** | `LICENSE` | `8.241` | ⚠️ enlazable |
+| **Frappe LMS** | [`frappe/lms`](https://github.com/frappe/lms) | **`AGPL-3.0`** | `license.txt` | `33.893` | ❌ *copyleft* de red |
+| **Oppia** | [`oppia/oppia`](https://github.com/oppia/oppia) | 🟢 **`Apache-2.0`** | `LICENSE` | `11.358` | 🟢 **SÍ** |
+
+🟢 **Control de instrumento: `apereo/opencast` sale MUERTO por `ls-remote`** (el *slug* vivo es otro) ⇒ el
+canal discrimina y el `7/8` no es un redondeo.
+
+### 🥇🥇🥇 `101-L5` — `ECL-2.0` ES `Apache-2.0` CON EL §3 ESTRECHADO, Y EL ESTRECHAMIENTO ES JUSTO EL QUE LE IMPORTA A UN INTEGRADOR
+
+Toda comparativa de proveedor que esta KB había visto da Sakai como «*Apache 2.0 license*». **Es falso, y
+el propio fichero lo dice en su primera línea:**
+
+> `Educational Community License, Version 2.0 (ECL-2.0)` … *«The Educational Community License version 2.0
+> ("ECL") consists of the Apache 2.0 license, **modified to change the scope of the patent grant in section
+> 3** to be specific to the needs of the education communities using this license.»*
+
+**Y lo que el §3 añade, citado del árbol:**
+
+> *«Any patent license granted hereby with respect to contributions by an individual employed by an
+> institution or organization is **limited to patent claims where the individual that is the author of the
+> Work is also the inventor** of the patent claims licensed, and **where the organization or institution
+> has the right to grant such license under applicable grant and research funding agreements**. No other
+> express or implied licenses are granted.»*
+
+⇒ 📌 **`101-L5`: la paz de patentes que un integrador cree comprar con `Apache-2.0` NO es la que obtiene de
+`ECL-2.0`. En `ECL-2.0` la concesión de patente de una contribución universitaria queda condicionada a (a)
+que el autor sea además el inventor y (b) a lo que permitan los acuerdos de financiación de investigación
+de su institución — dos hechos que un tercero NO PUEDE COMPROBAR.** 🔴 **Para una `due diligence` eso no es
+una licencia permisiva equivalente: es una permisiva con una incógnita en el lado de patentes, y la
+incógnita vive en contratos de financiación que no son públicos.**
+🟢 **Consecuencia práctica y accionable: Sakai sigue siendo integrable y sigue siendo la plataforma más
+permisiva del estante después de Oppia; lo que cambia es que el riesgo de patente NO se puede cerrar
+leyendo el repositorio, y por tanto la pieza no debe venderse como «Apache-2.0» en una propuesta.**
+
+### 🥇 `101-L6` — EL CLASIFICADOR ACERTÓ AL DECIR «NO SÉ», Y ESO ES EL HALLAZGO
+
+`clasificar.py` devolvió **`DESCONOCIDA`** para Sakai en la corrida en que aún no conocía `ECL-2.0`.
+🟢 **Es el comportamiento CORRECTO y es lo que el aserto `A9` de la puerta existe para proteger: un
+clasificador de licencias debe poder negarse a adivinar.** 🔴 **Un clasificador que hubiera probado
+`Apache-2.0` sobre el TEXTO COMPLETO habría absorbido el `ECL` —su cuerpo ES el de Apache— y habría
+publicado «Apache-2.0», perdiendo el §3 estrechado sin dejar rastro.**
+⇒ 📌 **Es el MISMO defecto que `101-L1` (la `GPL-3.0` que menciona a la `AGPL` en su §13), encontrado en el
+mismo pase por el otro extremo: las licencias SE CITAN UNAS A OTRAS, de modo que la clasificación por
+subcadena sobre el texto completo es sistemáticamente insegura.** **Dos instancias independientes en un
+solo pase convierten `101-L1` de anécdota en regla.** 🟢 **`ECL-2.0` queda cableado en `clasificar.py` y
+en la puerta (`A11`, más el control negativo `A12`); la puerta cierra `12/12` VERDE.**
+📌 **Minas `#538` y `#539` del pase; ésta es la `#540`: «el cuerpo de X es el cuerpo de Y» no implica
+«X es Y», y en licencias la diferencia suele estar en el párrafo que NO comparten.**
+
+### 🔵 El cero permisivo de la pierna, dicho con su número
+
+**Consulta del *prompt* corrida tal cual (`open source platform education LMS SIS MIT Apache`).**
+🔴 **`0` plataformas LMS+SIS bajo `MIT` o `Apache-2.0`, por `18.ª` vez.** La única LMS+SIS integrada del
+censo (**OpenEduCat**) es `LGPL-3.0`; la única `Apache-2.0` limpia (**Oppia**) **no es una LMS ni una SIS**,
+es una plataforma de lecciones interactivas. ⇒ **El hueco estructural del vertical sigue intacto y ahora
+está medido en el árbol: quien quiera una LMS+SIS permisiva no la tiene, la construye.**

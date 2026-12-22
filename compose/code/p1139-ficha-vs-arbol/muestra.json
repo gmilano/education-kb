@@ -1,0 +1,102 @@
+[
+ {
+  "slug": "LibraryOfCongress/bagit-python",
+  "claim": "NINGUNA",
+  "src": "repos/foundations.md:2519"
+ },
+ {
+  "slug": "openedx/codejail",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:253"
+ },
+ {
+  "slug": "PierAlbertoPierini/ChildCareManagementSystem",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2494"
+ },
+ {
+  "slug": "atulchhoda2019/generic-rules-engine",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2550"
+ },
+ {
+  "slug": "vanctran/ra11y",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2566"
+ },
+ {
+  "slug": "JUPASCal/JUPASCal.github.io",
+  "claim": "MIT",
+  "src": "repos/foundations.md:981"
+ },
+ {
+  "slug": "andbriha/ExamGuardian",
+  "claim": "MIT",
+  "src": "agents/top.md:432"
+ },
+ {
+  "slug": "mbulat/plutus",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2544"
+ },
+ {
+  "slug": "Miaotofu01/Study-Mate",
+  "claim": "MIT",
+  "src": "agents/top.md:395"
+ },
+ {
+  "slug": "ankimcp/anki-mcp-server-addon",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:835"
+ },
+ {
+  "slug": "synthetic-data-news/ai-decision-logging-spec",
+  "claim": "MIT",
+  "src": "agents/top.md:2853"
+ },
+ {
+  "slug": "Open-Attestation/open-attestation",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2711"
+ },
+ {
+  "slug": "lovasoa/highs-js",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1845"
+ },
+ {
+  "slug": "computationalmodelling/nbval",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:333"
+ },
+ {
+  "slug": "virgiliojr94/book-to-skill",
+  "claim": "MIT",
+  "src": "agents/top.md:393"
+ },
+ {
+  "slug": "BerriAI/litellm",
+  "claim": "MIT",
+  "src": "repos/foundations.md:381"
+ },
+ {
+  "slug": "flysheep-ai/education-skills",
+  "claim": "MIT",
+  "src": "agents/top.md:391"
+ },
+ {
+  "slug": "orangehrm/orangehrm",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:1718"
+ },
+ {
+  "slug": "dmoshehun-prog/learn-from-materials",
+  "claim": "MIT",
+  "src": "agents/top.md:396"
+ },
+ {
+  "slug": "prathikcannotcode/Vigil",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2412"
+ }
+]

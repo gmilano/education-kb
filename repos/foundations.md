@@ -6844,3 +6844,66 @@ sin que ningún pase haya medido qué deja fuera.** `OCA/vertical-education` (`4
 organismo real —la Odoo Community Association— y cae por debajo. **Remedio: contar cuántas de las filas
 que este estante YA publica superarían hoy su propio umbral. Coste: cero, los ★ están en los `.tsv`.**
 
+
+## Pase 101 (`p1139`, 2026-12-22) — 🥇🥇🥇 EL ESTANTE SE AUDITA CONTRA SU PROPIO ÁRBOL POR PRIMERA VEZ EN `101` PASES: `20/20` CONCUERDAN, Y EL DEFECTO ESTABA EN EL AUDITOR
+
+🔵 Sobre `compose/predicciones_p1139.md` (**`10.034 B`**, `sha256₁₂ 3a7ff84d8e85`), sellado antes del
+primer `clone`. **Los `20` *slugs* y la licencia que esta KB les afirma quedaron FIJADOS en el sobre
+(§1) ANTES de medir el árbol.** Semilla declarada `1139` sobre `1252` pares ordenados.
+
+**Operador, declarado entero porque el veredicto depende de él:**
+`git clone --depth 1 --filter=blob:none --no-checkout` → `git ls-tree HEAD --name-only` (**raíz**, no
+recursivo) → primer nombre de `16` candidatos (`LICENSE`, `LICENCE`, `COPYING`, `UNLICENSE`, …) o, en
+segunda vuelta, cualquier entrada de raíz que empiece por `licen`/`copying` → `git cat-file -p` de **UN
+solo blob** → clasificación por **bloque de título** (`clasificar.py`, normalizador `N3`).
+🔴 **Ámbito declarado: RAÍZ del árbol en `HEAD`. Una concesión en subdirectorio, en `README` o en
+metadatos NO entra en este canal — y el `101-L2` es exactamente lo que ese límite deja fuera.**
+
+### 🟢 La tabla completa, las `20` filas, sin recortar
+
+| # | *slug* | La ficha AFIRMA | El ÁRBOL dice | Fichero | Bytes | Veredicto |
+|---|---|---|---|---|---|---|
+| 1 | [`LibraryOfCongress/bagit-python`](https://github.com/LibraryOfCongress/bagit-python) | `NINGUNA` | `SIN-FICHERO` | `—` | raiz sin fichero de concesion | 🟢 **CONCUERDA** |
+| 2 | [`openedx/codejail`](https://github.com/openedx/codejail) | `Apache-2.0` | `Apache-2.0` | `LICENSE.txt` | 10174B | 🟢 **CONCUERDA** |
+| 3 | [`PierAlbertoPierini/ChildCareManagementSystem`](https://github.com/PierAlbertoPierini/ChildCareManagementSystem) | `MIT` | `MIT` | `LICENSE.md` | 1092B | 🟢 **CONCUERDA** |
+| 4 | [`atulchhoda2019/generic-rules-engine`](https://github.com/atulchhoda2019/generic-rules-engine) | `MIT` | `MIT` | `LICENSE` | 1068B | 🟢 **CONCUERDA** |
+| 5 | [`vanctran/ra11y`](https://github.com/vanctran/ra11y) | `Apache-2.0` | `Apache-2.0` | `LICENSE` | 11290B | 🟢 **CONCUERDA** |
+| 6 | [`JUPASCal/JUPASCal.github.io`](https://github.com/JUPASCal/JUPASCal.github.io) | `MIT` | `MIT` | `LICENSE` | 1065B | 🟢 **CONCUERDA** |
+| 7 | [`andbriha/ExamGuardian`](https://github.com/andbriha/ExamGuardian) | `MIT` | `MIT` | `LICENSE` | 1065B | 🟢 **CONCUERDA** |
+| 8 | [`mbulat/plutus`](https://github.com/mbulat/plutus) | `MIT` | `MIT` | `LICENSE` | 1281B | 🟢 **CONCUERDA** |
+| 9 | [`Miaotofu01/Study-Mate`](https://github.com/Miaotofu01/Study-Mate) | `MIT` | `MIT` | `LICENSE` | 1064B | 🟢 **CONCUERDA** |
+| 10 | [`ankimcp/anki-mcp-server-addon`](https://github.com/ankimcp/anki-mcp-server-addon) | `AGPL-3.0` | `AGPL-3.0` | `LICENSE` | 227B | 🟢 **CONCUERDA** |
+| 11 | [`synthetic-data-news/ai-decision-logging-spec`](https://github.com/synthetic-data-news/ai-decision-logging-spec) | `MIT` | `MIT` | `LICENSE` | 1069B | 🟢 **CONCUERDA** |
+| 12 | [`Open-Attestation/open-attestation`](https://github.com/Open-Attestation/open-attestation) | `Apache-2.0` | `Apache-2.0` | `LICENSE` | 11370B | 🟢 **CONCUERDA** |
+| 13 | [`lovasoa/highs-js`](https://github.com/lovasoa/highs-js) | `MIT` | `MIT` | `LICENSE` | 1090B | 🟢 **CONCUERDA** |
+| 14 | [`computationalmodelling/nbval`](https://github.com/computationalmodelling/nbval) | `BSD-3-Clause` | `BSD-3-Clause` | `LICENSE` | 1910B | 🟢 **CONCUERDA** |
+| 15 | [`virgiliojr94/book-to-skill`](https://github.com/virgiliojr94/book-to-skill) | `MIT` | `MIT` | `LICENSE.md` | 1068B | 🟢 **CONCUERDA** |
+| 16 | [`BerriAI/litellm`](https://github.com/BerriAI/litellm) | `MIT` | `MIT` | `LICENSE` | 1435B | 🟢 **CONCUERDA** |
+| 17 | [`flysheep-ai/education-skills`](https://github.com/flysheep-ai/education-skills) | `MIT` | `MIT` | `LICENSE` | 1068B | 🟢 **CONCUERDA** |
+| 18 | [`orangehrm/orangehrm`](https://github.com/orangehrm/orangehrm) | `GPL-3.0` | `GPL-3.0` | `LICENSE` | 35823B | 🟢 **CONCUERDA** |
+| 19 | [`dmoshehun-prog/learn-from-materials`](https://github.com/dmoshehun-prog/learn-from-materials) | `MIT` | `MIT` | `LICENSE.md` | 1122B | 🟢 **CONCUERDA** |
+| 20 | [`prathikcannotcode/Vigil`](https://github.com/prathikcannotcode/Vigil) | `Apache-2.0` | `Apache-2.0` | `LICENSE` | 10769B | 🟢 **CONCUERDA** |
+
+**`20` de `20` CONCUERDAN. `0` discrepancias en el canal de fichero. `20/20` vivos.**
+
+### 🔴 Lo que esta tabla NO dice, y hay que decirlo
+
+1. 🔴 **No dice que las fichas estén bien.** Dice que, **en el canal de FICHERO**, las `20` coinciden.
+   `LibraryOfCongress/bagit-python` coincide en este canal (`ninguna` ↔ raíz sin fichero) **y aun así su
+   ficha es falsa en lo que afirma**: publica `⛔ no se puede importar` sobre una concesión `CC0 1.0`
+   declarada en el `README.rst`. Ver `101-L2` en `agents/top.md` y `101-L3` en `repos/trending.md`.
+2. 🔴 **No dice que `1252` fichas estén comprobadas.** Dice que `20` lo están, sacadas con semilla `1139`.
+   La cota superior honesta del error sobre la población es la de una muestra de `20`, y **no se convierte
+   en «el estante está limpio»**.
+3. 🟢 **Sí dice algo fuerte y barato: el canal de *payload* que los pases `p1130`–`p1138` calibraron
+   funciona.** `18` de las `20` fichas traen bytes y `sha256₁₂`; donde este pase los volvió a medir
+   (`orangehrm`, `35.823 B` / `230184f60bae`), **coinciden al byte con lo ya publicado.**
+
+### 🔵 Nota de estante sobre `orangehrm/orangehrm` — la ficha estaba bien y la corrección es MÍA
+
+`orangehrm/orangehrm` se queda donde estaba, como **`GPL-3.0`**, `1.164★`, `LICENSE` de `35.823 B`.
+🔴 **El `AGPL-3.0` que la primera corrida de este pase le atribuyó es un defecto del clasificador
+(`101-L1`), no del estante, y la distinción importa en dinero: `AGPL` obliga por USO EN RED y `GPL-3.0`
+no.** Un HRIS autoalojado es justo el caso donde esa diferencia decide si un cliente puede explotarlo
+como servicio. **Si este pase hubiera publicado su primera corrida, habría inventado una obligación de
+red inexistente sobre la pieza de RRHH más veterana del estante.**

@@ -1,0 +1,28 @@
+=============== H1 frontmatter de los ficheros TOCADOS ===============
+  H1: 9/9 conformes
+=============== H2 newline final ===============
+  H2: 9/9 con newline final
+=============== H3 puerta de tablas, DOS AMBITOS DECLARADOS ===============
+  VIVOS: separadores=6843 filas=43582 TABLAS-SIN-FILA=0
+  DIRECTORIO: separadores=25200 filas=158510 TABLAS-SIN-FILA=5
+=============== H5 slugs de LINEAS ANADIDAS, vivos por ls-remote ===============
+  H5: 36 vivos / 0 muertos de 36 distintos
+=============== H5b control negativo ===============
+  VERDE control MUERTO => el instrumento discrimina
+=============== H6 vocabulario de region en TODO el repositorio ===============
+  Global             510  OK
+  EMEA                 9  OK
+  North America        6  OK
+  LATAM                6  OK
+  APAC                 5  OK
+=============== H7 empalmes regionales, caminando HACIA ARRIBA ===============
+  censo: North America=1 · EMEA=1 · APAC=1 · LATAM=1 · Global=1 => 5/5, 0 extraviados
+=============== H8 sobre contra la copia de FUERA del repositorio ===============
+  VERDE cmp -s IDENTICO · 10034 B · sha256_12 3a7ff84d8e85
+=============== H9 maximos de serie, con operador declarado ===============
+  T=616  P=847  Pattern=77  pase=101
+=============== H10 puerta del pase, re-ejecutada ===============
+12/12 VERDE  (puerta PASA)
+=============== H11 orden de los trending: las fechas deben BAJAR ===============
+  agents/trending.md: VERDE descendente (199 fechas, primera 2026-12-22)
+  repos/trending.md: VERDE descendente (196 fechas, primera 2026-12-22)

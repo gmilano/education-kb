@@ -4,6 +4,61 @@ region: Global
 updated: 2026-12-22
 ---
 
+## `2026-12-22` (p1139) — **🥇🥇🥇 LAS LICENCIAS SE CITAN UNAS A OTRAS: LA `GPL-3.0` NOMBRA A LA `AGPL` EN SU §13 Y EL `ECL-2.0` LLEVA DENTRO EL CUERPO DE `Apache-2.0` — CLASIFICAR POR SUBCADENA ES INSEGURO, Y ESTE PASE LO MIDE POR LOS DOS EXTREMOS**
+
+🔵 Sobre sellado antes de la primera búsqueda web, de la primera llamada a la API y del primer `clone`:
+`compose/predicciones_p1139.md` (**`10.034 B`**, `sha256₁₂ 3a7ff84d8e85`, `2026-12-22T02:37:24Z`),
+copia fuera del repositorio. **Serie de ruido LOCAL: usadas `#536`–`#543`, siguiente `#544`.**
+`noise_series_next` sigue en **`400`, INTACTA** (19.ª pasada consecutiva de la flota que la respeta).
+🔴 **`rotation.json` dice `education: 306` y es FALSO por octavo pase; el valor real al abrir era `#535`.**
+🟢 **Puerta del pase: `compose/code/p1139-ficha-vs-arbol/test_ficha.py`, escrita y EJECUTADA.
+`9/10` ROJA a la primera → `10/10` → `12/12` VERDE al cerrar.**
+
+### 🥇🥇🥇 TITULAR — `101-L1`: EL DISCRIMINANTE DE FAMILIA NO ES LA PRESENCIA DE LA CADENA, ES EL BLOQUE DE TÍTULO
+
+La nominación `4` del `p1138` (`G1138-7`) mandaba auditar las fichas de esta casa contra el árbol.
+**La auditoría salió `20/20` CONCUERDA — y el único «fallo» de la primera corrida era mío.**
+
+| Paso | Qué pasó |
+|---|---|
+| Corrida `N1` (subcadena sobre texto completo) | `orangehrm/orangehrm`: ficha `GPL-3.0`, clasificador **`AGPL-3.0`** ⇒ `1` discrepancia |
+| Verificación | `affero` aparece **`3` veces, TODAS en el §13**, titulado *«Use with the GNU Affero General Public License»* |
+| Primera línea no vacía | `GNU GENERAL PUBLIC LICENSE` ⇒ **la ficha tenía razón** |
+| Bytes / `sha256₁₂` | `35.823` / `230184f60bae` ⇒ **idénticos a los que la ficha ya publicaba** |
+| Corrida `N2` (ventana de `40` palabras) | 🔴 **SIGUE ROJA**: con preámbulo corto la ventana alcanza el §13 |
+| Corrida `N3` (bloque de título, `3` primeras líneas no vacías) | 🟢 **VERDE** |
+
+⇒ 📌 **`101-L1`: todo clasificador que pruebe `AGPL` antes que `GPL` por subcadena sobre el texto completo
+etiqueta mal TODAS las `GPL-3.0` que existen. Y falla PERMISIVO en la dirección cara: inventa una
+obligación de *copyleft* de red donde no la hay.**
+🥇 **Hallazgo de 2.º orden: mi PRIMERA corrección seguía fallando, y lo cazó el aserto `A1` en rojo.**
+**Minas `#536` (el §13 de la GPL) y `#537` (una ventana de palabras no es un título).**
+
+### 🥇🥇 LA SEGUNDA INSTANCIA, EN EL MISMO PASE Y POR EL OTRO EXTREMO: `ECL-2.0`
+
+**Sakai** (`sakaiproject/sakai`), la plataforma que toda comparativa da como «*Apache 2.0*», lleva
+**`Educational Community License, Version 2.0`**, que por su propia primera línea *«consists of the Apache
+2.0 license, modified to change the scope of the patent grant in section 3»*.
+🟢 **`clasificar.py` devolvió `DESCONOCIDA`, que es lo CORRECTO**, y un clasificador de `Apache-2.0` sobre
+texto completo lo habría absorbido, **perdiendo el §3 estrechado sin dejar rastro**. Detalle y cita del §3
+en `verticals/solutions.md` (`101-L5`). ⇒ **Dos instancias independientes en un solo pase convierten
+`101-L1` de anécdota en REGLA: las licencias se citan unas a otras.** **Mina `#540`.**
+
+### 🔵 Censo de agentes: `0` filas nuevas, `18.ª` medición consecutiva
+
+`9` candidatos devueltos por las `4` consultas globales corridas TAL CUAL, **`9` ya presentes, `0` nuevos,
+`9/9` vivos** por `ls-remote`; control negativo `gmilano/repo-inventado-control-101` **MUERTO**.
+Tabla completa en `agents/top.md` (`p1139`). **`101-P6` ACIERTO.**
+📌 **Mina `#543`: el `1791` de `DeepTutor` son APARICIONES en esta KB, no estrellas ni repositorios.**
+📌 **Mina `#521` viva por tercer pase: el canal de resumen volvió a describir el *plugin* de IA para Moodle
+SIN *slug* verificable.**
+
+### 🔴 Lo que este pase NO hizo, y se dice en vez de callarlo
+
+**No** se pagó la nominación `1` (`G1138-2`, `MPL-2.0`/`EPL-2.0`): el sobre lo declaró de antemano en su
+§3 y el presupuesto se gastó en la nominación `4`, **que nadie había mirado nunca en `101` pases**.
+`G1138-2` queda ABIERTO con su nombre. **No** se reabrió el eje TAREA ni el eje `topic:`+*push*.
+
 ## `2026-12-22` (p1138) — **🥇🥇🥇 LA «CONSTANTE DE PALABRAS» NO MIDE EL TEXTO: MIDE DE QUÉ TRANSCRIPCIÓN VIENE EL FICHERO, Y EN `2` DE `4` FAMILIAS EL CANÓNICO QUE ESTA CASA ELIGIÓ ES EL RENDIDO MINORITARIO**
 
 🔵 Sobre sellado antes de la primera búsqueda web y de la primera llamada a la API:

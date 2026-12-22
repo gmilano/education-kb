@@ -1,0 +1,37 @@
+[
+ {
+  "slug": "sakaiproject/sakai",
+  "claim": "?",
+  "src": "p1139-plataforma"
+ },
+ {
+  "slug": "openedx/edx-platform",
+  "claim": "?",
+  "src": "p1139-plataforma"
+ },
+ {
+  "slug": "moodle/moodle",
+  "claim": "?",
+  "src": "p1139-plataforma"
+ },
+ {
+  "slug": "ILIAS-eLearning/ILIAS",
+  "claim": "?",
+  "src": "p1139-plataforma"
+ },
+ {
+  "slug": "OpenEduCat/openeducat_erp",
+  "claim": "?",
+  "src": "p1139-plataforma"
+ },
+ {
+  "slug": "frappe/lms",
+  "claim": "?",
+  "src": "p1139-plataforma"
+ },
+ {
+  "slug": "oppia/oppia",
+  "claim": "?",
+  "src": "p1139-plataforma"
+ }
+]

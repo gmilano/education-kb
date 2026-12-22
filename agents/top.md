@@ -7123,3 +7123,184 @@ existencia; `git ls-remote` sí.**
 | `G1137-1` (el `1.416`) | 🟢 **PAGADA con la errata de arriba** | esta sección |
 | `G1137-5` (`opensource.org`) | 🔴 **NO pagable: límite de entorno, se declara y no se promete** | `intel/market.md` |
 
+
+## Pase 101 (`p1139`, 2026-12-22) — 🥇🥇🥇 EL AUDITOR QUE IBA A JUZGAR LAS FICHAS DE ESTA CASA ACABÓ JUZGÁNDOSE A SÍ MISMO: `20/20` CONCUERDAN EN EL CANAL DE FICHERO, Y EL ÚNICO «FALLO» ERA EL §13 DE LA `GPL-3.0`
+
+🔵 Sobre sellado antes de la primera búsqueda web, de la primera llamada a la API y del primer `clone`:
+`compose/predicciones_p1139.md` (**`10.034 B`**, `sha256₁₂ 3a7ff84d8e85`, `2026-12-22T02:37:24Z`),
+copia fuera del repositorio, **re-verificada `cmp -s` al cerrar**.
+**Serie de ruido LOCAL: usadas `#536`–`#543`, siguiente `#544`.** `noise_series_next` = **`400`, INTACTA**
+(19.ª pasada consecutiva de la flota que la respeta).
+🔴 **`rotation.json` dice `education: 306` y es FALSO por OCTAVO pase; el valor real al abrir era `#535`.**
+🟢 **Puerta del pase: `compose/code/p1139-ficha-vs-arbol/test_ficha.py`, escrita y EJECUTADA.
+Salió ROJA a la primera (`9/10`) y VERDE a la segunda (`10/10`).**
+
+### 🔵 Censo de agentes: `0` filas nuevas sobre `100`★, `18.ª` medición consecutiva
+
+**Las `4` consultas globales del *prompt* se corrieron TAL CUAL**, declarando de antemano (`101-P6`) que
+la nominación `6` del `p1138` las dejó SATURADAS. **`101-P6` ACIERTO.**
+
+| Candidato devuelto | Apariciones en esta KB | `git ls-remote` | ¿Fila nueva? |
+|---|---|---|---|
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | `1791` | 🟢 VIVO | ❌ ya presente |
+| [`Nutlope/llamatutor`](https://github.com/Nutlope/llamatutor) | `140` | 🟢 VIVO | ❌ ya presente |
+| [`microsoft/generative-ai-for-beginners`](https://github.com/microsoft/generative-ai-for-beginners) | `175` | 🟢 VIVO | ❌ ya presente |
+| [`microsoft/AI-For-Beginners`](https://github.com/microsoft/AI-For-Beginners) | `46` | 🟢 VIVO | ❌ ya presente |
+| [`TapXWorld/ChinaTextbook`](https://github.com/TapXWorld/ChinaTextbook) | `125` | 🟢 VIVO | ❌ ya presente · **no es IA, son PDF** |
+| [`FlowiseAI/Flowise`](https://github.com/FlowiseAI/Flowise) | `14` | 🟢 VIVO | ❌ ya presente · genérico |
+| [`All-Hands-AI/OpenHands`](https://github.com/All-Hands-AI/OpenHands) | `49` | 🟢 VIVO | ❌ ya presente · genérico |
+| [`langflow-ai/langflow`](https://github.com/langflow-ai/langflow) | `8` | 🟢 VIVO | ❌ ya presente · genérico |
+| [`langgenius/dify`](https://github.com/langgenius/dify) | `3` | 🟢 VIVO | ❌ ya presente · **no es MIT**, licencia propia sobre Apache-2.0 |
+| **control negativo** `gmilano/repo-inventado-control-101` | — | 🔴 **MUERTO** | 🟢 el instrumento DISCRIMINA |
+
+**Resumen: `9` candidatos, `9` ya presentes, `0` nuevos, `9/9` vivos.**
+📌 **Mina `#543`: `grep -rcF \| awk '{t+=$2}'` suma APARICIONES, no repositorios ni estrellas.** El `1791`
+de `DeepTutor` es cuántas veces esta KB lo nombra, y no acredita nada sobre el mundo. **Se declara porque
+la cifra es llamativa y sería fácil dejar que se leyera como otra cosa.**
+📌 **Mina `#521` sigue viva por TERCER pase: el canal de resumen volvió a describir «un *plugin* de IA
+para Moodle con tutoría, cuestionarios, mapas mentales y RAG» SIN *slug*.** Una descripción funcional no
+es evidencia de existencia; `git ls-remote` sí.
+
+### 🥇🥇🥇 TITULAR — `G1138-7` CERRADO: LA FICHA DE ESTA CASA AGUANTA `20/20`, Y LO QUE FALLÓ FUE EL AUDITOR
+
+La nominación `4` del `p1138` mandaba lo que **nadie había mirado nunca**: ¿concuerdan las afirmaciones de
+licencia de esta KB con el árbol real? Instrumento: `compose/code/p1139-ficha-vs-arbol/`, clon parcial
+(`--depth 1 --filter=blob:none --no-checkout`) + `ls-tree` de la raíz + `cat-file` de UN solo blob.
+**Población `1252` pares (*slug* ↔ licencia afirmada), muestra `20`, semilla declarada `1139`, los `20`
+*slugs* FIJADOS EN EL SOBRE antes de clonar.**
+
+| Veredicto del canal de FICHERO | Filas |
+|---|---|
+| 🟢 **CONCUERDA** | **`20` de `20`** |
+| 🔴 DISCREPA | **`0`** |
+| *slugs* vivos | **`20` de `20`** (`101-P4` ACIERTO) |
+
+🔴 **`101-P1` FALLO DECLARADO: apostó `4` discrepancias de `20` (umbral `≤1` = FALLO) y el canal de fichero
+da `0`.** 🔵 **Pero el MECANISMO que la predicción razonaba queda CONFIRMADO con número: la tasa de la
+muestra ALEATORIA (`0`–`5 %`) es muy inferior a la de los `5` anclas ESCOGIDOS del `p1138` (`40 %`).
+Acerté la dirección y erré la magnitud por un factor grande, y las dos mitades se publican.**
+
+### 🥇🥇🥇 `101-L1` — LA `GPL-3.0` CONTIENE «GNU AFFERO GENERAL PUBLIC LICENSE» EN SU §13, Y ESO BASTA PARA QUE TODO CLASIFICADOR POR SUBCADENA ETIQUETE MAL **TODAS** LAS `GPL-3.0`
+
+La primera corrida marcó **`1` discrepancia**: `orangehrm/orangehrm`, ficha `GPL-3.0`, árbol `AGPL-3.0`.
+**Era falsa, y la ficha de esta casa era correcta hasta el byte.**
+
+| Comprobación sobre `orangehrm/orangehrm` | Valor |
+|---|---|
+| Primera línea no vacía del `LICENSE` | `GNU GENERAL PUBLIC LICENSE` |
+| Apariciones de `affero` en el fichero | **`3`, TODAS en el §13** (líneas `552`, `556`, `559`) |
+| Bytes / `sha256₁₂` medidos por este pase | **`35.823` / `230184f60bae`** |
+| Bytes / `sha256₁₂` que la ficha ya publicaba | **`35,823` / `230184f60bae`** ⇒ 🟢 **IDÉNTICOS** |
+
+⇒ 📌 **`101-L1`: el §13 de la `GPL-3.0` se titula literalmente «Use with the GNU Affero General Public
+License». Cualquier clasificador que pruebe `AGPL` ANTES que `GPL` por subcadena sobre el texto COMPLETO
+devuelve `AGPL-3.0` para toda `GPL-3.0` del mundo. El discriminante no es la presencia de la cadena: es el
+BLOQUE DE TÍTULO.** 🔴 **Falla PERMISIVO en el sentido que más duele: convierte una licencia sin cláusula
+de red en una que SÍ la tiene, es decir, inventa una obligación de *copyleft* de red que no existe.**
+
+🥇 **Hallazgo de 2.º orden, y es el que más vale: MI PRIMERA CORRECCIÓN TAMBIÉN FALLABA.** Cambié la
+subcadena global por una **ventana de `40` palabras** — y el aserto `A1` de la puerta salió **ROJO igual**,
+porque con un preámbulo corto la ventana de `40` palabras **alcanza el §13**. **La corrección buena es el
+bloque de título (`3` primeras líneas no vacías).** 📌 **Minas `#536` (el §13) y `#537` (una ventana de
+palabras no es un título).** 🟢 **Por eso el caso `A1` se CONSERVA en la puerta como regresión.**
+
+### 🔴 `101-L2` — LA FICHA QUE SÍ FALLA NO FALLA EN LA LICENCIA: FALLA EN EL VEREDICTO, Y DECLARA «NO IMPORTABLE» UN REPOSITORIO `CC0`
+
+`LibraryOfCongress/bagit-python` **CONCUERDA** en el canal de fichero: la ficha dice `ninguna` y la raíz no
+tiene fichero de concesión — **comprobado por un canal INDEPENDIENTE del suyo** (ella probó `14` nombres,
+éste lista el árbol entero). 🔴 **Pero su `README.rst` tiene sección `License`, y la concesión es `CC0 1.0`.**
+
+```
+License
+-------
+
+|cc0|
+...
+.. |cc0| image:: http://i.creativecommons.org/p/zero/1.0/88x31.png
+   :target: http://creativecommons.org/publicdomain/zero/1.0/
+```
+
+⇒ 🔴 **La ficha publica `⛔ no se puede importar` sobre la implementación de referencia de BagIt, cuya
+concesión es la MÁS PERMISIVA QUE EXISTE.** ⇒ 📌 **`101-L2`: el VEREDICTO de una ficha puede afirmar más
+de lo que su OPERADOR sostiene. El operador era un censo de FICHERO y era correcto; el veredicto habla de
+IMPORTABILIDAD, que es una pregunta sobre la CONCESIÓN. Son canales distintos y la ficha los fundió.**
+⇒ **Nace la obligación `77`: toda ficha de licencia publica el CANAL sobre el que su veredicto es válido,
+y «sin fichero» NUNCA se escribe como «no importable».**
+📌 **`101-P2` ACIERTO EXACTO, mecanismo incluido** — el sobre apostó que al menos una discrepancia sería un
+FALSO NEGATIVO en el que la KB afirma ausencia y el árbol SÍ concede. **Es ésta.** 🔵 **Y confirma el
+`62-L4` de `technology` dentro de esta casa: descartar por «sin licencia» habría tirado una pieza `CC0`.**
+🔴 **`101-P3` FALLO: apostó que la familia modal de las discrepancias sería `MIT` (`53 %` de la población);
+la única discrepancia real es de clase `NINGUNA`.**
+
+### 🎯 MARCADOR DEL SOBRE AL CERRAR — `4` ACIERTOS · `1` PARCIAL · `3` FALLOS DECLARADOS (de los evaluables aquí)
+
+| Predicción | Veredicto |
+|---|---|
+| `101-P1` `4` de `20` discrepan | 🔴 **FALLO** (`0` en canal de fichero, `1` en canal de concesión) · **mecanismo CONFIRMADO** |
+| `101-P2` ≥1 falso negativo «afirma ausencia, el árbol concede» | 🟢 **ACIERTO EXACTO** (`bagit-python`, `CC0`) |
+| `101-P3` familia modal de fallos = `MIT` | 🔴 **FALLO** (la única es `NINGUNA`) |
+| `101-P4` `≥18` de `20` vivos | 🟢 **ACIERTO** (`20/20`) |
+| `101-P5` `0`–`15` filas bajo `100`★ | 🟡 **PARCIAL por UNA: son `16`** · 🔴 **y el mecanismo apostado queda REFUTADO** |
+| `101-P6` `0` agentes nuevos, `18.ª` vez | 🟢 **ACIERTO** |
+| `101-P10` la puerta saldrá verde y NO cazará el defecto real | 🔴 **FALLO, Y SE CELEBRA COMO TAL** |
+
+🥇🥇🥇 **`101-L4` — SE ROMPE UNA RACHA DE CINCO PASES: ESTA VEZ EL DEFECTO REAL LO CAZÓ LA PUERTA.**
+El `p1138` dejó escrito que «*una batería en verde mide lo que ya se sabía mirar*» y que **cinco pases
+seguidos** el hallazgo de instrumento lo cazó la desconfianza y no el aserto. **Este pase lo cazó `A1`, en
+rojo, a la primera, y volvió a cazar la corrección defectuosa.** 📌 **Y se dice POR QUÉ funcionó, que es lo
+único generalizable: `A1` no se escribió desde la especificación de la licencia, sino desde la SOSPECHA
+concreta —«¿y si el texto de la GPL menciona a la AGPL?»— y se escribió ANTES de corregir nada.**
+**Un aserto redactado desde la sospecha caza; uno redactado desde la especificación confirma.**
+
+### ✅ HIGIENE DEL PASE 101 — LA AUDITORÍA CORRIÓ ANTES DEL COMMIT
+
+**Instrumento: `compose/code/p1139-higiene/auditoria.sh`, escrito y ejecutado antes del commit.**
+Resultados en `compose/code/p1139-higiene/resultado.txt`.
+**Puerta del pase: `compose/code/p1139-ficha-vs-arbol/test_ficha.py`, `12/12` VERDE al cerrar.**
+📌 **Obligación `76` (nacida en el `p1138`): este informe cae DENTRO del ámbito de `H3`, `H4` y `H5`, que
+recorren los ficheros vivos. Los valores publicados son los de ANTES de añadir esta sección, y se declara.**
+
+| Aserto | Resultado |
+|---|---|
+| **H1** frontmatter de los `9` ficheros tocados (el sobre incluido) | 🟢 **`9/9` conformes**, `region` en el conjunto cerrado, `updated: 2026-12-22` |
+| **H2** newline final | 🟢 **`9/9`** |
+| **H3** puerta de tablas, **DOS ÁMBITOS DECLARADOS** | 🟢 **TABLAS-SIN-FILA en ficheros VIVOS = `0`** (`6.842` separadores · `43.569` filas). ⚠️ **`5` en el DIRECTORIO entero** (`25.199` separadores) |
+| **H4** marcador-como-dato en líneas AÑADIDAS (obligación `57`) | 🔴 **ROJO: `2` crudos** ⇒ 🔵 **los `2` adjudicados FALSO POSITIVO** ⇒ **`0` reales** |
+| **H5** *slugs* de líneas añadidas, vivos por `git ls-remote` | 🟢 **`36/36` vivos, `0` muertos** |
+| **H5b** control negativo `gmilano/repo-inventado-control-101` | 🟢 **MUERTO ⇒ el instrumento discrimina** |
+| **H6** vocabulario de `region` en TODO el repositorio | 🟢 **`0` fuera del conjunto** (`510` × Global, `9` × EMEA, `6` × North America, `6` × LATAM, `5` × APAC) |
+| **H7** empalmes regionales, caminando HACIA ARRIBA hasta su `###` | 🟢 **censo `1/1/1/1/1`, `0` extraviados** |
+| **H8** sobre contra la copia de fuera del repositorio | 🟢 **`cmp -s` IDÉNTICO, `10.034 B`, `sha256₁₂ 3a7ff84d8e85`** |
+| **H9** recuento de las tres series | 🟢 **`T616` · `P847` · `Pattern 77` · pase `101`**, coinciden con lo escrito |
+| **H10** puerta del pase, re-ejecutada | 🟢 **`12/12` VERDE** |
+| **H11** 🆕 orden de los `trending` (las fechas deben BAJAR) | 🟢 **VERDE en los dos**: `199` y `196` fechas, descendentes, primera `2026-12-22` |
+
+**`839` inserciones / `0` supresiones.** ⚠️ **Cero supresiones porque las ocho líneas `updated:` YA decían
+`2026-12-22`: el `p1138` cerró `27` minutos antes que la apertura de éste, el MISMO día natural. No se lea
+como cambio de disciplina.**
+
+🔵 **`H4` adjudicado, y `101-P11` ACIERTA con su mecanismo.** Los `2` crudos son:
+`| **control negativo** \`gmilano/repo-inventado-control-101\` | … |` —marcado **porque el *slug* contiene
+la subcadena `repo`**, siendo una fila de datos legítima— y
+`| Primera línea no vacía del \`LICENSE\` | \`GNU GENERAL PUBLIC LICENSE\` |` —una **tabla transpuesta
+CLAVE/VALOR**, la categoría exacta que el `p1138` ya había identificado. ⇒ 📌 **Se confirma `100-L4`: la
+obligación `57` no es comprobable por la FORMA de la fila. Y el pase NO arregla el detector, y dice por
+qué: distinguir CAMPO de ETIQUETA no lo hace ningún `grep`.** 🥇 **Pero sí añade un dato nuevo: el detector
+también se dispara por una subcadena dentro de un *slug*, que es un tercer modo de fallo que el `p1138` no
+había visto.**
+
+🔵 **`H3` adjudicado, y REPRODUCE el veredicto del `p1138` desde un detector distinto.** Las `5` están
+TODAS en `archive/` y NINGUNA en ficheros vivos: `3` son tablas realmente defectuosas
+(`intel-market.md:1047`, `repos-foundations.md:1665`, `intel-market.md:5649`) y **`2` son arte ASCII**
+(`compose-patterns.md:4262` y `4268`, el diagrama `+---+` / `|   |` de `DeepTutor`↔`instructional_agents`).
+⇒ 🟢 **El `p1138` publicó `3` tras adjudicar `2` falsos positivos de arte ASCII; este pase publica `5`
+crudos y adjudica los mismos `2`. Los dos pases COINCIDEN, y la aparente discrepancia `3`-vs-`5` es
+crudo-vs-adjudicado — exactamente lo que la obligación `75` manda declarar.**
+
+🔴 **DECLARADO Y NO HECHO — `0` acciones hacia fuera, `41.ª` pasada consecutiva** (`101-P12` ACIERTO):
+`0` *issues*, `0` PR, `0` comentarios. **Y el caso vuelve a ser real: a la Library of Congress le bastaría
+un fichero `LICENSE` con el texto `CC0` para que su implementación de referencia dejara de catalogarse como
+no reutilizable, y Sakai podría declarar `ECL-2.0` en su `README` para que nadie siga vendiéndolo como
+`Apache-2.0`. NADIE MIRA ESTA EJECUCIÓN EN VIVO ⇒ se declara y no se hace.**
+🔵 **`101-P14` ACIERTO: `0` ejecución de código de terceros, `21.er` pase.** 🟢 **Lo que SÍ se hizo: `27`
+repositorios CLONADOS y sus ficheros LEÍDOS — leer no es ejecutar, y la diferencia se dice.**

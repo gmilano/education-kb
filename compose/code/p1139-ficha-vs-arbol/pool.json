@@ -1,0 +1,6262 @@
+{
+ "HKUDS/DeepTutor": {
+  "slug": "HKUDS/DeepTutor",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:353"
+ },
+ "THU-MAIC/OpenMAIC": {
+  "slug": "THU-MAIC/OpenMAIC",
+  "claim": "MIT",
+  "src": "agents/top.md:354"
+ },
+ "amosblomqvist/learnharness": {
+  "slug": "amosblomqvist/learnharness",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:355"
+ },
+ "sitor-ai/frametell": {
+  "slug": "sitor-ai/frametell",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:356"
+ },
+ "ai-shifu/ai-shifu": {
+  "slug": "ai-shifu/ai-shifu",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:357"
+ },
+ "Faixiang/Moodle-MCP": {
+  "slug": "Faixiang/Moodle-MCP",
+  "claim": "MIT",
+  "src": "agents/top.md:358"
+ },
+ "aieducations/edumcp": {
+  "slug": "aieducations/edumcp",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:359"
+ },
+ "GeminiLight/gen-mentor": {
+  "slug": "GeminiLight/gen-mentor",
+  "claim": "CC0-1.0",
+  "src": "agents/top.md:360"
+ },
+ "Selleo/mentingo": {
+  "slug": "Selleo/mentingo",
+  "claim": "MIT",
+  "src": "agents/top.md:361"
+ },
+ "vishalsachdev/canvas-mcp": {
+  "slug": "vishalsachdev/canvas-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:362"
+ },
+ "Li-Evan/BloomTutor": {
+  "slug": "Li-Evan/BloomTutor",
+  "claim": "MIT",
+  "src": "agents/top.md:363"
+ },
+ "CAHLR/OATutor": {
+  "slug": "CAHLR/OATutor",
+  "claim": "MIT",
+  "src": "agents/top.md:364"
+ },
+ "molly554/whiteboard-ai-tutor": {
+  "slug": "molly554/whiteboard-ai-tutor",
+  "claim": "MIT",
+  "src": "agents/top.md:365"
+ },
+ "OpenPronounce/OpenPronounce": {
+  "slug": "OpenPronounce/OpenPronounce",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:366"
+ },
+ "zijinz456/OpenTutor": {
+  "slug": "zijinz456/OpenTutor",
+  "claim": "MIT",
+  "src": "agents/top.md:367"
+ },
+ "boyuchengz/canvas-mcp": {
+  "slug": "boyuchengz/canvas-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:368"
+ },
+ "Open-TutorAi/open-tutor-ai-CE": {
+  "slug": "Open-TutorAi/open-tutor-ai-CE",
+  "claim": "BSD-3-Clause",
+  "src": "agents/top.md:369"
+ },
+ "brian901106/japanese-tutor-mugi": {
+  "slug": "brian901106/japanese-tutor-mugi",
+  "claim": "MIT",
+  "src": "agents/top.md:370"
+ },
+ "itsme-ganzu/belajar-ngoding-byGanzu": {
+  "slug": "itsme-ganzu/belajar-ngoding-byGanzu",
+  "claim": "MIT",
+  "src": "agents/top.md:371"
+ },
+ "ArnaudGuiovanna/tutor-mcp": {
+  "slug": "ArnaudGuiovanna/tutor-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:372"
+ },
+ "Zenglian990/AI_Tutor_Release": {
+  "slug": "Zenglian990/AI_Tutor_Release",
+  "claim": "MIT",
+  "src": "agents/top.md:373"
+ },
+ "liangxiao777/TeachMeCoding": {
+  "slug": "liangxiao777/TeachMeCoding",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:374"
+ },
+ "luumlabs/aula": {
+  "slug": "luumlabs/aula",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:375"
+ },
+ "SirhanMacx/Claw-ED": {
+  "slug": "SirhanMacx/Claw-ED",
+  "claim": "MIT",
+  "src": "agents/top.md:376"
+ },
+ "G36maid/moodle-mcp": {
+  "slug": "G36maid/moodle-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:377"
+ },
+ "CaioCastro1/usp-mcp": {
+  "slug": "CaioCastro1/usp-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:378"
+ },
+ "acheamponge/wassce-benchmark": {
+  "slug": "acheamponge/wassce-benchmark",
+  "claim": "MIT",
+  "src": "agents/top.md:379"
+ },
+ "wenflow-org/wenflow": {
+  "slug": "wenflow-org/wenflow",
+  "claim": "MIT",
+  "src": "agents/top.md:380"
+ },
+ "moodlehq/wiki-rag": {
+  "slug": "moodlehq/wiki-rag",
+  "claim": "BSD-3-Clause",
+  "src": "agents/top.md:381"
+ },
+ "ECNU/EduWork": {
+  "slug": "ECNU/EduWork",
+  "claim": "MIT",
+  "src": "agents/top.md:382"
+ },
+ "smashburger-dev/socratic-workshop": {
+  "slug": "smashburger-dev/socratic-workshop",
+  "claim": "MIT",
+  "src": "agents/top.md:383"
+ },
+ "ls1intum/edutelligence": {
+  "slug": "ls1intum/edutelligence",
+  "claim": "MIT",
+  "src": "agents/top.md:384"
+ },
+ "AI-for-Education/pedagogy-benchmark": {
+  "slug": "AI-for-Education/pedagogy-benchmark",
+  "claim": "MIT",
+  "src": "agents/top.md:385"
+ },
+ "ls1intum/Pyris": {
+  "slug": "ls1intum/Pyris",
+  "claim": "MIT",
+  "src": "agents/top.md:386"
+ },
+ "warleysr/ankipa": {
+  "slug": "warleysr/ankipa",
+  "claim": "MIT",
+  "src": "agents/top.md:387"
+ },
+ "virtualryder/edu-ai-agents": {
+  "slug": "virtualryder/edu-ai-agents",
+  "claim": "MIT",
+  "src": "agents/top.md:388"
+ },
+ "vulinh1704/ai-tutor-agent": {
+  "slug": "vulinh1704/ai-tutor-agent",
+  "claim": "MIT",
+  "src": "agents/top.md:389"
+ },
+ "HowieWang1121/Socratic-Education-System": {
+  "slug": "HowieWang1121/Socratic-Education-System",
+  "claim": "MIT",
+  "src": "agents/top.md:390"
+ },
+ "flysheep-ai/education-skills": {
+  "slug": "flysheep-ai/education-skills",
+  "claim": "MIT",
+  "src": "agents/top.md:391"
+ },
+ "zhangl1001/civil-ai": {
+  "slug": "zhangl1001/civil-ai",
+  "claim": "MIT",
+  "src": "agents/top.md:392"
+ },
+ "virgiliojr94/book-to-skill": {
+  "slug": "virgiliojr94/book-to-skill",
+  "claim": "MIT",
+  "src": "agents/top.md:393"
+ },
+ "DozenTwelve/Papermorph": {
+  "slug": "DozenTwelve/Papermorph",
+  "claim": "MIT",
+  "src": "agents/top.md:394"
+ },
+ "Miaotofu01/Study-Mate": {
+  "slug": "Miaotofu01/Study-Mate",
+  "claim": "MIT",
+  "src": "agents/top.md:395"
+ },
+ "dmoshehun-prog/learn-from-materials": {
+  "slug": "dmoshehun-prog/learn-from-materials",
+  "claim": "MIT",
+  "src": "agents/top.md:396"
+ },
+ "beltromatti/get-it": {
+  "slug": "beltromatti/get-it",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:397"
+ },
+ "assafkip/claudemy": {
+  "slug": "assafkip/claudemy",
+  "claim": "MIT",
+  "src": "agents/top.md:398"
+ },
+ "ZeKaiNie/universal-examprep-skill": {
+  "slug": "ZeKaiNie/universal-examprep-skill",
+  "claim": "MIT",
+  "src": "agents/top.md:399"
+ },
+ "helixnow/deep-student": {
+  "slug": "helixnow/deep-student",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:400"
+ },
+ "artcc/freelingo": {
+  "slug": "artcc/freelingo",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:401"
+ },
+ "SenmuuuuW/universal-diagnostic-tutor-skill": {
+  "slug": "SenmuuuuW/universal-diagnostic-tutor-skill",
+  "claim": "MIT",
+  "src": "agents/top.md:402"
+ },
+ "KeWang0622/kaogong-skill": {
+  "slug": "KeWang0622/kaogong-skill",
+  "claim": "MIT",
+  "src": "agents/top.md:403"
+ },
+ "nichochar/ari": {
+  "slug": "nichochar/ari",
+  "claim": "MIT",
+  "src": "agents/top.md:404"
+ },
+ "SimonsTang/feifei-companion": {
+  "slug": "SimonsTang/feifei-companion",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:405"
+ },
+ "ahmedEid1/lumen": {
+  "slug": "ahmedEid1/lumen",
+  "claim": "MIT",
+  "src": "agents/top.md:406"
+ },
+ "OPTIMETA/PAIDEIA": {
+  "slug": "OPTIMETA/PAIDEIA",
+  "claim": "MIT",
+  "src": "agents/top.md:407"
+ },
+ "oaknational/oak-ai-lesson-assistant": {
+  "slug": "oaknational/oak-ai-lesson-assistant",
+  "claim": "MIT",
+  "src": "agents/top.md:408"
+ },
+ "towardsai/ai-tutor-app": {
+  "slug": "towardsai/ai-tutor-app",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:409"
+ },
+ "Orenda-Project/rumi-platform": {
+  "slug": "Orenda-Project/rumi-platform",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:410"
+ },
+ "mitodl/open-learning-ai-tutor": {
+  "slug": "mitodl/open-learning-ai-tutor",
+  "claim": "MIT",
+  "src": "agents/top.md:411"
+ },
+ "DaRL-GenAI/instructional_agents": {
+  "slug": "DaRL-GenAI/instructional_agents",
+  "claim": "MIT",
+  "src": "agents/top.md:412"
+ },
+ "anthropics/k12-teacher-skills": {
+  "slug": "anthropics/k12-teacher-skills",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:413"
+ },
+ "ankimcp/anki-mcp-server": {
+  "slug": "ankimcp/anki-mcp-server",
+  "claim": "MIT",
+  "src": "agents/top.md:414"
+ },
+ "satvik314/educhain": {
+  "slug": "satvik314/educhain",
+  "claim": "MIT",
+  "src": "agents/top.md:415"
+ },
+ "dfdb76/bncc-mcp": {
+  "slug": "dfdb76/bncc-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:416"
+ },
+ "bruchris/canvas-lms-mcp": {
+  "slug": "bruchris/canvas-lms-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:417"
+ },
+ "matheussilvano/mooose": {
+  "slug": "matheussilvano/mooose",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:418"
+ },
+ "CREARED-EDU-CO/GenPrompt-Pre-ICFES-11": {
+  "slug": "CREARED-EDU-CO/GenPrompt-Pre-ICFES-11",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:419"
+ },
+ "tokenaillc/Horus-Taleeq-0.2B-Base": {
+  "slug": "tokenaillc/Horus-Taleeq-0.2B-Base",
+  "claim": "MIT",
+  "src": "agents/top.md:420"
+ },
+ "SalehGNUTUX/GT-MISHKATKIDS": {
+  "slug": "SalehGNUTUX/GT-MISHKATKIDS",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:421"
+ },
+ "migueldsants/AI-Skill-Corretor-Redacao-ENEM": {
+  "slug": "migueldsants/AI-Skill-Corretor-Redacao-ENEM",
+  "claim": "MIT",
+  "src": "agents/top.md:422"
+ },
+ "suellenferraz/Projeto-GabirIA": {
+  "slug": "suellenferraz/Projeto-GabirIA",
+  "claim": "MIT",
+  "src": "agents/top.md:423"
+ },
+ "yinuoguan/nengdou-ai-review-helper-web": {
+  "slug": "yinuoguan/nengdou-ai-review-helper-web",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:424"
+ },
+ "QwenStorm/xl-frontend": {
+  "slug": "QwenStorm/xl-frontend",
+  "claim": "MIT",
+  "src": "agents/top.md:425"
+ },
+ "weishao2/tizhuang-agent-skills": {
+  "slug": "weishao2/tizhuang-agent-skills",
+  "claim": "MIT",
+  "src": "agents/top.md:426"
+ },
+ "ai-lingnan/econai-agent-platform": {
+  "slug": "ai-lingnan/econai-agent-platform",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:427"
+ },
+ "shellery1988/k12-smart-teacher": {
+  "slug": "shellery1988/k12-smart-teacher",
+  "claim": "MIT",
+  "src": "agents/top.md:428"
+ },
+ "wenliu3/ai-smart-homework-review": {
+  "slug": "wenliu3/ai-smart-homework-review",
+  "claim": "MIT",
+  "src": "agents/top.md:429"
+ },
+ "cculb/schoolconnect": {
+  "slug": "cculb/schoolconnect",
+  "claim": "MIT",
+  "src": "agents/top.md:430"
+ },
+ "andrsnrua/universidad-pacifico-mcp": {
+  "slug": "andrsnrua/universidad-pacifico-mcp",
+  "claim": "ISC",
+  "src": "agents/top.md:431"
+ },
+ "andbriha/ExamGuardian": {
+  "slug": "andbriha/ExamGuardian",
+  "claim": "MIT",
+  "src": "agents/top.md:432"
+ },
+ "geekjourneyx/interactive-learning": {
+  "slug": "geekjourneyx/interactive-learning",
+  "claim": "MIT",
+  "src": "agents/top.md:433"
+ },
+ "BaijayantaRoy/bandup": {
+  "slug": "BaijayantaRoy/bandup",
+  "claim": "MIT",
+  "src": "agents/top.md:434"
+ },
+ "Mocas-12/jlpt-n1-Yomitaku": {
+  "slug": "Mocas-12/jlpt-n1-Yomitaku",
+  "claim": "MIT",
+  "src": "agents/top.md:435"
+ },
+ "metrovoc/immersive-memorize": {
+  "slug": "metrovoc/immersive-memorize",
+  "claim": "MIT",
+  "src": "agents/top.md:436"
+ },
+ "AriusKing/edubot-backend": {
+  "slug": "AriusKing/edubot-backend",
+  "claim": "MIT",
+  "src": "agents/top.md:437"
+ },
+ "peleg-jpg/israeli-bagrut-psychometric": {
+  "slug": "peleg-jpg/israeli-bagrut-psychometric",
+  "claim": "MIT",
+  "src": "agents/top.md:438"
+ },
+ "ArushJain-697/namma-ai": {
+  "slug": "ArushJain-697/namma-ai",
+  "claim": "MIT",
+  "src": "agents/top.md:440"
+ },
+ "siyegs/rung": {
+  "slug": "siyegs/rung",
+  "claim": "MIT",
+  "src": "agents/top.md:441"
+ },
+ "xingjunm/autoppt": {
+  "slug": "xingjunm/autoppt",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:442"
+ },
+ "proyecto26/notebooklm-ai-plugin": {
+  "slug": "proyecto26/notebooklm-ai-plugin",
+  "claim": "MIT",
+  "src": "agents/top.md:443"
+ },
+ "firekern/zusia": {
+  "slug": "firekern/zusia",
+  "claim": "MIT",
+  "src": "agents/top.md:444"
+ },
+ "logitsolutionsai/teachback": {
+  "slug": "logitsolutionsai/teachback",
+  "claim": "MIT",
+  "src": "agents/top.md:445"
+ },
+ "d-wwei/learn-anything": {
+  "slug": "d-wwei/learn-anything",
+  "claim": "MIT",
+  "src": "agents/top.md:446"
+ },
+ "VuongPhan-09/vuongedu": {
+  "slug": "VuongPhan-09/vuongedu",
+  "claim": "MIT",
+  "src": "agents/top.md:447"
+ },
+ "wysking/postgrad-study-engine": {
+  "slug": "wysking/postgrad-study-engine",
+  "claim": "MIT",
+  "src": "agents/top.md:448"
+ },
+ "robzilla1738/Memorwise": {
+  "slug": "robzilla1738/Memorwise",
+  "claim": "MIT",
+  "src": "agents/top.md:449"
+ },
+ "MuhammadLutfiMuzakiiVY/Litera-AI-Android": {
+  "slug": "MuhammadLutfiMuzakiiVY/Litera-AI-Android",
+  "claim": "MIT",
+  "src": "agents/top.md:450"
+ },
+ "ChangjinHe2000/one-tutor": {
+  "slug": "ChangjinHe2000/one-tutor",
+  "claim": "MIT",
+  "src": "agents/top.md:451"
+ },
+ "ubermenchh/anki-cli": {
+  "slug": "ubermenchh/anki-cli",
+  "claim": "MIT",
+  "src": "agents/top.md:452"
+ },
+ "edunelsonit/Jambora": {
+  "slug": "edunelsonit/Jambora",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:511"
+ },
+ "ALIYUAAM10/NAIJASCHOLAR": {
+  "slug": "ALIYUAAM10/NAIJASCHOLAR",
+  "claim": "MIT",
+  "src": "agents/top.md:512"
+ },
+ "001kenji/KCSE-predictor": {
+  "slug": "001kenji/KCSE-predictor",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:513"
+ },
+ "theteacherbot/ICFES-Exam-Engine": {
+  "slug": "theteacherbot/ICFES-Exam-Engine",
+  "claim": "MIT",
+  "src": "agents/top.md:514"
+ },
+ "matmiidu/paes-ensayos": {
+  "slug": "matmiidu/paes-ensayos",
+  "claim": "MIT",
+  "src": "agents/top.md:515"
+ },
+ "Reethureddy8/Study-assistant": {
+  "slug": "Reethureddy8/Study-assistant",
+  "claim": "MIT",
+  "src": "agents/top.md:516"
+ },
+ "praj2408/RAG-Enhanced-NCERT-Tutor": {
+  "slug": "praj2408/RAG-Enhanced-NCERT-Tutor",
+  "claim": "MIT",
+  "src": "agents/top.md:517"
+ },
+ "MichealQuelazar/Ncert__RAG__Chatbot": {
+  "slug": "MichealQuelazar/Ncert__RAG__Chatbot",
+  "claim": "MIT",
+  "src": "agents/top.md:518"
+ },
+ "datastiltskin/Sanshodhan": {
+  "slug": "datastiltskin/Sanshodhan",
+  "claim": "MIT",
+  "src": "agents/top.md:519"
+ },
+ "lindnerju/ePaeko": {
+  "slug": "lindnerju/ePaeko",
+  "claim": "MIT",
+  "src": "agents/top.md:520"
+ },
+ "DeepBlue-dot/Ethio-Adaptive-Learning": {
+  "slug": "DeepBlue-dot/Ethio-Adaptive-Learning",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:542"
+ },
+ "ElnatanAnbelu/ethioexam": {
+  "slug": "ElnatanAnbelu/ethioexam",
+  "claim": "MIT",
+  "src": "agents/top.md:543"
+ },
+ "robelasefa/eaes-bot": {
+  "slug": "robelasefa/eaes-bot",
+  "claim": "MIT",
+  "src": "agents/top.md:544"
+ },
+ "CogitoNTNU/TutorAI": {
+  "slug": "CogitoNTNU/TutorAI",
+  "claim": "MIT",
+  "src": "agents/top.md:576"
+ },
+ "kad-xyz/spbstu-mcp": {
+  "slug": "kad-xyz/spbstu-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:577"
+ },
+ "isakskogstad/Skolverket-MCP": {
+  "slug": "isakskogstad/Skolverket-MCP",
+  "claim": "MIT",
+  "src": "agents/top.md:578"
+ },
+ "nialvape/utn-mcp": {
+  "slug": "nialvape/utn-mcp",
+  "claim": "ISC",
+  "src": "agents/top.md:579"
+ },
+ "changazo/udesa-mcp": {
+  "slug": "changazo/udesa-mcp",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:580"
+ },
+ "HyNuwa/UniMCP": {
+  "slug": "HyNuwa/UniMCP",
+  "claim": "ISC",
+  "src": "agents/top.md:581"
+ },
+ "jpmanson/siu-guarani-mcp": {
+  "slug": "jpmanson/siu-guarani-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:582"
+ },
+ "jamestesting0/tum-mcp": {
+  "slug": "jamestesting0/tum-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:583"
+ },
+ "simonseifert/merlin-mcp": {
+  "slug": "simonseifert/merlin-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:584"
+ },
+ "LabSirius/TutorIA": {
+  "slug": "LabSirius/TutorIA",
+  "claim": "MIT",
+  "src": "agents/top.md:585"
+ },
+ "falkenslab/miyagi": {
+  "slug": "falkenslab/miyagi",
+  "claim": "MIT",
+  "src": "agents/top.md:586"
+ },
+ "GuilhermeScarpini/agente-bncc-professores": {
+  "slug": "GuilhermeScarpini/agente-bncc-professores",
+  "claim": "MIT",
+  "src": "agents/top.md:587"
+ },
+ "alejooroncoy/campus-cli": {
+  "slug": "alejooroncoy/campus-cli",
+  "claim": "ISC",
+  "src": "agents/top.md:588"
+ },
+ "Victor-Blasco/UJI-MCP": {
+  "slug": "Victor-Blasco/UJI-MCP",
+  "claim": "MIT",
+  "src": "agents/top.md:589"
+ },
+ "kta41/mcp-uned": {
+  "slug": "kta41/mcp-uned",
+  "claim": "MIT",
+  "src": "agents/top.md:590"
+ },
+ "Just253/autonoma-cli": {
+  "slug": "Just253/autonoma-cli",
+  "claim": "MIT",
+  "src": "agents/top.md:591"
+ },
+ "JOSETRA44/DUTIC-mcp": {
+  "slug": "JOSETRA44/DUTIC-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:592"
+ },
+ "franc1sc0sv/udb-copilot": {
+  "slug": "franc1sc0sv/udb-copilot",
+  "claim": "MIT",
+  "src": "agents/top.md:593"
+ },
+ "SebasB76/poli": {
+  "slug": "SebasB76/poli",
+  "claim": "MIT",
+  "src": "agents/top.md:594"
+ },
+ "VxGM/IAula-Virtual-Uleam": {
+  "slug": "VxGM/IAula-Virtual-Uleam",
+  "claim": "MIT",
+  "src": "agents/top.md:595"
+ },
+ "alanmagno1/tuaulavirtual-unam-mcp": {
+  "slug": "alanmagno1/tuaulavirtual-unam-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:596"
+ },
+ "MarcoXMarquez/CampusUNSA": {
+  "slug": "MarcoXMarquez/CampusUNSA",
+  "claim": "MIT",
+  "src": "agents/top.md:597"
+ },
+ "Group-Active-IA/Skill-Moodle": {
+  "slug": "Group-Active-IA/Skill-Moodle",
+  "claim": "MIT",
+  "src": "agents/top.md:598"
+ },
+ "alexFiorenza/aulasvirtuales-toolkit": {
+  "slug": "alexFiorenza/aulasvirtuales-toolkit",
+  "claim": "MIT",
+  "src": "agents/top.md:599"
+ },
+ "PabloPC05/campus-usc": {
+  "slug": "PabloPC05/campus-usc",
+  "claim": "MIT",
+  "src": "agents/top.md:600"
+ },
+ "openedx/openedx-ai-extensions": {
+  "slug": "openedx/openedx-ai-extensions",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:619"
+ },
+ "openedx/edx-ora2": {
+  "slug": "openedx/edx-ora2",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:620"
+ },
+ "blend-ed/openedx-mcp": {
+  "slug": "blend-ed/openedx-mcp",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:621"
+ },
+ "crewAIInc/crewAI": {
+  "slug": "crewAIInc/crewAI",
+  "claim": "MIT",
+  "src": "agents/top.md:629"
+ },
+ "langchain-ai/langgraph": {
+  "slug": "langchain-ai/langgraph",
+  "claim": "MIT",
+  "src": "agents/top.md:630"
+ },
+ "patchy631/ai-engineering-hub": {
+  "slug": "patchy631/ai-engineering-hub",
+  "claim": "MIT",
+  "src": "agents/top.md:631"
+ },
+ "stanford-oval/storm": {
+  "slug": "stanford-oval/storm",
+  "claim": "MIT",
+  "src": "agents/top.md:632"
+ },
+ "assafelovic/gpt-researcher": {
+  "slug": "assafelovic/gpt-researcher",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:633"
+ },
+ "OpenHands/OpenHands": {
+  "slug": "OpenHands/OpenHands",
+  "claim": "MIT",
+  "src": "agents/top.md:634"
+ },
+ "LibreChat-AI/LibreChat": {
+  "slug": "LibreChat-AI/LibreChat",
+  "claim": "MIT",
+  "src": "agents/top.md:635"
+ },
+ "JuneYaooo/teacher-to-skills": {
+  "slug": "JuneYaooo/teacher-to-skills",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:751"
+ },
+ "orionsheep/wordlink": {
+  "slug": "orionsheep/wordlink",
+  "claim": "MIT",
+  "src": "agents/top.md:752"
+ },
+ "Berserk-hub150/moodle-ai-skill-navigator": {
+  "slug": "Berserk-hub150/moodle-ai-skill-navigator",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:753"
+ },
+ "Fazmin/AILearningGuide": {
+  "slug": "Fazmin/AILearningGuide",
+  "claim": "MIT",
+  "src": "agents/top.md:754"
+ },
+ "liuliu667/cram-engine": {
+  "slug": "liuliu667/cram-engine",
+  "claim": "MIT",
+  "src": "agents/top.md:755"
+ },
+ "munitkala/SelfSemester": {
+  "slug": "munitkala/SelfSemester",
+  "claim": "MIT",
+  "src": "agents/top.md:756"
+ },
+ "RohanMuppa/brightspace-mcp-server": {
+  "slug": "RohanMuppa/brightspace-mcp-server",
+  "claim": "MIT",
+  "src": "agents/top.md:757"
+ },
+ "SaadRahman01/claude-moodle-dev": {
+  "slug": "SaadRahman01/claude-moodle-dev",
+  "claim": "MIT",
+  "src": "agents/top.md:758"
+ },
+ "TovTechOrg/Tov-learn": {
+  "slug": "TovTechOrg/Tov-learn",
+  "claim": "MIT",
+  "src": "agents/top.md:759"
+ },
+ "jurimaxam-dotcom/chemdraw-mcp": {
+  "slug": "jurimaxam-dotcom/chemdraw-mcp",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:760"
+ },
+ "saylordotorg/moodle-local_ai_course_assistant": {
+  "slug": "saylordotorg/moodle-local_ai_course_assistant",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:761"
+ },
+ "tong666-bit/liu-xiaoyan-skill": {
+  "slug": "tong666-bit/liu-xiaoyan-skill",
+  "claim": "MIT",
+  "src": "agents/top.md:762"
+ },
+ "SonAIengine/ku-portal-mcp": {
+  "slug": "SonAIengine/ku-portal-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:763"
+ },
+ "danieltyukov/ieee-mcp": {
+  "slug": "danieltyukov/ieee-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:764"
+ },
+ "aaryansamanta/NextGen-AI": {
+  "slug": "aaryansamanta/NextGen-AI",
+  "claim": "MIT",
+  "src": "agents/top.md:784"
+ },
+ "Andiii208/seu-handbook-skill": {
+  "slug": "Andiii208/seu-handbook-skill",
+  "claim": "MIT",
+  "src": "agents/top.md:785"
+ },
+ "OSU-slatelab/AIRFluTe": {
+  "slug": "OSU-slatelab/AIRFluTe",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:803"
+ },
+ "JambuOverflow/lepic": {
+  "slug": "JambuOverflow/lepic",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:804"
+ },
+ "dungnotnull/ReadPulse-AI-Agent": {
+  "slug": "dungnotnull/ReadPulse-AI-Agent",
+  "claim": "MIT",
+  "src": "agents/top.md:805"
+ },
+ "Aaryan-Kapoor/degreeworks-cli": {
+  "slug": "Aaryan-Kapoor/degreeworks-cli",
+  "claim": "MIT",
+  "src": "agents/top.md:806"
+ },
+ "Kanjo-Elkamira-Ndi/Compass": {
+  "slug": "Kanjo-Elkamira-Ndi/Compass",
+  "claim": "MIT",
+  "src": "agents/top.md:807"
+ },
+ "ctrlaltwill/LearnKit": {
+  "slug": "ctrlaltwill/LearnKit",
+  "claim": "MIT",
+  "src": "agents/top.md:833"
+ },
+ "kirill-markin/flashcards-open-source-app": {
+  "slug": "kirill-markin/flashcards-open-source-app",
+  "claim": "MIT",
+  "src": "agents/top.md:834"
+ },
+ "ankimcp/anki-mcp-server-addon": {
+  "slug": "ankimcp/anki-mcp-server-addon",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:835"
+ },
+ "pieralukasz/true-recall": {
+  "slug": "pieralukasz/true-recall",
+  "claim": "MIT",
+  "src": "agents/top.md:836"
+ },
+ "NaEs25/studiamo": {
+  "slug": "NaEs25/studiamo",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:837"
+ },
+ "Vladyslav-Soldatenko/ProcrastiLearn": {
+  "slug": "Vladyslav-Soldatenko/ProcrastiLearn",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:838"
+ },
+ "RakeshBabuGajula/Exam_Intellect": {
+  "slug": "RakeshBabuGajula/Exam_Intellect",
+  "claim": "MIT",
+  "src": "agents/top.md:839"
+ },
+ "Yuanpeng-Li/gradescope-mcp": {
+  "slug": "Yuanpeng-Li/gradescope-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:840"
+ },
+ "forgemorrow/Chinese-Teaching-AI-Agent": {
+  "slug": "forgemorrow/Chinese-Teaching-AI-Agent",
+  "claim": "MIT",
+  "src": "agents/top.md:841"
+ },
+ "DigitalHarborFoundation/llm-math-education": {
+  "slug": "DigitalHarborFoundation/llm-math-education",
+  "claim": "MIT",
+  "src": "agents/top.md:861"
+ },
+ "GitHubDaily/AI-Course-Generator": {
+  "slug": "GitHubDaily/AI-Course-Generator",
+  "claim": "MIT",
+  "src": "agents/top.md:890"
+ },
+ "kenoharada/AI-LaBuddy": {
+  "slug": "kenoharada/AI-LaBuddy",
+  "claim": "MIT",
+  "src": "agents/top.md:891"
+ },
+ "jetyu/Dawn": {
+  "slug": "jetyu/Dawn",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:892"
+ },
+ "hapince-code/AI-EduForge": {
+  "slug": "hapince-code/AI-EduForge",
+  "claim": "MIT",
+  "src": "agents/top.md:893"
+ },
+ "SNOOPY-alt/heuristic-learning-system": {
+  "slug": "SNOOPY-alt/heuristic-learning-system",
+  "claim": "MIT",
+  "src": "agents/top.md:894"
+ },
+ "cxkzai/ai-admissions-platform": {
+  "slug": "cxkzai/ai-admissions-platform",
+  "claim": "MIT",
+  "src": "agents/top.md:895"
+ },
+ "uczltw6/course-tutor": {
+  "slug": "uczltw6/course-tutor",
+  "claim": "MIT",
+  "src": "agents/top.md:896"
+ },
+ "MathMindCanvas/MathMind": {
+  "slug": "MathMindCanvas/MathMind",
+  "claim": "MIT",
+  "src": "agents/top.md:897"
+ },
+ "mousam100/Montessori-Agentic-AI-Tutor": {
+  "slug": "mousam100/Montessori-Agentic-AI-Tutor",
+  "claim": "MIT",
+  "src": "agents/top.md:898"
+ },
+ "anandpatikat/guru-latihan-dinamis": {
+  "slug": "anandpatikat/guru-latihan-dinamis",
+  "claim": "MIT",
+  "src": "agents/top.md:930"
+ },
+ "JMLcommunity/Kurikulum-AI": {
+  "slug": "JMLcommunity/Kurikulum-AI",
+  "claim": "MIT",
+  "src": "agents/top.md:931"
+ },
+ "y4zh/kurikulum-merdeka-asesmen-skills": {
+  "slug": "y4zh/kurikulum-merdeka-asesmen-skills",
+  "claim": "MIT",
+  "src": "agents/top.md:933"
+ },
+ "dikkayulianto/ebook-generator": {
+  "slug": "dikkayulianto/ebook-generator",
+  "claim": "MIT",
+  "src": "agents/top.md:934"
+ },
+ "PyThaiNLP/pythainlp": {
+  "slug": "PyThaiNLP/pythainlp",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:951"
+ },
+ "vistec-AI/thai2transformers": {
+  "slug": "vistec-AI/thai2transformers",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:952"
+ },
+ "OpenThaiGPT/openthaigpt": {
+  "slug": "OpenThaiGPT/openthaigpt",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:953"
+ },
+ "microsoft/StudentSim": {
+  "slug": "microsoft/StudentSim",
+  "claim": "MIT",
+  "src": "agents/top.md:1028"
+ },
+ "lynote-ai/ai-tutor": {
+  "slug": "lynote-ai/ai-tutor",
+  "claim": "MIT",
+  "src": "agents/top.md:1029"
+ },
+ "chuma-beep/mathua": {
+  "slug": "chuma-beep/mathua",
+  "claim": "MIT",
+  "src": "agents/top.md:1030"
+ },
+ "zuhairhalawa/studyai": {
+  "slug": "zuhairhalawa/studyai",
+  "claim": "MIT",
+  "src": "agents/top.md:1031"
+ },
+ "shigella520/MindTrain": {
+  "slug": "shigella520/MindTrain",
+  "claim": "MIT",
+  "src": "agents/top.md:1032"
+ },
+ "3yangyang9/DeepTutor-AILearning": {
+  "slug": "3yangyang9/DeepTutor-AILearning",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:1033"
+ },
+ "five-plus-one/AI-Marker-Suite": {
+  "slug": "five-plus-one/AI-Marker-Suite",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:1034"
+ },
+ "ERRRC/kaogong-shuati": {
+  "slug": "ERRRC/kaogong-shuati",
+  "claim": "MIT",
+  "src": "agents/top.md:1035"
+ },
+ "AkshitIreddy/AI-Powered-Video-Tutorial-Generator": {
+  "slug": "AkshitIreddy/AI-Powered-Video-Tutorial-Generator",
+  "claim": "MIT",
+  "src": "agents/top.md:1036"
+ },
+ "zoonk/zoonk": {
+  "slug": "zoonk/zoonk",
+  "claim": "MIT",
+  "src": "agents/top.md:1037"
+ },
+ "thm-mni-ii/feedbacksystem": {
+  "slug": "thm-mni-ii/feedbacksystem",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:1038"
+ },
+ "CaviraOSS/PageLM": {
+  "slug": "CaviraOSS/PageLM",
+  "claim": "NOASSERTION",
+  "src": "agents/top.md:1047"
+ },
+ "chadyi/StudyOnTV": {
+  "slug": "chadyi/StudyOnTV",
+  "claim": "NOASSERTION",
+  "src": "agents/top.md:1048"
+ },
+ "xiaoyang111222/cn-math-taxonomy": {
+  "slug": "xiaoyang111222/cn-math-taxonomy",
+  "claim": "NOASSERTION",
+  "src": "agents/top.md:1049"
+ },
+ "learning-commons-org/knowledge-graph": {
+  "slug": "learning-commons-org/knowledge-graph",
+  "claim": "CC0",
+  "src": "agents/top.md:1052"
+ },
+ "SHUBHJAIN139/Local-Exam-Proctoring-Engine": {
+  "slug": "SHUBHJAIN139/Local-Exam-Proctoring-Engine",
+  "claim": "MIT",
+  "src": "agents/top.md:1088"
+ },
+ "tanzir71/tinyproctorjs": {
+  "slug": "tanzir71/tinyproctorjs",
+  "claim": "MIT",
+  "src": "agents/top.md:1089"
+ },
+ "Aryansh909/Examshield-AI": {
+  "slug": "Aryansh909/Examshield-AI",
+  "claim": "MIT",
+  "src": "agents/top.md:1090"
+ },
+ "alberto2005-coder/detector-ia": {
+  "slug": "alberto2005-coder/detector-ia",
+  "claim": "MIT",
+  "src": "agents/top.md:1110"
+ },
+ "DerickxP/Learn-Quest-Serious-Game": {
+  "slug": "DerickxP/Learn-Quest-Serious-Game",
+  "claim": "MIT",
+  "src": "agents/top.md:1111"
+ },
+ "Gehiner/KodlandFaster": {
+  "slug": "Gehiner/KodlandFaster",
+  "claim": "MIT",
+  "src": "agents/top.md:1112"
+ },
+ "uemanet/harpia": {
+  "slug": "uemanet/harpia",
+  "claim": "MIT",
+  "src": "agents/top.md:1113"
+ },
+ "haison8x/geogebra-mcp": {
+  "slug": "haison8x/geogebra-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:1120"
+ },
+ "fireheartjerry/mathos-webmcp": {
+  "slug": "fireheartjerry/mathos-webmcp",
+  "claim": "MIT",
+  "src": "agents/top.md:1121"
+ },
+ "devissaputra/self_regulated_learning_copilot": {
+  "slug": "devissaputra/self_regulated_learning_copilot",
+  "claim": "MIT",
+  "src": "agents/top.md:1122"
+ },
+ "siberius/learning-methodologies": {
+  "slug": "siberius/learning-methodologies",
+  "claim": "MIT",
+  "src": "agents/top.md:1123"
+ },
+ "nijataliyev7/elifba": {
+  "slug": "nijataliyev7/elifba",
+  "claim": "MIT",
+  "src": "agents/top.md:1124"
+ },
+ "angel-georgiev/daskal.ai": {
+  "slug": "angel-georgiev/daskal.ai",
+  "claim": "MIT",
+  "src": "agents/top.md:1125"
+ },
+ "orangewk/MathDesk-snapshot": {
+  "slug": "orangewk/MathDesk-snapshot",
+  "claim": "MIT",
+  "src": "agents/top.md:1126"
+ },
+ "WDMoonMoonBird/exam-deep-seek": {
+  "slug": "WDMoonMoonBird/exam-deep-seek",
+  "claim": "MIT",
+  "src": "agents/top.md:1127"
+ },
+ "deeding2030-boop/bestteach-public": {
+  "slug": "deeding2030-boop/bestteach-public",
+  "claim": "MIT",
+  "src": "agents/top.md:1128"
+ },
+ "Apurba94/autograder-py": {
+  "slug": "Apurba94/autograder-py",
+  "claim": "MIT",
+  "src": "agents/top.md:1129"
+ },
+ "CarlosEkRaigoza/privacy-preserving-educational-telemetry": {
+  "slug": "CarlosEkRaigoza/privacy-preserving-educational-telemetry",
+  "claim": "MIT",
+  "src": "agents/top.md:1130"
+ },
+ "JaneKoch/openbridge": {
+  "slug": "JaneKoch/openbridge",
+  "claim": "MIT",
+  "src": "agents/top.md:1131"
+ },
+ "willfeldman/readu": {
+  "slug": "willfeldman/readu",
+  "claim": "MIT",
+  "src": "agents/top.md:1132"
+ },
+ "uloya1234/faq-assistant": {
+  "slug": "uloya1234/faq-assistant",
+  "claim": "MPL-2.0",
+  "src": "agents/top.md:1133"
+ },
+ "xx-hub/craft-your-textbook": {
+  "slug": "xx-hub/craft-your-textbook",
+  "claim": "MIT",
+  "src": "agents/top.md:1134"
+ },
+ "Yari-tuber/math-rap-video": {
+  "slug": "Yari-tuber/math-rap-video",
+  "claim": "MIT",
+  "src": "agents/top.md:1135"
+ },
+ "heimi51168/planyourtv": {
+  "slug": "heimi51168/planyourtv",
+  "claim": "MIT",
+  "src": "agents/top.md:1136"
+ },
+ "tridpt/LectureDigest": {
+  "slug": "tridpt/LectureDigest",
+  "claim": "MIT",
+  "src": "agents/top.md:1191"
+ },
+ "stegra05/Lectern": {
+  "slug": "stegra05/Lectern",
+  "claim": "MIT",
+  "src": "agents/top.md:1192"
+ },
+ "Lintao-Lab/faithful-lecture-notes": {
+  "slug": "Lintao-Lab/faithful-lecture-notes",
+  "claim": "MIT",
+  "src": "agents/top.md:1193"
+ },
+ "AlphaNerdFx/Tango": {
+  "slug": "AlphaNerdFx/Tango",
+  "claim": "MIT",
+  "src": "agents/top.md:1194"
+ },
+ "shbernal/pdfanki": {
+  "slug": "shbernal/pdfanki",
+  "claim": "MIT",
+  "src": "agents/top.md:1195"
+ },
+ "InHyunseo/pdf2md-study": {
+  "slug": "InHyunseo/pdf2md-study",
+  "claim": "MIT",
+  "src": "agents/top.md:1196"
+ },
+ "cyyyp100/meta-capp": {
+  "slug": "cyyyp100/meta-capp",
+  "claim": "MIT",
+  "src": "agents/top.md:1197"
+ },
+ "neuronection/study-assistant": {
+  "slug": "neuronection/study-assistant",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:1198"
+ },
+ "Jasonsu22/Nomi": {
+  "slug": "Jasonsu22/Nomi",
+  "claim": "MIT",
+  "src": "agents/top.md:1199"
+ },
+ "Macro002/AnkiBase": {
+  "slug": "Macro002/AnkiBase",
+  "claim": "MIT",
+  "src": "agents/top.md:1200"
+ },
+ "AsadullahAlMunib/MathMind": {
+  "slug": "AsadullahAlMunib/MathMind",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:1201"
+ },
+ "Codexia-afk/PDFtoAudio": {
+  "slug": "Codexia-afk/PDFtoAudio",
+  "claim": "MIT",
+  "src": "agents/top.md:1202"
+ },
+ "cskwork/supertutor-skill": {
+  "slug": "cskwork/supertutor-skill",
+  "claim": "MIT",
+  "src": "agents/top.md:1203"
+ },
+ "Mohamed-El-Sharqawy/agent-tutor": {
+  "slug": "Mohamed-El-Sharqawy/agent-tutor",
+  "claim": "MIT",
+  "src": "agents/top.md:1204"
+ },
+ "Liangzhen-Chen/literature-guide-read": {
+  "slug": "Liangzhen-Chen/literature-guide-read",
+  "claim": "MIT",
+  "src": "agents/top.md:1205"
+ },
+ "JeromeWang6066/syllabus-reader-skill": {
+  "slug": "JeromeWang6066/syllabus-reader-skill",
+  "claim": "MIT",
+  "src": "agents/top.md:1206"
+ },
+ "TheCodeHeist-Coder/Rexial": {
+  "slug": "TheCodeHeist-Coder/Rexial",
+  "claim": "MIT",
+  "src": "agents/top.md:1207"
+ },
+ "aimerfeng/ists": {
+  "slug": "aimerfeng/ists",
+  "claim": "MIT",
+  "src": "agents/top.md:1208"
+ },
+ "ChaokunHong/MetaScreener": {
+  "slug": "ChaokunHong/MetaScreener",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:1620"
+ },
+ "KalarisLabs/research-agent-skills": {
+  "slug": "KalarisLabs/research-agent-skills",
+  "claim": "MIT",
+  "src": "agents/top.md:1621"
+ },
+ "YS0meone/Corvus": {
+  "slug": "YS0meone/Corvus",
+  "claim": "MIT",
+  "src": "agents/top.md:1622"
+ },
+ "O0000-code/awesome-academic-skills": {
+  "slug": "O0000-code/awesome-academic-skills",
+  "claim": "CC0-1.0",
+  "src": "agents/top.md:1623"
+ },
+ "brycewang-stanford/lit-review-agent-tools": {
+  "slug": "brycewang-stanford/lit-review-agent-tools",
+  "claim": "CC0-1.0",
+  "src": "agents/top.md:1624"
+ },
+ "lstudlo/ScholarMCP": {
+  "slug": "lstudlo/ScholarMCP",
+  "claim": "MIT",
+  "src": "agents/top.md:1625"
+ },
+ "Intersect-Collaborations-LLC/research-workflow-assistant": {
+  "slug": "Intersect-Collaborations-LLC/research-workflow-assistant",
+  "claim": "MIT",
+  "src": "agents/top.md:1626"
+ },
+ "gallantlab/literature-review-toolkit": {
+  "slug": "gallantlab/literature-review-toolkit",
+  "claim": "MIT",
+  "src": "agents/top.md:1627"
+ },
+ "aurumz-rgb/ReviewAid": {
+  "slug": "aurumz-rgb/ReviewAid",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:1628"
+ },
+ "AngelChen-HC/systematic-review-skill": {
+  "slug": "AngelChen-HC/systematic-review-skill",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:1629"
+ },
+ "Black-Lights/prisma-review-tool": {
+  "slug": "Black-Lights/prisma-review-tool",
+  "claim": "MIT",
+  "src": "agents/top.md:1630"
+ },
+ "surendranb/find-research-papers-mcp": {
+  "slug": "surendranb/find-research-papers-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:1631"
+ },
+ "exergyleizhou-ux/PaperGuard": {
+  "slug": "exergyleizhou-ux/PaperGuard",
+  "claim": "MIT",
+  "src": "agents/top.md:1632"
+ },
+ "bajianle/PaperGuard": {
+  "slug": "bajianle/PaperGuard",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:1633"
+ },
+ "htlin222/meta-pipe": {
+  "slug": "htlin222/meta-pipe",
+  "claim": "NOASSERTION",
+  "src": "agents/top.md:1634"
+ },
+ "MikkelVembye/AIscreenR": {
+  "slug": "MikkelVembye/AIscreenR",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:1635"
+ },
+ "giladfeldman/torturedcheck": {
+  "slug": "giladfeldman/torturedcheck",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:1636"
+ },
+ "UNITES-Lab/PaperGuard": {
+  "slug": "UNITES-Lab/PaperGuard",
+  "claim": "NOASSERTION",
+  "src": "agents/top.md:1647"
+ },
+ "SalehaSamreen/paperguard": {
+  "slug": "SalehaSamreen/paperguard",
+  "claim": "MIT",
+  "src": "agents/top.md:1649"
+ },
+ "GarethManning/education-agent-skills": {
+  "slug": "GarethManning/education-agent-skills",
+  "claim": "CC-BY-SA-4.0",
+  "src": "agents/top.md:1763"
+ },
+ "chrisryugj/schoolinfo-mcp": {
+  "slug": "chrisryugj/schoolinfo-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:1766"
+ },
+ "1alexandrer/moodle-mcp": {
+  "slug": "1alexandrer/moodle-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:1767"
+ },
+ "deadletterq/mcp-opennutrition": {
+  "slug": "deadletterq/mcp-opennutrition",
+  "claim": "MIT",
+  "src": "agents/top.md:1809"
+ },
+ "plemio/ciqual-mcp": {
+  "slug": "plemio/ciqual-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:1810"
+ },
+ "akutishevsky/nutrition-mcp": {
+  "slug": "akutishevsky/nutrition-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:1811"
+ },
+ "gorshunovr/arbor-guardian": {
+  "slug": "gorshunovr/arbor-guardian",
+  "claim": "MIT",
+  "src": "agents/top.md:1812"
+ },
+ "migueljulve/haccp-compliance-rag": {
+  "slug": "migueljulve/haccp-compliance-rag",
+  "claim": "MIT",
+  "src": "agents/top.md:1813"
+ },
+ "rldiao/mealie-mcp-server": {
+  "slug": "rldiao/mealie-mcp-server",
+  "claim": "MIT",
+  "src": "agents/top.md:1814"
+ },
+ "andrewdefilippis/my-school-menus": {
+  "slug": "andrewdefilippis/my-school-menus",
+  "claim": "MIT",
+  "src": "agents/top.md:1815"
+ },
+ "sbdnakashima/agentic-star-school-meal-allergen-check-agent": {
+  "slug": "sbdnakashima/agentic-star-school-meal-allergen-check-agent",
+  "claim": "MIT",
+  "src": "agents/top.md:1824"
+ },
+ "genkidesu7/agentic-star-school-meal-allergen-evidence-deficiency-router-agent": {
+  "slug": "genkidesu7/agentic-star-school-meal-allergen-evidence-deficiency-router-agent",
+  "claim": "MIT",
+  "src": "agents/top.md:1825"
+ },
+ "betagouv/tous-a-bord-data": {
+  "slug": "betagouv/tous-a-bord-data",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:1868"
+ },
+ "zooza-dev/zooza-mcp-server": {
+  "slug": "zooza-dev/zooza-mcp-server",
+  "claim": "MIT",
+  "src": "agents/top.md:1887"
+ },
+ "sanjibani/kicksite-mcp": {
+  "slug": "sanjibani/kicksite-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:1888"
+ },
+ "dyl-amnkwh/community-early-warning": {
+  "slug": "dyl-amnkwh/community-early-warning",
+  "claim": "MIT",
+  "src": "agents/top.md:1889"
+ },
+ "shirish1357/Student-Dropout-Prediction": {
+  "slug": "shirish1357/Student-Dropout-Prediction",
+  "claim": "MIT",
+  "src": "agents/top.md:1890"
+ },
+ "divyan-k/Student-dropout-prediction": {
+  "slug": "divyan-k/Student-dropout-prediction",
+  "claim": "MIT",
+  "src": "agents/top.md:1891"
+ },
+ "carlcabalsi/Student-Dropout-Risk-Early-Warning-System": {
+  "slug": "carlcabalsi/Student-Dropout-Risk-Early-Warning-System",
+  "claim": "MIT",
+  "src": "agents/top.md:1892"
+ },
+ "ABHIGYA-RAI/Student-early-warning-system": {
+  "slug": "ABHIGYA-RAI/Student-early-warning-system",
+  "claim": "MIT",
+  "src": "agents/top.md:1893"
+ },
+ "machinelearningZH/simply-simplify-language": {
+  "slug": "machinelearningZH/simply-simplify-language",
+  "claim": "MIT",
+  "src": "agents/top.md:1919"
+ },
+ "danyuchn/iso-24495-skill": {
+  "slug": "danyuchn/iso-24495-skill",
+  "claim": "MIT",
+  "src": "agents/top.md:1920"
+ },
+ "andrewyng/translation-agent": {
+  "slug": "andrewyng/translation-agent",
+  "claim": "MIT",
+  "src": "agents/top.md:1921"
+ },
+ "chaosen315/AIwork4translator": {
+  "slug": "chaosen315/AIwork4translator",
+  "claim": "MIT",
+  "src": "agents/top.md:1922"
+ },
+ "krillinai/OpenCreator": {
+  "slug": "krillinai/OpenCreator",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:1923"
+ },
+ "sioaeko/NLLB_translator": {
+  "slug": "sioaeko/NLLB_translator",
+  "claim": "MIT",
+  "src": "agents/top.md:1924"
+ },
+ "xunbu/docutranslate": {
+  "slug": "xunbu/docutranslate",
+  "claim": "MPL-2.0",
+  "src": "agents/top.md:1925"
+ },
+ "hydropix/TranslateBooksWithLLMs": {
+  "slug": "hydropix/TranslateBooksWithLLMs",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:1926"
+ },
+ "freedomofpress/securedrop": {
+  "slug": "freedomofpress/securedrop",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:2028"
+ },
+ "globaleaks/globaleaks-whistleblowing-software": {
+  "slug": "globaleaks/globaleaks-whistleblowing-software",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:2029"
+ },
+ "albertogalvez-dev/Convive": {
+  "slug": "albertogalvez-dev/Convive",
+  "claim": "MIT",
+  "src": "agents/top.md:2031"
+ },
+ "CaiMingshen/AI-School-Bullying-Prevention-Zhitong-Guardian-Shield---Based-on-ML.NET": {
+  "slug": "CaiMingshen/AI-School-Bullying-Prevention-Zhitong-Guardian-Shield---Based-on-ML.NET",
+  "claim": "BSD-2-Clause",
+  "src": "agents/top.md:2032"
+ },
+ "delpino10/Questionario-Acoso-Escolar": {
+  "slug": "delpino10/Questionario-Acoso-Escolar",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2034"
+ },
+ "ziming8431/Anonymous-Sexual-Harassment-Reporting-Platform": {
+  "slug": "ziming8431/Anonymous-Sexual-Harassment-Reporting-Platform",
+  "claim": "MIT",
+  "src": "agents/top.md:2035"
+ },
+ "adamrossnelson/CleryData": {
+  "slug": "adamrossnelson/CleryData",
+  "claim": "MIT",
+  "src": "agents/top.md:2036"
+ },
+ "ArchSightLabs/archsight-aios": {
+  "slug": "ArchSightLabs/archsight-aios",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2138"
+ },
+ "liul85995-spec/smart-park-multimodal-emergency-drill": {
+  "slug": "liul85995-spec/smart-park-multimodal-emergency-drill",
+  "claim": "MIT",
+  "src": "agents/top.md:2139"
+ },
+ "raj-tyagi/fire-drill-assistant": {
+  "slug": "raj-tyagi/fire-drill-assistant",
+  "claim": "MIT",
+  "src": "agents/top.md:2140"
+ },
+ "singularity4/MultiScientist": {
+  "slug": "singularity4/MultiScientist",
+  "claim": "NOASSERTION",
+  "src": "agents/top.md:2175"
+ },
+ "AdrianaSusso/Nurse-Nova": {
+  "slug": "AdrianaSusso/Nurse-Nova",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2176"
+ },
+ "Raven-Scout/Scout": {
+  "slug": "Raven-Scout/Scout",
+  "claim": "MIT",
+  "src": "agents/top.md:2225"
+ },
+ "DFE-Digital/check-childrens-barred-list": {
+  "slug": "DFE-Digital/check-childrens-barred-list",
+  "claim": "MIT",
+  "src": "agents/top.md:2235"
+ },
+ "SFDO-Community-Sprints/au-credential-check": {
+  "slug": "SFDO-Community-Sprints/au-credential-check",
+  "claim": "BSD-3-Clause",
+  "src": "agents/top.md:2236"
+ },
+ "mjec/wwc-tasmania": {
+  "slug": "mjec/wwc-tasmania",
+  "claim": "MIT",
+  "src": "agents/top.md:2237"
+ },
+ "ryanBlewin/working-with-children-checker": {
+  "slug": "ryanBlewin/working-with-children-checker",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2238"
+ },
+ "office-ribbon/dbs-checklist": {
+  "slug": "office-ribbon/dbs-checklist",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2240"
+ },
+ "oso95/Surelock-Homes": {
+  "slug": "oso95/Surelock-Homes",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2326"
+ },
+ "Guru1315/AI-Fraud-Investigation": {
+  "slug": "Guru1315/AI-Fraud-Investigation",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2327"
+ },
+ "JackyFan0429/ACECQA_Service_Risk_Agent": {
+  "slug": "JackyFan0429/ACECQA_Service_Risk_Agent",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2328"
+ },
+ "CanaryInAMine/Canary": {
+  "slug": "CanaryInAMine/Canary",
+  "claim": "MIT",
+  "src": "agents/top.md:2329"
+ },
+ "equinoxaifinance-rgb/civicdataforge-mcp": {
+  "slug": "equinoxaifinance-rgb/civicdataforge-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:2330"
+ },
+ "BackPR/carerules": {
+  "slug": "BackPR/carerules",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2331"
+ },
+ "openbankruptcyproject/closed-school": {
+  "slug": "openbankruptcyproject/closed-school",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2345"
+ },
+ "openbankruptcyproject/false-certification": {
+  "slug": "openbankruptcyproject/false-certification",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2346"
+ },
+ "tetedu/tuitio-frontend": {
+  "slug": "tetedu/tuitio-frontend",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2365"
+ },
+ "tetedu/tuitio-contract": {
+  "slug": "tetedu/tuitio-contract",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2366"
+ },
+ "AagamS06/coi-lint": {
+  "slug": "AagamS06/coi-lint",
+  "claim": "MIT",
+  "src": "agents/top.md:2387"
+ },
+ "madezma-hub/ai-coi-agent-v3": {
+  "slug": "madezma-hub/ai-coi-agent-v3",
+  "claim": "MIT",
+  "src": "agents/top.md:2388"
+ },
+ "stuartclark-ml/ohs-document-parser": {
+  "slug": "stuartclark-ml/ohs-document-parser",
+  "claim": "MIT",
+  "src": "agents/top.md:2389"
+ },
+ "ajayasai/opencoi": {
+  "slug": "ajayasai/opencoi",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:2390"
+ },
+ "Mhorfaith/Kababa-AI": {
+  "slug": "Mhorfaith/Kababa-AI",
+  "claim": "MIT",
+  "src": "agents/top.md:2391"
+ },
+ "theonlyoneH/coi-validator": {
+  "slug": "theonlyoneH/coi-validator",
+  "claim": "MIT",
+  "src": "agents/top.md:2392"
+ },
+ "goul4rt/lgpd-skills": {
+  "slug": "goul4rt/lgpd-skills",
+  "claim": "MIT",
+  "src": "agents/top.md:2407"
+ },
+ "k7cfo/remove-your-data": {
+  "slug": "k7cfo/remove-your-data",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2408"
+ },
+ "better-isms/grcskills": {
+  "slug": "better-isms/grcskills",
+  "claim": "MIT",
+  "src": "agents/top.md:2409"
+ },
+ "wajahatkarim3/play-data-safety-skill": {
+  "slug": "wajahatkarim3/play-data-safety-skill",
+  "claim": "MIT",
+  "src": "agents/top.md:2410"
+ },
+ "GoldenWing-360/claude-security-skills": {
+  "slug": "GoldenWing-360/claude-security-skills",
+  "claim": "MIT",
+  "src": "agents/top.md:2411"
+ },
+ "prathikcannotcode/Vigil": {
+  "slug": "prathikcannotcode/Vigil",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2412"
+ },
+ "bizidwassim-design/incident-response-playbooks": {
+  "slug": "bizidwassim-design/incident-response-playbooks",
+  "claim": "MIT",
+  "src": "agents/top.md:2413"
+ },
+ "smerphy/cyber-grc-agent-skills": {
+  "slug": "smerphy/cyber-grc-agent-skills",
+  "claim": "MIT",
+  "src": "agents/top.md:2414"
+ },
+ "ESR-style/compliance-copilot": {
+  "slug": "ESR-style/compliance-copilot",
+  "claim": "MIT",
+  "src": "agents/top.md:2415"
+ },
+ "oliverschmidtprietz/GDPR-Breach-Sentinel": {
+  "slug": "oliverschmidtprietz/GDPR-Breach-Sentinel",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:2416"
+ },
+ "interpretml/interpret": {
+  "slug": "interpretml/interpret",
+  "claim": "MIT",
+  "src": "agents/top.md:2436"
+ },
+ "Trusted-AI/AIF360": {
+  "slug": "Trusted-AI/AIF360",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2437"
+ },
+ "fairlearn/fairlearn": {
+  "slug": "fairlearn/fairlearn",
+  "claim": "MIT",
+  "src": "agents/top.md:2439"
+ },
+ "microsoft/responsible-ai-toolbox": {
+  "slug": "microsoft/responsible-ai-toolbox",
+  "claim": "MIT",
+  "src": "agents/top.md:2440"
+ },
+ "Trusted-AI/AIX360": {
+  "slug": "Trusted-AI/AIX360",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2441"
+ },
+ "EthicalML/xai": {
+  "slug": "EthicalML/xai",
+  "claim": "MIT",
+  "src": "agents/top.md:2442"
+ },
+ "dssg/aequitas": {
+  "slug": "dssg/aequitas",
+  "claim": "MIT",
+  "src": "agents/top.md:2443"
+ },
+ "linkedin/LiFT": {
+  "slug": "linkedin/LiFT",
+  "claim": "BSD-2-Clause",
+  "src": "agents/top.md:2444"
+ },
+ "cosmicbboy/themis-ml": {
+  "slug": "cosmicbboy/themis-ml",
+  "claim": "MIT",
+  "src": "agents/top.md:2445"
+ },
+ "ResponsiblyAI/responsibly": {
+  "slug": "ResponsiblyAI/responsibly",
+  "claim": "MIT",
+  "src": "agents/top.md:2446"
+ },
+ "ModelOriented/fairmodels": {
+  "slug": "ModelOriented/fairmodels",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:2447"
+ },
+ "apple/dnikit": {
+  "slug": "apple/dnikit",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2448"
+ },
+ "aws/amazon-sagemaker-clarify": {
+  "slug": "aws/amazon-sagemaker-clarify",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2449"
+ },
+ "intersectional-fairness/isf": {
+  "slug": "intersectional-fairness/isf",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2450"
+ },
+ "IBMa/equal-access": {
+  "slug": "IBMa/equal-access",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2478"
+ },
+ "blindpandas/bookworm": {
+  "slug": "blindpandas/bookworm",
+  "claim": "MIT",
+  "src": "agents/top.md:2479"
+ },
+ "Godswill1234-ux/pursr-qa-tool": {
+  "slug": "Godswill1234-ux/pursr-qa-tool",
+  "claim": "MIT",
+  "src": "agents/top.md:2480"
+ },
+ "ASUCICREPO/PDF_Accessibility": {
+  "slug": "ASUCICREPO/PDF_Accessibility",
+  "claim": "MIT",
+  "src": "agents/top.md:2481"
+ },
+ "Muhnad/a11y-checker": {
+  "slug": "Muhnad/a11y-checker",
+  "claim": "MIT",
+  "src": "agents/top.md:2482"
+ },
+ "daisy/ace": {
+  "slug": "daisy/ace",
+  "claim": "MIT",
+  "src": "agents/top.md:2483"
+ },
+ "aradzhabov/AbleMouse": {
+  "slug": "aradzhabov/AbleMouse",
+  "claim": "MIT",
+  "src": "agents/top.md:2484"
+ },
+ "kinti/a11y-toolkit": {
+  "slug": "kinti/a11y-toolkit",
+  "claim": "MIT",
+  "src": "agents/top.md:2485"
+ },
+ "open-source-accessibility/Open-Source-Assistive-Technology-Hackathon": {
+  "slug": "open-source-accessibility/Open-Source-Assistive-Technology-Hackathon",
+  "claim": "MIT",
+  "src": "agents/top.md:2486"
+ },
+ "igoldstein19/waypoint-challenge": {
+  "slug": "igoldstein19/waypoint-challenge",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2487"
+ },
+ "revolutionarybukhari/ocula": {
+  "slug": "revolutionarybukhari/ocula",
+  "claim": "MIT",
+  "src": "agents/top.md:2488"
+ },
+ "dg13788/iep-system": {
+  "slug": "dg13788/iep-system",
+  "claim": "MIT",
+  "src": "agents/top.md:2489"
+ },
+ "SubchiBeats/bol-sakhi-communication-board": {
+  "slug": "SubchiBeats/bol-sakhi-communication-board",
+  "claim": "MIT",
+  "src": "agents/top.md:2490"
+ },
+ "gary542/kindvoice-aac": {
+  "slug": "gary542/kindvoice-aac",
+  "claim": "MIT",
+  "src": "agents/top.md:2491"
+ },
+ "100205ivan/EyeEP": {
+  "slug": "100205ivan/EyeEP",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2492"
+ },
+ "everest-engineering/axon-crypto-shredding-extension": {
+  "slug": "everest-engineering/axon-crypto-shredding-extension",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2513"
+ },
+ "LangerSword/jverifydestroy": {
+  "slug": "LangerSword/jverifydestroy",
+  "claim": "MIT",
+  "src": "agents/top.md:2514"
+ },
+ "CyberKareem/SecureAutomatedPurge-USB": {
+  "slug": "CyberKareem/SecureAutomatedPurge-USB",
+  "claim": "MIT",
+  "src": "agents/top.md:2515"
+ },
+ "KodyDennon/DriveWipe": {
+  "slug": "KodyDennon/DriveWipe",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2516"
+ },
+ "mJIAYI1/Proof-of-Deletion": {
+  "slug": "mJIAYI1/Proof-of-Deletion",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2517"
+ },
+ "elouahidiahmed/veripurge": {
+  "slug": "elouahidiahmed/veripurge",
+  "claim": "MIT",
+  "src": "agents/top.md:2518"
+ },
+ "noamrazbuilds/legal-hold-manager": {
+  "slug": "noamrazbuilds/legal-hold-manager",
+  "claim": "MIT",
+  "src": "agents/top.md:2519"
+ },
+ "zentrung/atlassian-evidence": {
+  "slug": "zentrung/atlassian-evidence",
+  "claim": "MIT",
+  "src": "agents/top.md:2520"
+ },
+ "Paqads/crypto-shred-engine": {
+  "slug": "Paqads/crypto-shred-engine",
+  "claim": "MIT",
+  "src": "agents/top.md:2521"
+ },
+ "myleshungerford/ferpa-guardrail": {
+  "slug": "myleshungerford/ferpa-guardrail",
+  "claim": "MIT",
+  "src": "agents/top.md:2522"
+ },
+ "JoshuaStorm1017/holdstuff": {
+  "slug": "JoshuaStorm1017/holdstuff",
+  "claim": "MIT",
+  "src": "agents/top.md:2523"
+ },
+ "samspade21/ThreadLight": {
+  "slug": "samspade21/ThreadLight",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2524"
+ },
+ "mattermost/mattermost-plugin-legal-hold": {
+  "slug": "mattermost/mattermost-plugin-legal-hold",
+  "claim": "NOASSERTION",
+  "src": "agents/top.md:2525"
+ },
+ "joelhagvall/data-wipe-mailer": {
+  "slug": "joelhagvall/data-wipe-mailer",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2526"
+ },
+ "DannnyzZ/CipherPurge": {
+  "slug": "DannnyzZ/CipherPurge",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2527"
+ },
+ "mustafakhaleddev/filament-record-freezer": {
+  "slug": "mustafakhaleddev/filament-record-freezer",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2528"
+ },
+ "florian-trehaut/gdpr-crypto-shredding": {
+  "slug": "florian-trehaut/gdpr-crypto-shredding",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2529"
+ },
+ "RafalW3bCraft/GhostAudit-Orchestrate-2026": {
+  "slug": "RafalW3bCraft/GhostAudit-Orchestrate-2026",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2530"
+ },
+ "Zubimendi/archive-vault": {
+  "slug": "Zubimendi/archive-vault",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2531"
+ },
+ "GSA/openacr": {
+  "slug": "GSA/openacr",
+  "claim": "CC0-1.0",
+  "src": "agents/top.md:2554"
+ },
+ "CivicActions/accessibility": {
+  "slug": "CivicActions/accessibility",
+  "claim": "CC-BY-SA-4.0",
+  "src": "agents/top.md:2555"
+ },
+ "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring": {
+  "slug": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+  "claim": "MIT",
+  "src": "agents/top.md:2558"
+ },
+ "holmdigital/a11y-hd": {
+  "slug": "holmdigital/a11y-hd",
+  "claim": "MIT",
+  "src": "agents/top.md:2559"
+ },
+ "AngComply/section-508-documentation-templates": {
+  "slug": "AngComply/section-508-documentation-templates",
+  "claim": "MIT",
+  "src": "agents/top.md:2560"
+ },
+ "aaact-aatia/a11y-req": {
+  "slug": "aaact-aatia/a11y-req",
+  "claim": "MIT",
+  "src": "agents/top.md:2561"
+ },
+ "accessibility-luxembourg/a11yStatementGen": {
+  "slug": "accessibility-luxembourg/a11yStatementGen",
+  "claim": "MIT",
+  "src": "agents/top.md:2562"
+ },
+ "pisan-labs/acr-draft": {
+  "slug": "pisan-labs/acr-draft",
+  "claim": "MIT",
+  "src": "agents/top.md:2563"
+ },
+ "glennphilp/a11y-analyzer": {
+  "slug": "glennphilp/a11y-analyzer",
+  "claim": "MIT",
+  "src": "agents/top.md:2564"
+ },
+ "MihaelaAghirculesei/bfsg-scanner": {
+  "slug": "MihaelaAghirculesei/bfsg-scanner",
+  "claim": "MIT",
+  "src": "agents/top.md:2565"
+ },
+ "vanctran/ra11y": {
+  "slug": "vanctran/ra11y",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2566"
+ },
+ "Technika11y/vpat-generator": {
+  "slug": "Technika11y/vpat-generator",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2568"
+ },
+ "plexusone/openacr-go": {
+  "slug": "plexusone/openacr-go",
+  "claim": "MIT",
+  "src": "agents/top.md:2569"
+ },
+ "raymond8505/storybook-addon-acrs": {
+  "slug": "raymond8505/storybook-addon-acrs",
+  "claim": "MIT",
+  "src": "agents/top.md:2570"
+ },
+ "VREAD-corp/declaration-accessibilite": {
+  "slug": "VREAD-corp/declaration-accessibilite",
+  "claim": "MIT",
+  "src": "agents/top.md:2571"
+ },
+ "likeBloodMoon/eaa-kit": {
+  "slug": "likeBloodMoon/eaa-kit",
+  "claim": "MIT",
+  "src": "agents/top.md:2572"
+ },
+ "conveyal/acr": {
+  "slug": "conveyal/acr",
+  "claim": "CC0-1.0",
+  "src": "agents/top.md:2573"
+ },
+ "BIK-BITV/BIK-Web-Test": {
+  "slug": "BIK-BITV/BIK-Web-Test",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2574"
+ },
+ "openstax/accessibility-conformance-reports": {
+  "slug": "openstax/accessibility-conformance-reports",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2575"
+ },
+ "leenabathUSHE/ushe.edu-accessibility-acr": {
+  "slug": "leenabathUSHE/ushe.edu-accessibility-acr",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2576"
+ },
+ "AIScientists-Dev/AI-Powered-PDF-Accessibility": {
+  "slug": "AIScientists-Dev/AI-Powered-PDF-Accessibility",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2600"
+ },
+ "adamopoulosa1980/pdf_accessibility": {
+  "slug": "adamopoulosa1980/pdf_accessibility",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2601"
+ },
+ "audioses/omni-describer": {
+  "slug": "audioses/omni-describer",
+  "claim": "MIT",
+  "src": "agents/top.md:2602"
+ },
+ "svinkle/alt-text-generator": {
+  "slug": "svinkle/alt-text-generator",
+  "claim": "MIT",
+  "src": "agents/top.md:2603"
+ },
+ "jsugg/alt-text-generator": {
+  "slug": "jsugg/alt-text-generator",
+  "claim": "MIT",
+  "src": "agents/top.md:2604"
+ },
+ "CUNY-AI-Lab/pdf-accessibility": {
+  "slug": "CUNY-AI-Lab/pdf-accessibility",
+  "claim": "MIT",
+  "src": "agents/top.md:2605"
+ },
+ "vincentcostet/ai-accessibility-agent": {
+  "slug": "vincentcostet/ai-accessibility-agent",
+  "claim": "MIT",
+  "src": "agents/top.md:2606"
+ },
+ "gverafei/web-accessibility-harness": {
+  "slug": "gverafei/web-accessibility-harness",
+  "claim": "MIT",
+  "src": "agents/top.md:2607"
+ },
+ "Swanand33/accessible-ai-agents": {
+  "slug": "Swanand33/accessible-ai-agents",
+  "claim": "MIT",
+  "src": "agents/top.md:2608"
+ },
+ "ravibellamkonda/a11y-agent": {
+  "slug": "ravibellamkonda/a11y-agent",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:2609"
+ },
+ "sidatasciencelab/nmnh_image_accessibility": {
+  "slug": "sidatasciencelab/nmnh_image_accessibility",
+  "claim": "MIT",
+  "src": "agents/top.md:2610"
+ },
+ "eu-digital-identity-wallet/eudi-srv-verifier-endpoint": {
+  "slug": "eu-digital-identity-wallet/eudi-srv-verifier-endpoint",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2683"
+ },
+ "eu-digital-identity-wallet/eudi-web-verifier": {
+  "slug": "eu-digital-identity-wallet/eudi-web-verifier",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2684"
+ },
+ "eu-digital-identity-wallet/eudi-app-multiplatform-verifier-ui": {
+  "slug": "eu-digital-identity-wallet/eudi-app-multiplatform-verifier-ui",
+  "claim": "EUPL-1.2",
+  "src": "agents/top.md:2685"
+ },
+ "eu-digital-identity-wallet/eudi-lib-android-verifier-core": {
+  "slug": "eu-digital-identity-wallet/eudi-lib-android-verifier-core",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2686"
+ },
+ "blockchain-certificates/cert-verifier-js": {
+  "slug": "blockchain-certificates/cert-verifier-js",
+  "claim": "MIT",
+  "src": "agents/top.md:2687"
+ },
+ "Open-Attestation/oa-verify": {
+  "slug": "Open-Attestation/oa-verify",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2688"
+ },
+ "L3-iGrant/eudi-wallet-compliance": {
+  "slug": "L3-iGrant/eudi-wallet-compliance",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2689"
+ },
+ "openwallet-foundation/acapy": {
+  "slug": "openwallet-foundation/acapy",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2698"
+ },
+ "blockchain-certificates/cert-issuer": {
+  "slug": "blockchain-certificates/cert-issuer",
+  "claim": "MIT",
+  "src": "agents/top.md:2699"
+ },
+ "digital-credential-frameworks/credo-ts": {
+  "slug": "digital-credential-frameworks/credo-ts",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2700"
+ },
+ "walt-id/waltid-identity": {
+  "slug": "walt-id/waltid-identity",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2701"
+ },
+ "eu-digital-identity-wallet/eudi-app-android-wallet-ui": {
+  "slug": "eu-digital-identity-wallet/eudi-app-android-wallet-ui",
+  "claim": "EUPL-1.2",
+  "src": "agents/top.md:2702"
+ },
+ "digital-credential-frameworks/bifold-wallet": {
+  "slug": "digital-credential-frameworks/bifold-wallet",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2703"
+ },
+ "procivis/one-core": {
+  "slug": "procivis/one-core",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2704"
+ },
+ "procivis/one-wallet": {
+  "slug": "procivis/one-wallet",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2705"
+ },
+ "eu-digital-identity-wallet/eudi-app-ios-wallet-ui": {
+  "slug": "eu-digital-identity-wallet/eudi-app-ios-wallet-ui",
+  "claim": "EUPL-1.2",
+  "src": "agents/top.md:2706"
+ },
+ "hyperledger-identus/cloud-agent": {
+  "slug": "hyperledger-identus/cloud-agent",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2707"
+ },
+ "digitalcredentials/learner-credential-wallet": {
+  "slug": "digitalcredentials/learner-credential-wallet",
+  "claim": "MIT",
+  "src": "agents/top.md:2708"
+ },
+ "credebl/platform": {
+  "slug": "credebl/platform",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2709"
+ },
+ "sphereon-opensource/SSI-SDK": {
+  "slug": "sphereon-opensource/SSI-SDK",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2710"
+ },
+ "Open-Attestation/open-attestation": {
+  "slug": "Open-Attestation/open-attestation",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2711"
+ },
+ "OpenCerts/opencerts-website": {
+  "slug": "OpenCerts/opencerts-website",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2712"
+ },
+ "OpenCerts/open-certificate": {
+  "slug": "OpenCerts/open-certificate",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2713"
+ },
+ "Sunbird-RC/sunbird-rc-core": {
+  "slug": "Sunbird-RC/sunbird-rc-core",
+  "claim": "MIT",
+  "src": "agents/top.md:2714"
+ },
+ "emrex-eu/elmo-schemas": {
+  "slug": "emrex-eu/elmo-schemas",
+  "claim": "EUPL-1.2",
+  "src": "agents/top.md:2715"
+ },
+ "FindyFi/koski2edc": {
+  "slug": "FindyFi/koski2edc",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2716"
+ },
+ "ild-thl/php-european-learning-model": {
+  "slug": "ild-thl/php-european-learning-model",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:2717"
+ },
+ "DD1370/APAAR-SETU": {
+  "slug": "DD1370/APAAR-SETU",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2718"
+ },
+ "Lakshya-16/Pramaan-APAAR-Student-Hub": {
+  "slug": "Lakshya-16/Pramaan-APAAR-Student-Hub",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2719"
+ },
+ "1EdTech/openbadges-specification": {
+  "slug": "1EdTech/openbadges-specification",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2720"
+ },
+ "uaegean-i4mLab/e-Diploma-Supplement-Service-web-app": {
+  "slug": "uaegean-i4mLab/e-Diploma-Supplement-Service-web-app",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2721"
+ },
+ "eu-digital-identity-wallet/av-app-android-wallet-ui": {
+  "slug": "eu-digital-identity-wallet/av-app-android-wallet-ui",
+  "claim": "EUPL-1.2",
+  "src": "agents/top.md:2742"
+ },
+ "eu-digital-identity-wallet/av-doc-technical-specification": {
+  "slug": "eu-digital-identity-wallet/av-doc-technical-specification",
+  "claim": "NOASSERTION",
+  "src": "agents/top.md:2743"
+ },
+ "eu-digital-identity-wallet/av-lib-android-zkp-age-icao": {
+  "slug": "eu-digital-identity-wallet/av-lib-android-zkp-age-icao",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2744"
+ },
+ "eu-digital-identity-wallet/av-app-ios-wallet-ui": {
+  "slug": "eu-digital-identity-wallet/av-app-ios-wallet-ui",
+  "claim": "EUPL-1.2",
+  "src": "agents/top.md:2745"
+ },
+ "eu-digital-identity-wallet/av-web-verifier-ui": {
+  "slug": "eu-digital-identity-wallet/av-web-verifier-ui",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2746"
+ },
+ "eu-digital-identity-wallet/av-srv-web-issuing-avw-py": {
+  "slug": "eu-digital-identity-wallet/av-srv-web-issuing-avw-py",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2747"
+ },
+ "eu-digital-identity-wallet/av-srv-web-verifier-endpoint-23220-4-kt": {
+  "slug": "eu-digital-identity-wallet/av-srv-web-verifier-endpoint-23220-4-kt",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2748"
+ },
+ "eu-digital-identity-wallet/av-lib-ios-longfellow-zkp": {
+  "slug": "eu-digital-identity-wallet/av-lib-ios-longfellow-zkp",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2749"
+ },
+ "eu-digital-identity-wallet/av-lib-ios-w3c-dc-api": {
+  "slug": "eu-digital-identity-wallet/av-lib-ios-w3c-dc-api",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2750"
+ },
+ "eu-digital-identity-wallet/av-verifier-frontend-cinema": {
+  "slug": "eu-digital-identity-wallet/av-verifier-frontend-cinema",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2751"
+ },
+ "eu-digital-identity-wallet/av-dc-api-backend": {
+  "slug": "eu-digital-identity-wallet/av-dc-api-backend",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2752"
+ },
+ "eu-digital-identity-wallet/av-srv-trust-validator": {
+  "slug": "eu-digital-identity-wallet/av-srv-trust-validator",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2753"
+ },
+ "eu-digital-identity-wallet/av-srv-verifier-endpoint": {
+  "slug": "eu-digital-identity-wallet/av-srv-verifier-endpoint",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2754"
+ },
+ "eu-digital-identity-wallet/av-banking-demo-credential-offer-app-android": {
+  "slug": "eu-digital-identity-wallet/av-banking-demo-credential-offer-app-android",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:2755"
+ },
+ "microsoft/AI-For-Beginners": {
+  "slug": "microsoft/AI-For-Beginners",
+  "claim": "MIT",
+  "src": "agents/top.md:2796"
+ },
+ "ashishpatel26/500-AI-Agents-Projects": {
+  "slug": "ashishpatel26/500-AI-Agents-Projects",
+  "claim": "MIT",
+  "src": "agents/top.md:2800"
+ },
+ "el1ght/aulite": {
+  "slug": "el1ght/aulite",
+  "claim": "BUSL-1.1",
+  "src": "agents/top.md:2846"
+ },
+ "systima-ai/aiact-audit-log": {
+  "slug": "systima-ai/aiact-audit-log",
+  "claim": "MIT",
+  "src": "agents/top.md:2847"
+ },
+ "policyrails/infrarails": {
+  "slug": "policyrails/infrarails",
+  "claim": "NOASSERTION",
+  "src": "agents/top.md:2848"
+ },
+ "AiAgentKarl/agent-audit-trail-mcp": {
+  "slug": "AiAgentKarl/agent-audit-trail-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:2849"
+ },
+ "Rmasood1122/evidence-verify": {
+  "slug": "Rmasood1122/evidence-verify",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2850"
+ },
+ "attestly/attestly": {
+  "slug": "attestly/attestly",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2851"
+ },
+ "VouchRail/VouchRail": {
+  "slug": "VouchRail/VouchRail",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:2852"
+ },
+ "synthetic-data-news/ai-decision-logging-spec": {
+  "slug": "synthetic-data-news/ai-decision-logging-spec",
+  "claim": "MIT",
+  "src": "agents/top.md:2853"
+ },
+ "obielin/agenttrace": {
+  "slug": "obielin/agenttrace",
+  "claim": "NOASSERTION",
+  "src": "agents/top.md:2854"
+ },
+ "iambilotta/spring-aiact": {
+  "slug": "iambilotta/spring-aiact",
+  "claim": "NOASSERTION",
+  "src": "agents/top.md:2855"
+ },
+ "guillermoscript/lms-front": {
+  "slug": "guillermoscript/lms-front",
+  "claim": "MIT",
+  "src": "agents/top.md:2960"
+ },
+ "littlecookie0722/AI-Teaching-Agent": {
+  "slug": "littlecookie0722/AI-Teaching-Agent",
+  "claim": "MIT",
+  "src": "agents/top.md:2962"
+ },
+ "JushBJJ/Mr.-Ranedeer-AI-Tutor": {
+  "slug": "JushBJJ/Mr.-Ranedeer-AI-Tutor",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:3036"
+ },
+ "Nutlope/llamatutor": {
+  "slug": "Nutlope/llamatutor",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:3037"
+ },
+ "HugeCatLab/ChatTutor": {
+  "slug": "HugeCatLab/ChatTutor",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:3038"
+ },
+ "plastic-labs/tutor-gpt": {
+  "slug": "plastic-labs/tutor-gpt",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:3039"
+ },
+ "TinyPandaGame/deeptutor-mobile": {
+  "slug": "TinyPandaGame/deeptutor-mobile",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:3043"
+ },
+ "ideas-edu/ideas": {
+  "slug": "ideas-edu/ideas",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:3044"
+ },
+ "infinitimeless/LMStudio-MCP": {
+  "slug": "infinitimeless/LMStudio-MCP",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:3152"
+ },
+ "DMontgomery40/mcp-canvas-lms": {
+  "slug": "DMontgomery40/mcp-canvas-lms",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:3155"
+ },
+ "loyaniu/moodle-mcp": {
+  "slug": "loyaniu/moodle-mcp",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:3157"
+ },
+ "kaorii-ako/Shiori-v1": {
+  "slug": "kaorii-ako/Shiori-v1",
+  "claim": "MIT",
+  "src": "agents/top.md:3158"
+ },
+ "peancor/moodle-mcp-server": {
+  "slug": "peancor/moodle-mcp-server",
+  "claim": "MIT",
+  "src": "agents/top.md:3159"
+ },
+ "onbirdev/moodle-webservice_mcp": {
+  "slug": "onbirdev/moodle-webservice_mcp",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:3163"
+ },
+ "ictinnovations/ictexam-mcp": {
+  "slug": "ictinnovations/ictexam-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:3238"
+ },
+ "zs-andy/lms-cli": {
+  "slug": "zs-andy/lms-cli",
+  "claim": "MIT",
+  "src": "agents/top.md:3239"
+ },
+ "IsaacAnwar/moodle-mcp": {
+  "slug": "IsaacAnwar/moodle-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:3240"
+ },
+ "r-huijts/canvas-mcp": {
+  "slug": "r-huijts/canvas-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:3249"
+ },
+ "jasp-nerd/courseforge": {
+  "slug": "jasp-nerd/courseforge",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:3251"
+ },
+ "surlabs/AIChatForILIAS": {
+  "slug": "surlabs/AIChatForILIAS",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:3270"
+ },
+ "StudiUM/moodle-report_lpmonitoring": {
+  "slug": "StudiUM/moodle-report_lpmonitoring",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:3273"
+ },
+ "DenizAltunkapan/ilias-mcp": {
+  "slug": "DenizAltunkapan/ilias-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:3337"
+ },
+ "keremilgaz/ilias-mcp": {
+  "slug": "keremilgaz/ilias-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:3338"
+ },
+ "smlfg/ilias-mcp": {
+  "slug": "smlfg/ilias-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:3339"
+ },
+ "Arudchayan/adam-mcp": {
+  "slug": "Arudchayan/adam-mcp",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:3340"
+ },
+ "smlfg/ilias-cli": {
+  "slug": "smlfg/ilias-cli",
+  "claim": "MIT",
+  "src": "agents/top.md:3341"
+ },
+ "pascalhubacher/ilias-mcp": {
+  "slug": "pascalhubacher/ilias-mcp",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:3342"
+ },
+ "wiestju/ilias-mcp": {
+  "slug": "wiestju/ilias-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:3343"
+ },
+ "Lectio-Lab/ilias_portal": {
+  "slug": "Lectio-Lab/ilias_portal",
+  "claim": "MIT",
+  "src": "agents/top.md:3344"
+ },
+ "studium-autopilot/app": {
+  "slug": "studium-autopilot/app",
+  "claim": "MIT",
+  "src": "agents/top.md:3345"
+ },
+ "Joeboy77/ug-sakai-mcp": {
+  "slug": "Joeboy77/ug-sakai-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:3346"
+ },
+ "jtayped/sakai-mcp": {
+  "slug": "jtayped/sakai-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:3347"
+ },
+ "sayt25606-rgb/sakai-tasks-mcp": {
+  "slug": "sayt25606-rgb/sakai-tasks-mcp",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:3350"
+ },
+ "blend-ed/tutor-contrib-openedxmcp": {
+  "slug": "blend-ed/tutor-contrib-openedxmcp",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:3352"
+ },
+ "vctrchappot/OpenOLAT-MCP": {
+  "slug": "vctrchappot/OpenOLAT-MCP",
+  "claim": "MIT",
+  "src": "agents/top.md:3353"
+ },
+ "patrickemoore/olat-mcp": {
+  "slug": "patrickemoore/olat-mcp",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:3354"
+ },
+ "minchiox/studium": {
+  "slug": "minchiox/studium",
+  "claim": "MIT",
+  "src": "agents/top.md:3355"
+ },
+ "iDavi/usp-mcp": {
+  "slug": "iDavi/usp-mcp",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:3358"
+ },
+ "NorthProt-Inc/brightspace-mcp": {
+  "slug": "NorthProt-Inc/brightspace-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:3797"
+ },
+ "viftode4/my-tudelft-mcp": {
+  "slug": "viftode4/my-tudelft-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:3798"
+ },
+ "LiamVDB1/ufora-ai": {
+  "slug": "LiamVDB1/ufora-ai",
+  "claim": "MIT",
+  "src": "agents/top.md:3799"
+ },
+ "MattModeCode/avenue-sync": {
+  "slug": "MattModeCode/avenue-sync",
+  "claim": "MIT",
+  "src": "agents/top.md:3800"
+ },
+ "jsyzlbw/bbwatch": {
+  "slug": "jsyzlbw/bbwatch",
+  "claim": "MIT",
+  "src": "agents/top.md:3801"
+ },
+ "Suiseiseki-2016/PKU-All-in-One": {
+  "slug": "Suiseiseki-2016/PKU-All-in-One",
+  "claim": "MIT",
+  "src": "agents/top.md:3802"
+ },
+ "yatuk/itu-mcp": {
+  "slug": "yatuk/itu-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:3803"
+ },
+ "lynote-ai/ai-study-agent": {
+  "slug": "lynote-ai/ai-study-agent",
+  "claim": "MIT",
+  "src": "agents/top.md:3804"
+ },
+ "lucanardinocchi/canvas-mcp": {
+  "slug": "lucanardinocchi/canvas-mcp",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:3869"
+ },
+ "r1ckyIn/canvas-ed-mcp": {
+  "slug": "r1ckyIn/canvas-ed-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:3870"
+ },
+ "plyght/canvas-mcp": {
+  "slug": "plyght/canvas-mcp",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:3871"
+ },
+ "aryankeluskar/canvas-mcp": {
+  "slug": "aryankeluskar/canvas-mcp",
+  "claim": "ISC",
+  "src": "agents/top.md:3875"
+ },
+ "mbcrosiersamuel/canvas-mcp": {
+  "slug": "mbcrosiersamuel/canvas-mcp",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:3876"
+ },
+ "akshsgaur/CMUCanvasMCPSErver": {
+  "slug": "akshsgaur/CMUCanvasMCPSErver",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:3878"
+ },
+ "NoahWeiss123/CanvasMCP-Poke": {
+  "slug": "NoahWeiss123/CanvasMCP-Poke",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:3879"
+ },
+ "JohannsenLum/canvas-api-mcp": {
+  "slug": "JohannsenLum/canvas-api-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:3880"
+ },
+ "Ubanillx/NovaCloudEdu": {
+  "slug": "Ubanillx/NovaCloudEdu",
+  "claim": "NOASSERTION",
+  "src": "agents/top.md:3966"
+ },
+ "GuanZhuiGuo/open-character-memory": {
+  "slug": "GuanZhuiGuo/open-character-memory",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:3967"
+ },
+ "hhh123014/tianji": {
+  "slug": "hhh123014/tianji",
+  "claim": "MIT",
+  "src": "agents/top.md:3968"
+ },
+ "xby-skill/xby-mathematical-visualization": {
+  "slug": "xby-skill/xby-mathematical-visualization",
+  "claim": "MIT",
+  "src": "agents/top.md:3969"
+ },
+ "clownjee/knowledge-import-pipeline": {
+  "slug": "clownjee/knowledge-import-pipeline",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:3970"
+ },
+ "TaoYu-ds/TutorMesh": {
+  "slug": "TaoYu-ds/TutorMesh",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:3971"
+ },
+ "blasestevez/unlam-mcp": {
+  "slug": "blasestevez/unlam-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:3999"
+ },
+ "DanfleEG/moodle-mcp-unalm": {
+  "slug": "DanfleEG/moodle-mcp-unalm",
+  "claim": "MIT",
+  "src": "agents/top.md:4000"
+ },
+ "bernoulli2005/fcefyn-mcp": {
+  "slug": "bernoulli2005/fcefyn-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:4001"
+ },
+ "muitomou/moodle-mcp-aula-usm": {
+  "slug": "muitomou/moodle-mcp-aula-usm",
+  "claim": "MIT",
+  "src": "agents/top.md:4002"
+ },
+ "EduardoMilani8/mcp-enem": {
+  "slug": "EduardoMilani8/mcp-enem",
+  "claim": "MIT",
+  "src": "agents/top.md:4004"
+ },
+ "dan-paiva/bncc-retrieval": {
+  "slug": "dan-paiva/bncc-retrieval",
+  "claim": "MIT",
+  "src": "agents/top.md:4005"
+ },
+ "FernandoAlmeidaPinto/enem-extractor": {
+  "slug": "FernandoAlmeidaPinto/enem-extractor",
+  "claim": "MIT",
+  "src": "agents/top.md:4006"
+ },
+ "Juinuuuuw/OpenBNCC": {
+  "slug": "Juinuuuuw/OpenBNCC",
+  "claim": "MIT",
+  "src": "agents/top.md:4007"
+ },
+ "reinaldoef-lp/grafo-bncc-matematica": {
+  "slug": "reinaldoef-lp/grafo-bncc-matematica",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:4008"
+ },
+ "diegosucasacacohata-wq/ucsp-aula-virtual-mcp": {
+  "slug": "diegosucasacacohata-wq/ucsp-aula-virtual-mcp",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:4009"
+ },
+ "outcast2020/bncc-arara": {
+  "slug": "outcast2020/bncc-arara",
+  "claim": "CC0-1.0",
+  "src": "agents/top.md:4010"
+ },
+ "KaioBorgesDev/siga-mcp": {
+  "slug": "KaioBorgesDev/siga-mcp",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:4042"
+ },
+ "bzsantos/adaptive-Llama-agente-tutor": {
+  "slug": "bzsantos/adaptive-Llama-agente-tutor",
+  "claim": "CC0-1.0",
+  "src": "agents/top.md:4043"
+ },
+ "andreferrazz/escoladobreno-mcp": {
+  "slug": "andreferrazz/escoladobreno-mcp",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:4044"
+ },
+ "josesaid/control-escolar-spring-ai-mcp": {
+  "slug": "josesaid/control-escolar-spring-ai-mcp",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:4045"
+ },
+ "FRCHN-GSTN/MenulisCep4t": {
+  "slug": "FRCHN-GSTN/MenulisCep4t",
+  "claim": "MIT",
+  "src": "agents/top.md:4069"
+ },
+ "MuaraAI/Mira": {
+  "slug": "MuaraAI/Mira",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:4070"
+ },
+ "dapodix/dapodik": {
+  "slug": "dapodix/dapodik",
+  "claim": "MIT",
+  "src": "agents/top.md:4071"
+ },
+ "virbo/yii2-wsfeeder": {
+  "slug": "virbo/yii2-wsfeeder",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:4072"
+ },
+ "HAL-XP/mcp-pronotes": {
+  "slug": "HAL-XP/mcp-pronotes",
+  "claim": "MIT",
+  "src": "agents/top.md:4119"
+ },
+ "sairo-cyber/pronoteConnect": {
+  "slug": "sairo-cyber/pronoteConnect",
+  "claim": "NOASSERTION",
+  "src": "agents/top.md:4120"
+ },
+ "thomasgreissler/pronote-mcp": {
+  "slug": "thomasgreissler/pronote-mcp",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:4121"
+ },
+ "Hug0x0/mcp-french-school-map": {
+  "slug": "Hug0x0/mcp-french-school-map",
+  "claim": "MIT",
+  "src": "agents/top.md:4122"
+ },
+ "mathiasextremo/api-territoire-mcp": {
+  "slug": "mathiasextremo/api-territoire-mcp",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:4123"
+ },
+ "nameershah/TaleemAI": {
+  "slug": "nameershah/TaleemAI",
+  "claim": "NOASSERTION",
+  "src": "agents/top.md:4141"
+ },
+ "raphysicst-create/edunet-mcp": {
+  "slug": "raphysicst-create/edunet-mcp",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:4142"
+ },
+ "ZainAhmad33/Taleem-Chatbot-BE": {
+  "slug": "ZainAhmad33/Taleem-Chatbot-BE",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:4143"
+ },
+ "iYsood/madrasati-timetable-extension": {
+  "slug": "iYsood/madrasati-timetable-extension",
+  "claim": "MIT",
+  "src": "agents/top.md:4162"
+ },
+ "mair-community/madrasa": {
+  "slug": "mair-community/madrasa",
+  "claim": "MIT",
+  "src": "agents/top.md:4163"
+ },
+ "AbderrahmanL/mTT": {
+  "slug": "AbderrahmanL/mTT",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:4164"
+ },
+ "Ayman0x03/massar-py": {
+  "slug": "Ayman0x03/massar-py",
+  "claim": "GPL-2.0",
+  "src": "agents/top.md:4165"
+ },
+ "metaliccode/Aljadwalu": {
+  "slug": "metaliccode/Aljadwalu",
+  "claim": "MIT",
+  "src": "agents/top.md:4166"
+ },
+ "ahmadkl/Horof": {
+  "slug": "ahmadkl/Horof",
+  "claim": "MIT",
+  "src": "agents/top.md:4167"
+ },
+ "00015972/TaleemSAT": {
+  "slug": "00015972/TaleemSAT",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:4168"
+ },
+ "kiki-hassan/TaleemBridge": {
+  "slug": "kiki-hassan/TaleemBridge",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:4169"
+ },
+ "najmaweb/madrasah": {
+  "slug": "najmaweb/madrasah",
+  "claim": "MIT",
+  "src": "agents/top.md:4170"
+ },
+ "NAIMULHAQUEJOY/Madrasa-Management-System": {
+  "slug": "NAIMULHAQUEJOY/Madrasa-Management-System",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:4171"
+ },
+ "University-of-Kassel/ki-companion-studiengangsentwicklung": {
+  "slug": "University-of-Kassel/ki-companion-studiengangsentwicklung",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:4324"
+ },
+ "ankit96/lehrer": {
+  "slug": "ankit96/lehrer",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:4326"
+ },
+ "kmzentral-hash/MausOrbit-Education": {
+  "slug": "kmzentral-hash/MausOrbit-Education",
+  "claim": "MIT",
+  "src": "agents/top.md:4327"
+ },
+ "JFKLehrer/Debugging-Buddies": {
+  "slug": "JFKLehrer/Debugging-Buddies",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:4328"
+ },
+ "krzysztofbury/librus-mcp": {
+  "slug": "krzysztofbury/librus-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:4375"
+ },
+ "cyanheads/oecd-mcp-server": {
+  "slug": "cyanheads/oecd-mcp-server",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:4377"
+ },
+ "gjlmotea/blockhand-mcp": {
+  "slug": "gjlmotea/blockhand-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:4378"
+ },
+ "MatissowyMati/Dzienniczek-CLI": {
+  "slug": "MatissowyMati/Dzienniczek-CLI",
+  "claim": "MIT",
+  "src": "agents/top.md:4379"
+ },
+ "SMABoundless/eric-mcp-server": {
+  "slug": "SMABoundless/eric-mcp-server",
+  "claim": "MIT",
+  "src": "agents/top.md:4380"
+ },
+ "andikadevs/pddikti": {
+  "slug": "andikadevs/pddikti",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:4381"
+ },
+ "malkreide/global-education-mcp": {
+  "slug": "malkreide/global-education-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:4382"
+ },
+ "SidneyBissoli/uis-mcp-server": {
+  "slug": "SidneyBissoli/uis-mcp-server",
+  "claim": "MIT",
+  "src": "agents/top.md:4383"
+ },
+ "hkopenai/hk-education-mcp-server": {
+  "slug": "hkopenai/hk-education-mcp-server",
+  "claim": "MIT",
+  "src": "agents/top.md:4384"
+ },
+ "Kimmahone/edu-workspace-mcp": {
+  "slug": "Kimmahone/edu-workspace-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:4385"
+ },
+ "cyberElar/xiaobao-mcp": {
+  "slug": "cyberElar/xiaobao-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:4386"
+ },
+ "alwoodm/mobi-mcp": {
+  "slug": "alwoodm/mobi-mcp",
+  "claim": "MIT",
+  "src": "agents/top.md:4387"
+ },
+ "Rwanda-AI-Network/SomaAI": {
+  "slug": "Rwanda-AI-Network/SomaAI",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:4417"
+ },
+ "OmarAxis/meska-brain": {
+  "slug": "OmarAxis/meska-brain",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:4484"
+ },
+ "JoyTim-777/claude-education-skills": {
+  "slug": "JoyTim-777/claude-education-skills",
+  "claim": "ISC",
+  "src": "agents/top.md:4485"
+ },
+ "tixuz/openemis-mcp": {
+  "slug": "tixuz/openemis-mcp",
+  "claim": "BUSL-1.1",
+  "src": "agents/top.md:4528"
+ },
+ "EduBase/MCP": {
+  "slug": "EduBase/MCP",
+  "claim": "MIT",
+  "src": "agents/top.md:4529"
+ },
+ "blazickjp/arxiv-mcp-server": {
+  "slug": "blazickjp/arxiv-mcp-server",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:4531"
+ },
+ "ckz/edu_data_mcp_server": {
+  "slug": "ckz/edu_data_mcp_server",
+  "claim": "MIT",
+  "src": "agents/top.md:4532"
+ },
+ "openedx/openedx-platform": {
+  "slug": "openedx/openedx-platform",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:4558"
+ },
+ "iwyusdaz/ai-literacy-program": {
+  "slug": "iwyusdaz/ai-literacy-program",
+  "claim": "CC-BY-4.0",
+  "src": "agents/top.md:4573"
+ },
+ "barbaraannazielonka-commits/ailiteracyframework": {
+  "slug": "barbaraannazielonka-commits/ailiteracyframework",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:4574"
+ },
+ "apisit-man/ailiteracy": {
+  "slug": "apisit-man/ailiteracy",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:4575"
+ },
+ "jeanniejoshi/ailiteracy-governance-playbook": {
+  "slug": "jeanniejoshi/ailiteracy-governance-playbook",
+  "claim": "CC0-1.0",
+  "src": "agents/top.md:4576"
+ },
+ "open-tutorai/open-tutor-ai-ce": {
+  "slug": "open-tutorai/open-tutor-ai-ce",
+  "claim": "BSD-3-Clause",
+  "src": "agents/top.md:4717"
+ },
+ "PrairieLearn/PrairieLearn": {
+  "slug": "PrairieLearn/PrairieLearn",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:4720"
+ },
+ "All-Hands-AI/OpenHands": {
+  "slug": "All-Hands-AI/OpenHands",
+  "claim": "MIT",
+  "src": "agents/top.md:4721"
+ },
+ "EasyRoc/edu-rag": {
+  "slug": "EasyRoc/edu-rag",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:4898"
+ },
+ "OpenOLAT/OpenOLAT": {
+  "slug": "OpenOLAT/OpenOLAT",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:4954"
+ },
+ "chamilo/chamilo-lms": {
+  "slug": "chamilo/chamilo-lms",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:5068"
+ },
+ "portabilis/i-educar": {
+  "slug": "portabilis/i-educar",
+  "claim": "GPL-2.0",
+  "src": "agents/top.md:5069"
+ },
+ "voftec/blackboard-mcp": {
+  "slug": "voftec/blackboard-mcp",
+  "claim": "NOASSERTION",
+  "src": "agents/top.md:5070"
+ },
+ "moodle/moodle": {
+  "slug": "moodle/moodle",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:5113"
+ },
+ "instructure/canvas-lms": {
+  "slug": "instructure/canvas-lms",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:5114"
+ },
+ "frappe/lms": {
+  "slug": "frappe/lms",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:5115"
+ },
+ "openeducat/openeducat_erp": {
+  "slug": "openeducat/openeducat_erp",
+  "claim": "LGPL-3.0",
+  "src": "agents/top.md:5117"
+ },
+ "portabilis/i-diario": {
+  "slug": "portabilis/i-diario",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:5119"
+ },
+ "microsoft/generative-ai-for-beginners": {
+  "slug": "microsoft/generative-ai-for-beginners",
+  "claim": "MIT",
+  "src": "agents/top.md:5154"
+ },
+ "Johnson-Durui/Companion-Space": {
+  "slug": "Johnson-Durui/Companion-Space",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:5243"
+ },
+ "kruthvik/sage": {
+  "slug": "kruthvik/sage",
+  "claim": "MIT",
+  "src": "agents/top.md:5258"
+ },
+ "HumphreySun98/Smart-Study-Agent": {
+  "slug": "HumphreySun98/Smart-Study-Agent",
+  "claim": "MIT",
+  "src": "agents/top.md:5376"
+ },
+ "yijiejiang/kaogong-school": {
+  "slug": "yijiejiang/kaogong-school",
+  "claim": "MIT",
+  "src": "agents/top.md:5414"
+ },
+ "zjmdong/studypal": {
+  "slug": "zjmdong/studypal",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:5415"
+ },
+ "yoli-mi/good-learning": {
+  "slug": "yoli-mi/good-learning",
+  "claim": "MIT",
+  "src": "agents/top.md:5416"
+ },
+ "karanb192/algo-sensei": {
+  "slug": "karanb192/algo-sensei",
+  "claim": "MIT",
+  "src": "agents/top.md:5522"
+ },
+ "PrepLabsAI/InterviewMentor": {
+  "slug": "PrepLabsAI/InterviewMentor",
+  "claim": "MIT",
+  "src": "agents/top.md:5523"
+ },
+ "24kchengYe/human-skill-tree": {
+  "slug": "24kchengYe/human-skill-tree",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:5524"
+ },
+ "youufis/SmartKBS": {
+  "slug": "youufis/SmartKBS",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:5675"
+ },
+ "122-syf-wcy/PhysicsOS": {
+  "slug": "122-syf-wcy/PhysicsOS",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:5713"
+ },
+ "cuic19053-hue/stardust-agent": {
+  "slug": "cuic19053-hue/stardust-agent",
+  "claim": "MIT",
+  "src": "agents/top.md:5714"
+ },
+ "learnhouse/learnhouse": {
+  "slug": "learnhouse/learnhouse",
+  "claim": "AGPL-3.0",
+  "src": "agents/top.md:5715"
+ },
+ "Oriole-FDU/Wisepen": {
+  "slug": "Oriole-FDU/Wisepen",
+  "claim": "BUSL-1.1",
+  "src": "agents/top.md:5716"
+ },
+ "MariaCarolinass/obi-tutor": {
+  "slug": "MariaCarolinass/obi-tutor",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:5813"
+ },
+ "yuzhang-zhong/RobotLearnLab": {
+  "slug": "yuzhang-zhong/RobotLearnLab",
+  "claim": "MIT",
+  "src": "agents/top.md:5814"
+ },
+ "rabbithole-school/rabbithole": {
+  "slug": "rabbithole-school/rabbithole",
+  "claim": "NOASSERTION",
+  "src": "agents/top.md:5816"
+ },
+ "learningequality/kolibri": {
+  "slug": "learningequality/kolibri",
+  "claim": "MIT",
+  "src": "agents/top.md:6069"
+ },
+ "xiao-zaiyi/illa-helper": {
+  "slug": "xiao-zaiyi/illa-helper",
+  "claim": "MIT",
+  "src": "agents/top.md:6326"
+ },
+ "bigdata-ustc/Agent4Edu": {
+  "slug": "bigdata-ustc/Agent4Edu",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:6436"
+ },
+ "EduAgentX-Remake/EduAgentX-BackEnd": {
+  "slug": "EduAgentX-Remake/EduAgentX-BackEnd",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:6438"
+ },
+ "THU-MAIC/SimClass": {
+  "slug": "THU-MAIC/SimClass",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:6439"
+ },
+ "XueHua-s/ouchn-learn": {
+  "slug": "XueHua-s/ouchn-learn",
+  "claim": "MIT",
+  "src": "agents/top.md:6440"
+ },
+ "KayvanShah1/VirtuTA": {
+  "slug": "KayvanShah1/VirtuTA",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:6441"
+ },
+ "jmatias2411/Taller-AgenteIA": {
+  "slug": "jmatias2411/Taller-AgenteIA",
+  "claim": "MIT",
+  "src": "agents/top.md:6442"
+ },
+ "microsoft/Agentic-Shiksha": {
+  "slug": "microsoft/Agentic-Shiksha",
+  "claim": "MIT",
+  "src": "agents/top.md:6444"
+ },
+ "AidanandMe/ai-literacy-guardian": {
+  "slug": "AidanandMe/ai-literacy-guardian",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:6445"
+ },
+ "programadores-obreros/Agente-editor-inet": {
+  "slug": "programadores-obreros/Agente-editor-inet",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:6446"
+ },
+ "OrlandContreras/rag-agent-crew": {
+  "slug": "OrlandContreras/rag-agent-crew",
+  "claim": "MIT",
+  "src": "agents/top.md:6447"
+ },
+ "Cooperation-org/ctdl-extract-demo": {
+  "slug": "Cooperation-org/ctdl-extract-demo",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:6593"
+ },
+ "eecs-autograder/autograder-server": {
+  "slug": "eecs-autograder/autograder-server",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:6594"
+ },
+ "ponlawat-w/moodle-local_accessibility": {
+  "slug": "ponlawat-w/moodle-local_accessibility",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:6595"
+ },
+ "sira313/rapkumer": {
+  "slug": "sira313/rapkumer",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:6596"
+ },
+ "anand-kamble/automatic-grading-using-llm": {
+  "slug": "anand-kamble/automatic-grading-using-llm",
+  "claim": "MIT",
+  "src": "agents/top.md:6637"
+ },
+ "tinbyte/rag_sql_quiz_generation": {
+  "slug": "tinbyte/rag_sql_quiz_generation",
+  "claim": "MIT",
+  "src": "agents/top.md:6638"
+ },
+ "Integrated-Intelligence-Lab/llm_assisted_grading": {
+  "slug": "Integrated-Intelligence-Lab/llm_assisted_grading",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:6639"
+ },
+ "AY2324S2-DSA4213-TeamBloopers/Intelli-Exam": {
+  "slug": "AY2324S2-DSA4213-TeamBloopers/Intelli-Exam",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:6640"
+ },
+ "Jasig/SSP": {
+  "slug": "Jasig/SSP",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:6681"
+ },
+ "dodona-edu/dolos": {
+  "slug": "dodona-edu/dolos",
+  "claim": "MIT",
+  "src": "agents/top.md:6682"
+ },
+ "jplag/JPlag": {
+  "slug": "jplag/JPlag",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:6683"
+ },
+ "nicejade/gpt-wordbook": {
+  "slug": "nicejade/gpt-wordbook",
+  "claim": "MIT",
+  "src": "agents/top.md:6779"
+ },
+ "liangdabiao/AI-generated-English-podcast-videos": {
+  "slug": "liangdabiao/AI-generated-English-podcast-videos",
+  "claim": "MIT",
+  "src": "agents/top.md:6780"
+ },
+ "Haleshot/Deep-ML": {
+  "slug": "Haleshot/Deep-ML",
+  "claim": "MIT",
+  "src": "agents/top.md:6781"
+ },
+ "philippwulff/TUM_RCI": {
+  "slug": "philippwulff/TUM_RCI",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:6783"
+ },
+ "wanjunshe/Python-Tensorflow-": {
+  "slug": "wanjunshe/Python-Tensorflow-",
+  "claim": "NOASSERTION",
+  "src": "agents/top.md:6784"
+ },
+ "chimple/bahama": {
+  "slug": "chimple/bahama",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:6912"
+ },
+ "MuriloCalegari/Ifes-Academico": {
+  "slug": "MuriloCalegari/Ifes-Academico",
+  "claim": "GPL-3.0",
+  "src": "agents/top.md:6913"
+ },
+ "birkanyavuz/educational-tools": {
+  "slug": "birkanyavuz/educational-tools",
+  "claim": "Apache-2.0",
+  "src": "agents/top.md:6914"
+ },
+ "TapXWorld/ChinaTextbook": {
+  "slug": "TapXWorld/ChinaTextbook",
+  "claim": "NINGUNA",
+  "src": "agents/top.md:7055"
+ },
+ "DFE-Digital/apply-for-teacher-training": {
+  "slug": "DFE-Digital/apply-for-teacher-training",
+  "claim": "MIT",
+  "src": "repos/foundations.md:95"
+ },
+ "DFE-Digital/get-information-about-schools": {
+  "slug": "DFE-Digital/get-information-about-schools",
+  "claim": "MIT",
+  "src": "repos/foundations.md:96"
+ },
+ "oaknational/oak-open-curriculum-ecosystem": {
+  "slug": "oaknational/oak-open-curriculum-ecosystem",
+  "claim": "MIT",
+  "src": "repos/foundations.md:97"
+ },
+ "DFE-Digital/claim-additional-payments-for-teaching": {
+  "slug": "DFE-Digital/claim-additional-payments-for-teaching",
+  "claim": "MIT",
+  "src": "repos/foundations.md:98"
+ },
+ "DFE-Digital/teacher-training-entitlement": {
+  "slug": "DFE-Digital/teacher-training-entitlement",
+  "claim": "MIT",
+  "src": "repos/foundations.md:99"
+ },
+ "DFE-Digital/accessing-childcare-entitlement-checker": {
+  "slug": "DFE-Digital/accessing-childcare-entitlement-checker",
+  "claim": "MIT",
+  "src": "repos/foundations.md:100"
+ },
+ "uccser/cs-field-guide": {
+  "slug": "uccser/cs-field-guide",
+  "claim": "MIT",
+  "src": "repos/foundations.md:101"
+ },
+ "ls1intum/Artemis": {
+  "slug": "ls1intum/Artemis",
+  "claim": "MIT",
+  "src": "repos/foundations.md:114"
+ },
+ "elimu-ai/webapp": {
+  "slug": "elimu-ai/webapp",
+  "claim": "MIT",
+  "src": "repos/foundations.md:116"
+ },
+ "oppia/oppia": {
+  "slug": "oppia/oppia",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:117"
+ },
+ "sakaiproject/sakai": {
+  "slug": "sakaiproject/sakai",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:118"
+ },
+ "ILIAS-eLearning/ILIAS": {
+  "slug": "ILIAS-eLearning/ILIAS",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:120"
+ },
+ "Cvmcosta/ltijs": {
+  "slug": "Cvmcosta/ltijs",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:130"
+ },
+ "tsugiproject/tsugi": {
+  "slug": "tsugiproject/tsugi",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:131"
+ },
+ "Ed-Fi-Alliance-OSS/Ed-Fi-ODS": {
+  "slug": "Ed-Fi-Alliance-OSS/Ed-Fi-ODS",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:132"
+ },
+ "1EdTech/openbadges-validator-core": {
+  "slug": "1EdTech/openbadges-validator-core",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:133"
+ },
+ "Citolab/qti-components": {
+  "slug": "Citolab/qti-components",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:134"
+ },
+ "apereo/cas": {
+  "slug": "apereo/cas",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:135"
+ },
+ "openedx/XBlock": {
+  "slug": "openedx/XBlock",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:139"
+ },
+ "openedx/xblock-sdk": {
+  "slug": "openedx/xblock-sdk",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:140"
+ },
+ "instructure/common-cartridge-viewer": {
+  "slug": "instructure/common-cartridge-viewer",
+  "claim": "MIT",
+  "src": "repos/foundations.md:141"
+ },
+ "QFlowLearn/qti3": {
+  "slug": "QFlowLearn/qti3",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:142"
+ },
+ "Ed-Fi-Alliance-OSS/Ed-Fi-Data-Standard": {
+  "slug": "Ed-Fi-Alliance-OSS/Ed-Fi-Data-Standard",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:143"
+ },
+ "dmitry-viskov/pylti1.3": {
+  "slug": "dmitry-viskov/pylti1.3",
+  "claim": "MIT",
+  "src": "repos/foundations.md:144"
+ },
+ "academic-innovation/django-lti": {
+  "slug": "academic-innovation/django-lti",
+  "claim": "MIT",
+  "src": "repos/foundations.md:145"
+ },
+ "ucfopen/cookiecutter-python-lti": {
+  "slug": "ucfopen/cookiecutter-python-lti",
+  "claim": "MIT",
+  "src": "repos/foundations.md:146"
+ },
+ "GSU-CETLOE/lti1p3Library-python": {
+  "slug": "GSU-CETLOE/lti1p3Library-python",
+  "claim": "MIT",
+  "src": "repos/foundations.md:147"
+ },
+ "blackboard/BBDN-lti-1p3-tool-example": {
+  "slug": "blackboard/BBDN-lti-1p3-tool-example",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:148"
+ },
+ "lmddc-lu/microlms": {
+  "slug": "lmddc-lu/microlms",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:150"
+ },
+ "jcputney/scorm-again": {
+  "slug": "jcputney/scorm-again",
+  "claim": "MIT",
+  "src": "repos/foundations.md:151"
+ },
+ "ucfopen/canvasapi": {
+  "slug": "ucfopen/canvasapi",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:152"
+ },
+ "StevenACoffman/roster": {
+  "slug": "StevenACoffman/roster",
+  "claim": "MIT",
+  "src": "repos/foundations.md:154"
+ },
+ "swl10/pyslet": {
+  "slug": "swl10/pyslet",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:155"
+ },
+ "LJKelly3141/coursepack": {
+  "slug": "LJKelly3141/coursepack",
+  "claim": "MIT",
+  "src": "repos/foundations.md:156"
+ },
+ "GuanmingQiao/POLITEMALL-MCP": {
+  "slug": "GuanmingQiao/POLITEMALL-MCP",
+  "claim": "MIT",
+  "src": "repos/foundations.md:157"
+ },
+ "aleka07/scorm_agents": {
+  "slug": "aleka07/scorm_agents",
+  "claim": "MIT",
+  "src": "repos/foundations.md:158"
+ },
+ "UniTime/unitime": {
+  "slug": "UniTime/unitime",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:171"
+ },
+ "UniTime/cpsolver": {
+  "slug": "UniTime/cpsolver",
+  "claim": "LGPL-3.0",
+  "src": "repos/foundations.md:172"
+ },
+ "GEOSOFT-GLOBAL/timetablely": {
+  "slug": "GEOSOFT-GLOBAL/timetablely",
+  "claim": "MIT",
+  "src": "repos/foundations.md:173"
+ },
+ "CAHLR/pyBKT": {
+  "slug": "CAHLR/pyBKT",
+  "claim": "MIT",
+  "src": "repos/foundations.md:183"
+ },
+ "pykt-team/pykt-toolkit": {
+  "slug": "pykt-team/pykt-toolkit",
+  "claim": "MIT",
+  "src": "repos/foundations.md:184"
+ },
+ "mad707/masar": {
+  "slug": "mad707/masar",
+  "claim": "MIT",
+  "src": "repos/foundations.md:206"
+ },
+ "clementina-tom/Personalized-Learning-Recommendation-System": {
+  "slug": "clementina-tom/Personalized-Learning-Recommendation-System",
+  "claim": "MIT",
+  "src": "repos/foundations.md:207"
+ },
+ "Jiaclv/error-driven-question-recommender": {
+  "slug": "Jiaclv/error-driven-question-recommender",
+  "claim": "MIT",
+  "src": "repos/foundations.md:208"
+ },
+ "farroshsy/hcie-system": {
+  "slug": "farroshsy/hcie-system",
+  "claim": "MIT",
+  "src": "repos/foundations.md:209"
+ },
+ "Aditya-Ranjan1234/NS-CausalKT-Agentic-Grader": {
+  "slug": "Aditya-Ranjan1234/NS-CausalKT-Agentic-Grader",
+  "claim": "MIT",
+  "src": "repos/foundations.md:210"
+ },
+ "Rishabh-bgp/vedic-math-hybrid-kt": {
+  "slug": "Rishabh-bgp/vedic-math-hybrid-kt",
+  "claim": "MIT",
+  "src": "repos/foundations.md:211"
+ },
+ "BhimPrasadAdhikari/lagnever-learning-knowledge-graph": {
+  "slug": "BhimPrasadAdhikari/lagnever-learning-knowledge-graph",
+  "claim": "MIT",
+  "src": "repos/foundations.md:212"
+ },
+ "yetanalytics/lrsql": {
+  "slug": "yetanalytics/lrsql",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:226"
+ },
+ "davidpesce/moodle-logstore_xapi": {
+  "slug": "davidpesce/moodle-logstore_xapi",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:227"
+ },
+ "openedx/openedx-aspects": {
+  "slug": "openedx/openedx-aspects",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:228"
+ },
+ "openfun/ralph": {
+  "slug": "openfun/ralph",
+  "claim": "MIT",
+  "src": "repos/foundations.md:229"
+ },
+ "adlnet/ADL_LRS": {
+  "slug": "adlnet/ADL_LRS",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:230"
+ },
+ "LearningLocker/learninglocker": {
+  "slug": "LearningLocker/learninglocker",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:231"
+ },
+ "agentscope-ai/OpenJudge": {
+  "slug": "agentscope-ai/OpenJudge",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:232"
+ },
+ "adlnet/xapi-spec": {
+  "slug": "adlnet/xapi-spec",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:233"
+ },
+ "peblproject/PEBL": {
+  "slug": "peblproject/PEBL",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:234"
+ },
+ "ProfeAnaEslavaEdTech/mllde-xapi": {
+  "slug": "ProfeAnaEslavaEdTech/mllde-xapi",
+  "claim": "CC-BY-4.0",
+  "src": "repos/foundations.md:235"
+ },
+ "Submitty/Submitty": {
+  "slug": "Submitty/Submitty",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:242"
+ },
+ "ucbds-infra/otter-grader": {
+  "slug": "ucbds-infra/otter-grader",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:243"
+ },
+ "webtech-network/autograder": {
+  "slug": "webtech-network/autograder",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:244"
+ },
+ "pawtograder/platform": {
+  "slug": "pawtograder/platform",
+  "claim": "NOASSERTION",
+  "src": "repos/foundations.md:246"
+ },
+ "jupyter/nbgrader": {
+  "slug": "jupyter/nbgrader",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:247"
+ },
+ "autolab/Autolab": {
+  "slug": "autolab/Autolab",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:248"
+ },
+ "autolab/Tango": {
+  "slug": "autolab/Tango",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:249"
+ },
+ "PrairieLearn/grader-python-v2": {
+  "slug": "PrairieLearn/grader-python-v2",
+  "claim": "MIT",
+  "src": "repos/foundations.md:250"
+ },
+ "ls1intum/Ares": {
+  "slug": "ls1intum/Ares",
+  "claim": "MIT",
+  "src": "repos/foundations.md:251"
+ },
+ "openedx/codejail": {
+  "slug": "openedx/codejail",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:253"
+ },
+ "Udayraj123/OMRChecker": {
+  "slug": "Udayraj123/OMRChecker",
+  "claim": "MIT",
+  "src": "repos/foundations.md:254"
+ },
+ "openedx/edx-proctoring": {
+  "slug": "openedx/edx-proctoring",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:256"
+ },
+ "dongbeixiaohuo/writing-agent": {
+  "slug": "dongbeixiaohuo/writing-agent",
+  "claim": "MIT",
+  "src": "repos/foundations.md:276"
+ },
+ "PGshen/thinking-map": {
+  "slug": "PGshen/thinking-map",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:277"
+ },
+ "yf-team/yf-exam-lite": {
+  "slug": "yf-team/yf-exam-lite",
+  "claim": "MIT",
+  "src": "repos/foundations.md:278"
+ },
+ "zijian-optics/SolaireEPDA": {
+  "slug": "zijian-optics/SolaireEPDA",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:279"
+ },
+ "BBkjdayup/BCTK": {
+  "slug": "BBkjdayup/BCTK",
+  "claim": "MIT",
+  "src": "repos/foundations.md:280"
+ },
+ "HostServer001/jee_mains_pyqs_data_base": {
+  "slug": "HostServer001/jee_mains_pyqs_data_base",
+  "claim": "MIT",
+  "src": "repos/foundations.md:307"
+ },
+ "alvaretto/r-exams_matematicas": {
+  "slug": "alvaretto/r-exams_matematicas",
+  "claim": "MIT",
+  "src": "repos/foundations.md:308"
+ },
+ "SettibathulaJyothi/Aritificial-Intelligence-Code-417-Skill-Education-Class-10": {
+  "slug": "SettibathulaJyothi/Aritificial-Intelligence-Code-417-Skill-Education-Class-10",
+  "claim": "MIT",
+  "src": "repos/foundations.md:309"
+ },
+ "zayn-anwar/NCERTTBDL": {
+  "slug": "zayn-anwar/NCERTTBDL",
+  "claim": "MIT",
+  "src": "repos/foundations.md:310"
+ },
+ "LiraJ07/Temario_Comipems_Crissbeck001": {
+  "slug": "LiraJ07/Temario_Comipems_Crissbeck001",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:311"
+ },
+ "jupyterhub/binderhub": {
+  "slug": "jupyterhub/binderhub",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:331"
+ },
+ "nbgallery/nbgallery": {
+  "slug": "nbgallery/nbgallery",
+  "claim": "MIT",
+  "src": "repos/foundations.md:332"
+ },
+ "computationalmodelling/nbval": {
+  "slug": "computationalmodelling/nbval",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:333"
+ },
+ "parmentelat/nbautoeval": {
+  "slug": "parmentelat/nbautoeval",
+  "claim": "CC-BY-SA-4.0",
+  "src": "repos/foundations.md:334"
+ },
+ "jupytext/jupytext": {
+  "slug": "jupytext/jupytext",
+  "claim": "MIT",
+  "src": "repos/foundations.md:335"
+ },
+ "pyta-uoft/pyta": {
+  "slug": "pyta-uoft/pyta",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:336"
+ },
+ "h5p/h5p-php-library": {
+  "slug": "h5p/h5p-php-library",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:348"
+ },
+ "Khan/perseus": {
+  "slug": "Khan/perseus",
+  "claim": "MIT",
+  "src": "repos/foundations.md:349"
+ },
+ "learningequality/studio": {
+  "slug": "learningequality/studio",
+  "claim": "MIT",
+  "src": "repos/foundations.md:350"
+ },
+ "learningequality/ricecooker": {
+  "slug": "learningequality/ricecooker",
+  "claim": "MIT",
+  "src": "repos/foundations.md:351"
+ },
+ "learningequality/le-utils": {
+  "slug": "learningequality/le-utils",
+  "claim": "MIT",
+  "src": "repos/foundations.md:352"
+ },
+ "openfun/richie": {
+  "slug": "openfun/richie",
+  "claim": "MIT",
+  "src": "repos/foundations.md:353"
+ },
+ "openfun/marsha": {
+  "slug": "openfun/marsha",
+  "claim": "MIT",
+  "src": "repos/foundations.md:354"
+ },
+ "h5p/h5p-interactive-video": {
+  "slug": "h5p/h5p-interactive-video",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:355"
+ },
+ "h5p/h5p-course-presentation": {
+  "slug": "h5p/h5p-course-presentation",
+  "claim": "MIT",
+  "src": "repos/foundations.md:356"
+ },
+ "h5p/h5p-audio-recorder": {
+  "slug": "h5p/h5p-audio-recorder",
+  "claim": "MIT",
+  "src": "repos/foundations.md:357"
+ },
+ "h5p/h5p-speak-the-words": {
+  "slug": "h5p/h5p-speak-the-words",
+  "claim": "MIT",
+  "src": "repos/foundations.md:358"
+ },
+ "h5p/h5p-cli": {
+  "slug": "h5p/h5p-cli",
+  "claim": "MIT",
+  "src": "repos/foundations.md:359"
+ },
+ "docling-project/docling": {
+  "slug": "docling-project/docling",
+  "claim": "MIT",
+  "src": "repos/foundations.md:368"
+ },
+ "datalab-to/marker": {
+  "slug": "datalab-to/marker",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:369"
+ },
+ "opendatalab/MinerU": {
+  "slug": "opendatalab/MinerU",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:370"
+ },
+ "Unstructured-IO/unstructured": {
+  "slug": "Unstructured-IO/unstructured",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:371"
+ },
+ "SYSTRAN/faster-whisper": {
+  "slug": "SYSTRAN/faster-whisper",
+  "claim": "MIT",
+  "src": "repos/foundations.md:372"
+ },
+ "openai/whisper": {
+  "slug": "openai/whisper",
+  "claim": "MIT",
+  "src": "repos/foundations.md:373"
+ },
+ "ollama/ollama": {
+  "slug": "ollama/ollama",
+  "claim": "MIT",
+  "src": "repos/foundations.md:379"
+ },
+ "vllm-project/vllm": {
+  "slug": "vllm-project/vllm",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:380"
+ },
+ "BerriAI/litellm": {
+  "slug": "BerriAI/litellm",
+  "claim": "MIT",
+  "src": "repos/foundations.md:381"
+ },
+ "qdrant/qdrant": {
+  "slug": "qdrant/qdrant",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:382"
+ },
+ "chroma-core/chroma": {
+  "slug": "chroma-core/chroma",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:383"
+ },
+ "HKUDS/LightRAG": {
+  "slug": "HKUDS/LightRAG",
+  "claim": "MIT",
+  "src": "repos/foundations.md:384"
+ },
+ "infiniflow/ragflow": {
+  "slug": "infiniflow/ragflow",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:385"
+ },
+ "deepset-ai/haystack": {
+  "slug": "deepset-ai/haystack",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:386"
+ },
+ "mem0ai/mem0": {
+  "slug": "mem0ai/mem0",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:387"
+ },
+ "temporalio/temporal": {
+  "slug": "temporalio/temporal",
+  "claim": "MIT",
+  "src": "repos/foundations.md:388"
+ },
+ "traceloop/openllmetry": {
+  "slug": "traceloop/openllmetry",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:399"
+ },
+ "Helicone/helicone": {
+  "slug": "Helicone/helicone",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:400"
+ },
+ "openlit/openlit": {
+  "slug": "openlit/openlit",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:401"
+ },
+ "langfuse/langfuse": {
+  "slug": "langfuse/langfuse",
+  "claim": "MIT",
+  "src": "repos/foundations.md:402"
+ },
+ "EleutherAI/lm-evaluation-harness": {
+  "slug": "EleutherAI/lm-evaluation-harness",
+  "claim": "MIT",
+  "src": "repos/foundations.md:413"
+ },
+ "promptfoo/promptfoo": {
+  "slug": "promptfoo/promptfoo",
+  "claim": "MIT",
+  "src": "repos/foundations.md:414"
+ },
+ "HumanSignal/label-studio": {
+  "slug": "HumanSignal/label-studio",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:415"
+ },
+ "argilla-io/argilla": {
+  "slug": "argilla-io/argilla",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:416"
+ },
+ "jupyterhub/jupyterhub": {
+  "slug": "jupyterhub/jupyterhub",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:424"
+ },
+ "jupyterhub/zero-to-jupyterhub-k8s": {
+  "slug": "jupyterhub/zero-to-jupyterhub-k8s",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:425"
+ },
+ "jupyterhub/nbgitpuller": {
+  "slug": "jupyterhub/nbgitpuller",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:426"
+ },
+ "open-spaced-repetition/fsrs4anki": {
+  "slug": "open-spaced-repetition/fsrs4anki",
+  "claim": "MIT",
+  "src": "repos/foundations.md:427"
+ },
+ "appsmithorg/appsmith": {
+  "slug": "appsmithorg/appsmith",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:428"
+ },
+ "Crosstalk-Solutions/project-nomad": {
+  "slug": "Crosstalk-Solutions/project-nomad",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:429"
+ },
+ "learningequality/morango": {
+  "slug": "learningequality/morango",
+  "claim": "MIT",
+  "src": "repos/foundations.md:430"
+ },
+ "instructure/instructure-ui": {
+  "slug": "instructure/instructure-ui",
+  "claim": "MIT",
+  "src": "repos/foundations.md:431"
+ },
+ "openedx/paragon": {
+  "slug": "openedx/paragon",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:432"
+ },
+ "mitodl/ol-infrastructure": {
+  "slug": "mitodl/ol-infrastructure",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:433"
+ },
+ "apereo/java-cas-client": {
+  "slug": "apereo/java-cas-client",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:434"
+ },
+ "apereo/phpCAS": {
+  "slug": "apereo/phpCAS",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:435"
+ },
+ "jitsi/jitsi-meet": {
+  "slug": "jitsi/jitsi-meet",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:436"
+ },
+ "deeplearningturkiye/turkce-yapay-zeka-kaynaklari": {
+  "slug": "deeplearningturkiye/turkce-yapay-zeka-kaynaklari",
+  "claim": "MIT",
+  "src": "repos/foundations.md:447"
+ },
+ "barnamenevisi/free-resources": {
+  "slug": "barnamenevisi/free-resources",
+  "claim": "MIT",
+  "src": "repos/foundations.md:448"
+ },
+ "m7medVision/nakhlah.js": {
+  "slug": "m7medVision/nakhlah.js",
+  "claim": "MIT",
+  "src": "repos/foundations.md:449"
+ },
+ "hankcs/HanLP": {
+  "slug": "hankcs/HanLP",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:513"
+ },
+ "messense/jieba-rs": {
+  "slug": "messense/jieba-rs",
+  "claim": "MIT",
+  "src": "repos/foundations.md:514"
+ },
+ "undertheseanlp/underthesea": {
+  "slug": "undertheseanlp/underthesea",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:515"
+ },
+ "bab2min/Kiwi": {
+  "slug": "bab2min/Kiwi",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:516"
+ },
+ "ongjin/garu": {
+  "slug": "ongjin/garu",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:517"
+ },
+ "taishi-i/nagisa": {
+  "slug": "taishi-i/nagisa",
+  "claim": "MIT",
+  "src": "repos/foundations.md:518"
+ },
+ "daac-tools/vibrato": {
+  "slug": "daac-tools/vibrato",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:519"
+ },
+ "ku-nlp/jumanpp": {
+  "slug": "ku-nlp/jumanpp",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:520"
+ },
+ "himkt/konoha": {
+  "slug": "himkt/konoha",
+  "claim": "MIT",
+  "src": "repos/foundations.md:521"
+ },
+ "ahmetaa/zemberek-nlp": {
+  "slug": "ahmetaa/zemberek-nlp",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:579"
+ },
+ "CAMeL-Lab/camel_tools": {
+  "slug": "CAMeL-Lab/camel_tools",
+  "claim": "MIT",
+  "src": "repos/foundations.md:580"
+ },
+ "otuncelli/turkish-stemmer-python": {
+  "slug": "otuncelli/turkish-stemmer-python",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:581"
+ },
+ "bretttolbert/verbecc": {
+  "slug": "bretttolbert/verbecc",
+  "claim": "LGPL-3.0",
+  "src": "repos/foundations.md:593"
+ },
+ "sagorbrur/bnlp": {
+  "slug": "sagorbrur/bnlp",
+  "claim": "MIT",
+  "src": "repos/foundations.md:635"
+ },
+ "ufal/udpipe": {
+  "slug": "ufal/udpipe",
+  "claim": "MPL-2.0",
+  "src": "repos/foundations.md:636"
+ },
+ "huspacy/huspacy": {
+  "slug": "huspacy/huspacy",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:637"
+ },
+ "mikahama/uralicNLP": {
+  "slug": "mikahama/uralicNLP",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:638"
+ },
+ "ljvmiranda921/calamanCy": {
+  "slug": "ljvmiranda921/calamanCy",
+  "claim": "MIT",
+  "src": "repos/foundations.md:639"
+ },
+ "sefineh-ai/Amharic-Tokenizer": {
+  "slug": "sefineh-ai/Amharic-Tokenizer",
+  "claim": "MIT",
+  "src": "repos/foundations.md:640"
+ },
+ "flammie/omorfi": {
+  "slug": "flammie/omorfi",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:641"
+ },
+ "EthioNLP/Ethiopian-Language-Survey": {
+  "slug": "EthioNLP/Ethiopian-Language-Survey",
+  "claim": "MIT",
+  "src": "repos/foundations.md:656"
+ },
+ "czcorpus/kontext": {
+  "slug": "czcorpus/kontext",
+  "claim": "GPL-2.0",
+  "src": "repos/foundations.md:657"
+ },
+ "czcorpus/manatee-open": {
+  "slug": "czcorpus/manatee-open",
+  "claim": "GPL-2.0",
+  "src": "repos/foundations.md:658"
+ },
+ "czcorpus/cnc-tskit": {
+  "slug": "czcorpus/cnc-tskit",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:659"
+ },
+ "yonasab12/amharicNLP": {
+  "slug": "yonasab12/amharicNLP",
+  "claim": "MIT",
+  "src": "repos/foundations.md:660"
+ },
+ "inducer/relate": {
+  "slug": "inducer/relate",
+  "claim": "MIT",
+  "src": "repos/foundations.md:690"
+ },
+ "tutors-sdk/tutors": {
+  "slug": "tutors-sdk/tutors",
+  "claim": "MIT",
+  "src": "repos/foundations.md:691"
+ },
+ "haxtheweb/haxcms-php": {
+  "slug": "haxtheweb/haxcms-php",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:692"
+ },
+ "pacewisdomhq/TutorLoom": {
+  "slug": "pacewisdomhq/TutorLoom",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:693"
+ },
+ "iblai/lms": {
+  "slug": "iblai/lms",
+  "claim": "MIT",
+  "src": "repos/foundations.md:694"
+ },
+ "onemnemo/mnemo": {
+  "slug": "onemnemo/mnemo",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:695"
+ },
+ "SJRiz/pytogether": {
+  "slug": "SJRiz/pytogether",
+  "claim": "MIT",
+  "src": "repos/foundations.md:696"
+ },
+ "langx/langx": {
+  "slug": "langx/langx",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:697"
+ },
+ "Azure/Moodle": {
+  "slug": "Azure/Moodle",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:703"
+ },
+ "microsoft/o365-moodle": {
+  "slug": "microsoft/o365-moodle",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:704"
+ },
+ "bncc-dev/bncc-dados": {
+  "slug": "bncc-dev/bncc-dados",
+  "claim": "MIT",
+  "src": "repos/foundations.md:718"
+ },
+ "bncc-dev/bncc-pacotes": {
+  "slug": "bncc-dev/bncc-pacotes",
+  "claim": "MIT",
+  "src": "repos/foundations.md:719"
+ },
+ "eumakerdev/bncc_api": {
+  "slug": "eumakerdev/bncc_api",
+  "claim": "MIT",
+  "src": "repos/foundations.md:720"
+ },
+ "bncc-dev/bncc-benchmark": {
+  "slug": "bncc-dev/bncc-benchmark",
+  "claim": "MIT",
+  "src": "repos/foundations.md:721"
+ },
+ "HuemulSolutions/Enola-AI": {
+  "slug": "HuemulSolutions/Enola-AI",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:722"
+ },
+ "ls1intum/Apollon": {
+  "slug": "ls1intum/Apollon",
+  "claim": "MIT",
+  "src": "repos/foundations.md:760"
+ },
+ "ls1intum/artemis-android": {
+  "slug": "ls1intum/artemis-android",
+  "claim": "MIT",
+  "src": "repos/foundations.md:761"
+ },
+ "ls1intum/artemis-ios": {
+  "slug": "ls1intum/artemis-ios",
+  "claim": "MIT",
+  "src": "repos/foundations.md:762"
+ },
+ "ls1intum/artemis-ansible-collection": {
+  "slug": "ls1intum/artemis-ansible-collection",
+  "claim": "MIT",
+  "src": "repos/foundations.md:763"
+ },
+ "ls1intum/standardized-competency-catalog": {
+  "slug": "ls1intum/standardized-competency-catalog",
+  "claim": "MIT",
+  "src": "repos/foundations.md:764"
+ },
+ "UniversityOfHelsinkiCS/sis-importer": {
+  "slug": "UniversityOfHelsinkiCS/sis-importer",
+  "claim": "MIT",
+  "src": "repos/foundations.md:774"
+ },
+ "UniversityOfHelsinkiCS/suoritustarkistin": {
+  "slug": "UniversityOfHelsinkiCS/suoritustarkistin",
+  "claim": "MIT",
+  "src": "repos/foundations.md:775"
+ },
+ "UniversityOfHelsinkiCS/sis-ns-manager": {
+  "slug": "UniversityOfHelsinkiCS/sis-ns-manager",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:776"
+ },
+ "KTH/canvas-api": {
+  "slug": "KTH/canvas-api",
+  "claim": "MIT",
+  "src": "repos/foundations.md:777"
+ },
+ "AaltoGIS/classroom-grader": {
+  "slug": "AaltoGIS/classroom-grader",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:778"
+ },
+ "kyoto-u/comfortable-sakai": {
+  "slug": "kyoto-u/comfortable-sakai",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:779"
+ },
+ "cilt-uct/tsugi-migrate-to-brightspace": {
+  "slug": "cilt-uct/tsugi-migrate-to-brightspace",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:781"
+ },
+ "cilt-uct/tsugi-request-gradebook-upload": {
+  "slug": "cilt-uct/tsugi-request-gradebook-upload",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:782"
+ },
+ "cmu-db/bustub": {
+  "slug": "cmu-db/bustub",
+  "claim": "MIT",
+  "src": "repos/foundations.md:792"
+ },
+ "RWTH-OS/eduOS-rs": {
+  "slug": "RWTH-OS/eduOS-rs",
+  "claim": "GPL-2.0",
+  "src": "repos/foundations.md:793"
+ },
+ "openwallet-foundation/multipaz": {
+  "slug": "openwallet-foundation/multipaz",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:814"
+ },
+ "eu-digital-identity-wallet/eudi-lib-android-wallet-core": {
+  "slug": "eu-digital-identity-wallet/eudi-lib-android-wallet-core",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:815"
+ },
+ "eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt": {
+  "slug": "eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:816"
+ },
+ "eu-digital-identity-wallet/eudi-srv-pid-issuer": {
+  "slug": "eu-digital-identity-wallet/eudi-srv-pid-issuer",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:817"
+ },
+ "Sphereon-Opensource/OID4VC": {
+  "slug": "Sphereon-Opensource/OID4VC",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:820"
+ },
+ "a-sit-plus/vck": {
+  "slug": "a-sit-plus/vck",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:821"
+ },
+ "impierce/openid4vc": {
+  "slug": "impierce/openid4vc",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:823"
+ },
+ "Lumoin/Verifiable": {
+  "slug": "Lumoin/Verifiable",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:824"
+ },
+ "OpenOLAT/qtiworks": {
+  "slug": "OpenOLAT/qtiworks",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:937"
+ },
+ "trycua/cua": {
+  "slug": "trycua/cua",
+  "claim": "MIT",
+  "src": "repos/foundations.md:938"
+ },
+ "freeCodeCamp/freeCodeCamp": {
+  "slug": "freeCodeCamp/freeCodeCamp",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:939"
+ },
+ "terracotta-education/terracotta": {
+  "slug": "terracotta-education/terracotta",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:940"
+ },
+ "lplnufpi/essay-br": {
+  "slug": "lplnufpi/essay-br",
+  "claim": "MIT",
+  "src": "repos/foundations.md:941"
+ },
+ "EduardoKrausME/moodle-local_mcp": {
+  "slug": "EduardoKrausME/moodle-local_mcp",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:942"
+ },
+ "tristcoil/hanabira.org": {
+  "slug": "tristcoil/hanabira.org",
+  "claim": "MIT",
+  "src": "repos/foundations.md:974"
+ },
+ "aiktb/furiganamaker": {
+  "slug": "aiktb/furiganamaker",
+  "claim": "MIT",
+  "src": "repos/foundations.md:975"
+ },
+ "jamsinclair/open-anki-jlpt-decks": {
+  "slug": "jamsinclair/open-anki-jlpt-decks",
+  "claim": "MIT",
+  "src": "repos/foundations.md:976"
+ },
+ "davidluzgouveia/kanji-data": {
+  "slug": "davidluzgouveia/kanji-data",
+  "claim": "MIT",
+  "src": "repos/foundations.md:977"
+ },
+ "AnchorI/jlpt-kanji-dictionary": {
+  "slug": "AnchorI/jlpt-kanji-dictionary",
+  "claim": "MIT",
+  "src": "repos/foundations.md:978"
+ },
+ "StudentSuite/awesome-study-resources": {
+  "slug": "StudentSuite/awesome-study-resources",
+  "claim": "MIT",
+  "src": "repos/foundations.md:979"
+ },
+ "SpiderIkun/korean-study-web": {
+  "slug": "SpiderIkun/korean-study-web",
+  "claim": "MIT",
+  "src": "repos/foundations.md:980"
+ },
+ "JUPASCal/JUPASCal.github.io": {
+  "slug": "JUPASCal/JUPASCal.github.io",
+  "claim": "MIT",
+  "src": "repos/foundations.md:981"
+ },
+ "milesberry/networx": {
+  "slug": "milesberry/networx",
+  "claim": "MIT",
+  "src": "repos/foundations.md:982"
+ },
+ "nsip/nias2": {
+  "slug": "nsip/nias2",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:983"
+ },
+ "lerlerchan/Prompt-libraries-for-Malaysia-Educators": {
+  "slug": "lerlerchan/Prompt-libraries-for-Malaysia-Educators",
+  "claim": "MIT",
+  "src": "repos/foundations.md:984"
+ },
+ "l-yohai/suneung": {
+  "slug": "l-yohai/suneung",
+  "claim": "MIT",
+  "src": "repos/foundations.md:985"
+ },
+ "fattaillabs/mogo-print": {
+  "slug": "fattaillabs/mogo-print",
+  "claim": "MIT",
+  "src": "repos/foundations.md:986"
+ },
+ "hasensaramii977-cpu/Grade-12-National-Exam-Training-Model": {
+  "slug": "hasensaramii977-cpu/Grade-12-National-Exam-Training-Model",
+  "claim": "CC0-1.0",
+  "src": "repos/foundations.md:1001"
+ },
+ "Nugestudent2026/EdTech": {
+  "slug": "Nugestudent2026/EdTech",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1002"
+ },
+ "Lumieducation/H5P-Nodejs-library": {
+  "slug": "Lumieducation/H5P-Nodejs-library",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:1099"
+ },
+ "h5p/h5p-editor-php-library": {
+  "slug": "h5p/h5p-editor-php-library",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1100"
+ },
+ "Lumieducation/Lumi": {
+  "slug": "Lumieducation/Lumi",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:1101"
+ },
+ "course-code-framework/coursecode": {
+  "slug": "course-code-framework/coursecode",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1139"
+ },
+ "course-code-framework/coursecode-desktop": {
+  "slug": "course-code-framework/coursecode-desktop",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1140"
+ },
+ "QFlowLearn/qflow-author": {
+  "slug": "QFlowLearn/qflow-author",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:1141"
+ },
+ "bcgov/SIMS": {
+  "slug": "bcgov/SIMS",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1160"
+ },
+ "nomadicjosh/etsis": {
+  "slug": "nomadicjosh/etsis",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1161"
+ },
+ "opensacorg/learning-blocks": {
+  "slug": "opensacorg/learning-blocks",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1162"
+ },
+ "Apereo-Learning-Analytics-Initiative/OpenLRW": {
+  "slug": "Apereo-Learning-Analytics-Initiative/OpenLRW",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1203"
+ },
+ "rwthanalytics/moodle-local_learning_analytics": {
+  "slug": "rwthanalytics/moodle-local_learning_analytics",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:1205"
+ },
+ "kirstykitto/CLAtoolkit": {
+  "slug": "kirstykitto/CLAtoolkit",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:1207"
+ },
+ "sandboxnu/graduatenu": {
+  "slug": "sandboxnu/graduatenu",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:1208"
+ },
+ "Longhorn-Developers/Degree-Audit-Plus": {
+  "slug": "Longhorn-Developers/Degree-Audit-Plus",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1209"
+ },
+ "chtzvt/PyEdsby": {
+  "slug": "chtzvt/PyEdsby",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1210"
+ },
+ "sinothando/student-early-warning-system": {
+  "slug": "sinothando/student-early-warning-system",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1211"
+ },
+ "parthdhanani/scorm-kit": {
+  "slug": "parthdhanani/scorm-kit",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1247"
+ },
+ "parthdhanani/storycraft": {
+  "slug": "parthdhanani/storycraft",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1248"
+ },
+ "wonmortech/sanad": {
+  "slug": "wonmortech/sanad",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1249"
+ },
+ "parler-haut-interagir-librement/open-badges-bundle": {
+  "slug": "parler-haut-interagir-librement/open-badges-bundle",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1250"
+ },
+ "parler-haut-interagir-librement/certificates-bundle": {
+  "slug": "parler-haut-interagir-librement/certificates-bundle",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1251"
+ },
+ "missing-elements/h5p-toolkit": {
+  "slug": "missing-elements/h5p-toolkit",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1252"
+ },
+ "jonsorr/D2L_Brightspace_APIs": {
+  "slug": "jonsorr/D2L_Brightspace_APIs",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1253"
+ },
+ "openpatch/bitflow": {
+  "slug": "openpatch/bitflow",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1254"
+ },
+ "mrlvsb/kelvin": {
+  "slug": "mrlvsb/kelvin",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1255"
+ },
+ "artevelde-uas/canvas-lms-app": {
+  "slug": "artevelde-uas/canvas-lms-app",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:1256"
+ },
+ "dbosk/canvaslms": {
+  "slug": "dbosk/canvaslms",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1257"
+ },
+ "10kH/MisconceptDialogue": {
+  "slug": "10kH/MisconceptDialogue",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1267"
+ },
+ "online-ml/river": {
+  "slug": "online-ml/river",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:1268"
+ },
+ "cognitive-engineering-lab/mdbook-quiz": {
+  "slug": "cognitive-engineering-lab/mdbook-quiz",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1269"
+ },
+ "david-04/quiz-mate": {
+  "slug": "david-04/quiz-mate",
+  "claim": "ISC",
+  "src": "repos/foundations.md:1270"
+ },
+ "cmlonder/notebooklm-chunker": {
+  "slug": "cmlonder/notebooklm-chunker",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1271"
+ },
+ "mcgrizzz/Yomine": {
+  "slug": "mcgrizzz/Yomine",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1272"
+ },
+ "mistval/kotoba": {
+  "slug": "mistval/kotoba",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1273"
+ },
+ "14flavius/GradeShelf": {
+  "slug": "14flavius/GradeShelf",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1274"
+ },
+ "houselearning/home": {
+  "slug": "houselearning/home",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1275"
+ },
+ "Dhruv-Cmds/University-Management": {
+  "slug": "Dhruv-Cmds/University-Management",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1291"
+ },
+ "sayanpal514-hue/Student-Management-System": {
+  "slug": "sayanpal514-hue/Student-Management-System",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1292"
+ },
+ "OMI-KALIX/campuscore-API": {
+  "slug": "OMI-KALIX/campuscore-API",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1293"
+ },
+ "AyusmanNanda/college-management-system": {
+  "slug": "AyusmanNanda/college-management-system",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1294"
+ },
+ "Gestusition/Quiz-LMS": {
+  "slug": "Gestusition/Quiz-LMS",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1295"
+ },
+ "KoukeNeko/Moodle-CLI": {
+  "slug": "KoukeNeko/Moodle-CLI",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1301"
+ },
+ "jackdsjk/awesome-monash-tools": {
+  "slug": "jackdsjk/awesome-monash-tools",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1302"
+ },
+ "crownpku/Awesome-Chinese-NLP": {
+  "slug": "crownpku/Awesome-Chinese-NLP",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1501"
+ },
+ "wannaphong/Awesome-Lao-NLP": {
+  "slug": "wannaphong/Awesome-Lao-NLP",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1502"
+ },
+ "taishi-i/awesome-japanese-nlp-resources": {
+  "slug": "taishi-i/awesome-japanese-nlp-resources",
+  "claim": "CC0-1.0",
+  "src": "repos/foundations.md:1508"
+ },
+ "bilalabic/awesome-turkish-datasets": {
+  "slug": "bilalabic/awesome-turkish-datasets",
+  "claim": "CC-BY-4.0",
+  "src": "repos/foundations.md:1509"
+ },
+ "JousiaPiha/awesome-finnish-nlp": {
+  "slug": "JousiaPiha/awesome-finnish-nlp",
+  "claim": "CC0-1.0",
+  "src": "repos/foundations.md:1510"
+ },
+ "tuanone123/awesome-vietnamese-llm-dataset": {
+  "slug": "tuanone123/awesome-vietnamese-llm-dataset",
+  "claim": "CC0-1.0",
+  "src": "repos/foundations.md:1511"
+ },
+ "commoncrawl/awesome-low-resource-languages": {
+  "slug": "commoncrawl/awesome-low-resource-languages",
+  "claim": "CC-BY-SA-4.0",
+  "src": "repos/foundations.md:1512"
+ },
+ "DSpace/DSpace": {
+  "slug": "DSpace/DSpace",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:1559"
+ },
+ "IQSS/dataverse": {
+  "slug": "IQSS/dataverse",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1560"
+ },
+ "pkp/ojs": {
+  "slug": "pkp/ojs",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:1561"
+ },
+ "inveniosoftware/invenio-app-rdm": {
+  "slug": "inveniosoftware/invenio-app-rdm",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1562"
+ },
+ "inveniosoftware/invenio": {
+  "slug": "inveniosoftware/invenio",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1563"
+ },
+ "samvera/hyrax": {
+  "slug": "samvera/hyrax",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1564"
+ },
+ "openlibhums/janeway": {
+  "slug": "openlibhums/janeway",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:1565"
+ },
+ "samvera/hyku": {
+  "slug": "samvera/hyku",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1566"
+ },
+ "grobidOrg/grobid": {
+  "slug": "grobidOrg/grobid",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1572"
+ },
+ "grobidOrg/grobid-client-python": {
+  "slug": "grobidOrg/grobid-client-python",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1573"
+ },
+ "ourresearch/oadoi": {
+  "slug": "ourresearch/oadoi",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1574"
+ },
+ "ourresearch/openalex-guts": {
+  "slug": "ourresearch/openalex-guts",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1575"
+ },
+ "ror-community/ror-api": {
+  "slug": "ror-community/ror-api",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1576"
+ },
+ "ror-community/ror-utilities": {
+  "slug": "ror-community/ror-utilities",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1577"
+ },
+ "opencitations/ramose": {
+  "slug": "opencitations/ramose",
+  "claim": "ISC",
+  "src": "repos/foundations.md:1578"
+ },
+ "openaire/iis": {
+  "slug": "openaire/iis",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1579"
+ },
+ "DMPRoadmap/roadmap": {
+  "slug": "DMPRoadmap/roadmap",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1580"
+ },
+ "CDLUC3/dmptool": {
+  "slug": "CDLUC3/dmptool",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1581"
+ },
+ "eLifePathways/sciencebeam-parser": {
+  "slug": "eLifePathways/sciencebeam-parser",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1582"
+ },
+ "IQSS/dataverse-frontend": {
+  "slug": "IQSS/dataverse-frontend",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1583"
+ },
+ "DSpace/dspace-angular": {
+  "slug": "DSpace/dspace-angular",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:1584"
+ },
+ "pkp/pkp-lib": {
+  "slug": "pkp/pkp-lib",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:1585"
+ },
+ "openlibhums/Hydra": {
+  "slug": "openlibhums/Hydra",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:1586"
+ },
+ "scieloorg/packtools": {
+  "slug": "scieloorg/packtools",
+  "claim": "BSD-2-Clause",
+  "src": "repos/foundations.md:1592"
+ },
+ "scieloorg/scielo-manager": {
+  "slug": "scieloorg/scielo-manager",
+  "claim": "BSD-2-Clause",
+  "src": "repos/foundations.md:1593"
+ },
+ "scieloorg/opac": {
+  "slug": "scieloorg/opac",
+  "claim": "BSD-2-Clause",
+  "src": "repos/foundations.md:1594"
+ },
+ "titipata/scipdf_parser": {
+  "slug": "titipata/scipdf_parser",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1603"
+ },
+ "allenai/papermage": {
+  "slug": "allenai/papermage",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1604"
+ },
+ "DFE-Digital/teaching-record-system": {
+  "slug": "DFE-Digital/teaching-record-system",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1676"
+ },
+ "DFE-Digital/apply-for-qualified-teacher-status": {
+  "slug": "DFE-Digital/apply-for-qualified-teacher-status",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1677"
+ },
+ "DFE-Digital/register-trainee-teachers": {
+  "slug": "DFE-Digital/register-trainee-teachers",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1678"
+ },
+ "DFE-Digital/early-careers-framework": {
+  "slug": "DFE-Digital/early-careers-framework",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1679"
+ },
+ "DFE-Digital/npq-registration": {
+  "slug": "DFE-Digital/npq-registration",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1680"
+ },
+ "DFE-Digital/teaching-vacancies": {
+  "slug": "DFE-Digital/teaching-vacancies",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1681"
+ },
+ "DFE-Digital/get-into-teaching-app": {
+  "slug": "DFE-Digital/get-into-teaching-app",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1682"
+ },
+ "DFE-Digital/publish-teacher-training": {
+  "slug": "DFE-Digital/publish-teacher-training",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1683"
+ },
+ "DFE-Digital/dfe-analytics": {
+  "slug": "DFE-Digital/dfe-analytics",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1684"
+ },
+ "frappe/hrms": {
+  "slug": "frappe/hrms",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:1716"
+ },
+ "orangehrm/orangehrm": {
+  "slug": "orangehrm/orangehrm",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:1718"
+ },
+ "iHRIS/iHRIS": {
+  "slug": "iHRIS/iHRIS",
+  "claim": "LGPL-3.0",
+  "src": "repos/foundations.md:1719"
+ },
+ "TimefoldAI/timefold-solver": {
+  "slug": "TimefoldAI/timefold-solver",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1729"
+ },
+ "OpenEMIS/core": {
+  "slug": "OpenEMIS/core",
+  "claim": "GPL-2.0",
+  "src": "repos/foundations.md:1743"
+ },
+ "dhis2/dhis2-core": {
+  "slug": "dhis2/dhis2-core",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:1744"
+ },
+ "Sunbird-Ed/SunbirdEd-portal": {
+  "slug": "Sunbird-Ed/SunbirdEd-portal",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1745"
+ },
+ "european-commission-empl/European-Learning-Model": {
+  "slug": "european-commission-empl/European-Learning-Model",
+  "claim": "EUPL-1.2",
+  "src": "repos/foundations.md:1746"
+ },
+ "daffidwilde/matching": {
+  "slug": "daffidwilde/matching",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1771"
+ },
+ "maxkapur/DeferredAcceptance.jl": {
+  "slug": "maxkapur/DeferredAcceptance.jl",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1772"
+ },
+ "Tekdirfan/Matching-Algorithms": {
+  "slug": "Tekdirfan/Matching-Algorithms",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1773"
+ },
+ "kyosek/deferred_acceptance_school_choice": {
+  "slug": "kyosek/deferred_acceptance_school_choice",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1774"
+ },
+ "garrrychan/matching": {
+  "slug": "garrrychan/matching",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1775"
+ },
+ "Iciclez/matching-theory": {
+  "slug": "Iciclez/matching-theory",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1776"
+ },
+ "MohammadYasinKarbasian/Top-Trading-Cycle": {
+  "slug": "MohammadYasinKarbasian/Top-Trading-Cycle",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1777"
+ },
+ "sirodoht/deferred-acceptance-algorithm": {
+  "slug": "sirodoht/deferred-acceptance-algorithm",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1778"
+ },
+ "dimitriosdalagiorgos/Daily-DA": {
+  "slug": "dimitriosdalagiorgos/Daily-DA",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1779"
+ },
+ "TetherEducation/SchoolChoice_da": {
+  "slug": "TetherEducation/SchoolChoice_da",
+  "claim": "NOASSERTION",
+  "src": "repos/foundations.md:1786"
+ },
+ "igarizio/py-school-match": {
+  "slug": "igarizio/py-school-match",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:1787"
+ },
+ "thiloklein/matchingMarkets": {
+  "slug": "thiloklein/matchingMarkets",
+  "claim": "NOASSERTION",
+  "src": "repos/foundations.md:1788"
+ },
+ "lwcarani/matching-algorithms": {
+  "slug": "lwcarani/matching-algorithms",
+  "claim": "NOASSERTION",
+  "src": "repos/foundations.md:1790"
+ },
+ "pickoffwhite/San-Francisco-Kindergarten-Lottery": {
+  "slug": "pickoffwhite/San-Francisco-Kindergarten-Lottery",
+  "claim": "NOASSERTION",
+  "src": "repos/foundations.md:1791"
+ },
+ "18rberry/Operationalizing-Equity-Tiebreaker-in-SF": {
+  "slug": "18rberry/Operationalizing-Equity-Tiebreaker-in-SF",
+  "claim": "NOASSERTION",
+  "src": "repos/foundations.md:1792"
+ },
+ "DFE-Digital/check-your-eligibility-prototype": {
+  "slug": "DFE-Digital/check-your-eligibility-prototype",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1807"
+ },
+ "DFE-Digital/check-free-school-meals-eligibility-parent": {
+  "slug": "DFE-Digital/check-free-school-meals-eligibility-parent",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1809"
+ },
+ "opensandiego/mealscount-backend": {
+  "slug": "opensandiego/mealscount-backend",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1811"
+ },
+ "presidential-innovation-fellows/school-meals": {
+  "slug": "presidential-innovation-fellows/school-meals",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1812"
+ },
+ "lcgodoy/CACFP-participation": {
+  "slug": "lcgodoy/CACFP-participation",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1813"
+ },
+ "openfoodfacts/openfoodfacts-server": {
+  "slug": "openfoodfacts/openfoodfacts-server",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:1820"
+ },
+ "openfoodfacts/smooth-app": {
+  "slug": "openfoodfacts/smooth-app",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1821"
+ },
+ "ifct2017/ifct2017.github.io": {
+  "slug": "ifct2017/ifct2017.github.io",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:1823"
+ },
+ "mkayeterry/usda-fdc-data": {
+  "slug": "mkayeterry/usda-fdc-data",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1824"
+ },
+ "grocy/grocy": {
+  "slug": "grocy/grocy",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1829"
+ },
+ "cooklang/cooklang-rs": {
+  "slug": "cooklang/cooklang-rs",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1830"
+ },
+ "cooklang/cookcli": {
+  "slug": "cooklang/cookcli",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1831"
+ },
+ "dylanleigh/PriceAndNutritionTrackingSystem": {
+  "slug": "dylanleigh/PriceAndNutritionTrackingSystem",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1832"
+ },
+ "mealie-recipes/mealie": {
+  "slug": "mealie-recipes/mealie",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:1833"
+ },
+ "OpenLMIS/openlmis-ref-distro": {
+  "slug": "OpenLMIS/openlmis-ref-distro",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:1834"
+ },
+ "wfp/common-identifier-application": {
+  "slug": "wfp/common-identifier-application",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:1835"
+ },
+ "farmOS/farmOS": {
+  "slug": "farmOS/farmOS",
+  "claim": "GPL-2.0",
+  "src": "repos/foundations.md:1836"
+ },
+ "ERGO-Code/HiGHS": {
+  "slug": "ERGO-Code/HiGHS",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1843"
+ },
+ "google/or-tools": {
+  "slug": "google/or-tools",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1844"
+ },
+ "lovasoa/highs-js": {
+  "slug": "lovasoa/highs-js",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1845"
+ },
+ "misskanyi/BiteTracker-ML": {
+  "slug": "misskanyi/BiteTracker-ML",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1846"
+ },
+ "ifpeopensource/merenda-server": {
+  "slug": "ifpeopensource/merenda-server",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1851"
+ },
+ "ifpeopensource/merenda-josueapp": {
+  "slug": "ifpeopensource/merenda-josueapp",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1852"
+ },
+ "fga-eps-mds/2017.2-MerendaMais": {
+  "slug": "fga-eps-mds/2017.2-MerendaMais",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:1853"
+ },
+ "pilquito/ComedorEscolar": {
+  "slug": "pilquito/ComedorEscolar",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1854"
+ },
+ "devkimchi/battle-school-lunch": {
+  "slug": "devkimchi/battle-school-lunch",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1855"
+ },
+ "Sh031224/school-meals-extension": {
+  "slug": "Sh031224/school-meals-extension",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1856"
+ },
+ "justpiple/school-canteen-api": {
+  "slug": "justpiple/school-canteen-api",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1857"
+ },
+ "Project-OSRM/osrm-backend": {
+  "slug": "Project-OSRM/osrm-backend",
+  "claim": "BSD-2-Clause",
+  "src": "repos/foundations.md:1878"
+ },
+ "traccar/traccar": {
+  "slug": "traccar/traccar",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1879"
+ },
+ "graphhopper/graphhopper": {
+  "slug": "graphhopper/graphhopper",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1880"
+ },
+ "valhalla/valhalla": {
+  "slug": "valhalla/valhalla",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1881"
+ },
+ "gboeing/osmnx": {
+  "slug": "gboeing/osmnx",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1882"
+ },
+ "komoot/photon": {
+  "slug": "komoot/photon",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1883"
+ },
+ "VROOM-Project/vroom": {
+  "slug": "VROOM-Project/vroom",
+  "claim": "BSD-2-Clause",
+  "src": "repos/foundations.md:1884"
+ },
+ "MobilityData/gtfs-validator": {
+  "slug": "MobilityData/gtfs-validator",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1886"
+ },
+ "osm-search/Nominatim": {
+  "slug": "osm-search/Nominatim",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:1891"
+ },
+ "GIScience/openrouteservice": {
+  "slug": "GIScience/openrouteservice",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:1893"
+ },
+ "pgRouting/pgrouting": {
+  "slug": "pgRouting/pgrouting",
+  "claim": "GPL-2.0",
+  "src": "repos/foundations.md:1894"
+ },
+ "NeelBansal22/SBRP": {
+  "slug": "NeelBansal22/SBRP",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1901"
+ },
+ "sebastian-quintero/school-bus-router": {
+  "slug": "sebastian-quintero/school-bus-router",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1903"
+ },
+ "jcirni/school-bus-router": {
+  "slug": "jcirni/school-bus-router",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1904"
+ },
+ "institutotim/busca-ativa-escolar-web": {
+  "slug": "institutotim/busca-ativa-escolar-web",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:1935"
+ },
+ "institutotim/busca-ativa-escolar-mobile": {
+  "slug": "institutotim/busca-ativa-escolar-mobile",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:1936"
+ },
+ "Ed-Fi-Alliance-OSS/edfi-oneroster": {
+  "slug": "Ed-Fi-Alliance-OSS/edfi-oneroster",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1950"
+ },
+ "Ed-Fi-Alliance-OSS/Data-Management-Service": {
+  "slug": "Ed-Fi-Alliance-OSS/Data-Management-Service",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1951"
+ },
+ "CEDStandards/CEDS-Elements": {
+  "slug": "CEDStandards/CEDS-Elements",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1952"
+ },
+ "CEDStandards/CEDS-Data-Warehouse": {
+  "slug": "CEDStandards/CEDS-Data-Warehouse",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1953"
+ },
+ "CEDStandards/CEDS-Data-Warehouse-Parquet": {
+  "slug": "CEDStandards/CEDS-Data-Warehouse-Parquet",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1954"
+ },
+ "LibreTranslate/LibreTranslate": {
+  "slug": "LibreTranslate/LibreTranslate",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:1975"
+ },
+ "argosopentech/argos-translate": {
+  "slug": "argosopentech/argos-translate",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1976"
+ },
+ "niedev/RTranslator": {
+  "slug": "niedev/RTranslator",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1977"
+ },
+ "browsermt/bergamot-translator": {
+  "slug": "browsermt/bergamot-translator",
+  "claim": "MPL-2.0",
+  "src": "repos/foundations.md:1978"
+ },
+ "XapaJIaMnu/translateLocally": {
+  "slug": "XapaJIaMnu/translateLocally",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1979"
+ },
+ "Helsinki-NLP/Opus-MT": {
+  "slug": "Helsinki-NLP/Opus-MT",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1980"
+ },
+ "bilibili/Index-Translate": {
+  "slug": "bilibili/Index-Translate",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1981"
+ },
+ "tjbck/open-translate": {
+  "slug": "tjbck/open-translate",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1982"
+ },
+ "WeblateOrg/weblate": {
+  "slug": "WeblateOrg/weblate",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:1990"
+ },
+ "box/mojito": {
+  "slug": "box/mojito",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:1991"
+ },
+ "vslavik/poedit": {
+  "slug": "vslavik/poedit",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1992"
+ },
+ "ufal/whisper_streaming": {
+  "slug": "ufal/whisper_streaming",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1993"
+ },
+ "diegoberaldin/MetaTerm": {
+  "slug": "diegoberaldin/MetaTerm",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:1994"
+ },
+ "datadesk/los-angeles-census-languages-data": {
+  "slug": "datadesk/los-angeles-census-languages-data",
+  "claim": "MIT",
+  "src": "repos/foundations.md:1995"
+ },
+ "baladon-lucas-pardinas/SyntaxGrammar-es-gn": {
+  "slug": "baladon-lucas-pardinas/SyntaxGrammar-es-gn",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:2005"
+ },
+ "baladon-lucas-pardinas/NMT-Translation-gn-es": {
+  "slug": "baladon-lucas-pardinas/NMT-Translation-gn-es",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:2006"
+ },
+ "EricL1109/Nahuatl-Tlaxcalteca-Parallel-Corpus": {
+  "slug": "EricL1109/Nahuatl-Tlaxcalteca-Parallel-Corpus",
+  "claim": "NOASSERTION",
+  "src": "repos/foundations.md:2009"
+ },
+ "daraskme/hiraku": {
+  "slug": "daraskme/hiraku",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2010"
+ },
+ "aihpi/pilotproject-leichte-sprache": {
+  "slug": "aihpi/pilotproject-leichte-sprache",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:2013"
+ },
+ "eieye/BLN_ABC": {
+  "slug": "eieye/BLN_ABC",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:2014"
+ },
+ "NILGroup/TFM2526-SimplificacionLenguajeClaro": {
+  "slug": "NILGroup/TFM2526-SimplificacionLenguajeClaro",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2015"
+ },
+ "viniciosconte045/PI.Convivencia-Escolar-e-Comunica-o": {
+  "slug": "viniciosconte045/PI.Convivencia-Escolar-e-Comunica-o",
+  "claim": "CC0-1.0",
+  "src": "repos/foundations.md:2099"
+ },
+ "LTplus-AG/ifc-lite": {
+  "slug": "LTplus-AG/ifc-lite",
+  "claim": "MPL-2.0",
+  "src": "repos/foundations.md:2165"
+ },
+ "permitzip/mutinybim": {
+  "slug": "permitzip/mutinybim",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2166"
+ },
+ "fragever/FragmentsUnreal": {
+  "slug": "fragever/FragmentsUnreal",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2167"
+ },
+ "BIM2SIM/bim2sim": {
+  "slug": "BIM2SIM/bim2sim",
+  "claim": "LGPL-3.0",
+  "src": "repos/foundations.md:2168"
+ },
+ "vfceball/RC-FIAP": {
+  "slug": "vfceball/RC-FIAP",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2180"
+ },
+ "nirajkyadav/Vulnerability-Assessment-of-an-existing-Pre-Code-Building-in-Nepal": {
+  "slug": "nirajkyadav/Vulnerability-Assessment-of-an-existing-Pre-Code-Building-in-Nepal",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2181"
+ },
+ "kamalshrestha499/seismic-vulnerability-assessment-nepal": {
+  "slug": "kamalshrestha499/seismic-vulnerability-assessment-nepal",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2182"
+ },
+ "Grashjs/cmms": {
+  "slug": "Grashjs/cmms",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:2199"
+ },
+ "liberusoftware/project-maintenance-laravel-filament": {
+  "slug": "liberusoftware/project-maintenance-laravel-filament",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2200"
+ },
+ "SuperCMMS/Open-Source-CMMS": {
+  "slug": "SuperCMMS/Open-Source-CMMS",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2201"
+ },
+ "DougTrier/trier-os": {
+  "slug": "DougTrier/trier-os",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2202"
+ },
+ "OmarEhab007/cafm-backend": {
+  "slug": "OmarEhab007/cafm-backend",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2212"
+ },
+ "lkomenski/fca-reconcile": {
+  "slug": "lkomenski/fca-reconcile",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2213"
+ },
+ "anturojas603-star/FixSchool": {
+  "slug": "anturojas603-star/FixSchool",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2214"
+ },
+ "viniciuspassosufmg/Economia-Social-Infraestrutura-Escolar": {
+  "slug": "viniciuspassosufmg/Economia-Social-Infraestrutura-Escolar",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2215"
+ },
+ "HL7/fhir-ig-publisher": {
+  "slug": "HL7/fhir-ig-publisher",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2318"
+ },
+ "openmrs/openmrs-core": {
+  "slug": "openmrs/openmrs-core",
+  "claim": "MPL-2.0",
+  "src": "repos/foundations.md:2319"
+ },
+ "openemr/openemr": {
+  "slug": "openemr/openemr",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:2320"
+ },
+ "dhis2-metadata/IMM_EIR": {
+  "slug": "dhis2-metadata/IMM_EIR",
+  "claim": "NINGUNA",
+  "src": "repos/foundations.md:2321"
+ },
+ "openhie/openhim-mediator-timr-dhis2-tz": {
+  "slug": "openhie/openhim-mediator-timr-dhis2-tz",
+  "claim": "NINGUNA",
+  "src": "repos/foundations.md:2322"
+ },
+ "yewolf1/WWCC": {
+  "slug": "yewolf1/WWCC",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2374"
+ },
+ "DFE-Digital/check-childrens-barred-list-prototype": {
+  "slug": "DFE-Digital/check-childrens-barred-list-prototype",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2392"
+ },
+ "martinalmeida/antecedentes-defuncion-registraduria-colombia": {
+  "slug": "martinalmeida/antecedentes-defuncion-registraduria-colombia",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2431"
+ },
+ "commonwealth-of-puerto-rico/CAP": {
+  "slug": "commonwealth-of-puerto-rico/CAP",
+  "claim": "NINGUNA",
+  "src": "repos/foundations.md:2432"
+ },
+ "nikrichard/restapi-antecedentes": {
+  "slug": "nikrichard/restapi-antecedentes",
+  "claim": "NINGUNA",
+  "src": "repos/foundations.md:2433"
+ },
+ "emrex-eu/standard": {
+  "slug": "emrex-eu/standard",
+  "claim": "EUPL-1.2",
+  "src": "repos/foundations.md:2460"
+ },
+ "emrex-eu/emrex-gateway": {
+  "slug": "emrex-eu/emrex-gateway",
+  "claim": "EUPL-1.2",
+  "src": "repos/foundations.md:2461"
+ },
+ "erasmus-without-paper/ewp-registry-service": {
+  "slug": "erasmus-without-paper/ewp-registry-service",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2462"
+ },
+ "erasmus-without-paper/ewp-reference-connector": {
+  "slug": "erasmus-without-paper/ewp-reference-connector",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2463"
+ },
+ "erasmus-without-paper/ewp-specs-api-imobility-tors": {
+  "slug": "erasmus-without-paper/ewp-specs-api-imobility-tors",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2464"
+ },
+ "erasmus-without-paper/ewp-specs-api-iias": {
+  "slug": "erasmus-without-paper/ewp-specs-api-iias",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2465"
+ },
+ "ChelseaKR/ctdl-validate": {
+  "slug": "ChelseaKR/ctdl-validate",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2466"
+ },
+ "skybridgeskills/ler-interoperabilty-tests": {
+  "slug": "skybridgeskills/ler-interoperabilty-tests",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2468"
+ },
+ "YadlaMani/wisk": {
+  "slug": "YadlaMani/wisk",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2469"
+ },
+ "anon-aadhaar/anon-digilocker": {
+  "slug": "anon-aadhaar/anon-digilocker",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2470"
+ },
+ "PvMDragonic/graduacoes-scraper": {
+  "slug": "PvMDragonic/graduacoes-scraper",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2471"
+ },
+ "BufanZeng/daycare-finder": {
+  "slug": "BufanZeng/daycare-finder",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2492"
+ },
+ "aussiedatagal/childcare-quality-ratings": {
+  "slug": "aussiedatagal/childcare-quality-ratings",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2493"
+ },
+ "PierAlbertoPierini/ChildCareManagementSystem": {
+  "slug": "PierAlbertoPierini/ChildCareManagementSystem",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2494"
+ },
+ "tyed19/childcare-desk-review-dashboard": {
+  "slug": "tyed19/childcare-desk-review-dashboard",
+  "claim": "NINGUNA",
+  "src": "repos/foundations.md:2495"
+ },
+ "balanidiv/howsafeismydaycare": {
+  "slug": "balanidiv/howsafeismydaycare",
+  "claim": "NINGUNA",
+  "src": "repos/foundations.md:2496"
+ },
+ "tesseract-ocr/tesseract": {
+  "slug": "tesseract-ocr/tesseract",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2512"
+ },
+ "apache/tika": {
+  "slug": "apache/tika",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2513"
+ },
+ "ocrmypdf/OCRmyPDF": {
+  "slug": "ocrmypdf/OCRmyPDF",
+  "claim": "MPL-2.0",
+  "src": "repos/foundations.md:2515"
+ },
+ "artefactual/archivematica": {
+  "slug": "artefactual/archivematica",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:2518"
+ },
+ "LibraryOfCongress/bagit-python": {
+  "slug": "LibraryOfCongress/bagit-python",
+  "claim": "NINGUNA",
+  "src": "repos/foundations.md:2519"
+ },
+ "dgunning/edgartools": {
+  "slug": "dgunning/edgartools",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2541"
+ },
+ "arrobalytics/django-ledger": {
+  "slug": "arrobalytics/django-ledger",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:2542"
+ },
+ "bex-co/beancount-io": {
+  "slug": "bex-co/beancount-io",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2543"
+ },
+ "mbulat/plutus": {
+  "slug": "mbulat/plutus",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2544"
+ },
+ "greedo/python-xbrl": {
+  "slug": "greedo/python-xbrl",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2545"
+ },
+ "sec-gov/python-for-dera-financial-datasets": {
+  "slug": "sec-gov/python-for-dera-financial-datasets",
+  "claim": "CC0-1.0",
+  "src": "repos/foundations.md:2546"
+ },
+ "vladimir-aubrecht/StatementParser": {
+  "slug": "vladimir-aubrecht/StatementParser",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2547"
+ },
+ "hupe1980/doubleentry": {
+  "slug": "hupe1980/doubleentry",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2548"
+ },
+ "piyushgupta344/fin-ratios": {
+  "slug": "piyushgupta344/fin-ratios",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2549"
+ },
+ "atulchhoda2019/generic-rules-engine": {
+  "slug": "atulchhoda2019/generic-rules-engine",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2550"
+ },
+ "GibbonEdu/core": {
+  "slug": "GibbonEdu/core",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:2572"
+ },
+ "openimis/openimis-dist_dkr": {
+  "slug": "openimis/openimis-dist_dkr",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:2574"
+ },
+ "frappe/education": {
+  "slug": "frappe/education",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:2575"
+ },
+ "ethyca/fides": {
+  "slug": "ethyca/fides",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2605"
+ },
+ "ethyca/fideslang": {
+  "slug": "ethyca/fideslang",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2606"
+ },
+ "ethyca/fidesops": {
+  "slug": "ethyca/fidesops",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2607"
+ },
+ "jeffersongoncalves/laravel-gdpr-breaches": {
+  "slug": "jeffersongoncalves/laravel-gdpr-breaches",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2608"
+ },
+ "jeffersongoncalves/laravel-lgpd-incidents": {
+  "slug": "jeffersongoncalves/laravel-lgpd-incidents",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2609"
+ },
+ "jeffersongoncalves/laravel-rust-lgpd-incidents": {
+  "slug": "jeffersongoncalves/laravel-rust-lgpd-incidents",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2610"
+ },
+ "jeffersongoncalves/laravel-lgpd-vendors": {
+  "slug": "jeffersongoncalves/laravel-lgpd-vendors",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2611"
+ },
+ "jeffersongoncalves/laravel-gdpr-children": {
+  "slug": "jeffersongoncalves/laravel-gdpr-children",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2612"
+ },
+ "jeffersongoncalves/laravel-lgpd-minors": {
+  "slug": "jeffersongoncalves/laravel-lgpd-minors",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2613"
+ },
+ "mr-tanta/ndpr-toolkit": {
+  "slug": "mr-tanta/ndpr-toolkit",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2614"
+ },
+ "simonarnell/GDPRDPIAT": {
+  "slug": "simonarnell/GDPRDPIAT",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2615"
+ },
+ "dorcha-inc/ceil-dlp": {
+  "slug": "dorcha-inc/ceil-dlp",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2616"
+ },
+ "GoogleChrome/lighthouse": {
+  "slug": "GoogleChrome/lighthouse",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2661"
+ },
+ "dequelabs/axe-core": {
+  "slug": "dequelabs/axe-core",
+  "claim": "MPL-2.0",
+  "src": "repos/foundations.md:2662"
+ },
+ "pa11y/pa11y": {
+  "slug": "pa11y/pa11y",
+  "claim": "LGPL-3.0",
+  "src": "repos/foundations.md:2663"
+ },
+ "jsx-eslint/eslint-plugin-jsx-a11y": {
+  "slug": "jsx-eslint/eslint-plugin-jsx-a11y",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2664"
+ },
+ "A11yance/aria-query": {
+  "slug": "A11yance/aria-query",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2667"
+ },
+ "wiris/moodle-filter_wiris": {
+  "slug": "wiris/moodle-filter_wiris",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:2669"
+ },
+ "paperless-ngx/paperless-ngx": {
+  "slug": "paperless-ngx/paperless-ngx",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:2690"
+ },
+ "open-metadata/OpenMetadata": {
+  "slug": "open-metadata/OpenMetadata",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2691"
+ },
+ "datahub-project/datahub": {
+  "slug": "datahub-project/datahub",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2692"
+ },
+ "mayan-edms/mayan-edms": {
+  "slug": "mayan-edms/mayan-edms",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2694"
+ },
+ "arx-deidentifier/arx": {
+  "slug": "arx-deidentifier/arx",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2695"
+ },
+ "archivesspace/archivesspace": {
+  "slug": "archivesspace/archivesspace",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2698"
+ },
+ "openedx/tubular": {
+  "slug": "openedx/tubular",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:2701"
+ },
+ "openedx/edx-platform": {
+  "slug": "openedx/edx-platform",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:2702"
+ },
+ "microsoft/presidio": {
+  "slug": "microsoft/presidio",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2703"
+ },
+ "w3c/epubcheck": {
+  "slug": "w3c/epubcheck",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:2733"
+ },
+ "microsoft/accessibility-insights-web": {
+  "slug": "microsoft/accessibility-insights-web",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2734"
+ },
+ "veraPDF/veraPDF-library": {
+  "slug": "veraPDF/veraPDF-library",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:2736"
+ },
+ "manoj9788/mcp-axe": {
+  "slug": "manoj9788/mcp-axe",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2739"
+ },
+ "mozilla/pdf.js": {
+  "slug": "mozilla/pdf.js",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2759"
+ },
+ "kovidgoyal/calibre": {
+  "slug": "kovidgoyal/calibre",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:2761"
+ },
+ "internetarchive/openlibrary": {
+  "slug": "internetarchive/openlibrary",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:2762"
+ },
+ "edrlab/thorium-reader": {
+  "slug": "edrlab/thorium-reader",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:2763"
+ },
+ "nvaccess/nvda": {
+  "slug": "nvaccess/nvda",
+  "claim": "NOASSERTION",
+  "src": "repos/foundations.md:2764"
+ },
+ "liblouis/liblouis": {
+  "slug": "liblouis/liblouis",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:2767"
+ },
+ "eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework": {
+  "slug": "eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework",
+  "claim": "CC-BY-4.0",
+  "src": "repos/foundations.md:2900"
+ },
+ "MinBZK/nl-wallet": {
+  "slug": "MinBZK/nl-wallet",
+  "claim": "EUPL",
+  "src": "repos/foundations.md:2902"
+ },
+ "eu-digital-identity-wallet/eudi-lib-jvm-sdjwt-kt": {
+  "slug": "eu-digital-identity-wallet/eudi-lib-jvm-sdjwt-kt",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:2911"
+ },
+ "safytech/ulearn": {
+  "slug": "safytech/ulearn",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2989"
+ },
+ "academico-sis/academico": {
+  "slug": "academico-sis/academico",
+  "claim": "MIT",
+  "src": "repos/foundations.md:2990"
+ },
+ "francoisjacquet/rosariosis": {
+  "slug": "francoisjacquet/rosariosis",
+  "claim": "GPL-2.0",
+  "src": "repos/foundations.md:3061"
+ },
+ "Arize-ai/phoenix": {
+  "slug": "Arize-ai/phoenix",
+  "claim": "NOASSERTION",
+  "src": "repos/foundations.md:3083"
+ },
+ "open-telemetry/opentelemetry-python": {
+  "slug": "open-telemetry/opentelemetry-python",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:3086"
+ },
+ "licensee/licensee": {
+  "slug": "licensee/licensee",
+  "claim": "MIT",
+  "src": "repos/foundations.md:3378"
+ },
+ "oss-review-toolkit/ort": {
+  "slug": "oss-review-toolkit/ort",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:3379"
+ },
+ "fosslight/fosslight": {
+  "slug": "fosslight/fosslight",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:3380"
+ },
+ "adhiariyadi/Sistem-Informasi-Akademik-Sekolah-Laravel": {
+  "slug": "adhiariyadi/Sistem-Informasi-Akademik-Sekolah-Laravel",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4042"
+ },
+ "ikhsan3adi/absensi-sekolah-qr-code": {
+  "slug": "ikhsan3adi/absensi-sekolah-qr-code",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:4043"
+ },
+ "ryandaaa/siakad": {
+  "slug": "ryandaaa/siakad",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4044"
+ },
+ "MuhammadDicky/SIAKAD-PT": {
+  "slug": "MuhammadDicky/SIAKAD-PT",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:4045"
+ },
+ "lacsapadnan/Sistem-Informasi-Sekolah": {
+  "slug": "lacsapadnan/Sistem-Informasi-Sekolah",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4046"
+ },
+ "mjaya69703/siakad-pt.internal-dev.id": {
+  "slug": "mjaya69703/siakad-pt.internal-dev.id",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4047"
+ },
+ "nitinegoro/siakad-terpadu": {
+  "slug": "nitinegoro/siakad-terpadu",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:4048"
+ },
+ "gludugbanyu/cbt-eschool": {
+  "slug": "gludugbanyu/cbt-eschool",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4049"
+ },
+ "ikhsan-rfl/api-sekolah": {
+  "slug": "ikhsan-rfl/api-sekolah",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4051"
+ },
+ "novay/dapodik-api": {
+  "slug": "novay/dapodik-api",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4066"
+ },
+ "adereksisusanto/dapodik-api-php": {
+  "slug": "adereksisusanto/dapodik-api-php",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4067"
+ },
+ "bain3/pronotepy": {
+  "slug": "bain3/pronotepy",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4094"
+ },
+ "delphiki/hass-pronote": {
+  "slug": "delphiki/hass-pronote",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4095"
+ },
+ "Naereen/ParcourSup.py": {
+  "slug": "Naereen/ParcourSup.py",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4096"
+ },
+ "LelouBil/PronoteLib": {
+  "slug": "LelouBil/PronoteLib",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4097"
+ },
+ "xFufly/fossnote": {
+  "slug": "xFufly/fossnote",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:4098"
+ },
+ "EduWireApps/pronote-notifications-api": {
+  "slug": "EduWireApps/pronote-notifications-api",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4099"
+ },
+ "PapillonApp/papillon-v5": {
+  "slug": "PapillonApp/papillon-v5",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:4100"
+ },
+ "Litarvan/pronote-api-client-java": {
+  "slug": "Litarvan/pronote-api-client-java",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:4101"
+ },
+ "SchoolUtils/WebUntis": {
+  "slug": "SchoolUtils/WebUntis",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4238"
+ },
+ "JonasJoKuJonas/homeassistant-WebUntis": {
+  "slug": "JonasJoKuJonas/homeassistant-WebUntis",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4239"
+ },
+ "ninocss/UntisPlus": {
+  "slug": "ninocss/UntisPlus",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4240"
+ },
+ "untisapi/untis4j": {
+  "slug": "untisapi/untis4j",
+  "claim": "LGPL-3.0",
+  "src": "repos/foundations.md:4241"
+ },
+ "TobiasFranek/webuntis": {
+  "slug": "TobiasFranek/webuntis",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4242"
+ },
+ "python-webuntis/python-webuntis": {
+  "slug": "python-webuntis/python-webuntis",
+  "claim": "NOASSERTION",
+  "src": "repos/foundations.md:4243"
+ },
+ "mrousavy/WebUntisSharp": {
+  "slug": "mrousavy/WebUntisSharp",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4244"
+ },
+ "IsAvaible/dart-webuntis": {
+  "slug": "IsAvaible/dart-webuntis",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:4245"
+ },
+ "MoFa-Development/plan-b": {
+  "slug": "MoFa-Development/plan-b",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:4246"
+ },
+ "Leo-Aqua/IServAPI": {
+  "slug": "Leo-Aqua/IServAPI",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4252"
+ },
+ "okok7711/lernsax": {
+  "slug": "okok7711/lernsax",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4253"
+ },
+ "githuber110/ranzenpost": {
+  "slug": "githuber110/ranzenpost",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4254"
+ },
+ "alexcoder04/iserv2go": {
+  "slug": "alexcoder04/iserv2go",
+  "claim": "AGPL-3.0",
+  "src": "repos/foundations.md:4255"
+ },
+ "MaximilianHausen/better-mebis": {
+  "slug": "MaximilianHausen/better-mebis",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4256"
+ },
+ "CDittich/LogineoNRW_LMS_Manager": {
+  "slug": "CDittich/LogineoNRW_LMS_Manager",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:4257"
+ },
+ "lanis-mobile/lanis": {
+  "slug": "lanis-mobile/lanis",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:4258"
+ },
+ "odoo/odoo": {
+  "slug": "odoo/odoo",
+  "claim": "LGPL-3.0",
+  "src": "repos/foundations.md:4271"
+ },
+ "OpenEduCat/openeducat_erp": {
+  "slug": "OpenEduCat/openeducat_erp",
+  "claim": "LGPL-3.0",
+  "src": "repos/foundations.md:4272"
+ },
+ "SVWS-NRW/SVWS-SchuelerOnline2.0": {
+  "slug": "SVWS-NRW/SVWS-SchuelerOnline2.0",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:4273"
+ },
+ "kapi2289/vulcan-api": {
+  "slug": "kapi2289/vulcan-api",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4327"
+ },
+ "procaktomasz/LibrusSynergiaHA": {
+  "slug": "procaktomasz/LibrusSynergiaHA",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4328"
+ },
+ "dani3l0/librusik": {
+  "slug": "dani3l0/librusik",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4329"
+ },
+ "MichalZaniewicz/ha-librus-synergia": {
+  "slug": "MichalZaniewicz/ha-librus-synergia",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4330"
+ },
+ "kasrow12/LibrusPro": {
+  "slug": "kasrow12/LibrusPro",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4331"
+ },
+ "zsem-ns/vulcan-api-js": {
+  "slug": "zsem-ns/vulcan-api-js",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4332"
+ },
+ "xdk78/schools": {
+  "slug": "xdk78/schools",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4334"
+ },
+ "andrewkoltsov/librus-sdk": {
+  "slug": "andrewkoltsov/librus-sdk",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4335"
+ },
+ "wulkanowy/wulkanowy": {
+  "slug": "wulkanowy/wulkanowy",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:4336"
+ },
+ "lomber1/py-librus-api": {
+  "slug": "lomber1/py-librus-api",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4337"
+ },
+ "shymmq/school-api": {
+  "slug": "shymmq/school-api",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4338"
+ },
+ "Moha-abshir/SMS": {
+  "slug": "Moha-abshir/SMS",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4369"
+ },
+ "Daveson012009/openlearn-africa": {
+  "slug": "Daveson012009/openlearn-africa",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4370"
+ },
+ "masakhane-io/masakhane-mt": {
+  "slug": "masakhane-io/masakhane-mt",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4371"
+ },
+ "bcgov/EDUC-STUDENT-ADMIN": {
+  "slug": "bcgov/EDUC-STUDENT-ADMIN",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:4407"
+ },
+ "bcgov/EDUC-GRAD-ADMIN": {
+  "slug": "bcgov/EDUC-GRAD-ADMIN",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:4408"
+ },
+ "bcgov/EDUC-INSTITUTE-API": {
+  "slug": "bcgov/EDUC-INSTITUTE-API",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:4409"
+ },
+ "bcgov/EDUC-SOAM-API": {
+  "slug": "bcgov/EDUC-SOAM-API",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:4410"
+ },
+ "bcgov/EDUC-EDX-API": {
+  "slug": "bcgov/EDUC-EDX-API",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:4411"
+ },
+ "bcgov/EDUC-CURRICWS": {
+  "slug": "bcgov/EDUC-CURRICWS",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:4412"
+ },
+ "bcgov/BC-Policy-Framework-For-GitHub": {
+  "slug": "bcgov/BC-Policy-Framework-For-GitHub",
+  "claim": "CC-BY-4.0",
+  "src": "repos/foundations.md:4413"
+ },
+ "adlnet/xAPI-Spec": {
+  "slug": "adlnet/xAPI-Spec",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:4722"
+ },
+ "numbas/Numbas": {
+  "slug": "numbas/Numbas",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:4724"
+ },
+ "edanalytics/earthmover": {
+  "slug": "edanalytics/earthmover",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:4725"
+ },
+ "mitodl/agent-kit": {
+  "slug": "mitodl/agent-kit",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:4726"
+ },
+ "microsoft/ML-For-Beginners": {
+  "slug": "microsoft/ML-For-Beginners",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4913"
+ },
+ "parkerj/eduTrac-SIS": {
+  "slug": "parkerj/eduTrac-SIS",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4914"
+ },
+ "AWS-EDU/aws-edu-question-reader": {
+  "slug": "AWS-EDU/aws-edu-question-reader",
+  "claim": "MIT",
+  "src": "repos/foundations.md:4991"
+ },
+ "escoladanuvem/edn-web-frontend": {
+  "slug": "escoladanuvem/edn-web-frontend",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:4994"
+ },
+ "Koha-Community/Koha": {
+  "slug": "Koha-Community/Koha",
+  "claim": "GPL-3.0",
+  "src": "repos/foundations.md:5433"
+ },
+ "datawhalechina/Agent-Learning-Hub": {
+  "slug": "datawhalechina/Agent-Learning-Hub",
+  "claim": "MIT",
+  "src": "repos/foundations.md:6250"
+ },
+ "cxbxmxcx/Nexus": {
+  "slug": "cxbxmxcx/Nexus",
+  "claim": "Apache-2.0",
+  "src": "repos/foundations.md:6251"
+ },
+ "iblai/sis": {
+  "slug": "iblai/sis",
+  "claim": "MIT",
+  "src": "repos/foundations.md:6412"
+ },
+ "iblai/ontology": {
+  "slug": "iblai/ontology",
+  "claim": "MIT",
+  "src": "repos/foundations.md:6413"
+ },
+ "Submitty/Lichen": {
+  "slug": "Submitty/Lichen",
+  "claim": "BSD-3-Clause",
+  "src": "repos/foundations.md:6567"
+ },
+ "nnrg/opennero": {
+  "slug": "nnrg/opennero",
+  "claim": "NINGUNA",
+  "src": "repos/foundations.md:6649"
+ },
+ "adlnet/SCORM-to-xAPI-Wrapper": {
+  "slug": "adlnet/SCORM-to-xAPI-Wrapper",
+  "claim": "NINGUNA",
+  "src": "repos/foundations.md:6755"
+ },
+ "kunaltyagi9/University-Management-System": {
+  "slug": "kunaltyagi9/University-Management-System",
+  "claim": "NINGUNA",
+  "src": "repos/foundations.md:6756"
+ }
+}
