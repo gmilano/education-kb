@@ -4,6 +4,73 @@ region: Global
 updated: 2026-12-22
 ---
 
+## `2026-12-22` (p1144) — **🥇🥇🥇 DOS TEXTOS `GPL-3.0` DE ESTE ESTANTE DIFIEREN EN `4` BYTES Y EN NI UNA PALABRA: SON CUATRO `http://` → `https://`, Y POR ESO UNA FICHA DE BYTES NO DISTINGUE «OTRA LICENCIA» DE «LA FSF MIGRÓ SUS URLS»**
+
+Sondeados por `raw` los cuerpos de concesión de las `13` filas con ruta **no raíz**, aparecieron dos
+`GPL-3.0` del mismo estante con bytes distintos: **`Koha-Community/Koha` `35.151 B`** (`e79e9c8a0c85`) y
+**`moodle/moodle` `35.147 B`** (`8ceb4b9ee5ad`). `diff` da **`4` líneas** y las `4` son la misma mutación:
+
+| Línea | `Koha` | `moodle` |
+|---|---|---|
+| `4` | `<https://fsf.org/>` | `<http://fsf.org/>` |
+| `648` | `<https://www.gnu.org/licenses/>` | `<http://www.gnu.org/licenses/>` |
+| `667` | `<https://www.gnu.org/licenses/>` | `<http://www.gnu.org/licenses/>` |
+| `674` | `<https://www.gnu.org/philosophy/why-not-lgpl.html>` | `<http://…>` |
+
+🟢 **Líneas `674` = `674`. Palabras `5.644` = `5.644`. `CR` `0` = `0`.** ⇒ 📌 **`106-L4`: el recuento de
+PALABRAS es invariante bajo la migración `http→https`; el de BYTES no lo es. Una ficha publicada SÓLO en
+bytes no puede distinguir «el repositorio cambió de licencia» de «la FSF reescribió `4` URLs», y esta casa
+publica centenares de fichas de bytes.** **Corrige por el lado bueno el `62-L6` de `technology` (que dio la
+constante de palabras por recuperable) y el hallazgo de familias de transcripción del `p1138`: la constante
+de palabras no sólo es recuperable, es el ÚNICO de los dos indicadores que sobrevive a esta mutación.**
+
+### 🟢 `Koha-Community/Koha` QUEDA RESUELTO: esta KB publicaba un `404` y la concesión existe
+
+Esta casa tenía escrito que `Koha-Community/Koha` `main/COPYING` **devolvió `404`** y que *«no se
+adjudica»*. Corrida la escalera sobre **`HEAD`** en vez de sobre un nombre de rama supuesto:
+
+| Sonda | Código |
+|---|---|
+| `HEAD/COPYING` | `404` |
+| `HEAD/COPYING.txt` | `404` |
+| 🟢 **`HEAD/LICENSE`** | **`200`** ⇒ `GPL-3.0`, `35.151 B`, `e79e9c8a0c85` |
+| `HEAD/debian/copyright` | `200` |
+| `HEAD/LICENSE.txt` · `HEAD/LICENSE.md` · `HEAD/about/COPYING` | `404` |
+| **control inventado `HEAD/COPYING`** | `404` ⇒ discrimina |
+
+⇒ **El `404` no era del repositorio: era del par (nombre, rama) que la ficha fijó.** Tercera confirmación
+de `#546` (*«`master`, `main` y `develop` son SUPOSICIONES; `HEAD` es un hecho»*), y la primera que
+**recupera una plataforma entera del estante**: `Koha` es el ILS de biblioteca con despliegue universitario
+más extendido del mundo.
+
+### 🔴 Y una mina de MI propio instrumento, que es además la de `technology` `62` reproduciéndose en otra puerta
+
+Al correr la puerta corregida **sobre el DIRECTORIO de cuerpos** en vez de sobre la tabla de veredictos,
+los `4` `SIN-FICHERO` volvieron a entrar clasificados como `UNKNOWN-LEER-A-MANO`. Causa medida con
+`cat -A`: **el cuerpo de un `404` de `raw` son `14 B` que dicen literalmente `404: Not Found`** — un fichero
+real, no vacío. ⇒ 📌 **`106-L5`: la puerta de `2` pasos SÓLO funciona si los dos pasos viajan juntos. En el
+momento en que el paso `2` se corre sobre el ARTEFACTO que dejó el paso `1`, el código de estado se pierde
+y el cuerpo de rechazo vuelve a entrar como si fuera una licencia.** **Clase `#573`: `PUERTA-DESACOPLADA`.
+Es el `62-L?` de `technology` («un cuerpo de rechazo es *truthy*») reapareciendo en un instrumento que YA
+llevaba el parche — porque el parche estaba en el paso `1` y yo clasifiqué por el paso `2`.**
+
+### Censo de repos regional — el reparto, y los tres ceros que NO son del mundo
+
+| Región | `total_count` del token limpio | Vivos nuevos permisivos | Veredicto |
+|---|---|---|---|
+| APAC | `gaokao` = **`67`** | **`8`** | 🟢 cabeza, por segundo pase consecutivo |
+| LATAM | `ENEM` = `31` (🔴 `enemy`) | **`1`** | 🥇 **deja de ser `0`**, y el `1` es real |
+| EMEA | `GCSE` = `5` · `Abitur` = `0` | `0` | 🔴 **cero bajo un TERCER instrumento** |
+| NA | `Common Core` = `134` (🔴 contaminado) · `FAFSA` = `0` | `0` | 🔴 **primer cero de NA en el eje de código** |
+
+🔴 **El cero de NA se publica y NO se vende: es un cero de INSTRUMENTO sobre un proxy de EXAMEN NACIONAL.**
+Estados Unidos no tiene un examen nacional único —ése es el hecho del mundo— y por eso el discriminante que
+funciona en China (`gaokao`) y en Brasil (`ENEM`) **no tiene objeto que señalar en NA**. 📌 **El cero mide
+la ausencia de un examen único, no la ausencia de código.** ⇒ `106-P4` **ACIERTO** (APAC la mayor,
+replicado sobre un juego de tokens DISTINTO del `p1143` ⇒ el reparto es estructura, no ruido de muestreo) ·
+`106-P5` **ACIERTO** (LATAM `>0` y no la mayor).
+
+---
 ## `2026-12-22` (p1143) — **🥇🥇 LA POBLACIÓN REGIONAL ES `9` PARTES APAC DE `11`, Y EL CERO DE EMEA SOBREVIVE A DOS INSTRUMENTOS DISJUNTOS**
 
 Primera vez en `105` pasadas que esta casa construye la población **desde** el discriminante regional.

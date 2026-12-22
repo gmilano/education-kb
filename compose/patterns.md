@@ -13956,3 +13956,110 @@ cuerpo servido el `2026-12-22`, no inferida de una etiqueta.**
 5. 🔴 **Límite declarado:** las `3` son de `1` persona (`owner.type = User`) y `2` tienen `<10★`. **Riesgo de
    mantenimiento alto, y se dice por delante**: son un punto de partida con licencia limpia, no un
    proveedor. Para el cliente, presupuesta fork interno desde el día `1`.
+
+## `P855` — La puerta de concesión de 2 pasos, CON rama `GPL` y con los dos pasos ACOPLADOS
+
+**Problema que resuelve:** `P854` (pase `105`) no ramifica a `GPL-2.0`/`GPL-3.0`/`LGPL-3.0` y declaró
+`UNKNOWN` sobre `5` de `9` cuerpos — `4` de ellos `GNU GPL` desde el primer renglón. **Y un segundo defecto
+que `P854` no tiene pero su USO sí: si clasificas el DIRECTORIO de cuerpos que dejó el paso `1`, pierdes el
+código de estado y el cuerpo de un `404` (`14 B`, literalmente `404: Not Found`) vuelve a entrar como si
+fuera una licencia.**
+
+```bash
+# Los dos pasos VIAJAN JUNTOS. No se clasifica un directorio: se clasifica (codigo, cuerpo).
+adjudicar() {  # $1 = slug, $2 = ruta  -> imprime veredicto TSV
+  local slug="$1" path="$2" tmp; tmp=$(mktemp)
+  local code; code=$(curl -s -o "$tmp" -w '%{http_code}' "https://raw.githubusercontent.com/$slug/$path")
+  if [ "$code" != "200" ]; then printf '%s\t%s\tSIN-FICHERO\t%s\n' "$slug" "$path" "$code"; rm -f "$tmp"; return; fi
+  local b; b=$(head -c 3000 "$tmp" | tr -d '\000')
+  local v
+  case "$b" in
+    *"GNU AFFERO"*|*"GNU Affero"*)                         v=AGPL-3.0 ;;            # §13: contamina en red
+    *"GNU LESSER GENERAL PUBLIC LICENSE"*)                 v=LGPL-3.0 ;;            # 🆕 enlazar si, modificar no
+    *"Apache License"*)                                    v=Apache-2.0 ;;
+    *"Permission is hereby granted, free of charge"*)      v=MIT ;;
+    *"GNU GENERAL PUBLIC LICENSE"*)                                                 # 🆕 rama que faltaba
+        case "$b" in *"Version 3"*) v=GPL-3.0 ;; *"Version 2"*) v=GPL-2.0 ;; *) v=GPL-sin-version ;; esac ;;
+    *"under the terms of the GNU General Public License"*) v=CONCESION-SIN-TEXTO ;; # 🆕 clase #570
+    *"Redistribution and use in source and binary"*)       v=BSD-family ;;
+    *"Creative Commons"*|*"CC BY"*)                        v=CC-NO-ES-SOFTWARE ;;
+    *"All rights reserved"*|*"NO PERMISSION is granted"*)  v=LICENCIA-QUE-NIEGA ;;  # clase #561
+    *)                                                     v=UNKNOWN-LEER-A-MANO ;;
+  esac
+  printf '%s\t%s\t%s\t%s\t%s\n' "$slug" "$path" "$v" "$(stat -c %s "$tmp")" "$(sha256sum "$tmp"|cut -c1-12)"
+  rm -f "$tmp"
+}
+```
+
+🔴 **Reglas que esta puerta NO negocia:** (1) **la rama es `HEAD`, nunca `master`/`main`/`develop`** —
+`#546`, y es lo que recuperó `Koha` este pase; (2) **control inventado en el MISMO lote**, y si responde lo
+que el caso real, el instrumento no sirve; (3) **`UNKNOWN` es una orden de leer a mano, no un veredicto**;
+(4) **publica `(palabras, sha256₁₂)` además de bytes** — `106-L4`: `4` bytes de diferencia entre dos
+`GPL-3.0` eran `4` `http→https` y las palabras no se movieron.
+
+## `P856` — Censar un vertical por examen nacional sin que el acrónimo te fabrique la población
+
+**Problema que resuelve:** el `p1143` descubrió que preguntar por `gaokao` rompe `21` pases de cero. Este
+pase extendió el truco a `ENEM`, `NEET`, `GCSE`, `Abitur`, `FAFSA` y `Common Core` — y **`15` de `23`
+«nuevos» salieron homógrafos**.
+
+```bash
+# 1. UN token por consulta. Dos tokens se van en AND y las regiones dejan de ser comparables.
+# 2. Lee total_count, NO el largo de .items (per_page te censura el conteo en silencio).
+tc=$(gh api -X GET search/repositories -f q="$TOKEN in:name,description pushed:>$YEAR-01-01 stars:>=5" \
+       -f per_page=1 --jq '.total_count')
+# 3. CONTROL DE HOMOGRAFO, antes de publicar el numero: ¿cuantos de los primeros son del vertical?
+gh api -X GET search/repositories -f q="$TOKEN in:name,description pushed:>$YEAR-01-01 stars:>=5" \
+  -f per_page=40 --jq '.items[]|[.full_name,.description]|@tsv' | head -15
+# 4. Metadata por `repo:` en search, NO por `gh api repos/{slug}`: fuera del ambito de sesion esta RECHAZADO.
+```
+
+**Tabla de rendimiento medida en este pase — el acrónimo no es gratis:**
+
+| Token | `total_count` | Reales | Por qué falla |
+|---|---|---|---|
+| `gaokao` | `67` | 🟢 **`8/8`** | nombre propio, sin homógrafo |
+| `ENEM` | `31` | 🔴 `1/8` | subcadena de **«enemy»** |
+| `NEET` | `49` | 🔴 `0/15` | usuario `neet` + marca *NeetCode* + argot |
+| `Common Core` | `134` | 🔴 `0/14` | `common` `AND` `core` |
+
+📌 **Regla: antes de usar un acrónimo como discriminante regional, compruébalo contra las palabras
+corrientes de la lengua del código (inglés), no sólo de la lengua del país.**
+
+## `Pattern 82` — Tutor y corrector de examen nacional en DOS regiones, con las `9` piezas cuya concesión se adjudicó en bytes este pase
+
+**Para qué sirve:** una propuesta de examen nacional que funcione en **APAC y LATAM a la vez**, sin fork de
+plataforma y sin una sola pieza de concesión dudosa. **Todas las concesiones se leyeron en bytes servidos
+en `HEAD/LICENSE` este pase, con control inventado `SIN-FICHERO` en el mismo lote.**
+
+| Capa | Pieza | Concesión (bytes · `sha256₁₂`) | Región |
+|---|---|---|---|
+| Corrección de redacción | [`dvzvd/corretor-enem`](https://github.com/dvzvd/corretor-enem) | `MIT` · `1.078` · `4e4fd8d68768` | 🥇 **LATAM** |
+| Decisión de plaza (*skill*) | [`ZeoxCode/gaokao-advisor-skill`](https://github.com/ZeoxCode/gaokao-advisor-skill) | `MIT` · `1.065` · `fdeb78551ee0` | APAC |
+| Decisión de plaza (local) | [`sgblizzard/gaokao-advisor`](https://github.com/sgblizzard/gaokao-advisor) | `MIT` · `1.067` · `b41e971b0769` | APAC |
+| Relleno por grupo de titulación | [`zouclang/gaokao-expert-skill`](https://github.com/zouclang/gaokao-expert-skill) | `MIT` · `1.065` · `54dc7c717b91` | APAC |
+| `RAG` de materia + errores | [`ttzc/gaokao_rag`](https://github.com/ttzc/gaokao_rag) | `MIT` · `1.061` · `9ece6a32625b` | APAC |
+| **Datos de corte (`11 M+`)** | [`choucisan/GaokaoCompass`](https://github.com/choucisan/GaokaoCompass) | `MIT` · `1.066` · `ee0048816038` | APAC |
+| Corpus de exámenes | [`qingshuo/China-Gaokao-Papers-Collection`](https://github.com/qingshuo/China-Gaokao-Papers-Collection) | `MIT` · `1.100` · `980ac5794f41` | APAC |
+| *Datasets* de preguntas | [`rainewhk/gaokao`](https://github.com/rainewhk/gaokao) | `Apache-2.0` · `11.324` · `50e6751797c5` | APAC |
+| Contenido de matemática/física | [`woct0rdho/project-asteria`](https://github.com/woct0rdho/project-asteria) | `MIT` · `1.066` · `a4b166d1c259` | APAC |
+| Punto de extensión del `LMS` | [`openedx/XBlock`](https://github.com/openedx/XBlock) | `Apache-2.0` · `11.358` · `cfc7749b96f6` | Global |
+
+**Cómo se cablea:**
+
+1. **La plataforma NO se toca.** `Open edX` (`AGPL-3.0`) o `Moodle` (`GPL-3.0`) se quedan donde están; todo
+   lo de arriba va **encima**, y la costura es `openedx/XBlock` (`Apache-2.0`), que es el único punto donde
+   un componente propietario entra en un `LMS` copyleft sin contaminarse. **`106-L?` / `T656`.**
+2. **El eje LATAM y el eje APAC comparten la capa de corrección y NO comparten los datos.**
+   `corretor-enem` puntúa por las `5` competencias del `ENEM`; `GaokaoCompass` da cortes por provincia.
+   **No se pueden intercambiar y no deben presentarse como un solo producto.**
+3. **`GaokaoCompass` es la pieza que impide alucinar.** Un recomendador de plaza sin datos de corte reales
+   inventa; con `11 M+` registros `2017`–`2025` por `31` provincias, no.
+4. 🔴 **`G1144-1`, declarada por delante:** las `3` piezas de CORPUS (`GaokaoCompass`,
+   `China-Gaokao-Papers-Collection`, `rainewhk/gaokao`) sirven concesión de **SOFTWARE** sobre cuerpos de
+   **CONTENIDO**, y los exámenes de `gaokao` son obra del Estado chino, no del subidor. **La concesión que
+   se publica es la que el repositorio sirve; NO cubre la titularidad del examen original. Para un cliente,
+   eso es revisión legal local, no un `MIT` y a correr.**
+5. 🔴 **Límite de mantenimiento, dicho por delante:** `8` de las `9` son de dueño `User` y `4` tienen
+   `<10★`. **La única con dueño `Organization` es `rainewhk/gaokao` (`13` forks).** Presupuesta fork interno
+   desde el día `1`: son un punto de partida con concesión limpia, **no un proveedor**.

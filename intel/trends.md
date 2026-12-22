@@ -6,6 +6,8 @@ updated: 2026-12-22
 
 # Current trends — education
 
+**Seiscientas cincuenta y seis tendencias, recontadas mecánicamente en `p1144`, con el OPERADOR publicado (obligación `75`).** `grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **656**; `T649`-`T656` añadidas en `p1144`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (**656**) coincide con el recuento ⇒ sin huecos ni duplicados nuevos. 🔴 **DERIVA DE `16`, Y SE DICE DE FRENTE: al abrir había `648` y el banner superior decía `632`, de modo que los pases `p1142` y `p1143` añadieron `T633`-`T648` sin volver a contar.** 📌 **SÉPTIMA vez que esta frase se corrige por deriva, y la causa ya no es que falte el guion: el `p1141` lo metió en `auditoria.sh` «que corre antes del commit» y la deriva volvió igual ⇒ la puerta existe y tampoco se corre. Lo que falla no es la herramienta, es que NADIE MIRA.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que **656** es el número de IDENTIFICADORES distintos, no de tendencias distintas.** 🔵 **El siguiente libre es `T657`.** 🔵 No editar este número a mano.
+
 **Seiscientas treinta y dos tendencias, recontadas mecánicamente en `p1141`, con el OPERADOR publicado (obligación `75`).** `grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **632**; `T625`-`T632` añadidas en `p1141`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`632`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos. 🔴 **DERIVA DE `25`, Y SE DICE DE FRENTE: al abrir había `624` y el banner superior decía `599`, de modo que los pases `p1138`-`p1140` añadieron `T600`-`T624` sin volver a contar.** 📌 **Sexta vez que esta frase se corrige por deriva. El `p1137` dejó el instrumento escrito y la deriva volvió igual ⇒ la lección del `p1123` («un control es algo que CORRE») es necesaria pero NO suficiente: el control existía y nadie lo corrió. Lo que falta no es el guion, es la PUERTA — y por eso este pase lo mete en `auditoria.sh`, que corre antes del commit, en vez de dejarlo como fichero suelto.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `632` es el número de IDENTIFICADORES distintos, no de tendencias distintas.** 🔵 **El siguiente libre es `T633`.** 🔵 No editar este número a mano.
 
 **Quinientas noventa y nueve tendencias, recontadas mecánicamente en `p1137`** (`grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **599**; `T592`-`T599` añadidas en `p1137`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (`599`) coincide con el recuento ⇒ sin huecos ni duplicados nuevos). 🟢 **DERIVA CERO: al abrir había `591` y el banner superior decía `591`, que es exactamente lo que el `p1136` dejó escrito.** 📌 **Primera vez en seis pases que esta frase no se corrige por deriva, y la causa es verificable: el `p1136` dejó el instrumento ESCRITO en `compose/code/p1136-higiene/auditoria.sh` en vez de prometido. El `p1137` lo recorre y añade el suyo (`compose/code/p1137-higiene/auditoria.sh`).** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que `599` es el número de IDENTIFICADORES distintos, no de tendencias distintas.** 🔵 **El siguiente libre es `T600`.** 🔵 No editar este número a mano.
@@ -12725,3 +12727,61 @@ declaró como desviación— **porque esta sesión lo tiene prohibido sin permis
 EJECUCIÓN EN VIVO.** ⇒ `105-P7` **ACIERTO, y es el acierto que nadie quería.** **Hace falta decisión del
 dueño de la sesión: o permiso para empujar `rotation.json` a `main`, o un mecanismo de puntero que no viva
 en una rama que nadie lee.**
+
+## `T649` — 🥇🥇 LA FICHA DE BYTES NO DISTINGUE «CAMBIÓ LA LICENCIA» DE «LA FSF MIGRÓ A `https`»
+
+Dos `GPL-3.0` del mismo estante: `Koha` `35.151 B` y `moodle` `35.147 B`. `diff` = `4` líneas, las `4` son
+`http://`→`https://` en URLs de la `FSF`. **Líneas `674`=`674`, palabras `5.644`=`5.644`.** ⇒ La ficha de
+PALABRAS es invariante bajo esa migración; la de BYTES no. **Esta casa publica centenares de fichas de
+bytes.** Recomendación: `(palabras, sha256₁₂)` además de bytes en toda ficha nueva.
+
+## `T650` — 🔴 UNA PUERTA DE LICENCIAS SIN RAMA `GPL` ES CIEGA EN EL CENTRO DEL VERTICAL EDUCATIVO
+
+`P854` ramifica a `Apache-2.0`, `MIT`, `BSD`, `AGPL-3.0`, `CC` y `LICENCIA-QUE-NIEGA`, **pero no a `GPL-2.0`
+ni `GPL-3.0` ni `LGPL-3.0`** — que son las familias de `Moodle`, `Koha`, `Chamilo`, `openSIS`,
+`course-tencent-cloud` y `OpenEduCat`. `5` de `9` cuerpos cayeron a `UNKNOWN`; `4` eran `GNU GPL` desde el
+primer renglón. **En educación el copyleft fuerte es la norma, no el borde.**
+
+## `T651` — 🟡 `CONCESIÓN-SIN-TEXTO`: UN FICHERO PUEDE CONCEDER SIN LLEVAR EL ARTICULADO
+
+`chamilo/chamilo-lms` sirve `1.816 B` sin articulado pero CON el aviso operativo de la `GPL`
+(*«either version 3 of the License, or (at your option) any later version»*). Esta casa lo tenía anotado
+como *«NO es un texto de licencia»*: cierto y engañoso. **Espejo exacto de `#561`, que niega CON texto.**
+⇒ «No hay texto» y «no hay concesión» son proposiciones distintas.
+
+## `T652` — 🔴 EL ACRÓNIMO DE EXAMEN NACIONAL ES UN HOMÓGRAFO, Y DOS DE TRES FABRICAN POBLACIÓN
+
+`ENEM` casa con la subcadena **«enemy»** (`EnemySpawnMultiplier`, `MassEnemy`, `AvoidTheEnemies`);
+`NEET` casa con el usuario `neet`, la marca *NeetCode* y argot japonés; `Common Core` casa con
+`common`+`core` y devuelve `134` repos de los que **`0` de los `14` primeros es educación**. 🟢 **`gaokao`
+sale limpio porque es un nombre propio.** ⇒ **De `23` «nuevos» regionales, `15` son contaminación.**
+
+## `T653` — 🥇 LATAM DEJA DE SER `0` EN EL EJE DE CÓDIGO, Y EL `1` SOBREVIVE AL CONTROL
+
+`dvzvd/corretor-enem` (`MIT`, `1.078 B`, `4e4fd8d68768`, `9★`): corrector de redacción `ENEM` por las `5`
+competencias, **agnóstico de agente**, calibrado sobre `11.147` redacciones reales. **Es `1` de `8` tras
+descontar «enemy»** — pero es real, está vivo (`2026-07-21`) y concede permisivo. **Primera pieza LATAM
+adoptable que esta casa censa por discriminante regional.**
+
+## `T654` — 🔴 EL CERO DE NA EN EL EJE DE CÓDIGO MIDE LA AUSENCIA DE UN EXAMEN ÚNICO, NO DE CÓDIGO
+
+`FAFSA` = `0`; `Common Core` = `134` contaminados. **Estados Unidos no tiene examen nacional único**, de
+modo que el discriminante que funciona en China (`gaokao`, `67`) y Brasil (`ENEM`, `31`) **no tiene objeto
+que señalar en NA**. 📌 **El cero es del INSTRUMENTO sobre un proxy que allí no existe, y se publica sin
+venderlo.** NA domina el mercado y no produce este tipo de repositorio.
+
+## `T655` — 🔴 EMEA SOBREVIVE A UN TERCER INSTRUMENTO DISJUNTO, Y SIGUE EN CERO
+
+`Abitur` = `0`, `GCSE` = `5` con los `2` permisivos ya censados. El `p1143` midió el cero de EMEA por dos
+instrumentos disjuntos; **éste es el tercero, y por tokens de examen nacional.** ⚠️ **El cero es de
+CÓDIGO, no de actividad: EMEA es la región con MÁS regla** (`AI Act`, marco `AILit` `EU`–`OCDE` de junio
+`2026` con `4` dominios y `19` competencias en `24` lenguas, comité de expertos del Consejo de Europa
+lanzado en `Bett UK 2026`). **Produce norma, no repositorios.**
+
+## `T656` — 🔴 NINGUNA PLATAFORMA DE ESCALA DE ESTE VERTICAL CONCEDE BAJO `MIT` O `Apache-2.0`
+
+Saldo tras `106` pases, con `OpenEduCat` ya adjudicado en bytes (`LGPL-3.0`, `8.241 B`, `528f84036800`):
+`Moodle` `GPL-3.0` · `Open edX` `AGPL-3.0` · `Sakai` `ECL-2.0` · `Chamilo` `GPL-3.0+` · `openSIS` `GPL-2.0`
+· `Koha` `GPL-3.0` · `OpenEduCat` `LGPL-3.0`. 🟢 **Lo permisivo vive en los PUNTOS DE EXTENSIÓN
+(`openedx/XBlock`, `Apache-2.0`) y en el estado público (`DfE`/`Oak`, `MIT`).** Es la frase que va en una
+propuesta; «hay LMS open source permisivos» no lo es.

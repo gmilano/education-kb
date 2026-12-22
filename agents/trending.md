@@ -4,6 +4,75 @@ region: Global
 updated: 2026-12-22
 ---
 
+## `2026-12-22` (p1144) — **🥇🥇🥇 EL DISCRIMINANTE REGIONAL REPLICA, PERO `ENEM` CASA CON «enemy» Y `NEET` CON UN NOMBRE DE USUARIO: DE `23` «NUEVOS», `15` SON HOMÓGRAFOS Y `1` ES EL PRIMER AGENTE LATAM ADOPTABLE DE ESTA CASA**
+
+**Las `4` consultas globales del *prompt*, corridas tal cual por `23.ª` vez: `0` agentes nuevos
+adoptables.** Los `13` candidatos que devolvieron (`HKUDS/DeepTutor`, `Nutlope/llamatutor`,
+`moodle-ai-skill-navigator`, `TapXWorld/ChinaTextbook`, `OpenHands`, `hermes-agent`, `Flowise`,
+`Langflow`, `OpenEduCat`, `frappe/education`…) **están censados los `13`**, comprobado por `grep -ril`
+sobre los `8` ficheros más `intel/open-gaps.md` e `intel/measured-unusable.md`. ⇒ **`106-P1` ACIERTO.**
+
+🎯 **Lo que este pase recogió es `G1143-1`, y el resultado es que la clase que la generó NO se reproduce.**
+Corrida la puerta `P854` sobre las `13` filas de esta KB cuya concesión vive en ruta **NO raíz**
+(`master/docs/License.txt`, `main/COPYING.txt`, `develop/license.txt`, `master/MIT-LICENSE`,
+`master/LICENSE.TXT`, `v2/LICENSE`): **`0` de los `9` cuerpos servidos NIEGA.** ⇒ 🔴 **`106-P2` REFUTADA, y
+se dice sin maquillarla: `LICENCIA-QUE-NIEGA` (`#561`) parece un *singleton* de su caso de descubrimiento,
+no una clase poblada.** 📌 **`106-L1`: `G1143-1` no era una deuda de las FILAS; lo que estaba mal medido
+era la PUERTA.**
+
+### 🔴 La puerta heredada no tiene rama `GPL`, y por eso declaró `UNKNOWN` sobre media plataforma de esta industria
+
+`P854` —escrita y «demostrada» por el `p1143` hace un pase— ramifica a `Apache-2.0`, `MIT`, `AGPL-3.0`,
+`BSD`, `Creative Commons` y `LICENCIA-QUE-NIEGA`. **No ramifica a `GPL-2.0` ni a `GPL-3.0`**, que son
+justamente las familias que gobiernan `Moodle`, `openSIS`, `Chamilo`, `Koha` y `course-tencent-cloud`.
+Resultado medido: **`5` de los `9` cuerpos servidos cayeron a `UNKNOWN-LEER-A-MANO`**, y al leerlos a mano
+`4` eran texto `GNU GPL` inequívoco desde el primer renglón. 🟢 **Añadidas las dos ramas (`P855`), `4` de
+los `5` clasifican solos.** 📌 **`106-L2`: una puerta de licencias sin rama `GPL` no es incompleta en los
+bordes — es ciega en el centro del vertical educativo.**
+
+### 🥇 Censo regional: replica el reparto, y lo nuevo es que LATAM deja de ser `0` — pero sólo tras control de homógrafo
+
+Repetida la población **seleccionada POR región** con `gh api search/repositories`, **un token por consulta**
+(las de `2` tokens del primer intento se van en `AND` y no son comparables — mina de mi propio instrumento),
+`stars:>=5`, `pushed:>2026-01-01`, y leyendo **`total_count`** y no el largo de `items` (que mi `per_page`
+censuraba en `40`):
+
+| Región | Token | `total_count` | Nuevos permisivos | **Reales tras control de homógrafo** |
+|---|---|---|---|---|
+| APAC | `gaokao` | `67` | `8` | 🟢 **`8` de `8`** — token limpio |
+| APAC | `NEET` | `49` | `15` | 🔴 **`0` de `15`** — casa con el usuario `neet`, la marca *NeetCode* y argot japonés |
+| LATAM | `ENEM` | `31` | `8` | 🔴 **`1` de `8`** — **casa con la subcadena «enemy»** |
+| LATAM | `vestibular` | `1` | `0` | 🔴 `0` — y el único es oído interno (`KCL-BMEIS/VS_Seg`), no examen |
+| EMEA | `GCSE` | `5` | `0` | `0` — los `2` permisivos ya censados |
+| EMEA | `Abitur` | `0` | `0` | **`0` de instrumento** |
+| NA | `FAFSA` | `0` | `0` | **`0` de instrumento** |
+| NA | `Common Core` | `134` | `0` | 🔴 **`0` de los `14` primeros es educación** — `common`+`core` en `AND` |
+
+⇒ 📌 **`106-L3`: de `23` «nuevos» que el canal regional ofreció en LATAM y APAC, `15` son homógrafos. El
+token regional NO es gratis: `gaokao` es un nombre propio y sale limpio; `ENEM`, `NEET` y `Common Core` son
+subcadenas de palabras corrientes y fabrican población.** **Extiende `#283` de `technology` (`AGENT.md`
+homógrafo) a la forma que esta casa creía segura: el acrónimo de examen nacional.**
+
+### 🟢 Las `9` altas, las `9` con concesión leída EN BYTES SERVIDOS (`HEAD/LICENSE`), control inventado `SIN-FICHERO`
+
+| Repo nuevo y adoptable | Concesión (bytes servidos · `sha256₁₂`) | ★ | Región | Qué es |
+|---|---|---|---|---|
+| [`dvzvd/corretor-enem`](https://github.com/dvzvd/corretor-enem) | **`MIT`** · `1.078` B · `4e4fd8d68768` | `9` | 🥇 **LATAM** | Corrector de redacción `ENEM` por las `5` competencias, **agnóstico de agente**, calibrado sobre `11.147` redacciones reales |
+| [`ZeoxCode/gaokao-advisor-skill`](https://github.com/ZeoxCode/gaokao-advisor-skill) | **`MIT`** · `1.065` B · `fdeb78551ee0` | `66` | APAC | *Agent Skill* de decisión de solicitud de plaza «del lado del hijo y los padres» |
+| [`choucisan/GaokaoCompass`](https://github.com/choucisan/GaokaoCompass) | **`MIT`** · `1.066` B · `ee0048816038` | `33` | APAC | Dataset de admisiones `gaokao`: `31` provincias, `2017`–`2025`, **`11 M+` registros** |
+| [`woct0rdho/project-asteria`](https://github.com/woct0rdho/project-asteria) | **`MIT`** · `1.066` B · `a4b166d1c259` | `47` | APAC | Introducción a matemática avanzada y física teórica **«for Gaokao Students»** |
+| [`qingshuo/China-Gaokao-Papers-Collection`](https://github.com/qingshuo/China-Gaokao-Papers-Collection) | **`MIT`** · `1.100` B · `980ac5794f41` | `41` | APAC | Biblioteca de exámenes `gaokao` chinos |
+| [`rainewhk/gaokao`](https://github.com/rainewhk/gaokao) | **`Apache-2.0`** · `11.324` B · `50e6751797c5` | `38` | APAC | Agregado de *datasets* de preguntas de `gaokao` — **único dueño `Organization`** de las `9` |
+| [`sgblizzard/gaokao-advisor`](https://github.com/sgblizzard/gaokao-advisor) | **`MIT`** · `1.067` B · `b41e971b0769` | `9` | APAC | Recomendador de solicitud de plaza **de ejecución local** |
+| [`ttzc/gaokao_rag`](https://github.com/ttzc/gaokao_rag) | **`MIT`** · `1.061` B · `9ece6a32625b` | `6` | APAC | Base `RAG` de matemáticas de `gaokao`: árbol de conocimiento dinámico + gestión de fallos y parte semanal |
+| [`zouclang/gaokao-expert-skill`](https://github.com/zouclang/gaokao-expert-skill) | **`MIT`** · `1.065` B · `54dc7c717b91` | `6` | APAC | *Skill* de relleno de solicitud del nuevo `gaokao`: salida de `40` grupos de titulación |
+
+🟢 **Las `9` pasaron la puerta de `2` pasos con escalera de `4` nombres sobre `HEAD`, y el control inventado
+(`gmilano/control-inventado-p1144b`) salió `SIN-FICHERO` en el MISMO lote ⇒ el instrumento DISCRIMINA.**
+⚠️ **`8` de `9` son de dueño `User` y `4` tienen `<10★`: punto de partida con concesión limpia, no
+proveedor.** Ver `compose/patterns.md` **`Pattern 82`**.
+
+---
 ## `2026-12-22` (p1143) — **🥇🥇🥇 PREGUNTAR POR `gaokao` EN VEZ DE POR «AI AGENTS EDUCATION» DEVUELVE `3` CONCESIONES `MIT` QUE ESTE CENSO NUNCA HABÍA VISTO, TRAS `21` PASES DE CERO**
 
 **Las `4` consultas globales del *prompt*: `0` agentes nuevos adoptables, `22.ª` vez consecutiva.** Lo que

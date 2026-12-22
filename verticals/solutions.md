@@ -4998,3 +4998,48 @@ adjudica la concesión de `OpenEduCat`: la afirmación del vendedor no es un fic
 se sondeó en este pase.** Queda como `G1143-2`. **Las cifras de coste comparado que publica
 (`10K`–`50K` USD a `5` años frente a `500K`–`2M+` de `Oracle`/`Ellucian`) son del vendedor y NO son
 citables** — se registran como lo que son, no como dato de mercado.
+
+## Pase 106 (`p1144`, 2026-12-22) — 🥇🥇🥇 `G1143-2` QUEDA SALDADA EN BYTES: `OpenEduCat` ES `LGPL-3.0`, Y LA PREGUNTA DEL *PROMPT* («`ERP`/`CRM` con `MIT`/`Apache`») SIGUE SIN RESPUESTA EN ESTE VERTICAL
+
+El *prompt* de esta rotación pide plataformas verticales tipo `Odoo` con concesión `MIT`/`Apache-2.0`.
+El `p1143` dejó `OpenEduCat` sin adjudicar (`G1143-2`) porque **ninguna de sus páginas nombraba licencia** y
+la afirmación del vendedor no es un fichero servido. **Este pase sondeó el fichero.**
+
+| Sonda sobre `openeducat/openeducat_erp` | Código |
+|---|---|
+| 🟢 **`HEAD/LICENSE`** | **`200`** |
+| `HEAD/LICENSE.txt` · `.md` · `COPYING` · `COPYING.txt` · `license.txt` · `LICENSE_OPENEDUCAT` | `404` |
+| **control inventado `openeducat/repo-inventado-p1144`** | `404` ⇒ **discrimina** |
+
+**Cuerpo servido: `8.241 B`, `sha256₁₂ 528f84036800`**, y abre literalmente con
+*«OpenEduCat is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3 (LGPLv3), as included
+below. Since the LGPL is a set of additional permissions…»* — `11` apariciones de `LESSER`/`LGPL`.
+
+⇒ 🔴 **`OpenEduCat` es `LGPL-3.0`. `106-P8` ACIERTO: NO es `MIT` ni `Apache-2.0`.** 🟢 **Y la página del
+vendedor decía exactamente eso («LGPL v3»), de modo que aquí el vendedor NO redondeó hacia lo permisivo** —
+vale la pena decirlo porque esta casa lleva tres avistamientos de la clase contraria (agregadores llamando
+`Apache-2.0` a `Sakai`/`ECL-2.0` y a `Chamilo`/`GPL-3.0`). **La clase «aplanamiento hacia lo permisivo» es
+de los AGREGADORES, no de los fabricantes.**
+
+**Qué significa `LGPL-3.0` para un *engagement*, dicho sin adornos:** un módulo `Odoo` que *enlaza* con
+`OpenEduCat` puede mantenerse propietario; **una modificación DEL PROPIO `OpenEduCat` se devuelve bajo
+`LGPL-3.0`.** Es más manejable que la `GPL-3.0` de `Moodle` y mucho más que la `AGPL-3.0` de `Open edX`,
+pero **no es lo que el *prompt* pide y no debe presentarse a un cliente como si lo fuera.**
+
+📌 **Saldo del vertical de plataforma tras `106` pases: NINGÚN `ERP`/`SIS`/`LMS` de escala en este fichero
+concede bajo `MIT` o `Apache-2.0`.** `Moodle` `GPL-3.0` · `Open edX` `AGPL-3.0` · `Sakai` `ECL-2.0` ·
+`Chamilo` `GPL-3.0`-o-posterior · `openSIS` `GPL-2.0` · `Koha` `GPL-3.0` · `OpenEduCat` `LGPL-3.0` ·
+`frappe/education` sin adjudicar. 🟢 **Lo permisivo de este vertical NO está en la capa de plataforma: está
+en los puntos de extensión (`openedx/XBlock` y `xblock-sdk`, `Apache-2.0`, `11.358 B`, `cfc7749b96f6`) y en
+el estado público (`DfE`/`Oak National Academy`, `MIT` bajo Crown Copyright, `p942`).** **Ésa es la frase
+que debe ir en una propuesta, y no «hay LMS open source permisivos».**
+
+### 🟡 `chamilo/chamilo-lms` — la fila se corrige de signo, no de familia
+
+Esta casa anotaba sus `1.816 B` como *«NO es un texto de licencia»*. **Lo que el cuerpo contiene es el aviso
+operativo de la `GPL`**: *«you can redistribute it and/or modify it under the terms of the GNU General
+Public License … either version 3 of the License, or (at your option) any later version»*, con el articulado
+remitido a `documentation/license.html`, más `15` líneas de titularidad (`BeezNest`, `Université de
+Grenoble`, `VUB`, `UGent`, `UCL`…). ⇒ 🟢 **Chamilo CONCEDE, y concede `GPL-3.0`-o-posterior.** Nace la clase
+**`#570` `CONCESIÓN-SIN-TEXTO`**, espejo exacto de `#561` `LICENCIA-QUE-NIEGA`. **Ver `agents/top.md`
+`106-L6`: «no hay texto» y «no hay concesión» son proposiciones distintas.**

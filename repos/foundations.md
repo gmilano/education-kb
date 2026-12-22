@@ -7090,3 +7090,48 @@ cuerpo publicado**, que es la forma en que este estante debería haberse constru
 que `xargs -P 10` fabricaba el `55 %` de sus «sin fichero». Este pase sondeó a **`-P 3`** y re-sondeó los
 `4` `SIN-FICHERO` **en serie**: **`4` de `4` reproducen, recuperación `0 %`.** ⇒ **`-P 3` no fabrica
 ausencias, y la cifra de `SIN-FICHERO` de este pase es creíble.** Clase `#568`.
+
+## Pase 106 (`p1144`, 2026-12-22) — 🥇🥇 `Koha` VUELVE AL ESTANTE, Y LA CONSTANTE DE PALABRAS GANA A LA DE BYTES POR CUATRO `https`
+
+🟢 **`Koha-Community/Koha` queda adjudicado y RECUPERADO para el estante.** Esta casa publicaba que
+`main/COPYING` devolvía `404` y que la concesión *«no se adjudica»*. La concesión existe: **`HEAD/LICENSE`,
+`200`, `GPL-3.0`, `35.151 B`, `sha256₁₂ e79e9c8a0c85`**, con el control inventado a `404` en el mismo lote.
+**El `404` era del par (nombre, rama) que fijó la ficha, no del repositorio** — tercera confirmación de
+`#546` y la primera que devuelve una plataforma entera: `Koha` es el ILS de biblioteca con mayor despliegue
+universitario del mundo. **Entra como substrato de biblioteca, no como `LMS`.**
+
+🥇 **Y al compararlo con `moodle/moodle` apareció el hallazgo que más paga de este pase:** dos `GPL-3.0` de
+este mismo estante difieren en **`4` bytes** (`35.151` vs `35.147`) y en **ni una palabra**. `diff` da
+`4` líneas y las `4` son `http://` → `https://` en URLs de la `FSF`. **Líneas `674` = `674`; palabras
+`5.644` = `5.644`; `CR` `0` = `0`.** ⇒ 📌 **`106-L4`: la ficha de PALABRAS es invariante bajo la migración
+`http→https`; la de BYTES no. Esta casa publica centenares de fichas de bytes y ninguna de ellas puede
+distinguir «cambió la licencia» de «la FSF reescribió cuatro URLs».** 🔵 **Recomendación operativa, no
+promesa: toda ficha nueva de concesión publica `(palabras, sha256₁₂)` además de los bytes.** Ver
+`repos/trending.md` `p1144`.
+
+### Altas de substrato — `3` de las `9` del censo regional entran aquí y no en `agents/top.md`
+
+| Repo | Concesión (bytes servidos · `sha256₁₂`) | ★ | Región | Por qué es substrato y no agente |
+|---|---|---|---|---|
+| [`choucisan/GaokaoCompass`](https://github.com/choucisan/GaokaoCompass) | **`MIT`** · `1.066` B · `ee0048816038` | `33` | APAC | **`11 M+` registros de admisión `gaokao`, `31` provincias, `2017`–`2025`.** Es el *dataset* de corte que un recomendador necesita para no inventar. **Dato, no modelo.** |
+| [`rainewhk/gaokao`](https://github.com/rainewhk/gaokao) | **`Apache-2.0`** · `11.324` B · `50e6751797c5` | `38` | APAC | Agregado de *datasets* de preguntas. 🟢 **Único de las `9` con dueño `Organization`** (`13` forks) ⇒ el de menor riesgo de mantenimiento del lote |
+| [`qingshuo/China-Gaokao-Papers-Collection`](https://github.com/qingshuo/China-Gaokao-Papers-Collection) | **`MIT`** · `1.100` B · `980ac5794f41` | `41` | APAC | Biblioteca de exámenes reales. Corpus de evaluación, no herramienta |
+
+⚠️ **Los tres son corpus de contenido educativo bajo concesión de SOFTWARE (`MIT`/`Apache-2.0`).** Esta
+casa ya midió (`#?`, familia `CC-NO-ES-SOFTWARE`) que una concesión de software sobre un cuerpo de
+CONTENIDO deja sin resolver los derechos del contenido subyacente — **y los exámenes de `gaokao` son obra
+del Estado chino, no del subidor.** 🔴 **Se publica la concesión que el repositorio sirve y se declara, por
+delante, que NO cubre la titularidad del examen original. `G1144-1`.**
+
+### 🔴 Mina de mi propio extractor de población, declarada antes de que la cite nadie
+
+Para construir la población de `G1143-1` escribí un extractor de pares `(slug, ruta)` por expresión
+regular. **Devolvió `7` filas y `1` era falsa: `evidence/promotion-backlog-grants.2026-10-25-p435.tsv`**,
+que no es un *slug* sino un NOMBRE DE FICHERO con una barra. 📌 **Clase `#569`: el patrón `owner/repo` casa
+con cualquier ruta de un solo nivel, y en una KB que cita sus propios ficheros de evidencia eso fabrica
+repositorios.** 🔴 **Y una segunda, peor:** mi segundo operador atribuía la ruta a TODOS los *slugs* de la
+línea, de modo que `master/MIT-LICENSE` —que es de `PRX/badges_engine`— quedó atribuida también a
+`mozilla/openbadges-badgekit` y `mozilla/openbadges-discovery`, **que esta KB tiene correctamente anotados
+como MUERTOS y `MPL-2.0`**. Sus `404` no eran un defecto del estante: **eran la respuesta correcta a una
+ruta que yo me inventé.** ⇒ **Clase `#571`: en una línea con `N` *slugs*, la atribución por línea es una
+conjetura, no una medición.** 🟢 **Las dos las cazó el control de lectura a mano, no el código.**

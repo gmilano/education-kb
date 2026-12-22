@@ -7574,3 +7574,74 @@ máxima a la concesión nula. Sigue siendo señal de «ábrelo» — pero abrirl
 con discriminante de **lengua** (el pase `50` ya midió que la lengua no es la región, y el `51` lo vio
 fallar al revés); no se buscó agente nuevo por discriminante de tarea (el `p1137` ya lo midió). Ver
 `repos/foundations.md`, `T641`–`T648` y `compose/patterns.md` `Pattern 81`.
+
+## Pase 106 (`p1144`, 2026-12-22) — 🥇🥇🥇 `G1143-1` SE SALDA REFUTANDO A LA CLASE QUE LA CREÓ: `0` DE `9` CUERPOS NIEGAN, Y LO QUE ESTABA MAL MEDIDO ERA LA PUERTA, QUE NO TIENE RAMA `GPL`
+
+**Las `4` consultas globales del *prompt*, por `23.ª` vez: `0` agentes nuevos adoptables.** Los `13`
+candidatos devueltos están censados los `13` (`grep -ril` sobre los `8` ficheros más `intel/open-gaps.md`
+e `intel/measured-unusable.md`). ⇒ `106-P1` **ACIERTO**.
+
+🔴 **`106-P2` REFUTADA, y se publica como refutación y no como matiz.** Corrida la puerta `P854` sobre las
+`13` filas de esta KB cuya concesión vive en ruta **NO raíz** —la población exacta que `G1143-1` declaró
+`NO COMPROBADA`— **ninguno de los `9` cuerpos servidos niega derechos**. `LICENCIA-QUE-NIEGA` (`#561`)
+**no se reproduce fuera de su caso de descubrimiento**. 📌 **`106-L1`: `G1143-1` no era deuda de las FILAS.
+Las filas estaban bien; el instrumento con el que se iban a comprobar es el que estaba mal.**
+
+### 🔴 La puerta que esta casa escribió hace un pase es ciega en el centro de su propio vertical
+
+| Familia | ¿Rama en `P854`? | Peso en esta KB |
+|---|---|---|
+| `Apache-2.0` · `MIT` · `BSD` | 🟢 sí | alto |
+| `AGPL-3.0` | 🟢 sí | medio (`Open edX`) |
+| `Creative Commons` | 🟢 sí | bajo |
+| 🔴 **`GPL-3.0`** | **NO** | **`Moodle` · `Koha` · `Chamilo`** |
+| 🔴 **`GPL-2.0`** | **NO** | **`openSIS` · `course-tencent-cloud`** |
+| 🔴 **`LGPL-3.0`** | **NO** | **`OpenEduCat`** |
+
+**`5` de `9` cuerpos cayeron a `UNKNOWN-LEER-A-MANO`; leídos a mano, `4` eran `GNU GPL` inequívoco desde el
+primer renglón.** 🟢 Añadidas las ramas (**`P855`**), `4` de los `5` clasifican solos. 📌 **`106-L2`: una
+puerta de licencias sin rama `GPL` no falla en los bordes; falla en el centro del vertical educativo, donde
+el copyleft fuerte es la norma y no la excepción.** ⚠️ **Y la escribió el pase inmediatamente anterior, que
+la dio por «demostrada» sobre una población de `1`.**
+
+### Veredictos de la puerta, las `13` filas, con el control en el mismo lote
+
+| Fila | Ruta publicada | Paso 1 | Paso 2 (cuerpo servido) | Bytes · `sha256₁₂` |
+|---|---|---|---|---|
+| `moodle/moodle` | `main/COPYING.txt` | `200` | 🟢 `GPL-3.0` | `35.147` · `8ceb4b9ee5ad` |
+| `moodlehq/moodleapp` | `main/COPYING.txt` | `200` | 🟢 `Apache-2.0` | `11.358` · `cfc7749b96f6` |
+| `OS4ED/openSIS-Classic` | `master/docs/License.txt` | `200` | 🟢 `GPL-2.0` (con `BOM`) | `17.286` · `224ac3d403e3` |
+| `xiaochong0302/course-tencent-cloud` | `v2/LICENSE` | `200` | 🟢 `GPL-2.0` | `18.092` · `8177f9751321` |
+| `openedx/XBlock` | `master/LICENSE.TXT` | `200` | 🟢 `Apache-2.0` | `11.358` · `cfc7749b96f6` |
+| `openedx/xblock-sdk` | `master/LICENSE.TXT` | `200` | 🟢 `Apache-2.0` | `11.358` · `cfc7749b96f6` |
+| `PRX/badges_engine` | `master/MIT-LICENSE` | `200` | 🟢 `MIT` | `1.048` · `631d3ebded87` |
+| `digitalcredentials/learner-credential-wallet` | `LICENSE@HEAD` | `200` | 🟢 `MIT` | `1.092` · `1032f65dd2f6` |
+| `chamilo/chamilo-lms` | `master/license.txt` | `200` | 🟡 **`CONCESIÓN-SIN-TEXTO`** | `1.816` · `25ecbae7c778` |
+| `frappe/education` | `develop/license.txt` | `200` | 🔴 declaración de `19 B`, no concesión | `19` · `1fcecf395312` |
+| `Koha-Community/Koha` | `main/COPYING` | 🔴 `404` | 🟢 **resuelto en `HEAD/LICENSE`** | `35.151` · `e79e9c8a0c85` |
+| `mozilla/openbadges-badgekit` · `-discovery` | *(no publicaban esa ruta)* | `404` | — mina de MI extractor | — |
+| **control `gmilano/control-inventado-p1144`** | `main/LICENSE` | `404` | `SIN-FICHERO` | — |
+
+### 🟡 Nace `#570`: `CONCESIÓN-SIN-TEXTO`, el espejo exacto de `#561`
+
+`chamilo/chamilo-lms` sirve `1.816 B` que esta casa tenía anotados como *«NO es un texto de licencia»*.
+**Es cierto y es engañoso.** El cuerpo no lleva el articulado, pero sí lleva el aviso operativo:
+*«This program is free software: you can redistribute it and/or modify it under the terms of the GNU
+General Public License … either version 3 of the License, or (at your option) any later version»*, y
+remite el articulado a `documentation/license.html`. ⇒ 🟢 **Chamilo concede, y concede `GPL-3.0`-o-posterior
+(más permisiva en versión que una `GPL-3.0` seca).** 📌 **`106-L6`: «no hay texto de licencia» y «no hay
+concesión» son proposiciones distintas y esta casa las tenía pegadas. `#561` niega con texto; `#570` concede
+sin texto. Un censo que sólo mire si el fichero «parece una licencia» se equivoca en los DOS sentidos.**
+
+### 🟢 `9` altas regionales, todas con concesión leída en bytes servidos
+
+Detalle, cifras y el control inventado en `agents/trending.md` `p1144`. **`8` APAC (`gaokao`) + `1` LATAM
+(`dvzvd/corretor-enem`, `MIT`, corrector de redacción `ENEM` por `5` competencias, agnóstico de agente,
+calibrado sobre `11.147` redacciones)**. 🔴 **De `23` «nuevos» que ofreció el canal regional, `15` son
+homógrafos: `ENEM` casa con la subcadena «enemy» y `NEET` con el usuario `neet` y la marca *NeetCode*.**
+
+🔴 **Lo que este pase NO midió, dicho para que no se lea como cobertura:** no se sondeó la población
+`agents/top.md` completa (sólo las filas de ruta no raíz); no se re-censó África (`G1142-3` sigue abierta);
+no se ejecutó código de terceros; `gh api repos/{slug}` **está RECHAZADO fuera del ámbito de la sesión**, de
+modo que toda la metadata de las `9` altas viene de `search/repositories` con `repo:` y de `raw`, nunca del
+*endpoint* de repositorio. Ver `repos/foundations.md`, `T649`–`T656` y `compose/patterns.md` `Pattern 82`.
