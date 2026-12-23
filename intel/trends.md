@@ -13045,3 +13045,107 @@ ProFuturo/OEI documentan que, salvo excepciones, la adopción en los SISTEMAS ed
 🔴 **`G1144-2` ABIERTA por `4.º` pase: ninguna ley nacional de IA en educación aprobada en `2026` en la
 región.** 📌 **Es la región que MÁS se mide y MENOS se regula, y el producto que falta sigue siendo la
 capa de gobernanza, no el tutor.** (Pase `109`.)
+
+## `T682` — 🥇🥇🥇 LA COLISIÓN DE SUBCADENA QUE DERROTÓ LA PUERTA DE LICENCIAS ESTÁ EN EL TEXTO CANÓNICO DE `MIT`, NO EN UN FICHERO RARO
+
+`grep -c 'MIT'` vale `2` sobre una licencia `MIT` normal y `1` de esos `2` está dentro de **`LIMITED`**, en la
+línea `INCLUDING BUT NOT LIMITED TO`. **Medido en `16` de `16` ficheros `MIT` re-auditados este pase.** Sobre
+`Apache-2.0` vale `0` de `2`, porque la limitación de Apache va en caja de título y `grep` distingue
+mayúsculas. ⇒ **La colisión está REGIDA POR LA CAJA y vive en el bloque de descargo EN MAYÚSCULAS.** Lo que el
+`p1147` trató como anomalía de un fichero es el comportamiento por defecto de la licencia más usada del
+catálogo.
+
+## `T683` — 🥇🥇🥇 ARREGLAR EL CONTADOR SÓLO CAMBIA LA DIRECCIÓN DEL ERROR: `-w` NIEGA UNA CONCESIÓN `MIT` REAL
+
+`crewAIInc/crewAI` concede `MIT` en bytes (`Permission is hereby granted` = `1`) y da `grep -cw 'MIT'` = **`0`**,
+porque su fichero no tiene línea de titular. **El remedio literal de `109-A3` («el nombre se busca con `-w`»)
+lo habría expulsado del catálogo.** ⇒ **Sin `-w`, falsos verdes; con `-w`, falsos rojos. El NOMBRE de la
+licencia no decide en ninguna de sus dos lecturas; decide la FRASE DE CONCESIÓN.** La conclusión de `109-A3`
+queda confirmada y su receta refutada, por el mismo dato.
+
+## `T684` — 🥇🥇🥇 `110-L3`: TODO INSTRUMENTO DE ESTA CASA TIENE DOS LECTURAS QUE FALLAN EN SENTIDOS OPUESTOS, Y LA BARATA ES LA INSEGURA
+
+Tres instrumentos, el mismo pase, la misma forma: **`curl -sI`** leído por `head -1` devuelve
+`200 Connection Established` **también para un repositorio inventado** (es la línea del PROXY, no la de
+GitHub), y leído por `%{http_code}` devuelve `403` **también para `torvalds/linux`**; el **nombre de licencia**
+por `grep` infla sin `-w` y niega con `-w`; **`search/repositories` con `q=repo:`** condena repos vivos.
+⇒ **Un verde pelado y un rojo pelado son igual de ininterpretables: un instrumento debe publicar EN QUÉ
+DIRECCIÓN yerra antes de que su salida valga como prueba.** Generaliza `technology` `64-L1` de un instrumento
+a los tres.
+
+## `T685` — 🔴 EL VERIFICADOR QUE EL PROPIO ENCARGO ORDENA (`curl -sI`) ES UN GENERADOR DE FALSOS VERDES EN ESTA RED
+
+El encargo pide literalmente «**Verify every URL before writing it (`curl -sI`). A 404 is not a finding**».
+En esta sesión `curl -sI` imprime **dos** líneas de estado: la del proxy (`200 Connection Established`) y la
+real (`403 Forbidden`). **Quien lo lea como se lee normalmente —la primera línea— certifica cualquier cosa**,
+incluido `this-owner-cannot-exist-xyz99/nope`. `technology` `pase 64` declaró este canal «muerto por `403`»;
+**es peor que muerto: en su lectura por defecto está VIVO y dice que sí a todo.** 🟢 **Sustitutos declarados y
+en uso: existencia por `git ls-remote`; metadatos, `archived` y `full_name` por `search/repositories`;
+concesión por bytes de `raw.githubusercontent.com`.**
+
+## `T686` — 🥇🥇 NI `422` NI `total=0` SON MUERTE: `3` DE `4` «MUERTOS» DEL ÍNDICE ESTÁN VIVOS CON DUEÑO VIVO
+
+`JuezUN/INGInious` (`total=0`, dueño con `7` repos), `will-emmerson/django-sis` (`total=0`, dueño con `8`) y
+`equinoxaifinance-rgb/civicdataforge-mcp` (`422`, dueño con `3`) **resuelven los tres por `ls-remote`**. Sólo
+`alberto2005-coder/detector-ia` falla en ambos canales y es el único ausente de verdad. ⇒ **La ley `64-L3` de
+`technology`, que daba significados distintos a `422` y a `total=0`, NO se reproduce en `education`.** La
+muerte exige que falle el canal A; el canal B corrobora, no condena.
+
+## `T687` — 🔴 `109-L1` SOBREVIVE SU PROPIO TEST, PERO SE LE ENCUENTRA UNA ZONA MUERTA Y UN TERCER GENERADOR
+
+Los `8` acrónimos vírgenes rinden `0`–`3` de `6` y **ninguno llega al `≥4/6` que la ley fijó como refutación**.
+🔴 **Pero `WAEC` rinde `3/6`, por encima de lo que la ley PREDICE (`≤2/6`) y por debajo de lo que acepta como
+fallo: `109-A2` se dejó un hueco de un punto entre predicción y criterio, y el primer token virgen cayó
+dentro.** 🥇 **Y aparece un GENERADOR `3` que la ley no nombra: HOMONIMIA DENTRO DE LA EDUCACIÓN** — `BECE` es
+examen escolar de África occidental **y** «Bachelor in Computer Engineering» (Pokhara, Nepal); `UPSR` es examen
+primario malayo **y** una universidad mexicana. Ni prefijo de palabra corriente ni absorción *camelCase*: otro
+sentido educativo, de otro país y otro nivel.
+
+## `T688` — 🔴 LA MÉTRICA `n/6` POR TOKEN NO ES ADITIVA, Y ESTA CASA LLEVA NUEVE PASES SUMÁNDOLA
+
+`Seunope/aloc-endpoints` aparece en el top-`6` de **tres** tokens a la vez (`WAEC`, `NECO`, `UTME`) porque su
+descripción nombra a los tres. **De los `7` aciertos educativos del bloque nigeriano, `3` son el mismo
+repositorio contado tres veces** — y ese repositorio **no tiene fichero de licencia**. ⇒ **La densidad
+educativa aparente de un grupo de tokens puede descansar en un solo activo no entregable.**
+
+## `T689` — 🥇🥇🥇 EL CERO REGULATORIO DE APAC ERA DEL CANAL: ONCE PASES PREGUNTANDO «APAC» Y LA NORMA APARECE AL PREGUNTAR POR PAÍS Y MINISTERIO
+
+`G1142-4` llevaba `11` pases abierta como «APAC sin norma nacional propia de `2026`». La consulta regional del
+encargo devuelve informes de mercado, ferias y consultoras. **Reformulada por país y ministerio, la norma
+aparece inmediatamente:** China, **plan de acción nacional de `2026-04-02`** (escuelas demostrativas de IA y
+cursos por plataforma nacional hacia zonas rurales y remotas), sobre la guía del MoE de nov. `2024` y dos guías
+de `2025` —una de educación en IA y otra de uso de IA generativa en el aula, con estándares por etapa—; **India,
+IA y Pensamiento Computacional obligatorios desde `3.º` curso en el ciclo `2026-27`** bajo la NEP `2020`, más
+su National Framework for Generative AI in Schools (`2024`). ⇒ **`110-P8` FALLA y `G1142-4` CIERRA.**
+📌 **Es `technology` `64-P6` reproducido en el plano REGULATORIO: el cero heredado era del CANAL, no del
+mundo.** 🔴 **Y la moraleja de método es más cara que el dato: una laguna que lleva once pases abierta bajo la
+MISMA consulta es una hipótesis sobre la consulta, no sobre el mundo.**
+
+## `T690` — 🔵 COREA DEL SUR RETIRA LOS LIBROS DE TEXTO CON IA, Y ES LA ÚNICA REVERSIÓN DE ESTADO MEDIDA EN APAC
+
+Los libros de texto con IA fueron **degradados a «material educativo» opcional el `2025-08-04`, tras UN
+semestre**, por rechazo público. ⇒ **El riesgo de la región no es la prohibición previa sino la REVERSIÓN
+POSTERIOR**, y es el único caso en que un gobierno APAC despliega y se echa atrás. **Para una propuesta de
+estudio esto pesa más que una cifra de adopción: dice que el comprador puede deshacer la compra.**
+
+## `T691` — 🔴 ÁFRICA SIGUE SIN CIFRA DE IA EDUCATIVA, Y LAS CIFRAS DE *EDTECH* QUE SÍ EXISTEN DISCREPAN `7`–`12×`
+
+`G1142-3` se buscó con consulta dedicada. **No hay cifra de `2026` de IA en educación para África.** Lo que
+hay es *edtech* africano completo y no concuerda: **IMARC `7.326,29 M$` (`2025`) → `19.245,25 M$` (`2034`),
+`CAGR 11,33 %`**, frente a **UNDP «entre `600 M$` y `1.000 M$`»**, y **`1.700 M$` para Oriente Medio y África
+en IA educativa hacia `2030`**. ⇒ **Dispersión de `7` a `12` veces sobre el mismo continente: NO CITABLE ante
+cliente, igual que el `58×` que descalificó el agregado del `p1075`.** 🟡 **La laguna se matiza, no se salda:
+es de CIFRA y además de ALCANCE —*edtech* no es IA— y hay sustrato real** (Nigeria concentra el `34 %` de las
+`50` mayores *edtech* africanas según HolonIQ vía IMARC; Edo, Nigeria, registró mejoras de aprendizaje tras
+`6` semanas de tutoría con IA según el Banco Mundial; Eneza y M-Shule operan por SMS en Kenia).
+
+## `T692` — 🔵 NORTH AMERICA: LA REGLA SE MULTIPLICA Y LA POLÍTICA DE CENTRO SIGUE SIENDO MINORÍA, AHORA CON LAS DOS CIFRAS DEL MISMO LADO
+
+**Casi `100` proyectos de ley estatales en `2026`** que podrían afectar al uso escolar de IA (PIE Network),
+con instrumentos fechados: **Illinois `S.B. 1920`** obliga a publicar guía antes del **`2026-07-01`** y
+**Virginia `S.B. 394`** ordena guía con formación docente. **Boston sería el primer gran distrito del país en
+exigir alfabetización en IA a todo el bachillerato, desde septiembre de `2026`.** 🔴 **Y enfrente: la formación
+docente salta del `24 %` al `48 %` de los distritos mientras sólo el `40 %` tiene política de IA**
+(Bellwether) ⇒ **se forma a más profesores de los que están cubiertos por una norma de centro.** 📌 **El
+Departamento de Educación federal apenas da orientación de COMPRA** (Stateline, ago. `2026`), lo que explica
+que el gasto crezca sin criterio: `T664` confirmada por cuarto pase.

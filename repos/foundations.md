@@ -7278,3 +7278,104 @@ esta muestra, NO en cero. La deuda de `technology` queda PARCIALMENTE abierta �
 a «acotada», que no es lo mismo que saldada.** ⚠️ **Y `109-P9` sólo se midió en el eje de VIDA: los
 `38` siguen vivos, pero NO se releyeron sus `38` concesiones en bytes, así que su otro eje queda SIN
 MEDIR y se declara así en vez de contarse como victoria.**
+
+## Pase 110 (`p1148`, 2026-12-23) — 🥇🥇🥇 `G1147-3` CIERRA, Y LO HACE EN EL ÚNICO DESENLACE QUE NO SE PODÍA FABRICAR A POSTERIORI: EL INSTRUMENTO ESTABA SUCIO Y LOS DATOS ESTABAN BIEN
+
+### 🥇🥇🥇 `110-R1` — LA RE-AUDITORÍA COMPLETA DE LAS CONCESIONES PERMISIVAS YA PUBLICADAS
+
+El `p1147` dejó `G1147-3` como su deuda más cara: «`grep -c '<nombre>'` sin `-w` ha podido adjudicar licencias
+por subcadena en pases ANTERIORES, y no se ha re-auditado ni uno». **Se re-auditaron las `18`**, leyendo el
+fichero de licencia ÍNTEGRO por `raw.githubusercontent.com` y midiendo las tres cantidades a la vez.
+
+| Repo | Reclamada | Bytes | `sha256₈` | `-c` | `-cw` | Frase de concesión | Veredicto |
+|---|---|---|---|---|---|---|---|
+| [`1EdTech/openbadges-validator-core`](https://github.com/1EdTech/openbadges-validator-core) | `Apache-2.0` | `13.185` | `ba1f153b` | `7` | `7` | `2` | 🟢 CONCEDE |
+| [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | `Apache-2.0` | `11.408` | `cd2f54e1` | `5` | `5` | `1` | 🟢 CONCEDE |
+| [`microsoft/ai-agents-for-beginners`](https://github.com/microsoft/ai-agents-for-beginners) | `MIT` | `1.141` | `c2cfccb8` | `2` | `1` | `1` | 🟢 CONCEDE ⚠️ inflado |
+| [`nomadicjosh/etsis`](https://github.com/nomadicjosh/etsis) | `MIT` | `1.114` | `8f8a3e4b` | `2` | `1` | `1` | 🟢 CONCEDE ⚠️ inflado |
+| [`CAHLR/OATutor`](https://github.com/CAHLR/OATutor) | `MIT` | `1.105` | `5baaaf97` | `2` | `1` | `1` | 🟢 CONCEDE ⚠️ inflado |
+| [`OpenHands/OpenHands`](https://github.com/OpenHands/OpenHands) | `MIT` | `1.096` | `e1d1fa9f` | `2` | `1` | `1` | 🟢 CONCEDE ⚠️ inflado |
+| [`ls1intum/Artemis`](https://github.com/ls1intum/Artemis) | `MIT` | `1.091` | `63a0a2b4` | `2` | `1` | `1` | 🟢 CONCEDE ⚠️ inflado |
+| [`molly554/whiteboard-ai-tutor`](https://github.com/molly554/whiteboard-ai-tutor) | `MIT` | `1.089` | `ed7406a6` | `2` | `1` | `1` | 🟢 CONCEDE ⚠️ inflado |
+| [`CAHLR/pyBKT`](https://github.com/CAHLR/pyBKT) | `MIT` | `1.132` | `ad0c7a38` | `2` | `1` | `1` | 🟢 CONCEDE ⚠️ inflado |
+| [`langchain-ai/langgraph`](https://github.com/langchain-ai/langgraph) | `MIT` | `1.072` | `d9bb52f2` | `2` | `1` | `1` | 🟢 CONCEDE ⚠️ inflado |
+| [`gnmyt/Quizzle`](https://github.com/gnmyt/Quizzle) | `MIT` | `1.071` | `0c62feb4` | `2` | `1` | `1` | 🟢 CONCEDE ⚠️ inflado |
+| [`Li-Evan/BloomTutor`](https://github.com/Li-Evan/BloomTutor) | `MIT` | `1.069` | `7d574cf3` | `2` | `1` | `1` | 🟢 CONCEDE ⚠️ inflado |
+| [`masakhane-io/masakhane-mt`](https://github.com/masakhane-io/masakhane-mt) | `MIT` | `1.068` | `059f5952` | `2` | `1` | `1` | 🟢 CONCEDE ⚠️ inflado |
+| [`patchy631/ai-engineering-hub`](https://github.com/patchy631/ai-engineering-hub) | `MIT` | `1.066` | `93123909` | `2` | `1` | `1` | 🟢 CONCEDE ⚠️ inflado |
+| [`THU-MAIC/OpenMAIC`](https://github.com/THU-MAIC/OpenMAIC) | `MIT` | `1.065` | `ba252563` | `2` | `1` | `1` | 🟢 CONCEDE ⚠️ inflado |
+| [`kad-xyz/spbstu-mcp`](https://github.com/kad-xyz/spbstu-mcp) | `MIT` | `1.064` | `0dc1ec80` | `2` | `1` | `1` | 🟢 CONCEDE ⚠️ inflado |
+| [`Hug0x0/mcp-french-school-map`](https://github.com/Hug0x0/mcp-french-school-map) | `MIT` | `1.063` | `59557cd6` | `2` | `1` | `1` | 🟢 CONCEDE ⚠️ inflado |
+| [`crewAIInc/crewAI`](https://github.com/crewAIInc/crewAI) | `MIT` | `1.055` | `28868731` | `1` | **`0`** | `1` | 🟢 CONCEDE 🔴 **`-w` LA NEGARÍA** |
+
+**Resultado: `18` de `18` CONCEDEN ⇒ `110-P2` ACIERTO, `0` veredictos cambian y la KB NO queda invalidada
+retroactivamente. `16` de `18` están INFLADOS por subcadena ⇒ `110-P3` ACIERTO.** 🎯 **Las dos predicciones se
+sellaron ENFRENTADAS a propósito y se resolvieron las dos, que es el único desenlace de `G1147-3` imposible de
+construir después del dato: el instrumento estaba sucio, los datos estaban bien.**
+
+### 🥇🥇 `110-R2` — LA FILA `18` ES LA QUE ENSEÑA, Y ES LA ÚNICA QUE NO SE PARECE A LAS DEMÁS
+
+`crewAIInc/crewAI` es el único fichero **sin línea de titular**: empieza en `Copyright (c) 2025 crewAI, Inc.`.
+Por eso su `grep -cw 'MIT'` es **`0`** mientras su frase de concesión es **`1`**. 🔴 **El remedio `-w` que
+recetó `109-A3` lo habría expulsado del catálogo.** Ver `agents/top.md` **`110-A2`**.
+📌 **`technology` `pase 64` ya había medido que `crewAI` se desvía del cuerpo canónico «exactamente en el
+titular `MIT License` más su blanco (`14 B`)». Aquella observación era de TAMAÑO; ésta dice qué CUESTA ese
+titular ausente: cuesta el veredicto, si el veredicto se lee del nombre.**
+
+### 🔴 `110-R3` — ENSANCHE DE `G1147-2`: `64` *SLUGS* MÁS POR ÍNDICE UNIFORME, Y EL DENOMINADOR QUE EL `p1147` PUBLICÓ NO ES EL QUE HAY
+
+**Censo del denominador, re-medido en código sobre los `8` ficheros canónicos: `6.945` *slugs* distintos con
+URL `github.com/` completa**, no los `1.543` que el `p1147` citó. **No se corrige al `p1147` —midió otra cosa,
+probablemente menciones `owner/repo` sin URL— pero una tasa sin su denominador declarado no es una tasa**, y la
+de `G1147-2` se publicó sobre `1.543`.
+
+Muestra de **`64`** por índice uniforme (`paso = N/64`), explícitamente **no** por la cola alfabética que sesgó
+la mitad de la muestra del `p1147`. Puerta de doble canal: `git ls-remote HEAD` **y** `search/repositories`
+con `q=repo:`.
+
+| Veredicto | n | Detalle |
+|---|---|---|
+| Vivos y concordantes | **`58`** | ambos canales de acuerdo |
+| **ARCHIVADOS** (vivos, indexados, CONGELADOS) | **`2`** | ver `110-R4` |
+| Discordantes canal A vivo / canal B mudo | **`3`** | `JuezUN/INGInious`, `will-emmerson/django-sis`, `equinoxaifinance-rgb/civicdataforge-mcp` |
+| Muertos en LOS DOS canales | **`1`** | `alberto2005-coder/detector-ia` |
+
+🟢 **`110-P5` ACIERTO** (se predijo `≥1` transferido/muerto/archivado y hay `6` discordancias de `64`).
+🔴 **Tasa de rancidez medida: `2/64` = `3,1 %` archivados** — numéricamente igual al `3,1 %` (`6/195`) que
+`technology` `pase 64` midió en otra industria. **Con `n=64` el intervalo es ancho: esto es CONSISTENTE con
+aquella cifra, no una confirmación de ella, y se escribe así a propósito.** Sobre `6.945` rutas, `3,1 %`
+proyecta **≈ `215` rutas congeladas** en esta KB.
+
+### 🥇🥇🥇 `110-R4` — `110-L2`: NI `422` NI `total=0` SON PRUEBA DE MUERTE, Y LA LEY `64-L3` DE `technology` NO SE REPRODUCE AQUÍ
+
+`technology` `64-L3` repartió significados: **`422`** («the resources do not exist») ⇒ *el repo se fue y el
+dueño vive*; **`total=0` mudo** ⇒ *el dueño entero desapareció*. **Se cruzó `q=repo:` con `q=user:` y con
+`ls-remote` sobre los `4` discordantes, en reintento SECUENCIAL (`64-L1`: una muerte exige reintento solo):**
+
+| *Slug* | A `ls-remote` | B `q=repo:` | C `q=user:` | Lectura real |
+|---|---|---|---|---|
+| `JuezUN/INGInious` | 🟢 `4a459038` | `total=0` | **`7`** | **VIVO, dueño VIVO** — `total=0` miente |
+| `will-emmerson/django-sis` | 🟢 `8a9c7a25` | `total=0` | **`8`** | **VIVO, dueño VIVO** — `total=0` miente |
+| `equinoxaifinance-rgb/civicdataforge-mcp` | 🟢 `c9192419` | **`422`** | **`3`** | **VIVO, dueño VIVO** — `422` miente |
+| `alberto2005-coder/detector-ia` | 🔴 pide credenciales | `total=0` | **`422`** | **AUSENTE de verdad** |
+
+🥇 **`110-L2` — `3` de `4` repositorios declarados muertos por el canal B están VIVOS y con dueño VIVO.** La
+distinción de `64-L3` entre `422` y `total=0` **no sobrevive en `education`**: ambos aparecen sobre repos
+vivos. **La única configuración que indicó ausencia real fue que fallaran LOS DOS canales a la vez.**
+📌 **Regla operativa: la muerte exige que falle el canal A (`ls-remote`). El canal B puede CORROBORAR, jamás
+CONDENAR.** Y esto es `technology` `64-L6` («existencia e índice son ORTOGONALES») llevado a su consecuencia:
+si el índice y la existencia son cosas distintas, **el índice no puede ser el oráculo de la existencia.**
+
+### 🔴 `110-R5` — DOS FILAS QUE ESTA KB PUBLICA `218` VECES ENTRE LAS DOS ESTÁN CONGELADAS
+
+| Repo | Licencia | ★ | `archived` | Último `push` | Veces publicado aquí |
+|---|---|---|---|---|---|
+| [`adlnet/SCORM-to-xAPI-Wrapper`](https://github.com/adlnet/SCORM-to-xAPI-Wrapper) | ninguna | `99` | **`true`** | **`2017-10-02`** | **`111`** |
+| [`menthorlabs/menthor`](https://github.com/menthorlabs/menthor) | `Apache-2.0` | `577` | **`true`** | `2024-04-21` | **`107`** |
+
+🔴 **`SCORM-to-xAPI-Wrapper` lleva `9` años sin un commit y esta base lo ha republicado `111` veces.** 🔵 **Y
+`menthorlabs/menthor` es un activo LATAM** («Plataforma gratuita e open-source de ensino de programação»,
+Brasil), **el único `Apache-2.0` con adopción real que la región tenía en esta estantería, y está archivado**
+— lo que recoloca la pierna LATAM: ver `intel/market.md`, `### LATAM`.
+🟢 **El remedio es GRATIS: `archived` viene en la MISMA respuesta que esta casa ya pide**, y ninguno de los
+`~109` pases anteriores lo leyó.

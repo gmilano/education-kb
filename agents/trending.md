@@ -4,6 +4,40 @@ region: Global
 updated: 2026-12-23
 ---
 
+## `2026-12-23` (p1148) — **🥇🥇🥇 EL REMEDIO QUE EL PASE ANTERIOR RECETÓ CONTRA LOS FALSOS VERDES PRODUCE FALSOS ROJOS, Y EL CONTRAEJEMPLO ES UNA LICENCIA `MIT` DE `1.055` BYTES QUE `grep -cw` DECLARA NO-`MIT`**
+
+🥇🥇🥇 **`110-F1` — `109-A3` TENÍA RAZÓN EN LA CONCLUSIÓN Y SE EQUIVOCÓ EN LA RECETA.** El `p1147` contó
+`grep -c 'MIT'` = `4` dentro de `LIMITATION` y cerró: «a partir de aquí el nombre se busca con `-w`». **Se
+corrió sobre las `18` fichas permisivas ya publicadas y `crewAIInc/crewAI` da `grep -cw 'MIT'` = `0` con
+`Permission is hereby granted` = `1`:** concede `MIT` y el remedio lo negaría. **Su fichero no tiene línea de
+titular; empieza en `Copyright (c) 2025 crewAI, Inc.`**
+
+🥇🥇🥇 **`110-F2` — Y LA COLISIÓN NO ERA RARA: ESTÁ EN `16` DE `16`.** El segundo `MIT` de toda licencia `MIT`
+normal vive dentro de **`LIMITED`** (`INCLUDING BUT NOT LIMITED TO`). En `Apache-2.0`, `0` de `2`, porque su
+limitación va en caja de título. ⇒ **la colisión está REGIDA POR LA CAJA.**
+
+🥇🥇🥇 **`110-F3` — `110-L3`, la ley transversal: los TRES instrumentos medidos hoy fallan en direcciones
+OPUESTAS según cómo se lean, y la lectura barata es siempre la insegura.** `curl -sI` por `head -1` =
+`200 Connection Established` **para un repo inventado**; por `%{http_code}` = `403` **para `torvalds/linux`**.
+Nombre de licencia: sin `-w` infla, con `-w` niega. `q=repo:`: condena repos vivos. ⇒ **un verde pelado vale
+lo mismo que un rojo pelado: nada, mientras no se declare la dirección del error.**
+
+🔴 **`110-F4` — `110-P4` PERDIDA Y BIEN PERDIDA: `109-L1` SOBREVIVE SU PROPIO TEST.** Los `8` acrónimos
+vírgenes que la ley nombró rinden `0`–`3` de `6` y ninguno alcanza el `≥4/6` que ella fijó como refutación:
+`WAEC` `3`, `UTME` `2`, `NECO` `1`, `BECE` `1`, `CSEC` `0`, `SPM` `0` (los seis son Swift Package Manager),
+`UPSR` `0`, `GCE` `0`. 🥇 **Pero `WAEC` cae en la ZONA MUERTA que la ley se dejó entre su predicción (`≤2/6`)
+y su criterio de fallo (`≥4/6`)**, y aparece un **GENERADOR `3`: homonimia DENTRO de la educación** (`BECE` =
+examen escolar **y** «Bachelor in Computer Engineering», Pokhara; `UPSR` = examen malayo **y** universidad
+mexicana).
+
+🔴 **`110-F5` — `0` AGENTES NUEVOS ADOPTABLES POR `27.ª` VEZ de las `4` consultas globales (`110-P1`
+ACIERTO).** `HKUDS/DeepTutor` volvió a salir y **ya estaba aquí desde el `p901`**: `Apache-2.0`, **`68.912★`**,
+`pushed 2026-12-23T15:57:25Z`, `archived=false` ⇒ **`+6.995★` desde el `p939`**, su mayor salto medido.
+🟢 **La única alta entregable del pase NO vino de esas cuatro consultas, sino del probe de tokens:**
+`Kolaposki/waec-result-analyzer` `MIT` `1.070 B` `sha256₈ 779ca448`, concesión `1`, Nigeria.
+🔴 **Y el repo más grande del hallazgo, `Seunope/aloc-endpoints` (`223★`), NO tiene fichero de licencia en
+`10` rutas: no es entregable.**
+
 ## `2026-12-23` (p1147) — **🥇🥇🥇 `108-L1` REFUTADA POR DOS CONTRAEJEMPLOS, Y SU MECANISMO RESULTA TENER **DOS** GENERADORES: EL MISMO QUE DERROTÓ A LA PUERTA DE LICENCIAS DE ESTE MISMO PASE, QUE CONTÓ `4` «MIT» DENTRO DE `LIMITATION`**
 
 **Las `4` consultas globales del *prompt*, corridas tal cual por `26.ª` vez: `0` agentes nuevos

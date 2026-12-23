@@ -5152,3 +5152,40 @@ institucional —inventario de usos, traducción de norma a política de centro,
 medición de activación— montada SOBRE la plataforma copyleft que ya tienen, no en lugar de ella.**
 **Es exactamente el hueco que `109-V1` explica: la plataforma no se puede relicenciar, pero la capa de
 gobernanza es software NUEVO y se escribe con la licencia que uno quiera.** (Receta: `Pattern 85`.)
+
+## Pase 110 (`p1148`, 2026-12-23) — 🔴 LA PREGUNTA DEL *PROMPT* (`ERP`/`CRM` CON `MIT`/`Apache`) CIERRA SIN RESPUESTA POR `22.º` PASE, Y ESTE PASE MIDE QUE LA CONSULTA DEVUELVE **SÓLO** AL VENDEDOR
+
+### 🔴 `110-V1` — EL ESTADO DE LA PREGUNTA, SIN MOVERSE
+
+La consulta mandada por el encargo, `open source platform education ERP CRM MIT Apache`, se corrió tal cual.
+**De los `10` resultados devueltos, `10` son páginas del dominio `openeducat.org`** — el propio vendedor, en
+siete idiomas distintos (`ar`, `fr`, `de`, `es`, `pt-BR` y dos en inglés). **Cero fuentes independientes, cero
+ficheros de licencia, cero repositorios.**
+
+| Hecho | Valor |
+|---|---|
+| Resultados del dominio del vendedor | **`10` de `10`** |
+| Licencia nombrada por el vendedor en esas páginas | **ninguna** |
+| Afirmación de coste del vendedor (NO verificada) | `10K$`–`50K$` a `5` años para `5.000` alumnos frente a `500K$`–`2M$+` de Oracle/Ellucian |
+
+🔴 **`110-P7` ACIERTO: el LMS/ERP permisivo de ancla (`MIT`/`Apache`/`BSD`, `≥1.000★`, ERP o LMS de verdad)
+sigue SIN EXISTIR tras `22` pases.** Y la razón vuelve a medirse, no a suponerse: **la consulta no puede
+contestarla porque el único actor que se nombra a sí mismo «open source education ERP» es quien vende**, y su
+propia página no dice bajo qué licencia. **Lo ya medido y cerrado en bytes no se reabre:** `OpenEduCat`
+`LGPL-3.0`, `Odoo` `LGPL-3.0`, `frappe/education` `AGPL-3.0`, `Koha` `GPL-3.0`, `openSIS-Classic` `GPL-2.0`,
+`fenixedu-academic` `LGPL-3.0`. **Todo copyleft; ninguno entregable como base propietaria.**
+
+### 🟢 `110-V2` — LO QUE SÍ SE MUEVE ES LA CAPA DE GOBERNANZA, Y AHORA HAY UN COMPRADOR CON FECHA
+
+El `p1147` dijo que las cuatro regiones piden la misma capa. **Este pase le pone FECHAS DE OBLIGACIÓN, que es
+lo que convierte una capa en un presupuesto:**
+
+| Región | Obligación con fecha | Fuente nombrada |
+|---|---|---|
+| North America | Illinois `S.B. 1920`: guía estatal de IA para escuelas **antes del `2026-07-01`**; Boston exige alfabetización en IA a TODO el bachillerato **desde sept. `2026`** | ECS · PIE Network · Stateline |
+| EMEA | Deberes de auditoría escolar bajo el `AI Act`; `AILit` (UE-OCDE, jun. `2026`) `4` dominios / `19` competencias, **voluntario** | Comisión Europea · Consejo de Europa |
+| APAC | **China: plan de acción nacional `2026-04-02`**; **India: IA y Pensamiento Computacional obligatorios desde `3.º` curso en el ciclo `2026-27`** | MoE China (vía CSET) · NEP 2020 |
+| LATAM | **ninguna fecha de obligación localizada** | UNESCO-IESALC · BID |
+
+🔵 **La oportunidad de vertical de este pase no es un ERP: es que `3` de las `4` regiones ya tienen una FECHA
+y ningún producto permisivo que la cumpla.** La receta concreta queda en `compose/patterns.md` **`Pattern 86`**.

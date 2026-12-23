@@ -7899,3 +7899,114 @@ obligara a demostrar que distingue algo.** **Los `19` falsos positivos se INSPEC
 de tocar nada: los `19` eran filas CLAVE/VALOR legítimas (`| Licencia | **MIT**, (c) 2026 … |`) de pases
 anteriores, TODAS fuera de los bloques de este pase (líneas `7`–`70`), así que la puerta ancha era
 además un falso positivo de verdad y el estrechamiento estaba justificado por separado.**
+
+## Pase 110 (`p1148`, 2026-12-23) — 🥇🥇🥇 EL CENSO DE AGENTES CIERRA EN `0` POR `27.ª` VEZ, Y LO QUE PAGA ES QUE EL REMEDIO QUE `109-A3` RECETÓ (`grep -w`) QUEDA REFUTADO POR UN CONTRAEJEMPLO BYTE-LEÍDO: NIEGA UNA CONCESIÓN `MIT` REAL
+
+### 🥇🥇🥇 `110-A1` — `110-L1`: LA COLISIÓN DE `MIT` NO ES UNA ANOMALÍA DE `OlimpiadaAI`, ES EL TEXTO CANÓNICO DE LA PROPIA LICENCIA `MIT`, Y ESTÁ EN `16` DE `16`
+
+El `p1147` encontró que `grep -c 'MIT'` contaba `4` dentro de `LIMITATION` en un fichero que no concedía nada
+de `MIT`, y lo trató como un caso. **Este pase lo midió sobre las `18` fichas permisivas ya publicadas y el
+caso resultó ser LA REGLA:**
+
+| Hecho medido | Valor | Dónde |
+|---|---|---|
+| Ficheros `MIT` con `grep -c` **mayor** que `grep -cw` | **`16` de `16`** | las `16` fichas `MIT` de la tabla |
+| Token que produce la colisión | **`LIMITED`** (`L-I-`**`MIT`**`-E-D`) | línea `INCLUDING BUT NOT LIMITED TO` |
+| Ficheros `Apache-2.0` con la misma colisión | **`0` de `2`** | `DeepTutor`, `openbadges-validator-core` |
+| `grep -c 'MIT'` sobre un `Apache-2.0` | **`0`** | la limitación de Apache va en CAJA DE TÍTULO, no en mayúsculas |
+
+🔑 **La colisión está REGIDA POR LA CAJA.** `grep` es sensible a mayúsculas; `Limitation of Liability` de
+Apache **no** casa con `MIT`, y `INCLUDING BUT NOT LIMITED TO` de `MIT` **sí**. Por eso el defecto aparece
+exactamente en el bloque de descargo EN MAYÚSCULAS y sólo ahí.
+
+### 🥇🥇🥇 `110-A2` — EL CONTRAEJEMPLO QUE TUMBA EL REMEDIO: `crewAIInc/crewAI` CONCEDE `MIT` CON `grep -cw 'MIT'` = `0`
+
+`109-A3` cerró con una receta literal: «**a partir de aquí el nombre se busca con `-w`**». **Este pase la
+corrió y la receta produce un FALSO NEGATIVO sobre una concesión real:**
+
+```
+crewAIInc/crewAI   LICENSE  1.055 B  sha256₈ 28868731
+  primera línea                        = "Copyright (c) 2025 crewAI, Inc."   <- NO hay titular "MIT License"
+  grep -c  'MIT'                       = 1      <- y ese 1 está dentro de LIMITED
+  grep -cw 'MIT'                       = 0      <- el remedio de 109-A3 diría: NO ES MIT
+  grep -c  'Permission is hereby granted' = 1    <- pero CONCEDE MIT, en bytes
+```
+
+🔴 **Sin `-w` el instrumento inventa concesiones (falso verde). Con `-w` las niega (falso rojo).** La
+conclusión de `109-A3` —«el ancla que decide es la FRASE DE CONCESIÓN, nunca el NOMBRE»— **queda CONFIRMADA;
+su remedio queda REFUTADO.** 📌 **Una casa que arregla el contador en vez de cambiar de ancla sólo cambia la
+dirección de su error.** Ver `intel/trends.md` **`T682`**, **`T683`** y `compose/patterns.md` **`P863`**.
+
+### 🥇🥇🥇 `110-A3` — `110-L3`, LA LEY TRANSVERSAL DEL PASE: LOS TRES INSTRUMENTOS MEDIDOS HOY FALLAN EN DIRECCIONES OPUESTAS SEGÚN CÓMO SE LEAN, Y LA LECTURA BARATA ES SIEMPRE LA INSEGURA
+
+**No es una observación sobre licencias. Es la misma forma en tres planos distintos, medida en el mismo pase:**
+
+| Instrumento | Lectura BARATA (por defecto) | Lectura CARA | Dirección del error |
+|---|---|---|---|
+| `curl -sI` (lo que el encargo pide literalmente) | `head -1` = **`200 Connection Established`** para TODO, incluido un repo inventado | `-o /dev/null -w '%{http_code}'` = **`403`** para todo, incluido `torvalds/linux` | barata = **FALSO VERDE**, cara = falso rojo |
+| Nombre de licencia por `grep` | sin `-w` = cuenta `MIT` dentro de `LIMITED` | con `-w` = `0` sobre el `MIT` real de `crewAI` | barata = **FALSO VERDE**, cara = falso rojo |
+| `search/repositories` con `q=repo:` como oráculo de muerte | `total=0`/`422` leído como MUERTE | `ls-remote` + `q=user:` | barata = **FALSO ROJO** sobre repos vivos |
+
+🥇 **`110-L3` — todo instrumento de verificación de esta casa tiene DOS lecturas que fallan en sentidos
+opuestos, y publicar su salida sin declarar EN QUÉ DIRECCIÓN yerra la vuelve ininterpretable.** Un verde
+pelado y un rojo pelado valen lo mismo: nada. 📌 **Es la generalización de `technology` `64-L1` («el error del
+paralelismo es asimétrico: la prisa sólo mata, nunca resucita»), ascendida de un instrumento a los tres.**
+
+### 🔴 `110-A4` — LAS PIEZAS NUEVAS, Y POR QUÉ SÓLO UNA SE PUEDE ENTREGAR
+
+**Las `4` consultas globales del encargo, corridas tal cual, devolvieron `0` agentes nuevos adoptables por
+`27.ª` vez** (`110-P1` ACIERTO, y se dijo de antemano que el acierto no es información). `HKUDS/DeepTutor`
+volvió a salir y **ya estaba en esta estantería desde el `p901`**; lo único que cambió es su tamaño.
+
+| Nombre | Repo | Licencia | ★ | Estado byte-leído | Entregable |
+|---|---|---|---|---|---|
+| `waec-result-analyzer` | [`Kolaposki/waec-result-analyzer`](https://github.com/Kolaposki/waec-result-analyzer) | `MIT` | `5` | `1.070 B` `sha256₈ 779ca448`, **concesión = `1`** | 🟢 **SÍ** |
+| `aloc-endpoints` (ALOC Station v1) | [`Seunope/aloc-endpoints`](https://github.com/Seunope/aloc-endpoints) | **ninguna** | `223` | **`0` ficheros de licencia en `10` rutas** | 🔴 **NO — sin concesión** |
+| `beceyy-prep` | [`apreezofficial/beceyy-prep`](https://github.com/apreezofficial/beceyy-prep) | ninguna | `3` | sin fichero de licencia | 🔴 NO |
+| `roost` (simulador `JAMB`/`UTME`) | [`zibvh/roost`](https://github.com/zibvh/roost) | ninguna | `5` | sin fichero de licencia | 🔴 NO |
+| `BECE-Vault` | [`adhikari-arpan/BECE-Vault`](https://github.com/adhikari-arpan/BECE-Vault) | `NOASSERTION` | `25` | no es el examen `BECE`: es un grado | 🔴 NO — y ver `110-A5` |
+
+🔴 **El repo MÁS grande del hallazgo (`223★`, el que cualquier listicle pondría primero) es justo el que NO se
+puede usar: no tiene fichero de licencia en ninguna de las `10` rutas probadas.** Presencia de estrellas y
+presencia de concesión son ortogonales, `22.ª` vez que esta casa lo mide.
+🟢 **Actualización de ancla:** `HKUDS/DeepTutor` `Apache-2.0` **`68.912★`**, `pushed_at 2026-12-23T15:57:25Z`,
+`archived=false` ⇒ **`+6.995★` desde el `p939`** (`61.917`), el mayor salto absoluto que esta casa le ha medido.
+
+### 🥇🥇 `110-A5` — `109-L1` SOBREVIVE SU PROPIO TEST Y YO PIERDO LA APUESTA, PERO APARECE UN TERCER GENERADOR QUE LA LEY NO NOMBRA
+
+**`110-P4` FALLA, limpiamente.** `109-A2` especificó su propia falsación: «cualquier acrónimo de examen en
+MAYÚSCULAS de `≤4` caracteres rendirá `≤2/6`; falsa la ley `≥1` de ellos rindiendo `≥4/6`». **Los `8`
+candidatos vírgenes se midieron y NINGUNO llega a `4/6`:**
+
+| Token | `total_count` | Educación escolar en sus `6` primeros | Qué se come el espacio de nombres |
+|---|---|---|---|
+| `WAEC` | `1.280` | **`3`/6** | `waechter` (alemán «vigilante»): tráfico de red, alarma, Home Assistant |
+| `UTME` | `502` | `2`/6 | taxonomías, bots de esports |
+| `NECO` | `2.263` | `1`/6 | `neco` corrutinas en C (`1.392★`), `necord`, `neco-vim`, `neco-ghc` |
+| `BECE` | `1.582` | `1`/6 | `BECEL`, `becerra`, **y un GRADO universitario homónimo** |
+| `CSEC` | `3.048` | `0`/6 | `CSECurity`, `ObjCSection`, `C2CSecond` |
+| `SPM` | `23.529` | **`0`/6** | **los `6` son Swift Package Manager** |
+| `UPSR` | `218` | `0`/6 | super-resolución, proteínas, **y una universidad mexicana (`UPSRJ`)** |
+| `GCE` | `6.293` | `0`/6 | Google Compute Engine, `gcal`, `gcem` |
+
+🔴 **La ley aguanta su umbral de falsación y yo apostué contra ella y perdí.** Pero el dato deja DOS cosas que
+`109-L1` no contempla:
+
+1. 🥇 **`WAEC` rinde `3/6`, que está POR ENCIMA de lo que la ley PREDICE (`≤2/6`) y POR DEBAJO de lo que la ley
+   acepta como REFUTACIÓN (`≥4/6`).** **`109-A2` se dejó un hueco de un punto entre su predicción y su propio
+   criterio de fallo, y el primer token virgen cayó justo dentro.** Una ley con zona muerta no es falsable en
+   todo su rango, y conviene decirlo antes de apoyarse en ella.
+2. 🥇 **GENERADOR `3`, no nombrado por `109-L1`: HOMONIMIA DENTRO DE LA PROPIA EDUCACIÓN.** `BECE` es el examen
+   escolar de África occidental **y** «Bachelor in Computer Engineering» en la Universidad de Pokhara
+   (`adhikari-arpan/BECE-Vault`, leído en su descripción completa); `UPSR` es el examen primario malayo **y**
+   la Universidad Politécnica de Santa Rosa Jáuregui, México (`upsrj-*`). **No es prefijo de palabra corriente
+   (generador `1`) ni absorción *camelCase* (generador `2`): es otro SENTIDO EDUCATIVO, de otro país y otro
+   nivel.** Un censo ingenuo los cuenta como aciertos del vertical, y son de otro vertical.
+
+### 🔴 `110-A6` — EL DEFECTO DE MEDIDA QUE INVALIDA SUMAR ESTOS OCHO NÚMEROS: NO SON INDEPENDIENTES
+
+**`Seunope/aloc-endpoints` ocupa el top-6 de TRES de los ocho tokens a la vez** (`WAEC`, `NECO`, `UTME`) —
+porque su descripción los nombra a los tres. ⇒ **De los `7` aciertos de «educación escolar» repartidos entre
+`WAEC` (`3`), `NECO` (`1`) y `UTME` (`2`), `3` son EL MISMO REPOSITORIO contado tres veces.**
+📌 **La métrica `n/6` por token no es aditiva entre tokens, y nueve pases de esta casa la han venido sumando.**
+La densidad educativa aparente del bloque nigeriano descansa sobre **un solo activo de `223★` y sin licencia.**

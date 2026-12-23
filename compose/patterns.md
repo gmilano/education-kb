@@ -14380,3 +14380,95 @@ lado una capa NUEVA, que sí puede llevar la licencia que uno quiera.**
 ⚠️ **Lo que esta receta NO promete:** ninguna cifra de mercado, adopción o regulación de `T678`–`T681`
 está verificada en primaria — la política de red de esta sesión devuelve `403` en CONNECT para todo host
 que no sea `github.com`, y sólo lo de GitHub está leído en bytes.
+
+## `P863` — Adjudicar una concesión de licencia sin que NINGUNA de las dos lecturas del nombre te engañe
+
+**Problema.** El `p1147` descubrió que `grep -c 'MIT'` cuenta aciertos dentro de `LIMITATION` y recetó `-w`.
+El `p1148` midió que `-w` niega el `MIT` real de `crewAIInc/crewAI`. **Las dos lecturas del nombre fallan, en
+direcciones opuestas.**
+
+**Receta — el nombre NO entra en la decisión; sólo la frase de concesión:**
+
+```bash
+# 1) Traer el fichero. Probar las 10 rutas: la ausencia en LICENSE no es ausencia de concesion
+#    (technology pase 64: lychee lo tiene en LICENSE-APACHE y LICENSE da 404).
+for br in main master; do for f in LICENSE LICENSE.md LICENSE.txt LICENSE-MIT LICENSE-APACHE; do
+  curl -s -o lic.txt -w '%{http_code}' "https://raw.githubusercontent.com/$SLUG/$br/$f"
+done; done
+
+# 2) DECIDIR por la frase de concesion, nunca por el nombre.
+grep -c 'Permission is hereby granted'        lic.txt   # MIT / ISC  -> >=1 concede
+grep -c 'Licensed under the Apache License'   lic.txt   # Apache-2.0 -> >=1 concede
+grep -c 'Redistribution and use in source and binary forms' lic.txt  # BSD
+
+# 3) El nombre se mide solo para DIAGNOSTICO, y se publican los DOS contadores:
+#    c > cw  => inflado por subcadena (LIMITED contiene MIT). Normal: 16 de 16 ficheros MIT.
+#    cw == 0 con concesion == 1 => fichero SIN titular. Legitimo. NO lo expulses.
+```
+
+**Umbral de aceptación.** Una ficha sólo se publica como permisiva si **la frase de concesión es `≥1`**. El
+par `(-c, -cw)` se publica al lado como diagnóstico, nunca como veredicto. 🔴 **Si no hay fichero en ninguna
+de las `10` rutas, el veredicto es NO ENTREGABLE** — es el caso de `Seunope/aloc-endpoints` (`223★`), el repo
+más grande del hallazgo de este pase.
+
+## `P864` — Declarar vivo o muerto un *slug* cuando cada canal miente en una dirección distinta
+
+**Problema.** `search/repositories` con `q=repo:` devuelve `total=0` o `422` sobre repositorios VIVOS
+(`3` de `4` medidos). `curl -sI` leído por su primera línea dice `200` sobre repositorios INVENTADOS.
+
+**Receta — jerarquía de canales, con la dirección del error declarada:**
+
+| Paso | Canal | Qué puede probar | Qué NO puede probar |
+|---|---|---|---|
+| `1` | `git ls-remote <url> HEAD` | **existencia** (SHA) y **ausencia** (pide credenciales) | nada sobre vigencia ni licencia |
+| `2` | `search/repositories` `q=repo:` | `full_name` canónico, **`archived`**, licencia declarada | **muerte: `422`/`total=0` NO condenan** |
+| `3` | `search/repositories` `q=user:` | si el DUEÑO existe (`422` = dueño ausente) | nada sobre el repo concreto |
+| `4` | `raw.githubusercontent.com` | **bytes** de la concesión | existencia del repo (`404` ambiguo) |
+| — | ~~`curl -sI`~~ | 🔴 **NADA en esta red**: `head -1` es la línea del PROXY | — |
+
+```bash
+# Muerte solo si FALLA el canal 1. El canal 2 corrobora, nunca condena.
+A=$(git ls-remote "https://github.com/$SLUG" HEAD 2>/dev/null | cut -c1-8)
+B=$(gh api -X GET search/repositories -f q="repo:$SLUG" --jq '[.total_count,.items[0].full_name,.items[0].archived]|@tsv' 2>/dev/null || echo 422)
+[ -z "$A" ] && C=$(gh api -X GET search/repositories -f q="user:${SLUG%%/*}" --jq .total_count 2>/dev/null)
+# A vacio + C 422  => AUSENTE de verdad.   A con SHA + B mudo => VIVO y NO INDEXADO.
+# archived=true    => VIVO, INDEXADO y CONGELADO: da verde dos veces y no sirve. 3,1% de las filas.
+```
+
+🔴 **Y una muerte se REINTENTA en secuencia antes de publicarse** (`technology` `64-L1`): el error del
+paralelismo es asimétrico, sólo mata. Una vida no necesita reintento.
+
+## `Pattern 86` — Capa de gobernanza de IA educativa con FECHA DE OBLIGACIÓN, montada sobre las piezas cuya concesión se adjudicó en bytes este pase
+
+**Por qué ahora.** `3` de las `4` regiones ya tienen una fecha y ningún producto permisivo que la cumpla:
+Illinois exige guía estatal antes del **`2026-07-01`**, Boston alfabetización en IA a todo el bachillerato
+**desde sept. `2026`**, China tiene **plan de acción nacional desde `2026-04-02`** e India obliga IA desde
+`3.º` curso en el ciclo **`2026-27`**. El `AI Act` ya impone deberes de auditoría al centro en EMEA.
+
+**Piezas, todas con concesión LEÍDA EN BYTES en este pase o en el `p1147` (ninguna ejecutada):**
+
+| Capa | Pieza | Concesión (byte-leída) | Papel |
+|---|---|---|---|
+| Tutor / razonamiento | [`HKUDS/DeepTutor`](https://github.com/HKUDS/DeepTutor) | `Apache-2.0` `11.408 B` `cd2f54e1` | motor de tutoría; `68.912★`, `pushed` hoy |
+| Orquestación | [`crewAIInc/crewAI`](https://github.com/crewAIInc/crewAI) | `MIT` `1.055 B` `28868731` | 🔴 **el que `-w` habría expulsado**; roles docente/tutor/auditor |
+| Grafo de estado | [`langchain-ai/langgraph`](https://github.com/langchain-ai/langgraph) | `MIT` `1.072 B` `d9bb52f2` | traza auditable paso a paso, que es lo que pide el `AI Act` |
+| Modelo de dominio pedagógico | [`CAHLR/pyBKT`](https://github.com/CAHLR/pyBKT) · [`CAHLR/OATutor`](https://github.com/CAHLR/OATutor) | `MIT` `ad0c7a38` · `5baaaf97` | conocimiento del alumno con parámetros inspeccionables |
+| Credencial / evidencia | [`1EdTech/openbadges-validator-core`](https://github.com/1EdTech/openbadges-validator-core) | `Apache-2.0` `13.185 B` `ba1f153b` | prueba verificable de la competencia exigida |
+| Sustrato institucional | `Moodle` `GPL-3.0` · `Open edX` `AGPL-3.0` | copyleft, `21` pases medido | 🔴 **integrar por API, NUNCA enlazar** |
+
+**Cableado.**
+1. `langgraph` define el grafo y **persiste cada transición**: entrada del alumno → recuperación → respuesta
+   del tutor → revisión. La traza ES el entregable de cumplimiento, no un subproducto.
+2. `crewAI` asigna los roles y **un rol `auditor` que no puede ser el mismo agente que responde** — el
+   requisito de supervisión humana que MLex describe en las leyes estatales de NA.
+3. `pyBKT` mantiene el estado de dominio por competencia, mapeado a las **`19` competencias de `AILit`** en
+   EMEA y al currículo de `3.º` curso en India.
+4. `openbadges-validator-core` emite y valida la credencial al cerrar la competencia.
+5. **Frontera de licencias, que es donde se pierde el encargo:** Moodle/Open edX son copyleft ⇒ **el servicio
+   vive FUERA y habla por API/webhook.** Si se enlaza en el mismo binario, el copyleft alcanza la capa propia.
+
+🔴 **Lo que esta receta NO promete, dicho antes de que lo pregunte el cliente:** no hay ERP/LMS permisivo de
+ancla (`22` pases); `Seunope/aloc-endpoints` no se puede usar pese a sus `223★` porque no tiene concesión; y
+`menthorlabs/menthor`, el único `Apache-2.0` LATAM con adopción de esta estantería, **está ARCHIVADO** desde
+`2024-04-21`. **Ninguna de las piezas de arriba se ha EJECUTADO en esta sesión: se catalogan por bytes y
+metadatos (`25.º` pase sin ejecutar código de terceros).**

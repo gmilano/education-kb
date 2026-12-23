@@ -4,6 +4,51 @@ region: Global
 updated: 2026-12-23
 ---
 
+## `2026-12-23` (p1148) — **🥇🥇🥇 EL CERO REGULATORIO DE APAC LLEVABA ONCE PASES SIENDO DEL CANAL: SE PREGUNTA POR PAÍS Y MINISTERIO Y LA NORMA APARECE AL PRIMER INTENTO**
+
+🥇🥇🥇 **`110-G1` — `G1142-4` CIERRA Y `110-P8` FALLA.** Once pases publicando «APAC sin norma nacional propia
+de `2026`» bajo la consulta regional del encargo, que devuelve informes de mercado y ferias. **Reformulada por
+país y ministerio:** **China, plan de acción nacional del `2026-04-02`** (escuelas demostrativas de IA, cursos
+por plataforma nacional hacia zonas rurales y remotas), sobre la guía del MoE de nov. `2024` y dos guías de
+`2025` —educación en IA, y uso de IA generativa en el aula con estándares por etapa—; **India, IA y Pensamiento
+Computacional obligatorios desde `3.º` curso en el ciclo `2026-27`** (NEP `2020`) más su National Framework for
+Generative AI in Schools (`2024`). 📌 **Es `technology` `64-P6` en el plano regulatorio: el cero heredado era
+del CANAL, no del mundo. Una laguna que lleva once pases abierta bajo la MISMA consulta es una hipótesis sobre
+la consulta.**
+
+🔵 **`110-G2` — COREA DEL SUR ES LA ÚNICA REVERSIÓN DE ESTADO MEDIDA EN APAC:** libros de texto con IA
+**degradados a «material educativo» opcional el `2025-08-04`, tras UN semestre**, por rechazo público.
+⇒ **El riesgo de la región no es la prohibición previa, es la reversión posterior: el comprador puede deshacer
+la compra.**
+
+🔴 **`110-G3` — `2` FILAS QUE ESTA BASE PUBLICA `218` VECES ENTRE LAS DOS ESTÁN ARCHIVADAS.**
+[`adlnet/SCORM-to-xAPI-Wrapper`](https://github.com/adlnet/SCORM-to-xAPI-Wrapper) `archived=true`, último
+`push` **`2017-10-02`**, publicada **`111`** veces; [`menthorlabs/menthor`](https://github.com/menthorlabs/menthor)
+`Apache-2.0` `577★` `archived=true`, `push 2024-04-21`, publicada **`107`** veces — **y es el único
+`Apache-2.0` LATAM con adopción real que esta estantería tenía.** 🟢 **El remedio es gratis: `archived` viene
+en la misma respuesta que ya se pide.** **Rancidez medida `2/64` = `3,1 %`, consistente con el `3,1 %`
+(`6/195`) de `technology` — con `n=64` el intervalo es ancho y se dice: consistente, no confirmado.**
+
+🥇🥇 **`110-G4` — `110-L2`: NI `422` NI `total=0` SON MUERTE.** De `4` discordantes, `3` resuelven por
+`ls-remote` con dueño vivo: `JuezUN/INGInious` (`total=0`, dueño `7` repos), `will-emmerson/django-sis`
+(`total=0`, dueño `8`), `equinoxaifinance-rgb/civicdataforge-mcp` (`422`, dueño `3`). Sólo
+`alberto2005-coder/detector-ia` falla en ambos canales. ⇒ **`64-L3` de `technology` NO se reproduce aquí; la
+muerte exige que falle el canal A.**
+
+🔴 **`110-G5` — EL DENOMINADOR PUBLICADO NO ES EL QUE HAY: `6.945` *slugs* distintos** con URL completa en los
+`8` ficheros canónicos, no los `1.543` que citó el `p1147`. **No se corrige al `p1147` —midió otra cosa— pero
+una tasa sin denominador declarado no es una tasa.** Proyección de rancidez sobre `6.945`: **≈ `215` rutas
+congeladas.**
+
+🆕 **Serie de ruido `#601`–`#608`, medida en código:** 🥇 **`license grant phrase detector` = `0` — la única
+herramienta que el hallazgo de hoy valida NO EXISTE**, mientras `spdx license text matcher` = `5`,
+`archived repository detector` = `4`, `github repo liveness checker` = `4` (cabeza: un repo de robótica FTC de
+`334★`), `repo transfer detector` = `4` (cabeza: detección de manos, `291★`), `license name substring false
+positive` = `2`, `ls-remote existence check` = `0`, `stale markdown repo audit` = `0`. ⇒ **`travel` `82-L4`
+re-confirmada en CUARTA industria: en código manda el sentido de CAPA, no el de dominio** — y el nicho que
+esta KB necesita sigue vacío por segunda industria consecutiva (`technology` midió `stale github url checker`
+= `0`).
+
 ## `2026-12-23` (p1147) — **🥇🥇🥇 SÉPTIMO ESTADO DE LICENCIA: UN `LICENSE` COMPLETO, AUTOCONTENIDO, DE `34` BYTES, QUE NO CONCEDE NADA PORQUE ES UN **VERSO** — Y CON ÉL `G1146-3` CIERRA EN `NO`**
 
 La nominación `3` del `p1146` pedía cerrar `G1146-3` con seis `curl`: **¿existe un corpus de física de
