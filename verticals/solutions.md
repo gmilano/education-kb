@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Vertical solutions — education
@@ -5109,3 +5109,46 @@ que la obligación copyleft se quede en la plataforma** (`compose/patterns.md` `
 🟡 **Y una pieza de evaluación que este pase vuelve a señalar porque es la excepción permisiva real:**
 `OpenOLAT/qtiworks` (`BSD-3-Clause`, University of Edinburgh) **está en la capa de EVALUACIÓN, no en la de
 plataforma** — y es, junto a las `3` `MIT` de LATAM de este pase, lo único construible sin pedir permiso.
+
+## Pase 109 (`p1147`, 2026-12-23) — 🔴 LA PREGUNTA DEL *PROMPT* (`ERP`/`CRM` CON `MIT`/`Apache`) CIERRA SIN RESPUESTA POR `21.º` PASE, Y ESTE PASE MIDE POR QUÉ LA CONSULTA NO PUEDE CONTESTARLA
+
+**La consulta del *prompt* corrida tal cual —`open source platform education ERP CRM MIT Apache`—
+devolvió `10` resultados y `10` de `10` son del MISMO dominio: `openeducat.org`**, en ocho idiomas
+distintos (`ar`, `de`, `fr`, `es`, `zh`, `pt-BR`, `en` ×2 y dos páginas de producto). ⇒ 🔴 **La consulta
+no devuelve un mercado: devuelve el SEO multilingüe de un solo proveedor.** **Segundo pase consecutivo
+en que la pierna vertical se agota en las páginas de marketing de su propio vendedor** (el `p1145` lo
+midió primero, el `p1146` lo repitió, éste lo CUANTIFICA: `10/10`, un dominio).
+
+### 🔴 `109-V1` — EL ESTADO DE LA PREGUNTA, SIN MOVERSE
+
+| Plataforma | Qué es | Concesión | ¿Responde a la pregunta del *prompt*? |
+|---|---|---|---|
+| [`OpenEduCat`](https://github.com/openeducat/openeducat_erp) | ERP educativo sobre Odoo (alumnos, LMS, finanzas, CRM de admisiones) | **`LGPL-3.0`** (adjudicada en bytes en el `p1144`) | 🔴 **NO** — `LGPL`, ni `MIT` ni `Apache` |
+| [Odoo](https://github.com/odoo/odoo) (base) | *framework* ERP modular: contabilidad, `CRM`, `RRHH` | **`LGPL-3.0`** | 🔴 **NO** |
+| [`frappe/education`](https://github.com/frappe/education) | módulo educativo sobre Frappe/ERPNext | `AGPL-3.0` | 🔴 **NO** — copyleft de red |
+| [`Koha`](https://github.com/Koha-Community/Koha) | ILS bibliotecario, vertical educativo real | `GPL-3.0` | 🔴 **NO** |
+| [`OS4ED/openSIS-Classic`](https://github.com/OS4ED/openSIS-Classic) | SIS escolar | `GPL-2.0` | 🔴 **NO** |
+| [`FenixEdu/fenixedu-academic`](https://github.com/FenixEdu/fenixedu-academic) | gestión académica universitaria | `LGPL-3.0` | 🔴 **NO** |
+
+⇒ **`109-P7` ACIERTO por `21.º` pase: no existe el ancla LMS/ERP permisiva (`MIT`/`Apache`/`BSD`,
+`≥1.000★`, plataforma de verdad).** 📌 **Y la conclusión operativa para un encargo, que es lo que esta
+KB debe entregar: en el vertical de PLATAFORMA educativa, «código abierto» significa COPYLEFT, no
+permisivo. Quien necesite `MIT`/`Apache` en la capa de plataforma no lo va a encontrar: lo que encuentra
+es `LGPL`/`GPL`/`AGPL`, y la decisión es de ESTRUCTURA DE PRODUCTO (servicio gestionado, módulo
+separable, integración por API), no de búsqueda.** ⚠️ **Lo permisivo está en la capa de AGENTE y de
+CORPUS, no en la de plataforma — y esta KB lo lleva midiendo `21` pases en la misma dirección.**
+
+### 🟢 `109-V2` — LO QUE SÍ SE MUEVE: LA CAPA DE GOBERNANZA, Y LAS CUATRO REGIONES PIDEN LA MISMA
+
+**El `T664`/`p1146` dijo que las cuatro regiones tienen el USO resuelto y la GOBERNANZA no. Este pase lo
+confirma por TERCERA vez y con números NUEVOS en tres de las cuatro:** NA **«la mitad de los centros no
+tiene política NINGUNA»** y `>4` de cada `5` adolescentes ya usa IA (jun. `2026`); EMEA suma el informe
+**BCG de abr. `2026`** cuya tesis es que **la restricción NO es tecnológica sino de alineación entre
+ministerios**; LATAM añade **`200` instituciones de educación superior en `19` países** medidas por
+UNESCO-IESALC; APAC lo dice como **`3.000+` actores y `0` normas propias**.
+
+📌 **Producto que el vertical NO tiene y las cuatro regiones piden: capa de POLÍTICA Y EVALUACIÓN
+institucional —inventario de usos, traducción de norma a política de centro, registro de decisiones,
+medición de activación— montada SOBRE la plataforma copyleft que ya tienen, no en lugar de ella.**
+**Es exactamente el hueco que `109-V1` explica: la plataforma no se puede relicenciar, pero la capa de
+gobernanza es software NUEVO y se escribe con la licencia que uno quiera.** (Receta: `Pattern 85`.)

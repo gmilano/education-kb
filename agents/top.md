@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Top AI agents — education
@@ -7771,3 +7771,131 @@ propio *prompt* almacenado por el dueño ordena literalmente actualizar ese fich
 **ESPECIE `#592`: un sobre puede equivocarse sobre la AUTORIDAD del agente que lo sella, no sólo sobre el
 mundo que va a medir. Se declara como fallo y no se recalifica como acierto de otra cosa.** La decisión y
 su justificación están en `intel/market.md`, bloque de nominaciones.
+
+## Pase 109 (`p1147`, 2026-12-23) — 🥇🥇🥇 EL CENSO DE AGENTES CIERRA EN `0` POR `26.ª` VEZ, Y LO QUE PAGA ES QUE `108-L1` QUEDA REFUTADA POR DOS CONTRAEJEMPLOS Y SU MECANISMO RESULTA TENER **DOS** GENERADORES, NO UNO
+
+**Las `4` consultas globales del *prompt*, corridas tal cual por `26.ª` vez: `0` agentes nuevos
+adoptables.** Devolvieron `OpenHands`, `Flowise`, `Langflow`, `Dify`, `Ollama`, `Pydantic AI`,
+`browser-use`, `HKUDS/DeepTutor`, `EasyRoc/edu-rag`, `Berserk-hub/moodle-ai-skill-navigator`,
+`microsoft/AI-For-Beginners`, `microsoft/generative-ai-for-beginners`, `OpenEduCat` — **censados todos**
+(`censado_en ≥ 1` comprobado por `grep -ril` antes de escribir esta línea; `edu-rag` sale en `9` ficheros
+y es la pieza de `G1104-10`, `77★` y sin fichero de licencia). ⇒ **`109-P1` ACIERTO, y por `26.ª` vez el
+acierto NO es información.**
+
+🔴 **Y se dice el ruido de la propia consulta, porque es medible:** la pierna global devolvió `Dify` con
+`110k`, `127k` y `155k★` **en tres páginas distintas**, y un *roundup* ató proyectos a repositorios
+equivocados. **Ningún recuento de estrellas de esta sección viene de un agregador: todos de
+`gh api search/repositories`.**
+
+### 🥇🥇🥇 `109-A1` — `108-L1` REFUTADA EN LA PRUEBA QUE SU PROPIO AUTOR ESPECIFICÓ: EL SUELO DE LOS NO-PREFIJO NO ES `3`, ES `1`
+
+`108-L1` decía: «el rendimiento en-plano de un token de examen nacional lo predice si el token es
+PREFIJO DE UNA PALABRA CORRIENTE EN ALGÚN IDIOMA, no su volumen», con los no-prefijo rindiendo
+**`3`–`6` de `6`**. **La nominación `2` del `p1146` pidió buscarle un contraejemplo a propósito. Se
+buscó, y aparecieron DOS.**
+
+| Token | País | `total_count` | En plano (`6` primeros por ★) | ¿Prefijo de palabra? | Veredicto vs `108-L1` |
+|---|---|---:|---:|---|---|
+| `JAMB` | Nigeria | `7.055` | **`1` / `6`** | **SÍ** (`jamba`, `jambo`, `jamboree`, `jamb` inglés) | ✅ confirma |
+| `KCSE` | Kenia | `429` | **`1` / `6`** | **NO** | 🔴 **CONTRAEJEMPLO** |
+| `PSLE` | Singapur | `289` | **`2` / `6`** | **NO** | 🔴 **CONTRAEJEMPLO** |
+| `Thanaweya` | Egipto | `149` | **`6` / `6`** | NO | ✅ confirma |
+| `Tawjihi` | Palestina | `257` | **`6` / `6`** | NO | ✅ confirma |
+| `Bagrut` | Israel | `360` | **`6` / `6`** | NO | ✅ confirma |
+
+⇒ **`109-P5` ACIERTO y `108-L1` CAE: dos tokens no-prefijo rinden `1/6` y `2/6`, por debajo del suelo de
+`3` que la ley fijó.** 🔴 **Y `Tawjihi` se re-midió a `6/6` donde el `p1146` escribió `3/6`: la cifra
+heredada era peor que la medida, y se corrige midiendo, no discutiendo.**
+
+### 🥇🥇🥇 `109-A2` — `109-L1`, LA LEY QUE LA SUSTITUYE: LA VARIABLE ES COLISIÓN EN EL ESPACIO DE NOMBRES, Y TIENE **DOS** GENERADORES
+
+📌 **`109-L1` — lo que predice el rendimiento en-plano no es «ser prefijo», es COLISIONAR con cadenas más
+frecuentes en el espacio de NOMBRES DE REPOSITORIO, y a esa colisión la producen DOS mecanismos
+distintos:**
+
+1. **MORFOLÓGICO** — el token es prefijo/subcadena de una palabra corriente de algún idioma:
+   `Abitur`→`Abiturient`, `prova`→`provable`, `simulado`→`simulador`, `JAMB`→`jamba`/`jambo`.
+2. 🆕 **COMBINATORIO-ORTOGRÁFICO** — el token es un **acrónimo en MAYÚSCULAS de `≤4` caracteres** que
+   queda absorbido por concatenaciones *camelCase*, **sin que exista palabra alguna que lo contenga**:
+   `KCSE`→`KCSession`, `KCSetGNN`, `KCServerMonitor`; `PSLE`→`psleep`, `psleak`, `PSLEGAL`.
+
+🔑 **`108-L1` nombró sólo el generador `1` y por eso FALLA en todos los tokens del generador `2`.** El
+`p1146` tenía `8` puntos de apoyo y **`0` contraejemplos buscados a propósito**, que es exactamente como
+se caen las leyes de esta casa — y lo dijo él mismo en su nominación.
+
+🎯 **PREDICCIÓN FALSABLE QUE DEJA `109-L1` PARA EL `p1148`:** cualquier acrónimo de examen en MAYÚSCULAS
+de `≤4` caracteres rendirá **`≤2/6`** sea cual sea su idioma. Candidatos vírgenes: `WAEC`, `NECO`,
+`BECE`, `UTME`, `CSEC`, `SPM`, `UPSR`, `GCE`. **Falsa la ley `≥1` de ellos rindiendo `≥4/6`.**
+
+### 🥇🥇 `109-A3` — EL MISMO MECANISMO DEL GENERADOR `2` DERROTÓ A LA PUERTA DE LICENCIAS **DE ESTE MISMO PASE**
+
+**Al adjudicar la concesión de `OlimpiadaAI/I-OlimpiadaAI`, la puerta anclada de esta casa contó
+`grep -c 'MIT'` = `4` sobre un fichero que NO CONCEDE NADA de MIT.** Comprobado y cerrado:
+
+```
+grep -c 'MIT'        = 4
+grep -c 'LIMIT'      = 4
+grep -cw 'MIT'       = 0      <- con frontera de palabra
+grep -c 'Permission is hereby granted' = 0
+```
+
+⇒ **Los `4` aciertos de `MIT` están TODOS dentro de `LIMITATION`/`LIMITED`.** 🥇 **Es el generador `2` de
+`109-L1` actuando una capa más arriba: el censo de tokens y la adjudicación de licencias sufren la MISMA
+colisión de subcadena, y esta casa la había tratado como dos problemas.** 📌 **El ancla que decide es la
+FRASE DE CONCESIÓN, nunca el NOMBRE de la licencia, y a partir de aquí el nombre se busca con `-w`.**
+
+### 🔴 `109-A4` — LAS PIEZAS NUEVAS, Y POR QUÉ CASI NINGUNA SE PUEDE ENTREGAR
+
+**`4` altas vírgenes** (`censado_en = 0` comprobado una a una), todas de la pierna de examen nacional:
+
+| Repo | ★ | Concesión (**leída en bytes**) | Región | Último *push* | ¿Entregable? |
+|---|---:|---|---|---|---|
+| [`OlimpiadaAI/I-OlimpiadaAI`](https://github.com/OlimpiadaAI/I-OlimpiadaAI) | `136` | **`CC BY-NC-SA 4.0`** (`20.849 B`, `1349a4b61484`) | EMEA (Polonia) | vivo | 🔴 **NO — `NonCommercial`** |
+| [`lonnychen/necta-psle-dashboard`](https://github.com/lonnychen/necta-psle-dashboard) | `2` | ✅ **`MIT`** (`1.067 B`, `8904acb9a6ca`) | EMEA (Tanzania) | `2023-09-04` | 🟡 sí, pero `3` años parado |
+| [`khaledmohamed574/Thanaweya-Amma-Students-Data-Analysis`](https://github.com/khaledmohamed574/Thanaweya-Amma-Students-Data-Analysis) | `1` | ✅ **`MIT`** (`1.071 B`, `1616250434bf`) | EMEA (Egipto) | `2026-08-13` | 🟡 sí, `1★` |
+| [`dwachira/kcse2013`](https://github.com/dwachira/kcse2013) | `3` | 🔴 **SIN FICHERO** | EMEA (Kenia) | `2015-02-27` | 🔴 no |
+
+🔴 **Y el número que decide una propuesta, sin adornar: la única pieza de examen nacional africano con
+adopción REAL es [`Seunope/aloc-endpoints`](https://github.com/Seunope/aloc-endpoints) (`223★`, WAEC +
+`JAMB` hasta `2026` + NECO, Nigeria, vivo `2026-11-17`) y NO TIENE FICHERO DE LICENCIA** — ya censada,
+no es alta. **El subconjunto adoptable de toda esta pierna son `2` piezas `MIT` que suman `3★` entre las
+dos, una de ellas parada desde `2023`.** 📌 **África y MENA sí PRODUCEN código de examen; lo que no
+producen es código ADOPTABLE, y la asimetría es de licencia y de mantenimiento, no de volumen.**
+
+🥇 **Las tres `OlimpiadaAI` comparten fichero de licencia BYTE A BYTE (`1349a4b61484`) pero con NOMBRES
+DISTINTOS: `LICENSE.md` en la I y la II, `LICENSE` a secas en la III.** ⇒ **Una escalera de nombres que
+pare en el primer `200` habría adjudicado las tres igual por suerte; la que pare en `LICENSE` sola habría
+perdido dos de tres.** **`NOASSERTION` de la API era CORRECTO en las tres.**
+
+### 🥇🥇 `109-A5` — LA PUERTA `C10` PASÓ EN VERDE **POR LA RAZÓN EQUIVOCADA**, Y SE CAZÓ PORQUE SU CONTROL POSITIVO NO DISPARÓ
+
+**La puerta de higiene de este pase (`compose/code/p109-colision/audit.sh`, `41` controles) dio `C10` en
+verde a la primera.** 🔴 **Era falso: `C10` NO PODÍA FALLAR.** El sub-chequeo «¿hay separador `|---|`
+debajo?» estaba escrito, entre comillas SIMPLES, así:
+
+```bash
+grep -qE '^\\|[ :-]+\\|'      # <-- ROTO
+```
+
+**En ERE y entre comillas simples, `\\` es una barra invertida LITERAL y el `|` que la sigue es
+ALTERNANCIA. El patrón se lee `^\\` **O** `[ :-]+\\` **O** `<vacío>` — y la alternativa VACÍA CASA CON
+TODO.** ⇒ **El `grep -q` tenía éxito sobre cualquier línea, así que la puerta concluía siempre «sí hay
+separador» y `bad` salía vacío por construcción.** **El arreglo es una barra, no dos:**
+`grep -qE '^\|[ :-]+\|'`.
+
+🔑 **Lo que lo cazó no fue leer el código: fue que `C10c`, el CONTROL POSITIVO con una plantilla
+PLANTADA, se negó a disparar.** **Sin ese control, este pase habría publicado «`C10` verde» sobre una
+puerta muerta, que es exactamente lo que `technology` `63` dejó escrito: una puerta que ya no puede
+fallar es peor que ninguna puerta.** 📌 **Y la puerta estaba muerta ANTES de que yo la estrechara: la
+versión ancha, la que marcó los `19` falsos positivos, también llevaba el `\\|` — los falsos positivos
+salieron del grep EXTERIOR, no del interior, y por eso el defecto pudo esconderse detrás de un fallo
+ruidoso.**
+
+🔵 **Tercera capa del mismo pase en que una CADENA se lee mal: `MIT` dentro de `LIMITATION`
+(`109-A3`), tokens de examen dentro de `camelCase` (`109-L1`), y ahora una alternancia vacía dentro de un
+ERE mal escapado.** ⚠️ **No se afirma que sean el mismo defecto —el tercero es de ESCAPADO, no de
+colisión— pero sí que los tres comparten la causa de FONDO: un patrón se aceptó sin un control que lo
+obligara a demostrar que distingue algo.** **Los `19` falsos positivos se INSPECCIONARON UNO A UNO antes
+de tocar nada: los `19` eran filas CLAVE/VALOR legítimas (`| Licencia | **MIT**, (c) 2026 … |`) de pases
+anteriores, TODAS fuera de los bloques de este pase (líneas `7`–`70`), así que la puerta ancha era
+además un falso positivo de verdad y el estrechamiento estaba justificado por separado.**

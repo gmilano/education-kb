@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Market intelligence — education
@@ -3731,6 +3731,30 @@ de distrito + currículo docente + instrumentación de la activación** (`P5`, `
 cuarto pase consecutivo.** 🟡 **Nada de este bloque está verificado por bytes** (prensa sectorial y
 rastreadores de política); la política de red de esta sesión bloquea terceros y sólo `github.com` se
 verifica en bytes.
+### Actualización del pase 109 (`p1147`)
+
+🔵 **La regla sigue subiendo y la política de centro sigue sin existir — y este pase junta DOS números
+del mismo lado por primera vez.** **`130+` proyectos de ley en `31` estados y `≥28` estados con guía
+publicada (mar. `2026`); órdenes ejecutivas federales entre `2025` y principios de `2026` que producen
+marco nacional, planes de acción por agencia y un grupo de trabajo de IA en `K-12`; Illinois obligado a
+publicar guía antes del `1`-jul-`2026`; Virginia `S.B. 394` con formación docente; la Education Commission
+of the States publica `9` recomendaciones; la OCDE, su `Digital Education Outlook 2026`.**
+
+🔴 **Enfrente, el uso:** **`>4` de cada `5` adolescentes ha usado herramientas de IA y `>2/3` la usa con
+regularidad** (informe de jun. `2026`), y 🥇 **un estudio mide que LA MITAD de sus centros NO TIENE
+POLÍTICA NINGUNA** — número NUEVO que se suma al `6 %` de docentes que llama CLARA la política de su
+centro (Stanford AI Index `2026`) y al piloto de Carolina del Norte con **`98,5 %` de registro y `28 %`
+de uso**.
+
+📌 **El cuello de botella de NA no es la norma ni el acceso: es la TRADUCCIÓN de norma a práctica de aula
+y la ACTIVACIÓN del usuario ya registrado.** **Oferta: traducción de guía estatal a política de distrito
++ currículo docente + instrumentación de la activación** (`Pattern 85`, `P5`, `P3`), **no un tutor.**
+
+⚠️ **Canadá y México siguen sin aparecer en ninguna consulta: «NA» aquí es EE. UU., y van `5` pases
+consecutivos declarándolo.** 🟡 **Nada de este bloque está verificado en bytes** (prensa sectorial,
+rastreadores de política y organismos); **la política de red de esta sesión devuelve `403` en CONNECT
+para todo host que no sea `github.com`.**
+
 ### EMEA
 
 #### 🔴 `p987` (2026-12-01) — EMEA: England is the only jurisdiction located anywhere that enforces attendance **per child, with a fine, on a fixed arithmetic trigger** — and a new national register lands without a commencement date
@@ -7807,6 +7831,37 @@ faltaba era la grafía y la morfología del token, no la región.**
 como pista: `LeminEly/S3C-Challenge-BacIA` (`6★`, **SIN FICHERO** de licencia), preparación del *bac* con
 IA, **pero `gh api users/{login}` está rechazado en esta sesión ⇒ la localización del dueño NO es
 verificable y no se atribuye a ninguna región.**
+### Actualización del pase 109 (`p1147`)
+
+🔵 **La región con la regla más dura diagnostica su propio freno, y no es la tecnología.** **AI Act como
+única obligación supranacional vinculante; `AILit` (EU–OECD, jun. `2026`) con `4` dominios y `19`
+competencias, de adopción VOLUNTARIA por estado miembro; comité de expertos del Consejo de Europa activo
+en Bett UK `2026`; Eurydice midiendo la integración digital.** 🥇 **Lo NUEVO de este pase es el informe
+BCG de abr. `2026` («From Ambition to Action»), cuya tesis es que la restricción NO es tecnológica sino
+de ALINEACIÓN INSTITUCIONAL entre ministerios** — y el mismo informe emite ese diagnóstico para APAC, lo
+que lo vuelve TRANSREGIONAL y no una peculiaridad europea.
+
+🔴 **La variación interna es grande y está medida: Lituania POR ENCIMA de la media europea en adopción
+escolar; España SIN regulación nacional específica de IA en el aula.** **Y los centros heredan deberes
+nuevos: auditar y garantizar un uso seguro, justo y transparente bajo el marco de la UE.**
+
+🥇 **CÓDIGO de esta región, medido este pase y adjudicado en bytes** (pierna de examen nacional,
+`109-A4`): **`2` piezas `MIT` nuevas y `1` bloqueada.**
+✅ [`khaledmohamed574/Thanaweya-Amma-Students-Data-Analysis`](https://github.com/khaledmohamed574/Thanaweya-Amma-Students-Data-Analysis)
+(`MIT`, `1.071 B`, `1616250434bf`, Egipto, vivo `2026-08-13`) ·
+✅ [`lonnychen/necta-psle-dashboard`](https://github.com/lonnychen/necta-psle-dashboard)
+(`MIT`, `1.067 B`, `8904acb9a6ca`, Tanzania, **parado desde `2023-09-04`**) ·
+🔴 [`OlimpiadaAI/I-OlimpiadaAI`](https://github.com/OlimpiadaAI/I-OlimpiadaAI) + sus dos hermanas
+(`136`/`61`/`40★`, **`CC BY-NC-SA 4.0`**, Polonia) **fuera de toda entrega comercial** ·
+🟡 [`Seunope/aloc-endpoints`](https://github.com/Seunope/aloc-endpoints) (`223★`, WAEC + `JAMB` hasta
+`2026` + NECO, Nigeria, vivo) **SIN FICHERO DE LICENCIA**.
+
+📌 **Donde la norma existe, el producto que falta es el de CUMPLIMIENTO, y la unidad de venta es el
+MINISTERIO, no el centro.** 🔴 **Y la asimetría que decide un presupuesto: esta región PRODUCE código de
+examen (África y MENA incluidas) pero su subconjunto ADOPTABLE son `2` piezas que suman `3★`, una parada
+hace `3` años** — tasa `2/36` = **`5,6 %`**, frente al `17,6 %` que `P860` midió para LATAM con el mismo
+método (`P862`).
+
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -11823,6 +11878,33 @@ PLATAFORMA; en EMEA, con CUMPLIMIENTO.**
 (`qingshuo/China-Gaokao-Papers-Collection`, `MIT`) **sólo está despejado para matemáticas y su corpus
 hermano de física es `CC-BY-NC-4.0`** ⇒ **la pierna china de cualquier receta de examen queda acotada a
 matemáticas** (`compose/patterns.md` `Pattern 82`, corregido, y `P859`).
+### Actualización del pase 109 (`p1147`)
+
+🔵 **Substrato el más grande, regla propia CERO por `11.º` pase, y el freno medible no es social.**
+**`>45 %` de la cuota global de EdTech, `3.000+` actores, Asia Oriental dominante, `K-12` el segmento
+mayor, China el mayor fondo de ingresos por país y Japón la adopción institucional de más valor.
+Cambridge English reunió `200+` líderes, ministerios de educación incluidos, en may. `2026`. `5G` sólo
+en el `44 %` de las universidades encuestadas; tutores virtuales en el `30 %`.**
+
+🥇 **Dato NUEVO y del lado de la opinión pública: el Ipsos Education Monitor `2026` mide MENOR apoyo a
+PROHIBIR la IA en las escuelas en los mercados asiáticos examinados** ⇒ 📌 **el freno de APAC no es
+social ni normativo: es de RED y de alineación ministerial** (y el informe BCG de abr. `2026` le aplica
+a APAC el mismo diagnóstico de desalineación entre ministerios que a EMEA).
+
+🔴 **`G1142-4` ABIERTA por `11.º` pase: ninguna norma nacional propia de `2026` localizada y citable.**
+⚠️ **Y la consulta de APAC volvió a devolver norma de OTRA región** — EAU (feb. `2026`, `25`
+prohibiciones) y Reino Unido (ene. `2026`, estándares de seguridad de IA generativa) — **que son EMEA y
+se contabilizan en EMEA, que es donde pertenecen** (especie `#591`, **REPRODUCIDA por tercer pase**).
+**Contarlas aquí inflaría a APAC con regulación que no es suya.** 📌 **Se propone por SEGUNDA vez
+reclasificar `G1142-4` como LÍMITE DE FUENTE y no como deuda: `11` pases con `8` consultas distintas es
+evidencia de que el canal no la tiene, y seguir prometiéndola cada pase es deshonesto.**
+
+🔴 **En el eje de CÓDIGO, el hallazgo de este pase es NEGATIVO y cierra una deuda:** el corpus de física
+de `gaokao` con concesión COMERCIAL **no existe** — `gaokao-physics-archive` (`52★`) tiene un `LICENSE`
+de `34` bytes que es un VERSO y no concede nada, `Physics-Note` es `CC BY-NC-SA`, y el único `CC0` del
+censo (`awesome-gaokao`, `23★`) es una lista de enlaces. ⇒ **`G1146-3` CERRADA en NO y `Pattern 82`
+acotada a MATEMÁTICAS definitivamente** (`109-R1`, `109-R2`).
+
 ### LATAM
 
 #### 🔴 `p987` (2026-12-01) — LATAM: attendance is **money**, and the duty is a calculation to reconcile rather than a format to implement — the same mechanism `pase 19` found in PNATE
@@ -15991,6 +16073,39 @@ en la región** (`108-P6` ACIERTO, declarado de antemano como control).
 —los alumnos ya lo usan al `92 %`— sino la capa de GOBERNANZA, evaluación y política institucional
 (`P5`), y el plano de concursos públicos y olimpiadas es donde hay código `MIT` sobre el que construirla
 (`compose/patterns.md` `Pattern 84`).**
+### Actualización del pase 109 (`p1147`)
+
+🥇 **La brecha uso-menos-gobernanza gana por fin su DENOMINADOR, y la región sigue sin ley.** **`92 %` de
+estudiantes usa IA con regularidad y `67 %` al menos semanalmente**, frente a **`30 %` de universidades
+con política publicada** ⚠️ *(esta última sigue viniendo de un panel de conferencia y se mantiene marcada
+como NO verificada, `G1146-2`)*.
+
+🥇 **Lo NUEVO: UNESCO-IESALC mide `200` instituciones de educación superior en `19` países** y sitúa la
+distancia entre adopción y gobernanza institucional como **«particularmente pronunciada» en LAC**, con
+hueco notable **entre universidad pública y privada** — un eje que esta KB no tenía. **BID cataloga `193`
+iniciativas reales (gestión escolar e inclusión, con Argentina y la secretaría de educación de Río de
+Janeiro nombradas); UNU-IAS mapea `5` dimensiones —docencia, investigación, extensión, administración,
+gobernanza— en documento de trabajo de sep. `2026`; CEPAL/CENIA publican el ILIA `2025` con subdimensión
+de gobernanza y regulación; ProFuturo/OEI documentan que, salvo excepciones, la adopción en los SISTEMAS
+educativos es muy limitada.** **Participan del lado académico Tecnológico de Monterrey, UPC y la
+Pontificia Universidad Católica de Chile.**
+
+🔴 **`G1144-2` ABIERTA por `4.º` pase: ninguna ley nacional de IA en educación aprobada en `2026` en la
+región.**
+
+🔑 **Y un hallazgo de INSTRUMENTO que es de esta región y cambia cómo se la mide** (`T674`): **el ACENTO
+es un discriminante de REGIÓN.** `olimpiada` sin tilde = **`4.436`** repositorios; `olimpíada` con tilde =
+**`1.557`** (razón `2,85×`) — **pero los `3` primeros por estrellas de la forma SIN tilde (`136`/`61`/`40★`)
+son la Olimpiada Sztucznej Inteligencji POLACA, es decir EMEA, mientras la forma CON tilde devuelve
+Brasil.** ⇒ 📌 **La misma palabra en dos grafías parte la población por región, porque la ortografía
+sigue a la lengua y la lengua sigue al país. Toda consulta que no enumere las grafías mide una región
+creyendo que mide el mundo.** **También medidos: `concurso publico` `629` vs `concurso público` `584`
+(sólo `1,08×`, la asimetría NO es constante) · `prova` `109.181` · `examen` `239.967` · `prueba`
+`729.024` · `vestibular` `1.295`.**
+
+📌 **Sigue siendo la región que MÁS se mide y MENOS se regula, y el producto que falta sigue siendo la
+capa de GOBERNANZA, no el tutor** (`Pattern 85`).
+
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -18664,6 +18779,48 @@ más alta de cualquier sector—, `54 %` de estudiantes semanal y `24 %` diario;
 con `28 %` de uso; LATAM `92 %` de uso estudiantil con `30 %` de política. **En las cuatro regiones el uso
 está resuelto y la gobernanza no. El hueco no está en el uso: está ENTRE el uso y la regla, y es donde se
 vende** (`T664`, confirmada por segundo pase).
+### Actualización del pase 109 (`p1147`)
+
+**Cifra de mercado: sin movimiento y con la misma dispersión, `6.º` pase consecutivo.** Grand View
+Research `8,3 B$` (`2025`) → `~11,4 B$` (`2026`) → `57,2 B$` (`2033`, CAGR `25,9 %`); `7,57 B$` y
+`9,58 B$` para el MISMO `2025` desde otros dos canales ⇒ **dispersión `1,27×` a horizonte CERO, idéntica
+a la que midieron los pases `103`–`108`.** 📌 **Seis pases con las mismas tres cifras no es ruido de
+muestreo: es desacuerdo de DEFINICIÓN, y es ESTABLE.** **Adopción: Microsoft `86 %` de organizaciones
+educativas con IA generativa; `~54 %` de estudiantes usándola cada semana** (cifra global, frente al
+`67 %` semanal que LATAM reporta para sí). 🟢 **Cualitativos coincidentes entre fuentes: la educación
+SUPERIOR concentra la mayor cuota de gasto, APAC es la región de mayor crecimiento y NA sigue dominando
+los ingresos.**
+
+🥇🥇 **Lo que este pase añade al nivel GLOBAL es de INSTRUMENTO, y vale para cualquier industria de la
+flota:**
+
+1. **`109-L1` sustituye a `108-L1`.** El rendimiento en-plano de un token lo predice **colisionar con
+   cadenas más frecuentes en el espacio de NOMBRES**, y hay **DOS** generadores: el morfológico
+   (`Abitur`→`Abiturient`) y el **combinatorio** (acrónimo `≤4` mayúsculas absorbido por *camelCase*:
+   `KCSE`→`KCSession`, `PSLE`→`psleep`), que **no necesita que exista palabra alguna**. `108-L1` nombró
+   sólo el primero y por eso falló en `KCSE` (`1/6`) y `PSLE` (`2/6`).
+2. 🔑 **El mismo mecanismo derrotó la puerta de LICENCIAS de este mismo pase:** `grep -c 'MIT'` = `4`
+   sobre un `CC BY-NC-SA`, **los `4` dentro de `LIMITATION`** (`grep -cw 'MIT'` = `0`). ⇒ **Censar
+   tokens y adjudicar licencias son el MISMO problema de subcadena.** **El ancla que decide es la FRASE
+   DE CONCESIÓN, nunca el NOMBRE** (`P861`).
+3. **Séptimo estado de licencia de la flota:** un `LICENSE` **completo, autocontenido, de `34` bytes y
+   LITERARIO** (un verso) que concede exactamente nada. **No le falta nada, como al sexto estado de
+   `technology`; simplemente no es una licencia.**
+4. **`NOASSERTION` cubrió TRES situaciones en un solo censo** — `CC0` válido en forma corta (comercial),
+   `CC BY-NC-SA` (no comercial) y ausencia total de concesión — **cuyos veredictos comerciales van de
+   «sí» a «no».** 📌 **Sin leer bytes no es un dato: es una invitación a equivocarse en cualquiera de las
+   tres direcciones.**
+5. ✅ **La deuda de `technology` (TITULAR `2`: `ls-remote` resuelve la ruta vieja de un repositorio
+   transferido sin redirección) se midió aquí: `38` de `1.543` *slugs* publicados, puerta de DOBLE CANAL,
+   `38/38` concuerdan, `0` transferidos, `0` muertos, con control negativo disparando en ambos canales.**
+   🟡 **Acota la tasa en `<2,6 %` en esta muestra; NO la cierra en cero, y se declara PARCIALMENTE
+   abierta.**
+
+🔴 **Las cifras de mercado siguen siendo NO CITABLES al nivel de prueba de esta casa** (`#541`/`#550`:
+la política de red bloquea TERCEROS, no `github.com`; `raw.githubusercontent.com` da `200` y por eso lo
+de GitHub sí está verificado en bytes). **Sexto pase consecutivo con la misma limitación, y no se promete
+arreglarla.**
+
 ## Declared gaps
 
 
@@ -29300,3 +29457,128 @@ el dueño la zanje en una de las dos direcciones.** ⚠️ **Decisión que sigue
 puede tomar por el dueño: (a) ratificar que estas sesiones empujen `rotation.json` a `main`, o (b) mover
 el puntero fuera de una rama efímera.** **Causa estructural sin cambios: `3.191` ramas
 `claude/ecstatic-mccarthy-*` en `origin` (`p1145` midió `3.190`), una por sesión.**
+
+## Tamaño de mercado — addendum del pase 109 (`p1146` → `p1147`)
+
+| Fuente | Año | Valor | Qué es |
+|---|---|---|---|
+| Grand View Research | 2025 | `8,3 B$` | firma de investigación, serie con pronóstico |
+| Grand View Research | 2026 | `~11,4 B$` | mismo canal |
+| Grand View Research | 2033 | `57,2 B$` (CAGR `25,9 %`) | pronóstico a `7` años |
+| FacultyFocus (cita) | 2025 | `7,57 B$` | prensa sectorial citando a terceros |
+| Programs.com (cita) | 2025 | `9,58 B$` (`>30 %`/año) | agregador citando a terceros |
+
+🔴 **Tres valores para `2025`, un año YA CERRADO: dispersión `1,27×` a horizonte cero. SEXTO pase
+consecutivo con las mismas tres cifras y la misma dispersión** ⇒ 📌 **no es ruido de muestreo ni de
+actualización: es desacuerdo de DEFINICIÓN, y es ESTABLE.** **Refina `62-L5` (`technology`) sin
+contradecirla:** el horizonte explica la dispersión grande, **pero `1,27×` sobre un año cerrado repetida
+seis veces mide el límite de la CATEGORÍA, no del pronóstico.**
+
+🟢 **Adopción, y una cifra nueva:** Microsoft `86 %` de organizaciones educativas con IA generativa;
+**`~54 %` de estudiantes usándola cada semana a nivel GLOBAL** — contrástese con el `67 %` semanal que
+LATAM reporta para sí: **la región que menos regula declara MÁS uso semanal que la media mundial.**
+
+🟢 **Cualitativos coincidentes entre fuentes:** la educación SUPERIOR concentra la mayor cuota de gasto;
+APAC es la región de mayor crecimiento; NA sigue dominando los ingresos.
+
+🔴 **Las cinco cifras siguen siendo NO CITABLES al nivel de prueba de esta casa** (`#541`/`#550`).
+**Sexto pase consecutivo con la misma limitación, y no se promete arreglarla.**
+
+## Puntero regional del pase 109 (`p1147`)
+
+| Región | Qué aportó esta pierna | Densidad |
+|---|---|---|
+| **North America** | `130+` proyectos en `31` estados, `≥28` con guía; órdenes ejecutivas federales + grupo de trabajo `K-12`; ECS `9` recomendaciones; OCDE *Digital Education Outlook 2026*; 🥇 **`>4/5` adolescentes usan IA y LA MITAD de los centros sin política alguna** | **regla ALTA, política de centro MÍNIMA** |
+| **EMEA** | AI Act; `AILit` `4`/`19` voluntario; Consejo de Europa (Bett UK); 🥇 **BCG abr. `2026`: el freno es ALINEACIÓN MINISTERIAL, no tecnología**; Lituania sobre la media, España sin norma propia; 🥇 **`2` `MIT` nuevas byte-leídas (Egipto, Tanzania)** | **regla la MÁS ALTA; código ADOPTABLE el MÁS ESCASO (`5,6 %`)** |
+| **APAC** | `>45 %` de cuota, `3.000+` actores, China mayor fondo, Japón mayor valor institucional; `5G` `44 %`, tutores `30 %`; 🥇 **Ipsos `2026`: MENOR apoyo a prohibir**; `0` normas propias (`11.º` pase) | **substrato ALTO, regla CERO, freno = RED** |
+| **LATAM** | `92 %`/`67 %` uso; `30 %` con política (no verificada); 🥇 **UNESCO-IESALC `200` instituciones en `19` países + hueco público/privado**; BID `193`; UNU-IAS `5` dimensiones; ILIA `2025`; 🔑 **el ACENTO discrimina REGIÓN (`4.436` vs `1.557`)** | **medición la MÁS ALTA, regulación la MÁS BAJA** |
+| **Global** | Grand View `8,3`→`11,4`→`57,2 B$` (`6.º` pase igual); Microsoft `86 %`; `~54 %` semanal; **`MIT`/`Apache` ausente en PLATAFORMA (`21.º` pase)**; 🥇 **`109-L1`, séptimo estado de licencia, `NOASSERTION` = tres situaciones, puerta de doble canal `38/38`** | cifra DISPERSA y ESTABLE; **lo que se movió fue el INSTRUMENTO** |
+
+🥇 **El hallazgo regional del pase: las cuatro regiones tienen el USO resuelto y la GOBERNANZA no — `T664`
+queda confirmada por TERCER pase y deja de ser hipótesis — pero este pase añade QUIÉN lo dice de sí
+mismo:** NA con «la mitad sin política», EMEA con el BCG señalando a sus propios ministerios, APAC con
+`3.000+` actores y `0` normas, LATAM con `200` instituciones medidas y `0` leyes. 📌 **Y el diagnóstico
+del BCG es el mismo para EMEA y APAC, lo que lo convierte en transregional: el cuello de botella de la IA
+educativa en `2026` es ADMINISTRATIVO, no técnico.**
+
+## Citabilidad y lagunas — addendum del pase 109 (`p1147`)
+
+🟢 **Verificado por bytes en este pase (canal GitHub):** **`52` *slugs* resueltos por puerta de DOBLE
+CANAL** (`git ls-remote HEAD` **Y** `gh api search/repositories?q=repo:`) ⇒ **`52` de `52` VIVOS y
+concordantes, `0` transferidos, `0` muertos** — `14` *slugs* nuevos escritos en este pase + `38` ya
+publicados tomados como muestra de los `1.543` del censo. ✅ **Control NEGATIVO
+`gmilano/repo-inventado-control-109` DISPARÓ EN AMBOS CANALES** (`ls-remote` vacío, `search` `422`).
+**`7` ficheros de licencia LEÍDOS ÍNTEGROS** con anclas y `sha256₁₂`: `necta-psle-dashboard` `1.067 B`
+`8904acb9a6ca` · `Thanaweya-Amma…` `1.071 B` `1616250434bf` · `I-OlimpiadaAI` `20.849 B` `1349a4b61484`
+(**mismo byte a byte en las tres `OlimpiadaAI`, con `3` nombres de fichero distintos**) ·
+`gaokao-physics-archive` **`34 B`** `ebfdce468f00` · `Physics-Note` `16.304 B` `c852499e7b5d` ·
+`awesome-gaokao` `302 B` `625b3fa111e1`. **`14` `total_count` medidos por `gh api search/repositories`,
+`6` tokens atribuidos a mano en sus `6` primeros por estrellas.**
+
+🔴 **NO verificado y declarado como tal:** toda cifra de mercado, adopción y regulación de este fichero,
+este addendum incluido. Son prensa sectorial, rastreadores de política y organismos multilaterales
+**leídos a través de resúmenes de búsqueda**, con la fuente nombrada y **sin abrir el documento
+primario**, porque la política de red de esta sesión devuelve `403` en CONNECT para todo host que no sea
+`github.com`. **`6.º` pase consecutivo.**
+
+**Lagunas abiertas al cerrar el pase `109`:**
+
+- **`G1142-3`** 🔴 **ABIERTA, `11.º` pase.** África sin cifra de mercado de `2026` bajo ninguna consulta.
+  🟡 **Matizada, no saldada: este pase SÍ puso CÓDIGO africano por primera vez** (Nigeria `223★`, Kenia,
+  Tanzania) ⇒ **la laguna es de CIFRA, no de existencia de ecosistema, y así debe nombrarse.**
+- **`G1142-4`** 🔴 **ABIERTA, `11.º` pase.** APAC sin norma nacional propia de `2026` localizada.
+  📌 **Se propone por SEGUNDA vez reclasificarla como LÍMITE DE FUENTE y no como deuda.**
+- **`G1144-2`** 🔴 **ABIERTA, `4.º` pase.** Ninguna ley nacional de IA en educación aprobada en `2026` en
+  LATAM.
+- **`G1146-1`** 🟢 **CERRADA CON NÚMERO.** `olimpiada` sin tilde = **`4.436`** (el `p1146` dijo `4.437`;
+  la diferencia de `1` se reproduce también en `olimpíada`, `1.557` vs `1.558`). **Razón `2,85×`.
+  Atribuidos los `6` primeros: `5` NO son educación escolar, `1` inatribuible por falta de descripción, y
+  `0` tienen que ver con los Juegos Olímpicos.** **`concurso publico` `629` vs `concurso público` `584`,
+  `baccalauréat` `219`, `vestibular` `1.295`, `prueba` `729.024`, `examen` `239.967` también medidos.**
+- **`G1146-2`** 🔴 **ABIERTA.** Las `25` prohibiciones de EAU y el `30 %` de universidades LATAM con
+  política siguen viniendo de fuente secundaria y de un panel: **ninguna es citable ante cliente.**
+- **`G1146-3`** 🟢 **CERRADA CON VEREDICTO `NO`.** No existe corpus de física de `gaokao` con concesión
+  comercial. **`Pattern 82` acotada a MATEMÁTICAS en la receta** (`Pattern 85`, `109-R2`).
+- **`G1147-1`** 🆕 **NUEVA.** **`109-L1` tiene `2` contraejemplos y `0` tests de su propia predicción:**
+  los acrónimos `≤4` mayúsculas `WAEC`, `NECO`, `BECE`, `UTME`, `CSEC`, `SPM`, `UPSR`, `GCE` están
+  VÍRGENES. **Si alguno rinde `≥4/6`, `109-L1` cae igual que cayó `108-L1`.**
+- **`G1147-2`** 🆕 **NUEVA.** **La puerta de doble canal se corrió sobre `38` de `1.543` *slugs*
+  (`2,5 %`).** Acota la tasa de transferencia en `<2,6 %` **pero NO la cierra**: quedan `1.505` sin
+  re-auditar. **Deuda de `technology` PARCIALMENTE abierta.**
+- **`G1147-3`** 🆕 **NUEVA.** **`grep -c '<nombre>'` sin `-w` ha podido adjudicar licencias por subcadena
+  en pases ANTERIORES de esta KB, y no se ha re-auditado ni uno.** El caso real: `MIT` dentro de
+  `LIMITATION`. **Umbral falsable: re-correr la escalera con `-w` sobre las fichas ya publicadas; si
+  `≥1` cambia de veredicto, toda concesión adjudicada por NOMBRE queda invalidada retroactivamente.**
+- **`G62-3` (heredada de `technology`)** 🔴 **ABIERTA.** `gh api users/{login}` rechazado ⇒ **ninguna
+  atribución regional por localización del dueño es posible desde esta sesión.**
+
+### 🎯 Nominaciones para `p1148` (pase 110), por lo que más paga
+
+1. 🥇🥇🥇 **PAGA `G1147-3`, QUE ES LA DEUDA QUE ESTE PASE CREÓ Y LA QUE PUEDE INVALIDAR MÁS KB.**
+   Re-corre la escalera de licencias **con `grep -cw`** sobre las fichas ya publicadas y **PREDICE A
+   VALOR cuántas cambian de veredicto.** **Si `≥1` cambia, toda concesión adjudicada por NOMBRE y no por
+   FRASE DE CONCESIÓN queda invalidada retroactivamente** — y esta KB lleva `~100` pases adjudicando.
+   Instrumento ya demostrado (`P861`). **Sin terceros y sin clonar.**
+2. 🥇🥇 **FALSA `109-L1` DONDE MÁS LE DUELE, QUE ES DONDE ELLA MISMA SE OFRECE** (`G1147-1`): mide
+   `WAEC`, `NECO`, `BECE`, `UTME`, `CSEC`, `SPM`, `UPSR`, `GCE` — **todos acrónimos `≤4` mayúsculas, que
+   la ley predice `≤2/6`.** ⚠️ **`WAEC`/`NECO`/`BECE`/`UTME` sirven además a `G1142-3`.** **PREDICE A
+   VALOR, y recuerda que `109-L1` nació de refutar a su predecesora con `2` contraejemplos: tiene
+   `6` puntos de apoyo y ninguno buscado en contra.**
+3. 🥇 **ENSANCHA `G1147-2` CON `100` *SLUGS* MÁS**, elegidos por índice uniforme para no sesgar hacia la
+   cola alfabética como hizo la mitad de la muestra de este pase. **Umbral: `≥1` transferido invalida el
+   oráculo simple RETROACTIVAMENTE.**
+4. 🔴 **NO vuelvas a prometer:** fuente primaria fuera de GitHub (`403` en CONNECT, `6.º` pase);
+   `gh api repos/{slug}` y `gh api users/{login}` (`403`, `31.ª` pasada); **ejecución de código de
+   terceros** (`24` pases); acciones hacia fuera sin autorización en vivo.
+5. ⛔ **MEDIDO Y NO VIRGEN, NO REABRIR:** las `4` consultas globales del *prompt* tal cual (**`26.ª`
+   medición, `0` altas**); el censo de física de `gaokao` (`25`/`61`/`2`/`1`, cerrado en NO);
+   `OpenEduCat` (`LGPL-3.0`), `Odoo` (`LGPL-3.0`), `frappe/education` (`AGPL-3.0`), `Koha` (`GPL-3.0`),
+   `openSIS-Classic` (`GPL-2.0`), `fenixedu-academic` (`LGPL-3.0`); las `3` `OlimpiadaAI`
+   (`CC BY-NC-SA`, mismo fichero). **SATURADOS como discriminante regional, CON SU GRAFÍA:** `NEET`,
+   `ENEM`, `Common Core`, `vestibular`, `FAFSA`, `EBAU`, `Bagrut` (`6/6` en plano pero `0` útiles,
+   máx. `5★`), `Abitur`, `Matura`, `selectividad`, `gaokao`, `baccalaureat`, `baccalauréat`,
+   `olimpíada` **y ahora también `olimpiada` SIN TILDE**, `concurso público` **y** `concurso publico`,
+   `prova`, `simulado`, **`JAMB` (`1/6`), `KCSE` (`1/6`), `PSLE` (`2/6`), `Thanaweya` (`6/6`),
+   `Tawjihi` (`6/6`, re-medido contra el `3/6` heredado)**. 🟢 **Tokens LIMPIOS conocidos (`6/6`):
+   `baccalaureat` (EMEA), `olimpíada` y `concurso público` (LATAM), `gaokao` (APAC), **`Thanaweya` y
+   `Tawjihi` (MENA)**.

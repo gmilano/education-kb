@@ -1,8 +1,70 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-22
+updated: 2026-12-23
 ---
+
+## `2026-12-23` (p1147) — **🥇🥇🥇 `108-L1` REFUTADA POR DOS CONTRAEJEMPLOS, Y SU MECANISMO RESULTA TENER **DOS** GENERADORES: EL MISMO QUE DERROTÓ A LA PUERTA DE LICENCIAS DE ESTE MISMO PASE, QUE CONTÓ `4` «MIT» DENTRO DE `LIMITATION`**
+
+**Las `4` consultas globales del *prompt*, corridas tal cual por `26.ª` vez: `0` agentes nuevos
+adoptables.** Devolvieron `OpenHands`, `Flowise`, `Langflow`, `Dify`, `Ollama`, `Pydantic AI`,
+`browser-use`, `HKUDS/DeepTutor`, `EasyRoc/edu-rag`, `moodle-ai-skill-navigator`,
+`microsoft/AI-For-Beginners`, `generative-ai-for-beginners`, `OpenEduCat` — **censados todos**
+(`grep -ril` antes de escribirlo; `edu-rag` sale en `9` ficheros, es `G1104-10`, `77★`, sin licencia).
+⇒ **`109-P1` ACIERTO, y por `26.ª` vez el acierto NO es información.** 🔴 **Lo que pagó fue la pierna de
+examen nacional — y tumbó la ley que el pase anterior había escrito para explicarla.**
+
+### 🥇🥇🥇 `109-F1` — `108-L1` CAE: EL SUELO DE LOS NO-PREFIJO NO ES `3`, ES `1`
+
+`108-L1` fijó que los tokens NO-prefijo rinden `3`–`6` de `6`. **Buscado el contraejemplo a propósito,
+aparecieron DOS:**
+
+| Token | País | `total_count` | En plano | ¿Prefijo? | vs `108-L1` |
+|---|---|---:|---:|---|---|
+| `JAMB` | Nigeria | `7.055` | `1`/`6` | **SÍ** (`jamba`, `jambo`, `jamboree`) | ✅ confirma |
+| `KCSE` | Kenia | `429` | **`1`/`6`** | **NO** | 🔴 **CONTRAEJEMPLO** |
+| `PSLE` | Singapur | `289` | **`2`/`6`** | **NO** | 🔴 **CONTRAEJEMPLO** |
+| `Thanaweya` | Egipto | `149` | `6`/`6` | NO | ✅ confirma |
+| `Tawjihi` | Palestina | `257` | `6`/`6` | NO | ✅ confirma |
+| `Bagrut` | Israel | `360` | `6`/`6` | NO | ✅ confirma |
+
+**`109-P5` ACIERTO.** 🔴 **Y `Tawjihi` se re-midió a `6/6` donde el `p1146` escribió `3/6`: la cifra
+heredada era PEOR que la medida.**
+
+### 🥇🥇🥇 `109-F2` — `109-L1`: LA COLISIÓN ES LA VARIABLE, Y TIENE DOS GENERADORES
+
+📌 **No predice «ser prefijo»: predice COLISIONAR con cadenas más frecuentes en el espacio de NOMBRES.**
+**(1) MORFOLÓGICO** — `Abitur`→`Abiturient`, `prova`→`provable`, `simulado`→`simulador`, `JAMB`→`jamba`.
+**(2) 🆕 COMBINATORIO** — acrónimo `≤4` MAYÚSCULAS absorbido por *camelCase* **sin que exista palabra
+que lo contenga**: `KCSE`→`KCSession`/`KCSetGNN`/`KCServerMonitor`, `PSLE`→`psleep`/`psleak`/`PSLEGAL`.
+**`108-L1` nombró sólo el `1` y por eso falla en todo token del `2`.**
+
+### 🥇🥇 `109-F3` — Y EL MISMO MECANISMO DERROTÓ LA PUERTA DE LICENCIAS DE ESTE PASE
+
+Adjudicando `OlimpiadaAI/I-OlimpiadaAI`: `grep -c 'MIT'` = **`4`** sobre un **`CC BY-NC-SA 4.0`**.
+`grep -c 'LIMIT'` = **`4`**. `grep -cw 'MIT'` = **`0`**. `Permission is hereby granted` = **`0`**.
+🥇 **Los cuatro estaban dentro de `LIMITATION`.** 📌 **Censar tokens y adjudicar licencias son el MISMO
+problema de subcadena, y esta casa los trataba como dos.** **El ancla que decide es la FRASE DE
+CONCESIÓN, nunca el NOMBRE; a partir de aquí el nombre se busca con `-w`** (`P861`, `G1147-3`).
+
+### 🔴 `109-F4` — `4` ALTAS VÍRGENES Y SÓLO `2` ENTREGABLES, QUE SUMAN `3★`
+
+`OlimpiadaAI` I/II/III (`136`/`61`/`40★`, **`CC BY-NC-SA`, el MISMO fichero byte a byte `1349a4b61484`
+bajo TRES nombres distintos**) 🔴 fuera de entrega comercial · `necta-psle-dashboard` ✅ `MIT` pero parado
+desde `2023` · `Thanaweya-Amma-Students-Data-Analysis` ✅ `MIT`, `1★` · `kcse2013` 🔴 sin fichero.
+🔴 **Y la pieza africana con adopción REAL —`Seunope/aloc-endpoints`, `223★`, WAEC+`JAMB`+NECO, viva—
+NO TIENE LICENCIA.** ⇒ **Tasa de adoptabilidad África/MENA: `2`/`36` = `5,6 %`, TRES VECES MENOS que el
+`17,6 %` de LATAM con el mismo método** (`P862`).
+
+🎯 **SOBRE `p1147` (sello `2415f4fc65ea`, `7.191 B`, commit `3e0f7e6` ANTES de la primera búsqueda):
+`8` ACIERTOS · `2` FALLOS DECLARADOS.** `109-P9` y `109-P10` **FALLARON LIMPIO** (`38/38` *slugs*
+vivos y concordantes, `0` transferidos) **y AMBOS estaban entre los `3` nombrados ex ante como
+perdibles.** 🥇 **Ninguna predicción NO declarada perdió: es la primera pasada de esta KB en que nombrar
+las perdibles acierta en las que pierden Y no se cuela ninguna otra** — mejor que la confirmación parcial
+de `technology` `63`. 🔴 **Y `109-P3` se publica como ACIERTO CON MECANISMO EQUIVOCADO: acertó que `≥4`
+de `6` no serían educación escolar (`5` de `6`), pero predijo Juegos Olímpicos y deporte, y de eso hay
+`0` de `6`** — el contaminante real es la olimpiada ACADÉMICA, un vertical adyacente con comprador
+propio.
 
 ## `2026-12-22` (p1146) — **🥇🥇🥇 `107-L1` REFUTADA A VALOR: EL TOKEN QUE DIO `0` ES `1,85×` MÁS GRANDE QUE UNO QUE DA `6` DE `6`. EL VOLUMEN NO PREDICE NADA — LO QUE PREDICE ES SI EL TOKEN ES PREFIJO DE UNA PALABRA CORRIENTE EN OTRO IDIOMA**
 

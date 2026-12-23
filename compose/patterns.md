@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Compose patterns — education
@@ -14277,3 +14277,106 @@ adaptación del lazo de corrección, `1` integración LTI 1.3, `3`–`4` capa ag
 ⚠️ **Cota de escala, dicha por delante: las tres piezas suman `55★`.** Son código reutilizable, **no
 comunidades**. Un cliente que espere ecosistema debe oír `OpenOLAT` (`451★`, `Apache-2.0`) o Moodle, y
 oír también que ninguno de los dos trae esta capa.
+
+## `P861` — Adjudicar una concesión sin que una SUBCADENA te fabrique un `MIT` que no existe
+
+**Problema que esto resuelve, medido en este pase y no hipotético:** al adjudicar
+`OlimpiadaAI/I-OlimpiadaAI`, `grep -c 'MIT'` devolvió **`4`** sobre un fichero `CC BY-NC-SA` que **no
+concede NADA de MIT**. Los cuatro aciertos estaban dentro de `LIMITATION`/`LIMITED`.
+
+```bash
+# 1) Escalera de NOMBRES (el nombre del fichero no es fijo: medido 3 variantes en 3 repos hermanos)
+for br in main master; do for fn in LICENSE LICENSE.md LICENSE.txt COPYING COPYING.md; do
+  code=$(curl -s -o /tmp/lic -w '%{http_code}' "https://raw.githubusercontent.com/$SLUG/$br/$fn")
+  [ "$code" = 200 ] && break 2
+done; done
+
+# 2) EL ANCLA QUE DECIDE ES LA FRASE DE CONCESION, NUNCA EL NOMBRE
+grant=$(grep -c 'Permission is hereby granted' /tmp/lic)   # MIT / BSD-ish
+apache=$(grep -c 'Apache License' /tmp/lic)
+nc=$(grep -c 'NonCommercial' /tmp/lic)                     # CC BY-NC*  -> NO comercial
+sa=$(grep -c 'ShareAlike' /tmp/lic)
+cc0=$(grep -c 'CC0\|Creative Commons Zero' /tmp/lic)        # CC0 -> SI comercial
+
+# 3) El NOMBRE, si se busca, SIEMPRE con frontera de palabra  <-- esto es lo que faltaba
+mit_word=$(grep -cw 'MIT' /tmp/lic)        # 0 en el caso real; grep -c 'MIT' daba 4
+echo "bytes=$(stat -c%s /tmp/lic) sha=$(sha256sum /tmp/lic|cut -c1-12) grant=$grant nc=$nc sa=$sa cc0=$cc0 mitw=$mit_word"
+```
+
+🔴 **Regla de veredicto, en este orden:** `nc>0` ⇒ **NO comercial, se acabó** · `grant>0` ⇒ permisiva ·
+`apache>0` ⇒ Apache · `cc0>0` ⇒ comercial · **todo a `0` con el fichero presente ⇒ NO CONCEDE NADA**
+(séptimo estado: `gaokao-physics-archive`, `34 B`, un verso). ⚠️ **Nunca adjudiques por `NOASSERTION`
+de la API: en el censo de este pase cubrió las TRES situaciones a la vez** (`CC0` válido en forma corta,
+`CC BY-NC-SA` reconocible, y ausencia total de concesión).
+
+## `P862` — Censar un vertical por examen nacional sin que la COLISIÓN DE SUBCADENA te fabrique un cero
+
+**`109-L1`: el rendimiento en-plano lo predice la colisión en el espacio de NOMBRES, con dos
+generadores.** Antes de creerte un `total_count`, clasifica el token:
+
+```bash
+# Generador 1 - MORFOLOGICO: el token es prefijo/subcadena de palabra corriente
+#   Abitur->Abiturient  prova->provable  simulado->simulador  JAMB->jamba/jambo/jamboree
+# Generador 2 - COMBINATORIO: acronimo MAYUSCULAS <=4 chars absorbido por camelCase,
+#   SIN que exista palabra que lo contenga
+#   KCSE->KCSession/KCSetGNN/KCServerMonitor   PSLE->psleep/psleak/PSLEGAL
+
+for t in "$TOKEN" "$TOKEN_SIN_TILDE" "$TOKEN_CON_TILDE"; do   # <- T674: enumera SIEMPRE las grafias
+  gh api -X GET search/repositories -f q="$t" -f per_page=1 --jq '.total_count'
+done
+# y SIEMPRE atribuye los 6 primeros por estrellas a mano: el total_count no dice en-plano
+gh api -X GET search/repositories -f q="$TOKEN" -f sort=stars -f order=desc -f per_page=6 \
+  --jq '.items[] | "\(.full_name)\t\(.stargazers_count)\t\(.license.spdx_id // "SIN-FICHERO")\t\(.description)"'
+```
+
+📌 **Cota de presupuesto que este pase mide para un censo por examen nacional de África/MENA: `6` tokens
+× `6` candidatos = `36` fichas inspeccionadas ⇒ `4` altas vírgenes ⇒ **`2` adoptables** (`MIT`, en bytes)
+⇒ **tasa `2/36` = `5,6 %`**, y las dos suman `3★`. **Compárese con el `17,6 %` que `P860` publicó para
+LATAM: el mismo método rinde TRES VECES MENOS en África/MENA, y la diferencia es de LICENCIA y
+MANTENIMIENTO, no de volumen.**
+
+## `Pattern 85` — Capa de gobernanza de IA educativa sobre plataforma copyleft, para las CUATRO regiones, con las piezas cuya concesión se adjudicó en bytes este pase
+
+**Por qué esta receta y no un tutor:** `109-V1` mide por `21.º` pase que **en la capa de PLATAFORMA el
+código abierto educativo es COPYLEFT y no permisivo** (`OpenEduCat` `LGPL-3.0`, `Odoo` `LGPL-3.0`,
+`frappe/education` `AGPL-3.0`, `Koha` `GPL-3.0`, `openSIS-Classic` `GPL-2.0`, `fenixedu-academic`
+`LGPL-3.0` — los seis verificados vivos por doble canal este pase). **Y las cuatro regiones piden lo
+mismo: USO resuelto, GOBERNANZA no** (`T678`–`T681`). ⇒ **No se relicencia la plataforma: se le monta al
+lado una capa NUEVA, que sí puede llevar la licencia que uno quiera.**
+
+**Cableado, por capas:**
+
+1. **Sistema de registro (NO se toca, NO se enlaza estáticamente).** [`OS4ED/openSIS-Classic`](https://github.com/OS4ED/openSIS-Classic)
+   (`GPL-2.0`) o [`FenixEdu/fenixedu-academic`](https://github.com/FenixEdu/fenixedu-academic)
+   (`LGPL-3.0`) para superior; [`openeducat/openeducat_erp`](https://github.com/openeducat/openeducat_erp)
+   sobre [`odoo/odoo`](https://github.com/odoo/odoo) cuando el encargo ya trae Odoo.
+   🔴 **Integración SÓLO por API/HTTP: es lo que mantiene la capa nueva fuera del alcance del copyleft.**
+2. **Capa de gobernanza (software nuevo, licencia a elección del encargo).** Inventario de usos de IA por
+   asignatura, traducción de norma → política de centro, registro de decisiones con responsable y fecha,
+   y **medición de ACTIVACIÓN, no de registro** — el piloto de Carolina del Norte da el porqué: `98,5 %`
+   registrado contra `28 %` usando (`T678`).
+3. **Banco de ítems, con la licencia adjudicada EN BYTES y no por nombre** (`P861`):
+   - 🔴 **`gaokao` FÍSICA: NO HAY corpus con concesión comercial** — `gaokao-physics-archive` (`52★`) no
+     concede nada, `Physics-Note` es `CC BY-NC-SA`, y el único `CC0` (`awesome-gaokao`) es una lista de
+     enlaces. ⇒ **`Pattern 82` queda ACOTADA A MATEMÁTICAS, y se dice aquí, en la receta** (`G1146-3`).
+   - ✅ **LATAM:** las `3` `MIT` byte-leídas del `p1146` (`biogui/simulador-runcodes`,
+     `FeoSilva/OBR-2017`, `felipemfp/obi`).
+   - ✅ **EMEA/MENA:** [`khaledmohamed574/Thanaweya-Amma-Students-Data-Analysis`](https://github.com/khaledmohamed574/Thanaweya-Amma-Students-Data-Analysis)
+     (`MIT`, `1.071 B`, `1616250434bf`, Egipto, vivo `2026-08-13`) y
+     [`lonnychen/necta-psle-dashboard`](https://github.com/lonnychen/necta-psle-dashboard)
+     (`MIT`, `1.067 B`, `8904acb9a6ca`, Tanzania) ⚠️ **parado desde `2023-09-04`: entra como REFERENCIA
+     DE ESQUEMA, no como dependencia viva.**
+   - 🔴 **NO uses** [`OlimpiadaAI/I-OlimpiadaAI`](https://github.com/OlimpiadaAI/I-OlimpiadaAI) ni sus dos
+     hermanas: **`CC BY-NC-SA 4.0`, las tres el mismo fichero byte a byte (`1349a4b61484`)**. Son la
+     mejor materia de olimpiada de IA que hay (`136`+`61`+`40★`) y **están fuera de toda entrega
+     comercial.**
+   - 🟡 [`Seunope/aloc-endpoints`](https://github.com/Seunope/aloc-endpoints) (`223★`, WAEC + `JAMB`
+     hasta `2026` + NECO, Nigeria, vivo) es **la pieza que un encargo nigeriano querría y NO PUEDE
+     TOMAR: sin fichero de licencia.** Se nombra para que nadie la descubra tarde.
+4. **Capa de agente.** Lo permisivo vive aquí, no en la plataforma: `OpenHands` (`MIT`), `Flowise`
+   (`MIT`), `Langflow`, `Dify` para orquestación — **todos ya censados, ninguno educativo de origen**
+   (`109-A1`, `26.º` pase con `0` altas).
+
+⚠️ **Lo que esta receta NO promete:** ninguna cifra de mercado, adopción o regulación de `T678`–`T681`
+está verificada en primaria — la política de red de esta sesión devuelve `403` en CONNECT para todo host
+que no sea `github.com`, y sólo lo de GitHub está leído en bytes.

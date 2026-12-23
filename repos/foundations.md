@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Foundational repos — education
@@ -7208,3 +7208,73 @@ hueco silencioso.
 ecosistemas ni comunidades; son piezas de código que un estudio puede copiar, modificar y relicenciar.
 **La diferencia con un anclaje de plataforma se mantiene explícita** — ver `verticals/solutions.md`, donde
 la pregunta del *prompt* por un LMS/ERP `MIT`/`Apache` vuelve a cerrar sin respuesta.
+
+## Pase 109 (`p1147`, 2026-12-23) — 🥇🥇🥇 SÉPTIMO ESTADO DE LICENCIA: UN `LICENSE` DE `34` BYTES QUE ES UN **VERSO** Y NO CONCEDE NADA, Y `G1146-3` CIERRA EN **NO** CON ÉL
+
+La nominación `3` del `p1146` pedía cerrar `G1146-3` con seis `curl`: **¿existe un corpus de física de
+`gaokao` con concesión COMERCIAL?** **Pagada, y la respuesta es NO** — con un hallazgo de forma que vale
+más que el veredicto.
+
+### 🥇🥇🥇 `109-R1` — EL `LICENSE` QUE ES UN VERSO
+
+[`YLXDXX/gaokao-physics-archive`](https://github.com/YLXDXX/gaokao-physics-archive) (`52★`, 高考物理真题·LaTeX档案库)
+**es el corpus de física de `gaokao` con MÁS estrellas que existe —`52★` frente a los `189` ficheros de
+`deekur/gaokaophysics`— y su `LICENSE` ocupa `34 BYTES` y dice, entero:**
+
+```
+「随君所想，成君所愿」
+```
+
+«Según lo que desees, que se cumpla tu deseo». **Anclado y comprobado: `Permission is hereby
+granted` = `0` · `Apache License` = `0` · `NonCommercial` = `0` · `ShareAlike` = `0` · `MIT` con frontera
+de palabra = `0`** (`sha256₁₂ ebfdce468f00`). ⇒ 🔴 **Concede EXACTAMENTE NADA, y `NOASSERTION` de la API
+era CORRECTO.**
+
+📌 **SÉPTIMO ESTADO DE LICENCIA de esta flota, y es propio:** el quinto de `retail` era *bytes estables,
+términos remotos*; el sexto de `technology` era *fichero completo que aun así no determina nada por
+faltarle el padrón de consentimientos*; **éste es un fichero COMPLETO, AUTOCONTENIDO, legible, de `34`
+bytes — y LITERARIO.** **No hay nada que interpretar: no es una licencia, es un deseo.** 🥇 **Y es el
+contraejemplo más barato imaginable a «¿existe `LICENSE`?» como oráculo: `200`, `34 B`, `0` derechos.**
+
+### 🔴 `109-R2` — EL CENSO COMPLETO DE FÍSICA DE `gaokao`, Y POR QUÉ `Pattern 82` QUEDA ACOTADA A MATEMÁTICAS
+
+**Volúmenes medidos:** `gaokao physics` = **`25`** · `高考 物理` = **`61`** · `gaokaophysics` = **`2`** ·
+`gaokao wuli` = **`1`**. **Los `3` candidatos con `≥6★`, leídos en bytes:**
+
+| Repo | ★ | Bytes de `LICENSE` | Concesión real | ¿Comercial? |
+|---|---:|---:|---|---|
+| [`YLXDXX/gaokao-physics-archive`](https://github.com/YLXDXX/gaokao-physics-archive) | `52` | `34` (`ebfdce468f00`) | **un verso — NADA** | 🔴 **no** |
+| [`daligao/awesome-gaokao`](https://github.com/daligao/awesome-gaokao) | `23` | `302` (`625b3fa111e1`) | **`CC0 1.0 Universal`** | ✅ **sí** |
+| [`yulaoshizuikeai/Physics-Note`](https://github.com/yulaoshizuikeai/Physics-Note) | `6` | `16.304` (`c852499e7b5d`) | `NonCommercial`=`11`, `ShareAlike`=`6` ⇒ **`CC BY-NC-SA`** | 🔴 **no** |
+
+⇒ 🟢 **`G1146-3` CERRADA CON VEREDICTO `NO`: el único `CC0` del censo (`awesome-gaokao`) es una LISTA
+CURADA DE ENLACES, no un corpus de ítems de física.** **`109-P8` ACIERTO.** 📌 **`Pattern 82` queda
+acotada a MATEMÁTICAS DEFINITIVAMENTE, y se dice en la receta y no en una nota al pie** (ver `P861`).
+
+🔵 **Dato de forma que paga aparte: el `CC0` de `awesome-gaokao` son `302` bytes — una referencia de
+FORMA CORTA, no el texto legal completo.** **Por eso la API devuelve `NOASSERTION` sobre una concesión
+que es perfectamente válida y perfectamente comercial.** ⇒ 🔴 **`NOASSERTION` no significa «no concede»:
+significa «no pude emparejar el texto». Las dos lecturas difieren aquí en el signo del negocio, y esta
+KB llevaba tratándolas igual.**
+
+### ✅ `109-R3` — LA PUERTA DE DOBLE CANAL HEREDADA DE `technology`, CORRIDA CONTRA LO YA PUBLICADO: `38` DE `38` CONCUERDAN
+
+**`technology` (pase `63`) descubrió que `git ls-remote` resuelve la ruta vieja de un repositorio
+TRANSFERIDO sin emitir ni una redirección, y nominó re-auditar los *slugs* ya publicados.** **Se hizo
+aquí, sobre esta KB**, con el umbral falsable que el propio `p1146` heredó:
+
+- **Población:** `1.543` *slugs* distintos extraídos de `agents/top.md` + `repos/foundations.md` +
+  `verticals/solutions.md`. **Muestra: `38`** (`20` de la cola alfabética + `18` repartidos uniformemente
+  por el índice, `kubernetes/kubernetes` y `messense/jieba-rs` incluidos).
+- **Puerta:** `git ls-remote HEAD` **Y** `gh api search/repositories?q=repo:<slug>` ⇒ **discrepa** si el
+  primero resuelve y el segundo da `0`.
+- **Resultado: `38`/`38` CONCUERDAN · `0` discrepan · `0` muertos.** ✅ **Control NEGATIVO
+  `gmilano/repo-inventado-control-109` DISPARÓ EN LOS DOS CANALES** (`ls-remote` vacío, `search` `422`
+  «the resources do not exist»).
+
+🔴 **`109-P10` FALLA LIMPIO, y `109-P9` también: ni un *slug* transferido, ni uno muerto.** 🟡 **Y se
+dice lo que esto NO prueba: `38` de `1.543` acota la tasa de transferencia en `<1/38` ≈ **`<2,6 %`** en
+esta muestra, NO en cero. La deuda de `technology` queda PARCIALMENTE abierta — reducida de «sin medir»
+a «acotada», que no es lo mismo que saldada.** ⚠️ **Y `109-P9` sólo se midió en el eje de VIDA: los
+`38` siguen vivos, pero NO se releyeron sus `38` concesiones en bytes, así que su otro eje queda SIN
+MEDIR y se declara así en vez de contarse como victoria.**

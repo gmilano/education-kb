@@ -1,8 +1,71 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-22
+updated: 2026-12-23
 ---
+
+## `2026-12-23` (p1147) — **🥇🥇🥇 SÉPTIMO ESTADO DE LICENCIA: UN `LICENSE` COMPLETO, AUTOCONTENIDO, DE `34` BYTES, QUE NO CONCEDE NADA PORQUE ES UN **VERSO** — Y CON ÉL `G1146-3` CIERRA EN `NO`**
+
+La nominación `3` del `p1146` pedía cerrar `G1146-3` con seis `curl`: **¿existe un corpus de física de
+`gaokao` con concesión COMERCIAL?** **Pagada. La respuesta es NO, y el hallazgo de forma vale más que el
+veredicto.**
+
+### 🥇🥇🥇 `109-R1` — EL `LICENSE` QUE ES UN VERSO
+
+[`YLXDXX/gaokao-physics-archive`](https://github.com/YLXDXX/gaokao-physics-archive) — `52★`, el corpus de
+física de `gaokao` con MÁS estrellas que existe — **tiene un `LICENSE` de `34 BYTES` cuyo contenido
+íntegro es** 「随君所想，成君所愿」 («según lo que desees, que se cumpla tu deseo»).
+
+**Anclado:** `Permission is hereby granted` `0` · `Apache License` `0` · `NonCommercial` `0` ·
+`ShareAlike` `0` · `MIT` con frontera de palabra `0` (`sha256₁₂ ebfdce468f00`). ⇒ **Concede EXACTAMENTE
+NADA, y `NOASSERTION` de la API era CORRECTO.**
+
+📌 **Séptimo estado de la flota y es propio:** el quinto de `retail` era *bytes estables, términos
+remotos*; el sexto de `technology`, *fichero completo que no determina por faltarle el padrón de
+consentimientos*. **Aquí NO FALTA NADA: el fichero está entero, es legible, y es LITERARIO.** 🥇 **El
+contraejemplo más barato imaginable a «¿existe `LICENSE`?» como oráculo: `200`, `34 B`, `0` derechos.**
+
+### 🔴 `109-R2` — EL CENSO ENTERO, Y POR QUÉ `Pattern 82` QUEDA ACOTADA A MATEMÁTICAS
+
+`gaokao physics` **`25`** · `高考 物理` **`61`** · `gaokaophysics` **`2`** · `gaokao wuli` **`1`**.
+Los `3` con `≥6★`, leídos en bytes:
+
+| Repo | ★ | `LICENSE` | Concesión real | ¿Comercial? |
+|---|---:|---:|---|---|
+| [`YLXDXX/gaokao-physics-archive`](https://github.com/YLXDXX/gaokao-physics-archive) | `52` | `34 B` | **un verso — NADA** | 🔴 no |
+| [`daligao/awesome-gaokao`](https://github.com/daligao/awesome-gaokao) | `23` | `302 B` | **`CC0 1.0`** | ✅ **sí** |
+| [`yulaoshizuikeai/Physics-Note`](https://github.com/yulaoshizuikeai/Physics-Note) | `6` | `16.304 B` | `NonCommercial` `11`, `ShareAlike` `6` ⇒ **`CC BY-NC-SA`** | 🔴 no |
+
+🟢 **`G1146-3` CERRADA en `NO`: el único `CC0` es una LISTA DE ENLACES, no un corpus de ítems.**
+**`109-P8` ACIERTO. `Pattern 82` acotada a MATEMÁTICAS en la RECETA, no en una nota** (`Pattern 85`).
+
+### 🔴 `109-R3` — `NOASSERTION` CUBRIÓ **TRES** SITUACIONES EN UN SOLO CENSO, CON VEREDICTOS OPUESTOS
+
+**`CC0` válido en FORMA CORTA (`302 B` ⇒ comercial, y la API no lo empareja)** · **`CC BY-NC-SA`
+reconocible (no comercial)** · **ausencia total de concesión (`34 B`)**. 📌 **Un solo valor de la API
+cubre de «sí» a «no» en el signo del negocio. Sin leer bytes, `NOASSERTION` no es un dato: es una
+invitación a equivocarse en cualquiera de las tres direcciones.**
+
+### ✅ `109-R4` — LA DEUDA DE `technology` MEDIDA AQUÍ: `38` DE `38` CONCUERDAN, Y SE DICE LO QUE **NO** PRUEBA
+
+`technology` `63` descubrió que `ls-remote` resuelve la ruta vieja de un repositorio **transferido** sin
+emitir redirección, y nominó re-auditar lo publicado. **Hecho: `1.543` *slugs* en el censo, muestra de
+`38`** (`20` de la cola alfabética + `18` por índice uniforme, `kubernetes/kubernetes` incluido),
+**puerta de DOBLE CANAL** (`ls-remote HEAD` **Y** `search/repositories?q=repo:`).
+**Resultado `38/38` concuerdan · `0` transferidos · `0` muertos.** ✅ **Control negativo
+`gmilano/repo-inventado-control-109` disparó en AMBOS canales** (`ls-remote` vacío, `search` `422`).
+🔴 **`109-P10` FALLA LIMPIO. `109-P9` también.** 🟡 **Y lo que NO prueba: `38` de `1.543` acota la tasa
+en `<2,6 %` en esta muestra, NO en cero. Quedan `1.505` sin re-auditar ⇒ `G1147-2`, deuda de
+`technology` PARCIALMENTE abierta, reducida de «sin medir» a «acotada».** ⚠️ **`109-P9` sólo se midió en
+el eje de VIDA: no se releyeron las `38` concesiones en bytes, así que su otro eje queda SIN MEDIR y se
+declara así en vez de contarse como victoria.**
+
+🔵 **Plataforma: `21.º` pase sin respuesta a la pregunta del *prompt*, y este pase la CUANTIFICA** — la
+consulta `open source platform education ERP CRM MIT Apache` devolvió `10` resultados y **`10` de `10`
+son del mismo dominio (`openeducat.org`), en ocho idiomas.** 📌 **En la capa de PLATAFORMA el código
+abierto educativo es COPYLEFT, no permisivo** (`OpenEduCat` y `Odoo` `LGPL-3.0`, `frappe/education`
+`AGPL-3.0`, `Koha` `GPL-3.0`, `openSIS-Classic` `GPL-2.0`, `fenixedu-academic` `LGPL-3.0`; los `6`
+verificados vivos por doble canal). **Lo permisivo vive en la capa de AGENTE y de CORPUS.**
 
 ## `2026-12-22` (p1146) — **🥇🥇🥇 ESTA CASA PUBLICÓ `CC-BY-4.0` SOBRE UN CORPUS QUE ES `CC-BY-NC-4.0`: EL *«NonCommercial»* ESTABA A UN `curl` DE DISTANCIA Y NOMBRAR DOS REPOS EN LA MISMA FRASE APLANÓ SUS LICENCIAS**
 

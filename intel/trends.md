@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Current trends — education
@@ -12940,3 +12940,108 @@ distribuida equitativamente»; el BID cataloga `193` iniciativas; CEPAL/CENIA pu
 en la región.** 📌 **El producto que falta en LATAM no es el tutor —ya lo usan— sino la capa de
 GOBERNANZA, evaluación y política institucional, y es la región donde más organismos miden y menos
 norma hay.** (Pase `108`.)
+
+## `T673` — 🥇🥇🥇 LA COLISIÓN DE SUBCADENA ES UNA PROPIEDAD DEL INSTRUMENTO, NO DEL DOMINIO, Y ACTÚA EN DOS CAPAS A LA VEZ
+
+**`108-L1` decía que el rendimiento de un token lo predice si es PREFIJO de una palabra corriente. Cae:
+`KCSE` (`1/6`) y `PSLE` (`2/6`) no son prefijo de nada y rinden por debajo del suelo de `3` que la ley
+fijó.** **`109-L1` la sustituye: la variable es COLISIONAR con cadenas más frecuentes en el espacio de
+NOMBRES, y hay DOS generadores — el morfológico (`Abitur`→`Abiturient`) y el combinatorio
+(`KCSE`→`KCSession`/`KCSetGNN`, `PSLE`→`psleep`/`PSLEGAL`), que no necesita que exista palabra alguna.**
+🥇 **Y la prueba de que es del INSTRUMENTO: el mismo mecanismo derrotó la puerta de licencias de este
+mismo pase — `grep -c 'MIT'` dio `4` sobre un `CC BY-NC-SA`, y los `4` estaban dentro de `LIMITATION`.**
+📌 **Censar tokens y adjudicar licencias son el MISMO problema de subcadena, y esta casa los trataba como
+dos.** (Pase `109`, `109-L1`.)
+
+## `T674` — 🥇 EL ACENTO ES UN DISCRIMINANTE DE REGIÓN, Y ESO NO ES ORTOGRAFÍA: ES SEGMENTACIÓN DE MERCADO
+
+**`olimpiada` sin tilde = `4.436` repositorios · `olimpíada` con tilde = `1.557` ⇒ razón `2,85×`.** 🔑
+**Pero lo que paga no es el volumen: es QUIÉN aparece.** Los `3` primeros por estrellas de la forma SIN
+tilde (`136★`, `61★`, `40★`) son la **Olimpiada Sztucznej Inteligencji POLACA** — es decir **EMEA**,
+mientras la forma CON tilde es portugués de Brasil y devuelve **LATAM**. ⇒ 📌 **La misma palabra escrita
+de dos maneras parte la población por REGIÓN, porque la ortografía sigue a la lengua y la lengua sigue al
+país.** ⚠️ **Toda consulta de token que no enumere las grafías está midiendo una región y creyendo que
+mide el mundo.** (Pase `109`.)
+
+## `T675` — 🔴 EL RUIDO QUE SE PREDIJO NO ERA EL RUIDO QUE HABÍA: `0` DE `6` SON LOS JUEGOS OLÍMPICOS
+
+**El sobre de este pase predijo que `≥4` de los `6` primeros de `olimpiada` NO serían educación escolar,
+y nombró el mecanismo: Juegos Olímpicos y deporte.** **Acertó el número —`5` de `6` no son educación
+escolar— y FALLÓ el mecanismo: `0` de `6` tienen que ver con el deporte.** El contaminante real es
+**la OLIMPIADA ACADÉMICA DE COMPETICIÓN** (IA, informática, robótica), que no es escuela pero tampoco es
+ruido: es un **vertical educativo ADYACENTE** con su propio comprador. 📌 **Un acierto numérico con el
+mecanismo equivocado vale menos que un fallo con el mecanismo bien visto, y por eso se publica así.**
+(Pase `109`, `109-P3`.)
+
+## `T676` — 🥇🥇 SÉPTIMO ESTADO DE LICENCIA: UN FICHERO COMPLETO, AUTOCONTENIDO, DE `34` BYTES, QUE NO CONCEDE NADA PORQUE ES UN VERSO
+
+**El corpus de física de `gaokao` con más estrellas (`YLXDXX/gaokao-physics-archive`, `52★`) tiene un
+`LICENSE` de `34` bytes cuyo contenido íntegro es 「随君所想，成君所愿」.** **Anclado: concesión `0`,
+`Apache` `0`, `NonCommercial` `0`, `MIT` con frontera de palabra `0`.** 🔑 **Distinto del quinto estado de
+`retail` (bytes estables, términos remotos) y del sexto de `technology` (fichero completo que no
+determina por faltarle el padrón de consentimientos): aquí NO FALTA NADA. El fichero está entero y es
+LITERARIO.** 📌 **«¿Existe `LICENSE`?» devuelve `200`; «¿concede algo?» devuelve cero, y entre las dos
+preguntas cabe el negocio entero.** (Pase `109`, `G1146-3` cerrada en NO.)
+
+## `T677` — 🔴 `NOASSERTION` NO SIGNIFICA «NO CONCEDE»: SIGNIFICA «NO PUDE EMPAREJAR EL TEXTO», Y AQUÍ LAS DOS LECTURAS DIFIEREN EN EL SIGNO DEL NEGOCIO
+
+**`daligao/awesome-gaokao` (`23★`) da `NOASSERTION` en la API y sus `302` bytes dicen `Creative Commons
+Zero v1.0 Universal` — CC0, dominio público, PERFECTAMENTE COMERCIAL.** La causa es que el fichero es una
+referencia de **FORMA CORTA** y no el texto legal completo. **En el mismo censo, `NOASSERTION` sobre
+`gaokao-physics-archive` significaba «no concede nada» y sobre `I-OlimpiadaAI` significaba
+`CC BY-NC-SA`.** ⇒ 📌 **Un solo valor de la API cubre al menos TRES situaciones cuyo veredicto comercial
+va de «sí» a «no»: forma corta de una concesión válida, concesión restrictiva reconocible, y ausencia
+total de concesión. Sin leer bytes, `NOASSERTION` no es un dato: es una invitación a equivocarse en
+cualquiera de las tres direcciones.** (Pase `109`.)
+
+## `T678` — 🔵 NORTH AMERICA: LA REGLA SIGUE SUBIENDO Y LA POLÍTICA DE CENTRO SIGUE AUSENTE, Y AHORA HAY DOS NÚMEROS DEL MISMO LADO
+
+**`130+` proyectos de ley en `31` estados y `≥28` estados con guía publicada (mar. `2026`); órdenes
+ejecutivas federales entre `2025` y principios de `2026` con marco nacional y grupo de trabajo para IA en
+`K-12`; Illinois obligado a publicar guía antes del `1`-jul-`2026`; Virginia `S.B. 394`.** 🔴 **Enfrente:
+`>4` de cada `5` adolescentes ya ha usado IA y `>2/3` la usa con regularidad (jun. `2026`), y un estudio
+dice que LA MITAD de sus centros NO TIENE POLÍTICA NINGUNA** — junto al `6 %` de docentes que llama CLARA
+la política de su centro (Stanford AI Index `2026`) y al piloto de Carolina del Norte con `98,5 %` de
+registro y `28 %` de uso. 📌 **La oferta no es un tutor: es traducción de guía estatal a política de
+distrito, formación docente e instrumentación de la ACTIVACIÓN.** ⚠️ **Canadá y México siguen sin
+aparecer bajo ninguna consulta: «NA» aquí es EE. UU., y van `5` pases declarándolo.** (Pase `109`.)
+
+## `T679` — 🔵 EMEA: LA REGIÓN CON LA REGLA MÁS DURA DIAGNOSTICA SU PROPIO FRENO, Y NO ES LA TECNOLOGÍA
+
+**AI Act como única obligación supranacional vinculante; `AILit` (EU–OECD, jun. `2026`) con `4` dominios
+y `19` competencias y adopción VOLUNTARIA por estado miembro; comité de expertos del Consejo de Europa
+activo en Bett UK `2026`; Eurydice midiendo integración.** 🥇 **Lo nuevo es el informe BCG de abr. `2026`,
+cuya tesis es que la restricción NO es tecnológica sino de ALINEACIÓN INSTITUCIONAL entre ministerios** —
+el mismo diagnóstico que el informe emite para APAC, lo que lo convierte en transregional. 🔴 **Y la
+variación interna es grande y medida: Lituania POR ENCIMA de la media europea, España SIN regulación
+nacional específica de IA en el aula.** 📌 **La región donde la norma existe es la región donde el
+producto que falta es el de CUMPLIMIENTO, y la unidad de venta es el ministerio, no el centro.**
+(Pase `109`.)
+
+## `T680` — 🥇 APAC: `3.000+` ACTORES, `0` NORMAS PROPIAS POR `11.º` PASE, Y LA PIERNA VUELVE A DEVOLVER NORMA DE OTRA REGIÓN
+
+**`>45 %` de cuota global, `3.000+` actores, Asia Oriental dominante, `K-12` el segmento mayor, China el
+mayor fondo de ingresos y Japón la adopción institucional de más valor; Cambridge English reunió a `200+`
+líderes incluidos ministerios en may. `2026`; `5G` sólo en el `44 %` de las universidades encuestadas y
+tutores virtuales en el `30 %`.** 🥇 **Nuevo y del lado de la opinión: el Ipsos Education Monitor `2026`
+mide MENOR apoyo a PROHIBIR la IA en los mercados asiáticos examinados** ⇒ **el freno de APAC no es
+social.** 🔴 **`G1142-4` ABIERTA por `11.º` pase: ninguna norma nacional propia de `2026` localizada — y
+la consulta de APAC volvió a devolver las de EAU (feb. `2026`) y Reino Unido (ene. `2026`), que son
+EMEA.** ⇒ **Especie `#591` REPRODUCIDA por tercer pase: una pierna regional devuelve la norma de otra
+región, y contarla donde cayó inflaría a APAC con regulación que no es suya.** 📌 **Se propone por
+segunda vez RECLASIFICAR `G1142-4` como LÍMITE DE FUENTE y no como deuda: `11` pases con `8` consultas
+distintas es evidencia de que el canal no la tiene.** (Pase `109`.)
+
+## `T681` — 🥇 LATAM: LA BRECHA USO-MENOS-GOBERNANZA GANA SU DENOMINADOR, Y SIGUE SIN LEY
+
+**`92 %` de estudiantes usa IA con regularidad y `67 %` al menos semanalmente, frente a `30 %` de
+universidades con política publicada** (esta última, recuérdese, de un panel de conferencia y marcada
+como NO verificada). 🥇 **Lo que este pase añade es el DENOMINADOR que faltaba: UNESCO-IESALC mide `200`
+instituciones de educación superior en `19` países y sitúa la brecha adopción-vs-gobernanza como
+«particularmente pronunciada» en LAC, con hueco notable entre universidad pública y privada.** **BID
+cataloga `193` iniciativas; UNU-IAS mapea `5` dimensiones (docencia, investigación, extensión,
+administración, gobernanza) en documento de trabajo de sep. `2026`; CEPAL/CENIA publican el ILIA `2025`;
+ProFuturo/OEI documentan que, salvo excepciones, la adopción en los SISTEMAS educativos es muy limitada.**
+🔴 **`G1144-2` ABIERTA por `4.º` pase: ninguna ley nacional de IA en educación aprobada en `2026` en la
+región.** 📌 **Es la región que MÁS se mide y MENOS se regula, y el producto que falta sigue siendo la
+capa de gobernanza, no el tutor.** (Pase `109`.)
