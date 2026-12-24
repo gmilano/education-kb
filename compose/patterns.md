@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Compose patterns — education
@@ -14472,3 +14472,96 @@ ancla (`22` pases); `Seunope/aloc-endpoints` no se puede usar pese a sus `223★
 `menthorlabs/menthor`, el único `Apache-2.0` LATAM con adopción de esta estantería, **está ARCHIVADO** desde
 `2024-04-21`. **Ninguna de las piezas de arriba se ha EJECUTADO en esta sesión: se catalogan por bytes y
 metadatos (`25.º` pase sin ejecutar código de terceros).**
+
+## `P865` — Verificar que una URL existe cuando el verificador que te ordenan es una función constante
+
+**Problema.** El encargo permanente de la flota ordena *«Verify every URL before writing it
+(`curl -sI`). A 404 is not a finding»*. **En esta red `curl -sI` devuelve la misma respuesta byte a
+byte para un repositorio de `~200k★` y para un *slug* inventado** (`200 Connection Established` +
+`403 Forbidden`): poder discriminante **cero**, medido con caso de control (`111-F1`, `T693`). Quien
+obedece la instrucción literalmente cree verificar y publica rutas sin verificar.
+
+**Receta, en el orden en que hay que correrla.**
+
+1. **Liveness, nunca por HTTP:** `git ls-remote https://github.com/<owner>/<repo> HEAD`. Devuelve SHA
+   ⇒ vivo. Código de salida distinto de cero ⇒ **candidato a muerto, NO muerto** (`66-L1`, `110-L2`).
+2. **Antes de declarar nada muerto, resolver el canónico.** Probar el *slug* con los dos separadores
+   (`-` y `_`) y con las mayúsculas del dueño: **`openeducat_erp` no es `openeducat-erp`, y ese guion
+   bajo produjo un `NO-REFS` falso en este mismo pase** (`111-R2`, `G111-3`). Si la base ya publica una
+   ruta para ese producto, **leerla antes de adivinar**.
+3. **Si cambió de nombre, confirmarlo por HEAD SHA**, no por el nombre: dos rutas con el mismo SHA son
+   el mismo repositorio (`66-L1` de `technology`).
+4. **No usar `gh api repos/<slug>` para existencia**: en esta sesión responde *«not enabled for this
+   session»* **para todo repositorio no adjuntado, incluido `torvalds/linux`** ⇒ su negativa no dice
+   nada sobre el mundo (`111-A4`, `G111-1`).
+
+🔴 **Lo que esta receta NO da: ★, forks ni `archived`.** Ese canal está cerrado aquí. **Si la propuesta
+necesita adopción, hay que decir que la cifra es secundaria o conseguir el canal; inventarla es el
+fallo que esta casa lleva `111` pases persiguiendo.**
+
+## `P866` — Montar la capa permisiva ENCIMA de un vertical copyleft, que es la única topología que esta industria permite
+
+**Hecho medido, no conjeturado (`111-L4`, `T701`).** De las `16` concesiones leídas en bytes este pase:
+**todo lo permisivo es horizontal** —`MIT`: `OpenHands/OpenHands` (`1.096 B` `e1d1fa9f3a8d`),
+`browser-use/browser-use` (`1.069 B` `135c57671b0e`), `microsoft/generative-ai-for-beginners` y
+`microsoft/AI-For-Beginners` (`1.141 B` `c2cfccb812fe`, **digest idéntico**); `Apache-2.0`:
+`HKUDS/DeepTutor` (`11.408 B` `cd2f54e1e506`), `oppia/oppia` (`11.358 B` `cfc7749b96f6`),
+`adlnet/xAPI-Spec` (`11.525 B` `a1587287ff04`)— **y las `5` plataformas verticales con concesión
+legible son copyleft sin excepción**: `moodle/moodle` `GPL-3.0`, `openedx/edx-platform` `AGPL-3.0`,
+`Lumieducation/H5P-Nodejs-library` `GPL-3.0`, `OCA/vertical-education` `AGPL-3.0`,
+`openeducat/openeducat_erp` `LGPL-3.0`. ⇒ **No existe el `ERP`/`CRM` educativo permisivo que el encargo
+pide desde hace `23` pases. Dejar de buscarlo es la decisión correcta.**
+
+**Topología que sí funciona.**
+
+- **Sustrato (copyleft, NO se toca ni se relicencia):** `moodle/moodle` como LMS, o
+  `openeducat/openeducat_erp` sobre Odoo si el encargo necesita admisiones, cuotas y biblioteca.
+- **Seam, y es lo único que hay que diseñar bien:** salir del sustrato por **LTI 1.3** y **xAPI**
+  (`adlnet/xAPI-Spec`, `Apache-2.0`) — **no por plugins dentro del árbol GPL**. Un plugin vive dentro
+  de la obra derivada; una herramienta LTI al otro lado del protocolo, no.
+- **Capa propia (tuya, relicenciable):** agente de tutoría tomando `HKUDS/DeepTutor` (`Apache-2.0`,
+  último commit `2026-12-20`, HKU) y orquestación con `OpenHands/OpenHands` (`MIT`) o
+  `browser-use/browser-use` (`MIT`).
+- 🔴 **`FlowiseAI/Flowise` SÓLO fuera de producción, o con contrato.** Raíz `Apache-2.0`
+  (`10.541 B` `eb8cc244c81e`) **pero `packages/server/src/enterprise/LICENSE.md` (`2.893 B`
+  `d01649f114fb`) es Licencia Comercial** y prohíbe literalmente copiar, distribuir y sublicenciar.
+  **Los listados lo publican como «MIT». Es falso dos veces.**
+
+🔴 **Lo que NO se promete:** `frappe/education` tiene un `license.txt` de **`19 bytes` que no concede
+nada** y no entra; `Nutlope/llamatutor` y `TapXWorld/ChinaTextbook` están **vivos y sin fichero de
+concesión en raíz**, así que no se entregan. **Nada de esto se ha EJECUTADO en esta sesión: se cataloga
+por bytes y metadatos (`26.º` pase sin desplegar código de terceros, `G66-7`).**
+
+## `Pattern 87` — Capa de cumplimiento para un comprador cuya norma vive por DEBAJO del nivel nacional
+
+**Para quién.** El hallazgo de altitud de este pase (`111-L3`) dice que en **North America y LATAM lo
+vinculante aparece abajo**: Illinois (`2026-07-01`), Boston (sept. `2026`), Virginia `S.B. 394`, y
+ahora **Estado de México, art. `61` de su Ley de Educación** (comisiones por unanimidad abril `2026`,
+pleno `2026-04-27` según una fuente). **Un producto que sólo sabe cumplir normas nacionales no sirve a
+ninguno de los dos.**
+
+**Qué exige el art. `61` mexiquense, que es el requisito más concreto que la región ha producido:** uso
+«responsable, ético y gradual» en **media superior y superior**, con **integridad académica,
+protección de datos, verificación de información y prevención de sesgos y desinformación**, y **básica
+EXCLUIDA**. ⇒ **La capa necesita un conmutador por NIVEL EDUCATIVO, no por país.**
+
+**Montaje, con las piezas cuya concesión se adjudicó en bytes este pase.**
+
+1. **Registro de uso por evento, no por sesión:** `adlnet/xAPI-Spec` (`Apache-2.0`, `11.525 B`
+   `a1587287ff04`) como vocabulario; cada interacción con IA se emite como *statement* con el nivel
+   educativo del sujeto como contexto. **Eso es lo que hace auditable la exclusión de básica.**
+2. **Declaración de uso por el estudiante**, que es el requisito común a México, Chile y Brasil:
+   formulario LTI 1.3 contra `moodle/moodle` (`GPL-3.0`, `COPYING.txt` `35.147 B` `8ceb4b9ee5ad`), con
+   la herramienta **al otro lado del seam** para no derivar de la obra GPL.
+3. **Verificación de información y sesgo:** agente de revisión sobre `HKUDS/DeepTutor`
+   (`Apache-2.0`, `cd2f54e1e506`) anclado al material del propio centro; la trazabilidad al documento
+   fuente es el entregable que cubre «verificación de información».
+4. **Cuadro de cumplimiento por jurisdicción**, con la ALTITUD como columna — estatal para EE. UU.,
+   subnacional para México, nacional para China e India, supranacional para la UE. **Sin esa columna el
+   cuadro compara ceros que no son comparables.**
+
+🔴 **Lo que hay que decirle al cliente ANTES de la propuesta:** **la vigencia del art. `61` NO está
+confirmada** — no se localizó su publicación en el Periódico Oficial (`G111-2`) —, así que esto se
+vende como **preparación**, no como obligación en vigor. **Y para `Corea del Sur` la recomendación se
+INVIERTE:** allí la ley de `2026` **degradó** los libros de texto con IA a material de referencia, de
+modo que lo vendible es **formación docente**, no contenido (`T698`).

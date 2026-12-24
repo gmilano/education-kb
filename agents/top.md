@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Top AI agents — education
@@ -8010,3 +8010,79 @@ porque su descripción los nombra a los tres. ⇒ **De los `7` aciertos de «edu
 `WAEC` (`3`), `NECO` (`1`) y `UTME` (`2`), `3` son EL MISMO REPOSITORIO contado tres veces.**
 📌 **La métrica `n/6` por token no es aditiva entre tokens, y nueve pases de esta casa la han venido sumando.**
 La densidad educativa aparente del bloque nigeriano descansa sobre **un solo activo de `223★` y sin licencia.**
+
+## Pase 111 (`p1149`, 2026-12-24) — 🥇🥇🥇 EL CENSO DE AGENTES CIERRA EN `0` POR `28.ª` VEZ, Y LO QUE PAGA ES QUE EL VERIFICADOR QUE EL PROPIO ENCARGO ORDENA RESULTA SER UNA FUNCIÓN CONSTANTE: MISMA RESPUESTA PARA `torvalds/linux` QUE PARA UN *SLUG* INVENTADO
+
+### 🥇🥇🥇 `111-A1` — `111-L1`: `curl -sI` NO VERIFICA NADA EN ESTA RED, Y AHORA ESTÁ MEDIDO CON SU CASO DE CONTROL
+
+El encargo permanente ordena *«Verify every URL before writing it (`curl -sI`). A 404 is not a
+finding»*. El `p1147` ya avisó (`T685`) de que devuelve el `Connection Established` del proxy y lo
+llamó **generador de falsos verdes**. **Faltaba el caso de control, y con él la conclusión cambia de
+clase:** la respuesta es **idéntica** para un repositorio vivo de `~200k★` y para un *slug* inventado
+—`HTTP/1.1 200 Connection Established` seguido de `HTTP/1.1 403 Forbidden` en ambos—. 🔴 **No
+discrimina mal: NO DISCRIMINA. Su poder de separación entre vivo y muerto es CERO.** ⇒ **Ningún pase
+de esta casa que haya «verificado» así verificó nada, y el encargo seguirá ordenándolo el mes que
+viene.** 🟢 **El canal que sí separa, sobre esas dos mismas entradas, es `git ls-remote`: SHA para el
+vivo, salida distinta de cero para el inventado. Las `16` rutas de este pase pasaron por ahí.**
+📌 **Y exhibe las dos direcciones de fallo en el mismo *output*: la primera línea de estado da `200`
+(falso verde para el *parse* barato, `head -1`), la última da `403` (falso rojo sobre un repo vivo).
+Tercera réplica de `110-L3`, y la primera sobre el instrumento que el encargo impone.**
+
+### 🔴 `111-A2` — EL CENSO: `16` DE `16` CANDIDATOS YA ESTABAN EN ESTA BASE
+
+Las cuatro consultas globales del encargo, corridas tal cual, devolvieron `16` rutas candidatas.
+**Las `16` ya estaban estanteadas aquí**, comprobado con `grep -rFl` sobre los ficheros vivos y no a
+ojo. ⇒ **`111-P2` confirmada: `28.ª` vez consecutiva que el censo de agentes cierra en `0`.** 🔵 **La
+novedad de este pase no es una pieza, son HECHOS DE CONCESIÓN sobre piezas ya presentes** — ver
+`111-A3` y `repos/trending.md` `111-G3`/`111-G4`. 🔴 **Dos de los `16` siguen SIN FICHERO DE CONCESIÓN
+EN RAÍZ y por tanto siguen sin poder entregarse a un cliente, por mucho que los listados los
+recomienden:** `Nutlope/llamatutor` (vivo, `HEAD e29ac566`) y `TapXWorld/ChinaTextbook` (vivo,
+`HEAD e2b3f622`). **Vivos no es lo mismo que usables, y el encargo pide lo segundo.**
+
+### 🥇🥇 `111-A3` — LA ADJUDICACIÓN EN BYTES DE ESTE PASE, `16` RUTAS, UN SOLO INSTRUMENTO, CON SU PRUEBA AL LADO
+
+Todas por `git ls-remote` + clon sin *blobs* + `git cat-file` del *blob* de la concesión, adjudicadas
+por **texto operativo** con `compose/pase111_concesion_bytes.py` (`5` aserciones, `PASS`, `python3 -I`).
+
+| Ruta | `HEAD` | Fichero | Bytes · `sha256₁₂` | Veredicto en bytes |
+|---|---|---|---|---|
+| https://github.com/HKUDS/DeepTutor | `37d9d984` | `LICENSE` | `11.408` · `cd2f54e1e506` | **Apache-2.0** — editada a mano (`+50 B` sobre el canónico, mismas `202` líneas); confirma `560-D` |
+| https://github.com/microsoft/generative-ai-for-beginners | `899f0de4` | `LICENSE` | `1.141` · `c2cfccb812fe` | **MIT** |
+| https://github.com/microsoft/AI-For-Beginners | `46ee499a` | `LICENSE` | `1.141` · `c2cfccb812fe` | **MIT** — 🔵 digest **IDÉNTICO** al anterior: misma plantilla corporativa, dos repos |
+| https://github.com/OpenHands/OpenHands | `1c8c6af5` | `LICENSE` | `1.096` · `e1d1fa9f3a8d` | **MIT** |
+| https://github.com/FlowiseAI/Flowise | `9291856d` | `LICENSE.md` | `10.541` · `eb8cc244c81e` | **Apache-2.0 PARCIAL** + carve-out comercial, ver abajo |
+| https://github.com/browser-use/browser-use | `68dd14f0` | `LICENSE` | `1.069` · `135c57671b0e` | **MIT** |
+| https://github.com/oppia/oppia | `7aa36036` | `LICENSE` | `11.358` · `cfc7749b96f6` | **Apache-2.0** — 🟢 el **canónico de referencia** de este pase |
+| https://github.com/adlnet/xAPI-Spec | `ca782a11` | `LICENSE` | `11.525` · `a1587287ff04` | **Apache-2.0** |
+| https://github.com/openedx/edx-platform | `4ab882ba` | `LICENSE` | `35.136` · `e12d78569742` | **AGPL-3.0** |
+| https://github.com/moodle/moodle | `a8cfae9d` | `COPYING.txt` | `35.147` · `8ceb4b9ee5ad` | **GPL-3.0** (`674` líneas) |
+| https://github.com/Lumieducation/H5P-Nodejs-library | `4058b49f` | `LICENSE` | `35.146` · `c53a65c2fd56` | **GPL-3.0** (`673` líneas) |
+| https://github.com/OCA/vertical-education | `da4c4c12` | `LICENSE` | `34.523` · `0d96a4ff68ad` | **AGPL-3.0** |
+| https://github.com/openeducat/openeducat_erp | `747a9a4f` | `LICENSE` | `8.241` · `528f84036800` | **LGPL-3.0** |
+| https://github.com/frappe/education | `ea7270bd` | `license.txt` | `19` · `1fcecf395312` | 🔴 **UNRESOLVED** — `19` bytes, `0` líneas, ninguna concesión operativa |
+| https://github.com/Nutlope/llamatutor | `e29ac566` | — | — | 🔴 **SIN FICHERO EN RAÍZ** |
+| https://github.com/TapXWorld/ChinaTextbook | `e2b3f622` | — | — | 🔴 **SIN FICHERO EN RAÍZ** |
+
+🔴 **`FlowiseAI/Flowise` es DOBLE CONCESIÓN REPARTIDA POR DIRECTORIO, y los listados la aplanan hacia
+arriba.** La raíz es `Apache-2.0` íntegra; **`packages/server/src/enterprise/LICENSE.md` (`2.893 B`,
+`sha256₁₂ d01649f114fb`, `46` líneas) es la *FlowiseAI Inc Commercial License***, que exige
+suscripción de pago para uso en producción y dice literalmente *«it is forbidden to copy, merge,
+publish, distribute, sublicense, and/or sell the Software»*. 🟢 **Esta base ya lo publicaba bien
+(`verticals/solutions.md`) y la medición lo reproduce al byte.** 🔴 **Pero la pierna de búsqueda de
+este pase lo devolvió como «*Flowise (MIT): 51.000+ stars con licencia MIT*»** ⇒ **el agregador se
+equivoca DOS veces y las dos hacia el permiso: ni es MIT, ni es permisiva entera.** Tercera forma de
+la clase «*siempre redondea hacia la reclamación más permisiva*», que es la dirección comercialmente
+peligrosa.
+
+### 🔴 `111-A4` — ESTA SESIÓN NO PUEDE MEDIR ★, Y NINGUNA CIFRA DE ★ DE ESTE FICHERO SE HA TOCADO
+
+`gh api repos/<slug>` responde *«GitHub access to this repository is not enabled for this session»*
+**para cualquier repositorio no adjuntado, incluido `torvalds/linux`**; `api.github.com` por `curl`
+devuelve el mismo cuerpo. ⇒ **Canal de metadatos CERRADO en esta sesión.** **Las ★ y las fechas de
+`pushed` de las tablas de arriba quedan como las dejó el pase que pudo medirlas, sin tocar, y este
+pase no añade ni una cifra de ★ nueva.** 🔵 **Lo que sí se pudo medir sin ese canal: liveness
+(`ls-remote`), fecha del último commit (`git log` del clon) y la concesión en bytes.**
+**`HKUDS/DeepTutor` tenía su último commit el `2026-12-20T19:23:33+08:00`** (autoría `Bingxi Zhao`;
+`CITATION.cff` da el equipo: Zhao, Zhang, Ren, Guo, Chu, Ma, Huang) ⇒ **APAC, HKU Data Intelligence
+Lab, activo hace `4` días. La fila `1` de este fichero sigue viva y es de la región que esta casa
+tiene peor censada.**

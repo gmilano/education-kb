@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Vertical solutions — education
@@ -5189,3 +5189,57 @@ lo que convierte una capa en un presupuesto:**
 
 🔵 **La oportunidad de vertical de este pase no es un ERP: es que `3` de las `4` regiones ya tienen una FECHA
 y ningún producto permisivo que la cumpla.** La receta concreta queda en `compose/patterns.md` **`Pattern 86`**.
+
+## Pase 111 (`p1149`, 2026-12-24) — 🔴 LA PREGUNTA DEL *PROMPT* (`ERP`/`CRM` CON `MIT`/`Apache`) CIERRA SIN RESPUESTA POR `23.º` PASE, Y ESTE PASE LA CONTESTA EN BYTES EN VEZ DE EN CONSULTAS: LO PERMISIVO Y LO VERTICAL NO SE SOLAPAN
+
+### 🔴 `111-V1` — LA CONSULTA, OTRA VEZ, DEVUELVE AL VENDEDOR; PERO ESTA VEZ NO ES LO ÚNICO QUE SE MIDE
+
+La pierna vertical del encargo (`open source platform education ERP CRM MIT Apache`) se corrió tal
+cual. 🔴 **`8` de `10` resultados son `openeducat.org`, el sitio de marketing del propio producto**, en
+siete idiomas distintos de la misma página de glosario. **`23.º` pase consecutivo sin respuesta, y
+`3.ª` vez consecutiva en que la causa medida es que la consulta devuelve al vendedor.** La pierna
+tampoco afirma licencia: *«The results don't state OpenEduCat's or Odoo's license type»*.
+
+🟢 **Lo que este pase añade es que la pregunta SÍ tiene respuesta, sólo que no por esa vía.** Se
+adjudicaron en bytes las cinco plataformas verticales que esta base ya tiene, y el resultado es
+limpio y negativo:
+
+| Plataforma | Ruta | Concesión leída en bytes | Bytes · `sha256₁₂` |
+|---|---|---|---|
+| **Moodle** | https://github.com/moodle/moodle | `GPL-3.0` (`COPYING.txt`, `674` líneas) | `35.147` · `8ceb4b9ee5ad` |
+| **Open edX** | https://github.com/openedx/edx-platform | `AGPL-3.0` | `35.136` · `e12d78569742` |
+| **OpenEduCat** | https://github.com/openeducat/openeducat_erp | `LGPL-3.0` | `8.241` · `528f84036800` |
+| **OCA vertical-education** (Odoo) | https://github.com/OCA/vertical-education | `AGPL-3.0` | `34.523` · `0d96a4ff68ad` |
+| **H5P (Node)** | https://github.com/Lumieducation/H5P-Nodejs-library | `GPL-3.0` (`673` líneas) | `35.146` · `c53a65c2fd56` |
+| **Frappe Education** | https://github.com/frappe/education | 🔴 `UNRESOLVED` — `license.txt` de `19 B`, `0` líneas | `19` · `1fcecf395312` |
+
+⇒ 🔑 **`111-L4`: `5` de `5` plataformas verticales con concesión legible son COPYLEFT, y la sexta no
+tiene concesión legible. No hay ni un `MIT`/`Apache` de plataforma en esta capa, y ya no es una
+conjetura de `23` pases: es una medición en bytes de este pase.** 📌 **La respuesta correcta a la
+pregunta del encargo no es «todavía no lo hemos encontrado», es «lo permisivo de esta industria vive
+en la capa horizontal —agentes, cursos, especificaciones— y la capa de plataforma es copyleft
+entera».** Eso cambia la conversación comercial: **no se busca un ERP permisivo, se construye la capa
+permisiva ENCIMA de un ERP copyleft y se mantiene el seam limpio.** Receta: `compose/patterns.md`
+**`P866`** y **`Pattern 87`**.
+
+### 🟢 `111-V2` — Y AHORA HAY UN COMPRADOR MÁS, EN LA REGIÓN QUE SE DABA POR VACÍA
+
+El `p1148` dejó escrito que `3` de las `4` regiones tienen fecha de obligación y **LATAM no**. Este
+pase aplicó a LATAM el remedio por país y ministerio del `p1148` y **apareció el primer instrumento
+LATAM con fecha, subnacional**: la reforma del **art. `61` de la Ley de Educación del Estado de
+México** (comisiones unidas por unanimidad, abril `2026`; pleno `2026-04-27` según una fuente),
+**media superior y superior, con la básica EXCLUIDA expresamente**. 🔴 **Vigencia NO confirmada: no se
+localizó la publicación en el Periódico Oficial.** Detalle y la ley que sale de ahí (`111-L3`,
+altitud administrativa) en `repos/trending.md` `111-G1`.
+
+**Cuadro de compradores con fecha, actualizado:**
+
+| Región | Fecha de obligación | Altitud a la que aparece |
+|---|---|---|
+| North America | Illinois `2026-07-01`; Boston sept. `2026`; Virginia `S.B. 394` | 🔵 **estatal / distrital** |
+| EMEA | deberes de auditoría escolar bajo el `AI Act`; UAE `25` prohibiciones (feb. `2026`) | 🔵 supranacional + nacional |
+| APAC | **China `2026-04-08`**; **India ciclo `2026-27`**; 🔴 **Corea: REVERSIÓN en vigor `2026`** | 🔵 nacional |
+| LATAM | 🟡 **Estado de México, art. `61`, abril `2026` — vigencia sin confirmar** | 🔵 **subnacional** |
+
+📌 **La columna que importa es la tercera, y es nueva: `North America` y `LATAM` entregan a la MISMA
+altitud, y esta casa venía preguntándoles a altitudes distintas.**

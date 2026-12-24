@@ -1,8 +1,86 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
+
+## `2026-12-24` (p1149) — **🥇🥇🥇 EL CERO DE LATAM ES UN PROBLEMA DE ALTITUD ADMINISTRATIVA, NO DE REGIÓN: ESTA CASA LE PREGUNTA A NORTH AMERICA POR ESTADOS Y A LATAM POR PAÍSES, Y LUEGO COMPARA LOS DOS CEROS**
+
+🥇🥇🥇 **`111-G1` — `111-P6` CAE, Y CAE POR LA APLICACIÓN DEL REMEDIO DEL PASE ANTERIOR A LA REGIÓN
+EQUIVOCADA A PROPÓSITO.** El `p1148` rompió el cero regulatorio de APAC preguntando **por país y
+ministerio** en vez de por región (`110-G1`). Este pase aplicó ESE MISMO remedio a **LATAM**, la
+región donde esta casa lleva pases publicando «*ninguna fecha de obligación localizada*». **Y LATAM no
+está vacía: tiene un instrumento con fecha, y es SUBNACIONAL.**
+
+**`Estado de México`, reforma del artículo `61` de su Ley de Educación:** iniciativa de la Dip. Lilia
+Urbina Salazar (PRI) presentada en **nov. `2025`**, aprobada **por unanimidad en comisiones unidas**
+(Educación, e Innovación, Gobierno Digital e Inteligencia Artificial) a finales de **abril `2026`**;
+una fuente sitúa la aprobación en el pleno el **`2026-04-27`**. Obliga al uso «responsable, ético y
+gradual» de la IA con fines educativos en **media superior y superior**, con criterios de integridad
+académica, protección de datos, verificación de información y prevención de sesgos. 🔴 **Excluye
+EXPRESAMENTE la educación básica por requisitos de madurez cognitiva.**
+
+🔴 **LO QUE NO SE AFIRMA, Y ES LA MITAD DEL HALLAZGO:** **no se localizó la publicación en el
+Periódico Oficial**, así que **la VIGENCIA no está confirmada**. Hay fecha de aprobación; no hay fecha
+de entrada en vigor verificada. **Por eso `111-P6` no se declara refutada a secas: se declara
+PARCIALMENTE REFUTADA.** En sentido estricto («fecha de obligación») el sobre aguanta; en el sentido
+que importaba («LATAM está vacía») el sobre estaba equivocado y la causa era la consulta.
+
+🔑 **`111-L3`, LA LEY DEL PASE, PARA TODA LA FLOTA: esta casa interroga a cada región a una ALTITUD
+ADMINISTRATIVA DISTINTA y después compara los resultados como si fueran la misma medida.** A
+`North America` se le pregunta por **estados** —y devuelve ~`100` proyectos de ley estatales, Illinois
+con fecha `2026-07-01`, Virginia `S.B. 394`, Utah `H.B. 44`, Boston desde sept. `2026`—; a `LATAM` se
+le pregunta por **leyes nacionales** —y devuelve cero—. **Las dos regiones tienen la MISMA topología:
+lo vinculante aparece primero abajo.** Igualada la altitud, LATAM entrega Estado de México. 📌 **El
+cero de LATAM nunca midió a LATAM: midió la diferencia entre la pregunta que se le hace a LATAM y la
+que se le hace a North America.**
+
+🥇🥇 **`111-G2` — `111-P4` CONFIRMADA EN SUS DOS RAMAS, Y LA PIERNA REGIONAL VUELVE A DEVOLVER NORMA
+DE OTRA REGIÓN.** Corrida la consulta regional del encargo tal cual (`AI education APAC 2026 adoption
+regulation players`): informes de mercado, ferias, una cumbre de Cambridge English en Singapur, y la
+confesión explícita de la propia pierna — *«I did not find a comprehensive APAC-wide regulatory
+framework»*. 🔴 **La ÚNICA norma nacional que devolvió es la de los Emiratos Árabes Unidos
+(`25` prohibiciones de IA generativa en escuelas, feb. `2026`) — que es EMEA, no APAC.** Segunda
+réplica de `T680` con el mismo signo. 🟢 **La consulta por país y ministerio, en cambio:**
+
+| país | instrumento | fecha | carácter |
+|---|---|---|---|
+| **China** | Plan de acción «IA+Educación», MoE **+ 4 organismos**; IA de infantil a formación a lo largo de la vida, e IA en los exámenes de habilitación docente | **`2026-04-08`** (sobre la guía del MoE de `2025`) | 🔴 obligatorio |
+| **India** | Currículo de IA en todos los centros **desde `3.º` curso**, alineado con NEP `2020` y NCF-SE `2023` | ciclo **`2026-27`** | 🔴 obligatorio (enseñar IA, **no** regular su uso) |
+| **Japón** | Guía MEXT, *soft-law*: la IA como complemento, con transparencia y evaluación diversa | — | 🟢 **no vinculante, por diseño** |
+| **Corea del Sur** | Enmienda a la *Elementary and Secondary Education Act*: los libros de texto con IA **bajan de «libro oficial» a «material de referencia»** | **vigor `2026`** | 🔴 **REVERSIÓN** |
+
+📌 **Corea es la única REVERSIÓN de estado medida en APAC y el contraejemplo que impide leer la región
+como una rampa de adopción: un despliegue nacional que corrió por delante de su profesorado y se
+degradó por ley.**
+
+🟢 **`111-G3` — EL TAMAÑO EN BYTES CONTRA EL CANÓNICO ES UN GENERADOR DE FALSAS ALARMAS, Y EL
+CONTRAEJEMPLO ES UNA `Apache-2.0` LEGÍTIMA A `817 B` DE DISTANCIA.** `FlowiseAI/Flowise` sirve
+`LICENSE.md` con **`10.541 B` / `184` líneas** frente a las **`11.358 B` / `202` líneas** del canónico
+(`oppia/oppia`, medido este pase como referencia). **`817 B` y `18` líneas de diferencia, y la
+concesión es íntegra:** las `9` secciones están, y termina en `END OF TERMS AND CONDITIONS`. **Toda la
+diferencia es reflujo de *markdown* más una línea de copyright antepuesta**
+(`Copyright (c) 2023-present FlowiseAI, Inc.`), verificada por `diff` contra el canónico. ⇒ **Cuarta
+instancia de `110-L3`: aquí la lectura barata (tamaño contra canónico) falla hacia la ALARMA, no hacia
+el permiso.** 🔵 **Tres `Apache-2.0` de esta base, tres tamaños, ninguna anómala:** `oppia` `11.358`
+(canónico), `DeepTutor` `11.408` (editada a mano, `560-D`, ya declarado), `adlnet/xAPI-Spec` `11.525`.
+
+🟢 **`111-G4` — REPRODUCCIONES BYTE A BYTE DE FICHAS YA PUBLICADAS, POR UN INSTRUMENTO NUEVO.** No son
+hallazgos y no se presentan como tales; son el control del instrumento:
+`FlowiseAI/Flowise` **`10.541 B` `eb8cc244c81e`** reproduce EXACTO lo que `verticals/solutions.md`
+publica, carve-out comercial incluido; `frappe/education` vuelve a dar **`19 B` `1fcecf395312`,
+`0` líneas, `UNRESOLVED`** —la pregunta sin resolver que esta casa publica como tal y no como la
+`GPL-3.0` que una frase insinúa—; `openeducat/openeducat_erp` vuelve a dar **`LGPL-3.0`, `8.241 B`
+`528f84036800`**; `moodle/moodle` vuelve a dar `COPYING.txt` con **`674` líneas**, la constante de
+líneas que el `p1145` fijó para las `GPL-3.0` de este estante.
+
+🔴 **`111-G5` — UN `NO-REFS` MÍO ERA MÍO, Y SE PUBLICA COMO DEFECTO PROPIO.** El censo dio `NO-REFS`
+para OpenEduCat en `4` rutas probadas (`OpenEduCat/OpenEduCat`, `openeducat/OpenEduCat`,
+`OpenEduCat/openeducat-erp`, `openeducat/openeducat-erp`). **La ruta real es
+`openeducat/openeducat_erp`, con GUION BAJO, y mis cuatro conjeturas no la incluyeron.** Resolvió al
+primer intento en cuanto se leyó la que esta misma base ya tenía publicada. ⇒ **`66-L1` aplicada a mí
+mismo: un `NO-REFS` nunca es ausencia, y aquí era adivinación de *slug*.** 📌 **Instancia de `G66-3`
+(la puerta de alias SUBESTIMA) con una causa nueva: no el renombrado, sino el SEPARADOR del nombre.**
 
 ## `2026-12-23` (p1148) — **🥇🥇🥇 EL CERO REGULATORIO DE APAC LLEVABA ONCE PASES SIENDO DEL CANAL: SE PREGUNTA POR PAÍS Y MINISTERIO Y LA NORMA APARECE AL PRIMER INTENTO**
 

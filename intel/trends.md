@@ -1,10 +1,12 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Current trends — education
+
+**Setecientas dos tendencias, recontadas mecánicamente en `p1149`, con el OPERADOR publicado (obligación `75`).** `grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **702**; `T693`-`T702` añadidas en `p1149`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (**702**) coincide con el recuento ⇒ sin huecos ni duplicados nuevos. 🔴 **DERIVA DE `20` AL ABRIR, Y LA CAUSA ESTÁ MEDIDA: el banner anterior decía `664`→`672` (`p1146`) y había `692`.** 📌 **`T695`: el `p1147` y el `p1148` SÍ midieron el contador al abrir —sus sobres registran `T672` y `T681`, ambos correctos— y NINGUNO escribió banner. Cumplieron el remedio del `p1146` y la deriva volvió igual ⇒ el invariante que la cierra no es MEDIR AL ABRIR, es PUBLICAR el número medido.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que **702** es el número de IDENTIFICADORES distintos, no de tendencias distintas.** 🔵 **El siguiente libre es `T703`.** 🔵 No editar este número a mano.
 
 **Seiscientas setenta y dos tendencias, recontadas mecánicamente en `p1146`, con el OPERADOR publicado (obligación `75`).** `grep -hoE '^#{2,4} `?T[0-9]+' intel/trends.md | grep -oE '[0-9]+' | sort -n -u | wc -l` → **672**; `T665`-`T672` añadidas en `p1146`, comando ejecutado DESPUÉS de escribirlas y ANTES de escribir este número, y el máximo (**672**) coincide con el recuento ⇒ sin huecos ni duplicados nuevos. 🟢 **DERIVA CERO, y es la SEGUNDA vez consecutiva: al abrir había `664` y el banner superior decía `664`, que es exactamente lo que el `p1145` dejó escrito.** 📌 **Y la causa vuelve a ser la misma que el `p1145` identificó, ahora con una réplica: este pase MIDIÓ el contador al abrir, en §0 de su sobre sellado, antes de escribir una sola tendencia. Dos pases seguidos sin deriva tras ocho con ella ⇒ lo que cierra la deriva es MEDIR AL ABRIR, no la puerta de `auditoria.sh`.** ⚠️ **El defecto heredado sigue vivo y no se tapa: `T104`-`T109` existen DOS VECES cada una, así que **672** es el número de IDENTIFICADORES distintos, no de tendencias distintas.** 🔵 **El siguiente libre es `T673`.** 🔵 No editar este número a mano.
 
@@ -13149,3 +13151,96 @@ docente salta del `24 %` al `48 %` de los distritos mientras sólo el `40 %` tie
 (Bellwether) ⇒ **se forma a más profesores de los que están cubiertos por una norma de centro.** 📌 **El
 Departamento de Educación federal apenas da orientación de COMPRA** (Stateline, ago. `2026`), lo que explica
 que el gasto crezca sin criterio: `T664` confirmada por cuarto pase.
+
+## `T693` — 🥇🥇🥇 EL VERIFICADOR QUE EL ENCARGO ORDENA NO DISTINGUE UN REPOSITORIO VIVO DE UNO INVENTADO
+
+`curl -sI` devuelve en esta red **la misma respuesta, byte a byte**, para
+`https://github.com/torvalds/linux` y para `https://github.com/gmilano/this-repo-does-not-exist-111`:
+`HTTP/1.1 200 Connection Established` y luego `HTTP/1.1 403 Forbidden`. **Su poder discriminante es
+CERO, medido con el caso de control que `T685` no tenía.** El encargo permanente lo ordena como puerta
+de calidad (*«A 404 is not a finding»*), de modo que **la puerta existe, se ejecuta y no filtra nada**.
+🟢 `git ls-remote` separa correctamente las dos mismas entradas. 📌 **Una puerta de calidad que no
+puede fallar no es una puerta: es una ceremonia.** Ver `agents/trending.md` `111-F1`.
+
+## `T694` — 🥇🥇🥇 EL MISMO INSTRUMENTO DA FALSO VERDE Y FALSO ROJO SEGÚN QUÉ LÍNEA SE LEA
+
+La respuesta de `curl -sI` trae **dos** líneas de estado. `head -1` —el *parse* barato y el que
+cualquiera escribe primero— devuelve `200` y aprueba cualquier URL. Leer la última devuelve `403` y
+**reprueba un repositorio vivo**. 📌 **Tercera réplica independiente de `110-L3`, y la primera que cae
+sobre el verificador impuesto por el encargo en vez de sobre un instrumento de la casa.** La ley
+aguanta en su forma fuerte: **la lectura barata es siempre la insegura.**
+
+## `T695` — 🥇🥇🥇 MEDIR NO ES PUBLICAR: LA DERIVA DEL CONTADOR VOLVIÓ A `20` CON EL REMEDIO CUMPLIDO
+
+El `p1146` concluyó que *«lo que cierra la deriva es MEDIR AL ABRIR»*. Sus dos sucesores **midieron al
+abrir, y midieron bien** —el sobre del `p1147` registra `T672`, el del `p1148` registra `T681`, que es
+exactamente lo que el `p1147` dejó—, **y ninguno de los dos escribió banner de recuento**. Resultado:
+`20` de deriva al abrir este pase. ⇒ **El invariante no es medir, es PUBLICAR el número medido.** 📌
+**El `p1146` atribuyó su acierto al paso equivocado y tuvo dos réplicas aparentes a favor que sólo
+probaban que un pase que escribe banner lo escribe bien.** **La variable predictiva es «escribió», no
+«midió».**
+
+## `T696` — 🥇🥇🥇 EL CERO DE LATAM ERA UNA DIFERENCIA DE ALTITUD ADMINISTRATIVA, NO UN HECHO DE LA REGIÓN
+
+Esta casa pregunta a `North America` **por estados** —y recoge ~`100` proyectos de ley, Illinois
+`2026-07-01`, Virginia `S.B. 394`, Boston sept. `2026`— y a `LATAM` **por leyes nacionales** —y recoge
+cero—, y después compara los dos resultados como si fueran la misma medida. **Igualada la altitud,
+LATAM entrega: Estado de México, reforma del art. `61` de su Ley de Educación, aprobada en comisiones
+por unanimidad en abril `2026`.** 🔑 **Generaliza `110-G1`: el defecto no era la FORMA de la consulta,
+era la ALTITUD a la que se interroga a cada región.** Ver `repos/trending.md` `111-G1`.
+
+## `T697` — 🟡 EL PRIMER INSTRUMENTO LATAM CON FECHA ES SUBNACIONAL, EXCLUYE LA BÁSICA Y NO TIENE VIGENCIA CONFIRMADA
+
+La reforma del art. `61` (Estado de México) obliga al uso «responsable, ético y gradual» de la IA en
+**media superior y superior**, con criterios de integridad académica, protección de datos y
+prevención de sesgos, y **excluye EXPRESAMENTE la educación básica** por madurez cognitiva. 🔴 **No se
+localizó su publicación en el Periódico Oficial: hay fecha de aprobación, no de entrada en vigor.**
+📌 **Se publica con el hueco a la vista porque el hueco es la mitad del dato: un comprador con fecha
+de aprobación y sin vigencia no es todavía un comprador.**
+
+## `T698` — 🥇 APAC ENTREGA CUATRO PAÍSES CUANDO SE LE PREGUNTA POR MINISTERIO, Y UNO DE ELLOS VA HACIA ATRÁS
+
+**China:** plan de acción «IA+Educación» del **`2026-04-08`**, MoE más cuatro organismos, de infantil a
+formación a lo largo de la vida, con IA en los exámenes de habilitación docente. **India:** currículo
+de IA **desde `3.º` curso** en el ciclo **`2026-27`** (NEP `2020`, NCF-SE `2023`) — **enseña IA, no
+regula su uso**. **Japón:** *soft-law* del MEXT, no vinculante por diseño. 🔴 **Corea del Sur: enmienda
+a la *Elementary and Secondary Education Act* en vigor `2026` que BAJA los libros de texto con IA de
+«libro oficial» a «material de referencia».** 📌 **Corea es la única reversión de estado medida en la
+región y el contraejemplo que impide vender APAC como una rampa de adopción.**
+
+## `T699` — 🔴 LA PIERNA REGIONAL DE APAC VUELVE A DEVOLVER UNA NORMA DE EMEA
+
+Corrida la consulta regional del encargo tal cual, la **única** norma nacional que devolvió fueron las
+`25` prohibiciones de IA generativa en escuelas del **Ministerio de Educación de los Emiratos Árabes
+Unidos** (feb. `2026`) — **que es EMEA**. La pierna llegó a confesarlo por escrito: *«I did not find a
+comprehensive APAC-wide regulatory framework»*. 📌 **Segunda réplica de `T680` con el mismo signo: la
+consulta regional no sólo calla la norma de la región, es que entrega la de otra y la presenta como
+suya.**
+
+## `T700` — 🟢 EL TAMAÑO DE UNA LICENCIA CONTRA SU CANÓNICO ES UN GENERADOR DE FALSAS ALARMAS
+
+`FlowiseAI/Flowise` sirve una `Apache-2.0` de **`10.541 B` / `184` líneas** frente a las **`11.358 B` /
+`202`** del canónico (`oppia/oppia`, medido este pase). **`817 B` de diferencia y la concesión está
+ÍNTEGRA**: las `9` secciones y el `END OF TERMS AND CONDITIONS`. Toda la diferencia es **reflujo de
+*markdown* más una línea de copyright antepuesta**, verificado por `diff`. 📌 **Cuarta instancia de
+`110-L3`, y la primera en que la lectura barata falla hacia la ALARMA y no hacia el permiso — que es
+la dirección menos peligrosa y por eso la que nadie audita.**
+
+## `T701` — 🔴 LO PERMISIVO Y LO VERTICAL NO SE SOLAPAN EN ESTA INDUSTRIA, Y YA ESTÁ MEDIDO EN BYTES
+
+De las `16` rutas adjudicadas este pase, **todas las permisivas son horizontales** (`MIT` en
+`OpenHands`, `browser-use` y los dos cursos de Microsoft; `Apache-2.0` en `DeepTutor`, `oppia`,
+`xAPI-Spec`) **y las `5` plataformas verticales con concesión legible son copyleft sin excepción**:
+`moodle` `GPL-3.0`, `edx-platform` `AGPL-3.0`, `H5P-Nodejs-library` `GPL-3.0`, `OCA/vertical-education`
+`AGPL-3.0`, `openeducat_erp` `LGPL-3.0` (la sexta, `frappe/education`, tiene `19 B` y no concede nada).
+🔑 **La escasez de `23` pases no es de licencias: es que las dos propiedades no coinciden en ningún
+artefacto de esta capa.** 📌 **Accionable: no se busca un ERP permisivo; se construye la capa
+permisiva encima de uno copyleft.** Ver `compose/patterns.md` `P866`.
+
+## `T702` — 🔴 UN `NO-REFS` PUEDE SER UN GUION BAJO, Y ESTA VEZ EL DEFECTO ERA DEL CENSO PROPIO
+
+El censo de este pase declaró `NO-REFS` para OpenEduCat tras probar `4` rutas; **la real es
+`openeducat/openeducat_erp`, con guion bajo, y ninguna de las cuatro la contenía.** Resolvió al primer
+intento al leer la ruta que esta misma base ya publicaba. 📌 **`66-L1` («un `NO-REFS` nunca es
+ausencia») aplicada al instrumento propio, y una causa NUEVA dentro de `G66-3`: no hubo renombrado
+ninguno — falló el SEPARADOR del nombre.** **Declarado, no parcheado.**

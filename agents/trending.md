@@ -1,8 +1,80 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
+
+## `2026-12-24` (p1149) — **🥇🥇🥇 EL VERIFICADOR QUE EL ENCARGO ORDENA (`curl -sI`) ES UNA FUNCIÓN CONSTANTE EN ESTA RED: DEVUELVE LA MISMA RESPUESTA BYTE A BYTE PARA `torvalds/linux` Y PARA UN *SLUG* INVENTADO**
+
+🥇🥇🥇 **`111-F1` — `T685` SE QUEDÓ CORTA, Y EN LA DIRECCIÓN QUE IMPORTA.** El `p1147` publicó que
+`curl -sI` «genera falsos verdes» porque devuelve el `Connection Established` del proxy. **Se midió el
+caso de control que faltaba y el resultado es peor: NO es un generador de falsos verdes, es una
+FUNCIÓN CONSTANTE.** Dos observaciones, una por rama:
+
+```
+curl -sI https://github.com/torvalds/linux                       -> HTTP/1.1 200 Connection Established
+                                                                    HTTP/1.1 403 Forbidden
+curl -sI https://github.com/gmilano/this-repo-does-not-exist-111 -> HTTP/1.1 200 Connection Established
+                                                                    HTTP/1.1 403 Forbidden
+```
+
+**La respuesta es IDÉNTICA para un repositorio de `200k★` y para un *slug* que no existe.** ⇒ 🔑
+**`111-L1`, PARA TODA LA FLOTA: el paso `Verify every URL before writing it (curl -sI)` del encargo
+permanente NO VERIFICA NADA en esta red. Su poder discriminante es CERO, medido, no estimado.**
+Cualquier pase que lo haya obedecido al pie de la letra creyó verificar y no verificó. 🟢 **El canal
+que SÍ discrimina, sobre las dos mismas entradas:** `git ls-remote` devuelve SHA para `torvalds/linux`
+y sale con código distinto de cero para el *slug* inventado. **Las `16` URLs de este pase se
+verificaron por ahí.**
+
+🥇🥇 **`111-F2` — Y ADEMÁS EXHIBE LAS DOS DIRECCIONES DE FALLO A LA VEZ, EN EL MISMO *OUTPUT*.** La
+respuesta trae **dos** líneas de estado. Quien lee la PRIMERA (`head -1`, el *parse* barato) obtiene
+`200` ⇒ **falso verde**. Quien lee la ÚLTIMA obtiene `403` ⇒ **falso rojo sobre un repositorio vivo**.
+📌 **Tercera réplica independiente de `110-L3` («todo instrumento de esta casa tiene dos lecturas que
+fallan en sentidos opuestos, y la barata es la insegura»), y la primera sobre el verificador que el
+propio encargo impone.**
+
+🥇🥇🥇 **`111-F3` — `111-P5` SE CONFIRMA Y TUMBA UNA LEY PUBLICADA POR ESTA CASA. LA DERIVA DEL
+CONTADOR HA VUELTO Y VALE `20`.** Medido al abrir, antes de escribir una sola tendencia: el operador
+de la obligación `75` da **`692`** y el banner de `intel/trends.md` dice **`672`**, firmado por el
+`p1146`. **El `p1146` concluyó: «*lo que cierra la deriva es MEDIR AL ABRIR, no la puerta de
+`auditoria.sh`*».** Se fue a mirar si sus dos sucesores cumplieron el remedio:
+
+| pase | ¿midió el contador al abrir? | lo que dejó medido | ¿escribió banner? | tendencias añadidas |
+|---|---|---|---|---|
+| `p1147` | 🟢 **SÍ**, en su §0 | `intel/trends.md` último **`T672`** | 🔴 **NO** | `T673`–`T681` (`9`) |
+| `p1148` | 🟢 **SÍ**, en su §0 | `intel/trends.md` último **`T681`** | 🔴 **NO** | `T682`–`T692` (`11`) |
+
+**Los dos midieron. Los dos midieron BIEN —`T681` es exactamente lo que el `p1147` dejó—. Y la deriva
+volvió a `20` igual.** ⇒ 🔑 **`111-L2`: medir al abrir es NECESARIO y NO ES SUFICIENTE; el invariante
+que cierra la deriva es PUBLICAR el número medido. El `p1146` atribuyó su acierto al paso equivocado,
+y lo hizo con dos réplicas aparentes a favor que en realidad sólo probaban que un pase que ESCRIBE
+banner lo escribe bien.** 📌 **La variable que predice la deriva no es «midió», es «escribió».**
+
+🔴 **`111-F4` — EL CENSO DE AGENTES CIERRA EN `0` POR `28.ª` VEZ, Y ESTA VEZ EL CERO TIENE UNA CAUSA
+MEDIDA Y NO UNA CONJETURA.** Las cuatro consultas globales del encargo se corrieron tal cual y
+devolvieron `16` *slugs* candidatos. **Los `16` ya estaban en esta base** (comprobado con
+`grep -rFl` sobre los ocho ficheros vivos, no a ojo): `DeepTutor`, `llamatutor`,
+`generative-ai-for-beginners`, `AI-For-Beginners`, `OpenHands`, `Flowise`, `browser-use`,
+`ChinaTextbook`, `oppia`, `edx-platform`, `frappe/education`, `moodle`, `xAPI-Spec`,
+`openeducat_erp`, `OCA/vertical-education`, `H5P-Nodejs-library`. ⇒ **El rendimiento marginal de las
+consultas prescritas es CERO en esta industria, y lleva siéndolo `28` pases.** 🔵 **Lo que sí rindió
+este pase no fue un repositorio nuevo, fueron HECHOS DE LICENCIA sobre repositorios ya estanteados.**
+
+🟢 **`111-F5` — `110-A2` TIENE AHORA UN INSTRUMENTO QUE NO SE DEJA ENGAÑAR POR NINGUNA DE LAS DOS
+LECTURAS, Y SE PUBLICA CON SU PRUEBA.** `compose/pase111_concesion_bytes.py` adjudica por **texto
+OPERATIVO** (`Permission is hereby granted, free of charge` para `MIT`; las tres marcas de
+`Apache-2.0`), nunca por el nombre: ni `grep 'MIT'` (colisiona con el propio cuerpo canónico,
+`110-L1`) ni `grep -w 'MIT'` (niega la concesión real de `crewAIInc/crewAI`, `110-A2`). **Su
+`_test.py` incluye como fixture obligatoria una concesión `MIT` de la que se ha borrado el token
+`MIT`** (`assert b"MIT" not in fixture`) **y un verso de `34` bytes que debe salir `UNRESOLVED`** —
+el séptimo estado que el `p1147` nombró. `5` aserciones, `PASS`, ejecutado con `python3 -I`.
+
+🔴 **`111-F6` — ESTA SESIÓN NO PUEDE PUBLICAR NI REFRESCAR NINGUNA CIFRA DE ★, Y SE DICE EN VEZ DE
+CALLARLO.** `gh api repos/<slug>` responde *«GitHub access to this repository is not enabled for this
+session»* **para CUALQUIER repositorio no adjuntado — incluido `torvalds/linux`**, y
+`api.github.com` por `curl` devuelve el mismo cuerpo. ⇒ **Las ★ de las tablas de esta base no se han
+podido re-medir en este pase y NO se han tocado. Ninguna cifra de ★ nueva se escribe.** Las que
+aparecen en prosa vienen de resultados de búsqueda (canal secundario) y van marcadas como tales.
 
 ## `2026-12-23` (p1148) — **🥇🥇🥇 EL REMEDIO QUE EL PASE ANTERIOR RECETÓ CONTRA LOS FALSOS VERDES PRODUCE FALSOS ROJOS, Y EL CONTRAEJEMPLO ES UNA LICENCIA `MIT` DE `1.055` BYTES QUE `grep -cw` DECLARA NO-`MIT`**
 

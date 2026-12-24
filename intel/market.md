@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Market intelligence — education
@@ -3777,6 +3777,41 @@ sobre las leyes estatales sigue sin resolverse (Bellwether, dic. `2025`), así q
 🔴 **Código adoptable devuelto por esta pierna: `0`.** La pierna norteamericana entrega regla, calendario y
 presupuesto, y **ningún repositorio nuevo** — `110-P9` ACIERTO en esta región.
 
+
+### Actualización del pase 111 (`p1149`)
+
+🔵 **La regla sigue viviendo ABAJO, y este pase lo convierte en una ley de método en vez de en una
+observación repetida.** Un rastreador contó **cerca de `100` proyectos de ley estatales** este año que
+afectan directamente al uso de IA por estudiantes en K-12. Con fecha: **Illinois** exige guía estatal
+para el **`2026-07-01`**; **Virginia `S.B. 394`** ordena guía con formación docente; **Utah `H.B. 44`**
+permite a los distritos autorizar ciertas gafas con IA por seguridad, accesibilidad o motivo médico;
+**Boston** exige alfabetización en IA a todo el bachillerato **desde septiembre de `2026`**; Nueva York
+ha emitido guía preliminar. **Capa federal:** la Casa Blanca publicó un **marco nacional de política de
+IA en marzo de `2026`** y hay un grupo de trabajo para instrucción de IA en K-12, pero **el
+Departamento de Educación apenas da orientación de COMPRA**, lo que sigue explicando que el gasto crezca
+sin criterio.
+
+🔴 **La brecha formación-gobernanza se mantiene con las dos cifras del mismo lado:** la formación
+docente llega al **`48 %`** de los distritos mientras sólo el **`40 %`** tiene política de IA
+(Bellwether) ⇒ **se forma a más profesores de los que están cubiertos por una norma de centro.**
+
+🥇 **LO QUE ESTE PASE AÑADE NO ES UN DATO, ES LA COMPARACIÓN QUE FALTABA.** A esta región se le
+pregunta **por estados** y entrega ~`100` instrumentos; a `LATAM` se le pregunta **por leyes
+nacionales** y entrega cero. **Las dos tienen la misma topología —lo vinculante aparece primero
+abajo— y esta casa las venía midiendo a altitudes distintas.** Igualada la altitud, LATAM deja de
+estar vacía: ver `### LATAM` de este mismo pase y `repos/trending.md` `111-G1` (`111-L3`).
+
+🔴 **Riesgo de ejecución, sin mover:** siguen abiertas investigaciones estatales y acuerdos federales
+por filtraciones de datos en *ed-tech* (**Illuminate Education**, **PowerSchool**), que apuntan a más
+aplicación de la norma en `2026`.
+
+⚠️ **Hueco declarado, `12.º` pase (`G66-8`): `Canadá` sigue SIN PROBAR como término propio.** La
+pierna regional de este pase tampoco lo devolvió y **no se afirma nada sobre Canadá**. México se
+trata bajo `### LATAM`, donde este pase sí mide.
+
+🔴 **Cifra de mercado de un solo proveedor, marcada como tal:** `3.280` M USD (`2025`) → `15.250` M USD
+(`2031`) para EE. UU.; **una sola firma, sin contraste. No se promedia con nada y no se presenta a un
+cliente sin decir que es de una fuente.**
 
 ### EMEA
 
@@ -7915,6 +7950,40 @@ de las `50` mayores *edtech* africanas (HolonIQ vía IMARC); el Banco Mundial re
 alumnado sin *smartphone*.
 
 
+### Actualización del pase 111 (`p1149`)
+
+🔵 **La región con la regla más dura sigue produciendo instrumentos VOLUNTARIOS, y ya van tres
+seguidos.** El **`AILit`** (UE-OCDE, jun. `2026`) es un marco cuya **adopción queda en manos de cada
+Estado miembro**; el **Education and Skills Package** se presentó el **`2026-11-05`** y se discutió en
+la European Education and Skills Summit `2026`; el **Digital Education Outlook 2026** de la OCDE es
+orientación. 🔴 **Lo único exigible sigue siendo derivado del `AI Act` y del `GDPR`: los centros son
+responsables de AUDITAR su propio uso de IA.** El Consejo de Europa **lanzó un comité de expertos
+nuevo en Bett UK `2026`** tras dos años de grupo de trabajo, y su informe enmarca la regulación como
+construida sobre `AI Act` + `GDPR` más apoyo práctico a los centros.
+
+🔵 **Medición propia de la región, publicada el `2026-09-22`:** el informe **Eurydice «Digital
+education at school in Europe 2026»** examina cómo se integran IA y tecnologías digitales en la
+escuela. **Divergencia nacional medida:** **Lituania** usa IA en las aulas **por encima de la media
+europea**; **España** tiene uso extendido y **ninguna norma nacional específica**. 📌 **La asimetría
+EMEA no es norma-contra-no-norma: es uso alto con norma supranacional y vacío nacional.**
+
+🔵 **MENA entra con el único instrumento NACIONAL y PROHIBITIVO de este pase:** el **Ministerio de
+Educación de los Emiratos Árabes Unidos** introdujo **`25` prohibiciones de IA generativa en escuelas
+en febrero de `2026`** (adecuación por edad, privacidad, integridad académica, restricciones en
+exámenes). 🔴 **Y aquí está el defecto de canal que importa: esta norma la devolvió la pierna de
+APAC, no la de EMEA** — segunda réplica de `T680`. **Se archiva donde corresponde, no donde la
+devolvió la herramienta.**
+
+🔵 **Diagnóstico de freno, de consultora y marcado como tal:** BCG sostiene que la restricción
+principal **no es tecnológica sino la falta de alineación institucional entre ministerios** — el mismo
+diagnóstico que su informe aplica a APAC, lo que lo hace menos informativo sobre EMEA en particular.
+
+⚠️ **Huecos declarados, sin maquillar (`G66-8`, `12.º` pase):** **África subsahariana sigue SIN CENSAR
+dentro de «EMEA», que en esta base continúa siendo en la práctica un bloque UE + un apunte del Golfo.**
+La pierna de este pase lo dice explícitamente: *«For a wider view of Middle East and Africa, a
+follow-up search would be needed»*. 🔴 **Y `0` datos de cuota de mercado por proveedor para EMEA: la
+pierna no devolvió ninguno. Eso es una medición, no un silencio.**
+
 ### APAC
 
 #### 🔴 `p987` (2026-12-01) — APAC: three countries, three measures, and **two of the three changed their own definition in 2026**, so every headline in the region is non-comparable with its own prior year
@@ -11990,6 +12059,43 @@ Unido de enero `2026`) ⇒ **la consulta regional no respeta la frontera regiona
 
 🔴 **Código adoptable devuelto por esta pierna: `0`** — `110-P9` ACIERTO en esta región.
 
+
+### Actualización del pase 111 (`p1149`)
+
+🥇🥇 **`111-P4` CONFIRMADA EN SUS DOS RAMAS: EL CERO REGULATORIO DE ESTA REGIÓN ES REPRODUCIBLE A
+VOLUNTAD CAMBIANDO SÓLO LA CONSULTA.** Corrida la consulta regional del encargo tal cual
+(`AI education APAC 2026 adoption regulation players`): informes de mercado, una cumbre de Cambridge
+English en Singapur con `200+` líderes, ferias — y la confesión literal de la propia pierna,
+*«I did not find a comprehensive APAC-wide regulatory framework»*. 🔴 **La única norma nacional que
+devolvió es la de los Emiratos Árabes Unidos, que es EMEA** (archivada en `### EMEA`). 🟢 **La consulta
+por país y ministerio entrega cuatro al primer intento:**
+
+| País | Instrumento | Fecha | Carácter |
+|---|---|---|---|
+| **China** | Plan de acción «IA+Educación», MoE **+ 4 organismos**: IA de infantil a formación a lo largo de la vida, cursos por plataforma nacional hacia zonas rurales, e IA dentro de los exámenes de habilitación docente | **`2026-04-08`** (sobre la guía del MoE de `2025`) | 🔴 **obligatorio** |
+| **India** | Currículo de IA y pensamiento computacional **desde `3.º` curso**, alineado con NEP `2020` y NCF-SE `2023` | ciclo **`2026-27`** | 🔴 **obligatorio — enseña IA, NO regula su uso** |
+| **Japón** | Guía MEXT: la IA como complemento, con transparencia, ética y evaluación diversa | — | 🟢 ***soft-law*, no vinculante POR DISEÑO** |
+| **Corea del Sur** | Enmienda a la *Elementary and Secondary Education Act*: los libros de texto con IA **bajan de «libro oficial» a «material de referencia»**; más un plan de `960` M USD en centros de talento de IA hasta `2030` | **vigor `2026`** | 🔴 **REVERSIÓN** |
+
+🥇 **Corea es la única REVERSIÓN de estado medida en la región, y es el contraejemplo que impide vender
+APAC como una rampa de adopción:** un despliegue nacional que corrió por delante de su profesorado y
+**se degradó POR LEY**. 📌 **Para un encargo, eso no es una mala noticia: es el argumento de que la capa
+de formación docente se vende ANTES que la de contenido.**
+
+🔵 **Tamaño y actores, de fuentes de mercado y marcados como tales:** Asia Oriental es la región
+dominante (`2025`) con **`3.000+` actores** y China como mayor bolsa de ingresos por país; otra
+analítica da a APAC **más del `45 %`** de la cuota global y sostiene que **quien vende a ministerios e
+instituciones rinde mejor que quien vende a estudiantes individuales** — lo que encaja con que los
+cuatro instrumentos de arriba sean compras ministeriales.
+
+🔴 **Y el freno, medido en infraestructura, no en discurso:** una encuesta de *Times Higher Education*
+da **`44 %`** de universidades con acceso a `5G` y **`30 %`** con adopción de tutor virtual ⇒ **la
+obligación de arriba llega a un parque que no está conectado.** Ipsos (`Education Monitor 2026`)
+añade que **el apoyo a PROHIBIR la IA en la escuela es más bajo** en los mercados asiáticos medidos.
+
+⚠️ **Huecos declarados:** **`G66-4`, `5.º` pase — Gitee, GitLab y Codeberg siguen sin censar, lo que
+SUBESTIMA el código abierto de esta región**; y los `3.000+` actores **no están nominados uno a uno**,
+así que no se afirma quiénes son.
 
 ### LATAM
 
@@ -16221,6 +16327,59 @@ asigna región mal si no lee la descripción.**
 🔴 **Código adoptable NUEVO devuelto por esta pierna: `0`** — `110-P9` ACIERTO en esta región.
 
 
+### Actualización del pase 111 (`p1149`)
+
+🥇🥇🥇 **ESTA REGIÓN DEJA DE ESTAR VACÍA, Y NO PORQUE HAYA CAMBIADO LA REGIÓN: PORQUE CAMBIÓ LA
+PREGUNTA.** Esta casa lleva pases publicando «*ninguna fecha de obligación localizada*» para LATAM.
+Aplicado el remedio del `p1148` —preguntar **por país y ministerio** en vez de por región— aparece el
+primer instrumento con fecha, y es **SUBNACIONAL**:
+
+🟡 **`Estado de México` — reforma del artículo `61` de la Ley de Educación del Estado.** Iniciativa de
+la Dip. **Lilia Urbina Salazar** (PRI), presentada en **nov. `2025`**; **aprobada POR UNANIMIDAD en
+comisiones unidas** (Educación, e Innovación, Gobierno Digital e Inteligencia Artificial) a finales de
+**abril de `2026`**; una fuente sitúa la aprobación en el pleno el **`2026-04-27`**. Obliga al uso
+«responsable, ético y gradual» de la IA con fines educativos en **media superior y superior**, con
+criterios de **integridad académica, protección de datos, verificación de información y prevención de
+sesgos y desinformación**. 🔴 **Excluye EXPRESAMENTE la educación básica** por requisitos de madurez
+cognitiva. 🔴 **NO se localizó la publicación en el Periódico Oficial ⇒ hay fecha de APROBACIÓN y NO de
+VIGENCIA.** **Fuente primaria disponible y citada: el PDF de la iniciativa en el dominio del propio
+Legislativo mexiquense (`legislacion.legislativoedomex.gob.mx`), más la síntesis oficial de `gob.mx`
+del `2026-04-28`.**
+
+🔑 **`111-L3` — LA LEY QUE SALE DE AQUÍ, Y VALE PARA TODA LA FLOTA: esta casa interroga a cada región a
+una ALTITUD ADMINISTRATIVA DISTINTA y después compara los ceros.** A `North America` se le pregunta
+por **estados** (~`100` proyectos) y a `LATAM` por **leyes nacionales** (cero). **Igualada la altitud,
+LATAM entrega.** 📌 **El cero de LATAM nunca midió a LATAM: midió la diferencia entre las dos
+preguntas.**
+
+🔵 **Capa nacional, que efectivamente sigue sin norma escolar, dicho con su estado de tramitación:**
+**Chile** tiene **Política Nacional de IA actualizada con horizonte `2031`** (gobernanza y ética,
+capacidades, ecosistema digital seguro) — **no vinculante** — y su proyecto de ley **sigue en segundo
+trámite en el Senado** (aprobado en la Cámara el `2025-10-13`). **Brasil**: el **`PL 2338/2023`** fue
+aprobado por el Senado en **dic. `2024`** y, según un rastreador, **seguía en la Cámara de Diputados en
+`2026`** — 🔴 **las fuentes DISCREPAN sobre si ya está aprobado, y la discrepancia se publica en vez de
+elegir una**. **México**: **sin ley general de IA**; la **SEP** y ANUIES han emitido **recomendaciones
+sin carácter vinculante** (jul. `2026`). ⇒ **Por eso el instrumento mexiquense importa: es el único con
+fecha, y está por debajo del nivel donde esta casa miraba.**
+
+🔴 **La brecha uso-menos-gobernanza, con su denominador:** **`92 %`** de estudiantes usa IA
+regularmente y **`67 %`** al menos semanalmente (*AI in Higher Education LATAM Survey 2026*), mientras
+**sólo el `30 %` de las universidades ha publicado políticas de uso**. El documento de trabajo de
+**UNESCO IESALC (sept. `2026`)** concluye que la adopción **«no es ni uniforme ni está distribuida de
+forma pareja»** y mapea cinco dimensiones (docencia, investigación, vinculación, administración,
+gobernanza), sobre una encuesta regional de **`200` instituciones en `19` países**.
+
+🔵 **Actores con artefacto, no sólo con informe:** **BID** ha mapeado **`193` iniciativas reales de IA
+en escuelas** de la región; **CEPAL** publica el **Índice Latinoamericano de IA (ILIA) `2025`**, con
+subdimensión de regulación, que mantiene a **Chile, Brasil y Uruguay** como líderes; **ProFuturo/OEI**
+describe la adopción en los sistemas educativos latinoamericanos como **«muy limitada, con pocas
+excepciones»** (informe de `2025`, fecha marcada).
+
+⚠️ **Huecos declarados (`G66-8`):** **Argentina, Colombia y Perú siguen SIN PROBAR como término propio
+en la pierna por país de este pase**, que cubrió Brasil, Chile y México. **No se afirma nada sobre
+ellos.** 🔴 **Y `G66-6` sigue abierta: no se hace ninguna afirmación sobre si Latam-GPT tiene o no
+artefacto abierto.**
+
 ### Global
 
 #### 🆕 `p928` — the four mandated prose legs are a **nil for the forty-seventh consecutive pass**, and this pass measured the channel that is not nil
@@ -18958,6 +19117,40 @@ muerte; y **los tres verificadores de esta casa fallan en direcciones opuestas s
 lectura barata la insegura.** 🔴 **Incluido el que el encargo ordena: `curl -sI`, cuya primera línea es la del
 proxy y dice `200` para un repositorio inventado.**
 
+
+### Actualización del pase 111 (`p1149`)
+
+🔴 **El tamaño de mercado sigue sin converger, y este pase añade una tercera cifra incompatible en vez
+de promediar las dos que había.** **Grand View Research**: `8.300` M USD en `2025` y **≈`11.400` M USD
+en `2026`**, con CAGR del **`25,9 %`** hasta `2033`. **FacultyFocus**: **`7.570` M USD en `2025`**.
+**Programs.com**: **`9.580` M USD** creciendo **más del `30 %` anual**. ⇒ **Tres fuentes, tres cifras
+para el mismo año base, con una horquilla de `2.010` M USD (`26,5 %` sobre la menor). Se publican las
+tres y el conflicto se dice.** 📌 **Ninguna es independiente del sector que mide: todas son de
+consultora o de proveedor.**
+
+🔵 **La cifra de adopción más citada, con su procedencia:** el informe de Microsoft de `2025` da
+**`86 %`** de organizaciones educativas usando IA generativa, lo que una fuente secundaria llama **la
+tasa de adopción más alta de cualquier industria**. 🔴 **Es un dato de proveedor sobre su propio
+mercado y así se marca.**
+
+🥇🥇🥇 **CITABILIDAD — EL HALLAZGO TRANSVERSAL DE ESTE PASE NO ES DE MERCADO, ES DE MÉTODO, Y AFECTA A
+TODO LO QUE ESTA BASE HA «VERIFICADO».** El encargo permanente ordena comprobar cada URL con
+`curl -sI`. **Medido con caso de control: devuelve la MISMA respuesta byte a byte para
+`torvalds/linux` y para un *slug* inventado** (`200 Connection Established` + `403 Forbidden`). **Su
+poder discriminante es CERO.** ⇒ **La puerta de calidad del encargo se ejecuta y no filtra nada, y
+cualquier pase que la haya obedecido al pie de la letra creyó verificar sin verificar.** 🟢 **Las `16`
+rutas de este pase se verificaron por `git ls-remote`, que sí separa las dos mismas entradas.** Ver
+`agents/trending.md` `111-F1` y `T693`/`T694`.
+
+🔴 **Canal de metadatos CERRADO en esta sesión, declarado para que no se lea como cobertura:**
+`gh api repos/<slug>` responde *«GitHub access to this repository is not enabled for this session»*
+**para cualquier repositorio no adjuntado, incluido `torvalds/linux`**, y `api.github.com` por `curl`
+devuelve el mismo cuerpo. ⇒ **Este pase NO ha podido medir ni refrescar una sola cifra de ★, y no ha
+tocado ninguna de las publicadas.** **Ninguna ★ nueva se escribe en ningún fichero de este pase.**
+
+🔵 **Lo que sí se midió sin ese canal, y basta para una propuesta:** liveness por `ls-remote`, fecha
+del último commit por `git log` del clon, y **la concesión leída en los bytes servidos** — `16` rutas,
+tabla completa en `agents/top.md` `111-A3`.
 
 ## Declared gaps
 
@@ -29833,3 +30026,58 @@ consecutivo.**
    `Tawjihi`, **y ahora `WAEC` (`3/6`), `NECO` (`1/6`), `BECE` (`1/6`), `UTME` (`2/6`), `CSEC` (`0/6`),
    `SPM` (`0/6`), `UPSR` (`0/6`), `GCE` (`0/6`)**. 🟢 **Tokens LIMPIOS conocidos (`6/6`):** `baccalaureat`
    (EMEA), `olimpíada` y `concurso público` (LATAM), `gaokao` (APAC), `Thanaweya` y `Tawjihi` (MENA).
+
+## Tamaño de mercado — addendum del pase 111 (`p1148` → `p1149`)
+
+**Tres cifras incompatibles para el mismo año base, publicadas sin promediar:** Grand View
+`8.300` M USD (`2025`) → **≈`11.400` M USD (`2026`)**, CAGR `25,9 %` a `2033`; FacultyFocus
+**`7.570` M USD (`2025`)**; Programs.com **`9.580` M USD**, `>30 %` anual. **Horquilla de `2.010` M USD
+sobre el año base, `26,5 %` de la menor.** 🔴 **Las tres son de consultora o proveedor; ninguna es
+independiente del sector que mide.** **EE. UU. por separado, de una sola firma y marcado como tal:**
+`3.280` M USD (`2025`) → `15.250` M USD (`2031`). **APAC: `>45 %` de cuota global según una analítica,
+con Asia Oriental dominante y `3.000+` actores sin nominar.**
+
+🔴 **Lo que este pase NO puede aportar al dimensionamiento y se dice:** **ninguna cifra de ★ ni de
+adopción por repositorio**, porque `gh api repos/` y `api.github.com` están cerrados en esta sesión
+para todo repositorio no adjuntado (verificado incluso contra `torvalds/linux`). **África sigue sin
+cifra propia de IA educativa (`G66-8`).**
+
+## Puntero regional del pase 111 (`p1149`)
+
+**Las cinco regiones canónicas recibieron empalme este pase, cada uno DENTRO de su propio span,
+insertados de abajo arriba y verificados por `awk` tras escribir:** `### North America` (`413`),
+`### EMEA` (`3816`), `### APAC` (`7987`), `### LATAM` (`12100`), `### Global` (`16383`), con
+`## Declared gaps` en `19155` y **`## Opportunities by region` exactamente una vez**.
+
+🥇 **El puntero de este pase es una LEY DE ALTITUD, no una región: `111-L3`.** North America se
+interroga por **estados**, LATAM por **leyes nacionales**, y después se comparan los dos resultados
+como si midieran lo mismo. **El pase que herede esto debe preguntar a cada región a la altitud a la
+que esa región legisla, y declarar la altitud usada en cada pierna.** 🔵 **Altitud medida por región en
+este pase:** North America **estatal/distrital** · EMEA **supranacional + nacional** · APAC
+**nacional (ministerio)** · LATAM **subnacional (estado federado)** · Global **n/a**.
+
+## Citabilidad y lagunas — addendum del pase 111 (`p1149`)
+
+🥇🥇🥇 **La puerta de citabilidad que el encargo ordena (`curl -sI`) NO FUNCIONA EN ESTA RED Y AHORA
+ESTÁ PROBADO CON CASO DE CONTROL:** misma respuesta byte a byte para `torvalds/linux` y para un *slug*
+inventado. **Poder discriminante CERO.** 🟢 **Sustituido por `git ls-remote` en las `16` rutas de este
+pase.** ⇒ **Toda URL escrita en este pase está verificada por un canal que SÍ distingue vivo de
+muerto; ninguna lo está por el canal que el encargo prescribe.**
+
+🟢 **Fuente PRIMARIA descargada este pase, lo que mueve `G66-2` por primera vez en 12 pases en una
+jurisdicción:** la iniciativa de reforma del art. `61` del Estado de México está publicada como PDF en
+el dominio del **propio Legislativo mexiquense** (`legislacion.legislativoedomex.gob.mx`), con síntesis
+oficial en `gob.mx` del `2026-04-28`. 🔴 **No resuelve `G66-2` en EMEA: `eur-lex.europa.eu` sigue sin
+resolver desde esta sesión y TODAS las fechas del `AI Act`/Omnibus de esta base siguen siendo
+secundarias.**
+
+**Lagunas que este pase deja ABIERTAS y nombradas:** `G66-2` (fuente primaria UE, `12.º` pase) ·
+`G66-4` (Gitee/GitLab/Codeberg sin censar, `5.º` pase, subestima APAC) · `G66-6` (no se afirma nada
+sobre Latam-GPT) · **`G66-8` ensanchada y medida: África subsahariana sin censar dentro de «EMEA»;
+Canadá sin probar; Argentina, Colombia y Perú sin probar en la pierna por país** · `G66-9`
+(`ja`/`th`/`vi`/`hi`/`id`/`zh` sin probar como idioma de consulta) · **`G111-1` NUEVA: el canal de
+metadatos de GitHub está cerrado en esta sesión, así que NINGUNA ★ de esta base se ha podido
+re-verificar y las publicadas quedan sin confirmar** · **`G111-2` NUEVA: la vigencia del art. `61`
+mexiquense no está confirmada en el Periódico Oficial** · **`G111-3` NUEVA: `G66-3` tiene una causa
+nueva —el SEPARADOR del nombre (`openeducat_erp`, no `openeducat-erp`)— declarada y NO parcheada en el
+censo de este pase.**

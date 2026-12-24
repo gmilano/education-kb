@@ -1,7 +1,7 @@
 ---
 industry: education
 region: Global
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Foundational repos — education
@@ -7379,3 +7379,54 @@ Brasil), **el único `Apache-2.0` con adopción real que la región tenía en es
 — lo que recoloca la pierna LATAM: ver `intel/market.md`, `### LATAM`.
 🟢 **El remedio es GRATIS: `archived` viene en la MISMA respuesta que esta casa ya pide**, y ninguno de los
 `~109` pases anteriores lo leyó.
+
+## Pase 111 (`p1149`, 2026-12-24) — 🥇🥇🥇 LA ESTANTERÍA REPRODUCE ENTERA CONTRA UN INSTRUMENTO NUEVO, Y EL ÚNICO DEFECTO QUE APARECE ES MÍO: UN `NO-REFS` QUE ERA ADIVINACIÓN DE *SLUG*
+
+### 🥇🥇 `111-R1` — CONTROL DEL INSTRUMENTO: CUATRO FICHAS YA PUBLICADAS, RE-LEÍDAS EN BYTES, CUATRO REPRODUCCIONES EXACTAS
+
+El instrumento de este pase (`compose/pase111_concesion_bytes.py`) es nuevo, así que antes de creerle
+un veredicto se le pasó por fichas que esta casa ya tenía adjudicadas en bytes. **No son hallazgos.
+Son el control, y se publican como control:**
+
+| Ruta | Lo que esta base ya publicaba | Lo que este pase mide | ¿Reproduce? |
+|---|---|---|---|
+| https://github.com/openeducat/openeducat_erp | `LGPL-3.0` (bytes, `p891`, `LICENSE@master`) | **`LGPL-3.0`** · `8.241 B` · `528f84036800` · `178` líneas | 🟢 **sí** |
+| https://github.com/frappe/education | `license.txt` de `19 B`, publicado como pregunta SIN RESOLVER | **`UNRESOLVED`** · `19 B` · `1fcecf395312` · `0` líneas | 🟢 **sí** |
+| https://github.com/moodle/moodle | `GPL-3.0` desde `COPYING.txt` | **`GPL-3.0`** · `35.147 B` · `8ceb4b9ee5ad` · **`674` líneas** | 🟢 **sí**, y la constante de `674` líneas del `p1145` aguanta |
+| https://github.com/FlowiseAI/Flowise | `Apache-2.0` **(parcial)** · `10.541` · `eb8cc244c81e` | **idéntico**, carve-out comercial incluido | 🟢 **sí, al byte** |
+
+🟢 **Cuatro de cuatro, con un instrumento que no comparte una sola línea de código con el que las
+produjo.** 📌 **Esto es lo que `p941` quería decir con «reproducibilidad independiente»: no que el
+veredicto coincida, sino que coincida el DIGEST calculado por otro camino.**
+
+### 🔴 `111-R2` — EL DEFECTO DE ESTE PASE ES DEL CENSO Y ES MÍO: `openeducat` NO ES `openeducat_erp`
+
+El censo devolvió **`NO-REFS` para OpenEduCat en las `4` rutas que probó** —`OpenEduCat/OpenEduCat`,
+`openeducat/OpenEduCat`, `OpenEduCat/openeducat-erp`, `openeducat/openeducat-erp`—. 🔴 **La ruta real
+es `openeducat/openeducat_erp`, con GUION BAJO, y ninguna de mis cuatro conjeturas la contenía.**
+Resolvió al primer intento en cuanto se leyó la ruta que esta misma estantería ya publicaba.
+⇒ **`66-L1` aplicada a mi propio instrumento: un `NO-REFS` NUNCA es ausencia.** 📌 **Y es una causa
+NUEVA dentro de `G66-3`: la puerta de alias de la flota busca renombrados que conservan el nombre del
+repo; aquí no hubo renombrado ninguno, lo que falló fue el SEPARADOR (`_` contra `-`). Declarado, no
+parcheado: el censo de este pase sigue adivinando rutas cuando no las encuentra.**
+
+### 🟢 `111-R3` — DOS `GPL-3.0` DE ESTA ESTANTERÍA A UN BYTE Y UNA LÍNEA DE DISTANCIA
+
+`moodle/moodle` sirve `COPYING.txt` con **`35.147 B` / `674` líneas**;
+`Lumieducation/H5P-Nodejs-library` sirve `LICENSE` con **`35.146 B` / `673` líneas**. **Un byte y una
+línea de diferencia entre dos copias de la misma licencia**, que es exactamente la clase que el
+`p1145` abrió al encontrar `8` fichas `GPL-3.0` con `674` líneas y `7` tamaños distintos. 🔵 **No se
+afirma la causa en este pase** —no se hizo el `diff`, y decirlo cuesta menos que fabricarlo—; se deja
+la ficha puesta para que el pase que lo mire tenga las dos digests: `8ceb4b9ee5ad` y `c53a65c2fd56`.
+
+### 🔴 `111-R4` — LA PREGUNTA PERMISIVA DEL ENCARGO, CONTESTADA DESDE ESTA ESTANTERÍA: TODO LO VERTICAL ES COPYLEFT
+
+De las `16` rutas adjudicadas este pase, **las permisivas son todas HORIZONTALES** (agentes y cursos:
+`MIT` en `OpenHands`, `browser-use`, los dos de Microsoft; `Apache-2.0` en `DeepTutor`, `oppia`,
+`xAPI-Spec`) **y todo lo que es plataforma educativa real es COPYLEFT sin excepción:** `moodle`
+`GPL-3.0`, `edx-platform` `AGPL-3.0`, `H5P-Nodejs-library` `GPL-3.0`, `OCA/vertical-education`
+`AGPL-3.0`, `openeducat_erp` `LGPL-3.0`. ⇒ 🔑 **La escasez que esta casa lleva `23` pases publicando
+no es una escasez de licencias permisivas: es que lo permisivo y lo vertical NO SE SOLAPAN en esta
+industria.** 📌 **Dicho así es accionable: un encargo que exija relicenciar NO puede anclarse en una
+plataforma, y hay que decírselo al cliente antes de la propuesta, no durante.** Receta concreta en
+`compose/patterns.md` **`P866`**.
